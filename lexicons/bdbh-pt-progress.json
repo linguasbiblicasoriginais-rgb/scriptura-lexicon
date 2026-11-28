@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 3,
-  "fully_collated": 3429,
+  "registered_translation_drafts": 6,
+  "fully_collated": 3486,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "3429 traduções/11015; PT035 36/100; 11 impedimentos documentais (7 históricos, 3 do sublote anterior, 1 novo). Próximo 3441. Auditoria BLOQUEADA; integração pendente.",
+  "publication_note": "3486 traduções/11015; PT035 93/100; 14 impedimentos acumulados (7 históricos, 7 do módulo 035, incluindo seis traduções retidas e uma fonte truncada). Próximo 3501. Auditoria BLOQUEADA; integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "2474c913375764373d2e245b771b94daea04da26",
-  "last_working_commit_parent": "c1ed7737b00ef58d246085f18b53c3c0c8d61b26",
-  "last_round_status": "BDBH_PT_03421_03440_19_INTEGRAIS_1_RETIDO",
-  "registered_translation_records": 3429,
-  "editorially_collated": 3429,
-  "validated_statically": 3429,
+  "last_working_commit_parent": "308f3ba5c93c3310648e6a27671889a01a496a68",
+  "last_round_status": "BDBH_PT_03421_03500_76_INTEGRAIS_4_RETIDOS",
+  "registered_translation_records": 3486,
+  "editorially_collated": 3486,
+  "validated_statically": 3486,
   "last_round_source_sha": "2474c913375764373d2e245b771b94daea04da26",
-  "last_round_parent_head": "c1ed7737b00ef58d246085f18b53c3c0c8d61b26",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
-  "last_completed_ordinal": 3440,
-  "last_completed_ref": "BDB, חָרֵד",
-  "last_round_translated_count": 19,
-  "last_round_verified_scope": "19 artigos; 269 data-ref; 511 marcadores; regressão JS 100 pares; 81 intocados, incluindo 17 PT anteriores; DOM real e fac-símile não testados.",
+  "last_round_parent_head": "308f3ba5c93c3310648e6a27671889a01a496a68",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md",
+  "last_completed_ordinal": 3500,
+  "last_completed_ref": "BDB, חָרַץ",
+  "last_round_translated_count": 76,
+  "last_round_verified_scope": "80 preparados, 76 novos publicados nos quatro sublotes, 4 retidos; último commit: 57 artigos, 620 data-ref, 1067 marcadores; 100 pares, 43 intocados, inclusive 36 PT anteriores. DOM real e fac-símile não testados.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_00954_REMISSAO_ARAMAICA_FAIL_CLOSED",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB Aramaic, וְ",
   "last_fix_scope": "somente a remissão em 954; 953 anteriores idênticos, 163 links restantes e 69 spans/20 sup originais intocados; sem incremento de tradução",
-  "next_actionable_ordinal": 3441,
+  "next_actionable_ordinal": 3501,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -139,6 +139,27 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Rótulo Ex 20:25, data-ref Exodus 20:22. Versificação a conferir contra UXLC; tradução integral preparada e não publicada, formatador preservado.",
       "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md"
+    },
+    {
+      "ordinal": 3472,
+      "ref": "BDB, חָרִם",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:42 versus data-ref Nehemiah 7:41; Ne 7:35 versus data-ref Nehemiah 7:34. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
+    },
+    {
+      "ordinal": 3497,
+      "ref": "BDB, חָרִף",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:24 versus data-ref Nehemiah 7:23. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
+    },
+    {
+      "ordinal": 3498,
+      "ref": "BDB, הֲרִיפִי",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:24 versus data-ref Nehemiah 7:23. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
     }
   ],
   "last_confirmed_integration": {
@@ -148,5 +169,6 @@
     "deployment": "dpl_AF6UJR4F6mStAR6DKyderHqEFfD5",
     "deployment_state": "READY",
     "registered_translation_records": 3410
-  }
+  },
+  "next_actionable_ref": "BDB, חָרוּץ"
 }
