@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 2,
-  "fully_collated": 3670,
+  "fully_collated": 3690,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "3670/11015 editoriais; módulo 037 78/100; dez impedimentos preservados; auditoria bloqueada; integração pendente.",
+  "publication_note": "3690/11015 editoriais; módulo 037 98/100; dez impedimentos acumulados; próximo 3701; auditoria bloqueada; integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "0c025059768d01718a0412555f46d4053d011942",
   "last_working_commit_parent": "0414bef6bbd05fb72b458792500246f32ecf7579",
-  "last_round_status": "BDBH_PT_03661_03680_19_INTEGRAIS_1_RETIDO",
-  "registered_translation_records": 3670,
-  "editorially_collated": 3670,
-  "validated_statically": 3670,
+  "last_round_status": "BDBH_PT_03601_03700_98_INTEGRAIS_2_RETIDOS",
+  "registered_translation_records": 3690,
+  "editorially_collated": 3690,
+  "validated_statically": 3690,
   "last_round_source_sha": "0c025059768d01718a0412555f46d4053d011942",
-  "last_round_parent_head": "8235556dc1dced45b6506110052d08139230450f",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-PARCIAL.md",
-  "last_completed_ordinal": 3680,
-  "last_completed_ref": "BDB, טָחָה",
-  "last_round_translated_count": 19,
-  "last_round_verified_scope": "20 preparados, 19 novos; 418 marcadores, 236 data-ref; 100 pares, 81 intocados; 59 registros anteriores idênticos; 3663 retido.",
+  "last_round_parent_head": "ad219cfa327858812dcf237266eb754da4a6eb0c",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03681-03700.md",
+  "last_completed_ordinal": 3700,
+  "last_completed_ref": "BDB, טַל²",
+  "last_round_translated_count": 98,
+  "last_round_verified_scope": "Módulo 037: 100 preparados, 98 incorporados, 2 retidos (3640,3663). Último sublote 20, 260 marcadores, 97 data-ref; 100 pares, 80 intocados; 78 anteriores idênticos. Comparação módulo completo: 98 pares alterados, dois intocados; fonte idêntica.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_00954_REMISSAO_ARAMAICA_FAIL_CLOSED",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB Aramaic, וְ",
   "last_fix_scope": "somente a remissão em 954; 953 anteriores idênticos, 163 links restantes e 69 spans/20 sup originais intocados; sem incremento de tradução",
-  "next_actionable_ordinal": 3681,
+  "next_actionable_ordinal": 3701,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -142,7 +142,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 3651
   },
-  "next_actionable_ref": "BDB, טָחַח",
+  "next_actionable_ref": "BDB, טָלַל",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -244,5 +244,5 @@
       "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     }
   ],
-  "last_round_regularized_count": 11
+  "last_round_regularized_count": 0
 }
