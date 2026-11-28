@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 0,
-  "fully_collated": 3393,
+  "registered_translation_drafts": 2,
+  "fully_collated": 3410,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "3393 traduções registradas/11015; PT034 100/100; sete bloqueios preservados; próximo 3401. Auditoria BLOQUEADA; integração do lote pendente. Lote anterior integrado e READY.",
+  "publication_note": "3410 traduções registradas/11015; PT035 parcial 17/100; sete bloqueios históricos preservados, três novos impedimentos; próximo 3421. Auditoria BLOQUEADA; integração pendente.",
   "untouched_original": true,
-  "last_source_blob_verified": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
-  "last_working_commit_parent": "4c2e74081c9ae5075995e8be89d9ed7dda1b8361",
-  "last_round_status": "BDBH_PT_03301_03400_100_INTEGRAIS",
-  "registered_translation_records": 3393,
-  "editorially_collated": 3393,
-  "validated_statically": 3393,
-  "last_round_source_sha": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
-  "last_round_parent_head": "4c2e74081c9ae5075995e8be89d9ed7dda1b8361",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03301-03400.md",
-  "last_completed_ordinal": 3400,
-  "last_completed_ref": "BDB, חצר³",
-  "last_round_translated_count": 100,
-  "last_round_verified_scope": "100 artigos integrais; 1068 data-ref; 1959 a/span/sup e 3 sub; regressão JS 100 pares; saída dos 100 artigos do 033 inalterada; remissão BDB-A testada com DOM simulado; DOM real e fac-símile não testados.",
+  "last_source_blob_verified": "2474c913375764373d2e245b771b94daea04da26",
+  "last_working_commit_parent": "44d6c8ce038cc0347bd53eb0b1bd56e10046ae5c",
+  "last_round_status": "BDBH_PT_03401_03420_17_INTEGRAIS_2_PREPARADOS_1_TRUNCADO",
+  "registered_translation_records": 3410,
+  "editorially_collated": 3410,
+  "validated_statically": 3410,
+  "last_round_source_sha": "2474c913375764373d2e245b771b94daea04da26",
+  "last_round_parent_head": "44d6c8ce038cc0347bd53eb0b1bd56e10046ae5c",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md",
+  "last_completed_ordinal": 3419,
+  "last_completed_ref": "BDB, חרא",
+  "last_round_translated_count": 17,
+  "last_round_verified_scope": "17 artigos; 363 data-ref; 594 marcadores a/span/sup/sub; regressão JS 100 pares, 83 intocados; DOM real e fac-símile não testados.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_00954_REMISSAO_ARAMAICA_FAIL_CLOSED",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB Aramaic, וְ",
   "last_fix_scope": "somente a remissão em 954; 953 anteriores idênticos, 163 links restantes e 69 spans/20 sup originais intocados; sem incremento de tradução",
-  "next_actionable_ordinal": 3401,
+  "next_actionable_ordinal": 3421,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -111,14 +111,35 @@
       "status": "BLOQUEADO_FONTE_DIGITAL_POSSIVEL_LACUNA",
       "reason": "A fonte contém a transição anômala '(v. Di). perhaps proposes 4, of gold' entre Qal e exemplos de ouro, prata e vinho; possível lacuna interna de classificação e paradigma. Não reconstruir por conjectura nem contabilizar; requer confronto com impresso.",
       "evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02717-02745.md"
+    },
+    {
+      "ordinal": 3408,
+      "ref": "BDB, חֲקוּפָא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Ne 7:53, data-ref Nehemiah 7:52. Mechon-Mamre e Sefaria confirmam חֲקוּפָא em 7:53. Formatador protegido; tradução preparada e não publicada.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md"
+    },
+    {
+      "ordinal": 3410,
+      "ref": "BDB, חֹק",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Dt 5:28, data-ref Deuteronomy 5:25; divergência de versificação a investigar no UXLC. Tradução preparada e não publicada.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md"
+    },
+    {
+      "ordinal": 3420,
+      "ref": "BDB, חֶרֶא",
+      "status": "BLOQUEADO_FONTE_DIGITAL_TRUNCADA",
+      "reason": "Fonte termina em n.[m. sem fechamento nem definição; span vazio. Não traduzido nem contabilizado.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "4c2e74081c9ae5075995e8be89d9ed7dda1b8361",
-    "integrated_sha": "4d37872bcfbeba11ed28cedf7c24227027f17b43",
-    "pr": 591,
-    "deployment": "dpl_EBP8eqCeuErpvK6HssuBpWsRAGPW",
+    "editorial_sha": "44d6c8ce038cc0347bd53eb0b1bd56e10046ae5c",
+    "integrated_sha": "dc04bf16266b86aad266fd8c6f99b97cf00733db",
+    "pr": 592,
+    "deployment": "dpl_J5SvsKAa2G1QKmWajhHt3DKboL2o",
     "deployment_state": "READY",
-    "registered_translation_records": 3293
+    "registered_translation_records": 3393
   }
 }
