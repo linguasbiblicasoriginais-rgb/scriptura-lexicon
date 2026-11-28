@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 11,
-  "fully_collated": 3581,
+  "registered_translation_drafts": 0,
+  "fully_collated": 3592,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "3581/11015 traduções; módulo 036 95/100; 19 impedimentos acumulados (14 anteriores, 5 novos). Próximo 3601. Auditoria BLOQUEADA; integração pendente.",
+  "publication_note": "3592/11015 editoriais; 11 regularizações, nenhuma nova tradução; 8 impedimentos de fonte preservados. Auditoria bloqueada; integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "96178c6a8f5f6817092670357350a204b4a58ba8",
   "last_working_commit_parent": "0414bef6bbd05fb72b458792500246f32ecf7579",
-  "last_round_status": "BDBH_PT_03501_03600_95_INTEGRAIS_5_RETIDOS",
-  "registered_translation_records": 3581,
-  "editorially_collated": 3581,
-  "validated_statically": 3581,
+  "last_round_status": "BDBH_PT_REGULARIZACAO_11_DESTINOS",
+  "registered_translation_records": 3592,
+  "editorially_collated": 3592,
+  "validated_statically": 3592,
   "last_round_source_sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
-  "last_round_parent_head": "0414bef6bbd05fb72b458792500246f32ecf7579",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md",
+  "last_round_parent_head": "4c246d5c14adbbb6bf5b1b9101ecb6d52a8b2dfb",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03408-03573.md",
   "last_completed_ordinal": 3600,
   "last_completed_ref": "BDB, חָתַל",
-  "last_round_translated_count": 95,
-  "last_round_verified_scope": "100 preparados, 95 incorporáveis nos cinco sublotes, 5 retidos; último commit: 76 artigos, 925 data-ref, 1645 marcadores; 100 pares, 24 intocados, inclusive 19 PT anteriores. DOM real e fac-símile não testados.",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "12 destinos UXLC; 188 registros anteriores com saída idêntica, 200 pares linha/cartão, 11 alterações; fontes idênticas. DOM e fac-símile não testados.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_00954_REMISSAO_ARAMAICA_FAIL_CLOSED",
@@ -113,97 +113,122 @@
       "evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02717-02745.md"
     },
     {
+      "ordinal": 3420,
+      "ref": "BDB, חֶרֶא",
+      "status": "BLOQUEADO_FONTE_DIGITAL_TRUNCADA",
+      "reason": "Fonte termina em n.[m. sem fechamento nem definição; span vazio. Não traduzido nem contabilizado.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md"
+    }
+  ],
+  "last_confirmed_integration": {
+    "editorial_sha": "4c246d5c14adbbb6bf5b1b9101ecb6d52a8b2dfb",
+    "integrated_sha": "8d3217f7823993f735e23ad9bc2655d5d23703f0",
+    "pr": 596,
+    "deployment": "dpl_563JEMv9jzLGvrN4quM5fdyUHe5x",
+    "deployment_state": "READY",
+    "registered_translation_records": 3581
+  },
+  "next_actionable_ref": "BDB, חֲתֻלָּה",
+  "resolved_deferred_ordinals": [
+    {
       "ordinal": 3408,
       "ref": "BDB, חֲקוּפָא",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Rótulo Ne 7:53, data-ref Nehemiah 7:52. Mechon-Mamre e Sefaria confirmam חֲקוּפָא em 7:53. Formatador protegido; tradução preparada e não publicada.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3410,
       "ref": "BDB, חֹק",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Rótulo Dt 5:28, data-ref Deuteronomy 5:25; divergência de versificação a investigar no UXLC. Tradução preparada e não publicada.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md"
-    },
-    {
-      "ordinal": 3420,
-      "ref": "BDB, חֶרֶא",
-      "status": "BLOQUEADO_FONTE_DIGITAL_TRUNCADA",
-      "reason": "Fonte termina em n.[m. sem fechamento nem definição; span vazio. Não traduzido nem contabilizado.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03401-03420-PARCIAL.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3433,
       "ref": "BDB, חֶ֫רֶב",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Rótulo Ex 20:25, data-ref Exodus 20:22. Versificação a conferir contra UXLC; tradução integral preparada e não publicada, formatador preservado.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03421-03440-PARCIAL.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3472,
       "ref": "BDB, חָרִם",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:42 versus data-ref Nehemiah 7:41; Ne 7:35 versus data-ref Nehemiah 7:34. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3497,
       "ref": "BDB, חָרִף",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:24 versus data-ref Nehemiah 7:23. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3498,
       "ref": "BDB, הֲרִיפִי",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:24 versus data-ref Nehemiah 7:23. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3516,
       "ref": "BDB, חַרְחוּר²",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:53 versus data-ref Nehemiah 7:52; Harhur confirmado em Ne 7:53 em testemunho externo, leitor instalado não certificado.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03501-03520-PARCIAL.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03501-03520-PARCIAL.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3541,
       "ref": "BDB, חַרְשָׁא",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:54 versus data-ref Nehemiah 7:53. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3550,
       "ref": "BDB, חֲשׂוּפָא",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:46 versus data-ref Nehemiah 7:45. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3568,
       "ref": "BDB, חֹ֫שֶׁךְ",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "5:20 versus data-ref Deuteronomy 5:17. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     },
     {
       "ordinal": 3573,
       "ref": "BDB, חָשֻׁם",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:22 versus data-ref Nehemiah 7:21. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md"
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
     }
   ],
-  "last_confirmed_integration": {
-    "editorial_sha": "0414bef6bbd05fb72b458792500246f32ecf7579",
-    "integrated_sha": "57b1fed1771498557d2d25605b3434db8fbfbcf1",
-    "pr": 595,
-    "deployment": "dpl_EFW2nSUeDrSf6Rwe7EzKA4NcE4Kn",
-    "deployment_state": "READY",
-    "registered_translation_records": 3505
-  },
-  "next_actionable_ref": "BDB, חֲתֻלָּה"
+  "last_round_regularized_count": 11
 }
