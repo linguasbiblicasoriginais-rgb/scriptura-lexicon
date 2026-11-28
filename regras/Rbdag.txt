@@ -15063,3 +15063,32 @@ Evidências G/N/M/H por artigo e linha de parágrafo:
 20 | Χριστός, οῦ, ὁ | entry-bdag-0389-20 | 97/518/2/1 | 77636: 5/16/0/0; 77639: 44/250/1/0; 77642: 48/252/1/1
 Módulo 8bbdafc9a522a8c984a94ec1c0e85503913ae74f; manifesto 9c4ff1275e1f1c3df7270ce8790de11d7b7f22d7. Roundtrip remoto 47/47 após recuperação dos blobs; igualdade ordenada dos tokens também no texto renderizável; JSON válido, 20 linhas/cartões, IDs locais únicos e destinos correspondentes, HTML equilibrado; 5 links NA28 para referências explícitas destacadas em c5 com correspondência única, sem verificação HTTP individual; referências restantes preservadas textualmente. Manifesto 2415→2416; 387→388 fragmentos BDAG adicionais; inserção após 0388, sequência anterior preservada. Sem bibliographicTerms duplicado, sem popups acrescentados. Rbdag recuperado integralmente via blob; consulta dirigida às normas e registro recente, não releitura individual de todo o histórico; Rauditoria consultada. HTML consultado por linhas, sem exportação integral dos bytes. Contagem inicial 7984 conforme registro anterior, sem recontagem integral do corpus. Colação editorial e igualdade de tokens não equivalem à auditoria semântica independente; sem DOM real, CI confirmado ou integração; auditoria independente A–J NÃO CONCLUÍDA. Publicação condicionada à comparação integral das árvores, expected_sha e force=false; exclusivamente lexicons/bdag-part-0389.js, lexicon-modules.json e regras/Rbdag.txt. Progresso projetado 7984→8004/8287, sujeito à confirmação remota; sem PR, merge ou deploy.
 === FIM LOTE 0389 ===
+
+
+=== LOTE 0390 — 28/11/2026 ===
+Base d8fc000468cb8f2aefde1e0ffa8d7130e5e5dbe0; árvore a538bc7b7173c03cb59f58f0eacc3ff4367f1f0c. Fonte exclusiva HTML file_00000000429c820eb5aa2bcab96f1572, linhas 77647–77805; primeiro χριστοφόρος, ον; último χωνευτός, ή, όν; próximo χώρα, ας, ἡ, linha 77806.
+Checkpoints A (77647–77701; 5 artigos/16 parágrafos) 9c5fa9bd92d62d78cce516ed63dc9975ec99b2fd; B (77706–77760; 7/16) de0eb7eeff80fae21403926f304c4948ee011a55; C (77765–77801; 8/10) 2d26f36562c2601d2af4919fb97b3308ca7346e3; consolidado c07a2d8075f80f0186144466c5b7edf290b034ff. Objetos Git não diretamente referenciados, sujeitos à retenção do servidor.
+Recotejo literal dos recortes HTML (trim) e texto extraído diretamente com nova leitura da fonte; cobertura ordenada de todas as 42 linhas textuais e dos 20 cabeçalhos c71. Comparação ordenada por artigo e parágrafo, regex por script com marcas combinantes subsequentes: 400 tokens gregos, 969 grupos numéricos, 22 marcadores circulados (numéricos e alfabéticos), 1 token hebraico; zero divergências nos grupos controlados. Remissão χρύσεος preservada como artigo autônomo. Conservadas particularidades κέκρικα em χρίω, 2aαב e parêntese incompleto em χρόνος, ENDT, espaço e apóstrofo em ’ Ασίᾳ, sem emenda conjectural. Preservadas as distinções entre unção figurada e seus destinatários, permanência e demora, duração/ocasião/prazo, ouro bruto e objetos/monedas, identificação mineral incerta de χρυσόλιθος e χρυσόπρασος, cor e acepção musical de χρῶμα, imagens de fundição. Classes, glosas e aliases de χρυσοῦς editoriais; sem reprodução tipográfica integral do HTML.
+Evidências G/N/M/H por artigo e linha de parágrafo:
+1 | χριστοφόρος, ον | entry-bdag-0390-01 | 6/4/0/0 | 77647: 6/4/0/0
+2 | χρίω | entry-bdag-0390-02 | 33/56/4/0 | 77652: 10/13/0/0; 77655: 5/5/1/0; 77658: 11/29/1/0; 77661: 7/2/1/0; 77664: 0/7/1/0
+3 | χρόα, ας, ἡ | entry-bdag-0390-03 | 12/28/0/0 | 77669: 12/28/0/0
+4 | χρονίζω | entry-bdag-0390-04 | 20/59/4/0 | 77674: 6/7/0/0; 77677: 6/20/1/0; 77680: 0/0/1/0; 77683: 7/26/1/0; 77686: 1/6/1/0
+5 | χρόνος, ου, ὁ | entry-bdag-0390-05 | 196/408/3/1 | 77692: 3/0/0/0; 77695: 145/324/1/1; 77698: 30/44/1/0; 77701: 18/40/1/0
+6 | χρονοτριβέω | entry-bdag-0390-06 | 7/14/0/0 | 77706: 7/14/0/0
+7 | χρύσεος | entry-bdag-0390-07 | 2/0/0/0 | 77710: 2/0/0/0
+8 | χρυσίον, ου, τό | entry-bdag-0390-08 | 20/84/4/0 | 77715: 4/0/0/0; 77718: 8/35/1/0; 77721: 0/0/1/0; 77724: 3/27/1/0; 77727: 5/22/1/0
+9 | χρυσοδακτύλιος, ον | entry-bdag-0390-09 | 3/5/0/0 | 77732: 3/5/0/0
+10 | χρυσόλιθος, ου, ὁ | entry-bdag-0390-10 | 4/22/0/0 | 77736: 4/22/0/0
+11 | χρυσόπρασος, ου, ὁ | entry-bdag-0390-11 | 5/8/0/0 | 77740: 5/8/0/0
+12 | χρυσός, οῦ, ὁ | entry-bdag-0390-12 | 7/53/5/0 | 77745: 3/0/0/0; 77748: 2/26/1/0; 77751: 0/0/1/0; 77754: 1/7/1/0; 77757: 0/5/1/0; 77760: 1/15/1/0
+13 | χρυσοῦς, ῆ, οῦν | entry-bdag-0390-13 | 16/67/0/0 | 77765: 16/67/0/0
+14 | χρυσοχόος, ου, ὁ | entry-bdag-0390-14 | 7/9/0/0 | 77769: 7/9/0/0
+15 | χρυσόω | entry-bdag-0390-15 | 9/31/0/0 | 77773: 9/31/0/0
+16 | χρῶμα, ατος, τό | entry-bdag-0390-16 | 16/21/2/0 | 77778: 4/0/0/0; 77781: 7/16/1/0; 77784: 5/5/1/0
+17 | χρώς, χρωτός, ὁ | entry-bdag-0390-17 | 3/7/0/0 | 77789: 3/7/0/0
+18 | χωλός, ή, όν | entry-bdag-0390-18 | 19/47/0/0 | 77793: 19/47/0/0
+19 | χώνευμα, ατος, τό | entry-bdag-0390-19 | 5/11/0/0 | 77797: 5/11/0/0
+20 | χωνευτός, ή, όν | entry-bdag-0390-20 | 10/35/0/0 | 77801: 10/35/0/0
+Módulo 40d73d8f5c882f2f69c6ee30277f2a4f87fbd758; manifesto 48cbe132fcfb853e85592cfdc5c92f3a1a1c6666. Roundtrip remoto 42/42 após recuperação dos blobs; igualdade ordenada dos tokens também no texto renderizável; JSON válido, 20 linhas/cartões, IDs locais únicos e destinos correspondentes, HTML equilibrado; 19 links NA28 para referências explícitas destacadas em c5 com correspondência única, sem verificação HTTP individual; referências restantes preservadas textualmente. Manifesto 2416→2417; 388→389 fragmentos BDAG adicionais; inserção após 0389, sequência anterior preservada. Sem bibliographicTerms duplicado, sem popups acrescentados. Rbdag recuperado integralmente via blob; consulta dirigida às normas e registro recente, não releitura individual de todo o histórico; Rauditoria consultada. HTML consultado por linhas, sem exportação integral dos bytes. Contagem inicial 8004 conforme registro anterior, sem recontagem integral do corpus. Colação editorial e igualdade de tokens não equivalem à auditoria semântica independente; sem DOM real, CI confirmado ou integração; auditoria independente A–J NÃO CONCLUÍDA. Publicação condicionada à comparação integral das árvores, expected_sha e force=false; exclusivamente lexicons/bdag-part-0390.js, lexicon-modules.json e regras/Rbdag.txt. Progresso projetado 8004→8024/8287, sujeito à confirmação remota; sem PR, merge ou deploy.
+=== FIM LOTE 0390 ===
