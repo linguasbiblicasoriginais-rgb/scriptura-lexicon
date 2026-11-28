@@ -15122,3 +15122,32 @@ Evidências G/N/M/H por artigo e linha de parágrafo:
 Cabeçalho de seção | Ψ | 77963 | 1/0/0/0
 Módulo bd16176ee9ffddb040dc981f2beb647d7e544d92; manifesto 0eea4043d6c010e5f0717da6e688733392d31b7f. Roundtrip remoto 62/62 parágrafos e 1/1 seção após recuperação dos blobs; igualdade ordenada dos tokens também no texto renderizável; JSON válido, 20 linhas/cartões, IDs locais únicos e destinos correspondentes, HTML equilibrado; 17 links NA28 para referências explícitas destacadas em c5 com correspondência única, sem verificação HTTP individual; referências restantes preservadas textualmente. Manifesto 2417→2418; 389→390 fragmentos BDAG adicionais; inserção após 0390, sequência anterior preservada. Sem bibliographicTerms duplicado, sem popups acrescentados. Rbdag recuperado integralmente via blob; consulta dirigida às normas iniciais e registro recente, não releitura individual de todo o histórico; Rauditoria consultada. HTML consultado por linhas, sem exportação integral dos bytes. Contagem inicial 8024 conforme registro anterior, sem recontagem integral do corpus. Colação editorial e igualdade de tokens não equivalem à auditoria semântica independente; sem DOM real, CI confirmado ou integração; auditoria independente A–J NÃO CONCLUÍDA. Publicação condicionada à comparação integral das árvores, expected_sha e force=false; exclusivamente lexicons/bdag-part-0391.js, lexicon-modules.json e regras/Rbdag.txt. Progresso projetado 8024→8044/8287, sujeito à confirmação remota; sem PR, merge ou deploy.
 === FIM LOTE 0391 ===
+
+
+=== LOTE 0392 — 28/11/2026 ===
+Base ece50b87778cecdcf8bcf5e8dee39b1b0a2d5ee2; árvore 0e35ebf3306dc7e9c526f3b2b63cf2507a855dad. Fonte exclusiva HTML file_00000000429c820eb5aa2bcab96f1572, linhas 78031–78135; primeiro ψευδομαρτυρία, ας, ἡ; último ψυχαγωγέω; próximo ψυχή, ῆς, ἡ, linha 78136.
+Checkpoints A (78031–78059; 8 artigos/8 parágrafos) 6ecf389d33ce555c4a6bcbc5957ebedc90932584; B (78064–78115; 8/14) 5b79299814c15c39e3a659727f4c58caf42b9337; C (78119–78131; 4/4) 9dbc7c3f5a1da69b432248c1ab718f277f0f0b59; consolidado e51cc8d328564678da21025138a7b1a780d08bd0. Objetos Git não diretamente referenciados, sujeitos à retenção do servidor.
+Recotejo literal dos recortes HTML (trim) e texto extraído diretamente com nova leitura da fonte; cobertura ordenada das 26 linhas textuais, 20 cabeçalhos c71; nenhum cabeçalho c69, homógrafo numerado ou cabeçalho agrupado neste intervalo. Comparação ordenada por artigo e parágrafo, regex por script com marcas combinantes subsequentes: 249 tokens gregos, 538 grupos numéricos, 6 marcadores circulados (numéricos e alfabéticos), 0 tokens hebraicos; zero divergências nos grupos controlados. Remissão ψυγήσομαι preservada autonomamente. Preservadas particularidades Just.., m 3:3, Ant, e ψιλός, ή, όν, sem emendas conjecturais. Mantidas distinções entre falso testemunho, falsa testemunha, falsidade, mentira e falta de confiabilidade, entre tato concreto e figurado, cálculo e interpretação de número, voto e amuleto com hipótese de passe de entrada, mexerico e propagador de rumores. Classes e glosas editoriais; sem reprodução tipográfica integral do HTML.
+Evidências G/N/M/H por artigo e linha de parágrafo:
+1 | ψευδομαρτυρία, ας, ἡ | entry-bdag-0392-01 | 5/14/0/0 | 78031: 5/14/0/0
+2 | ψευδόμαρτυς, υρος, ὁ | entry-bdag-0392-02 | 12/45/0/0 | 78035: 12/45/0/0
+3 | ψευδοπροφήτης, ου, ὁ | entry-bdag-0392-03 | 7/80/0/0 | 78039: 7/80/0/0
+4 | ψεῦδος, ους, τό | entry-bdag-0392-04 | 47/71/0/0 | 78043: 47/71/0/0
+5 | ψευδόχριστος, ου, ὁ | entry-bdag-0392-05 | 9/18/0/0 | 78047: 9/18/0/0
+6 | ψευδώνυμος, ον | entry-bdag-0392-06 | 6/10/0/0 | 78051: 6/10/0/0
+7 | ψεῦσμα, ατος, τό | entry-bdag-0392-07 | 7/14/0/0 | 78055: 7/14/0/0
+8 | ψεύστης, ου, ὁ | entry-bdag-0392-08 | 11/50/0/0 | 78059: 11/50/0/0
+9 | ψηλαφάω | entry-bdag-0392-09 | 32/52/2/0 | 78064: 7/15/0/0; 78067: 13/27/1/0; 78070: 12/10/1/0
+10 | ψηφίζω | entry-bdag-0392-10 | 17/26/2/0 | 78076: 4/14/0/0; 78079: 6/9/1/0; 78082: 7/3/1/0
+11 | ψῆφος, ου, ἡ | entry-bdag-0392-11 | 34/37/2/0 | 78088: 3/7/0/0; 78091: 11/12/1/0; 78094: 20/18/1/0
+12 | ψιθυρισμός, οῦ, ὁ | entry-bdag-0392-12 | 8/27/0/0 | 78099: 8/27/0/0
+13 | ψιθυριστής, οῦ, ὁ | entry-bdag-0392-13 | 8/14/0/0 | 78103: 8/14/0/0
+14 | ψιλός, ή, όν | entry-bdag-0392-14 | 12/13/0/0 | 78107: 12/13/0/0
+15 | ψίξ, χός, ἡ | entry-bdag-0392-15 | 5/12/0/0 | 78111: 5/12/0/0
+16 | ψιχίον, ου, τό | entry-bdag-0392-16 | 5/10/0/0 | 78115: 5/10/0/0
+17 | ψοφοδεής, ές | entry-bdag-0392-17 | 7/11/0/0 | 78119: 7/11/0/0
+18 | ψόφος, ου, ὁ | entry-bdag-0392-18 | 4/18/0/0 | 78123: 4/18/0/0
+19 | ψυγήσομαι | entry-bdag-0392-19 | 2/0/0/0 | 78127: 2/0/0/0
+20 | ψυχαγωγέω | entry-bdag-0392-20 | 11/16/0/0 | 78131: 11/16/0/0
+Módulo 18b2ba698d279bf12a11390537386ee8935d9e5a; manifesto 2b9510cde6295a899326c6dfd6e690f26c9db277. Roundtrip remoto 26/26 após recuperação dos blobs; igualdade ordenada dos tokens também no texto renderizável; JSON válido, 20 linhas/cartões, IDs locais únicos e destinos correspondentes, HTML equilibrado; 26 links NA28 para referências explícitas destacadas em c5 com correspondência única, sem verificação HTTP individual; referências restantes preservadas textualmente. Manifesto 2418→2419; 390→391 fragmentos BDAG adicionais; inserção após 0391, sequência anterior preservada. Sem bibliographicTerms duplicado, sem popups acrescentados. Rbdag recuperado integralmente via blob; consulta dirigida às normas iniciais e registro recente, não releitura individual de todo o histórico; Rauditoria consultada. HTML consultado por linhas, sem exportação integral dos bytes. Contagem inicial 8044 conforme registro anterior, sem recontagem integral do corpus. Colação editorial e igualdade de tokens não equivalem à auditoria semântica independente; sem DOM real, CI confirmado ou integração; auditoria independente A–J NÃO CONCLUÍDA. Publicação condicionada à comparação integral das árvores, expected_sha e force=false; exclusivamente lexicons/bdag-part-0392.js, lexicon-modules.json e regras/Rbdag.txt. Progresso projetado 8044→8064/8287, sujeito à confirmação remota; sem PR, merge ou deploy.
+=== FIM LOTE 0392 ===
