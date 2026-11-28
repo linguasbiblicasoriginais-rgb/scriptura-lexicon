@@ -1,0 +1,59 @@
+{
+  "sourceModule": "bdbh-batch-035",
+  "sourceBlobSha": "2474c913375764373d2e245b771b94daea04da26",
+  "records": [
+    {
+      "ordinal": 3472,
+      "headword": "חָרִם",
+      "ref": "BDB, חָרִם",
+      "preview": "חָרִם: nome próprio masculino.",
+      "html": "† <big><span dir=\"rtl\">חָרִם</span></big>  <strong>nome próprio masculino (</strong><em>consagrado;</em> cf. sabeu nome próprio masculino <span dir=\"rtl\">חרם</span>, <span dir=\"rtl\">יחרמאל</span> Hal<sup>411. 504</sup> DHM<sup>l.c.</sup><strong>)</strong>—<br><strong>1.</strong>  sacerdote da terceira turma, época de Davi, segundo <a data-ref=\"I Chronicles 24:8\" href=\"/I_Chronicles.24.8\">1 Ch 24:8</a>.<br><strong>2.</strong>  sacerdote da época de Neemias <a data-ref=\"Nehemiah 10:6\" href=\"/Nehemiah.10.6\">Ne 10:6</a>.<br><strong>3.</strong>  chefes de famílias de exilados que retornavam: <strong>a.</strong>  <a data-ref=\"Ezra 2:39\" href=\"/Ezra.2.39\">Ezr 2:39</a> = <a data-ref=\"Nehemiah 7:41\" href=\"/Nehemiah.7.41\">Ne 7:42</a>, <a data-ref=\"Ezra 10:21\" href=\"/Ezra.10.21\">Ezr 10:21</a> <a data-ref=\"Nehemiah 12:15\" href=\"/Nehemiah.12.15\">Ne 12:15</a>. <strong>b.</strong>  <a data-ref=\"Ezra 2:32\" href=\"/Ezra.2.32\">Ezr 2:32</a> = <a data-ref=\"Nehemiah 7:34\" href=\"/Nehemiah.7.34\">Ne 7:35</a>, <a data-ref=\"Ezra 10:31\" href=\"/Ezra.10.31\">Ezr 10:31</a> <a data-ref=\"Nehemiah 3:11\" href=\"/Nehemiah.3.11\">Ne 3:11</a>.<br><strong>4.</strong>  um príncipe <a data-ref=\"Nehemiah 10:28\" href=\"/Nehemiah.10.28\">Ne 10:28</a>.",
+      "protectedCount": 16,
+      "dataRefCount": 11,
+      "status": "PREPARADO_PENDENTE_REVISAO_REGRESSAO"
+    },
+    {
+      "ordinal": 3497,
+      "headword": "חָרִף",
+      "ref": "BDB, חָרִף",
+      "preview": "חָרִף: nome próprio masculino.",
+      "html": "† <big><span dir=\"rtl\">חָרִף</span>, <span dir=\"rtl\">חָרִיף</span></big>  <strong>nome próprio masculino (</strong>cf. árabe <span dir=\"rtl\">خَرِيفٌ</span> <em>outono</em>, ver <a data-ref=\"BDB, חֶרְפָּה\" href=\"/BDB,_חֶרְפָּה\", dir=\"rtl\">חֹרֶף</a> acima.<strong>)</strong>—<br><strong>1.</strong>  <span dir=\"rtl\">חָרִף</span> chefe de uma família de exilados que retornaram <a data-ref=\"Nehemiah 7:23\" href=\"/Nehemiah.7.23\">Ne 7:24</a> (𝔊 Αρειφ, 𝔊L Ιωρηε) = <span dir=\"rtl\">יוֹרָה</span> (cf. <a data-ref=\"BDB, יוֹרֶה\" href=\"/BDB,_יוֹרֶה\", dir=\"rtl\">יוֹרֶה</a> <em>chuva temporã</em>) <a data-ref=\"Ezra 2:18\" href=\"/Ezra.2.18\">Ezr 2:18</a> (𝔊 Ουρα, A Ιωρα, 𝔊L Ωραι).<br><strong>2.</strong>  <span dir=\"rtl\">חָרִיף</span> um dos que selaram <a data-ref=\"Nehemiah 10:20\" href=\"/Nehemiah.10.20\">Ne 10:20</a> 𝔊 Αρειφ(α), 𝔊L Αρηφ.",
+      "protectedCount": 11,
+      "dataRefCount": 5,
+      "status": "PREPARADO_PENDENTE_REVISAO_REGRESSAO"
+    },
+    {
+      "ordinal": 3498,
+      "headword": "הֲרִיפִי",
+      "ref": "BDB, הֲרִיפִי",
+      "preview": "הֲרִיפִי: adjetivo gentílico.",
+      "html": "† <big><span dir=\"rtl\">הֲרִיפִי</span></big>  Qr, <span dir=\"rtl\">הרופי</span> Kt, <strong>adjetivo gentílico</strong> com artigo; <span dir=\"rtl\">שְׁפַטְיָהוּ הַח׳</span> <a data-ref=\"I Chronicles 12:6\" href=\"/I_Chronicles.12.6\">1 Ch 12:6</a> (Baer, v. <a data-ref=\"I Chronicles 12:5\" href=\"/I_Chronicles.12.5\">5</a> van d. H), 𝔊 Χαρα(ι)φ(ε)ι, A Αρουφι; talvez, se o Qr for correto, relacionado com <span dir=\"rtl\">חָרִף</span> <a data-ref=\"Nehemiah 7:23\" href=\"/Nehemiah.7.23\">Ne 7:24</a>.",
+      "protectedCount": 7,
+      "dataRefCount": 3,
+      "status": "PREPARADO_PENDENTE_REVISAO_REGRESSAO"
+    }
+  ],
+  "blocked": [
+    {
+      "ordinal": 3472,
+      "ref": "BDB, חָרִם",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:42 versus data-ref Nehemiah 7:41; Ne 7:35 versus data-ref Nehemiah 7:34. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
+    },
+    {
+      "ordinal": 3497,
+      "ref": "BDB, חָרִף",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:24 versus data-ref Nehemiah 7:23. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
+    },
+    {
+      "ordinal": 3498,
+      "ref": "BDB, הֲרִיפִי",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:24 versus data-ref Nehemiah 7:23. Tradução integral preparada e retida; destino UXLC não certificado, formatador protegido.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03441-03500.md"
+    }
+  ]
+}
