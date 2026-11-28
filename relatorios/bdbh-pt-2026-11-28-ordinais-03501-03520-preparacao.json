@@ -1,0 +1,25 @@
+{
+  "sourceModule": "bdbh-batch-036",
+  "sourceBlobSha": "96178c6a8f5f6817092670357350a204b4a58ba8",
+  "records": [
+    {
+      "ordinal": 3516,
+      "headword": "חַרְחוּר²",
+      "ref": "BDB, חַרְחוּר²",
+      "preview": "חַרְחוּר²: nome próprio masculino.",
+      "html": "† <big><span dir=\"rtl\">חַרְחוּר</span></big>  <strong>nome próprio masculino</strong> chefe de uma família de exilados que retornavam <a data-ref=\"Ezra 2:51\" href=\"/Ezra.2.51\">Ezr 2:51</a> = <a data-ref=\"Nehemiah 7:52\" href=\"/Nehemiah.7.52\">Ne 7:53</a>; 𝔊 Αρου(α)ρ <strong>(</strong>significado como acima? ou de ii. <span dir=\"rtl\">חרר</span>?<strong>)</strong>.",
+      "protectedCount": 4,
+      "dataRefCount": 2,
+      "status": "PREPARADO_PENDENTE_REVISAO_REGRESSAO"
+    }
+  ],
+  "blocked": [
+    {
+      "ordinal": 3516,
+      "ref": "BDB, חַרְחוּר²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:53 versus data-ref Nehemiah 7:52; Harhur confirmado em Ne 7:53 em testemunho externo, leitor instalado não certificado.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03501-03520-PARCIAL.md"
+    }
+  ]
+}
