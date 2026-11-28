@@ -1,0 +1,3 @@
+# BDB-H/PT — ordinais 3661–3680
+
+Base 8235556dc1dced45b6506110052d08139230450f. Preparação 2b8516e38cb084f7142d58a18dd59f31f050850b: 20 artigos, 441 marcadores, 253 data-ref. 19 incorporados, 418 marcadores, 236 data-ref. 3663 retido: Ne 7:61→7:62 não consta da tabela certificada; capítulo UXLC instalado ba7001714cf25ad801949b6f8d00136ec2dd60a8 executado, טוביה ausente em 61 e presente em 62. Prova literal em relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-preparacao.json. Formatador intocado. 100 pares linha/cartão, 19 alterados, 81 intocados; 59 registros anteriores idênticos; fonte idêntica. DOM, fac-símile e auditoria atômica não certificados. Total editorial 3670; próximo 3681.
