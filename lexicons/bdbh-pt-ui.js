@@ -46,7 +46,17 @@
         "Nehemiah 7:20":"Nehemiah 7:21",
         "Nehemiah 7:44":"Nehemiah 7:45",
         "Job 30:19":"Job 38:19",
-        "Job 30:24":"Job 38:24"
+        "Job 30:24":"Job 38:24",
+        "Nehemiah 7:52":"Nehemiah 7:53",
+        "Deuteronomy 5:25":"Deuteronomy 5:31",
+        "Exodus 20:22":"Exodus 20:25",
+        "Nehemiah 7:41":"Nehemiah 7:42",
+        "Nehemiah 7:34":"Nehemiah 7:35",
+        "Nehemiah 7:23":"Nehemiah 7:24",
+        "Nehemiah 7:53":"Nehemiah 7:54",
+        "Nehemiah 7:45":"Nehemiah 7:46",
+        "Deuteronomy 5:17":"Deuteronomy 5:23",
+        "Nehemiah 7:21":"Nehemiah 7:22"
       });
       if(cert&&certifiedCorrections[sourceRef]!==cert[1])throw Error("BDB-H/PT: emenda de destino não autorizada "+sourceRef+" → "+cert[1]);
       const ref=cert?cert[1]:sourceRef,sourceHref=urlMatch[1],originalLabel=label.replace(/<[^>]*>/g,"").trim();
