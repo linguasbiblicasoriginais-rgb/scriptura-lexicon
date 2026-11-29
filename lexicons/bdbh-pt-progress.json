@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "3791/11015 editoriais; módulo 038 100/100; nove impedimentos históricos; auditoria bloqueada; próximo 3801.",
+  "unintegrated": false,
+  "publication_note": "3791/11015 editoriais e publicados; módulo 038 100/100; PR #605 mesclado; Vercel READY produção e alias oficial; doze regularizações históricas e nove impedimentos; auditoria atômica bloqueada; próximo 3801.",
   "untouched_original": true,
   "last_source_blob_verified": "1d45f964b01eee8cde64b55cd287219d53e53a56",
   "last_working_commit_parent": "0414bef6bbd05fb72b458792500246f32ecf7579",
@@ -128,12 +128,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "01f86c87317db73e706ec69ab17d324e14aa179a",
-    "integrated_sha": "d327121a5382ae1442cbe0dd569312d755c9bdc3",
-    "pr": 604,
-    "deployment": "dpl_6uHhgFchmaj8Gu2Egs2EDstSNrW9",
+    "editorial_sha": "59483900a98e9c587c6f4982cff34c0227ed2de4",
+    "integrated_sha": "a2b773ad0d7afbebb13788ed2fa855d5e1367734",
+    "pr": 605,
+    "deployment": "dpl_4mRZnopPNYzF5iv9pm5bxWKLeVf2",
     "deployment_state": "READY",
-    "registered_translation_records": 3731
+    "registered_translation_records": 3791
   },
   "next_actionable_ref": "BDB, גַּת הַחֵ֫פֶר",
   "resolved_deferred_ordinals": [
