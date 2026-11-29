@@ -920,6 +920,21 @@ window.ScripturaBDBHpt.batch037={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-PARCIAL.md"
     },
     {
+      "ordinal": 3663,
+      "headword": "טוֹבִיָּ֫הוּ",
+      "ref": "BDB, טוֹבִיָּ֫הוּ",
+      "preview": "טוֹבִיָּ֫הוּ: nome próprio masculino.",
+      "html": "† <big><span dir=\"rtl\">טוֹבִיָּ֫הוּ</span>, <span dir=\"rtl\">טוֹבִיָּה</span></big>  <strong>nome próprio masculino (</strong><em>Yah</em>(<em>u</em>) <em>é meu bem</em><strong>)</strong>—<br><strong>1.</strong>  <span dir=\"rtl\">טוֹבִיָּהוּ</span> um levita, atribuído ao reinado de Josafá <a data-ref=\"II Chronicles 17:8\" href=\"/II_Chronicles.17.8\">2 Ch 17:8</a>, não em 𝔊; 𝔊L Τωβιας, alhures <span dir=\"rtl\">טוֹבִיָּה</span> 𝔊 Τωβια(ς).<br><strong>2.</strong>  adversário amonita de Neemias <a data-ref=\"Nehemiah 2:10\" href=\"/Nehemiah.2.10\">Ne 2:10</a>, <a data-ref=\"Nehemiah 2:19\" href=\"/Nehemiah.2.19\">19</a>; <a data-ref=\"Nehemiah 3:35\" href=\"/Nehemiah.3.35\">3:35</a>; <a data-ref=\"Nehemiah 4:1\" href=\"/Nehemiah.4.1\">4:1</a>; <a data-ref=\"Nehemiah 6:1\" href=\"/Nehemiah.6.1\">6:1</a>, <a data-ref=\"Nehemiah 6:12\" href=\"/Nehemiah.6.12\">12</a>, <a data-ref=\"Nehemiah 6:14\" href=\"/Nehemiah.6.14\">14</a>, <a data-ref=\"Nehemiah 6:17\" href=\"/Nehemiah.6.17\">17</a><sup>(×2)</sup>, <a data-ref=\"Nehemiah 6:19\" href=\"/Nehemiah.6.19\">19</a>; <a data-ref=\"Nehemiah 13:4\" href=\"/Nehemiah.13.4\">13:4</a>, <a data-ref=\"Nehemiah 13:7\" href=\"/Nehemiah.13.7\">7</a>, <a data-ref=\"Nehemiah 13:8\" href=\"/Nehemiah.13.8\">8</a>.<br><strong>3.</strong>  chefe de uma família de exilados que regressavam, de linhagem duvidosa <a data-ref=\"Ezra 2:60\" href=\"/Ezra.2.60\">Ezr 2:60</a> = <a data-ref=\"Nehemiah 7:61\" href=\"/Nehemiah.7.61\" data-bdbh-verified-ref=\"Nehemiah 7:62\">Ne 7:62</a>.<br><strong>4.</strong>  um chefe de exilados que regressavam <a data-ref=\"Zechariah 6:10\" href=\"/Zechariah.6.10\">Zc 6:10</a>, <a data-ref=\"Zechariah 6:14\" href=\"/Zechariah.6.14\">14</a>, 𝔊 χρησίμων (-μοις) αὐτῆς, isto é, <span dir=\"rtl\">טוֹבֶיהָ</span>.",
+      "source_blob_sha": "0c025059768d01718a0412555f46d4053d011942",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03663.md"
+    },
+    {
       "ordinal": 3664,
       "headword": "טוֹב⁴",
       "ref": "BDB, טוֹב⁴",
