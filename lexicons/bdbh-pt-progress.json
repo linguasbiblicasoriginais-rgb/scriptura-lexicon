@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 2,
-  "fully_collated": 4143,
+  "fully_collated": 4161,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "4143/11015 traduções editoriais; 4085 em produção; 58/60 ordinais iniciais do módulo 042 publicados editorialmente; 17 impedimentos e 12 regularizações. Dois rascunhos retirados do overlay, preservados em JSON; auditoria atômica pendente.",
+  "publication_note": "4161/11015 traduções editoriais; 4085 em produção; módulo 042 parcial 76/80, quatro retenções neste módulo; 19 impedimentos e 12 regularizações históricas; auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "ba593cc80ac248bb86846c8473781853b78d033e",
-  "last_working_commit_parent": "3b136e2fd3918743cb8457fd57a7555d2d94f4bd",
-  "last_round_status": "BDBH_PT_04141_04160_20_INTEGRAIS",
-  "registered_translation_records": 4143,
-  "editorially_collated": 4143,
-  "validated_statically": 4143,
+  "last_working_commit_parent": "6ccbc59f333140bdfbd0524232cfd2c759e82523",
+  "last_round_status": "BDBH_PT_04161_04180_18_INTEGRAIS_2_RETIDOS",
+  "registered_translation_records": 4161,
+  "editorially_collated": 4161,
+  "validated_statically": 4161,
   "last_round_source_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
-  "last_round_parent_head": "3b136e2fd3918743cb8457fd57a7555d2d94f4bd",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04141-04160.md",
-  "last_completed_ordinal": 4160,
-  "last_completed_ref": "BDB, יִרְאִיָּיה֯",
-  "last_round_translated_count": 20,
-  "last_round_verified_scope": "20 traduções; 2459 marcadores e 657 data-ref preservados; 100 pares, 60 alterados cumulativamente; sourceRecords e 40 traduções anteriores idênticos; auditoria atômica e navegador pendentes.",
+  "last_round_parent_head": "6ccbc59f333140bdfbd0524232cfd2c759e82523",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md",
+  "last_completed_ordinal": 4180,
+  "last_completed_ref": "BDB, יָרֵחַ",
+  "last_round_translated_count": 18,
+  "last_round_verified_scope": "18 artigos, 1526 marcadores e 418 data-ref, uma emenda autorizada de destino em 4168. 100 pares, 76 alterados cumulativamente; sourceRecords e 58 traduções anteriores idênticos; dois bloqueios.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 4161,
+  "next_actionable_ordinal": 4181,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -183,6 +183,20 @@
       "reason": "Duas ocorrências de Ex 20:20 com data-ref Exodus 20:17. UXLC 20:20 contém יראתו, 20:17 não; par Exodus 20:17 → Exodus 20:20 não autorizado.",
       "evidence": "relatorios/bdbh-pt-2026-11-29-retencao-04152-04154.md",
       "draft": "relatorios/bdbh-pt-2026-11-29-rascunhos-04152-04154.json"
+    },
+    {
+      "ordinal": 4163,
+      "ref": "BDB, יָרַד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Gn 42:2, data-ref Genesis 42:5. UXLC 42:2 contém רְדוּ, 42:5 não. Par não autorizado. Blob 1dee1a86e6c1587a43f15ae90d2301d36f4a8a2e. Tradução integral ainda não concluída.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
+    },
+    {
+      "ordinal": 4167,
+      "ref": "BDB, יָרָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "BDB Aramaic, ראה existe em bdba-batch-008.js (7d705d5eaeb2d03da376aa808656265c84826c42), mas formatador rejeita remissão. Tabela protegida. Tradução integral ainda não concluída.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04161-04180-PARCIAL.md"
     }
   ],
   "last_confirmed_integration": {
@@ -193,7 +207,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 4085
   },
-  "next_actionable_ref": "BDB, יָרָבְעָם",
+  "next_actionable_ref": "BDB, יֶ֫רַח",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
