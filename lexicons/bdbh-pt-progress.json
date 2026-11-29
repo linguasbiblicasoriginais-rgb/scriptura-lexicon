@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "3987/11015 traduções editoriais na origem; 3890 em produção; módulo 040 97/100; treze impedimentos e doze regularizações.",
+  "unintegrated": false,
+  "publication_note": "3987/11015 traduções editoriais e publicadas; módulo 040 97/100, 3936, 3938 e 3983 retidos; PR #607 mesclado; Vercel READY produção e alias scriptura-lexicon.vercel.app confirmado; treze impedimentos, doze regularizações preservadas.",
   "untouched_original": true,
   "last_source_blob_verified": "0df2d314c6246d8ffeef10378e6f41171cfa14c3",
   "last_working_commit_parent": "78721669cdacf0befdb5281b09e5d7efec5183f1",
@@ -156,12 +156,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "196f8dd3b7ac48f27561871a4dbb63d4d0c67d96",
-    "integrated_sha": "921192791f01fe47c0e9bc80dfe9f2257ad2e817",
-    "pr": 606,
-    "deployment": "dpl_GqQngtQu5peXW1tfMgJZBvGuyGhW",
+    "editorial_sha": "d27a6a0b537125ef507c76659b29ab4c18a3c6ae",
+    "integrated_sha": "4e6478da4d02b65640d7408699e10b3f79250984",
+    "pr": 607,
+    "deployment": "dpl_5pU1txTHGXrq2hfVPrCbzvbxCb4u",
     "deployment_state": "READY",
-    "registered_translation_records": 3890
+    "registered_translation_records": 3987
   },
   "next_actionable_ref": "BDB, יָנַק",
   "resolved_deferred_ordinals": [
