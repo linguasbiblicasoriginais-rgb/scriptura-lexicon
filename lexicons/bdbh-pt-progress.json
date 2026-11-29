@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "3690/11015 editoriais; módulo 037 98/100; dez impedimentos acumulados; próximo 3701; auditoria bloqueada; integração pendente.",
+  "unintegrated": false,
+  "publication_note": "3690/11015 editoriais; módulo 037 98/100; dez impedimentos acumulados; próximo 3701; auditoria bloqueada; integração do módulo 037 confirmada pelo PR #602 e Vercel READY (produção e alias oficial).",
   "untouched_original": true,
   "last_source_blob_verified": "0c025059768d01718a0412555f46d4053d011942",
   "last_working_commit_parent": "0414bef6bbd05fb72b458792500246f32ecf7579",
@@ -135,12 +135,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "8235556dc1dced45b6506110052d08139230450f",
-    "integrated_sha": "ff78410eb6580dd218739695fb07c1135ea8f21a",
-    "pr": 600,
-    "deployment": "dpl_BkPeucn7HwMnSDiq36y5uQwenWDq",
+    "editorial_sha": "62c5b169103861f7e1b96a6f7f31084eae5c0bee",
+    "integrated_sha": "dd7159ef74d358d6e126184814651a749f9692fa",
+    "pr": 602,
+    "deployment": "dpl_8HpgJhGJ9tmHoaUqCTooqQ8GyuYZ",
     "deployment_state": "READY",
-    "registered_translation_records": 3651
+    "registered_translation_records": 3690
   },
   "next_actionable_ref": "BDB, טָלַל",
   "resolved_deferred_ordinals": [
