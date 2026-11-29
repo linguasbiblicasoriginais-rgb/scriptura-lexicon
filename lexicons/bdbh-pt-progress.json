@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 2,
-  "fully_collated": 3690,
+  "fully_collated": 3691,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "3690/11015 editoriais; módulo 037 98/100; dez impedimentos acumulados; próximo 3701; auditoria bloqueada; integração do módulo 037 confirmada pelo PR #602 e Vercel READY (produção e alias oficial).",
+  "unintegrated": true,
+  "publication_note": "3691/11015 editoriais; 1 regularização (3663), 0 novas; módulo 037 99/100; nove impedimentos acumulados; próximo 3701; auditoria bloqueada; integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "0c025059768d01718a0412555f46d4053d011942",
   "last_working_commit_parent": "0414bef6bbd05fb72b458792500246f32ecf7579",
-  "last_round_status": "BDBH_PT_03601_03700_98_INTEGRAIS_2_RETIDOS",
-  "registered_translation_records": 3690,
-  "editorially_collated": 3690,
-  "validated_statically": 3690,
+  "last_round_status": "BDBH_PT_03663_REGULARIZADO",
+  "registered_translation_records": 3691,
+  "editorially_collated": 3691,
+  "validated_statically": 3691,
   "last_round_source_sha": "0c025059768d01718a0412555f46d4053d011942",
-  "last_round_parent_head": "ad219cfa327858812dcf237266eb754da4a6eb0c",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03681-03700.md",
+  "last_round_parent_head": "d309168b9373e0f562f35268b4c4df1647440810",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03663.md",
   "last_completed_ordinal": 3700,
   "last_completed_ref": "BDB, טַל²",
-  "last_round_translated_count": 98,
-  "last_round_verified_scope": "Módulo 037: 100 preparados, 98 incorporados, 2 retidos (3640,3663). Último sublote 20, 260 marcadores, 97 data-ref; 100 pares, 80 intocados; 78 anteriores idênticos. Comparação módulo completo: 98 pares alterados, dois intocados; fonte idêntica.",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "Regressão global do formatador 3690 registros, zero divergências; módulo 037 100 pares, somente 3663 alterado; fonte preservada.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_00954_REMISSAO_ARAMAICA_FAIL_CLOSED",
@@ -125,13 +125,6 @@
       "status": "BLOQUEADO_DISPOSICAO_ANOMALA_FONTE_DIGITAL",
       "reason": "Descrição Niph. com Js 3:15 antecede vb. dip; cabeçalho Ni. isolado encerra artigo. Rascunho integral preservado; confronto com fac-símile necessário para determinar ordem, sem conjectura.",
       "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03621-03640-PARCIAL.md"
-    },
-    {
-      "ordinal": 3663,
-      "ref": "BDB, טוֹבִיָּ֫הוּ",
-      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
-      "reason": "Ne 7:62 versus data-ref Nehemiah 7:61. UXLC instalado confirma טוביה em 7:62, ausente em 7:61. Par não autorizado no formatador; rascunho retido.",
-      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-PARCIAL.md"
     }
   ],
   "last_confirmed_integration": {
@@ -242,7 +235,16 @@
       "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03521-03600.md",
       "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
       "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-certificacao-destinos-03408-03573.json"
+    },
+    {
+      "ordinal": 3663,
+      "ref": "BDB, טוֹבִיָּ֫הוּ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:62 versus data-ref Nehemiah 7:61. UXLC instalado confirma טוביה em 7:62, ausente em 7:61. Par não autorizado no formatador; rascunho retido.",
+      "evidence": "relatorios/bdbh-pt-2026-11-28-ordinais-03661-03680-PARCIAL.md",
+      "resolution": "DESTINO_UXLC_CERTIFICADO_EMENDA_VALIDADA_ESTATICAMENTE",
+      "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03663.md"
     }
   ],
-  "last_round_regularized_count": 0
+  "last_round_regularized_count": 1
 }

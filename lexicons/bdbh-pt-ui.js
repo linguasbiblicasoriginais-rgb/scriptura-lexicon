@@ -56,7 +56,8 @@
         "Nehemiah 7:53":"Nehemiah 7:54",
         "Nehemiah 7:45":"Nehemiah 7:46",
         "Deuteronomy 5:17":"Deuteronomy 5:23",
-        "Nehemiah 7:21":"Nehemiah 7:22"
+        "Nehemiah 7:21":"Nehemiah 7:22",
+        "Nehemiah 7:61":"Nehemiah 7:62"
       });
       if(cert&&certifiedCorrections[sourceRef]!==cert[1])throw Error("BDB-H/PT: emenda de destino não autorizada "+sourceRef+" → "+cert[1]);
       const ref=cert?cert[1]:sourceRef,sourceHref=urlMatch[1],originalLabel=label.replace(/<[^>]*>/g,"").trim();
