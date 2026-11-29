@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "3731/11015 editoriais; módulo 038 40/100; regularização 3663 separada; nove impedimentos acumulados; próximo 3741; auditoria bloqueada; integração pendente.",
+  "publication_note": "3731/11015 editoriais; módulo 038 40/100; PR #604 mesclado; deployment dpl_6uHhgFchmaj8Gu2Egs2EDstSNrW9 ainda sem READY certificado; última produção confirmada #603 (3711); próximo 3741; auditoria bloqueada.",
   "untouched_original": true,
   "last_source_blob_verified": "1d45f964b01eee8cde64b55cd287219d53e53a56",
   "last_working_commit_parent": "0414bef6bbd05fb72b458792500246f32ecf7579",
@@ -128,12 +128,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "62c5b169103861f7e1b96a6f7f31084eae5c0bee",
-    "integrated_sha": "dd7159ef74d358d6e126184814651a749f9692fa",
-    "pr": 602,
-    "deployment": "dpl_8HpgJhGJ9tmHoaUqCTooqQ8GyuYZ",
+    "editorial_sha": "7275799cd231ec4589338c54a484912cd5729093",
+    "integrated_sha": "1e487b477d61e87cb0ba368513fddc4c931c5676",
+    "pr": 603,
+    "deployment": "dpl_43sDh4ea7vUTgm4ccpRqTZi2BCiq",
     "deployment_state": "READY",
-    "registered_translation_records": 3690
+    "registered_translation_records": 3711
   },
   "next_actionable_ref": "BDB, טָרָף",
   "resolved_deferred_ordinals": [
