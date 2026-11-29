@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 2,
-  "fully_collated": 4026,
+  "fully_collated": 4045,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "4026/11015 traduções editoriais; 3987 em produção; módulo 041 parcial 39/100; catorze impedimentos e doze regularizações.",
+  "publication_note": "4045/11015 traduções editoriais; 3987 em produção; módulo 041 parcial 58/100; quinze impedimentos e doze regularizações.",
   "untouched_original": true,
   "last_source_blob_verified": "618635d0de041842d1683ab0eba6bd6ca6dc980a",
-  "last_working_commit_parent": "c04a0b64c26fed09a6a17fef4998e9099065e67c",
-  "last_round_status": "BDBH_PT_04021_04040_20_INTEGRAIS",
-  "registered_translation_records": 4026,
-  "editorially_collated": 4026,
-  "validated_statically": 4026,
+  "last_working_commit_parent": "79c82ebf18753c02336bd38c807ffe2e602b3bf0",
+  "last_round_status": "BDBH_PT_04041_04060_PARCIAL_19_INTEGRAIS",
+  "registered_translation_records": 4045,
+  "editorially_collated": 4045,
+  "validated_statically": 4045,
   "last_round_source_sha": "618635d0de041842d1683ab0eba6bd6ca6dc980a",
-  "last_round_parent_head": "c04a0b64c26fed09a6a17fef4998e9099065e67c",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04021-04040.md",
-  "last_completed_ordinal": 4040,
-  "last_completed_ref": "BDB, יעזיאל",
-  "last_round_translated_count": 20,
-  "last_round_verified_scope": "20 artigos; 1587 marcadores, 357 data-ref; 100 pares; sourceRecords idênticos.",
+  "last_round_parent_head": "79c82ebf18753c02336bd38c807ffe2e602b3bf0",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04041-04060-PARCIAL.md",
+  "last_completed_ordinal": 4060,
+  "last_completed_ref": "BDB, יַעְנַי",
+  "last_round_translated_count": 19,
+  "last_round_verified_scope": "19 artigos; 436 marcadores, 74 data-ref; 100 pares; sourceRecords idênticos; 4052 retido.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_00954_REMISSAO_ARAMAICA_FAIL_CLOSED",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB Aramaic, וְ",
   "last_fix_scope": "somente a remissão em 954; 953 anteriores idênticos, 163 links restantes e 69 spans/20 sup originais intocados; sem incremento de tradução",
-  "next_actionable_ordinal": 4041,
+  "next_actionable_ordinal": 4061,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -160,6 +160,13 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Dt 5:22 (data-ref Deuteronomy 5:19, duas ocorrências) deve apontar para Dt 5:25 no UXLC (יֹסְפִים); Dt 5:19 (data-ref Deuteronomy 5:17) corresponde a Dt 5:22 no UXLC (וְלֹא יָסָף), mas a tabela autoriza 5:17 → 5:23, não 5:22. Nm 25:19 (data-ref Numbers 26:1) apresenta divergência documental adicional; UXLC 25:19 וַיְהִי אַחֲרֵי הַמַּגֵּפָה e 26:1 וַיֹּאמֶר יְהוָה, ambos sem a forma verbal citada. Sem conjectura nem alteração do formatador.",
       "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04001-04020-PARCIAL.md"
+    },
+    {
+      "ordinal": 4052,
+      "ref": "BDB, יַעֲלָא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:58, data-ref Nehemiah 7:57. UXLC blob ba7001714cf25ad801949b6f8d00136ec2dd60a8: יַעְלָא ocorre em 7:58, não em 7:57. Par não autorizado no formatador; retido sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04041-04060-PARCIAL.md"
     }
   ],
   "last_confirmed_integration": {
@@ -170,7 +177,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 3987
   },
-  "next_actionable_ref": "BDB, יַעְזֵר",
+  "next_actionable_ref": "BDB, יָעֵף",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
