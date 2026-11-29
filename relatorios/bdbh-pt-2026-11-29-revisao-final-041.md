@@ -1,0 +1,3 @@
+# BDB-H/PT — revisão final módulo 041
+
+29 ajustes de segmentos conectivos e terminológicos, sem alteração de marcadores, data-ref ou blocos protegidos. 4026: leitura properly corroborada pelos testemunhos digitais https://biblehub.com/bdb/5712.htm e https://bruhman.bible/btb/lexicon/lemma/H5712; transcrição canônica proposes intacta; fac-símile não certificado. Relatórios dos sublotes preservados como evidência histórica; emendas complementares discriminadas em relatorios/bdbh-pt-2026-11-29-revisao-final-041.json. Regressão: 98 ordinais, 8124 marcadores e 1981 referências, 100 pares linha/cartão, 98 alterados, sourceRecords idênticos. 4017 e 4052 retidos. Sem auditoria atômica ou teste de navegador certificado.
