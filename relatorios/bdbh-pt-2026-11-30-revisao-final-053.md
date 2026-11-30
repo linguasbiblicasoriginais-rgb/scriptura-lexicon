@@ -1,0 +1,7 @@
+# BDB-H/PT — revisão final 053 — 30/11/2026
+
+100 ordinais 5201–5300, 97 traduções editoriais, três retenções (5203, 5237, 5262) com rascunhos. Fonte c878444117c892dc660aa5889dd3db9d7f926f2d; formatador db77a69e071ac47e7703f5589b362827690589fb; pai 4b84d91257f84de77c25c415c90f4af6a6114e90. Limites: מוּשִׁי² a מחר; 5301 מָחָר. Revisão de segmentos em inglês não traduzidos: correção de Arabic em 5234; locução churn em 5294; sintaxe de 5295. Latim documental, siglas gramaticais, bibliografia e formas originais mantidos. Colchete aberto da remissão 5245 preservado como na fonte. 5265: destino Ne 7:54 certificado via UXLC e tabela preexistente, sem expansão.
+
+Regressão JavaScript real do módulo, formatador e overlay: 100 linhas, 100 cartões, 97 pares portugueses; 100 sourceRecords idênticos; 1334 segmentos protegidos, 1962 tags, 267 data-ref (198 bíblicos/outros, 69 remissões lexicais, 223 destinos distintos). Discrepâncias numéricas de rótulos e data-ref detectadas: [[5265,"Ne 7:54","Nehemiah 7:53"]]. Três retidos ausentes do overlay. 15 retenções históricas reabertas; permanecem sem regularização conclusiva, sem testemunho impresso novo. Ausência de teste DOM e de validação individual exaustiva de destinos: auditoria atômica não certificada.
+
+5223 editoriais, 5126 em produção confirmada, 77 impedimentos, 12 regularizações históricas, 23 rascunhos. last_confirmed_integration não alterado. Integração 053 pendente.
