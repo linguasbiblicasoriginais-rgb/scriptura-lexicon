@@ -1,0 +1,3 @@
+# BDB-H/PT — 046, terceiro sublote parcial
+
+Fonte 06881b5ae79122e2f7e097608fef2c32cf009675, base 78c4ba0146e2c874b2ead6a821d1d60d0defab66. 18 traduções integrais, 131 segmentos protegidos, 460 tags, 35 data-ref preservados. 4542: duas referências Ne 7:31 com data-ref Nehemiah 7:30; UXLC instalado blob ba7001714cf25ad801949b6f8d00136ec2dd60a8 confirma מִכְמָס em 7:31, 7:30 contém הרמה וגבע; par não consta da tabela protegida, não emendado. 4554: artigo extenso ainda não traduzido; 'Gie proposes' é verbo com sujeito explícito, não constitui impedimento documental por si só. 4551 e 4560: propostas atribuídas a autores mantidas. Execução JS: 55 pares linha/cartão, 100 fontes intactas. Sem DOM, integração ou certificação exaustiva dos destinos.
