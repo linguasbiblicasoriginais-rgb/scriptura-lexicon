@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "050: revisão final estática concluída; 4930 traduções editoriais, 4841 em produção confirmada; integração pendente.",
+  "unintegrated": false,
+  "publication_note": "050: revisão final estática concluída; 4930 traduções editoriais e em produção confirmada; PR 617 integrado, deployment READY e alias oficial confirmado; 70 impedimentos, 12 regularizações históricas, 17 rascunhos preservados. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "4b84207018b3a890cf96c3af0d568fedc85d843b",
   "last_working_commit_parent": "ed7361d9d4a9a0f93f93de5c0e30003c7b95f1d6",
-  "last_round_status": "BDBH_PT_050_REVISAO_FINAL_89_INTEGRAIS_11_RETIDOS_INTEGRACAO_PENDENTE",
+  "last_round_status": "BDBH_PT_050_INTEGRACAO_CONFIRMADA_89_INTEGRAIS_11_RETIDOS",
   "registered_translation_records": 4930,
   "editorially_collated": 4930,
   "validated_statically": 4930,
@@ -564,12 +564,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "d993c15c3d63d8558c7cd458d609b4a8a054087e",
-    "integrated_sha": "0fd79d453aa123677cbe01c926071144a7c92197",
-    "pr": 616,
-    "deployment": "dpl_BuVzJVjgYQW6Ws31KPmPcEMDxw6M",
+    "editorial_sha": "2628fd40b4f7172955ddbe6637a1dafc7c96a05d",
+    "integrated_sha": "cde2117e12ac9de7ad0aed3a62f3dcae2ca4ca1c",
+    "pr": 617,
+    "deployment": "dpl_AAEzcnFctWs1TUPErprQXeT6XtH2",
     "deployment_state": "READY",
-    "registered_translation_records": 4841
+    "registered_translation_records": 4930
   },
   "next_actionable_ref": "BDB, לתך",
   "resolved_deferred_ordinals": [
