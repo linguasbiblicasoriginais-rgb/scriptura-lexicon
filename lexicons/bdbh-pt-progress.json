@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Revisão final editorial 048 concluída; 4745 traduções editoriais; produção confirmada 4652; integração pendente.",
+  "unintegrated": false,
+  "publication_note": "048: revisão final estática concluída; 4745 traduções editoriais e em produção confirmada, PR 615, READY, logs e alias oficial verificados.",
   "untouched_original": true,
   "last_source_blob_verified": "9d7e720a06e83577cfb791bd7d3b2e644fd33636",
   "last_working_commit_parent": "c4f6ecefa94f5e288da576080b3087c5ea22cec4",
@@ -459,12 +459,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "f8275619d1586a67c94c8625821fceb9cf0e9895",
-    "integrated_sha": "02d802d9eba6000dbc4a42e65f17432feab0c709",
-    "pr": 614,
-    "deployment": "dpl_4zuewM2SuW5m83QWQvtDCVgDAcfS",
+    "editorial_sha": "bfd7669040852717c81d9ea9c4c331e510283222",
+    "integrated_sha": "d2f091b80963a4d06685439b8220fdbeca68338d",
+    "pr": 615,
+    "deployment": "dpl_27Sq5nk51J7TBrQcNXgjey3wQSY4",
     "deployment_state": "READY",
-    "registered_translation_records": 4652
+    "registered_translation_records": 4745
   },
   "next_actionable_ref": "BDB, לְבִי²",
   "resolved_deferred_ordinals": [
