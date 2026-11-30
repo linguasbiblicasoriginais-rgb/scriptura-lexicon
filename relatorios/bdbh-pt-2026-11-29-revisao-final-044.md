@@ -1,0 +1,11 @@
+# BDB-H/PT — revisão final 044, 4301–4400
+
+Cinco sublotes: 18 + 20 + 17 + 19 + 16 = 90 registros traduzidos e colacionados editorialmente; dez retenções. Fonte 044 714af5c93088c6103bcb1a36899f23cc4c46855d, overlay 044 04b6bc050cbcfb5c991540b122bb4d6e2dea2f25; fonte 043 dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3; overlay 043 eab7ceb5d521e5caa6b8913071c6ef43ecf4d7ee; formatador db77a69e071ac47e7703f5589b362827690589fb. Execução JS real: 100 linhas e 100 cartões, precisamente os mesmos 90 ordinais alterados em ambos, dez intactos, sourceRecords idênticos; comparação dos marcadores e segmentos protegidos de todos os 90 registros: 6746 marcadores, 1356 data-ref, zero diferenças nos blocos protegidos. Busca heurística de resíduos: apenas abreviatura bibliográfica Del (Delitzsch), preservada. Não é auditoria atômica, teste de navegador nem certificação integral dos destinos UXLC.
+
+## Reinvestigação dos seis impedimentos anteriores
+
+3640: nova leitura confirma Niph. deslocado antes da definição e Ni. isolado ao final. 3826: nova leitura confirma repetição de Palm. ידתא, fragmento e ausência do paradigma Qal. 4290: numerais 3 nos dois lugares esperados; 4298: numeral 2 isolado. Tentativas de fac-símile: PDF HBI excede limite de recuperação; Internet Archive página indisponível; índice GreekLatin consultado (https://greeklatin.narod.ru/bdb/0.htm), mas páginas _0388.htm e _0401.htm retornam cache miss; índice Wikisource não substitui imagem da página. Não houve certificação visual. Testemunhos digitais prévios table-land e tent-pin não autorizam reconstrução. 4209: fonte novamente confirma Dt 5:30 → Deuteronomy 5:27; evidência UXLC anterior aponta 5:33; sem autorização de novo par. 4223: fonte novamente confirma Ben Sira 42:3. Reexecução do formatador protegido: [[4209,"formatador aceita estruturalmente; divergência documental permanece"],[4223,"Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 42:3"]]. Todos os seis continuam retidos, sem expansão da tabela, sem alterações de fontes ou rascunhos.
+
+## Estado
+
+4366 traduções editoriais, 4276 em produção anteriormente confirmada; 34 impedimentos (24 anteriores + 10 novos), 12 regularizações históricas. Próximo ordinal 4401, BDB, מִכְוָה. Integração e confirmação Vercel ainda pendentes neste checkpoint.
