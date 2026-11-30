@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 38,
-  "fully_collated": 5705,
+  "registered_translation_drafts": 43,
+  "fully_collated": 5797,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "058: 97 novas traduções editoriais, 3 retenções; 5705 editoriais, 5608 em produção confirmada, 95 impedimentos, 12 regularizações, 38 rascunhos. Integração pendente.",
+  "publication_note": "059: 92 traduções editoriais e 8 retenções; revisão final estática concluída; 5705 em produção confirmada. Integração pendente.",
   "untouched_original": true,
-  "last_source_blob_verified": "bd012d8dc97f0a9e114e9cba1d0b41f25e08d690",
-  "last_working_commit_parent": "9ac9f43a4a4882a60fbacfaaaff18806540f0017",
-  "last_round_status": "BDBH_PT_058_REVISAO_FINAL_ESTATICA_CONCLUIDA_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 5705,
-  "editorially_collated": 5705,
-  "validated_statically": 5705,
-  "last_round_source_sha": "bd012d8dc97f0a9e114e9cba1d0b41f25e08d690",
-  "last_round_parent_head": "9ac9f43a4a4882a60fbacfaaaff18806540f0017",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-058.md",
-  "last_completed_ordinal": 5800,
-  "last_completed_ref": "BDB, מֵרוֹם",
-  "last_round_translated_count": 97,
-  "last_round_verified_scope": "100 ordinais examinados; 97 pares PT, 3 pares originais literais; 883 segmentos protegidos, 2380 tags, 460 referências, 358 destinos distintos; 460 links internos com tooltip. DOM, destinos individuais exaustivos, auditoria atômica NÃO TESTADOS.",
+  "last_source_blob_verified": "0e9882d28e184632d7accf67f1bc5537447165d1",
+  "last_working_commit_parent": "bfb03d50d66cfd36bb890ba8c51b87a6458f11f7",
+  "last_round_status": "BDBH_PT_059_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 5797,
+  "editorially_collated": 5797,
+  "validated_statically": 5797,
+  "last_round_source_sha": "0e9882d28e184632d7accf67f1bc5537447165d1",
+  "last_round_parent_head": "bfb03d50d66cfd36bb890ba8c51b87a6458f11f7",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-059.md",
+  "last_completed_ordinal": 5900,
+  "last_completed_ref": "BDB, מִשְׁגֶּה",
+  "last_round_translated_count": 92,
+  "last_round_verified_scope": "100 sourceRecords intactos, 92 pares PT, 8 originais literais, 539 blocos protegidos, 1644 tags, 267 referências, 267 links internos com tooltip e 220 destinos distintos. DOM e destinos funcionais individuais NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 5801,
+  "next_actionable_ordinal": 5901,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -751,17 +751,78 @@
       "reason": "2Rs 23:6 citado em crítica textual de (אכל) מ׳; UXLC 0b889e2d479cf053d9b36d473c4ae989d60e1b54 confirma אָכְלוּ מַצּוֹת em 23:9, não em 23:6. Sem autorização de emenda; rascunho preservado.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-058.md",
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05718.json"
+    },
+    {
+      "ordinal": 5802,
+      "ref": "BDB, מֵרוֹץ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Remissão visível רוץ ligada a data-ref BDB, רוף. Divergência documental entre rótulo e destino; sem autorização de emenda. Rascunho literal preservado.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05801-05820.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05802.json"
+    },
+    {
+      "ordinal": 5835,
+      "ref": "BDB, מָרַץ",
+      "status": "BLOQUEADO_FONTE_DIGITAL_ANOMALIA",
+      "reason": "Fonte canônica lê 'are stong, effective'; testemunho digital Blue Letter Bible (https://www.blueletterbible.org/lexicon/h4834/rst/wlc/0-1/) lê 'are strong, effective'. PDF independente de 1906 em https://hbionline.org/research/images/brown-driver-briggs.pdf indisponível por tamanho (66 MB); nenhuma colação visual. Rascunho preserva stong [sic]; não emendar por conjectura.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05821-05840.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05835.json"
+    },
+    {
+      "ordinal": 5836,
+      "ref": "BDB, מְרֻצָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo רוץ associado a BDB, רוף; fonte de destino módulo 093 SHA 4c46293cc9c1cf718655f7a4bdecb95769858e5e identifica רוף como raiz (= רפא), não רוץ. Primeira remissão מְרוּצָה³ (módulo 096 SHA 27dca47c16e26f6d4316b9901407ebc12c3da157) corresponde a II. crushing, oppression. Não corrigir sem autorização.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05821-05840.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05836.json"
+    },
+    {
+      "ordinal": 5845,
+      "ref": "BDB, מָרַר",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital contém 'and the arches shewed bitterness' em Gn 49:23; leitura anômala. Sem colação de fac-símile, não emendar nem certificar tradução integral.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05841-05860.md"
+    },
+    {
+      "ordinal": 5846,
+      "ref": "BDB, מַר³",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital contém 'of wickdness' em Jr 2:19; gralha aparente, sem testemunho documental diretamente colacionado nesta execução. Retido conservadoramente, sem emenda conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05841-05860.md"
+    },
+    {
+      "ordinal": 5867,
+      "ref": "BDB, מְרָתַ֫יִם",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital lê 'Double rebellian'; gralha aparente, sem fac-símile diretamente colacionado. Sem emenda conjectural nem tradução integral certificada.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05861-05880.md"
+    },
+    {
+      "ordinal": 5882,
+      "ref": "BDB, מִשְׂפָּח",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Fonte remete שׂפח a BDB, שִׂפַּח²; módulo 098 (9b336047c2b009cc17b4b358a33a2f55e7561a06) remete esse destino a III. ספח, mas מִשְׂפָּח³ remete a II. ספח. Divergência de remissão não regularizada sem autorização.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05881-05900.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05882.json"
+    },
+    {
+      "ordinal": 5891,
+      "ref": "BDB, מְשֹׁאָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo מְשׁוֹאָה aponta para BDB, מָשָׁה (draw); módulo 060 (e22a06cd1b40a0acfede1791292c42e44667ac5c) confirma artigo distinto מְשׁוֹאָה, que remete a II. שׁוא. Não corrigir sem autorização.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05881-05900.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05891.json"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "6be069433b31ac35ec5e24bb1173547ff8b1bb43",
-    "integrated_sha": "13433b6789345f8d03a4321ac0fa8b78c206cdcf",
-    "pr": 624,
-    "deployment": "dpl_8n6rknLLdrKzRoLeYib3C3r8Xtwg",
+    "editorial_sha": "b5c479adab0f2208f8e84d815a331e683a83e2b1",
+    "integrated_sha": "3cad2d3f0231fbe5df3ac83b318c0bdb0500375c",
+    "pr": 625,
+    "deployment": "dpl_DKKYKEYSJR3Te5Kb2WJ1S81AChef",
     "deployment_state": "READY",
-    "registered_translation_records": 5608
+    "registered_translation_records": 5705
   },
-  "next_actionable_ref": "BDB, מְרוֹן",
+  "next_actionable_ref": "BDB, מָשָׁה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
