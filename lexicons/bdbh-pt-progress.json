@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 2,
-  "fully_collated": 4258,
+  "fully_collated": 4276,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "4258/11015 traduções editoriais; 4180 em produção confirmada. Módulo 043 parcial: 78/80; 4209 e 4223 retidos. Auditoria atômica pendente.",
+  "publication_note": "4276/11015 traduções editoriais; 4180 em produção confirmada. Módulo 043 percorrido: 96/100; 4209, 4223, 4290, 4298 retidos. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3",
-  "last_working_commit_parent": "6b44c381683262a97c2d9fb3871abdcf309d61af",
-  "last_round_status": "BDBH_PT_04261_04280_20_INTEGRAIS",
-  "registered_translation_records": 4258,
-  "editorially_collated": 4258,
-  "validated_statically": 4258,
+  "last_working_commit_parent": "8594af785e9dedb413118a420ec2ed2f41890b50",
+  "last_round_status": "BDBH_PT_04281_04300_18_INTEGRAIS_2_RETIDOS",
+  "registered_translation_records": 4276,
+  "editorially_collated": 4276,
+  "validated_statically": 4276,
   "last_round_source_sha": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3",
-  "last_round_parent_head": "6b44c381683262a97c2d9fb3871abdcf309d61af",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04261-04280.md",
-  "last_completed_ordinal": 4280,
-  "last_completed_ref": "BDB, תְּשׁוּעָה",
-  "last_round_translated_count": 20,
-  "last_round_verified_scope": "20 artigos; 2007 marcadores HTML e 517 data-ref; 100 pares linha/cartão, 78 modificados cumulativamente; sourceRecords idênticos.",
+  "last_round_parent_head": "8594af785e9dedb413118a420ec2ed2f41890b50",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04281-04300-PARCIAL.md",
+  "last_completed_ordinal": 4300,
+  "last_completed_ref": "BDB, יִתְלָה",
+  "last_round_translated_count": 18,
+  "last_round_verified_scope": "18 artigos; 1172 marcadores HTML e 244 data-ref; 100 pares linha/cartão, 96 modificados cumulativamente; sourceRecords idênticos.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 4281,
+  "next_actionable_ordinal": 4301,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -220,6 +220,20 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Formatador protegido rejeita referência Ben Sira 42:3 (sem mapeamento certificado). Tradução integral não concluída; sem emenda não autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04221-04240-PARCIAL.md"
+    },
+    {
+      "ordinal": 4290,
+      "ref": "BDB, מִישׁוֹר",
+      "status": "BLOQUEADO_FONTE_DIGITAL",
+      "reason": "Fonte digital contém '3 antith.' e 'elevated plateau or 3'. Testemunho digital https://biblehub.com/bdb/4334.htm apresenta table-land. Fac-símile não recuperado; nenhuma reconstrução adotada; tradução integral não concluída.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04281-04300-PARCIAL.md"
+    },
+    {
+      "ordinal": 4298,
+      "ref": "BDB, יָתֵד",
+      "status": "BLOQUEADO_FONTE_DIGITAL",
+      "reason": "Fonte digital contém 'a. 2' antes de Jz 5.26. Testemunho digital https://biblehub.com/bdb/3489.htm apresenta tent-pin. Fac-símile não recuperado; nenhuma reconstrução adotada; tradução integral não concluída.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04281-04300-PARCIAL.md"
     }
   ],
   "last_confirmed_integration": {
@@ -230,7 +244,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 4180
   },
-  "next_actionable_ref": "BDB, יָֽשְׁפֶה",
+  "next_actionable_ref": "BDB, יתח",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
