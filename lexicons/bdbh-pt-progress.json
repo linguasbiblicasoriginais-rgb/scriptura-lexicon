@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 27,
-  "fully_collated": 5517,
+  "registered_translation_drafts": 30,
+  "fully_collated": 5534,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "056: 5517 traduções editoriais e em produção confirmada, 83 impedimentos, 12 regularizações, 27 rascunhos. PR 623 merged=true; Vercel READY, alias oficial confirmado, logs reais OK. Colação complementar de destino 5522 pendente; nenhuma emenda conjectural; auditoria atômica pendente.",
+  "unintegrated": true,
+  "publication_note": "057 parcial 1: 18 novos artigos, 2 retenções e retirada preventiva de 5522 (tradução preservada); 5534 editoriais, 5517 produção confirmada; 86 impedimentos, 30 rascunhos.",
   "untouched_original": true,
-  "last_source_blob_verified": "2588ff983ca01f6cba857162ba78a72334ea1acc",
-  "last_working_commit_parent": "a63cb89e39b19bfcf80e69bf082bd582d4d170e7",
-  "last_round_status": "BDBH_PT_056_INTEGRADO_VERCEL_READY",
-  "registered_translation_records": 5517,
-  "editorially_collated": 5517,
-  "validated_statically": 5517,
-  "last_round_source_sha": "2588ff983ca01f6cba857162ba78a72334ea1acc",
-  "last_round_parent_head": "a63cb89e39b19bfcf80e69bf082bd582d4d170e7",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-056.md",
-  "last_completed_ordinal": 5600,
-  "last_completed_ref": "BDB, מַעְדֵּר",
-  "last_round_translated_count": 98,
-  "last_round_verified_scope": "100 ordinais; 98 pares, 2 originais literais; 1021 segmentos protegidos, 2828 tags, 571 referências, 412 destinos distintos; execução JS real; DOM/destinos individuais exaustivos e auditoria atômica NÃO TESTADOS.",
+  "last_source_blob_verified": "46396c969e0d3fef7fb1781a1723564f4b0ba0e1",
+  "last_working_commit_parent": "6e2423a79ebe4451fe6bef78a7a96b49f80ca507",
+  "last_round_status": "BDBH_PT_057_PARCIAL_SUBLOTE_1",
+  "registered_translation_records": 5534,
+  "editorially_collated": 5534,
+  "validated_statically": 5534,
+  "last_round_source_sha": "46396c969e0d3fef7fb1781a1723564f4b0ba0e1",
+  "last_round_parent_head": "6e2423a79ebe4451fe6bef78a7a96b49f80ca507",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05601-05620.md",
+  "last_completed_ordinal": 5620,
+  "last_completed_ref": "BDB, מֵעִים",
+  "last_round_translated_count": 18,
+  "last_round_verified_scope": "20 ordinais; 18 pares PT, 2 retenções; 5522 retirado com rascunho; 97 pares 056; sourceRecords intactos; DOM, destinos exaustivos, auditoria atômica NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 5601,
+  "next_actionable_ordinal": 5621,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -656,6 +656,30 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Dt 7:13 citado para הַמְֿ׳; referência suspeita, sem colação com fac-símile e sem confirmação do destino; duplicação 2 K 20:21 e parêntese aparentemente aberto na fonte conservados.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md"
+    },
+    {
+      "ordinal": 5522,
+      "ref": "BDB, מִנְחָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Nm 15:4,6,9 confirmado por BDB digital auxiliar (https://www.blueletterbible.org/lexicon/h4503/nasb95/wlc/0-7/); UXLC 15:9 (8dc70e1959a15aeea7aa41841fb6bdfa5708ea66) contém מִנְחָה, 7:9 (365aeef7f022208fdf4c23424435a6a6b67a4c) não. Par Numbers 7:9→15:9 ausente da tabela protegida. Retirada editorial preventiva, tradução anterior integral preservada no rascunho.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05601-05620.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05522.json"
+    },
+    {
+      "ordinal": 5607,
+      "ref": "BDB, מְעוּנִים",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:52 ligado a Nehemiah 7:51. UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 confirma בני מעונים em 7:52, não em 7:51; par não autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05601-05620.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05607.json"
+    },
+    {
+      "ordinal": 5612,
+      "ref": "BDB, מָעַט",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Fonte traz infinitivo מְעֹם em Lv 25:16 e וַיִּלְקְמוּ em Êx 16:17; testemunhos auxiliares https://www.studylight.org/lexicons/eng/hebrew/4591.html e https://biblehub.com/bdb/4591.htm registram מְעֹט e וַיִּלְקְטוּ. Sem fac-símile, não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05601-05620.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05612.json"
     }
   ],
   "last_confirmed_integration": {
@@ -666,7 +690,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5517
   },
-  "next_actionable_ref": "BDB, מעה",
+  "next_actionable_ref": "BDB, מַעְיָן",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
