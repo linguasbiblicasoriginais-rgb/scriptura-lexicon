@@ -1,0 +1,3 @@
+# BDB-H/PT — tradução integral 4554, כֵּן²
+
+Fonte 06881b5ae79122e2f7e097608fef2c32cf009675, base 5c26d87abf26990d68842e2a108464b28a7e888b. Tradução de todas as subdivisões 1a–c, 2a–d, 3a–f; 581 segmentos protegidos, 1321 tags, 422 data-ref preservados. Execução JS: 95 pares linha/cartão, 100 sourceRecords intactos. Gie proposes traduzido como proposta de autor, não corrupção. Sem DOM, certificação exaustiva dos destinos ou integração. Restam 4502, 4514, 4519, 4542, 4590 em investigação.
