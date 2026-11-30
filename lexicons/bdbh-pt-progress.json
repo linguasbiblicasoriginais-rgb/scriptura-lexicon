@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "056: 5517 traduções editoriais, integradas via PR 623 no SHA fef8c90d75d4821e0a374718db6dc35bb81e55fa. Deployment dpl_H3DTyX4oJPTY65k6urCNYDiCL5ok BUILDING; 5419 em produção formalmente confirmada. 83 impedimentos, 12 regularizações, 27 rascunhos. Colação complementar de destino 5522 pendente; nenhuma emenda conjectural.",
+  "unintegrated": false,
+  "publication_note": "056: 5517 traduções editoriais e em produção confirmada, 83 impedimentos, 12 regularizações, 27 rascunhos. PR 623 merged=true; Vercel READY, alias oficial confirmado, logs reais OK. Colação complementar de destino 5522 pendente; nenhuma emenda conjectural; auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "2588ff983ca01f6cba857162ba78a72334ea1acc",
   "last_working_commit_parent": "a63cb89e39b19bfcf80e69bf082bd582d4d170e7",
-  "last_round_status": "BDBH_PT_056_INTEGRADO_VERCEL_PENDENTE",
+  "last_round_status": "BDBH_PT_056_INTEGRADO_VERCEL_READY",
   "registered_translation_records": 5517,
   "editorially_collated": 5517,
   "validated_statically": 5517,
@@ -659,12 +659,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "67fe6da559cb613b1271008935330a009a60acbf",
-    "integrated_sha": "18bc3e376a710278171a1569d13a22615db2f0eb",
-    "pr": 622,
-    "deployment": "dpl_DDAYzubN3rcGgn8WS23a3U4Fpk7v",
+    "editorial_sha": "faf5812e138937e0d256793678dc5fb803eeb4de",
+    "integrated_sha": "fef8c90d75d4821e0a374718db6dc35bb81e55fa",
+    "pr": 623,
+    "deployment": "dpl_H3DTyX4oJPTY65k6urCNYDiCL5ok",
     "deployment_state": "READY",
-    "registered_translation_records": 5419
+    "registered_translation_records": 5517
   },
   "next_actionable_ref": "BDB, מעה",
   "resolved_deferred_ordinals": [
