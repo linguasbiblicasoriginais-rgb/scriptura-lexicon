@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "4276/11015 traduções editoriais; 4180 em produção confirmada. Módulo 043 revisto estaticamente com 96/100 incorporações, quatro retenções; 24 impedimentos e 12 regularizações. Integração e auditoria atômica pendentes.",
+  "unintegrated": false,
+  "publication_note": "4276/11015 traduções editoriais em produção confirmada; módulo 043: 96/100 incorporações, quatro retenções; 24 impedimentos e 12 regularizações. PR #610 mesclado, Vercel READY e alias oficial confirmado. Auditoria atômica/DOM pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3",
   "last_working_commit_parent": "43842895fef085cb21f3cf12eb3c674afe651804",
@@ -237,12 +237,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "7f1f1b9214195e26a67d31db44a3b20ed3e80aa6",
-    "integrated_sha": "81a9763566273a20b9b218aa44e3ed2c70d2baf4",
-    "pr": 609,
-    "deployment": "dpl_7P9gNAL9uFdUkd1kspmNuGnSUEXZ",
+    "editorial_sha": "ed931d6424f108f8c22a90e951acdbf13300b811",
+    "integrated_sha": "c8be3f3ffe05e8a904236db6cdf386fafc9cc1e1",
+    "pr": 610,
+    "deployment": "dpl_7n7edRc3eRxB4cxWpLiZR12kmzv6",
     "deployment_state": "READY",
-    "registered_translation_records": 4180
+    "registered_translation_records": 4276
   },
   "next_actionable_ref": "BDB, יתח",
   "resolved_deferred_ordinals": [
