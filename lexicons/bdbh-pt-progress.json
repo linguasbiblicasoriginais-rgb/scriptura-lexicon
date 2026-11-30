@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "052 revisado estaticamente: 5126 traduções editoriais, 5027 em produção confirmada; 74 impedimentos, 12 regularizações, 20 rascunhos. Integração pendente.",
+  "unintegrated": false,
+  "publication_note": "052: 5126 traduções editoriais e em produção confirmada; PR 619, Vercel READY, alias oficial e logs reais; 74 impedimentos, 12 regularizações, 20 rascunhos.",
   "untouched_original": true,
   "last_source_blob_verified": "03809aa119955cb11e63312ba9a4c74600e3e893",
   "last_working_commit_parent": "7110fffe7caa2b6f2db5d8d6eb5f36225d21ef5c",
-  "last_round_status": "BDBH_PT_052_REVISAO_FINAL_99_INTEGRAIS_1_RETIDO_INTEGRACAO_PENDENTE",
+  "last_round_status": "BDBH_PT_052_INTEGRACAO_CONFIRMADA_99_INTEGRAIS_1_RETIDO",
   "registered_translation_records": 5126,
   "editorially_collated": 5126,
   "validated_statically": 5126,
@@ -592,12 +592,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "e5fb6418e079c8f45b01f66253bf08d930f101cb",
-    "integrated_sha": "ccee92c90c6fdd66ee26cb5a7e43b1c45ae19dc6",
-    "pr": 618,
-    "deployment": "dpl_7TZDVPtrS7XemK6ukLzyov8ZNaSo",
+    "editorial_sha": "583704aac9aacf4156b760cff1ec4462068366e3",
+    "integrated_sha": "a74d51da14e0cadb26b834d7284ebee3390d7439",
+    "pr": 619,
+    "deployment": "dpl_BHZmTcCNc8nqB7mh9j3cCk65cGFe",
     "deployment_state": "READY",
-    "registered_translation_records": 5027
+    "registered_translation_records": 5126
   },
   "next_actionable_ref": "BDB, מוּשִׁי²",
   "resolved_deferred_ordinals": [
