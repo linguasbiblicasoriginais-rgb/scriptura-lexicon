@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 7,
-  "fully_collated": 4652,
+  "fully_collated": 4671,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "Módulo 047 integrado e confirmado em produção via READY, logs reais e alias oficial; 4652 traduções editoriais e em produção confirmada. Auditoria atômica e DOM pendentes.",
+  "unintegrated": true,
+  "publication_note": "Módulo 048 parcial: 19 traduções e uma retenção, 20 ordinais percorridos; produção confirmada 4652.",
   "untouched_original": true,
-  "last_source_blob_verified": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
-  "last_working_commit_parent": "9bf390a347ab786f3af688db83bd3a4f176f35c3",
-  "last_round_status": "BDBH_PT_047_REVISAO_FINAL_ESTATICA_94_INTEGRAIS_6_RETIDOS",
-  "registered_translation_records": 4652,
-  "editorially_collated": 4652,
-  "validated_statically": 4652,
-  "last_round_source_sha": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
-  "last_round_parent_head": "315817c33b096a12016e17c0547dccbdc2ef0c9b",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-047.md",
-  "last_completed_ordinal": 4700,
-  "last_completed_ref": "BDB, כַּרְפַּס",
-  "last_round_translated_count": 94,
-  "last_round_verified_scope": "100 ordinais percorridos, 94 registros únicos, 94 linhas/cartões traduzidos, 1821 segmentos protegidos, 5321 marcadores HTML e 909 data-ref idênticos; 100 sourceRecords intactos. Sem DOM ou auditoria atômica.",
+  "last_source_blob_verified": "9d7e720a06e83577cfb791bd7d3b2e644fd33636",
+  "last_working_commit_parent": "469a88162fb3cc77e3d44780c5fd589519d7f9f4",
+  "last_round_status": "BDBH_PT_048_PARCIAL_19_INTEGRAIS_1_RETIDO",
+  "registered_translation_records": 4671,
+  "editorially_collated": 4671,
+  "validated_statically": 4671,
+  "last_round_source_sha": "9d7e720a06e83577cfb791bd7d3b2e644fd33636",
+  "last_round_parent_head": "469a88162fb3cc77e3d44780c5fd589519d7f9f4",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04701-04720.md",
+  "last_completed_ordinal": 4720,
+  "last_completed_ref": "BDB, כַּשִּׁיל",
+  "last_round_translated_count": 19,
+  "last_round_verified_scope": "20 ordinais; 19 linhas/cartões; 866 segmentos protegidos, 2226 tags, 580 data-ref; fonte intacta; DOM não testado.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 4701,
+  "next_actionable_ordinal": 4721,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -407,6 +407,13 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Neh 7:61 associado a data-ref Nehemiah 7:60; par não certificado. Requer confronto com UXLC e tabela protegida; sem emenda.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04661-04680-PARCIAL.md"
+    },
+    {
+      "ordinal": 4704,
+      "ref": "BDB, כִּכָּר²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "A expressão de peso 'later ... kg. (= 108.29 lbs.)' contém link <a data-ref=\"Genesis 49:11\" ...>49:11</a> no lugar do numeral; requer confronto documental; não corrigir nem ampliar tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04701-04720.md"
     }
   ],
   "last_confirmed_integration": {
@@ -417,7 +424,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 4652
   },
-  "next_actionable_ref": "BDB, כָּרַר",
+  "next_actionable_ref": "BDB, כִּשָּׁלוֹן",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
