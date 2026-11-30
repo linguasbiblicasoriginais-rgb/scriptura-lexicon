@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 23,
+  "registered_translation_drafts": 24,
   "fully_collated": 5322,
   "validated": 0,
   "validated_published": 0,
@@ -35,16 +35,16 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "054: 5322 editoriais; 5223 produção confirmada; 78 impedimentos; 12 regularizações; 23 rascunhos. Integração pendente.",
+  "publication_note": "054: 5322 traduções editoriais; 5223 produção confirmada; 78 impedimentos; 12 regularizações; 24 rascunhos. Integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "5fb52ea828715c438fa9c1624f5c2f8b13a5038e",
-  "last_working_commit_parent": "e57c02d531b3d5da4a4150203a22abc251b94cca",
+  "last_working_commit_parent": "cba51ee6bb2c5caded54ccbf04b220c7b360e421",
   "last_round_status": "BDBH_PT_054_REVISAO_FINAL_EDITORIAL_CONCLUIDA_INTEGRACAO_PENDENTE",
   "registered_translation_records": 5322,
   "editorially_collated": 5322,
   "validated_statically": 5322,
   "last_round_source_sha": "5fb52ea828715c438fa9c1624f5c2f8b13a5038e",
-  "last_round_parent_head": "e57c02d531b3d5da4a4150203a22abc251b94cca",
+  "last_round_parent_head": "cba51ee6bb2c5caded54ccbf04b220c7b360e421",
   "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-054.md",
   "last_completed_ordinal": 5400,
   "last_completed_ref": "BDB, מְכֵרָה²",
@@ -617,8 +617,9 @@
       "ordinal": 5332,
       "ref": "BDB, מִי",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
-      "reason": "Formatador protegido rejeita remissão BDB Aramaic, מַן (sem mapeamento certificado). Rótulo Dt 5:23 ligado a Deuteronomy 5:20; UXLC blob db613c1e78e3022005327b55b1e691835e795f57 contém מִי כָל־בָּשָׂר em Dt 5:26, não em 5:20 nem 5:23. Sem ampliação da tabela; tradução integral ainda não concluída.",
-      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05321-05340.md"
+      "reason": "Formatador protegido rejeita remissão BDB Aramaic, מַן (sem mapeamento certificado). Rótulo Dt 5:23 ligado a Deuteronomy 5:20; UXLC blob db613c1e78e3022005327b55b1e691835e795f57 contém מִי כָל־בָּשָׂר em Dt 5:26, não em 5:20 nem 5:23. Sem ampliação da tabela; rascunho traduzido, colação complementar pendente.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05321-05340.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05332.json"
     }
   ],
   "last_confirmed_integration": {
