@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 26,
-  "fully_collated": 5458,
+  "registered_translation_drafts": 27,
+  "fully_collated": 5477,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "056 parcial 2: 39 traduções, 1 retenção; 5458 editoriais, 5419 produção confirmada; 82 impedimentos, 12 regularizações, 26 rascunhos.",
+  "publication_note": "056 parcial 3: 58 traduções, 2 retenções; 5477 editoriais, 5419 produção confirmada; 83 impedimentos, 12 regularizações, 27 rascunhos.",
   "untouched_original": true,
   "last_source_blob_verified": "2588ff983ca01f6cba857162ba78a72334ea1acc",
-  "last_working_commit_parent": "2302df2a9322bdce22239e79e77105637d29a38a",
-  "last_round_status": "BDBH_PT_056_PARCIAL_SUBLOTE_2",
-  "registered_translation_records": 5458,
-  "editorially_collated": 5458,
-  "validated_statically": 5458,
+  "last_working_commit_parent": "39601aa35aece22d64954d2430445e663a485489",
+  "last_round_status": "BDBH_PT_056_PARCIAL_SUBLOTE_3",
+  "registered_translation_records": 5477,
+  "editorially_collated": 5477,
+  "validated_statically": 5477,
   "last_round_source_sha": "2588ff983ca01f6cba857162ba78a72334ea1acc",
-  "last_round_parent_head": "2302df2a9322bdce22239e79e77105637d29a38a",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05521-05540.md",
-  "last_completed_ordinal": 5540,
-  "last_completed_ref": "BDB, מַנְעוּל",
-  "last_round_translated_count": 39,
-  "last_round_verified_scope": "40 ordinais; 39 pares, 1 retenção; execução JS real, 100 sourceRecords preservados; DOM e destinos individuais exaustivos NÃO TESTADOS.",
+  "last_round_parent_head": "39601aa35aece22d64954d2430445e663a485489",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md",
+  "last_completed_ordinal": 5560,
+  "last_completed_ref": "BDB, מְסוּכָה",
+  "last_round_translated_count": 58,
+  "last_round_verified_scope": "60 ordinais; 58 pares, 2 retenções; execução JS real, 100 sourceRecords preservados; DOM e destinos individuais exaustivos NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 5541,
+  "next_actionable_ordinal": 5561,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -649,6 +649,13 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:71→Nehemiah 7:70 e 72→Nehemiah 7:71; pares fora da tabela protegida. Sem autorização de emenda; rascunho separado; leitor UXLC ainda não confrontado neste ciclo.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05501-05520.md"
+    },
+    {
+      "ordinal": 5546,
+      "ref": "BDB, מְנַשֶּׁה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Dt 7:13 citado para הַמְֿ׳; referência suspeita, sem colação com fac-símile e sem confirmação do destino; duplicação 2 K 20:21 e parêntese aparentemente aberto na fonte conservados.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md"
     }
   ],
   "last_confirmed_integration": {
@@ -659,7 +666,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5419
   },
-  "next_actionable_ref": "BDB, מַנְעַמִּים",
+  "next_actionable_ref": "BDB, מַסָּח",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
