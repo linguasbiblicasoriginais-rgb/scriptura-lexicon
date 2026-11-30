@@ -1,0 +1,5 @@
+# BDB-H/PT — módulo 043, ordinais 4201–4220
+
+Base 763263c303cd8100d008052c271b3360a2825e01; fonte dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3; formatador db77a69e071ac47e7703f5589b362827690589fb. Tradução integral e colação editorial de 19 artigos; 4209 retido, sem tradução integral. Comparação determinística de 789 marcadores HTML e 164 data-ref; blocos protegidos idênticos. Execução real do formatador e overlay em JavaScript: 100 pares linha/cartão, exatamente 19 modificados, demais 81 intactos; sourceRecords serializados idênticos. Não equivale à certificação individual dos destinos UXLC, auditoria atômica ou teste DOM/navegador.
+
+4209: Rótulo Dt 5:30, data-ref Deuteronomy 5:27. UXLC instalado (blob db613c1e78e3022005327b55b1e691835e795f57) confirma תִּירָשׁוּן em Dt 5:33, ausente em 5:27 e 5:30. Par 5:27 → 5:33 não autorizado. Tradução integral não concluída. Tabela protegida e fonte intactas. 4199 traduções editoriais, 4180 em produção, 21 impedimentos, 12 regularizações. Próximo ordinal independente 4221, BDB, יְשַׂרְאֵ֫לָה. Sem PR/deployment parcial. Reinvestigação 3640 e 3826: ainda sem fac-símile certificado; nenhuma alteração.

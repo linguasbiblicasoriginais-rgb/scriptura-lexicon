@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 2,
-  "fully_collated": 4180,
+  "fully_collated": 4276,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "4180/11015 traduções editoriais; 4085 em produção; módulo 042 revisto estaticamente com 95/100 incorporações, cinco retenções; 20 impedimentos e 12 regularizações históricas. Integração e auditoria atômica pendentes.",
+  "publication_note": "4276/11015 traduções editoriais; 4180 em produção confirmada. Módulo 043 revisto estaticamente com 96/100 incorporações, quatro retenções; 24 impedimentos e 12 regularizações. Integração e auditoria atômica pendentes.",
   "untouched_original": true,
-  "last_source_blob_verified": "ba593cc80ac248bb86846c8473781853b78d033e",
-  "last_working_commit_parent": "5bc03c9e36919691ad3158095b146c2c145fdc99",
-  "last_round_status": "BDBH_PT_MODULO_042_REVISAO_FINAL_95_INTEGRAIS_5_RETIDOS",
-  "registered_translation_records": 4180,
-  "editorially_collated": 4180,
-  "validated_statically": 4180,
-  "last_round_source_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
-  "last_round_parent_head": "5bc03c9e36919691ad3158095b146c2c145fdc99",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-revisao-final-042.md",
-  "last_completed_ordinal": 4200,
-  "last_completed_ref": "BDB, ירק",
-  "last_round_translated_count": 95,
-  "last_round_verified_scope": "Módulo 042: 100 ordinais, 95 traduções únicas, 6294 marcadores HTML e 1302 data-ref preservados, 95 pares alterados e 5 intactos, sourceRecords idênticos; comparação estática complementar; auditoria atômica/DOM pendente.",
+  "last_source_blob_verified": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3",
+  "last_working_commit_parent": "43842895fef085cb21f3cf12eb3c674afe651804",
+  "last_round_status": "BDBH_PT_MODULO_043_REVISAO_FINAL_96_INTEGRAIS_4_RETIDOS",
+  "registered_translation_records": 4276,
+  "editorially_collated": 4276,
+  "validated_statically": 4276,
+  "last_round_source_sha": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3",
+  "last_round_parent_head": "43842895fef085cb21f3cf12eb3c674afe651804",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-revisao-final-043.md",
+  "last_completed_ordinal": 4300,
+  "last_completed_ref": "BDB, יִתְלָה",
+  "last_round_translated_count": 96,
+  "last_round_verified_scope": "Módulo 043: 100 ordinais; 96 traduções únicas, 6881 marcadores HTML e 1612 data-ref preservados; 96 pares alterados e 4 intactos, sourceRecords idênticos; dois ajustes de segmentos conectivos; auditoria atômica/DOM pendente.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 4201,
+  "next_actionable_ordinal": 4301,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -206,17 +206,45 @@
       "reason": "Duas referências a Ne 7:36 com data-ref Nehemiah 7:35; UXLC Ne 7:36 contém יְרֵחוֹ, 7:35 contém חָרִם; blob ba7001714cf25ad801949b6f8d00136ec2dd60a8; par não autorizado.",
       "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04181-04200-PARCIAL.md",
       "draft": "relatorios/bdbh-pt-2026-11-29-rascunho-04188.json"
+    },
+    {
+      "ordinal": 4209,
+      "ref": "BDB, יָרַשׁ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Dt 5:30, data-ref Deuteronomy 5:27. UXLC instalado (blob db613c1e78e3022005327b55b1e691835e795f57) confirma תִּירָשׁוּן em Dt 5:33, ausente em 5:27 e 5:30. Par 5:27 → 5:33 não autorizado. Tradução integral não concluída.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04201-04220-PARCIAL.md"
+    },
+    {
+      "ordinal": 4223,
+      "ref": "BDB, יֵשׁ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Formatador protegido rejeita referência Ben Sira 42:3 (sem mapeamento certificado). Tradução integral não concluída; sem emenda não autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04221-04240-PARCIAL.md"
+    },
+    {
+      "ordinal": 4290,
+      "ref": "BDB, מִישׁוֹר",
+      "status": "BLOQUEADO_FONTE_DIGITAL",
+      "reason": "Fonte digital contém '3 antith.' e 'elevated plateau or 3'. Testemunho digital https://biblehub.com/bdb/4334.htm apresenta table-land. Fac-símile não recuperado; nenhuma reconstrução adotada; tradução integral não concluída.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04281-04300-PARCIAL.md"
+    },
+    {
+      "ordinal": 4298,
+      "ref": "BDB, יָתֵד",
+      "status": "BLOQUEADO_FONTE_DIGITAL",
+      "reason": "Fonte digital contém 'a. 2' antes de Jz 5.26. Testemunho digital https://biblehub.com/bdb/3489.htm apresenta tent-pin. Fac-símile não recuperado; nenhuma reconstrução adotada; tradução integral não concluída.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04281-04300-PARCIAL.md"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "299bc76fb188c1166a8ee86798bf76e5805b045d",
-    "integrated_sha": "0944fae83074c9af2384163b574f02d6afedfd4e",
-    "pr": 608,
-    "deployment": "dpl_AFV962PzzUnDxRJgHBnYdjJwsAG1",
+    "editorial_sha": "7f1f1b9214195e26a67d31db44a3b20ed3e80aa6",
+    "integrated_sha": "81a9763566273a20b9b218aa44e3ed2c70d2baf4",
+    "pr": 609,
+    "deployment": "dpl_7P9gNAL9uFdUkd1kspmNuGnSUEXZ",
     "deployment_state": "READY",
-    "registered_translation_records": 4085
+    "registered_translation_records": 4180
   },
-  "next_actionable_ref": "BDB, יֶ֫רֶק",
+  "next_actionable_ref": "BDB, יתח",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
