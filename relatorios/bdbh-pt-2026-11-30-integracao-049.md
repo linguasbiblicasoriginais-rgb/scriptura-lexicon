@@ -1,0 +1,12 @@
+# BDB-H/PT — integração e confirmação 049
+
+- HEAD editorial revisado: d993c15c3d63d8558c7cd458d609b4a8a054087e.
+- PR #616 merged=true; SHA integrado 0fd79d453aa123677cbe01c926071144a7c92197, branch chat-gpt-commits.
+- Fonte 843d56e8cd1451429f37e6cf493d48739880c8cd; formatador db77a69e071ac47e7703f5589b362827690589fb; overlay 049 eda289ab7615f9251550b53b1b99521bd8deaf28; manifesto integrado 0a110581fb9ab2ca88c6a64c635bd53406750b17, 2377→2378, sequência anterior idêntica retirando a única inserção. Overlay 048 62dd6667446965aab6ee60c02ce61eb8df19ba82; main 4c8102f8dea4e47f84fde003d14e004869ee70c1 intactos.
+- Deployment dpl_BuVzJVjgYQW6Ws31KPmPcEMDxw6M; projeto scriptura-lexicon; target production; readyState READY; SHA exato 0fd79d453aa123677cbe01c926071144a7c92197; aliasError null; alias oficial scriptura-lexicon.vercel.app aponta para dpl_BuVzJVjgYQW6Ws31KPmPcEMDxw6M; redirect null.
+- Logs reais: clonagem 0fd79d4; Deployment completed; Deploying outputs...; Build Completed in /vercel/output [2m]; Diagnóstico das colisões: {"total":0,"byKind":{},"samples":[]}; MISSING_SAMPLES [].
+- Resultado do build: {"status":"OK","modules":2378,"records":145904,"collisions":0,"byDictionary":{"hebraico":{"HALOT":101,"JASTROW":45,"BDB":11015,"KLEIN":31111},"grego":{"ROBINSON":22,"ABBOTT-SMITH":1,"BDAG":6244,"LEH":690,"DGP":44278,"PEREIRA":510,"THAYER":557,"LSJ":18000},"aramaico":{"JASTROW":32467,"BDBA":863}},"grams":115780,"chunks":1140,"lookupLargeChunks":72,"quarantinedDgp":312}.
+- Regressão editorial sobre arquivos remotos: 1973 segmentos protegidos, 5257 marcadores HTML, 1037 data-ref idênticos; 100 sourceRecords preservados; 96 linhas e cartões portugueses; 764 gatilhos hebraicos, 23 siríacos; zero href relativos ativos indevidos e zero duplicações da seção inglesa. Blobs integrados idênticos aos revisados. DOM, destinos individuais exaustivos e auditoria atômica NÃO TESTADOS.
+- 100 ordinais percorridos, 96 traduções integrais; quatro novas retenções (4808, 4826, 4865, 4873); 21 impedimentos antigos reinvestigados sem regularização; 12 regularizações históricas e sete rascunhos preservados. Sem expansão da tabela protegida.
+
+Progresso editorial e em produção confirmada: 4841/11015 (43,95%); 6174 por traduzir; 59 impedimentos. Próximo ordinal acionável 4901 BDB, לָחַם, fonte 050 4b84207018b3a890cf96c3af0d568fedc85d843b. Este relatório é confirmação posterior ao deployment; não requer nova implantação do mesmo conteúdo.
