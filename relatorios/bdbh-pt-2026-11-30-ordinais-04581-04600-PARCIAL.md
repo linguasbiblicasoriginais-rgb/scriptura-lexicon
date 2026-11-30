@@ -1,0 +1,3 @@
+# BDB-H/PT — 046, quinto sublote parcial
+
+Fonte 06881b5ae79122e2f7e097608fef2c32cf009675, base 7ee382a476e2341d6dd25f3994df4562b81d3ff3. 19 traduções integrais; 650 segmentos protegidos, 1655 tags, 409 data-ref preservados. 4590: span vazio no cabeçalho (terceira forma), possível lacuna, não reconstruído. Execução JS: 94 pares linha/cartão, 100 fontes intactas. Sem DOM, integração ou certificação exaustiva de destinos. Restam 4502, 4514, 4519, 4542, 4554, 4590.
