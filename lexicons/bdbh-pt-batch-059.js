@@ -563,7 +563,7 @@ window.ScripturaBDBHpt.batch059={
       "ordinal": 5841,
       "headword": "תַּמְרוּק",
       "ref": "BDB, תַּמְרוּק",
-      "preview": "תַּמְרוּק: id.; purificação.",
+      "preview": "תַּמְרוּק: id.; raspagem, fricção.",
       "html": "† <big><span dir=\"rtl\">תַּמְרוּק</span></big>  <strong>n.</strong>[<strong>m.</strong>] <em>id.</em>;—abs. sg. somente <a data-ref=\"Proverbs 20:30\" href=\"/Proverbs.20.30\">Pr 20:30</a> Qr, v. <a data-ref=\"BDB, מָרַק\" href=\"/BDB,_מָרַק\", dir=\"rtl\">מרק</a> <strong>Hiph.</strong>; alhures pl. cstr. <span dir=\"rtl\">תַּמְרוּקֵי הַנָּשִׁים</span> <a data-ref=\"Esther 2:12\" href=\"/Esther.2.12\">Est 2:12</a>; sf. <span dir=\"rtl\">תַּמְרוּקֶיהָ</span> v <a data-ref=\"Esther 2:9\" href=\"/Esther.2.9\">9</a>, <span dir=\"rtl\">תַּמְרוּקֵיהֶן</span> v <a data-ref=\"Esther 2:3\" href=\"/Esther.2.3\">3</a>.",
       "source_blob_sha": "0e9882d28e184632d7accf67f1bc5537447165d1",
       "translation_status": "TRADUCAO_INTEGRAL",
