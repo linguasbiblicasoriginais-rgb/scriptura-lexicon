@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 7,
-  "fully_collated": 4707,
+  "fully_collated": 4726,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 048 parcial: 55 traduções e cinco retenções, 60 ordinais percorridos; produção confirmada 4652.",
+  "publication_note": "Módulo 048 parcial: 74 traduções e seis retenções, 80 ordinais percorridos; produção confirmada 4652.",
   "untouched_original": true,
   "last_source_blob_verified": "9d7e720a06e83577cfb791bd7d3b2e644fd33636",
-  "last_working_commit_parent": "568e9d0ff743a3965184b266211d8ca1bcc6ba43",
-  "last_round_status": "BDBH_PT_048_PARCIAL_55_INTEGRAIS_5_RETIDOS",
-  "registered_translation_records": 4707,
-  "editorially_collated": 4707,
-  "validated_statically": 4707,
+  "last_working_commit_parent": "3e7b04b3df6729eb87c87876c758fbb6a49db6fe",
+  "last_round_status": "BDBH_PT_048_PARCIAL_74_INTEGRAIS_6_RETIDOS",
+  "registered_translation_records": 4726,
+  "editorially_collated": 4726,
+  "validated_statically": 4726,
   "last_round_source_sha": "9d7e720a06e83577cfb791bd7d3b2e644fd33636",
-  "last_round_parent_head": "568e9d0ff743a3965184b266211d8ca1bcc6ba43",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04741-04760.md",
-  "last_completed_ordinal": 4760,
-  "last_completed_ref": "BDB, לְ",
-  "last_round_translated_count": 55,
-  "last_round_verified_scope": "60 ordinais; 55 linhas/cartões; terceiro sublote 304 segmentos protegidos, 930 tags, 153 data-ref; fonte intacta; DOM não testado.",
+  "last_round_parent_head": "3e7b04b3df6729eb87c87876c758fbb6a49db6fe",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04761-04780.md",
+  "last_completed_ordinal": 4780,
+  "last_completed_ref": "BDB, לָאֵל",
+  "last_round_translated_count": 74,
+  "last_round_verified_scope": "80 ordinais; 74 linhas/cartões; quarto sublote 484 segmentos protegidos, 1231 tags, 325 data-ref; fonte intacta; DOM não testado.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 4761,
+  "next_actionable_ordinal": 4781,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -442,6 +442,13 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Cinco pares divergentes no artigo: Dt 5:30 → Deuteronomy 5:27; 29:22 → Psalms 25:22; 1 S 9:15 → I Samuel 9:16; 5:27 → Deuteronomy 5:24; Ne 7:65 → Nehemiah 7:64. Necessária certificação contextual e documental, sem ampliar a tabela; tradução integral não concluída.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04741-04760.md"
+    },
+    {
+      "ordinal": 4762,
+      "ref": "BDB, לֹא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "O formatador protegido rejeitou a remissão BDB Aramaic, וְ, sem mapeamento certificado. Tradução tentada e paridade conferida antes da rejeição; rascunho não persistido. Não ampliar tabela nem publicar o artigo.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04761-04780.md"
     }
   ],
   "last_confirmed_integration": {
@@ -452,7 +459,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 4652
   },
-  "next_actionable_ref": "BDB, לְמוֹ",
+  "next_actionable_ref": "BDB, לאם",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
