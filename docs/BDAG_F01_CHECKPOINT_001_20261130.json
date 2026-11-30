@@ -1,0 +1,410 @@
+{
+  "schema": "BDAG_F01_CHECKPOINT_v1",
+  "date": "2026-11-30",
+  "cycle": "F01-C001",
+  "phase": "F01",
+  "status": "BLOQUEADA",
+  "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
+  "branch": "chat-gpt-bdag",
+  "baseHead": "15f327240faceea75c3c8f1763b73c3b42c1197c",
+  "baseTree": "b5551b79cbc443a0cf1e468a1cba8e76f7c7e030",
+  "sourceIdentity": {
+    "historicalId": "file_00000000429c820eb5aa2bcab96f1572",
+    "name": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer.html",
+    "identityVerifiedNow": false,
+    "sha256": null
+  },
+  "sourceAccessStatus": {
+    "status": "NO_NEW_AUTHORIZED_ACCESS_EVIDENCE",
+    "historicalBlock": {
+      "status": "BLOCKED_COMPLEMENTARY_SOURCE_RECHECK",
+      "message": "This Project file does not have an authorized raw-byte materialization path.",
+      "affectedOrdinals": [
+        5998,
+        6053,
+        6110,
+        6137,
+        6142
+      ],
+      "priorSuccessfulEvidence": true,
+      "action": "Nenhuma nova tentativa de acesso, materialização ou fonte substituta; conservar evidências efetivamente obtidas. A reconsulta complementar de contexto remissivo e contagem de ocorrências contextuais não foi concluída; não certificadas."
+    },
+    "metadataInspection": {
+      "method": "Listagem exclusiva de metadados da superfície conversation; include_generated=false; limite 100",
+      "total": 24,
+      "returned": 24,
+      "nextCursor": null,
+      "warnings": [],
+      "canonicalMatches": 0,
+      "htmlMatches": 0,
+      "scopeLimit": "Não prova inexistência do arquivo fora da superfície atual nem nova negativa de acesso; não consultada a fonte."
+    },
+    "newAccessAttempt": false,
+    "materializationAttempt": false,
+    "paginationAttempt": false,
+    "substituteUsed": false
+  },
+  "scope": "Pré-voo F01, verificação de condições de retomada por metadados e documentação remota; sem reconsulta de conteúdo.",
+  "firstOrdinal": null,
+  "lastOrdinal": null,
+  "firstLine": null,
+  "lastLine": null,
+  "moduleRange": null,
+  "offsetBefore": 7500,
+  "offsetAfter": 7500,
+  "evidenceBlobs": {
+    "plan": "365992cd2c49d3f068a30e7600bfb540f0094733",
+    "state": "3f8ea25161a6b940fc6c7bc9c380eecf3bc1a5fe",
+    "Rbdag": "fa3d5ec8b6cb5895ab317e369236ab3cedb3b611",
+    "Rauditoria": "17c21241ccdcd51a6450d7db5bd8ed799b0f3e67",
+    "inventory031": "4506b69ba92476c8211f5ac9e9f0b6cb15d99374",
+    "priorCheckpoints": [
+      "b03b7085600fb09ef8fcb5cbaa27b908842156b1",
+      "f9b8988f9fa23144353bdab423e6f62a9441129a"
+    ],
+    "priorInventoryBlobs": [
+      "2697483c3879535f8571845d5282077cf5cb0b54",
+      "51aff7c9b27c59b888362613f405e8c9a8c0b405",
+      "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "5b8568d73da609413ea40804ea48810a4e8bb6e1",
+      "60f2cc7c8222fbda1ab2314afb92dbc14502d3cb",
+      "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "9dd9dc500140ff736297c4e3e05fa604360ae46f",
+      "f002f044ff32b140fc8a88705ec804e4503ec675",
+      "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "9153290a5d2580a419ba5c6341e352fa9639a346",
+      "0f319101ec0fc6c5ff5c61e9bb30a2a0d432ec35",
+      "4168cfe7773eba7823f5e9e6f58f38b703e2c1bc",
+      "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "4dcf982c1808176e486c189055f3e8ce8acc12e6",
+      "876396b71f296dd851ce1a88f082994caf6093e6",
+      "24a5fbe01cc5c1aa17fe6c5cb77ab27c24966e37",
+      "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "d3fdb30cbe269d30823287154eff34ab55226837",
+      "dcc4475dcec04bb2f77bbb241cccb0767bfb6123",
+      "4983b2f8546574adf0962ec6e912052cf817ec32",
+      "ce04e219e9ce218d63a046ee46216a94acfefb0f",
+      "778eb550169989a2aafda7936e46335115fe2cf0",
+      "c7a8c297e1f8e0bc68d40dbb98b99229d5d1389e",
+      "044b95c02cd4fe1d3edf836c6fc4961c9318f488",
+      "9392559137400062e48e5e5dcc23631254848b2f",
+      "3ffb0b90e0b36acc40db4bea8bf4d3caaf67b3f2",
+      "b012cceeba7468ad2b7a571fbb5cfea53f15c4c3",
+      "4506b69ba92476c8211f5ac9e9f0b6cb15d99374"
+    ]
+  },
+  "acceptance": {
+    "target": 5,
+    "certified": 0,
+    "evaluated": 5,
+    "criteria": [
+      {
+        "number": 1,
+        "criterion": "Via de acesso canônico explicitamente autorizada e efetivamente disponível, sem contorno do bloqueio 025",
+        "status": "BLOQUEADA",
+        "reason": "Não há nova via autorizada demonstrada; HTML não listado nos metadados da superfície atual."
+      },
+      {
+        "number": 2,
+        "criterion": "Identidade e versão da fonte verificadas contra proveniência histórica; registrar SHA-256 quando bytes autorizados estiverem disponíveis, caso contrário identificação verificável e limitação",
+        "status": "NAO_EXECUTADA_DEPENDENCIA",
+        "reason": "Sem acesso autorizado não se verifica identidade/versão nem SHA-256."
+      },
+      {
+        "number": 3,
+        "criterion": "Validar estabilidade de c71/c72/c69 e checkpoint de paginação 7500 sem alterar estado anterior até aprovação",
+        "status": "NAO_EXECUTADA_DEPENDENCIA",
+        "reason": "Sem acesso autorizado não se revalida c71/c72/c69 nem cursor."
+      },
+      {
+        "number": 4,
+        "criterion": "Reconsultar os cinco ordinais 5998, 6053, 6110, 6137 e 6142, registrando contexto remissivo e ocorrências efetivamente verificadas; manter bloqueios se não resolvidos",
+        "status": "NAO_EXECUTADA_DEPENDENCIA",
+        "reason": "Nenhuma reconsulta dos cinco ordinais; bloqueio 025 preservado."
+      },
+      {
+        "number": 5,
+        "criterion": "Publicar evidência de liberação e checkpoint de retomada; nenhuma certificação por mera autorização verbal",
+        "status": "NAO_EXECUTADA_DEPENDENCIA",
+        "reason": "Checkpoint de impedimento não equivale à evidência de liberação."
+      }
+    ]
+  },
+  "deltaByUnit": {
+    "certifiedConditions": 0,
+    "directRechecks": 0,
+    "complementaryRechecks": 0,
+    "sourceInventory": 0,
+    "modules": 0,
+    "articles": 0,
+    "ids": 0,
+    "denominator": 0
+  },
+  "cumulativeBySeries": {
+    "historical": {
+      "historical": 8109,
+      "historicalDenominator": 8287,
+      "sourceMarkerOccurrences": 8287,
+      "sourceLinesWithMarker": 8110,
+      "sourceDoubleMarkerLines": 177,
+      "sections": 25,
+      "sourceInventory": 7330,
+      "modulesRead": 300,
+      "pairsAligned": 6224,
+      "exactLemma": 2019,
+      "caseVariant": 3,
+      "review": 2,
+      "sourceLinesReconciled": 6225,
+      "exactGroupedHeader": 4167,
+      "exactCorrespondence": 6186,
+      "rowCardHeaderScopeDifferences": 14,
+      "sharedSourceLines": 1,
+      "metadataMissing": 2,
+      "groupedRemissions": 87,
+      "additionalMorphologicalDiacriticDifferences": 2,
+      "spacingDiacriticVariation": 1,
+      "abbreviationPunctuationVariation": 1,
+      "groupedMarkerLinesConfronted": 163,
+      "headerPunctuationDifferences": 11,
+      "graphicalDifferences": 37,
+      "remissionTargetDiacriticDifferences": 1,
+      "numberedHeaderScopeDifferences": 4,
+      "distinctConfrontedIds": 6220,
+      "duplicateIdCollisions": 4,
+      "complementaryGroupedRemissions": 1
+    },
+    "includingIndirect": {
+      "modulesRead": 355,
+      "pairsAligned": 7329,
+      "sourceLinesReconciledIncludingInherited": 7330,
+      "exactCorrespondence": 7285,
+      "distinctConfrontedIds": 7325,
+      "duplicateIdCollisions": 4,
+      "graphicalDifferencesIncludingProvisional": 43,
+      "groupedMarkerLinesConfronted": 170,
+      "groupedRemissionsHistorical": 87,
+      "additionalGroupedRemissionCandidates": 8,
+      "partialModules": [
+        {
+          "module": 356,
+          "ordinals": "7326–7330",
+          "pairs": 5,
+          "complete": false
+        }
+      ]
+    },
+    "indicators": {
+      "historicalIncorporation": {
+        "numerator": 8109,
+        "denominator": 8287,
+        "unit": "artigos históricos / ocorrências c71",
+        "method": "razão provisória, unidades diferentes",
+        "provisional": true,
+        "percent": 97.85
+      },
+      "inventoryCoverageProxy": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "cabeçalhos / linhas c71",
+        "method": "proxy documental, não censo definitivo",
+        "provisional": true,
+        "percent": 90.38
+      },
+      "historicalReconciliation": {
+        "numerator": 6225,
+        "denominator": 8110,
+        "unit": "linhas reconciliadas / linhas c71",
+        "method": "série histórica congelada",
+        "provisional": false,
+        "percent": 76.76
+      },
+      "includingIndirectReconciliation": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "linhas reconciliadas / linhas c71",
+        "method": "inclui evidência indireta",
+        "provisional": false,
+        "percent": 90.38
+      },
+      "historicalPairs": {
+        "numerator": 6224,
+        "denominator": 8109,
+        "unit": "pares / artigos históricos",
+        "method": "proxy de cobertura",
+        "provisional": true,
+        "percent": 76.75
+      },
+      "includingIndirectPairs": {
+        "numerator": 7329,
+        "denominator": 8109,
+        "unit": "pares / artigos históricos",
+        "method": "proxy de cobertura",
+        "provisional": true,
+        "percent": 90.38
+      },
+      "exactCorrespondences": {
+        "numerator": 7285,
+        "denominator": 7329,
+        "unit": "pares exatos / pares confrontados",
+        "method": "inclui indiretos",
+        "provisional": false,
+        "percent": 99.4
+      },
+      "availableIndirectCoverage": {
+        "numerator": 7330,
+        "denominator": 7330,
+        "unit": "ordinais cobertos / inventário herdado",
+        "method": "esgotamento, não completude do léxico",
+        "provisional": false,
+        "percent": 100
+      },
+      "historicalModules": {
+        "numerator": 300,
+        "denominator": 395,
+        "unit": "módulos completos",
+        "method": "série histórica",
+        "provisional": false,
+        "percent": 75.95
+      },
+      "includingIndirectModules": {
+        "numerator": 355,
+        "denominator": 395,
+        "unit": "módulos completos",
+        "method": "inclui indiretos, exclui 0356 parcial",
+        "provisional": false,
+        "percent": 89.87
+      },
+      "doubleLines": {
+        "numerator": 170,
+        "denominator": 177,
+        "unit": "linhas duplas",
+        "method": "inclui indiretos",
+        "provisional": false,
+        "percent": 96.05
+      },
+      "directRetrospective": {
+        "numerator": 0,
+        "denominator": 1105,
+        "unit": "cabeçalhos",
+        "method": "nova série F02; não implica inexistência de evidência direta anterior",
+        "provisional": false,
+        "percent": 0
+      },
+      "definitiveIncorporation": {
+        "numerator": null,
+        "denominator": null,
+        "unit": "artigos incorporados / artigos censitados",
+        "method": "a determinar em F05",
+        "provisional": false,
+        "percent": null
+      },
+      "atomicAudit": {
+        "numerator": null,
+        "denominator": null,
+        "unit": "AUDITORIA_CONCLUIDA / artigos censitados",
+        "method": "não certificado; não presumir zero histórico",
+        "provisional": false,
+        "percent": null
+      }
+    },
+    "auditCounters": {
+      "total_incorporado": 8109,
+      "total_triado": null,
+      "total_verificado_estaticamente": null,
+      "total_cotejado_parcialmente": null,
+      "total_correcoes_publicadas": null,
+      "total_aguardando_integracao": null,
+      "total_auditoria_concluida": null,
+      "method": "Não inferir contagens de auditoria a partir de pares, linhas ou títulos; apurar por ficha e integração confirmada."
+    }
+  },
+  "unresolved": {
+    "directCheckpoint": {
+      "ordinal": 6226,
+      "module": 301,
+      "line": 64120,
+      "offset": 7500,
+      "pendingInventoried": 1105,
+      "lemma": "προί̈ημι",
+      "status": "FROZEN"
+    },
+    "blockedComplementaryOrdinals": [
+      5998,
+      6053,
+      6110,
+      6137,
+      6142
+    ],
+    "indirectNext": null,
+    "pendingIndirect": 0,
+    "sourceAccess": "Aguardar disponibilização efetivamente autorizada da fonte HTML canônica, sem contorno do bloqueio 025.",
+    "manifestUpdate": "Não efetuada: nenhum progresso comprovado nas condições de aceitação; manifesto permanece integralmente inalterado."
+  },
+  "tests": {
+    "remoteHeadTree": {
+      "status": "OK",
+      "objects": 9273,
+      "truncated": false
+    },
+    "canonicalRulesAndPlan": {
+      "status": "CONSULTADOS",
+      "method": "Recuperação dos blobs por SHA"
+    },
+    "priorInventories": {
+      "status": "OK",
+      "count": 31,
+      "method": "Presença dos blobs na árvore inicial"
+    },
+    "fileMetadata": {
+      "status": "OK",
+      "canonicalMatches": 0,
+      "htmlMatches": 0
+    },
+    "sourceIdentity": {
+      "status": "NAO_TESTADO_BLOQUEIO"
+    },
+    "markerAndCursor": {
+      "status": "NAO_TESTADO_BLOQUEIO"
+    },
+    "complementaryRechecks": {
+      "status": "NAO_TESTADO_BLOQUEIO"
+    },
+    "DOM": {
+      "status": "NAO_EXECUTADO"
+    },
+    "CI": {
+      "status": "NAO_EXECUTADO"
+    },
+    "treeComparison": {
+      "status": "REQUERIDA_ANTES_DA_PUBLICACAO"
+    }
+  },
+  "changedPaths": [
+    "docs/BDAG_F01_CHECKPOINT_001_20261130.json"
+  ],
+  "nextAuthorized": {
+    "phase": "F01",
+    "action": "Aguardar disponibilização efetiva de acesso autorizado à fonte HTML canônica; registrar evidência e revalidar bloqueio 025 somente por via autorizada. Sem consulta, materialização, paginação ou fonte substituta enquanto bloqueada.",
+    "indirectLot032": false,
+    "corpusMutation": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false,
+    "trigger": "Nova disponibilização efetivamente autorizada da fonte; não repetir tentativa de acesso ao arquivo bloqueado sem mudança comprovada das condições."
+  },
+  "publication": {
+    "expectedSha": "15f327240faceea75c3c8f1763b73c3b42c1197c",
+    "force": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false
+  },
+  "otherLexicons": {
+    "DGP": "NAO_VERIFICADO",
+    "LEH": "NAO_VERIFICADO",
+    "PEREIRA": "NAO_VERIFICADO"
+  }
+}
