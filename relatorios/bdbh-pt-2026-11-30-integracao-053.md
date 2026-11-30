@@ -1,0 +1,19 @@
+# BDB-H/PT — integração 053 — 30/11/2026
+
+## Certificação
+- Ordinais 5201–5300: 100 percorridos, 97 integrais, 3 retidos (5203 מוּת, 5237 divergência hebraica, 5262 narrow/brain). Cinco sublotes: 7e328908068cb8e7c212802bc1cf6752a61ba063, c2998e3ae4f06beeae621fb0f05ae3ae1237d5ba, 533252369a0a4780ca5400a90dcdd8ba5282ce32, cbdd6490c7ca27ba829c2ce6668c32511600ebc7, 4b84d91257f84de77c25c415c90f4af6a6114e90. HEAD editorial integrado 6f60237951bbd68c3621eb456f94304f7db7c99e; árvore eb8e0fa1ea15540639fb5c508162542f1732a4a2; overlay 1d6c5339aa7ea10f407088a6732cc8a5cfb793e9.
+- PR #620 merged=true, SHA b59fda406b0646b44946df656d395a9f804ec030; árvore 4446545a3a7cc1177ca1caf0d0bef3fa24b0f5a4; pais a74d51da14e0cadb26b834d7284ebee3390d7439 e 6f60237951bbd68c3621eb456f94304f7db7c99e. Manifesto integrado 84bd14f24b08d7f1f6c70740e6007c1915bc34aa: 2381→2382, inserção exclusiva do overlay 053. 2800 entradas lexicográficas preexistentes preservadas literalmente, checkpoint atualizado, 416 relatórios anteriores preservados, 10 relatórios/rascunhos acrescentados. Fonte 053 c878444117c892dc660aa5889dd3db9d7f926f2d; formatador db77a69e071ac47e7703f5589b362827690589fb; main 4c8102f8dea4e47f84fde003d14e004869ee70c1 preservados.
+- Deployment dpl_2adGHLHtAQ73wu5JKmeNuDmosbUi, state=READY, readyState=READY, target=production, meta.githubCommitSha=b59fda406b0646b44946df656d395a9f804ec030, aliasError=null. Alias scriptura-lexicon.vercel.app aponta diretamente ao deployment, redirect=null.
+- Logs reais: Deployment completed; Build Completed in /vercel/output [2m]; Diagnóstico das colisões: {"total":0,"byKind":{},"samples":[]}; MISSING_SAMPLES []; resultado status=OK, modules=2382, BDB=11015, collisions=0.
+
+## Colação e regressão
+97 artigos: 1334 segmentos protegidos, 1962 tags, 267 data-ref, 198 referências não lexicais e 69 remissões lexicais, 223 destinos distintos. 100 sourceRecords intactos, 97 pares portugueses. Três retidos excluídos do overlay. Revisão final: 5234, 5294, 5295. 5265: Ne 7:54 certificado por UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8, par preexistente no formatador; tabela preservada. Colchete aberto da remissão 5245 mantido.
+
+## Reinvestigação
+15 retenções reabertas nas fontes 050, 051 e 052: 4901, 4904, 4921, 4941, 4943, 4965, 4972, 4979, 4980, 4982, 4995, 5010, 5014, 5016, 5120. Confirmadas as discrepâncias de rótulos/data-ref de 4901/4904/4941/4965/4972/4995/5010; span vazio 4921; truncamentos 4943/5014; leitura סְחָרוּהָ 4980, e ocorrências de proposes 4979/4982/5016/5120. UXLC diretamente reaberto: Jz11 d4d6b0d8c16909b030c400763aad14fba606d926; Ez32 12279a8fa5d1b0caa6463bdb73bedb716e352b3d; Dt5 db613c1e78e3022005327b55b1e691835e795f57; Ex20 5d43cca9ee94e291b0210d5b08800c3f6b9730f9; Ex16 6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0; Gn14 42d68bbc6b219e986a6787f033846664f2e683fd; Nm23 f8fd111078c92113cc941ba597643acded03ac5e; Pv25 3f8ae8243165b94af94cfabc26dd7a0300bfb31f; Ne7 ba7001714cf25ad801949b6f8d00136ec2dd60a8. Nenhuma regularização nova. Sem fac-símile novo; não reconstruir lacunas ou emendar rótulos discrepantes sem evidência autorizada.
+
+## Limitações
+Não realizado teste de DOM/navegador, validação individual exaustiva de todos os destinos ou auditoria atômica independente. Não se atribui certificação além da tradução/colação editorial, regressão estática, integração e confirmação formal de produção.
+
+## Checkpoint
+5223 traduções editoriais e em produção confirmada; 77 impedimentos; 12 regularizações históricas; 23 rascunhos; 0 auditorias atômicas. 5223/11015 = 47,42%, 5792 restantes. Próximo ordinal 5301 מָחָר; módulo 054: 5301–5400, fonte 5fb52ea828715c438fa9c1624f5c2f8b13a5038e. last_confirmed_integration atualizado somente após READY, logs e alias confirmados. Registro do checkpoint exclusivo na branch editorial, sem novo deploy redundante.
