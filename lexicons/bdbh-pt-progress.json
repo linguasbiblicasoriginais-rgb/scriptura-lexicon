@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 7,
-  "fully_collated": 4841,
+  "registered_translation_drafts": 17,
+  "fully_collated": 4930,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Revisão final editorial 049 concluída; 4841 traduções editoriais; produção confirmada 4745; integração pendente.",
+  "publication_note": "050: revisão final estática concluída; 4930 traduções editoriais, 4841 em produção confirmada; integração pendente.",
   "untouched_original": true,
-  "last_source_blob_verified": "843d56e8cd1451429f37e6cf493d48739880c8cd",
-  "last_working_commit_parent": "695af679af05a1094ba3a606768fa26b73ca9ec2",
-  "last_round_status": "BDBH_PT_049_REVISAO_FINAL_96_INTEGRAIS_4_RETIDOS_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 4841,
-  "editorially_collated": 4841,
-  "validated_statically": 4841,
-  "last_round_source_sha": "843d56e8cd1451429f37e6cf493d48739880c8cd",
-  "last_round_parent_head": "695af679af05a1094ba3a606768fa26b73ca9ec2",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-049.md",
-  "last_completed_ordinal": 4900,
-  "last_completed_ref": "BDB, לָחַךְ",
-  "last_round_translated_count": 96,
-  "last_round_verified_scope": "100 ordinais; 96 linhas/cartões; 1973 segmentos protegidos, 5257 tags, 1037 data-ref; fonte e formatador intactos; DOM, destinos individuais exaustivos e auditoria atômica não testados.",
+  "last_source_blob_verified": "4b84207018b3a890cf96c3af0d568fedc85d843b",
+  "last_working_commit_parent": "ed7361d9d4a9a0f93f93de5c0e30003c7b95f1d6",
+  "last_round_status": "BDBH_PT_050_REVISAO_FINAL_89_INTEGRAIS_11_RETIDOS_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 4930,
+  "editorially_collated": 4930,
+  "validated_statically": 4930,
+  "last_round_source_sha": "4b84207018b3a890cf96c3af0d568fedc85d843b",
+  "last_round_parent_head": "ed7361d9d4a9a0f93f93de5c0e30003c7b95f1d6",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-050.md",
+  "last_completed_ordinal": 5000,
+  "last_completed_ref": "BDB, מֶלְתָּחָה",
+  "last_round_translated_count": 89,
+  "last_round_verified_scope": "100 ordinais; 89 linhas/cartões; 1325 segmentos protegidos, 3886 tags, 674 data-ref; 522 gatilhos hebraicos e 14 siríacos; fonte, formatador e 160 módulos BDB anteriores/fonte intactos; DOM, destinos individuais exaustivos e auditoria atômica não testados.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 4901,
+  "next_actionable_ordinal": 5001,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -484,17 +484,94 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Ne 7:43 associado a Nehemiah 7:42; par não certificado na tabela protegida.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04861-04880.md"
+    },
+    {
+      "ordinal": 4901,
+      "ref": "BDB, לָחַם",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Inf. abs. נִלְחֹם: rótulo Ju 11:26, data-ref Judges 11:25. UXLC 11:25 contém נִלְחֹ֥ם נִלְחַ֖ם; 11:26 não. Não alterar o rótulo documental nem a tabela protegida; falta colação com impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04901-04920-PARCIAL.md"
+    },
+    {
+      "ordinal": 4904,
+      "ref": "BDB, מִלְחָמָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ez 32:37 → Ezekiel 32:17; UXLC 32:27 contém בִּכְלֵי־מִלְחַמְתָּם, 32:17 não, 32:37 inexistente; correção 32:17→32:27 não autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04901-04920.md"
+    },
+    {
+      "ordinal": 4921,
+      "ref": "BDB, לַ֫יְלָה",
+      "status": "BLOQUEADO_FONTE_DIGITAL_POSSIVEL_LACUNA",
+      "reason": "Span RTL vazio depois de duas formas e vírgula no cabeçalho; possível lacuna documental, não preencher sem fac-símile.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04921-04940.md"
+    },
+    {
+      "ordinal": 4941,
+      "ref": "BDB, לָמַד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Dt 5:28 → Deuteronomy 5:25; UXLC instalado contém תְּלַמְּדֵם em 5:31, não em 5:25 nem 5:28. Par 5:25→5:31 consta da tabela, mas rótulo documental 5:28 não coincide; falta certificação do testemunho impresso para esta ocorrência.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04941-04960.md"
+    },
+    {
+      "ordinal": 4943,
+      "ref": "BDB, מַלְמָד",
+      "status": "BLOQUEADO_FONTE_DIGITAL_TRUNCADA",
+      "reason": "Fonte termina em n.[m. sem fechamento de colchete, definição ou remissão. Não completar por conjectura.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04941-04960.md"
+    },
+    {
+      "ordinal": 4965,
+      "ref": "BDB, לַפִּיד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Duas ocorrências de Ex 20:18 ligadas a Exodus 20:15; UXLC 20:18 contém הַלַּפִּידִם, 20:15 não; par não autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04961-04980-PARCIAL.md"
+    },
+    {
+      "ordinal": 4972,
+      "ref": "BDB, לָקַח",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo 16:21 → Genesis 14:21; Gn 16:21 inexistente e Gn 14:21 contém קַח־לָךְ. Nu 33:11 associado a Numbers 33:11, mas לְקַחְתִּיךָ pertence a Nu 23:11. Tabela protegida não autoriza emenda. Cabeçalho duplicado na própria fonte, preservado.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04961-04980.md"
+    },
+    {
+      "ordinal": 4979,
+      "ref": "BDB, מַקָּחָה",
+      "status": "BLOQUEADO_FONTE_DIGITAL_ANOMALIA",
+      "reason": "Expressão 'proposes thing received' preservada sem conjectura; falta testemunho impresso para estabelecer leitura.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04961-04980.md"
+    },
+    {
+      "ordinal": 4980,
+      "ref": "BDB, לָקַט",
+      "status": "BLOQUEADO_FONTE_DIGITAL_ANOMALIA",
+      "reason": "Forma סְחָרוּהָ atribuída a לקט em Ex 16:26; UXLC contém תִּלְקְטֻהוּ. Sem confronto com impresso, não reconstruir.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04961-04980-PARCIAL.md"
+    },
+    {
+      "ordinal": 4982,
+      "ref": "BDB, יַלְקוּט²",
+      "status": "BLOQUEADO_FONTE_DIGITAL_ANOMALIA",
+      "reason": "Expressão 'proposes collector' e 'receptable' na fonte; primeira leitura não certificada, sem emenda conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04981-05000.md"
+    },
+    {
+      "ordinal": 4995,
+      "ref": "BDB, לָשׁוֹן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Pr 25:33 associado a Proverbs 25:23; UXLC 25:23 contém לְשׁוֹן סָתֶר, capítulo termina em 28; falta certificação de rótulo impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04981-05000.md"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "bfd7669040852717c81d9ea9c4c331e510283222",
-    "integrated_sha": "d2f091b80963a4d06685439b8220fdbeca68338d",
-    "pr": 615,
-    "deployment": "dpl_27Sq5nk51J7TBrQcNXgjey3wQSY4",
+    "editorial_sha": "d993c15c3d63d8558c7cd458d609b4a8a054087e",
+    "integrated_sha": "0fd79d453aa123677cbe01c926071144a7c92197",
+    "pr": 616,
+    "deployment": "dpl_BuVzJVjgYQW6Ws31KPmPcEMDxw6M",
     "deployment_state": "READY",
-    "registered_translation_records": 4745
+    "registered_translation_records": 4841
   },
-  "next_actionable_ref": "BDB, לָחַם",
+  "next_actionable_ref": "BDB, לתך",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
