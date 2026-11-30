@@ -1,0 +1,1178 @@
+{
+  "schema": "BDAG_ESTADO_DE_CONCLUSAO_v1",
+  "version": "1.0.0",
+  "date": "2026-11-30",
+  "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
+  "branch": "chat-gpt-bdag",
+  "baseline": {
+    "head": "ae3c588b7e62fac20bf4d2dbec3b4bc010882019",
+    "tree": "91fffc5089757be01880fab5bd19479c170ddb18",
+    "inventoryPath": "docs/BDAG_RECONCILIACAO_LOTE031_20261130.json",
+    "inventoryBlob": "4506b69ba92476c8211f5ac9e9f0b6cb15d99374",
+    "ruleBlob": "7e69bc93ebeac29e31563f1adbc3666f303a673d",
+    "auditBlob": "17c21241ccdcd51a6450d7db5bd8ed799b0f3e67",
+    "manifestBlob": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+    "inventoryBlobs": [
+      "2697483c3879535f8571845d5282077cf5cb0b54",
+      "51aff7c9b27c59b888362613f405e8c9a8c0b405",
+      "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "5b8568d73da609413ea40804ea48810a4e8bb6e1",
+      "60f2cc7c8222fbda1ab2314afb92dbc14502d3cb",
+      "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "9dd9dc500140ff736297c4e3e05fa604360ae46f",
+      "f002f044ff32b140fc8a88705ec804e4503ec675",
+      "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "9153290a5d2580a419ba5c6341e352fa9639a346",
+      "0f319101ec0fc6c5ff5c61e9bb30a2a0d432ec35",
+      "4168cfe7773eba7823f5e9e6f58f38b703e2c1bc",
+      "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "4dcf982c1808176e486c189055f3e8ce8acc12e6",
+      "876396b71f296dd851ce1a88f082994caf6093e6",
+      "24a5fbe01cc5c1aa17fe6c5cb77ab27c24966e37",
+      "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "d3fdb30cbe269d30823287154eff34ab55226837",
+      "dcc4475dcec04bb2f77bbb241cccb0767bfb6123",
+      "4983b2f8546574adf0962ec6e912052cf817ec32",
+      "ce04e219e9ce218d63a046ee46216a94acfefb0f",
+      "778eb550169989a2aafda7936e46335115fe2cf0",
+      "c7a8c297e1f8e0bc68d40dbb98b99229d5d1389e",
+      "044b95c02cd4fe1d3edf836c6fc4961c9318f488",
+      "9392559137400062e48e5e5dcc23631254848b2f",
+      "3ffb0b90e0b36acc40db4bea8bf4d3caaf67b3f2",
+      "b012cceeba7468ad2b7a571fbb5cfea53f15c4c3",
+      "4506b69ba92476c8211f5ac9e9f0b6cb15d99374"
+    ],
+    "checkpointBlobs": [
+      "b03b7085600fb09ef8fcb5cbaa27b908842156b1",
+      "f9b8988f9fa23144353bdab423e6f62a9441129a"
+    ],
+    "sourceId": "file_00000000429c820eb5aa2bcab96f1572",
+    "sourceName": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer.html",
+    "historicalFrozen": {
+      "historical": 8109,
+      "historicalDenominator": 8287,
+      "sourceMarkerOccurrences": 8287,
+      "sourceLinesWithMarker": 8110,
+      "sourceDoubleMarkerLines": 177,
+      "sections": 25,
+      "sourceInventory": 7330,
+      "modulesRead": 300,
+      "pairsAligned": 6224,
+      "exactLemma": 2019,
+      "caseVariant": 3,
+      "review": 2,
+      "sourceLinesReconciled": 6225,
+      "exactGroupedHeader": 4167,
+      "exactCorrespondence": 6186,
+      "rowCardHeaderScopeDifferences": 14,
+      "sharedSourceLines": 1,
+      "metadataMissing": 2,
+      "groupedRemissions": 87,
+      "additionalMorphologicalDiacriticDifferences": 2,
+      "spacingDiacriticVariation": 1,
+      "abbreviationPunctuationVariation": 1,
+      "groupedMarkerLinesConfronted": 163,
+      "headerPunctuationDifferences": 11,
+      "graphicalDifferences": 37,
+      "remissionTargetDiacriticDifferences": 1,
+      "numberedHeaderScopeDifferences": 4,
+      "distinctConfrontedIds": 6220,
+      "duplicateIdCollisions": 4,
+      "complementaryGroupedRemissions": 1
+    },
+    "historicalMethod": "Série histórica até 025 congelada; não incrementada por comparação indireta",
+    "includingIndirectFrozen": {
+      "modulesRead": 355,
+      "pairsAligned": 7329,
+      "sourceLinesReconciledIncludingInherited": 7330,
+      "exactCorrespondence": 7285,
+      "distinctConfrontedIds": 7325,
+      "duplicateIdCollisions": 4,
+      "graphicalDifferencesIncludingProvisional": 43,
+      "groupedMarkerLinesConfronted": 170,
+      "groupedRemissionsHistorical": 87,
+      "additionalGroupedRemissionCandidates": 8,
+      "partialModules": [
+        {
+          "module": 356,
+          "ordinals": "7326–7330",
+          "pairs": 5,
+          "complete": false
+        }
+      ]
+    },
+    "provisionalDifferences": 6,
+    "complementary": {
+      "revalidation010": "240 títulos, 23 presenças textuais de destino em fonte/cartão, zero href nos cartões selecionados; checkpoint 26a585b2cf1790dec7f66ed5c5566164c04d8c9f",
+      "revalidation018": {
+        "blob": "7b8aaaa0ce0d840803c270c3cb17bd40019d552a",
+        "rawMatches": 300,
+        "distinctLines": 299,
+        "nonemptyPrefixes": 0,
+        "differences": 0
+      },
+      "revalidation022": {
+        "ordinal": 4791,
+        "line": 50501,
+        "id": "entry-bdag-0229-06",
+        "path": "lexicons/bdag-part-0229.js",
+        "sha": "eb56045d9cc59767d5ee35ad7d29e1a59cbdc21c",
+        "sourceForms": [
+          "μείγνυμι",
+          "μειγνύω"
+        ],
+        "sourceMarkerCount": 1,
+        "sourceTarget": "μίγνυμι",
+        "classification": "AUTONOMOUS_GROUPED_REMISSION_MULTIPLE_FORMS_SINGLE_C71",
+        "priorClassification": "grouped=false",
+        "historicalCounter": 79,
+        "complementaryCount": 1,
+        "retroactiveChange": false,
+        "cardTargetPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false
+      }
+    },
+    "sourceBoundaries": [
+      {
+        "line": 66058,
+        "parts": [
+          "Ρ"
+        ],
+        "before": {
+          "ordinal": 6473,
+          "line": 66038,
+          "parts": [
+            "πώς"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 0,
+          "c72": [],
+          "c10": [],
+          "sourceRechecked": true
+        },
+        "after": {
+          "ordinal": 6474,
+          "line": 66062,
+          "parts": [
+            "ρ´"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 1,
+          "c72": [
+            "ἑκατόν"
+          ],
+          "c10": [],
+          "sourceRechecked": true
+        },
+        "confrontedInLot027": true,
+        "pairs": [
+          {
+            "ordinal": 6473,
+            "id": "entry-bdag-0313-08",
+            "status": "EXACT_INHERITED_HEADER",
+            "rowCard": true
+          },
+          {
+            "ordinal": 6474,
+            "id": "entry-bdag-0313-09",
+            "status": "EXACT_INHERITED_HEADER",
+            "rowCard": true
+          }
+        ]
+      },
+      {
+        "line": 66525,
+        "parts": [
+          "Σ"
+        ],
+        "before": {
+          "ordinal": 6556,
+          "line": 66521,
+          "parts": [
+            "ῥώννυμι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 8,
+          "c72": [
+            "ἐρρωμένος",
+            "ἔρρωμαι",
+            "ἐρρῶσθαι",
+            "ἔρρωσο, ἔρρωσθε",
+            "ρ",
+            "ῥ",
+            "ἔρρωσο ἐν κυρίῳ",
+            "ἐρρῶσθαι ὑμᾶς εὔχομαι"
+          ],
+          "c10": [],
+          "sourceRechecked": true
+        },
+        "after": {
+          "ordinal": 6557,
+          "line": 66529,
+          "parts": [
+            "σαβαχθάνι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 1,
+          "c72": [
+            "σαβαχθανεί"
+          ],
+          "c10": [],
+          "sourceRechecked": true
+        },
+        "confrontedInLot027": true,
+        "pairs": [
+          {
+            "ordinal": 6556,
+            "id": "entry-bdag-0317-11",
+            "status": "EXACT_INHERITED_HEADER",
+            "rowCard": true
+          },
+          {
+            "ordinal": 6557,
+            "id": "entry-bdag-0317-12",
+            "status": "EXACT_INHERITED_HEADER",
+            "rowCard": true
+          }
+        ]
+      },
+      {
+        "line": 71623,
+        "parts": [
+          "Τ"
+        ],
+        "before": {
+          "ordinal": 7251,
+          "line": 71619,
+          "parts": [
+            "σώφρων, ον,"
+          ],
+          "separators": [],
+          "prefix": "",
+          "c10": [],
+          "c72": [
+            "ονος",
+            "σώφρων, φρήν",
+            "ἐπιθυμεῖ ὁ σώφρων ὧν δεῖ καὶ ὡς δεῖ καὶ ὅτε",
+            "πιστός",
+            "ς",
+            "ἐπίσκοπος",
+            "κόσμιος",
+            "ζήσαντα κοσμίω καὶ σωφρόνως",
+            "δίκαιος",
+            "σωφρονέω",
+            "σωφροσύνη",
+            "ἀγαθή",
+            "ἡ σώφρων καὶ ἐπιεικὴς ἐν Χριστῷ εὐσέβεια",
+            "σῶς"
+          ],
+          "c72Count": 14,
+          "roman": null,
+          "sourceRechecked": true
+        },
+        "after": {
+          "ordinal": 7252,
+          "line": 71627,
+          "parts": [
+            "τ´"
+          ],
+          "separators": [],
+          "prefix": "",
+          "c10": [],
+          "c72": [
+            "τριακόσιοι",
+            "σταυρός",
+            "ταῦ"
+          ],
+          "c72Count": 3,
+          "roman": null,
+          "sourceRechecked": true
+        },
+        "confrontedInLot027": false,
+        "pairs": [
+          {
+            "ordinal": 7251,
+            "id": "entry-bdag-0352-06",
+            "status": "REVIEW",
+            "rowCard": true
+          },
+          {
+            "ordinal": 7252,
+            "id": "entry-bdag-0352-07",
+            "status": "EXACT_INHERITED_HEADER",
+            "rowCard": true
+          }
+        ],
+        "confrontedInLot030": true,
+        "classification": "INDIRECT_BOUNDARY_CONFIRMED_WITH_PROVISIONAL_HEADER_SCOPE_DIFFERENCE",
+        "directRecheckPending": true
+      }
+    ],
+    "markerInventoryReference": {
+      "blob": "2697483c3879535f8571845d5282077cf5cb0b54",
+      "grouped": 177,
+      "sections": 25,
+      "sectionMarkersRechecked": [
+        {
+          "line": 12151,
+          "parts": [
+            "Α"
+          ]
+        },
+        {
+          "line": 22263,
+          "parts": [
+            "Β"
+          ]
+        },
+        {
+          "line": 23798,
+          "parts": [
+            "Γ"
+          ]
+        },
+        {
+          "line": 25093,
+          "parts": [
+            "Δ"
+          ]
+        },
+        {
+          "line": 28427,
+          "parts": [
+            "Ε"
+          ]
+        },
+        {
+          "line": 38337,
+          "parts": [
+            "Ϛ"
+          ]
+        },
+        {
+          "line": 38345,
+          "parts": [
+            "Ζ"
+          ]
+        },
+        {
+          "line": 38800,
+          "parts": [
+            "Η"
+          ]
+        },
+        {
+          "line": 39420,
+          "parts": [
+            "Θ"
+          ]
+        },
+        {
+          "line": 40886,
+          "parts": [
+            "Ι"
+          ]
+        },
+        {
+          "line": 42332,
+          "parts": [
+            "Κ"
+          ]
+        },
+        {
+          "line": 48033,
+          "parts": [
+            "Λ"
+          ]
+        },
+        {
+          "line": 49394,
+          "parts": [
+            "Μ"
+          ]
+        },
+        {
+          "line": 52862,
+          "parts": [
+            "Ν"
+          ]
+        },
+        {
+          "line": 53901,
+          "parts": [
+            "Ξ"
+          ]
+        },
+        {
+          "line": 54065,
+          "parts": [
+            "Ο"
+          ]
+        },
+        {
+          "line": 57271,
+          "parts": [
+            "Π"
+          ]
+        },
+        {
+          "line": 66058,
+          "parts": [
+            "Ρ"
+          ]
+        },
+        {
+          "line": 66525,
+          "parts": [
+            "Σ"
+          ]
+        },
+        {
+          "line": 71623,
+          "parts": [
+            "Τ"
+          ]
+        },
+        {
+          "line": 73749,
+          "parts": [
+            "Υ"
+          ]
+        },
+        {
+          "line": 75189,
+          "parts": [
+            "Φ"
+          ]
+        },
+        {
+          "line": 76760,
+          "parts": [
+            "Χ"
+          ]
+        },
+        {
+          "line": 77963,
+          "parts": [
+            "Ψ"
+          ]
+        },
+        {
+          "line": 78248,
+          "parts": [
+            "Ω"
+          ]
+        }
+      ],
+      "allPendingDoubleMarkerLines": [
+        {
+          "ordinal": 6271,
+          "line": 64529,
+          "parts": [
+            "προσαναλίσκω",
+            "προσαναλόω"
+          ],
+          "separators": [
+            "/"
+          ],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 5,
+          "c72": [
+            "προσαναλώσας",
+            "τὶ τινι",
+            "τί ὑπέρ τινος",
+            "ἰατροῖς προσαναλώσασα ὅλον τὸν βίον",
+            "ἁλίσκομαι"
+          ],
+          "c10": [
+            "/"
+          ],
+          "sourceRechecked": true
+        },
+        {
+          "ordinal": 6339,
+          "line": 65032,
+          "parts": [
+            "πρόσλημψις",
+            "πρόσληψις"
+          ],
+          "separators": [
+            "/"
+          ],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 4,
+          "c72": [
+            "λαμβάνειν",
+            "εως, ἡ",
+            "προσλαμβάνω",
+            "λαμβάνω"
+          ],
+          "c10": [
+            "/"
+          ],
+          "sourceRechecked": true
+        },
+        {
+          "ordinal": 6744,
+          "line": 67872,
+          "parts": [
+            "σκυθρωπός",
+            ", (ή), όν"
+          ],
+          "separators": [
+            " "
+          ],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 4,
+          "c72": [
+            "σκυθρωπία",
+            "σκυθρωπότερα ἱμάτια",
+            "σκύζομαι",
+            "σκυδμαίνω"
+          ],
+          "c10": [],
+          "sourceRechecked": true
+        },
+        {
+          "ordinal": 6878,
+          "line": 68888,
+          "parts": [
+            "στρωννύω",
+            "στρώννυμι"
+          ],
+          "separators": [
+            "/"
+          ],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 8,
+          "c72": [
+            "ἐστρώννυον",
+            "στρώσω",
+            "σουσιν",
+            "ἔστρωσα",
+            "ἔστρωκα",
+            "ἔστρωται",
+            "ἐστρωμένος",
+            "στορέννυμι, στόρνυμι"
+          ],
+          "c10": [
+            "/"
+          ],
+          "sourceRechecked": true
+        },
+        {
+          "ordinal": 7010,
+          "line": 69825,
+          "parts": [
+            "συμφύγιον",
+            ", ου, τό"
+          ],
+          "separators": [
+            " "
+          ],
+          "prefix": "",
+          "roman": null,
+          "c72Count": 5,
+          "c72": [
+            "καταφυγή",
+            "ς",
+            "συνφύγιον καὶ ὅπλον εὐδοκίας",
+            "σύμφυτον",
+            "φεύγω"
+          ],
+          "c10": [],
+          "sourceRechecked": true
+        },
+        {
+          "ordinal": 7141,
+          "line": 70755,
+          "parts": [
+            "σύνολος",
+            ", η, ον"
+          ],
+          "separators": [
+            " "
+          ],
+          "prefix": "",
+          "c10": [],
+          "c72": [
+            "συνόλως",
+            "τὸ σύνολον"
+          ],
+          "c72Count": 2,
+          "roman": null,
+          "sourceRechecked": true
+        },
+        {
+          "ordinal": 7285,
+          "line": 71887,
+          "parts": [
+            "ταῦ",
+            ", τό"
+          ],
+          "separators": [
+            " "
+          ],
+          "prefix": "",
+          "c10": [],
+          "c72": [
+            "τ´"
+          ],
+          "c72Count": 1,
+          "roman": null,
+          "sourceRechecked": true
+        }
+      ]
+    },
+    "collisions": [
+      [
+        "entry-ethos-bdag",
+        [
+          2235,
+          3428
+        ]
+      ],
+      [
+        "entry-eremos-bdag",
+        [
+          3126,
+          3461
+        ]
+      ],
+      [
+        "entry-euodia-bdag",
+        [
+          3274,
+          3336
+        ]
+      ],
+      [
+        "entry-echo-bdag",
+        [
+          3362,
+          3489
+        ]
+      ]
+    ],
+    "sharedSourceLine": {
+      "ordinal": 439,
+      "line": 15419,
+      "pairedWithOrdinal": 438,
+      "cardId": "entry-an-bdag",
+      "evidence": "inventário 003, blob 63fb47687a5b6e673965af740d9a9b7c2dd3c919: SHARED_CARD_SOURCE_SUBDIVISION; não é nova lacuna"
+    },
+    "priority": [
+      6271,
+      6295,
+      6296,
+      6339,
+      6473,
+      6474,
+      6535,
+      6556,
+      6557,
+      6744,
+      6878,
+      6887,
+      7010,
+      7074,
+      7075,
+      7141,
+      7251,
+      7252,
+      7285,
+      7329
+    ],
+    "priorFindingsReference": "4506b69ba92476c8211f5ac9e9f0b6cb15d99374",
+    "limits": [
+      "Nenhum novo confronto direto; série histórica 001–025 congelada.",
+      "Remissões são candidatos por metadados, não exame exaustivo; presença textual não equivale a destino funcional; συγγενεῦσιν sem c72 herdado.",
+      "Uma diferença provisória de escopo de flexão, sem correção.",
+      "Sem prova global de ausência de lacunas ou duplicações compensatórias.",
+      "Sem alteração lexical, IDs, denominador, DOM, CI, PR, merge ou deploy; A–J não concluída.",
+      "Diferença 7010 exclusivamente de espaço pré-vírgula, provisória; sem reconsulta direta. Remissões por metadados não são validação de destino; href não é prova funcional. Fronteira Τ e ταῦ permanecem pendentes.",
+      "Lote 030: diferenças 7251 (genitivo presente em c72 herdado, título e corpo) e 7285 (espaço pré-vírgula); fronteira Τ confrontada indiretamente; apenas cinco cabeçalhos remanescentes, módulo 0356 não examinado.",
+      "Lote 031: cinco cabeçalhos exatos, sem incremento de módulos completos; 33/33 segmentos c72 por presença textual, um candidato remissivo simples sem href; inventário indireto disponível esgotado, não o léxico nem auditoria A–J."
+    ]
+  },
+  "indicators": {
+    "historicalIncorporation": {
+      "numerator": 8109,
+      "denominator": 8287,
+      "unit": "artigos históricos / ocorrências c71",
+      "method": "razão provisória, unidades diferentes",
+      "provisional": true,
+      "percent": 97.85
+    },
+    "inventoryCoverageProxy": {
+      "numerator": 7330,
+      "denominator": 8110,
+      "unit": "cabeçalhos / linhas c71",
+      "method": "proxy documental, não censo definitivo",
+      "provisional": true,
+      "percent": 90.38
+    },
+    "historicalReconciliation": {
+      "numerator": 6225,
+      "denominator": 8110,
+      "unit": "linhas reconciliadas / linhas c71",
+      "method": "série histórica congelada",
+      "provisional": false,
+      "percent": 76.76
+    },
+    "includingIndirectReconciliation": {
+      "numerator": 7330,
+      "denominator": 8110,
+      "unit": "linhas reconciliadas / linhas c71",
+      "method": "inclui evidência indireta",
+      "provisional": false,
+      "percent": 90.38
+    },
+    "historicalPairs": {
+      "numerator": 6224,
+      "denominator": 8109,
+      "unit": "pares / artigos históricos",
+      "method": "proxy de cobertura",
+      "provisional": true,
+      "percent": 76.75
+    },
+    "includingIndirectPairs": {
+      "numerator": 7329,
+      "denominator": 8109,
+      "unit": "pares / artigos históricos",
+      "method": "proxy de cobertura",
+      "provisional": true,
+      "percent": 90.38
+    },
+    "exactCorrespondences": {
+      "numerator": 7285,
+      "denominator": 7329,
+      "unit": "pares exatos / pares confrontados",
+      "method": "inclui indiretos",
+      "provisional": false,
+      "percent": 99.4
+    },
+    "availableIndirectCoverage": {
+      "numerator": 7330,
+      "denominator": 7330,
+      "unit": "ordinais cobertos / inventário herdado",
+      "method": "esgotamento, não completude do léxico",
+      "provisional": false,
+      "percent": 100
+    },
+    "historicalModules": {
+      "numerator": 300,
+      "denominator": 395,
+      "unit": "módulos completos",
+      "method": "série histórica",
+      "provisional": false,
+      "percent": 75.95
+    },
+    "includingIndirectModules": {
+      "numerator": 355,
+      "denominator": 395,
+      "unit": "módulos completos",
+      "method": "inclui indiretos, exclui 0356 parcial",
+      "provisional": false,
+      "percent": 89.87
+    },
+    "doubleLines": {
+      "numerator": 170,
+      "denominator": 177,
+      "unit": "linhas duplas",
+      "method": "inclui indiretos",
+      "provisional": false,
+      "percent": 96.05
+    },
+    "directRetrospective": {
+      "numerator": 0,
+      "denominator": 1105,
+      "unit": "cabeçalhos",
+      "method": "nova série F02; não implica inexistência de evidência direta anterior",
+      "provisional": false,
+      "percent": 0
+    },
+    "definitiveIncorporation": {
+      "numerator": null,
+      "denominator": null,
+      "unit": "artigos incorporados / artigos censitados",
+      "method": "a determinar em F05",
+      "provisional": false,
+      "percent": null
+    },
+    "atomicAudit": {
+      "numerator": null,
+      "denominator": null,
+      "unit": "AUDITORIA_CONCLUIDA / artigos censitados",
+      "method": "não certificado; não presumir zero histórico",
+      "provisional": false,
+      "percent": null
+    }
+  },
+  "auditCounters": {
+    "total_incorporado": 8109,
+    "total_triado": null,
+    "total_verificado_estaticamente": null,
+    "total_cotejado_parcialmente": null,
+    "total_correcoes_publicadas": null,
+    "total_aguardando_integracao": null,
+    "total_auditoria_concluida": null,
+    "method": "Não inferir contagens de auditoria a partir de pares, linhas ou títulos; apurar por ficha e integração confirmada."
+  },
+  "pending": {
+    "nominalMarkerArticleDifference": 178,
+    "nominalLineInventoryDifference": 780,
+    "unconfrontedDoubleLines": 7,
+    "modulesNotComplete": 40,
+    "provisionalDifferences": 6,
+    "documentaryDifferences": 43,
+    "historicalIdCollisions": 4,
+    "groupedIndirectCandidates": 8,
+    "countsNotAdditive": true,
+    "sourceAccess": {
+      "status": "PRIOR_BLOCK_RESPECTED_NO_NEW_ACCESS_ATTEMPT",
+      "message": "This Project file does not have an authorized raw-byte materialization path.",
+      "affectedOrdinals": [
+        5998,
+        6053,
+        6110,
+        6137,
+        6142
+      ],
+      "priorSuccessfulEvidence": true,
+      "action": "Sem acesso direto ou paginação; confronto exclusivamente de inventário documental já persistido, explicitamente indireto.",
+      "priorSecurity": {
+        "status": "BLOCKED_COMPLEMENTARY_SOURCE_RECHECK",
+        "message": "This Project file does not have an authorized raw-byte materialization path.",
+        "affectedOrdinals": [
+          5998,
+          6053,
+          6110,
+          6137,
+          6142
+        ],
+        "priorSuccessfulEvidence": true,
+        "action": "Nenhuma nova tentativa de acesso, materialização ou fonte substituta; conservar evidências efetivamente obtidas. A reconsulta complementar de contexto remissivo e contagem de ocorrências contextuais não foi concluída; não certificadas."
+      }
+    },
+    "indirectExhaustion": {
+      "inheritedCount": 7330,
+      "pendingBefore": 5,
+      "pendingAfter": 0,
+      "lastOrdinal": 7330,
+      "completeLexicon": false,
+      "sourceInventoryAdded": 0
+    },
+    "indirectNext": null,
+    "directCheckpoint": {
+      "ordinal": 6226,
+      "module": 301,
+      "line": 64120,
+      "offset": 7500,
+      "pendingInventoried": 1105,
+      "lemma": "προί̈ημι",
+      "status": "FROZEN"
+    },
+    "blockedComplementaryOrdinals": [
+      5998,
+      6053,
+      6110,
+      6137,
+      6142
+    ]
+  },
+  "phases": [
+    {
+      "id": "F01",
+      "title": "Restabelecimento documental",
+      "status": "BLOQUEADA",
+      "dependsOn": [],
+      "unit": "condições de aceitação",
+      "target": 5,
+      "certified": 0,
+      "criteria": [
+        "Via de acesso canônico explicitamente autorizada e efetivamente disponível, sem contorno do bloqueio 025",
+        "Identidade e versão da fonte verificadas contra proveniência histórica; registrar SHA-256 quando bytes autorizados estiverem disponíveis, caso contrário identificação verificável e limitação",
+        "Validar estabilidade de c71/c72/c69 e checkpoint de paginação 7500 sem alterar estado anterior até aprovação",
+        "Reconsultar os cinco ordinais 5998, 6053, 6110, 6137 e 6142, registrando contexto remissivo e ocorrências efetivamente verificadas; manter bloqueios se não resolvidos",
+        "Publicar evidência de liberação e checkpoint de retomada; nenhuma certificação por mera autorização verbal"
+      ],
+      "next": "Aguardar disponibilização/autorização efetiva; nenhuma tentativa de acesso ou materialização enquanto o bloqueio persistir."
+    },
+    {
+      "id": "F02",
+      "title": "Reconciliação direta retrospectiva",
+      "status": "AGUARDANDO_F01",
+      "dependsOn": [
+        "F01"
+      ],
+      "unit": "cabeçalhos reconfrontados diretamente nesta nova série",
+      "target": 1105,
+      "certified": 0,
+      "batches": [
+        {
+          "id": "F02-L01",
+          "start": 6226,
+          "end": 6465,
+          "target": 240,
+          "completed": 0,
+          "status": "AGUARDANDO_F01",
+          "moduleStart": 301,
+          "moduleEnd": 312
+        },
+        {
+          "id": "F02-L02",
+          "start": 6466,
+          "end": 6705,
+          "target": 240,
+          "completed": 0,
+          "status": "AGUARDANDO_F01",
+          "moduleStart": 313,
+          "moduleEnd": 324
+        },
+        {
+          "id": "F02-L03",
+          "start": 6706,
+          "end": 6945,
+          "target": 240,
+          "completed": 0,
+          "status": "AGUARDANDO_F01",
+          "moduleStart": 325,
+          "moduleEnd": 336
+        },
+        {
+          "id": "F02-L04",
+          "start": 6946,
+          "end": 7185,
+          "target": 240,
+          "completed": 0,
+          "status": "AGUARDANDO_F01",
+          "moduleStart": 337,
+          "moduleEnd": 348
+        },
+        {
+          "id": "F02-L05",
+          "start": 7186,
+          "end": 7330,
+          "target": 145,
+          "completed": 0,
+          "status": "AGUARDANDO_F01",
+          "moduleStart": 349,
+          "moduleEnd": 356
+        }
+      ],
+      "criteria": [
+        "Confrontar cada ordinal 6226–7330 com fonte original, c71/c72, prefixos, separadores, c10, homógrafos, linha e cartão; revalidar prioridades herdadas",
+        "Registrar divergências e classificação com evidência, sem apagar registros históricos nem corrigir corpus nesta fase",
+        "Recontar cobertura sem duplicação, conservar módulo 0356 parcial após ordinal 7330; 1105/1105 verificados ou bloqueio explícito"
+      ],
+      "next": "F02-L01: 6226–6465, após F01."
+    },
+    {
+      "id": "F03",
+      "title": "Inventário documental definitivo",
+      "status": "PARCIAL_BLOQUEADA",
+      "dependsOn": [
+        "F01",
+        "F02"
+      ],
+      "unit": "cabeçalhos autônomos documentados",
+      "target": null,
+      "certified": null,
+      "baselineInventoried": 7330,
+      "proxy": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "cabeçalhos inventariados / linhas distintas c71",
+        "provisional": true
+      },
+      "batchMax": 240,
+      "criteria": [
+        "Retomar paginação autorizada no offset 7500, deduplicar fronteiras e registrar primeiro/último ordinal/linha de cada página; não inferir novo ordinal sem evidência",
+        "Inventariar até Ω e comprovar término documental; reconciliar c71/c72/c69, marcadores múltiplos, remissões e subdivisões, sem transformar seção em artigo",
+        "Demonstrar cobertura integral da fonte, não presumir que 780 linhas equivalham a 780 artigos; contar unidades por classificação e registrar lacunas/ambiguidades"
+      ],
+      "next": "Somente após F02 e revalidação do cursor; ordinal 7331 não autorizado nem presumido existente."
+    },
+    {
+      "id": "F04",
+      "title": "Reconciliação estrutural integral",
+      "status": "PARCIAL_BLOQUEADA",
+      "dependsOn": [
+        "F02",
+        "F03"
+      ],
+      "unit": "módulos completos confrontados",
+      "target": 395,
+      "certified": null,
+      "baselineHistorical": 300,
+      "baselineIncludingIndirect": 355,
+      "partial": [
+        {
+          "module": 356,
+          "ordinals": "7326–7330",
+          "pairs": 5,
+          "complete": false
+        }
+      ],
+      "batchMaxHeaders": 240,
+      "criteria": [
+        "Revalidar cobertura dos módulos históricos/indiretos pela fonte e manifesto; mapear cada unidade fonte→linha→cartão→ID, incluindo relações não bijetivas justificadas",
+        "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
+        "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
+      ],
+      "next": "Cartão 06 do módulo 0356 apenas quando fonte correspondente for comprovada."
+    },
+    {
+      "id": "F05",
+      "title": "Certificação censitária definitiva",
+      "status": "PROVISORIA",
+      "dependsOn": [
+        "F03",
+        "F04"
+      ],
+      "unit": "censo definitivo",
+      "target": 1,
+      "certified": 0,
+      "criteria": [
+        "Classificar individualmente os 8287 marcadores e 8110 linhas distintos segundo sua função documental; reconciliar com 8109 artigos históricos e os 177 casos de duas marcas",
+        "Determinar N de artigos autônomos com tabela de correspondência, justificativas e contraprova; não assumir que diferenças aritméticas sejam artigos faltantes",
+        "Publicar docs/BDAG_CENSO_LEXICOGRAFICO.json e docs/BDAG_CERTIFICACAO_CENSITARIA.md com metodologia, dados e SHAs; denominador provisório permanece até autorização expressa de substituição"
+      ],
+      "next": "Após F03/F04; denominador definitivo ainda indeterminado."
+    },
+    {
+      "id": "F06",
+      "title": "Saneamento das inconsistências",
+      "status": "PENDENTE",
+      "dependsOn": [
+        "F05"
+      ],
+      "unit": "pendências individualizadas resolvidas ou justificadas",
+      "target": null,
+      "certified": null,
+      "criteria": [
+        "Consolidar apontamentos com chave estável, deduplicar categorias sobrepostas, discriminar erro comprovado, variação legítima e incerteza",
+        "Investigar 43 diferenças (6 provisórias), quatro colisões, oito candidatos agrupados e candidatos simples; testar remissões reais, inclusive 7329; verificar fronteiras e pendências herdadas",
+        "Corrigir somente defeitos sustentados pela fonte e com autorização aplicável; preservar IDs quando possível, qualquer alteração de ID/corpus ou incorporação requer escopo autorizado, mapa de migração e regressão",
+        "Resolver ou justificar documentalmente todas as pendências; não certificar enquanto houver controle obrigatório bloqueado"
+      ],
+      "next": "Inventário de intervenções após censo; total não é soma de categorias sobrepostas."
+    },
+    {
+      "id": "F07",
+      "title": "Auditoria filológica integral A–J",
+      "status": "NAO_CERTIFICADA",
+      "dependsOn": [
+        "F06"
+      ],
+      "unit": "artigos com AUDITORIA_CONCLUIDA",
+      "target": null,
+      "certified": null,
+      "batchSize": 100,
+      "sublotSize": 20,
+      "criteria": [
+        "Aplicar os dez grupos do checklist e fases A–F da Rauditoria por artigo, separando Fonte, Tradução, Análise e GDHAGP",
+        "Ficha por artigo com proveniência, estado, comparação antes/depois, controles A–J, correções ou justificativas, regressão funcional real, SHA, PR e merge verificados",
+        "Publicar na origem; integrador exclusivamente habilitado, em procedimento separado e autorizado, confirma integração em chat-gpt-commits antes de contabilizar AUDITORIA_CONCLUIDA",
+        "Recontar estados por ID e versão; alterações materiais reabrem regressão; 100% somente após todos os artigos do censo definitivo com ficha integrada e zero pendências obrigatórias"
+      ],
+      "next": "Após F06; ciclos de 100 (5×20), tamanho ajustável se justificado; 8109 é referência histórica, não total final."
+    },
+    {
+      "id": "F08",
+      "title": "Certificação final e integração",
+      "status": "PENDENTE",
+      "dependsOn": [
+        "F07"
+      ],
+      "unit": "certificação global",
+      "target": 1,
+      "certified": 0,
+      "criteria": [
+        "Recontar integralmente censo, artigos incorporados, cobertura documental, reconciliação e auditorias concluídas; igualdade com denominadores definitivos por unidade, sem misturar séries",
+        "Regressão global real, dependências, busca, cartões, remissões, acessibilidade, DOM, build e CI vinculados ao SHA; zero falhas/controles obrigatórios pendentes; ausência de teste é bloqueio",
+        "Verificar todas as integrações individuais da F07 e a integração do estado final pelo integrador autorizado, sem exigir nova integração para fichas já comprovadamente integradas",
+        "Publicar docs/BDAG_CERTIFICACAO_FINAL.md com SHAs, metodologia, inventários, decisões, resultados reproduzíveis e pendências inexistentes ou justificativas não obrigatórias"
+      ],
+      "next": "Somente após F07 e autorização de integração aplicável; não autoriza PR/merge/deploy nesta execução."
+    }
+  ],
+  "nextAuthorized": {
+    "phase": "F01",
+    "action": "Aguardar disponibilização efetiva de acesso autorizado à fonte HTML canônica; registrar evidência e revalidar bloqueio 025 somente por via autorizada. Sem consulta, materialização, paginação ou fonte substituta enquanto bloqueada.",
+    "indirectLot032": false,
+    "corpusMutation": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false
+  },
+  "publication": {
+    "expectedShaRequired": true,
+    "force": false,
+    "allowedBranch": "chat-gpt-bdag",
+    "allowedPaths": [
+      "docs/BDAG_PLANO_MESTRE_DE_CONCLUSAO.md",
+      "docs/BDAG_ESTADO_DE_CONCLUSAO.json",
+      "regras/Rbdag.txt"
+    ],
+    "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
+  },
+  "checkpointContract": {
+    "required": [
+      "phase",
+      "cycle",
+      "status",
+      "baseHead",
+      "baseTree",
+      "sourceIdentity",
+      "sourceAccessStatus",
+      "scope",
+      "firstOrdinal",
+      "lastOrdinal",
+      "firstLine",
+      "lastLine",
+      "moduleRange",
+      "offsetBefore",
+      "offsetAfter",
+      "evidenceBlobs",
+      "deltaByUnit",
+      "cumulativeBySeries",
+      "unresolved",
+      "tests",
+      "changedPaths",
+      "nextAuthorized"
+    ],
+    "rule": "Revalidar HEAD e SHAs, reconciliar alterações concorrentes sem sobrescrever, persistir checkpoint recuperável antes da publicação; após publicação confirmar HEAD e árvore. Não registrar commit autorreferente dentro de seu próprio blob; evidência posterior deve referir SHA real."
+  },
+  "reporting": {
+    "required": [
+      "fase/ciclo e escopo real",
+      "HEAD/árvore inicial e final",
+      "blobs de evidência",
+      "contagens anteriores/delta/atuais separadas por unidade",
+      "barras com denominador e método, N/D se desconhecido",
+      "testes efetivamente executados e bloqueios",
+      "próximo passo autorizado",
+      "totais BDAG/DGP/LEH/PEREIRA segundo Rbdag, não verificado quando indisponível"
+    ],
+    "noGlobalAverage": true,
+    "otherLexicons": "Não recontados nesta formalização; não verificados."
+  }
+}
