@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 10,
-  "fully_collated": 4878,
+  "registered_translation_drafts": 11,
+  "fully_collated": 4896,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "050 sublote 2 concluído editorialmente; 4878 traduções editoriais, 4841 em produção confirmada; 62 impedimentos, 10 rascunhos. Sem integração parcial.",
+  "publication_note": "050 sublote 3 concluído editorialmente; 4896 traduções editoriais, 4841 em produção confirmada; 64 impedimentos, 11 rascunhos. Sem integração parcial.",
   "untouched_original": true,
   "last_source_blob_verified": "4b84207018b3a890cf96c3af0d568fedc85d843b",
-  "last_working_commit_parent": "e3045d4ebc7f250498e447679a02950ba33f3137",
-  "last_round_status": "BDBH_PT_050_SUBLOTE_2_37_INTEGRAIS_3_RETIDOS",
-  "registered_translation_records": 4878,
-  "editorially_collated": 4878,
-  "validated_statically": 4878,
+  "last_working_commit_parent": "d0a5728b8384f3f4bb3598ba09b032e408660e58",
+  "last_round_status": "BDBH_PT_050_SUBLOTE_3_55_INTEGRAIS_5_RETIDOS",
+  "registered_translation_records": 4896,
+  "editorially_collated": 4896,
+  "validated_statically": 4896,
   "last_round_source_sha": "4b84207018b3a890cf96c3af0d568fedc85d843b",
-  "last_round_parent_head": "e3045d4ebc7f250498e447679a02950ba33f3137",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04921-04940.md",
-  "last_completed_ordinal": 4940,
-  "last_completed_ref": "BDB, לֻלָאוֹת",
-  "last_round_translated_count": 37,
-  "last_round_verified_scope": "40 ordinais; 37 linhas/cartões portugueses, 100 sourceRecords preservados; DOM, destinos exaustivos e auditoria atômica não testados.",
+  "last_round_parent_head": "d0a5728b8384f3f4bb3598ba09b032e408660e58",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04941-04960.md",
+  "last_completed_ordinal": 4960,
+  "last_completed_ref": "BDB, לָעַז",
+  "last_round_translated_count": 55,
+  "last_round_verified_scope": "60 ordinais; 55 linhas/cartões portugueses, 100 sourceRecords preservados; DOM, destinos exaustivos e auditoria atômica não testados.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 4941,
+  "next_actionable_ordinal": 4961,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -505,6 +505,20 @@
       "status": "BLOQUEADO_FONTE_DIGITAL_POSSIVEL_LACUNA",
       "reason": "Span RTL vazio depois de duas formas e vírgula no cabeçalho; possível lacuna documental, não preencher sem fac-símile.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04921-04940.md"
+    },
+    {
+      "ordinal": 4941,
+      "ref": "BDB, לָמַד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Dt 5:28 → Deuteronomy 5:25; UXLC instalado contém תְּלַמְּדֵם em 5:31, não em 5:25 nem 5:28. Par 5:25→5:31 consta da tabela, mas rótulo documental 5:28 não coincide; falta certificação do testemunho impresso para esta ocorrência.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04941-04960.md"
+    },
+    {
+      "ordinal": 4943,
+      "ref": "BDB, מַלְמָד",
+      "status": "BLOQUEADO_FONTE_DIGITAL_TRUNCADA",
+      "reason": "Fonte termina em n.[m. sem fechamento de colchete, definição ou remissão. Não completar por conjectura.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-04941-04960.md"
     }
   ],
   "last_confirmed_integration": {
@@ -515,7 +529,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 4841
   },
-  "next_actionable_ref": "BDB, לָמַד",
+  "next_actionable_ref": "BDB, לָעַט",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
