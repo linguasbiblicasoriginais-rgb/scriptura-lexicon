@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 41,
-  "fully_collated": 5742,
+  "fully_collated": 5760,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "059: sublotes 5801–5840, 37 traduções editoriais e 3 retenções; 5705 em produção confirmada.",
+  "publication_note": "059: sublotes 5801–5860, 55 traduções editoriais e 5 retenções; 5705 em produção confirmada.",
   "untouched_original": true,
   "last_source_blob_verified": "0e9882d28e184632d7accf67f1bc5537447165d1",
-  "last_working_commit_parent": "efe8ea4408efc733747834344447413c7e5331c8",
-  "last_round_status": "BDBH_PT_059_PARCIAL_2",
-  "registered_translation_records": 5742,
-  "editorially_collated": 5742,
-  "validated_statically": 5742,
+  "last_working_commit_parent": "33340e871db85b248ba9bc9007f7eeb567df0ac3",
+  "last_round_status": "BDBH_PT_059_PARCIAL_3",
+  "registered_translation_records": 5760,
+  "editorially_collated": 5760,
+  "validated_statically": 5760,
   "last_round_source_sha": "0e9882d28e184632d7accf67f1bc5537447165d1",
-  "last_round_parent_head": "efe8ea4408efc733747834344447413c7e5331c8",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05821-05840.md",
-  "last_completed_ordinal": 5840,
-  "last_completed_ref": "BDB, מָרוּק",
-  "last_round_translated_count": 37,
-  "last_round_verified_scope": "40 ordinais examinados, 37 pares PT, 63 originais preservados; sublote 2 66 blocos protegidos, 238 tags, 29 referências; DOM e destinos individuais exaustivos NÃO TESTADOS.",
+  "last_round_parent_head": "33340e871db85b248ba9bc9007f7eeb567df0ac3",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05841-05860.md",
+  "last_completed_ordinal": 5860,
+  "last_completed_ref": "BDB, מְרָרִי",
+  "last_round_translated_count": 55,
+  "last_round_verified_scope": "60 ordinais examinados, 55 pares PT, 45 originais preservados; sublote 3 193 blocos protegidos, 550 tags, 109 referências, 109 links internos com tooltip; DOM e destinos exaustivos NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 5841,
+  "next_actionable_ordinal": 5861,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -775,6 +775,20 @@
       "reason": "Rótulo רוץ associado a BDB, רוף; fonte de destino módulo 093 SHA 4c46293cc9c1cf718655f7a4bdecb95769858e5e identifica רוף como raiz (= רפא), não רוץ. Primeira remissão מְרוּצָה³ (módulo 096 SHA 27dca47c16e26f6d4316b9901407ebc12c3da157) corresponde a II. crushing, oppression. Não corrigir sem autorização.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05821-05840.md",
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05836.json"
+    },
+    {
+      "ordinal": 5845,
+      "ref": "BDB, מָרַר",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital contém 'and the arches shewed bitterness' em Gn 49:23; leitura anômala. Sem colação de fac-símile, não emendar nem certificar tradução integral.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05841-05860.md"
+    },
+    {
+      "ordinal": 5846,
+      "ref": "BDB, מַר³",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital contém 'of wickdness' em Jr 2:19; gralha aparente, sem testemunho documental diretamente colacionado nesta execução. Retido conservadoramente, sem emenda conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05841-05860.md"
     }
   ],
   "last_confirmed_integration": {
@@ -785,7 +799,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5705
   },
-  "next_actionable_ref": "BDB, תַּמְרוּק",
+  "next_actionable_ref": "BDB, מְרָרִי²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
