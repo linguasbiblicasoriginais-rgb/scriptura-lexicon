@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "057: 92 traduções editoriais novas, 8 retenções no módulo e retirada preventiva de 5522 preservado em rascunho; 5608 editoriais, 5517 em produção confirmada, 92 impedimentos, 12 regularizações, 35 rascunhos. Integração pendente.",
+  "unintegrated": false,
+  "publication_note": "057: 5608 traduções editoriais e em produção confirmada; 92 impedimentos, 12 regularizações, 35 rascunhos. PR 624 merged=true; Vercel READY, alias oficial e logs reais OK. 5522 retirada preventiva com rascunho HTML idêntico à tradução anterior. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "46396c969e0d3fef7fb1781a1723564f4b0ba0e1",
   "last_working_commit_parent": "0027cfd2333734daa4b2098fbe5defa85a8a7ce4",
-  "last_round_status": "BDBH_PT_057_REVISAO_FINAL_ESTATICA_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "last_round_status": "BDBH_PT_057_INTEGRADO_VERCEL_READY",
   "registered_translation_records": 5608,
   "editorially_collated": 5608,
   "validated_statically": 5608,
@@ -730,12 +730,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "faf5812e138937e0d256793678dc5fb803eeb4de",
-    "integrated_sha": "fef8c90d75d4821e0a374718db6dc35bb81e55fa",
-    "pr": 623,
-    "deployment": "dpl_H3DTyX4oJPTY65k6urCNYDiCL5ok",
+    "editorial_sha": "6be069433b31ac35ec5e24bb1173547ff8b1bb43",
+    "integrated_sha": "13433b6789345f8d03a4321ac0fa8b78c206cdcf",
+    "pr": 624,
+    "deployment": "dpl_8n6rknLLdrKzRoLeYib3C3r8Xtwg",
     "deployment_state": "READY",
-    "registered_translation_records": 5517
+    "registered_translation_records": 5608
   },
   "next_actionable_ref": "BDB, מָצוֹק",
   "resolved_deferred_ordinals": [
