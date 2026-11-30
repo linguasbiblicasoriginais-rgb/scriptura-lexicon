@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 22,
-  "fully_collated": 5184,
+  "registered_translation_drafts": 23,
+  "fully_collated": 5203,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "053: 5184 editoriais, 5126 em produção confirmada, 76 impedimentos, 12 regularizações, 22 rascunhos; integração pendente.",
+  "publication_note": "053: 5203 editoriais, 5126 em produção confirmada, 77 impedimentos, 12 regularizações, 23 rascunhos; integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "c878444117c892dc660aa5889dd3db9d7f926f2d",
-  "last_working_commit_parent": "c2998e3ae4f06beeae621fb0f05ae3ae1237d5ba",
-  "last_round_status": "BDBH_PT_053_SUBLOTE_3_PENDENTE_REVISAO_FINAL",
-  "registered_translation_records": 5184,
-  "editorially_collated": 5184,
-  "validated_statically": 5184,
+  "last_working_commit_parent": "533252369a0a4780ca5400a90dcdd8ba5282ce32",
+  "last_round_status": "BDBH_PT_053_SUBLOTE_4_PENDENTE_REVISAO_FINAL",
+  "registered_translation_records": 5203,
+  "editorially_collated": 5203,
+  "validated_statically": 5203,
   "last_round_source_sha": "c878444117c892dc660aa5889dd3db9d7f926f2d",
-  "last_round_parent_head": "c2998e3ae4f06beeae621fb0f05ae3ae1237d5ba",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05241-05260.md",
-  "last_completed_ordinal": 5260,
-  "last_completed_ref": "BDB, מחח",
-  "last_round_translated_count": 58,
-  "last_round_verified_scope": "20 ordinais, 20 pares novos, 385 segmentos protegidos, 569 tags, 74 data-ref; 100 sourceRecords intactos; DOM, destinos individuais e auditoria atômica NÃO TESTADOS.",
+  "last_round_parent_head": "533252369a0a4780ca5400a90dcdd8ba5282ce32",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05261-05280.md",
+  "last_completed_ordinal": 5280,
+  "last_completed_ref": "BDB, מַחֲלַת²",
+  "last_round_translated_count": 77,
+  "last_round_verified_scope": "20 ordinais, 19 pares novos, 164 segmentos protegidos, 239 tags, 40 data-ref; 100 sourceRecords intactos; DOM, destinos individuais e auditoria atômica NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 5261,
+  "next_actionable_ordinal": 5281,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -604,6 +604,14 @@
       "reason": "Cabeçalho e forma comparada repetem מַזָּלוֹת; referência Jó 38:32 e discussão de ר = ל. UXLC instalado contém מַזָּר֣וֹת; sem fac-símile não reconstruir.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05221-05240.md",
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05237.json"
+    },
+    {
+      "ordinal": 5262,
+      "ref": "BDB, מֹחַ",
+      "status": "BLOQUEADO_FONTE_DIGITAL_ANOMALIA",
+      "reason": "Fonte digital traz 'narrow, brain' na comparação de formas cognatas; possível corrupção textual. Mantida a leitura inglesa anômala no rascunho, sem conjectura.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05261-05280.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05262.json"
     }
   ],
   "last_confirmed_integration": {
@@ -614,7 +622,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5126
   },
-  "next_actionable_ref": "BDB, מֵחַ²",
+  "next_actionable_ref": "BDB, מַחֲלַת³",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
