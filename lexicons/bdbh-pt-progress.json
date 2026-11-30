@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "047: revisão final estática concluída; 4652 traduções editoriais, 4558 em produção confirmada; integração pendente.",
+  "unintegrated": false,
+  "publication_note": "Módulo 047 integrado e confirmado em produção via READY, logs reais e alias oficial; 4652 traduções editoriais e em produção confirmada. Auditoria atômica e DOM pendentes.",
   "untouched_original": true,
   "last_source_blob_verified": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
   "last_working_commit_parent": "9bf390a347ab786f3af688db83bd3a4f176f35c3",
@@ -410,12 +410,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "7e94b5cbc61805b95378aeb3822e60817885969e",
-    "integrated_sha": "6d5b361cc3b60a91a06662be3c304cc9f0a0d1cd",
-    "pr": 613,
-    "deployment": "dpl_BMsVQojUznWaUf9mzKJp2zjiUHpn",
+    "editorial_sha": "f8275619d1586a67c94c8625821fceb9cf0e9895",
+    "integrated_sha": "02d802d9eba6000dbc4a42e65f17432feab0c709",
+    "pr": 614,
+    "deployment": "dpl_4zuewM2SuW5m83QWQvtDCVgDAcfS",
     "deployment_state": "READY",
-    "registered_translation_records": 4558
+    "registered_translation_records": 4652
   },
   "next_actionable_ref": "BDB, כָּרַר",
   "resolved_deferred_ordinals": [
