@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "4366/11015 traduções editoriais; 4276 em produção confirmada. Módulo 044 percorrido: 90/100; dez retenções. Auditoria atômica pendente.",
+  "unintegrated": false,
+  "publication_note": "4366/11015 traduções editoriais integradas e em produção confirmada; 34 impedimentos, 12 regularizações históricas, auditoria atômica pendente. Próximo ordinal 4401.",
   "untouched_original": true,
   "last_source_blob_verified": "714af5c93088c6103bcb1a36899f23cc4c46855d",
   "last_working_commit_parent": "7ec9cdbb4359b003c56ac46ab9e167b409d689ef",
@@ -307,12 +307,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "ed931d6424f108f8c22a90e951acdbf13300b811",
-    "integrated_sha": "c8be3f3ffe05e8a904236db6cdf386fafc9cc1e1",
-    "pr": 610,
-    "deployment": "dpl_7n7edRc3eRxB4cxWpLiZR12kmzv6",
+    "editorial_sha": "f795abe998d2411a769b3d4d72a8752fdc70fba0",
+    "integrated_sha": "94dd0c1ede3b0f0aa5e039e4c6404472c692c7c2",
+    "pr": 611,
+    "deployment": "dpl_9dndStxRLJrcrLGMSLsruhkim9et",
     "deployment_state": "READY",
-    "registered_translation_records": 4276
+    "registered_translation_records": 4366
   },
   "next_actionable_ref": "BDB, מִכְוָה",
   "resolved_deferred_ordinals": [
