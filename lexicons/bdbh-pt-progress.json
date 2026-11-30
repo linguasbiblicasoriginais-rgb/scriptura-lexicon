@@ -34,18 +34,18 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "054: 5322 traduções editoriais; 5223 produção confirmada; 78 impedimentos; 12 regularizações; 24 rascunhos. Integração pendente.",
+  "unintegrated": false,
+  "publication_note": "054: 5322 traduções editoriais e em produção confirmada; 78 impedimentos; 12 regularizações; 24 rascunhos. PR 621 integrado, Vercel READY e alias oficial confirmados. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "5fb52ea828715c438fa9c1624f5c2f8b13a5038e",
-  "last_working_commit_parent": "cba51ee6bb2c5caded54ccbf04b220c7b360e421",
-  "last_round_status": "BDBH_PT_054_REVISAO_FINAL_EDITORIAL_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "last_working_commit_parent": "cba1c3927356acba38b07444f669b2cc283ab7ce",
+  "last_round_status": "BDBH_PT_054_INTEGRADO_PRODUCAO_CONFIRMADA_AUDITORIA_ATOMICA_PENDENTE",
   "registered_translation_records": 5322,
   "editorially_collated": 5322,
   "validated_statically": 5322,
   "last_round_source_sha": "5fb52ea828715c438fa9c1624f5c2f8b13a5038e",
-  "last_round_parent_head": "cba51ee6bb2c5caded54ccbf04b220c7b360e421",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-054.md",
+  "last_round_parent_head": "cba1c3927356acba38b07444f669b2cc283ab7ce",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-30-integracao-054.md",
   "last_completed_ordinal": 5400,
   "last_completed_ref": "BDB, מְכֵרָה²",
   "last_round_translated_count": 99,
@@ -623,12 +623,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "6f60237951bbd68c3621eb456f94304f7db7c99e",
-    "integrated_sha": "b59fda406b0646b44946df656d395a9f804ec030",
-    "pr": 620,
-    "deployment": "dpl_2adGHLHtAQ73wu5JKmeNuDmosbUi",
+    "editorial_sha": "cba1c3927356acba38b07444f669b2cc283ab7ce",
+    "integrated_sha": "bc1efb5a6a9a74c0f4bacd0700b4fdb4fb4d67fb",
+    "pr": 621,
+    "deployment": "dpl_FP4xCPPdGcCt1iBazNa9SDtxyxKT",
     "deployment_state": "READY",
-    "registered_translation_records": 5223
+    "registered_translation_records": 5322
   },
   "next_actionable_ref": "BDB, מְכֵרָתִי",
   "resolved_deferred_ordinals": [
