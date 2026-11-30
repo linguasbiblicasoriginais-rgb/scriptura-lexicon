@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 2,
-  "fully_collated": 4314,
+  "fully_collated": 4331,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "4314/11015 traduções editoriais; 4276 em produção confirmada. Módulo 044 parcial: 38/40; 4306 e 4307 retidos. Auditoria atômica pendente.",
+  "publication_note": "4331/11015 traduções editoriais; 4276 em produção confirmada. Módulo 044 parcial: 55/60; cinco retenções. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "714af5c93088c6103bcb1a36899f23cc4c46855d",
-  "last_working_commit_parent": "0c683ce3bdb7f28fc39a219205ec4a6c680bf0da",
-  "last_round_status": "BDBH_PT_04321_04340_20_INTEGRAIS",
-  "registered_translation_records": 4314,
-  "editorially_collated": 4314,
-  "validated_statically": 4314,
+  "last_working_commit_parent": "22773fa510af9bf02df2ad1015f4c78547ba4f82",
+  "last_round_status": "BDBH_PT_04341_04360_17_INTEGRAIS_3_RETIDOS",
+  "registered_translation_records": 4331,
+  "editorially_collated": 4331,
+  "validated_statically": 4331,
   "last_round_source_sha": "714af5c93088c6103bcb1a36899f23cc4c46855d",
-  "last_round_parent_head": "0c683ce3bdb7f28fc39a219205ec4a6c680bf0da",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04321-04340.md",
-  "last_completed_ordinal": 4340,
-  "last_completed_ref": "BDB, כָּאֹר",
-  "last_round_translated_count": 20,
-  "last_round_verified_scope": "Segundo sublote concluído em dois commits: 20 artigos; 2409 marcadores HTML e 505 data-ref; 38 pares modificados cumulativamente; sourceRecords idênticos.",
+  "last_round_parent_head": "22773fa510af9bf02df2ad1015f4c78547ba4f82",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04341-04360-PARCIAL.md",
+  "last_completed_ordinal": 4360,
+  "last_completed_ref": "BDB, כָּבַר",
+  "last_round_translated_count": 17,
+  "last_round_verified_scope": "17 artigos; 1504 marcadores HTML e 286 data-ref; 55 pares modificados cumulativamente; sourceRecords idênticos.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 4341,
+  "next_actionable_ordinal": 4361,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -248,6 +248,27 @@
       "status": "BLOQUEADO_FONTE_DIGITAL_POSSIVEL_LACUNA",
       "reason": "Numeral isolado '3 (opp.' e 'an 3 wādy'; possível perda de texto. Sem fac-símile certificado; não reconstruir.",
       "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04301-04320-PARCIAL.md"
+    },
+    {
+      "ordinal": 4342,
+      "ref": "BDB, כּוֹכָב",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Trecho após Ob 4 contém 'is 14:13' com data-ref Job 14:13; provável referência Is 14:13, mas destino não certificado nem autorizado. Sem conjectura.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04341-04360-PARCIAL.md"
+    },
+    {
+      "ordinal": 4344,
+      "ref": "BDB, כָּבֵד²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Granizo em Êxodo 9 seguido de link 18:24 com data-ref Exodus 18:24; possível fusão de dois versículos de Êxodo 9. Sem fac-símile/destino certificado; não reconstruir.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04341-04360-PARCIAL.md"
+    },
+    {
+      "ordinal": 4348,
+      "ref": "BDB, כָּבוֹד²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Dt 5:21, data-ref Deuteronomy 5:18, junto de גָּדְלוֹ. Divergência não resolvida documentalmente. Sem ampliação da tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-11-29-ordinais-04341-04360-PARCIAL.md"
     }
   ],
   "last_confirmed_integration": {
@@ -258,7 +279,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 4276
   },
-  "next_actionable_ref": "BDB, כבב",
+  "next_actionable_ref": "BDB, כַּבִּיר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
