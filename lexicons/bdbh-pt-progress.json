@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": false,
-  "publication_note": "4180/11015 traduções editoriais integradas no PR 609; 4085 em produção confirmada. Deployment dpl_7P9gNAL9uFdUkd1kspmNuGnSUEXZ: BUILDING; alias ainda não confirmado para o novo SHA. Auditoria atômica pendente.",
+  "publication_note": "4180/11015 traduções editoriais integradas no PR 609 e em produção confirmada. Deployment dpl_7P9gNAL9uFdUkd1kspmNuGnSUEXZ: READY, production, SHA integrado e alias oficial confirmados. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "ba593cc80ac248bb86846c8473781853b78d033e",
   "last_working_commit_parent": "7f1f1b9214195e26a67d31db44a3b20ed3e80aa6",
@@ -209,12 +209,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "299bc76fb188c1166a8ee86798bf76e5805b045d",
-    "integrated_sha": "0944fae83074c9af2384163b574f02d6afedfd4e",
-    "pr": 608,
-    "deployment": "dpl_AFV962PzzUnDxRJgHBnYdjJwsAG1",
+    "editorial_sha": "7f1f1b9214195e26a67d31db44a3b20ed3e80aa6",
+    "integrated_sha": "81a9763566273a20b9b218aa44e3ed2c70d2baf4",
+    "pr": 609,
+    "deployment": "dpl_7P9gNAL9uFdUkd1kspmNuGnSUEXZ",
     "deployment_state": "READY",
-    "registered_translation_records": 4085
+    "registered_translation_records": 4180
   },
   "next_actionable_ref": "BDB, יֶ֫רֶק",
   "resolved_deferred_ordinals": [
