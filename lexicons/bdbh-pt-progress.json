@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "4463/11015 traduções editoriais; 4366 em produção confirmada. Módulo 045 percorrido: 97 integrais e três retenções. Revisão estática concluída; integração pendente.",
+  "unintegrated": false,
+  "publication_note": "4463/11015 traduções editoriais integradas e em produção confirmada. Módulo 045 percorrido: 97 integrais e três retenções. Revisão estática concluída; auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "e6aff6b9f0fa9093eb68774a54203244a976402e",
   "last_working_commit_parent": "367ea0a889ab31bade43625c58546fae21777f04",
@@ -331,12 +331,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "f795abe998d2411a769b3d4d72a8752fdc70fba0",
-    "integrated_sha": "94dd0c1ede3b0f0aa5e039e4c6404472c692c7c2",
-    "pr": 611,
-    "deployment": "dpl_9dndStxRLJrcrLGMSLsruhkim9et",
+    "editorial_sha": "b680eee441a536d9d78f37673eab43841b7db3f3",
+    "integrated_sha": "e408c09b786812ca589a21755bc709f4a5673f5d",
+    "pr": 612,
+    "deployment": "dpl_CjsS9tU3PdohgfCLU9QiVAYq5KMt",
     "deployment_state": "READY",
-    "registered_translation_records": 4366
+    "registered_translation_records": 4463
   },
   "next_actionable_ref": "BDB, תַּכְלִית",
   "resolved_deferred_ordinals": [
