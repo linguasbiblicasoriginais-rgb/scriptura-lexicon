@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 108,
-  "fully_collated": 6086,
+  "registered_translation_drafts": 110,
+  "fully_collated": 6104,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "063 parcial 6201–6260: 6086 editoriais; 6041 em produção confirmada; 174 impedimentos, 12 regularizações e 108 rascunhos; integração pendente.",
+  "publication_note": "063 parcial 6201–6280: 6104 editoriais; 6041 em produção confirmada; 176 impedimentos, 12 regularizações e 110 rascunhos; integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "8587ac724eee498fb8998d15784cf43a44307421",
-  "last_working_commit_parent": "f2acadea310a65809a241d2cc136180ffeea67ef",
-  "last_round_status": "BDBH_PT_063_SUBLOTE_3_INCORPORADO_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 6086,
-  "editorially_collated": 6086,
-  "validated_statically": 6086,
+  "last_working_commit_parent": "1f41f69368de8bb09fdeadc3661da3e6c08a6bd5",
+  "last_round_status": "BDBH_PT_063_SUBLOTE_4_INCORPORADO_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 6104,
+  "editorially_collated": 6104,
+  "validated_statically": 6104,
   "last_round_source_sha": "8587ac724eee498fb8998d15784cf43a44307421",
-  "last_round_parent_head": "f2acadea310a65809a241d2cc136180ffeea67ef",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06241-06260.md",
-  "last_completed_ordinal": 6260,
-  "last_completed_ref": "BDB, נָחֵת",
-  "last_round_translated_count": 17,
-  "last_round_verified_scope": "20 ordinais; 17 admitidos; 3 retidos; 100 sourceRecords; 45 pares PT; 79 destinos UXLC numéricos e 4 remissões localizadas nos admitidos; DOM e auditoria atômica NÃO TESTADOS.",
+  "last_round_parent_head": "1f41f69368de8bb09fdeadc3661da3e6c08a6bd5",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
+  "last_completed_ordinal": 6280,
+  "last_completed_ref": "BDB, נָטָף",
+  "last_round_translated_count": 18,
+  "last_round_verified_scope": "20 ordinais; 18 admitidos; 2 retidos; 100 sourceRecords; 63 pares PT; 421 destinos UXLC numéricos e 6 remissões localizadas; DOM e auditoria atômica NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6261,
+  "next_actionable_ordinal": 6281,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1374,6 +1374,22 @@
       "reason": "A fonte associa grilhões de bronze a Lm 3:9; UXLC cf76cf0e3441f85ea214b36a81d73af580be6507 confirma נְחָשְׁתִּי em 3:7, ausente em 3:9. Não alterar referência.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06241-06260.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06241-06260-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6267,
+      "ref": "BDB, מַטֶּה²",
+      "status": "BLOQUEADO_REFERENCIA_SEM_MAPEAMENTO_CERTIFICADO",
+      "reason": "Ben Sira 48:2, 45:6, 45:25 sem mapeamento certificado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6268,
+      "ref": "BDB, מִטָּה",
+      "status": "BLOQUEADO_REFERENCIA_SEM_MAPEAMENTO_CERTIFICADO",
+      "reason": "Ben Sira 48:6 sem mapeamento certificado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06261-06280-rascunhos-retidos.json"
     }
   ],
   "last_confirmed_integration": {
@@ -1384,7 +1400,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6041
   },
-  "next_actionable_ref": "BDB, נַ֫חַת²",
+  "next_actionable_ref": "BDB, נָטָף²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
