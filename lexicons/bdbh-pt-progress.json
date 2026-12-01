@@ -35,11 +35,11 @@
     "pending_ordinals": []
   },
   "unintegrated": false,
-  "publication_note": "064: 6209 editoriais/estáticos integrados; 6122 em produção confirmada; implantação corrigida dpl_EtZMJSZ1PsdoQ5ftQWi51fNGFnns BUILDING.",
+  "publication_note": "064: 6209 editoriais/estáticos em produção confirmada; 191 impedimentos, 125 rascunhos, 12 regularizações. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
-  "last_working_commit_parent": "7dd905736e17c49620060ed32dc7adf5ebcb7bd4",
-  "last_round_status": "MODULO_064_INTEGRADO_DEPLOYMENT_PENDENTE",
+  "last_working_commit_parent": "c0580713bd08342606f0f6d8c18627a721612456",
+  "last_round_status": "MODULO_064_INTEGRADO_PRODUCAO_CONFIRMADA",
   "registered_translation_records": 6209,
   "editorially_collated": 6209,
   "validated_statically": 6209,
@@ -1513,12 +1513,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "f5a211db30926fe7857883bb7b44bcb0d477a73d",
-    "integrated_sha": "299d3343dcc95004d42e3e656fb7e17e89baad23",
-    "pr": 631,
-    "deployment": "dpl_AfvGqNbUjhrXfeiaS6ezActGrE1t",
+    "editorial_sha": "7dd905736e17c49620060ed32dc7adf5ebcb7bd4",
+    "integrated_sha": "fda755c1c978302152c9ac4df101320cf08c6ad6",
+    "pr": 632,
+    "deployment": "dpl_EtZMJSZ1PsdoQ5ftQWi51fNGFnns",
     "deployment_state": "READY",
-    "registered_translation_records": 6122
+    "registered_translation_records": 6209
   },
   "next_actionable_ref": "BDB, נַעֲצוּץ",
   "resolved_deferred_ordinals": [
@@ -1631,15 +1631,5 @@
       "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03663.md"
     }
   ],
-  "last_round_regularized_count": 0,
-  "pending_deployment": {
-    "editorial_sha": "7dd905736e17c49620060ed32dc7adf5ebcb7bd4",
-    "integrated_sha": "fda755c1c978302152c9ac4df101320cf08c6ad6",
-    "pr": 632,
-    "merge_sha": "e4823545e2f84ee3d3f0d2f9e9c0fb2050071777",
-    "deployment": "dpl_EtZMJSZ1PsdoQ5ftQWi51fNGFnns",
-    "deployment_state": "BUILDING",
-    "registered_translation_records": 6209,
-    "alias_deployment": "dpl_AfvGqNbUjhrXfeiaS6ezActGrE1t"
-  }
+  "last_round_regularized_count": 0
 }

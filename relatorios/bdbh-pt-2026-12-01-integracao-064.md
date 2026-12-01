@@ -7,3 +7,7 @@ Deployment corretivo dpl_EtZMJSZ1PsdoQ5ftQWi51fNGFnns; target=production; state=
 Logs observados: Build Completed in /vercel/output [2m] | Diagnóstico das colisões: {"total":0,"byKind":{},"samples":[]} | MISSING_SAMPLES []
 
 6209 editoriais e estáticos, 191 impedimentos, 125 rascunhos, 12 regularizações preservadas; 178 impedimentos antigos relocalizados, não resolvidos. 13 rascunhos novos no módulo 064 conferidos por ordinal. Auditoria atômica zero; DOM, popups, teclado, colação visual e semântica exaustiva NÃO TESTADOS. Próximo 6401 נַעֲצוּץ, módulo 065, somente após certificação do 064.
+
+## Certificação final posterior ao registro BUILDING
+
+Consulta independente do deployment existente: READY, production, SHA fda755c1c978302152c9ac4df101320cf08c6ad6, aliasError=null. Alias scriptura-lexicon.vercel.app → dpl_EtZMJSZ1PsdoQ5ftQWi51fNGFnns. Logs reais: Build Completed in /vercel/output [2m]; Deployment completed; status OK, modules=2393, BDB=11015, collisions=0, MISSING_SAMPLES []. Contagem de produção: 6209. Nenhum novo PR nem deployment para esta certificação. Próximo 6401 נַעֲצוּץ, fonte 065 1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5.
