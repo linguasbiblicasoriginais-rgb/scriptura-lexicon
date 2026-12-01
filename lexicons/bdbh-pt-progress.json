@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 46,
-  "fully_collated": 5890,
+  "registered_translation_drafts": 52,
+  "fully_collated": 5904,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "060: 5890 traduções editoriais e em produção confirmada; 110 impedimentos, 12 regularizações, 46 rascunhos. PR 627 merged=true; Vercel READY, alias oficial e logs reais OK. Auditoria atômica pendente.",
+  "unintegrated": true,
+  "publication_note": "061 parcial: 5904 editoriais; 5890 em produção confirmada; 116 impedimentos, 12 regularizações, 52 rascunhos. Integração pendente.",
   "untouched_original": true,
-  "last_source_blob_verified": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
-  "last_working_commit_parent": "0ccc9145d1d517a5eed9d32ff9d277daf0e45e0f",
-  "last_round_status": "BDBH_PT_060_INTEGRADO_VERCEL_READY",
-  "registered_translation_records": 5890,
-  "editorially_collated": 5890,
-  "validated_statically": 5890,
-  "last_round_source_sha": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
-  "last_round_parent_head": "0ccc9145d1d517a5eed9d32ff9d277daf0e45e0f",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-060.md",
-  "last_completed_ordinal": 6000,
-  "last_completed_ref": "BDB, נ",
-  "last_round_translated_count": 93,
-  "last_round_verified_scope": "100 sourceRecords intactos, 93 pares PT, 7 originais literais, 921 blocos protegidos, 2742 tags, 465 referências, 465 links internos com tooltip e 363 destinos distintos. DOM e destinos funcionais individuais NÃO TESTADOS.",
+  "last_source_blob_verified": "f09d35123f0de275313c5b0872071ea056c24f75",
+  "last_working_commit_parent": "53f0511c7305124731e00eb5c173b26fe9e10a6f",
+  "last_round_status": "BDBH_PT_061_SUBLOTE_1_CONCLUIDO_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 5904,
+  "editorially_collated": 5904,
+  "validated_statically": 5904,
+  "last_round_source_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
+  "last_round_parent_head": "53f0511c7305124731e00eb5c173b26fe9e10a6f",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+  "last_completed_ordinal": 6020,
+  "last_completed_ref": "BDB, נֹב",
+  "last_round_translated_count": 14,
+  "last_round_verified_scope": "100 sourceRecords preservados; 14 pares PT e 86 pares originais; DOM e destinos funcionais individuais NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6001,
+  "next_actionable_ordinal": 6021,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -864,6 +864,54 @@
       "status": "BLOQUEADO_FONTE_DOCUMENTAL",
       "reason": "Fonte digital גְּכוּרָתֵךְ em Is 3:25; UXLC d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0 lê וּגְבוּרָתֵ֖ךְ. Sem emenda conjectural.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05961-05980.md"
+    },
+    {
+      "ordinal": 6001,
+      "ref": "BDB, נָא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Rótulo Jr 45:7 diverge de data-ref Jeremiah 45:3. UXLC 8c2547a4da543b4592d048482d2b48c3242459ae confirma a frase אֽוֹי־נָ֣א לִ֔י em 45:3 e capítulo com cinco versículos. Reter até colação documental; nenhuma emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6005,
+      "ref": "BDB, נָאָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Sl 31:1 aparece na discussão de Niph.; UXLC 836a7849096b1c793548d214d650dcef197614d8 contém o título do salmo, sem a forma discutida. Suspeita de referência, não corrigida sem testemunho impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6009,
+      "ref": "BDB, נְאֻם",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Em Sl 36:2 a fonte cita בְּקֶרֶב לִבּוֹ, enquanto UXLC b975a59a4384dc93ec07ea81365cc6766341ca11 lê בְּקֶרֶב לִבִּי. Possível variante ou anomalia documental; não decidida sem fac-símile.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6011,
+      "ref": "BDB, נָאַף",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Êx 20:14 aponta a Êx 20:13; UXLC 5d43cca9ee94e291b0210d5b08800c3f6b9730f9: 13 homicídio, 14 adultério. Dt 5:17 aponta a homicídio, 5:18 adultério, UXLC db613c1e78e3022005327b55b1e691835e795f57. Sem alteração de tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6017,
+      "ref": "BDB, נָאַק",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Parêntese aberto e atributo HTML anômalo em remissão; Jó 24:12 digital וִנְאָ֑קוּ diverge de יִנְאָ֗קוּ no UXLC fa9e96ba871e0565d6c1917762dff0159134e74c. Não emendar conjecturalmente.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6020,
+      "ref": "BDB, נֹב",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:33 aponta a Ne 7:32. UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 confirma Betel/Ai em 32, Nebo em 33. Sem mudança de tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
     }
   ],
   "last_confirmed_integration": {
@@ -874,7 +922,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5890
   },
-  "next_actionable_ref": "BDB, נָא",
+  "next_actionable_ref": "BDB, נבא",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
