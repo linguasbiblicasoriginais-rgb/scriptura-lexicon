@@ -1,0 +1,55 @@
+{
+  "module": "064",
+  "parent": "07084b709c211b66cfe0eb111ca4e81544f5e0c7",
+  "sourceUnchanged": true,
+  "partition": true,
+  "cards": 100,
+  "rows": 100,
+  "ptCards": 87,
+  "ptRows": 87,
+  "admitted": 87,
+  "held": 13,
+  "stats": {
+    "tags": 6740,
+    "blocks": 2387,
+    "refs": 1302,
+    "admittedBible": 514,
+    "admittedLex": 27
+  },
+  "staticChecks": 100,
+  "sourceSha": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
+  "overlaySha": "be1c34ba6ff212a8c496baca19ca9de5b08aa634",
+  "formatterSha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "validationShas": [
+    "782c988945d041f1d9a3dc776fda6793eca91c85",
+    "2606d74db5437c62b2c87fd5dbc7fce230387aa5",
+    "f615baa8b28c92b7d190e3711787a9197c1a5ca5",
+    "84606c67a5f167a0bf2922b724bc6cc85d83b3ce",
+    "d9b798e8d549041d575a814e0cbbcbd61b92661e"
+  ],
+  "historical": {
+    "relocalized": 178,
+    "matched": 178,
+    "regularizations": 0,
+    "evidence": [
+      {
+        "sha": "a0731c5ec9fd430e59ed07ebab6d9ba621929bc5",
+        "n": 48
+      },
+      {
+        "sha": "82c544ed10237555a7200e20b9e5874d5ef6513a",
+        "n": 123
+      },
+      {
+        "sha": "1aa6b1903a253f3522e1c3a43e5e711937cf26c7",
+        "n": 7
+      }
+    ],
+    "scope": "relocalização por ordinal e source_ref na fonte digital; não resolução filológica"
+  },
+  "limitations": [
+    "Não testados DOM real, teclado, popups, responsividade, temas e colação visual do impresso.",
+    "Censo de existência não equivale à verificação semântica exaustiva; artigo 6314 retido com exame pontual.",
+    "Auditoria atômica permanece zero."
+  ]
+}

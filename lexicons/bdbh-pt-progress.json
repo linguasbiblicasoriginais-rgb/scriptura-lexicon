@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 112,
-  "fully_collated": 6122,
+  "registered_translation_drafts": 125,
+  "fully_collated": 6209,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "063 revisto: 6122 editoriais; 6041 em produção confirmada; 178 impedimentos, 12 regularizações e 112 rascunhos; integração pendente.",
+  "publication_note": "064 sublote 5: 6209 editoriais; 6122 em produção; 191 impedimentos, 125 rascunhos e 12 regularizações; revisão final e integração pendentes.",
   "untouched_original": true,
-  "last_source_blob_verified": "8587ac724eee498fb8998d15784cf43a44307421",
-  "last_working_commit_parent": "ecadc2396f1acd686839310736f2f66348f9f37a",
-  "last_round_status": "BDBH_PT_063_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 6122,
-  "editorially_collated": 6122,
-  "validated_statically": 6122,
-  "last_round_source_sha": "8587ac724eee498fb8998d15784cf43a44307421",
-  "last_round_parent_head": "ecadc2396f1acd686839310736f2f66348f9f37a",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-063.md",
-  "last_completed_ordinal": 6300,
-  "last_completed_ref": "BDB, ניס",
-  "last_round_translated_count": 81,
-  "last_round_verified_scope": "100 sourceRecords idênticos; 81 pares PT, 19 originais; 625 rotas UXLC e 33 remissões formatadas; DOM e auditoria atômica NÃO TESTADOS.",
+  "last_source_blob_verified": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
+  "last_working_commit_parent": "07084b709c211b66cfe0eb111ca4e81544f5e0c7",
+  "last_round_status": "MODULO_064_REVISAO_FINAL_ESTATICA_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 6209,
+  "editorially_collated": 6209,
+  "validated_statically": 6209,
+  "last_round_source_sha": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
+  "last_round_parent_head": "07084b709c211b66cfe0eb111ca4e81544f5e0c7",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-064.json",
+  "last_completed_ordinal": 6400,
+  "last_completed_ref": "BDB, נעץ",
+  "last_round_translated_count": 87,
+  "last_round_verified_scope": "100 ordinais; 87 pares PT; 13 retenções; 178 históricos relocalizados; DOM NÃO TESTADO",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6301,
+  "next_actionable_ordinal": 6401,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1406,17 +1406,121 @@
       "reason": "Fonte 063 cita נִמָּ֑עוּ em Is 40:24, UXLC aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c confirma נִטָּ֗עוּ. Sem colação impressa não emendar. Rascunho integral preservado.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-063.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunho-retencao-06274.json"
+    },
+    {
+      "ordinal": 6311,
+      "ref": "BDB, נְכֹאת",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Grafia 'astralagus' da fonte digital e referência do comentário de Di a Gn 27:25, que não contém נְכֹאת; ocorrências em Gn 37:25 e 43:11 comprovadas. Sem fac-símile para regularizar a grafia ou atribuição; manter texto e destino originais.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6313,
+      "ref": "BDB, נֶ֫כֶד",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Ecclus 41:5; 47:22c são referências documentais sem âncora na fonte; não foi certificado leitor/destino para Ben Sira. Manter rascunho e não inventar mapeamento.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6314,
+      "ref": "BDB, נָכָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Divergência documental comprovada; os pares I Samuel 7:17 → Exodus 7:17 e I Samuel 17:20 → Exodus 7:20 não autorizados pelo formatador protegido. Reter para revisão, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6318,
+      "ref": "BDB, מַכָּה²",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Fonte cita מַכּוֹת abs. em 2Rs 8:29 (segunda indicação de plural), mas UXLC 180bad159dd29bf7a34050a523282772ac1c4900 traz הַמַּכִּים, como 2Rs 9:15 e 2Cr 22:6; מַכּוֹת em Zc 13:6 e 2Cr 2:9. Possível duplicação/corrupção da transcrição, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6319,
+      "ref": "BDB, נְכוֹ",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Fonte atribui נְכֹה a 2Cr 35:22 e 36:4, mas UXLC (896ca1ada8637685673217248ab655df0dfdc1bd; bacea82ce490a7c1546cb74de9a72ee473dd9eeb) traz נְכוֹ em ambos; Jr 46:2 traz פַּרְעֹה נְכוֹ, fonte פַּרְעֹת נְכוֹ. Não emendar sem colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06301-06320-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6321,
+      "ref": "BDB, נכח",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Forma siríaca ܒܰܟܻܝܚ diverge da inicial da forma nominal ܢܟܻܝܚܽܘܬܳܐ no mesmo artigo; possibilidade de problema de transcrição, não resolvida por colação impressa. Reter preventivamente, não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6331,
+      "ref": "BDB, נכר",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Segmento literal 'proposes unknown' na fonte, em parêntese após a glosa aramaica; leitura e alcance da afirmação exigem colação impressa. Não substituir por conjectura.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6358,
+      "ref": "BDB, נָסַךְ",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Jr 32:39 não contém o verbo citado; Jr 32:29 contém וְהִסִּכוּ נְסָכִים. Evidência UXLC 066aec75fbeb3cc1ba1646d410e575dc9fc1a643. Fonte contém ainda 'be-pour' e um 19 não ancorado. Sem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6359,
+      "ref": "BDB, נֶ֫סֶךְ",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "2Rs 6:13 e 6:15 tratam da localização de Eliseu e do cerco, não de libações (UXLC 6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86); Nm 15:15 não contém o substantivo, ao contrário de Nm 15:10 (UXLC 8dc70e1959a15aeea7aa41841fb6bdfa5708ea66). Reter sem substituir destinos.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6371,
+      "ref": "BDB, נָסַע",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Nm 2:8, citado para partir, contém recenseamento, sem a forma verbal; Nm 2:9 contém יִסָּעוּ (UXLC f509eb0956466ce9aaed9ced7c4f21ad91c80f78). Segundo destino Nm 33:3 junto a וַיֵּלֶךְ não contém essa forma (UXLC 435f8d8a061427bcd849219c325bb9898df83216). Sem correção autorizada. Rascunho preservado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06361-06380.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06361-06380-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6381,
+      "ref": "BDB, נַ֫עַל",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Jz 9:13 (UXLC 3745c29fc89c5d449bc1bf9e4b879d8281b50b21) contém a fala da videira, sem sandália; Js 9:13 contém וּנְעָלֵינוּ (08ef30cf07409b60c8de00e073f123892d0bdded). A sequência Dt 29;4 foi segmentada em dois capítulos, mas Dt 29:4 contém וְנַעַלְךָ (2101405c619ea3a7c13c378bd7d327dc5bbbc472). Sem mudança de destino autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6386,
+      "ref": "BDB, נֹ֫עַם",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "A citação explícita Ecclus 32:6 foi ancorada como Psalms 32:6 na fonte; UXLC b2ac1f80481049f3c5899fadd30e57ff80be8b9b não contém נועם תירוש. Não certificado destino do Eclesiástico, não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6398,
+      "ref": "BDB, נעם",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Ecclus 45:9 sem âncora; destino de Ben Sira não certificado. Preservar texto e rascunho.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06381-06400-rascunhos-retidos.json"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "355c94a276f5270aca37b781f806a0d720d4a1a4",
-    "integrated_sha": "4f98553be7acd960234617ecbdfe6aa715eb084b",
-    "pr": 630,
-    "deployment": "dpl_7SSJq85gz5zaU63vzdtyttasiLaD",
+    "editorial_sha": "f5a211db30926fe7857883bb7b44bcb0d477a73d",
+    "integrated_sha": "299d3343dcc95004d42e3e656fb7e17e89baad23",
+    "pr": 631,
+    "deployment": "dpl_AfvGqNbUjhrXfeiaS6ezActGrE1t",
     "deployment_state": "READY",
-    "registered_translation_records": 6041
+    "registered_translation_records": 6122
   },
-  "next_actionable_ref": "BDB, נִיסָן",
+  "next_actionable_ref": "BDB, נַעֲצוּץ",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
