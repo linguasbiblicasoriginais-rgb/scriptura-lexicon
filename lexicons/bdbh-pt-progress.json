@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 46,
-  "fully_collated": 5852,
+  "fully_collated": 5870,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "060: 55 traduções editoriais e 5 retenções; 5797 em produção confirmada.",
+  "publication_note": "060: 73 traduções editoriais e 7 retenções; 5797 em produção confirmada.",
   "untouched_original": true,
   "last_source_blob_verified": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
-  "last_working_commit_parent": "c3a36a10ed71fe69138231bf723d792d5e3d5cad",
-  "last_round_status": "BDBH_PT_060_PARCIAL_3",
-  "registered_translation_records": 5852,
-  "editorially_collated": 5852,
-  "validated_statically": 5852,
+  "last_working_commit_parent": "1cb65bfbfb2932e1413e5675efbd3009581e5736",
+  "last_round_status": "BDBH_PT_060_PARCIAL_4",
+  "registered_translation_records": 5870,
+  "editorially_collated": 5870,
+  "validated_statically": 5870,
   "last_round_source_sha": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
-  "last_round_parent_head": "c3a36a10ed71fe69138231bf723d792d5e3d5cad",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05941-05960.md",
-  "last_completed_ordinal": 5960,
-  "last_completed_ref": "BDB, מֶ֫שֶׁק",
-  "last_round_translated_count": 55,
-  "last_round_verified_scope": "60 ordinais examinados, 55 pares PT, 45 originais literais; sublote 3 69 blocos protegidos, 224 tags, 20 referências, 20 links internos. DOM e destinos individuais NÃO TESTADOS.",
+  "last_round_parent_head": "1cb65bfbfb2932e1413e5675efbd3009581e5736",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05961-05980.md",
+  "last_completed_ordinal": 5980,
+  "last_completed_ref": "BDB, מָתַח",
+  "last_round_translated_count": 73,
+  "last_round_verified_scope": "80 ordinais examinados, 73 pares PT, 27 originais literais; sublote 4 78 blocos protegidos, 285 tags, 28 referências, 28 links internos. DOM e destinos individuais NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 5961,
+  "next_actionable_ordinal": 5981,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -850,6 +850,20 @@
       "status": "BLOQUEADO_FONTE_DOCUMENTAL",
       "reason": "Fonte digital וּמָשַׁלְתָּ֫ Dt 15:16 e מָֽשְׁלוּ Is 3:5; UXLC ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce contém וּמָֽשַׁלְתָּ֙ em Dt 15:6, não 16; d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0 contém יִמְשְׁלוּ־בָֽם em Is 3:4, não 5. Pv 19:20 (5601ed62583b9fe650b294607583f2a83a459ff9) não contém a raiz. Sem emenda.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05921-05940.md"
+    },
+    {
+      "ordinal": 5970,
+      "ref": "BDB, מָשַׁשׁ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital contém glosa inglesa 'fell' para árabe مَسَّ no contexto 'feel, grope'; leitura anômala não corrigida sem fac-símile BDB diretamente colacionado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05961-05980.md"
+    },
+    {
+      "ordinal": 5973,
+      "ref": "BDB, מַת",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital גְּכוּרָתֵךְ em Is 3:25; UXLC d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0 lê וּגְבוּרָתֵ֖ךְ. Sem emenda conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05961-05980.md"
     }
   ],
   "last_confirmed_integration": {
@@ -860,7 +874,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5797
   },
-  "next_actionable_ref": "BDB, מִמְשָׁק²",
+  "next_actionable_ref": "BDB, אַמְתַּ֫חַת²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
