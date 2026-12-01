@@ -1,0 +1,14 @@
+# BDB-H/PT — 063 — checkpoint preparatório do sublote 1 (2026-12-01)
+
+Estado: PREPARAÇÃO PARCIAL; nenhum artigo admitido, nenhum overlay 063 publicado.
+Base editorial: 07ee55057732fab723f0172ce2ec199ef3885f3e; árvore 104a07870eadc30c5cf1b652dc0d11dceaf5c72b.
+Fonte canônica 063: 8587ac724eee498fb8998d15784cf43a44307421 (100 artigos, ordinais 6201–6300, יִזִּיָּה²–ניס).
+Foram preparados os 20 rascunhos integrais dos ordinais 6201–6220, sujeitos à revisão e à validação complementar.
+Blob de preparação: 583611e96d2d6e0cd0c54fd00f58fa860b6665bf. Foram conferidos 1798 tags HTML, 1111 blocos protegidos, 394 atributos data-ref, 20 ordinais distintos, sem divergência estrutural nesses controles.
+Formatador canônico db77a69e071ac47e7703f5589b362827690589fb efetivamente executado: 18 artigos renderizados; 6210 (Ben Sira 46:13) e 6218 (Ben Sira 45:22) bloqueados por destinos não reconhecidos. Não ampliar tabela protegida.
+267 ocorrências de links UXLC formatados em 150 arquivos de capítulos distintos; verificação numérica parcial em 8 arquivos, 15/15 ocorrências verificadas, zero divergências nesse recorte. Evidência b8579aeb9811791f607458b4f92e062c81973126. Demais destinos e remissões aguardam conferência. A tentativa de ampliar a leitura foi interrompida pelo limite de chamadas.
+Anomalias a reinvestigar: 6209 (parêntese aberto sem fechamento aparente); 6216 (fechamento sem abertura aparente); 6213 (remissão em texto sem link); 6206 (possível divergência adoring/adorning entre testemunhos digitais); 6215 (pontuação a conferir). Sem emenda conjectural.
+Os 18 retidos de 062 foram reidentificados individualmente pelo progresso e pela fonte canônica 062, com correspondência de referência; não equivale à resolução documental dos impedimentos. Os relatórios prévios de 51 históricos e 31 retidos de 061 foram consultados; reinvestigação complementar independente permanece pendente. Zero regularizações nesta execução.
+Não executados: revisão final, colação complementar, conferência integral de destinos, overlay, regressão consolidada, PR 063, deployment 063. Sublotes 2–5 não iniciados.
+Última produção confirmada: 6041 traduções; 159 impedimentos; 12 regularizações históricas; 93 rascunhos históricos; último ordinal percorrido 6200. Progresso b4115c4ec51a5a1ab5174698092509fd4ee43746 inalterado. PR 630 mesclado; integração 4f98553be7acd960234617ecbdfe6aa715eb084b; deployment dpl_7SSJq85gz5zaU63vzdtyttasiLaD READY, alias scriptura-lexicon.vercel.app verificado separadamente. Manifesto integrado cd1fd793457b967b9a73f4de5a60382bd46f9306, 2391 referências.
+Não alterar fontes, overlays 061/062, formatador, manifesto, outros léxicos ou main. Não atualizar last_confirmed_integration. Retomar pela colação e validação dos rascunhos 6201–6220 sem reiniciar nem avançar prematuramente ao módulo 064.
