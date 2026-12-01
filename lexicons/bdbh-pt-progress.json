@@ -34,18 +34,18 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "061 concluído editorialmente: 5959 editoriais; 5890 em produção confirmada; 141 impedimentos, 12 regularizações, 77 rascunhos. Integração pendente.",
+  "unintegrated": false,
+  "publication_note": "061 concluído editorialmente e integrado em produção confirmada: 5959 traduções; 141 impedimentos, 12 regularizações históricas, 77 rascunhos. Auditoria atômica pendente. 062 não iniciado.",
   "untouched_original": true,
   "last_source_blob_verified": "f09d35123f0de275313c5b0872071ea056c24f75",
   "last_working_commit_parent": "f8c5e13b0f592b2df9f378cf23d325bea62d7313",
-  "last_round_status": "BDBH_PT_061_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "last_round_status": "BDBH_PT_061_INTEGRADO_VERCEL_READY",
   "registered_translation_records": 5959,
   "editorially_collated": 5959,
   "validated_statically": 5959,
   "last_round_source_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
   "last_round_parent_head": "f8c5e13b0f592b2df9f378cf23d325bea62d7313",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-061.md",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-integracao-061.md",
   "last_completed_ordinal": 6100,
   "last_completed_ref": "BDB, מַדּוּחַ",
   "last_round_translated_count": 69,
@@ -1115,12 +1115,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "bb0b8c08635eaae360a7ecb8fa2ef48cf52158bd",
-    "integrated_sha": "9e34550636a65be21db8541af003d2053fde4711",
-    "pr": 627,
-    "deployment": "dpl_HGHMxpMTFPsjLutrYPrZFW6H9DUR",
+    "editorial_sha": "5f57ea7d0258644d43410380713cd55f79303d65",
+    "integrated_sha": "f6479b5ed3ceef0f8f02ea8683858f3ad22bb2b8",
+    "pr": 628,
+    "deployment": "dpl_7LKzN2Ze4oMf7ef2ccgFzLjPM7nW",
     "deployment_state": "READY",
-    "registered_translation_records": 5890
+    "registered_translation_records": 5959
   },
   "next_actionable_ref": "BDB, נָדָן",
   "resolved_deferred_ordinals": [
