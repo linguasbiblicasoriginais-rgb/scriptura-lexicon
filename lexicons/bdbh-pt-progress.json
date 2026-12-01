@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 60,
-  "fully_collated": 5916,
+  "registered_translation_drafts": 66,
+  "fully_collated": 5930,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "061 parcial: 5916 editoriais; 5890 em produção confirmada; 124 impedimentos, 12 regularizações, 60 rascunhos. Integração pendente.",
+  "publication_note": "061 parcial: 5930 editoriais; 5890 em produção confirmada; 130 impedimentos, 12 regularizações, 66 rascunhos. Integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_working_commit_parent": "80fa98e88760a68a7ffc5ff3d47dae3222931bd3",
-  "last_round_status": "BDBH_PT_061_SUBLOTE_2_CONCLUIDO_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 5916,
-  "editorially_collated": 5916,
-  "validated_statically": 5916,
+  "last_working_commit_parent": "55c0f3d99a174f3dad546222bedd97f51194a3eb",
+  "last_round_status": "BDBH_PT_061_SUBLOTE_3_CONCLUIDO_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 5930,
+  "editorially_collated": 5930,
+  "validated_statically": 5930,
   "last_round_source_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_round_parent_head": "80fa98e88760a68a7ffc5ff3d47dae3222931bd3",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
-  "last_completed_ordinal": 6040,
-  "last_completed_ref": "BDB, נְבָיוֹת",
-  "last_round_translated_count": 12,
-  "last_round_verified_scope": "100 sourceRecords preservados; 26 pares PT e 74 pares originais; DOM e destinos funcionais individuais NÃO TESTADOS.",
+  "last_round_parent_head": "55c0f3d99a174f3dad546222bedd97f51194a3eb",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+  "last_completed_ordinal": 6060,
+  "last_completed_ref": "BDB, נָגִיד",
+  "last_round_translated_count": 14,
+  "last_round_verified_scope": "100 sourceRecords preservados; 40 pares PT e 60 pares originais; DOM e destinos funcionais individuais NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6041,
+  "next_actionable_ordinal": 6061,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -976,6 +976,54 @@
       "reason": "Fonte registra מַבָּטָס para Is 20:5; UXLC 3caee7435642814c3ce3a9f9bea377ab6c2ad926 lê מַבָּטָם. Reter até colação documental.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6043,
+      "ref": "BDB, נֵ֫בֶל",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Forma כֵּלִים יָרִוקוּ em Jr 48:12 diverge de וְכֵלָיו יָרִיקוּ no UXLC d2ed7319dc19f344e6dc6792089f6465c6a73fcb; não corrigir sem testemunho impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6044,
+      "ref": "BDB, נֵ֫בֶל²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Parêntese aberto antes da lista de instrumentos em Is 5:12, sem fechamento correspondente; preservar até colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6045,
+      "ref": "BDB, נָבַל",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Pv 30:32: fonte וַמּוֹתָ, UXLC 1469c412915c3bd26f6aef363f93e3a9f520013d וְאִם־זַמּוֹתָ; divergência consonantal.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6050,
+      "ref": "BDB, נָבֵל",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Forma תִּכֹּל no paradigma (Êx 18:18) diverge de תִּבֹּל no UXLC e523414295873661bc364a9d657747d02847d0a2 e no próprio exemplo posterior.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6053,
+      "ref": "BDB, נָבַע",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Sl 145:7, v. 6 aponta Psalms 94:6. UXLC e8adf9cadfc9b864e53fbabe878cac1eba61f079 confirma Sl 145:6 como contexto de louvor; 209765d26667bff6434830413f66dcc663c196c0 registra homicídios em 94:6. Sem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6059,
+      "ref": "BDB, נֶ֫גֶד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 3:23, v. 29 aponta Exodus 34:29; UXLC 20d5c99b9d893c2e2931e156b6ae59350bd42b48 confirma נגד ביתו em Ne 3:29, ausente em Êx 34:29 (efe71bae3a89d30afde97f7e5b75ed7acbab0156).",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
     }
   ],
   "last_confirmed_integration": {
@@ -986,7 +1034,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5890
   },
-  "next_actionable_ref": "BDB, נֵ֫בֶךְ",
+  "next_actionable_ref": "BDB, נָגַהּ",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
