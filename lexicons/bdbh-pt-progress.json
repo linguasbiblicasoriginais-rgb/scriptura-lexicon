@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 81,
-  "fully_collated": 5993,
+  "registered_translation_drafts": 85,
+  "fully_collated": 6009,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "062 parcial: 5993 editoriais; 5959 em produção confirmada; 147 impedimentos; 12 regularizações; 81 rascunhos. Não integrado.",
+  "publication_note": "062 parcial: 6009 editoriais; 5959 em produção confirmada; 151 impedimentos; 12 regularizações; 85 rascunhos. Não integrado.",
   "untouched_original": true,
   "last_source_blob_verified": "d339138799d1a6689472ed35574011c917502809",
-  "last_working_commit_parent": "87f118fef21adac72d196e17d3199c982ac2e4ad",
-  "last_round_status": "BDBH_PT_062_SUBLOTE_2_CONCLUIDO_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 5993,
-  "editorially_collated": 5993,
-  "validated_statically": 5993,
+  "last_working_commit_parent": "894607b147bdcb995eb8b7060fe91f3b7d8c2ed9",
+  "last_round_status": "BDBH_PT_062_SUBLOTE_3_CONCLUIDO_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 6009,
+  "editorially_collated": 6009,
+  "validated_statically": 6009,
   "last_round_source_sha": "d339138799d1a6689472ed35574011c917502809",
-  "last_round_parent_head": "87f118fef21adac72d196e17d3199c982ac2e4ad",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06121-06140.md",
-  "last_completed_ordinal": 6140,
-  "last_completed_ref": "BDB, מָנוֹד²",
-  "last_round_translated_count": 17,
-  "last_round_verified_scope": "100 sourceRecords idênticos; 34 pares PT e 66 pares originais; DOM e auditoria atômica NÃO TESTADOS.",
+  "last_round_parent_head": "894607b147bdcb995eb8b7060fe91f3b7d8c2ed9",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+  "last_completed_ordinal": 6160,
+  "last_completed_ref": "BDB, מָנוֹחַ³",
+  "last_round_translated_count": 16,
+  "last_round_verified_scope": "100 sourceRecords idênticos; 50 pares PT e 50 pares originais; DOM e auditoria atômica NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6141,
+  "next_actionable_ordinal": 6161,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1158,6 +1158,38 @@
       "reason": "Parêntese aberto antes de Baer e outro antes de cf. Palm., com apenas um fechamento. Sem emenda conjectural.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06121-06140.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06121-06140.json"
+    },
+    {
+      "ordinal": 6148,
+      "ref": "BDB, נָוָה³",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo נָאָה em remissão a BDB, נוה e rótulo נָוֶה precedido de i. vinculado a BDB, נָוֶה² (II). Divergências entre remissão e destino, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
+    },
+    {
+      "ordinal": 6150,
+      "ref": "BDB, נוּחַ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Forma בִּקְהַל וְפָאִים em Pv 21:16 diverge de בִּקְהַל רְפָאִים no UXLC 877bc351bf7ba926e222443b727e4464c0b8e582; וִינִיהֶךָ em Pv 29:17 diverge de וִינִיחֶךָ (333afbd4609831de92402382406a07af8e8e7959); וַיַּנַּה em Jz 2:23 diverge de וַיַּנַּח (27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52). Ho 4:7 citado no imperativo הַנַּח, ausente em 4:7 e atestado em 4:17 (d7352225d48ebf8b60f5ef38b0df31dc5cb509de). Texto inglês 'shall be settle down', 'weak it upon' e parêntese aberto antes de 1Sm 22:4. Rascunho preserva formas e traduz contexto, sem regularizar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
+    },
+    {
+      "ordinal": 6155,
+      "ref": "BDB, נִיחֹחַ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Remissão Ben Sira 45:16 deve passar pelo formatador protegido; nenhuma ampliação autorizada. Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 45:16",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
+    },
+    {
+      "ordinal": 6156,
+      "ref": "BDB, הֲנָחָה²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte contém 'cf. jwn Hiph. A;) proposes Inf.'; cadeia anômala, requer colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
     }
   ],
   "last_confirmed_integration": {
@@ -1168,7 +1200,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5959
   },
-  "next_actionable_ref": "BDB, נוהּ",
+  "next_actionable_ref": "BDB, מְנוּחָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
