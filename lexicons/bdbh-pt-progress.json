@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 85,
-  "fully_collated": 6009,
+  "registered_translation_drafts": 87,
+  "fully_collated": 6027,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "062 parcial: 6009 editoriais; 5959 em produção confirmada; 151 impedimentos; 12 regularizações; 85 rascunhos. Não integrado.",
+  "publication_note": "062 parcial: 6027 editoriais; 5959 em produção confirmada; 153 impedimentos; 12 regularizações; 87 rascunhos. Não integrado.",
   "untouched_original": true,
   "last_source_blob_verified": "d339138799d1a6689472ed35574011c917502809",
-  "last_working_commit_parent": "894607b147bdcb995eb8b7060fe91f3b7d8c2ed9",
-  "last_round_status": "BDBH_PT_062_SUBLOTE_3_CONCLUIDO_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 6009,
-  "editorially_collated": 6009,
-  "validated_statically": 6009,
+  "last_working_commit_parent": "dbec9866d3009aab66a418be011863879ccaeaca",
+  "last_round_status": "BDBH_PT_062_SUBLOTE_4_CONCLUIDO_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 6027,
+  "editorially_collated": 6027,
+  "validated_statically": 6027,
   "last_round_source_sha": "d339138799d1a6689472ed35574011c917502809",
-  "last_round_parent_head": "894607b147bdcb995eb8b7060fe91f3b7d8c2ed9",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
-  "last_completed_ordinal": 6160,
-  "last_completed_ref": "BDB, מָנוֹחַ³",
-  "last_round_translated_count": 16,
-  "last_round_verified_scope": "100 sourceRecords idênticos; 50 pares PT e 50 pares originais; DOM e auditoria atômica NÃO TESTADOS.",
+  "last_round_parent_head": "dbec9866d3009aab66a418be011863879ccaeaca",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06161-06180.md",
+  "last_completed_ordinal": 6180,
+  "last_completed_ref": "BDB, נֵעָה",
+  "last_round_translated_count": 18,
+  "last_round_verified_scope": "100 sourceRecords idênticos; 68 pares PT e 32 pares originais; DOM e auditoria atômica NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6161,
+  "next_actionable_ordinal": 6181,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1190,6 +1190,22 @@
       "reason": "Fonte contém 'cf. jwn Hiph. A;) proposes Inf.'; cadeia anômala, requer colação impressa.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
+    },
+    {
+      "ordinal": 6166,
+      "ref": "BDB, נוּט",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Sequência inglesa 'scare, sld.,' e atribuição 'Ol We proposes' anômalas; leitura abreviada não expandida conjecturalmente. Requer colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06161-06180.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06161-06180.json"
+    },
+    {
+      "ordinal": 6179,
+      "ref": "BDB, נוּעַ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Êx 20:18 aponta Exodus 20:15, que no UXLC 5d43cca9ee94e291b0210d5b08800c3f6b9730f9 trata da proibição de furtar; 20:18 contém וַיָּנֻעוּ. Ben Sira 12:18 e 13:7 sem mapeamento autorizado. Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 12:18",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06161-06180.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06161-06180.json"
     }
   ],
   "last_confirmed_integration": {
@@ -1200,7 +1216,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5959
   },
-  "next_actionable_ref": "BDB, מְנוּחָה",
+  "next_actionable_ref": "BDB, נֹעָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
