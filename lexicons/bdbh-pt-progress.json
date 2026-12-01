@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 46,
-  "fully_collated": 5814,
+  "fully_collated": 5832,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "060: 17 traduções editoriais e 3 retenções; 5797 em produção confirmada.",
+  "publication_note": "060: 35 traduções editoriais e 5 retenções; 5797 em produção confirmada.",
   "untouched_original": true,
   "last_source_blob_verified": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
-  "last_working_commit_parent": "457c88fdbeb4a048bb614396baa0c6042f48f259",
-  "last_round_status": "BDBH_PT_060_PARCIAL_1",
-  "registered_translation_records": 5814,
-  "editorially_collated": 5814,
-  "validated_statically": 5814,
+  "last_working_commit_parent": "d4eafaefc2d67b79a7a3ba3743a50b7c57dd0433",
+  "last_round_status": "BDBH_PT_060_PARCIAL_2",
+  "registered_translation_records": 5832,
+  "editorially_collated": 5832,
+  "validated_statically": 5832,
   "last_round_source_sha": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
-  "last_round_parent_head": "457c88fdbeb4a048bb614396baa0c6042f48f259",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05901-05920.md",
-  "last_completed_ordinal": 5920,
-  "last_completed_ref": "BDB, מֶ֫שִׁי",
-  "last_round_translated_count": 17,
-  "last_round_verified_scope": "20 ordinais examinados, 17 pares PT, 83 originais literais; 222 blocos protegidos, 610 tags, 113 referências, 113 links internos. DOM e destinos individuais NÃO TESTADOS.",
+  "last_round_parent_head": "d4eafaefc2d67b79a7a3ba3743a50b7c57dd0433",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05921-05940.md",
+  "last_completed_ordinal": 5940,
+  "last_completed_ref": "BDB, מִשְׁלָח",
+  "last_round_translated_count": 35,
+  "last_round_verified_scope": "40 ordinais examinados, 35 pares PT, 65 originais literais; sublote 2 270 blocos protegidos, 792 tags, 147 referências, 147 links internos. DOM e destinos individuais NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 5921,
+  "next_actionable_ordinal": 5941,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -836,6 +836,20 @@
       "reason": "Forma digital מְשִׁיהֶ֑ךָ em Sl 84:10; UXLC (2aa390213ecd280d14c0e5ded48a2440e22abe22) lê מְשִׁיחֶֽךָ. Sem fac-símile BDB colacionado, não emendar.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05901-05920.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunho-05914.json"
+    },
+    {
+      "ordinal": 5923,
+      "ref": "BDB, מָשַׁךְ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital מִשְׁבוּ em Êx 12:21, UXLC b2bc45a030c3e28716a674acad4a1295b055cf94 lê מִֽשְׁכ֗וּ. Ademais Sl 36:10 citado para מְשֹׁךְ חַסְדְךָ לְיֹדְעֶיךָ, presente em 36:11 no UXLC b975a59a4384dc93ec07ea81365cc6766341ca11. Não emendar sem testemunho impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05921-05940.md"
+    },
+    {
+      "ordinal": 5936,
+      "ref": "BDB, מָשַׁל³",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital וּמָשַׁלְתָּ֫ Dt 15:16 e מָֽשְׁלוּ Is 3:5; UXLC ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce contém וּמָֽשַׁלְתָּ֙ em Dt 15:6, não 16; d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0 contém יִמְשְׁלוּ־בָֽם em Is 3:4, não 5. Pv 19:20 (5601ed62583b9fe650b294607583f2a83a459ff9) não contém a raiz. Sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05921-05940.md"
     }
   ],
   "last_confirmed_integration": {
@@ -846,7 +860,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5797
   },
-  "next_actionable_ref": "BDB, מֻשִׁי",
+  "next_actionable_ref": "BDB, מְשֻׁלָּם",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
