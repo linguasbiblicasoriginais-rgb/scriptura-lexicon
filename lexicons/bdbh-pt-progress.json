@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 76,
-  "fully_collated": 5960,
+  "registered_translation_drafts": 77,
+  "fully_collated": 5959,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "061 percorrido: 5960 editoriais; 5890 em produção confirmada; 140 impedimentos, 12 regularizações, 76 rascunhos. Revisão consolidada e integração pendentes.",
+  "publication_note": "061 concluído editorialmente: 5959 editoriais; 5890 em produção confirmada; 141 impedimentos, 12 regularizações, 77 rascunhos. Integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_working_commit_parent": "eab06bdef065f99d66eb0490b34a18ff33970b5f",
-  "last_round_status": "BDBH_PT_061_SUBLOTE_5_CONCLUIDO_REVISAO_FINAL_PENDENTE",
-  "registered_translation_records": 5960,
-  "editorially_collated": 5960,
-  "validated_statically": 5960,
+  "last_working_commit_parent": "f8c5e13b0f592b2df9f378cf23d325bea62d7313",
+  "last_round_status": "BDBH_PT_061_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 5959,
+  "editorially_collated": 5959,
+  "validated_statically": 5959,
   "last_round_source_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_round_parent_head": "eab06bdef065f99d66eb0490b34a18ff33970b5f",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
+  "last_round_parent_head": "f8c5e13b0f592b2df9f378cf23d325bea62d7313",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-061.md",
   "last_completed_ordinal": 6100,
   "last_completed_ref": "BDB, מַדּוּחַ",
-  "last_round_translated_count": 17,
-  "last_round_verified_scope": "100 sourceRecords preservados; 70 pares PT e 30 pares originais; DOM e destinos funcionais individuais NÃO TESTADOS.",
+  "last_round_translated_count": 69,
+  "last_round_verified_scope": "100 sourceRecords preservados; 69 pares PT e 31 pares originais; 937 destinos bíblicos numericamente válidos e 22 destinos lexicais formatados; DOM e auditoria atômica NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -651,19 +651,19 @@
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05501-05520.md"
     },
     {
-      "ordinal": 5546,
-      "ref": "BDB, מְנַשֶּׁה",
-      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
-      "reason": "Dt 7:13 citado para הַמְֿ׳; referência suspeita, sem colação com fac-símile e sem confirmação do destino; duplicação 2 K 20:21 e parêntese aparentemente aberto na fonte conservados.",
-      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md"
-    },
-    {
       "ordinal": 5522,
       "ref": "BDB, מִנְחָה",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Nm 15:4,6,9 confirmado por BDB digital auxiliar (https://www.blueletterbible.org/lexicon/h4503/nasb95/wlc/0-7/); UXLC 15:9 (8dc70e1959a15aeea7aa41841fb6bdfa5708ea66) contém מִנְחָה, 7:9 (365aeef7f022208fdf4c23424435a6a6b67a4c) não. Par Numbers 7:9→15:9 ausente da tabela protegida. Retirada editorial preventiva, tradução anterior integral preservada no rascunho.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05601-05620.md",
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05522.json"
+    },
+    {
+      "ordinal": 5546,
+      "ref": "BDB, מְנַשֶּׁה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Dt 7:13 citado para הַמְֿ׳; referência suspeita, sem colação com fac-símile e sem confirmação do destino; duplicação 2 K 20:21 e parêntese aparentemente aberto na fonte conservados.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md"
     },
     {
       "ordinal": 5607,
@@ -737,20 +737,20 @@
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05701.json"
     },
     {
-      "ordinal": 5752,
-      "ref": "BDB, מִקְצָת",
-      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
-      "reason": "Error: BDB-H/PT: referência sem mapeamento certificado: BDB Aramaic, קְצָת²",
-      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05741-05760.md",
-      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05752.json"
-    },
-    {
       "ordinal": 5718,
       "ref": "BDB, מַצָּה³",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "2Rs 23:6 citado em crítica textual de (אכל) מ׳; UXLC 0b889e2d479cf053d9b36d473c4ae989d60e1b54 confirma אָכְלוּ מַצּוֹת em 23:9, não em 23:6. Sem autorização de emenda; rascunho preservado.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-058.md",
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05718.json"
+    },
+    {
+      "ordinal": 5752,
+      "ref": "BDB, מִקְצָת",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Error: BDB-H/PT: referência sem mapeamento certificado: BDB Aramaic, קְצָת²",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05741-05760.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05752.json"
     },
     {
       "ordinal": 5802,
@@ -1024,6 +1024,14 @@
       "reason": "Ne 3:23, v. 29 aponta Exodus 34:29; UXLC 20d5c99b9d893c2e2931e156b6ae59350bd42b48 confirma נגד ביתו em Ne 3:29, ausente em Êx 34:29 (efe71bae3a89d30afde97f7e5b75ed7acbab0156).",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6060,
+      "ref": "BDB, נָגִיד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Na acepção 4, 'of Ḳoraḥites', rótulo 9:20 e data-ref II Chronicles 9:20. UXLC 1Cr 9:20, blob 3fdd0ea19e7220b2d92562e20535fbeb51cf0663, contém נָגִיד הָיָה עֲלֵיהֶם; 2Cr 9:20, blob 06c0bbc9f52f23b699fe6c15a2bbaa6e8bf3cae5, trata dos utensílios de ouro de Salomão. Destino inadequado confirmado; sem alterar fonte ou tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-061.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunho-retencao-06060.json"
     },
     {
       "ordinal": 6065,
