@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 119,
-  "fully_collated": 6155,
+  "registered_translation_drafts": 121,
+  "fully_collated": 6173,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "064 sublote 2: 6155 editoriais; 6122 em produção; 185 impedimentos, 119 rascunhos e 12 regularizações; integração pendente.",
+  "publication_note": "064 sublote 3: 6173 editoriais; 6122 em produção; 187 impedimentos, 121 rascunhos e 12 regularizações; integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
-  "last_working_commit_parent": "aed6a9d53151e34a4df75154f15dd5c347c75459",
-  "last_round_status": "BDBH_PT_064_SUBLOTE_2_INCORPORADO_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 6155,
-  "editorially_collated": 6155,
-  "validated_statically": 6155,
+  "last_working_commit_parent": "a5915879973e0ecd5b57aefb90b12f255d1c8358",
+  "last_round_status": "BDBH_PT_064_SUBLOTE_3_INCORPORADO_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 6173,
+  "editorially_collated": 6173,
+  "validated_statically": 6173,
   "last_round_source_sha": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
-  "last_round_parent_head": "aed6a9d53151e34a4df75154f15dd5c347c75459",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340.md",
-  "last_completed_ordinal": 6340,
-  "last_completed_ref": "BDB, נְמוּאֵל",
+  "last_round_parent_head": "a5915879973e0ecd5b57aefb90b12f255d1c8358",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
+  "last_completed_ordinal": 6360,
+  "last_completed_ref": "BDB, נָסִיךְ",
   "last_round_translated_count": 18,
-  "last_round_verified_scope": "100 sourceRecords idênticos; 33 pares PT; 67 originais; 138 capítulos, 225 destinos UXLC e 3 remissões localizadas estaticamente no sublote 2; DOM NÃO TESTADO.",
+  "last_round_verified_scope": "100 sourceRecords idênticos; 51 pares PT; 49 originais; 93 capítulos, 208 destinos UXLC e 8 remissões localizadas estaticamente no sublote 3; DOM NÃO TESTADO.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6341,
+  "next_actionable_ordinal": 6361,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1462,6 +1462,22 @@
       "reason": "Segmento literal 'proposes unknown' na fonte, em parêntese após a glosa aramaica; leitura e alcance da afirmação exigem colação impressa. Não substituir por conjectura.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6358,
+      "ref": "BDB, נָסַךְ",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Jr 32:39 não contém o verbo citado; Jr 32:29 contém וְהִסִּכוּ נְסָכִים. Evidência UXLC 066aec75fbeb3cc1ba1646d410e575dc9fc1a643. Fonte contém ainda 'be-pour' e um 19 não ancorado. Sem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6359,
+      "ref": "BDB, נֶ֫סֶךְ",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "2Rs 6:13 e 6:15 tratam da localização de Eliseu e do cerco, não de libações (UXLC 6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86); Nm 15:15 não contém o substantivo, ao contrário de Nm 15:10 (UXLC 8dc70e1959a15aeea7aa41841fb6bdfa5708ea66). Reter sem substituir destinos.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360-rascunhos-retidos.json"
     }
   ],
   "last_confirmed_integration": {
@@ -1472,7 +1488,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6122
   },
-  "next_actionable_ref": "BDB, נְמוּאֵלִי",
+  "next_actionable_ref": "BDB, מַסֵּכָה³",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
