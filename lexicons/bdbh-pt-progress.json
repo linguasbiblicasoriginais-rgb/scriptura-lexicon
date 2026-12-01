@@ -34,18 +34,18 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "062 percorrido: 6041 editoriais, 5959 no último checkpoint certificado; PR 629 READY observado, revisão complementar pendente de nova integração; 159 impedimentos, 12 regularizações e 93 rascunhos.",
+  "unintegrated": false,
+  "publication_note": "062 concluído e publicado: 6041 editoriais em produção confirmada; 159 impedimentos, 12 regularizações históricas, 93 rascunhos. Auditoria atômica pendente. 063 não iniciado.",
   "untouched_original": true,
   "last_source_blob_verified": "d339138799d1a6689472ed35574011c917502809",
-  "last_working_commit_parent": "09dcdd8468f165bc468ca69c9c2f386b9a9bbd7b",
-  "last_round_status": "BDBH_PT_062_REVISAO_COMPLEMENTAR_INTEGRACAO_PENDENTE",
+  "last_working_commit_parent": "355c94a276f5270aca37b781f806a0d720d4a1a4",
+  "last_round_status": "BDBH_PT_062_INTEGRADO_VERCEL_READY",
   "registered_translation_records": 6041,
   "editorially_collated": 6041,
   "validated_statically": 6041,
   "last_round_source_sha": "d339138799d1a6689472ed35574011c917502809",
-  "last_round_parent_head": "09dcdd8468f165bc468ca69c9c2f386b9a9bbd7b",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-complementar-062.md",
+  "last_round_parent_head": "355c94a276f5270aca37b781f806a0d720d4a1a4",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-integracao-062.md",
   "last_completed_ordinal": 6200,
   "last_completed_ref": "BDB, נָזָה",
   "last_round_translated_count": 82,
@@ -1257,12 +1257,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "5f57ea7d0258644d43410380713cd55f79303d65",
-    "integrated_sha": "f6479b5ed3ceef0f8f02ea8683858f3ad22bb2b8",
-    "pr": 628,
-    "deployment": "dpl_7LKzN2Ze4oMf7ef2ccgFzLjPM7nW",
+    "editorial_sha": "355c94a276f5270aca37b781f806a0d720d4a1a4",
+    "integrated_sha": "4f98553be7acd960234617ecbdfe6aa715eb084b",
+    "pr": 630,
+    "deployment": "dpl_7SSJq85gz5zaU63vzdtyttasiLaD",
     "deployment_state": "READY",
-    "registered_translation_records": 5959
+    "registered_translation_records": 6041
   },
   "next_actionable_ref": "BDB, יִזִּיָּה²",
   "resolved_deferred_ordinals": [
