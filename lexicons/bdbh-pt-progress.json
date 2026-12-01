@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 46,
-  "fully_collated": 5890,
+  "registered_translation_drafts": 77,
+  "fully_collated": 5959,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "060: 93 traduções editoriais e 7 retenções; revisão final estática concluída; 5797 em produção confirmada. Integração pendente.",
+  "publication_note": "061 concluído editorialmente: 5959 editoriais; 5890 em produção confirmada; 141 impedimentos, 12 regularizações, 77 rascunhos. Integração pendente.",
   "untouched_original": true,
-  "last_source_blob_verified": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
-  "last_working_commit_parent": "0ccc9145d1d517a5eed9d32ff9d277daf0e45e0f",
-  "last_round_status": "BDBH_PT_060_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 5890,
-  "editorially_collated": 5890,
-  "validated_statically": 5890,
-  "last_round_source_sha": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
-  "last_round_parent_head": "0ccc9145d1d517a5eed9d32ff9d277daf0e45e0f",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-060.md",
-  "last_completed_ordinal": 6000,
-  "last_completed_ref": "BDB, נ",
-  "last_round_translated_count": 93,
-  "last_round_verified_scope": "100 sourceRecords intactos, 93 pares PT, 7 originais literais, 921 blocos protegidos, 2742 tags, 465 referências, 465 links internos com tooltip e 363 destinos distintos. DOM e destinos funcionais individuais NÃO TESTADOS.",
+  "last_source_blob_verified": "f09d35123f0de275313c5b0872071ea056c24f75",
+  "last_working_commit_parent": "f8c5e13b0f592b2df9f378cf23d325bea62d7313",
+  "last_round_status": "BDBH_PT_061_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 5959,
+  "editorially_collated": 5959,
+  "validated_statically": 5959,
+  "last_round_source_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
+  "last_round_parent_head": "f8c5e13b0f592b2df9f378cf23d325bea62d7313",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-061.md",
+  "last_completed_ordinal": 6100,
+  "last_completed_ref": "BDB, מַדּוּחַ",
+  "last_round_translated_count": 69,
+  "last_round_verified_scope": "100 sourceRecords preservados; 69 pares PT e 31 pares originais; 937 destinos bíblicos numericamente válidos e 22 destinos lexicais formatados; DOM e auditoria atômica NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6001,
+  "next_actionable_ordinal": 6101,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -651,19 +651,19 @@
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05501-05520.md"
     },
     {
-      "ordinal": 5546,
-      "ref": "BDB, מְנַשֶּׁה",
-      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
-      "reason": "Dt 7:13 citado para הַמְֿ׳; referência suspeita, sem colação com fac-símile e sem confirmação do destino; duplicação 2 K 20:21 e parêntese aparentemente aberto na fonte conservados.",
-      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md"
-    },
-    {
       "ordinal": 5522,
       "ref": "BDB, מִנְחָה",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "Nm 15:4,6,9 confirmado por BDB digital auxiliar (https://www.blueletterbible.org/lexicon/h4503/nasb95/wlc/0-7/); UXLC 15:9 (8dc70e1959a15aeea7aa41841fb6bdfa5708ea66) contém מִנְחָה, 7:9 (365aeef7f022208fdf4c23424435a6a6b67a4c) não. Par Numbers 7:9→15:9 ausente da tabela protegida. Retirada editorial preventiva, tradução anterior integral preservada no rascunho.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05601-05620.md",
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05522.json"
+    },
+    {
+      "ordinal": 5546,
+      "ref": "BDB, מְנַשֶּׁה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Dt 7:13 citado para הַמְֿ׳; referência suspeita, sem colação com fac-símile e sem confirmação do destino; duplicação 2 K 20:21 e parêntese aparentemente aberto na fonte conservados.",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05541-05560.md"
     },
     {
       "ordinal": 5607,
@@ -737,20 +737,20 @@
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05701.json"
     },
     {
-      "ordinal": 5752,
-      "ref": "BDB, מִקְצָת",
-      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
-      "reason": "Error: BDB-H/PT: referência sem mapeamento certificado: BDB Aramaic, קְצָת²",
-      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05741-05760.md",
-      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05752.json"
-    },
-    {
       "ordinal": 5718,
       "ref": "BDB, מַצָּה³",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "reason": "2Rs 23:6 citado em crítica textual de (אכל) מ׳; UXLC 0b889e2d479cf053d9b36d473c4ae989d60e1b54 confirma אָכְלוּ מַצּוֹת em 23:9, não em 23:6. Sem autorização de emenda; rascunho preservado.",
       "evidence": "relatorios/bdbh-pt-2026-11-30-revisao-final-058.md",
       "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05718.json"
+    },
+    {
+      "ordinal": 5752,
+      "ref": "BDB, מִקְצָת",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Error: BDB-H/PT: referência sem mapeamento certificado: BDB Aramaic, קְצָת²",
+      "evidence": "relatorios/bdbh-pt-2026-11-30-ordinais-05741-05760.md",
+      "draft": "relatorios/bdbh-pt-2026-11-30-rascunho-05752.json"
     },
     {
       "ordinal": 5802,
@@ -864,17 +864,265 @@
       "status": "BLOQUEADO_FONTE_DOCUMENTAL",
       "reason": "Fonte digital גְּכוּרָתֵךְ em Is 3:25; UXLC d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0 lê וּגְבוּרָתֵ֖ךְ. Sem emenda conjectural.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-05961-05980.md"
+    },
+    {
+      "ordinal": 6001,
+      "ref": "BDB, נָא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Rótulo Jr 45:7 diverge de data-ref Jeremiah 45:3. UXLC 8c2547a4da543b4592d048482d2b48c3242459ae confirma a frase אֽוֹי־נָ֣א לִ֔י em 45:3 e capítulo com cinco versículos. Reter até colação documental; nenhuma emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6005,
+      "ref": "BDB, נָאָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Sl 31:1 aparece na discussão de Niph.; UXLC 836a7849096b1c793548d214d650dcef197614d8 contém o título do salmo, sem a forma discutida. Suspeita de referência, não corrigida sem testemunho impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6009,
+      "ref": "BDB, נְאֻם",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Em Sl 36:2 a fonte cita בְּקֶרֶב לִבּוֹ, enquanto UXLC b975a59a4384dc93ec07ea81365cc6766341ca11 lê בְּקֶרֶב לִבִּי. Possível variante ou anomalia documental; não decidida sem fac-símile.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6011,
+      "ref": "BDB, נָאַף",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Êx 20:14 aponta a Êx 20:13; UXLC 5d43cca9ee94e291b0210d5b08800c3f6b9730f9: 13 homicídio, 14 adultério. Dt 5:17 aponta a homicídio, 5:18 adultério, UXLC db613c1e78e3022005327b55b1e691835e795f57. Sem alteração de tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6017,
+      "ref": "BDB, נָאַק",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Parêntese aberto e atributo HTML anômalo em remissão; Jó 24:12 digital וִנְאָ֑קוּ diverge de יִנְאָ֗קוּ no UXLC fa9e96ba871e0565d6c1917762dff0159134e74c. Não emendar conjecturalmente.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6020,
+      "ref": "BDB, נֹב",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:33 aponta a Ne 7:32. UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 confirma Betel/Ai em 32, Nebo em 33. Sem mudança de tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6021,
+      "ref": "BDB, נבא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Duplicação literal de نَبَأَ separada por ] e fechamento ] sem abertura correspondente na discussão árabe; conservar integralmente até testemunho impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6022,
+      "ref": "BDB, נָבִיא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte cita הֶבֶל נביאים em 1Sm 10:5,10; UXLC c1bb357b6ada689e6f0061f6c5769e684187ce20 registra חֶבֶל נְבִיאִים / חֶבֶל־נְבִאִים. Divergência de consoante, sem emenda conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6023,
+      "ref": "BDB, נָבָא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte registra נִבָּ֑נוּ em Jr 23:21; UXLC 9527477128bd97c281451370856424ce511a41a9 registra נִבָּֽאוּ. As formas Hithp. abreviadas de Ez 37:10 e Jr 23:13 foram confirmadas no UXLC c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e e 9527477128bd97c281451370856424ce511a41a9; não alterar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6028,
+      "ref": "BDB, נְבוֹ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Rótulo Ne 7:34 diverge de data-ref Nehemiah 7:33. UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 confirma אַנְשֵׁי נְבוֹ אַחֵר em 33; 34 trata de Elão. Destino atual semanticamente correto, rótulo documental divergente.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6031,
+      "ref": "BDB, נְבוּכַדְרֶאצַּר",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Na sequência Jr 39:1, 5 e v. 11, data-ref dos dois últimos aponta Jr 21:5,11. UXLC 146e898fce254f5a5579923eb6cca4d30f6721de confirma Nabucodonosor em Jr 39:5,11; 68c9c5ddd9a0a3efc6bf5812655ab898abb72078 não o contém em Jr 21:5,11. Também 2 K 24, 1 traz destino II Kings 1 (capítulo) e Jud 1:1 aponta Judges 1:1 no contexto de Tobias.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6036,
+      "ref": "BDB, נִבְחַז",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Sequência inglesa 'god men of Avva' apresenta lacuna sintática aparente. Rascunho registra o sentido contextual, sem alteração da fonte; reter até colação com impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6037,
+      "ref": "BDB, נָבַט",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Referência Sl 119:6 aparece isolada imediatamente antes de Gn 15:5 na construção com ה locativo; sua posição e pertinência são suspeitas. Preservar, investigar sem exclusão conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6038,
+      "ref": "BDB, מַבָּט²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte registra מַבָּטָס para Is 20:5; UXLC 3caee7435642814c3ce3a9f9bea377ab6c2ad926 lê מַבָּטָם. Reter até colação documental.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6043,
+      "ref": "BDB, נֵ֫בֶל",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Forma כֵּלִים יָרִוקוּ em Jr 48:12 diverge de וְכֵלָיו יָרִיקוּ no UXLC d2ed7319dc19f344e6dc6792089f6465c6a73fcb; não corrigir sem testemunho impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6044,
+      "ref": "BDB, נֵ֫בֶל²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Parêntese aberto antes da lista de instrumentos em Is 5:12, sem fechamento correspondente; preservar até colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6045,
+      "ref": "BDB, נָבַל",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Pv 30:32: fonte וַמּוֹתָ, UXLC 1469c412915c3bd26f6aef363f93e3a9f520013d וְאִם־זַמּוֹתָ; divergência consonantal.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6050,
+      "ref": "BDB, נָבֵל",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Forma תִּכֹּל no paradigma (Êx 18:18) diverge de תִּבֹּל no UXLC e523414295873661bc364a9d657747d02847d0a2 e no próprio exemplo posterior.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6053,
+      "ref": "BDB, נָבַע",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Sl 145:7, v. 6 aponta Psalms 94:6. UXLC e8adf9cadfc9b864e53fbabe878cac1eba61f079 confirma Sl 145:6 como contexto de louvor; 209765d26667bff6434830413f66dcc663c196c0 registra homicídios em 94:6. Sem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6059,
+      "ref": "BDB, נֶ֫גֶד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 3:23, v. 29 aponta Exodus 34:29; UXLC 20d5c99b9d893c2e2931e156b6ae59350bd42b48 confirma נגד ביתו em Ne 3:29, ausente em Êx 34:29 (efe71bae3a89d30afde97f7e5b75ed7acbab0156).",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06041-06060.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06041-06060.json"
+    },
+    {
+      "ordinal": 6060,
+      "ref": "BDB, נָגִיד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Na acepção 4, 'of Ḳoraḥites', rótulo 9:20 e data-ref II Chronicles 9:20. UXLC 1Cr 9:20, blob 3fdd0ea19e7220b2d92562e20535fbeb51cf0663, contém נָגִיד הָיָה עֲלֵיהֶם; 2Cr 9:20, blob 06c0bbc9f52f23b699fe6c15a2bbaa6e8bf3cae5, trata dos utensílios de ouro de Salomão. Destino inadequado confirmado; sem alterar fonte ou tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-061.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunho-retencao-06060.json"
+    },
+    {
+      "ordinal": 6065,
+      "ref": "BDB, נָגַח",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "O texto inglês traz 'thrush at' na definição do Pi., em contraste com 'thrust' no cabeçalho e 'thrusting' no Hithp. Rascunho traduz o sentido contextual; testemunho impresso necessário.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json"
+    },
+    {
+      "ordinal": 6070,
+      "ref": "BDB, נְגִינָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Parêntese aberto antes da remissão מִלָּה no segundo sentido, sem fechamento correspondente antes de La 3:14. Não alterar sem fac-símile.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json"
+    },
+    {
+      "ordinal": 6072,
+      "ref": "BDB, נָגַע",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Gn 32:26 aponta Genesis 31:26, sem a forma; UXLC be4653f63da4696c5d132b9ff73b95dc0271a24e confirma וַיִּגַּע em Gn 32:26, ausente em 31:26 (5592a033d1b5c10aa202181a95cc88dddb22aad2). Ne 7:73 aponta 7:72, onde UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 confirma וַיִּגַּע; 73 inexistente. Não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json"
+    },
+    {
+      "ordinal": 6073,
+      "ref": "BDB, נֶ֫גַע",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Lv 13:13: fonte נָ֑נַע, UXLC cadc8fb2cbb2b074ca706835ef41b2501876640c הַנָּ֑גַע. Divergência consonantal.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json"
+    },
+    {
+      "ordinal": 6076,
+      "ref": "BDB, מַגֵּפָה²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Nm 25:19 aponta Nm 26:1. UXLC f57e7cac3167004430f2e34442983c3bd51b6800 confirma המגפה em 25:19, ausente em 26:1 (97869910315ef1967584a9162998cf0b4c8bae43). Em 2Sm 24:25, inserção proposta no v. 15 aponta Zc 14:15, não 2Sm 24:15 (e31c8cada383c8e56b1194a2cd91ea246dc07ed2).",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json"
+    },
+    {
+      "ordinal": 6078,
+      "ref": "BDB, נָגַשׂ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "2Rs 23:25 no paradigma, enquanto 23:35 contém נָגַשׂ; UXLC 0b889e2d479cf053d9b36d473c4ae989d60e1b54. Is 58:3: fonte תִּנְנֹּ֑שׂוּ, UXLC c3e92b7857d7c9168dd836a26ec68abc69313f57 תִּנְגֹּשׂוּ. Sem conjecturas.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json"
+    },
+    {
+      "ordinal": 6079,
+      "ref": "BDB, נָגַשׁ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Êx 20:21 aponta Exodus 20:18. UXLC 5d43cca9ee94e291b0210d5b08800c3f6b9730f9 confirma נִגַּשׁ em 21, ausente em 18. Sem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json"
+    },
+    {
+      "ordinal": 6098,
+      "ref": "BDB, נֶ֑דֶה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo e data-ref Ex 16:33, mas a passagem contém instrução sobre maná (UXLC 6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0). Ez 16:33 contém לְכָל־זֹנוֹת יִתְּנוּ־נֵדֶה (8c759f84df5048b91a92e47180c518a689881999). Também a vogal da forma citada diverge. Sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06081-06100.json"
+    },
+    {
+      "ordinal": 6099,
+      "ref": "BDB, נָדַח",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Jr 27:10, v. 15 aponta Jeremiah 23:15. UXLC 33e1462ad7362deea0549cda6c2e38b1d31a320c confirma הַדִּיחִי ... וַאֲבַדְתֶּם em 27:15, ausente em 23:15 (9527477128bd97c281451370856424ce511a41a9). Preservar também parênteses anômalos da fonte; não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06081-06100.json"
+    },
+    {
+      "ordinal": 6100,
+      "ref": "BDB, מַדּוּחַ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Plural citado מַדּוּחִם, enquanto Lm 2:14 no UXLC a33080b1f8b3f9e5f0723becb119a8802fdcd793 registra וּמַדּוּחִים. Divergência de mater lectionis, preservada até colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06081-06100.json"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "6c72b815ffdfc47918325d7c2a0993432cfbb443",
-    "integrated_sha": "062311f4f94443143888fac1cb1736b14589bc03",
-    "pr": 626,
-    "deployment": "dpl_HjWU6sNaH3Z4q7mJihQFaG7wNCRP",
+    "editorial_sha": "bb0b8c08635eaae360a7ecb8fa2ef48cf52158bd",
+    "integrated_sha": "9e34550636a65be21db8541af003d2053fde4711",
+    "pr": 627,
+    "deployment": "dpl_HGHMxpMTFPsjLutrYPrZFW6H9DUR",
     "deployment_state": "READY",
-    "registered_translation_records": 5797
+    "registered_translation_records": 5890
   },
-  "next_actionable_ref": "BDB, נָא",
+  "next_actionable_ref": "BDB, נָדָן",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
