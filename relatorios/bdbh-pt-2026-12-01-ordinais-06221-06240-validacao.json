@@ -1,0 +1,1140 @@
+{
+  "source": "8587ac724eee498fb8998d15784cf43a44307421",
+  "head": "ee9ecf67d02c361bfc0f9de8e857f90a2520fa88",
+  "checks": [
+    {
+      "ordinal": 6221,
+      "refs": [],
+      "lex": [],
+      "errors": [
+        "BDB-H/PT: referência sem mapeamento certificado: Ben Sira 40:13"
+      ],
+      "held": true
+    },
+    {
+      "ordinal": 6222,
+      "refs": [],
+      "lex": [],
+      "errors": [
+        "BDB-H/PT: referência sem mapeamento certificado: Ben Sira 50:12"
+      ],
+      "held": true
+    },
+    {
+      "ordinal": 6223,
+      "refs": [
+        {
+          "chapter": "numbers-21",
+          "verse": 19,
+          "sha": "774eec41a9542ca5cc21af22c7fc819dd3d8ab7a",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6224,
+      "refs": [
+        {
+          "chapter": "jeremiah-29",
+          "verse": 24,
+          "sha": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+          "exists": true
+        },
+        {
+          "chapter": "jeremiah-29",
+          "verse": 31,
+          "sha": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+          "exists": true
+        },
+        {
+          "chapter": "jeremiah-29",
+          "verse": 32,
+          "sha": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6225,
+      "refs": [],
+      "lex": [
+        {
+          "ref": "BDB, נַחֲלָה",
+          "ordinal": 6217
+        }
+      ],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6226,
+      "refs": [
+        {
+          "chapter": "amos-7",
+          "verse": 3,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-20",
+          "verse": 16,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-6",
+          "verse": 7,
+          "exists": false
+        },
+        {
+          "chapter": "zechariah-8",
+          "verse": 14,
+          "exists": false
+        },
+        {
+          "chapter": "ezekiel-14",
+          "verse": 22,
+          "sha": "4e92fc0dfbf1326f4097fd2fcfa1301982694686",
+          "exists": true
+        },
+        {
+          "chapter": "exodus-13",
+          "verse": 17,
+          "sha": "996293b68c2859a74c8300c75e7efdfa8b1b30c7",
+          "exists": true
+        },
+        {
+          "chapter": "genesis-6",
+          "verse": 6,
+          "exists": false
+        },
+        {
+          "chapter": "exodus-32",
+          "verse": 12,
+          "sha": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "exists": true
+        },
+        {
+          "chapter": "psalms-90",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-31",
+          "verse": 15,
+          "exists": false
+        },
+        {
+          "chapter": "1-samuel-15",
+          "verse": 29,
+          "exists": false
+        },
+        {
+          "chapter": "judges-21",
+          "verse": 15,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-15",
+          "verse": 6,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-90",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "judges-21",
+          "verse": 6,
+          "exists": false
+        },
+        {
+          "chapter": "judges-21",
+          "verse": 15,
+          "exists": false
+        },
+        {
+          "chapter": "judges-2",
+          "verse": 18,
+          "exists": false
+        },
+        {
+          "chapter": "exodus-13",
+          "verse": 17,
+          "sha": "996293b68c2859a74c8300c75e7efdfa8b1b30c7",
+          "exists": true
+        },
+        {
+          "chapter": "psalms-106",
+          "verse": 45,
+          "sha": "45efa209cb4ca442d59d4539d059ef97b14f0ca9",
+          "exists": true
+        },
+        {
+          "chapter": "jeremiah-20",
+          "verse": 16,
+          "exists": false
+        },
+        {
+          "chapter": "joel-2",
+          "verse": 14,
+          "sha": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "exists": true
+        },
+        {
+          "chapter": "zechariah-8",
+          "verse": 14,
+          "exists": false
+        },
+        {
+          "chapter": "1-samuel-15",
+          "verse": 29,
+          "exists": false
+        },
+        {
+          "chapter": "job-42",
+          "verse": 6,
+          "sha": "9632b9532356d762191a47e08e4929fb7990dc84",
+          "exists": true
+        },
+        {
+          "chapter": "jeremiah-4",
+          "verse": 28,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-31",
+          "verse": 19,
+          "exists": false
+        },
+        {
+          "chapter": "jonah-3",
+          "verse": 9,
+          "exists": false
+        },
+        {
+          "chapter": "ezekiel-24",
+          "verse": 14,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-110",
+          "verse": 4,
+          "exists": false
+        },
+        {
+          "chapter": "amos-7",
+          "verse": 3,
+          "exists": false
+        },
+        {
+          "chapter": "amos-7",
+          "verse": 6,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-8",
+          "verse": 6,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-18",
+          "verse": 10,
+          "exists": false
+        },
+        {
+          "chapter": "exodus-32",
+          "verse": 12,
+          "sha": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "exists": true
+        },
+        {
+          "chapter": "exodus-32",
+          "verse": 14,
+          "sha": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "exists": true
+        },
+        {
+          "chapter": "jeremiah-18",
+          "verse": 8,
+          "exists": false
+        },
+        {
+          "chapter": "joel-2",
+          "verse": 13,
+          "sha": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "exists": true
+        },
+        {
+          "chapter": "jonah-3",
+          "verse": 10,
+          "exists": false
+        },
+        {
+          "chapter": "jonah-4",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "2-samuel-24",
+          "verse": 16,
+          "exists": false
+        },
+        {
+          "chapter": "1-chronicles-21",
+          "verse": 15,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-26",
+          "verse": 3,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-26",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-26",
+          "verse": 19,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-42",
+          "verse": 10,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-6",
+          "verse": 6,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-6",
+          "verse": 7,
+          "exists": false
+        },
+        {
+          "chapter": "1-samuel-15",
+          "verse": 11,
+          "exists": false
+        },
+        {
+          "chapter": "1-samuel-15",
+          "verse": 35,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-38",
+          "verse": 12,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-77",
+          "verse": 3,
+          "sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+          "exists": true
+        },
+        {
+          "chapter": "ezekiel-31",
+          "verse": 16,
+          "exists": false
+        },
+        {
+          "chapter": "2-samuel-13",
+          "verse": 39,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-31",
+          "verse": 15,
+          "exists": false
+        },
+        {
+          "chapter": "ezekiel-14",
+          "verse": 22,
+          "sha": "4e92fc0dfbf1326f4097fd2fcfa1301982694686",
+          "exists": true
+        },
+        {
+          "chapter": "ezekiel-32",
+          "verse": 31,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-24",
+          "verse": 67,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "chapter": "isaiah-1",
+          "verse": 24,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-57",
+          "verse": 6,
+          "sha": "1fdc81374b8634247feee2cc0b2b975421c40041",
+          "exists": true
+        },
+        {
+          "chapter": "isaiah-49",
+          "verse": 13,
+          "sha": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+          "exists": true
+        },
+        {
+          "chapter": "job-29",
+          "verse": 25,
+          "exists": false
+        },
+        {
+          "chapter": "job-42",
+          "verse": 11,
+          "sha": "9632b9532356d762191a47e08e4929fb7990dc84",
+          "exists": true
+        },
+        {
+          "chapter": "zechariah-10",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-40",
+          "verse": 1,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-61",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-37",
+          "verse": 35,
+          "exists": false
+        },
+        {
+          "chapter": "lamentations-1",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-69",
+          "verse": 21,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-37",
+          "verse": 35,
+          "exists": false
+        },
+        {
+          "chapter": "1-chronicles-19",
+          "verse": 3,
+          "exists": false
+        },
+        {
+          "chapter": "2-samuel-10",
+          "verse": 3,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-69",
+          "verse": 21,
+          "exists": false
+        },
+        {
+          "chapter": "ecclesiastes-4",
+          "verse": 1,
+          "exists": false
+        },
+        {
+          "chapter": "zechariah-10",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "nahum-3",
+          "verse": 7,
+          "sha": "dc27da6b1b1251eb132090208666476d9b8f5a47",
+          "exists": true
+        },
+        {
+          "chapter": "lamentations-1",
+          "verse": 16,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-50",
+          "verse": 21,
+          "exists": false
+        },
+        {
+          "chapter": "2-samuel-12",
+          "verse": 24,
+          "exists": false
+        },
+        {
+          "chapter": "1-chronicles-7",
+          "verse": 22,
+          "exists": false
+        },
+        {
+          "chapter": "1-chronicles-19",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "job-2",
+          "verse": 11,
+          "exists": false
+        },
+        {
+          "chapter": "job-7",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "job-21",
+          "verse": 34,
+          "sha": "c7bb7e8ccdcd7ab8300e79d454d340af14004838",
+          "exists": true
+        },
+        {
+          "chapter": "job-29",
+          "verse": 25,
+          "exists": false
+        },
+        {
+          "chapter": "ruth-2",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-23",
+          "verse": 4,
+          "sha": "833e3c56828829655042e799fbd01fd34b5ee083",
+          "exists": true
+        },
+        {
+          "chapter": "psalms-71",
+          "verse": 21,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-119",
+          "verse": 76,
+          "sha": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+          "exists": true
+        },
+        {
+          "chapter": "psalms-119",
+          "verse": 82,
+          "sha": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+          "exists": true
+        },
+        {
+          "chapter": "isaiah-12",
+          "verse": 1,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-22",
+          "verse": 4,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-40",
+          "verse": 1,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-51",
+          "verse": 3,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-51",
+          "verse": 12,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-51",
+          "verse": 19,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-61",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-66",
+          "verse": 13,
+          "sha": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+          "exists": true
+        },
+        {
+          "chapter": "ezekiel-14",
+          "verse": 23,
+          "sha": "4e92fc0dfbf1326f4097fd2fcfa1301982694686",
+          "exists": true
+        },
+        {
+          "chapter": "ezekiel-16",
+          "verse": 54,
+          "sha": "8c759f84df5048b91a92e47180c518a689881999",
+          "exists": true
+        },
+        {
+          "chapter": "zechariah-1",
+          "verse": 17,
+          "sha": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+          "exists": true
+        },
+        {
+          "chapter": "lamentations-2",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-86",
+          "verse": 17,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-49",
+          "verse": 13,
+          "sha": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+          "exists": true
+        },
+        {
+          "chapter": "isaiah-52",
+          "verse": 9,
+          "sha": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+          "exists": true
+        },
+        {
+          "chapter": "jeremiah-31",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-5",
+          "verse": 29,
+          "exists": false
+        },
+        {
+          "chapter": "jeremiah-16",
+          "verse": 7,
+          "sha": "45974e343516549f2dc777a57f40ff7655b99e16",
+          "exists": true
+        },
+        {
+          "chapter": "jeremiah-42",
+          "verse": 11,
+          "exists": false
+        },
+        {
+          "chapter": "2-samuel-10",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "1-chronicles-19",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "job-16",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "lamentations-1",
+          "verse": 2,
+          "exists": false
+        },
+        {
+          "chapter": "lamentations-1",
+          "verse": 9,
+          "exists": false
+        },
+        {
+          "chapter": "lamentations-1",
+          "verse": 17,
+          "exists": false
+        },
+        {
+          "chapter": "lamentations-1",
+          "verse": 21,
+          "exists": false
+        },
+        {
+          "chapter": "isaiah-54",
+          "verse": 11,
+          "sha": "69926613e17766df1597e2614e1e0b4681525498",
+          "exists": true
+        },
+        {
+          "chapter": "isaiah-66",
+          "verse": 13,
+          "sha": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+          "exists": true
+        },
+        {
+          "chapter": "ezekiel-5",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "deuteronomy-32",
+          "verse": 36,
+          "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+          "exists": true
+        },
+        {
+          "chapter": "psalms-119",
+          "verse": 52,
+          "sha": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+          "exists": true
+        },
+        {
+          "chapter": "genesis-37",
+          "verse": 35,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-27",
+          "verse": 42,
+          "exists": false
+        },
+        {
+          "chapter": "deuteronomy-32",
+          "verse": 36,
+          "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+          "exists": true
+        },
+        {
+          "chapter": "psalms-135",
+          "verse": 14,
+          "exists": false
+        },
+        {
+          "chapter": "numbers-23",
+          "verse": 19,
+          "sha": "f8fd111078c92113cc941ba597643acded03ac5e",
+          "exists": true
+        },
+        {
+          "chapter": "genesis-37",
+          "verse": 35,
+          "exists": false
+        },
+        {
+          "chapter": "psalms-119",
+          "verse": 52,
+          "sha": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+          "exists": true
+        },
+        {
+          "chapter": "ezekiel-5",
+          "verse": 13,
+          "exists": false
+        },
+        {
+          "chapter": "genesis-27",
+          "verse": 42,
+          "exists": false
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": true
+    },
+    {
+      "ordinal": 6227,
+      "refs": [
+        {
+          "chapter": "1-chronicles-4",
+          "verse": 19,
+          "sha": "6adc23bcd911fc86447f65e434d41b26ba9cb2d1",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6228,
+      "refs": [
+        {
+          "chapter": "hosea-13",
+          "verse": 14,
+          "sha": "ba31c624e637291f7afe96693cb97554578d1bc7",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6229,
+      "refs": [
+        {
+          "chapter": "nahum-1",
+          "verse": 1,
+          "sha": "fef60a7c180bc97ba1b7369acbabafed57882e66",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6230,
+      "refs": [
+        {
+          "chapter": "nehemiah-7",
+          "verse": 7,
+          "sha": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+          "exists": true
+        },
+        {
+          "chapter": "ezra-2",
+          "verse": 2,
+          "sha": "c13c63b9b3e9fc4414c4da0acfe25390e1d94a41",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6231,
+      "refs": [
+        {
+          "chapter": "isaiah-57",
+          "verse": 18,
+          "sha": "1fdc81374b8634247feee2cc0b2b975421c40041",
+          "exists": true
+        },
+        {
+          "chapter": "zechariah-1",
+          "verse": 13,
+          "sha": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+          "exists": true
+        },
+        {
+          "chapter": "hosea-11",
+          "verse": 8,
+          "sha": "19d715420d3373edb43a0255f944bd444676d052",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6232,
+      "refs": [
+        {
+          "chapter": "nehemiah-1",
+          "verse": 1,
+          "sha": "02aef56dfa65339d847dfd1a4e5871d8e0429ea5",
+          "exists": true
+        },
+        {
+          "chapter": "nehemiah-8",
+          "verse": 9,
+          "sha": "40067b06c202ca8d6cbb1d011640452972001d39",
+          "exists": true
+        },
+        {
+          "chapter": "nehemiah-10",
+          "verse": 2,
+          "sha": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+          "exists": true
+        },
+        {
+          "chapter": "nehemiah-12",
+          "verse": 26,
+          "sha": "70faab550a45c10cbbb235443258bffc4247b9d0",
+          "exists": true
+        },
+        {
+          "chapter": "nehemiah-12",
+          "verse": 47,
+          "sha": "70faab550a45c10cbbb235443258bffc4247b9d0",
+          "exists": true
+        },
+        {
+          "chapter": "nehemiah-3",
+          "verse": 16,
+          "sha": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+          "exists": true
+        },
+        {
+          "chapter": "ezra-2",
+          "verse": 2,
+          "sha": "c13c63b9b3e9fc4414c4da0acfe25390e1d94a41",
+          "exists": true
+        },
+        {
+          "chapter": "nehemiah-7",
+          "verse": 7,
+          "sha": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6233,
+      "refs": [
+        {
+          "chapter": "nehemiah-7",
+          "verse": 7,
+          "sha": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6234,
+      "refs": [
+        {
+          "chapter": "psalms-119",
+          "verse": 50,
+          "sha": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+          "exists": true
+        },
+        {
+          "chapter": "job-6",
+          "verse": 10,
+          "sha": "4228cc653eb012f53b6d1ea27fd6bf91462b2aae",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6235,
+      "refs": [
+        {
+          "chapter": "2-kings-15",
+          "verse": 14,
+          "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "exists": true
+        },
+        {
+          "chapter": "2-kings-15",
+          "verse": 16,
+          "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "exists": true
+        },
+        {
+          "chapter": "2-kings-15",
+          "verse": 17,
+          "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "exists": true
+        },
+        {
+          "chapter": "2-kings-15",
+          "verse": 19,
+          "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "exists": true
+        },
+        {
+          "chapter": "2-kings-15",
+          "verse": 20,
+          "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "exists": true
+        },
+        {
+          "chapter": "2-kings-15",
+          "verse": 21,
+          "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "exists": true
+        },
+        {
+          "chapter": "2-kings-15",
+          "verse": 22,
+          "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "exists": true
+        },
+        {
+          "chapter": "2-kings-15",
+          "verse": 23,
+          "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6236,
+      "refs": [
+        {
+          "chapter": "psalms-94",
+          "verse": 19,
+          "sha": "209765d26667bff6434830413f66dcc663c196c0",
+          "exists": true
+        },
+        {
+          "chapter": "jeremiah-16",
+          "verse": 7,
+          "sha": "45974e343516549f2dc777a57f40ff7655b99e16",
+          "exists": true
+        },
+        {
+          "chapter": "psalms-94",
+          "verse": 19,
+          "sha": "209765d26667bff6434830413f66dcc663c196c0",
+          "exists": true
+        },
+        {
+          "chapter": "isaiah-66",
+          "verse": 11,
+          "sha": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+          "exists": true
+        },
+        {
+          "chapter": "job-15",
+          "verse": 11,
+          "sha": "7ce8b6451a7a4750ecbe97a7b1e3fa58f2a47581",
+          "exists": true
+        },
+        {
+          "chapter": "job-21",
+          "verse": 2,
+          "sha": "c7bb7e8ccdcd7ab8300e79d454d340af14004838",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": true
+    },
+    {
+      "ordinal": 6237,
+      "refs": [
+        {
+          "chapter": "jeremiah-40",
+          "verse": 8,
+          "sha": "ea24cc21646d1e6ff91e747d623213d67ec1a88d",
+          "exists": true
+        },
+        {
+          "chapter": "2-kings-25",
+          "verse": 23,
+          "sha": "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6238,
+      "refs": [],
+      "lex": [
+        {
+          "ref": "BDB, אֲנַחְנוּ",
+          "ordinal": 658
+        }
+      ],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6239,
+      "refs": [
+        {
+          "chapter": "1-samuel-21",
+          "verse": 9,
+          "sha": "cb62eb39c1f66a2e42affceb25982cf598ea0173",
+          "exists": true
+        }
+      ],
+      "lex": [],
+      "errors": [],
+      "held": false
+    },
+    {
+      "ordinal": 6240,
+      "refs": [
+        {
+          "chapter": "jeremiah-6",
+          "verse": 29,
+          "sha": "e76baaf027f8a197e648c83a281da08721152367",
+          "exists": true
+        }
+      ],
+      "lex": [
+        {
+          "ref": "BDB, חָרַר",
+          "ordinal": 3513
+        }
+      ],
+      "errors": [],
+      "held": false
+    }
+  ],
+  "counts": {
+    "admitted": 16,
+    "held": 4,
+    "records": 100,
+    "pt_pairs": 28,
+    "original_pairs": 72,
+    "refs": 35,
+    "chapters": 22,
+    "lexical": 3,
+    "edits": 4
+  },
+  "edits": [
+    {
+      "ordinal": 6239,
+      "from": "vb. urgir",
+      "to": "vb. instar"
+    },
+    {
+      "ordinal": 6239,
+      "from": "(si vera l.)",
+      "to": "(se a leitura é verdadeira)"
+    },
+    {
+      "ordinal": 6239,
+      "from": "o negócio do rei era urgente",
+      "to": "a incumbência do rei era urgente"
+    },
+    {
+      "ordinal": 6239,
+      "from": "texto duv.",
+      "to": "texto duvidoso"
+    }
+  ]
+}

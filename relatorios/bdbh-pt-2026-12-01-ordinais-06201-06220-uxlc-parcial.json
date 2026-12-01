@@ -1,0 +1,164 @@
+{
+  "source": "07ee55057732fab723f0172ce2ec199ef3885f3e",
+  "draft": "583611e96d2d6e0cd0c54fd00f58fa860b6665bf",
+  "total_unique_chapters": 150,
+  "range": [
+    1,
+    8
+  ],
+  "checks": [
+    {
+      "path": "scriptures/texts/uxlc-ezra-10.js",
+      "sha": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "checks": [
+        {
+          "ordinal": 6201,
+          "verse": 25,
+          "code": "EZR",
+          "chapter": 10,
+          "exists": true
+        }
+      ]
+    },
+    {
+      "path": "scriptures/texts/uxlc-isaiah-52.js",
+      "sha": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+      "checks": [
+        {
+          "ordinal": 6202,
+          "verse": 15,
+          "code": "ISA",
+          "chapter": 52,
+          "exists": true
+        }
+      ]
+    },
+    {
+      "path": "scriptures/texts/uxlc-judges-5.js",
+      "sha": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "checks": [
+        {
+          "ordinal": 6204,
+          "verse": 5,
+          "code": "JDG",
+          "chapter": 5,
+          "exists": true
+        },
+        {
+          "ordinal": 6204,
+          "verse": 5,
+          "code": "JDG",
+          "chapter": 5,
+          "exists": true
+        }
+      ]
+    },
+    {
+      "path": "scriptures/texts/uxlc-numbers-24.js",
+      "sha": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+      "checks": [
+        {
+          "ordinal": 6204,
+          "verse": 7,
+          "code": "NUM",
+          "chapter": 24,
+          "exists": true
+        },
+        {
+          "ordinal": 6204,
+          "verse": 7,
+          "code": "NUM",
+          "chapter": 24,
+          "exists": true
+        }
+      ]
+    },
+    {
+      "path": "scriptures/texts/uxlc-exodus-15.js",
+      "sha": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+      "checks": [
+        {
+          "ordinal": 6204,
+          "verse": 8,
+          "code": "EXO",
+          "chapter": 15,
+          "exists": true
+        },
+        {
+          "ordinal": 6204,
+          "verse": 8,
+          "code": "EXO",
+          "chapter": 15,
+          "exists": true
+        },
+        {
+          "ordinal": 6215,
+          "verse": 13,
+          "code": "EXO",
+          "chapter": 15,
+          "exists": true
+        },
+        {
+          "ordinal": 6215,
+          "verse": 13,
+          "code": "EXO",
+          "chapter": 15,
+          "exists": true
+        },
+        {
+          "ordinal": 6217,
+          "verse": 17,
+          "code": "EXO",
+          "chapter": 15,
+          "exists": true
+        }
+      ]
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-147.js",
+      "sha": "466ce2a44ea2ce6635af3121336772463254cacb",
+      "checks": [
+        {
+          "ordinal": 6204,
+          "verse": 18,
+          "code": "PSA",
+          "chapter": 147,
+          "exists": true
+        }
+      ]
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-18.js",
+      "sha": "fe22a8892f98a3fe6d96b854b99db794c6692ae9",
+      "checks": [
+        {
+          "ordinal": 6204,
+          "verse": 14,
+          "code": "JER",
+          "chapter": 18,
+          "exists": true
+        }
+      ]
+    },
+    {
+      "path": "scriptures/texts/uxlc-job-36.js",
+      "sha": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+      "checks": [
+        {
+          "ordinal": 6204,
+          "verse": 28,
+          "code": "JOB",
+          "chapter": 36,
+          "exists": true
+        },
+        {
+          "ordinal": 6204,
+          "verse": 27,
+          "code": "JOB",
+          "chapter": 36,
+          "exists": true
+        }
+      ]
+    }
+  ]
+}
