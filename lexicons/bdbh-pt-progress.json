@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "060: 93 traduções editoriais e 7 retenções; revisão final estática concluída; 5797 em produção confirmada. Integração pendente.",
+  "unintegrated": false,
+  "publication_note": "060: 5890 traduções editoriais e em produção confirmada; 110 impedimentos, 12 regularizações, 46 rascunhos. PR 627 merged=true; Vercel READY, alias oficial e logs reais OK. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "e22a06cd1b40a0acfede1791292c42e44667ac5c",
   "last_working_commit_parent": "0ccc9145d1d517a5eed9d32ff9d277daf0e45e0f",
-  "last_round_status": "BDBH_PT_060_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "last_round_status": "BDBH_PT_060_INTEGRADO_VERCEL_READY",
   "registered_translation_records": 5890,
   "editorially_collated": 5890,
   "validated_statically": 5890,
@@ -867,12 +867,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "6c72b815ffdfc47918325d7c2a0993432cfbb443",
-    "integrated_sha": "062311f4f94443143888fac1cb1736b14589bc03",
-    "pr": 626,
-    "deployment": "dpl_HjWU6sNaH3Z4q7mJihQFaG7wNCRP",
+    "editorial_sha": "bb0b8c08635eaae360a7ecb8fa2ef48cf52158bd",
+    "integrated_sha": "9e34550636a65be21db8541af003d2053fde4711",
+    "pr": 627,
+    "deployment": "dpl_HGHMxpMTFPsjLutrYPrZFW6H9DUR",
     "deployment_state": "READY",
-    "registered_translation_records": 5797
+    "registered_translation_records": 5890
   },
   "next_actionable_ref": "BDB, נָא",
   "resolved_deferred_ordinals": [
