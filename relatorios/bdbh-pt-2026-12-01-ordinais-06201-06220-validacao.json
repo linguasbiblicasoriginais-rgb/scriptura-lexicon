@@ -1,0 +1,1815 @@
+{
+  "head": "4ec2a7b4215dcf38bfe42d4b20b4bf6646fce573",
+  "source": "8587ac724eee498fb8998d15784cf43a44307421",
+  "draft": "583611e96d2d6e0cd0c54fd00f58fa860b6665bf",
+  "chapter_evidence": "3744ac7f275ddd4adfa091d6804650e8f583c3ef",
+  "prior_evidence": "b8579aeb9811791f607458b4f92e062c81973126",
+  "inventory": "337d87f1f730ae0588ad6298d5e2b9a1468244c7",
+  "checked": [
+    {
+      "ordinal": 6201,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-ezra-10.js",
+          "verse": 25,
+          "sha": "cacdd6836f49769f6c2425de8d588da034d943f9",
+          "exists": true
+        }
+      ],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6202,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-isaiah-52.js",
+          "verse": 15,
+          "sha": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+          "exists": true
+        }
+      ],
+      "lexical": [
+        {
+          "ref": "BDB, רָגַז",
+          "ordinal": 9138
+        }
+      ],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6203,
+      "refs": [],
+      "lexical": [
+        {
+          "ref": "BDB, זִיד",
+          "ordinal": 2612
+        }
+      ],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6204,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-judges-5.js",
+          "verse": 5,
+          "sha": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-24.js",
+          "verse": 7,
+          "sha": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-15.js",
+          "verse": 8,
+          "sha": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-24.js",
+          "verse": 7,
+          "sha": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-147.js",
+          "verse": 18,
+          "sha": "466ce2a44ea2ce6635af3121336772463254cacb",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-18.js",
+          "verse": 14,
+          "sha": "fe22a8892f98a3fe6d96b854b99db794c6692ae9",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-36.js",
+          "verse": 28,
+          "sha": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-36.js",
+          "verse": 27,
+          "sha": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-9.js",
+          "verse": 17,
+          "sha": "fbab66e4c0bf56e9d6fada4cde7a91e71a9ce134",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-45.js",
+          "verse": 8,
+          "sha": "2b05d017e9f74776758553a530ed1408944b7eb7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-judges-5.js",
+          "verse": 5,
+          "sha": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-15.js",
+          "verse": 8,
+          "sha": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-78.js",
+          "verse": 44,
+          "sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-78.js",
+          "verse": 16,
+          "sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-78.js",
+          "verse": 15,
+          "sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-5.js",
+          "verse": 15,
+          "sha": "6c3960e92888bab1b9607653ad77dce08bf21c10",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-44.js",
+          "verse": 3,
+          "sha": "b4b07332c763597a7c9ad6df955744d21140af2b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-song-of-songs-4.js",
+          "verse": 15,
+          "sha": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-song-of-songs-4.js",
+          "verse": 16,
+          "sha": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-32.js",
+          "verse": 2,
+          "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-48.js",
+          "verse": 21,
+          "sha": "876100bfbb8b88bdb3ba8d74db58c473902e7944",
+          "exists": true
+        }
+      ],
+      "lexical": [
+        {
+          "ref": "BDB, זָלַל",
+          "ordinal": 2653
+        },
+        {
+          "ref": "BDB, זָלַל",
+          "ordinal": 2653
+        }
+      ],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6205,
+      "refs": [],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6206,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-job-42.js",
+          "verse": 11,
+          "sha": "9632b9532356d762191a47e08e4929fb7990dc84",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 30,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 22,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-hosea-2.js",
+          "verse": 15,
+          "sha": "353a7df09a7557ca0e09f5613eac72a1a0f8120c",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-35.js",
+          "verse": 4,
+          "sha": "a08ebf56e957c904a09ae21bbcfa30813a323e59",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-32.js",
+          "verse": 2,
+          "sha": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 47,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 22,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 30,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-3.js",
+          "verse": 21,
+          "sha": "d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-hosea-2.js",
+          "verse": 15,
+          "sha": "353a7df09a7557ca0e09f5613eac72a1a0f8120c",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-16.js",
+          "verse": 12,
+          "sha": "8c759f84df5048b91a92e47180c518a689881999",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-11.js",
+          "verse": 22,
+          "sha": "e2da3e0b399ce9f9b0514f2fee464eccd20b1e6e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-35.js",
+          "verse": 4,
+          "sha": "a08ebf56e957c904a09ae21bbcfa30813a323e59",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-32.js",
+          "verse": 2,
+          "sha": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-32.js",
+          "verse": 3,
+          "sha": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-25.js",
+          "verse": 12,
+          "sha": "3f8ae8243165b94af94cfabc26dd7a0300bfb31f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-35.js",
+          "verse": 22,
+          "sha": "04c0d82125e7d997bc63554e4765f5932c104847",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-judges-8.js",
+          "verse": 24,
+          "sha": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-judges-8.js",
+          "verse": 25,
+          "sha": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-judges-8.js",
+          "verse": 26,
+          "sha": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-42.js",
+          "verse": 11,
+          "sha": "9632b9532356d762191a47e08e4929fb7990dc84",
+          "exists": true
+        }
+      ],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6207,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-esther-7.js",
+          "verse": 4,
+          "sha": "41662fd8392270db48cbb0674af6579cb5047db5",
+          "exists": true
+        }
+      ],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6208,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-14.js",
+          "verse": 7,
+          "sha": "4e92fc0dfbf1326f4097fd2fcfa1301982694686",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-leviticus-22.js",
+          "verse": 2,
+          "sha": "50469a59c14d18a671ee6127ca54adc45181c0a6",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-hosea-9.js",
+          "verse": 10,
+          "sha": "e7e6cd0f3a9136b56523859812107740242a5a59",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-zechariah-7.js",
+          "verse": 3,
+          "sha": "ab4665cca0f2652928b9433c18e89f7db84de9ef",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-hosea-9.js",
+          "verse": 10,
+          "sha": "e7e6cd0f3a9136b56523859812107740242a5a59",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-14.js",
+          "verse": 7,
+          "sha": "4e92fc0dfbf1326f4097fd2fcfa1301982694686",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-leviticus-22.js",
+          "verse": 2,
+          "sha": "50469a59c14d18a671ee6127ca54adc45181c0a6",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-zechariah-7.js",
+          "verse": 3,
+          "sha": "ab4665cca0f2652928b9433c18e89f7db84de9ef",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-leviticus-15.js",
+          "verse": 31,
+          "sha": "355cd1b6b12a0902f0587c55801ceeab64b4563b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-3.js",
+          "verse": 18,
+          "sha": "8b820eb181f5629710fe4085438d13f07344dfcc",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-33.js",
+          "verse": 8,
+          "sha": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-33.js",
+          "verse": 9,
+          "sha": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+          "exists": true
+        }
+      ],
+      "lexical": [
+        {
+          "ref": "BDB, נָזַר²",
+          "ordinal": 6211
+        },
+        {
+          "ref": "BDB, נָזַר²",
+          "ordinal": 6211
+        },
+        {
+          "ref": "BDB, נָזַר²",
+          "ordinal": 6211
+        }
+      ],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6209,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-psalms-132.js",
+          "verse": 18,
+          "sha": "e541485ef7ac9219cc32f95ecef2e0a3830ae9f2",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-samuel-1.js",
+          "verse": 10,
+          "sha": "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-29.js",
+          "verse": 6,
+          "sha": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-89.js",
+          "verse": 40,
+          "sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-7.js",
+          "verse": 29,
+          "sha": "74ef6f33981fbf7533eb0361d2d7c25a90a4fc07",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-samuel-1.js",
+          "verse": 10,
+          "sha": "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-kings-11.js",
+          "verse": 12,
+          "sha": "d49277e19c057302ec38be35e38509048d0a4b8d",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-chronicles-23.js",
+          "verse": 11,
+          "sha": "b14f5fcedd133b17a885106e7a8e0152eb7751c4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-89.js",
+          "verse": 40,
+          "sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-132.js",
+          "verse": 18,
+          "sha": "e541485ef7ac9219cc32f95ecef2e0a3830ae9f2",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-27.js",
+          "verse": 24,
+          "sha": "74f7ad61c860a870e8e6d5e45c6194131e2a5916",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-zechariah-9.js",
+          "verse": 16,
+          "sha": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-29.js",
+          "verse": 6,
+          "sha": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-39.js",
+          "verse": 30,
+          "sha": "b03bee7400163a9ae23c0d17e856663c5656b801",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-leviticus-8.js",
+          "verse": 9,
+          "sha": "590e188a0792089504f51627a8447561f8a0a83d",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 19,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-7.js",
+          "verse": 29,
+          "sha": "74ef6f33981fbf7533eb0361d2d7c25a90a4fc07",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-leviticus-21.js",
+          "verse": 12,
+          "sha": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 1,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 7,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 5,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 12,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 9,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 18,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 4,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 8,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 12,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 13,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 21,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 21,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 19,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-7.js",
+          "verse": 29,
+          "sha": "74ef6f33981fbf7533eb0361d2d7c25a90a4fc07",
+          "exists": true
+        }
+      ],
+      "lexical": [
+        {
+          "ref": "BDB, נָזִיר",
+          "ordinal": 6210
+        }
+      ],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6210,
+      "refs": [],
+      "lexical": [],
+      "mismatches": [],
+      "errors": [
+        "BDB-H/PT: referência sem mapeamento certificado: Ben Sira 46:13"
+      ]
+    },
+    {
+      "ordinal": 6211,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 1,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 12,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 5,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 3,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 2,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-6.js",
+          "verse": 6,
+          "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+          "exists": true
+        }
+      ],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6212,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-nahum-3.js",
+          "verse": 17,
+          "sha": "dc27da6b1b1251eb132090208666476d9b8f5a47",
+          "exists": true
+        }
+      ],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6213,
+      "refs": [],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6214,
+      "refs": [],
+      "lexical": [
+        {
+          "ref": "BDB, חָבָה",
+          "ordinal": 2780
+        }
+      ],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6215,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 27,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-58.js",
+          "verse": 11,
+          "sha": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-13.js",
+          "verse": 17,
+          "sha": "996293b68c2859a74c8300c75e7efdfa8b1b30c7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-15.js",
+          "verse": 13,
+          "sha": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-77.js",
+          "verse": 21,
+          "sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-32.js",
+          "verse": 34,
+          "sha": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-5.js",
+          "verse": 9,
+          "sha": "831a8a0a39b62c2ec6e02f8e94055aaa62305fa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-32.js",
+          "verse": 34,
+          "sha": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-60.js",
+          "verse": 11,
+          "sha": "bb54f19e6e690e70c37989630d8868eea52cec89",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-108.js",
+          "verse": 11,
+          "sha": "ca7da3dcd1a2a23660a52f5ff40a079c813b3f6e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 27,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-13.js",
+          "verse": 17,
+          "sha": "996293b68c2859a74c8300c75e7efdfa8b1b30c7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-15.js",
+          "verse": 13,
+          "sha": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-77.js",
+          "verse": 21,
+          "sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-5.js",
+          "verse": 9,
+          "sha": "831a8a0a39b62c2ec6e02f8e94055aaa62305fa4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-27.js",
+          "verse": 11,
+          "sha": "390a4c31f4c83749cf40c496965dd38cefacad61",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-139.js",
+          "verse": 24,
+          "sha": "41befa65a7249adc1d19bc0b1ed34a40bf72689b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-58.js",
+          "verse": 11,
+          "sha": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 48,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-nehemiah-9.js",
+          "verse": 12,
+          "sha": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-23.js",
+          "verse": 7,
+          "sha": "f8fd111078c92113cc941ba597643acded03ac5e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-23.js",
+          "verse": 3,
+          "sha": "833e3c56828829655042e799fbd01fd34b5ee083",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-32.js",
+          "verse": 12,
+          "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-18.js",
+          "verse": 16,
+          "sha": "cadd52472c2d1e8e47e114ddb788c06960a2816b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-6.js",
+          "verse": 22,
+          "sha": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-nehemiah-9.js",
+          "verse": 19,
+          "sha": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-13.js",
+          "verse": 21,
+          "sha": "996293b68c2859a74c8300c75e7efdfa8b1b30c7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-23.js",
+          "verse": 7,
+          "sha": "f8fd111078c92113cc941ba597643acded03ac5e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-samuel-22.js",
+          "verse": 4,
+          "sha": "c4c637ca3bb97abd2cc07bcb8d005787d61d67b1",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-kings-10.js",
+          "verse": 26,
+          "sha": "1e4225445c59741667b9137139c7b43c020ee813",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-kings-18.js",
+          "verse": 11,
+          "sha": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-31.js",
+          "verse": 18,
+          "sha": "7188be07e5d818464daea30e30ace9c094e959b4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-38.js",
+          "verse": 32,
+          "sha": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-24.js",
+          "verse": 48,
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-32.js",
+          "verse": 12,
+          "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-78.js",
+          "verse": 14,
+          "sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-78.js",
+          "verse": 53,
+          "sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-78.js",
+          "verse": 72,
+          "sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-57.js",
+          "verse": 18,
+          "sha": "1fdc81374b8634247feee2cc0b2b975421c40041",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-107.js",
+          "verse": 30,
+          "sha": "9b800d7903c6ea7036f07889975f1ee98babe046",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-13.js",
+          "verse": 21,
+          "sha": "996293b68c2859a74c8300c75e7efdfa8b1b30c7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-nehemiah-9.js",
+          "verse": 12,
+          "sha": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-nehemiah-9.js",
+          "verse": 19,
+          "sha": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-12.js",
+          "verse": 23,
+          "sha": "7ff3a0d4c29a7f083c7a275131bb45932706eec9",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-14.js",
+          "verse": 9,
+          "sha": "f75184c8c42b6a0c6016ab42fc9339ca5bcaebf9",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-67.js",
+          "verse": 5,
+          "sha": "2ac08264b1e75e46c401eb7d89616c834250e312",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-23.js",
+          "verse": 3,
+          "sha": "833e3c56828829655042e799fbd01fd34b5ee083",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-31.js",
+          "verse": 4,
+          "sha": "836a7849096b1c793548d214d650dcef197614d8",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-61.js",
+          "verse": 3,
+          "sha": "91a320c76261cfd32b3d6bc50cafdf27b4b45678",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-73.js",
+          "verse": 24,
+          "sha": "a9052e041988069a1c49069ed38f0dc67b944ec0",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-43.js",
+          "verse": 3,
+          "sha": "709ffec56be8786ecc033f1542bcf6b447a2be43",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-139.js",
+          "verse": 10,
+          "sha": "41befa65a7249adc1d19bc0b1ed34a40bf72689b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-143.js",
+          "verse": 10,
+          "sha": "1b387a3193337c50a8b7607be1512b9217dc54e0",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-6.js",
+          "verse": 22,
+          "sha": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-11.js",
+          "verse": 3,
+          "sha": "e2da3e0b399ce9f9b0514f2fee464eccd20b1e6e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-18.js",
+          "verse": 16,
+          "sha": "cadd52472c2d1e8e47e114ddb788c06960a2816b",
+          "exists": true
+        }
+      ],
+      "lexical": [
+        {
+          "ref": "BDB, נוּחַ",
+          "ordinal": 6150
+        }
+      ],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6216,
+      "refs": [],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6217,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-numbers-18.js",
+          "verse": 23,
+          "sha": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-16.js",
+          "verse": 6,
+          "sha": "9bc5521bb7dfee95da107c350f45f5b0bd608238",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-13.js",
+          "verse": 23,
+          "sha": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ruth-4.js",
+          "verse": 6,
+          "sha": "51739205444102097de7d93443b9bed370f1990a",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-105.js",
+          "verse": 11,
+          "sha": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-49.js",
+          "verse": 8,
+          "sha": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-19.js",
+          "verse": 51,
+          "sha": "0cba74b34b0353957c36f834fc73cab94d27764b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-judges-20.js",
+          "verse": 6,
+          "sha": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-58.js",
+          "verse": 14,
+          "sha": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-4.js",
+          "verse": 21,
+          "sha": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-15.js",
+          "verse": 4,
+          "sha": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-19.js",
+          "verse": 10,
+          "sha": "ad2310ca2682244f563c85b269009c6a58d9ad13",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-20.js",
+          "verse": 16,
+          "sha": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-21.js",
+          "verse": 23,
+          "sha": "c092720b73cf7c9ebe7a00341b57b852b07b23bc",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-24.js",
+          "verse": 4,
+          "sha": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-25.js",
+          "verse": 19,
+          "sha": "5badf46cdd7ec94d9d3158344b1ee61929d613e7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-26.js",
+          "verse": 1,
+          "sha": "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-12.js",
+          "verse": 14,
+          "sha": "f2184e3727277e715b5109e4531c5b54fdec6d36",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-16.js",
+          "verse": 14,
+          "sha": "154086b39f966970d6a22ad5757f9c06cd259fd9",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-36.js",
+          "verse": 2,
+          "sha": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-14.js",
+          "verse": 3,
+          "sha": "15cb90b65746ed2eded731b702494039b3d944e3",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-17.js",
+          "verse": 4,
+          "sha": "cbbdb600f5d41f0d04e693aa00860dcbcef88fc7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-17.js",
+          "verse": 14,
+          "sha": "cbbdb600f5d41f0d04e693aa00860dcbcef88fc7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-19.js",
+          "verse": 49,
+          "sha": "0cba74b34b0353957c36f834fc73cab94d27764b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-29.js",
+          "verse": 7,
+          "sha": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-11.js",
+          "verse": 23,
+          "sha": "666fc2dbe6b4225f781c230d6886040899c7402c",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-14.js",
+          "verse": 13,
+          "sha": "15cb90b65746ed2eded731b702494039b3d944e3",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-17.js",
+          "verse": 6,
+          "sha": "cbbdb600f5d41f0d04e693aa00860dcbcef88fc7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-26.js",
+          "verse": 53,
+          "sha": "97869910315ef1967584a9162998cf0b4c8bae43",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-26.js",
+          "verse": 56,
+          "sha": "97869910315ef1967584a9162998cf0b4c8bae43",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-34.js",
+          "verse": 2,
+          "sha": "d276bc5ac35b98ecbc8b0c3b4ca236c5ecf4facb",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-judges-18.js",
+          "verse": 1,
+          "sha": "9aad7ea1ad1d2a88f15eacd5a94e69455c931084",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-47.js",
+          "verse": 22,
+          "sha": "b6e80641d91dd0cc27ca928b53e177de8c1f0902",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-13.js",
+          "verse": 6,
+          "sha": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-23.js",
+          "verse": 4,
+          "sha": "afd591c71b6a03cba0c95ec1a754ae825f77bb00",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-45.js",
+          "verse": 1,
+          "sha": "4354cf561a8316ab26e91fddc3f5207078e461de",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-47.js",
+          "verse": 22,
+          "sha": "b6e80641d91dd0cc27ca928b53e177de8c1f0902",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-48.js",
+          "verse": 29,
+          "sha": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-111.js",
+          "verse": 6,
+          "sha": "9891d22e423146d46c9da376b7acdba8f3149dfa",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-2.js",
+          "verse": 8,
+          "sha": "9406d26301041446f6838711ad10b3bff419f80d",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-18.js",
+          "verse": 23,
+          "sha": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-18.js",
+          "verse": 24,
+          "sha": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-10.js",
+          "verse": 9,
+          "sha": "b91e5e2902cc64c84e6710990efacb78e69bb262",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-12.js",
+          "verse": 12,
+          "sha": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-18.js",
+          "verse": 20,
+          "sha": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-10.js",
+          "verse": 9,
+          "sha": "b91e5e2902cc64c84e6710990efacb78e69bb262",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-18.js",
+          "verse": 2,
+          "sha": "32cad88ca6d53d71686338e751567b3fa9aecfcc",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-13.js",
+          "verse": 14,
+          "sha": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joshua-13.js",
+          "verse": 33,
+          "sha": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-18.js",
+          "verse": 21,
+          "sha": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-18.js",
+          "verse": 24,
+          "sha": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-18.js",
+          "verse": 26,
+          "sha": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-samuel-10.js",
+          "verse": 1,
+          "sha": "c1bb357b6ada689e6f0061f6c5769e684187ce20",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-kings-8.js",
+          "verse": 53,
+          "sha": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-kings-21.js",
+          "verse": 14,
+          "sha": "c7f88e3c99fdd1bcaf079659db6cf3174874c057",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-19.js",
+          "verse": 25,
+          "sha": "a0ba7aec0b97714b5c13b502bf3850a7381a320e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-micah-7.js",
+          "verse": 18,
+          "sha": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-33.js",
+          "verse": 12,
+          "sha": "7b0a8c75becaf8d9e8f5756dc8bcb7151834966a",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-68.js",
+          "verse": 10,
+          "sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-106.js",
+          "verse": 5,
+          "sha": "45efa209cb4ca442d59d4539d059ef97b14f0ca9",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-4.js",
+          "verse": 20,
+          "sha": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-9.js",
+          "verse": 26,
+          "sha": "105e375b70d57e1965702dde1df17ef16e9e1226",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-9.js",
+          "verse": 29,
+          "sha": "105e375b70d57e1965702dde1df17ef16e9e1226",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-kings-8.js",
+          "verse": 51,
+          "sha": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-47.js",
+          "verse": 6,
+          "sha": "47cac8c1bc07d117ba77cf0385476e44fb78abf7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joel-2.js",
+          "verse": 17,
+          "sha": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-joel-4.js",
+          "verse": 2,
+          "sha": "5e12f190e5a8ea77e50dbf1f357f78f741e3ef58",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-micah-7.js",
+          "verse": 14,
+          "sha": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-28.js",
+          "verse": 9,
+          "sha": "438ccb501e0e91a26ae1ee45080506955de46c48",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-78.js",
+          "verse": 62,
+          "sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-78.js",
+          "verse": 71,
+          "sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-94.js",
+          "verse": 5,
+          "sha": "209765d26667bff6434830413f66dcc663c196c0",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-94.js",
+          "verse": 14,
+          "sha": "209765d26667bff6434830413f66dcc663c196c0",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-106.js",
+          "verse": 40,
+          "sha": "45efa209cb4ca442d59d4539d059ef97b14f0ca9",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-samuel-26.js",
+          "verse": 19,
+          "sha": "f260b79ee85c08fcc3b6c711c009ffda6ee0f02e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-samuel-20.js",
+          "verse": 19,
+          "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-samuel-21.js",
+          "verse": 3,
+          "sha": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-samuel-14.js",
+          "verse": 16,
+          "sha": "2f4d238746812de579d504974a68ddbf79bc67f8",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-deuteronomy-32.js",
+          "verse": 9,
+          "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-10.js",
+          "verse": 16,
+          "sha": "d16cd808a53b110681b49700a09b11d6dc52077d",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-51.js",
+          "verse": 19,
+          "sha": "99028183b8df6bc353ba50f8820589a6b08ff856",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-74.js",
+          "verse": 2,
+          "sha": "ec5926ba96e7b37c11f73da8f50270a383c4d20d",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-63.js",
+          "verse": 17,
+          "sha": "71b35985c06b946cb03584589605bcce70fc7f2a",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-15.js",
+          "verse": 17,
+          "sha": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-12.js",
+          "verse": 7,
+          "sha": "f2184e3727277e715b5109e4531c5b54fdec6d36",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-79.js",
+          "verse": 1,
+          "sha": "b9db45372a07aa61a1faa6c2a51d799313813483",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-2.js",
+          "verse": 7,
+          "sha": "6e87e462ca4ec32cc5fa0c79ef6dd051f8b84400",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-12.js",
+          "verse": 8,
+          "sha": "f2184e3727277e715b5109e4531c5b54fdec6d36",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-12.js",
+          "verse": 9,
+          "sha": "f2184e3727277e715b5109e4531c5b54fdec6d36",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-16.js",
+          "verse": 18,
+          "sha": "45974e343516549f2dc777a57f40ff7655b99e16",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-jeremiah-50.js",
+          "verse": 11,
+          "sha": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-isaiah-54.js",
+          "verse": 17,
+          "sha": "69926613e17766df1597e2614e1e0b4681525498",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-37.js",
+          "verse": 18,
+          "sha": "321239343e2ecb681dcfd58396f87d4f1c193967",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-psalms-127.js",
+          "verse": 3,
+          "sha": "4decd5e4803135aa023955c909cadc585e75fbf7",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-20.js",
+          "verse": 29,
+          "sha": "dfc4c09d7bb949ba3319afa56a8afacc4423bb56",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-27.js",
+          "verse": 13,
+          "sha": "a3428eff1f5fab5b48f9529827e8201cb191e991",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-31.js",
+          "verse": 2,
+          "sha": "7188be07e5d818464daea30e30ace9c094e959b4",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-samuel-20.js",
+          "verse": 1,
+          "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-kings-12.js",
+          "verse": 16,
+          "sha": "6571fa69e70f747025dc08dddd2805fa0626813e",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-2-chronicles-10.js",
+          "verse": 16,
+          "sha": "de0afe99475d725479b85605e756491824a91b15",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-genesis-31.js",
+          "verse": 14,
+          "sha": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-27.js",
+          "verse": 7,
+          "sha": "65f7db705c346d737b576c54d851e957b2d89bf8",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-27.js",
+          "verse": 8,
+          "sha": "65f7db705c346d737b576c54d851e957b2d89bf8",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-27.js",
+          "verse": 9,
+          "sha": "65f7db705c346d737b576c54d851e957b2d89bf8",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-27.js",
+          "verse": 10,
+          "sha": "65f7db705c346d737b576c54d851e957b2d89bf8",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-27.js",
+          "verse": 11,
+          "sha": "65f7db705c346d737b576c54d851e957b2d89bf8",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-job-42.js",
+          "verse": 15,
+          "sha": "9632b9532356d762191a47e08e4929fb7990dc84",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-36.js",
+          "verse": 3,
+          "sha": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-numbers-36.js",
+          "verse": 8,
+          "sha": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-kings-21.js",
+          "verse": 3,
+          "sha": "306b5ee760d7c689bee09895c334f3f76a5677ec",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-kings-21.js",
+          "verse": 4,
+          "sha": "306b5ee760d7c689bee09895c334f3f76a5677ec",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-19.js",
+          "verse": 14,
+          "sha": "5601ed62583b9fe650b294607583f2a83a459ff9",
+          "exists": true
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-46.js",
+          "verse": 16,
+          "sha": "63d3597af43bb444526dc663532448476e53b0db",
+          "exists": true
+        }
+      ],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6218,
+      "refs": [],
+      "lexical": [],
+      "mismatches": [],
+      "errors": [
+        "BDB-H/PT: referência sem mapeamento certificado: Ben Sira 45:22"
+      ]
+    },
+    {
+      "ordinal": 6219,
+      "refs": [
+        {
+          "path": "scriptures/texts/uxlc-psalms-5.js",
+          "verse": 1,
+          "sha": "831a8a0a39b62c2ec6e02f8e94055aaa62305fa4",
+          "exists": true
+        }
+      ],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    },
+    {
+      "ordinal": 6220,
+      "refs": [],
+      "lexical": [],
+      "mismatches": [],
+      "errors": []
+    }
+  ]
+}
