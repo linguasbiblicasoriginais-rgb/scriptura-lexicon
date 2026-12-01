@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 73,
-  "fully_collated": 5943,
+  "registered_translation_drafts": 76,
+  "fully_collated": 5960,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "061 parcial: 5943 editoriais; 5890 em produção confirmada; 137 impedimentos, 12 regularizações, 73 rascunhos. Integração pendente.",
+  "publication_note": "061 percorrido: 5960 editoriais; 5890 em produção confirmada; 140 impedimentos, 12 regularizações, 76 rascunhos. Revisão consolidada e integração pendentes.",
   "untouched_original": true,
   "last_source_blob_verified": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_working_commit_parent": "423e9e455024bc3a93dfc0d8bd2f3d888ff3ab1e",
-  "last_round_status": "BDBH_PT_061_SUBLOTE_4_CONCLUIDO_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 5943,
-  "editorially_collated": 5943,
-  "validated_statically": 5943,
+  "last_working_commit_parent": "eab06bdef065f99d66eb0490b34a18ff33970b5f",
+  "last_round_status": "BDBH_PT_061_SUBLOTE_5_CONCLUIDO_REVISAO_FINAL_PENDENTE",
+  "registered_translation_records": 5960,
+  "editorially_collated": 5960,
+  "validated_statically": 5960,
   "last_round_source_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_round_parent_head": "423e9e455024bc3a93dfc0d8bd2f3d888ff3ab1e",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
-  "last_completed_ordinal": 6080,
-  "last_completed_ref": "BDB, נֵד",
-  "last_round_translated_count": 13,
-  "last_round_verified_scope": "100 sourceRecords preservados; 53 pares PT e 47 pares originais; DOM e destinos funcionais individuais NÃO TESTADOS.",
+  "last_round_parent_head": "eab06bdef065f99d66eb0490b34a18ff33970b5f",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
+  "last_completed_ordinal": 6100,
+  "last_completed_ref": "BDB, מַדּוּחַ",
+  "last_round_translated_count": 17,
+  "last_round_verified_scope": "100 sourceRecords preservados; 70 pares PT e 30 pares originais; DOM e destinos funcionais individuais NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6081,
+  "next_actionable_ordinal": 6101,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1080,6 +1080,30 @@
       "reason": "Êx 20:21 aponta Exodus 20:18. UXLC 5d43cca9ee94e291b0210d5b08800c3f6b9730f9 confirma נִגַּשׁ em 21, ausente em 18. Sem emenda autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06061-06080.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06061-06080.json"
+    },
+    {
+      "ordinal": 6098,
+      "ref": "BDB, נֶ֑דֶה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo e data-ref Ex 16:33, mas a passagem contém instrução sobre maná (UXLC 6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0). Ez 16:33 contém לְכָל־זֹנוֹת יִתְּנוּ־נֵדֶה (8c759f84df5048b91a92e47180c518a689881999). Também a vogal da forma citada diverge. Sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06081-06100.json"
+    },
+    {
+      "ordinal": 6099,
+      "ref": "BDB, נָדַח",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Jr 27:10, v. 15 aponta Jeremiah 23:15. UXLC 33e1462ad7362deea0549cda6c2e38b1d31a320c confirma הַדִּיחִי ... וַאֲבַדְתֶּם em 27:15, ausente em 23:15 (9527477128bd97c281451370856424ce511a41a9). Preservar também parênteses anômalos da fonte; não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06081-06100.json"
+    },
+    {
+      "ordinal": 6100,
+      "ref": "BDB, מַדּוּחַ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Plural citado מַדּוּחִם, enquanto Lm 2:14 no UXLC a33080b1f8b3f9e5f0723becb119a8802fdcd793 registra וּמַדּוּחִים. Divergência de mater lectionis, preservada até colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06081-06100.json"
     }
   ],
   "last_confirmed_integration": {
@@ -1090,7 +1114,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5890
   },
-  "next_actionable_ref": "BDB, נֹד",
+  "next_actionable_ref": "BDB, נָדָן",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
