@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 52,
-  "fully_collated": 5904,
+  "registered_translation_drafts": 60,
+  "fully_collated": 5916,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "061 parcial: 5904 editoriais; 5890 em produção confirmada; 116 impedimentos, 12 regularizações, 52 rascunhos. Integração pendente.",
+  "publication_note": "061 parcial: 5916 editoriais; 5890 em produção confirmada; 124 impedimentos, 12 regularizações, 60 rascunhos. Integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_working_commit_parent": "53f0511c7305124731e00eb5c173b26fe9e10a6f",
-  "last_round_status": "BDBH_PT_061_SUBLOTE_1_CONCLUIDO_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 5904,
-  "editorially_collated": 5904,
-  "validated_statically": 5904,
+  "last_working_commit_parent": "80fa98e88760a68a7ffc5ff3d47dae3222931bd3",
+  "last_round_status": "BDBH_PT_061_SUBLOTE_2_CONCLUIDO_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 5916,
+  "editorially_collated": 5916,
+  "validated_statically": 5916,
   "last_round_source_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_round_parent_head": "53f0511c7305124731e00eb5c173b26fe9e10a6f",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
-  "last_completed_ordinal": 6020,
-  "last_completed_ref": "BDB, נֹב",
-  "last_round_translated_count": 14,
-  "last_round_verified_scope": "100 sourceRecords preservados; 14 pares PT e 86 pares originais; DOM e destinos funcionais individuais NÃO TESTADOS.",
+  "last_round_parent_head": "80fa98e88760a68a7ffc5ff3d47dae3222931bd3",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+  "last_completed_ordinal": 6040,
+  "last_completed_ref": "BDB, נְבָיוֹת",
+  "last_round_translated_count": 12,
+  "last_round_verified_scope": "100 sourceRecords preservados; 26 pares PT e 74 pares originais; DOM e destinos funcionais individuais NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6021,
+  "next_actionable_ordinal": 6041,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -912,6 +912,70 @@
       "reason": "Ne 7:33 aponta a Ne 7:32. UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 confirma Betel/Ai em 32, Nebo em 33. Sem mudança de tabela protegida.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06001-06020.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06001-06020.json"
+    },
+    {
+      "ordinal": 6021,
+      "ref": "BDB, נבא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Duplicação literal de نَبَأَ separada por ] e fechamento ] sem abertura correspondente na discussão árabe; conservar integralmente até testemunho impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6022,
+      "ref": "BDB, נָבִיא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte cita הֶבֶל נביאים em 1Sm 10:5,10; UXLC c1bb357b6ada689e6f0061f6c5769e684187ce20 registra חֶבֶל נְבִיאִים / חֶבֶל־נְבִאִים. Divergência de consoante, sem emenda conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6023,
+      "ref": "BDB, נָבָא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte registra נִבָּ֑נוּ em Jr 23:21; UXLC 9527477128bd97c281451370856424ce511a41a9 registra נִבָּֽאוּ. As formas Hithp. abreviadas de Ez 37:10 e Jr 23:13 foram confirmadas no UXLC c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e e 9527477128bd97c281451370856424ce511a41a9; não alterar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6028,
+      "ref": "BDB, נְבוֹ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Rótulo Ne 7:34 diverge de data-ref Nehemiah 7:33. UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 confirma אַנְשֵׁי נְבוֹ אַחֵר em 33; 34 trata de Elão. Destino atual semanticamente correto, rótulo documental divergente.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6031,
+      "ref": "BDB, נְבוּכַדְרֶאצַּר",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Na sequência Jr 39:1, 5 e v. 11, data-ref dos dois últimos aponta Jr 21:5,11. UXLC 146e898fce254f5a5579923eb6cca4d30f6721de confirma Nabucodonosor em Jr 39:5,11; 68c9c5ddd9a0a3efc6bf5812655ab898abb72078 não o contém em Jr 21:5,11. Também 2 K 24, 1 traz destino II Kings 1 (capítulo) e Jud 1:1 aponta Judges 1:1 no contexto de Tobias.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6036,
+      "ref": "BDB, נִבְחַז",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Sequência inglesa 'god men of Avva' apresenta lacuna sintática aparente. Rascunho registra o sentido contextual, sem alteração da fonte; reter até colação com impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6037,
+      "ref": "BDB, נָבַט",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Referência Sl 119:6 aparece isolada imediatamente antes de Gn 15:5 na construção com ה locativo; sua posição e pertinência são suspeitas. Preservar, investigar sem exclusão conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
+    },
+    {
+      "ordinal": 6038,
+      "ref": "BDB, מַבָּט²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte registra מַבָּטָס para Is 20:5; UXLC 3caee7435642814c3ce3a9f9bea377ab6c2ad926 lê מַבָּטָם. Reter até colação documental.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06021-06040.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06021-06040.json"
     }
   ],
   "last_confirmed_integration": {
@@ -922,7 +986,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 5890
   },
-  "next_actionable_ref": "BDB, נבא",
+  "next_actionable_ref": "BDB, נֵ֫בֶךְ",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
