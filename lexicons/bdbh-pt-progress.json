@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 77,
-  "fully_collated": 5959,
+  "registered_translation_drafts": 93,
+  "fully_collated": 6041,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "061 concluído editorialmente: 5959 editoriais; 5890 em produção confirmada; 141 impedimentos, 12 regularizações, 77 rascunhos. Integração pendente.",
+  "publication_note": "062 revisto: 6041 editoriais; 5959 em produção confirmada; 159 impedimentos; 12 regularizações; 93 rascunhos. Integração pendente.",
   "untouched_original": true,
-  "last_source_blob_verified": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_working_commit_parent": "f8c5e13b0f592b2df9f378cf23d325bea62d7313",
-  "last_round_status": "BDBH_PT_061_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
-  "registered_translation_records": 5959,
-  "editorially_collated": 5959,
-  "validated_statically": 5959,
-  "last_round_source_sha": "f09d35123f0de275313c5b0872071ea056c24f75",
-  "last_round_parent_head": "f8c5e13b0f592b2df9f378cf23d325bea62d7313",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-061.md",
-  "last_completed_ordinal": 6100,
-  "last_completed_ref": "BDB, מַדּוּחַ",
-  "last_round_translated_count": 69,
-  "last_round_verified_scope": "100 sourceRecords preservados; 69 pares PT e 31 pares originais; 937 destinos bíblicos numericamente válidos e 22 destinos lexicais formatados; DOM e auditoria atômica NÃO TESTADOS.",
+  "last_source_blob_verified": "d339138799d1a6689472ed35574011c917502809",
+  "last_working_commit_parent": "e9ba7de261d0b1bc7c75a4b9581f964be861617b",
+  "last_round_status": "BDBH_PT_062_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
+  "registered_translation_records": 6041,
+  "editorially_collated": 6041,
+  "validated_statically": 6041,
+  "last_round_source_sha": "d339138799d1a6689472ed35574011c917502809",
+  "last_round_parent_head": "e9ba7de261d0b1bc7c75a4b9581f964be861617b",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-062.md",
+  "last_completed_ordinal": 6200,
+  "last_completed_ref": "BDB, נָזָה",
+  "last_round_translated_count": 82,
+  "last_round_verified_scope": "100 sourceRecords idênticos; 82 pares PT, 18 pares originais; 543 ocorrências bíblicas válidas numericamente, 23 remissões lexicais examinadas; DOM/auditoria atômica NÃO TESTADOS.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: referência sem mapeamento certificado: I Samuel 4-5",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6101,
+  "next_actionable_ordinal": 6201,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1112,17 +1112,159 @@
       "reason": "Plural citado מַדּוּחִם, enquanto Lm 2:14 no UXLC a33080b1f8b3f9e5f0723becb119a8802fdcd793 registra וּמַדּוּחִים. Divergência de mater lectionis, preservada até colação impressa.",
       "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06081-06100.md",
       "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06081-06100.json"
+    },
+    {
+      "ordinal": 6101,
+      "ref": "BDB, נָדָן",
+      "status": "BLOQUEADO_FONTE_DIGITAL_TRUNCADA",
+      "reason": "Fonte termina em n.[m. sem definição nem remissão; não completar por conjectura. Nenhum rascunho integral.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06101-06120.md"
+    },
+    {
+      "ordinal": 6107,
+      "ref": "BDB, נָהַג",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Parêntese duplamente fechado na referência a Ct 8:2, sem abertura correspondente; fonte preservada, requer colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06101-06120.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06101-06120.json"
+    },
+    {
+      "ordinal": 6115,
+      "ref": "BDB, נָהַל",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte inglesa traz 'two √ √ proposes by RDWilson'; rascunho traduz interpretação contextual 'propostas', sem emenda da fonte; testemunho impresso ainda não colacionado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06101-06120.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06101-06120.json"
+    },
+    {
+      "ordinal": 6136,
+      "ref": "BDB, נוֹד",
+      "status": "BLOQUEADO_FONTE_DIGITAL_TRUNCADA",
+      "reason": "Fonte termina em n.[m. sem fechamento, definição ou remissão; não completar por conjectura. Nenhum rascunho integral.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06121-06140.md"
+    },
+    {
+      "ordinal": 6124,
+      "ref": "BDB, נָהָר",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Atribuição 'Szold ... Gr ... and Perles ... proposes' apresenta discordância gramatical na fonte digital e a âncora lexical de אֲרַם contém atributo anômalo; rascunho preservado, requer fac-símile.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06121-06140.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06121-06140.json"
+    },
+    {
+      "ordinal": 6133,
+      "ref": "BDB, נוֹבָ֑י",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Parêntese aberto antes de Baer e outro antes de cf. Palm., com apenas um fechamento. Sem emenda conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06121-06140.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06121-06140.json"
+    },
+    {
+      "ordinal": 6148,
+      "ref": "BDB, נָוָה³",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo נָאָה em remissão a BDB, נוה e rótulo נָוֶה precedido de i. vinculado a BDB, נָוֶה² (II). Divergências entre remissão e destino, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
+    },
+    {
+      "ordinal": 6150,
+      "ref": "BDB, נוּחַ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Forma בִּקְהַל וְפָאִים em Pv 21:16 diverge de בִּקְהַל רְפָאִים no UXLC 877bc351bf7ba926e222443b727e4464c0b8e582; וִינִיהֶךָ em Pv 29:17 diverge de וִינִיחֶךָ (333afbd4609831de92402382406a07af8e8e7959); וַיַּנַּה em Jz 2:23 diverge de וַיַּנַּח (27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52). Ho 4:7 citado no imperativo הַנַּח, ausente em 4:7 e atestado em 4:17 (d7352225d48ebf8b60f5ef38b0df31dc5cb509de). Texto inglês 'shall be settle down', 'weak it upon' e parêntese aberto antes de 1Sm 22:4. Rascunho preserva formas e traduz contexto, sem regularizar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
+    },
+    {
+      "ordinal": 6155,
+      "ref": "BDB, נִיחֹחַ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Remissão Ben Sira 45:16 deve passar pelo formatador protegido; nenhuma ampliação autorizada. Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 45:16",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
+    },
+    {
+      "ordinal": 6156,
+      "ref": "BDB, הֲנָחָה²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte contém 'cf. jwn Hiph. A;) proposes Inf.'; cadeia anômala, requer colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06141-06160.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06141-06160.json"
+    },
+    {
+      "ordinal": 6166,
+      "ref": "BDB, נוּט",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Sequência inglesa 'scare, sld.,' e atribuição 'Ol We proposes' anômalas; leitura abreviada não expandida conjecturalmente. Requer colação impressa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06161-06180.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06161-06180.json"
+    },
+    {
+      "ordinal": 6179,
+      "ref": "BDB, נוּעַ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Êx 20:18 aponta Exodus 20:15, que no UXLC 5d43cca9ee94e291b0210d5b08800c3f6b9730f9 trata da proibição de furtar; 20:18 contém וַיָּנֻעוּ. Ben Sira 12:18 e 13:7 sem mapeamento autorizado. Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 12:18",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06161-06180.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06161-06180.json"
+    },
+    {
+      "ordinal": 6184,
+      "ref": "BDB, נוּף",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Êx 20:25 aponta 20:22 duas vezes; UXLC 5d43cca9ee94e291b0210d5b08800c3f6b9730f9 confirma הֵנַפְתָּ em 25 e ausência em 22. Ben Sira 12:18 e 43:17 sem mapeamento certificado; parêntese aberto em Is 10:15. Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 12:18",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06181-06200.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06181-06200.json"
+    },
+    {
+      "ordinal": 6185,
+      "ref": "BDB, נָפָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte inglesa contém 'or ther winnowing implement'; sentido contextual traduzido, leitura impressa não certificada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06181-06200.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06181-06200.json"
+    },
+    {
+      "ordinal": 6186,
+      "ref": "BDB, תְּנוּפָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Primeiro Nu 18:11 aponta Numbers 8:11; UXLC 26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93 confirma plural לְכָל־תְּנוּפֹת em 18:11; fa2bcbb964ff3fdddc6dd51db2ae67b6c4f1efd8 contém singular תְּנוּפָה em 8:11. Fonte registra 'brandising'.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06181-06200.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06181-06200.json"
+    },
+    {
+      "ordinal": 6198,
+      "ref": "BDB, מְנוֹרָה²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Eclo 43:4 aponta Jeremiah 43:4; UXLC ab98fc931ec8d93e3a367a77a3763d0beb4419eb registra desobediência de Joanã, não מנורה. Sequência '< retain Gf Gie), cf.' interpretada como marcação anômala pelo segmentador e mantida literalmente no rascunho; significa conservar segundo Gf Gie, cf. Não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06181-06200.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06181-06200.json"
+    },
+    {
+      "ordinal": 6200,
+      "ref": "BDB, נָזָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Fonte cita וַיִּן em 2Rs 9:33; UXLC 51acdb52afaf053dac4c46a9ff18b6c51c00a8ae confirma וַיִּז. Rótulo Lv 14:16,27 aponta Lv 8:27; UXLC 9168eea02defd161f8fbf2bbe47c1195ecc04009 confirma וְהִזָּה em 14:16,27; 590e188a0792089504f51627a8447561f8a0a83d traz וַיָּנֶף em 8:27.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-ordinais-06181-06200.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunhos-06181-06200.json"
+    },
+    {
+      "ordinal": 6176,
+      "ref": "BDB, נוּס",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Em Pv 28:17 עַד־בּוֹר, o data-ref BDB, בּוֹר³ aponta ao artigo II. cleanness (fonte 011 c26a1116bd5fc7a3af03a9761dc03b8bfeeaba45). Artigo I. pit, cistern, well (fonte 010 2b94193730743a2b26696bc764c8a5c02fdf6156) cita expressamente Pv 28:17 sob pit of the grave. UXLC 2d7aeb447bbfd8b48c8134a8e9e838c0d78f2a91 confirma עַד־בּוֹר יָנוּס. Não emendar nem ampliar tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-01-revisao-final-062.md",
+      "draft": "relatorios/bdbh-pt-2026-12-01-rascunho-retencao-06176.json"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "bb0b8c08635eaae360a7ecb8fa2ef48cf52158bd",
-    "integrated_sha": "9e34550636a65be21db8541af003d2053fde4711",
-    "pr": 627,
-    "deployment": "dpl_HGHMxpMTFPsjLutrYPrZFW6H9DUR",
+    "editorial_sha": "5f57ea7d0258644d43410380713cd55f79303d65",
+    "integrated_sha": "f6479b5ed3ceef0f8f02ea8683858f3ad22bb2b8",
+    "pr": 628,
+    "deployment": "dpl_7LKzN2Ze4oMf7ef2ccgFzLjPM7nW",
     "deployment_state": "READY",
-    "registered_translation_records": 5890
+    "registered_translation_records": 5959
   },
-  "next_actionable_ref": "BDB, נָדָן",
+  "next_actionable_ref": "BDB, יִזִּיָּה²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
