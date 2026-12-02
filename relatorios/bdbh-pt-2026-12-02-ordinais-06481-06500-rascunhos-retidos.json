@@ -1,0 +1,27 @@
+{
+  "records": [
+    {
+      "ordinal": 6492,
+      "headword": "נצר",
+      "ref": "BDB, נצר",
+      "html": "II. <big><big><span dir=\"rtl\">נצר</span></big></big>  <strong>(</strong>√ do seguinte; cf. talvez árabe <span dir=\"rtl\">نَضُرَ</span> <em>estar fresco, brilhante, verdejar;</em> Ecclus 40:15 <span dir=\"rtl\">נוצר</span>, margem <span dir=\"rtl\">נצר</span>, <em>ramo;</em> neo-hebraico <span dir=\"rtl\">נֵצֶר</span> = hebraico bíblico<strong>)</strong>.",
+      "source_blob_sha": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
+      "status": "RASCUNHO_TRADUCAO_PENDENTE_VALIDACAO",
+      "structural": {
+        "tags": 22,
+        "protected": 5,
+        "data_refs": 0
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "ordinal": 6492,
+      "ref": "BDB, נצר",
+      "status": "BLOQUEADO_COLACAO_DOCUMENTAL",
+      "reason": "Ecclus 40:15 sem âncora/destino leitor certificado; preservar rascunho e texto, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-02-ordinais-06481-06500.md",
+      "draft": "relatorios/bdbh-pt-2026-12-02-ordinais-06481-06500-rascunhos-retidos.json"
+    }
+  ]
+}
