@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "065: 6291 editoriais/estáticos; 6209 em produção confirmada anterior; 209 impedimentos, 141 rascunhos, 12 regularizações. 6431 e 6444 tradução integral pendente; revisão estática concluída; integração pendente.",
+  "unintegrated": false,
+  "publication_note": "065: 6291 editoriais/estáticos em produção READY; 209 impedimentos, 141 rascunhos, 12 regularizações; 6431 e 6444 tradução integral pendente. Auditoria atômica e DOM não testados.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_065_REVISAO_FINAL_ESTATICA_AGUARDANDO_INTEGRACAO",
+  "last_round_status": "MODULO_065_INTEGRADO_DEPLOYMENT_READY_COM_RETENCOES",
   "registered_translation_records": 6291,
   "editorially_collated": 6291,
   "validated_statically": 6291,
@@ -1655,12 +1655,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "7dd905736e17c49620060ed32dc7adf5ebcb7bd4",
-    "integrated_sha": "fda755c1c978302152c9ac4df101320cf08c6ad6",
-    "pr": 632,
-    "deployment": "dpl_EtZMJSZ1PsdoQ5ftQWi51fNGFnns",
+    "editorial_sha": "950adefebe114aebc3c1c569bced58ada9ce935e",
+    "integrated_sha": "9bf7b4edaf4c7ed4d66747b1c70cf241d5f100c8",
+    "pr": 633,
+    "deployment": "dpl_41qRHEwXbHfKMrjujn42c4siH2hu",
     "deployment_state": "READY",
-    "registered_translation_records": 6209
+    "registered_translation_records": 6291
   },
   "next_actionable_ref": "BDB, נקד",
   "resolved_deferred_ordinals": [
@@ -1773,5 +1773,6 @@
       "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03663.md"
     }
   ],
-  "last_round_regularized_count": 0
+  "last_round_regularized_count": 0,
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-02-integracao-065.md"
 }
