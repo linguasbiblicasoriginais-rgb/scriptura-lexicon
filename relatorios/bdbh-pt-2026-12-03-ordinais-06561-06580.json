@@ -1,0 +1,169 @@
+{
+  "module": "066",
+  "range": [
+    6561,
+    6580
+  ],
+  "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+  "admitted": [
+    6561,
+    6562,
+    6565,
+    6566,
+    6567,
+    6568,
+    6569,
+    6570,
+    6571,
+    6572,
+    6573,
+    6574,
+    6575,
+    6576,
+    6577,
+    6578,
+    6579,
+    6580
+  ],
+  "held": [
+    {
+      "ordinal": 6563,
+      "ref": "BDB, יִשִּׁיָּהוּ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Cr 23.26 trata do transporte do tabernáculo e não contém o antropônimo. 1Cr 23.20 o contém, e 24.25 o atesta duas vezes. Preservar a referência documental.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6564,
+      "ref": "BDB, נָשֶׁה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "A âncora «33b» aponta a Ed 10.33 (lista de nomes); Gn 32.33 contém גיד הנשה nas duas partes. Sem par autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580-rascunhos-retidos.json"
+    }
+  ],
+  "checks": [
+    {
+      "ordinal": 6561,
+      "protected": 97,
+      "uxlc": 10,
+      "lexical": 1
+    },
+    {
+      "ordinal": 6562,
+      "protected": 11,
+      "uxlc": 3,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6563,
+      "protected": 33,
+      "uxlc": 7,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6564,
+      "protected": 40,
+      "uxlc": 2,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6565,
+      "protected": 4,
+      "uxlc": 0,
+      "lexical": 1
+    },
+    {
+      "ordinal": 6566,
+      "protected": 80,
+      "uxlc": 22,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6567,
+      "protected": 36,
+      "uxlc": 12,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6568,
+      "protected": 29,
+      "uxlc": 3,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6569,
+      "protected": 16,
+      "uxlc": 3,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6570,
+      "protected": 91,
+      "uxlc": 11,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6571,
+      "protected": 35,
+      "uxlc": 1,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6572,
+      "protected": 78,
+      "uxlc": 30,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6573,
+      "protected": 46,
+      "uxlc": 6,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6574,
+      "protected": 32,
+      "uxlc": 2,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6575,
+      "protected": 63,
+      "uxlc": 18,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6576,
+      "protected": 43,
+      "uxlc": 4,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6577,
+      "protected": 133,
+      "uxlc": 48,
+      "lexical": 1
+    },
+    {
+      "ordinal": 6578,
+      "protected": 11,
+      "uxlc": 2,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6579,
+      "protected": 32,
+      "uxlc": 3,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6580,
+      "protected": 47,
+      "uxlc": 16,
+      "lexical": 0
+    }
+  ],
+  "census": "relatorios/bdbh-pt-2026-12-03-censo-06561-06580.json"
+}

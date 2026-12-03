@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 152,
-  "fully_collated": 6340,
+  "registered_translation_drafts": 154,
+  "fully_collated": 6358,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "066 parcial: 6340 editoriais/estáticos; produção permanece 6291; 220 impedimentos e 152 rascunhos históricos/retidos; 12 regularizações.",
+  "publication_note": "6358 editoriais; produção confirmada 6291.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_066_SUBLOTE_4_RASCUNHOS_PRESERVADOS",
-  "registered_translation_records": 6340,
-  "editorially_collated": 6340,
-  "validated_statically": 6340,
+  "last_round_status": "SUBLOTE_4_PERCORRIDO_COM_RETENCOES",
+  "registered_translation_records": 6358,
+  "editorially_collated": 6358,
+  "validated_statically": 6358,
   "last_round_source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
   "last_round_parent_head": "67791a210cc4796f49b9574bd14cce35aa349015",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-066-sublote4.json",
-  "last_completed_ordinal": 6560,
-  "last_completed_ref": "BDB, מַשֶּׁה²",
-  "last_round_translated_count": 49,
-  "last_round_verified_scope": "60 ordinais percorridos; 49 admitidos e 11 retidos; censo 168/168 no sublote 3; DOM NÃO TESTADO",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+  "last_completed_ordinal": 6580,
+  "last_completed_ref": "BDB, נֶ֫שֶׁק",
+  "last_round_translated_count": 67,
+  "last_round_verified_scope": "80 ordinais percorridos; 67 admitidos; 13 retidos.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6561,
+  "next_actionable_ordinal": 6581,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1740,6 +1740,22 @@
       "reason": "Remissão interna não ancorada a נשׂא Qal 1 b (5) para 1Rs 8:31 e 2Cr 6:22, mas a acepção relativa ao juramento está em (6) na fonte digital 6533; conferir impressão; não alterar.",
       "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560.json",
       "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6563,
+      "ref": "BDB, יִשִּׁיָּהוּ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Cr 23.26 trata do transporte do tabernáculo e não contém o antropônimo. 1Cr 23.20 o contém, e 24.25 o atesta duas vezes. Preservar a referência documental.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6564,
+      "ref": "BDB, נָשֶׁה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "A âncora «33b» aponta a Ed 10.33 (lista de nomes); Gn 32.33 contém גיד הנשה nas duas partes. Sem par autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580-rascunhos-retidos.json"
     }
   ],
   "last_confirmed_integration": {
@@ -1750,7 +1766,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6291
   },
-  "next_actionable_ref": "BDB, נָשָׁה²",
+  "next_actionable_ref": "BDB, נֶשֶׁר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -1864,7 +1880,7 @@
   "last_round_regularized_count": 0,
   "last_integration_evidence": "relatorios/bdbh-pt-2026-12-02-integracao-065.md",
   "partial_module_066": {
-    "status": "MODULO_066_SUBLOTE_3_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "status": "SUBLOTE_4_PERCORRIDO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
     "range": [
       6501,
@@ -1872,13 +1888,13 @@
     ],
     "prepared_range": [
       6501,
-      6520
+      6580
     ],
     "draft_blob": "0396fdae6c005e3b86588a20bed81d7ad4b0b45d",
     "draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
-    "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
-    "next_actionable_ordinal": 6561,
-    "admitted": 49,
+    "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+    "next_actionable_ordinal": 6581,
+    "admitted": 67,
     "held": [
       6507,
       6508,
@@ -1890,10 +1906,12 @@
       6536,
       6539,
       6546,
-      6550
+      6550,
+      6563,
+      6564
     ],
-    "last_processed_ordinal": 6560,
-    "census": "relatorios/bdbh-pt-2026-12-03-censo-06501-06520.json",
+    "last_processed_ordinal": 6580,
+    "census": "relatorios/bdbh-pt-2026-12-03-censo-06561-06580.json",
     "original_draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
     "second_sublot": {
       "range": [
@@ -1914,9 +1932,9 @@
         6536,
         6539
       ],
-      "census": "relatorios/bdbh-pt-2026-12-03-censo-06521-06540-parcial.json",
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06521-06540.json",
       "report": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
-      "census_pending": 474
+      "census_pending": 0
     },
     "third_sublot": {
       "range": [
@@ -1940,13 +1958,14 @@
         6580
       ],
       "prepared": 20,
-      "admitted": 0,
-      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580-rascunhos-parciais.json",
-      "draft_blob": "531d36574b5c8b0963c00c3a84d2ce279e425b94",
-      "status": "RASCUNHOS_PRESERVADOS_CENSO_PENDENTE",
-      "report": "relatorios/bdbh-pt-2026-12-03-parcial-066-sublote4.json",
-      "census": "relatorios/bdbh-pt-2026-12-03-censo-06561-06580-parcial.json",
-      "census_pending": 160
+      "admitted": 18,
+      "held": [
+        6563,
+        6564
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06561-06580.json",
+      "census_pending": 0
     },
     "historical_reinvestigation": "relatorios/bdbh-pt-2026-12-03-066-reinvestigacao-historica.json"
   }
