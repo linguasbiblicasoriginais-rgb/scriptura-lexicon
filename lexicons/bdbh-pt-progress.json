@@ -39,17 +39,17 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_067_SUBLOTE_2_CONCLUIDO_COM_RETENCOES",
+  "last_round_status": "MODULO_067_SUBLOTE_3_RASCUNHOS_PARCIAIS",
   "registered_translation_records": 6402,
   "editorially_collated": 6402,
   "validated_statically": 6402,
   "last_round_source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-  "last_round_parent_head": "78dfd55ac6f40621bafa6feef75d685212cf48d8",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06621-06640.json",
+  "last_round_parent_head": "ff661bb1a8e43ed4f632d9e5e2c987e22ad93110",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-parciais.json",
   "last_completed_ordinal": 6640,
   "last_completed_ref": "BDB, סִבְלָה",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "6621–6640; fechamento documental do sublote 2; censo 417/417; 10/10 remissões; nenhum novo admitido",
+  "last_round_verified_scope": "Sublote 2 fechado; 19 rascunhos preliminares do sublote 3, sem admissão",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -2131,7 +2131,7 @@
     }
   },
   "partial_module_067": {
-    "status": "MODULO_067_SUBLOTE_2_CONCLUIDO_COM_RETENCOES",
+    "status": "MODULO_067_SUBLOTE_3_RASCUNHOS_PARCIAIS",
     "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
     "range": [
       6601,
@@ -2199,6 +2199,23 @@
       "extracanonical_blocked": 1,
       "historical_reinvestigation": "relatorios/bdbh-pt-2026-12-03-067-reinvestigacao-06609-06620.json",
       "census_blob": "b97aabd8fa2b0e1b9f112ca29d45ce200081047a"
+    },
+    "third_sublot": {
+      "range": [
+        6641,
+        6660
+      ],
+      "status": "RASCUNHOS_PRELIMINARES_REVISADOS",
+      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-parciais.json",
+      "draft_blob": "7ebaf217dbf455bf8a3961be475dfa9cabb5f13f",
+      "prepared": 19,
+      "missing": [
+        6650
+      ],
+      "admitted": 0,
+      "held": [],
+      "next_actionable_ordinal": 6641,
+      "limits": "Rascunhos não contabilizados; faltam colação de destinos, reinvestigação, validação e decisão individual. 6650 não reconstruído."
     }
   }
 }
