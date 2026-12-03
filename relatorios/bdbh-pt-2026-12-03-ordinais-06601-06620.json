@@ -1,0 +1,215 @@
+{
+  "range": [
+    6601,
+    6620
+  ],
+  "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+  "source_records": 100,
+  "admitted": 14,
+  "held": [
+    {
+      "ordinal": 6609,
+      "ref": "BDB, נָתַץ",
+      "reason": "Is 22.2 não contém וַתִּתְֿצוּ; Is 22.10 contém וַתִּתְֿצוּ הַבָּתִּים. A citação de Eclo 49.7b é textual, sem âncora; não modificar a referência nem a tabela protegida.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6610,
+      "ref": "BDB, נָתַק",
+      "reason": "Em Qal 1, (כִון) diverge de מִן em Jz 20.32; em Hiph. 1, מִוֹ e parêntese aberto divergem de מִן em Js 8.6. Necessário confronto documental com impresso; sem reconstrução.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6615,
+      "ref": "BDB, נָתַשׁ",
+      "reason": "O cabeçalho cita Eclo 3.9 (תנתש נטע), mas data-ref aponta para Jr 3.9, que não contém a forma. Não equiparar nem emendar.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6618,
+      "ref": "BDB, סְאוֹן",
+      "reason": "Fonte termina em n.[m. antes da definição e sem fechamento do colchete; não traduzir conjecturalmente.",
+      "has_draft": false
+    },
+    {
+      "ordinal": 6619,
+      "ref": "BDB, סָאַן",
+      "reason": "Remissão expressa ao artigo anterior 6618, truncado. Forma סֹאֵן בְּרַעַשׁ confirmada em Is 9.4; derivação não regularizada por conjectura.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6620,
+      "ref": "BDB, סֵאסֵא",
+      "reason": "Parêntese iniciado em Vrss (not 𝔊 permanece aberto na fonte. A delimitação da atribuição das versões e dos autores requer confronto com fac-símile.",
+      "has_draft": true
+    }
+  ],
+  "checks": [
+    {
+      "ordinal": 6601,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 6,
+      "ref_count": 1
+    },
+    {
+      "ordinal": 6602,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 48,
+      "ref_count": 10
+    },
+    {
+      "ordinal": 6603,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 98,
+      "ref_count": 21
+    },
+    {
+      "ordinal": 6604,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 24,
+      "ref_count": 3
+    },
+    {
+      "ordinal": 6605,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 48,
+      "ref_count": 8
+    },
+    {
+      "ordinal": 6606,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 8,
+      "ref_count": 1
+    },
+    {
+      "ordinal": 6607,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 21,
+      "ref_count": 1
+    },
+    {
+      "ordinal": 6608,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 19,
+      "ref_count": 1
+    },
+    {
+      "ordinal": 6611,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 60,
+      "ref_count": 11
+    },
+    {
+      "ordinal": 6612,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 45,
+      "ref_count": 3
+    },
+    {
+      "ordinal": 6613,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 73,
+      "ref_count": 10
+    },
+    {
+      "ordinal": 6614,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 34,
+      "ref_count": 2
+    },
+    {
+      "ordinal": 6616,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 6,
+      "ref_count": 0
+    },
+    {
+      "ordinal": 6617,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 94,
+      "ref_count": 14
+    }
+  ],
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "changedRows": 14,
+    "changedCards": 14,
+    "changedOrdinals": [
+      6601,
+      6602,
+      6603,
+      6604,
+      6605,
+      6606,
+      6607,
+      6608,
+      6611,
+      6612,
+      6613,
+      6614,
+      6616,
+      6617
+    ],
+    "unchangedSource": true,
+    "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução real de fonte, formatador e overlay JavaScript em objeto window isolado."
+  },
+  "census": {
+    "uxlc": 234,
+    "chapters": 99,
+    "lexical": 5,
+    "path": "relatorios/bdbh-pt-2026-12-03-censo-06601-06620.json"
+  },
+  "editorial_revisions": [
+    "6602: desfrute humano",
+    "6607: derrubar/romper a vereda",
+    "6615: ordem da negação no rascunho retido",
+    "6617: unidade qt. preservada"
+  ],
+  "limits": "Colação digital e validação estática; impresso, DOM real, auditoria atômica e integração pendentes.",
+  "next_ordinal": 6621,
+  "next_ref": "BDB, סָבָא"
+}

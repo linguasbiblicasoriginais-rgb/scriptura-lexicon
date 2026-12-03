@@ -1,0 +1,214 @@
+{
+  "range": [
+    6641,
+    6660
+  ],
+  "base": "bf19ef9c9493bcbf2dc17f82b6355268f1aa74e0",
+  "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted": [
+    6641,
+    6642,
+    6643,
+    6644,
+    6646,
+    6647,
+    6648,
+    6649,
+    6654,
+    6655,
+    6656,
+    6657,
+    6658,
+    6659
+  ],
+  "held": [
+    {
+      "ordinal": 6645,
+      "ref": "BDB, סָגַד",
+      "reason": "Remissão expressamente aramaica סְגִד aponta ao próprio artigo hebraico; sem correção autorizada.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6650,
+      "ref": "BDB, סָגַר",
+      "reason": "Fonte digital: סָנָר֑וּ por formas de סגר em Gn 19.10/Js 2.7; יִסָּנֵר֑וּ em Is 45.1/60.11; final com parêntese aberto. Testemunho auxiliar confirma fechamento após sujeito indefinido; requer impresso. Não reconstruído.",
+      "has_draft": false
+    },
+    {
+      "ordinal": 6651,
+      "ref": "BDB, סְגוֹר",
+      "reason": "Remissão Qal aponta a II. סגר (6655), não I. סָגַר (6650).",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6652,
+      "ref": "BDB, סוּגַר",
+      "reason": "Três algarismos 6 em lugar de glosas comparativas; testemunho auxiliar registra coleira de cão. Forma וַיִּתְּגֻהוּ diverge de וַיִּתְּנֻהוּ em Ez 19.9. Não reconstruir.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6653,
+      "ref": "BDB, מַסְגֵּר²",
+      "reason": "Remissão Pu. aponta a II. סגר (6655), não I. סָגַר (6650).",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6660,
+      "ref": "BDB, סדר",
+      "reason": "Algarismo 2 no contexto de sidru, sidirtu; testemunho auxiliar registra fileira/linha de batalha. Fonte canônica não autoriza reconstrução.",
+      "has_draft": true
+    }
+  ],
+  "pending": [],
+  "checks": [
+    {
+      "ordinal": 6641,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 2,
+      "uxlc_found": 1,
+      "lexical_found": 1,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6646,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 2,
+      "uxlc_found": 0,
+      "lexical_found": 2,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6654,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 23,
+      "uxlc_found": 22,
+      "lexical_found": 1,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6658,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 29,
+      "uxlc_found": 28,
+      "lexical_found": 1,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6659,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 9,
+      "uxlc_found": 9,
+      "lexical_found": 0,
+      "all_destinations_read": true,
+      "formatter": true
+    }
+  ],
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "changedRows": 44,
+    "changedCards": 44,
+    "unchangedSource": true,
+    "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+    "changedOrdinals": [
+      6601,
+      6602,
+      6603,
+      6604,
+      6605,
+      6606,
+      6607,
+      6608,
+      6611,
+      6612,
+      6613,
+      6614,
+      6616,
+      6617,
+      6621,
+      6622,
+      6623,
+      6624,
+      6625,
+      6627,
+      6629,
+      6630,
+      6631,
+      6633,
+      6634,
+      6635,
+      6637,
+      6638,
+      6639,
+      6640,
+      6641,
+      6642,
+      6643,
+      6644,
+      6646,
+      6647,
+      6648,
+      6649,
+      6654,
+      6655,
+      6656,
+      6657,
+      6658,
+      6659
+    ],
+    "method": "Execução direta de fonte, formatador e overlay em window isolado, não navegador"
+  },
+  "overlay_blob": "037ca8dd9a77578660b8fd5f98a033440dd11721",
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-03-censo-06641-06660-consolidado.json",
+    "blob": "d0846283acd4519732ac3c5e85d33fd5ab3435f6",
+    "read": 252,
+    "pending": 0,
+    "total": 252,
+    "lexical_located": 10,
+    "lexical_compatible": 7
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-final.json",
+    "blob": "9569be198591b8cc8e1cd5da268be9f4a9ebaf0b",
+    "prepared": 19
+  },
+  "reinvestigation": [
+    {
+      "ordinal": 6650,
+      "url": "https://biblehub.com/bdb/5462.htm",
+      "finding": "Transcrição auxiliar com formas regulares e final com fechamento de parêntese; não é fac-símile."
+    },
+    {
+      "ordinal": 6652,
+      "url": "https://www.biblehub.com/strongs/hebrew/5474.htm",
+      "finding": "Glosas dog-collar em lugar de algarismos 6; sem reconstrução."
+    },
+    {
+      "ordinal": 6660,
+      "url": "https://www.knowing-jesus.com/strongs/h5468",
+      "finding": "Glosa row, battle-line em lugar do algarismo 2; sem reconstrução."
+    },
+    {
+      "ordinal": 6649,
+      "url": "https://biblehub.com/hebrew/5461.htm",
+      "finding": "Transcrição auxiliar conserva Jr 51.58 e indicação conjectural; não altera admissão anterior."
+    }
+  ],
+  "limits": "Sem fac-símile, DOM, CI ou integração do módulo 067."
+}
