@@ -39,13 +39,13 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_066_SUBLOTE_3_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "last_round_status": "MODULO_066_SUBLOTE_4_RASCUNHOS_PRESERVADOS",
   "registered_translation_records": 6340,
   "editorially_collated": 6340,
   "validated_statically": 6340,
   "last_round_source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
   "last_round_parent_head": "67791a210cc4796f49b9574bd14cce35aa349015",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560.json",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-066-sublote4.json",
   "last_completed_ordinal": 6560,
   "last_completed_ref": "BDB, מַשֶּׁה²",
   "last_round_translated_count": 49,
@@ -1933,6 +1933,18 @@
       "census": "relatorios/bdbh-pt-2026-12-03-censo-06541-06560.json",
       "report": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560.json",
       "census_pending": 0
+    },
+    "fourth_sublot": {
+      "range": [
+        6561,
+        6580
+      ],
+      "prepared": 20,
+      "admitted": 0,
+      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580-rascunhos-parciais.json",
+      "draft_blob": "531d36574b5c8b0963c00c3a84d2ce279e425b94",
+      "status": "RASCUNHOS_PRESERVADOS_CENSO_PENDENTE",
+      "report": "relatorios/bdbh-pt-2026-12-03-parcial-066-sublote4.json"
     }
   }
 }
