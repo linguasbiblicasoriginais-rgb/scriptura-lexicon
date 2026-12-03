@@ -1,0 +1,339 @@
+{
+  "module": "066",
+  "sublot": 1,
+  "range": [
+    6501,
+    6520
+  ],
+  "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+  "base_head": "e984ae00a806a487ee38d0f1cef6e423b65e93a0",
+  "source_total": 100,
+  "admitted": [
+    6501,
+    6502,
+    6503,
+    6504,
+    6505,
+    6506,
+    6509,
+    6510,
+    6511,
+    6512,
+    6513,
+    6515,
+    6516,
+    6517,
+    6518,
+    6519
+  ],
+  "held": [
+    {
+      "ordinal": 6507,
+      "ref": "BDB, נְקוֹדָא",
+      "reason": "Ne 7:50/62 na fonte aponta para Nehemiah 7:49/61. UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 comprova נְקוֹדָא em 50 e 62, não 49/61. Par 49→50 não autorizado; 61→62 consta na tabela, mas artigo inteiro retido."
+    },
+    {
+      "ordinal": 6508,
+      "ref": "BDB, נָקָה",
+      "reason": "Ecclus 16:11b, 40:15, 31:5 sem destino certificado. Jr 49:12a erroneamente aponta para Jeremiah 25:12; UXLC e49930aee967db6074704f10e51163517d7bf2c8 contém נָקֹה תִּנָּקֶה em 49:12; b88b95b3124845ffb4b10f21f90353f7a15b3b17 não contém em 25:12. Par não autorizado."
+    },
+    {
+      "ordinal": 6514,
+      "ref": "BDB, נָקַם",
+      "reason": "Citações Ecclus 46, 12:6, 39:30 e 48:7 sem destino certificado; preservar texto."
+    },
+    {
+      "ordinal": 6520,
+      "ref": "BDB, נָקַף²",
+      "reason": "Ecclus 45:9 e 43:12 sem destino certificado; preservar texto."
+    }
+  ],
+  "structural": [
+    {
+      "ordinal": 6501,
+      "ref": "BDB, נקד",
+      "tags": 38,
+      "protected": 29,
+      "refs": 0,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6502,
+      "ref": "BDB, נָקֹד",
+      "tags": 38,
+      "protected": 22,
+      "refs": 6,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6503,
+      "ref": "BDB, נִקּוּד",
+      "tags": 40,
+      "protected": 32,
+      "refs": 4,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6504,
+      "ref": "BDB, נְקֻדָּה",
+      "tags": 14,
+      "protected": 11,
+      "refs": 1,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6505,
+      "ref": "BDB, נקד²",
+      "tags": 30,
+      "protected": 22,
+      "refs": 0,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6506,
+      "ref": "BDB, נֹקֵד",
+      "tags": 30,
+      "protected": 19,
+      "refs": 3,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6507,
+      "ref": "BDB, נְקוֹדָא",
+      "tags": 14,
+      "protected": 9,
+      "refs": 4,
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6508,
+      "ref": "BDB, נָקָה",
+      "tags": 337,
+      "protected": 210,
+      "refs": 62,
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6509,
+      "ref": "BDB, נָקִי",
+      "tags": 157,
+      "protected": 91,
+      "refs": 45,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6510,
+      "ref": "BDB, נָקִיא",
+      "tags": 16,
+      "protected": 11,
+      "refs": 2,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6511,
+      "ref": "BDB, נִקָּיוֹן",
+      "tags": 69,
+      "protected": 48,
+      "refs": 10,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6512,
+      "ref": "BDB, מְּנַקִּיָּה",
+      "tags": 22,
+      "protected": 13,
+      "refs": 4,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6513,
+      "ref": "BDB, נקט",
+      "tags": 6,
+      "protected": 4,
+      "refs": 1,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6514,
+      "ref": "BDB, נָקַם",
+      "tags": 339,
+      "protected": 211,
+      "refs": 64,
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6515,
+      "ref": "BDB, נָקָם",
+      "tags": 83,
+      "protected": 49,
+      "refs": 20,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6516,
+      "ref": "BDB, נְקָמָה",
+      "tags": 139,
+      "protected": 78,
+      "refs": 31,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6517,
+      "ref": "BDB, נָקַע",
+      "tags": 49,
+      "protected": 37,
+      "refs": 3,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6518,
+      "ref": "BDB, נָקַף",
+      "tags": 70,
+      "protected": 55,
+      "refs": 2,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6519,
+      "ref": "BDB, נֹ֫קֶף",
+      "tags": 24,
+      "protected": 19,
+      "refs": 2,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6520,
+      "ref": "BDB, נָקַף²",
+      "tags": 190,
+      "protected": 121,
+      "refs": 34,
+      "decision": "RETIDO"
+    }
+  ],
+  "changes": [
+    {
+      "ordinal": 6501,
+      "before": "√ do seguinte",
+      "after": "√ do verbete seguinte"
+    },
+    {
+      "ordinal": 6502,
+      "before": "malhado;",
+      "after": "pintalgado;"
+    },
+    {
+      "ordinal": 6503,
+      "before": "o que está esfarelado",
+      "after": "aquilo que se esfarelou"
+    },
+    {
+      "ordinal": 6503,
+      "before": "todo o pão de sua provisão",
+      "after": "todo o pão de suas provisões"
+    },
+    {
+      "ordinal": 6506,
+      "before": "cuidador de ovelhas",
+      "after": "tratador de ovelhas"
+    },
+    {
+      "ordinal": 6508,
+      "before": "de</em> (às mãos de) <em>os filisteus",
+      "after": "dos</em> (às mãos dos) <em>filisteus"
+    },
+    {
+      "ordinal": 6512,
+      "before": "tigela sacrificial",
+      "after": "tigela para sacrifícios"
+    },
+    {
+      "ordinal": 6514,
+      "before": "seus campeões",
+      "after": "seus heróis"
+    },
+    {
+      "ordinal": 6516,
+      "before": "+ 7 vezes suf. sing.",
+      "after": "+ 7 vezes com sufixos"
+    },
+    {
+      "ordinal": 6516,
+      "before": "  inimigos de Israel abs.",
+      "after": "  dos inimigos de Israel, abs."
+    },
+    {
+      "ordinal": 6517,
+      "before": "minha alma afastou-se de",
+      "after": "minha alma apartou-se de"
+    },
+    {
+      "ordinal": 6518,
+      "before": "vb. cortar fora",
+      "after": "vb. arrancar a golpes"
+    },
+    {
+      "ordinal": 6519,
+      "before": "<em>por ocasião de</em>) <em>o varejamento",
+      "after": "<em>no</em>) <em>varejamento"
+    }
+  ],
+  "census": {
+    "chapters": 136,
+    "occurrences": 295,
+    "existing": 295,
+    "lexical": [
+      {
+        "ordinal": 6503,
+        "ref": "BDB, נְקֻדָּה",
+        "target": 6504,
+        "module": "066",
+        "sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e"
+      },
+      {
+        "ordinal": 6509,
+        "ref": "BDB, מִן־",
+        "target": 5499,
+        "module": "055",
+        "sha": "64417593b33830b364bfd062c86db7bfec3799b9"
+      },
+      {
+        "ordinal": 6513,
+        "ref": "BDB, קוּט",
+        "target": 8709,
+        "module": "088",
+        "sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b"
+      }
+    ],
+    "evidence": "relatorios/bdbh-pt-2026-12-03-censo-06501-06520.json"
+  },
+  "test": {
+    "method": "Execução JavaScript real isolada: formatador → fonte 066 → overlay 066 parcial",
+    "rows": 100,
+    "cards": 100,
+    "alteredRows": 16,
+    "alteredCards": 16,
+    "sourceRecordsUnchanged": true,
+    "untouchedRows": 84,
+    "untouchedCards": 84,
+    "dom": "NAO_TESTADO"
+  },
+  "history": [
+    {
+      "ordinal": 6409,
+      "result": "Fac-símile identificado no Wikisource/Commons (impressão 1939), PDF alternativo inacessível; página e nota não conferidas visualmente."
+    },
+    {
+      "ordinal": 6410,
+      "result": "UXLC f71879c2cb5bdcf8eb65f7afba21400420ecc9f4: Ez 23:2 não contém o lema; 23:3,8 contêm בִּנְעוּרֵיהֶן. Sem impresso certificado; mantém retenção."
+    },
+    {
+      "ordinal": 6431,
+      "result": "Impedimento aramaico permanece; tradução integral pendente."
+    },
+    {
+      "ordinal": 6444,
+      "result": "Impedimento aramaico permanece; tradução integral pendente."
+    }
+  ],
+  "limitations": "Não é auditoria atômica. Sem DOM, fac-símile ou colação semântica exaustiva de todas as citações dos retidos. Integração e deployment não iniciados; 80 artigos restantes."
+}
