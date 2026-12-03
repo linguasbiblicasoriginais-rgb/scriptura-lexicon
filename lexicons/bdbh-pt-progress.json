@@ -39,13 +39,13 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "SUBLOTE_5_PARCIAL_RASCUNHOS_CENSO",
+  "last_round_status": "SUBLOTE_5_PARCIAL_RASCUNHOS_INTEGRAIS_CENSO",
   "registered_translation_records": 6434,
   "editorially_collated": 6434,
   "validated_statically": 6434,
   "last_round_source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-  "last_round_parent_head": "77a3efcd5ccce0b085bbc80acf2cd59f5f11d49e",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-censo-06681-06700-parcial.json",
+  "last_round_parent_head": "b23b7ebd316584940a7eb99016aa39b225491571",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-censo-06681-06700-parcial2.json",
   "last_completed_ordinal": 6680,
   "last_completed_ref": "BDB, סוּחַ",
   "last_round_translated_count": 18,
@@ -2215,7 +2215,7 @@
     "census_certified": 234,
     "lexical_expected": 5,
     "next_actionable_ordinal": 6681,
-    "limits": "Concluir 6681–6700, censo restante e remissões; revisão final e integração. Sem nova admissão neste sublote.",
+    "limits": "Concluir censo 336/438 pendente, dez remissões, colação final dos 20 rascunhos, decisão de admissão/retenção e regressão/integração. Nenhuma nova admissão.",
     "held": [
       6609,
       6610,
@@ -2372,12 +2372,9 @@
         6681,
         6700
       ],
-      "status": "PARCIAL_RASCUNHOS_E_CENSO",
-      "prepared": 18,
-      "missing": [
-        6689,
-        6698
-      ],
+      "status": "PARCIAL_RASCUNHOS_INTEGRAIS_CENSO",
+      "prepared": 20,
+      "missing": [],
       "admitted": 0,
       "held": [],
       "pending": [
@@ -2402,13 +2399,13 @@
         6699,
         6700
       ],
-      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-parciais.json",
-      "draft_blob": "7fdb37c20fe53a42d2e723091e66a0cfa62ce6b4",
-      "census": "relatorios/bdbh-pt-2026-12-03-censo-06681-06700-parcial.json",
-      "census_blob": "520fcae5f429f58a66f25ce65d7adc34f7236137",
+      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-integrais.json",
+      "draft_blob": "cb66192f649e87eabc35181a2db0af90f681e603",
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06681-06700-parcial2.json",
+      "census_blob": "63091f295c7efb3e378c9d7a9f780a6de1fa9416",
       "census_expected": 438,
-      "census_read": 33,
-      "census_pending": 405,
+      "census_read": 102,
+      "census_pending": 336,
       "lexical_expected": 10,
       "lexical_pending": 10,
       "observations": [
@@ -2416,7 +2413,9 @@
         "6686: fragmento HTML com < literal e lema סְרֵן; exige exame documental.",
         "6693: referência Joel 2.26, comparar 2.20.",
         "6689 e 6698: tradução integral e revisão pendentes.",
-        "Limite de chamadas interrompeu o censo; nenhum artigo novo admitido neste sublote."
+        "Limite de chamadas interrompeu o censo; nenhum artigo novo admitido neste sublote.",
+        "20 rascunhos integrais (novos 6689 e 6698), pendentes de colação final; 69 novas referências UXLC com destino recuperado, 102/438 no total; dez remissões pendentes.",
+        "6681: Ne 7.57 confirmado no UXLC; 6693: Jl 2.20 confirmado; destinos não autorizados pela tabela protegida; 6686 exige exame documental adicional. Nenhuma nova admissão."
       ]
     }
   }
