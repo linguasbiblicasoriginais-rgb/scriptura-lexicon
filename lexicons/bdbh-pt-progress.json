@@ -1831,6 +1831,19 @@
     ],
     "last_processed_ordinal": 6520,
     "census": "relatorios/bdbh-pt-2026-12-03-censo-06501-06520.json",
-    "original_draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json"
+    "original_draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
+    "second_sublot": {
+      "range": [
+        6521,
+        6540
+      ],
+      "prepared": 20,
+      "admitted": 0,
+      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-parciais.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-parcial-066-sublote2.json",
+      "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+      "status": "RASCUNHOS_NAO_ADMITIDOS",
+      "next_actionable_ordinal": 6521
+    }
   }
 }
