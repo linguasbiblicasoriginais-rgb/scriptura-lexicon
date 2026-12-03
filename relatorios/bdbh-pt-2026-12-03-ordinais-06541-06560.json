@@ -1,0 +1,323 @@
+{
+  "module": "066",
+  "sublot": 3,
+  "range": [
+    6541,
+    6560
+  ],
+  "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+  "base_head": "67791a210cc4796f49b9574bd14cce35aa349015",
+  "admitted": [
+    6541,
+    6542,
+    6543,
+    6544,
+    6545,
+    6547,
+    6548,
+    6549,
+    6551,
+    6552,
+    6553,
+    6554,
+    6555,
+    6556,
+    6557,
+    6558,
+    6559,
+    6560
+  ],
+  "held": [
+    {
+      "ordinal": 6546,
+      "ref": "BDB, נָשַׂג",
+      "reason": "Citações não ancoradas Ecclus 14:13, 35:10 e 32:14 sem destino certificado; preservar. A forma מַשִּׂין citada em 1Sm 14:26 diverge de מַשִּׂיג no UXLC; sem fac-símile para emenda."
+    },
+    {
+      "ordinal": 6550,
+      "ref": "BDB, נָשָׁא",
+      "reason": "Remissão interna não ancorada a נשׂא Qal 1 b (5) para 1Rs 8:31 e 2Cr 6:22, mas a acepção relativa ao juramento está em (6) na fonte digital 6533; conferir impressão; não alterar."
+    }
+  ],
+  "checks": [
+    {
+      "ordinal": 6541,
+      "protected": 9,
+      "refs": 1,
+      "uxlc_expected": 1,
+      "uxlc_read": 1,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6542,
+      "protected": 105,
+      "refs": 20,
+      "uxlc_expected": 20,
+      "uxlc_read": 20,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6543,
+      "protected": 9,
+      "refs": 1,
+      "uxlc_expected": 1,
+      "uxlc_read": 1,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6544,
+      "protected": 7,
+      "refs": 1,
+      "uxlc_expected": 1,
+      "uxlc_read": 1,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6545,
+      "protected": 64,
+      "refs": 17,
+      "uxlc_expected": 17,
+      "uxlc_read": 17,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6546,
+      "protected": 141,
+      "refs": 61,
+      "uxlc_expected": 60,
+      "uxlc_read": 60,
+      "formatter": "PASS",
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6547,
+      "protected": 4,
+      "refs": 1,
+      "uxlc_expected": 0,
+      "uxlc_read": 0,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6548,
+      "protected": 21,
+      "refs": 0,
+      "uxlc_expected": 0,
+      "uxlc_read": 0,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6549,
+      "protected": 6,
+      "refs": 1,
+      "uxlc_expected": 1,
+      "uxlc_read": 1,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6550,
+      "protected": 48,
+      "refs": 6,
+      "uxlc_expected": 6,
+      "uxlc_read": 6,
+      "formatter": "PASS",
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6551,
+      "protected": 13,
+      "refs": 4,
+      "uxlc_expected": 4,
+      "uxlc_read": 4,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6552,
+      "protected": 13,
+      "refs": 2,
+      "uxlc_expected": 2,
+      "uxlc_read": 2,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6553,
+      "protected": 93,
+      "refs": 28,
+      "uxlc_expected": 28,
+      "uxlc_read": 28,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6554,
+      "protected": 19,
+      "refs": 1,
+      "uxlc_expected": 1,
+      "uxlc_read": 1,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6555,
+      "protected": 13,
+      "refs": 4,
+      "uxlc_expected": 2,
+      "uxlc_read": 2,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6556,
+      "protected": 8,
+      "refs": 1,
+      "uxlc_expected": 0,
+      "uxlc_read": 0,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6557,
+      "protected": 40,
+      "refs": 3,
+      "uxlc_expected": 3,
+      "uxlc_read": 3,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6558,
+      "protected": 55,
+      "refs": 21,
+      "uxlc_expected": 19,
+      "uxlc_read": 19,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6559,
+      "protected": 18,
+      "refs": 1,
+      "uxlc_expected": 1,
+      "uxlc_read": 1,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6560,
+      "protected": 9,
+      "refs": 1,
+      "uxlc_expected": 1,
+      "uxlc_read": 1,
+      "formatter": "PASS",
+      "decision": "ADMITIDO"
+    }
+  ],
+  "changes": [
+    {
+      "ordinal": 6545,
+      "before": "inchação",
+      "after": "inchaço"
+    },
+    {
+      "ordinal": 6553,
+      "before": "afim de I.",
+      "after": "aparentado a I."
+    },
+    {
+      "ordinal": 6560,
+      "before": "todo possuidor de um empréstimo de sua mão renunciará ao que empresta ao seu próximo",
+      "after": "todo credor renunciará ao empréstimo de sua mão que tiver feito a seu próximo"
+    }
+  ],
+  "census": {
+    "expected": 168,
+    "read": 168,
+    "pending": 0,
+    "lexical": [
+      {
+        "ordinal": 6546,
+        "ref": "BDB, סוּג",
+        "label": "סוּג",
+        "target": 6668,
+        "module": "067",
+        "sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+        "status": "DESTINO_LOCALIZADO"
+      },
+      {
+        "ordinal": 6547,
+        "ref": "BDB, שָׂלַק",
+        "label": "שׂלק",
+        "target": 9719,
+        "module": "098",
+        "sha": "9b336047c2b009cc17b4b358a33a2f55e7561a06",
+        "status": "DESTINO_LOCALIZADO"
+      },
+      {
+        "ordinal": 6555,
+        "ref": "BDB, מְשׁוֹאָה²",
+        "label": "מְשׁוֹאָה",
+        "target": 9997,
+        "module": "100",
+        "sha": "4dd7b7bf27ded92ce7f9ae844582abefc5ad6e0c",
+        "status": "DESTINO_LOCALIZADO"
+      },
+      {
+        "ordinal": 6555,
+        "ref": "BDB, שׁוא²",
+        "label": "שׁוא",
+        "target": 9994,
+        "module": "100",
+        "sha": "4dd7b7bf27ded92ce7f9ae844582abefc5ad6e0c",
+        "status": "DESTINO_LOCALIZADO"
+      },
+      {
+        "ordinal": 6556,
+        "ref": "BDB, נָשָׁה²",
+        "label": "II. נָשָׁה",
+        "target": 6561,
+        "module": "066",
+        "sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+        "status": "DESTINO_LOCALIZADO"
+      },
+      {
+        "ordinal": 6558,
+        "ref": "BDB, נָשָׁא",
+        "label": "I. נשׁא",
+        "target": 6550,
+        "module": "066",
+        "sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+        "status": "DESTINO_LOCALIZADO"
+      },
+      {
+        "ordinal": 6558,
+        "ref": "BDB, נָשָׁא",
+        "label": "I. נשׁא",
+        "target": 6550,
+        "module": "066",
+        "sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+        "status": "DESTINO_LOCALIZADO"
+      }
+    ],
+    "ben_sira_unanchored": 3,
+    "evidence": "relatorios/bdbh-pt-2026-12-03-censo-06541-06560.json"
+  },
+  "test": {
+    "method": "Execução JS real isolada formatador→fonte 066→overlay parcial",
+    "rows": 100,
+    "cards": 100,
+    "changed": 49,
+    "unchanged": 51,
+    "sourceRecordsUnchanged": true,
+    "dom": "NAO_TESTADO"
+  },
+  "limitations": "Colação editorial do texto digital; não fac-símile. Existência de destinos e remissões verificadas; DOM não testado; auditoria atômica não concluída."
+}
