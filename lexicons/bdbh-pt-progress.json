@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 145,
-  "fully_collated": 6307,
+  "registered_translation_drafts": 150,
+  "fully_collated": 6322,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "066 parcial: 6307 editoriais/estáticos; produção permanece 6291; 213 impedimentos e 145 rascunhos históricos/retidos; 12 regularizações.",
+  "publication_note": "066 parcial: 6322 editoriais/estáticos; produção permanece 6291; 218 impedimentos e 150 rascunhos históricos/retidos; 12 regularizações.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_066_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
-  "registered_translation_records": 6307,
-  "editorially_collated": 6307,
-  "validated_statically": 6307,
+  "last_round_status": "MODULO_066_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "registered_translation_records": 6322,
+  "editorially_collated": 6322,
+  "validated_statically": 6322,
   "last_round_source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
-  "last_round_parent_head": "e984ae00a806a487ee38d0f1cef6e423b65e93a0",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
-  "last_completed_ordinal": 6520,
-  "last_completed_ref": "BDB, נָקַף²",
-  "last_round_translated_count": 16,
-  "last_round_verified_scope": "20 cotejados; 16 admitidos; 4 retidos; 295 destinos UXLC existentes, 3 remissões localizadas; DOM NÃO TESTADO",
+  "last_round_parent_head": "c8c4dcb475221eca56003b416a8d28f8f45678b2",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+  "last_completed_ordinal": 6540,
+  "last_completed_ref": "BDB, מַשֹּא",
+  "last_round_translated_count": 31,
+  "last_round_verified_scope": "40 ordinais percorridos; 31 admitidos e 9 retidos; censo parcial dos dois artigos extensos retidos; DOM NÃO TESTADO",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6521,
+  "next_actionable_ordinal": 6541,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1684,6 +1684,46 @@
       "reason": "Ecclus 45:9 e 43:12 sem destino certificado; preservar texto.",
       "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
       "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6526,
+      "ref": "BDB, נָקַשׁ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ben Sira 41:2 e 13:2: formatador rejeita referência sem mapeamento certificado; LXX SIR 41 e 13 existem (efea034cef25670b2ad00056c2090196d7a7872e e 93d191036284deb69e7193cf55b739f62cd25b0b), mas o BDB cita texto hebraico e subdivisão c; não equiparar. Redação inglesa strike in carve anômala.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6530,
+      "ref": "BDB, נִרְגָּן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo רגן aponta para BDB, עָרַג (7622, d8adfcd7decea7afcf3edfb48e6347d244958b0c, long for); destino filológico BDB, רָגַן (9154, 1a58eb57f7ef1b6c7e12aa90105eff413176e63a, murmur, whisper). Emenda não autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6533,
+      "ref": "BDB, נָשָׂא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Falso link Ruth 1:2 sobre numeral gramatical 2 fpl. após Rt 1:14, comprovado no HTML e UXLC 4630a5d5c50b82e3e337425e0f691bb8b2b5a032. Is 3:3 dividido em duas âncoras de capítulo. Is 2 no catálogo de livros precisa cotejo impresso. Censo parcial e revisão final pendentes.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6536,
+      "ref": "BDB, נָשִׂיא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ezekiel 32:17 aponta a versículo sem נְשִׂיאֵהֶם; Numbers 17:17 contém a forma (16eebddd81b99ea8bd048354a2407a6fcfdd6d9a). Ezekiel 34:31 não contém הַנְּשִׂיאִים בָּעֵדָה; Exodus 34:31 contém (efe71bae3a89d30afde97f7e5b75ed7acbab0156). Pares não autorizados; censo parcial.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6539,
+      "ref": "BDB, מַשָּׂא⁴",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "BDB digital cita וְנָטַשְׁתִּי, Jr 23:36b; UXLC 9527477128bd97c281451370856424ce511a41a9 comprova forma em 23:33 e 39, ausente em 36. Sem testemunho impresso para determinar a citação pretendida; não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
     }
   ],
   "last_confirmed_integration": {
@@ -1694,7 +1734,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6291
   },
-  "next_actionable_ref": "BDB, נִקְפָּה",
+  "next_actionable_ref": "BDB, מַשָּׂאָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -1808,7 +1848,7 @@
   "last_round_regularized_count": 0,
   "last_integration_evidence": "relatorios/bdbh-pt-2026-12-02-integracao-065.md",
   "partial_module_066": {
-    "status": "MODULO_066_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_066_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
     "range": [
       6501,
@@ -1821,15 +1861,20 @@
     "draft_blob": "0396fdae6c005e3b86588a20bed81d7ad4b0b45d",
     "draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
     "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
-    "next_actionable_ordinal": 6521,
-    "admitted": 16,
+    "next_actionable_ordinal": 6541,
+    "admitted": 31,
     "held": [
       6507,
       6508,
       6514,
-      6520
+      6520,
+      6526,
+      6530,
+      6533,
+      6536,
+      6539
     ],
-    "last_processed_ordinal": 6520,
+    "last_processed_ordinal": 6540,
     "census": "relatorios/bdbh-pt-2026-12-03-censo-06501-06520.json",
     "original_draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
     "second_sublot": {
@@ -1838,12 +1883,22 @@
         6540
       ],
       "prepared": 20,
-      "admitted": 0,
+      "admitted": 15,
       "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-parciais.json",
       "evidence": "relatorios/bdbh-pt-2026-12-03-parcial-066-sublote2.json",
       "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
-      "status": "RASCUNHOS_NAO_ADMITIDOS",
-      "next_actionable_ordinal": 6521
+      "status": "MODULO_066_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
+      "next_actionable_ordinal": 6521,
+      "held": [
+        6526,
+        6530,
+        6533,
+        6536,
+        6539
+      ],
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06521-06540-parcial.json",
+      "report": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "census_pending": 474
     }
   }
 }
