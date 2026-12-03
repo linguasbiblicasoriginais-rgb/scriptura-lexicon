@@ -39,7 +39,7 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
+  "last_round_status": "MODULO_067_SUBLOTE_1_RASCUNHOS_NAO_CERTIFICADOS",
   "registered_translation_records": 6372,
   "editorially_collated": 6372,
   "validated_statically": 6372,
@@ -2041,5 +2041,29 @@
       "census": "relatorios/bdbh-pt-2026-12-03-censo-06581-06600.json",
       "census_pending": 0
     }
+  },
+  "partial_module_067": {
+    "status": "RASCUNHOS_NAO_CERTIFICADOS",
+    "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+    "range": [
+      6601,
+      6700
+    ],
+    "prepared_range": [
+      6601,
+      6620
+    ],
+    "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620-rascunhos-parciais.json",
+    "draft_blob": "f049ab2cb49211e608cf1ecd2440d8c7eaee5bc4",
+    "prepared_drafts": 19,
+    "source_truncated": [
+      6618
+    ],
+    "admitted": 0,
+    "census_expected": 234,
+    "census_certified": 0,
+    "lexical_expected": 5,
+    "next_actionable_ordinal": 6601,
+    "limits": "19 rascunhos preliminares sem colação final. 6618 truncado; 6619 remissão ao precedente. Censo e revisão pendentes. Contadores publicados preservados."
   }
 }
