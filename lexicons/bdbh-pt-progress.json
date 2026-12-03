@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 169,
-  "fully_collated": 6402,
+  "fully_collated": 6411,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "6402 traduções editoriais; 6372 em produção no PR 634; 237 impedimentos, 168 rascunhos retidos, 12 regularizações; sublote 2 parcial.",
+  "publication_note": "6411 traduções editoriais; 6372 em produção no PR 634; 238 impedimentos, 169 rascunhos retidos, 12 regularizações; módulo 067, sublote 3 parcial.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_067_SUBLOTE_3_RASCUNHOS_PARCIAIS",
-  "registered_translation_records": 6402,
-  "editorially_collated": 6402,
-  "validated_statically": 6402,
+  "last_round_status": "MODULO_067_SUBLOTE_3_PARCIAL",
+  "registered_translation_records": 6411,
+  "editorially_collated": 6411,
+  "validated_statically": 6411,
   "last_round_source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-  "last_round_parent_head": "ff661bb1a8e43ed4f632d9e5e2c987e22ad93110",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-parciais.json",
+  "last_round_parent_head": "5ec0210423560d6a88624b4215855b4ffc371a13",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
   "last_completed_ordinal": 6640,
   "last_completed_ref": "BDB, סִבְלָה",
-  "last_round_translated_count": 0,
-  "last_round_verified_scope": "Sublote 2 fechado; 19 rascunhos preliminares do sublote 3, sem admissão",
+  "last_round_translated_count": 9,
+  "last_round_verified_scope": "6641–6660; nove admitidos e onze pendentes; 118 âncoras UXLC recuperadas; nenhuma integração",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -2131,7 +2131,7 @@
     }
   },
   "partial_module_067": {
-    "status": "MODULO_067_SUBLOTE_3_RASCUNHOS_PARCIAIS",
+    "status": "MODULO_067_SUBLOTE_3_PARCIAL",
     "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
     "range": [
       6601,
@@ -2139,7 +2139,7 @@
     ],
     "prepared_range": [
       6601,
-      6640
+      6660
     ],
     "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06601-06620-rascunhos-parciais.json",
     "draft_blob": "f049ab2cb49211e608cf1ecd2440d8c7eaee5bc4",
@@ -2147,12 +2147,12 @@
     "source_truncated": [
       6618
     ],
-    "admitted": 30,
+    "admitted": 39,
     "census_expected": 234,
     "census_certified": 234,
     "lexical_expected": 5,
     "next_actionable_ordinal": 6641,
-    "limits": "Restam ordinais 6641–6700, revisão final, integração, auditoria DOM e confirmação Vercel.",
+    "limits": "Sublote 3 parcial: 11 ordinais pendentes; 6661–6700 ainda não tratados. Revisão final, regressão consolidada e integração pendentes.",
     "held": [
       6609,
       6610,
@@ -2205,17 +2205,51 @@
         6641,
         6660
       ],
-      "status": "RASCUNHOS_PRELIMINARES_REVISADOS",
-      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-parciais.json",
-      "draft_blob": "7ebaf217dbf455bf8a3961be475dfa9cabb5f13f",
+      "status": "PARCIAL_COM_ADMISSOES",
+      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-revisados.json",
+      "draft_blob": "bd9be26a36192e09f3e4510dc61b48554e402748",
       "prepared": 19,
       "missing": [
         6650
       ],
-      "admitted": 0,
+      "admitted": 9,
       "held": [],
       "next_actionable_ordinal": 6641,
-      "limits": "Rascunhos não contabilizados; faltam colação de destinos, reinvestigação, validação e decisão individual. 6650 não reconstruído."
+      "limits": "Faltam 11 decisões, 134 âncoras UXLC de 6650, 10 remissões lexicais; 6650 sem rascunho, dez rascunhos ainda não admitidos.",
+      "admitted_ordinals": [
+        6642,
+        6643,
+        6644,
+        6647,
+        6648,
+        6649,
+        6655,
+        6656,
+        6657
+      ],
+      "pending": [
+        6641,
+        6645,
+        6646,
+        6650,
+        6651,
+        6652,
+        6653,
+        6654,
+        6658,
+        6659,
+        6660
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json",
+      "report_blob": "d1da70a360f8a4a6443366431b418b7d9c5052b6",
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06641-06660-parcial.json",
+      "census_blob": "f9bfefa83125c5bd0398cc0c4a9d559f3d8745a1",
+      "census_expected": 252,
+      "census_read": 118,
+      "census_pending": 134,
+      "lexical_total": 10,
+      "lexical_located": 0,
+      "overlay_blob": "a9e19f377ecbb67b25ab7666ffe5d21f8b67cf4c"
     }
   }
 }

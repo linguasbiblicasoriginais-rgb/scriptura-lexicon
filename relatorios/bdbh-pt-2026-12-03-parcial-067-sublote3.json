@@ -1,0 +1,195 @@
+{
+  "range": [
+    6641,
+    6660
+  ],
+  "base": "5ec0210423560d6a88624b4215855b4ffc371a13",
+  "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+  "status": "PARCIAL_COM_ADMISSOES",
+  "admitted": [
+    6642,
+    6643,
+    6644,
+    6647,
+    6648,
+    6649,
+    6655,
+    6656,
+    6657
+  ],
+  "held": [],
+  "pending": [
+    6641,
+    6645,
+    6646,
+    6650,
+    6651,
+    6652,
+    6653,
+    6654,
+    6658,
+    6659,
+    6660
+  ],
+  "checks": [
+    {
+      "ordinal": 6642,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 1,
+      "uxlc_found": 1,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6643,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 2,
+      "uxlc_found": 2,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6644,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 2,
+      "uxlc_found": 2,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6647,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 0,
+      "uxlc_found": 0,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6648,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 11,
+      "uxlc_found": 11,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6649,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 22,
+      "uxlc_found": 22,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6655,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 0,
+      "uxlc_found": 0,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6656,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 1,
+      "uxlc_found": 1,
+      "all_destinations_read": true,
+      "formatter": true
+    },
+    {
+      "ordinal": 6657,
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "reference_count": 2,
+      "uxlc_found": 2,
+      "all_destinations_read": true,
+      "formatter": true
+    }
+  ],
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "changedRows": 39,
+    "changedCards": 39,
+    "unchangedSource": true,
+    "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+    "changedOrdinals": [
+      6601,
+      6602,
+      6603,
+      6604,
+      6605,
+      6606,
+      6607,
+      6608,
+      6611,
+      6612,
+      6613,
+      6614,
+      6616,
+      6617,
+      6621,
+      6622,
+      6623,
+      6624,
+      6625,
+      6627,
+      6629,
+      6630,
+      6631,
+      6633,
+      6634,
+      6635,
+      6637,
+      6638,
+      6639,
+      6640,
+      6642,
+      6643,
+      6644,
+      6647,
+      6648,
+      6649,
+      6655,
+      6656,
+      6657
+    ],
+    "method": "Execução direta de fonte, formatador e overlay em window isolado, não navegador"
+  },
+  "overlay_blob": "a9e19f377ecbb67b25ab7666ffe5d21f8b67cf4c",
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-03-censo-06641-06660-parcial.json",
+    "blob": "f9bfefa83125c5bd0398cc0c4a9d559f3d8745a1",
+    "read": 118,
+    "pending": 134,
+    "total": 252,
+    "lexical_pending": 10
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660-rascunhos-revisados.json",
+    "blob": "bd9be26a36192e09f3e4510dc61b48554e402748",
+    "prepared": 19
+  },
+  "notes": [
+    "Jr 51.58: conjectura explicitada no BDB, sem emenda silenciosa; UXLC mantém leitura do TM.",
+    "6650: fonte digital aparentemente truncada; não reconstruída.",
+    "Sem regularizações ou certificação DOM/Vercel do módulo 067."
+  ]
+}
