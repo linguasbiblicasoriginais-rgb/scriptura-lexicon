@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "6434 traduções editoriais; 6372 em produção PR 634; 246 impedimentos; 176 rascunhos retidos; 12 regularizações; sublote 4 fechado.",
+  "unintegrated": false,
+  "publication_note": "6449 traduções editoriais e em produção PR 635; 251 impedimentos; 181 rascunhos retidos; 12 regularizações; módulo 067 concluído com retenções. Auditoria atômica/DOM não executada.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_067_CONCLUIDO_ORIGEM_COM_RETENCOES",
+  "last_round_status": "MODULO_067_INTEGRADO_PUBLICADO_COM_RETENCOES",
   "registered_translation_records": 6449,
   "editorially_collated": 6449,
   "validated_statically": 6449,
@@ -1998,12 +1998,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "b213d56a01e57a1535918e10a03b78f6fd1a9c0b",
-    "integrated_sha": "94b8f4ca8710a9fcfbd718747c7b2aada6cf2aad",
-    "pr": 634,
-    "deployment": "dpl_DaM8MUkVgHMXJ65dNeJQXSBg4njG",
+    "editorial_sha": "5e0b6485bcef671b5bf296e5c61f4fa321c10e95",
+    "integrated_sha": "0a91de01ae403dab533c0623d4bd3a2c8f28e292",
+    "pr": 635,
+    "deployment": "dpl_7cnC1DzL3j99mYQNgZSAsc71aN26",
     "deployment_state": "READY",
-    "registered_translation_records": 6372
+    "registered_translation_records": 6449
   },
   "next_actionable_ref": "BDB, סָרָה",
   "resolved_deferred_ordinals": [
@@ -2117,7 +2117,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-03-integracao-066.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-03-integracao-067.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -2234,7 +2234,7 @@
     }
   },
   "partial_module_067": {
-    "status": "MODULO_067_CONCLUIDO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_067_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
     "range": [
       6601,
@@ -2255,7 +2255,7 @@
     "census_certified": 234,
     "lexical_expected": 5,
     "next_actionable_ordinal": 6701,
-    "limits": "Módulo concluído editorialmente com 23 retenções; integração e deployment pendentes; auditoria DOM não executada.",
+    "limits": "Módulo concluído editorialmente e publicado em produção com 23 retenções; auditoria DOM não executada; não equivale a auditoria filológica integral dos retidos.",
     "held": [
       6609,
       6610,
@@ -2445,7 +2445,8 @@
         "6689 e 6698: tradução integral e revisão pendentes.",
         "Limite de chamadas interrompeu o censo; nenhum artigo novo admitido neste sublote.",
         "20 rascunhos integrais (novos 6689 e 6698), pendentes de colação final; 69 novas referências UXLC com destino recuperado, 102/438 no total; dez remissões pendentes.",
-        "6681: Ne 7.57 confirmado no UXLC; 6693: Jl 2.20 confirmado; destinos não autorizados pela tabela protegida; 6686 exige exame documental adicional. Nenhuma nova admissão."
+        "6681: Ne 7.57 confirmado no UXLC; 6693: Jl 2.20 confirmado; destinos não autorizados pela tabela protegida; 6686 exige exame documental adicional. Nenhuma nova admissão.",
+        "Fechamento: 438/438 ocorrências UXLC recuperadas (405 novas), 10/10 remissões localizadas; 15 admitidos e cinco retidos. Rascunhos integrais 6689 e 6698 preservados, colação final para eventual regularização pendente. As observações anteriores são históricas."
       ],
       "admitted_ordinals": [
         6682,
