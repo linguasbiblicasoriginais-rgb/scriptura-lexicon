@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "6372 traduções editoriais, 6291 em produção no PR 633; 228 impedimentos, 160 rascunhos retidos e 12 regularizações.",
+  "unintegrated": false,
+  "publication_note": "6372 traduções editoriais e em produção no PR 634; 228 impedimentos, 160 rascunhos retidos e 12 regularizações. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_066_PERCORRIDO_AGUARDANDO_INTEGRACAO",
+  "last_round_status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
   "registered_translation_records": 6372,
   "editorially_collated": 6372,
   "validated_statically": 6372,
@@ -1807,12 +1807,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "950adefebe114aebc3c1c569bced58ada9ce935e",
-    "integrated_sha": "9bf7b4edaf4c7ed4d66747b1c70cf241d5f100c8",
-    "pr": 633,
-    "deployment": "dpl_41qRHEwXbHfKMrjujn42c4siH2hu",
+    "editorial_sha": "b213d56a01e57a1535918e10a03b78f6fd1a9c0b",
+    "integrated_sha": "94b8f4ca8710a9fcfbd718747c7b2aada6cf2aad",
+    "pr": 634,
+    "deployment": "dpl_DaM8MUkVgHMXJ65dNeJQXSBg4njG",
     "deployment_state": "READY",
-    "registered_translation_records": 6291
+    "registered_translation_records": 6372
   },
   "next_actionable_ref": "BDB, מַתְּנַי",
   "resolved_deferred_ordinals": [
@@ -1926,9 +1926,9 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-02-integracao-065.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-03-integracao-066.md",
   "partial_module_066": {
-    "status": "MODULO_066_PERCORRIDO_AGUARDANDO_INTEGRACAO",
+    "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
     "range": [
       6501,
