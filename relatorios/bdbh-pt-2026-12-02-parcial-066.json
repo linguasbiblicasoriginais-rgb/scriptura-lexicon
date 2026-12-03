@@ -1,0 +1,76 @@
+{
+  "module": "066",
+  "range": [
+    6501,
+    6600
+  ],
+  "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+  "base_head": "0246378cacfba233dbac88f17d6aacdd253bd597",
+  "base_tree": "20a65fa97acfc487b31ba804b501d572aaf4ffbc",
+  "status": "PARCIAL_NAO_ADMITIDO",
+  "source_inventory": {
+    "records": 100,
+    "unique_rows": 100,
+    "unique_cards": 100,
+    "matching_targets": true,
+    "first": "נקד",
+    "last": "מַתָּנָה²"
+  },
+  "sublot_1": {
+    "range": [
+      6501,
+      6520
+    ],
+    "drafts": 20,
+    "draft_blob": "0396fdae6c005e3b86588a20bed81d7ad4b0b45d",
+    "draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
+    "protected_html_sequence_matches": 20,
+    "data_ref_occurrences": 298,
+    "biblical": 295,
+    "lexical": 3,
+    "distinct_biblical_chapters": 136,
+    "admitted": 0,
+    "collation": "PENDENTE",
+    "uxlc_census": "PENDENTE",
+    "lexical_destinations": "PENDENTE",
+    "dom": "NAO_TESTADO"
+  },
+  "remaining_sublots": [
+    [
+      6521,
+      6540
+    ],
+    [
+      6541,
+      6560
+    ],
+    [
+      6561,
+      6580
+    ],
+    [
+      6581,
+      6600
+    ]
+  ],
+  "historical": {
+    "6409": "Fonte digital termina com nota Qr/Kt incompleta; fac-símile não certificado.",
+    "6410": "Ez 23:2 na fonte; confirmação impressa e reavaliação pendentes.",
+    "6431": "Fonte recuperada; 379 data-ref; remissão BDB Aramaic, בְּ não admitida pelo formatador; tradução integral pendente.",
+    "6444": "Fonte recuperada; 515 data-ref; remissão BDB Aramaic, עַל² não admitida pelo formatador; tradução integral pendente."
+  },
+  "production": {
+    "published": 6291,
+    "impediments": 209,
+    "retained_drafts": 141,
+    "regularizations": 12,
+    "pr": 633,
+    "integrated_sha": "9bf7b4edaf4c7ed4d66747b1c70cf241d5f100c8",
+    "manifest_sha": "3db064a1eafcb7013a020d7257357bf3155a71e4",
+    "manifest_refs": 2394,
+    "deployment": "dpl_41qRHEwXbHfKMrjujn42c4siH2hu",
+    "state": "READY",
+    "alias": "scriptura-lexicon.vercel.app"
+  },
+  "limitations": "Nenhuma nova admissão, integração ou implantação. Não concluir módulo ou incrementar contadores. Revisar rascunhos e concluir censo antes de avançar."
+}

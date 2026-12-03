@@ -1774,5 +1774,22 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-02-integracao-065.md"
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-02-integracao-065.md",
+  "partial_module_066": {
+    "status": "PARCIAL_NAO_ADMITIDO",
+    "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+    "range": [
+      6501,
+      6600
+    ],
+    "prepared_range": [
+      6501,
+      6520
+    ],
+    "draft_blob": "0396fdae6c005e3b86588a20bed81d7ad4b0b45d",
+    "draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
+    "evidence": "relatorios/bdbh-pt-2026-12-02-parcial-066.json",
+    "next_actionable_ordinal": 6501,
+    "admitted": 0
+  }
 }
