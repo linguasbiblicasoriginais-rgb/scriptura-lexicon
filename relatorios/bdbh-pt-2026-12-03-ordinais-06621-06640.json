@@ -1,0 +1,352 @@
+{
+  "range": [
+    6621,
+    6640
+  ],
+  "base": "78dfd55ac6f40621bafa6feef75d685212cf48d8",
+  "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted": [
+    6621,
+    6622,
+    6623,
+    6624,
+    6625,
+    6627,
+    6629,
+    6630,
+    6631,
+    6633,
+    6634,
+    6635,
+    6637,
+    6638,
+    6639,
+    6640
+  ],
+  "held": [
+    {
+      "ordinal": 6626,
+      "ref": "BDB, סָבַב",
+      "reason": "Censo UXLC completo. Ben Sira 32:1 continua bloqueado; Ct 3.5 não contém a forma (Ct 3.3 contém); 1Cr 12.23/24 apresenta divergência de numeração; Jr 31.22 contém גָּבֶר em contraste com נָּ֑בֶר na fonte. Sem emendas não autorizadas.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6628,
+      "ref": "BDB, סָבִיב",
+      "reason": "Censo UXLC completo. As âncoras Psalms 37:2 e Psalms 40:5 não contêm סָבִיב duplicado, encontrado em Ez 37.2 e 40.5; Psalms 44:19 não contém a expressão citada, encontrada em Sl 44.14. Correções não autorizadas na tabela protegida.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6632,
+      "ref": "BDB, סָבַךְ",
+      "reason": "Mantida divergência documental: סִירִים סְבֻבִים na fonte, סִירִים סְבֻכִים em Na 1.10.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6636,
+      "ref": "BDB, סָבַל",
+      "reason": "Remissões lexicais localizadas (2550 זָבַל e 2828 חָגָב). Mantida retenção: Is 46.11 não contém a forma, Is 53.11 contém יִסְבֹּל.",
+      "has_draft": true
+    }
+  ],
+  "pending": [],
+  "checks": [
+    {
+      "ordinal": 6621,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 99,
+      "ref_count": 14
+    },
+    {
+      "ordinal": 6622,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 12,
+      "ref_count": 2
+    },
+    {
+      "ordinal": 6623,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 44,
+      "ref_count": 7
+    },
+    {
+      "ordinal": 6624,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 36,
+      "ref_count": 4
+    },
+    {
+      "ordinal": 6625,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 24,
+      "ref_count": 4
+    },
+    {
+      "ordinal": 6627,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 18,
+      "ref_count": 2
+    },
+    {
+      "ordinal": 6629,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 60,
+      "ref_count": 6
+    },
+    {
+      "ordinal": 6630,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 16,
+      "ref_count": 1
+    },
+    {
+      "ordinal": 6631,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 12,
+      "ref_count": 2
+    },
+    {
+      "ordinal": 6633,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 28,
+      "ref_count": 3
+    },
+    {
+      "ordinal": 6634,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 26,
+      "ref_count": 2
+    },
+    {
+      "ordinal": 6635,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 20,
+      "ref_count": 5
+    },
+    {
+      "ordinal": 6637,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 24,
+      "ref_count": 4
+    },
+    {
+      "ordinal": 6638,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 26,
+      "ref_count": 4
+    },
+    {
+      "ordinal": 6639,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 34,
+      "ref_count": 6
+    },
+    {
+      "ordinal": 6640,
+      "identity": true,
+      "refs": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 28,
+      "ref_count": 7
+    }
+  ],
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "changedRows": 30,
+    "changedCards": 30,
+    "unchangedSource": true,
+    "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+    "overlay_sha": "dcd942a648c1de72a320191c953ff38ec3c19b76",
+    "method": "Execução direta em window isolado, não navegador"
+  },
+  "census": {
+    "uxlc_read": 417,
+    "uxlc_total": 417,
+    "uxlc_pending": 0,
+    "new_occurrences": 295,
+    "lexical_located": 10,
+    "lexical_total": 10,
+    "range_verified": 1,
+    "extracanonical_blocked": 1,
+    "path": "relatorios/bdbh-pt-2026-12-03-censo-06621-06640-consolidado.json",
+    "blob": "b97aabd8fa2b0e1b9f112ca29d45ce200081047a"
+  },
+  "notes": [
+    "Os 18 artigos menores tiveram os destinos bíblicos lidos; dois foram retidos (6632,6636), 16 admitidos. Os dois artigos extensos 6626/6628 permanecem com censo parcial; 6626 tem impedimento de mapeamento comprovado.",
+    "Ketiv/Qere de Ez 23.42 confirmado pela seção variants do UXLC instalado.",
+    "Não confundir censos referenciais com auditoria atômica; DOM, impresso e integração não testados."
+  ],
+  "next_actionable_ordinal": 6641,
+  "previous_report_blob": "f8576e70b3df69e48e1e0a2b26207770b26e1d34",
+  "revision_checks": [
+    {
+      "ordinal": 6626,
+      "edits": [
+        [
+          "acc. +",
+          "ac. +"
+        ],
+        [
+          "acc. loc.",
+          "ac. de lugar"
+        ],
+        [
+          "subj.",
+          "suj."
+        ],
+        [
+          "que pode girar, móvel",
+          "que pode ser girado, móvel"
+        ]
+      ],
+      "tags_preserved": true,
+      "refs_match_source": true,
+      "format": "Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 32:1",
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6628,
+      "edits": [
+        [
+          "os circuitos de</em> o Nilo",
+          "os circuitos</em> do Nilo"
+        ],
+        [
+          "ao redor de</em> o Nilo",
+          "ao redor</em> do Nilo"
+        ],
+        [
+          "ao redor de</em>) a terra",
+          "ao redor</em>) da terra"
+        ]
+      ],
+      "tags_preserved": true,
+      "refs_match_source": true,
+      "format": "PASS",
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6632,
+      "edits": [],
+      "tags_preserved": true,
+      "refs_match_source": true,
+      "format": "PASS",
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6636,
+      "edits": [],
+      "tags_preserved": true,
+      "refs_match_source": true,
+      "format": "PASS",
+      "decision": "RETIDO"
+    }
+  ],
+  "next_actionable_ref": "BDB, סִבֹּ֫לֶת",
+  "draft_blob": "cd2876a26201bfff9db1e012a09776fab5e664c6",
+  "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06621-06640-rascunhos-revisados.json",
+  "reinvestigation": {
+    "new_evidence": [
+      {
+        "ordinal": 6628,
+        "source_ref": "Psalms 37:2",
+        "candidate": "Ezekiel 37:2",
+        "source_chapter_sha": "321239343e2ecb681dcfd58396f87d4f1c193967",
+        "candidate_chapter_sha": "c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e"
+      },
+      {
+        "ordinal": 6628,
+        "source_ref": "Psalms 40:5",
+        "candidate": "Ezekiel 40:5",
+        "source_chapter_sha": "7629be3677b9cfb6ef6fcd6f0014c37c5840d926",
+        "candidate_chapter_sha": "bf431de7b4b2944a66824ae595972e4fec652691"
+      },
+      {
+        "ordinal": 6628,
+        "source_ref": "Psalms 44:19",
+        "candidate": "Psalms 44:14",
+        "chapter_sha": "14e3078d499788190f4f677a24e6eb25ceda13a5"
+      },
+      {
+        "ordinal": 6626,
+        "source_ref": "Song of Songs 3:5",
+        "candidate": "Song of Songs 3:3",
+        "chapter_sha": "57a0da7fa3ebb2d79249fef172668c2eef0007d0"
+      },
+      {
+        "ordinal": 6626,
+        "source_ref": "I Chronicles 12:23",
+        "candidate": "I Chronicles 12:24",
+        "chapter_sha": "2c24d2935d15298614cc83532604dd91ee7b0de4"
+      },
+      {
+        "ordinal": 6626,
+        "source_ref": "Jeremiah 31:22",
+        "chapter_sha": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0"
+      },
+      {
+        "ordinal": 6632,
+        "source_ref": "Nahum 1:10",
+        "chapter_sha": "fef60a7c180bc97ba1b7369acbabafed57882e66"
+      },
+      {
+        "ordinal": 6636,
+        "source_ref": "Isaiah 46:11",
+        "candidate": "Isaiah 53:11",
+        "source_chapter_sha": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+        "candidate_chapter_sha": "d952fd9f127b3cc7d0078c4bf4ccb6eb498d1e31"
+      }
+    ],
+    "no_emendations": true,
+    "historical_blob": "b9bd90ed613739f32778e868da6c77b7990a30a0"
+  },
+  "limits": "Censo de destinos não é certificação semântica universal. Fac-símile, DOM e publicação não testados nesta etapa; 60 ordinais restantes."
+}
