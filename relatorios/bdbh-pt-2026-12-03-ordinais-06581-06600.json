@@ -1,0 +1,197 @@
+{
+  "module": "066",
+  "range": [
+    6581,
+    6600
+  ],
+  "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+  "admitted": [
+    6582,
+    6583,
+    6584,
+    6585,
+    6586,
+    6587,
+    6590,
+    6593,
+    6595,
+    6596,
+    6597,
+    6598,
+    6599,
+    6600
+  ],
+  "held": [
+    {
+      "ordinal": 6581,
+      "ref": "BDB, נֶשֶׁר",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ez 10.4 descreve a glória, a nuvem e o átrio. O rosto de águia consta em Ez 10.14; o par não é autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6588,
+      "ref": "BDB, נֵ֫תַח",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Âncora «6:6» leva a Ez 6.6, fora do contexto do caldeirão; Ez 24.6 contém os pedaços. Eclo 50.12a também não tem destino certificado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6589,
+      "ref": "BDB, נָתַךְ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "O paralelo monetário de 2Rs 22.9 remete digitalmente a 2Cr 34.12, versículo sobre trabalhadores. 2Cr 34.17 traz a prata. Manter as duas referências originais.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6591,
+      "ref": "BDB, נָתַן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "O formatador protegido rejeita a remissão BDB Aramaic, בְּ. A âncora Dt 5:26 aponta a Deuteronomy 5:23. Eclo 44.19 sem destino certificado. Rascunho integral exige ainda revisão sintática contínua.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6592,
+      "ref": "BDB, נָתָן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Cr 3.15 enumera filhos de Josias; Natã, filho de Davi, aparece em 1Cr 3.5. Par não autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6594,
+      "ref": "BDB, נְתִינִים",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Os quatro rótulos de Ne 7 divergem dos data-ref. O par 7.59 → 7.60 não consta da tabela protegida. Nenhuma emenda aplicada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    }
+  ],
+  "checks": [
+    {
+      "ordinal": 6581,
+      "protected": 82,
+      "uxlc": 35,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6582,
+      "protected": 28,
+      "uxlc": 4,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6583,
+      "protected": 22,
+      "uxlc": 2,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6584,
+      "protected": 14,
+      "uxlc": 0,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6585,
+      "protected": 49,
+      "uxlc": 10,
+      "lexical": 1
+    },
+    {
+      "ordinal": 6586,
+      "protected": 70,
+      "uxlc": 29,
+      "lexical": 1
+    },
+    {
+      "ordinal": 6587,
+      "protected": 44,
+      "uxlc": 16,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6588,
+      "protected": 48,
+      "uxlc": 18,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6589,
+      "protected": 136,
+      "uxlc": 33,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6590,
+      "protected": 20,
+      "uxlc": 1,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6591,
+      "protected": 1545,
+      "uxlc": 626,
+      "lexical": 1
+    },
+    {
+      "ordinal": 6592,
+      "protected": 68,
+      "uxlc": 26,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6593,
+      "protected": 6,
+      "uxlc": 1,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6594,
+      "protected": 38,
+      "uxlc": 23,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6595,
+      "protected": 55,
+      "uxlc": 14,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6596,
+      "protected": 40,
+      "uxlc": 12,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6597,
+      "protected": 40,
+      "uxlc": 9,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6598,
+      "protected": 14,
+      "uxlc": 3,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6599,
+      "protected": 59,
+      "uxlc": 23,
+      "lexical": 0
+    },
+    {
+      "ordinal": 6600,
+      "protected": 7,
+      "uxlc": 2,
+      "lexical": 0
+    }
+  ],
+  "census": "relatorios/bdbh-pt-2026-12-03-censo-06581-06600.json"
+}
