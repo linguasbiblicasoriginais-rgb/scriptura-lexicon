@@ -39,13 +39,13 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_067_SUBLOTE_4_CONCLUIDO_COM_RETENCOES",
+  "last_round_status": "SUBLOTE_5_PARCIAL_RASCUNHOS_CENSO",
   "registered_translation_records": 6434,
   "editorially_collated": 6434,
   "validated_statically": 6434,
   "last_round_source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-  "last_round_parent_head": "47b35602a34dda771cf716a14c1fc6227f9443b8",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06661-06680.json",
+  "last_round_parent_head": "77a3efcd5ccce0b085bbc80acf2cd59f5f11d49e",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-censo-06681-06700-parcial.json",
   "last_completed_ordinal": 6680,
   "last_completed_ref": "BDB, סוּחַ",
   "last_round_translated_count": 18,
@@ -2194,7 +2194,7 @@
     }
   },
   "partial_module_067": {
-    "status": "MODULO_067_SUBLOTE_4_CONCLUIDO_COM_RETENCOES",
+    "status": "MODULO_067_SUBLOTE_5_PARCIAL",
     "source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
     "range": [
       6601,
@@ -2215,7 +2215,7 @@
     "census_certified": 234,
     "lexical_expected": 5,
     "next_actionable_ordinal": 6681,
-    "limits": "Restam 6681–6700, revisão final e integração.",
+    "limits": "Concluir 6681–6700, censo restante e remissões; revisão final e integração. Sem nova admissão neste sublote.",
     "held": [
       6609,
       6610,
@@ -2366,6 +2366,58 @@
       "lexical_located": 3,
       "extracanonical_blocked": 1,
       "overlay_blob": "4405711413fa1aff3f4a25e3c93980686245b725"
+    },
+    "fifth_sublot": {
+      "range": [
+        6681,
+        6700
+      ],
+      "status": "PARCIAL_RASCUNHOS_E_CENSO",
+      "prepared": 18,
+      "missing": [
+        6689,
+        6698
+      ],
+      "admitted": 0,
+      "held": [],
+      "pending": [
+        6681,
+        6682,
+        6683,
+        6684,
+        6685,
+        6686,
+        6687,
+        6688,
+        6689,
+        6690,
+        6691,
+        6692,
+        6693,
+        6694,
+        6695,
+        6696,
+        6697,
+        6698,
+        6699,
+        6700
+      ],
+      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-parciais.json",
+      "draft_blob": "7fdb37c20fe53a42d2e723091e66a0cfa62ce6b4",
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06681-06700-parcial.json",
+      "census_blob": "520fcae5f429f58a66f25ce65d7adc34f7236137",
+      "census_expected": 438,
+      "census_read": 33,
+      "census_pending": 405,
+      "lexical_expected": 10,
+      "lexical_pending": 10,
+      "observations": [
+        "6681: Ne 7.56 não contém o nome, rótulo Ne 7.57; verificar destino e tabela protegida.",
+        "6686: fragmento HTML com < literal e lema סְרֵן; exige exame documental.",
+        "6693: referência Joel 2.26, comparar 2.20.",
+        "6689 e 6698: tradução integral e revisão pendentes.",
+        "Limite de chamadas interrompeu o censo; nenhum artigo novo admitido neste sublote."
+      ]
     }
   }
 }
