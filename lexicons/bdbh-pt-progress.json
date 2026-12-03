@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 141,
-  "fully_collated": 6291,
+  "registered_translation_drafts": 160,
+  "fully_collated": 6372,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "065: 6291 editoriais/estáticos; 6209 em produção confirmada anterior; 209 impedimentos, 141 rascunhos, 12 regularizações. 6431 e 6444 tradução integral pendente; revisão estática concluída; integração pendente.",
+  "publication_note": "6372 traduções editoriais, 6291 em produção no PR 633; 228 impedimentos, 160 rascunhos retidos e 12 regularizações.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_065_REVISAO_FINAL_ESTATICA_AGUARDANDO_INTEGRACAO",
-  "registered_translation_records": 6291,
-  "editorially_collated": 6291,
-  "validated_statically": 6291,
-  "last_round_source_sha": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
-  "last_round_parent_head": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-02-revisao-final-065.json",
-  "last_completed_ordinal": 6500,
-  "last_completed_ref": "BDB, נָקַב²",
-  "last_round_translated_count": 82,
-  "last_round_verified_scope": "100 ordinais identificados; 98 rascunhos; 82 admitidos; 18 retidos (16 rascunhos e 2 traduções integrais pendentes); 920 ocorrências bíblicas; DOM NÃO TESTADO",
+  "last_round_status": "MODULO_066_PERCORRIDO_AGUARDANDO_INTEGRACAO",
+  "registered_translation_records": 6372,
+  "editorially_collated": 6372,
+  "validated_statically": 6372,
+  "last_round_source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+  "last_round_parent_head": "9c0f2140e1cffd79a4dd3f4c4816923304aa3753",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-revisao-final-066.json",
+  "last_completed_ordinal": 6600,
+  "last_completed_ref": "BDB, מַתָּנָה²",
+  "last_round_translated_count": 81,
+  "last_round_verified_scope": "100 ordinais percorridos; 81 admitidos; 19 retidos.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6501,
+  "next_actionable_ordinal": 6601,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1652,17 +1652,169 @@
       "reason": "Ecclus 40:15 sem âncora/destino leitor certificado; preservar rascunho e texto, sem emenda.",
       "evidence": "relatorios/bdbh-pt-2026-12-02-ordinais-06481-06500.md",
       "draft": "relatorios/bdbh-pt-2026-12-02-ordinais-06481-06500-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6507,
+      "ref": "BDB, נְקוֹדָא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:50/62 na fonte aponta para Nehemiah 7:49/61. UXLC ba7001714cf25ad801949b6f8d00136ec2dd60a8 comprova נְקוֹדָא em 50 e 62, não 49/61. Par 49→50 não autorizado; 61→62 consta na tabela, mas artigo inteiro retido.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6508,
+      "ref": "BDB, נָקָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ecclus 16:11b, 40:15, 31:5 sem destino certificado. Jr 49:12a erroneamente aponta para Jeremiah 25:12; UXLC e49930aee967db6074704f10e51163517d7bf2c8 contém נָקֹה תִּנָּקֶה em 49:12; b88b95b3124845ffb4b10f21f90353f7a15b3b17 não contém em 25:12. Par não autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6514,
+      "ref": "BDB, נָקַם",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Citações Ecclus 46, 12:6, 39:30 e 48:7 sem destino certificado; preservar texto.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6520,
+      "ref": "BDB, נָקַף²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ecclus 45:9 e 43:12 sem destino certificado; preservar texto.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06501-06520-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6526,
+      "ref": "BDB, נָקַשׁ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ben Sira 41:2 e 13:2: formatador rejeita referência sem mapeamento certificado; LXX SIR 41 e 13 existem (efea034cef25670b2ad00056c2090196d7a7872e e 93d191036284deb69e7193cf55b739f62cd25b0b), mas o BDB cita texto hebraico e subdivisão c; não equiparar. Redação inglesa strike in carve anômala.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6530,
+      "ref": "BDB, נִרְגָּן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo רגן aponta para BDB, עָרַג (7622, d8adfcd7decea7afcf3edfb48e6347d244958b0c, long for); destino filológico BDB, רָגַן (9154, 1a58eb57f7ef1b6c7e12aa90105eff413176e63a, murmur, whisper). Emenda não autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6533,
+      "ref": "BDB, נָשָׂא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Falso link Ruth 1:2 sobre numeral gramatical 2 fpl. após Rt 1:14, comprovado no HTML e UXLC 4630a5d5c50b82e3e337425e0f691bb8b2b5a032. Is 3:3 dividido em duas âncoras de capítulo. Is 2 no catálogo de livros precisa cotejo impresso. Censo parcial e revisão final pendentes.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6536,
+      "ref": "BDB, נָשִׂיא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ezekiel 32:17 aponta a versículo sem נְשִׂיאֵהֶם; Numbers 17:17 contém a forma (16eebddd81b99ea8bd048354a2407a6fcfdd6d9a). Ezekiel 34:31 não contém הַנְּשִׂיאִים בָּעֵדָה; Exodus 34:31 contém (efe71bae3a89d30afde97f7e5b75ed7acbab0156). Pares não autorizados; censo parcial.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6539,
+      "ref": "BDB, מַשָּׂא⁴",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "BDB digital cita וְנָטַשְׁתִּי, Jr 23:36b; UXLC 9527477128bd97c281451370856424ce511a41a9 comprova forma em 23:33 e 39, ausente em 36. Sem testemunho impresso para determinar a citação pretendida; não emendar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6546,
+      "ref": "BDB, נָשַׂג",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Citações não ancoradas Ecclus 14:13, 35:10 e 32:14 sem destino certificado; preservar. A forma מַשִּׂין citada em 1Sm 14:26 diverge de מַשִּׂיג no UXLC; sem fac-símile para emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6550,
+      "ref": "BDB, נָשָׁא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Remissão interna não ancorada a נשׂא Qal 1 b (5) para 1Rs 8:31 e 2Cr 6:22, mas a acepção relativa ao juramento está em (6) na fonte digital 6533; conferir impressão; não alterar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6563,
+      "ref": "BDB, יִשִּׁיָּהוּ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Cr 23.26 trata do transporte do tabernáculo e não contém o antropônimo. 1Cr 23.20 o contém, e 24.25 o atesta duas vezes. Preservar a referência documental.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6564,
+      "ref": "BDB, נָשֶׁה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "A âncora «33b» aponta a Ed 10.33 (lista de nomes); Gn 32.33 contém גיד הנשה nas duas partes. Sem par autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6581,
+      "ref": "BDB, נֶשֶׁר",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ez 10.4 descreve a glória, a nuvem e o átrio. O rosto de águia consta em Ez 10.14; o par não é autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6588,
+      "ref": "BDB, נֵ֫תַח",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Âncora «6:6» leva a Ez 6.6, fora do contexto do caldeirão; Ez 24.6 contém os pedaços. Eclo 50.12a também não tem destino certificado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6589,
+      "ref": "BDB, נָתַךְ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "O paralelo monetário de 2Rs 22.9 remete digitalmente a 2Cr 34.12, versículo sobre trabalhadores. 2Cr 34.17 traz a prata. Manter as duas referências originais.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6591,
+      "ref": "BDB, נָתַן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "O formatador protegido rejeita a remissão BDB Aramaic, בְּ. A âncora Dt 5:26 aponta a Deuteronomy 5:23. Eclo 44.19 sem destino certificado. Rascunho integral exige ainda revisão sintática contínua.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6592,
+      "ref": "BDB, נָתָן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Cr 3.15 enumera filhos de Josias; Natã, filho de Davi, aparece em 1Cr 3.5. Par não autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 6594,
+      "ref": "BDB, נְתִינִים",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Os quatro rótulos de Ne 7 divergem dos data-ref. O par 7.59 → 7.60 não consta da tabela protegida. Nenhuma emenda aplicada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600-rascunhos-retidos.json"
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "7dd905736e17c49620060ed32dc7adf5ebcb7bd4",
-    "integrated_sha": "fda755c1c978302152c9ac4df101320cf08c6ad6",
-    "pr": 632,
-    "deployment": "dpl_EtZMJSZ1PsdoQ5ftQWi51fNGFnns",
+    "editorial_sha": "950adefebe114aebc3c1c569bced58ada9ce935e",
+    "integrated_sha": "9bf7b4edaf4c7ed4d66747b1c70cf241d5f100c8",
+    "pr": 633,
+    "deployment": "dpl_41qRHEwXbHfKMrjujn42c4siH2hu",
     "deployment_state": "READY",
-    "registered_translation_records": 6209
+    "registered_translation_records": 6291
   },
-  "next_actionable_ref": "BDB, נקד",
+  "next_actionable_ref": "BDB, מַתְּנַי",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -1773,5 +1925,121 @@
       "resolution_evidence": "relatorios/bdbh-pt-2026-11-28-regularizacao-03663.md"
     }
   ],
-  "last_round_regularized_count": 0
+  "last_round_regularized_count": 0,
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-02-integracao-065.md",
+  "partial_module_066": {
+    "status": "MODULO_066_PERCORRIDO_AGUARDANDO_INTEGRACAO",
+    "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+    "range": [
+      6501,
+      6600
+    ],
+    "prepared_range": [
+      6501,
+      6600
+    ],
+    "draft_blob": "0396fdae6c005e3b86588a20bed81d7ad4b0b45d",
+    "draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
+    "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+    "next_actionable_ordinal": 6601,
+    "admitted": 81,
+    "held": [
+      6507,
+      6508,
+      6514,
+      6520,
+      6526,
+      6530,
+      6533,
+      6536,
+      6539,
+      6546,
+      6550,
+      6563,
+      6564,
+      6581,
+      6588,
+      6589,
+      6591,
+      6592,
+      6594
+    ],
+    "last_processed_ordinal": 6600,
+    "census": "relatorios/bdbh-pt-2026-12-03-censo-06581-06600.json",
+    "original_draft_path": "relatorios/bdbh-pt-2026-12-02-ordinais-06501-06520-rascunhos-parciais.json",
+    "second_sublot": {
+      "range": [
+        6521,
+        6540
+      ],
+      "prepared": 20,
+      "admitted": 15,
+      "draft_path": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540-rascunhos-parciais.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-03-parcial-066-sublote2.json",
+      "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+      "status": "MODULO_066_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
+      "next_actionable_ordinal": 6521,
+      "held": [
+        6526,
+        6530,
+        6533,
+        6536,
+        6539
+      ],
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06521-06540.json",
+      "report": "relatorios/bdbh-pt-2026-12-03-ordinais-06521-06540.json",
+      "census_pending": 0
+    },
+    "third_sublot": {
+      "range": [
+        6541,
+        6560
+      ],
+      "status": "MODULO_066_SUBLOTE_3_PUBLICADO_ORIGEM_COM_RETENCOES",
+      "prepared": 20,
+      "admitted": 18,
+      "held": [
+        6546,
+        6550
+      ],
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06541-06560.json",
+      "report": "relatorios/bdbh-pt-2026-12-03-ordinais-06541-06560.json",
+      "census_pending": 0
+    },
+    "fourth_sublot": {
+      "range": [
+        6561,
+        6580
+      ],
+      "prepared": 20,
+      "admitted": 18,
+      "held": [
+        6563,
+        6564
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-03-ordinais-06561-06580.json",
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06561-06580.json",
+      "census_pending": 0
+    },
+    "historical_reinvestigation": "relatorios/bdbh-pt-2026-12-03-066-reinvestigacao-historica.json",
+    "fifth_sublot": {
+      "range": [
+        6581,
+        6600
+      ],
+      "prepared": 20,
+      "admitted": 14,
+      "held": [
+        6581,
+        6588,
+        6589,
+        6591,
+        6592,
+        6594
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-03-ordinais-06581-06600.json",
+      "census": "relatorios/bdbh-pt-2026-12-03-censo-06581-06600.json",
+      "census_pending": 0
+    }
+  }
 }

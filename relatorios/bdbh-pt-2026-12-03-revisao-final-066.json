@@ -1,0 +1,112 @@
+{
+  "module": "066",
+  "range": [
+    6501,
+    6600
+  ],
+  "sublots": [
+    {
+      "range": [
+        6501,
+        6520
+      ],
+      "admitted": 16,
+      "held": 4,
+      "uxlc": 295,
+      "lexical": 3
+    },
+    {
+      "range": [
+        6521,
+        6540
+      ],
+      "admitted": 15,
+      "held": 5,
+      "uxlc": 652,
+      "lexical": 10
+    },
+    {
+      "range": [
+        6541,
+        6560
+      ],
+      "admitted": 18,
+      "held": 2,
+      "uxlc": 168,
+      "lexical": 7
+    },
+    {
+      "range": [
+        6561,
+        6580
+      ],
+      "admitted": 18,
+      "held": 2,
+      "uxlc": 203,
+      "lexical": 3
+    },
+    {
+      "range": [
+        6581,
+        6600
+      ],
+      "admitted": 14,
+      "held": 6,
+      "uxlc": 887,
+      "lexical": 3
+    }
+  ],
+  "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+  "overlay_sha": "52309465b7b8044c2a4f12cc635c6e9a8a379560",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "prior_overlay_sha": "2f06ebe0dce75efac449e900cc81d608e14dc4cc",
+  "integrated_manifest_candidate": {
+    "before": "3db064a1eafcb7013a020d7257357bf3155a71e4",
+    "after": "d1316ecb5966c6e8ff4aadc1dc784e41588005b5",
+    "references": 2395,
+    "index_zero_based": 1294,
+    "preceding": "lexicons/bdbh-batch-066.js",
+    "prior_sequence_preserved": true
+  },
+  "review": {
+    "rows": 100,
+    "cards": 100,
+    "changed": 81,
+    "unchanged": 19,
+    "unchanged_source_records": 100,
+    "build": "node --max-old-space-size=6500 scripts/build-on-demand.mjs; saída 0; MISSING_SAMPLES []; colisões 0",
+    "atomic_audits": 0,
+    "limits": "Colação da fonte digital. Auditoria individual A–J, colação visual do impresso e regressão de interação integral pendentes."
+  },
+  "totals": {
+    "editorial": 6372,
+    "published_before_merge": 6291,
+    "held": 228,
+    "retained_drafts": 160,
+    "regularizations": 12
+  },
+  "held_ordinals": [
+    6507,
+    6508,
+    6514,
+    6520,
+    6526,
+    6530,
+    6533,
+    6536,
+    6539,
+    6546,
+    6550,
+    6563,
+    6564,
+    6581,
+    6588,
+    6589,
+    6591,
+    6592,
+    6594
+  ],
+  "historical_evidence": "relatorios/bdbh-pt-2026-12-03-066-reinvestigacao-historica.json",
+  "next_ordinal": 6601,
+  "next_ref": "BDB, מַתְּנַי"
+}
