@@ -455,6 +455,21 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote2.json"
     },
     {
+      "ordinal": 6641,
+      "headword": "סִבֹּ֫לֶת",
+      "ref": "BDB, סִבֹּ֫לֶת",
+      "html": "† <big><span dir=\"rtl\">סִבֹּ֫לֶת</span></big>  <strong>subst. f.</strong> prov. <strong>corrente de água</strong>, somente <a data-ref=\"Judges 12:6\" href=\"/Judges.12.6\">Ju 12:6</a> forma dialetal de i. <span dir=\"rtl\">שִׁבֹּלֶת</span> (> <em>espiga de trigo</em>); cf. Marquardt<sup>ZAW viii (1888), 151 ff.</sup> mas também GFM Bu; v. <a data-ref=\"BDB, שִׁבֹּ֫לֶת\" href=\"/BDB,_שִׁבֹּ֫לֶת\", dir=\"rtl\">I. שִׁבֹּלֶת</a>.",
+      "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+      "preview": "סִבֹּ֫לֶת: † סִבֹּ֫לֶת subst. f. prov. corrente de água, somente Ju 12:6 forma dialetal de i. שִׁבֹּלֶת (> espiga de trigo); cf. MarquardtZAW viii (188",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
+    },
+    {
       "ordinal": 6642,
       "headword": "סִבְרַ֫יִם",
       "ref": "BDB, סִבְרַ֫יִם",
@@ -498,6 +513,21 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+    },
+    {
+      "ordinal": 6646,
+      "headword": "סִגִים",
+      "ref": "BDB, סִגִים",
+      "html": "<big><span dir=\"rtl\">סִגִים</span>, <span dir=\"rtl\">סִגִּים</span></big>  v. <a data-ref=\"BDB, סִיג\" href=\"/BDB,_סִיג\", dir=\"rtl\">סִיג</a> sob <a data-ref=\"BDB, סוּג\" href=\"/BDB,_סוּג\", dir=\"rtl\">I. סוג</a>.",
+      "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+      "preview": "סִגִים: סִגִים, סִגִּים v. סִיג sob I. סוג.",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
     },
     {
       "ordinal": 6647,
@@ -545,6 +575,21 @@ window.ScripturaBDBHpt.batch067={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
     },
     {
+      "ordinal": 6654,
+      "headword": "מִסְגֶּ֫רֶת",
+      "ref": "BDB, מִסְגֶּ֫רֶת",
+      "html": "† <big><span dir=\"rtl\">מִסְגֶּ֫רֶת</span></big>  <strong>subst. f. 1. borda, rebordo. 2. fortaleza</strong>;—abs. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Exodus 25:27\" href=\"/Exodus.25.27\">Ex 25:27</a>; <a data-ref=\"Exodus 37:14\" href=\"/Exodus.37.14\">37:14</a>; constr. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Exodus 25:25\" href=\"/Exodus.25.25\">25:25</a>; <a data-ref=\"Exodus 37:12\" href=\"/Exodus.37.12\">37:12</a>; suf. <span dir=\"rtl\">מִסְגַּרְתּוֹ</span> <a data-ref=\"Exodus 25:25\" href=\"/Exodus.25.25\">25:25</a>; <a data-ref=\"Exodus 37:12\" href=\"/Exodus.37.12\">37:12</a>; pl. abs. <span dir=\"rtl\">מִסְגְּרוֹת</span> <a data-ref=\"I Kings 7:28\" href=\"/I_Kings.7.28\">1 K 7:28</a> +; suf. <span dir=\"rtl\">מִסְגְּרֹתֶיהָ</span> v <a data-ref=\"I Kings 7:35\" href=\"/I_Kings.7.35\">35</a>, <a data-ref=\"I Kings 7:36\" href=\"/I_Kings.7.36\">36</a>, etc.;—<br><strong>1.</strong>  <em>borda, rebordo</em> (moldura), da mesa sagrada no tabernáculo <a data-ref=\"Exodus 25:25\" href=\"/Exodus.25.25\">Ex 25:25</a><sup>(×2)</sup>, <a data-ref=\"Exodus 25:27\" href=\"/Exodus.25.27\">27</a> = <a data-ref=\"Exodus 37:12\" href=\"/Exodus.37.12\">37:12</a><sup>(×2)</sup>, <a data-ref=\"Exodus 37:14\" href=\"/Exodus.37.14\">14</a>; das bases do mar, no templo <a data-ref=\"I Kings 7:28-29\" href=\"/I_Kings.7.28-29\">1 K 7:28</a>, <a data-ref=\"I Kings 7:31\" href=\"/I_Kings.7.31\">31</a>, <a data-ref=\"I Kings 7:32\" href=\"/I_Kings.7.32\">32</a>, <a data-ref=\"I Kings 7:35\" href=\"/I_Kings.7.35\">35</a>, <a data-ref=\"I Kings 7:36\" href=\"/I_Kings.7.36\">36</a> (cf. Benz), também <a data-ref=\"II Kings 16:17\" href=\"/II_Kings.16.17\">2 K 16:17</a>.<br><strong>2.</strong>  <em>fortaleza</em>, <span dir=\"rtl\">וְיַחְרְגוּ מִמּ׳</span> <a data-ref=\"Psalms 18:46\" href=\"/Psalms.18.46\">ψ 18:46</a> = <a data-ref=\"II Samuel 22:46\" href=\"/II_Samuel.22.46\">2 S 22:46</a> (v. <a data-ref=\"BDB, חָרַג\" href=\"/BDB,_חָרַג\", dir=\"rtl\">חרג</a>) <em>e sairão tremendo de suas fortalezas</em>, assim <a data-ref=\"Micah 7:17\" href=\"/Micah.7.17\">Mi 7:17</a> (<span dir=\"rtl\">יִרְגְּזוּ</span>, como répteis), todos referentes às nações, atemorizadas diante de <span dir=\"rtl\">י׳</span>.",
+      "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+      "preview": "מִסְגֶּ֫רֶת: † מִסְגֶּ֫רֶת subst. f. 1. borda, rebordo. 2. fortaleza;—abs. מ׳ Ex 25:27; 37:14; constr. מ׳ 25:25; 37:12; suf. מִסְגַּרְתּוֹ 25:25; 37:12; ",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
+    },
+    {
       "ordinal": 6655,
       "headword": "סגר",
       "ref": "BDB, סגר",
@@ -588,6 +633,36 @@ window.ScripturaBDBHpt.batch067={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-parcial-067-sublote3.json"
+    },
+    {
+      "ordinal": 6658,
+      "headword": "סְדֹם",
+      "ref": "BDB, סְדֹם",
+      "html": "<big><span dir=\"rtl\">סְדֹם</span></big><sub>39</sub>  <strong>nome próprio de lugar Sodoma</strong>, importante cidade cananeia mencionada (geralmente) com Gomorra (<span dir=\"rtl\">עֲמֹרָה</span>, v. esse verbete);—𝔊 Σόδομα (flexionado Σοδόμων, Σοδόμοις):—<span dir=\"rtl\">ס׳</span> (sobre a formação cf. Lag<sup>BN 54</sup>), <a data-ref=\"Genesis 13:10\" href=\"/Genesis.13.10\">Gn 13:10</a>, <a data-ref=\"Genesis 13:12\" href=\"/Genesis.13.12\">12</a>, <a data-ref=\"Genesis 13:13\" href=\"/Genesis.13.13\">13</a> + 7 vezes <a data-ref=\"Genesis 18\" href=\"/Genesis.18\">Gn 18</a>, <a data-ref=\"Genesis 19\" href=\"/Genesis.19\">19</a>, + <span dir=\"rtl\">סְדֹ֫מָה</span> (<span dir=\"rtl\">ה</span> loc.) <a data-ref=\"Genesis 10:19\" href=\"/Genesis.10.19\">Gn 10:19</a>; <a data-ref=\"Genesis 18:22\" href=\"/Genesis.18.22\">18:22</a>; <a data-ref=\"Genesis 19:1\" href=\"/Genesis.19.1\">19:1</a> (todos J), + 8 vezes <a data-ref=\"Genesis 14\" href=\"/Genesis.14\">Gn 14</a>; a partir do séc. VIII, empregada como ilustração dos juízos de <span dir=\"rtl\">י׳</span>, <a data-ref=\"Amos 4:11\" href=\"/Amos.4.11\">Am 4:11</a> <a data-ref=\"Isaiah 1:9\" href=\"/Isaiah.1.9\">Is 1:9</a>; <a data-ref=\"Isaiah 13:19\" href=\"/Isaiah.13.19\">13:19</a> <a data-ref=\"Deuteronomy 29:22\" href=\"/Deuteronomy.29.22\">Dt 29:22</a> <a data-ref=\"Jeremiah 49:18\" href=\"/Jeremiah.49.18\">Je 49:18</a>; <a data-ref=\"Jeremiah 50:40\" href=\"/Jeremiah.50.40\">50:40</a> <a data-ref=\"Zephaniah 2:9\" href=\"/Zephaniah.2.9\">Zp 2:9</a> <a data-ref=\"Lamentations 4:6\" href=\"/Lamentations.4.6\">La 4:6</a>; como proverbial por seu pecado manifesto <a data-ref=\"Isaiah 3:9\" href=\"/Isaiah.3.9\">Is 3:9</a> <a data-ref=\"Jeremiah 23:14\" href=\"/Jeremiah.23.14\">Je 23:14</a>, assim metaf. <span dir=\"rtl\">קְצִינֵי ס׳</span> <a data-ref=\"Isaiah 1:10\" href=\"/Isaiah.1.10\">Is 1:10</a> (isto é, governantes tão corruptos quanto os de Sodoma), <span dir=\"rtl\">גֶּפֶן ס׳</span> <a data-ref=\"Deuteronomy 32:32\" href=\"/Deuteronomy.32.32\">Dt 32:32</a> (isto é, perversidade como a de Sodoma); Judá comparada a <span dir=\"rtl\">ס׳</span> em seu desfavor <a data-ref=\"Ezekiel 16:46\" href=\"/Ezekiel.16.46\">Ez 16:46</a>, <a data-ref=\"Ezekiel 16:48\" href=\"/Ezekiel.16.48\">48</a>, <a data-ref=\"Ezekiel 16:49\" href=\"/Ezekiel.16.49\">49</a>, <a data-ref=\"Ezekiel 16:53\" href=\"/Ezekiel.16.53\">53</a>, <a data-ref=\"Ezekiel 16:55\" href=\"/Ezekiel.16.55\">55</a>, <a data-ref=\"Ezekiel 16:56\" href=\"/Ezekiel.16.56\">56</a>. Localização prov. na extremidade S. do mar Morto, onde hoje se encontram <em>Jebel Usdum</em> (SO.), e <em>Zoar</em> SE. cf. Di <a data-ref=\"Genesis 19:20\" href=\"/Genesis.19.20\">Gn 19:20 ff.</a> Rob<sup>BR ii. 187 ff.</sup> GASm<sup>Geogr. 505 ff.</sup> Blankenhorn<sup>ZPV xix (1896), 53 ff.</sup> Bd<sup>Pal. 3, 146</sup> Buhl<sup>Geogr. 117, 271, 274</sup>. V. também <a data-ref=\"BDB, שִׂדִּים\" href=\"/BDB,_שִׂדִּים\", dir=\"rtl\">שִׂדִּים</a>.",
+      "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+      "preview": "סְדֹם: סְדֹם39 nome próprio de lugar Sodoma, importante cidade cananeia mencionada (geralmente) com Gomorra (עֲמֹרָה, v. esse verbete);—𝔊 Σόδομα (",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
+    },
+    {
+      "ordinal": 6659,
+      "headword": "סָדִין",
+      "ref": "BDB, סָדִין",
+      "html": "† <big><span dir=\"rtl\">סָדִין</span></big>  <strong>subst.</strong>[<strong>m.</strong>] <strong>manto de linho (</strong>talvez palavra estrangeira; cf. assírio <em>sudinnu</em> Dl<sup>HWB 490</sup>, uma veste; hebr. pós-bíblico <span dir=\"rtl\">סָדִין</span>, 𝔗 <span dir=\"rtl\">סְדִינָא</span>, siríaco <span dir=\"rtl\">ܣܕܝܢ</span>, <span dir=\"rtl\">ܣܕܝܢܐ</span> (raro) Mk 15:46; > cf. árabe <span dir=\"rtl\">سِدْنٌ</span>, <span dir=\"rtl\">سَدِينٌ</span> 2 (v. Lane <sup>1335</sup>), ou <span dir=\"rtl\">ܣܶܕܽܘܢܳܐ</span>, gr. [e 𝔊] σινδών, cf. Frä <sup>48</sup> Lewy<sup>Fremdw. 85</sup><strong>)</strong>;—abs. <span dir=\"rtl\">ס׳</span> <a data-ref=\"Proverbs 31:24\" href=\"/Proverbs.31.24\">Pr 31:24</a>; pl. <span dir=\"rtl\">סְדִינִים</span> <a data-ref=\"Judges 14:12\" href=\"/Judges.14.12\">Ju 14:12</a>, <a data-ref=\"Judges 14:13\" href=\"/Judges.14.13\">13</a> <a data-ref=\"Isaiah 3:23\" href=\"/Isaiah.3.23\">Is 3:23</a>;—<em>manto</em> ou peça retangular de <em>linho</em> fino, usada como veste exterior ou (à noite) como única veste (cf. GFM <a data-ref=\"Judges 14:12\" href=\"/Judges.14.12\">Ju 14:12</a>), + <span dir=\"rtl\">חֲלִפֹת בְּגָדִים</span> <a data-ref=\"Judges 14:12\" href=\"/Judges.14.12\">Ju 14:12</a>, <a data-ref=\"Judges 14:13\" href=\"/Judges.14.13\">13</a>, na lista de adornos femininos <a data-ref=\"Isaiah 3:23\" href=\"/Isaiah.3.23\">Is 3:23</a>, confeccionada e vendida pela mulher capaz <a data-ref=\"Proverbs 31:24\" href=\"/Proverbs.31.24\">Pr 31:24</a>.",
+      "source_blob_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
+      "preview": "סָדִין: † סָדִין subst.[m.] manto de linho (talvez palavra estrangeira; cf. assírio sudinnu DlHWB 490, uma veste; hebr. pós-bíblico סָדִין, 𝔗 סְדִי",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06641-06660.json"
     }
   ]
 };
