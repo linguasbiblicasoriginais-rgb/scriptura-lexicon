@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "6517 traduções editoriais; 6449 em produção PR 635; 283 impedimentos; 213 rascunhos retidos; módulo 068 cinco sublotes concluídos; revisão final pendente.",
+  "publication_note": "6517 traduções editoriais, 6449 em produção; 283 impedimentos, 213 rascunhos retidos, 12 regularizações; módulo 068 aguardando integração.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_068_SUBLOTE_5_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "last_round_status": "MODULO_068_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
   "registered_translation_records": 6517,
   "editorially_collated": 6517,
   "validated_statically": 6517,
   "last_round_source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
-  "last_round_parent_head": "fa0d4f70f416abf2bc4a8c3f3ed788206ed6b4c6",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800.json",
+  "last_round_parent_head": "360a8c78210debdaa4deba643a65fe471e09d825",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-revisao-final-068.json",
   "last_completed_ordinal": 6800,
   "last_completed_ref": "BDB, סַם²",
-  "last_round_translated_count": 12,
-  "last_round_verified_scope": "6781–6800; 202/202 UXLC; 3/3 remissões localizadas; 12 admitidos, 8 retidos",
+  "last_round_translated_count": 68,
+  "last_round_verified_scope": "6701–6800: 68 admissões, 32 retenções, 870 UXLC recuperadas, 37 remissões localizadas, 100 pares estáticos; sem auditoria DOM.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -2730,7 +2730,7 @@
     "final_review_blob": "ead6fe117611efcffd408cb57aefe8dab92ba933"
   },
   "partial_module_068": {
-    "status": "MODULO_068_SUBLOTE_5_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_068_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
     "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
     "range": [
       6701,
@@ -2822,7 +2822,7 @@
       "report_blob": "363aaf7f936c208c8c828d3285d0f0f157756b29",
       "overlay_blob": "f8adbe7ce31abe50fc02fd5ac522436312d9e22a"
     },
-    "limits": "Revisão final, reinvestigação histórica documentada e integração pendentes.",
+    "limits": "32 retenções; auditoria atômica e DOM pendentes; integração e publicação ainda não confirmadas.",
     "second_sublot": {
       "range": [
         6721,
@@ -3062,6 +3062,10 @@
       "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800.json",
       "report_blob": "e352f38d38ff40b3243716a61f68485fdac69a81",
       "overlay_blob": "56632232ac8fe7c6abf42bdfc48f5ae1571d4d62"
-    }
+    },
+    "final_review": "relatorios/bdbh-pt-2026-12-04-revisao-final-068.json",
+    "final_review_blob": "891ae1cdfb643f64a77f2f74d29f994a1bc0a7e1",
+    "historical_reinvestigation": "relatorios/bdbh-pt-2026-12-04-068-reinvestigacao-historica.json",
+    "historical_reinvestigation_blob": "6d48c653dab1aabef3050237cb91b233529b496f"
   }
 }

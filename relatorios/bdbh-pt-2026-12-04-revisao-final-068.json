@@ -1,0 +1,745 @@
+{
+  "status": "REVISAO_FINAL_CONSOLIDADA_COM_RETENCOES",
+  "base": "360a8c78210debdaa4deba643a65fe471e09d825",
+  "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
+  "overlay_sha": "56632232ac8fe7c6abf42bdfc48f5ae1571d4d62",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "range": [
+    6701,
+    6800
+  ],
+  "first": "BDB, סָרָה",
+  "last": "BDB, סַם²",
+  "next": "BDB, סמן",
+  "admitted": [
+    6701,
+    6702,
+    6703,
+    6704,
+    6706,
+    6708,
+    6709,
+    6710,
+    6711,
+    6712,
+    6714,
+    6716,
+    6717,
+    6718,
+    6719,
+    6722,
+    6723,
+    6725,
+    6726,
+    6729,
+    6731,
+    6732,
+    6733,
+    6734,
+    6737,
+    6738,
+    6739,
+    6743,
+    6744,
+    6745,
+    6747,
+    6748,
+    6749,
+    6752,
+    6753,
+    6754,
+    6756,
+    6758,
+    6759,
+    6760,
+    6761,
+    6762,
+    6763,
+    6764,
+    6766,
+    6767,
+    6768,
+    6769,
+    6770,
+    6771,
+    6772,
+    6773,
+    6774,
+    6778,
+    6779,
+    6780,
+    6781,
+    6782,
+    6783,
+    6786,
+    6787,
+    6788,
+    6790,
+    6791,
+    6792,
+    6796,
+    6797,
+    6800
+  ],
+  "held": [
+    {
+      "ordinal": 6705,
+      "ref": "BDB, סָחַב",
+      "reason": "A referência Jr 22.7–9 não contém סחב nem o exemplo dos cadáveres; Jr 22.19 contém סָחוֹב. Destino não autorizado; preservar fonte e rascunho.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6707,
+      "ref": "BDB, סָחָה",
+      "reason": "Fonte cita וְסִחֵתִ֫י, UXLC Ez 26.4 וְסִֽחֵיתִי (yod a mais); confirmar grafia no impresso antes de emenda.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6713,
+      "ref": "BDB, סְחֹרָה",
+      "reason": "Fonte cita סְחֹוַת, UXLC Ez 27.15 סְחֹרַת; provável erro de transcrição, sem fac-símile nem emenda autorizada.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6715,
+      "ref": "BDB, מִסְחָר²",
+      "reason": "Fonte cita מִסְהַר, UXLC 1Rs 10.15 וּמִסְחַר; divergência consonantal não autorizada. A hipótese de corrupção textual dos autores permanece distinta.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6720,
+      "ref": "BDB, סִיחוֹן",
+      "reason": "Seis destinos inadequados (Jz 2.10; Nm 13.21,27; Nm 11.19–21); Js 2.10; Js 13.21,27; Jz 11.19–21 contêm o nome, inclusive duplicações esperadas. Sem emenda autorizada.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6721,
+      "ref": "BDB, סִין",
+      "reason": "Remissões a 6686, cujo lema canônico סְרֵן está divergente e retido; embora as variantes סְוָן e סְוֵנֵה estejam no corpo, não regularizar o destino sem revisão documental."
+    },
+    {
+      "ordinal": 6724,
+      "ref": "BDB, סֹינִי",
+      "reason": "Lema fonte סֹינִי; Gn 10.17 e 1Cr 1.15 UXLC apresentam הַסִּינִי. Divergência vocálica documental sem emenda autorizada."
+    },
+    {
+      "ordinal": 6727,
+      "ref": "BDB, סִיסְרָא",
+      "reason": "Ne 7.55 no rótulo versus Nehemiah 7:54 no data-ref; UXLC 7.55 contém סִיסְרָא, 7.54 não. Par ausente da tabela."
+    },
+    {
+      "ordinal": 6728,
+      "ref": "BDB, סִיעָא",
+      "reason": "Ne 7.47 no rótulo versus Nehemiah 7:46 no data-ref; UXLC 7.47 contém סִיעָא, 7.46 não. Par ausente da tabela."
+    },
+    {
+      "ordinal": 6730,
+      "ref": "BDB, סִיר²",
+      "reason": "Plural fonte סִירִיס versus סִירִים em Is 34.13; rótulo בּוּגָה versus destino דּוּגָה confirmado em Am 4.2. Não emendar."
+    },
+    {
+      "ordinal": 6735,
+      "ref": "BDB, סָכַךְ",
+      "reason": "Je 3.24 não contém מֵסִיךְ; Jz 3.24 contém o particípio; 1Sm 24.4 contém infinitivo. Remissão סוך aponta סוח, raiz diversa. Não emendar."
+    },
+    {
+      "ordinal": 6736,
+      "ref": "BDB, מָסָךְ²",
+      "reason": "Jr 4.26 não contém מָסַךְ; Nm 4.26 contém. Remissão de פָּרֹכֶת aponta פָּסַח (7977); inventário localiza פָּרֹ֫כֶת no ordinal 8080. Não emendar."
+    },
+    {
+      "ordinal": 6740,
+      "ref": "BDB, סַךְ",
+      "reason": "Fonte inglesa 'proposes an interwoven mass' sem sujeito; testemunho eletrônico auxiliar indica 'properly an interwoven mass'; não reconstruir sem confirmação documental suficiente."
+    },
+    {
+      "ordinal": 6741,
+      "ref": "BDB, סֹךְ",
+      "reason": "Sl 76.3: forma fonte סוּכּוֹ versus UXLC סֻכּוֹ; em Sl 27.5 a fonte distingue Qr/Kt, mas o arquivo UXLC não registra o Ketiv separadamente. Preservar testemunho sem regularização."
+    },
+    {
+      "ordinal": 6742,
+      "ref": "BDB, סֻכָּה",
+      "reason": "Redação inglesa 'proposes of interwoven boughs' sem sujeito, análoga à corrupção observada em 6740; não reconstruir a fonte."
+    },
+    {
+      "ordinal": 6746,
+      "ref": "BDB, סָכַל",
+      "reason": "Forma fonte יְסַכֵּל em Is 44.25 versus UXLC יְשַׂכֵּל. Divergência consonantal na forma explicitamente citada; manter o texto original."
+    },
+    {
+      "ordinal": 6750,
+      "ref": "BDB, סָכַן",
+      "reason": "Nm 22.20 não contém הִסְכַּנְתִּי, encontrada em Nm 22.30. Destino não autorizado na tabela protegida."
+    },
+    {
+      "ordinal": 6751,
+      "ref": "BDB, מִסְכְּנוֹת²",
+      "reason": "Remissão עִיר aponta ordinal 7120 (agitação), não o homógrafo pertinente à expressão de cidades de armazenamento; preservar rascunho."
+    },
+    {
+      "ordinal": 6755,
+      "ref": "BDB, סָכַר",
+      "reason": "Remissão מגן aponta ordinal 5058 מָ֑ג (adivinho), semanticamente incompatível; סגר aponta ordinal 6655, raiz II. Sem regularização."
+    },
+    {
+      "ordinal": 6757,
+      "ref": "BDB, סָכַת",
+      "reason": "Ben Sira 13:23, testemunho extracanonical sem mapeamento certificado no formatador protegido; manter rascunho integral."
+    },
+    {
+      "ordinal": 6765,
+      "ref": "BDB, סֶ֫לָה",
+      "reason": "Remissão סֶ֫לָה → BDB, סלל, ordinal 6781, raiz II (entrançar/cesto); a acepção musical do homônimo em 6776 remete a I. סָלַל. Destino sem equivalência certificada."
+    },
+    {
+      "ordinal": 6775,
+      "ref": "BDB, סָלַל",
+      "reason": "Ben Sira 39:24 e 40:28 sem mapeamento no formatador; manter os dois testemunhos."
+    },
+    {
+      "ordinal": 6776,
+      "ref": "BDB, סֶ֫לָה²",
+      "reason": "Remissões a הָרָה 2484 (conceber, rótulo הֶ֫רָה) e נצח 6474 (aspergir, contexto musical) não certificadas; âncoras Sl 9:9–10/10:1 exigem exame do impresso. Manter a discussão litúrgica e variantes explícitas sem emenda."
+    },
+    {
+      "ordinal": 6777,
+      "ref": "BDB, סֹלְלָה",
+      "reason": "Dn 11.15: forma explícita סוֹלְלָה versus UXLC סוֹלֲלָה (shevá/hataf-patah). Divergência de vocalização não regularizada."
+    },
+    {
+      "ordinal": 6784,
+      "ref": "BDB, סלע",
+      "reason": "Aparato bibliográfico no sup contém fragmento literal anômalo 'De Is 3:696-707\">Is 3:696–707'; preservar sem reconstruir."
+    },
+    {
+      "ordinal": 6785,
+      "ref": "BDB, סֶ֫לַע",
+      "reason": "1Sm 23.23 não contém סלע; rótulo Is 22.1 não contém יעלי־סלע (cf. Jó 39–40); remissão צוּר leva ao homônimo verbal 8325. Destinos não certificados."
+    },
+    {
+      "ordinal": 6789,
+      "ref": "BDB, סֶ֫לֶף",
+      "reason": "Pv 11.3: a fonte atribui Qr ao artigo; UXLC registra variante ושדם/יְשָׁדֵּם no verbo, não confirma variante do substantivo סֶלֶף. Não reconstruir aparato."
+    },
+    {
+      "ordinal": 6793,
+      "ref": "BDB, סַמְגַּר נְבוֹ",
+      "reason": "Jr 39.3: lema סַמְגַּר נְבוֹ, fonte diz segundo TM, UXLC סַמְגַּר־נְבוּ; vocalização final divergente; proposta de Gie preservada."
+    },
+    {
+      "ordinal": 6794,
+      "ref": "BDB, סְמָדֵר",
+      "reason": "Ct 2.15: citação explícita כְּרָמִים סְמָדַר na fonte, UXLC וּכְרָמֵינוּ סְמָדַר; relação de sufixação não explicitada na fonte. Preservar para revisão documental."
+    },
+    {
+      "ordinal": 6795,
+      "ref": "BDB, סָמַךְ",
+      "reason": "Is 59.16: forma citada סְמָכָ֑תְהוֹ versus UXLC סְמָכָֽתְהוּ; divergência de vocalização do sufixo. Não emendar."
+    },
+    {
+      "ordinal": 6798,
+      "ref": "BDB, סֶ֫מֶל",
+      "reason": "Âncora Ez 5 abre capítulo 5, sem סמל; Ez 8.5 contém a forma. Destino não autorizado; também conservar a redação da hipótese n.pr.div."
+    },
+    {
+      "ordinal": 6799,
+      "ref": "BDB, סמם",
+      "reason": "Ben Sira 38:4 sem mapeamento certificado."
+    }
+  ],
+  "sublots": [
+    {
+      "range": [
+        6701,
+        6720
+      ],
+      "admitted": 15,
+      "held": 5,
+      "report_blob": "363aaf7f936c208c8c828d3285d0f0f157756b29",
+      "adjustments": 10
+    },
+    {
+      "range": [
+        6721,
+        6740
+      ],
+      "admitted": 12,
+      "held": 8,
+      "report_blob": "067f6edc5e2655804f63a25cf6dc50fccf673e4a",
+      "adjustments": 3
+    },
+    {
+      "range": [
+        6741,
+        6760
+      ],
+      "admitted": 13,
+      "held": 7,
+      "report_blob": "7cf599fee75bb9fde8a684d423579f2055e7d928",
+      "adjustments": 1
+    },
+    {
+      "range": [
+        6761,
+        6780
+      ],
+      "admitted": 16,
+      "held": 4,
+      "report_blob": "80374d15c93a7558c94da5353583468b609a70d4",
+      "adjustments": 11
+    },
+    {
+      "range": [
+        6781,
+        6800
+      ],
+      "admitted": 12,
+      "held": 8,
+      "report_blob": "e352f38d38ff40b3243716a61f68485fdac69a81",
+      "adjustments": 9
+    }
+  ],
+  "census": {
+    "uxlc": 870,
+    "lexical": 37,
+    "extracanonical": 4,
+    "missing": 0,
+    "scope": "Recuperação censitária completa; divergências registradas como retenções, não destinos semanticamente homologados."
+  },
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "unique_ids": 100,
+    "matched_pairs": 100,
+    "changedRows": 68,
+    "changedCards": 68,
+    "unchangedCards": 32,
+    "sourcePreserved": true,
+    "markers": 2480,
+    "refs": 422,
+    "structural_divergences": 0,
+    "checks": [
+      {
+        "ordinal": 6701,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6702,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6703,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6704,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6706,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6708,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6709,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6710,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6711,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6712,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6714,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6716,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6717,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6718,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6719,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6722,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6723,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6725,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6726,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6729,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6731,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6732,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6733,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6734,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6737,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6738,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6739,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6743,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6744,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6745,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6747,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6748,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6749,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6752,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6753,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6754,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6756,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6758,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6759,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6760,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6761,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6762,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6763,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6764,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6766,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6767,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6768,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6769,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6770,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6771,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6772,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6773,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6774,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6778,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6779,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6780,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6781,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6782,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6783,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6786,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6787,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6788,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6790,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6791,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6792,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6796,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6797,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      },
+      {
+        "ordinal": 6800,
+        "identity": true,
+        "tags": true,
+        "protected": true
+      }
+    ],
+    "method": "Execução JS da fonte, formatador e overlay reais em window isolado; comparação de pares, IDs, sourceRecords, tags e elementos protegidos."
+  },
+  "adjustments": 34,
+  "historical": {
+    "path": "relatorios/bdbh-pt-2026-12-04-068-reinvestigacao-historica.json",
+    "blob": "6d48c653dab1aabef3050237cb91b233529b496f",
+    "regularized": 0
+  },
+  "limits": [
+    "Auditoria atômica e DOM real NÃO TESTADOS; não incrementados.",
+    "CI: zero runs localizados no HEAD do quinto sublote; conferir SHA final e merge.",
+    "Integração e build Vercel pendentes."
+  ]
+}
