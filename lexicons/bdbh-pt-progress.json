@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "6476 traduções editoriais; 6449 em produção PR 635; 264 impedimentos, 194 rascunhos retidos; 12 regularizações; módulo 068 sublotes 1–2 concluídos.",
+  "publication_note": "6476 traduções editoriais; 6449 em produção PR 635; 264 impedimentos, 194 rascunhos retidos; 12 regularizações; terceiro sublote em preparação.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_068_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "last_round_status": "MODULO_068_SUBLOTE_3_PARCIAL",
   "registered_translation_records": 6476,
   "editorially_collated": 6476,
   "validated_statically": 6476,
   "last_round_source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
-  "last_round_parent_head": "e037f451aaa11ab84f9cdeb5c5b9ad1be3f058b0",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740.json",
+  "last_round_parent_head": "ad962b9285b7e84d54b3611d3c3b1661f4689b7b",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-censo-06741-06760-parcial.json",
   "last_completed_ordinal": 6740,
   "last_completed_ref": "BDB, סַךְ",
-  "last_round_translated_count": 12,
-  "last_round_verified_scope": "6721–6740; 175/175 UXLC; 13/13 remissões localizadas; 12 admitidos, 8 retidos",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "6741–6760: 20 rascunhos integrais, 33/122 âncoras UXLC recuperadas; 89 pendentes, 9 remissões e 1 referência extracanonical pendentes. Nenhuma admissão adicional.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -2578,7 +2578,7 @@
     "final_review_blob": "ead6fe117611efcffd408cb57aefe8dab92ba933"
   },
   "partial_module_068": {
-    "status": "MODULO_068_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_068_SUBLOTE_3_PARCIAL",
     "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
     "range": [
       6701,
@@ -2586,7 +2586,7 @@
     ],
     "prepared_range": [
       6701,
-      6740
+      6760
     ],
     "last_processed_ordinal": 6740,
     "next_actionable_ordinal": 6741,
@@ -2651,7 +2651,7 @@
       "report_blob": "363aaf7f936c208c8c828d3285d0f0f157756b29",
       "overlay_blob": "f8adbe7ce31abe50fc02fd5ac522436312d9e22a"
     },
-    "limits": "Sublotes 3–5, reinvestigação histórica, revisão final e integração pendentes. Nenhuma alteração de tabela ou fonte.",
+    "limits": "Limite de chamadas durante censo do terceiro sublote. Nenhuma admissão adicional. Restam colação 6741–6760, sublotes 4–5, reinvestigação histórica, revisão final e integração.",
     "second_sublot": {
       "range": [
         6721,
@@ -2696,6 +2696,26 @@
       "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06721-06740.json",
       "report_blob": "067f6edc5e2655804f63a25cf6dc50fccf673e4a",
       "overlay_blob": "b7c4a5b635af94d20ea08ed0101b676dbc3bd9b5"
+    },
+    "third_sublot": {
+      "range": [
+        6741,
+        6760
+      ],
+      "prepared": 20,
+      "admitted": 0,
+      "status": "RASCUNHOS_INTEGRAIS_CENSO_PARCIAL",
+      "draft_path": "relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760-rascunhos-parciais.json",
+      "draft_blob": "2e31bbe7da48e424d25627a3264ddb4378e85aab",
+      "census": "relatorios/bdbh-pt-2026-12-04-censo-06741-06760-parcial.json",
+      "census_blob": "e250572ba97c8234514285d5d81e4a14884cb8b5",
+      "census_expected": 122,
+      "census_read": 33,
+      "census_pending": 89,
+      "lexical_total": 9,
+      "lexical_located": 0,
+      "extracanonical_pending": 1,
+      "next_actionable_ordinal": 6741
     }
   }
 }
