@@ -2714,7 +2714,7 @@
       "report_blob": "363aaf7f936c208c8c828d3285d0f0f157756b29",
       "overlay_blob": "f8adbe7ce31abe50fc02fd5ac522436312d9e22a"
     },
-    "limits": "Sublotes 4–5, reinvestigação histórica, revisão final e integração pendentes. Nenhuma alteração de tabela ou fonte.",
+    "limits": "Sublote 4 com rascunhos preliminares e recuperação censitária completos; colação/admissão pendentes. Sublote 5, reinvestigação histórica, revisão final e integração pendentes. Nenhuma alteração de tabela ou fonte.",
     "second_sublot": {
       "range": [
         6721,
@@ -2805,6 +2805,27 @@
       "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760.json",
       "report_blob": "7cf599fee75bb9fde8a684d423579f2055e7d928",
       "overlay_blob": "57776901843fd9406cbe0ccf9a62420b75b9243a"
+    },
+    "fourth_sublot_preparation": {
+      "range": [
+        6761,
+        6780
+      ],
+      "status": "PARCIAL_RECUPERAVEL_SEM_ADMISSAO",
+      "prepared_drafts": 20,
+      "admitted": 0,
+      "draft_path": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-preliminares.json",
+      "draft_blob": "39669e224d57f82ebef1f30bdf4246013f18cb63",
+      "census": "relatorios/bdbh-pt-2026-12-04-censo-06761-06780-parcial.json",
+      "census_blob": "eae5916fc8be7696f61dd8da2aab0345a6bab6f7",
+      "census_expected": 244,
+      "census_read": 244,
+      "census_pending": 0,
+      "lexical_total": 6,
+      "lexical_located": 6,
+      "extracanonical_unmapped": 2,
+      "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-parcial.json",
+      "report_blob": "01e22ecd396f48f3ea5281a9fc033a9af9a29866"
     }
   }
 }

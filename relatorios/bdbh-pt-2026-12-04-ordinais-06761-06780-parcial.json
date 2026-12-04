@@ -1,0 +1,50 @@
+{
+  "range": [
+    6761,
+    6780
+  ],
+  "base": "4ae4450d526b5ab2a283e6458fd0c49d3621df3d",
+  "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
+  "status": "PARCIAL_RECUPERAVEL_SEM_ADMISSAO",
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-preliminares.json",
+    "blob": "39669e224d57f82ebef1f30bdf4246013f18cb63",
+    "records": 20,
+    "structural_matches": 20,
+    "protected_matches": 20
+  },
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-04-censo-06761-06780-parcial.json",
+    "blob": "eae5916fc8be7696f61dd8da2aab0345a6bab6f7",
+    "uxlc_expected": 244,
+    "uxlc_recovered": 244,
+    "missing": 0,
+    "lexical_total": 6,
+    "lexical_located": 6,
+    "extracanonical_unmapped": 2
+  },
+  "admitted": [],
+  "held": [],
+  "candidates_for_retention": [
+    {
+      "ordinal": 6775,
+      "reason": "Ben Sira 39:24 e 40:28 sem mapeamento."
+    },
+    {
+      "ordinal": 6776,
+      "reason": "Remissões homonímicas הָרָה e נצח; links Sl 9:9–10 a investigar; preservação literal."
+    }
+  ],
+  "observations": [
+    "6771: 58 âncoras UXLC recuperadas; Jr 5:7 preserva Qere e Ketiv; conferir todos os demais elementos na revisão final.",
+    "6776: 95 âncoras UXLC recuperadas; não confundir variantes textuais expressas na fonte com erro de remissão.",
+    "Sublote 5 inventariado (202 âncoras UXLC, 3 lexicais, 1 extracanonical), ainda não recuperado/traduzido.",
+    "Nenhum registro admitido nesta execução. Não alterar contadores canônicos."
+  ],
+  "limits": [
+    "Colação filológica e validação estática finais não encerradas.",
+    "Reinvestigação histórica 3640/3826, regressão consolidada, integração e Vercel 068 pendentes.",
+    "Rascunhos preliminares não integram overlay; nenhuma alteração de fonte, tabela protegida ou manifesto."
+  ],
+  "overlay_blob": "57776901843fd9406cbe0ccf9a62420b75b9243a"
+}
