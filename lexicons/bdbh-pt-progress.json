@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "6517 traduções editoriais, 6449 em produção; 283 impedimentos, 213 rascunhos retidos, 12 regularizações; módulo 068 aguardando integração.",
+  "unintegrated": false,
+  "publication_note": "6517 traduções editoriais e publicadas em produção; 283 impedimentos, 213 rascunhos retidos, 12 regularizações; módulo 068 integrado e confirmado READY.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_068_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
+  "last_round_status": "MODULO_068_INTEGRADO_PUBLICADO_COM_RETENCOES",
   "registered_translation_records": 6517,
   "editorially_collated": 6517,
   "validated_statically": 6517,
@@ -2254,12 +2254,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "5e0b6485bcef671b5bf296e5c61f4fa321c10e95",
-    "integrated_sha": "0a91de01ae403dab533c0623d4bd3a2c8f28e292",
-    "pr": 635,
-    "deployment": "dpl_7cnC1DzL3j99mYQNgZSAsc71aN26",
+    "editorial_sha": "839f85150fb5d4ae30ba66e25ea9b7a0d3be2854",
+    "integrated_sha": "feecaaf47517e1cc44c6e22062e4c4f3af18a4c5",
+    "pr": 636,
+    "deployment": "dpl_BwwVpveom8ScyPrUSbS8KgAFMZpe",
     "deployment_state": "READY",
-    "registered_translation_records": 6449
+    "registered_translation_records": 6517
   },
   "next_actionable_ref": "BDB, סמן",
   "resolved_deferred_ordinals": [
@@ -2373,7 +2373,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-03-integracao-067.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-04-integracao-068.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -2730,7 +2730,7 @@
     "final_review_blob": "ead6fe117611efcffd408cb57aefe8dab92ba933"
   },
   "partial_module_068": {
-    "status": "MODULO_068_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
+    "status": "MODULO_068_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
     "range": [
       6701,
@@ -2822,7 +2822,7 @@
       "report_blob": "363aaf7f936c208c8c828d3285d0f0f157756b29",
       "overlay_blob": "f8adbe7ce31abe50fc02fd5ac522436312d9e22a"
     },
-    "limits": "32 retenções; auditoria atômica e DOM pendentes; integração e publicação ainda não confirmadas.",
+    "limits": "Módulo concluído editorialmente e publicado em produção com 32 retenções; auditoria atômica e DOM não executadas; não equivale a auditoria filológica integral dos retidos.",
     "second_sublot": {
       "range": [
         6721,
