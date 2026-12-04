@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 181,
-  "fully_collated": 6449,
+  "registered_translation_drafts": 186,
+  "fully_collated": 6464,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "6449 traduções editoriais e em produção PR 635; 251 impedimentos; 181 rascunhos retidos; 12 regularizações; módulo 067 concluído com retenções. Auditoria atômica/DOM não executada.",
+  "unintegrated": true,
+  "publication_note": "6464 traduções editoriais; 6449 em produção PR 635; 256 impedimentos, 186 rascunhos retidos; 12 regularizações; módulo 068 sublote 1 concluído.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_067_INTEGRADO_PUBLICADO_COM_RETENCOES",
-  "registered_translation_records": 6449,
-  "editorially_collated": 6449,
-  "validated_statically": 6449,
-  "last_round_source_sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677",
-  "last_round_parent_head": "67ac40e6265874b8eb81e15b4bd512b16cd4d1e5",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-03-revisao-final-067.json",
-  "last_completed_ordinal": 6700,
-  "last_completed_ref": "BDB, סוּר³",
+  "last_round_status": "MODULO_068_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "registered_translation_records": 6464,
+  "editorially_collated": 6464,
+  "validated_statically": 6464,
+  "last_round_source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
+  "last_round_parent_head": "ddb2d9fc2fe644c18c633b9e4d66d9d9091f8d58",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
+  "last_completed_ordinal": 6720,
+  "last_completed_ref": "BDB, סִיחוֹן",
   "last_round_translated_count": 15,
-  "last_round_verified_scope": "6681–6700; 438/438 UXLC; 10 remissões localizadas; 15 admitidos, 5 retidos; regressão consolidada 77/100",
+  "last_round_verified_scope": "6701–6720; 127/127 UXLC; 6/6 remissões localizadas; 15 admitidos, 5 retidos",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6701,
+  "next_actionable_ordinal": 6721,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -1995,6 +1995,46 @@
       "reason": "Dt 5:26 e rótulo Dt 5:29 não contêm a construção citada; Dt 5:32 contém לֹא תָסֻרוּ יָמִין וּשְׂמֹאל. Emenda não autorizada; rascunho extenso ainda requer colação final.",
       "evidence": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700.json",
       "draft": "relatorios/bdbh-pt-2026-12-03-ordinais-06681-06700-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6705,
+      "ref": "BDB, סָחַב",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "A referência Jr 22.7–9 não contém סחב nem o exemplo dos cadáveres; Jr 22.19 contém סָחוֹב. Destino não autorizado; preservar fonte e rascunho.",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6707,
+      "ref": "BDB, סָחָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte cita וְסִחֵתִ֫י, UXLC Ez 26.4 וְסִֽחֵיתִי (yod a mais); confirmar grafia no impresso antes de emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6713,
+      "ref": "BDB, סְחֹרָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte cita סְחֹוַת, UXLC Ez 27.15 סְחֹרַת; provável erro de transcrição, sem fac-símile nem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6715,
+      "ref": "BDB, מִסְחָר²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte cita מִסְהַר, UXLC 1Rs 10.15 וּמִסְחַר; divergência consonantal não autorizada. A hipótese de corrupção textual dos autores permanece distinta.",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6720,
+      "ref": "BDB, סִיחוֹן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Seis destinos inadequados (Jz 2.10; Nm 13.21,27; Nm 11.19–21); Js 2.10; Js 13.21,27; Jz 11.19–21 contêm o nome, inclusive duplicações esperadas. Sem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2005,7 +2045,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6449
   },
-  "next_actionable_ref": "BDB, סָרָה",
+  "next_actionable_ref": "BDB, סִין",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -2472,5 +2512,73 @@
     },
     "final_review": "relatorios/bdbh-pt-2026-12-03-revisao-final-067.json",
     "final_review_blob": "ead6fe117611efcffd408cb57aefe8dab92ba933"
+  },
+  "partial_module_068": {
+    "status": "MODULO_068_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
+    "range": [
+      6701,
+      6800
+    ],
+    "prepared_range": [
+      6701,
+      6720
+    ],
+    "last_processed_ordinal": 6720,
+    "next_actionable_ordinal": 6721,
+    "admitted": 15,
+    "held": [
+      6705,
+      6707,
+      6713,
+      6715,
+      6720
+    ],
+    "first_sublot": {
+      "range": [
+        6701,
+        6720
+      ],
+      "prepared": 20,
+      "admitted": 15,
+      "admitted_ordinals": [
+        6701,
+        6702,
+        6703,
+        6704,
+        6706,
+        6708,
+        6709,
+        6710,
+        6711,
+        6712,
+        6714,
+        6716,
+        6717,
+        6718,
+        6719
+      ],
+      "held": [
+        6705,
+        6707,
+        6713,
+        6715,
+        6720
+      ],
+      "status": "CONCLUIDO_COM_RETENCOES",
+      "draft_path": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json",
+      "draft_blob": "b5c7a87cf68e59ec35a3d8d25d68f39a40a5bb49",
+      "census": "relatorios/bdbh-pt-2026-12-04-censo-06701-06720.json",
+      "census_blob": "90a63f875b8ec89c0fa5988e21f6fc0e06f5bf00",
+      "census_expected": 127,
+      "census_read": 127,
+      "census_pending": 0,
+      "lexical_total": 6,
+      "lexical_located": 6,
+      "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720.json",
+      "report_blob": "363aaf7f936c208c8c828d3285d0f0f157756b29",
+      "overlay_blob": "f8adbe7ce31abe50fc02fd5ac522436312d9e22a"
+    },
+    "limits": "Sublotes 2–5, reinvestigação histórica, revisão final e integração pendentes. Nenhuma alteração de tabela ou fonte."
   }
 }
