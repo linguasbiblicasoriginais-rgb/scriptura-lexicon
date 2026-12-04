@@ -2714,7 +2714,7 @@
       "report_blob": "363aaf7f936c208c8c828d3285d0f0f157756b29",
       "overlay_blob": "f8adbe7ce31abe50fc02fd5ac522436312d9e22a"
     },
-    "limits": "Sublote 4 com rascunhos preliminares e recuperação censitária completos; colação/admissão pendentes. Sublote 5, reinvestigação histórica, revisão final e integração pendentes. Nenhuma alteração de tabela ou fonte.",
+    "limits": "Sublotes 4 e 5 com rascunhos preliminares e recuperação censitária completos; colação/admissão, reinvestigação histórica, revisão final e integração pendentes. Nenhuma alteração de tabela ou fonte.",
     "second_sublot": {
       "range": [
         6721,
@@ -2826,6 +2826,42 @@
       "extracanonical_unmapped": 2,
       "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-parcial.json",
       "report_blob": "01e22ecd396f48f3ea5281a9fc033a9af9a29866"
+    },
+    "fifth_sublot_preparation": {
+      "range": [
+        6781,
+        6800
+      ],
+      "status": "PARCIAL_RECUPERAVEL_SEM_ADMISSAO",
+      "prepared_drafts": 20,
+      "admitted": 0,
+      "draft_path": "relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-preliminares.json",
+      "draft_blob": "c160263c65533383dae89e9cd6f8415f039c3158",
+      "census": "relatorios/bdbh-pt-2026-12-04-censo-06781-06800-parcial.json",
+      "census_blob": "b4537d0bbf8872297f4c260bd4886ace7b9ad743",
+      "census_expected": 202,
+      "census_read": 202,
+      "census_pending": 0,
+      "lexical_total": 3,
+      "lexical_located": 3,
+      "extracanonical_unmapped": 1
+    },
+    "preparation_4_5": {
+      "status": "PREPARACAO_4_5_RECUPERAVEL_SEM_ADMISSAO",
+      "range": [
+        6761,
+        6800
+      ],
+      "drafts": 40,
+      "uxlc_recovered": 446,
+      "lexical_located": 9,
+      "extracanonical_unmapped": 3,
+      "preliminary_formatter_pass": 38,
+      "preliminary_formatter_blocked": 2,
+      "format_path": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06800-formatador-preliminar.json",
+      "format_blob": "c2b323a7f8596feea5b234b0792ececf47c57b35",
+      "report": "relatorios/bdbh-pt-2026-12-04-modulo-068-preparacao-4-5.json",
+      "report_blob": "ef6e1c1b6a8befadd4805537faf5d3bbf2e00080"
     }
   }
 }
