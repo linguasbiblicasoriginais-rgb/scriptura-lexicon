@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 201,
-  "fully_collated": 6489,
+  "registered_translation_drafts": 205,
+  "fully_collated": 6505,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "6489 traduções editoriais; 6449 em produção PR 635; 271 impedimentos, 201 rascunhos retidos; 12 regularizações; módulo 068 sublotes 1–3 concluídos.",
+  "publication_note": "6505 traduções editoriais; 6449 em produção PR 635; 275 impedimentos; 205 rascunhos retidos; módulo 068 sublote 4 concluído.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_068_SUBLOTE_3_PUBLICADO_ORIGEM_COM_RETENCOES",
-  "registered_translation_records": 6489,
-  "editorially_collated": 6489,
-  "validated_statically": 6489,
+  "last_round_status": "MODULO_068_SUBLOTE_4_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "registered_translation_records": 6505,
+  "editorially_collated": 6505,
+  "validated_statically": 6505,
   "last_round_source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
-  "last_round_parent_head": "dc5e15d62cfd752ccd9918da1ad6c669b119e25a",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760.json",
-  "last_completed_ordinal": 6760,
-  "last_completed_ref": "BDB, סָלָא",
-  "last_round_translated_count": 13,
-  "last_round_verified_scope": "6741–6760; 122/122 UXLC; 9/9 remissões localizadas; 1 extracanonical bloqueada; 13 admitidos, 7 retidos",
+  "last_round_parent_head": "1869b0078cdac6d3b18edc6e459c77e11959b39f",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780.json",
+  "last_completed_ordinal": 6780,
+  "last_completed_ref": "BDB, מַסְלוּל",
+  "last_round_translated_count": 16,
+  "last_round_verified_scope": "6761–6780; 244/244 UXLC; 6/6 remissões localizadas; 16 admitidos, 4 retidos",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6761,
+  "next_actionable_ordinal": 6781,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2155,6 +2155,38 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760.json",
       "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06741-06760-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6765,
+      "ref": "BDB, סֶ֫לָה",
+      "reason": "Remissão סֶ֫לָה → BDB, סלל, ordinal 6781, raiz II (entrançar/cesto); a acepção musical do homônimo em 6776 remete a I. סָלַל. Destino sem equivalência certificada.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6775,
+      "ref": "BDB, סָלַל",
+      "reason": "Ben Sira 39:24 e 40:28 sem mapeamento no formatador; manter os dois testemunhos.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6776,
+      "ref": "BDB, סֶ֫לָה²",
+      "reason": "Remissões a הָרָה 2484 (conceber, rótulo הֶ֫רָה) e נצח 6474 (aspergir, contexto musical) não certificadas; âncoras Sl 9:9–10/10:1 exigem exame do impresso. Manter a discussão litúrgica e variantes explícitas sem emenda.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6777,
+      "ref": "BDB, סֹלְלָה",
+      "reason": "Dn 11.15: forma explícita סוֹלְלָה versus UXLC סוֹלֲלָה (shevá/hataf-patah). Divergência de vocalização não regularizada.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-revisados.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2165,7 +2197,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6449
   },
-  "next_actionable_ref": "BDB, סָלַד",
+  "next_actionable_ref": "BDB, סלל",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -2634,7 +2666,7 @@
     "final_review_blob": "ead6fe117611efcffd408cb57aefe8dab92ba933"
   },
   "partial_module_068": {
-    "status": "MODULO_068_SUBLOTE_3_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_068_SUBLOTE_4_PUBLICADO_ORIGEM_COM_RETENCOES",
     "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
     "range": [
       6701,
@@ -2642,11 +2674,11 @@
     ],
     "prepared_range": [
       6701,
-      6760
+      6780
     ],
-    "last_processed_ordinal": 6760,
-    "next_actionable_ordinal": 6761,
-    "admitted": 40,
+    "last_processed_ordinal": 6780,
+    "next_actionable_ordinal": 6781,
+    "admitted": 56,
     "held": [
       6705,
       6707,
@@ -2667,7 +2699,11 @@
       6750,
       6751,
       6755,
-      6757
+      6757,
+      6765,
+      6775,
+      6776,
+      6777
     ],
     "first_sublot": {
       "range": [
@@ -2714,7 +2750,7 @@
       "report_blob": "363aaf7f936c208c8c828d3285d0f0f157756b29",
       "overlay_blob": "f8adbe7ce31abe50fc02fd5ac522436312d9e22a"
     },
-    "limits": "Sublotes 4 e 5 com rascunhos preliminares e recuperação censitária completos; colação/admissão, reinvestigação histórica, revisão final e integração pendentes. Nenhuma alteração de tabela ou fonte.",
+    "limits": "Sublote 5, revisão final e integração pendentes; reinvestigação histórica sem fac-símile suficiente.",
     "second_sublot": {
       "range": [
         6721,
@@ -2862,6 +2898,52 @@
       "format_blob": "c2b323a7f8596feea5b234b0792ececf47c57b35",
       "report": "relatorios/bdbh-pt-2026-12-04-modulo-068-preparacao-4-5.json",
       "report_blob": "ef6e1c1b6a8befadd4805537faf5d3bbf2e00080"
+    },
+    "fourth_sublot": {
+      "range": [
+        6761,
+        6780
+      ],
+      "status": "CONCLUIDO_COM_RETENCOES",
+      "prepared": 20,
+      "admitted": 16,
+      "admitted_ordinals": [
+        6761,
+        6762,
+        6763,
+        6764,
+        6766,
+        6767,
+        6768,
+        6769,
+        6770,
+        6771,
+        6772,
+        6773,
+        6774,
+        6778,
+        6779,
+        6780
+      ],
+      "held": [
+        6765,
+        6775,
+        6776,
+        6777
+      ],
+      "draft_path": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780-rascunhos-revisados.json",
+      "draft_blob": "adcb0ecc0a9cd51d48f7af7a875b22f160f13795",
+      "census": "relatorios/bdbh-pt-2026-12-04-censo-06761-06780-parcial.json",
+      "census_blob": "eae5916fc8be7696f61dd8da2aab0345a6bab6f7",
+      "census_expected": 244,
+      "census_read": 244,
+      "census_pending": 0,
+      "lexical_total": 6,
+      "lexical_located": 6,
+      "extracanonical_blocked": 2,
+      "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06780.json",
+      "report_blob": "80374d15c93a7558c94da5353583468b609a70d4",
+      "overlay_blob": "0e68dc443277952e60f39321c4236eddb2107b3a"
     }
   }
 }
