@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 217,
-  "fully_collated": 6533,
+  "registered_translation_drafts": 224,
+  "fully_collated": 6546,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "6533 traduções editoriais; 6517 publicadas em produção; 287 impedimentos; 217 rascunhos retidos; módulo 069 sublote 1 concluído.",
+  "publication_note": "Módulo 069 parcial, 40 ordinais tratados; produção permanece módulo 068.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_069_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
-  "registered_translation_records": 6533,
-  "editorially_collated": 6533,
-  "validated_statically": 6533,
+  "last_round_status": "MODULO_069_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "registered_translation_records": 6546,
+  "editorially_collated": 6546,
+  "validated_statically": 6546,
   "last_round_source_sha": "546a07bd77a8e9a6a63f0c39c239f9ae825a2561",
-  "last_round_parent_head": "7847db22f97be9c708841ff18a8f056c66faf753",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06801-06820.json",
-  "last_completed_ordinal": 6820,
-  "last_completed_ref": "BDB, סָעָה",
-  "last_round_translated_count": 16,
-  "last_round_verified_scope": "6801–6820; 85/85 UXLC; 5/5 remissões localizadas; 16 admitidos, 4 retidos.",
+  "last_round_parent_head": "8f9075e7f1263f8240ea5600ad829b575da77565",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+  "last_completed_ordinal": 6840,
+  "last_completed_ref": "BDB, סָפִיחַ²",
+  "last_round_translated_count": 13,
+  "last_round_verified_scope": "6821–6840: tradução, colação, censo e regressão estática; auditoria DOM/atômica pendente",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6821,
+  "next_actionable_ordinal": 6841,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2283,6 +2283,62 @@
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
       "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06801-06820.json",
       "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06801-06820-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6822,
+      "ref": "BDB, סָעִיף",
+      "reason": "Is 27.10 seguido de v. 11 com קְצִירָהּ: destino HTML Is 17.11, que contém קָצִיר; Is 27.11 contém קְצִירָהּ (blob 732580c3d7be7cedca02e2f2a2f5f16209dff1fb). Is 17.6 é redivisão explicitamente proposta pelo BDB, não erro a corrigir.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6825,
+      "ref": "BDB, סַרְעַפָּה",
+      "reason": "Ez 31.5: forma da fonte סַרְעַפֹּתֶיּו versus UXLC סַרְעַפֹּתָיו; divergência não regularizada.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6828,
+      "ref": "BDB, סָעַר",
+      "reason": "Ben Sira 47.17, 43.17, 48.9 sem destino canônico certificado; referências preservadas.; BDB-H/PT: referência sem mapeamento certificado: Ben Sira 47:17",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6829,
+      "ref": "BDB, סַ֫עַר",
+      "reason": "Sl 83.16: fonte pl. suf. סַעֲרֶיךָ versus UXLC בְּסַעֲרֶךָ; não alterar análise ou grafia por conjectura.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6830,
+      "ref": "BDB, סְעָרָה",
+      "reason": "Sequência anômala ;—4, as instr. e forma רִוּחַ סְעָרָה em Ez 1.4 versus UXLC רוּחַ סְעָרָה; necessidade de cotejo documental, sem restaurar conjecturalmente.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6834,
+      "ref": "BDB, סָפַד",
+      "reason": "Rótulo Je 6:16 com destino Jeremiah 16:6; verbo יִסְפְּדוּ atestado em 16.6. Divergência documental não regularizada. Comparações Am 5.16 e Sl 30.12 são nominais, não erros de destino.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 6837,
+      "ref": "BDB, סָפַח",
+      "reason": "Citação anômala סְפָחֵ֫נִי נָא אֶל־וגק׳ em 1Sm 2.36; segmento final não verificável no UXLC. Não reconstruir sem fac-símile.",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+      "draft": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2293,7 +2349,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6517
   },
-  "next_actionable_ref": "BDB, סעף",
+  "next_actionable_ref": "BDB, מִשְׂפָּח²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3101,7 +3157,7 @@
     "historical_reinvestigation_blob": "6d48c653dab1aabef3050237cb91b233529b496f"
   },
   "partial_module_069": {
-    "status": "MODULO_069_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_069_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
     "range": [
       6801,
       6900
@@ -3109,16 +3165,23 @@
     "source_sha": "546a07bd77a8e9a6a63f0c39c239f9ae825a2561",
     "prepared_range": [
       6801,
-      6820
+      6840
     ],
-    "last_processed_ordinal": 6820,
-    "next_actionable_ordinal": 6821,
-    "admitted": 16,
+    "last_processed_ordinal": 6840,
+    "next_actionable_ordinal": 6841,
+    "admitted": 29,
     "held": [
       6805,
       6812,
       6816,
-      6818
+      6818,
+      6822,
+      6825,
+      6828,
+      6829,
+      6830,
+      6834,
+      6837
     ],
     "first_sublot": {
       "range": [
@@ -3167,6 +3230,52 @@
     },
     "historical_reinvestigation": "relatorios/bdbh-pt-2026-12-04-069-reinvestigacao-historica.json",
     "historical_reinvestigation_blob": "d4a60ada058fbe17bc9e38caaee5cc30412c4a03",
-    "limits": "Sublotes 2–5 e integração pendentes."
+    "limits": "Sublotes 3–5 e integração pendentes.",
+    "second_sublot": {
+      "range": [
+        6821,
+        6840
+      ],
+      "prepared": 20,
+      "admitted": 13,
+      "admitted_ordinals": [
+        6821,
+        6823,
+        6824,
+        6826,
+        6827,
+        6831,
+        6832,
+        6833,
+        6835,
+        6836,
+        6838,
+        6839,
+        6840
+      ],
+      "held": [
+        6822,
+        6825,
+        6828,
+        6829,
+        6830,
+        6834,
+        6837
+      ],
+      "status": "CONCLUIDO_COM_RETENCOES",
+      "draft_path": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840-rascunhos-revisados.json",
+      "draft_blob": "10ceb77b235a28fafa7071764c8fd47ea8ad55f0",
+      "census": "relatorios/bdbh-pt-2026-12-04-censo-06821-06840.json",
+      "census_blob": "9a45b4e6bd3d3eda1983fb90bdfd1834afd295b0",
+      "census_expected": 172,
+      "census_read": 172,
+      "census_pending": 0,
+      "lexical_total": 6,
+      "lexical_located": 6,
+      "extracanonical": 3,
+      "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06821-06840.json",
+      "report_blob": "1b285b0798ac5df9c78355de89f243f4db3bf1f5",
+      "overlay_blob": "b76ce452126c5f5569aecd67bc5cc7663fae85a6"
+    }
   }
 }
