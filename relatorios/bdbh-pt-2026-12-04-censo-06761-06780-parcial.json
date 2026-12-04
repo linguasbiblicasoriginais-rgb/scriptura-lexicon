@@ -1,0 +1,3893 @@
+{
+  "range": [
+    6761,
+    6780
+  ],
+  "status": "RECUPERACAO_UXLC_COMPLETA_COLACAO_PENDENTE",
+  "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
+  "base": "4ae4450d526b5ab2a283e6458fd0c49d3621df3d",
+  "chapter_total": 126,
+  "refs_total": 252,
+  "uxlc": [
+    {
+      "ordinal": 6761,
+      "ref": "Job 6:10",
+      "label": "Jb 6:10",
+      "id": 1,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-job-6.js",
+      "sha": "4228cc653eb012f53b6d1ea27fd6bf91462b2aae",
+      "exists": true,
+      "text": {
+        "10": "וּֽתְהִי ע֨וֹד ׀ נֶ֘חָ֤מָתִ֗י וַאֲסַלְּדָ֣ה בְ֭חִילָה לֹ֣א יַחְמ֑וֹל כִּי־לֹ֥א כִ֝חַ֗דְתִּי אִמְרֵ֥י קָדֽוֹשׁ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6762,
+      "ref": "I Chronicles 2:30",
+      "label": "1 Ch 2:30",
+      "id": 2,
+      "verse": "30",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-chronicles-2.js",
+      "sha": "5fde1b6176d4c5470675fe6b290a6c28de3e4fa2",
+      "exists": true,
+      "text": {
+        "30": "וּבְנֵ֥י נָדָ֖ב סֶ֣לֶד וְאַפָּ֑יִם וַיָּ֥מָת סֶ֖לֶד לֹ֥א בָנִֽים׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6763,
+      "ref": "Psalms 119:118",
+      "label": "ψ 119:118",
+      "id": 3,
+      "verse": "118",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "sha": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "exists": true,
+      "text": {
+        "118": "סָ֭לִיתָ כָּל־שׁוֹגִ֣ים מֵחֻקֶּ֑יךָ כִּי־שֶׁ֝֗קֶר תַּרְמִיתָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6763,
+      "ref": "Lamentations 1:15",
+      "label": "La 1:15",
+      "id": 5,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-lamentations-1.js",
+      "sha": "c470b4db93e5307130cb4ec00c643e58a0d6b752",
+      "exists": true,
+      "text": {
+        "15": "סִלָּ֨ה כָל־אַבִּירַ֤י ׀ אֲדֹנָי֙ בְּקִרְבִּ֔י קָרָ֥א עָלַ֛י מוֹעֵ֖ד לִשְׁבֹּ֣ר בַּחוּרָ֑י גַּ֚ת דָּרַ֣ךְ אֲדֹנָ֔י לִבְתוּלַ֖ת בַּת־יְהוּדָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6764,
+      "ref": "Job 28:16",
+      "label": "Jb 28:16",
+      "id": 6,
+      "verse": "16",
+      "end": null,
+      "path": "scriptures/texts/uxlc-job-28.js",
+      "sha": "84b1fbf388272c5b18875f1c8a83a85d35881f3d",
+      "exists": true,
+      "text": {
+        "16": "לֹֽא־תְ֭סֻלֶּה בְּכֶ֣תֶם אוֹפִ֑יר בְּשֹׁ֖הַם יָקָ֣ר וְסַפִּֽיר׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6764,
+      "ref": "Job 28:19",
+      "label": "19",
+      "id": 7,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-job-28.js",
+      "sha": "84b1fbf388272c5b18875f1c8a83a85d35881f3d",
+      "exists": true,
+      "text": {
+        "19": "לֹֽא־יַ֭עַרְכֶנָּה פִּטְדַת־כּ֑וּשׁ בְּכֶ֥תֶם טָ֝ה֗וֹר לֹ֣א תְסֻלֶּֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6766,
+      "ref": "Nehemiah 12:7",
+      "label": "Ne 12:7",
+      "id": 9,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-nehemiah-12.js",
+      "sha": "70faab550a45c10cbbb235443258bffc4247b9d0",
+      "exists": true,
+      "text": {
+        "7": "סַלּ֣וּ עָמ֔וֹק חִלְקִיָּ֖ה יְדַֽעְיָ֑ה אֵ֣לֶּה רָאשֵׁ֧י הַכֹּהֲנִ֛ים וַאֲחֵיהֶ֖ם בִּימֵ֥י יֵשֽׁוּעַ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6766,
+      "ref": "Nehemiah 12:20",
+      "label": "20",
+      "id": 10,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-nehemiah-12.js",
+      "sha": "70faab550a45c10cbbb235443258bffc4247b9d0",
+      "exists": true,
+      "text": {
+        "20": "לְסַלַּ֥י קַלָּ֖י לְעָמ֥וֹק עֵֽבֶר׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6767,
+      "ref": "Numbers 25:14",
+      "label": "Nu 25:14",
+      "id": 11,
+      "verse": "14",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-25.js",
+      "sha": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "exists": true,
+      "text": {
+        "14": "וְשֵׁם֩ אִ֨ישׁ יִשְׂרָאֵ֜ל הַמֻּכֶּ֗ה אֲשֶׁ֤ר הֻכָּה֙ אֶת־הַמִּדְיָנִ֔ית זִמְרִ֖י בֶּן־סָל֑וּא נְשִׂ֥יא בֵֽית־אָ֖ב לַשִּׁמְעֹנִֽי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6768,
+      "ref": "I Chronicles 9:7",
+      "label": "1 Ch 9:7",
+      "id": 12,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-chronicles-9.js",
+      "sha": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+      "exists": true,
+      "text": {
+        "7": "וּמִן־בְּנֵ֖י בִּנְיָמִ֑ן סַלּוּא֙ בֶּן־מְשֻׁלָּ֔ם בֶּן־הוֹדַוְיָ֖ה בֶּן־הַסְּנֻאָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6768,
+      "ref": "Nehemiah 11:7",
+      "label": "Ne 11:7",
+      "id": 13,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-nehemiah-11.js",
+      "sha": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+      "exists": true,
+      "text": {
+        "7": "וְאֵ֖לֶּה בְּנֵ֣י בִנְיָמִ֑ן סַלֻּ֡א בֶּן־מְשֻׁלָּ֡ם בֶּן־יוֹעֵ֡ד בֶּן־פְּדָיָה֩ בֶן־ק֨וֹלָיָ֧ה בֶן־מַעֲשֵׂיָ֛ה בֶּן־אִֽיתִיאֵ֖ל בֶּן־יְשַֽׁעְיָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6769,
+      "ref": "Ezekiel 28:24",
+      "label": "Ez 28:24",
+      "id": 14,
+      "verse": "24",
+      "end": null,
+      "path": "scriptures/texts/uxlc-ezekiel-28.js",
+      "sha": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+      "exists": true,
+      "text": {
+        "24": "וְלֹֽא־יִהְיֶ֨ה ע֜וֹד לְבֵ֣ית יִשְׂרָאֵ֗ל סִלּ֤וֹן מַמְאִיר֙ וְק֣וֹץ מַכְאִ֔ב מִכֹּל֙ סְבִ֣יבֹתָ֔ם הַשָּׁאטִ֖ים אוֹתָ֑ם וְיָ֣דְע֔וּ כִּ֥י אֲנִ֖י אֲדֹנָ֥י יְהוִֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6769,
+      "ref": "Ezekiel 2:6",
+      "label": "2:6",
+      "id": 15,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-ezekiel-2.js",
+      "sha": "3312bffd0d63f6091c8f4cc1ab3107edcaf5ff5f",
+      "exists": true,
+      "text": {
+        "6": "וְאַתָּ֣ה בֶן־אָ֠דָם אַל־תִּירָ֨א מֵהֶ֜ם וּמִדִּבְרֵיהֶ֣ם אַל־תִּירָ֗א כִּ֣י סָרָבִ֤ים וְסַלּוֹנִים֙ אוֹתָ֔ךְ וְאֶל־עַקְרַבִּ֖ים אַתָּ֣ה יוֹשֵׁ֑ב מִדִּבְרֵיהֶ֤ם אַל־תִּירָא֙ וּמִפְּנֵיהֶ֣ם אַל־תֵּחָ֔ת כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6770,
+      "ref": "Nehemiah 12:20",
+      "label": "Ne 12:20",
+      "id": 16,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-nehemiah-12.js",
+      "sha": "70faab550a45c10cbbb235443258bffc4247b9d0",
+      "exists": true,
+      "text": {
+        "20": "לְסַלַּ֥י קַלָּ֖י לְעָמ֥וֹק עֵֽבֶר׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6770,
+      "ref": "Nehemiah 11:8",
+      "label": "Ne 11:8",
+      "id": 17,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-nehemiah-11.js",
+      "sha": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+      "exists": true,
+      "text": {
+        "8": "וְאַחֲרָ֖יו גַּבַּ֣י סַלָּ֑י תְּשַׁ֥ע מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Exodus 34:9",
+      "label": "Ex 34:9",
+      "id": 18,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-exodus-34.js",
+      "sha": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "exists": true,
+      "text": {
+        "9": "וַיֹּ֡אמֶר אִם־נָא֩ מָצָ֨אתִי חֵ֤ן בְּעֵינֶ֙יךָ֙ אֲדֹנָ֔י יֵֽלֶךְ־נָ֥א אֲדֹנָ֖י בְּקִרְבֵּ֑נוּ כִּ֤י עַם־קְשֵׁה־עֹ֙רֶף֙ ה֔וּא וְסָלַחְתָּ֛ לַעֲוֺנֵ֥נוּ וּלְחַטָּאתֵ֖נוּ וּנְחַלְתָּֽנוּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Lamentations 3:42",
+      "label": "La 3:42",
+      "id": 19,
+      "verse": "42",
+      "end": null,
+      "path": "scriptures/texts/uxlc-lamentations-3.js",
+      "sha": "cf76cf0e3441f85ea214b36a81d73af580be6507",
+      "exists": true,
+      "text": {
+        "42": "נַ֤חְנוּ פָשַׁ֙עְנוּ֙ וּמָרִ֔ינוּ אַתָּ֖ה לֹ֥א סָלָֽחְתָּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 14:20",
+      "label": "Nu 14:20",
+      "id": 20,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-14.js",
+      "sha": "1f198474317acd4f7a30122a071c098b6a92dc3f",
+      "exists": true,
+      "text": {
+        "20": "וַיֹּ֣אמֶר יְהוָ֔ה סָלַ֖חְתִּי כִּדְבָרֶֽךָ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 30:6",
+      "label": "30:6",
+      "id": 21,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-30.js",
+      "sha": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "exists": true,
+      "text": {
+        "6": "וְאִם־הֵנִ֨יא אָבִ֣יהָ אֹתָהּ֮ בְּי֣וֹם שָׁמְעוֹ֒ כָּל־נְדָרֶ֗יהָ וֽ͏ֶאֱסָרֶ֛יהָ אֲשֶׁר־אָסְרָ֥ה עַל־נַפְשָׁ֖הּ לֹ֣א יָק֑וּם וַֽיהוָה֙ יִֽסְלַח־לָ֔הּ כִּי־הֵנִ֥יא אָבִ֖יהָ אֹתָֽהּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Jeremiah 31:34",
+      "label": "Je 31:34",
+      "id": 22,
+      "verse": "34",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-31.js",
+      "sha": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+      "exists": true,
+      "text": {
+        "34": "וְלֹ֧א יְלַמְּד֣וּ ע֗וֹד אִ֣ישׁ אֶת־רֵעֵ֜הוּ וְאִ֤ישׁ אֶת־אָחִיו֙ לֵאמֹ֔ר דְּע֖וּ אֶת־יְהוָ֑ה כִּֽי־כוּלָּם֩ יֵדְע֨וּ אוֹתִ֜י לְמִקְטַנָּ֤ם וְעַד־גְּדוֹלָם֙ נְאֻם־יְהוָ֔ה כִּ֤י אֶסְלַח֙ לַֽעֲוֺנָ֔ם וּלְחַטָּאתָ֖ם לֹ֥א אֶזְכָּר־עֽוֹד׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Jeremiah 5:7",
+      "label": "5:7",
+      "id": 23,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-5.js",
+      "sha": "32551f2faed1446d18e2026db9fc64c7786a04f3",
+      "exists": true,
+      "text": {
+        "7": "אֵ֤י לָזֹאת֙ אֶֽסְלַֽח־לָ֔ךְ בָּנַ֣יִךְ עֲזָב֔וּנִי וַיִּשָּׁבְע֖וּ בְּלֹ֣א אֱלֹהִ֑ים וָאַשְׂבִּ֤עַ אוֹתָם֙ וַיִּנְאָ֔פוּ וּבֵ֥ית זוֹנָ֖ה יִתְגֹּדָֽדוּ׃"
+      },
+      "variants": [
+        {
+          "kind": "k",
+          "text": "אסלוח־"
+        },
+        {
+          "kind": "q",
+          "text": "אֶֽסְלַֽח־"
+        }
+      ]
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 14:19",
+      "label": "Nu 14:19",
+      "id": 24,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-14.js",
+      "sha": "1f198474317acd4f7a30122a071c098b6a92dc3f",
+      "exists": true,
+      "text": {
+        "19": "סְלַֽח־נָ֗א לַעֲוֺ֛ן הָעָ֥ם הַזֶּ֖ה כְּגֹ֣דֶל חַסְדֶּ֑ךָ וְכַאֲשֶׁ֤ר נָשָׂ֙אתָה֙ לָעָ֣ם הַזֶּ֔ה מִמִּצְרַ֖יִם וְעַד־הֵֽנָּה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Amos 7:2",
+      "label": "Am 7:2",
+      "id": 25,
+      "verse": "2",
+      "end": null,
+      "path": "scriptures/texts/uxlc-amos-7.js",
+      "sha": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+      "exists": true,
+      "text": {
+        "2": "וְהָיָ֗ה אִם־כִּלָּה֙ לֶֽאֱכֹל֙ אֶת־עֵ֣שֶׂב הָאָ֔רֶץ וָאֹמַ֗ר אֲדֹנָ֤י יְהוִה֙ סְֽלַֽח־נָ֔א מִ֥י יָק֖וּם יַֽעֲקֹ֑ב כִּ֥י קָטֹ֖ן הֽוּא׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Daniel 9:19",
+      "label": "Dn 9:19",
+      "id": 26,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-daniel-9.js",
+      "sha": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+      "exists": true,
+      "text": {
+        "19": "אֲדֹנָ֤י ׀ שְׁמָ֙עָה֙ אֲדֹנָ֣י ׀ סְלָ֔חָה אֲדֹנָ֛י הַֽקֲשִׁ֥יבָה וַעֲשֵׂ֖ה אַל־תְּאַחַ֑ר לְמַֽעֲנְךָ֣ אֱלֹהַ֔י כִּֽי־שִׁמְךָ֣ נִקְרָ֔א עַל־עִירְךָ֖ וְעַל־עַמֶּֽךָ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Deuteronomy 29:19",
+      "label": "Dt 29:19",
+      "id": 27,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-deuteronomy-29.js",
+      "sha": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+      "exists": true,
+      "text": {
+        "19": "לֹא־יֹאבֶ֣ה יְהוָה֮ סְלֹ֣חַֽ לוֹ֒ כִּ֣י אָ֠ז יֶעְשַׁ֨ן אַף־יְהוָ֤ה וְקִנְאָתוֹ֙ בָּאִ֣ישׁ הַה֔וּא וְרָ֤בְצָה־בּוֹ֙ כָּל־הָ֣אָלָ֔ה הַכְּתוּבָ֖ה בַּסֵּ֣פֶר הַזֶּ֑ה וּמָחָ֤ה יְהוָה֙ אֶת־שְׁמ֔וֹ מִתַּ֖חַת הַשָּׁמָֽיִם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Kings 24:4",
+      "label": "2 K 24:4",
+      "id": 28,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-kings-24.js",
+      "sha": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+      "exists": true,
+      "text": {
+        "4": "וְגַ֤ם דַּֽם־הַנָּקִי֙ אֲשֶׁ֣ר שָׁפָ֔ךְ וַיְמַלֵּ֥א אֶת־יְרוּשָׁלַ֖͏ִם דָּ֣ם נָקִ֑י וְלֹֽא־אָבָ֥ה יְהוָ֖ה לִסְלֹֽחַ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Isaiah 55:7",
+      "label": "Is 55:7",
+      "id": 29,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-55.js",
+      "sha": "30b795075fad1e9ebefed76879ab2311ba1a7216",
+      "exists": true,
+      "text": {
+        "7": "יַעֲזֹ֤ב רָשָׁע֙ דַּרְכּ֔וֹ וְאִ֥ישׁ אָ֖וֶן מַחְשְׁבֹתָ֑יו וְיָשֹׁ֤ב אֶל־יְהוָה֙ וִֽירַחֲמֵ֔הוּ וְאֶל־אֱלֹהֵ֖ינוּ כִּֽי־יַרְבֶּ֥ה לִסְלֽוֹחַ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Psalms 103:3",
+      "label": "ψ 103:3",
+      "id": 30,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-103.js",
+      "sha": "b7c87a166f7bc48e6ffaa14786def901384c410d",
+      "exists": true,
+      "text": {
+        "3": "הַסֹּלֵ֥חַ לְכָל־עֲוֺנֵ֑כִי הָ֝רֹפֵ֗א לְכָל־תַּחֲלֻאָֽיְכִי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 14:20",
+      "label": "Nu 14:20",
+      "id": 31,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-14.js",
+      "sha": "1f198474317acd4f7a30122a071c098b6a92dc3f",
+      "exists": true,
+      "text": {
+        "20": "וַיֹּ֣אמֶר יְהוָ֔ה סָלַ֖חְתִּי כִּדְבָרֶֽךָ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "I Kings 8:30",
+      "label": "1 K 8:30",
+      "id": 32,
+      "verse": "30",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "sha": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "exists": true,
+      "text": {
+        "30": "וְשָׁ֨מַעְתָּ֜ אֶל־תְּחִנַּ֤ת עַבְדְּךָ֙ וְעַמְּךָ֣ יִשְׂרָאֵ֔ל אֲשֶׁ֥ר יִֽתְפַּֽלְל֖וּ אֶל־הַמָּק֣וֹם הַזֶּ֑ה וְ֠אַתָּה תִּשְׁמַ֞ע אֶל־מְק֤וֹם שִׁבְתְּךָ֙ אֶל־הַשָּׁמַ֔יִם וְשָׁמַעְתָּ֖ וְסָלָֽחְתָּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "I Kings 8:39",
+      "label": "39",
+      "id": 33,
+      "verse": "39",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "sha": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "exists": true,
+      "text": {
+        "39": "וְ֠אַתָּה תִּשְׁמַ֨ע הַשָּׁמַ֜יִם מְכ֤וֹן שִׁבְתֶּ֙ךָ֙ וְסָלַחְתָּ֣ וְעָשִׂ֔יתָ וְנָתַתָּ֤ לָאִישׁ֙ כְּכָל־דְּרָכָ֔יו אֲשֶׁ֥ר תֵּדַ֖ע אֶת־לְבָב֑וֹ כִּֽי־אַתָּ֤ה יָדַ֙עְתָּ֙ לְבַדְּךָ֔ אֶת־לְבַ֖ב כָּל־בְּנֵ֥י הָאָדָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Chronicles 6:21",
+      "label": "2 Ch 6:21",
+      "id": 34,
+      "verse": "21",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-chronicles-6.js",
+      "sha": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "exists": true,
+      "text": {
+        "21": "וְשָׁ֨מַעְתָּ֜ אֶל־תַּחֲנוּנֵ֤י עַבְדְּךָ֙ וְעַמְּךָ֣ יִשְׂרָאֵ֔ל אֲשֶׁ֥ר יִֽתְפַּֽלְל֖וּ אֶל־הַמָּק֣וֹם הַזֶּ֑ה וְ֠אַתָּה תִּשְׁמַ֞ע מִמְּק֤וֹם שִׁבְתְּךָ֙ מִן־הַשָּׁמַ֔יִם וְשָׁמַעְתָּ֖ וְסָלָֽחְתָּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Chronicles 6:30",
+      "label": "30",
+      "id": 35,
+      "verse": "30",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-chronicles-6.js",
+      "sha": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "exists": true,
+      "text": {
+        "30": "וְ֠אַתָּה תִּשְׁמַ֨ע מִן־הַשָּׁמַ֜יִם מְכ֤וֹן שִׁבְתֶּ֙ךָ֙ וְסָ֣לַחְתָּ֔ וְנָתַתָּ֤ה לָאִישׁ֙ כְּכָל־דְּרָכָ֔יו אֲשֶׁ֥ר תֵּדַ֖ע אֶת־לְבָב֑וֹ כִּ֤י אַתָּה֙ לְבַדְּךָ֣ יָדַ֔עְתָּ אֶת־לְבַ֖ב בְּנֵ֥י הָאָדָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Kings 24:4",
+      "label": "2 K 24:4",
+      "id": 36,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-kings-24.js",
+      "sha": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+      "exists": true,
+      "text": {
+        "4": "וְגַ֤ם דַּֽם־הַנָּקִי֙ אֲשֶׁ֣ר שָׁפָ֔ךְ וַיְמַלֵּ֥א אֶת־יְרוּשָׁלַ֖͏ִם דָּ֣ם נָקִ֑י וְלֹֽא־אָבָ֥ה יְהוָ֖ה לִסְלֹֽחַ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Isaiah 55:7",
+      "label": "Is 55:7",
+      "id": 37,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-55.js",
+      "sha": "30b795075fad1e9ebefed76879ab2311ba1a7216",
+      "exists": true,
+      "text": {
+        "7": "יַעֲזֹ֤ב רָשָׁע֙ דַּרְכּ֔וֹ וְאִ֥ישׁ אָ֖וֶן מַחְשְׁבֹתָ֑יו וְיָשֹׁ֤ב אֶל־יְהוָה֙ וִֽירַחֲמֵ֔הוּ וְאֶל־אֱלֹהֵ֖ינוּ כִּֽי־יַרְבֶּ֥ה לִסְלֽוֹחַ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Amos 7:2",
+      "label": "Am 7:2",
+      "id": 38,
+      "verse": "2",
+      "end": null,
+      "path": "scriptures/texts/uxlc-amos-7.js",
+      "sha": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+      "exists": true,
+      "text": {
+        "2": "וְהָיָ֗ה אִם־כִּלָּה֙ לֶֽאֱכֹל֙ אֶת־עֵ֣שֶׂב הָאָ֔רֶץ וָאֹמַ֗ר אֲדֹנָ֤י יְהוִה֙ סְֽלַֽח־נָ֔א מִ֥י יָק֖וּם יַֽעֲקֹ֑ב כִּ֥י קָטֹ֖ן הֽוּא׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Lamentations 3:42",
+      "label": "La 3:42",
+      "id": 39,
+      "verse": "42",
+      "end": null,
+      "path": "scriptures/texts/uxlc-lamentations-3.js",
+      "sha": "cf76cf0e3441f85ea214b36a81d73af580be6507",
+      "exists": true,
+      "text": {
+        "42": "נַ֤חְנוּ פָשַׁ֙עְנוּ֙ וּמָרִ֔ינוּ אַתָּ֖ה לֹ֥א סָלָֽחְתָּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Daniel 9:19",
+      "label": "Dn 9:19",
+      "id": 40,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-daniel-9.js",
+      "sha": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+      "exists": true,
+      "text": {
+        "19": "אֲדֹנָ֤י ׀ שְׁמָ֙עָה֙ אֲדֹנָ֣י ׀ סְלָ֔חָה אֲדֹנָ֛י הַֽקֲשִׁ֥יבָה וַעֲשֵׂ֖ה אַל־תְּאַחַ֑ר לְמַֽעֲנְךָ֣ אֱלֹהַ֔י כִּֽי־שִׁמְךָ֣ נִקְרָ֔א עַל־עִירְךָ֖ וְעַל־עַמֶּֽךָ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Exodus 34:9",
+      "label": "Ex 34:9",
+      "id": 41,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-exodus-34.js",
+      "sha": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "exists": true,
+      "text": {
+        "9": "וַיֹּ֡אמֶר אִם־נָא֩ מָצָ֨אתִי חֵ֤ן בְּעֵינֶ֙יךָ֙ אֲדֹנָ֔י יֵֽלֶךְ־נָ֥א אֲדֹנָ֖י בְּקִרְבֵּ֑נוּ כִּ֤י עַם־קְשֵׁה־עֹ֙רֶף֙ ה֔וּא וְסָלַחְתָּ֛ לַעֲוֺנֵ֥נוּ וּלְחַטָּאתֵ֖נוּ וּנְחַלְתָּֽנוּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 14:19",
+      "label": "Nu 14:19",
+      "id": 42,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-14.js",
+      "sha": "1f198474317acd4f7a30122a071c098b6a92dc3f",
+      "exists": true,
+      "text": {
+        "19": "סְלַֽח־נָ֗א לַעֲוֺ֛ן הָעָ֥ם הַזֶּ֖ה כְּגֹ֣דֶל חַסְדֶּ֑ךָ וְכַאֲשֶׁ֤ר נָשָׂ֙אתָה֙ לָעָ֣ם הַזֶּ֔ה מִמִּצְרַ֖יִם וְעַד־הֵֽנָּה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Jeremiah 31:34",
+      "label": "Je 31:34",
+      "id": 43,
+      "verse": "34",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-31.js",
+      "sha": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+      "exists": true,
+      "text": {
+        "34": "וְלֹ֧א יְלַמְּד֣וּ ע֗וֹד אִ֣ישׁ אֶת־רֵעֵ֜הוּ וְאִ֤ישׁ אֶת־אָחִיו֙ לֵאמֹ֔ר דְּע֖וּ אֶת־יְהוָ֑ה כִּֽי־כוּלָּם֩ יֵדְע֨וּ אוֹתִ֜י לְמִקְטַנָּ֤ם וְעַד־גְּדוֹלָם֙ נְאֻם־יְהוָ֔ה כִּ֤י אֶסְלַח֙ לַֽעֲוֺנָ֔ם וּלְחַטָּאתָ֖ם לֹ֥א אֶזְכָּר־עֽוֹד׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Jeremiah 33:8",
+      "label": "33:8",
+      "id": 44,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-33.js",
+      "sha": "d56eec768163b5865ae705434abf5bc135cc645a",
+      "exists": true,
+      "text": {
+        "8": "וְטִ֣הַרְתִּ֔ים מִכָּל־עֲוֺנָ֖ם אֲשֶׁ֣ר חָֽטְאוּ־לִ֑י וְסָלַחְתִּ֗י לְכָל־עֲוֺנֽוֹתֵיהֶם֙ אֲשֶׁ֣ר חָֽטְאוּ־לִ֔י וַאֲשֶׁ֖ר פָּ֥שְׁעוּ בִֽי׃"
+      },
+      "variants": [
+        {
+          "kind": "k",
+          "text": "לכול־"
+        },
+        {
+          "kind": "q",
+          "text": "לְכָל־"
+        }
+      ]
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Jeremiah 36:3",
+      "label": "36:3",
+      "id": 45,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-36.js",
+      "sha": "ad1b2a42011edbf092ef052bdd01d4c7a01a48ee",
+      "exists": true,
+      "text": {
+        "3": "אוּלַ֤י יִשְׁמְעוּ֙ בֵּ֣ית יְהוּדָ֔ה אֵ֚ת כָּל־הָ֣רָעָ֔ה אֲשֶׁ֛ר אָנֹכִ֥י חֹשֵׁ֖ב לַעֲשׂ֣וֹת לָהֶ֑ם לְמַ֣עַן יָשׁ֗וּבוּ אִ֚ישׁ מִדַּרְכּ֣וֹ הָרָעָ֔ה וְסָלַחְתִּ֥י לַעֲוֺנָ֖ם וּלְחַטָּאתָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Psalms 25:11",
+      "label": "25:11",
+      "id": 46,
+      "verse": "11",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-25.js",
+      "sha": "4d874d28f04750ed70b79427e94fe8bd087bcf1c",
+      "exists": true,
+      "text": {
+        "11": "לְמַֽעַן־שִׁמְךָ֥ יְהוָ֑ה וְֽסָלַחְתָּ֥ לַ֝עֲוֺנִ֗י כִּ֣י רַב־הֽוּא׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Psalms 103:3",
+      "label": "103:3",
+      "id": 47,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-103.js",
+      "sha": "b7c87a166f7bc48e6ffaa14786def901384c410d",
+      "exists": true,
+      "text": {
+        "3": "הַסֹּלֵ֥חַ לְכָל־עֲוֺנֵ֑כִי הָ֝רֹפֵ֗א לְכָל־תַּחֲלֻאָֽיְכִי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "I Kings 8:34",
+      "label": "1 K 8:34",
+      "id": 48,
+      "verse": "34",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "sha": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "exists": true,
+      "text": {
+        "34": "וְאַתָּה֙ תִּשְׁמַ֣ע הַשָּׁמַ֔יִם וְסָ֣לַחְתָּ֔ לְחַטַּ֖את עַמְּךָ֣ יִשְׂרָאֵ֑ל וַהֲשֵֽׁבֹתָם֙ אֶל־הָ֣אֲדָמָ֔ה אֲשֶׁ֥ר נָתַ֖תָּ לַאֲבוֹתָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "I Kings 8:36",
+      "label": "36",
+      "id": 49,
+      "verse": "36",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "sha": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "exists": true,
+      "text": {
+        "36": "וְאַתָּ֣ה ׀ תִּשְׁמַ֣ע הַשָּׁמַ֗יִם וְסָ֨לַחְתָּ֜ לְחַטַּ֤את עֲבָדֶ֙יךָ֙ וְעַמְּךָ֣ יִשְׂרָאֵ֔ל כִּ֥י תוֹרֵ֛ם אֶת־הַדֶּ֥רֶךְ הַטּוֹבָ֖ה אֲשֶׁ֣ר יֽ͏ֵלְכוּ־בָ֑הּ וְנָתַתָּ֤ה מָטָר֙ עַל־אַרְצְךָ֔ אֲשֶׁר־נָתַ֥תָּה לְעַמְּךָ֖ לְנַחֲלָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Chronicles 6:25",
+      "label": "2 Ch 6:25",
+      "id": 50,
+      "verse": "25",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-chronicles-6.js",
+      "sha": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "exists": true,
+      "text": {
+        "25": "וְאַתָּה֙ תִּשְׁמַ֣ע מִן־הַשָּׁמַ֔יִם וְסָ֣לַחְתָּ֔ לְחַטַּ֖את עַמְּךָ֣ יִשְׂרָאֵ֑ל וַהֲשֵׁיבוֹתָם֙ אֶל־הָ֣אֲדָמָ֔ה אֲשֶׁר־נָתַ֥תָּה לָהֶ֖ם וְלַאֲבֹתֵיהֶֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Chronicles 6:27",
+      "label": "27",
+      "id": 51,
+      "verse": "27",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-chronicles-6.js",
+      "sha": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "exists": true,
+      "text": {
+        "27": "וְאַתָּ֣ה ׀ תִּשְׁמַ֣ע הַשָּׁמַ֗יִם וְסָ֨לַחְתָּ֜ לְחַטַּ֤את עֲבָדֶ֙יךָ֙ וְעַמְּךָ֣ יִשְׂרָאֵ֔ל כִּ֥י תוֹרֵ֛ם אֶל־הַדֶּ֥רֶךְ הַטּוֹבָ֖ה אֲשֶׁ֣ר יֵֽלְכוּ־בָ֑הּ וְנָתַתָּ֤ה מָטָר֙ עַֽל־אַרְצְךָ֔ אֲשֶׁר־נָתַ֥תָּה לְעַמְּךָ֖ לְנַחֲלָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Chronicles 7:14",
+      "label": "2 Ch 7:14",
+      "id": 52,
+      "verse": "14",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-chronicles-7.js",
+      "sha": "3177d5db09215a2c1ac6f5e34a013bc2e7ec32b5",
+      "exists": true,
+      "text": {
+        "14": "וְיִכָּנְע֨וּ עַמִּ֜י אֲשֶׁ֧ר נִֽקְרָא־שְׁמִ֣י עֲלֵיהֶ֗ם וְיִֽתְפַּֽלְלוּ֙ וִֽיבַקְשׁ֣וּ פָנַ֔י וְיָשֻׁ֖בוּ מִדַּרְכֵיהֶ֣ם הָרָעִ֑ים וַאֲנִי֙ אֶשְׁמַ֣ע מִן־הַשָּׁמַ֔יִם וְאֶסְלַח֙ לְחַטָּאתָ֔ם וְאֶרְפָּ֖א אֶת־אַרְצָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Deuteronomy 29:19",
+      "label": "Dt 29:19",
+      "id": 53,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-deuteronomy-29.js",
+      "sha": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+      "exists": true,
+      "text": {
+        "19": "לֹא־יֹאבֶ֣ה יְהוָה֮ סְלֹ֣חַֽ לוֹ֒ כִּ֣י אָ֠ז יֶעְשַׁ֨ן אַף־יְהוָ֤ה וְקִנְאָתוֹ֙ בָּאִ֣ישׁ הַה֔וּא וְרָ֤בְצָה־בּוֹ֙ כָּל־הָ֣אָלָ֔ה הַכְּתוּבָ֖ה בַּסֵּ֣פֶר הַזֶּ֑ה וּמָחָ֤ה יְהוָה֙ אֶת־שְׁמ֔וֹ מִתַּ֖חַת הַשָּׁמָֽיִם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "I Kings 8:50",
+      "label": "1 K 8:50",
+      "id": 54,
+      "verse": "50",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "sha": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "exists": true,
+      "text": {
+        "50": "וְסָלַחְתָּ֤ לְעַמְּךָ֙ אֲשֶׁ֣ר חָֽטְאוּ־לָ֔ךְ וּלְכָל־פִּשְׁעֵיהֶ֖ם אֲשֶׁ֣ר פָּשְׁעוּ־בָ֑ךְ וּנְתַתָּ֧ם לְרַחֲמִ֛ים לִפְנֵ֥י שֹׁבֵיהֶ֖ם וְרִֽחֲמֽוּם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Chronicles 6:39",
+      "label": "2 Ch 6:39",
+      "id": 55,
+      "verse": "39",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-chronicles-6.js",
+      "sha": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "exists": true,
+      "text": {
+        "39": "וְשָׁמַעְתָּ֨ מִן־הַשָּׁמַ֜יִם מִמְּכ֣וֹן שִׁבְתְּךָ֗ אֶת־תְּפִלָּתָם֙ וְאֶת־תְּחִנֹּ֣תֵיהֶ֔ם וְעָשִׂ֖יתָ מִשְׁפָּטָ֑ם וְסָלַחְתָּ֥ לְעַמְּךָ֖ אֲשֶׁ֥ר חָֽטְאוּ־לָֽךְ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "II Kings 5:18",
+      "label": "2 K 5:18",
+      "id": 56,
+      "verse": "18",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-kings-5.js",
+      "sha": "d3213cad739bc895d3b1aa4e27410007722c652e",
+      "exists": true,
+      "text": {
+        "18": "לַדָּבָ֣ר הַזֶּ֔ה יִסְלַ֥ח יְהוָ֖ה לְעַבְדֶּ֑ךָ בְּב֣וֹא אֲדֹנִ֣י בֵית־רִמּוֹן֩ לְהִשְׁתַּחֲוֺ֨ת שָׁ֜מָּה וְה֣וּא ׀ נִשְׁעָ֣ן עַל־יָדִ֗י וְהִֽשְׁתַּחֲוֵ֙יתִי֙ בֵּ֣ית רִמֹּ֔ן בְּהִשְׁתַּחֲוָיָ֙תִי֙ בֵּ֣ית רִמֹּ֔ן יִסְלַח־נא יְהוָ֥ה לְעַבְדְּךָ֖ בַּדָּבָ֥ר הַזֶּֽה׃"
+      },
+      "variants": [
+        {
+          "kind": "k",
+          "text": "נא"
+        }
+      ]
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Jeremiah 5:1",
+      "label": "Je 5:1",
+      "id": 57,
+      "verse": "1",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-5.js",
+      "sha": "32551f2faed1446d18e2026db9fc64c7786a04f3",
+      "exists": true,
+      "text": {
+        "1": "שׁוֹטְט֞וּ בְּחוּצ֣וֹת יְרוּשָׁלִַ֗ם וּרְאוּ־נָ֤א וּדְעוּ֙ וּבַקְשׁ֣וּ בִרְחוֹבוֹתֶ֔יהָ אִם־תִּמְצְא֣וּ אִ֔ישׁ אִם־יֵ֛שׁ עֹשֶׂ֥ה מִשְׁפָּ֖ט מְבַקֵּ֣שׁ אֱמוּנָ֑ה וְאֶסְלַ֖ח לָֽהּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Jeremiah 5:7",
+      "label": "7",
+      "id": 58,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-5.js",
+      "sha": "32551f2faed1446d18e2026db9fc64c7786a04f3",
+      "exists": true,
+      "text": {
+        "7": "אֵ֤י לָזֹאת֙ אֶֽסְלַֽח־לָ֔ךְ בָּנַ֣יִךְ עֲזָב֔וּנִי וַיִּשָּׁבְע֖וּ בְּלֹ֣א אֱלֹהִ֑ים וָאַשְׂבִּ֤עַ אוֹתָם֙ וַיִּנְאָ֔פוּ וּבֵ֥ית זוֹנָ֖ה יִתְגֹּדָֽדוּ׃"
+      },
+      "variants": [
+        {
+          "kind": "k",
+          "text": "אסלוח־"
+        },
+        {
+          "kind": "q",
+          "text": "אֶֽסְלַֽח־"
+        }
+      ]
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Jeremiah 50:20",
+      "label": "50:20",
+      "id": 59,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-50.js",
+      "sha": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+      "exists": true,
+      "text": {
+        "20": "בַּיָּמִ֣ים הָהֵם֩ וּבָעֵ֨ת הַהִ֜יא נְאֻם־יְהוָ֗ה יְבֻקַּ֞שׁ אֶת־עֲוֺ֤ן יִשְׂרָאֵל֙ וְאֵינֶ֔נּוּ וְאֶת־חַטֹּ֥את יְהוּדָ֖ה וְלֹ֣א תִמָּצֶ֑אינָה כִּ֥י אֶסְלַ֖ח לַאֲשֶׁ֥ר אַשְׁאִֽיר׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 30:6",
+      "label": "Nu 30:6",
+      "id": 60,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-30.js",
+      "sha": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "exists": true,
+      "text": {
+        "6": "וְאִם־הֵנִ֨יא אָבִ֣יהָ אֹתָהּ֮ בְּי֣וֹם שָׁמְעוֹ֒ כָּל־נְדָרֶ֗יהָ וֽ͏ֶאֱסָרֶ֛יהָ אֲשֶׁר־אָסְרָ֥ה עַל־נַפְשָׁ֖הּ לֹ֣א יָק֑וּם וַֽיהוָה֙ יִֽסְלַח־לָ֔הּ כִּי־הֵנִ֥יא אָבִ֖יהָ אֹתָֽהּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 30:9",
+      "label": "9",
+      "id": 61,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-30.js",
+      "sha": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "exists": true,
+      "text": {
+        "9": "וְ֠אִם בְּי֨וֹם שְׁמֹ֣עַ אִישָׁהּ֮ יָנִ֣יא אוֹתָהּ֒ וְהֵפֵ֗ר אֶת־נִדְרָהּ֙ אֲשֶׁ֣ר עָלֶ֔יהָ וְאֵת֙ מִבְטָ֣א שְׂפָתֶ֔יהָ אֲשֶׁ֥ר אָסְרָ֖ה עַל־נַפְשָׁ֑הּ וַיהוָ֖ה יִֽסְלַֽח־לָֽהּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 30:13",
+      "label": "13",
+      "id": 62,
+      "verse": "13",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-30.js",
+      "sha": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "exists": true,
+      "text": {
+        "13": "וְאִם־הָפֵר֩ יָפֵ֨ר אֹתָ֥ם ׀ אִישָׁהּ֮ בְּי֣וֹם שָׁמְעוֹ֒ כָּל־מוֹצָ֨א שְׂפָתֶ֧יהָ לִנְדָרֶ֛יהָ וּלְאִסַּ֥ר נַפְשָׁ֖הּ לֹ֣א יָק֑וּם אִישָׁ֣הּ הֲפֵרָ֔ם וַיהוָ֖ה יִֽסְלַֽח־לָֽהּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 4:26",
+      "label": "Lv 4:26",
+      "id": 63,
+      "verse": "26",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "sha": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "exists": true,
+      "text": {
+        "26": "וְאֶת־כָּל־חֶלְבּוֹ֙ יַקְטִ֣יר הַמִּזְבֵּ֔חָה כְּחֵ֖לֶב זֶ֣בַח הַשְּׁלָמִ֑ים וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן מֵחַטָּאת֖וֹ וְנִסְלַ֥ח לֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 4:31",
+      "label": "31",
+      "id": 64,
+      "verse": "31",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "sha": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "exists": true,
+      "text": {
+        "31": "וְאֶת־כָּל־חֶלְבָּ֣הּ יָסִ֗יר כַּאֲשֶׁ֨ר הוּסַ֣ר חֵלֶב֮ מֵעַ֣ל זֶ֣בַח הַשְּׁלָמִים֒ וְהִקְטִ֤יר הַכֹּהֵן֙ הַמִּזְבֵּ֔חָה לְרֵ֥יחַ נִיחֹ֖חַ לַיהוָ֑ה וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן וְנִסְלַ֥ח לֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 4:35",
+      "label": "35",
+      "id": 65,
+      "verse": "35",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "sha": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "exists": true,
+      "text": {
+        "35": "וְאֶת־כָּל־חֶלְבָּ֣ה יָסִ֗יר כַּאֲשֶׁ֨ר יוּסַ֥ר חֵֽלֶב־הַכֶּשֶׂב֮ מִזֶּ֣בַח הַשְּׁלָמִים֒ וְהִקְטִ֨יר הַכֹּהֵ֤ן אֹתָם֙ הַמִּזְבֵּ֔חָה עַ֖ל אִשֵּׁ֣י יְהוָ֑ה וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן עַל־חַטָּאת֥וֹ אֲשֶׁר־חָטָ֖א וְנִסְלַ֥ח לֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 5:10",
+      "label": "5:10",
+      "id": 66,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "sha": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "exists": true,
+      "text": {
+        "10": "וְאֶת־הַשֵּׁנִ֛י יַעֲשֶׂ֥ה עֹלָ֖ה כַּמִּשְׁפָּ֑ט וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן מֵחַטָּאת֥וֹ אֲשֶׁר־חָטָ֖א וְנִסְלַ֥ח לֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 5:13",
+      "label": "13",
+      "id": 67,
+      "verse": "13",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "sha": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "exists": true,
+      "text": {
+        "13": "וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן עַל־חַטָּאת֧וֹ אֲשֶׁר־חָטָ֛א מֵֽאַחַ֥ת מֵאֵ֖לֶּה וְנִסְלַ֣ח ל֑וֹ וְהָיְתָ֥ה לַכֹּהֵ֖ן כַּמִּנְחָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 5:16",
+      "label": "16",
+      "id": 68,
+      "verse": "16",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "sha": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "exists": true,
+      "text": {
+        "16": "וְאֵ֣ת אֲשֶׁר֩ חָטָ֨א מִן־הַקֹּ֜דֶשׁ יְשַׁלֵּ֗ם וְאֶת־חֲמִֽישִׁתוֹ֙ יוֹסֵ֣ף עָלָ֔יו וְנָתַ֥ן אֹת֖וֹ לַכֹּהֵ֑ן וְהַכֹּהֵ֗ן יְכַפֵּ֥ר עָלָ֛יו בְּאֵ֥יל הָאָשָׁ֖ם וְנִסְלַ֥ח לֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 5:18",
+      "label": "18",
+      "id": 69,
+      "verse": "18",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "sha": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "exists": true,
+      "text": {
+        "18": "וְ֠הֵבִיא אַ֣יִל תָּמִ֧ים מִן־הַצֹּ֛אן בְּעֶרְכְּךָ֥ לְאָשָׁ֖ם אֶל־הַכֹּהֵ֑ן וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן עַ֣ל שִׁגְגָת֧וֹ אֲשֶׁר־שָׁגָ֛ג וְה֥וּא לֹֽא־יָדַ֖ע וְנִסְלַ֥ח לֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 5:26",
+      "label": "26",
+      "id": 70,
+      "verse": "26",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "sha": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "exists": true,
+      "text": {
+        "26": "וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן לִפְנֵ֥י יְהוָ֖ה וְנִסְלַ֣ח ל֑וֹ עַל־אַחַ֛ת מִכֹּ֥ל אֲשֶֽׁר־יַעֲשֶׂ֖ה לְאַשְׁמָ֥ה בָֽהּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 19:22",
+      "label": "19:22",
+      "id": 71,
+      "verse": "22",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-19.js",
+      "sha": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+      "exists": true,
+      "text": {
+        "22": "וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן בְּאֵ֤יל הָֽאָשָׁם֙ לִפְנֵ֣י יְהוָ֔ה עַל־חַטָּאת֖וֹ אֲשֶׁ֣ר חָטָ֑א וְנִסְלַ֣ח ל֔וֹ מֵחַטָּאת֖וֹ אֲשֶׁ֥ר חָטָֽא׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 15:28",
+      "label": "Nu 15:28",
+      "id": 72,
+      "verse": "28",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-15.js",
+      "sha": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+      "exists": true,
+      "text": {
+        "28": "וְכִפֶּ֣ר הַכֹּהֵ֗ן עַל־הַנֶּ֧פֶשׁ הַשֹּׁגֶ֛גֶת בְּחֶטְאָ֥ה בִשְׁגָגָ֖ה לִפְנֵ֣י יְהוָ֑ה לְכַפֵּ֥ר עָלָ֖יו וְנִסְלַ֥ח לֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Leviticus 4:20",
+      "label": "Lv 4:20",
+      "id": 73,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "sha": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "exists": true,
+      "text": {
+        "20": "וְעָשָׂ֣ה לַפָּ֔ר כַּאֲשֶׁ֤ר עָשָׂה֙ לְפַ֣ר הַֽחַטָּ֔את כֵּ֖ן יַעֲשֶׂה־לּ֑וֹ וְכִפֶּ֧ר עֲלֵהֶ֛ם הַכֹּהֵ֖ן וְנִסְלַ֥ח לָהֶֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 15:25",
+      "label": "Nu 15:25",
+      "id": 74,
+      "verse": "25",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-15.js",
+      "sha": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+      "exists": true,
+      "text": {
+        "25": "וְכִפֶּ֣ר הַכֹּהֵ֗ן עַֽל־כָּל־עֲדַ֛ת בְּנֵ֥י יִשְׂרָאֵ֖ל וְנִסְלַ֣ח לָהֶ֑ם כִּֽי־שְׁגָגָ֣ה הִ֔וא וְהֵם֩ הֵבִ֨יאוּ אֶת־קָרְבָּנָ֜ם אִשֶּׁ֣ה לַֽיהוָ֗ה וְחַטָּאתָ֛ם לִפְנֵ֥י יְהוָ֖ה עַל־שִׁגְגָתָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6771,
+      "ref": "Numbers 15:26",
+      "label": "26",
+      "id": 75,
+      "verse": "26",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-15.js",
+      "sha": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+      "exists": true,
+      "text": {
+        "26": "וְנִסְלַ֗ח לְכָל־עֲדַת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְלַגֵּ֖ר הַגָּ֣ר בְּתוֹכָ֑ם כִּ֥י לְכָל־הָעָ֖ם בִּשְׁגָגָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6772,
+      "ref": "Psalms 86:5",
+      "label": "ψ 86:5",
+      "id": 76,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-86.js",
+      "sha": "f425be22563ee67a31928eba7bf004e7a1229b2c",
+      "exists": true,
+      "text": {
+        "5": "כִּֽי־אַתָּ֣ה אֲ֭דֹנָי ט֣וֹב וְסַלָּ֑ח וְרַב־חֶ֝֗סֶד לְכָל־קֹרְאֶֽיךָ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6773,
+      "ref": "Psalms 130:4",
+      "label": "ψ 130:4",
+      "id": 77,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-130.js",
+      "sha": "8f474b1d36490d3edecde3977dead334efd8382c",
+      "exists": true,
+      "text": {
+        "4": "כִּֽי־עִמְּךָ֥ הַסְּלִיחָ֑ה לְ֝מַ֗עַן תִּוָּרֵֽא׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6773,
+      "ref": "Nehemiah 9:17",
+      "label": "Ne 9:17",
+      "id": 78,
+      "verse": "17",
+      "end": null,
+      "path": "scriptures/texts/uxlc-nehemiah-9.js",
+      "sha": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "exists": true,
+      "text": {
+        "17": "וַיְמָאֲנ֣וּ לִשְׁמֹ֗עַ וְלֹא־זָכְר֤וּ נִפְלְאֹתֶ֙יךָ֙ אֲשֶׁ֣ר עָשִׂ֣יתָ עִמָּהֶ֔ם וַיַּקְשׁוּ֙ אֶת־עָרְפָּ֔ם וַיִּתְּנוּ־רֹ֛אשׁ לָשׁ֥וּב לְעַבְדֻתָ֖ם בְּמִרְיָ֑ם וְאַתָּה֩ אֱל֨וֹהַּ סְלִיח֜וֹת חַנּ֧וּן וְרַח֛וּם אֶֽרֶךְ־אַפַּ֥יִם וְרַב־חֶ֖סֶד וְלֹ֥א עֲזַבְתָּֽם׃"
+      },
+      "variants": [
+        {
+          "kind": "k",
+          "text": "וחסד"
+        },
+        {
+          "kind": "q",
+          "text": "חֶ֖סֶד"
+        }
+      ]
+    },
+    {
+      "ordinal": 6773,
+      "ref": "Daniel 9:9",
+      "label": "Dn 9:9",
+      "id": 79,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-daniel-9.js",
+      "sha": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+      "exists": true,
+      "text": {
+        "9": "לַֽאדֹנָ֣י אֱלֹהֵ֔ינוּ הָרַחֲמִ֖ים וְהַסְּלִח֑וֹת כִּ֥י מָרַ֖דְנוּ בּֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6774,
+      "ref": "Deuteronomy 3:10",
+      "label": "Dt 3:10",
+      "id": 80,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-deuteronomy-3.js",
+      "sha": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+      "exists": true,
+      "text": {
+        "10": "כֹּ֣ל ׀ עָרֵ֣י הַמִּישֹׁ֗ר וְכָל־הַגִּלְעָד֙ וְכָל־הַבָּשָׁ֔ן עַד־סַלְכָ֖ה וְאֶדְרֶ֑עִי עָרֵ֛י מַמְלֶ֥כֶת ע֖וֹג בַּבָּשָֽׁן׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6774,
+      "ref": "Joshua 12:5",
+      "label": "Jos 12:5",
+      "id": 81,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-joshua-12.js",
+      "sha": "79c4adca5aaab6f5338724144ce6dabea2846d32",
+      "exists": true,
+      "text": {
+        "5": "וּ֠מֹשֵׁל בְּהַ֨ר חֶרְמ֤וֹן וּבְסַלְכָה֙ וּבְכָל־הַבָּשָׁ֔ן עַד־גְּב֥וּל הַגְּשׁוּרִ֖י וְהַמַּעֲכָתִ֑י וַחֲצִי֙ הַגִּלְעָ֔ד גְּב֖וּל סִיח֥וֹן מֶֽלֶךְ־חֶשְׁבּֽוֹן׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6774,
+      "ref": "Joshua 13:11",
+      "label": "13:11",
+      "id": 82,
+      "verse": "11",
+      "end": null,
+      "path": "scriptures/texts/uxlc-joshua-13.js",
+      "sha": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+      "exists": true,
+      "text": {
+        "11": "וְהַגִּלְעָ֞ד וּגְב֧וּל הַגְּשׁוּרִ֣י וְהַמַּעֲכָתִ֗י וְכֹ֨ל הַ֥ר חֶרְמ֛וֹן וְכָל־הַבָּשָׁ֖ן עַד־סַלְכָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6774,
+      "ref": "I Chronicles 5:11",
+      "label": "1 Ch 5:11",
+      "id": 83,
+      "verse": "11",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-chronicles-5.js",
+      "sha": "19a23b190e1d1371db577ed4cf12dff161714af7",
+      "exists": true,
+      "text": {
+        "11": "וּבְנֵי־גָ֣ד לְנֶגְדָּ֗ם יָֽשְׁב֛וּ בְּאֶ֥רֶץ הַבָּשָׁ֖ן עַד־סַלְכָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6774,
+      "ref": "Deuteronomy 3:10",
+      "label": "Dt 3:10",
+      "id": 84,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-deuteronomy-3.js",
+      "sha": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+      "exists": true,
+      "text": {
+        "10": "כֹּ֣ל ׀ עָרֵ֣י הַמִּישֹׁ֗ר וְכָל־הַגִּלְעָד֙ וְכָל־הַבָּשָׁ֔ן עַד־סַלְכָ֖ה וְאֶדְרֶ֑עִי עָרֵ֛י מַמְלֶ֥כֶת ע֖וֹג בַּבָּשָֽׁן׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Job 19:12",
+      "label": "Jb 19:12",
+      "id": 86,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-job-19.js",
+      "sha": "93536b1926041d4b8f91273cbc1ca7f99bb90624",
+      "exists": true,
+      "text": {
+        "12": "יַ֤חַד ׀ יָ֘בֹ֤אוּ גְדוּדָ֗יו וַיָּסֹ֣לּוּ עָלַ֣י דַּרְכָּ֑ם וַיַּחֲנ֖וּ סָבִ֣יב לְאָהֳלִֽי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Job 30:12",
+      "label": "30:12",
+      "id": 87,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-job-30.js",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "exists": true,
+      "text": {
+        "12": "עַל־יָמִין֮ פִּרְחַ֢ח יָ֫ק֥וּמוּ רַגְלַ֥י שִׁלֵּ֑חוּ וַיָּסֹ֥לּוּ עָ֝לַ֗י אָרְח֥וֹת אֵידָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Isaiah 57:14",
+      "label": "Is 57:14",
+      "id": 88,
+      "verse": "14",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-57.js",
+      "sha": "1fdc81374b8634247feee2cc0b2b975421c40041",
+      "exists": true,
+      "text": {
+        "14": "וְאָמַ֥ר סֹֽלּוּ־סֹ֖לּוּ פַּנּוּ־דָ֑רֶךְ הָרִ֥ימוּ מִכְשׁ֖וֹל מִדֶּ֥רֶךְ עַמִּֽי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Jeremiah 50:26",
+      "label": "Je 50:26",
+      "id": 89,
+      "verse": "26",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-50.js",
+      "sha": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+      "exists": true,
+      "text": {
+        "26": "בֹּֽאוּ־לָ֤הּ מִקֵּץ֙ פִּתְח֣וּ מַאֲבֻסֶ֔יהָ סָלּ֥וּהָ כְמוֹ־עֲרֵמִ֖ים וְהַחֲרִימ֑וּהָ אַל־תְּהִי־לָ֖הּ שְׁאֵרִֽית׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Jeremiah 18:15",
+      "label": "Je 18:15",
+      "id": 91,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-18.js",
+      "sha": "fe22a8892f98a3fe6d96b854b99db794c6692ae9",
+      "exists": true,
+      "text": {
+        "15": "כִּֽי־שְׁכֵחֻ֥נִי עַמִּ֖י לַשָּׁ֣וְא יְקַטֵּ֑רוּ וַיַּכְשִׁל֤וּם בְּדַרְכֵיהֶם֙ שְׁבִילֵ֣י עוֹלָ֔ם לָלֶ֣כֶת נְתִיב֔וֹת דֶּ֖רֶךְ לֹ֥א סְלוּלָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Proverbs 15:19",
+      "label": "Pr 15:19",
+      "id": 92,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-proverbs-15.js",
+      "sha": "a8336e7d16fb4c728ffc85189029258ac1e2396a",
+      "exists": true,
+      "text": {
+        "19": "דֶּ֣רֶךְ עָ֭צֵל כִּמְשֻׂ֣כַת חָ֑דֶק וְאֹ֖רַח יְשָׁרִ֣ים סְלֻלָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Isaiah 62:10",
+      "label": "Is 62:10",
+      "id": 93,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-62.js",
+      "sha": "4953ef65bbda5ea2c8606c2b5bcf6c28e2ba6e9f",
+      "exists": true,
+      "text": {
+        "10": "עִבְר֤וּ עִבְרוּ֙ בַּשְּׁעָרִ֔ים פַּנּ֖וּ דֶּ֣רֶךְ הָעָ֑ם סֹ֣לּוּ סֹ֤לּוּ הַֽמְסִלָּה֙ סַקְּל֣וּ מֵאֶ֔בֶן הָרִ֥ימוּ נֵ֖ס עַל־הָעַמִּֽים׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Isaiah 57:14",
+      "label": "Is 57:14",
+      "id": 94,
+      "verse": "14",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-57.js",
+      "sha": "1fdc81374b8634247feee2cc0b2b975421c40041",
+      "exists": true,
+      "text": {
+        "14": "וְאָמַ֥ר סֹֽלּוּ־סֹ֖לּוּ פַּנּוּ־דָ֑רֶךְ הָרִ֥ימוּ מִכְשׁ֖וֹל מִדֶּ֥רֶךְ עַמִּֽי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Jeremiah 18:15",
+      "label": "Je 18:15",
+      "id": 95,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-18.js",
+      "sha": "fe22a8892f98a3fe6d96b854b99db794c6692ae9",
+      "exists": true,
+      "text": {
+        "15": "כִּֽי־שְׁכֵחֻ֥נִי עַמִּ֖י לַשָּׁ֣וְא יְקַטֵּ֑רוּ וַיַּכְשִׁל֤וּם בְּדַרְכֵיהֶם֙ שְׁבִילֵ֣י עוֹלָ֔ם לָלֶ֣כֶת נְתִיב֔וֹת דֶּ֖רֶךְ לֹ֥א סְלוּלָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Proverbs 15:19",
+      "label": "Pr 15:19",
+      "id": 96,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-proverbs-15.js",
+      "sha": "a8336e7d16fb4c728ffc85189029258ac1e2396a",
+      "exists": true,
+      "text": {
+        "19": "דֶּ֣רֶךְ עָ֭צֵל כִּמְשֻׂ֣כַת חָ֑דֶק וְאֹ֖רַח יְשָׁרִ֣ים סְלֻלָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Job 19:12",
+      "label": "Jb 19:12",
+      "id": 97,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-job-19.js",
+      "sha": "93536b1926041d4b8f91273cbc1ca7f99bb90624",
+      "exists": true,
+      "text": {
+        "12": "יַ֤חַד ׀ יָ֘בֹ֤אוּ גְדוּדָ֗יו וַיָּסֹ֣לּוּ עָלַ֣י דַּרְכָּ֑ם וַיַּחֲנ֖וּ סָבִ֣יב לְאָהֳלִֽי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Job 30:12",
+      "label": "Jb 30:12",
+      "id": 98,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-job-30.js",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "exists": true,
+      "text": {
+        "12": "עַל־יָמִין֮ פִּרְחַ֢ח יָ֫ק֥וּמוּ רַגְלַ֥י שִׁלֵּ֑חוּ וַיָּסֹ֥לּוּ עָ֝לַ֗י אָרְח֥וֹת אֵידָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Jeremiah 50:26",
+      "label": "Je 50:26",
+      "id": 99,
+      "verse": "26",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-50.js",
+      "sha": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+      "exists": true,
+      "text": {
+        "26": "בֹּֽאוּ־לָ֤הּ מִקֵּץ֙ פִּתְח֣וּ מַאֲבֻסֶ֔יהָ סָלּ֥וּהָ כְמוֹ־עֲרֵמִ֖ים וְהַחֲרִימ֑וּהָ אַל־תְּהִי־לָ֖הּ שְׁאֵרִֽית׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Psalms 68:5",
+      "label": "ψ 68:5",
+      "id": 100,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-68.js",
+      "sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "exists": true,
+      "text": {
+        "5": "שִׁ֤ירוּ ׀ לֵֽאלֹהִים֮ זַמְּר֢וּ שְׁ֫מ֥וֹ סֹ֡לּוּ לָרֹכֵ֣ב בָּ֭עֲרָבוֹת בְּיָ֥הּ שְׁמ֗וֹ וְעִלְז֥וּ לְפָנָֽיו׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Proverbs 4:8",
+      "label": "Pr 4:8",
+      "id": 101,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-proverbs-4.js",
+      "sha": "281614bc4043f3fd9d5d63f4912857edaf0eccbe",
+      "exists": true,
+      "text": {
+        "8": "סַלְסְלֶ֥הָ וּֽתְרוֹמְמֶ֑ךָּ תְּ֝כַבֵּ֗דְךָ כִּ֣י תְחַבְּקֶֽנָּה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Exodus 9:17",
+      "label": "Ex 9:17",
+      "id": 102,
+      "verse": "17",
+      "end": null,
+      "path": "scriptures/texts/uxlc-exodus-9.js",
+      "sha": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+      "exists": true,
+      "text": {
+        "17": "עוֹדְךָ֖ מִסְתּוֹלֵ֣ל בְּעַמִּ֑י לְבִלְתִּ֖י שַׁלְּחָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Proverbs 4:8",
+      "label": "Pr 4:8",
+      "id": 105,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-proverbs-4.js",
+      "sha": "281614bc4043f3fd9d5d63f4912857edaf0eccbe",
+      "exists": true,
+      "text": {
+        "8": "סַלְסְלֶ֥הָ וּֽתְרוֹמְמֶ֑ךָּ תְּ֝כַבֵּ֗דְךָ כִּ֣י תְחַבְּקֶֽנָּה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 68:5",
+      "label": "ψ 68:5",
+      "id": 106,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-68.js",
+      "sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "exists": true,
+      "text": {
+        "5": "שִׁ֤ירוּ ׀ לֵֽאלֹהִים֮ זַמְּר֢וּ שְׁ֫מ֥וֹ סֹ֡לּוּ לָרֹכֵ֣ב בָּ֭עֲרָבוֹת בְּיָ֥הּ שְׁמ֗וֹ וְעִלְז֥וּ לְפָנָֽיו׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 9:17",
+      "label": "9:17",
+      "id": 107,
+      "verse": "17",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-9.js",
+      "sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+      "exists": true,
+      "text": {
+        "17": "נ֤וֹדַ֨ע ׀ יְהוָה֮ מִשְׁפָּ֢ט עָ֫שָׂ֥ה בְּפֹ֣עַל כַּ֭פָּיו נוֹקֵ֣שׁ רָשָׁ֑ע הִגָּי֥וֹן סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Habakkuk 3:3",
+      "label": "Hb 3:3",
+      "id": 109,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-habakkuk-3.js",
+      "sha": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+      "exists": true,
+      "text": {
+        "3": "אֱל֙וֹהַ֙ מִתֵּימָ֣ן יָב֔וֹא וְקָד֥וֹשׁ מֵֽהַר־פָּארָ֖ן סֶ֑לָה כִּסָּ֤ה שָׁמַ֙יִם֙ הוֹד֔וֹ וּתְהִלָּת֖וֹ מָלְאָ֥ה הָאָֽרֶץ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 38:12",
+      "label": "ψ 38:12",
+      "id": 110,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-38.js",
+      "sha": "855673c1ce052914a727c3ae25806596a8ddde2a",
+      "exists": true,
+      "text": {
+        "12": "אֹֽהֲבַ֨י ׀ וְרֵעַ֗י מִנֶּ֣גֶד נִגְעִ֣י יַעֲמֹ֑דוּ וּ֝קְרוֹבַ֗י מֵרָחֹ֥ק עָמָֽדוּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 2:2",
+      "label": "2:2",
+      "id": 111,
+      "verse": "2",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-2.js",
+      "sha": "9406d26301041446f6838711ad10b3bff419f80d",
+      "exists": true,
+      "text": {
+        "2": "יִ֥תְיַצְּב֨וּ ׀ מַלְכֵי־אֶ֗רֶץ וְרוֹזְנִ֥ים נֽוֹסְדוּ־יָ֑חַד עַל־יְ֝הוָה וְעַל־מְשִׁיחֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 34:11",
+      "label": "34:11",
+      "id": 112,
+      "verse": "11",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-34.js",
+      "sha": "6aa23d88abe8d9ce5eb1cb849011ee1e8a843f4b",
+      "exists": true,
+      "text": {
+        "11": "כְּ֭פִירִים רָשׁ֣וּ וְרָעֵ֑בוּ וְדֹרְשֵׁ֥י יְ֝הוָ֗ה לֹא־יַחְסְר֥וּ כָל־טֽוֹב׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 94:15",
+      "label": "94:15",
+      "id": 113,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-94.js",
+      "sha": "209765d26667bff6434830413f66dcc663c196c0",
+      "exists": true,
+      "text": {
+        "15": "כִּֽי־עַד־צֶ֭דֶק יָשׁ֣וּב מִשְׁפָּ֑ט וְ֝אַחֲרָ֗יו כָּל־יִשְׁרֵי־לֵֽב׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 9:17",
+      "label": "ψ 9:17",
+      "id": 114,
+      "verse": "17",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-9.js",
+      "sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+      "exists": true,
+      "text": {
+        "17": "נ֤וֹדַ֨ע ׀ יְהוָה֮ מִשְׁפָּ֢ט עָ֫שָׂ֥ה בְּפֹ֣עַל כַּ֭פָּיו נוֹקֵ֣שׁ רָשָׁ֑ע הִגָּי֥וֹן סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 20:4",
+      "label": "20:4",
+      "id": 115,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-20.js",
+      "sha": "f94722e68aad384dcd8a7ba56d22b68e3f0131ad",
+      "exists": true,
+      "text": {
+        "4": "יִזְכֹּ֥ר כָּל־מִנְחֹתֶ֑ךָ וְעוֹלָתְךָ֖ יְדַשְּׁנֶ֣ה סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 39:6",
+      "label": "39:6",
+      "id": 116,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-39.js",
+      "sha": "027036ea3b10dac26cb750d70d3ac0e07494ce6f",
+      "exists": true,
+      "text": {
+        "6": "הִנֵּ֤ה טְפָח֨וֹת ׀ נָ֘תַ֤תָּה יָמַ֗י וְחֶלְדִּ֣י כְאַ֣יִן נֶגְדֶּ֑ךָ אַ֥ךְ כָּֽל־הֶ֥בֶל כָּל־אָ֝דָ֗ם נִצָּ֥ב סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 44:9",
+      "label": "44:9",
+      "id": 117,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-44.js",
+      "sha": "14e3078d499788190f4f677a24e6eb25ceda13a5",
+      "exists": true,
+      "text": {
+        "9": "בֵּֽ֭אלֹהִים הִלַּלְ֣נוּ כָל־הַיּ֑וֹם וְשִׁמְךָ֓ ׀ לְעוֹלָ֖ם נוֹדֶ֣ה סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 48:9",
+      "label": "48:9",
+      "id": 118,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-48.js",
+      "sha": "4acebce88a2e44585a7a80093b0548ea2e87db8c",
+      "exists": true,
+      "text": {
+        "9": "כַּאֲשֶׁ֤ר שָׁמַ֨עְנוּ ׀ כֵּ֤ן רָאִ֗ינוּ בְּעִיר־יְהוָ֣ה צְ֭בָאוֹת בְּעִ֣יר אֱלֹהֵ֑ינוּ אֱלֹ֘הִ֤ים יְכוֹנְנֶ֖הָ עַד־עוֹלָ֣ם סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 49:14",
+      "label": "49:14",
+      "id": 119,
+      "verse": "14",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-49.js",
+      "sha": "95b8a845e6f77c5cacff41557cacba35c6f469d4",
+      "exists": true,
+      "text": {
+        "14": "זֶ֣ה דַ֭רְכָּם כֵּ֣סֶל לָ֑מוֹ וְאַחֲרֵיהֶ֓ם ׀ בְּפִיהֶ֖ם יִרְצ֣וּ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 10:1",
+      "label": "10:1",
+      "id": 120,
+      "verse": "1",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-10.js",
+      "sha": "90869ea97754d36c0437aff65e8662361bc9a6b3",
+      "exists": true,
+      "text": {
+        "1": "לָמָ֣ה יְ֭הוָה תַּעֲמֹ֣ד בְּרָח֑וֹק תַּ֝עְלִ֗ים לְעִתּ֥וֹת בַּצָּרֽ͏ָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Habakkuk 3",
+      "label": "Hb 3",
+      "id": 121,
+      "verse": null,
+      "end": null,
+      "path": "scriptures/texts/uxlc-habakkuk-3.js",
+      "sha": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+      "exists": true,
+      "text": {
+        "1": "תְּפִלָּ֖ה לַחֲבַקּ֣וּק הַנָּבִ֑יא עַ֖ל שִׁגְיֹנֽוֹת׃",
+        "2": "יְהוָ֗ה שָׁמַ֣עְתִּי שִׁמְעֲךָ֮ יָרֵאתִי֒ יְהוָ֗ה פָּֽעָלְךָ֙ בְּקֶ֤רֶב שָׁנִים֙ חַיֵּ֔יהוּ בְּקֶ֥רֶב שָׁנִ֖ים תּוֹדִ֑יעַ בְּרֹ֖גֶז רַחֵ֥ם תִּזְכּֽוֹר׃",
+        "3": "אֱל֙וֹהַ֙ מִתֵּימָ֣ן יָב֔וֹא וְקָד֥וֹשׁ מֵֽהַר־פָּארָ֖ן סֶ֑לָה כִּסָּ֤ה שָׁמַ֙יִם֙ הוֹד֔וֹ וּתְהִלָּת֖וֹ מָלְאָ֥ה הָאָֽרֶץ׃",
+        "4": "וְנֹ֙גַהּ֙ כָּא֣וֹר תִּֽהְיֶ֔ה קַרְנַ֥יִם מִיָּד֖וֹ ל֑וֹ וְשָׁ֖ם חֶבְי֥וֹן עֻזֹּֽה׃",
+        "5": "לְפָנָ֖יו יֵ֣לֶךְ דָּ֑בֶר וְיֵצֵ֥א רֶ֖שֶׁף לְרַגְלָֽיו׃",
+        "6": "עָמַ֣ד ׀ וַיְמֹ֣דֶד אֶ֗רֶץ רָאָה֙ וַיַּתֵּ֣ר גּוֹיִ֔ם וַיִּתְפֹּֽצְצוּ֙ הַרְרֵי־עַ֔ד שַׁח֖וּ גִּבְע֣וֹת עוֹלָ֑ם הֲלִיכ֥וֹת עוֹלָ֖ם לֽוֹ׃",
+        "7": "תַּ֣חַת אָ֔וֶן רָאִ֖יתִי אָהֳלֵ֣י כוּשָׁ֑ן יִרְגְּז֕וּן יְרִיע֖וֹת אֶ֥רֶץ מִדְיָֽן׃",
+        "8": "הֲבִנְהָרִים֙ חָרָ֣ה יְהוָ֔ה אִ֤ם בַּנְּהָרִים֙ אַפֶּ֔ךָ אִם־בַּיָּ֖ם עֶבְרָתֶ֑ךָ כִּ֤י תִרְכַּב֙ עַל־סוּסֶ֔יךָ מַרְכְּבֹתֶ֖יךָ יְשׁוּעָֽה׃",
+        "9": "עֶרְיָ֤ה תֵעוֹר֙ קַשְׁתֶּ֔ךָ שְׁבֻע֥וֹת מַטּ֖וֹת אֹ֣מֶר סֶ֑לָה נְהָר֖וֹת תְּבַקַּע־אָֽרֶץ׃",
+        "10": "רָא֤וּךָ יָחִ֙ילוּ֙ הָרִ֔ים זֶ֥רֶם מַ֖יִם עָבָ֑ר נָתַ֤ן תְּהוֹם֙ קוֹל֔וֹ ר֖וֹם יָדֵ֥יהוּ נָשָֽׂא׃",
+        "11": "שֶׁ֥מֶשׁ יָרֵ֖חַ עָ֣מַד זְבֻ֑לָה לְא֤וֹר חִצֶּ֙יךָ֙ יְהַלֵּ֔כוּ לְנֹ֖גַהּ בְּרַ֥ק חֲנִיתֶֽךָ׃",
+        "12": "בְּזַ֖עַם תִּצְעַד־אָ֑רֶץ בְּאַ֖ף תָּד֥וּשׁ גּוֹיִֽם׃",
+        "13": "יָצָ֙אתָ֙ לְיֵ֣שַׁע עַמֶּ֔ךָ לְיֵ֖שַׁע אֶת־מְשִׁיחֶ֑ךָ מָחַ֤צְתָּ רֹּאשׁ֙ מִבֵּ֣ית רָשָׁ֔ע עָר֛וֹת יְס֥וֹד עַד־צַוָּ֖אר סֶֽלָה׃",
+        "14": "נָקַ֤בְתָּ בְמַטָּיו֙ רֹ֣אשׁ פְּרָזָ֔יו יִסְעֲר֖וּ לַהֲפִיצֵ֑נִי עֲלִ֣יצֻתָ֔ם כְּמוֹ־לֶאֱכֹ֥ל עָנִ֖י בַּמִּסְתָּֽר׃",
+        "15": "דָּרַ֥כְתָּ בַיָּ֖ם סוּסֶ֑יךָ חֹ֖מֶר מַ֥יִם רַבִּֽים׃",
+        "16": "שָׁמַ֣עְתִּי ׀ וַתִּרְגַּ֣ז בִּטְנִ֗י לְקוֹל֙ צָלֲל֣וּ שְׂפָתַ֔י יָב֥וֹא רָקָ֛ב בַּעֲצָמַ֖י וְתַחְתַּ֣י אֶרְגָּ֑ז אֲשֶׁ֤ר אָנ֙וּחַ֙ לְי֣וֹם צָרָ֔ה לַעֲל֖וֹת לְעַ֥ם יְגוּדֶֽנּוּ׃",
+        "17": "כִּֽי־תְאֵנָ֣ה לֹֽא־תִפְרָ֗ח וְאֵ֤ין יְבוּל֙ בַּגְּפָנִ֔ים כִּחֵשׁ֙ מַעֲשֵׂה־זַ֔יִת וּשְׁדֵמ֖וֹת לֹא־עָ֣שָׂה אֹ֑כֶל גָּזַ֤ר מִמִּכְלָה֙ צֹ֔אן וְאֵ֥ין בָּקָ֖ר בָּרְפָתִֽים׃",
+        "18": "וַאֲנִ֖י בַּיהוָ֣ה אֶעְל֑וֹזָה אָגִ֖ילָה בֵּאלֹהֵ֥י יִשְׁעִֽי׃",
+        "19": "יְהוִ֤הּ אֲדֹנָי֙ חֵילִ֔י וַיָּ֤שֶׂם רַגְלַי֙ כָּֽאַיָּל֔וֹת וְעַ֥ל בָּמוֹתַ֖י יַדְרִכֵ֑נִי לַמְנַצֵּ֖חַ בִּנְגִינוֹתָֽי׃"
+      },
+      "variants": {
+        "14": [
+          {
+            "kind": "k",
+            "text": "פרזו"
+          },
+          {
+            "kind": "q",
+            "text": "פְּרָזָ֔יו"
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 3:9",
+      "label": "3:9",
+      "id": 123,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-3.js",
+      "sha": "d096cd4bf0e5d8c796bcbb93b6d75b63c005699d",
+      "exists": true,
+      "text": {
+        "9": "לַיהוָ֥ה הַיְשׁוּעָ֑ה עַֽל־עַמְּךָ֖ בִרְכָתֶ֣ךָ סֶּֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 24:10",
+      "label": "24:10",
+      "id": 124,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-24.js",
+      "sha": "12e97e51d102209ea8716615fb79bb7522eb29cc",
+      "exists": true,
+      "text": {
+        "10": "מִ֤י ה֣וּא זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְהוָ֥ה צְבָא֑וֹת ה֤וּא מֶ֖לֶךְ הַכָּב֣וֹד סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 46:12",
+      "label": "46:12",
+      "id": 125,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-46.js",
+      "sha": "e3a776208b77cdf9a6311eaaf801c3bec59b5255",
+      "exists": true,
+      "text": {
+        "12": "יְהוָ֣ה צְבָא֣וֹת עִמָּ֑נוּ מִשְׂגָּֽב־לָ֝נוּ אֱלֹהֵ֖י יַעֲקֹ֣ב סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 9:21",
+      "label": "9:21",
+      "id": 126,
+      "verse": "21",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-9.js",
+      "sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+      "exists": true,
+      "text": {
+        "21": "שִׁ֘יתָ֤ה יְהוָ֨ה ׀ מוֹרָ֗ה לָ֫הֶ֥ם יֵדְע֥וּ גוֹיִ֑ם אֱנ֖וֹשׁ הֵ֣מָּה סֶּֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 9:9",
+      "label": "9",
+      "id": 127,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-9.js",
+      "sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+      "exists": true,
+      "text": {
+        "9": "וְה֗וּא יִשְׁפֹּֽט־תֵּבֵ֥ל בְּצֶ֑דֶק יָדִ֥ין לְ֝אֻמִּ֗ים בְּמֵישָֽׁרִים׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 9:10",
+      "label": "10",
+      "id": 128,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-9.js",
+      "sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+      "exists": true,
+      "text": {
+        "10": "וִ֘יהִ֤י יְהוָ֣ה מִשְׂגָּ֣ב לַדָּ֑ךְ מִ֝שְׂגָּ֗ב לְעִתּ֥וֹת בַּצָּרָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 3:3",
+      "label": "3:3",
+      "id": 129,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-3.js",
+      "sha": "d096cd4bf0e5d8c796bcbb93b6d75b63c005699d",
+      "exists": true,
+      "text": {
+        "3": "רַבִּים֮ אֹמְרִ֢ים לְנַ֫פְשִׁ֥י אֵ֤ין יְֽשׁוּעָ֓תָה לּ֬וֹ בֵֽאלֹהִ֬ים סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 3:5",
+      "label": "5",
+      "id": 130,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-3.js",
+      "sha": "d096cd4bf0e5d8c796bcbb93b6d75b63c005699d",
+      "exists": true,
+      "text": {
+        "5": "ק֖וֹלִי אֶל־יְהוָ֣ה אֶקְרָ֑א וַיַּֽעֲנֵ֨נִי מֵהַ֖ר קָדְשׁ֣וֹ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 4:3",
+      "label": "4:3",
+      "id": 131,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-4.js",
+      "sha": "25908dd313d75c7ed87e0b1eb7d1445210a485c2",
+      "exists": true,
+      "text": {
+        "3": "בְּנֵ֥י אִ֡ישׁ עַד־מֶ֬ה כְבוֹדִ֣י לִ֭כְלִמָּה תֶּאֱהָב֣וּן רִ֑יק תְּבַקְשׁ֖וּ כָזָ֣ב סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 4:5",
+      "label": "5",
+      "id": 132,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-4.js",
+      "sha": "25908dd313d75c7ed87e0b1eb7d1445210a485c2",
+      "exists": true,
+      "text": {
+        "5": "רִגְז֗וּ וְֽאַל־תֶּ֫חֱטָ֥אוּ אִמְר֣וּ בִ֭לְבַבְכֶם עַֽל־מִשְׁכַּבְכֶ֗ם וְדֹ֣מּוּ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 7:6",
+      "label": "7:6",
+      "id": 133,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-7.js",
+      "sha": "3ec6f097ef985a1e82db423d6cf59c54cfffd032",
+      "exists": true,
+      "text": {
+        "6": "יִֽרַדֹּ֥ף אוֹיֵ֨ב ׀ נַפְשִׁ֡י וְיַשֵּׂ֗ג וְיִרְמֹ֣ס לָאָ֣רֶץ חַיָּ֑י וּכְבוֹדִ֓י ׀ לֶעָפָ֖ר יַשְׁכֵּ֣ן סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 9:17",
+      "label": "9:17",
+      "id": 134,
+      "verse": "17",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-9.js",
+      "sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+      "exists": true,
+      "text": {
+        "17": "נ֤וֹדַ֨ע ׀ יְהוָה֮ מִשְׁפָּ֢ט עָ֫שָׂ֥ה בְּפֹ֣עַל כַּ֭פָּיו נוֹקֵ֣שׁ רָשָׁ֑ע הִגָּי֥וֹן סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 24:6",
+      "label": "24:6",
+      "id": 135,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-24.js",
+      "sha": "12e97e51d102209ea8716615fb79bb7522eb29cc",
+      "exists": true,
+      "text": {
+        "6": "זֶ֭ה דּ֣וֹר דֹּרְשָׁ֑יו מְבַקְשֵׁ֨י פָנֶ֖יךָ יַעֲקֹ֣ב סֶֽלָה׃"
+      },
+      "variants": [
+        {
+          "kind": "k",
+          "text": "דרשו"
+        },
+        {
+          "kind": "q",
+          "text": "דֹּרְשָׁ֑יו"
+        }
+      ]
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 32:4",
+      "label": "32:4",
+      "id": 136,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-32.js",
+      "sha": "b2ac1f80481049f3c5899fadd30e57ff80be8b9b",
+      "exists": true,
+      "text": {
+        "4": "כִּ֤י ׀ יוֹמָ֣ם וָלַיְלָה֮ תִּכְבַּ֥ד עָלַ֗י יָ֫דֶ֥ךָ נֶהְפַּ֥ךְ לְשַׁדִּ֑י בְּחַרְבֹ֖נֵי קַ֣יִץ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 32:5",
+      "label": "5",
+      "id": 137,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-32.js",
+      "sha": "b2ac1f80481049f3c5899fadd30e57ff80be8b9b",
+      "exists": true,
+      "text": {
+        "5": "חַטָּאתִ֨י אוֹדִ֪יעֲךָ֡ וַעֲוֺ֘נִ֤י לֹֽא־כִסִּ֗יתִי אָמַ֗רְתִּי אוֹדֶ֤ה עֲלֵ֣י פְ֭שָׁעַי לַיהוָ֑ה וְאַתָּ֨ה נָ֘שָׂ֤אתָ עֲוֺ֖ן חַטָּאתִ֣י סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 32:7",
+      "label": "7",
+      "id": 138,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-32.js",
+      "sha": "b2ac1f80481049f3c5899fadd30e57ff80be8b9b",
+      "exists": true,
+      "text": {
+        "7": "אַתָּ֤ה ׀ סֵ֥תֶר לִי֮ מִצַּ֢ר תִּצְּ֫רֵ֥נִי רָנֵּ֥י פַלֵּ֑ט תְּס֖וֹבְבֵ֣נִי סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 39:6",
+      "label": "39:6",
+      "id": 139,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-39.js",
+      "sha": "027036ea3b10dac26cb750d70d3ac0e07494ce6f",
+      "exists": true,
+      "text": {
+        "6": "הִנֵּ֤ה טְפָח֨וֹת ׀ נָ֘תַ֤תָּה יָמַ֗י וְחֶלְדִּ֣י כְאַ֣יִן נֶגְדֶּ֑ךָ אַ֥ךְ כָּֽל־הֶ֥בֶל כָּל־אָ֝דָ֗ם נִצָּ֥ב סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 39:12",
+      "label": "12",
+      "id": 140,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-39.js",
+      "sha": "027036ea3b10dac26cb750d70d3ac0e07494ce6f",
+      "exists": true,
+      "text": {
+        "12": "בְּֽתוֹכָ֘ח֤וֹת עַל־עָוֺ֨ן ׀ יִסַּ֬רְתָּ אִ֗ישׁ וַתֶּ֣מֶס כָּעָ֣שׁ חֲמוּד֑וֹ אַ֤ךְ הֶ֖בֶל כָּל־אָדָ֣ם סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 46:4",
+      "label": "46:4",
+      "id": 141,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-46.js",
+      "sha": "e3a776208b77cdf9a6311eaaf801c3bec59b5255",
+      "exists": true,
+      "text": {
+        "4": "יֶהֱמ֣וּ יֶחְמְר֣וּ מֵימָ֑יו יִֽרְעֲשֽׁוּ־הָרִ֖ים בְּגַאֲוָת֣וֹ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 46:8",
+      "label": "8",
+      "id": 142,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-46.js",
+      "sha": "e3a776208b77cdf9a6311eaaf801c3bec59b5255",
+      "exists": true,
+      "text": {
+        "8": "יְהוָ֣ה צְבָא֣וֹת עִמָּ֑נוּ מִשְׂגָּֽב־לָ֝נוּ אֱלֹהֵ֖י יַעֲקֹ֣ב סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 47:5",
+      "label": "47:5",
+      "id": 143,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-47.js",
+      "sha": "59a25799ac04ce4b5d4b7a285252f7eb6cc7c786",
+      "exists": true,
+      "text": {
+        "5": "יִבְחַר־לָ֥נוּ אֶת־נַחֲלָתֵ֑נוּ אֶֽת גְּא֨וֹן יַעֲקֹ֖ב אֲשֶׁר־אָהֵ֣ב סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 48:9",
+      "label": "48:9",
+      "id": 144,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-48.js",
+      "sha": "4acebce88a2e44585a7a80093b0548ea2e87db8c",
+      "exists": true,
+      "text": {
+        "9": "כַּאֲשֶׁ֤ר שָׁמַ֨עְנוּ ׀ כֵּ֤ן רָאִ֗ינוּ בְּעִיר־יְהוָ֣ה צְ֭בָאוֹת בְּעִ֣יר אֱלֹהֵ֑ינוּ אֱלֹ֘הִ֤ים יְכוֹנְנֶ֖הָ עַד־עוֹלָ֣ם סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 49:13",
+      "label": "49:13",
+      "id": 145,
+      "verse": "13",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-49.js",
+      "sha": "95b8a845e6f77c5cacff41557cacba35c6f469d4",
+      "exists": true,
+      "text": {
+        "13": "וְאָדָ֣ם בִּ֭יקָר בַּל־יָלִ֑ין נִמְשַׁ֖ל כַּבְּהֵמ֣וֹת נִדְמֽוּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 49:14",
+      "label": "14",
+      "id": 146,
+      "verse": "14",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-49.js",
+      "sha": "95b8a845e6f77c5cacff41557cacba35c6f469d4",
+      "exists": true,
+      "text": {
+        "14": "זֶ֣ה דַ֭רְכָּם כֵּ֣סֶל לָ֑מוֹ וְאַחֲרֵיהֶ֓ם ׀ בְּפִיהֶ֖ם יִרְצ֣וּ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 49:16",
+      "label": "16",
+      "id": 147,
+      "verse": "16",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-49.js",
+      "sha": "95b8a845e6f77c5cacff41557cacba35c6f469d4",
+      "exists": true,
+      "text": {
+        "16": "אַךְ־אֱלֹהִ֗ים יִפְדֶּ֣ה נַ֭פְשִׁי מִֽיַּד־שְׁא֑וֹל כִּ֖י יִקָּחֵ֣נִי סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 50:6",
+      "label": "50:6",
+      "id": 148,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-50.js",
+      "sha": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+      "exists": true,
+      "text": {
+        "6": "וַיַּגִּ֣ידוּ שָׁמַ֣יִם צִדְק֑וֹ כִּֽי־אֱלֹהִ֓ים ׀ שֹׁפֵ֖ט ה֣וּא סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 52:5",
+      "label": "52:5",
+      "id": 149,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-52.js",
+      "sha": "4a124c9d5812b6c32ab6210269da1130cd049073",
+      "exists": true,
+      "text": {
+        "5": "אָהַ֣בְתָּ רָּ֣ע מִטּ֑וֹב שֶׁ֓קֶר ׀ מִדַּבֵּ֖ר צֶ֣דֶק סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 52:7",
+      "label": "7",
+      "id": 150,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-52.js",
+      "sha": "4a124c9d5812b6c32ab6210269da1130cd049073",
+      "exists": true,
+      "text": {
+        "7": "גַּם־אֵל֮ יִתָּצְךָ֢ לָ֫נֶ֥צַח יַחְתְּךָ֣ וְיִסָּחֲךָ֣ מֵאֹ֑הֶל וְשֵֽׁרֶשְׁךָ֨ מֵאֶ֖רֶץ חַיִּ֣ים סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 54:5",
+      "label": "54:5",
+      "id": 151,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-54.js",
+      "sha": "c7fad69c75a28ca3c30dc37e403c6d9272a52e71",
+      "exists": true,
+      "text": {
+        "5": "כִּ֤י זָרִ֨ים ׀ קָ֤מוּ עָלַ֗י וְֽ֭עָרִיצִים בִּקְשׁ֣וּ נַפְשִׁ֑י לֹ֤א שָׂ֨מוּ אֱלֹהִ֖ים לְנֶגְדָּ֣ם סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 59:6",
+      "label": "59:6",
+      "id": 152,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-59.js",
+      "sha": "9e380fcd664b7ac0b2118dcddd8ed498f3e4e1e5",
+      "exists": true,
+      "text": {
+        "6": "וְאַתָּ֤ה יְהוָֽה־אֱלֹהִ֥ים ׀ צְבָא֡וֹת אֱלֹ֘הֵ֤י יִשְׂרָאֵ֗ל הָקִ֗יצָה לִפְקֹ֥ד כָּֽל־הַגּוֹיִ֑ם אַל־תָּחֹ֨ן כָּל־בֹּ֖גְדֵי אָ֣וֶן סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 59:14",
+      "label": "14",
+      "id": 153,
+      "verse": "14",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-59.js",
+      "sha": "9e380fcd664b7ac0b2118dcddd8ed498f3e4e1e5",
+      "exists": true,
+      "text": {
+        "14": "כַּלֵּ֥ה בְחֵמָה֮ כַּלֵּ֢ה וְֽאֵ֫ינֵ֥מוֹ וְֽיֵדְע֗וּ כִּֽי־אֱ֭לֹהִים מֹשֵׁ֣ל בְּיַעֲקֹ֑ב לְאַפְסֵ֖י הָאָ֣רֶץ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 61:5",
+      "label": "61:5",
+      "id": 154,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-61.js",
+      "sha": "91a320c76261cfd32b3d6bc50cafdf27b4b45678",
+      "exists": true,
+      "text": {
+        "5": "אָג֣וּרָה בְ֭אָהָלְךָ עוֹלָמִ֑ים אֶֽחֱסֶ֨ה בְסֵ֖תֶר כְּנָפֶ֣יךָ סֶּֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 62:5",
+      "label": "62:5",
+      "id": 155,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-62.js",
+      "sha": "20cd83693489a4cab32839aea75e34e22e7d9ad0",
+      "exists": true,
+      "text": {
+        "5": "אַ֤ךְ מִשְּׂאֵת֨וֹ ׀ יָ֥עֲצ֣וּ לְהַדִּיחַ֮ יִרְצ֢וּ כָ֫זָ֥ב בְּפִ֥יו יְבָרֵ֑כוּ וּ֝בְקִרְבָּ֗ם יְקַלְלוּ־סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 62:9",
+      "label": "9",
+      "id": 156,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-62.js",
+      "sha": "20cd83693489a4cab32839aea75e34e22e7d9ad0",
+      "exists": true,
+      "text": {
+        "9": "בִּטְח֘וּ ב֤וֹ בְכָל־עֵ֨ת ׀ עָ֗ם שִׁפְכֽוּ־לְפָנָ֥יו לְבַבְכֶ֑ם אֱלֹהִ֖ים מַחֲסֶה־לָּ֣נוּ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 66:4",
+      "label": "66:4",
+      "id": 157,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-66.js",
+      "sha": "4e2da7d1cd953e46e2b58d1dd41c728e0615e5aa",
+      "exists": true,
+      "text": {
+        "4": "כָּל־הָאָ֤רֶץ ׀ יִשְׁתַּחֲו֣וּ לְ֭ךָ וִֽיזַמְּרוּ־לָ֑ךְ יְזַמְּר֖וּ שִׁמְךָ֣ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 66:7",
+      "label": "7",
+      "id": 158,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-66.js",
+      "sha": "4e2da7d1cd953e46e2b58d1dd41c728e0615e5aa",
+      "exists": true,
+      "text": {
+        "7": "מֹ֘שֵׁ֤ל בִּגְבוּרָת֨וֹ ׀ עוֹלָ֗ם עֵ֭ינָיו בַּגּוֹיִ֣ם תִּצְפֶּ֑ינָה הַסוֹרְרִ֓ים ׀ אַל־יָר֖וּמוּ לָ֣מוֹ סֶֽלָה׃"
+      },
+      "variants": [
+        {
+          "kind": "k",
+          "text": "ירימו"
+        },
+        {
+          "kind": "q",
+          "text": "יָר֖וּמוּ"
+        }
+      ]
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 66:15",
+      "label": "15",
+      "id": 159,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-66.js",
+      "sha": "4e2da7d1cd953e46e2b58d1dd41c728e0615e5aa",
+      "exists": true,
+      "text": {
+        "15": "עֹ֘ל֤וֹת מֵחִ֣ים אַעֲלֶה־לָּ֭ךְ עִם־קְטֹ֣רֶת אֵילִ֑ים אֶ֥עֱשֶֽׂה בָקָ֖ר עִם־עַתּוּדִ֣ים סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 67:5",
+      "label": "67:5",
+      "id": 160,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-67.js",
+      "sha": "2ac08264b1e75e46c401eb7d89616c834250e312",
+      "exists": true,
+      "text": {
+        "5": "יִֽשְׂמְח֥וּ וִֽירַנְּנ֗וּ לְאֻ֫מִּ֥ים כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישׁ֑וֹר וּלְאֻמִּ֓ים ׀ בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 68:20",
+      "label": "68:20",
+      "id": 161,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-68.js",
+      "sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "exists": true,
+      "text": {
+        "20": "בָּ֤ר֣וּךְ אֲדֹנָי֮ י֤וֹם ׀ י֥וֹם יַֽעֲמָס־לָ֗נוּ הָ֘אֵ֤ל יְֽשׁוּעָתֵ֬נוּ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 76:4",
+      "label": "76:4",
+      "id": 162,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-76.js",
+      "sha": "a7125c39fa3bfc42e1880e9fe71fa6e503722325",
+      "exists": true,
+      "text": {
+        "4": "שָׁ֭מָּה שִׁבַּ֣ר רִשְׁפֵי־קָ֑שֶׁת מָגֵ֬ן וְחֶ֖רֶב וּמִלְחָמָ֣ה סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 76:10",
+      "label": "10",
+      "id": 163,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-76.js",
+      "sha": "a7125c39fa3bfc42e1880e9fe71fa6e503722325",
+      "exists": true,
+      "text": {
+        "10": "בְּקוּם־לַמִּשְׁפָּ֥ט אֱלֹהִ֑ים לְהוֹשִׁ֖יעַ כָּל־עַנְוֵי־אֶ֣רֶץ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 77:4",
+      "label": "77:4",
+      "id": 164,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-77.js",
+      "sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+      "exists": true,
+      "text": {
+        "4": "אֶזְכְּרָ֣ה אֱלֹהִ֣ים וְאֶֽהֱמָיָ֑ה אָשִׂ֓יחָה ׀ וְתִתְעַטֵּ֖ף רוּחִ֣י סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 77:10",
+      "label": "10",
+      "id": 165,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-77.js",
+      "sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+      "exists": true,
+      "text": {
+        "10": "הֲשָׁכַ֣ח חַנּ֣וֹת אֵ֑ל אִם־קָפַ֥ץ בְּ֝אַ֗ף רַחֲמָ֥יו סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 77:16",
+      "label": "16",
+      "id": 166,
+      "verse": "16",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-77.js",
+      "sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+      "exists": true,
+      "text": {
+        "16": "גָּאַ֣לְתָּ בִּזְר֣וֹעַ עַמֶּ֑ךָ בְּנֵי־יַעֲקֹ֖ב וְיוֹסֵ֣ף סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 81:8",
+      "label": "81:8",
+      "id": 167,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-81.js",
+      "sha": "24e29fe0031b5421c86f0df8fab833c8bfeddc33",
+      "exists": true,
+      "text": {
+        "8": "בַּצָּרָ֥ה קָרָ֗אתָ וָאֲחַ֫לְּצֶ֥ךָּ אֶ֭עֶנְךָ בְּסֵ֣תֶר רַ֑עַם אֶבְחָֽנְךָ֨ עַל־מֵ֖י מְרִיבָ֣ה סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 82:2",
+      "label": "82:2",
+      "id": 168,
+      "verse": "2",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-82.js",
+      "sha": "b3e3ef1ac809a1f5e37367cb7ea262dd6031c6d5",
+      "exists": true,
+      "text": {
+        "2": "עַד־מָתַ֥י תִּשְׁפְּטוּ־עָ֑וֶל וּפְנֵ֥י רְ֝שָׁעִ֗ים תִּשְׂאוּ־סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 83:9",
+      "label": "83:9",
+      "id": 169,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-83.js",
+      "sha": "9894941a346ad2c9902b80d43e41d77878c89fd5",
+      "exists": true,
+      "text": {
+        "9": "גַּם־אַ֭שּׁוּר נִלְוָ֣ה עִמָּ֑ם הָ֤י֥וּ זְר֖וֹעַ לִבְנֵי־ל֣וֹט סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 84:5",
+      "label": "84:5",
+      "id": 170,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-84.js",
+      "sha": "2aa390213ecd280d14c0e5ded48a2440e22abe22",
+      "exists": true,
+      "text": {
+        "5": "אַ֭שְׁרֵי יוֹשְׁבֵ֣י בֵיתֶ֑ךָ ע֝֗וֹד יְֽהַלְל֥וּךָ סֶּֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 84:9",
+      "label": "9",
+      "id": 171,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-84.js",
+      "sha": "2aa390213ecd280d14c0e5ded48a2440e22abe22",
+      "exists": true,
+      "text": {
+        "9": "יְה֘וָ֤ה אֱלֹהִ֣ים צְ֭בָאוֹת שִׁמְעָ֣ה תְפִלָּתִ֑י הַאֲזִ֨ינָה אֱלֹהֵ֖י יַעֲקֹ֣ב סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 88:8",
+      "label": "88:8",
+      "id": 172,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-88.js",
+      "sha": "70305dd3f2ebe81a26550f17a2fea96a95011e14",
+      "exists": true,
+      "text": {
+        "8": "עָ֭לַי סָמְכָ֣ה חֲמָתֶ֑ךָ וְכָל־מִ֝שְׁבָּרֶ֗יךָ עִנִּ֥יתָ סֶּֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 88:11",
+      "label": "11",
+      "id": 173,
+      "verse": "11",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-88.js",
+      "sha": "70305dd3f2ebe81a26550f17a2fea96a95011e14",
+      "exists": true,
+      "text": {
+        "11": "הֲלַמֵּתִ֥ים תַּעֲשֶׂה־פֶּ֑לֶא אִם־רְ֝פָאִ֗ים יָק֤וּמוּ ׀ יוֹד֬וּךָ סֶּֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 89:38",
+      "label": "89:38",
+      "id": 174,
+      "verse": "38",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-89.js",
+      "sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+      "exists": true,
+      "text": {
+        "38": "כְּ֭יָרֵחַ יִכּ֣וֹן עוֹלָ֑ם וְעֵ֥ד בַּ֝שַּׁ֗חַק נֶאֱמָ֥ן סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 89:46",
+      "label": "46",
+      "id": 175,
+      "verse": "46",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-89.js",
+      "sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+      "exists": true,
+      "text": {
+        "46": "הִ֭קְצַרְתָּ יְמֵ֣י עֲלוּמָ֑יו הֶֽעֱטִ֨יתָ עָלָ֖יו בּוּשָׁ֣ה סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 140:4",
+      "label": "140:4",
+      "id": 176,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-140.js",
+      "sha": "d1545dd7b7c5f21c67efe6686cd19460a7289eb0",
+      "exists": true,
+      "text": {
+        "4": "שָֽׁנֲנ֣וּ לְשׁוֹנָם֮ כְּֽמוֹ נָ֫חָ֥שׁ חֲמַ֥ת עַכְשׁ֑וּב תַּ֖חַת שְׂפָתֵ֣ימוֹ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 140:6",
+      "label": "6",
+      "id": 177,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-140.js",
+      "sha": "d1545dd7b7c5f21c67efe6686cd19460a7289eb0",
+      "exists": true,
+      "text": {
+        "6": "טָֽמְנֽוּ־גֵאִ֨ים ׀ פַּ֡ח לִ֗י וַחֲבָלִ֗ים פָּ֣רְשׂוּ רֶ֭שֶׁת לְיַד־מַעְגָּ֑ל מֹקְשִׁ֖ים שָֽׁתוּ־לִ֣י סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 140:9",
+      "label": "9",
+      "id": 178,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-140.js",
+      "sha": "d1545dd7b7c5f21c67efe6686cd19460a7289eb0",
+      "exists": true,
+      "text": {
+        "9": "אַל־תִּתֵּ֣ן יְ֭הוָה מַאֲוַיֵּ֣י רָשָׁ֑ע זְמָמ֥וֹ אַל־תָּ֝פֵ֗ק יָר֥וּמוּ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 143:6",
+      "label": "143:6",
+      "id": 179,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-143.js",
+      "sha": "1b387a3193337c50a8b7607be1512b9217dc54e0",
+      "exists": true,
+      "text": {
+        "6": "פֵּרַ֣שְׂתִּי יָדַ֣י אֵלֶ֑יךָ נַפְשִׁ֓י ׀ כְּאֶֽרֶץ־עֲיֵפָ֖ה לְךָ֣ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 44:9",
+      "label": "44:9",
+      "id": 180,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-44.js",
+      "sha": "14e3078d499788190f4f677a24e6eb25ceda13a5",
+      "exists": true,
+      "text": {
+        "9": "בֵּֽ֭אלֹהִים הִלַּלְ֣נוּ כָל־הַיּ֑וֹם וְשִׁמְךָ֓ ׀ לְעוֹלָ֖ם נוֹדֶ֣ה סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 55:8",
+      "label": "55:8",
+      "id": 181,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-55.js",
+      "sha": "7072e542a279467e83b19a1956265edbecbde24a",
+      "exists": true,
+      "text": {
+        "8": "הִ֭נֵּה אַרְחִ֣יק נְדֹ֑ד אָלִ֖ין בַּמִּדְבָּ֣ר סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 57:7",
+      "label": "57:7",
+      "id": 182,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-57.js",
+      "sha": "b4538108ff43e507e0b76782a721f6a981c9b559",
+      "exists": true,
+      "text": {
+        "7": "רֶ֤שֶׁת ׀ הֵכִ֣ינוּ לִפְעָמַי֮ כָּפַ֢ף נַ֫פְשִׁ֥י כָּר֣וּ לְפָנַ֣י שִׁיחָ֑ה נָפְל֖וּ בְתוֹכָ֣הּ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 60:6",
+      "label": "60:6",
+      "id": 183,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-60.js",
+      "sha": "bb54f19e6e690e70c37989630d8868eea52cec89",
+      "exists": true,
+      "text": {
+        "6": "נָ֘תַ֤תָּה לִּירֵאֶ֣יךָ נֵּ֭ס לְהִתְנוֹסֵ֑ס מִ֝פְּנֵ֗י קֹ֣שֶׁט סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 67:2",
+      "label": "67:2",
+      "id": 184,
+      "verse": "2",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-67.js",
+      "sha": "2ac08264b1e75e46c401eb7d89616c834250e312",
+      "exists": true,
+      "text": {
+        "2": "אֱלֹהִ֗ים יְחָנֵּ֥נוּ וִֽיבָרְכֵ֑נוּ יָ֤אֵ֥־ר פָּנָ֖יו אִתָּ֣נוּ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 68:8",
+      "label": "68:8",
+      "id": 185,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-68.js",
+      "sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "exists": true,
+      "text": {
+        "8": "אֱ‍ֽלֹהִ֗ים בְּ֭צֵאתְךָ לִפְנֵ֣י עַמֶּ֑ךָ בְּצַעְדְּךָ֖ בִֽישִׁימ֣וֹן סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 68:33",
+      "label": "33",
+      "id": 186,
+      "verse": "33",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-68.js",
+      "sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "exists": true,
+      "text": {
+        "33": "מַמְלְכ֣וֹת הָ֭אָרֶץ שִׁ֣ירוּ לֵאלֹהִ֑ים זַמְּר֖וּ אֲדֹנָ֣י סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 89:5",
+      "label": "89:5",
+      "id": 187,
+      "verse": "5",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-89.js",
+      "sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+      "exists": true,
+      "text": {
+        "5": "עַד־ע֭וֹלָם אָכִ֣ין זַרְעֶ֑ךָ וּבָנִ֨יתִי לְדֹר־וָד֖וֹר כִּסְאֲךָ֣ סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Habakkuk 3:3",
+      "label": "Hb 3:3",
+      "id": 188,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-habakkuk-3.js",
+      "sha": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+      "exists": true,
+      "text": {
+        "3": "אֱל֙וֹהַ֙ מִתֵּימָ֣ן יָב֔וֹא וְקָד֥וֹשׁ מֵֽהַר־פָּארָ֖ן סֶ֑לָה כִּסָּ֤ה שָׁמַ֙יִם֙ הוֹד֔וֹ וּתְהִלָּת֖וֹ מָלְאָ֥ה הָאָֽרֶץ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Habakkuk 3:9",
+      "label": "9",
+      "id": 189,
+      "verse": "9",
+      "end": null,
+      "path": "scriptures/texts/uxlc-habakkuk-3.js",
+      "sha": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+      "exists": true,
+      "text": {
+        "9": "עֶרְיָ֤ה תֵעוֹר֙ קַשְׁתֶּ֔ךָ שְׁבֻע֥וֹת מַטּ֖וֹת אֹ֣מֶר סֶ֑לָה נְהָר֖וֹת תְּבַקַּע־אָֽרֶץ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 20:4",
+      "label": "20:4",
+      "id": 190,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-20.js",
+      "sha": "f94722e68aad384dcd8a7ba56d22b68e3f0131ad",
+      "exists": true,
+      "text": {
+        "4": "יִזְכֹּ֥ר כָּל־מִנְחֹתֶ֑ךָ וְעוֹלָתְךָ֖ יְדַשְּׁנֶ֣ה סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 21:3",
+      "label": "21:3",
+      "id": 191,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-21.js",
+      "sha": "f3287982516c4cbe6ca4958ff69772f7345b41cd",
+      "exists": true,
+      "text": {
+        "3": "תַּאֲוַ֣ת לִ֭בּוֹ נָתַ֣תָּה לּ֑וֹ וַאֲרֶ֥שֶׁת שְׂ֝פָתָ֗יו בַּל־מָנַ֥עְתָּ סֶּֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 55:20",
+      "label": "55:20",
+      "id": 192,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-55.js",
+      "sha": "7072e542a279467e83b19a1956265edbecbde24a",
+      "exists": true,
+      "text": {
+        "20": "יִשְׁמַ֤ע ׀ אֵ֨ל ׀ וְֽיַעֲנֵם֮ וְיֹ֤שֵׁ֥ב קֶ֗דֶם סֶֽלָה אֲשֶׁ֤ר אֵ֣ין חֲלִיפ֣וֹת לָ֑מוֹ וְלֹ֖א יָרְא֣וּ אֱלֹהִֽים׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 75:4",
+      "label": "75:4",
+      "id": 193,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-75.js",
+      "sha": "1fd8ecc8eae066304b9f6ee052d54e0710f18ace",
+      "exists": true,
+      "text": {
+        "4": "נְֽמֹגִ֗ים אֶ֥רֶץ וְכָל־יֹשְׁבֶ֑יהָ אָנֹכִ֨י תִכַּ֖נְתִּי עַמּוּדֶ֣יהָ סֶּֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 85:3",
+      "label": "85:3",
+      "id": 194,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-85.js",
+      "sha": "d3a77c4719b1b0688bd323505cb8e84bfb841831",
+      "exists": true,
+      "text": {
+        "3": "נָ֭שָׂאתָ עֲוֺ֣ן עַמֶּ֑ךָ כִּסִּ֖יתָ כָל־חַטָּאתָ֣ם סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 87:3",
+      "label": "87:3",
+      "id": 195,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-87.js",
+      "sha": "58c5f00fa2ec6c5bdd134354e1c14f77d75f5d93",
+      "exists": true,
+      "text": {
+        "3": "נִ֭כְבָּדוֹת מְדֻבָּ֣ר בָּ֑ךְ עִ֖יר הָאֱלֹהִ֣ים סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 87:6",
+      "label": "6",
+      "id": 196,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-87.js",
+      "sha": "58c5f00fa2ec6c5bdd134354e1c14f77d75f5d93",
+      "exists": true,
+      "text": {
+        "6": "יְֽהוָ֗ה יִ֭סְפֹּר בִּכְת֣וֹב עַמִּ֑ים זֶ֖ה יֻלַּד־שָׁ֣ם סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 89:49",
+      "label": "89:49",
+      "id": 197,
+      "verse": "49",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-89.js",
+      "sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+      "exists": true,
+      "text": {
+        "49": "מִ֤י גֶ֣בֶר יִֽ֭חְיֶה וְלֹ֣א יִרְאֶה־מָּ֑וֶת יְמַלֵּ֨ט נַפְשׁ֖וֹ מִיַּד־שְׁא֣וֹל סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 57:3",
+      "label": "57:3",
+      "id": 198,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-57.js",
+      "sha": "b4538108ff43e507e0b76782a721f6a981c9b559",
+      "exists": true,
+      "text": {
+        "3": "אֶ֭קְרָא לֵֽאלֹהִ֣ים עֶלְי֑וֹן לָ֝אֵ֗ל גֹּמֵ֥ר עָלָֽי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Psalms 57:4",
+      "label": "4",
+      "id": 199,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-57.js",
+      "sha": "b4538108ff43e507e0b76782a721f6a981c9b559",
+      "exists": true,
+      "text": {
+        "4": "יִשְׁלַ֤ח מִשָּׁמַ֨יִם ׀ וְֽיוֹשִׁיעֵ֗נִי חֵרֵ֣ף שֹׁאֲפִ֣י סֶ֑לָה יִשְׁלַ֥ח אֱ֝לֹהִ֗ים חַסְדּ֥וֹ וַאֲמִתּֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Habakkuk 3:13",
+      "label": "Hb 3:13",
+      "id": 200,
+      "verse": "13",
+      "end": null,
+      "path": "scriptures/texts/uxlc-habakkuk-3.js",
+      "sha": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+      "exists": true,
+      "text": {
+        "13": "יָצָ֙אתָ֙ לְיֵ֣שַׁע עַמֶּ֔ךָ לְיֵ֖שַׁע אֶת־מְשִׁיחֶ֑ךָ מָחַ֤צְתָּ רֹּאשׁ֙ מִבֵּ֣ית רָשָׁ֔ע עָר֛וֹת יְס֥וֹד עַד־צַוָּ֖אר סֶֽלָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6776,
+      "ref": "Habakkuk 3",
+      "label": "Hb 3",
+      "id": 201,
+      "verse": null,
+      "end": null,
+      "path": "scriptures/texts/uxlc-habakkuk-3.js",
+      "sha": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+      "exists": true,
+      "text": {
+        "1": "תְּפִלָּ֖ה לַחֲבַקּ֣וּק הַנָּבִ֑יא עַ֖ל שִׁגְיֹנֽוֹת׃",
+        "2": "יְהוָ֗ה שָׁמַ֣עְתִּי שִׁמְעֲךָ֮ יָרֵאתִי֒ יְהוָ֗ה פָּֽעָלְךָ֙ בְּקֶ֤רֶב שָׁנִים֙ חַיֵּ֔יהוּ בְּקֶ֥רֶב שָׁנִ֖ים תּוֹדִ֑יעַ בְּרֹ֖גֶז רַחֵ֥ם תִּזְכּֽוֹר׃",
+        "3": "אֱל֙וֹהַ֙ מִתֵּימָ֣ן יָב֔וֹא וְקָד֥וֹשׁ מֵֽהַר־פָּארָ֖ן סֶ֑לָה כִּסָּ֤ה שָׁמַ֙יִם֙ הוֹד֔וֹ וּתְהִלָּת֖וֹ מָלְאָ֥ה הָאָֽרֶץ׃",
+        "4": "וְנֹ֙גַהּ֙ כָּא֣וֹר תִּֽהְיֶ֔ה קַרְנַ֥יִם מִיָּד֖וֹ ל֑וֹ וְשָׁ֖ם חֶבְי֥וֹן עֻזֹּֽה׃",
+        "5": "לְפָנָ֖יו יֵ֣לֶךְ דָּ֑בֶר וְיֵצֵ֥א רֶ֖שֶׁף לְרַגְלָֽיו׃",
+        "6": "עָמַ֣ד ׀ וַיְמֹ֣דֶד אֶ֗רֶץ רָאָה֙ וַיַּתֵּ֣ר גּוֹיִ֔ם וַיִּתְפֹּֽצְצוּ֙ הַרְרֵי־עַ֔ד שַׁח֖וּ גִּבְע֣וֹת עוֹלָ֑ם הֲלִיכ֥וֹת עוֹלָ֖ם לֽוֹ׃",
+        "7": "תַּ֣חַת אָ֔וֶן רָאִ֖יתִי אָהֳלֵ֣י כוּשָׁ֑ן יִרְגְּז֕וּן יְרִיע֖וֹת אֶ֥רֶץ מִדְיָֽן׃",
+        "8": "הֲבִנְהָרִים֙ חָרָ֣ה יְהוָ֔ה אִ֤ם בַּנְּהָרִים֙ אַפֶּ֔ךָ אִם־בַּיָּ֖ם עֶבְרָתֶ֑ךָ כִּ֤י תִרְכַּב֙ עַל־סוּסֶ֔יךָ מַרְכְּבֹתֶ֖יךָ יְשׁוּעָֽה׃",
+        "9": "עֶרְיָ֤ה תֵעוֹר֙ קַשְׁתֶּ֔ךָ שְׁבֻע֥וֹת מַטּ֖וֹת אֹ֣מֶר סֶ֑לָה נְהָר֖וֹת תְּבַקַּע־אָֽרֶץ׃",
+        "10": "רָא֤וּךָ יָחִ֙ילוּ֙ הָרִ֔ים זֶ֥רֶם מַ֖יִם עָבָ֑ר נָתַ֤ן תְּהוֹם֙ קוֹל֔וֹ ר֖וֹם יָדֵ֥יהוּ נָשָֽׂא׃",
+        "11": "שֶׁ֥מֶשׁ יָרֵ֖חַ עָ֣מַד זְבֻ֑לָה לְא֤וֹר חִצֶּ֙יךָ֙ יְהַלֵּ֔כוּ לְנֹ֖גַהּ בְּרַ֥ק חֲנִיתֶֽךָ׃",
+        "12": "בְּזַ֖עַם תִּצְעַד־אָ֑רֶץ בְּאַ֖ף תָּד֥וּשׁ גּוֹיִֽם׃",
+        "13": "יָצָ֙אתָ֙ לְיֵ֣שַׁע עַמֶּ֔ךָ לְיֵ֖שַׁע אֶת־מְשִׁיחֶ֑ךָ מָחַ֤צְתָּ רֹּאשׁ֙ מִבֵּ֣ית רָשָׁ֔ע עָר֛וֹת יְס֥וֹד עַד־צַוָּ֖אר סֶֽלָה׃",
+        "14": "נָקַ֤בְתָּ בְמַטָּיו֙ רֹ֣אשׁ פְּרָזָ֔יו יִסְעֲר֖וּ לַהֲפִיצֵ֑נִי עֲלִ֣יצֻתָ֔ם כְּמוֹ־לֶאֱכֹ֥ל עָנִ֖י בַּמִּסְתָּֽר׃",
+        "15": "דָּרַ֥כְתָּ בַיָּ֖ם סוּסֶ֑יךָ חֹ֖מֶר מַ֥יִם רַבִּֽים׃",
+        "16": "שָׁמַ֣עְתִּי ׀ וַתִּרְגַּ֣ז בִּטְנִ֗י לְקוֹל֙ צָלֲל֣וּ שְׂפָתַ֔י יָב֥וֹא רָקָ֛ב בַּעֲצָמַ֖י וְתַחְתַּ֣י אֶרְגָּ֑ז אֲשֶׁ֤ר אָנ֙וּחַ֙ לְי֣וֹם צָרָ֔ה לַעֲל֖וֹת לְעַ֥ם יְגוּדֶֽנּוּ׃",
+        "17": "כִּֽי־תְאֵנָ֣ה לֹֽא־תִפְרָ֗ח וְאֵ֤ין יְבוּל֙ בַּגְּפָנִ֔ים כִּחֵשׁ֙ מַעֲשֵׂה־זַ֔יִת וּשְׁדֵמ֖וֹת לֹא־עָ֣שָׂה אֹ֑כֶל גָּזַ֤ר מִמִּכְלָה֙ צֹ֔אן וְאֵ֥ין בָּקָ֖ר בָּרְפָתִֽים׃",
+        "18": "וַאֲנִ֖י בַּיהוָ֣ה אֶעְל֑וֹזָה אָגִ֖ילָה בֵּאלֹהֵ֥י יִשְׁעִֽי׃",
+        "19": "יְהוִ֤הּ אֲדֹנָי֙ חֵילִ֔י וַיָּ֤שֶׂם רַגְלַי֙ כָּֽאַיָּל֔וֹת וְעַ֥ל בָּמוֹתַ֖י יַדְרִכֵ֑נִי לַמְנַצֵּ֖חַ בִּנְגִינוֹתָֽי׃"
+      },
+      "variants": {
+        "14": [
+          {
+            "kind": "k",
+            "text": "פרזו"
+          },
+          {
+            "kind": "q",
+            "text": "פְּרָזָ֔יו"
+          }
+        ]
+      }
+    },
+    {
+      "ordinal": 6777,
+      "ref": "II Samuel 20:15",
+      "label": "2 S 20:15",
+      "id": 202,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-samuel-20.js",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "exists": true,
+      "text": {
+        "15": "וַיָּבֹ֜אוּ וַיָּצֻ֣רוּ עָלָ֗יו בְּאָבֵ֙לָה֙ בֵּ֣ית הַֽמַּעֲכָ֔ה וַיִּשְׁפְּכ֤וּ סֹֽלְלָה֙ אֶל־הָעִ֔יר וַֽתַּעֲמֹ֖ד בַּחֵ֑ל וְכָל־הָעָם֙ אֲשֶׁ֣ר אֶת־יוֹאָ֔ב מַשְׁחִיתִ֖ם לְהַפִּ֥יל הַחוֹמָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Daniel 11:15",
+      "label": "Dn 11:15",
+      "id": 203,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-daniel-11.js",
+      "sha": "f7566b43e8b9cf8667af1fc0b05a62141249d8b3",
+      "exists": true,
+      "text": {
+        "15": "וְיָבֹא֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְיִשְׁפֹּךְ֙ סֽוֹלֲלָ֔ה וְלָכַ֖ד עִ֣יר מִבְצָר֑וֹת וּזְרֹע֤וֹת הַנֶּ֙גֶב֙ לֹ֣א יַעֲמֹ֔דוּ וְעַם֙ מִבְחָרָ֔יו וְאֵ֥ין כֹּ֖חַ לַעֲמֹֽד׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Jeremiah 32:24",
+      "label": "Je 32:24",
+      "id": 204,
+      "verse": "24",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-32.js",
+      "sha": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "exists": true,
+      "text": {
+        "24": "הִנֵּ֣ה הַסֹּלְל֗וֹת בָּ֣אוּ הָעִיר֮ לְלָכְדָהּ֒ וְהָעִ֣יר נִתְּנָ֗ה בְּיַ֤ד הַכַּשְׂדִּים֙ הַנִּלְחָמִ֣ים עָלֶ֔יהָ מִפְּנֵ֛י הַחֶ֥רֶב וְהָרָעָ֖ב וְהַדָּ֑בֶר וַאֲשֶׁ֥ר דִּבַּ֛רְתָּ הָיָ֖ה וְהִנְּךָ֥ רֹאֶֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Jeremiah 33:4",
+      "label": "33:4",
+      "id": 205,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-33.js",
+      "sha": "d56eec768163b5865ae705434abf5bc135cc645a",
+      "exists": true,
+      "text": {
+        "4": "כִּי֩ כֹ֨ה אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל עַל־בָּתֵּי֙ הָעִ֣יר הַזֹּ֔את וְעַל־בָּתֵּ֖י מַלְכֵ֣י יְהוּדָ֑ה הַנְּתֻצִ֕ים אֶל־הַסֹּלְל֖וֹת וְאֶל־הֶחָֽרֶב׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "II Kings 19:32",
+      "label": "2 K 19:32",
+      "id": 206,
+      "verse": "32",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-kings-19.js",
+      "sha": "8becb8788521d8f0fc115f3c325fa8444a5efbb6",
+      "exists": true,
+      "text": {
+        "32": "לָכֵ֗ן כֹּֽה־אָמַ֤ר יְהוָה֙ אֶל־מֶ֣לֶךְ אַשּׁ֔וּר לֹ֤א יָבֹא֙ אֶל־הָעִ֣יר הַזֹּ֔את וְלֹֽא־יוֹרֶ֥ה שָׁ֖ם חֵ֑ץ וְלֹֽא־יְקַדְּמֶ֣נָּה מָגֵ֔ן וְלֹֽא־יִשְׁפֹּ֥ךְ עָלֶ֖יהָ סֹלְלָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Isaiah 37:33",
+      "label": "Is 37:33",
+      "id": 207,
+      "verse": "33",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-37.js",
+      "sha": "6cdf92b3681b79f50720da762cd93ef90977c42d",
+      "exists": true,
+      "text": {
+        "33": "לָכֵ֗ן כֹּֽה־אָמַ֤ר יְהוָה֙ אֶל־מֶ֣לֶךְ אַשּׁ֔וּר לֹ֤א יָבוֹא֙ אֶל־הָעִ֣יר הַזֹּ֔את וְלֹֽא־יוֹרֶ֥ה שָׁ֖ם חֵ֑ץ וְלֹֽא־יְקַדְּמֶ֣נָּה מָגֵ֔ן וְלֹֽא־יִשְׁפֹּ֥ךְ עֳלֶ֖יהָ סֹלְלָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Jeremiah 6:6",
+      "label": "Je 6:6",
+      "id": 208,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-6.js",
+      "sha": "e76baaf027f8a197e648c83a281da08721152367",
+      "exists": true,
+      "text": {
+        "6": "כִּ֣י כֹ֤ה אָמַר֙ יְהוָ֣ה צְבָא֔וֹת כִּרְת֣וּ עֵצָ֔ה וְשִׁפְכ֥וּ עַל־יְרוּשָׁלַ֖͏ִם סֹלְלָ֑ה הִ֚יא הָעִ֣יר הָפְקַ֔ד כֻּלָּ֖הּ עֹ֥שֶׁק בְּקִרְבָּֽהּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Ezekiel 4:2",
+      "label": "Ez 4:2",
+      "id": 209,
+      "verse": "2",
+      "end": null,
+      "path": "scriptures/texts/uxlc-ezekiel-4.js",
+      "sha": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+      "exists": true,
+      "text": {
+        "2": "וְנָתַתָּ֨ה עָלֶ֜יהָ מָצ֗וֹר וּבָנִ֤יתָ עָלֶ֙יהָ֙ דָּיֵ֔ק וְשָׁפַכְתָּ֥ עָלֶ֖יהָ סֹֽלְלָ֑ה וְנָתַתָּ֨ה עָלֶ֧יהָ מַחֲנ֛וֹת וְשִׂים־עָלֶ֥יהָ כָּרִ֖ים סָבִֽיב׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Ezekiel 26:8",
+      "label": "26:8",
+      "id": 210,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-ezekiel-26.js",
+      "sha": "d86f8b9b03abe8bc25761c3efa076034339532d3",
+      "exists": true,
+      "text": {
+        "8": "בְּנוֹתַ֥יִךְ בַּשָּׂדֶ֖ה בַּחֶ֣רֶב יַהֲרֹ֑ג וְנָתַ֨ן עָלַ֜יִךְ דָּיֵ֗ק וְשָׁפַ֤ךְ עָלַ֙יִךְ֙ סֹֽלְלָ֔ה וְהֵקִ֥ים עָלַ֖יִךְ צִנָּֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "II Samuel 20:15",
+      "label": "2 S 20:15",
+      "id": 211,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-samuel-20.js",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "exists": true,
+      "text": {
+        "15": "וַיָּבֹ֜אוּ וַיָּצֻ֣רוּ עָלָ֗יו בְּאָבֵ֙לָה֙ בֵּ֣ית הַֽמַּעֲכָ֔ה וַיִּשְׁפְּכ֤וּ סֹֽלְלָה֙ אֶל־הָעִ֔יר וַֽתַּעֲמֹ֖ד בַּחֵ֑ל וְכָל־הָעָם֙ אֲשֶׁ֣ר אֶת־יוֹאָ֔ב מַשְׁחִיתִ֖ם לְהַפִּ֥יל הַחוֹמָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Ezekiel 17:17",
+      "label": "Ez 17:17",
+      "id": 212,
+      "verse": "17",
+      "end": null,
+      "path": "scriptures/texts/uxlc-ezekiel-17.js",
+      "sha": "47ac2ab7d4435025fe8f404839b891df2c33d1aa",
+      "exists": true,
+      "text": {
+        "17": "וְלֹא֩ בְחַ֨יִל גָּד֜וֹל וּבְקָהָ֣ל רָ֗ב יַעֲשֶׂ֨ה אוֹת֤וֹ פַרְעֹה֙ בַּמִּלְחָמָ֔ה בִּשְׁפֹּ֥ךְ סֹלְלָ֖ה וּבִבְנ֣וֹת דָּיֵ֑ק לְהַכְרִ֖ית נְפָשׁ֥וֹת רַבּֽוֹת׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Ezekiel 21:27",
+      "label": "21:27",
+      "id": 213,
+      "verse": "27",
+      "end": null,
+      "path": "scriptures/texts/uxlc-ezekiel-21.js",
+      "sha": "22c9c6da449ae9edeee1628fe02f5f4991e50c70",
+      "exists": true,
+      "text": {
+        "27": "בִּֽימִינ֞וֹ הָיָ֣ה ׀ הַקֶּ֣סֶם יְרוּשָׁלִַ֗ם לָשׂ֤וּם כָּרִים֙ לִפְתֹּ֤חַ פֶּה֙ בְּרֶ֔צַח לְהָרִ֥ים ק֖וֹל בִּתְרוּעָ֑ה לָשׂ֤וּם כָּרִים֙ עַל־שְׁעָרִ֔ים לִשְׁפֹּ֥ךְ סֹלְלָ֖ה לִבְנ֥וֹת דָּיֵֽק׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Daniel 11:15",
+      "label": "Dn 11:15",
+      "id": 214,
+      "verse": "15",
+      "end": null,
+      "path": "scriptures/texts/uxlc-daniel-11.js",
+      "sha": "f7566b43e8b9cf8667af1fc0b05a62141249d8b3",
+      "exists": true,
+      "text": {
+        "15": "וְיָבֹא֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְיִשְׁפֹּךְ֙ סֽוֹלֲלָ֔ה וְלָכַ֖ד עִ֣יר מִבְצָר֑וֹת וּזְרֹע֤וֹת הַנֶּ֙גֶב֙ לֹ֣א יַעֲמֹ֔דוּ וְעַם֙ מִבְחָרָ֔יו וְאֵ֥ין כֹּ֖חַ לַעֲמֹֽד׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Jeremiah 32:24",
+      "label": "Je 32:24",
+      "id": 215,
+      "verse": "24",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-32.js",
+      "sha": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "exists": true,
+      "text": {
+        "24": "הִנֵּ֣ה הַסֹּלְל֗וֹת בָּ֣אוּ הָעִיר֮ לְלָכְדָהּ֒ וְהָעִ֣יר נִתְּנָ֗ה בְּיַ֤ד הַכַּשְׂדִּים֙ הַנִּלְחָמִ֣ים עָלֶ֔יהָ מִפְּנֵ֛י הַחֶ֥רֶב וְהָרָעָ֖ב וְהַדָּ֑בֶר וַאֲשֶׁ֥ר דִּבַּ֛רְתָּ הָיָ֖ה וְהִנְּךָ֥ רֹאֶֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6777,
+      "ref": "Jeremiah 33:4",
+      "label": "33:4",
+      "id": 216,
+      "verse": "4",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-33.js",
+      "sha": "d56eec768163b5865ae705434abf5bc135cc645a",
+      "exists": true,
+      "text": {
+        "4": "כִּי֩ כֹ֨ה אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל עַל־בָּתֵּי֙ הָעִ֣יר הַזֹּ֔את וְעַל־בָּתֵּ֖י מַלְכֵ֣י יְהוּדָ֑ה הַנְּתֻצִ֕ים אֶל־הַסֹּלְל֖וֹת וְאֶל־הֶחָֽרֶב׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6778,
+      "ref": "Genesis 28:12",
+      "label": "Gn 28:12",
+      "id": 217,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-genesis-28.js",
+      "sha": "b69f210eed61b24dc4604e7d48cee368500012ae",
+      "exists": true,
+      "text": {
+        "12": "וֽ͏ַיַּחֲלֹ֗ם וְהִנֵּ֤ה סֻלָּם֙ מֻצָּ֣ב אַ֔רְצָה וְרֹאשׁ֖וֹ מַגִּ֣יעַ הַשָּׁמָ֑יְמָה וְהִנֵּה֙ מַלְאֲכֵ֣י אֱלֹהִ֔ים עֹלִ֥ים וְיֹרְדִ֖ים בּֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 11:16",
+      "label": "Is 11:16",
+      "id": 218,
+      "verse": "16",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-11.js",
+      "sha": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+      "exists": true,
+      "text": {
+        "16": "וְהָיְתָ֣ה מְסִלָּ֔ה לִשְׁאָ֣ר עַמּ֔וֹ אֲשֶׁ֥ר יִשָּׁאֵ֖ר מֵֽאַשּׁ֑וּר כַּאֲשֶׁ֤ר הָֽיְתָה֙ לְיִשְׂרָאֵ֔ל בְּי֥וֹם עֲלֹת֖וֹ מֵאֶ֥רֶץ מִצְרָֽיִם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 7:3",
+      "label": "Is 7:3",
+      "id": 219,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-7.js",
+      "sha": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+      "exists": true,
+      "text": {
+        "3": "וַיֹּ֣אמֶר יְהוָה֮ אֶֽל־יְשַׁעְיָהוּ֒ צֵא־נָא֙ לִקְרַ֣את אָחָ֔ז אַתָּ֕ה וּשְׁאָ֖ר יָשׁ֣וּב בְּנֶ֑ךָ אֶל־קְצֵ֗ה תְּעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה אֶל־מְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Joel 2:8",
+      "label": "Jo 2:8",
+      "id": 220,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-joel-2.js",
+      "sha": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+      "exists": true,
+      "text": {
+        "8": "וְאִ֤ישׁ אָחִיו֙ לֹ֣א יִדְחָק֔וּן גֶּ֥בֶר בִּמְסִלָּת֖וֹ יֵֽלֵכ֑וּן וּבְעַ֥ד הַשֶּׁ֛לַח יִפֹּ֖לוּ לֹ֥א יִבְצָֽעוּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 33:8",
+      "label": "Is 33:8",
+      "id": 221,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-33.js",
+      "sha": "15593ad933ce6dc93e71f514f423904f1c015eab",
+      "exists": true,
+      "text": {
+        "8": "נָשַׁ֣מּוּ מְסִלּ֔וֹת שָׁבַ֖ת עֹבֵ֣ר אֹ֑רַח הֵפֵ֤ר בְּרִית֙ מָאַ֣ס עָרִ֔ים לֹ֥א חָשַׁ֖ב אֱנֽוֹשׁ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 49:11",
+      "label": "Is 49:11",
+      "id": 222,
+      "verse": "11",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-49.js",
+      "sha": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+      "exists": true,
+      "text": {
+        "11": "וְשַׂמְתִּ֥י כָל־הָרַ֖י לַדָּ֑רֶךְ וּמְסִלֹּתַ֖י יְרֻמֽוּן׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Judges 5:20",
+      "label": "Ju 5:20",
+      "id": 223,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-judges-5.js",
+      "sha": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "exists": true,
+      "text": {
+        "20": "מִן־שָׁמַ֖יִם נִלְחָ֑מוּ הַכּֽוֹכָבִים֙ מִמְּסִלּוֹתָ֔ם נִלְחֲמ֖וּ עִם־סִיסְרָֽא׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 59:7",
+      "label": "Is 59:7",
+      "id": 224,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-59.js",
+      "sha": "64aeeb28fdfc7346acf157115e27233373b29210",
+      "exists": true,
+      "text": {
+        "7": "רַגְלֵיהֶם֙ לָרַ֣ע יָרֻ֔צוּ וִֽימַהֲר֔וּ לִשְׁפֹּ֖ךְ דָּ֣ם נָקִ֑י מַחְשְׁבֽוֹתֵיהֶם֙ מַחְשְׁב֣וֹת אָ֔וֶן שֹׁ֥ד וָשֶׁ֖בֶר בִּמְסִלּוֹתָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Numbers 20:19",
+      "label": "Nu 20:19",
+      "id": 225,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-numbers-20.js",
+      "sha": "27372498104ead68531be07d4e68d825d77d02bb",
+      "exists": true,
+      "text": {
+        "19": "וַיֹּאמְר֨וּ אֵלָ֥יו בְּנֵֽי־יִשְׂרָאֵל֘ בַּֽמְסִלָּ֣ה נַעֲלֶה֒ וְאִם־מֵימֶ֤יךָ נִשְׁתֶּה֙ אֲנִ֣י וּמִקְנַ֔י וְנָתַתִּ֖י מִכְרָ֑ם רַ֥ק אֵין־דָּבָ֖ר בְּרַגְלַ֥י אֶֽעֱבֹֽרָה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Judges 20:31",
+      "label": "Ju 20:31",
+      "id": 226,
+      "verse": "31",
+      "end": null,
+      "path": "scriptures/texts/uxlc-judges-20.js",
+      "sha": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "exists": true,
+      "text": {
+        "31": "וַיֵּצְא֤וּ בְנֵֽי־בִנְיָמִן֙ לִקְרַ֣את הָעָ֔ם הָנְתְּק֖וּ מִן־הָעִ֑יר וַיָּחֵ֡לּוּ לְהַכּוֹת֩ מֵהָעָ֨ם חֲלָלִ֜ים כְּפַ֣עַם ׀ בְּפַ֗עַם בַּֽמְסִלּוֹת֙ אֲשֶׁ֨ר אַחַ֜ת עֹלָ֣ה בֵֽית־אֵ֗ל וְאַחַ֤ת גִּבְעָ֙תָה֙ בַּשָּׂדֶ֔ה כִּשְׁלֹשִׁ֥ים אִ֖ישׁ בְּיִשְׂרָאֵֽל׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Judges 20:32",
+      "label": "32",
+      "id": 227,
+      "verse": "32",
+      "end": null,
+      "path": "scriptures/texts/uxlc-judges-20.js",
+      "sha": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "exists": true,
+      "text": {
+        "32": "וַיֹּֽאמְרוּ֙ בְּנֵ֣י בִנְיָמִ֔ן נִגָּפִ֥ים הֵ֛ם לְפָנֵ֖ינוּ כְּבָרִאשֹׁנָ֑ה וּבְנֵ֧י יִשְׂרָאֵ֣ל אָמְר֗וּ נָנ֙וּסָה֙ וּֽנְתַקְּנֻ֔הוּ מִן־הָעִ֖יר אֶל־הַֽמְסִלּֽוֹת׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Judges 20:45",
+      "label": "45",
+      "id": 228,
+      "verse": "45",
+      "end": null,
+      "path": "scriptures/texts/uxlc-judges-20.js",
+      "sha": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "exists": true,
+      "text": {
+        "45": "וַיִּפְנ֞וּ וַיָּנֻ֤סוּ הַמִּדְבָּ֙רָה֙ אֶל־סֶ֣לַע הָֽרִמּ֔וֹן וַיְעֹֽלְלֻ֙הוּ֙ בַּֽמְסִלּ֔וֹת חֲמֵ֥שֶׁת אֲלָפִ֖ים אִ֑ישׁ וַיַּדְבִּ֤יקוּ אַחֲרָיו֙ עַד־גִּדְעֹ֔ם וַיַּכּ֥וּ מִמֶּ֖נּוּ אַלְפַּ֥יִם אִֽישׁ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Judges 21:19",
+      "label": "21:19",
+      "id": 229,
+      "verse": "19",
+      "end": null,
+      "path": "scriptures/texts/uxlc-judges-21.js",
+      "sha": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "exists": true,
+      "text": {
+        "19": "וַיֹּאמְר֡וּ הִנֵּה֩ חַג־יְהוָ֨ה בְּשִׁל֜וֹ מִיָּמִ֣ים ׀ יָמִ֗ימָה אֲשֶׁ֞ר מִצְּפ֤וֹנָה לְבֵֽית־אֵל֙ מִזְרְחָ֣ה הַשֶּׁ֔מֶשׁ לִ֨מְסִלָּ֔ה הָעֹלָ֥ה מִבֵּֽית־אֵ֖ל שְׁכֶ֑מָה וּמִנֶּ֖גֶב לִלְבוֹנָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "I Samuel 6:12",
+      "label": "1 S 6:12",
+      "id": 230,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-samuel-6.js",
+      "sha": "0911640d5ce64083d4fd20acb1ba9a2d4aa5012f",
+      "exists": true,
+      "text": {
+        "12": "וַיִשַּׁ֨רְנָה הַפָּר֜וֹת בַּדֶּ֗רֶךְ עַל־דֶּ֙רֶךְ֙ בֵּ֣ית שֶׁ֔מֶשׁ בִּמְסִלָּ֣ה אַחַ֗ת הָלְכ֤וּ הָלֹךְ֙ וְגָע֔וֹ וְלֹא־סָ֖רוּ יָמִ֣ין וּשְׂמֹ֑אול וְסַרְנֵ֤י פְלִשְׁתִּים֙ הֹלְכִ֣ים אַחֲרֵיהֶ֔ם עַד־גְּב֖וּל בֵּ֥ית שָֽׁמֶשׁ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "II Samuel 20:12",
+      "label": "2 S 20:12",
+      "id": 231,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-samuel-20.js",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "exists": true,
+      "text": {
+        "12": "וַעֲמָשָׂ֛א מִתְגֹּלֵ֥ל בַּדָּ֖ם בְּת֣וֹךְ הַֽמְסִּלָּ֑ה וַיַּ֨רְא הָאִ֜ישׁ כִּֽי־עָמַ֣ד כָּל־הָעָ֗ם וַיַּסֵּב֩ אֶת־עֲמָשָׂ֨א מִן־הַֽמְסִלָּ֤ה הַשָּׂדֶה֙ וַיַּשְׁלֵ֤ךְ עָלָיו֙ בֶּ֔גֶד כַּאֲשֶׁ֣ר רָאָ֔ה כָּל־הַבָּ֥א עָלָ֖יו וְעָמָֽד׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "II Samuel 20:13",
+      "label": "13",
+      "id": 232,
+      "verse": "13",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-samuel-20.js",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "exists": true,
+      "text": {
+        "13": "כַּאֲשֶׁ֥ר הֹגָ֖ה מִן־הַֽמְסִלָּ֑ה עָבַ֤ר כָּל־אִישׁ֙ אַחֲרֵ֣י יוֹאָ֔ב לִרְדֹּ֕ף אַחֲרֵ֖י שֶׁ֥בַע בֶּן־בִּכְרִֽי׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "II Kings 18:17",
+      "label": "2 K 18:17",
+      "id": 233,
+      "verse": "17",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-kings-18.js",
+      "sha": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "exists": true,
+      "text": {
+        "17": "וַיִּשְׁלַ֣ח מֶֽלֶךְ־אַשּׁ֡וּר אֶת־תַּרְתָּ֥ן וְאֶת־רַב־סָרִ֣יס ׀ וְאֶת־רַב־שָׁקֵ֨ה מִן־לָכִ֜ישׁ אֶל־הַמֶּ֧לֶךְ חִזְקִיָּ֛הוּ בְּחֵ֥יל כָּבֵ֖ד יְרוּשָׁלָ֑͏ִם וַֽיַּעֲלוּ֙ וַיָּבֹ֣אוּ יְרוּשָׁלִַ֔ם וַיַּעֲל֣וּ וַיָּבֹ֗אוּ וַיַּֽעַמְדוּ֙ בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָֽעֶלְיוֹנָ֔ה אֲשֶׁ֕ר בִּמְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 36:2",
+      "label": "Is 36:2",
+      "id": 234,
+      "verse": "2",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-36.js",
+      "sha": "195cfbf91b5a5837e17824e9e378de0e18fa2417",
+      "exists": true,
+      "text": {
+        "2": "וַיִּשְׁלַ֣ח מֶֽלֶךְ־אַשּׁ֣וּר ׀ אֶת־רַב־שָׁקֵ֨ה מִלָּכִ֧ישׁ יְרוּשָׁלַ֛͏ְמָה אֶל־הַמֶּ֥לֶךְ חִזְקִיָּ֖הוּ בְּחֵ֣יל כָּבֵ֑ד וַֽיַּעֲמֹ֗ד בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה בִּמְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "I Chronicles 26:16",
+      "label": "1 Ch 26:16",
+      "id": 235,
+      "verse": "16",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-chronicles-26.js",
+      "sha": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+      "exists": true,
+      "text": {
+        "16": "לְשֻׁפִּ֤ים וּלְחֹסָה֙ לַֽמַּעֲרָ֔ב עִ֚ם שַׁ֣עַר שַׁלֶּ֔כֶת בַּֽמְסִלָּ֖ה הָעוֹלָ֑ה מִשְׁמָ֖ר לְעֻמַּ֥ת מִשְׁמָֽר׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "I Chronicles 26:18",
+      "label": "18",
+      "id": 236,
+      "verse": "18",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-chronicles-26.js",
+      "sha": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+      "exists": true,
+      "text": {
+        "18": "לַפַּרְבָּ֖ר לַֽמַּעֲרָ֑ב אַרְבָּעָה֙ לַֽמְסִלָּ֔ה שְׁנַ֖יִם לַפַּרְבָּֽר׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 7:3",
+      "label": "Is 7:3",
+      "id": 237,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-7.js",
+      "sha": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+      "exists": true,
+      "text": {
+        "3": "וַיֹּ֣אמֶר יְהוָה֮ אֶֽל־יְשַׁעְיָהוּ֒ צֵא־נָא֙ לִקְרַ֣את אָחָ֔ז אַתָּ֕ה וּשְׁאָ֖ר יָשׁ֣וּב בְּנֶ֑ךָ אֶל־קְצֵ֗ה תְּעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה אֶל־מְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 11:16",
+      "label": "11:16",
+      "id": 238,
+      "verse": "16",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-11.js",
+      "sha": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+      "exists": true,
+      "text": {
+        "16": "וְהָיְתָ֣ה מְסִלָּ֔ה לִשְׁאָ֣ר עַמּ֔וֹ אֲשֶׁ֥ר יִשָּׁאֵ֖ר מֵֽאַשּׁ֑וּר כַּאֲשֶׁ֤ר הָֽיְתָה֙ לְיִשְׂרָאֵ֔ל בְּי֥וֹם עֲלֹת֖וֹ מֵאֶ֥רֶץ מִצְרָֽיִם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 19:23",
+      "label": "19:23",
+      "id": 239,
+      "verse": "23",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-19.js",
+      "sha": "a0ba7aec0b97714b5c13b502bf3850a7381a320e",
+      "exists": true,
+      "text": {
+        "23": "בַּיּ֣וֹם הַה֗וּא תִּהְיֶ֨ה מְסִלָּ֤ה מִמִּצְרַ֙יִם֙ אַשּׁ֔וּרָה וּבָֽא־אַשּׁ֥וּר בְּמִצְרַ֖יִם וּמִצְרַ֣יִם בְּאַשּׁ֑וּר וְעָבְד֥וּ מִצְרַ֖יִם אֶת־אַשּֽׁוּר׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 33:8",
+      "label": "33:8",
+      "id": 240,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-33.js",
+      "sha": "15593ad933ce6dc93e71f514f423904f1c015eab",
+      "exists": true,
+      "text": {
+        "8": "נָשַׁ֣מּוּ מְסִלּ֔וֹת שָׁבַ֖ת עֹבֵ֣ר אֹ֑רַח הֵפֵ֤ר בְּרִית֙ מָאַ֣ס עָרִ֔ים לֹ֥א חָשַׁ֖ב אֱנֽוֹשׁ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 49:11",
+      "label": "49:11",
+      "id": 241,
+      "verse": "11",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-49.js",
+      "sha": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+      "exists": true,
+      "text": {
+        "11": "וְשַׂמְתִּ֥י כָל־הָרַ֖י לַדָּ֑רֶךְ וּמְסִלֹּתַ֖י יְרֻמֽוּן׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 59:7",
+      "label": "59:7",
+      "id": 242,
+      "verse": "7",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-59.js",
+      "sha": "64aeeb28fdfc7346acf157115e27233373b29210",
+      "exists": true,
+      "text": {
+        "7": "רַגְלֵיהֶם֙ לָרַ֣ע יָרֻ֔צוּ וִֽימַהֲר֔וּ לִשְׁפֹּ֖ךְ דָּ֣ם נָקִ֑י מַחְשְׁבֽוֹתֵיהֶם֙ מַחְשְׁב֣וֹת אָ֔וֶן שֹׁ֥ד וָשֶׁ֖בֶר בִּמְסִלּוֹתָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Jeremiah 31:21",
+      "label": "Je 31:21",
+      "id": 243,
+      "verse": "21",
+      "end": null,
+      "path": "scriptures/texts/uxlc-jeremiah-31.js",
+      "sha": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+      "exists": true,
+      "text": {
+        "21": "הַצִּ֧יבִי לָ֣ךְ צִיֻּנִ֗ים שִׂ֤מִי לָךְ֙ תַּמְרוּרִ֔ים שִׁ֣תִי לִבֵּ֔ךְ לַֽמְסִלָּ֖ה דֶּ֣רֶךְ הָלָ֑כְתְּ שׁ֚וּבִי בְּתוּלַ֣ת יִשְׂרָאֵ֔ל שֻׁ֖בִי אֶל־עָרַ֥יִךְ אֵֽלֶּה׃"
+      },
+      "variants": [
+        {
+          "kind": "k",
+          "text": "הלכתי"
+        },
+        {
+          "kind": "q",
+          "text": "הָלָ֑כְתְּ"
+        }
+      ]
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 40:3",
+      "label": "Is 40:3",
+      "id": 244,
+      "verse": "3",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-40.js",
+      "sha": "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+      "exists": true,
+      "text": {
+        "3": "ק֣וֹל קוֹרֵ֔א בַּמִּדְבָּ֕ר פַּנּ֖וּ דֶּ֣רֶךְ יְהוָ֑ה יַשְּׁרוּ֙ בָּעֲרָבָ֔ה מְסִלָּ֖ה לֵאלֹהֵֽינוּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Isaiah 62:10",
+      "label": "Is 62:10",
+      "id": 245,
+      "verse": "10",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-62.js",
+      "sha": "4953ef65bbda5ea2c8606c2b5bcf6c28e2ba6e9f",
+      "exists": true,
+      "text": {
+        "10": "עִבְר֤וּ עִבְרוּ֙ בַּשְּׁעָרִ֔ים פַּנּ֖וּ דֶּ֣רֶךְ הָעָ֑ם סֹ֣לּוּ סֹ֤לּוּ הַֽמְסִלָּה֙ סַקְּל֣וּ מֵאֶ֔בֶן הָרִ֥ימוּ נֵ֖ס עַל־הָעַמִּֽים׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Judges 5:20",
+      "label": "Ju 5:20",
+      "id": 246,
+      "verse": "20",
+      "end": null,
+      "path": "scriptures/texts/uxlc-judges-5.js",
+      "sha": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "exists": true,
+      "text": {
+        "20": "מִן־שָׁמַ֖יִם נִלְחָ֑מוּ הַכּֽוֹכָבִים֙ מִמְּסִלּוֹתָ֔ם נִלְחֲמ֖וּ עִם־סִיסְרָֽא׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Joel 2:8",
+      "label": "Jo 2:8",
+      "id": 247,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-joel-2.js",
+      "sha": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+      "exists": true,
+      "text": {
+        "8": "וְאִ֤ישׁ אָחִיו֙ לֹ֣א יִדְחָק֔וּן גֶּ֥בֶר בִּמְסִלָּת֖וֹ יֵֽלֵכ֑וּן וּבְעַ֥ד הַשֶּׁ֛לַח יִפֹּ֖לוּ לֹ֥א יִבְצָֽעוּ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Proverbs 16:17",
+      "label": "Pr 16:17",
+      "id": 248,
+      "verse": "17",
+      "end": null,
+      "path": "scriptures/texts/uxlc-proverbs-16.js",
+      "sha": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+      "exists": true,
+      "text": {
+        "17": "מְסִלַּ֣ת יְ֭שָׁרִים ס֣וּר מֵרָ֑ע שֹׁמֵ֥ר נַ֝פְשׁ֗וֹ נֹצֵ֥ר דַּרְכּֽוֹ׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "Psalms 84:6",
+      "label": "ψ 84:6",
+      "id": 249,
+      "verse": "6",
+      "end": null,
+      "path": "scriptures/texts/uxlc-psalms-84.js",
+      "sha": "2aa390213ecd280d14c0e5ded48a2440e22abe22",
+      "exists": true,
+      "text": {
+        "6": "אַשְׁרֵ֣י אָ֭דָם עֽוֹז־ל֥וֹ בָ֑ךְ מְ֝סִלּ֗וֹת בִּלְבָבָֽם׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "II Chronicles 9:11",
+      "label": "2 Ch 9:11",
+      "id": 250,
+      "verse": "11",
+      "end": null,
+      "path": "scriptures/texts/uxlc-2-chronicles-9.js",
+      "sha": "06c0bbc9f52f23b699fe6c15a2bbaa6e8bf3cae5",
+      "exists": true,
+      "text": {
+        "11": "וַיַּ֣עַשׂ הַ֠מֶּלֶךְ אֶת־עֲצֵ֨י הָֽאַלְגּוּמִּ֜ים מְסִלּ֤וֹת לְבֵית־יְהוָה֙ וּלְבֵ֣ית הַמֶּ֔לֶךְ וְכִנֹּר֥וֹת וּנְבָלִ֖ים לַשָּׁרִ֑ים וְלֹא־נִרְא֥וּ כָהֵ֛ם לְפָנִ֖ים בְּאֶ֥רֶץ יְהוּדָֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6779,
+      "ref": "I Kings 10:12",
+      "label": "1 K 10:12",
+      "id": 251,
+      "verse": "12",
+      "end": null,
+      "path": "scriptures/texts/uxlc-1-kings-10.js",
+      "sha": "1e4225445c59741667b9137139c7b43c020ee813",
+      "exists": true,
+      "text": {
+        "12": "וַיַּ֣עַשׂ הַ֠מֶּלֶךְ אֶת־עֲצֵ֨י הָאַלְמֻגִּ֜ים מִסְעָ֤ד לְבֵית־יְהוָה֙ וּלְבֵ֣ית הַמֶּ֔לֶךְ וְכִנֹּר֥וֹת וּנְבָלִ֖ים לַשָּׁרִ֑ים לֹ֣א בָֽא־כֵ֞ן עֲצֵ֤י אַלְמֻגִּים֙ וְלֹ֣א נִרְאָ֔ה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+      },
+      "variants": []
+    },
+    {
+      "ordinal": 6780,
+      "ref": "Isaiah 35:8",
+      "label": "Is 35:8",
+      "id": 252,
+      "verse": "8",
+      "end": null,
+      "path": "scriptures/texts/uxlc-isaiah-35.js",
+      "sha": "d88b1a5a965ce56b1c6cd4d57baff8e5c7ed1a40",
+      "exists": true,
+      "text": {
+        "8": "וְהָיָה־שָׁ֞ם מַסְל֣וּל וָדֶ֗רֶךְ וְדֶ֤רֶךְ הַקֹּ֙דֶשׁ֙ יִקָּ֣רֵא לָ֔הּ לֹֽא־יַעַבְרֶ֥נּוּ טָמֵ֖א וְהוּא־לָ֑מוֹ הֹלֵ֥ךְ דֶּ֛רֶךְ וֶאֱוִילִ֖ים לֹ֥א יִתְעֽוּ׃"
+      },
+      "variants": []
+    }
+  ],
+  "lexical": [
+    {
+      "ordinal": 6763,
+      "ref": "BDB, סַלּוֹן",
+      "label": "סַלּוֹן",
+      "id": 4,
+      "target": {
+        "ordinal": 6769,
+        "sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a"
+      }
+    },
+    {
+      "ordinal": 6765,
+      "ref": "BDB, סלל",
+      "label": "סלל",
+      "id": 8,
+      "target": {
+        "ordinal": 6781,
+        "sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a"
+      }
+    },
+    {
+      "ordinal": 6775,
+      "ref": "BDB, סֻלָּם",
+      "label": "סֻלָּם",
+      "id": 85,
+      "target": {
+        "ordinal": 6778,
+        "sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a"
+      }
+    },
+    {
+      "ordinal": 6775,
+      "ref": "BDB, סֶ֫לָה²",
+      "label": "סֶ֫לָה",
+      "id": 90,
+      "target": {
+        "ordinal": 6776,
+        "sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a"
+      }
+    },
+    {
+      "ordinal": 6776,
+      "ref": "BDB, הָרָה",
+      "label": "הֶ֫רָה",
+      "id": 108,
+      "target": {
+        "ordinal": 2484,
+        "sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7",
+        "note": "Destino digital localizado: I. הָרָה, conceber; citação visível הֶ֫רָה. Equivalência não certificada."
+      }
+    },
+    {
+      "ordinal": 6776,
+      "ref": "BDB, נצח",
+      "label": "נצח",
+      "id": 122,
+      "target": {
+        "ordinal": 6474,
+        "sha": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
+        "note": "Destino digital II. נצח, raiz de aspergir. Contexto musical de למנצח exige investigação de homonímia."
+      }
+    }
+  ],
+  "extracanonical": [
+    {
+      "ordinal": 6775,
+      "ref": "Ben Sira 39:24",
+      "label": "39:24",
+      "id": 103
+    },
+    {
+      "ordinal": 6775,
+      "ref": "Ben Sira 40:28",
+      "label": "40:28",
+      "id": 104
+    }
+  ],
+  "part_blobs": [
+    "09fe12ec737b3629bfbd8373f2eec3035b9c4847",
+    "062e969e0f5dbf7e4f3e6f7a8e7268e6ba1ab600",
+    "cb4fa049007ffa809f21e29214dba345d3c21765",
+    "1a0687da499b98740e2a4a3377954d5b48edc2fb",
+    "4a2181763cfe1237f4e0c18d83e75776bf915f97",
+    "a050764492f936f3ce2e8fa8618f795aae9acdf9",
+    "465d022af854f001a035d984e9eb506f3f0cdb17",
+    "9fd8cd5a50bb9b510f4baea35418c98d0aedce42"
+  ],
+  "errors": [],
+  "notes": [
+    "Recuperação não equivale a admissão editorial.",
+    "6775: duas referências Ben Sira fora do mapeamento; manter retido até decisão conforme norma.",
+    "6776: conferir homonímias e remissões históricas; não alterar tabela protegida."
+  ]
+}

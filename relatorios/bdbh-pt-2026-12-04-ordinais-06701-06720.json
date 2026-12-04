@@ -1,0 +1,461 @@
+{
+  "range": [
+    6701,
+    6720
+  ],
+  "base": "ddb2d9fc2fe644c18c633b9e4d66d9d9091f8d58",
+  "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted": [
+    6701,
+    6702,
+    6703,
+    6704,
+    6706,
+    6708,
+    6709,
+    6710,
+    6711,
+    6712,
+    6714,
+    6716,
+    6717,
+    6718,
+    6719
+  ],
+  "held": [
+    {
+      "ordinal": 6705,
+      "ref": "BDB, סָחַב",
+      "reason": "A referência Jr 22.7–9 não contém סחב nem o exemplo dos cadáveres; Jr 22.19 contém סָחוֹב. Destino não autorizado; preservar fonte e rascunho.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6707,
+      "ref": "BDB, סָחָה",
+      "reason": "Fonte cita וְסִחֵתִ֫י, UXLC Ez 26.4 וְסִֽחֵיתִי (yod a mais); confirmar grafia no impresso antes de emenda.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6713,
+      "ref": "BDB, סְחֹרָה",
+      "reason": "Fonte cita סְחֹוַת, UXLC Ez 27.15 סְחֹרַת; provável erro de transcrição, sem fac-símile nem emenda autorizada.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6715,
+      "ref": "BDB, מִסְחָר²",
+      "reason": "Fonte cita מִסְהַר, UXLC 1Rs 10.15 וּמִסְחַר; divergência consonantal não autorizada. A hipótese de corrupção textual dos autores permanece distinta.",
+      "has_draft": true
+    },
+    {
+      "ordinal": 6720,
+      "ref": "BDB, סִיחוֹן",
+      "reason": "Seis destinos inadequados (Jz 2.10; Nm 13.21,27; Nm 11.19–21); Js 2.10; Js 13.21,27; Jz 11.19–21 contêm o nome, inclusive duplicações esperadas. Sem emenda autorizada.",
+      "has_draft": true
+    }
+  ],
+  "checks": [
+    {
+      "ordinal": 6701,
+      "ref": "BDB, סָרָה",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 49,
+      "reference_count": 10,
+      "uxlc_recovered": 10,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 10,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6702,
+      "ref": "BDB, סִרָה",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 16,
+      "reference_count": 2,
+      "uxlc_recovered": 1,
+      "lexical_located": 1,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 2,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6703,
+      "ref": "BDB, סוּת²",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 127,
+      "reference_count": 29,
+      "uxlc_recovered": 29,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 29,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6704,
+      "ref": "BDB, סוּת³",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 8,
+      "reference_count": 1,
+      "uxlc_recovered": 0,
+      "lexical_located": 1,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 1,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6705,
+      "ref": "BDB, סָחַב",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 61,
+      "reference_count": 10,
+      "uxlc_recovered": 10,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 10,
+      "internal": true,
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6706,
+      "ref": "BDB, סְחָבָה",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 28,
+      "reference_count": 2,
+      "uxlc_recovered": 2,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 2,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6707,
+      "ref": "BDB, סָחָה",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 41,
+      "reference_count": 1,
+      "uxlc_recovered": 1,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 1,
+      "internal": true,
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6708,
+      "ref": "BDB, סְחִי",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 14,
+      "reference_count": 1,
+      "uxlc_recovered": 1,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 1,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6709,
+      "ref": "BDB, סָחִישׁ",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 22,
+      "reference_count": 2,
+      "uxlc_recovered": 2,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 2,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6710,
+      "ref": "BDB, סָחַף",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 52,
+      "reference_count": 2,
+      "uxlc_recovered": 2,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 2,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6711,
+      "ref": "BDB, סָחַר",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 183,
+      "reference_count": 36,
+      "uxlc_recovered": 36,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 36,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6712,
+      "ref": "BDB, סַ֫חַר",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 38,
+      "reference_count": 9,
+      "uxlc_recovered": 9,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 9,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6713,
+      "ref": "BDB, סְחֹרָה",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 12,
+      "reference_count": 2,
+      "uxlc_recovered": 1,
+      "lexical_located": 1,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 2,
+      "internal": true,
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6714,
+      "ref": "BDB, סֹחֵרָה",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 12,
+      "reference_count": 1,
+      "uxlc_recovered": 1,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 1,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6715,
+      "ref": "BDB, מִסְחָר²",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 20,
+      "reference_count": 2,
+      "uxlc_recovered": 2,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 2,
+      "internal": true,
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 6716,
+      "ref": "BDB, סֹחֶ֫רֶת",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 18,
+      "reference_count": 1,
+      "uxlc_recovered": 1,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 1,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6717,
+      "ref": "BDB, סֵט",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 10,
+      "reference_count": 2,
+      "uxlc_recovered": 0,
+      "lexical_located": 2,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 2,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6718,
+      "ref": "BDB, סִיג²",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 6,
+      "reference_count": 1,
+      "uxlc_recovered": 0,
+      "lexical_located": 1,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 1,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6719,
+      "ref": "BDB, סִיוָן",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 30,
+      "reference_count": 2,
+      "uxlc_recovered": 2,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 2,
+      "internal": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 6720,
+      "ref": "BDB, סִיחוֹן",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "tag_count": 54,
+      "reference_count": 17,
+      "uxlc_recovered": 17,
+      "lexical_located": 0,
+      "all_destinations_recovered": true,
+      "formatted_ref_count": 17,
+      "internal": true,
+      "decision": "RETIDO"
+    }
+  ],
+  "adjustments": [
+    {
+      "ordinal": 6701,
+      "before": "desvio, defecção",
+      "after": "desvio, rebeldia",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6701,
+      "before": ">defecção<",
+      "after": ">rebeldia<",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6701,
+      "before": "empregado aparentemente",
+      "after": "empregada aparentemente",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6701,
+      "before": "não afastamento",
+      "after": "ausência de afastamento",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6710,
+      "before": "por que estão teus valentes",
+      "after": "por que teus valentes estão",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6710,
+      "before": "por que está teu touro",
+      "after": "por que teu touro está",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6710,
+      "before": "prostrados?",
+      "after": "por terra?",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6711,
+      "before": "circular, andar de um lado para outro, percorrer",
+      "after": "andar em redor, circular, percorrer",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6711,
+      "before": ">voltar, cercar<",
+      "after": ">virar, cercar<",
+      "reason": "Colação terminológica e sintática com a fonte."
+    },
+    {
+      "ordinal": 6713,
+      "before": "Part..",
+      "after": "Part.",
+      "reason": "Colação terminológica e sintática com a fonte."
+    }
+  ],
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "changedRows": 15,
+    "changedCards": 15,
+    "sourcePreserved": true,
+    "unchangedCards": 85,
+    "changedOrdinals": [
+      6701,
+      6702,
+      6703,
+      6704,
+      6706,
+      6708,
+      6709,
+      6710,
+      6711,
+      6712,
+      6714,
+      6716,
+      6717,
+      6718,
+      6719
+    ],
+    "method": "Execução do JS canônico em window isolado; não navegador."
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-04-ordinais-06701-06720-rascunhos-revisados.json",
+    "blob": "b5c7a87cf68e59ec35a3d8d25d68f39a40a5bb49"
+  },
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-04-censo-06701-06720.json",
+    "blob": "90a63f875b8ec89c0fa5988e21f6fc0e06f5bf00",
+    "read": 127,
+    "pending": 0,
+    "lexical_located": 6
+  },
+  "overlay_blob": "f8adbe7ce31abe50fc02fd5ac522436312d9e22a",
+  "limits": "Colação digital; não foi inspecionado o fac-símile. DOM, popups dinâmicos, teclado, toque e auditoria atômica NÃO TESTADOS. Reinvestigação histórica 3640 e 3826 pendente."
+}

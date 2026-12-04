@@ -1,0 +1,89 @@
+{
+  "range": [
+    6761,
+    6800
+  ],
+  "base": "0bc31c8f04e2175025aa1ad846ee7a72c9b0a288",
+  "source_sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a",
+  "status": "PREPARACAO_4_5_RECUPERAVEL_SEM_ADMISSAO",
+  "drafts": [
+    {
+      "range": [
+        6761,
+        6780
+      ],
+      "blob": "39669e224d57f82ebef1f30bdf4246013f18cb63",
+      "records": 20
+    },
+    {
+      "range": [
+        6781,
+        6800
+      ],
+      "path": "relatorios/bdbh-pt-2026-12-04-ordinais-06781-06800-rascunhos-preliminares.json",
+      "blob": "c160263c65533383dae89e9cd6f8415f039c3158",
+      "records": 20
+    }
+  ],
+  "census": [
+    {
+      "range": [
+        6761,
+        6780
+      ],
+      "blob": "eae5916fc8be7696f61dd8da2aab0345a6bab6f7",
+      "uxlc": 244,
+      "lexical": 6,
+      "extracanonical": 2
+    },
+    {
+      "range": [
+        6781,
+        6800
+      ],
+      "path": "relatorios/bdbh-pt-2026-12-04-censo-06781-06800-parcial.json",
+      "blob": "b4537d0bbf8872297f4c260bd4886ace7b9ad743",
+      "uxlc": 202,
+      "lexical": 3,
+      "extracanonical": 1
+    }
+  ],
+  "format": {
+    "path": "relatorios/bdbh-pt-2026-12-04-ordinais-06761-06800-formatador-preliminar.json",
+    "blob": "c2b323a7f8596feea5b234b0792ececf47c57b35",
+    "passed": 38,
+    "blocked": 2,
+    "structural_matches": 40,
+    "protected_matches": 40,
+    "anchors_accounted": 458
+  },
+  "admitted": [],
+  "held": [],
+  "candidates_for_retention": [
+    {
+      "ordinal": 6775,
+      "reason": "Ben Sira 39:24 e 40:28 sem mapeamento."
+    },
+    {
+      "ordinal": 6776,
+      "reason": "Remissões homonímicas הָרָה e נצח, links Sl 9:9–10 a investigar."
+    },
+    {
+      "ordinal": 6785,
+      "reason": "Remissão צוּר a homônimo verbal; Is 22:1 merece verificação."
+    },
+    {
+      "ordinal": 6798,
+      "reason": "Ez 5 ligado a capítulo 5, contexto Ez 8:5; não emendar por conjectura."
+    },
+    {
+      "ordinal": 6799,
+      "reason": "Ben Sira 38:4 sem mapeamento."
+    }
+  ],
+  "limits": [
+    "Colação filológica final, classificação individual e regressão consolidada pendentes.",
+    "Reinvestigação histórica 3640/3826 não concluída.",
+    "Sem admissão, integração, novo PR ou deployment. Contadores canônicos e overlay preservados."
+  ]
+}
