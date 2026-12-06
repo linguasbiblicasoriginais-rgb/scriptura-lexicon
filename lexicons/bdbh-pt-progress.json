@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Módulo 069 concluído editorialmente com 75 admissões e 25 retenções. Integração pendente; produção módulo 068.",
+  "unintegrated": false,
+  "publication_note": "Módulo 069 confirmado em produção; auditoria DOM e atômica pendentes.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
-  "last_round_status": "MODULO_069_CONCLUIDO_ORIGEM_COM_RETENCOES",
+  "last_round_status": "MODULO_069_PUBLICADO_PRODUCAO_COM_RETENCOES",
   "registered_translation_records": 6592,
   "editorially_collated": 6592,
   "validated_statically": 6592,
@@ -2454,12 +2454,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "839f85150fb5d4ae30ba66e25ea9b7a0d3be2854",
-    "integrated_sha": "feecaaf47517e1cc44c6e22062e4c4f3af18a4c5",
-    "pr": 636,
-    "deployment": "dpl_BwwVpveom8ScyPrUSbS8KgAFMZpe",
+    "editorial_sha": "ed5bd566b0bb4cbd3c896fca897453452d272483",
+    "integrated_sha": "17053a5a7c070d9608960d8c0ea3827074633447",
+    "pr": 637,
+    "deployment": "dpl_AZBgaPEhgWJpsfg9PGpHxU8zptJA",
     "deployment_state": "READY",
-    "registered_translation_records": 6517
+    "registered_translation_records": 6592
   },
   "next_actionable_ref": "BDB, מִסְתּוֹר²",
   "resolved_deferred_ordinals": [
@@ -2573,7 +2573,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-04-integracao-068.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-05-integracao-069.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -3269,7 +3269,7 @@
     "historical_reinvestigation_blob": "6d48c653dab1aabef3050237cb91b233529b496f"
   },
   "partial_module_069": {
-    "status": "MODULO_069_CONCLUIDO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_069_PUBLICADO_PRODUCAO_COM_RETENCOES",
     "range": [
       6801,
       6900
@@ -3356,7 +3356,7 @@
     },
     "historical_reinvestigation": "relatorios/bdbh-pt-2026-12-04-069-reinvestigacao-historica.json",
     "historical_reinvestigation_blob": "d4a60ada058fbe17bc9e38caaee5cc30412c4a03",
-    "limits": "Auditoria DOM e atômica não executada. Integração e deployment pendentes. Fonte e formatador preservados.",
+    "limits": "Produção confirmada; auditoria DOM e atômica pendentes.",
     "second_sublot": {
       "range": [
         6821,
