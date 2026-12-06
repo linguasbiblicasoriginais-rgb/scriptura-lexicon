@@ -1,0 +1,376 @@
+{
+  "range": [
+    6881,
+    6900
+  ],
+  "base": "49fdea072d6a905259f2f8db90c5b8c81b4b7742",
+  "source_sha": "546a07bd77a8e9a6a63f0c39c239f9ae825a2561",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted": [
+    6881,
+    6882,
+    6884,
+    6887,
+    6888,
+    6889,
+    6890,
+    6891,
+    6892,
+    6893,
+    6894,
+    6895,
+    6896,
+    6898,
+    6899,
+    6900
+  ],
+  "held": [
+    {
+      "ordinal": 6883,
+      "ref": "BDB, סָרַח",
+      "reason": "Am 6.4: duas âncoras corretas; fonte cita וּסְרֻהִים, mas UXLC tem וּסְרֻחִים, com ח; a própria fonte registra סְרֻחִים antes. Sem emenda do texto protegido ou prova independente da leitura impressa."
+    },
+    {
+      "ordinal": 6885,
+      "ref": "BDB, סִרְיֹן",
+      "reason": "Jr 51.3: destino existente e armadura atestada; glosa positiva do BDB diverge da construção com וְאֶל־יִתְעַ֖ל no UXLC; diferença de vocalização em בְּסִרְיֹנּ֑וֹ. Retenção conservadora até esclarecer a leitura documental, não corrigir glosa nem destino."
+    },
+    {
+      "ordinal": 6886,
+      "ref": "BDB, סָרִיס",
+      "reason": "A seção relativa ao rei persa remete por data-ref a Daniel 1.10, 1.12, 1.15, mas Ester 1.10, 1.12, 1.15 atestam הַסָּרִיסִים (blob f4002142f32a5abee9d486d004b1e416c6be1c95). Dn 1.12 e 1.15 nem sequer contêm o lema. Preservar referências e tabela."
+    },
+    {
+      "ordinal": 6897,
+      "ref": "BDB, סֵ֫תֶר",
+      "reason": "Is 16.6 não contém סתר; Is 16.4 contém הֱוִי־סֵ֥תֶר לָ֖מוֹ מִפְּנֵ֣י שׁוֹדֵ֑ד (blob 44c6ce6fa2923b2e3c6717383ee9b2fbc00ee5c4). 2Sm 22.12 é inserção proposta explicitamente na fonte, não novo erro. Sem emenda autorizada."
+    }
+  ],
+  "checks": [
+    {
+      "ordinal": 6881,
+      "ref": "BDB, סָרָה²",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6882,
+      "ref": "BDB, סִרָה²",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6883,
+      "ref": "BDB, סָרַח",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 14,
+      "decision": "RETIDO",
+      "reason": "Am 6.4: duas âncoras corretas; fonte cita וּסְרֻהִים, mas UXLC tem וּסְרֻחִים, com ח; a própria fonte registra סְרֻחִים antes. Sem emenda do texto protegido ou prova independente da leitura impressa."
+    },
+    {
+      "ordinal": 6884,
+      "ref": "BDB, סֶ֫רַח",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6885,
+      "ref": "BDB, סִרְיֹן",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 2,
+      "decision": "RETIDO",
+      "reason": "Jr 51.3: destino existente e armadura atestada; glosa positiva do BDB diverge da construção com וְאֶל־יִתְעַ֖ל no UXLC; diferença de vocalização em בְּסִרְיֹנּ֑וֹ. Retenção conservadora até esclarecer a leitura documental, não corrigir glosa nem destino."
+    },
+    {
+      "ordinal": 6886,
+      "ref": "BDB, סָרִיס",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 47,
+      "decision": "RETIDO",
+      "reason": "A seção relativa ao rei persa remete por data-ref a Daniel 1.10, 1.12, 1.15, mas Ester 1.10, 1.12, 1.15 atestam הַסָּרִיסִים (blob f4002142f32a5abee9d486d004b1e416c6be1c95). Dn 1.12 e 1.15 nem sequer contêm o lema. Preservar referências e tabela."
+    },
+    {
+      "ordinal": 6887,
+      "ref": "BDB, סֶ֫רֶן",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 14,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6888,
+      "ref": "BDB, סֶ֫רֶן²",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6889,
+      "ref": "BDB, סַרְעַפָּה²",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6890,
+      "ref": "BDB, סרף",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6891,
+      "ref": "BDB, סִרְפַּד",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6892,
+      "ref": "BDB, סָרַר",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 18,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6893,
+      "ref": "BDB, סַר²",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 5,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6894,
+      "ref": "BDB, סתו",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6895,
+      "ref": "BDB, סָתַם",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 24,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6896,
+      "ref": "BDB, סָתַר",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 114,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6897,
+      "ref": "BDB, סֵ֫תֶר",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 45,
+      "decision": "RETIDO",
+      "reason": "Is 16.6 não contém סתר; Is 16.4 contém הֱוִי־סֵ֥תֶר לָ֖מוֹ מִפְּנֵ֣י שׁוֹדֵ֑ד (blob 44c6ce6fa2923b2e3c6717383ee9b2fbc00ee5c4). 2Sm 22.12 é inserção proposta explicitamente na fonte, não novo erro. Sem emenda autorizada."
+    },
+    {
+      "ordinal": 6898,
+      "ref": "BDB, סִתְרָה",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6899,
+      "ref": "BDB, סְתוּר",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    },
+    {
+      "ordinal": 6900,
+      "ref": "BDB, סִתְרִי",
+      "identity": true,
+      "tags": true,
+      "protected": true,
+      "anchors": 1,
+      "decision": "ADMITIDO",
+      "reason": null
+    }
+  ],
+  "adjustments": {
+    "6883": [
+      [
+        "a orgia dos que se estendem indolentemente",
+        "o festim dos que se estendem indolentemente"
+      ],
+      [
+        "geralmente <em>foi solta a sua sabedoria",
+        "costuma-se entender: <em>foi solta a sua sabedoria"
+      ]
+    ],
+    "6895": [
+      [
+        "geralmente nenhum <em>segredo</em>",
+        "costuma-se interpretar: nenhum <em>segredo</em>"
+      ]
+    ],
+    "6897": [
+      [
+        "como <span dir=\"rtl\">י׳</span>, seu <em>esconderijo</em>",
+        "como <span dir=\"rtl\">י׳</span> tendo por <em>esconderijo</em> as trevas"
+      ]
+    ]
+  },
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "changedRows": 75,
+    "changedCards": 75,
+    "uniqueIds": 100,
+    "matchedPairs": 100,
+    "sourcePreserved": true,
+    "unchangedCards": 25,
+    "changedOrdinals": [
+      6801,
+      6802,
+      6803,
+      6804,
+      6806,
+      6807,
+      6808,
+      6809,
+      6810,
+      6811,
+      6813,
+      6814,
+      6815,
+      6817,
+      6819,
+      6820,
+      6821,
+      6823,
+      6824,
+      6826,
+      6827,
+      6831,
+      6832,
+      6833,
+      6835,
+      6836,
+      6838,
+      6839,
+      6840,
+      6841,
+      6842,
+      6843,
+      6844,
+      6845,
+      6846,
+      6847,
+      6848,
+      6849,
+      6851,
+      6852,
+      6853,
+      6856,
+      6857,
+      6859,
+      6861,
+      6863,
+      6864,
+      6865,
+      6866,
+      6868,
+      6869,
+      6871,
+      6873,
+      6874,
+      6875,
+      6877,
+      6878,
+      6879,
+      6880,
+      6881,
+      6882,
+      6884,
+      6887,
+      6888,
+      6889,
+      6890,
+      6891,
+      6892,
+      6893,
+      6894,
+      6895,
+      6896,
+      6898,
+      6899,
+      6900
+    ],
+    "method": "Execução JS real em window isolado; DOM não testado"
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-05-ordinais-06881-06900-rascunhos-revisados.json",
+    "blob": "060973e84f7e5c744417fbd51c8b87191d915a63"
+  },
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-05-censo-06881-06900.json",
+    "blob": "95980e42a6399364b334bcc6ec38ad56b46e5620",
+    "uxlc": 286,
+    "lexical": 8,
+    "extracanonical": 0
+  },
+  "overlay_blob": "164945a34330792afafbe6700384ea48fd053e86",
+  "limits": "Colação complementar e regressão estática; auditoria DOM/atômica não executada; quatro retenções."
+}
