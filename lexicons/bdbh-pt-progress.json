@@ -3320,7 +3320,7 @@
     },
     "historical_reinvestigation": "relatorios/bdbh-pt-2026-12-04-069-reinvestigacao-historica.json",
     "historical_reinvestigation_blob": "d4a60ada058fbe17bc9e38caaee5cc30412c4a03",
-    "limits": "Sublote 5 e integração pendentes.",
+    "limits": "Quinto sublote: 20 rascunhos preliminares com estrutura e blocos protegidos conferidos; censo UXLC, colação complementar, admissão e integração pendentes. Nenhum contador promovido.",
     "second_sublot": {
       "range": [
         6821,
@@ -3458,6 +3458,18 @@
       "report": "relatorios/bdbh-pt-2026-12-04-ordinais-06861-06880.json",
       "report_blob": "a8a7a814ec895d2a0a21ef0960330bda477db70a",
       "overlay_blob": "cda69bbe2a0ed59e85ab67a7d2b4f8576e0ce188"
+    },
+    "fifth_sublot": {
+      "range": [
+        6881,
+        6900
+      ],
+      "prepared": 20,
+      "status": "RASCUNHOS_PRELIMINARES_SEM_PROMOCAO",
+      "draft_path": "relatorios/bdbh-pt-2026-12-05-ordinais-06881-06900-rascunhos-preliminares.json",
+      "draft_blob": "9f73db57a5e0dff284c5e94e103842d6f07e3fd6",
+      "census_pending": true,
+      "collation_pending": true
     }
   }
 }
