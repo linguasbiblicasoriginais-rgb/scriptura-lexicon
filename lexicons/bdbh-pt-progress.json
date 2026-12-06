@@ -3356,7 +3356,7 @@
     },
     "historical_reinvestigation": "relatorios/bdbh-pt-2026-12-04-069-reinvestigacao-historica.json",
     "historical_reinvestigation_blob": "d4a60ada058fbe17bc9e38caaee5cc30412c4a03",
-    "limits": "Produção confirmada; auditoria DOM e atômica pendentes.",
+    "limits": "Produção confirmada; revalidação estática complementar concluída; DOM não testado por bloqueio de rede do navegador; auditoria atômica pendente. Módulo 070 condicionado à conclusão da auditoria por determinação expressa do mantenedor.",
     "second_sublot": {
       "range": [
         6821,
@@ -3543,6 +3543,13 @@
       "overlay_blob": "164945a34330792afafbe6700384ea48fd053e86"
     },
     "final_review": "relatorios/bdbh-pt-2026-12-05-revisao-final-069.json",
-    "final_review_blob": "5ee733e89d28fd7e8f21542d420e0465ee3e1a40"
+    "final_review_blob": "5ee733e89d28fd7e8f21542d420e0465ee3e1a40",
+    "audit_revalidation": {
+      "path": "relatorios/bdbh-pt-2026-12-05-revalidacao-estatica-069.json",
+      "blob": "1773d22f29351bb893113fbc5974e5381c7d94e5",
+      "status": "REVALIDACAO_ESTATICA_PARCIAL_SEM_CERTIFICACAO_ATOMICA",
+      "atomic_completed": 0,
+      "dom": "NAO_TESTADO_BLOQUEIO"
+    }
   }
 }
