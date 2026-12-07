@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 258,
-  "fully_collated": 6661,
+  "registered_translation_drafts": 261,
+  "fully_collated": 6668,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -39,17 +39,17 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
-  "last_round_status": "MODULO_070_SUBLOTE_5_PARCIAL",
-  "registered_translation_records": 6661,
-  "editorially_collated": 6661,
-  "validated_statically": 6661,
+  "last_round_status": "MODULO_070_PENDENTE_06992",
+  "registered_translation_records": 6668,
+  "editorially_collated": 6668,
+  "validated_statically": 6668,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "d5dbc0344ab817eee14b1dd08e57895c97b3e098",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06981-06989-colacao.json",
-  "last_completed_ordinal": 6989,
-  "last_completed_ref": "BDB, עָדָה",
+  "last_round_parent_head": "74e0f18017fa6f1793fe08c9cfd0a9a28076cb08",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json",
+  "last_completed_ordinal": 6991,
+  "last_completed_ref": "BDB, עַד³",
   "last_round_translated_count": 7,
-  "last_round_verified_scope": "6981–6989; 100 pares; 14 âncoras bíblicas, 5 lexicais",
+  "last_round_verified_scope": "6990–7000 exceto 6992; 100 pares; 114 âncoras bíblicas, 6 lexicais",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6990,
+  "next_actionable_ordinal": 6992,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2591,6 +2591,27 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Pr 25.20 apresenta בֶּגֶד no UXLC, mas fonte digital cita בֶּגֶר; sem fac-símile para sanar a divergência consonantal. Gn 38.19 e Jn 3.6 são comparações explicitamente identificadas.",
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06981-06989-colacao.json"
+    },
+    {
+      "ordinal": 6990,
+      "ref": "BDB, עַד²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Remissões rotuladas עולם apontam para עֵילָם² e עול² (âncoras 3 e 33), em vez de עוֹלָם; divergência de destino sem autorização para ampliar tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json"
+    },
+    {
+      "ordinal": 6993,
+      "ref": "BDB, עֲדֶ֫נָֿה",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Ned. 9:10 refere-se a Nedarim, mas âncora aponta para Ec 9.10, sem relação com o hebraico pós-bíblico citado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json"
+    },
+    {
+      "ordinal": 6996,
+      "ref": "BDB, עֲדִי",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 20 aponta para Jr 7.19 quando contexto de Ez 7.20 remete a Ez 7.19, onde prata e ouro são mencionados. Remissão lexical עַד refere-se à acepção I, mas aponta ao artigo de remissão 6981; não alterar tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2601,7 +2622,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עַד²",
+  "next_actionable_ref": "BDB, עַד⁴",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3693,7 +3714,7 @@
     }
   },
   "partial_module_070": {
-    "status": "MODULO_070_SUBLOTE_5_PARCIAL",
+    "status": "MODULO_070_PENDENTE_06992",
     "range": [
       6901,
       7000
@@ -3701,11 +3722,11 @@
     "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
     "prepared_range": [
       6901,
-      6989
+      7000
     ],
-    "last_processed_ordinal": 6989,
-    "next_actionable_ordinal": 6990,
-    "admitted": 69,
+    "last_processed_ordinal": 7000,
+    "next_actionable_ordinal": 6992,
+    "admitted": 76,
     "held": [
       6901,
       6906,
@@ -3726,7 +3747,10 @@
       6974,
       6976,
       6986,
-      6989
+      6989,
+      6990,
+      6993,
+      6996
     ],
     "first_sublot": {
       "range": [
@@ -3830,7 +3854,7 @@
         ]
       }
     },
-    "limits": "6990–7000 pendentes; revisão complementar, DOM e auditoria pendentes.",
+    "limits": "6992 único ordinal sem processamento integral; revisão complementar, DOM e auditoria pendentes.",
     "second_sublot": {
       "range": [
         6921,
@@ -4265,6 +4289,33 @@
       "held": [
         6986,
         6989
+      ]
+    },
+    "pending_ordinals": [
+      6992
+    ],
+    "ordinals_6990_7000_except_6992": {
+      "status": "COLACIONADO_PARCIAL",
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json",
+      "report_blob": "10286423b9bd70848dbe2e77ef2736799cb06f54",
+      "draft": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-rascunhos.json",
+      "draft_blob": "c6b39a8c6d88a5335a84b22a5a358303ddf96ab9",
+      "census": "relatorios/bdbh-pt-2026-12-07-censo-06990-07000-exceto-06992.json",
+      "census_blob": "7b224c4167186a4f80a0a5e421836716d1d9036c",
+      "overlay_blob": "e57b393d75f59f3bc6f0267dca42215139009ae2",
+      "admitted": [
+        6991,
+        6994,
+        6995,
+        6997,
+        6998,
+        6999,
+        7000
+      ],
+      "held": [
+        6990,
+        6993,
+        6996
       ]
     }
   }
