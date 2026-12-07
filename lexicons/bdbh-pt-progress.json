@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 249,
-  "fully_collated": 6624,
+  "fully_collated": 6625,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -40,16 +40,16 @@
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
   "last_round_status": "MODULO_070_SUBLOTE_3_PARCIAL",
-  "registered_translation_records": 6624,
-  "editorially_collated": 6624,
-  "validated_statically": 6624,
+  "registered_translation_records": 6625,
+  "editorially_collated": 6625,
+  "validated_statically": 6625,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "9c8df8dc3aec13517fd4750e387827c09f34c7e7",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06943-colacao.json",
-  "last_completed_ordinal": 6943,
-  "last_completed_ref": "BDB, עֵ֫בֶר²",
+  "last_round_parent_head": "6de30773a678b9f75cadac8c1797e74965f0402b",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06944-colacao.json",
+  "last_completed_ordinal": 6944,
+  "last_completed_ref": "BDB, עִבְרִי",
   "last_round_translated_count": 1,
-  "last_round_verified_scope": "6943: tradução integral, 19 âncoras em 7 capítulos UXLC, colação contextual e regressão estática de 100 pares; auditoria atômica e DOM pendentes",
+  "last_round_verified_scope": "6944: tradução integral, 44 âncoras em 21 capítulos UXLC, colação contextual e regressão estática de 100 pares; auditoria atômica e DOM pendentes",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6944,
+  "next_actionable_ordinal": 6945,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2538,7 +2538,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עִבְרִי",
+  "next_actionable_ref": "BDB, עִבְרִי²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3638,11 +3638,11 @@
     "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
     "prepared_range": [
       6901,
-      6943
+      6944
     ],
-    "last_processed_ordinal": 6943,
-    "next_actionable_ordinal": 6944,
-    "admitted": 32,
+    "last_processed_ordinal": 6944,
+    "next_actionable_ordinal": 6945,
+    "admitted": 33,
     "held": [
       6901,
       6906,
@@ -3758,7 +3758,7 @@
         ]
       }
     },
-    "limits": "6944–7000 pendentes; módulo 070 parcial. 6941 e 6942 retidos por destinos documentais; revisão complementar pendente. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 preservada.",
+    "limits": "6945–7000 pendentes; módulo 070 parcial. Retenções anteriores preservadas. Revisão complementar, DOM e auditoria atômica pendentes.",
     "second_sublot": {
       "range": [
         6921,
@@ -3986,6 +3986,16 @@
       "overlay_blob": "8649e63f1a80ff47b35b348c23d71dec91c62ae6",
       "anchors": 19,
       "chapters": 7
+    },
+    "ordinal_6944": {
+      "status": "ADMITIDO",
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinal-06944-colacao.json",
+      "report_blob": "e4423efd750eaf60aa5e1f118edbb2141ba4ebf5",
+      "draft_blob": "77a236713afe3411ff851900575e7cb31c80e6bf",
+      "census_blob": "97eb79ace540dac659f5682ba1374ac1c70e023b",
+      "overlay_blob": "4d5c66a5e78e44fdfe555894644cfe8cd5f81a5e",
+      "anchors": 44,
+      "chapters": 21
     }
   }
 }
