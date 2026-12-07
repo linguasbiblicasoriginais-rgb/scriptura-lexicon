@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Módulo 071 concluído editorialmente, 79 admissões não integradas; auditoria atômica pendente.",
+  "unintegrated": false,
+  "publication_note": "Módulo 071 integrado e publicado em produção; 79 admissões, 21 retenções documentais; auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "13bee9f695a6576f7e8638b6dfb4955de2f708c6",
-  "last_round_status": "MODULO_071_CONCLUIDO_EDITORIALMENTE",
+  "last_round_status": "MODULO_071_PUBLICADO_PRODUCAO_COM_RETENCOES",
   "registered_translation_records": 6747,
   "editorially_collated": 6747,
   "validated_statically": 6747,
@@ -2769,12 +2769,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "d5652ab45012f0e2cc0ac44e15f258586be9517a",
-    "integrated_sha": "1f1ab59135b97267b756aac1ce723bd0ee6af604",
-    "pr": 638,
-    "deployment": "dpl_D4BmQ9RYW7Y4cPWmA76zo91fXvq3",
+    "editorial_sha": "e8ddb94a6c91cb0433d6452688028bc777108946",
+    "integrated_sha": "b39b63f21086a49c52953cf6b6f1dbe4145faaaa",
+    "pr": 639,
+    "deployment": "dpl_APX8H2uq8PMkowf7Vn1wv58wzfkS",
     "deployment_state": "READY",
-    "registered_translation_records": 6668
+    "registered_translation_records": 6747
   },
   "next_actionable_ref": "BDB, עַפְעַף",
   "resolved_deferred_ordinals": [
@@ -2888,7 +2888,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-07-integracao-070.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-07-integracao-071.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -4524,7 +4524,7 @@
     }
   },
   "partial_module_071": {
-    "status": "CONCLUIDO_EDITORIALMENTE",
+    "status": "MODULO_071_PUBLICADO_PRODUCAO_COM_RETENCOES",
     "range": [
       7001,
       7100
@@ -4617,7 +4617,7 @@
       "overlay_blob": "1965a7543d47c88260bb61b042c674c888fc1b93"
     },
     "pending_ordinals": [],
-    "limits": "21 retenções documentais; integração, publicação e auditoria atômica pendentes.",
+    "limits": "21 retenções documentais preservadas; revisão DOM, fac-símile e auditoria atômica pendentes.",
     "second_sublot": {
       "range": [
         7021,
