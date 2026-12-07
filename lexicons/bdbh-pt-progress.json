@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 273,
-  "fully_collated": 6708,
+  "registered_translation_drafts": 276,
+  "fully_collated": 6714,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 070 publicado; módulo 071 parcial, 40 admissões editoriais não integradas; auditoria atômica pendente.",
+  "publication_note": "Módulo 070 publicado; módulo 071 parcial, 46 admissões editoriais não integradas; auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
-  "last_working_commit_parent": "819b7539192a7b3fae9fe9acccdb872f5fa71599",
+  "last_working_commit_parent": "7d204847612524855cf161717e209e27a6a1afc2",
   "last_round_status": "MODULO_071_PARCIAL_EDITORIAL",
-  "registered_translation_records": 6708,
-  "editorially_collated": 6708,
-  "validated_statically": 6708,
+  "registered_translation_records": 6714,
+  "editorially_collated": 6714,
+  "validated_statically": 6714,
   "last_round_source_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
-  "last_round_parent_head": "819b7539192a7b3fae9fe9acccdb872f5fa71599",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
-  "last_completed_ordinal": 7051,
-  "last_completed_ref": "BDB, עוּד",
-  "last_round_translated_count": 9,
-  "last_round_verified_scope": "11 ordinais processados, 9 admitidos, 2 retidos; 56/260 capítulos UXLC, 161/507 âncoras bíblicas recuperadas, seis remissões lexicais examinadas, 49 âncoras admitidas; regressão 100 pares.",
+  "last_round_parent_head": "7d204847612524855cf161717e209e27a6a1afc2",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+  "last_completed_ordinal": 7060,
+  "last_completed_ref": "BDB, עָוָה",
+  "last_round_translated_count": 6,
+  "last_round_verified_scope": "Terceiro sublote completo: 20 ordinais, 15 admitidos e 5 retidos; 260 capítulos, 507 âncoras bíblicas, 9 lexicais, regressão 100 pares.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7052,
+  "next_actionable_ordinal": 7061,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2696,6 +2696,27 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Remissão עגב conduz ao ordinal 6962 (substantivo amor sensual), mas o instrumento musical está no 6964, subordinado à raiz verbal 6961. Não alterar o destino sem autorização/evidência fac-similar.",
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json"
+    },
+    {
+      "ordinal": 7052,
+      "ref": "BDB, עוֹד",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Et 6.3, Gn 16.11 e Gn 18.8 não sustentam o contexto citado; עוֹר אני diverge de עֹד אֲנִי em 2Sm 14.32; remissão כֹּל (4479) é remissivo para כלל e não contém a seção 1 g pretendida. Preservar todas as 193 âncoras, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
+    },
+    {
+      "ordinal": 7054,
+      "ref": "BDB, עֵד²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Três âncoras Ex 20.13 exibem Ex 20.16, mas o destino UXLC é לֹא תִרְצָח; não há emenda Ex 20.13 na tabela protegida. Dt 5.17 → 5.23 é emenda já protegida, mas insuficiente para resolver o artigo.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
+    },
+    {
+      "ordinal": 7060,
+      "ref": "BDB, עָוָה",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Jr 3.21 apresenta הֶעֱוּוּ no UXLC, contra הֶעֱזוּ na forma citada; Pv 12.8 apresenta נַעֲוֵה־לֵב, e a segunda citação de BDB é נַעֲוִה לֵב. Preservar fonte, aguardar colação documental.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2706,7 +2727,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6668
   },
-  "next_actionable_ref": "BDB, עוֹד",
+  "next_actionable_ref": "BDB, עַוָּה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -4464,9 +4485,9 @@
       7001,
       7060
     ],
-    "last_processed_ordinal": 7051,
-    "next_actionable_ordinal": 7052,
-    "admitted": 40,
+    "last_processed_ordinal": 7060,
+    "next_actionable_ordinal": 7061,
+    "admitted": 46,
     "held": [
       7007,
       7011,
@@ -4478,7 +4499,10 @@
       7036,
       7040,
       7043,
-      7050
+      7050,
+      7052,
+      7054,
+      7060
     ],
     "first_sublot": {
       "range": [
@@ -4537,15 +4561,6 @@
       "overlay_blob": "1965a7543d47c88260bb61b042c674c888fc1b93"
     },
     "pending_ordinals": [
-      7052,
-      7053,
-      7054,
-      7055,
-      7056,
-      7057,
-      7058,
-      7059,
-      7060,
       7061,
       7062,
       7063,
@@ -4587,7 +4602,7 @@
       7099,
       7100
     ],
-    "limits": "11 retenções documentais; 9 rascunhos adicionais em colação; integração e auditoria atômica pendentes.",
+    "limits": "14 retenções documentais; quarto e quinto sublotes, integração e auditoria atômica pendentes.",
     "second_sublot": {
       "range": [
         7021,
@@ -4674,12 +4689,15 @@
         7060
       ],
       "prepared": 20,
-      "admitted": 9,
+      "admitted": 15,
       "held": [
         7043,
-        7050
+        7050,
+        7052,
+        7054,
+        7060
       ],
-      "status": "PARCIAL_EDITORIAL_CENSO_PENDENTE",
+      "status": "CONCLUIDO_EDITORIALMENTE",
       "draft_path": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-rascunhos-provisorios.json",
       "draft_blob": "ed45af44c35fbc473f9dab6023e5ff467b2ba4b1",
       "biblical_anchors": 507,
@@ -4718,14 +4736,134 @@
         {
           "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-08.json",
           "sha": "279b17e8a8780a0705e1389add97b4b355b20eaf"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-09.json",
+          "sha": "69d294bbbbeaf37b798f50c77073ad24086cb5da"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-10.json",
+          "sha": "8a6ecbed3425e740c7bbe5b12b936b657472959a"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-11.json",
+          "sha": "11ee22c0968c46386b4e2fe594343746569d5418"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-12.json",
+          "sha": "5f5d1c8b3b8476f323628a4f460247583e63eddb"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-13.json",
+          "sha": "af097d21c69560e63ff8aa84cdc411ad3335c5a6"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-14.json",
+          "sha": "17af62f2a95e9e29a6958f5aeb932c7262b8fc31"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-15.json",
+          "sha": "44233a67ecbe92a455c87b07579e0d4a56feef09"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-16.json",
+          "sha": "0abf6f49a9f6391f518b938450d1c21a20d7f45c"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-17.json",
+          "sha": "7eaa72c6a25159e7999a1988a1eb8fe22c22f510"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-18.json",
+          "sha": "702b3843267926eccd8ffd5eaf07e867dcb5ff8a"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-19.json",
+          "sha": "922eb975cd08357248957b979ec4a31835fc4447"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-20.json",
+          "sha": "03de31453fa0199a4f7ae51996a7452875030f9a"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-21.json",
+          "sha": "c5e86e06d71a55148c2c28632dce257a77b5d78b"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-22.json",
+          "sha": "ca6e21d3954b4e41b90e342c946077ca82ed1359"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-23.json",
+          "sha": "c7efd5b548928a284b54b813660b11afe3515551"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-24.json",
+          "sha": "3032c4cfb59c05f8c79fb183a5250b018e51fa4f"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-25.json",
+          "sha": "3f595d99f48324e2ac7d1db73368a01da623ffac"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-26.json",
+          "sha": "91cbc05b688b90951eecb7329989ec287aec0812"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-27.json",
+          "sha": "bce172e382a7e3156b6014a3768d8e1c5a42e028"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-28.json",
+          "sha": "df46a162a98c5835d8e5958c1f50194f30d78fb8"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-29.json",
+          "sha": "9fe08f4370de718281007532dd1a37faa11ff14d"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-30.json",
+          "sha": "77761be91eb35e0094eb351c2afbdf98bfc74b16"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-31.json",
+          "sha": "a8abfa37a5596c05dce3cf79d39d4b0319047702"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-32.json",
+          "sha": "0a7c256d8a2a3df544585573fd992d8e48c32fa6"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-33.json",
+          "sha": "8ef96ff9c87c8d89abb02ee74bbcd9ce48242b81"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-34.json",
+          "sha": "6e05909886ee07be894de61f77458644eeb29ee9"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-35.json",
+          "sha": "b2b00454ed81b0bd8d547bf6c3f93ef8fb74e420"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-36.json",
+          "sha": "7df069da3d8c2a226db539911b6fbf0bd470e4b1"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-37.json",
+          "sha": "d3726301eb633d6546da4af56976fe89d6c50d21"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07041-07060-PARCIAL-38.json",
+          "sha": "0f261ea56809c7cbd521e1fba9e1d9756f483107"
         }
       ],
-      "limits": "9 rascunhos provisórios 7052–7060 ainda não admitidos; 204 capítulos pendentes; sem auditoria atômica ou integração.",
+      "limits": "5 retenções documentais; auditoria atômica e integração pendentes.",
       "processed_range": [
         7041,
-        7051
+        7060
       ],
-      "processed": 11,
+      "processed": 20,
       "admitted_ordinals": [
         7041,
         7042,
@@ -4735,18 +4873,24 @@
         7047,
         7048,
         7049,
-        7051
+        7051,
+        7053,
+        7055,
+        7056,
+        7057,
+        7058,
+        7059
       ],
-      "census_chapters_retrieved": 56,
-      "census_biblical_anchors_retrieved": 161,
-      "census_lexical_anchors_examined": 6,
-      "remaining_chapters": 204,
-      "remaining_biblical_anchors": 346,
-      "next_census_chapter_index": 56,
-      "next_actionable_ordinal": 7052,
-      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07051-colacao-parcial.json",
-      "report_blob": "6f0d0818be0e9d7d3601d8c5da02f483a7c86570",
-      "overlay_blob": "f7287d87009bce3469991ef0572c04ead8ee8b43"
+      "census_chapters_retrieved": 260,
+      "census_biblical_anchors_retrieved": 507,
+      "census_lexical_anchors_examined": 9,
+      "remaining_chapters": 0,
+      "remaining_biblical_anchors": 0,
+      "next_census_chapter_index": 260,
+      "next_actionable_ordinal": 7061,
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+      "report_blob": "385d3238e8143973b868c2cbd90f8bd29a1efa25",
+      "overlay_blob": "caa75ebbca7a7991331b0e44abb909035571e3cc"
     }
   }
 }
