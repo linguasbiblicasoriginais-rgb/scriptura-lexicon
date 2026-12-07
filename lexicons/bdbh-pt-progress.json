@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 248,
+  "registered_translation_drafts": 249,
   "fully_collated": 6623,
   "validated": 0,
   "validated_published": 0,
@@ -44,12 +44,12 @@
   "editorially_collated": 6623,
   "validated_statically": 6623,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "c0a2ec90031359229070a79cbb32bd6469cf5503",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-colacao.json",
-  "last_completed_ordinal": 6941,
-  "last_completed_ref": "BDB, עָבַר",
+  "last_round_parent_head": "c0478b72ad9476d67dad4dbc51ee52249e0ca7a8",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06942-colacao.json",
+  "last_completed_ordinal": 6942,
+  "last_completed_ref": "BDB, עֵ֫בֶר",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "6941: rascunho integral provisório; censo 246 capítulos, 427 âncoras bíblicas e 3 lexicais; retenção por divergências documentais; regressão estática de 100 pares; colação semântica complementar pendente",
+  "last_round_verified_scope": "6942: rascunho integral provisório; censo 59 capítulos, 103 âncoras bíblicas e 2 lexicais; retenção por divergências documentais; regressão estática de 100 pares; colação semântica complementar pendente",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6942,
+  "next_actionable_ordinal": 6943,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2521,6 +2521,13 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Três destinos documentais incompatíveis com o UXLC: Êx 12.2 (candidato Êx 12.12), Êx 5.1 sob rótulo Ez 5.1 (Ez 5.1 contém a forma), Gn 4.8 (candidato Js 4.8). Piel proposes/properly requer confirmação fac-similar. Rascunho integral provisório e censo preservados; sem emenda à tabela protegida.",
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-colacao.json"
+    },
+    {
+      "ordinal": 6942,
+      "ref": "BDB, עֵ֫בֶר",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Js 24.4 não contém o lema (Js 24.2 e 24.14 candidatos); 1Cr 12.37 não contém o lema (12.38 candidato); 1Rs 14.5 não contém o lema (14.15 candidato). Rascunho integral provisório e censo preservados; sem emenda à tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06942-colacao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2531,7 +2538,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עֵ֫בֶר",
+  "next_actionable_ref": "BDB, עֵ֫בֶר²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3631,10 +3638,10 @@
     "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
     "prepared_range": [
       6901,
-      6941
+      6942
     ],
-    "last_processed_ordinal": 6941,
-    "next_actionable_ordinal": 6942,
+    "last_processed_ordinal": 6942,
+    "next_actionable_ordinal": 6943,
     "admitted": 31,
     "held": [
       6901,
@@ -3646,7 +3653,8 @@
       6924,
       6926,
       6928,
-      6941
+      6941,
+      6942
     ],
     "first_sublot": {
       "range": [
@@ -3750,7 +3758,7 @@
         ]
       }
     },
-    "limits": "6942–7000 pendentes; módulo 070 parcial. 6941 retido por destinos documentais; revisão complementar pendente. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 preservada.",
+    "limits": "6943–7000 pendentes; módulo 070 parcial. 6941 e 6942 retidos por destinos documentais; revisão complementar pendente. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 preservada.",
     "second_sublot": {
       "range": [
         6921,
@@ -3933,6 +3941,41 @@
       ],
       "lexical_anchors_verified": 3,
       "anchors_inventoried": 430
+    },
+    "ordinal_6942": {
+      "status": "RETIDO_DIVERGENCIA_DOCUMENTAL",
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinal-06942-colacao.json",
+      "report_blob": "76b5bc15d9e23f01366f8e53fed1e1adf40c7076",
+      "draft": {
+        "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06942-rascunho-integral-provisorio.json",
+        "sha": "090df81ca5245c894a6c620eafc15f365b090d3f"
+      },
+      "census": [
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06942-PARCIAL-01.json",
+          "sha": "ba3e45e4b4e0bb03255d286bfa56ef94a1eed7e1"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06942-PARCIAL-02.json",
+          "sha": "802bc94e4d74e51beac2b7de691ba73209299d37"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06942-PARCIAL-03.json",
+          "sha": "5b5e759e82fb48a8a2ecd071c61bf95f5860e59a"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06942-PARCIAL-04.json",
+          "sha": "62b98fe3fcd8e67db075ffdff5b1a7580042d44f"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06942-PARCIAL-05.json",
+          "sha": "1c2f837315553315fcb5010bf2a551f8cf5eb5d4"
+        }
+      ],
+      "chapters": 59,
+      "biblical_anchors": 103,
+      "lexical_anchors": 2,
+      "limits": "Js 24.4 não contém o lema (Js 24.2 e 24.14 candidatos); 1Cr 12.37 não contém o lema (12.38 candidato); 1Rs 14.5 não contém o lema (14.15 candidato). Rascunho integral provisório e censo preservados; sem emenda à tabela protegida."
     }
   }
 }
