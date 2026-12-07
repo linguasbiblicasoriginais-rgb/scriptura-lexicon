@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 249,
-  "fully_collated": 6623,
+  "fully_collated": 6624,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -40,16 +40,16 @@
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
   "last_round_status": "MODULO_070_SUBLOTE_3_PARCIAL",
-  "registered_translation_records": 6623,
-  "editorially_collated": 6623,
-  "validated_statically": 6623,
+  "registered_translation_records": 6624,
+  "editorially_collated": 6624,
+  "validated_statically": 6624,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "c0478b72ad9476d67dad4dbc51ee52249e0ca7a8",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06942-colacao.json",
-  "last_completed_ordinal": 6942,
-  "last_completed_ref": "BDB, עֵ֫בֶר",
-  "last_round_translated_count": 0,
-  "last_round_verified_scope": "6942: rascunho integral provisório; censo 59 capítulos, 103 âncoras bíblicas e 2 lexicais; retenção por divergências documentais; regressão estática de 100 pares; colação semântica complementar pendente",
+  "last_round_parent_head": "9c8df8dc3aec13517fd4750e387827c09f34c7e7",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06943-colacao.json",
+  "last_completed_ordinal": 6943,
+  "last_completed_ref": "BDB, עֵ֫בֶר²",
+  "last_round_translated_count": 1,
+  "last_round_verified_scope": "6943: tradução integral, 19 âncoras em 7 capítulos UXLC, colação contextual e regressão estática de 100 pares; auditoria atômica e DOM pendentes",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6943,
+  "next_actionable_ordinal": 6944,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2538,7 +2538,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עֵ֫בֶר²",
+  "next_actionable_ref": "BDB, עִבְרִי",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3638,11 +3638,11 @@
     "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
     "prepared_range": [
       6901,
-      6942
+      6943
     ],
-    "last_processed_ordinal": 6942,
-    "next_actionable_ordinal": 6943,
-    "admitted": 31,
+    "last_processed_ordinal": 6943,
+    "next_actionable_ordinal": 6944,
+    "admitted": 32,
     "held": [
       6901,
       6906,
@@ -3758,7 +3758,7 @@
         ]
       }
     },
-    "limits": "6943–7000 pendentes; módulo 070 parcial. 6941 e 6942 retidos por destinos documentais; revisão complementar pendente. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 preservada.",
+    "limits": "6944–7000 pendentes; módulo 070 parcial. 6941 e 6942 retidos por destinos documentais; revisão complementar pendente. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 preservada.",
     "second_sublot": {
       "range": [
         6921,
@@ -3976,6 +3976,16 @@
       "biblical_anchors": 103,
       "lexical_anchors": 2,
       "limits": "Js 24.4 não contém o lema (Js 24.2 e 24.14 candidatos); 1Cr 12.37 não contém o lema (12.38 candidato); 1Rs 14.5 não contém o lema (14.15 candidato). Rascunho integral provisório e censo preservados; sem emenda à tabela protegida."
+    },
+    "ordinal_6943": {
+      "status": "ADMITIDO",
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinal-06943-colacao.json",
+      "report_blob": "4e3c6823b709f2bcdd7b1e4e46d996d5bf60d225",
+      "draft_blob": "34ab7124b056d6785840aeae7d1746411af610d3",
+      "census_blob": "e7a7fbd6cd8372945d9f88e9aed27b4f14c446cc",
+      "overlay_blob": "8649e63f1a80ff47b35b348c23d71dec91c62ae6",
+      "anchors": 19,
+      "chapters": 7
     }
   }
 }

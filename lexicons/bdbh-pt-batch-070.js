@@ -468,6 +468,21 @@ window.ScripturaBDBHpt.batch070={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06921-06940-colacao.json"
+    },
+    {
+      "ordinal": 6943,
+      "headword": "עֵ֫בֶר²",
+      "ref": "BDB, עֵ֫בֶר²",
+      "html": "† II. <big><span dir=\"rtl\">עֵ֫בֶר</span></big>  <strong>n.pr.m. Éber (</strong>talvez epônimo dos <em>hebreus</em>, forma inferida de <span dir=\"rtl\">עִבְרִי</span>, cf. referências ali<strong>)</strong>;—<br><strong>1.</strong>  ‘filho’ de Selá e ‘neto’ de Arfaxade <a data-ref=\"Genesis 10:24\" href=\"/Genesis.10.24\">Gn 10:24</a> (J) = <a data-ref=\"I Chronicles 1:18\" href=\"/I_Chronicles.1.18\">1 Ch 1:18</a>; <a data-ref=\"Genesis 11:14\" href=\"/Genesis.11.14\">Gn 11:14</a>, <a data-ref=\"Genesis 11:15\" href=\"/Genesis.11.15\">15</a> (P); ‘pai’ de Pelegue e Joctã <a data-ref=\"Genesis 10:25\" href=\"/Genesis.10.25\">10:25</a> (J; com referência especialmente a Joctã, v. <a data-ref=\"Genesis 10:26\" href=\"/Genesis.10.26\">26 ff.</a>, isto é, aos árabes) = <a data-ref=\"I Chronicles 1:19\" href=\"/I_Chronicles.1.19\">1 Ch 1:19</a> (cf. v. <a data-ref=\"I Chronicles 1:20\" href=\"/I_Chronicles.1.20\">20 ff.</a>), de Pelegue especificamente <a data-ref=\"Genesis 11:16\" href=\"/Genesis.11.16\">Gn 11:16</a>, <a data-ref=\"Genesis 11:17\" href=\"/Genesis.11.17\">17</a> (P; com referência especialmente a Abraão, v. <a data-ref=\"Genesis 11:26\" href=\"/Genesis.11.26\">26 f.</a>) cf. <a data-ref=\"I Chronicles 1:25\" href=\"/I_Chronicles.1.25\">1 Ch 1:25</a> (ver v. <a data-ref=\"I Chronicles 1:27\" href=\"/I_Chronicles.1.27\">27 f.</a>); em <a data-ref=\"Genesis 10:21\" href=\"/Genesis.10.21\">Gn 10:21</a> (J), Sem é chamado <span dir=\"rtl\">אֲבִי כָּל־בְּנֵי־עֵבֶר</span>; 𝔊 Εβερ.—<span dir=\"rtl\">ע׳</span> <a data-ref=\"Numbers 24:24\" href=\"/Numbers.24.24\">Nu 24:24</a> talvez (se a leitura for verdadeira) não pertença aqui (= <span dir=\"rtl\">עִבְרִים</span> <em>hebreus</em>, 𝔊 Ἐβραίους, assim Thes), mas sob i. <span dir=\"rtl\">עֵבֶר</span> = a (terra) além (do rio), ‖ <span dir=\"rtl\">אַשּׁוּר</span>, assim Di Kau.<br><strong>2.</strong>  um chefe gadita <a data-ref=\"I Chronicles 5:13\" href=\"/I_Chronicles.5.13\">1 Ch 5:13</a>, 𝔊 Ωβηδ, 𝔊L Εβερ.<br><strong>3.</strong>  nomes benjamitas: <strong>a.</strong>  <a data-ref=\"I Chronicles 8:12\" href=\"/I_Chronicles.8.12\">1 Ch 8:12</a>, 𝔊 Ωβηδ, 𝔊L Αβερ. <strong>b.</strong>  <a data-ref=\"I Chronicles 8:22\" href=\"/I_Chronicles.8.22\">1 Ch 8:22</a> (<span dir=\"rtl\">עֵבֶר</span> van d. H. Ginsb; <span dir=\"rtl\">עֶבֶד</span> Baer), 𝔊 Ωβδη, A Ωβηδ, 𝔊L Αβερ.<br><strong>4.</strong>  um sacerdote <a data-ref=\"Nehemiah 12:20\" href=\"/Nehemiah.12.20\">Ne 12:20</a> 𝔊L Αβεδ.",
+      "source_blob_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
+      "preview": "† II. עֵ֫בֶר n.pr.m. Éber (talvez epônimo dos hebreus, forma inferida de עִבְרִי, cf. referências ali);— 1. ‘filho’ de Selá e ‘neto’ de Arfaxade Gn 10:24 (J) = 1 Ch 1:18; Gn 11:14, 15 (P); ‘pai’ de Pelegue e Joctã 10:25 (J; com referência especialmente a Joctã, v. 26 ff., isto é,",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06943-colacao.json"
     }
   ]
 };
