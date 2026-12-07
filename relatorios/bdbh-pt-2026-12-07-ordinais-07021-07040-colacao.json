@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-07",
+  "range": [
+    7021,
+    7040
+  ],
+  "source_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+  "parent_head": "b2e0bcaea2ab34c1004e1912e3687c915b704c0a",
+  "draft_blob": "9322efcc738787c5e5718a90af6f82ff33a75250",
+  "admitted": [
+    7021,
+    7022,
+    7025,
+    7026,
+    7027,
+    7028,
+    7029,
+    7030,
+    7032,
+    7033,
+    7034,
+    7035,
+    7037,
+    7038,
+    7039
+  ],
+  "held": {
+    "7023": "Paralelo וִינִיתֶ֑ךָ diverge de וִינִיחֶ֑ךָ em Pv 29.17; confirmar impresso.",
+    "7024": "Gn 2 e Gn 8 vinculados separadamente na referência bibliográfica Schr COT, provável decomposição de Gn 2.8; Gn 8 não trata de Éden.",
+    "7031": "Versículos de van d. H. são numerados diferentemente: 1Cr 12.33,17,21,38 não correspondem no UXLC às formas citadas; além de לַעֲוֹר divergente, possível erro de transmissão. Sem correção não autorizada.",
+    "7036": "Âncoras iniciais Gn 29 e Gn 2 dividem Gn 29.2; grafias זֹאן e הָעִוִּים divergem de צֹאן e הָעִזִּים. Confirmar impresso.",
+    "7040": "נְוִיד ע׳ diverge de נְזִיד עֲדָשִׁים em Gn 25.34; não corrigir silenciosamente."
+  },
+  "census": {
+    "chapters": 69,
+    "biblical_anchors": 112,
+    "lexical_anchors": 7,
+    "parts": [
+      "9b7be9d8008df0f5db4b58de3dad23ed19c56169",
+      "5494427b9411becec57542aa6b75587220569c42",
+      "f20cfdba1c3a490353765bffe9c550c9ccc8d7b2",
+      "3bcda56d3da9a9739ce1fcb5fc6c42e17df0bd08",
+      "63291c216cb55b0cdf7c287fe67922fe61565ae7",
+      "aa0850eded8b2de528f0b12708cd8d116949394e",
+      "f2823076f14b51d5c0e2b82b31d292d75f3b0b03",
+      "888055812943ade12816468118cf70e7c6c41772",
+      "e3e27ca3c7bcf6250260f7b1eaee49fd6cd3c084",
+      "9eb3d62ca26c8c1a5175f3e47588c21add63367c"
+    ],
+    "lexical_destinations": {
+      "7027": [
+        6992,
+        6989
+      ],
+      "7028": [
+        7019,
+        7013
+      ],
+      "7029": [
+        7677,
+        7673
+      ],
+      "7031": [
+        7634
+      ]
+    }
+  },
+  "contextual_notes": {
+    "7021": "Ed 2.15, Ne 7.20, Ed 8.6 e Ne 10.17 confirmam os nomes; não aplicar correção de Ne 7.20, já correto neste contexto.",
+    "7022": "1Cr 11.42 capitão rubenita.",
+    "7025": "13 âncoras confirmam Éden (Gn 2–4, Ez 36, Jl 2, Is 51, Ez 28 e 31).",
+    "7026": "2Rs 19.12, Is 37.12 e Ez 27.23 confirmam a região distinta.",
+    "7027": "Remissões exatas a עַד⁴ e עָדָה I.",
+    "7028": "Remissões exatas a עַדְנָה e עדן I.",
+    "7029": "7677 seção 3 contém explicitamente a proposta em Js 15.22.",
+    "7030": "Êx 26,16; Lv 25; Nm 3 confirmam excedentes materiais e monetários.",
+    "7032": "1Sm 18.19; 2Sm 21.8 confirmam o nome.",
+    "7033": "Is 5.6;7.25 confirmam Nifal e instrumento.",
+    "7034": "Is 7.25 confirma substantivo.",
+    "7035": "1Sm 30.19;2Sm 17.22;Is 40.26;Sf 3.5;Is 34.16;59.15;1Rs 5.7 confirmam falta e Piel.",
+    "7037": "1Cr 23.23;24.30 confirmam levita.",
+    "7038": "Js 15.21 confirma localidade.",
+    "7039": "1Cr 8.15 confirma nome."
+  },
+  "regression": {
+    "pairs": 100,
+    "changed_pairs": [
+      7001,
+      7002,
+      7003,
+      7004,
+      7005,
+      7006,
+      7008,
+      7009,
+      7010,
+      7012,
+      7013,
+      7014,
+      7015,
+      7016,
+      7018,
+      7019,
+      7021,
+      7022,
+      7025,
+      7026,
+      7027,
+      7028,
+      7029,
+      7030,
+      7032,
+      7033,
+      7034,
+      7035,
+      7037,
+      7038,
+      7039
+    ],
+    "incremental_pairs": [
+      7021,
+      7022,
+      7025,
+      7026,
+      7027,
+      7028,
+      7029,
+      7030,
+      7032,
+      7033,
+      7034,
+      7035,
+      7037,
+      7038,
+      7039
+    ],
+    "sourceRecords_identical": true,
+    "admitted_anchors": 52,
+    "cumulative_anchors": 72,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "execution": "JavaScript isolado, fonte e formatador reais, overlay anterior e novo executados"
+  },
+  "audit": "PENDENTE",
+  "production": "NAO_INTEGRADO"
+}
