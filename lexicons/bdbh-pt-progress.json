@@ -3799,19 +3799,23 @@
       "source_blob": "918a61496046c6faad39d41a3c034b1e0b993003",
       "report": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-01.json",
       "report_blob": "921f011abf6bac4f50043f11ef45a7a206b18e1e",
-      "chapters_retrieved": 12,
+      "chapters_retrieved": 24,
       "chapters_total": 246,
-      "anchors_retrieved": 30,
+      "anchors_retrieved": 65,
       "anchors_total": 430,
       "next_chapter_group": [
-        13,
-        24
+        25,
+        36
       ],
       "inventory_scope": [
         6941,
         7000
       ],
-      "limits": "Não há tradução integral nem regressão. Próximo ordinal acionável permanece 6941."
+      "limits": "Rascunho parcial de cabeçalho, paradigma Qal, Nifal, Piel e Hitpael; acepções Qal e Hifil pendentes, assim como colação integral e regressão. Próximo ordinal 6941.",
+      "second_report": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-02.json",
+      "second_report_blob": "28e7f16f3938efb54790630d9f34614400b08dc0",
+      "partial_draft": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-rascunho-PARCIAL-01.json",
+      "partial_draft_blob": "f932f853b9ae8f22e5a59dd45ee56ea0b6a8806f"
     }
   }
 }
