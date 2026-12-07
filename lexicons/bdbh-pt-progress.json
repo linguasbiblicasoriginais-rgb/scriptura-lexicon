@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 262,
-  "fully_collated": 6668,
+  "registered_translation_drafts": 266,
+  "fully_collated": 6684,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "Módulo 070 publicado em produção, deployment READY e alias oficial confirmados; auditoria DOM/atômica pendente.",
+  "unintegrated": true,
+  "publication_note": "Módulo 070 permanece publicado em produção; módulo 071 parcial, 16 admissões editoriais não integradas. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
-  "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
-  "last_round_status": "MODULO_070_PUBLICADO_PRODUCAO_COM_RETENCOES",
-  "registered_translation_records": 6668,
-  "editorially_collated": 6668,
-  "validated_statically": 6668,
-  "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "1a17ce2e3c18267986b5240b69bbe86825ce0196",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-revisao-final-070.json",
-  "last_completed_ordinal": 7000,
-  "last_completed_ref": "BDB, עֵדָה²",
-  "last_round_translated_count": 76,
-  "last_round_verified_scope": "100 ordinais, 76 admitidos, 24 retidos, regressão estática 100 pares, 881 âncoras admitidas; 6992: 196 capítulos, 286 âncoras inventariadas.",
+  "last_working_commit_parent": "86fa9286b1ac9c3793993403ee7ad23b9564a7a0",
+  "last_round_status": "MODULO_071_PARCIAL_EDITORIAL",
+  "registered_translation_records": 6684,
+  "editorially_collated": 6684,
+  "validated_statically": 6684,
+  "last_round_source_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+  "last_round_parent_head": "86fa9286b1ac9c3793993403ee7ad23b9564a7a0",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+  "last_completed_ordinal": 7020,
+  "last_completed_ref": "BDB, עָדִין",
+  "last_round_translated_count": 16,
+  "last_round_verified_scope": "20 ordinais, 16 admitidos, 4 retidos, 22 capítulos UXLC, 37 âncoras inventariadas, 20 admitidas, regressão estática 100 pares.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7001,
+  "next_actionable_ordinal": 7021,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2619,6 +2619,34 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Âncora 20 aponta para Jr 7.19 quando contexto de Ez 7.20 remete a Ez 7.19, onde prata e ouro são mencionados. Remissão lexical עַד refere-se à acepção I, mas aponta ao artigo de remissão 6981; não alterar tabela.",
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json"
+    },
+    {
+      "ordinal": 7007,
+      "ref": "BDB, עֲדִיתַיִם",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Remissão sem numeral aponta a עָדָה I (6989), mas o topônimo está sob II (6994–6999); sem correção conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+    },
+    {
+      "ordinal": 7011,
+      "ref": "BDB, עֲדֻלָּם",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora I Chronicles 11:13 espúria sobre numeral de distância (13 milhas); forma מְעָדַת diverge de מְעָרַת no UXLC; remissão מְצֻרָה não confirmada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+    },
+    {
+      "ordinal": 7017,
+      "ref": "BDB, עַדְנָא",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Ne 12:5 contém מַעַדְיָה; 12:15 contém עַדְנָא; não emendar o destino protegido.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
+    },
+    {
+      "ordinal": 7020,
+      "ref": "BDB, עָדִין",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Forma העצנו na fonte diverge de הָעֶצְנִי em 2Sm 23:8; paralelo 1Cr 11:11 confirma proposta de emenda do BDB, mas falta confirmação fac-similar da grafia original.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2629,7 +2657,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6668
   },
-  "next_actionable_ref": "BDB, עֵדָה³",
+  "next_actionable_ref": "BDB, עָדִין²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -4375,5 +4403,165 @@
       "path": "relatorios/bdbh-pt-2026-12-07-revisao-final-070.json",
       "sha": "6b46dc21ca2c193cf5edf80d7cb01668b6f42ed1"
     }
+  },
+  "partial_module_071": {
+    "status": "PARCIAL_EDITORIAL",
+    "range": [
+      7001,
+      7100
+    ],
+    "source_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+    "prepared_range": [
+      7001,
+      7020
+    ],
+    "last_processed_ordinal": 7020,
+    "next_actionable_ordinal": 7021,
+    "admitted": 16,
+    "held": [
+      7007,
+      7011,
+      7017,
+      7020
+    ],
+    "first_sublot": {
+      "range": [
+        7001,
+        7020
+      ],
+      "prepared": 20,
+      "admitted": 16,
+      "admitted_ordinals": [
+        7001,
+        7002,
+        7003,
+        7004,
+        7005,
+        7006,
+        7008,
+        7009,
+        7010,
+        7012,
+        7013,
+        7014,
+        7015,
+        7016,
+        7018,
+        7019
+      ],
+      "held": [
+        7007,
+        7011,
+        7017,
+        7020
+      ],
+      "status": "CONCLUIDO_EDITORIALMENTE",
+      "draft_path": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-rascunhos-provisorios.json",
+      "draft_blob": "f309140af40b6b6401e0f03f51cf8cf698477704",
+      "census": [
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07001-07020-PARCIAL-01.json",
+          "sha": "6ae28c2abff62a728e2da3bd90e9993b1f2b2581"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07001-07020-PARCIAL-02.json",
+          "sha": "2b1e083d361826b5c1eadd8a6f8e6568608ac0db"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07001-07020-PARCIAL-03.json",
+          "sha": "6748ca92e0a47858bc43c4d5f9e00fa1a66263e7"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07001-07020-PARCIAL-04.json",
+          "sha": "5854231bed1c293e0f652e513da4731156d1b36f"
+        }
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "report_blob": "eed24fe9c2eabc8ffa9d3891002a53cff6e4b51c",
+      "overlay_blob": "1965a7543d47c88260bb61b042c674c888fc1b93"
+    },
+    "pending_ordinals": [
+      7021,
+      7022,
+      7023,
+      7024,
+      7025,
+      7026,
+      7027,
+      7028,
+      7029,
+      7030,
+      7031,
+      7032,
+      7033,
+      7034,
+      7035,
+      7036,
+      7037,
+      7038,
+      7039,
+      7040,
+      7041,
+      7042,
+      7043,
+      7044,
+      7045,
+      7046,
+      7047,
+      7048,
+      7049,
+      7050,
+      7051,
+      7052,
+      7053,
+      7054,
+      7055,
+      7056,
+      7057,
+      7058,
+      7059,
+      7060,
+      7061,
+      7062,
+      7063,
+      7064,
+      7065,
+      7066,
+      7067,
+      7068,
+      7069,
+      7070,
+      7071,
+      7072,
+      7073,
+      7074,
+      7075,
+      7076,
+      7077,
+      7078,
+      7079,
+      7080,
+      7081,
+      7082,
+      7083,
+      7084,
+      7085,
+      7086,
+      7087,
+      7088,
+      7089,
+      7090,
+      7091,
+      7092,
+      7093,
+      7094,
+      7095,
+      7096,
+      7097,
+      7098,
+      7099,
+      7100
+    ],
+    "limits": "Auditoria atômica e integração pendentes; não alterar tabela protegida. 4 retenções documentais."
   }
 }
