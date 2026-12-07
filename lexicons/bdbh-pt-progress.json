@@ -4582,7 +4582,7 @@
       7099,
       7100
     ],
-    "limits": "9 retenções documentais; integração e auditoria atômica pendentes.",
+    "limits": "9 retenções documentais, 20 rascunhos provisórios adicionais em colação; integração e auditoria atômica pendentes.",
     "second_sublot": {
       "range": [
         7021,
@@ -4662,6 +4662,24 @@
       "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
       "report_blob": "e04ce33f5b48c89a1c989b94f0c01af984dc402e",
       "overlay_blob": "6f3e490c20c69b17d512e03e5636e38a780656f6"
+    },
+    "third_sublot": {
+      "range": [
+        7041,
+        7060
+      ],
+      "prepared": 20,
+      "admitted": 0,
+      "held": [],
+      "status": "RASCUNHOS_PROVISORIOS_CENSO_PENDENTE",
+      "draft_path": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-rascunhos-provisorios.json",
+      "draft_blob": "ed45af44c35fbc473f9dab6023e5ff467b2ba4b1",
+      "biblical_anchors": 507,
+      "lexical_anchors": 9,
+      "chapters": 260,
+      "tag_count": 2164,
+      "census": [],
+      "limits": "Tradução provisória não admitida; colação contextual e regressão pendentes."
     }
   }
 }
