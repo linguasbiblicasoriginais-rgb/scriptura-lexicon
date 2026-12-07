@@ -1,0 +1,697 @@
+{
+  "status": "PREPARACAO_EDITORIAL_PRIMEIRO_SUBLOTE_NAO_INCORPORADO",
+  "module": 71,
+  "range": [
+    7001,
+    7020
+  ],
+  "source_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+  "base_head": "8310a1f2caaf3a349904895d3aa5696861ff588d",
+  "base_tree": "9558886c15921180f36b033a58f47f2752b7a6ce",
+  "records": [
+    {
+      "ordinal": 7001,
+      "headword": "עֵדָה³",
+      "ref": "BDB, עֵדָה³",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "II. III. <big><span dir=\"rtl\">עֵדָה</span></big>  v. <a data-ref=\"BDB, עוּד²\" href=\"/BDB,_עוּד²\", dir=\"rtl\">עוד</a>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "BDB, עוּד²",
+          "label": "עוד"
+        }
+      ],
+      "tag_count": 6
+    },
+    {
+      "ordinal": 7002,
+      "headword": "עִדָּה²",
+      "ref": "BDB, עִדָּה²",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "<big>[<span dir=\"rtl\">עִדָּה</span>], <span dir=\"rtl\">עִדּוֹ</span></big>  <span dir=\"rtl\">(א)</span> v. <a data-ref=\"BDB, עדד\" href=\"/BDB,_עדד\", dir=\"rtl\">עדד</a>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "BDB, עדד",
+          "label": "עדד"
+        }
+      ],
+      "tag_count": 10
+    },
+    {
+      "ordinal": 7003,
+      "headword": "עֵדֻת עֵדוּת",
+      "ref": "BDB, עֵדֻת עֵדוּת",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "<big><span dir=\"rtl\">עֵדֻת עֵדוּת</span></big>  v. <a data-ref=\"BDB, עוּד²\" href=\"/BDB,_עוּד²\", dir=\"rtl\">עוד</a>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "BDB, עוּד²",
+          "label": "עוד"
+        }
+      ],
+      "tag_count": 6
+    },
+    {
+      "ordinal": 7004,
+      "headword": "עֲדִי²",
+      "ref": "BDB, עֲדִי²",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "<big><span dir=\"rtl\">עֲדִי</span>, <span dir=\"rtl\">עֲדִיאֵל</span>, <span dir=\"rtl\">עֲדָיָה</span></big>  <span dir=\"rtl\">(וּ)</span> v. <a data-ref=\"BDB, עָדָה²\" href=\"/BDB,_עָדָה²\", dir=\"rtl\">II. עדה</a>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "BDB, עָדָה²",
+          "label": "II. עדה"
+        }
+      ],
+      "tag_count": 12
+    },
+    {
+      "ordinal": 7005,
+      "headword": "עדיא",
+      "ref": "BDB, עדיא",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "<big><span dir=\"rtl\">עדיא</span></big>  v. <a data-ref=\"BDB, עִדּוֹ\" href=\"/BDB,_עִדּוֹ\", dir=\"rtl\">עדּוֹא</a>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "BDB, עִדּוֹ",
+          "label": "עדּוֹא"
+        }
+      ],
+      "tag_count": 6
+    },
+    {
+      "ordinal": 7006,
+      "headword": "עִדִּים",
+      "ref": "BDB, עִדִּים",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "<big><span dir=\"rtl\">עִדִּים</span></big>  v. <a data-ref=\"BDB, עִדָּה\" href=\"/BDB,_עִדָּה\", dir=\"rtl\">עִדָּה</a>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "BDB, עִדָּה",
+          "label": "עִדָּה"
+        }
+      ],
+      "tag_count": 6
+    },
+    {
+      "ordinal": 7007,
+      "headword": "עֲדִיתַיִם",
+      "ref": "BDB, עֲדִיתַיִם",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "<big><span dir=\"rtl\">עֲדִיתַיִם</span></big>  v. <a data-ref=\"BDB, עָדָה\" href=\"/BDB,_עָדָה\", dir=\"rtl\">עדה</a>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "BDB, עָדָה",
+          "label": "עדה"
+        }
+      ],
+      "tag_count": 6
+    },
+    {
+      "ordinal": 7008,
+      "headword": "עדל",
+      "ref": "BDB, עדל",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "I. <big><big><span dir=\"rtl\">עדל</span></big></big>  <strong>(</strong> √ do seguinte; possivelmente = árabe <span dir=\"rtl\">عَدَلَ</span> <em>agir com equidade</em> (assim Thes)<strong>)</strong>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [],
+      "tag_count": 14
+    },
+    {
+      "ordinal": 7009,
+      "headword": "עַדְלָ֑י",
+      "ref": "BDB, עַדְלָ֑י",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† <big><span dir=\"rtl\">עַדְלָ֑י</span></big>  <strong>n.pr.m.</strong> <a data-ref=\"I Chronicles 27:29\" href=\"/I_Chronicles.27.29\">1 Ch 27:29</a>, 𝔊 Αδαι, 𝔊L Αδλι.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "I Chronicles 27:29",
+          "label": "1 Ch 27:29"
+        }
+      ],
+      "tag_count": 8
+    },
+    {
+      "ordinal": 7010,
+      "headword": "עדל²",
+      "ref": "BDB, עדל²",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "II. <big><big><span dir=\"rtl\">עדל</span></big></big>  <strong>(</strong> √ do seguinte; cf. árabe <span dir=\"rtl\">عَدُلَ</span> <em>desviar-se</em>, de onde <span dir=\"rtl\">עֲדֻלָּם</span> = <em>retiro</em>, <em>refúgio</em>, assim Lag<sup>BN 54</sup>, cf. Dr<sup>Sm, p. 293</sup> Buhl<sup>Geogr. 97</sup><strong>)</strong>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [],
+      "tag_count": 26
+    },
+    {
+      "ordinal": 7011,
+      "headword": "עֲדֻלָּם",
+      "ref": "BDB, עֲדֻלָּם",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† <big><span dir=\"rtl\">עֲדֻלָּם</span></big>  <strong>n.pr.loc.</strong> antiga cidade cananeia, 𝔊 Οδολλαμ, com rei <a data-ref=\"Joshua 12:15\" href=\"/Joshua.12.15\">Jos 12:15</a> (D), na <span dir=\"rtl\">שְׁפֵלָה</span> <a data-ref=\"Joshua 15:35\" href=\"/Joshua.15.35\">15:35</a> (P; 𝔊L Αδαλαμ), cf. <a data-ref=\"Micah 1:15\" href=\"/Micah.1.15\">Mi 1:15</a>; <a data-ref=\"Nehemiah 11:30\" href=\"/Nehemiah.11.30\">Ne 11:30</a>; (re)construída por Roboão, segundo <a data-ref=\"II Chronicles 11:7\" href=\"/II_Chronicles.11.7\">2 Ch 11:7</a> (Οδολαμ); <span dir=\"rtl\">מְעָדַת ע׳</span> (leia-se <span dir=\"rtl\">מְצֻדַת</span>, <span dir=\"rtl\">מְצָדַת</span>, v. <a data-ref=\"BDB, מְצֻרָה\" href=\"/BDB,_מְצֻרָה\", dir=\"rtl\">מְצָרָה</a> sub <a data-ref=\"BDB, ערר\" href=\"/BDB,_ערר\", dir=\"rtl\">I. ערר</a>) <a data-ref=\"I Samuel 22:1\" href=\"/I_Samuel.22.1\">1 S 22:1</a>; <a data-ref=\"II Samuel 23:13\" href=\"/II_Samuel.23.13\">2 S 23:13</a>; <a data-ref=\"I Chronicles 11:15\" href=\"/I_Chronicles.11.15\">1 Ch 11:15</a>; localização provavelmente <em>ʿÎd-el-Mîye</em>, c. <a data-ref=\"I Chronicles 11:13\" href=\"/I_Chronicles.11.13\">13</a> milhas a oeste-sudoeste de Belém, v. GASm<sup>Geogr. 229</sup> Buhl<sup>Geogr. 193</sup> e referências",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "Joshua 12:15",
+          "label": "Jos 12:15"
+        },
+        {
+          "index": 2,
+          "ref": "Joshua 15:35",
+          "label": "15:35"
+        },
+        {
+          "index": 3,
+          "ref": "Micah 1:15",
+          "label": "Mi 1:15"
+        },
+        {
+          "index": 4,
+          "ref": "Nehemiah 11:30",
+          "label": "Ne 11:30"
+        },
+        {
+          "index": 5,
+          "ref": "II Chronicles 11:7",
+          "label": "2 Ch 11:7"
+        },
+        {
+          "index": 6,
+          "ref": "BDB, מְצֻרָה",
+          "label": "מְצָרָה"
+        },
+        {
+          "index": 7,
+          "ref": "BDB, ערר",
+          "label": "I. ערר"
+        },
+        {
+          "index": 8,
+          "ref": "I Samuel 22:1",
+          "label": "1 S 22:1"
+        },
+        {
+          "index": 9,
+          "ref": "II Samuel 23:13",
+          "label": "2 S 23:13"
+        },
+        {
+          "index": 10,
+          "ref": "I Chronicles 11:15",
+          "label": "1 Ch 11:15"
+        },
+        {
+          "index": 11,
+          "ref": "I Chronicles 11:13",
+          "label": "13"
+        }
+      ],
+      "tag_count": 42,
+      "impediment": "Âncora I Chronicles 11:13 com rótulo 13 representa distância de 13 milhas; não publicar sem regularização autorizada."
+    },
+    {
+      "ordinal": 7012,
+      "headword": "עֲדֻלָּמִי",
+      "ref": "BDB, עֲדֻלָּמִי",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† <big><span dir=\"rtl\">עֲדֻלָּמִי</span></big>  <strong>adj. gent.</strong> adulamita;—<span dir=\"rtl\">אִישׁ ע׳</span> <a data-ref=\"Genesis 38:1\" href=\"/Genesis.38.1\">Gn 38:1</a>, <span dir=\"rtl\">הָע׳</span> como subst. v <a data-ref=\"Genesis 38:12\" href=\"/Genesis.38.12\">12</a>, <a data-ref=\"Genesis 38:20\" href=\"/Genesis.38.20\">20</a>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "Genesis 38:1",
+          "label": "Gn 38:1"
+        },
+        {
+          "index": 2,
+          "ref": "Genesis 38:12",
+          "label": "12"
+        },
+        {
+          "index": 3,
+          "ref": "Genesis 38:20",
+          "label": "20"
+        }
+      ],
+      "tag_count": 16
+    },
+    {
+      "ordinal": 7013,
+      "headword": "עדן",
+      "ref": "BDB, עדן",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "I. <big><big><span dir=\"rtl\">עדן</span></big></big>  <strong>(</strong> √ do seguinte; cf. árabe <span dir=\"rtl\">غَدَنٌ</span> <em>mollities</em>, <em>languor</em>, etc., Frey (Kam.); Palm. <span dir=\"rtl\">עדנא</span> (boa) <em>fortuna</em> Cook<sup>89</sup>; NH <span dir=\"rtl\">עִידּוּן</span> <em>luxuosidade</em><strong>)</strong>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [],
+      "tag_count": 26
+    },
+    {
+      "ordinal": 7014,
+      "headword": "עֵ֫דֶן",
+      "ref": "BDB, עֵ֫דֶן",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† I. <big>[<span dir=\"rtl\">עֵ֫דֶן</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>luxo, iguaria, deleite</strong>;—pl. abs. <span dir=\"rtl\">עֲדָנִים</span> <em>luxos</em> <a data-ref=\"II Samuel 1:24\" href=\"/II_Samuel.1.24\">2 S 1:24</a> si vera l. (leia-se talvez <span dir=\"rtl\">סְדִינִים</span> [v. <a data-ref=\"BDB, סָדִין\" href=\"/BDB,_סָדִין\", dir=\"rtl\">סָדִין</a>] Klo Gr HPS); pl. suf. <a data-ref=\"Jeremiah 51:34\" href=\"/Jeremiah.51.34\">Je 51:34</a> encheu o seu ventre <span dir=\"rtl\">מֵעֲדָנָ֑י</span> <em>de minhas iguarias</em> (fig. da pilhagem de Nabucodonosor; Gie lê <span dir=\"rtl\">מַעֲדַנָּי֑</span>); 𝔗 Gf Rothst unem ao que se segue: <em>de minhas iguarias ele me expulsou;</em> fig. dos <em>deleites</em> de adorar <span dir=\"rtl\">י׳</span>, <span dir=\"rtl\">נַחַל עֲדָנֶיךָ</span> <a data-ref=\"Psalms 36:9\" href=\"/Psalms.36.9\">ψ 36:9</a> (‖ <span dir=\"rtl\">דֶּשֶׁן בֵּיתֶ֑ךָ</span>).",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "II Samuel 1:24",
+          "label": "2 S 1:24"
+        },
+        {
+          "index": 2,
+          "ref": "BDB, סָדִין",
+          "label": "סָדִין"
+        },
+        {
+          "index": 3,
+          "ref": "Jeremiah 51:34",
+          "label": "Je 51:34"
+        },
+        {
+          "index": 4,
+          "ref": "Psalms 36:9",
+          "label": "ψ 36:9"
+        }
+      ],
+      "tag_count": 40
+    },
+    {
+      "ordinal": 7015,
+      "headword": "עָדַן",
+      "ref": "BDB, עָדַן",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† <big>[<span dir=\"rtl\">עָדַן</span>]</big>  <strong>v. denom.</strong><br><strong>Hithp.</strong>  <strong> deleitar-se (</strong>NH Pi. <em>deleitar</em> (ativo), assim siríaco <span dir=\"rtl\">ܥܰܕܶܢ</span> <strong>)</strong>;—imperf. 3 m. pl. <span dir=\"rtl\">וַיִּתְעַדְּנוּ בְּטוּבְךָ</span> <a data-ref=\"Nehemiah 9:25\" href=\"/Nehemiah.9.25\">Ne 9:25</a> <em>e deleitaram-se em tua</em> grande <em>bondade</em> (+ <span dir=\"rtl\">וַיֹּאכְלוּ וַיִּשְׂבְּעוּ וַיַּשְׁמִינוּ</span>).",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "Nehemiah 9:25",
+          "label": "Ne 9:25"
+        }
+      ],
+      "tag_count": 27
+    },
+    {
+      "ordinal": 7016,
+      "headword": "עֵ֫דֶן²",
+      "ref": "BDB, עֵ֫דֶן²",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† II. <big><span dir=\"rtl\">עֵ֫דֶן</span></big>  <strong>n.pr.m.</strong> nome levítico <a data-ref=\"II Chronicles 29:12\" href=\"/II_Chronicles.29.12\">2 Ch 29:12</a> (𝔊 Ιω(α)δαν), <a data-ref=\"II Chronicles 31:15\" href=\"/II_Chronicles.31.15\">31:15</a> (𝔊 Οδομ, 𝔊L Ιαδαν).",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "II Chronicles 29:12",
+          "label": "2 Ch 29:12"
+        },
+        {
+          "index": 2,
+          "ref": "II Chronicles 31:15",
+          "label": "31:15"
+        }
+      ],
+      "tag_count": 10
+    },
+    {
+      "ordinal": 7017,
+      "headword": "עַדְנָא",
+      "ref": "BDB, עַדְנָא",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† <big><span dir=\"rtl\">עַדְנָא</span></big>  <strong>n.pr.m. </strong><br><strong>1.</strong>  homem com esposa estrangeira <a data-ref=\"Ezra 10:30\" href=\"/Ezra.10.30\">Ezr 10:30</a> (Ginsb; <span dir=\"rtl\">עַדְנָה</span> van d. H. Baer), 𝔊 Αιδαινε, 𝔊L Εδνα.<br><strong>2.</strong>  <a data-ref=\"Nehemiah 12:5\" href=\"/Nehemiah.12.5\">Ne 12:5</a>, 𝔊א Αδανας, 𝔊L Εδνας.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "Ezra 10:30",
+          "label": "Ezr 10:30"
+        },
+        {
+          "index": 2,
+          "ref": "Nehemiah 12:5",
+          "label": "Ne 12:5"
+        }
+      ],
+      "tag_count": 18
+    },
+    {
+      "ordinal": 7018,
+      "headword": "עֶדְנָה",
+      "ref": "BDB, עֶדְנָה",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† <big><span dir=\"rtl\">עֶדְנָה</span></big>  <strong>s. f. deleite</strong>;—<a data-ref=\"Genesis 18:12\" href=\"/Genesis.18.12\">Gn 18:12</a> (sexual).",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "Genesis 18:12",
+          "label": "Gn 18:12"
+        }
+      ],
+      "tag_count": 8
+    },
+    {
+      "ordinal": 7019,
+      "headword": "עַדְנָה",
+      "ref": "BDB, עַדְנָה",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† <big><span dir=\"rtl\">עַדְנָה</span></big>  <strong>n.pr.m. </strong><br><strong>1.</strong>  um príncipe de Judá <a data-ref=\"II Chronicles 17:14\" href=\"/II_Chronicles.17.14\">2 Ch 17:14</a>, 𝔊 Εδνα(α)ς.<br><strong>2.</strong>  um manassita <a data-ref=\"I Chronicles 12:21\" href=\"/I_Chronicles.12.21\">1 Ch 12:21</a>, provavelmente (lendo <span dir=\"rtl\">ע׳</span>, com os códices, em lugar de <span dir=\"rtl\">עַדְנַח</span>; van d. H. <span dir=\"rtl\">עַדְנָח</span>, 𝔊 Εδνα).—Veja-se também <span dir=\"rtl\">עַדְנָא</span>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "II Chronicles 17:14",
+          "label": "2 Ch 17:14"
+        },
+        {
+          "index": 2,
+          "ref": "I Chronicles 12:21",
+          "label": "1 Ch 12:21"
+        }
+      ],
+      "tag_count": 24
+    },
+    {
+      "ordinal": 7020,
+      "headword": "עָדִין",
+      "ref": "BDB, עָדִין",
+      "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "html": "† I. <big>[<span dir=\"rtl\">עָדִין</span>]</big>  <strong>adj. voluptuoso</strong>;—f. sg. <span dir=\"rtl\">עֲדִינָה</span> como subst. <a data-ref=\"Isaiah 47:8\" href=\"/Isaiah.47.8\">Is 47:8</a>, de Babilônia personificada, (tu) <em>voluptuosa</em>.—<span dir=\"rtl\">עֲדִינוֹ העצנו</span> <a data-ref=\"II Samuel 23:8\" href=\"/II_Samuel.23.8\">2 S 23:8</a>, leia-se <span dir=\"rtl\">עוֹרֵר אֶת־ הֲנִיתוֹ</span>, ‖ <a data-ref=\"I Chronicles 11:11\" href=\"/I_Chronicles.11.11\">1 Ch 11:11</a> Th We Dr, cf. Ginsb<sup>note</sup>.",
+      "translation_status": "RASCUNHO_INTEGRAL_PROVISORIO",
+      "collation_status": "COLACAO_TEXTUAL_INICIAL",
+      "validation_status": "PENDENTE_CENSO_CONTEXTUAL_E_REGRESSAO",
+      "anchors": [
+        {
+          "index": 1,
+          "ref": "Isaiah 47:8",
+          "label": "Is 47:8"
+        },
+        {
+          "index": 2,
+          "ref": "II Samuel 23:8",
+          "label": "2 S 23:8"
+        },
+        {
+          "index": 3,
+          "ref": "I Chronicles 11:11",
+          "label": "1 Ch 11:11"
+        }
+      ],
+      "tag_count": 22
+    }
+  ],
+  "source_regression": {
+    "rows": 100,
+    "cards": 100,
+    "pairs": 100,
+    "unique_rows": 100,
+    "unique_cards": 100
+  },
+  "census": {
+    "biblical": [
+      {
+        "ordinal": 7009,
+        "index": 1,
+        "ref": "I Chronicles 27:29",
+        "label": "1 Ch 27:29"
+      },
+      {
+        "ordinal": 7011,
+        "index": 1,
+        "ref": "Joshua 12:15",
+        "label": "Jos 12:15"
+      },
+      {
+        "ordinal": 7011,
+        "index": 2,
+        "ref": "Joshua 15:35",
+        "label": "15:35"
+      },
+      {
+        "ordinal": 7011,
+        "index": 3,
+        "ref": "Micah 1:15",
+        "label": "Mi 1:15"
+      },
+      {
+        "ordinal": 7011,
+        "index": 4,
+        "ref": "Nehemiah 11:30",
+        "label": "Ne 11:30"
+      },
+      {
+        "ordinal": 7011,
+        "index": 5,
+        "ref": "II Chronicles 11:7",
+        "label": "2 Ch 11:7"
+      },
+      {
+        "ordinal": 7011,
+        "index": 8,
+        "ref": "I Samuel 22:1",
+        "label": "1 S 22:1"
+      },
+      {
+        "ordinal": 7011,
+        "index": 9,
+        "ref": "II Samuel 23:13",
+        "label": "2 S 23:13"
+      },
+      {
+        "ordinal": 7011,
+        "index": 10,
+        "ref": "I Chronicles 11:15",
+        "label": "1 Ch 11:15"
+      },
+      {
+        "ordinal": 7011,
+        "index": 11,
+        "ref": "I Chronicles 11:13",
+        "label": "13"
+      },
+      {
+        "ordinal": 7012,
+        "index": 1,
+        "ref": "Genesis 38:1",
+        "label": "Gn 38:1"
+      },
+      {
+        "ordinal": 7012,
+        "index": 2,
+        "ref": "Genesis 38:12",
+        "label": "12"
+      },
+      {
+        "ordinal": 7012,
+        "index": 3,
+        "ref": "Genesis 38:20",
+        "label": "20"
+      },
+      {
+        "ordinal": 7014,
+        "index": 1,
+        "ref": "II Samuel 1:24",
+        "label": "2 S 1:24"
+      },
+      {
+        "ordinal": 7014,
+        "index": 3,
+        "ref": "Jeremiah 51:34",
+        "label": "Je 51:34"
+      },
+      {
+        "ordinal": 7014,
+        "index": 4,
+        "ref": "Psalms 36:9",
+        "label": "ψ 36:9"
+      },
+      {
+        "ordinal": 7015,
+        "index": 1,
+        "ref": "Nehemiah 9:25",
+        "label": "Ne 9:25"
+      },
+      {
+        "ordinal": 7016,
+        "index": 1,
+        "ref": "II Chronicles 29:12",
+        "label": "2 Ch 29:12"
+      },
+      {
+        "ordinal": 7016,
+        "index": 2,
+        "ref": "II Chronicles 31:15",
+        "label": "31:15"
+      },
+      {
+        "ordinal": 7017,
+        "index": 1,
+        "ref": "Ezra 10:30",
+        "label": "Ezr 10:30"
+      },
+      {
+        "ordinal": 7017,
+        "index": 2,
+        "ref": "Nehemiah 12:5",
+        "label": "Ne 12:5"
+      },
+      {
+        "ordinal": 7018,
+        "index": 1,
+        "ref": "Genesis 18:12",
+        "label": "Gn 18:12"
+      },
+      {
+        "ordinal": 7019,
+        "index": 1,
+        "ref": "II Chronicles 17:14",
+        "label": "2 Ch 17:14"
+      },
+      {
+        "ordinal": 7019,
+        "index": 2,
+        "ref": "I Chronicles 12:21",
+        "label": "1 Ch 12:21"
+      },
+      {
+        "ordinal": 7020,
+        "index": 1,
+        "ref": "Isaiah 47:8",
+        "label": "Is 47:8"
+      },
+      {
+        "ordinal": 7020,
+        "index": 2,
+        "ref": "II Samuel 23:8",
+        "label": "2 S 23:8"
+      },
+      {
+        "ordinal": 7020,
+        "index": 3,
+        "ref": "I Chronicles 11:11",
+        "label": "1 Ch 11:11"
+      }
+    ],
+    "lexical": [
+      {
+        "ordinal": 7001,
+        "index": 1,
+        "ref": "BDB, עוּד²",
+        "label": "עוד"
+      },
+      {
+        "ordinal": 7002,
+        "index": 1,
+        "ref": "BDB, עדד",
+        "label": "עדד"
+      },
+      {
+        "ordinal": 7003,
+        "index": 1,
+        "ref": "BDB, עוּד²",
+        "label": "עוד"
+      },
+      {
+        "ordinal": 7004,
+        "index": 1,
+        "ref": "BDB, עָדָה²",
+        "label": "II. עדה"
+      },
+      {
+        "ordinal": 7005,
+        "index": 1,
+        "ref": "BDB, עִדּוֹ",
+        "label": "עדּוֹא"
+      },
+      {
+        "ordinal": 7006,
+        "index": 1,
+        "ref": "BDB, עִדָּה",
+        "label": "עִדָּה"
+      },
+      {
+        "ordinal": 7007,
+        "index": 1,
+        "ref": "BDB, עָדָה",
+        "label": "עדה"
+      },
+      {
+        "ordinal": 7011,
+        "index": 6,
+        "ref": "BDB, מְצֻרָה",
+        "label": "מְצָרָה"
+      },
+      {
+        "ordinal": 7011,
+        "index": 7,
+        "ref": "BDB, ערר",
+        "label": "I. ערר"
+      },
+      {
+        "ordinal": 7014,
+        "index": 2,
+        "ref": "BDB, סָדִין",
+        "label": "סָדִין"
+      }
+    ],
+    "contextual_review": "PENDENTE"
+  },
+  "limitations": [
+    "Formatador e overlay não executados.",
+    "Nenhuma admissão nem alteração do checkpoint de progresso.",
+    "Colação contextual individual ainda pendente."
+  ]
+}
