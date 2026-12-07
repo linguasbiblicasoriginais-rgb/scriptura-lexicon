@@ -39,7 +39,7 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
-  "last_round_status": "MODULO_070_SUBLOTE_1_PARCIAL",
+  "last_round_status": "MODULO_070_SUBLOTE_2_COMPLETO",
   "registered_translation_records": 6623,
   "editorially_collated": 6623,
   "validated_statically": 6623,
@@ -3742,7 +3742,7 @@
         ]
       }
     },
-    "limits": "6941–7000 pendentes; módulo 070 parcial. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 pendente.",
+    "limits": "6941–7000 pendentes; módulo 070 parcial. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 realizada com testemunhos digitais paralelos; retenções mantidas por falta de inspeção fac-similar.",
     "second_sublot": {
       "range": [
         6921,
@@ -3782,6 +3782,15 @@
       "census": "relatorios/bdbh-pt-2026-12-07-censo-06921-06940.json",
       "census_blob": "028e741936f47e5069928b11c7a4bc6fdee9b336",
       "overlay_blob": "1fed40fa525d4be9909b6ce2e8d248d76c477c9a"
+    },
+    "historical_reinvestigation": {
+      "report": "relatorios/bdbh-pt-2026-12-07-reinvestigacao-03640-03826-modulo-070.json",
+      "report_blob": "d71f6924f53519c3a00d2eb73ae5a8524c0f97b5",
+      "ordinals": [
+        3640,
+        3826
+      ],
+      "status": "RETENCOES_MANTIDAS_FACSIMILE_NAO_INSPECIONADO"
     }
   }
 }
