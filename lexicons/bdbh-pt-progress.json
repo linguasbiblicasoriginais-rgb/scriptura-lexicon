@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 241,
-  "fully_collated": 6598,
+  "registered_translation_drafts": 242,
+  "fully_collated": 6605,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -38,18 +38,18 @@
   "publication_note": "Módulo 069 em produção; módulo 070 parcialmente incorporado apenas na origem.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
-  "last_working_commit_parent": "0838712f4e357376281fbd2281e8873d526a1b60",
+  "last_working_commit_parent": "eb95110d6b21d2c9d801aae8f12434e2f6f194dd",
   "last_round_status": "MODULO_070_SUBLOTE_1_PARCIAL",
-  "registered_translation_records": 6598,
-  "editorially_collated": 6598,
-  "validated_statically": 6598,
+  "registered_translation_records": 6605,
+  "editorially_collated": 6605,
+  "validated_statically": 6605,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "dfafb3bea717024380e6a7cbadbfe88ee3e007bd",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06909-colacao.json",
-  "last_completed_ordinal": 6909,
-  "last_completed_ref": "BDB, עֶ֫בֶד",
-  "last_round_translated_count": 1,
-  "last_round_verified_scope": "6909: 302 âncoras UXLC e quatro referências NT não ancoradas; colação e regressão estática",
+  "last_round_parent_head": "eb95110d6b21d2c9d801aae8f12434e2f6f194dd",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06910-06917-colacao.json",
+  "last_completed_ordinal": 6917,
+  "last_completed_ref": "BDB, עַבְדְּאֵל",
+  "last_round_translated_count": 7,
+  "last_round_verified_scope": "6910–6917: 51 âncoras em 21 capítulos e 2 remissões lexicais; 7 admitidos, 1 retido; regressão estática",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6910,
+  "next_actionable_ordinal": 6918,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2472,6 +2472,13 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Zc 2.13: forma nominal לְעַבְדֵיהֶם em UXLC, contra particípio עֹבְדֵיהֶם e emprego verbal da segunda citação; Ec 5.8 vocalização discrepante; duas remissões ao Hiph. de עבר apontam para o artigo denominativo עָבַר² (6948), não para עָבַר (6941). Fac-símile/decisão documental necessários; tabela protegida intacta.",
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06908-colacao.json"
+    },
+    {
+      "ordinal": 6913,
+      "ref": "BDB, עֹבֵד אֱדֹם",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Hittite na fonte digital contra הַגִּתִּי em 2Sm 6.10–11 e 1Cr 13.13; remissão אדם² (134) não compatível com acepção de homem. Sem emenda conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06910-06917-colacao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2482,7 +2489,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עֶ֫בֶד²",
+  "next_actionable_ref": "BDB, עֲבֹדָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3582,35 +3589,44 @@
     "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
     "prepared_range": [
       6901,
-      6909
+      6917
     ],
-    "last_processed_ordinal": 6909,
-    "next_actionable_ordinal": 6910,
-    "admitted": 6,
+    "last_processed_ordinal": 6917,
+    "next_actionable_ordinal": 6918,
+    "admitted": 13,
     "held": [
       6901,
       6906,
-      6908
+      6908,
+      6913
     ],
     "first_sublot": {
       "range": [
         6901,
         6920
       ],
-      "prepared": 9,
-      "admitted": 6,
+      "prepared": 17,
+      "admitted": 13,
       "admitted_ordinals": [
         6902,
         6903,
         6904,
         6905,
         6907,
-        6909
+        6909,
+        6910,
+        6911,
+        6912,
+        6914,
+        6915,
+        6916,
+        6917
       ],
       "held": [
         6901,
         6906,
-        6908
+        6908,
+        6913
       ],
       "status": "PARCIAL",
       "draft_path": "relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-rascunhos.json",
@@ -3619,7 +3635,7 @@
       "census_blob": "00b5af3baee83aa95e46dca2473eaa82abf517ab",
       "report": "relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-PARCIAL.json",
       "report_blob": "efe70f817c30e2993e8787780bcb141bfeb7763e",
-      "overlay_blob": "8b55bd014b39c6f379dc60592618c13477640be5",
+      "overlay_blob": "a77809464d4b47238535050ccd3dd06fe96e5544",
       "ordinal_6908": {
         "status": "RETIDO",
         "report": "relatorios/bdbh-pt-2026-12-07-ordinal-06908-colacao.json",
@@ -3655,8 +3671,21 @@
         "anchors": 302,
         "chapters": 188,
         "nt_blob": "7b5fb705f751b6dd264c11ac985efa71e3b3ac0a"
+      },
+      "ordinals_6910_6917": {
+        "status": "COLACIONADO_PARCIAL",
+        "report": "relatorios/bdbh-pt-2026-12-07-ordinais-06910-06917-colacao.json",
+        "report_blob": "52100a5ebd89645b7f2703d67f45006f5a1d5c61",
+        "draft": "relatorios/bdbh-pt-2026-12-07-ordinais-06910-06917-rascunhos.json",
+        "draft_blob": "bc2ab7c1f43a75a8ca0fefd834daaf28194b59a4",
+        "census": "relatorios/bdbh-pt-2026-12-07-censo-06910-06917.json",
+        "census_blob": "fe52eb1788b082cd1daa90f9eb7afad6444f8560",
+        "admitted": 7,
+        "held": [
+          6913
+        ]
       }
     },
-    "limits": "6910–6920 pendentes; módulo 070 parcial. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 pendente."
+    "limits": "6918–6920 pendentes; módulo 070 parcial. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 pendente."
   }
 }
