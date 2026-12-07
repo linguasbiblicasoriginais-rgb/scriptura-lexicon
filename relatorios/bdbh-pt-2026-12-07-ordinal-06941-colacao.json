@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-07",
+  "ordinal": 6941,
+  "ref": "BDB, עָבַר",
+  "checks": {
+    "source_blob": "918a61496046c6faad39d41a3c034b1e0b993003",
+    "formatter_blob": "db77a69e071ac47e7703f5589b362827690589fb",
+    "overlay_blob": "1fed40fa525d4be9909b6ce2e8d248d76c477c9a",
+    "pairs": 100,
+    "rows": 100,
+    "paired": true,
+    "source_records_identical": true,
+    "changed_cards": 31,
+    "changed_rows": 31,
+    "only_admitted_cards": true,
+    "only_admitted_rows": true,
+    "held_6941_unchanged": true,
+    "draft_formatted_anchors": 430,
+    "relative_href_count": 0,
+    "duplicate_biblical_indexes": 0,
+    "biblical_indexes_exact": true,
+    "biblical_anchors": 427,
+    "lexical_anchors": 3,
+    "lexical_destinations": [
+      {
+        "index": 221,
+        "ref": "BDB, מַעֲבָר²",
+        "ordinal": 6954,
+        "module": "070",
+        "blob": "918a61496046c6faad39d41a3c034b1e0b993003"
+      },
+      {
+        "index": 228,
+        "ref": "BDB, עֵ֫רֶךְ",
+        "ordinal": 7635,
+        "module": "077",
+        "blob": "d8adfcd7decea7afcf3edfb48e6347d244958b0c"
+      },
+      {
+        "index": 329,
+        "ref": "BDB, עָבַר",
+        "ordinal": 6941,
+        "module": "070",
+        "blob": "918a61496046c6faad39d41a3c034b1e0b993003"
+      }
+    ],
+    "limits": "Execução real em V8 isolado do formatador e overlay canônicos, sem DOM; formatação provisória do rascunho apenas para teste, não admissão. Censo de índices e triagem não equivalem a revisão semântica de cada ocorrência."
+  },
+  "triage_blobs": [
+    "4fd551f5fb0782b4e6ad8c5af6ce03b21446fcac",
+    "fb42f3a072eda108f0f9922dc1a8abe9a0db6705"
+  ],
+  "decision": "RETIDO por três divergências documentais demonstradas; rascunho integral provisório preservado.",
+  "blockers": [
+    {
+      "index": 143,
+      "source_ref": "Exodus 12:2",
+      "target_candidate": "Exodus 12:12",
+      "source_label": "Ex 12:2",
+      "reason": "Êx 12.2 não contém o verbo; Êx 12.12 contém וְעָבַרְתִּי בְאֶרֶץ־מִצְרַיִם, concordante com Qal 3a; rótulo e âncora da fonte requerem confirmação do impresso.",
+      "uxlc_blob": "b2bc45a030c3e28716a674acad4a1295b055cf94"
+    },
+    {
+      "index": 332,
+      "source_ref": "Exodus 5:1",
+      "target_candidate": "Ezekiel 5:1",
+      "source_label": "Ez 5:1",
+      "reason": "Êx 5.1 não contém a forma; Ez 5.1 contém וְהַעֲבַרְתָּ, precisamente a forma do paradigma Hifil.",
+      "uxlc_blob": "15858a39c4cb64b831e57ec7894e212bbffb9592"
+    },
+    {
+      "index": 358,
+      "source_ref": "Genesis 4:8",
+      "target_candidate": "Joshua 4:8",
+      "source_label": "4:8",
+      "reason": "Gn 4.8 não contém o verbo; Js 4.8 contém וַיַּעֲבִרוּם עִמָּם אֶל־הַמָּלוֹן, conforme o contexto Hifil 1a (+ אֶל־) e sequência Js 4.3, 7.7.",
+      "uxlc_blob": "f143df02e7b86b51d3cf21b7180a34efccd4ed4f"
+    }
+  ],
+  "additional_pending": "Piel proposes/properly; colação semântica complementar; inspeção fac-similar não realizada. Não alterar fonte, tabela ou overlay; rascunho não admitido."
+}

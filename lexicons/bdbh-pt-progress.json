@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 247,
+  "registered_translation_drafts": 248,
   "fully_collated": 6623,
   "validated": 0,
   "validated_published": 0,
@@ -39,17 +39,17 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
-  "last_round_status": "MODULO_070_SUBLOTE_2_COMPLETO",
+  "last_round_status": "MODULO_070_SUBLOTE_3_PARCIAL",
   "registered_translation_records": 6623,
   "editorially_collated": 6623,
   "validated_statically": 6623,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "3d168c99c36b4425ed50f467da5c70e649775eaa",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06921-06940-colacao.json",
-  "last_completed_ordinal": 6940,
-  "last_completed_ref": "BDB, יַעְבֵּץ",
-  "last_round_translated_count": 16,
-  "last_round_verified_scope": "6921–6940: 65 âncoras (63 bíblicas, 2 lexicais), 42 capítulos com suplementares; 16 admitidos, 4 retidos; regressão estática",
+  "last_round_parent_head": "c0a2ec90031359229070a79cbb32bd6469cf5503",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-colacao.json",
+  "last_completed_ordinal": 6941,
+  "last_completed_ref": "BDB, עָבַר",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "6941: rascunho integral provisório; censo 246 capítulos, 427 âncoras bíblicas e 3 lexicais; retenção por divergências documentais; regressão estática de 100 pares; colação semântica complementar pendente",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6941,
+  "next_actionable_ordinal": 6942,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2514,6 +2514,13 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Proposta textual בְּמַעְבֶּרֶת אֲדָבָה apresenta o topônimo Adabá, mas glosa inglesa 'at the ford of Adamah' apresenta Adamá; discrepância no próprio testemunho digital, sem correção conjectural.",
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06921-06940-colacao.json"
+    },
+    {
+      "ordinal": 6941,
+      "ref": "BDB, עָבַר",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Três destinos documentais incompatíveis com o UXLC: Êx 12.2 (candidato Êx 12.12), Êx 5.1 sob rótulo Ez 5.1 (Ez 5.1 contém a forma), Gn 4.8 (candidato Js 4.8). Piel proposes/properly requer confirmação fac-similar. Rascunho integral provisório e censo preservados; sem emenda à tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-colacao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2524,7 +2531,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עָבַר",
+  "next_actionable_ref": "BDB, עֵ֫בֶר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3616,7 +3623,7 @@
     }
   },
   "partial_module_070": {
-    "status": "MODULO_070_SUBLOTE_2_COMPLETO",
+    "status": "MODULO_070_SUBLOTE_3_PARCIAL",
     "range": [
       6901,
       7000
@@ -3624,10 +3631,10 @@
     "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
     "prepared_range": [
       6901,
-      6940
+      6941
     ],
-    "last_processed_ordinal": 6940,
-    "next_actionable_ordinal": 6941,
+    "last_processed_ordinal": 6941,
+    "next_actionable_ordinal": 6942,
     "admitted": 31,
     "held": [
       6901,
@@ -3638,7 +3645,8 @@
       6921,
       6924,
       6926,
-      6928
+      6928,
+      6941
     ],
     "first_sublot": {
       "range": [
@@ -3742,7 +3750,7 @@
         ]
       }
     },
-    "limits": "6941–7000 pendentes; módulo 070 parcial. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 realizada com testemunhos digitais paralelos; retenções mantidas por falta de inspeção fac-similar.",
+    "limits": "6942–7000 pendentes; módulo 070 parcial. 6941 retido por destinos documentais; revisão complementar pendente. DOM e auditoria atômica pendentes. Reinvestigação 3640/3826 preservada.",
     "second_sublot": {
       "range": [
         6921,
@@ -3793,7 +3801,7 @@
       "status": "RETENCOES_MANTIDAS_FACSIMILE_NAO_INSPECIONADO"
     },
     "third_sublot_preflight": {
-      "status": "RASCUNHO_INTEGRAL_PROVISORIO_CENSO_BIBLICO_RECUPERADO_SEM_ADMISSAO",
+      "status": "RETIDO_DIVERGENCIA_DOCUMENTAL",
       "ordinal": 6941,
       "headword": "עָבַר",
       "source_blob": "918a61496046c6faad39d41a3c034b1e0b993003",
@@ -3808,7 +3816,7 @@
         6941,
         7000
       ],
-      "limits": "Rascunho integral provisório preservado. Recuperação dos 246 capítulos UXLC e 427 âncoras bíblicas concluída; consolidação dos índices, colação contextual integral, três remissões lexicais, revisão semântica, investigação Piel e regressão pendentes. Próximo ordinal 6941.",
+      "limits": "Três destinos documentais incompatíveis com o UXLC: Êx 12.2 (candidato Êx 12.12), Êx 5.1 sob rótulo Ez 5.1 (Ez 5.1 contém a forma), Gn 4.8 (candidato Js 4.8). Piel proposes/properly requer confirmação fac-similar. Rascunho integral provisório e censo preservados; sem emenda à tabela protegida.",
       "second_report": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-02.json",
       "second_report_blob": "28e7f16f3938efb54790630d9f34614400b08dc0",
       "partial_draft": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-rascunho-PARCIAL-01.json",
@@ -3910,7 +3918,21 @@
       "integral_provisional_draft": {
         "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-rascunho-integral-provisorio.json",
         "sha": "f29dcea3d1685b39fc83f122670018e9698de038"
-      }
+      },
+      "report_final": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-colacao.json",
+      "report_final_blob": "8ad6142c03eb8a35f0bc3cb736b73d3ffbb63107",
+      "triage_reports": [
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-triagem-01.json",
+          "sha": "4fd551f5fb0782b4e6ad8c5af6ce03b21446fcac"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-triagem-02.json",
+          "sha": "fb42f3a072eda108f0f9922dc1a8abe9a0db6705"
+        }
+      ],
+      "lexical_anchors_verified": 3,
+      "anchors_inventoried": 430
     }
   }
 }
