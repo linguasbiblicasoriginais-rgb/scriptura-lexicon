@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-07",
+  "range": [
+    6961,
+    6966
+  ],
+  "source": "918a61496046c6faad39d41a3c034b1e0b993003",
+  "admitted": [
+    6961,
+    6962,
+    6963,
+    6964,
+    6965,
+    6966
+  ],
+  "held": [],
+  "draft_blob": "b009cdb0e9544150419e31b3c18ce2136962dcd3",
+  "census_blob": "9c36b3c3081ad521fe32da1450e063083c76f1a6",
+  "overlay_blob": "d2a0ccb38c96b2293fe01cefe6361fbdad13f15e",
+  "chapters": 8,
+  "biblical_anchors": 25,
+  "lexical_anchors": 1,
+  "contextual_collation": [
+    {
+      "ordinal": 6961,
+      "notes": "Ez 23.5,7,9,12,16,20 confirma os usos figurados de Samaria/Jerusalém; Jr 4.30 confirma עֹגְבִים substantivado. Formas e Kt/Qr preservados da fonte."
+    },
+    {
+      "ordinal": 6962,
+      "notes": "Ez 33.32 contém שִׁיר עֲגָבִים; 33.31 contém עֲגָבִים, com proposta explícita כְּזָבִים no BDB."
+    },
+    {
+      "ordinal": 6963,
+      "notes": "Ez 23.11 contém עַגְבָתָהּ em paralelo a תַזְנוּתֶיהָ."
+    },
+    {
+      "ordinal": 6964,
+      "notes": "Gn 4.21, Jó 21.12, Sl 150.4 e Jó 30.31 confirmam as quatro ocorrências do instrumento e os paralelos; Dn 3.5,10,15 contém formas aramaicas סומפניה/סופניה. Identificações organológicas mantidas como hipóteses dos autores."
+    },
+    {
+      "ordinal": 6965,
+      "notes": "Remissão exata עוג confirmada no ordinal 7045, fonte 071 8daa6bd8b8e98570bd153d290e1ea23f0b4f554b."
+    },
+    {
+      "ordinal": 6966,
+      "notes": "Artigo radical sem âncoras; conservados todos os cognatos, formas e remissões bibliográficas como na fonte."
+    }
+  ],
+  "checks": {
+    "cards": 100,
+    "rows": 100,
+    "unique": 100,
+    "paired": true,
+    "source_unchanged": true,
+    "changed_cards": [
+      6902,
+      6903,
+      6904,
+      6905,
+      6907,
+      6909,
+      6910,
+      6911,
+      6912,
+      6914,
+      6915,
+      6916,
+      6917,
+      6918,
+      6919,
+      6922,
+      6923,
+      6925,
+      6927,
+      6929,
+      6930,
+      6931,
+      6932,
+      6933,
+      6934,
+      6935,
+      6936,
+      6937,
+      6938,
+      6939,
+      6940,
+      6943,
+      6944,
+      6945,
+      6946,
+      6948,
+      6951,
+      6952,
+      6955,
+      6956,
+      6957,
+      6958,
+      6959,
+      6960,
+      6961,
+      6962,
+      6963,
+      6964,
+      6965,
+      6966
+    ],
+    "changed_rows": [
+      6902,
+      6903,
+      6904,
+      6905,
+      6907,
+      6909,
+      6910,
+      6911,
+      6912,
+      6914,
+      6915,
+      6916,
+      6917,
+      6918,
+      6919,
+      6922,
+      6923,
+      6925,
+      6927,
+      6929,
+      6930,
+      6931,
+      6932,
+      6933,
+      6934,
+      6935,
+      6936,
+      6937,
+      6938,
+      6939,
+      6940,
+      6943,
+      6944,
+      6945,
+      6946,
+      6948,
+      6951,
+      6952,
+      6955,
+      6956,
+      6957,
+      6958,
+      6959,
+      6960,
+      6961,
+      6962,
+      6963,
+      6964,
+      6965,
+      6966
+    ],
+    "incremental_cards": [
+      6961,
+      6962,
+      6963,
+      6964,
+      6965,
+      6966
+    ],
+    "incremental_rows": [
+      6961,
+      6962,
+      6963,
+      6964,
+      6965,
+      6966
+    ],
+    "formatted_links": {
+      "6961": [
+        "#escrituras/UXLC/EZK.23.7",
+        "#escrituras/UXLC/EZK.23.9",
+        "#escrituras/UXLC/EZK.23.12",
+        "#escrituras/UXLC/EZK.23.5",
+        "#escrituras/UXLC/EZK.23.16",
+        "#escrituras/UXLC/EZK.23.20",
+        "#escrituras/UXLC/JER.4.30",
+        "#escrituras/UXLC/EZK.23.5",
+        "#escrituras/UXLC/EZK.23.9",
+        "#escrituras/UXLC/EZK.23.12",
+        "#escrituras/UXLC/EZK.23.16",
+        "#escrituras/UXLC/EZK.23.20",
+        "#escrituras/UXLC/EZK.23.7",
+        "#escrituras/UXLC/JER.4.30"
+      ],
+      "6962": [
+        "#escrituras/UXLC/EZK.33.32",
+        "#escrituras/UXLC/EZK.33.31"
+      ],
+      "6963": [
+        "#escrituras/UXLC/EZK.23.11"
+      ],
+      "6964": [
+        "#escrituras/UXLC/GEN.4.21",
+        "#escrituras/UXLC/JOB.21.12",
+        "#escrituras/UXLC/PSA.150.4",
+        "#escrituras/UXLC/JOB.30.31",
+        "#escrituras/UXLC/DAN.3.5",
+        "#escrituras/UXLC/DAN.3.10",
+        "#escrituras/UXLC/DAN.3.15",
+        "#escrituras/UXLC/GEN.4.21"
+      ],
+      "6965": [
+        "#hebraico"
+      ],
+      "6966": []
+    }
+  },
+  "limits": "Sem DOM, auditoria atômica ou integração; tabela protegida intacta."
+}
