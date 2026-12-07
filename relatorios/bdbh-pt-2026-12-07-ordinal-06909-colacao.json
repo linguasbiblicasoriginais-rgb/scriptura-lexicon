@@ -1,0 +1,53 @@
+{
+  "ordinal": 6909,
+  "ref": "BDB, עֶ֫בֶד",
+  "base": "dfafb3bea717024380e6a7cbadbfe88ee3e007bd",
+  "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
+  "status": "ADMITIDO",
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06909-rascunho-revisado.json",
+    "sha": "7094490f5cbae4efbf87ce15df5a69af96018370",
+    "preliminary": "c86cd72453927c9f22c3ae9a6e3936b2428502d7"
+  },
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-07-censo-06909.json",
+    "sha": "395f588439c95d933a0b078b8cbb892456275c1b",
+    "anchors": 302,
+    "chapters": 188,
+    "unanchored_nt": 4
+  },
+  "checks": {
+    "tags": 823,
+    "protected": 380,
+    "references": 302,
+    "formatted_references": 302,
+    "identicalTags": true,
+    "identicalProtected": true,
+    "identicalRefs": true,
+    "internalRoutes": true
+  },
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "changedRows": [
+      6902,
+      6903,
+      6904,
+      6905,
+      6907,
+      6909
+    ],
+    "changedCards": [
+      6902,
+      6903,
+      6904,
+      6905,
+      6907,
+      6909
+    ],
+    "sourcePreserved": true
+  },
+  "overlay_blob": "8b55bd014b39c6f379dc60592618c13477640be5",
+  "limits": "Colação editorial e validação estática; nenhuma auditoria atômica ou funcional DOM certificada."
+}
