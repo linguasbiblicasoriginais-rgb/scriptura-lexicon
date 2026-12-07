@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 276,
-  "fully_collated": 6714,
+  "fully_collated": 6719,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 070 publicado; módulo 071 parcial, 46 admissões editoriais não integradas; auditoria atômica pendente.",
+  "publication_note": "Módulo 070 publicado; módulo 071 parcial, 51 admissões editoriais não integradas; auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
-  "last_working_commit_parent": "7d204847612524855cf161717e209e27a6a1afc2",
+  "last_working_commit_parent": "e68035a77b5e9285ad7162ac5b2cb122bfaab778",
   "last_round_status": "MODULO_071_PARCIAL_EDITORIAL",
-  "registered_translation_records": 6714,
-  "editorially_collated": 6714,
-  "validated_statically": 6714,
+  "registered_translation_records": 6719,
+  "editorially_collated": 6719,
+  "validated_statically": 6719,
   "last_round_source_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
-  "last_round_parent_head": "7d204847612524855cf161717e209e27a6a1afc2",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
-  "last_completed_ordinal": 7060,
-  "last_completed_ref": "BDB, עָוָה",
-  "last_round_translated_count": 6,
-  "last_round_verified_scope": "Terceiro sublote completo: 20 ordinais, 15 admitidos e 5 retidos; 260 capítulos, 507 âncoras bíblicas, 9 lexicais, regressão 100 pares.",
+  "last_round_parent_head": "e68035a77b5e9285ad7162ac5b2cb122bfaab778",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json",
+  "last_completed_ordinal": 7065,
+  "last_completed_ref": "BDB, עוה",
+  "last_round_translated_count": 5,
+  "last_round_verified_scope": "7061–7065, cinco admissões; 14/193 capítulos recuperados, 29/342 âncoras bíblicas inventariadas; regressão 100 pares.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7061,
+  "next_actionable_ordinal": 7066,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2727,7 +2727,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6668
   },
-  "next_actionable_ref": "BDB, עַוָּה",
+  "next_actionable_ref": "BDB, עָוֹן",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -4483,11 +4483,11 @@
     "source_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
     "prepared_range": [
       7001,
-      7060
+      7080
     ],
-    "last_processed_ordinal": 7060,
-    "next_actionable_ordinal": 7061,
-    "admitted": 46,
+    "last_processed_ordinal": 7065,
+    "next_actionable_ordinal": 7066,
+    "admitted": 51,
     "held": [
       7007,
       7011,
@@ -4561,11 +4561,6 @@
       "overlay_blob": "1965a7543d47c88260bb61b042c674c888fc1b93"
     },
     "pending_ordinals": [
-      7061,
-      7062,
-      7063,
-      7064,
-      7065,
       7066,
       7067,
       7068,
@@ -4602,7 +4597,7 @@
       7099,
       7100
     ],
-    "limits": "14 retenções documentais; quarto e quinto sublotes, integração e auditoria atômica pendentes.",
+    "limits": "14 retenções documentais; quarto sublote parcial, quinto sublote pendente; integração e auditoria atômica pendentes.",
     "second_sublot": {
       "range": [
         7021,
@@ -4891,6 +4886,55 @@
       "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
       "report_blob": "385d3238e8143973b868c2cbd90f8bd29a1efa25",
       "overlay_blob": "caa75ebbca7a7991331b0e44abb909035571e3cc"
+    },
+    "fourth_sublot": {
+      "range": [
+        7061,
+        7080
+      ],
+      "prepared": 20,
+      "processed": 5,
+      "processed_range": [
+        7061,
+        7065
+      ],
+      "admitted": 5,
+      "admitted_ordinals": [
+        7061,
+        7062,
+        7063,
+        7064,
+        7065
+      ],
+      "held": [],
+      "status": "PARCIAL_EDITORIAL_CENSO_PENDENTE",
+      "draft_path": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-rascunhos-provisorios.json",
+      "draft_blob": "3d67731cde45238959f7fd66e6150f2e01c01874",
+      "census": [
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07061-07080-PARCIAL-01.json",
+          "sha": "b60c760fdde8dcfd0c48beaed46b028937b151ff"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-07061-07080-PARCIAL-02.json",
+          "sha": "42cbb1b226f0867b7b238c854063c80d27e994b6"
+        }
+      ],
+      "chapters": 193,
+      "tag_count": 1521,
+      "biblical_anchors": 342,
+      "lexical_anchors": 8,
+      "census_chapters_retrieved": 14,
+      "census_biblical_anchors_retrieved": 29,
+      "census_lexical_anchors_examined": 0,
+      "remaining_chapters": 179,
+      "remaining_biblical_anchors": 313,
+      "next_census_chapter_index": 14,
+      "next_actionable_ordinal": 7066,
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07065-colacao-parcial.json",
+      "report_blob": "285e624f972bada83d6bf6cd632519dac4c107ea",
+      "overlay_blob": "a08536afb9a153baecf050800f4b3acae0afdc4b",
+      "limits": "15 rascunhos ainda não admitidos; censos restantes e revisão filológica pendentes."
     }
   }
 }

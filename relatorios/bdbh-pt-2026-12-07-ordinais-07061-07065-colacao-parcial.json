@@ -1,0 +1,58 @@
+{
+  "range": [
+    7061,
+    7065
+  ],
+  "sublot_range": [
+    7061,
+    7080
+  ],
+  "source_blob_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+  "parent": "e68035a77b5e9285ad7162ac5b2cb122bfaab778",
+  "draft_blob": "3d67731cde45238959f7fd66e6150f2e01c01874",
+  "census": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-07-censo-07061-07080-PARCIAL-01.json",
+      "sha": "b60c760fdde8dcfd0c48beaed46b028937b151ff"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-07-censo-07061-07080-PARCIAL-02.json",
+      "sha": "42cbb1b226f0867b7b238c854063c80d27e994b6"
+    }
+  ],
+  "chapters_retrieved": 14,
+  "chapters_total": 193,
+  "biblical_anchors_retrieved": 29,
+  "biblical_anchors_total": 342,
+  "lexical_anchors_total": 8,
+  "admitted": [
+    7061,
+    7062,
+    7063,
+    7064,
+    7065
+  ],
+  "held": [],
+  "contextual_notes": {
+    "7061": "Ez 21.32 confirma a tríplice ocorrência עַוָּה; Is 24.1 confirma o Piel וְעִוָּה.",
+    "7062": "Is 19.14 confirma רוּחַ עִוְעִים e o contexto da perversão do discernimento; a reconstrução marcada com asterisco está preservada.",
+    "7063": "Jó 30.24 contém בְעִי, portanto não se aplica a correção protegida para Jó 38.24 neste contexto; Mq 1.6, 3.12, Jr 26.18 e Sl 79.1 confirmam singular e plurais, inclusive עִיִּין versus עִיִּים.",
+    "7064": "Is 17.1 confirma מְעִי מַפָּלָה; preservadas a ressalva si vera l. e a proposta de supressão.",
+    "7065": "Nota etimológica sem referências clicáveis; mantidas as formas árabe e etíope."
+  },
+  "regression": {
+    "pairs": 100,
+    "unique_rows": 100,
+    "unique_cards": 100,
+    "changed": 51,
+    "unchanged": 49,
+    "previous_46_preserved": true,
+    "sourceRecords_identical": true,
+    "admitted_anchors": 283,
+    "new_anchors": 9
+  },
+  "status": "PARCIAL_EDITORIAL_CENSO_PENDENTE",
+  "protected_table_unchanged": true,
+  "audit": "NAO_TESTADO",
+  "limits": "15 rascunhos ainda não admitidos; censos restantes e revisão filológica pendentes."
+}
