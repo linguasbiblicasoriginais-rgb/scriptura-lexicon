@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 252,
-  "fully_collated": 6630,
+  "registered_translation_drafts": 254,
+  "fully_collated": 6636,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -39,17 +39,17 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
-  "last_round_status": "MODULO_070_SUBLOTE_3_PARCIAL",
-  "registered_translation_records": 6630,
-  "editorially_collated": 6630,
-  "validated_statically": 6630,
+  "last_round_status": "MODULO_070_SUBLOTE_3_CONCLUIDO_EDITORIALMENTE",
+  "registered_translation_records": 6636,
+  "editorially_collated": 6636,
+  "validated_statically": 6636,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "fd3953a3a5f0fd66801cc625174358d3ce021ff8",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06945-06952-colacao.json",
-  "last_completed_ordinal": 6952,
-  "last_completed_ref": "BDB, עָבוּר",
-  "last_round_translated_count": 5,
-  "last_round_verified_scope": "6945–6952: 5 admitidos, 3 retidos, 76 âncoras bíblicas e 3 lexicais inventariadas em 43 capítulos UXLC; regressão estática 100 pares; DOM e auditoria pendentes",
+  "last_round_parent_head": "4eb4798170cf32023f7f6164453e4befb741906a",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06953-06960-colacao.json",
+  "last_completed_ordinal": 6960,
+  "last_completed_ref": "BDB, עֹג",
+  "last_round_translated_count": 6,
+  "last_round_verified_scope": "6953–6960: 6 admitidos, 2 retidos, 110 âncoras bíblicas em 68 capítulos e 6 lexicais; regressão 100 pares; DOM e auditoria pendentes",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6953,
+  "next_actionable_ordinal": 6961,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2549,6 +2549,20 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Js 19.38 não contém o lema; Js 19.28 contém וְעֶבְרֹן (blob 0cba74b34b0353957c36f834fc73cab94d27764b). Preservada hipótese BDB עַבְדֹּן; sem emenda à tabela protegida.",
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06945-06952-colacao.json"
+    },
+    {
+      "ordinal": 6953,
+      "ref": "BDB, עָבוּר²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Duas âncoras Êx 20.17 com rótulo 20.20; UXLC 20.17 não contém lema, 20.20 contém לְבַעֲבוּר e וּבַעֲבוּר (blob 5d43cca9ee94e291b0210d5b08800c3f6b9730f9). Gn 27.31 apresenta grafia plena em UXLC, diferentemente da indicação inicial do BDB. Remissão לְמַעַן não verificada no índice. Sem alteração da tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06953-06960-colacao.json"
+    },
+    {
+      "ordinal": 6954,
+      "ref": "BDB, מַעֲבָר²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora Is 30.4 sob rótulo 4 no parêntese עָבַר 4 c: não contém lema; trata-se provavelmente de remissão à seção 4 c do artigo verbal 6941, não de citação bíblica. Sem alteração da tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06953-06960-colacao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2559,7 +2573,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עָבוּר²",
+  "next_actionable_ref": "BDB, עָגַב",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3651,7 +3665,7 @@
     }
   },
   "partial_module_070": {
-    "status": "MODULO_070_SUBLOTE_3_PARCIAL",
+    "status": "MODULO_070_SUBLOTE_3_CONCLUIDO_EDITORIALMENTE",
     "range": [
       6901,
       7000
@@ -3659,11 +3673,11 @@
     "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
     "prepared_range": [
       6901,
-      6952
+      6960
     ],
-    "last_processed_ordinal": 6952,
-    "next_actionable_ordinal": 6953,
-    "admitted": 38,
+    "last_processed_ordinal": 6960,
+    "next_actionable_ordinal": 6961,
+    "admitted": 44,
     "held": [
       6901,
       6906,
@@ -3678,7 +3692,9 @@
       6942,
       6947,
       6949,
-      6950
+      6950,
+      6953,
+      6954
     ],
     "first_sublot": {
       "range": [
@@ -3782,7 +3798,7 @@
         ]
       }
     },
-    "limits": "6953–7000 pendentes; módulo 070 parcial; DOM, revisão complementar e auditoria pendentes.",
+    "limits": "6961–7000 pendentes; revisão complementar, DOM e auditoria pendentes.",
     "second_sublot": {
       "range": [
         6921,
@@ -4042,6 +4058,63 @@
         6949,
         6950
       ]
+    },
+    "ordinals_6953_6960": {
+      "status": "COLACIONADO_PARCIAL",
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-06953-06960-colacao.json",
+      "report_blob": "e317ecb55bb53d07cf99129456a4ed025197f2c0",
+      "draft": "relatorios/bdbh-pt-2026-12-07-ordinais-06953-06960-rascunhos.json",
+      "draft_blob": "37e6834b5c343acb0d30fc2c53a7412eae0a3f6d",
+      "census": "relatorios/bdbh-pt-2026-12-07-censo-06953-06960.json",
+      "census_blob": "f9fc356d536bebeb4181e703ec55596d32206498",
+      "overlay_blob": "40eb661bc3d8cfbfe1f987c5a35082114e847e2b",
+      "admitted": [
+        6955,
+        6956,
+        6957,
+        6958,
+        6959,
+        6960
+      ],
+      "held": [
+        6953,
+        6954
+      ]
+    },
+    "third_sublot": {
+      "range": [
+        6941,
+        6960
+      ],
+      "prepared": 20,
+      "admitted": 13,
+      "admitted_ordinals": [
+        6943,
+        6944,
+        6945,
+        6946,
+        6948,
+        6951,
+        6952,
+        6955,
+        6956,
+        6957,
+        6958,
+        6959,
+        6960
+      ],
+      "held": [
+        6941,
+        6942,
+        6947,
+        6949,
+        6950,
+        6953,
+        6954
+      ],
+      "status": "CONCLUIDO_EDITORIALMENTE",
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-06953-06960-colacao.json",
+      "overlay_blob": "40eb661bc3d8cfbfe1f987c5a35082114e847e2b"
     }
   }
 }
