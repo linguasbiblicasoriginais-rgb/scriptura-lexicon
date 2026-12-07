@@ -3793,25 +3793,25 @@
       "status": "RETENCOES_MANTIDAS_FACSIMILE_NAO_INSPECIONADO"
     },
     "third_sublot_preflight": {
-      "status": "CENSO_PARCIAL_SEM_ADMISSAO",
+      "status": "RASCUNHO_INTEGRAL_PROVISORIO_CENSO_PARCIAL_SEM_ADMISSAO",
       "ordinal": 6941,
       "headword": "עָבַר",
       "source_blob": "918a61496046c6faad39d41a3c034b1e0b993003",
       "report": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-01.json",
       "report_blob": "921f011abf6bac4f50043f11ef45a7a206b18e1e",
-      "chapters_retrieved": 60,
+      "chapters_retrieved": 84,
       "chapters_total": 246,
-      "anchors_retrieved": 158,
+      "anchors_retrieved": 189,
       "anchors_total": 430,
       "next_chapter_group": [
-        61,
-        72
+        85,
+        96
       ],
       "inventory_scope": [
         6941,
         7000
       ],
-      "limits": "Rascunhos de cabeçalho, paradigma Qal, Qal 1 a–j, Nifal, Piel e Hitpael; Qal restantes e Hifil pendentes. Censo recuperado 60/246 capítulos e 158/430 âncoras; colação contextual integral e regressão pendentes. Piel proposes/properly: transcrições paralelas divergentes, fac-símile não inspecionado. Próximo ordinal 6941.",
+      "limits": "Rascunho integral provisório de עָבַר com cobertura total de 43.731 caracteres originais, 1.757 marcadores, 430 âncoras e 677 blocos protegidos preservados. Censo recuperado 84/246 capítulos e 189/430 âncoras; colação contextual integral, revisão semântica e terminológica, investigação Piel e regressão pendentes. Próximo ordinal 6941.",
       "second_report": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-02.json",
       "second_report_blob": "28e7f16f3938efb54790630d9f34614400b08dc0",
       "partial_draft": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-rascunho-PARCIAL-01.json",
@@ -3828,6 +3828,14 @@
         {
           "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-05.json",
           "sha": "f833d1e23c8673f0690fdc883797230483f6ddd0"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-06.json",
+          "sha": "0f2005111128492138524d46994aef2fefffcfff"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-07.json",
+          "sha": "f686f0246e11bbd94b8a8f01bad2b53638ba951a"
         }
       ],
       "second_partial_draft": {
@@ -3837,6 +3845,18 @@
       "piel_investigation": {
         "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-investigacao-piel.json",
         "sha": "459a3dd46ea339dae0986ffa40da32ffec17cc52"
+      },
+      "third_partial_draft": {
+        "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-rascunho-PARCIAL-03.json",
+        "sha": "7f28e80b9147bd45f8eb781fa52137102def9429"
+      },
+      "fourth_partial_draft": {
+        "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-rascunho-PARCIAL-04.json",
+        "sha": "487ed6858ec64b646c9f01f93a6d6d8c351b467a"
+      },
+      "integral_provisional_draft": {
+        "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-rascunho-integral-provisorio.json",
+        "sha": "f29dcea3d1685b39fc83f122670018e9698de038"
       }
     }
   }
