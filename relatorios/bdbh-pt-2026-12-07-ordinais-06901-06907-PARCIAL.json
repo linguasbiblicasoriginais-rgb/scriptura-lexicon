@@ -1,0 +1,134 @@
+{
+  "range": [
+    6901,
+    6907
+  ],
+  "planned_sublot": [
+    6901,
+    6920
+  ],
+  "base": "1ba447fdf960c40a58288bc2463891e00839ca2f",
+  "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
+  "status": "SUBLOTE_1_PARCIAL",
+  "admitted": [
+    6902,
+    6903,
+    6904,
+    6905,
+    6907
+  ],
+  "held": [
+    6901,
+    6906
+  ],
+  "checks": [
+    {
+      "ordinal": 6901,
+      "ref": "BDB, מִסְתּוֹר²",
+      "tags": true,
+      "protected": true,
+      "tag_count": 20,
+      "reference_count": 3,
+      "decision": "RETIDO",
+      "reason": "Remissão documental rotulada סֵתֶר aponta para BDB, סָתַר (6896); artigo nominal autônomo BDB, סֵ֫תֶר (6897) confirmado na fonte 069 e retido historicamente. Não alterar data-ref nem tabela protegida.",
+      "all_destinations_located": true
+    },
+    {
+      "ordinal": 6902,
+      "ref": "BDB, מִסְתָּר",
+      "tags": true,
+      "protected": true,
+      "tag_count": 66,
+      "reference_count": 14,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "all_destinations_located": true
+    },
+    {
+      "ordinal": 6903,
+      "ref": "BDB, מַסְתֵּר",
+      "tags": true,
+      "protected": true,
+      "tag_count": 18,
+      "reference_count": 1,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "all_destinations_located": true
+    },
+    {
+      "ordinal": 6904,
+      "ref": "BDB, ע",
+      "tags": true,
+      "protected": true,
+      "tag_count": 6,
+      "reference_count": 0,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "all_destinations_located": true
+    },
+    {
+      "ordinal": 6905,
+      "ref": "BDB, עבב",
+      "tags": true,
+      "protected": true,
+      "tag_count": 12,
+      "reference_count": 0,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "all_destinations_located": true
+    },
+    {
+      "ordinal": 6906,
+      "ref": "BDB, עָב",
+      "tags": true,
+      "protected": true,
+      "tag_count": 30,
+      "reference_count": 3,
+      "decision": "RETIDO",
+      "reason": "Em 1Rs 7.6 a fonte apresenta וְעַסֻּדִים וְעָב, UXLC registra וְעַמֻּדִים וְעָב. Lema está presente; divergência no contexto citado exige testemunho impresso, sem emenda conjectural.",
+      "all_destinations_located": true
+    },
+    {
+      "ordinal": 6907,
+      "ref": "BDB, עָב²",
+      "tags": true,
+      "protected": true,
+      "tag_count": 6,
+      "reference_count": 1,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "all_destinations_located": true
+    }
+  ],
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-07-censo-06901-06907.json",
+    "sha": "00b5af3baee83aa95e46dca2473eaa82abf517ab",
+    "anchors": 22
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-rascunhos.json",
+    "sha": "03568cb3663a296dea3e0383893fed96dc2d1f18"
+  },
+  "overlay_blob": "ce44949c7b76caa8a4e97798df54e2ef6a1b4b4b",
+  "regression": {
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "changedRows": [
+      6902,
+      6903,
+      6904,
+      6905,
+      6907
+    ],
+    "changedCards": [
+      6902,
+      6903,
+      6904,
+      6905,
+      6907
+    ],
+    "sourcePreserved": true
+  },
+  "limits": "6908–6920 ainda não colacionados; não confundir parcial com sublote concluído. DOM e auditoria atômica pendentes. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo. Autorização expressa de continuidade editorial independente de auditoria."
+}
