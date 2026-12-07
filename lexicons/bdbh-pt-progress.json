@@ -3799,19 +3799,19 @@
       "source_blob": "918a61496046c6faad39d41a3c034b1e0b993003",
       "report": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-01.json",
       "report_blob": "921f011abf6bac4f50043f11ef45a7a206b18e1e",
-      "chapters_retrieved": 84,
+      "chapters_retrieved": 168,
       "chapters_total": 246,
-      "anchors_retrieved": 189,
+      "anchors_retrieved": 313,
       "anchors_total": 430,
       "next_chapter_group": [
-        85,
-        96
+        169,
+        180
       ],
       "inventory_scope": [
         6941,
         7000
       ],
-      "limits": "Rascunho integral provisório de עָבַר com cobertura total de 43.731 caracteres originais, 1.757 marcadores, 430 âncoras e 677 blocos protegidos preservados. Censo recuperado 84/246 capítulos e 189/430 âncoras; colação contextual integral, revisão semântica e terminológica, investigação Piel e regressão pendentes. Próximo ordinal 6941.",
+      "limits": "Rascunho integral provisório preservado. Censo recuperado 168/246 capítulos e 313/430 âncoras; colação contextual integral, revisão semântica e terminológica, investigação Piel e regressão pendentes. Próximo ordinal 6941.",
       "second_report": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-02.json",
       "second_report_blob": "28e7f16f3938efb54790630d9f34614400b08dc0",
       "partial_draft": "relatorios/bdbh-pt-2026-12-07-ordinal-06941-rascunho-PARCIAL-01.json",
@@ -3836,6 +3836,34 @@
         {
           "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-07.json",
           "sha": "f686f0246e11bbd94b8a8f01bad2b53638ba951a"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-08.json",
+          "sha": "6bc22b3cfa755bdbaa146127f07fa6fa43059911"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-09.json",
+          "sha": "dd4525ed801104c6a851bcd036bf9bc8ad009e52"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-10.json",
+          "sha": "0eb8aa81a7b8cb97051f50af16ef92cfb710e64b"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-11.json",
+          "sha": "98d8074c3603c72f2e319799298717d416dbc145"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-12.json",
+          "sha": "e3aa34687b542fbdb31cc9ea842b7eecf165c197"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-13.json",
+          "sha": "6077cdf85819aa7370263749b0a3ae5d56c10802"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-14.json",
+          "sha": "89e1fcff0622c273fbaec8a8fbccf18c57a730bb"
         }
       ],
       "second_partial_draft": {
