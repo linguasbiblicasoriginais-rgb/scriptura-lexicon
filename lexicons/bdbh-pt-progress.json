@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Módulo 069 em produção; módulo 070 concluído editorialmente, aguardando integração/publicação formal.",
+  "unintegrated": false,
+  "publication_note": "Módulo 070 publicado em produção, deployment READY e alias oficial confirmados; auditoria DOM/atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
-  "last_round_status": "MODULO_070_CONCLUIDO_EDITORIALMENTE_AGUARDA_INTEGRACAO",
+  "last_round_status": "MODULO_070_PUBLICADO_PRODUCAO_COM_RETENCOES",
   "registered_translation_records": 6668,
   "editorially_collated": 6668,
   "validated_statically": 6668,
@@ -2622,12 +2622,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "ed5bd566b0bb4cbd3c896fca897453452d272483",
-    "integrated_sha": "17053a5a7c070d9608960d8c0ea3827074633447",
-    "pr": 637,
-    "deployment": "dpl_AZBgaPEhgWJpsfg9PGpHxU8zptJA",
+    "editorial_sha": "d5652ab45012f0e2cc0ac44e15f258586be9517a",
+    "integrated_sha": "1f1ab59135b97267b756aac1ce723bd0ee6af604",
+    "pr": 638,
+    "deployment": "dpl_D4BmQ9RYW7Y4cPWmA76zo91fXvq3",
     "deployment_state": "READY",
-    "registered_translation_records": 6592
+    "registered_translation_records": 6668
   },
   "next_actionable_ref": "BDB, עֵדָה³",
   "resolved_deferred_ordinals": [
@@ -2741,7 +2741,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-05-integracao-069.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-07-integracao-070.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -3721,7 +3721,7 @@
     }
   },
   "partial_module_070": {
-    "status": "CONCLUIDO_EDITORIALMENTE",
+    "status": "MODULO_070_PUBLICADO_PRODUCAO_COM_RETENCOES",
     "range": [
       6901,
       7000
