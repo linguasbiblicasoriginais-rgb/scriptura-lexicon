@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 261,
+  "registered_translation_drafts": 262,
   "fully_collated": 6668,
   "validated": 0,
   "validated_published": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 069 em produção; módulo 070 parcialmente incorporado apenas na origem.",
+  "publication_note": "Módulo 069 em produção; módulo 070 concluído editorialmente, aguardando integração/publicação formal.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "3d168c99c36b4425ed50f467da5c70e649775eaa",
-  "last_round_status": "MODULO_070_PENDENTE_06992",
+  "last_round_status": "MODULO_070_CONCLUIDO_EDITORIALMENTE_AGUARDA_INTEGRACAO",
   "registered_translation_records": 6668,
   "editorially_collated": 6668,
   "validated_statically": 6668,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "74e0f18017fa6f1793fe08c9cfd0a9a28076cb08",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json",
-  "last_completed_ordinal": 6991,
-  "last_completed_ref": "BDB, עַד³",
-  "last_round_translated_count": 7,
-  "last_round_verified_scope": "6990–7000 exceto 6992; 100 pares; 114 âncoras bíblicas, 6 lexicais",
+  "last_round_parent_head": "1a17ce2e3c18267986b5240b69bbe86825ce0196",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-revisao-final-070.json",
+  "last_completed_ordinal": 7000,
+  "last_completed_ref": "BDB, עֵדָה²",
+  "last_round_translated_count": 76,
+  "last_round_verified_scope": "100 ordinais, 76 admitidos, 24 retidos, regressão estática 100 pares, 881 âncoras admitidas; 6992: 196 capítulos, 286 âncoras inventariadas.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6992,
+  "next_actionable_ordinal": 7001,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2600,6 +2600,13 @@
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json"
     },
     {
+      "ordinal": 6992,
+      "ref": "BDB, עַד⁴",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 86: Ne 13.9 em vez de Ne 13.19, confirmado no UXLC. Âncora 142: Êx 5.3 em vez de Et 5.3, confirmado no UXLC. Fonte digital traz proposes (provável properly) e with is peace (possível what is peace); sem fac-símile, preservadas como traduções literais provisórias. Em III.1, a fonte apresenta עַר לְבוֹא חֲמָת em vez de עַד לְבוֹא חֲמָת, e הַנָּיְא em vez de הַגָּיְא. Preservadas as formas digitais. 13 remissões lexicográficas inventariadas, destinos não integralmente certificados. Nenhuma alteração da tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06992-colacao.json"
+    },
+    {
       "ordinal": 6993,
       "ref": "BDB, עֲדֶ֫נָֿה",
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
@@ -2622,7 +2629,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עַד⁴",
+  "next_actionable_ref": "BDB, עֵדָה³",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3714,7 +3721,7 @@
     }
   },
   "partial_module_070": {
-    "status": "MODULO_070_PENDENTE_06992",
+    "status": "CONCLUIDO_EDITORIALMENTE",
     "range": [
       6901,
       7000
@@ -3725,7 +3732,7 @@
       7000
     ],
     "last_processed_ordinal": 7000,
-    "next_actionable_ordinal": 6992,
+    "next_actionable_ordinal": 7001,
     "admitted": 76,
     "held": [
       6901,
@@ -3749,6 +3756,7 @@
       6986,
       6989,
       6990,
+      6992,
       6993,
       6996
     ],
@@ -3854,7 +3862,7 @@
         ]
       }
     },
-    "limits": "6992 único ordinal sem processamento integral; revisão complementar, DOM e auditoria pendentes.",
+    "limits": "24 retenções documentais preservadas; 13 remissões lexicais de 6992 não integralmente certificadas; revisão DOM e auditoria atômica pendentes.",
     "second_sublot": {
       "range": [
         6921,
@@ -4291,9 +4299,7 @@
         6989
       ]
     },
-    "pending_ordinals": [
-      6992
-    ],
+    "pending_ordinals": [],
     "ordinals_6990_7000_except_6992": {
       "status": "COLACIONADO_PARCIAL",
       "report": "relatorios/bdbh-pt-2026-12-07-ordinais-06990-07000-exceto-06992-colacao.json",
@@ -4317,6 +4323,57 @@
         6993,
         6996
       ]
+    },
+    "ordinal_6992": {
+      "status": "RETIDO_DIVERGENCIA_DOCUMENTAL",
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinal-06992-colacao.json",
+      "report_blob": "016539cd50318dffdee65efb1c94ac79234ebf7d",
+      "draft": "relatorios/bdbh-pt-2026-12-07-ordinal-06992-rascunho-integral-provisorio.json",
+      "draft_blob": "358aa7d609d82e5e42f044b3487ae646bc9be083",
+      "census": "relatorios/bdbh-pt-2026-12-07-censo-06992.json",
+      "census_blob": "130e503a665d594e44c7276e566694ba4bc803ea",
+      "chapters": 196,
+      "biblical_anchors": 273,
+      "lexical_anchors": 13
+    },
+    "fifth_sublot": {
+      "range": [
+        6981,
+        7000
+      ],
+      "prepared": 20,
+      "admitted": 14,
+      "admitted_ordinals": [
+        6981,
+        6982,
+        6983,
+        6984,
+        6985,
+        6987,
+        6988,
+        6991,
+        6994,
+        6995,
+        6997,
+        6998,
+        6999,
+        7000
+      ],
+      "held": [
+        6986,
+        6989,
+        6990,
+        6992,
+        6993,
+        6996
+      ],
+      "status": "CONCLUIDO_EDITORIALMENTE",
+      "report": "relatorios/bdbh-pt-2026-12-07-revisao-final-070.json",
+      "overlay_blob": "e57b393d75f59f3bc6f0267dca42215139009ae2"
+    },
+    "final_review": {
+      "path": "relatorios/bdbh-pt-2026-12-07-revisao-final-070.json",
+      "sha": "6b46dc21ca2c193cf5edf80d7cb01668b6f42ed1"
     }
   }
 }
