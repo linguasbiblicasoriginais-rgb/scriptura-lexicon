@@ -1,0 +1,128 @@
+{
+  "module": 71,
+  "range": [
+    7001,
+    7100
+  ],
+  "editorial_head": "a736d72388836e5582b2f3460c64c444e6cc4d06",
+  "source": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+  "overlay": "f3ea743ba4038b76dea85d37d29ee9569d0f3a0e",
+  "sublots": [
+    {
+      "range": [
+        7001,
+        7020
+      ],
+      "admitted": 16,
+      "held": [
+        7007,
+        7011,
+        7017,
+        7020
+      ],
+      "census_groups": 4,
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07001-07020-colacao.json",
+      "report_blob": "eed24fe9c2eabc8ffa9d3891002a53cff6e4b51c",
+      "draft_blob": "f309140af40b6b6401e0f03f51cf8cf698477704"
+    },
+    {
+      "range": [
+        7021,
+        7040
+      ],
+      "admitted": 15,
+      "held": [
+        7023,
+        7024,
+        7031,
+        7036,
+        7040
+      ],
+      "census_groups": 10,
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07021-07040-colacao.json",
+      "report_blob": "e04ce33f5b48c89a1c989b94f0c01af984dc402e",
+      "draft_blob": "9322efcc738787c5e5718a90af6f82ff33a75250"
+    },
+    {
+      "range": [
+        7041,
+        7060
+      ],
+      "admitted": 15,
+      "held": [
+        7043,
+        7050,
+        7052,
+        7054,
+        7060
+      ],
+      "census_groups": 38,
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07041-07060-colacao.json",
+      "report_blob": "385d3238e8143973b868c2cbd90f8bd29a1efa25",
+      "draft_blob": "ed45af44c35fbc473f9dab6023e5ff467b2ba4b1"
+    },
+    {
+      "range": [
+        7061,
+        7080
+      ],
+      "admitted": 16,
+      "held": [
+        7066,
+        7068,
+        7072,
+        7077
+      ],
+      "census_groups": 28,
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07061-07080-colacao.json",
+      "report_blob": "2eb786a9bc7add24e1ac448ef2c34f6484c055f8",
+      "draft_blob": "3d67731cde45238959f7fd66e6150f2e01c01874"
+    },
+    {
+      "range": [
+        7081,
+        7100
+      ],
+      "admitted": 17,
+      "held": [
+        7081,
+        7083,
+        7093
+      ],
+      "census_groups": 18,
+      "report": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-colacao.json",
+      "report_blob": "90bc9d6b8ef2466973f2439ccb6d8a20daa040b9",
+      "draft_blob": "85be1ed8d1fbd70c039c55a3301e12206599764a"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "admitted": 79,
+    "held": 21,
+    "changed": 79,
+    "unchanged": 21,
+    "sourceRecords_identical": true,
+    "source_anchors_and_hebrew_spans_identical": true,
+    "admitted_anchors": 455
+  },
+  "preservation": {
+    "source_modules": 111,
+    "previous_overlays": 70,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "previous_reports_changed": 0,
+    "historical_reinvestigation": "d71f6924f53519c3a00d2eb73ae5a8524c0f97b5",
+    "ordinal_6992": [
+      "358aa7d609d82e5e42f044b3487ae646bc9be083",
+      "130e503a665d594e44c7276e566694ba4bc803ea",
+      "016539cd50318dffdee65efb1c94ac79234ebf7d"
+    ]
+  },
+  "census_groups": 98,
+  "registered": 6747,
+  "impediments": 353,
+  "retained_drafts": 283,
+  "regularizations": 12,
+  "atomic_audit": "NAO_TESTADO",
+  "publication": "PENDENTE",
+  "limits": "Revisão estática e colação documental; não certifica fac-símile, DOM ou auditoria atômica. Autoriza continuidade editorial conforme autorização expressa."
+}
