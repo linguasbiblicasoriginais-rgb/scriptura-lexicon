@@ -3791,6 +3791,27 @@
         3826
       ],
       "status": "RETENCOES_MANTIDAS_FACSIMILE_NAO_INSPECIONADO"
+    },
+    "third_sublot_preflight": {
+      "status": "CENSO_PARCIAL_SEM_ADMISSAO",
+      "ordinal": 6941,
+      "headword": "עָבַר",
+      "source_blob": "918a61496046c6faad39d41a3c034b1e0b993003",
+      "report": "relatorios/bdbh-pt-2026-12-07-censo-06941-PARCIAL-01.json",
+      "report_blob": "921f011abf6bac4f50043f11ef45a7a206b18e1e",
+      "chapters_retrieved": 12,
+      "chapters_total": 246,
+      "anchors_retrieved": 30,
+      "anchors_total": 430,
+      "next_chapter_group": [
+        13,
+        24
+      ],
+      "inventory_scope": [
+        6941,
+        7000
+      ],
+      "limits": "Não há tradução integral nem regressão. Próximo ordinal acionável permanece 6941."
     }
   }
 }
