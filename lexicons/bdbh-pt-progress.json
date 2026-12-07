@@ -4511,7 +4511,7 @@
     "source_sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
     "prepared_range": [
       7001,
-      7080
+      7100
     ],
     "last_processed_ordinal": 7080,
     "next_actionable_ordinal": 7081,
@@ -5072,6 +5072,28 @@
       "report_blob": "2eb786a9bc7add24e1ac448ef2c34f6484c055f8",
       "overlay_blob": "8d3ee6537a2be9aa639acfd954160cef6e584e61",
       "limits": "4 retenções documentais; auditoria atômica e integração pendentes."
+    },
+    "fifth_sublot": {
+      "range": [
+        7081,
+        7100
+      ],
+      "prepared": 20,
+      "processed": 0,
+      "admitted": 0,
+      "held": [],
+      "status": "RASCUNHOS_PROVISORIOS",
+      "draft_path": "relatorios/bdbh-pt-2026-12-07-ordinais-07081-07100-rascunhos-provisorios.json",
+      "draft_blob": "47ad67ec981aa8cbd3f4cb0fc6668a1f37e25372",
+      "chapters": 122,
+      "tag_count": 1070,
+      "biblical_anchors": 206,
+      "lexical_anchors": 14,
+      "census": [],
+      "remaining_chapters": 122,
+      "remaining_biblical_anchors": 206,
+      "next_census_chapter_index": 0,
+      "next_actionable_ordinal": 7081
     }
   }
 }
