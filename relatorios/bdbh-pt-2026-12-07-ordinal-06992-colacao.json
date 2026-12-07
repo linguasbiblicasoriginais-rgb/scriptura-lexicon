@@ -1,0 +1,45 @@
+{
+  "ordinal": 6992,
+  "ref": "BDB, עַד⁴",
+  "status": "RETIDO_DIVERGENCIA_DOCUMENTAL",
+  "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
+  "draft_blob": "358aa7d609d82e5e42f044b3487ae646bc9be083",
+  "census_blob": "130e503a665d594e44c7276e566694ba4bc803ea",
+  "checks": {
+    "tags": 1223,
+    "anchors": 286
+  },
+  "notes": [
+    "Âncora 86: Ne 13.9 em vez de Ne 13.19, confirmado no UXLC.",
+    "Âncora 142: Êx 5.3 em vez de Et 5.3, confirmado no UXLC.",
+    "Fonte digital traz proposes (provável properly) e with is peace (possível what is peace); sem fac-símile, preservadas como traduções literais provisórias.",
+    "Em III.1, a fonte apresenta עַר לְבוֹא חֲמָת em vez de עַד לְבוֹא חֲמָת, e הַנָּיְא em vez de הַגָּיְא. Preservadas as formas digitais.",
+    "13 remissões lexicográficas inventariadas, destinos não integralmente certificados. Nenhuma alteração da tabela protegida."
+  ],
+  "candidate_evidence": [
+    {
+      "file": "uxlc-nehemiah-13.js",
+      "sha": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+      "verse": "19",
+      "text": "וַיְהִ֡י כַּאֲשֶׁ֣ר צָֽלֲלוּ֩ שַׁעֲרֵ֨י יְרוּשָׁלִַ֜ם לִפְנֵ֣י הַשַׁבָּ֗ת וָאֹֽמְרָה֙ וַיִּסָּגְר֣וּ הַדְּלָת֔וֹת וָאֹ֣מְרָ֔ה אֲשֶׁר֙ לֹ֣א יִפְתָּח֔וּם עַ֖ד אַחַ֣ר הַשַּׁבָּ֑ת וּמִנְּעָרַ֗י הֽ͏ֶעֱמַ֙דְתִּי֙ עַל־הַשְּׁעָרִ֔ים לֹא־יָב֥וֹא מַשָּׂ֖א בְּי֥וֹם הַשַבָּֽת׃"
+    },
+    {
+      "file": "uxlc-esther-5.js",
+      "sha": "6948037033a263f7fe72efd5f1dfe73d3e4bc970",
+      "verse": "3",
+      "text": "וַיֹּ֤אמֶר לָהּ֙ הַמֶּ֔לֶךְ מַה־לָּ֖ךְ אֶסְתֵּ֣ר הַמַּלְכָּ֑ה וּמַה־בַּקָּשָׁתֵ֛ךְ עַד־חֲצִ֥י הַמַּלְכ֖וּת וְיִנָּ֥תֵֽן לָֽךְ׃"
+    },
+    {
+      "file": "uxlc-joshua-13.js",
+      "sha": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+      "verse": "5",
+      "text": "וְהָאָ֣רֶץ הַגִּבְלִ֗י וְכָל־הַלְּבָנוֹן֙ מִזְרַ֣ח הַשֶּׁ֔מֶשׁ מִבַּ֣עַל גָּ֔ד תַּ֖חַת הַר־חֶרְמ֑וֹן עַ֖ד לְב֥וֹא חֲמָֽת׃"
+    },
+    {
+      "file": "uxlc-1-chronicles-4.js",
+      "sha": "6adc23bcd911fc86447f65e434d41b26ba9cb2d1",
+      "verse": "39",
+      "text": "וַיֵּלְכוּ֙ לִמְב֣וֹא גְדֹ֔ר עַ֖ד לְמִזְרַ֣ח הַגָּ֑יְא לְבַקֵּ֥שׁ מִרְעֶ֖ה לְצֹאנָֽם׃"
+    }
+  ]
+}

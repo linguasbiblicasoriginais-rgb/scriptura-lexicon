@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "ordinal": 6942,
+  "ref": "BDB, עֵ֫בֶר",
+  "checks": {
+    "source_blob": "918a61496046c6faad39d41a3c034b1e0b993003",
+    "formatter_blob": "db77a69e071ac47e7703f5589b362827690589fb",
+    "overlay_blob": "1fed40fa525d4be9909b6ce2e8d248d76c477c9a",
+    "pairs": 100,
+    "rows": 100,
+    "paired": true,
+    "source_records_identical": true,
+    "changed_cards": 31,
+    "changed_rows": 31,
+    "only_admitted_cards": true,
+    "only_admitted_rows": true,
+    "held_6942_unchanged": true,
+    "draft_formatted_anchors": 105,
+    "relative_href_count": 0,
+    "duplicate_biblical_indexes": 0,
+    "biblical_indexes_exact": true,
+    "biblical_anchors": 103,
+    "lexical_anchors": 2,
+    "lexical_destinations": [
+      {
+        "index": 17,
+        "ref": "BDB, מִן־",
+        "label": "מִן",
+        "ordinal": 5499,
+        "module": "055",
+        "blob": "64417593b33830b364bfd062c86db7bfec3799b9"
+      },
+      {
+        "index": 81,
+        "ref": "BDB, מִן־",
+        "label": "מִן",
+        "ordinal": 5499,
+        "module": "055",
+        "blob": "64417593b33830b364bfd062c86db7bfec3799b9"
+      }
+    ],
+    "label_flags": [],
+    "limits": "Execução real em V8 isolado do formatador e overlay canônicos, sem DOM; formatação provisória do rascunho apenas para teste. Censo de índices e triagem não equivalem à revisão semântica de cada ocorrência."
+  },
+  "census_blobs": [
+    "ba3e45e4b4e0bb03255d286bfa56ef94a1eed7e1",
+    "802bc94e4d74e51beac2b7de691ba73209299d37",
+    "5b5e759e82fb48a8a2ecd071c61bf95f5860e59a",
+    "62b98fe3fcd8e67db075ffdff5b1a7580042d44f",
+    "1c2f837315553315fcb5010bf2a551f8cf5eb5d4"
+  ],
+  "decision": "RETIDO por três divergências documentais demonstradas; rascunho integral provisório preservado.",
+  "blockers": [
+    {
+      "index": 3,
+      "source_ref": "Joshua 24:4",
+      "candidate_refs": [
+        "Joshua 24:2",
+        "Joshua 24:14"
+      ],
+      "reason": "Js 24.4 não contém עֵבֶר; Js 24.2 e 24.14 contêm בְּעֵבֶר הַנָּהָר. Não escolher candidato sem fac-símile.",
+      "uxlc_blob": "6d5c12ed21f56c64754fb71cee78480325da3639"
+    },
+    {
+      "index": 49,
+      "source_ref": "I Chronicles 12:37",
+      "target_candidate": "I Chronicles 12:38",
+      "reason": "1Cr 12.37 não contém o lema; 12.38 contém וּמֵעֵבֶר לַיַּרְדֵּן, de acordo com a acepção.",
+      "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4"
+    },
+    {
+      "index": 80,
+      "source_ref": "I Kings 14:5",
+      "target_candidate": "I Kings 14:15",
+      "reason": "1Rs 14.5 não contém o lema; 14.15 contém מֵעֵבֶר לַנָּהָר, de acordo com o contexto do Eufrates.",
+      "uxlc_blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c"
+    }
+  ],
+  "parallel": [
+    "https://www.sefaria.org/Joshua.24.14?with=BDB",
+    "https://lemma.gebible.app/w/H5676?tab=occurrences"
+  ],
+  "comparison_notes": "Jr 49.5 é comparação expressa com מִכָּל־סְבִיבָיִךְ, ausência do lema não é erro. Transcrições paralelas também apresentam Js 24.4; não declarar confirmação fac-similar.",
+  "limits": "Colação semântica complementar pendente; não alterar tabela protegida."
+}

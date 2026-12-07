@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "base": "6abef79c109b50cc16c5cfea3358a88de0af9108",
+  "scope": [
+    3640,
+    3826
+  ],
+  "method": "Confronto das fontes canônicas com transcrições públicas paralelas; fac-símile não consultado visualmente.",
+  "findings": [
+    {
+      "ordinal": 3640,
+      "ref": "BDB, טָבַל",
+      "source_blob": "0c025059768d01718a0412555f46d4053d011942",
+      "parallel": [
+        "https://biblehub.com/bdb/2881.htm",
+        "https://www.blueletterbible.org/lexicon/h2881/rvr09/wlc/6-1/"
+      ],
+      "result": "Transcrições paralelas corroboram sequência Qal seguida de Niph. (Js 3.15); fonte canônica apresenta Niph. antes de vb. dip, com Ni. isolado ao fim. Retenção mantida."
+    },
+    {
+      "ordinal": 3826,
+      "ref": "BDB, יָדָה",
+      "source_blob": "36a075a9bfd9afb24dbcdc4afddd9e15f67614f3",
+      "parallel": [
+        "https://biblehub.com/bdb/3034.htm"
+      ],
+      "result": "Transcrição paralela identifica Qal imperativo יְדוּ אֶל־, seguido de Jr 50.14; a fonte canônica apresenta repetição de Palm. ידתא e fragmento 4 (arrows). A transcrição paralela também apresenta ruído na etimologia palmirena. Retenção mantida."
+    }
+  ],
+  "facsimile": {
+    "index": "https://en.wikisource.org/wiki/Index:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu",
+    "attempts": [
+      "https://hbionline.org/research/images/brown-driver-briggs.pdf",
+      "https://archive.org/download/hebrewenglishlex00browuoft/hebrewenglishlex00browuoft.pdf"
+    ],
+    "result": "Índice localizado, PDFs não acessíveis pela ferramenta, imagem pertinente não inspecionada; não alegar conferência fac-similar."
+  },
+  "decision": "Nenhuma regularização nem alteração de fonte, tabela protegida ou rascunhos históricos; zero incremento de auditorias."
+}
