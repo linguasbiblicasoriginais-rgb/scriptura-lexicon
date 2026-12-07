@@ -1,0 +1,32 @@
+{
+  "ordinal": 6908,
+  "ref": "BDB, עָבַד",
+  "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
+  "base": "77e6bc741da3cd4042fca928948cef993ca191ed",
+  "status": "RETIDO_DIVERGENCIA_DOCUMENTAL",
+  "reason": "Zc 2.13: forma nominal לְעַבְדֵיהֶם em UXLC, contra particípio עֹבְדֵיהֶם e emprego verbal da segunda citação; Ec 5.8 vocalização discrepante; duas remissões ao Hiph. de עבר apontam para o artigo denominativo עָבַר² (6948), não para עָבַר (6941). Fac-símile/decisão documental necessários; tabela protegida intacta.",
+  "preliminary_blob": "05ff1d80fc0f208840b15027f9857f2d29fa482a",
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06908-rascunho-revisado.json",
+    "sha": "493f4388a9181a88201d82d6a6b5eb9f82550236"
+  },
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-07-censo-06908.json",
+    "sha": "f2e2b6eabfbdda5cb629bed36db0792f5943beae",
+    "biblical": 241,
+    "lexical": 4,
+    "chapters": 119
+  },
+  "checks": {
+    "tags": 867,
+    "protected": 366,
+    "refs": 245,
+    "identicalTags": true,
+    "identicalProtected": true,
+    "identicalRefs": true,
+    "formattedRefs": 245,
+    "formatterError": null,
+    "internalRoutes": true
+  },
+  "limits": "Colação de texto e 245 destinos recuperados; divergências não resolvidas. Não certificada auditoria DOM ou atômica. Não aumenta total incorporado."
+}

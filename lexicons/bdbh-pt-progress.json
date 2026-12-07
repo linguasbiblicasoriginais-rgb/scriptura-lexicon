@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 240,
+  "registered_translation_drafts": 241,
   "fully_collated": 6597,
   "validated": 0,
   "validated_published": 0,
@@ -44,12 +44,12 @@
   "editorially_collated": 6597,
   "validated_statically": 6597,
   "last_round_source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
-  "last_round_parent_head": "1ba447fdf960c40a58288bc2463891e00839ca2f",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-PARCIAL.json",
-  "last_completed_ordinal": 6907,
-  "last_completed_ref": "BDB, עָב²",
-  "last_round_translated_count": 5,
-  "last_round_verified_scope": "6901–6907 colação e regressão estática; primeiro sublote incompleto",
+  "last_round_parent_head": "77e6bc741da3cd4042fca928948cef993ca191ed",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06908-colacao.json",
+  "last_completed_ordinal": 6908,
+  "last_completed_ref": "BDB, עָבַד",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "6908: censo de 245 âncoras e colação com divergências; retenção",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 6908,
+  "next_actionable_ordinal": 6909,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2465,6 +2465,13 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Em 1Rs 7.6 a fonte apresenta וְעַסֻּדִים וְעָב, UXLC registra וְעַמֻּדִים וְעָב. Lema está presente; divergência no contexto citado exige testemunho impresso, sem emenda conjectural.",
       "evidence": "relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-PARCIAL.json"
+    },
+    {
+      "ordinal": 6908,
+      "ref": "BDB, עָבַד",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Zc 2.13: forma nominal לְעַבְדֵיהֶם em UXLC, contra particípio עֹבְדֵיהֶם e emprego verbal da segunda citação; Ec 5.8 vocalização discrepante; duas remissões ao Hiph. de עבר apontam para o artigo denominativo עָבַר² (6948), não para עָבַר (6941). Fac-símile/decisão documental necessários; tabela protegida intacta.",
+      "evidence": "relatorios/bdbh-pt-2026-12-07-ordinal-06908-colacao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -2475,7 +2482,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6592
   },
-  "next_actionable_ref": "BDB, עָבַד",
+  "next_actionable_ref": "BDB, עֶ֫בֶד",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -3575,21 +3582,22 @@
     "source_sha": "918a61496046c6faad39d41a3c034b1e0b993003",
     "prepared_range": [
       6901,
-      6907
+      6908
     ],
-    "last_processed_ordinal": 6907,
-    "next_actionable_ordinal": 6908,
+    "last_processed_ordinal": 6908,
+    "next_actionable_ordinal": 6909,
     "admitted": 5,
     "held": [
       6901,
-      6906
+      6906,
+      6908
     ],
     "first_sublot": {
       "range": [
         6901,
         6920
       ],
-      "prepared": 7,
+      "prepared": 8,
       "admitted": 5,
       "admitted_ordinals": [
         6902,
@@ -3600,7 +3608,8 @@
       ],
       "held": [
         6901,
-        6906
+        6906,
+        6908
       ],
       "status": "PARCIAL",
       "draft_path": "relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-rascunhos.json",
@@ -3610,15 +3619,31 @@
       "report": "relatorios/bdbh-pt-2026-12-07-ordinais-06901-06907-PARCIAL.json",
       "report_blob": "efe70f817c30e2993e8787780bcb141bfeb7763e",
       "overlay_blob": "ce44949c7b76caa8a4e97798df54e2ef6a1b4b4b",
-      "pending_draft": {
-        "ordinal": 6908,
-        "path": "relatorios/bdbh-pt-2026-12-07-ordinal-06908-rascunho-preliminar.json",
-        "blob": "05ff1d80fc0f208840b15027f9857f2d29fa482a",
-        "status": "RASCUNHO_PRELIMINAR_NAO_COLACIONADO",
-        "refs_pending": 245,
-        "chapter_total": 119
+      "ordinal_6908": {
+        "status": "RETIDO",
+        "report": "relatorios/bdbh-pt-2026-12-07-ordinal-06908-colacao.json",
+        "report_blob": "50cda041dcb341fa650048bdbb08d1a900c7baac",
+        "draft": "relatorios/bdbh-pt-2026-12-07-ordinal-06908-rascunho-revisado.json",
+        "draft_blob": "493f4388a9181a88201d82d6a6b5eb9f82550236",
+        "census": "relatorios/bdbh-pt-2026-12-07-censo-06908.json",
+        "census_blob": "f2e2b6eabfbdda5cb629bed36db0792f5943beae",
+        "census_parts": [
+          "5803a9a30568596fc04c2a6a108bfb9718a5b535",
+          "aa82894389966f7377f9706f79bd404bfc18544c",
+          "ab9db3aeab8516cb679683d064c74e4c1b88919b",
+          "00eb7ecfd1c08887513e7afe11133c1d1a959692",
+          "61b729800a43f22ccdb6d9936adb8fcab2399756",
+          "ffa4f54eff8befd872975286b3f223b031405fd2",
+          "8c3521ab97324498ea68987ca517ee3430c259bd",
+          "dbced1f16278c74e2947d0d9e62e802ee858a56b",
+          "0eec85ca07140e282a5314c8ca70c66628cc5960",
+          "74f0edefa43b6de32cfe86321b87897c44685e74",
+          "c3b52407bf244b49febefd438f88fb662c72d907"
+        ],
+        "anchors": 245,
+        "chapters": 119
       }
     },
-    "limits": "6908–6920 ainda não colacionados; não confundir parcial com sublote concluído. DOM e auditoria atômica pendentes. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo. Autorização expressa de continuidade editorial independente de auditoria. Rascunho preliminar 6908 preparado, censo interrompido pelo limite de chamadas da ferramenta; nenhuma âncora desse artigo certificada."
+    "limits": "6909–6920 pendentes; módulo 070 parcial; 6908 retido com evidência. Auditoria DOM e atômica pendentes. Reinvestigação 3640/3826 pendente."
   }
 }
