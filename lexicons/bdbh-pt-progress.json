@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Módulo 072: 77 admissões, 23 retenções; integração e publicação pendentes.",
+  "unintegrated": false,
+  "publication_note": "Módulo 072 integrado e publicado em produção; 77 admissões, 23 retenções documentais; auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "541c5bcabc145bbe72343526062f1201285d96eb",
-  "last_round_status": "MODULO_072_REVISADO_FINALMENTE_COM_RETENCOES",
+  "last_round_status": "MODULO_072_PUBLICADO_PRODUCAO_COM_RETENCOES",
   "registered_translation_records": 6824,
   "editorially_collated": 6824,
   "validated_statically": 6824,
@@ -2930,12 +2930,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "e8ddb94a6c91cb0433d6452688028bc777108946",
-    "integrated_sha": "b39b63f21086a49c52953cf6b6f1dbe4145faaaa",
-    "pr": 639,
-    "deployment": "dpl_APX8H2uq8PMkowf7Vn1wv58wzfkS",
+    "editorial_sha": "f9f12a6bb68306ad1fe1c341f89e5849113a876b",
+    "integrated_sha": "e7f70ce5ddd4041dc6ebdf74625fab044bacb974",
+    "pr": 640,
+    "deployment": "dpl_925aKNLpsnCBdGYyL38TrFfs4DjY",
     "deployment_state": "READY",
-    "registered_translation_records": 6747
+    "registered_translation_records": 6824
   },
   "next_actionable_ref": "BDB, עָטַף",
   "resolved_deferred_ordinals": [
@@ -3049,7 +3049,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-07-integracao-071.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-072.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -5370,7 +5370,7 @@
     "final_review_blob": "bc12030214f8e7c48136a370024f083c2ebd0a07"
   },
   "partial_module_072": {
-    "status": "MODULO_072_REVISADO_FINALMENTE_COM_RETENCOES",
+    "status": "MODULO_072_PUBLICADO_PRODUCAO_COM_RETENCOES",
     "range": [
       7101,
       7200
@@ -5498,7 +5498,7 @@
       "report_blob": "04c102c237099d15d84d7dcec3ba8c30c5fcbace",
       "overlay_blob": "fd98e94afc89c1db28045cf3a7a6863ae3f7a57f"
     },
-    "limits": "23 retenções documentais preservadas; revisão DOM, fac-símile e auditoria atômica pendentes. Integração e publicação pendentes.",
+    "limits": "23 retenções documentais preservadas; revisão DOM, fac-símile e auditoria atômica pendentes.",
     "second_sublot": {
       "range": [
         7121,
