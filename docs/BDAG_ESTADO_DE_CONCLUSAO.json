@@ -1,7 +1,7 @@
 {
   "schema": "BDAG_ESTADO_DE_CONCLUSAO_v1",
   "version": "1.0.0",
-  "date": "2026-11-30",
+  "date": "2026-12-08",
   "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
   "branch": "chat-gpt-bdag",
   "baseline": {
@@ -846,19 +846,9 @@
     "groupedIndirectCandidates": 8,
     "countsNotAdditive": true,
     "sourceAccess": {
-      "status": "PRIOR_BLOCK_RESPECTED_NO_NEW_ACCESS_ATTEMPT",
-      "message": "This Project file does not have an authorized raw-byte materialization path.",
-      "affectedOrdinals": [
-        5998,
-        6053,
-        6110,
-        6137,
-        6142
-      ],
-      "priorSuccessfulEvidence": true,
-      "action": "Sem acesso direto ou paginação; confronto exclusivamente de inventário documental já persistido, explicitamente indireto.",
-      "priorSecurity": {
-        "status": "BLOCKED_COMPLEMENTARY_SOURCE_RECHECK",
+      "status": "AUTHORIZED_NEW_WITNESS_ACCESS_RESTORED",
+      "priorHistorical": {
+        "status": "PRIOR_BLOCK_RESPECTED_NO_NEW_ACCESS_ATTEMPT",
         "message": "This Project file does not have an authorized raw-byte materialization path.",
         "affectedOrdinals": [
           5998,
@@ -868,8 +858,22 @@
           6142
         ],
         "priorSuccessfulEvidence": true,
-        "action": "Nenhuma nova tentativa de acesso, materialização ou fonte substituta; conservar evidências efetivamente obtidas. A reconsulta complementar de contexto remissivo e contagem de ocorrências contextuais não foi concluída; não certificadas."
-      }
+        "action": "Sem acesso direto ou paginação; confronto exclusivamente de inventário documental já persistido, explicitamente indireto.",
+        "priorSecurity": {
+          "status": "BLOCKED_COMPLEMENTARY_SOURCE_RECHECK",
+          "message": "This Project file does not have an authorized raw-byte materialization path.",
+          "affectedOrdinals": [
+            5998,
+            6053,
+            6110,
+            6137,
+            6142
+          ],
+          "priorSuccessfulEvidence": true,
+          "action": "Nenhuma nova tentativa de acesso, materialização ou fonte substituta; conservar evidências efetivamente obtidas. A reconsulta complementar de contexto remissivo e contagem de ocorrências contextuais não foi concluída; não certificadas."
+        }
+      },
+      "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2"
     },
     "indirectExhaustion": {
       "inheritedCount": 7330,
@@ -887,25 +891,19 @@
       "offset": 7500,
       "pendingInventoried": 1105,
       "lemma": "προί̈ημι",
-      "status": "FROZEN"
+      "status": "READY_FOR_F02"
     },
-    "blockedComplementaryOrdinals": [
-      5998,
-      6053,
-      6110,
-      6137,
-      6142
-    ]
+    "blockedComplementaryOrdinals": []
   },
   "phases": [
     {
       "id": "F01",
       "title": "Restabelecimento documental",
-      "status": "BLOQUEADA",
+      "status": "CONCLUIDA",
       "dependsOn": [],
       "unit": "condições de aceitação",
       "target": 5,
-      "certified": 0,
+      "certified": 5,
       "criteria": [
         "Via de acesso canônico explicitamente autorizada e efetivamente disponível, sem contorno do bloqueio 025",
         "Identidade e versão da fonte verificadas contra proveniência histórica; registrar SHA-256 quando bytes autorizados estiverem disponíveis, caso contrário identificação verificável e limitação",
@@ -913,12 +911,12 @@
         "Reconsultar os cinco ordinais 5998, 6053, 6110, 6137 e 6142, registrando contexto remissivo e ocorrências efetivamente verificadas; manter bloqueios se não resolvidos",
         "Publicar evidência de liberação e checkpoint de retomada; nenhuma certificação por mera autorização verbal"
       ],
-      "next": "Aguardar disponibilização/autorização efetiva; nenhuma tentativa de acesso ou materialização enquanto o bloqueio persistir."
+      "next": "F02-L01 após confirmação de publicação do checkpoint C012"
     },
     {
       "id": "F02",
       "title": "Reconciliação direta retrospectiva",
-      "status": "AGUARDANDO_F01",
+      "status": "PENDENTE",
       "dependsOn": [
         "F01"
       ],
@@ -932,7 +930,7 @@
           "end": 6465,
           "target": 240,
           "completed": 0,
-          "status": "AGUARDANDO_F01",
+          "status": "PENDENTE",
           "moduleStart": 301,
           "moduleEnd": 312
         },
@@ -942,7 +940,7 @@
           "end": 6705,
           "target": 240,
           "completed": 0,
-          "status": "AGUARDANDO_F01",
+          "status": "PENDENTE",
           "moduleStart": 313,
           "moduleEnd": 324
         },
@@ -952,7 +950,7 @@
           "end": 6945,
           "target": 240,
           "completed": 0,
-          "status": "AGUARDANDO_F01",
+          "status": "PENDENTE",
           "moduleStart": 325,
           "moduleEnd": 336
         },
@@ -962,7 +960,7 @@
           "end": 7185,
           "target": 240,
           "completed": 0,
-          "status": "AGUARDANDO_F01",
+          "status": "PENDENTE",
           "moduleStart": 337,
           "moduleEnd": 348
         },
@@ -972,7 +970,7 @@
           "end": 7330,
           "target": 145,
           "completed": 0,
-          "status": "AGUARDANDO_F01",
+          "status": "PENDENTE",
           "moduleStart": 349,
           "moduleEnd": 356
         }
@@ -1115,8 +1113,14 @@
     }
   ],
   "nextAuthorized": {
-    "phase": "F01",
-    "action": "Aguardar disponibilização efetiva de acesso autorizado à fonte HTML canônica; registrar evidência e revalidar bloqueio 025 somente por via autorizada. Sem consulta, materialização, paginação ou fonte substituta enquanto bloqueada.",
+    "phase": "F02",
+    "batch": "F02-L01",
+    "action": "Confrontar individualmente 6226–6465, módulos 0301–0312, pela fonte prospectiva C012 efetivamente disponível e com SHA-256 verificado; preservar evidências anteriores e revalidar acesso, HEAD e árvore.",
+    "firstOrdinal": 6226,
+    "lastOrdinal": 6465,
+    "moduleStart": 301,
+    "moduleEnd": 312,
+    "offset": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
     "pr": false,
@@ -1130,7 +1134,8 @@
     "allowedPaths": [
       "docs/BDAG_PLANO_MESTRE_DE_CONCLUSAO.md",
       "docs/BDAG_ESTADO_DE_CONCLUSAO.json",
-      "regras/Rbdag.txt"
+      "regras/Rbdag.txt",
+      "docs/BDAG_F01_CHECKPOINT_012_20261208.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1174,5 +1179,37 @@
     ],
     "noGlobalAverage": true,
     "otherLexicons": "Não recontados nesta formalização; não verificados."
+  },
+  "sourceWitnessProspective": {
+    "historicalId": "file_00000000429c820eb5aa2bcab96f1572",
+    "newId": "file_00000000eebc820e8427dc823f848912",
+    "name": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer(2).html",
+    "provenance": "Anexo direto do mantenedor nesta conversa, 2026-12-08; Caminho B expressamente autorizado",
+    "bibliographicEdition": "Third Edition; Frederick William Danker; University of Chicago Press; copyright 1957, 1979, 2000",
+    "providerVersionId": null,
+    "documentaryVersion": "Novo testemunho prospectivo C012",
+    "bytes": 30790409,
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "historicalCandidateSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "candidateMatches": true,
+    "historicalBytesAuthenticated": false,
+    "retrospectiveBinaryIdentityProven": false,
+    "identityVerifiedNow": true,
+    "encoding": "UTF-8 estrito",
+    "bom": false,
+    "crlf": 0,
+    "lineCount": 78663,
+    "unicodeCodePoints": 29331847,
+    "replacementCharacters": 0,
+    "sourceRedistributed": false
+  },
+  "f01Certification": {
+    "cycle": "F01-C012",
+    "checkpoint": "docs/BDAG_F01_CHECKPOINT_012_20261208.json",
+    "priorCheckpointBlob": "a36b090f36be1c9a82c1a903858a86116a811aa1",
+    "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "criteriaCertified": 5,
+    "complementaryRechecks": 5,
+    "condition": "Válido com publicação confirmada; não equivale a auditoria atômica ou identidade histórica binária."
   }
 }

@@ -208,3 +208,10 @@ Rauditoria exige dez grupos (A–J na ficha) e fluxo A–F: pré-voo, diagnósti
 
 F01 somente: aguardar disponibilização e autorização efetiva de acesso canônico, sem contornar o bloqueio 025. Nenhuma alteração de corpus, ID ou denominador é autorizada por esta formalização. Nenhum novo confronto indireto; nenhuma fase é declarada concluída por criar o plano. Não alterar calendário de automações. Após liberação comprovada, executar F01 e, somente depois de sua aceitação, F02-L01.
 
+
+
+## 8. Aditamento — Caminho B, 08/12/2026 (F01-C012)
+
+Por autorização expressa do mantenedor, constitui-se novo testemunho documental canônico prospectivo: anexo direto `A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer(2).html`, ID `file_00000000eebc820e8427dc823f848912`, terceira edição declarada no próprio HTML, 30790409 bytes, SHA-256 `c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2`. Coincidência com candidato histórico não autentica retrospectivamente bytes históricos indisponíveis. Preservam-se o identificador anterior, bloqueio 025 histórico, inventários e evidências, contadores e denominador provisório. O novo testemunho não é PDF nem edição substituta inferida.
+
+A evidência de F01-C012 consta de `docs/BDAG_F01_CHECKPOINT_012_20261208.json`. Recontagem integral dos marcadores, validação de fronteira 7500, cinco reconsultas complementares e confirmação de publicação são requisitos para a liberação. F02-L01, ordinais 6226–6465, módulos 0301–0312, é a próxima etapa, condicionada à confirmação remota do C012 e acesso ao testemunho com SHA-256 verificado. Não há lote 032 indireto nem autorização de mutação lexical, PR, merge, deploy, alteração de denominador ou automação. O restante do plano e Rbdag/Rauditoria permanecem vigentes. A F01 não certifica a auditoria atômica dos cinco artigos nem conclui F02 ou F03.

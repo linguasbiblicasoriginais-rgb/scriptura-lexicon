@@ -1,0 +1,653 @@
+{
+  "schema": "BDAG_F01_CHECKPOINT_v1",
+  "date": "2026-12-08",
+  "cycle": "F01-C012",
+  "phase": "F01",
+  "status": "CONCLUIDA",
+  "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
+  "branch": "chat-gpt-bdag",
+  "baseHead": "8b45c502b0ebf108a8aae76c45ec38a3fa23d408",
+  "baseTree": "1c53627ad67cbe44be9a87f19edbcdb18770655b",
+  "sourceIdentity": {
+    "historicalId": "file_00000000429c820eb5aa2bcab96f1572",
+    "newId": "file_00000000eebc820e8427dc823f848912",
+    "name": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer(2).html",
+    "provenance": "Anexo direto do mantenedor nesta conversa, 2026-12-08; Caminho B expressamente autorizado",
+    "bibliographicEdition": "Third Edition; Frederick William Danker; University of Chicago Press; copyright 1957, 1979, 2000",
+    "providerVersionId": null,
+    "documentaryVersion": "Novo testemunho prospectivo C012",
+    "bytes": 30790409,
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "historicalCandidateSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "candidateMatches": true,
+    "historicalBytesAuthenticated": false,
+    "retrospectiveBinaryIdentityProven": false,
+    "identityVerifiedNow": true,
+    "encoding": "UTF-8 estrito",
+    "bom": false,
+    "crlf": 0,
+    "lineCount": 78663,
+    "unicodeCodePoints": 29331847,
+    "replacementCharacters": 0,
+    "sourceRedistributed": false
+  },
+  "sourceAccessStatus": {
+    "status": "AUTHORIZED_NEW_WITNESS_ACCESS_RESTORED",
+    "historicalBlock": {
+      "status": "BLOCKED_COMPLEMENTARY_SOURCE_RECHECK",
+      "message": "This Project file does not have an authorized raw-byte materialization path.",
+      "affectedOrdinals": [
+        5998,
+        6053,
+        6110,
+        6137,
+        6142
+      ],
+      "priorSuccessfulEvidence": true,
+      "action": "Nenhuma nova tentativa de acesso, materialização ou fonte substituta; conservar evidências efetivamente obtidas. A reconsulta complementar de contexto remissivo e contagem de ocorrências contextuais não foi concluída; não certificadas."
+    },
+    "initialAttempts": "TransportError/ClientError nos runtimes; nova leitura do anexo direto por Python concluída com SHA-256 calculado",
+    "substituteUsed": false,
+    "materializationOfBlockedHistoricalId": false
+  },
+  "scope": "Restabelecimento documental F01; nenhuma incorporação, correção lexical, F02/F03 ou auditoria atômica",
+  "firstOrdinal": 5998,
+  "lastOrdinal": 6142,
+  "firstLine": 61970,
+  "lastLine": 63540,
+  "moduleRange": "0289–0296, somente cinco ordinais descontínuos",
+  "offsetBefore": 7500,
+  "offsetAfter": 7500,
+  "evidenceBlobs": {
+    "plan": "365992cd2c49d3f068a30e7600bfb540f0094733",
+    "state": "3f8ea25161a6b940fc6c7bc9c380eecf3bc1a5fe",
+    "Rbdag": "fa3d5ec8b6cb5895ab317e369236ab3cedb3b611",
+    "Rauditoria": "17c21241ccdcd51a6450d7db5bd8ed799b0f3e67",
+    "inventory031": "4506b69ba92476c8211f5ac9e9f0b6cb15d99374",
+    "priorCheckpoints": [
+      "b03b7085600fb09ef8fcb5cbaa27b908842156b1",
+      "f9b8988f9fa23144353bdab423e6f62a9441129a"
+    ],
+    "priorInventoryBlobs": [
+      "2697483c3879535f8571845d5282077cf5cb0b54",
+      "51aff7c9b27c59b888362613f405e8c9a8c0b405",
+      "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "5b8568d73da609413ea40804ea48810a4e8bb6e1",
+      "60f2cc7c8222fbda1ab2314afb92dbc14502d3cb",
+      "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "9dd9dc500140ff736297c4e3e05fa604360ae46f",
+      "f002f044ff32b140fc8a88705ec804e4503ec675",
+      "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "9153290a5d2580a419ba5c6341e352fa9639a346",
+      "0f319101ec0fc6c5ff5c61e9bb30a2a0d432ec35",
+      "4168cfe7773eba7823f5e9e6f58f38b703e2c1bc",
+      "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "4dcf982c1808176e486c189055f3e8ce8acc12e6",
+      "876396b71f296dd851ce1a88f082994caf6093e6",
+      "24a5fbe01cc5c1aa17fe6c5cb77ab27c24966e37",
+      "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "d3fdb30cbe269d30823287154eff34ab55226837",
+      "dcc4475dcec04bb2f77bbb241cccb0767bfb6123",
+      "4983b2f8546574adf0962ec6e912052cf817ec32",
+      "ce04e219e9ce218d63a046ee46216a94acfefb0f",
+      "778eb550169989a2aafda7936e46335115fe2cf0",
+      "c7a8c297e1f8e0bc68d40dbb98b99229d5d1389e",
+      "044b95c02cd4fe1d3edf836c6fc4961c9318f488",
+      "9392559137400062e48e5e5dcc23631254848b2f",
+      "3ffb0b90e0b36acc40db4bea8bf4d3caaf67b3f2",
+      "b012cceeba7468ad2b7a571fbb5cfea53f15c4c3",
+      "4506b69ba92476c8211f5ac9e9f0b6cb15d99374"
+    ],
+    "priorF01Checkpoint": "a36b090f36be1c9a82c1a903858a86116a811aa1",
+    "inventory025": "778eb550169989a2aafda7936e46335115fe2cf0",
+    "inventory024": "ce04e219e9ce218d63a046ee46216a94acfefb0f"
+  },
+  "structure": {
+    "method": "Leitura de todos os bytes; decodificação UTF-8 estrita; regex por linha de <span class=\"c71/c72/c69\">; parser lxml HTMLParser(recover=False,no_network=True), contagens XPath independentes.",
+    "c71Occurrences": 8287,
+    "c71DistinctLines": 8110,
+    "c71SingleLines": 7933,
+    "c71DoubleLines": 177,
+    "c72Occurrences": 33661,
+    "c69Occurrences": 25,
+    "parserErrors": 0,
+    "firstMarker": "Α, α, τό",
+    "lastMarker": "ὤφθην",
+    "sectionAndGroupedComparison": {
+      "algorithm": "FNV-1a 64-bit sobre JSON compacto em UTF-16LE, sem normalização; comparação auxiliar não criptográfica, não substitui SHA-256 da fonte",
+      "historicalMarkerBlob": "2697483c3879535f8571845d5282077cf5cb0b54",
+      "doubleLines": {
+        "count": 177,
+        "source": "4f151afab0db8437",
+        "historical": "4f151afab0db8437"
+      },
+      "sections": {
+        "count": 25,
+        "source": "3531ff925a19da02",
+        "historical": "3531ff925a19da02"
+      },
+      "pendingInventory": {
+        "blob": "4506b69ba92476c8211f5ac9e9f0b6cb15d99374",
+        "count": 1105,
+        "fields": [
+          "ordinal",
+          "line",
+          "parts",
+          "c72"
+        ],
+        "source": "26ba5edc19dabb2f",
+        "historical": "26ba5edc19dabb2f",
+        "scope": "Comparação documental de marcadores, não cotejo individual de cartões F02."
+      }
+    },
+    "cursor": {
+      "offset": 7500,
+      "previousRawMarker": {
+        "index1": 7500,
+        "line": 72353,
+        "lemma": "τελώνης, ου, ὁ",
+        "ordinal": 7330
+      },
+      "nextRawMarker": {
+        "index1": 7501,
+        "line": 72357,
+        "lemma": "τελώνιον, ου, τό",
+        "status": "Sonda de fronteira F01, não inventariado nem admitido para F03"
+      },
+      "directCheckpoint": {
+        "ordinal": 6226,
+        "line": 64120,
+        "lemma": "προί̈ημι",
+        "module": 301,
+        "offset": 7500,
+        "pendingInventoried": 1105
+      }
+    }
+  },
+  "complementaryRevalidation": {
+    "method": "Contagem literal sensível a diacríticos, sem normalização ou expansão de abreviaturas, em texto extraído do corpo DOM; no destino, da linha c71 do artigo até imediatamente antes da próxima linha c71. Limites de token: não precedido nem seguido de caractere Unicode de palavra ou marca U+0300–036F. Inclui cabeçalhos no total do corpo. Zero é ausência literal, não ausência morfológica.",
+    "items": [
+      {
+        "ordinal": 5998,
+        "line": 61970,
+        "forms": [
+          "πλήσας",
+          "πλησθείς",
+          "πλησθῆναι"
+        ],
+        "header": "πλήσας, πλησθείς, πλησθῆναι",
+        "c71": 1,
+        "c72": [
+          "πίμπλημι"
+        ],
+        "target": "πίμπλημι",
+        "targetOrdinal": 5942,
+        "targetLine": 61218,
+        "targetExactTokens": [
+          0,
+          1,
+          0
+        ],
+        "wholeBodyExactTokens": [
+          1,
+          3,
+          5
+        ],
+        "context": "Forma πλησθείς presente na flexão passiva; πλήσας e πλησθῆναι não aparecem literalmente no artigo de destino. Ausência não invalida remissão gramatical.",
+        "id": "entry-bdag-0289-13",
+        "module": 289,
+        "blob": "4ee82aff1de66ed0ab6a59aa5d1e8ba82046bb3b",
+        "sourceConsulted": true,
+        "rowCardHeaderMatches": true,
+        "cardTargetAndContextPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "status": "RECONSULTA_DOCUMENTAL_CONCLUIDA"
+      },
+      {
+        "ordinal": 6053,
+        "line": 62786,
+        "forms": [
+          "πολλά"
+        ],
+        "header": "πολλά",
+        "c71": 1,
+        "c72": [
+          "πολύς",
+          "β"
+        ],
+        "target": "πολύς 1aβב",
+        "targetOrdinal": 6076,
+        "targetLine": 62879,
+        "targetExactTokens": [
+          12
+        ],
+        "wholeBodyExactTokens": [
+          46
+        ],
+        "context": "Subdivisão ב localizada na linha 62897; πολλά sem artigo. Sufixo hebraico ב preservado no cartão.",
+        "id": "entry-bdag-0292-08",
+        "module": 292,
+        "blob": "5eedf1f402fd887217e14d22fd69e5c2989456b6",
+        "sourceConsulted": true,
+        "rowCardHeaderMatches": true,
+        "cardTargetAndContextPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "status": "RECONSULTA_DOCUMENTAL_CONCLUIDA"
+      },
+      {
+        "ordinal": 6110,
+        "line": 63255,
+        "forms": [
+          "πορρώτερον",
+          "πορρωτέρω"
+        ],
+        "header": "πορρώτερον/πορρωτέρω",
+        "c71": 2,
+        "c72": [
+          "πόρρω,"
+        ],
+        "target": "πόρρω, fim",
+        "targetOrdinal": 6108,
+        "targetLine": 63237,
+        "targetExactTokens": [
+          1,
+          1
+        ],
+        "wholeBodyExactTokens": [
+          3,
+          2
+        ],
+        "context": "Comparativo πορρώτερον em Lk 24:28 e variante πορρωτέρω no final do artigo; uma remissão agrupada, não dois artigos.",
+        "id": "entry-bdag-0295-05",
+        "module": 295,
+        "blob": "5820373fcce1cc11a7ff6ef59c26ebb4a0f5552a",
+        "sourceConsulted": true,
+        "rowCardHeaderMatches": true,
+        "cardTargetAndContextPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "status": "RECONSULTA_DOCUMENTAL_CONCLUIDA"
+      },
+      {
+        "ordinal": 6137,
+        "line": 63494,
+        "forms": [
+          "πραθείς",
+          "πραθῆναι"
+        ],
+        "header": "πραθείς, πραθῆναι",
+        "c71": 1,
+        "c72": [
+          "πιπράσκω"
+        ],
+        "target": "πιπράσκω",
+        "targetOrdinal": 5950,
+        "targetLine": 61294,
+        "targetExactTokens": [
+          0,
+          1
+        ],
+        "wholeBodyExactTokens": [
+          1,
+          5
+        ],
+        "context": "Infinitivo passivo πραθῆναι localizado no exemplo de Mk 14:5; πραθείς não aparece literalmente no artigo de destino. Ausência não invalida remissão.",
+        "id": "entry-bdag-0296-12",
+        "module": 296,
+        "blob": "93455a8819700c4c8b7c41cf39c919029bacd3d4",
+        "sourceConsulted": true,
+        "rowCardHeaderMatches": true,
+        "cardTargetAndContextPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "status": "RECONSULTA_DOCUMENTAL_CONCLUIDA"
+      },
+      {
+        "ordinal": 6142,
+        "line": 63540,
+        "forms": [
+          "πρᾶος"
+        ],
+        "header": "πρᾶος",
+        "c71": 1,
+        "c72": [
+          "ι",
+          "πραΰς."
+        ],
+        "target": "πραΰς",
+        "targetOrdinal": 6147,
+        "targetLine": 63577,
+        "targetExactTokens": [
+          3
+        ],
+        "wholeBodyExactTokens": [
+          5
+        ],
+        "context": "ι é observação sobre iota subscrito, não destino remissivo. Destino πραΰς confirma variante e discussão gráfica; referências W-S., Mlt-H. e Mayser presentes no cartão.",
+        "id": "entry-bdag-0296-17",
+        "module": 296,
+        "blob": "93455a8819700c4c8b7c41cf39c919029bacd3d4",
+        "sourceConsulted": true,
+        "rowCardHeaderMatches": true,
+        "cardTargetAndContextPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "status": "RECONSULTA_DOCUMENTAL_CONCLUIDA"
+      }
+    ],
+    "completed": 5,
+    "documentaryPending": 0,
+    "atomicAuditCompleted": 0
+  },
+  "acceptance": {
+    "target": 5,
+    "certified": 5,
+    "criteria": [
+      {
+        "number": 1,
+        "criterion": "Via de acesso canônico explicitamente autorizada e efetivamente disponível, sem contorno do bloqueio 025",
+        "status": "OK",
+        "reason": "Autorização expressa e acesso integral aos bytes do anexo direto, sem contorno do arquivo histórico."
+      },
+      {
+        "number": 2,
+        "criterion": "Identidade e versão da fonte verificadas contra proveniência histórica; registrar SHA-256 quando bytes autorizados estiverem disponíveis, caso contrário identificação verificável e limitação",
+        "status": "OK",
+        "reason": "SHA-256 calculado; coincide com candidato histórico, sem inferir identidade retrospectiva autenticada."
+      },
+      {
+        "number": 3,
+        "criterion": "Validar estabilidade de c71/c72/c69 e checkpoint de paginação 7500 sem alterar estado anterior até aprovação",
+        "status": "OK",
+        "reason": "Contagens independentes, fingerprints auxiliares coincidentes e fronteira 7500 revalidada."
+      },
+      {
+        "number": 4,
+        "criterion": "Reconsultar os cinco ordinais 5998, 6053, 6110, 6137 e 6142, registrando contexto remissivo e ocorrências efetivamente verificadas; manter bloqueios se não resolvidos",
+        "status": "OK",
+        "reason": "Cinco cabeçalhos, destinos, contexto e ocorrências literais reconsultados; cartões remotos preservam remissões. Sem certificação funcional."
+      },
+      {
+        "number": 5,
+        "criterion": "Publicar evidência de liberação e checkpoint de retomada; nenhuma certificação por mera autorização verbal",
+        "status": "OK",
+        "reason": "Evidência e checkpoint nesta publicação atômica; conclusão válida somente mediante confirmação REST do commit, árvore e blobs após update_ref."
+      }
+    ]
+  },
+  "deltaByUnit": {
+    "certifiedConditions": 5,
+    "directRechecks": 0,
+    "complementaryRechecks": 5,
+    "sourceInventory": 0,
+    "modules": 0,
+    "articles": 0,
+    "ids": 0,
+    "denominator": 0
+  },
+  "cumulativeBySeries": {
+    "historical": {
+      "historical": 8109,
+      "historicalDenominator": 8287,
+      "sourceMarkerOccurrences": 8287,
+      "sourceLinesWithMarker": 8110,
+      "sourceDoubleMarkerLines": 177,
+      "sections": 25,
+      "sourceInventory": 7330,
+      "modulesRead": 300,
+      "pairsAligned": 6224,
+      "exactLemma": 2019,
+      "caseVariant": 3,
+      "review": 2,
+      "sourceLinesReconciled": 6225,
+      "exactGroupedHeader": 4167,
+      "exactCorrespondence": 6186,
+      "rowCardHeaderScopeDifferences": 14,
+      "sharedSourceLines": 1,
+      "metadataMissing": 2,
+      "groupedRemissions": 87,
+      "additionalMorphologicalDiacriticDifferences": 2,
+      "spacingDiacriticVariation": 1,
+      "abbreviationPunctuationVariation": 1,
+      "groupedMarkerLinesConfronted": 163,
+      "headerPunctuationDifferences": 11,
+      "graphicalDifferences": 37,
+      "remissionTargetDiacriticDifferences": 1,
+      "numberedHeaderScopeDifferences": 4,
+      "distinctConfrontedIds": 6220,
+      "duplicateIdCollisions": 4,
+      "complementaryGroupedRemissions": 1
+    },
+    "includingIndirect": {
+      "modulesRead": 355,
+      "pairsAligned": 7329,
+      "sourceLinesReconciledIncludingInherited": 7330,
+      "exactCorrespondence": 7285,
+      "distinctConfrontedIds": 7325,
+      "duplicateIdCollisions": 4,
+      "graphicalDifferencesIncludingProvisional": 43,
+      "groupedMarkerLinesConfronted": 170,
+      "groupedRemissionsHistorical": 87,
+      "additionalGroupedRemissionCandidates": 8,
+      "partialModules": [
+        {
+          "module": 356,
+          "ordinals": "7326–7330",
+          "pairs": 5,
+          "complete": false
+        }
+      ]
+    },
+    "indicators": {
+      "historicalIncorporation": {
+        "numerator": 8109,
+        "denominator": 8287,
+        "unit": "artigos históricos / ocorrências c71",
+        "method": "razão provisória, unidades diferentes",
+        "provisional": true,
+        "percent": 97.85
+      },
+      "inventoryCoverageProxy": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "cabeçalhos / linhas c71",
+        "method": "proxy documental, não censo definitivo",
+        "provisional": true,
+        "percent": 90.38
+      },
+      "historicalReconciliation": {
+        "numerator": 6225,
+        "denominator": 8110,
+        "unit": "linhas reconciliadas / linhas c71",
+        "method": "série histórica congelada",
+        "provisional": false,
+        "percent": 76.76
+      },
+      "includingIndirectReconciliation": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "linhas reconciliadas / linhas c71",
+        "method": "inclui evidência indireta",
+        "provisional": false,
+        "percent": 90.38
+      },
+      "historicalPairs": {
+        "numerator": 6224,
+        "denominator": 8109,
+        "unit": "pares / artigos históricos",
+        "method": "proxy de cobertura",
+        "provisional": true,
+        "percent": 76.75
+      },
+      "includingIndirectPairs": {
+        "numerator": 7329,
+        "denominator": 8109,
+        "unit": "pares / artigos históricos",
+        "method": "proxy de cobertura",
+        "provisional": true,
+        "percent": 90.38
+      },
+      "exactCorrespondences": {
+        "numerator": 7285,
+        "denominator": 7329,
+        "unit": "pares exatos / pares confrontados",
+        "method": "inclui indiretos",
+        "provisional": false,
+        "percent": 99.4
+      },
+      "availableIndirectCoverage": {
+        "numerator": 7330,
+        "denominator": 7330,
+        "unit": "ordinais cobertos / inventário herdado",
+        "method": "esgotamento, não completude do léxico",
+        "provisional": false,
+        "percent": 100
+      },
+      "historicalModules": {
+        "numerator": 300,
+        "denominator": 395,
+        "unit": "módulos completos",
+        "method": "série histórica",
+        "provisional": false,
+        "percent": 75.95
+      },
+      "includingIndirectModules": {
+        "numerator": 355,
+        "denominator": 395,
+        "unit": "módulos completos",
+        "method": "inclui indiretos, exclui 0356 parcial",
+        "provisional": false,
+        "percent": 89.87
+      },
+      "doubleLines": {
+        "numerator": 170,
+        "denominator": 177,
+        "unit": "linhas duplas",
+        "method": "inclui indiretos",
+        "provisional": false,
+        "percent": 96.05
+      },
+      "directRetrospective": {
+        "numerator": 0,
+        "denominator": 1105,
+        "unit": "cabeçalhos",
+        "method": "nova série F02; não implica inexistência de evidência direta anterior",
+        "provisional": false,
+        "percent": 0
+      },
+      "definitiveIncorporation": {
+        "numerator": null,
+        "denominator": null,
+        "unit": "artigos incorporados / artigos censitados",
+        "method": "a determinar em F05",
+        "provisional": false,
+        "percent": null
+      },
+      "atomicAudit": {
+        "numerator": null,
+        "denominator": null,
+        "unit": "AUDITORIA_CONCLUIDA / artigos censitados",
+        "method": "não certificado; não presumir zero histórico",
+        "provisional": false,
+        "percent": null
+      }
+    },
+    "auditCounters": {
+      "total_incorporado": 8109,
+      "total_triado": null,
+      "total_verificado_estaticamente": null,
+      "total_cotejado_parcialmente": null,
+      "total_correcoes_publicadas": null,
+      "total_aguardando_integracao": null,
+      "total_auditoria_concluida": null,
+      "method": "Não inferir contagens de auditoria a partir de pares, linhas ou títulos; apurar por ficha e integração confirmada."
+    }
+  },
+  "unresolved": {
+    "directCheckpoint": {
+      "ordinal": 6226,
+      "module": 301,
+      "line": 64120,
+      "offset": 7500,
+      "pendingInventoried": 1105,
+      "lemma": "προί̈ημι",
+      "status": "READY_FOR_F02"
+    },
+    "blockedComplementaryOrdinals": [],
+    "indirectNext": null,
+    "pendingIndirect": 0,
+    "sourceAccess": "Restabelecido para este testemunho; revalidar disponibilidade e SHA a cada ciclo; bloqueio histórico não apagado.",
+    "manifestUpdate": "Atualização documental prospectiva; séries históricas preservadas."
+  },
+  "tests": {
+    "remoteHeadTree": {
+      "status": "OK",
+      "objects": 9274,
+      "truncated": false
+    },
+    "canonicalRulesAndPlan": {
+      "status": "CONSULTADOS",
+      "method": "Rbdag vigente recuperado integralmente como texto, seções operacionais e final examinados; Rauditoria e plano consultados; manifesto e checkpoint lidos"
+    },
+    "sourceIdentity": {
+      "status": "OK"
+    },
+    "markerAndCursor": {
+      "status": "OK"
+    },
+    "complementaryRechecks": {
+      "status": "OK_DOCUMENTAL",
+      "method": "Contagem literal sensível a diacríticos, sem normalização ou expansão de abreviaturas, em texto extraído do corpo DOM; no destino, da linha c71 do artigo até imediatamente antes da próxima linha c71. Limites de token: não precedido nem seguido de caractere Unicode de palavra ou marca U+0300–036F. Inclui cabeçalhos no total do corpo. Zero é ausência literal, não ausência morfológica."
+    },
+    "DOM": {
+      "status": "NAO_EXECUTADO",
+      "reason": "F01 documental; não equivale à regressão funcional dos verbetes"
+    },
+    "CI": {
+      "status": "NAO_EXECUTADO_NESTA_FASE"
+    },
+    "treeComparison": {
+      "status": "CONDICIONAL_PUBLICACAO",
+      "required": "Comparar árvores recursivas antes de update_ref, confirmar após publicação"
+    }
+  },
+  "changedPaths": [
+    "docs/BDAG_F01_CHECKPOINT_012_20261208.json",
+    "docs/BDAG_ESTADO_DE_CONCLUSAO.json",
+    "docs/BDAG_PLANO_MESTRE_DE_CONCLUSAO.md"
+  ],
+  "nextAuthorized": {
+    "phase": "F02",
+    "batch": "F02-L01",
+    "action": "Confrontar individualmente 6226–6465, módulos 0301–0312, pela fonte prospectiva C012 efetivamente disponível e com SHA-256 verificado; preservar evidências anteriores e revalidar acesso, HEAD e árvore.",
+    "firstOrdinal": 6226,
+    "lastOrdinal": 6465,
+    "moduleStart": 301,
+    "moduleEnd": 312,
+    "offset": 7500,
+    "indirectLot032": false,
+    "corpusMutation": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false
+  },
+  "publication": {
+    "expectedSha": "8b45c502b0ebf108a8aae76c45ec38a3fa23d408",
+    "force": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false,
+    "confirmationRequired": true
+  },
+  "otherLexicons": {
+    "BDAG": "8109 artigos históricos, manifesto vigente; não recontagem definitiva",
+    "DGP": "NAO_VERIFICADO",
+    "LEH": "NAO_VERIFICADO",
+    "PEREIRA": "NAO_VERIFICADO"
+  }
+}
