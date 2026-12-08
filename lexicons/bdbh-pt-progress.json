@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Módulo 073 revisão final estática concluída; aguardando integração seletiva e publicação confirmada.",
+  "unintegrated": false,
+  "publication_note": "Módulo 073 integrado seletivamente e publicado em produção; READY/READY, SHA e alias oficial confirmados pela API Vercel. Auditoria atômica permanece independente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "e857c4da203922cb39c15251f8a42bffb0d10ba0",
-  "last_round_status": "MODULO_073_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
+  "last_round_status": "MODULO_073_PUBLICADO_PRODUCAO_COM_RETENCOES",
   "registered_translation_records": 6899,
   "editorially_collated": 6899,
   "validated_statically": 6899,
@@ -3155,12 +3155,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "f9f12a6bb68306ad1fe1c341f89e5849113a876b",
-    "integrated_sha": "e7f70ce5ddd4041dc6ebdf74625fab044bacb974",
-    "pr": 640,
-    "deployment": "dpl_925aKNLpsnCBdGYyL38TrFfs4DjY",
+    "editorial_sha": "52b2dad67299fb3a3a42d72e6ba728c5fe45db1d",
+    "integrated_sha": "0898521330e4bce123bc2ec15e499d0d780b0182",
+    "pr": 641,
+    "deployment": "dpl_DtqGh1j7XNs2JRHdEFWcVQknBXpF",
     "deployment_state": "READY",
-    "registered_translation_records": 6824
+    "registered_translation_records": 6899
   },
   "next_actionable_ref": "BDB, עֶלְיוֹן",
   "resolved_deferred_ordinals": [
@@ -3274,7 +3274,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-072.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-073.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -6072,7 +6072,7 @@
     "final_review_blob": "d70436c3de47e0769c17f36c1207e0b0cd24d088"
   },
   "partial_module_073": {
-    "status": "MODULO_073_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
+    "status": "MODULO_073_PUBLICADO_PRODUCAO_COM_RETENCOES",
     "range": [
       7201,
       7300
@@ -6191,7 +6191,7 @@
       "report_blob": "dbe481769aed146a0526a538e22aa69b690870ee",
       "overlay_blob": "f15df1f1a80f2af4e8a9317457deddfe08f45df5"
     },
-    "limits": "Censo de recuperação completo; dois artigos extensos retidos por divergências demonstradas, sem homologação semântica exaustiva. Auditoria atômica, fac-símile e navegador não testados; produção pendente.",
+    "limits": "Censo documental de recuperação completo; dois artigos extensos retidos por divergências demonstradas, sem homologação semântica exaustiva. Auditoria atômica, fac-símile e navegador não testados. Produção confirmada.",
     "pending_ordinals": [],
     "second_sublot": {
       "range": [
@@ -6556,7 +6556,7 @@
           "observation": "Intervalo 1–4: verificar se capítulos ou versículos."
         }
       ],
-      "limits": "Sem admissões do quinto sublote; censo, remissões lexicais, colação final e publicação pendentes.",
+      "limits": "Censo, remissões lexicais e colação editorial concluídos; 16 admitidos e quatro retidos. Dois artigos extensos retidos sem homologação semântica exaustiva; auditoria atômica independente.",
       "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07281-07300-colacao.json",
       "report_blob": "b47e675d57d7124883e0d1079b9d61bc98f99e4e",
       "admitted_ordinals": [
@@ -6591,6 +6591,7 @@
       }
     },
     "final_review": "relatorios/bdbh-pt-2026-12-08-revisao-final-073.json",
-    "final_review_blob": "8cf1d86362afc11572f3868150e3a825da26aa09"
+    "final_review_blob": "8cf1d86362afc11572f3868150e3a825da26aa09",
+    "integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-073.md"
   }
 }
