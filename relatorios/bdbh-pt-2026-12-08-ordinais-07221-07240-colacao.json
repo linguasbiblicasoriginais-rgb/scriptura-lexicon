@@ -1,0 +1,490 @@
+{
+  "module": 73,
+  "range": [
+    7221,
+    7240
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+  "parent_head": "779adab2f3fd5b6b66dab37bf17ffec413411a39",
+  "draft_blob": "0ed0ae6bfd6e7c66e8a67e781b0c5517071a8509",
+  "overlay_blob": "2b83ee7ee62090619d78978b766294867ab03ae3",
+  "admitted": [
+    7221,
+    7222,
+    7223,
+    7225,
+    7227,
+    7229,
+    7231,
+    7234,
+    7235,
+    7237,
+    7238,
+    7239,
+    7240
+  ],
+  "held": {
+    "7224": "Nm 33.44 e 21.11: fonte עִיִּי, UXLC עִיֵּי. Divergência vocálica.",
+    "7226": "Lema עֵילַי versus עִילַי no UXLC 1Cr 11.29.",
+    "7228": "Ne 7.34 rotulado, data-ref Nehemiah 7:33. UXLC 7.33 contém Nebo, 7.34 Elão. Correção não autorizada.",
+    "7230": "Êx 21.4/6 não contêm עין, 21.24/26 contêm; 2Rs 7.12 não contém a expressão, 7.2/19 contêm; Dt 16.12 não contém יְפֵה ע׳, 1Sm 16.12 contém; Ez 20.3 não contém שִׁקּוּצֵי ע׳, Ez 20.8 contém; Gn 19.14 não contém הַטּוֹב בְּע׳, 19.8 contém. Remissão BDB Aramaic, בַּת ordinal 153 significa medida líquida, não pupila; remissão עִוֵּר ordinal 7116 é adjetivo cego, não ação de privar da vista.",
+    "7232": "Remissão final BDB, שַׁ֫עַר², ordinal 10498, significa medida, não porta; plural construto עֵינוֹת da fonte versus עֵינֹת no UXLC Êx 15.27/Nm 33.9.",
+    "7233": "Âncora I Chronicles 19:7 com rótulo 19:7; UXLC 1Cr 19.7 trata de guerra amonita, Js 19.7 contém עַיִן e רִמּוֹן.",
+    "7236": "O número 14 de distância em 'c. 14 miles NNE.' foi convertido em âncora Psalms 83:14. Não é citação."
+  },
+  "records": [
+    {
+      "ordinal": 7221,
+      "ref": "BDB, עַ֫יִט",
+      "headword": "עַ֫יִט",
+      "tags_compared": 56,
+      "anchors": 14,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7222,
+      "ref": "BDB, עִיט²",
+      "headword": "עִיט²",
+      "tags_compared": 27,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7223,
+      "ref": "BDB, עֵיטָם",
+      "headword": "עֵיטָם",
+      "tags_compared": 51,
+      "anchors": 7,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7224,
+      "ref": "BDB, עִיִּים",
+      "headword": "עִיִּים",
+      "tags_compared": 28,
+      "anchors": 4,
+      "status": "RETIDO",
+      "reason": "Nm 33.44 e 21.11: fonte עִיִּי, UXLC עִיֵּי. Divergência vocálica."
+    },
+    {
+      "ordinal": 7225,
+      "ref": "BDB, עֵילוֹם",
+      "headword": "עֵילוֹם",
+      "tags_compared": 8,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7226,
+      "ref": "BDB, עֵילַי",
+      "headword": "עֵילַי",
+      "tags_compared": 12,
+      "anchors": 2,
+      "status": "RETIDO",
+      "reason": "Lema עֵילַי versus עִילַי no UXLC 1Cr 11.29."
+    },
+    {
+      "ordinal": 7227,
+      "ref": "BDB, עֵילָם",
+      "headword": "עֵילָם",
+      "tags_compared": 56,
+      "anchors": 17,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7228,
+      "ref": "BDB, עֵילָם²",
+      "headword": "עֵילָם²",
+      "tags_compared": 51,
+      "anchors": 11,
+      "status": "RETIDO",
+      "reason": "Ne 7.34 rotulado, data-ref Nehemiah 7:33. UXLC 7.33 contém Nebo, 7.34 Elão. Correção não autorizada."
+    },
+    {
+      "ordinal": 7229,
+      "ref": "BDB, עֲיָם",
+      "headword": "עֲיָם",
+      "tags_compared": 32,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7230,
+      "ref": "BDB, עַ֫יִן",
+      "headword": "עַ֫יִן",
+      "tags_compared": 971,
+      "anchors": 261,
+      "status": "RETIDO",
+      "reason": "Êx 21.4/6 não contêm עין, 21.24/26 contêm; 2Rs 7.12 não contém a expressão, 7.2/19 contêm; Dt 16.12 não contém יְפֵה ע׳, 1Sm 16.12 contém; Ez 20.3 não contém שִׁקּוּצֵי ע׳, Ez 20.8 contém; Gn 19.14 não contém הַטּוֹב בְּע׳, 19.8 contém. Remissão BDB Aramaic, בַּת ordinal 153 significa medida líquida, não pupila; remissão עִוֵּר ordinal 7116 é adjetivo cego, não ação de privar da vista."
+    },
+    {
+      "ordinal": 7231,
+      "ref": "BDB, עִין",
+      "headword": "עִין",
+      "tags_compared": 21,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7232,
+      "ref": "BDB, עַ֫יִן²",
+      "headword": "עַ֫יִן²",
+      "tags_compared": 164,
+      "anchors": 40,
+      "status": "RETIDO",
+      "reason": "Remissão final BDB, שַׁ֫עַר², ordinal 10498, significa medida, não porta; plural construto עֵינוֹת da fonte versus עֵינֹת no UXLC Êx 15.27/Nm 33.9."
+    },
+    {
+      "ordinal": 7233,
+      "ref": "BDB, עַ֫יִן³",
+      "headword": "עַ֫יִן³",
+      "tags_compared": 46,
+      "anchors": 7,
+      "status": "RETIDO",
+      "reason": "Âncora I Chronicles 19:7 com rótulo 19:7; UXLC 1Cr 19.7 trata de guerra amonita, Js 19.7 contém עַיִן e רִמּוֹן."
+    },
+    {
+      "ordinal": 7234,
+      "ref": "BDB, עֵין גֶּ֫דִי",
+      "headword": "עֵין גֶּ֫דִי",
+      "tags_compared": 36,
+      "anchors": 6,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7235,
+      "ref": "BDB, עֵין גַּנִּים",
+      "headword": "עֵין גַּנִּים",
+      "tags_compared": 26,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7236,
+      "ref": "BDB, עֵין־דֹּר",
+      "headword": "עֵין־דֹּר",
+      "tags_compared": 22,
+      "anchors": 4,
+      "status": "RETIDO",
+      "reason": "O número 14 de distância em 'c. 14 miles NNE.' foi convertido em âncora Psalms 83:14. Não é citação."
+    },
+    {
+      "ordinal": 7237,
+      "ref": "BDB, עֵין חַדָּה",
+      "headword": "עֵין חַדָּה",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7238,
+      "ref": "BDB, עֵין חָצוֹר",
+      "headword": "עֵין חָצוֹר",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7239,
+      "ref": "BDB, עֵין מִשְׁפָּט",
+      "headword": "עֵין מִשְׁפָּט",
+      "tags_compared": 12,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7240,
+      "ref": "BDB, עֵין עֶגְלַ֫יִם",
+      "headword": "עֵין עֶגְלַ֫יִם",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    }
+  ],
+  "census": {
+    "chapters": 225,
+    "biblical_anchors": 362,
+    "lexical_anchors": 23,
+    "parts": [
+      {
+        "sha": "19a06ed294a27c894304708b539b125435d18e84",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-01.json"
+      },
+      {
+        "sha": "b5e46aeb214f8a2b6ed461c004be4f47c83d05b3",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-02.json"
+      },
+      {
+        "sha": "cce3801a91f973ac97fd65b4a97d8fcf722ced7c",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-03.json"
+      },
+      {
+        "sha": "a8a3b7fe48ac706455c4c494845684d63d8d437d",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-04.json"
+      },
+      {
+        "sha": "cc9ed945b264553c77d96c251056953c1ab563f4",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-05.json"
+      },
+      {
+        "sha": "77b3ca114fe18ca4f45fb38148a04798d06dedf9",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-06.json"
+      },
+      {
+        "sha": "9f5eda527bd99d96ec80db30ed5ab2536016f7b1",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-07.json"
+      },
+      {
+        "sha": "7f719f53d60472ffe8d4f0f0ede7388102618db1",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-08.json"
+      },
+      {
+        "sha": "8f032742e4479af6ed68657538ae0e8734091d65",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-09.json"
+      },
+      {
+        "sha": "4fb4cb5dd643ad820b3cd13920f879f61ee1bd9d",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-10.json"
+      },
+      {
+        "sha": "97aac5d3a5c6f570be6d1200853cab7e15d01391",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-11.json"
+      },
+      {
+        "sha": "e4c7ff60b05c070148f28b8d173e3d4d9ccda544",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-12.json"
+      },
+      {
+        "sha": "7006523cc247d90f3608f7133fa66d33785ce6f1",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-13.json"
+      },
+      {
+        "sha": "801e283ecc89bc15cb8271aa4bb13f79b20e14f4",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07221-07240-PARCIAL-14.json"
+      }
+    ],
+    "lexical_destinations": [
+      {
+        "ref": "BDB, עוֹלָם²",
+        "ordinal": 7347,
+        "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033"
+      },
+      {
+        "ref": "BDB, עלם²",
+        "ordinal": 7346,
+        "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033"
+      },
+      {
+        "ref": "BDB, נָצַל",
+        "ordinal": 6477,
+        "sha": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5"
+      },
+      {
+        "ref": "BDB, שֵׁנָה",
+        "ordinal": 4263,
+        "sha": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3"
+      },
+      {
+        "ref": "BDB, יָשֵׁן",
+        "ordinal": 4258,
+        "sha": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3"
+      },
+      {
+        "ref": "BDB, כָּהָה",
+        "ordinal": 4388,
+        "sha": "714af5c93088c6103bcb1a36899f23cc4c46855d"
+      },
+      {
+        "ref": "BDB, חָשַׁךְ",
+        "ordinal": 3567,
+        "sha": "96178c6a8f5f6817092670357350a204b4a58ba8"
+      },
+      {
+        "ref": "BDB, כָּלָה",
+        "ordinal": 4493,
+        "sha": "e6aff6b9f0fa9093eb68774a54203244a976402e"
+      },
+      {
+        "ref": "BDB, אוֹר",
+        "ordinal": 261,
+        "sha": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d"
+      },
+      {
+        "ref": "BDB, עִוֵּר",
+        "ordinal": 7116,
+        "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f"
+      },
+      {
+        "ref": "BDB, נָקַר",
+        "ordinal": 6524,
+        "sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e"
+      },
+      {
+        "ref": "BDB, פּוּךְ",
+        "ordinal": 7813,
+        "sha": "aba1924df20ed2adb08a366707836f14869bdb06"
+      },
+      {
+        "ref": "BDB, אִישׁוֹן",
+        "ordinal": 438,
+        "sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613"
+      },
+      {
+        "ref": "BDB, בָּבָה",
+        "ordinal": 1009,
+        "sha": "c26a1116bd5fc7a3af03a9761dc03b8bfeeaba45"
+      },
+      {
+        "ref": "BDB, חַכְלִילוּת",
+        "ordinal": 3047,
+        "sha": "336719180440e6f72b6d98739d988371de648acc"
+      },
+      {
+        "ref": "BDB, שָׁתַם",
+        "ordinal": 10683,
+        "sha": "cec593a1c8c594e0534a0b46bc02091d50789424"
+      },
+      {
+        "ref": "BDB, בְּ",
+        "ordinal": 981,
+        "sha": "2b94193730743a2b26696bc764c8a5c02fdf6156"
+      },
+      {
+        "ref": "BDB, חֵ֫לֶב",
+        "ordinal": 3066,
+        "sha": "336719180440e6f72b6d98739d988371de648acc"
+      },
+      {
+        "ref": "BDB, חֲרֹד",
+        "ordinal": 3441,
+        "sha": "2474c913375764373d2e245b771b94daea04da26"
+      },
+      {
+        "ref": "BDB, תַּנִּין",
+        "ordinal": 10915,
+        "sha": "49e6ec3642730cd1dbd556cc2260b3fd2a4ccbe6"
+      },
+      {
+        "ref": "BDB, שַׁ֫עַר²",
+        "ordinal": 10498,
+        "sha": "e6f714c1a87ce03b98acd96cb5d30f242a87afe9"
+      },
+      {
+        "ref": "BDB, עֵין רִמּוֹן",
+        "ordinal": 7241,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      },
+      {
+        "ref": "BDB Aramaic, בַּת",
+        "ordinal": 153,
+        "sha": "050629d8976136ed31c454590b603aff53c11d8e",
+        "result": "DIVERGENTE"
+      }
+    ],
+    "extra": [
+      [
+        "Nehemiah 7",
+        [
+          33,
+          34
+        ],
+        "ba7001714cf25ad801949b6f8d00136ec2dd60a8"
+      ],
+      [
+        "Joshua 19",
+        [
+          7,
+          21
+        ],
+        "0cba74b34b0353957c36f834fc73cab94d27764b"
+      ],
+      [
+        "Joshua 21",
+        [
+          29
+        ],
+        "4d50cd2d4ae2a5eb0d3fa16a98e855572e79c709"
+      ],
+      [
+        "Exodus 21",
+        [
+          4,
+          6,
+          24,
+          26
+        ],
+        "87d61ad1b87b758add5287cda2285f73a4657ed3"
+      ],
+      [
+        "II Kings 7",
+        [
+          2,
+          12,
+          19
+        ],
+        "5f2b7cf4938853f9d85b6615126514054e8d1c9b"
+      ],
+      [
+        "I Samuel 16",
+        [
+          12
+        ],
+        "c2651a2adda92ca57b1bbc8fbfbad64cfef1587c"
+      ],
+      [
+        "Ezekiel 20",
+        [
+          3,
+          7,
+          8,
+          30
+        ],
+        "677007d3a0fb5f93189111886cea14f90d5507ce"
+      ],
+      [
+        "Genesis 19",
+        [
+          8,
+          14
+        ],
+        "007fa23ea5d90612b66ccbc30396f506af709850"
+      ]
+    ]
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": 27,
+    "unchanged_pairs": 73,
+    "sourceRecords_identical": true,
+    "prior_records_identical": true,
+    "admitted_tags": 349,
+    "admitted_anchors": 56,
+    "total_tags_compared": 1643,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "Execução JS isolada, pares, IDs, data-ref e spans."
+  },
+  "editorial_revision": [
+    "7223: rochedo → penhasco para cliff.",
+    "7235: precisão da direção S. of W."
+  ],
+  "atomic_audit": "PENDENTE",
+  "browser": "NAO_TESTADO",
+  "facsimile": "NAO_TESTADO",
+  "production": "NAO_INTEGRADO",
+  "next_actionable_ordinal": 7241,
+  "next_actionable_ref": "BDB, עֵין רִמּוֹן"
+}
