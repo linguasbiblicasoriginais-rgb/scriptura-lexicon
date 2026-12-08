@@ -1,0 +1,94 @@
+{
+  "module": 72,
+  "range": [
+    7181,
+    7200
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+  "parent_head": "541c5bcabc145bbe72343526062f1201285d96eb",
+  "draft_blob": "5a66514974f233e28138ce2ae95e0403b3e16183",
+  "admitted": [
+    7181,
+    7182,
+    7183,
+    7184,
+    7185,
+    7186,
+    7188,
+    7189,
+    7191,
+    7192,
+    7193,
+    7196,
+    7198,
+    7199,
+    7200
+  ],
+  "held": {
+    "7187": "Formas עֲוַרְיָהוּ e עֲוַרְיָה divergem de עֲזַרְיָהוּ e עֲזַרְיָה em 2Rs 15:6,8 e 14:21; forma abreviada citada em 2Cr 26:17,20 diverge da longa efetivamente atestada. Preservar integralmente.",
+    "7190": "Forma digital abreviada אֶרֶץ יַצ׳ diverge de אֶרֶץ יַעְזֵר em Nm 32:1; a remissão Js 21:37 é explicitamente variante de numeração de edições, não é emendada.",
+    "7194": "Sl 45:1 é sobrescrito; a expressão לְשׁוֹנִי עֵט סוֹפֵר מָהִיר consta de Sl 45:2. Destino não autorizado.",
+    "7195": "Remissão עִיט aponta ao artigo 7220 (gritar, vociferar), e forma מדט após מְעֻטָּה parece corrompida; cotejo documental necessário. Preservar artigo completo.",
+    "7197": "Fragmento inglês 'he shall wrap, roll the tight together' corrompido; âncora Jr 43:12 ligada a 'picked lice' não é Ct 1:7, que contém כְּעֹטְיָה. Não reconstruir conjecturalmente."
+  },
+  "census": {
+    "chapters": 89,
+    "biblical_anchors": 187,
+    "lexical_anchors": 9,
+    "parts": [
+      {
+        "sha": "37579c1082060f452571f8e6108f504f82409ccb",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07181-07200-PARCIAL-01.json"
+      },
+      {
+        "sha": "8a2c67a89b80e1b9ae63779afd80b23394097946",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07181-07200-PARCIAL-02.json"
+      },
+      {
+        "sha": "0e3578aaa20e39369071582c9b5855aee7ffe35f",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07181-07200-PARCIAL-03.json"
+      },
+      {
+        "sha": "cb9c7fc946b6846b8ed6b98da01fcf545d5a1e3d",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07181-07200-PARCIAL-04.json"
+      },
+      {
+        "sha": "7d243af9c4bd87acd7f9066c052fc37917dfc84e",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07181-07200-PARCIAL-05.json"
+      },
+      {
+        "sha": "f1813910f90eee5f0b1991f6c294b4fe765884c5",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07181-07200-PARCIAL-06.json"
+      }
+    ],
+    "lexical_destinations": {
+      "7182": "7178 (duas âncoras)",
+      "7187": "7164",
+      "7190": "7153",
+      "7192": "3383, módulo 034 346b8dd8ef352cff14bf2289d1c49f73303bf19c",
+      "7193": "7150",
+      "7194": "3456, módulo 035 2474c913375764373d2e245b771b94daea04da26",
+      "7195": [
+        "7220, módulo 073 ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+        "4042, módulo 041 618635d0de041842d1683ab0eba6bd6ca6dc980a"
+      ]
+    }
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": 77,
+    "unchanged_pairs": 23,
+    "sourceRecords_identical": true,
+    "admitted_anchors": 92,
+    "admitted_tags": 522,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "JavaScript isolado; comparações de tags, spans, âncoras, pares e sourceRecords."
+  },
+  "editorial_revision": [
+    "7182: concretizado, não personificado"
+  ],
+  "atomic_audit": "PENDENTE",
+  "browser": "NAO_TESTADO",
+  "production": "NAO_INTEGRADO"
+}

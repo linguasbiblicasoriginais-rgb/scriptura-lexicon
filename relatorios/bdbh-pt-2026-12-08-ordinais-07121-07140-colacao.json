@@ -1,0 +1,78 @@
+{
+  "module": 72,
+  "range": [
+    7121,
+    7140
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+  "parent_head": "7936444b5e472e6725d2afdfa363986c67695ad7",
+  "draft_blob": "c38ddc0d1fd25b26291e9e2f95f684ebded4b4ee",
+  "admitted": [
+    7121,
+    7122,
+    7123,
+    7124,
+    7125,
+    7126,
+    7127,
+    7128,
+    7129,
+    7130,
+    7132,
+    7135,
+    7136,
+    7137,
+    7138,
+    7139,
+    7140
+  ],
+  "held": {
+    "7131": "Fonte digital com três spans hebraicos vazios e referência bibliográfica fragmentária no cabeçalho; preservar rascunho e requerer fac-símile, sem reconstrução.",
+    "7133": "Âncora La 3:8 não contém עוֹר; La 3:4 contém וְעוֹרִי, verificado no UXLC cf76cf0e3441f85ea214b36a81d73af580be6507. Destino não autorizado na tabela protegida.",
+    "7134": "Cabeçalho עורים diverge consonantalmente de עֲיָרִים no UXLC Is 30:6; ausência de variante Kt/Qr no arquivo 53685278b6624b723d5632f335fbbd8c4601fa59. Remissão 7262 localizada; requer confirmação documental."
+  },
+  "census": {
+    "chapters": 74,
+    "biblical_anchors": 136,
+    "lexical_anchors": 4,
+    "parts": [
+      "3a99ec1ffeda4cb3b58a14b1497dcf6229036c6f",
+      "ccb51ba4c9bd6d15723c6bf3662ee792f2bde022",
+      "8c9a85be9ba221ed73eace5abfa940b033d9241a",
+      "1366edf203534392fac965cee363cc4eb66b2246",
+      "c29eb5924c64dee9f3eddeb9b63fe3d188e55f66",
+      "f9f519148250b115d34afb4b2f8e56fc3a2099fc",
+      "23998912049132bdcb1e85d74748de794d1aae87",
+      "9a006f58e82a0f6e6607468e8898aa83914b3398"
+    ],
+    "lexical_destinations": {
+      "7121": "7119, fonte inglesa preservada",
+      "7127": "7119, fonte inglesa preservada",
+      "7134": "7262 (módulo 073 ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca)",
+      "7139": "7135, módulo 072"
+    },
+    "variants": {
+      "1 Chronicles 20:5": "de46a12cb259d9d6590c4ebeb4fc2babf6884eb5",
+      "Genesis 36:5,14": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+      "1 Chronicles 7:10": "e6496f6039f0fc3b61d29598d3598b77b9fc294b"
+    }
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": 34,
+    "unchanged_pairs": 66,
+    "sourceRecords_identical": true,
+    "admitted_anchors": 88,
+    "admitted_tags": 645,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "Execução real JavaScript isolada, fonte, formatador e overlay cumulativo."
+  },
+  "editorial_revision": [
+    "7124: inicial maiúscula",
+    "7127: posto a descoberto",
+    "7129: desnudamento"
+  ],
+  "atomic_audit": "PENDENTE",
+  "production": "NAO_INTEGRADO"
+}

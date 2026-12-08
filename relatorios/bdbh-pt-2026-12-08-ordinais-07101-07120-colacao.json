@@ -1,0 +1,104 @@
+{
+  "module": 72,
+  "range": [
+    7101,
+    7120
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+  "parent_head": "8ae09d5c49cf2a3f4cc522890c1c5d09524c0853",
+  "draft_blob": "5b36f4f9a35cbfc82eb7b0094603d27157a8d935",
+  "admitted": [
+    7101,
+    7102,
+    7103,
+    7104,
+    7105,
+    7107,
+    7108,
+    7109,
+    7110,
+    7111,
+    7113,
+    7114,
+    7115,
+    7116,
+    7117,
+    7118,
+    7120
+  ],
+  "held": {
+    "7106": "Forma paralela הֲשֵׁכָה na fonte; UXLC Is 8:22 contém וַחֲשֵׁכָה. Divergência consonantal requer colação fac-similar; não corrigir por conjectura.",
+    "7112": "Remissão a עוּק na discussão aramaica aponta ao próprio artigo hebraico 7112; destino aramaico não autorizado.",
+    "7119": "Rótulo 36:22 (continuação de 2 Ch) aponta a Isaiah 36:22, sem o verbo; 2Cr 36:22 contém הֵעִיר e corresponde ao paralelo Ed 1:1. Emenda ausente da tabela protegida; rascunho integral preservado."
+  },
+  "census": {
+    "chapters": 108,
+    "biblical_anchors": 194,
+    "lexical_anchors": 7,
+    "parts": [
+      "917571c34ea56fb01674575047867f1bbce847dc",
+      "e59d51e1077af4a6ae22438a7335ab2539a4a1f4",
+      "7fa310f697aa85dbfb1a649aa43db8a720daad83",
+      "bdd0ee53f5989dcc61b1a9b84fe40cc3efe1fbc4",
+      "e3ad18d45ef5e218669e0b4701831790471262c3",
+      "824a045076c1b7c7b55e27e1061850c7ca1ca4fb",
+      "fdf4e531ce5329ebd4a6a48c2210d68d7b5e8de5",
+      "08799cead65513459891810af8daee0ee8551c45",
+      "ca135b6496be1da49968c30f27f69b9a18dd8c00",
+      "aa558d8b3811f0fc26852c809fe95de371669f47",
+      "2a19d1a5b82bc14bf003c241fc15868d01786c5c"
+    ],
+    "lexical_destinations": {
+      "7101": "8417, módulo 085, ab84e117d99088bcf62b575015705e9724a59d95",
+      "7112": "7112 (autorremissão aramaica problemática)",
+      "7119": [
+        "7261, 7262 (módulo 073 ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca)",
+        "3254 (módulo 033 5fd2f33724487ca7cdaaa27f68cd8d989254e173)",
+        "7671 (módulo 077 d8adfcd7decea7afcf3edfb48e6347d244958b0c; verificar pertinência do homônimo antes de regularizar)"
+      ],
+      "7120": "7119, fonte inglesa preservada"
+    },
+    "additional_uxlc": {
+      "path": "scriptures/texts/uxlc-2-chronicles-36.js",
+      "sha": "bacea82ce490a7c1546cb74de9a72ee473dd9eeb",
+      "verse": "22",
+      "form": "הֵעִיר"
+    }
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": [
+      7101,
+      7102,
+      7103,
+      7104,
+      7105,
+      7107,
+      7108,
+      7109,
+      7110,
+      7111,
+      7113,
+      7114,
+      7115,
+      7116,
+      7117,
+      7118,
+      7120
+    ],
+    "unchanged_pairs": 83,
+    "sourceRecords_identical": true,
+    "admitted_anchors": 84,
+    "admitted_tags": 571,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "Execução real JavaScript isolada: fonte, formatador e overlay, comparação de pares antes/depois."
+  },
+  "editorial_revision": [
+    "7101: lacrimejam",
+    "7109: forma paralela (‖)",
+    "7117: cambaleio cego"
+  ],
+  "atomic_audit": "PENDENTE",
+  "production": "NAO_INTEGRADO"
+}

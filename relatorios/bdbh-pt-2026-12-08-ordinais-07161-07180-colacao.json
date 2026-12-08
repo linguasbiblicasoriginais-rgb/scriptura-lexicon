@@ -1,0 +1,90 @@
+{
+  "module": 72,
+  "range": [
+    7161,
+    7180
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+  "parent_head": "39ee3ce22b884a289c00775881c8413aca52321b",
+  "draft_blob": "c6d03a84be26b833feda610d839bed5791a57be8",
+  "admitted": [
+    7163,
+    7164,
+    7165,
+    7166,
+    7167,
+    7168,
+    7169,
+    7170,
+    7171,
+    7172,
+    7173,
+    7175,
+    7176,
+    7179
+  ],
+  "held": {
+    "7161": "A fonte identifica o pai de Oseias como benjamita, enquanto 1Cr 27:20 situa Oseias na chefia de Efraim; não há comprovação da atribuição tribal do pai no contexto. Reter para confronto documental.",
+    "7162": "Remissão rotulada יַעֲזִיאֵל aponta para יְזִיאֵל (3898), nome de outro personagem; o artigo 7167 é o correspondente.",
+    "7174": "A forma digital פֶּרֶם diverge de פֶּרֶס em Dt 14:12 e Lv 11:13; preservar e confrontar fonte documental.",
+    "7177": "Dt 32:8 não contém עזר; 1Cr 12:17 também não contém a forma citada (12:18 contém לְעָזְרֵנִי). Reter o artigo integral sem alterar destinos.",
+    "7178": "Remissão à letra ב (980), não à preposição; Sl 146:4 não contém עזר; forma עֶזְרֹה em Ez 12:14 diverge de עֶזְרוֹ. Reter integralmente.",
+    "7180": "Lema עֶ֫זֶר diverge da vocalização עֵזֶר em 1Cr 7:21, sem indicação expressa de variante nesse segmento; exigir confronto documental."
+  },
+  "census": {
+    "chapters": 99,
+    "biblical_anchors": 204,
+    "lexical_anchors": 7,
+    "parts": [
+      {
+        "sha": "b97e1478bfefce8f11ee5222c3bad1fc259abd05",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07161-07180-PARCIAL-01.json"
+      },
+      {
+        "sha": "9c087c3344d3614e83748b5cde98641d666a533d",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07161-07180-PARCIAL-02.json"
+      },
+      {
+        "sha": "b2a72e7729d2740baeb1fd087c1edfe272a405e4",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07161-07180-PARCIAL-03.json"
+      },
+      {
+        "sha": "5908ecdff6800a7c8e2d129193fb74df69fae415",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07161-07180-PARCIAL-04.json"
+      },
+      {
+        "sha": "764d0db2f348c8dc92c6c177399de453a4af5078",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07161-07180-PARCIAL-05.json"
+      },
+      {
+        "sha": "ea6f2e1f4b7aca1c7eb462d8ecc32d3e858e0f4c",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07161-07180-PARCIAL-06.json"
+      }
+    ],
+    "lexical_destinations": {
+      "7162": "3898, módulo 039 36a075a9bfd9afb24dbcdc4afddd9e15f67614f3, incompatível; correspondente 7167",
+      "7164": "7168",
+      "7172": "1200, módulo 012 d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
+      "7177": "9181, módulo 092 1a58eb57f7ef1b6c7e12aa90105eff413176e63a",
+      "7178": [
+        "7182",
+        "980, módulo 010 2b94193730743a2b26696bc764c8a5c02fdf6156, inadequado",
+        "71, módulo 001 02bfca678ac8b6f778306aaabd3f88fe0addd926"
+      ]
+    }
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": 62,
+    "unchanged_pairs": 38,
+    "sourceRecords_identical": true,
+    "admitted_anchors": 71,
+    "admitted_tags": 388,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "JavaScript isolado; comparações de tags, spans, âncoras, pares e sourceRecords."
+  },
+  "atomic_audit": "PENDENTE",
+  "browser": "NAO_TESTADO",
+  "production": "NAO_INTEGRADO"
+}
