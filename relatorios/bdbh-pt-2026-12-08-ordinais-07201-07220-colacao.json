@@ -1,0 +1,355 @@
+{
+  "module": 73,
+  "range": [
+    7201,
+    7220
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+  "parent_head": "b5dfe90979407b106876e9601a52e7bd561868f4",
+  "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1",
+  "overlay_blob": "f15df1f1a80f2af4e8a9317457deddfe08f45df5",
+  "admitted": [
+    7203,
+    7205,
+    7206,
+    7207,
+    7210,
+    7211,
+    7213,
+    7214,
+    7215,
+    7216,
+    7217,
+    7218,
+    7219,
+    7220
+  ],
+  "held": {
+    "7201": "Jó 23.9: יַעֲטֹף na fonte versus יַעְטֹף no UXLC; conferir impresso, distinguindo a conjectura אֶעֱטֹף.",
+    "7202": "Sl 73.6: חָמָם na fonte versus חָמָס no UXLC.",
+    "7204": "Remissão ao ordinal 7287, BDB, עַל, que contém somente 'v. עלה'; não corresponde à seção II 1 d da preposição.",
+    "7208": "O sinal comparativo literal '<' da fonte antes de <em> permanece como '< <em>' no HTML formatado; apresentação estrutural/visual não certificada. Retenção conservadora.",
+    "7209": "Nm 32.3: דִּיכוֹן na fonte versus דִיבֹן no UXLC.",
+    "7212": "Ne 7.32 rotulado, data-ref Nehemiah 7:31. UXLC Ne 7.31: Micmás; Ne 7.32: Betel e Ai. Tabela protegida não autoriza a correção."
+  },
+  "records": [
+    {
+      "ordinal": 7201,
+      "ref": "BDB, עָטַף",
+      "headword": "עָטַף",
+      "tags_compared": 41,
+      "anchors": 1,
+      "status": "RETIDO",
+      "reason": "Jó 23.9: יַעֲטֹף na fonte versus יַעְטֹף no UXLC; conferir impresso, distinguindo a conjectura אֶעֱטֹף."
+    },
+    {
+      "ordinal": 7202,
+      "ref": "BDB, עָטַף²",
+      "headword": "עָטַף²",
+      "tags_compared": 49,
+      "anchors": 4,
+      "status": "RETIDO",
+      "reason": "Sl 73.6: חָמָם na fonte versus חָמָס no UXLC."
+    },
+    {
+      "ordinal": 7203,
+      "ref": "BDB, מַעֲטָפָה²",
+      "headword": "מַעֲטָפָה²",
+      "tags_compared": 18,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7204,
+      "ref": "BDB, עָטַף³",
+      "headword": "עָטַף³",
+      "tags_compared": 144,
+      "anchors": 25,
+      "status": "RETIDO",
+      "reason": "Remissão ao ordinal 7287, BDB, עַל, que contém somente 'v. עלה'; não corresponde à seção II 1 d da preposição."
+    },
+    {
+      "ordinal": 7205,
+      "ref": "BDB, עָטַר",
+      "headword": "עָטַר",
+      "tags_compared": 43,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7206,
+      "ref": "BDB, עֲטָרָה",
+      "headword": "עֲטָרָה",
+      "tags_compared": 115,
+      "anchors": 29,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7207,
+      "ref": "BDB, עֲטָרָה²",
+      "headword": "עֲטָרָה²",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7208,
+      "ref": "BDB, עָטַר²",
+      "headword": "עָטַר²",
+      "tags_compared": 60,
+      "anchors": 5,
+      "status": "RETIDO",
+      "reason": "O sinal comparativo literal '<' da fonte antes de <em> permanece como '< <em>' no HTML formatado; apresentação estrutural/visual não certificada. Retenção conservadora."
+    },
+    {
+      "ordinal": 7209,
+      "ref": "BDB, עֲטָרוֹת",
+      "headword": "עֲטָרוֹת",
+      "tags_compared": 66,
+      "anchors": 9,
+      "status": "RETIDO",
+      "reason": "Nm 32.3: דִּיכוֹן na fonte versus דִיבֹן no UXLC."
+    },
+    {
+      "ordinal": 7210,
+      "ref": "BDB, עטשׁ",
+      "headword": "עטשׁ",
+      "tags_compared": 20,
+      "anchors": 0,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7211,
+      "ref": "BDB, עֲטִישָׁה",
+      "headword": "עֲטִישָׁה",
+      "tags_compared": 12,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7212,
+      "ref": "BDB, עַי",
+      "headword": "עַי",
+      "tags_compared": 98,
+      "anchors": 24,
+      "status": "RETIDO",
+      "reason": "Ne 7.32 rotulado, data-ref Nehemiah 7:31. UXLC Ne 7.31: Micmás; Ne 7.32: Betel e Ai. Tabela protegida não autoriza a correção."
+    },
+    {
+      "ordinal": 7213,
+      "ref": "BDB, עִי²",
+      "headword": "עִי²",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7214,
+      "ref": "BDB, עַיָּא",
+      "headword": "עַיָּא",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7215,
+      "ref": "BDB, עיב",
+      "headword": "עיב",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7216,
+      "ref": "BDB, עֵיבָל⁴",
+      "headword": "עֵיבָל⁴",
+      "tags_compared": 8,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7217,
+      "ref": "BDB, עַיָּה",
+      "headword": "עַיָּה",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7218,
+      "ref": "BDB, עִיּוֹן",
+      "headword": "עִיּוֹן",
+      "tags_compared": 24,
+      "anchors": 5,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7219,
+      "ref": "BDB, עיות",
+      "headword": "עיות",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    },
+    {
+      "ordinal": 7220,
+      "ref": "BDB, עִיט",
+      "headword": "עִיט",
+      "tags_compared": 35,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução cotejada com a fonte digital; contexto UXLC pertinente e remissões recuperados; estrutura e regressão aprovadas."
+    }
+  ],
+  "census": {
+    "chapters": 62,
+    "biblical_anchors": 105,
+    "lexical_anchors": 11,
+    "parts": [
+      {
+        "sha": "149d7f96366279d20214896aa1ef28b4c5dcfd38",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-01.json"
+      },
+      {
+        "sha": "57eebb5fe5922fea6644536b7a7bb7d082b061eb",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-02.json"
+      },
+      {
+        "sha": "6ba76fb463accbbc20a9f5f7826f0e712682f955",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-03.json"
+      },
+      {
+        "sha": "5cf516ff53a9a6dcdc600845e5c8bb0931979813",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-04.json"
+      },
+      {
+        "sha": "dba321be08254ca14d4e6ed71dfc184ea647d09d",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-05.json"
+      },
+      {
+        "sha": "30a0c8a53abadd1fe6ad69bea7d0a154e6e7a9c1",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-06.json"
+      },
+      {
+        "sha": "a64cff5a6985cac131366f899b6f3c3a9006897d",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-07.json"
+      },
+      {
+        "sha": "61aeb32daf39525e4c64861de33cc1b57036a786",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-08.json"
+      }
+    ],
+    "lexical_destinations": {
+      "BDB, עַל": {
+        "ordinal": 7287,
+        "module": 73,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+        "result": "DIVERGENTE"
+      },
+      "BDB, גֵּאוּת": {
+        "ordinal": 1558,
+        "module": 16,
+        "sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f"
+      },
+      "BDB, הָלַל": {
+        "ordinal": 2419,
+        "module": 25,
+        "sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7"
+      },
+      "BDB, עָוָה": {
+        "ordinal": 7060,
+        "module": 71,
+        "sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b"
+      },
+      "BDB, עַי": {
+        "ordinal": 7212,
+        "module": 73,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      },
+      "BDB, עוב": {
+        "ordinal": 7042,
+        "module": 71,
+        "sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b"
+      },
+      "BDB, עוֹבָל": {
+        "ordinal": 6935,
+        "module": 70,
+        "sha": "918a61496046c6faad39d41a3c034b1e0b993003"
+      },
+      "BDB, עבל": {
+        "ordinal": 6934,
+        "module": 70,
+        "sha": "918a61496046c6faad39d41a3c034b1e0b993003"
+      },
+      "BDB, דָּן": {
+        "ordinal": 2123,
+        "module": 22,
+        "sha": "5a0c2f5d03be77a866cb69bb69f7c00893b81ef9"
+      },
+      "BDB, עֲוִית": {
+        "ordinal": 7075,
+        "module": 71,
+        "sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b"
+      }
+    },
+    "extra": [
+      {
+        "path": "scriptures/texts/uxlc-nehemiah-7.js",
+        "sha": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+        "verses": [
+          31,
+          32
+        ],
+        "result": "DIVERGENTE"
+      },
+      {
+        "path": "scriptures/texts/uxlc-isaiah-28.js",
+        "sha": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+        "verses": [
+          1,
+          3,
+          5
+        ],
+        "result": "Referência não ancorada v. 3 conferida contextual e documentalmente."
+      }
+    ]
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": 14,
+    "unchanged_pairs": 86,
+    "sourceRecords_identical": true,
+    "admitted_tags": 313,
+    "admitted_anchors": 48,
+    "total_tags_compared": 771,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "JavaScript isolado; execução real do módulo original, do formatador e do overlay; comparação de pares, IDs, data-ref e spans."
+  },
+  "editorial_revision": [
+    "7201: provav. → prov. (rascunho; retido; não altera a fonte).",
+    "7205: coroa → grinalda para wreath.",
+    "7206: de imagem de um ídolo; aposto em vez de apos.",
+    "7218: preservação da sigla documental ib."
+  ],
+  "atomic_audit": "PENDENTE",
+  "browser": "NAO_TESTADO",
+  "facsimile": "NAO_TESTADO",
+  "priority_reinvestigation": "Não realizada nova consulta a testemunho independente de 3640/3826 nesta execução.",
+  "production": "NAO_INTEGRADO",
+  "next_actionable_ordinal": 7221,
+  "next_actionable_ref": "BDB, עַ֫יִט"
+}

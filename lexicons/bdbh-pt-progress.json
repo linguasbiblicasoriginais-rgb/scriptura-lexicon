@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 306,
-  "fully_collated": 6824,
+  "registered_translation_drafts": 312,
+  "fully_collated": 6838,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "Módulo 072 integrado e publicado em produção; 77 admissões, 23 retenções documentais; auditoria atômica pendente.",
+  "unintegrated": true,
+  "publication_note": "Módulo 073, sublote 1 concluído editorialmente; 14 admissões, 6 retenções, não integrado; última produção confirmada módulo 072, 6824 traduções.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
-  "last_working_commit_parent": "541c5bcabc145bbe72343526062f1201285d96eb",
-  "last_round_status": "MODULO_072_PUBLICADO_PRODUCAO_COM_RETENCOES",
-  "registered_translation_records": 6824,
-  "editorially_collated": 6824,
-  "validated_statically": 6824,
-  "last_round_source_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
-  "last_round_parent_head": "541c5bcabc145bbe72343526062f1201285d96eb",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-colacao.json",
-  "last_completed_ordinal": 7200,
-  "last_completed_ref": "BDB, עֲטִין",
-  "last_round_translated_count": 15,
-  "last_round_verified_scope": "20 ordinais, 15 admitidos, 5 retidos, 89 grupos, 187 âncoras bíblicas, 9 lexicais; regressão 100 pares.",
+  "last_working_commit_parent": "b5dfe90979407b106876e9601a52e7bd561868f4",
+  "last_round_status": "MODULO_073_PARCIAL_SUBLOTE_1_CONCLUIDO_EDITORIALMENTE",
+  "registered_translation_records": 6838,
+  "editorially_collated": 6838,
+  "validated_statically": 6838,
+  "last_round_source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+  "last_round_parent_head": "b5dfe90979407b106876e9601a52e7bd561868f4",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+  "last_completed_ordinal": 7220,
+  "last_completed_ref": "BDB, עִיט",
+  "last_round_translated_count": 14,
+  "last_round_verified_scope": "20 ordinais, 14 admitidos, 6 retidos, 62 capítulos, 105 âncoras bíblicas, 11 lexicais; regressão 100 pares",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7201,
+  "next_actionable_ordinal": 7221,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -2927,6 +2927,60 @@
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "reason": "Fragmento inglês 'he shall wrap, roll the tight together' corrompido; âncora Jr 43:12 ligada a 'picked lice' não é Ct 1:7, que contém כְּעֹטְיָה. Não reconstruir conjecturalmente.",
       "evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-colacao.json"
+    },
+    {
+      "ordinal": 7201,
+      "ref": "BDB, עָטַף",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Jó 23.9: יַעֲטֹף na fonte versus יַעְטֹף no UXLC; conferir impresso, distinguindo a conjectura אֶעֱטֹף.",
+      "evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-rascunhos-provisorios.json",
+      "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1"
+    },
+    {
+      "ordinal": 7202,
+      "ref": "BDB, עָטַף²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Sl 73.6: חָמָם na fonte versus חָמָס no UXLC.",
+      "evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-rascunhos-provisorios.json",
+      "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1"
+    },
+    {
+      "ordinal": 7204,
+      "ref": "BDB, עָטַף³",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Remissão ao ordinal 7287, BDB, עַל, que contém somente 'v. עלה'; não corresponde à seção II 1 d da preposição.",
+      "evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-rascunhos-provisorios.json",
+      "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1"
+    },
+    {
+      "ordinal": 7208,
+      "ref": "BDB, עָטַר²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "O sinal comparativo literal '<' da fonte antes de <em> permanece como '< <em>' no HTML formatado; apresentação estrutural/visual não certificada. Retenção conservadora.",
+      "evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-rascunhos-provisorios.json",
+      "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1"
+    },
+    {
+      "ordinal": 7209,
+      "ref": "BDB, עֲטָרוֹת",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Nm 32.3: דִּיכוֹן na fonte versus דִיבֹן no UXLC.",
+      "evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-rascunhos-provisorios.json",
+      "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1"
+    },
+    {
+      "ordinal": 7212,
+      "ref": "BDB, עַי",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Ne 7.32 rotulado, data-ref Nehemiah 7:31. UXLC Ne 7.31: Micmás; Ne 7.32: Betel e Ai. Tabela protegida não autoriza a correção.",
+      "evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-rascunhos-provisorios.json",
+      "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1"
     }
   ],
   "last_confirmed_integration": {
@@ -2937,7 +2991,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6824
   },
-  "next_actionable_ref": "BDB, עָטַף",
+  "next_actionable_ref": "BDB, עַ֫יִט",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -5845,5 +5899,190 @@
     "pending_ordinals": [],
     "final_review": "relatorios/bdbh-pt-2026-12-08-revisao-final-072.json",
     "final_review_blob": "d70436c3de47e0769c17f36c1207e0b0cd24d088"
+  },
+  "partial_module_073": {
+    "status": "MODULO_073_PARCIAL_SUBLOTE_1_CONCLUIDO_EDITORIALMENTE",
+    "range": [
+      7201,
+      7300
+    ],
+    "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+    "prepared_range": [
+      7201,
+      7220
+    ],
+    "last_processed_ordinal": 7220,
+    "next_actionable_ordinal": 7221,
+    "admitted": 14,
+    "held": [
+      7201,
+      7202,
+      7204,
+      7208,
+      7209,
+      7212
+    ],
+    "first_sublot": {
+      "range": [
+        7201,
+        7220
+      ],
+      "prepared": 20,
+      "processed": 20,
+      "admitted": 14,
+      "admitted_ordinals": [
+        7203,
+        7205,
+        7206,
+        7207,
+        7210,
+        7211,
+        7213,
+        7214,
+        7215,
+        7216,
+        7217,
+        7218,
+        7219,
+        7220
+      ],
+      "held": [
+        7201,
+        7202,
+        7204,
+        7208,
+        7209,
+        7212
+      ],
+      "status": "CONCLUIDO_EDITORIALMENTE",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-rascunhos-provisorios.json",
+      "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1",
+      "census": [
+        {
+          "sha": "149d7f96366279d20214896aa1ef28b4c5dcfd38",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-01.json"
+        },
+        {
+          "sha": "57eebb5fe5922fea6644536b7a7bb7d082b061eb",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-02.json"
+        },
+        {
+          "sha": "6ba76fb463accbbc20a9f5f7826f0e712682f955",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-03.json"
+        },
+        {
+          "sha": "5cf516ff53a9a6dcdc600845e5c8bb0931979813",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-04.json"
+        },
+        {
+          "sha": "dba321be08254ca14d4e6ed71dfc184ea647d09d",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-05.json"
+        },
+        {
+          "sha": "30a0c8a53abadd1fe6ad69bea7d0a154e6e7a9c1",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-06.json"
+        },
+        {
+          "sha": "a64cff5a6985cac131366f899b6f3c3a9006897d",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-07.json"
+        },
+        {
+          "sha": "61aeb32daf39525e4c64861de33cc1b57036a786",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07201-07220-PARCIAL-08.json"
+        }
+      ],
+      "chapters": 62,
+      "biblical_anchors": 105,
+      "lexical_anchors": 11,
+      "tags_compared": 771,
+      "remaining_chapters": 0,
+      "remaining_biblical_anchors": 0,
+      "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+      "report_blob": "dbe481769aed146a0526a538e22aa69b690870ee",
+      "overlay_blob": "f15df1f1a80f2af4e8a9317457deddfe08f45df5"
+    },
+    "limits": "6 retenções; 80 ordinais pendentes; revisão final do módulo, integração e produção pendentes; auditoria atômica e navegador NÃO TESTADO.",
+    "pending_ordinals": [
+      7221,
+      7222,
+      7223,
+      7224,
+      7225,
+      7226,
+      7227,
+      7228,
+      7229,
+      7230,
+      7231,
+      7232,
+      7233,
+      7234,
+      7235,
+      7236,
+      7237,
+      7238,
+      7239,
+      7240,
+      7241,
+      7242,
+      7243,
+      7244,
+      7245,
+      7246,
+      7247,
+      7248,
+      7249,
+      7250,
+      7251,
+      7252,
+      7253,
+      7254,
+      7255,
+      7256,
+      7257,
+      7258,
+      7259,
+      7260,
+      7261,
+      7262,
+      7263,
+      7264,
+      7265,
+      7266,
+      7267,
+      7268,
+      7269,
+      7270,
+      7271,
+      7272,
+      7273,
+      7274,
+      7275,
+      7276,
+      7277,
+      7278,
+      7279,
+      7280,
+      7281,
+      7282,
+      7283,
+      7284,
+      7285,
+      7286,
+      7287,
+      7288,
+      7289,
+      7290,
+      7291,
+      7292,
+      7293,
+      7294,
+      7295,
+      7296,
+      7297,
+      7298,
+      7299,
+      7300
+    ]
   }
 }
