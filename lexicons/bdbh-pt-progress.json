@@ -39,7 +39,7 @@
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "541c5bcabc145bbe72343526062f1201285d96eb",
-  "last_round_status": "MODULO_072_CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+  "last_round_status": "MODULO_072_REVISADO_FINALMENTE_COM_RETENCOES",
   "registered_translation_records": 6824,
   "editorially_collated": 6824,
   "validated_statically": 6824,
@@ -5370,7 +5370,7 @@
     "final_review_blob": "bc12030214f8e7c48136a370024f083c2ebd0a07"
   },
   "partial_module_072": {
-    "status": "MODULO_072_CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+    "status": "MODULO_072_REVISADO_FINALMENTE_COM_RETENCOES",
     "range": [
       7101,
       7200
@@ -5498,7 +5498,7 @@
       "report_blob": "04c102c237099d15d84d7dcec3ba8c30c5fcbace",
       "overlay_blob": "fd98e94afc89c1db28045cf3a7a6863ae3f7a57f"
     },
-    "limits": "Auditoria atômica, DOM, integração e publicação pendentes.",
+    "limits": "23 retenções documentais preservadas; revisão DOM, fac-símile e auditoria atômica pendentes. Integração e publicação pendentes.",
     "second_sublot": {
       "range": [
         7121,
@@ -5841,6 +5841,9 @@
       "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07181-07200-colacao.json",
       "report_blob": "5b090740b6bd4fa67977a56c0a3ab5489bd09b7f",
       "overlay_blob": "2cafdce357be6e7bd402a9f6ae306f66c3be6226"
-    }
+    },
+    "pending_ordinals": [],
+    "final_review": "relatorios/bdbh-pt-2026-12-08-revisao-final-072.json",
+    "final_review_blob": "d70436c3de47e0769c17f36c1207e0b0cd24d088"
   }
 }
