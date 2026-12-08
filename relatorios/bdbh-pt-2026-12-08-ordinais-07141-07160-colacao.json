@@ -1,0 +1,147 @@
+{
+  "module": 72,
+  "range": [
+    7141,
+    7160
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+  "parent_head": "1ab6cfc1a51ff35365326b74f5e2a5819a89548b",
+  "draft_blob": "aa3624fd3889e4bdadc59054943ec3e64998c2b3",
+  "admitted": [
+    7141,
+    7142,
+    7143,
+    7145,
+    7146,
+    7148,
+    7149,
+    7150,
+    7151,
+    7155,
+    7156,
+    7157,
+    7159,
+    7160
+  ],
+  "held": {
+    "7144": "Destinos Is 54:2 (forma עֲזַבְתִּיךְ em 54:7), Dt 32:26 (עָזוּב em 32:36), 1Rs 8:6 e Jr 25:28 (עָזַב em 25:38) incompatíveis; remissão עַל para לְ e חֶסֶד para II חָסַד (3299, vergonha/reproche).",
+    "7147": "Remissão מַעֲרָב ao homônimo ערב³ (7615, pôr-se do sol), não à raiz comercial; forma גָתְנוּ diverge de נָתָנּוּ em Ez 27:19.",
+    "7152": "Formas digitais חֵעֵז (Pv 21:29: הֵעֵז) e הֵעֵוָה (Pv 7:13: הֵעֵזָה) divergentes; exigir colação documental.",
+    "7153": "Fragmento inglês 'Yaʾzer was times border' semanticamente corrompido; requer confronto documental.",
+    "7154": "Formas digitais עֹז טִבְטֶחָה (Pv 21:22: עֹז מִבְטֶחָה) e עוֹז־לוֹ רָךְ (Sl 84:6: עוֹז־לוֹ בָךְ) divergentes.",
+    "7158": "Rótulo 8 após 2Sm 6:7 aponta a Sl 6:8; 2Sm 6:8 confirma עֻזָּה (0d84fd3faf1439f3b01d185ab936deb4d60db405). Ne 7:51 aponta a Ne 7:50; 7:51 confirma עֻזָּא (ba7001714cf25ad801949b6f8d00136ec2dd60a8); nenhum destino autorizado."
+  },
+  "census": {
+    "chapters": 228,
+    "biblical_anchors": 394,
+    "lexical_anchors": 16,
+    "parts": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-01.json",
+        "sha": "632b49352215eff7cab416a5f643c29058d93a25"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-02.json",
+        "sha": "8642aad5c030c04ffca3bd41d31b7ba40c170788"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-03.json",
+        "sha": "b7d17e70e0a10719e9344f1f6d097547aab5bbd9"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-04.json",
+        "sha": "c5723466ab9f95a2413cd09e4368080a65e1c595"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-05.json",
+        "sha": "87721d0aaf74e3557545ba21c17b1e4a8382050f"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-06.json",
+        "sha": "70427db15ea77502bc2325f9d943743a82c5b0cd"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-07.json",
+        "sha": "4d048a139ae22629049297f518a715820fdbc28e"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-08.json",
+        "sha": "c42267c0264be236861b65183e144b7933d4b8d6"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-09.json",
+        "sha": "d0d3562884d72e8dcaf65448e1be7383c7bbd249"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-10.json",
+        "sha": "25a03f512224e0cdddecbb370ea1510ecfd96721"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-11.json",
+        "sha": "a5ef779de1ef7491cf173a5784d5d9462dc0b9e8"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-12.json",
+        "sha": "d5056e1a204a9462ef50dbe54bc2c3989824bfc8"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-13.json",
+        "sha": "0a484ff6afad271161cf50f65415b855cf638431"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-14.json",
+        "sha": "52729e095fd03c7c064a4c8a2e6352a3a83932ed"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-15.json",
+        "sha": "99564477a2a4b996bfd1e13de4619acf0a56fb3d"
+      }
+    ],
+    "lexical_destinations": {
+      "7141": "7152",
+      "7142": "7459, módulo 075 c8c8bc1f16149d7bb19630146cff24c84a492c56",
+      "7144": [
+        "4760 (duas âncoras, segunda inadequada)",
+        "7145",
+        "901, módulo 010 2b94193730743a2b26696bc764c8a5c02fdf6156",
+        "3299, módulo 033 5fd2f33724487ca7cdaaa27f68cd8d989254e173, homônimo inadequado"
+      ],
+      "7147": "7615, módulo 077 d8adfcd7decea7afcf3edfb48e6347d244958b0c, homônimo inadequado",
+      "7149": "7152",
+      "7150": "7212, módulo 073 ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+      "7152": "7071, módulo 071 8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+      "7154": [
+        "7153",
+        "7152",
+        "7152",
+        "7071"
+      ],
+      "7159": "7158, fonte inglesa preservada"
+    },
+    "additional_uxlc": {
+      "2Sm 6:8": "0d84fd3faf1439f3b01d185ab936deb4d60db405",
+      "Ne 7:51": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+      "Is 54:7": "69926613e17766df1597e2614e0b4681525498",
+      "Jr 25:38": "b88b95b3124845ffb4b10f21f90353f7a15b3b17"
+    }
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": 48,
+    "unchanged_pairs": 52,
+    "sourceRecords_identical": true,
+    "admitted_anchors": 47,
+    "admitted_tags": 349,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "Execução JavaScript isolada, comparação integral das tags e blocos span/a e dos pares. Href relativo efetivo ausente; data-bdbh-source-href preservado."
+  },
+  "editorial_revision": [
+    "7143: corrigida relação de preferência entre hipóteses, passagem tardia",
+    "7156: poderoso, forte",
+    "7160: esposa estrangeira"
+  ],
+  "atomic_audit": "PENDENTE",
+  "browser": "NAO_TESTADO",
+  "production": "NAO_INTEGRADO"
+}
