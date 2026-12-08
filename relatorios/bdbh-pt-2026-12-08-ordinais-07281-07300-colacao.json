@@ -1,0 +1,372 @@
+{
+  "module": 73,
+  "range": [
+    7281,
+    7300
+  ],
+  "status": "CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+  "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+  "parent_head": "e857c4da203922cb39c15251f8a42bffb0d10ba0",
+  "draft_blob": "b06d4ef410c071bd93be976c48989de3d586d1db",
+  "revised_blob": "4ea1b63b8f8a754a5f219e8a271f7947ed9e1edf",
+  "overlay_blob": "ae61e82b62103208478620a84fd15c22330d6fda",
+  "admitted": [
+    7281,
+    7283,
+    7284,
+    7285,
+    7286,
+    7287,
+    7288,
+    7289,
+    7290,
+    7291,
+    7292,
+    7294,
+    7295,
+    7298,
+    7299,
+    7300
+  ],
+  "held": [
+    {
+      "ordinal": 7282,
+      "ref": "BDB, עָכַר",
+      "reason": "Js 7.25: fonte עֲכַרְתָּנִי e יַעְכָּרְךָ; UXLC עֲכַרְתָּנוּ e יַעְכֳּרְךָ. Divergência de sufixo e vocalização; não corrigir conjecturalmente."
+    },
+    {
+      "ordinal": 7293,
+      "ref": "BDB, עָלָה",
+      "reason": "Âncoras Êx 19.24→19.21, 20.23→20.20, 20.26→20.23 e 32.30→32.20: alvos sem o emprego esperado; as passagens 19.24, 20.26 e 32.30 confirmam o verbo. O formatador não contém correções autorizadas. Rascunho integral provisório preservado, sem homologação semântica exaustiva."
+    },
+    {
+      "ordinal": 7296,
+      "ref": "BDB, עֵלִי",
+      "reason": "Referência contextual 1–4 após '+ 28 vezes' designa capítulos de 1 Samuel, não versículos 1–4 do capítulo 1. A âncora I Samuel 1:1-4 é restrita aos versículos. Confirmadas ocorrências de Eli nos capítulos 1–4. Não alterar a tabela protegida."
+    },
+    {
+      "ordinal": 7297,
+      "ref": "BDB, עֹלָה",
+      "reason": "Nm 28.37 não existe no UXLC (capítulo de 31 versículos); data-ref Nm 28.27 contém עוֹלָה. Nm 7.76 rotulado→7.75; 7.76 contém oferta pelo pecado e 7.75 holocausto. Êx 20.24→20.21; 20.24 contém עֹלֹתֶיךָ. Não corrigir por conjectura nem ampliar a tabela protegida; revisão semântica exaustiva não homologada."
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 7281,
+      "ref": "BDB, עַכְסָה",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 5
+    },
+    {
+      "ordinal": 7282,
+      "ref": "BDB, עָכַר",
+      "status": "RETIDO",
+      "reason": "Js 7.25: fonte עֲכַרְתָּנִי e יַעְכָּרְךָ; UXLC עֲכַרְתָּנוּ e יַעְכֳּרְךָ. Divergência de sufixo e vocalização; não corrigir conjecturalmente.",
+      "anchors": 21
+    },
+    {
+      "ordinal": 7283,
+      "ref": "BDB, עָכוֹר",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 6
+    },
+    {
+      "ordinal": 7284,
+      "ref": "BDB, עָכָר",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7285,
+      "ref": "BDB, עָכְרָן",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 5
+    },
+    {
+      "ordinal": 7286,
+      "ref": "BDB, עַכְשׁוּב",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7287,
+      "ref": "BDB, עַל",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7288,
+      "ref": "BDB, עֹל",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7289,
+      "ref": "BDB, עֻלָּא",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7290,
+      "ref": "BDB, עַלְבּוֹן",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 0
+    },
+    {
+      "ordinal": 7291,
+      "ref": "BDB, עלג",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7292,
+      "ref": "BDB, עִלֵּג",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7293,
+      "ref": "BDB, עָלָה",
+      "status": "RETIDO",
+      "reason": "Âncoras Êx 19.24→19.21, 20.23→20.20, 20.26→20.23 e 32.30→32.20: alvos sem o emprego esperado; as passagens 19.24, 20.26 e 32.30 confirmam o verbo. O formatador não contém correções autorizadas. Rascunho integral provisório preservado, sem homologação semântica exaustiva.",
+      "anchors": 467
+    },
+    {
+      "ordinal": 7294,
+      "ref": "BDB, עָלֶה",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 20
+    },
+    {
+      "ordinal": 7295,
+      "ref": "BDB, עֱלִי",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7296,
+      "ref": "BDB, עֵלִי",
+      "status": "RETIDO",
+      "reason": "Referência contextual 1–4 após '+ 28 vezes' designa capítulos de 1 Samuel, não versículos 1–4 do capítulo 1. A âncora I Samuel 1:1-4 é restrita aos versículos. Confirmadas ocorrências de Eli nos capítulos 1–4. Não alterar a tabela protegida.",
+      "anchors": 7
+    },
+    {
+      "ordinal": 7297,
+      "ref": "BDB, עֹלָה",
+      "status": "RETIDO",
+      "reason": "Nm 28.37 não existe no UXLC (capítulo de 31 versículos); data-ref Nm 28.27 contém עוֹלָה. Nm 7.76 rotulado→7.75; 7.76 contém oferta pelo pecado e 7.75 holocausto. Êx 20.24→20.21; 20.24 contém עֹלֹתֶיךָ. Não corrigir por conjectura nem ampliar a tabela protegida; revisão semântica exaustiva não homologada.",
+      "anchors": 268
+    },
+    {
+      "ordinal": 7298,
+      "ref": "BDB, עֹלָה²",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7299,
+      "ref": "BDB, עִלִּי",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7300,
+      "ref": "BDB, עֲלִיָּה",
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": null,
+      "anchors": 22
+    }
+  ],
+  "census": {
+    "chapters": 333,
+    "biblical_anchors": 823,
+    "lexical_anchors": 9,
+    "parts": [
+      {
+        "sha": "0df2828e4b51c50687fa27ac56224f5902821004",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-01.json"
+      },
+      {
+        "sha": "1e1e69d1a86e88dd24f3c2abc76a0218248719b7",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-02.json"
+      },
+      {
+        "sha": "9342580c76277817b9e35d37f8acfc0ce76536c9",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-03.json"
+      },
+      {
+        "sha": "a686403bb9a7f3d7fec1c44e746e9f9ded1b55ed",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-04.json"
+      },
+      {
+        "sha": "a7f254f4c33a60c4770833263796259b29ad51a4",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-05.json"
+      },
+      {
+        "sha": "773ff1069152e9dc8adcef67f2f1ca59659fc9a7",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-06.json"
+      },
+      {
+        "sha": "aeafce4ae512badecf5eb508b3021382e19348f0",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-07.json"
+      },
+      {
+        "sha": "529d7f42c979676eed9e37d0d2bc676c04e1cc83",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-08.json"
+      },
+      {
+        "sha": "4200fd4251ec705be623ebf6abfb0501b40952cf",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-09.json"
+      },
+      {
+        "sha": "ca842112ed563dccc37507a25a853c1795003c9d",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-10.json"
+      },
+      {
+        "sha": "3ba2e2f94d4bd4bc7ccef481f57c33d45fc2c895",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-11.json"
+      },
+      {
+        "sha": "57f17b5a82f1a6e9eb6d0139652962ecca0790d4",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-12.json"
+      },
+      {
+        "sha": "c65f60c99683487ddb9975e76d91856bd12e2be9",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-13.json"
+      },
+      {
+        "sha": "6b8fc7dfe3a79fa44ceb67d8882575722be0c2cc",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-14.json"
+      },
+      {
+        "sha": "a3d697aa9ff70610fbd0417045e4f562594d37e4",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-15.json"
+      },
+      {
+        "sha": "c0ffd68f36959a5e9d3a0f9c09a86cdd285d4c4f",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-16.json"
+      },
+      {
+        "sha": "aba21fc32f1d3be13de8cc8ae44f8a593638876f",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-17.json"
+      },
+      {
+        "sha": "d299a7bcbfc39336efa2732124958ccd6d380dbb",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-18.json"
+      },
+      {
+        "sha": "690acaa4669acd634f4efe9034a59ba41be76fd2",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-19.json"
+      },
+      {
+        "sha": "c6f797c5484d5726aa9e11b4fb1577ce62fcaf5d",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-20.json"
+      },
+      {
+        "sha": "0366a5bf7d16dee5d052f05ec2860656c8856f7e",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-21.json"
+      }
+    ],
+    "complementary": {
+      "sha": "da222eb92d6b3367a2e0eb2cc000a63f7e2d505d",
+      "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-complementar.json"
+    },
+    "remaining_chapters": 0,
+    "remaining_biblical_anchors": 0,
+    "lexical_destinations": [
+      [
+        "BDB, עָכָן",
+        7276,
+        "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      ],
+      [
+        "BDB, עָלָה",
+        7293,
+        "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      ],
+      [
+        "BDB, עָלַל⁴",
+        7332,
+        "e6d769d3230ddb89e8b62c7055c641cc1af0f033"
+      ],
+      [
+        "BDB, לָעֵג",
+        4954,
+        "4b84207018b3a890cf96c3af0d568fedc85d843b"
+      ],
+      [
+        "BDB, עַוְלָה",
+        7083,
+        "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b"
+      ],
+      [
+        "BDB, אֲרוּכָה",
+        845,
+        "19ae5e1ae8cf4975f2d5c507bd2ce504a99293b1"
+      ],
+      [
+        "BDB, עֹלָה",
+        7297,
+        "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      ],
+      [
+        "BDB, עוּל",
+        7076,
+        "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b"
+      ]
+    ],
+    "unanchored": [
+      [
+        "7290",
+        "BDB, אֲבִי־עַלְבוֹן",
+        20,
+        "02bfca678ac8b6f778306aaabd3f88fe0addd926"
+      ],
+      [
+        "7286",
+        "BDB, עַכָּבִישׁ",
+        7273,
+        "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      ],
+      [
+        "7294",
+        "BDB, עָלָה",
+        7293,
+        "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      ]
+    ]
+  },
+  "revision": [
+    "7286: forma corrompida de; ordem sintática do exemplo.",
+    "7295: pestle → mão de almofariz, distinção do recipiente.",
+    "7300: aposentos de י׳ no céu, relação genitiva explícita."
+  ],
+  "regression": {
+    "pairs": 100,
+    "changed": 75,
+    "unchanged": 25,
+    "newChanges": 16,
+    "oldPreserved": 59,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "admittedAnchors": 69,
+    "admittedTags": 378,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Censo de recuperação completo; dois artigos extensos retidos por divergências demonstradas, sem homologação semântica exaustiva. Auditoria atômica, fac-símile e navegador não testados; produção pendente."
+}

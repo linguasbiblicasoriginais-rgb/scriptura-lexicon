@@ -1,0 +1,345 @@
+{
+  "module": 73,
+  "range": [
+    7241,
+    7260
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+  "parent_head": "fdf2d224fe6a4ab0948cfab2cfa89c96bb4bb2a5",
+  "draft_blob": "994cae4c0c368116ac9fd0e01a766f751f9a6f86",
+  "overlay_blob": "a6ff49fdcc53b8cbfc7d89c383cc228d05435b6a",
+  "admitted": [
+    7242,
+    7244,
+    7245,
+    7246,
+    7247,
+    7250,
+    7251,
+    7252,
+    7253,
+    7255,
+    7256,
+    7257,
+    7258,
+    7259,
+    7260
+  ],
+  "held": {
+    "7241": "Número de acepção III. עַיִן 2 convertido em Ne 11.2; não é citação.",
+    "7243": "Remissão תַּפּוּחַ aponta para o lema documental corrompido תַּפּוּדַן, ordinal 6427, embora a descrição geográfica seja pertinente.",
+    "7248": "Distância de 17 milhas convertida em Js 15.17, que trata de Otniel.",
+    "7249": "מ׳ חָתוּם (Ct 4.12) remete a חִתּוּל, ordinal 3602, bandagem, não selar. Gn 7.11 tem מַעְיְנֹת, não מַעְיְנוֹת.",
+    "7254": "Jr 5.17 contém עָרֵי מִבְצָרֶיךָ, não עָרֵי קָדְשֶׁךָ; Nm 13.9 contém o nome do representante de Benjamim, não cidade fortificada."
+  },
+  "records": [
+    {
+      "ordinal": 7241,
+      "ref": "BDB, עֵין רִמּוֹן",
+      "headword": "עֵין רִמּוֹן",
+      "tags_compared": 18,
+      "anchors": 3,
+      "status": "RETIDO",
+      "reason": "Número de acepção III. עַיִן 2 convertido em Ne 11.2; não é citação."
+    },
+    {
+      "ordinal": 7242,
+      "ref": "BDB, עֵין שֶׁ֫מֶשֶׁ",
+      "headword": "עֵין שֶׁ֫מֶשֶׁ",
+      "tags_compared": 12,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7243,
+      "ref": "BDB, עֵין תַּפּוּחַ",
+      "headword": "עֵין תַּפּוּחַ",
+      "tags_compared": 10,
+      "anchors": 2,
+      "status": "RETIDO",
+      "reason": "Remissão תַּפּוּחַ aponta para o lema documental corrompido תַּפּוּדַן, ordinal 6427, embora a descrição geográfica seja pertinente."
+    },
+    {
+      "ordinal": 7244,
+      "ref": "BDB, עֵינַ֫יִם",
+      "headword": "עֵינַ֫יִם",
+      "tags_compared": 14,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7245,
+      "ref": "BDB, עֵינָם",
+      "headword": "עֵינָם",
+      "tags_compared": 12,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7246,
+      "ref": "BDB, עֵינָן",
+      "headword": "עֵינָן",
+      "tags_compared": 18,
+      "anchors": 6,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7247,
+      "ref": "BDB, עֵינוֹן",
+      "headword": "עֵינוֹן",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7248,
+      "ref": "BDB, עָנִים",
+      "headword": "עָנִים",
+      "tags_compared": 14,
+      "anchors": 2,
+      "status": "RETIDO",
+      "reason": "Distância de 17 milhas convertida em Js 15.17, que trata de Otniel."
+    },
+    {
+      "ordinal": 7249,
+      "ref": "BDB, מַעְיָן²",
+      "headword": "מַעְיָן²",
+      "tags_compared": 126,
+      "anchors": 38,
+      "status": "RETIDO",
+      "reason": "מ׳ חָתוּם (Ct 4.12) remete a חִתּוּל, ordinal 3602, bandagem, não selar. Gn 7.11 tem מַעְיְנֹת, não מַעְיְנוֹת."
+    },
+    {
+      "ordinal": 7250,
+      "ref": "BDB, עִיף",
+      "headword": "עִיף",
+      "tags_compared": 12,
+      "anchors": 0,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7251,
+      "ref": "BDB, עִיף²",
+      "headword": "עִיף²",
+      "tags_compared": 43,
+      "anchors": 5,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7252,
+      "ref": "BDB, עָיֵף",
+      "headword": "עָיֵף",
+      "tags_compared": 72,
+      "anchors": 20,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7253,
+      "ref": "BDB, עִיר²",
+      "headword": "עִיר²",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7254,
+      "ref": "BDB, עִיר³",
+      "headword": "עִיר³",
+      "tags_compared": 443,
+      "anchors": 112,
+      "status": "RETIDO",
+      "reason": "Jr 5.17 contém עָרֵי מִבְצָרֶיךָ, não עָרֵי קָדְשֶׁךָ; Nm 13.9 contém o nome do representante de Benjamim, não cidade fortificada."
+    },
+    {
+      "ordinal": 7255,
+      "ref": "BDB, עִיר הַהֶרֶס",
+      "headword": "עִיר הַהֶרֶס",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7256,
+      "ref": "BDB, עִיר־הַמֶּ֫לַח",
+      "headword": "עִיר־הַמֶּ֫לַח",
+      "tags_compared": 12,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7257,
+      "ref": "BDB, עִיר נָחָשׁ",
+      "headword": "עִיר נָחָשׁ",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7258,
+      "ref": "BDB, עִיר שָׁ֑מֶשׁ",
+      "headword": "עִיר שָׁ֑מֶשׁ",
+      "tags_compared": 16,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7259,
+      "ref": "BDB, עִיר הַתְּמָרִים",
+      "headword": "עִיר הַתְּמָרִים",
+      "tags_compared": 12,
+      "anchors": 0,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7260,
+      "ref": "BDB, עִיר⁴",
+      "headword": "עִיר⁴",
+      "tags_compared": 10,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    }
+  ],
+  "census": {
+    "chapters": 119,
+    "biblical_anchors": 185,
+    "lexical_anchors": 15,
+    "parts": [
+      {
+        "sha": "a918f283d73a5d550f40081b5be45efa978f7bba",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07241-07260-PARCIAL-01.json"
+      },
+      {
+        "sha": "98e89513ca191e5d5281bc26b9b7ee34467df119",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07241-07260-PARCIAL-02.json"
+      },
+      {
+        "sha": "3711d7e36ca26c77ffc6d175def63be2090987cc",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07241-07260-PARCIAL-03.json"
+      },
+      {
+        "sha": "7ac79854541f4ab4410026dafe70cc5670a9c210",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07241-07260-PARCIAL-04.json"
+      },
+      {
+        "sha": "0894ceac5dd7b454411e5ece7e8f5e69aa9f9864",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07241-07260-PARCIAL-05.json"
+      },
+      {
+        "sha": "99b1241122c11caf5de7bbbdb63ac19a68f2e39f",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07241-07260-PARCIAL-06.json"
+      },
+      {
+        "sha": "5ada102a1fb56825aa4ab07a3f7c4c27b310e9e5",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07241-07260-PARCIAL-07.json"
+      },
+      {
+        "sha": "e4bafa82065b81da0c3573a21b3ca73a10275797",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07241-07260-PARCIAL-08.json"
+      }
+    ],
+    "lexical_destinations": [
+      {
+        "ref": "BDB, בָּצַר",
+        "ordinal": 1403,
+        "sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6"
+      },
+      {
+        "ref": "BDB, דָּוִד",
+        "ordinal": 2067,
+        "sha": "cd015bfa58790e01434ab4192285ae1953ecd24d"
+      },
+      {
+        "ref": "BDB, הֶ֫רֶס",
+        "ordinal": 2497,
+        "sha": "151b80272b9ddd5feb6c6a7ed77acfa7cc1cafc7"
+      },
+      {
+        "ref": "BDB, חֲצַר עֵינוֹן",
+        "ordinal": 3389,
+        "sha": "346b8dd8ef352cff14bf2289d1c49f73303bf19c"
+      },
+      {
+        "ref": "BDB, חִתּוּל",
+        "ordinal": 3602,
+        "sha": "0c025059768d01718a0412555f46d4053d011942"
+      },
+      {
+        "ref": "BDB, מָצוֹר³",
+        "ordinal": 5725,
+        "sha": "bd012d8dc97f0a9e114e9cba1d0b41f25e08d690"
+      },
+      {
+        "ref": "BDB, נָחָשׁ²",
+        "ordinal": 6248,
+        "sha": "8587ac724eee498fb8998d15784cf43a44307421"
+      },
+      {
+        "ref": "BDB, תַּפּוּדַן",
+        "ordinal": 6427,
+        "sha": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5"
+      },
+      {
+        "ref": "BDB, נָפַח",
+        "ordinal": 6421,
+        "sha": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5"
+      },
+      {
+        "ref": "BDB, עוּר",
+        "ordinal": 7119,
+        "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f"
+      },
+      {
+        "ref": "BDB, מָצוֹר⁴",
+        "ordinal": 8326,
+        "sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a"
+      },
+      {
+        "ref": "BDB, מְצוּרָה",
+        "ordinal": 8327,
+        "sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a"
+      },
+      {
+        "ref": "BDB, צוּר",
+        "ordinal": 8325,
+        "sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a"
+      }
+    ]
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": 42,
+    "unchanged_pairs": 58,
+    "sourceRecords_identical": true,
+    "prior_records_identical": true,
+    "admitted_tags": 259,
+    "admitted_anchors": 43,
+    "total_tags_compared": 870,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "Execução JS isolada, pares, IDs, data-ref e spans."
+  },
+  "editorial_revision": [
+    "7253: sub → sob."
+  ],
+  "atomic_audit": "PENDENTE",
+  "browser": "NAO_TESTADO",
+  "facsimile": "NAO_TESTADO",
+  "production": "NAO_INTEGRADO",
+  "next_actionable_ordinal": 7261,
+  "next_actionable_ref": "BDB, עיר"
+}

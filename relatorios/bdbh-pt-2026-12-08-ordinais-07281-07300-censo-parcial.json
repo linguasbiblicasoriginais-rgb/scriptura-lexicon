@@ -1,0 +1,52 @@
+{
+  "status": "RASCUNHOS_PROVISORIOS_PREPARADOS_CENSO_PARCIAL",
+  "range": [
+    7281,
+    7300
+  ],
+  "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+  "base_head": "00f83f1679f4667edbe45fd5223ab2c6e374aa77",
+  "draft_blob": "b06d4ef410c071bd93be976c48989de3d586d1db",
+  "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07281-07300-rascunhos-provisorios.json",
+  "census": [
+    {
+      "sha": "0df2828e4b51c50687fa27ac56224f5902821004",
+      "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-01.json"
+    },
+    {
+      "sha": "1e1e69d1a86e88dd24f3c2abc76a0218248719b7",
+      "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-02.json"
+    },
+    {
+      "sha": "9342580c76277817b9e35d37f8acfc0ce76536c9",
+      "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-03.json"
+    }
+  ],
+  "prepared": 20,
+  "processed": 0,
+  "admitted": 0,
+  "chapters": 333,
+  "biblical_anchors": 823,
+  "lexical_anchors": 9,
+  "tags_compared": 2897,
+  "census_completed_chapters": 48,
+  "census_completed_biblical_anchors": 158,
+  "remaining_chapters": 285,
+  "remaining_biblical_anchors": 665,
+  "grouping": "ordinais exceto 7293 e 7297, depois estes dois na ordem; grupos livro+capítulo em ordem de inserção, intervalos de versículos normalizados no mesmo capítulo",
+  "findings_provisional": [
+    {
+      "ordinal": 7282,
+      "observation": "Js 7.25: formas citadas divergentes do UXLC; revisar para retenção."
+    },
+    {
+      "ordinal": 7297,
+      "observation": "Nm 7.76 rótulo e destino 7.75; revisar para retenção."
+    },
+    {
+      "ordinal": 7296,
+      "observation": "Intervalo 1–4: verificar se capítulos ou versículos."
+    }
+  ],
+  "limits": "Sem admissões do quinto sublote; censo, remissões lexicais, colação final e publicação pendentes."
+}
