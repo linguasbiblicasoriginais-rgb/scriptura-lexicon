@@ -1,0 +1,285 @@
+{
+  "module": 73,
+  "range": [
+    7261,
+    7280
+  ],
+  "status": "SUBLOTE_CONCLUIDO_EDITORIALMENTE_AUDITORIA_PENDENTE",
+  "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+  "parent_head": "5ee0a2b842d8639c38e32c4b80f1748db8315751",
+  "draft_blob": "fccfc8ef53ab81b54ad33a5c364b696479c9c587",
+  "overlay_blob": "ae12519251867961ff47f525af71fb165606cb0b",
+  "admitted": [
+    7261,
+    7263,
+    7264,
+    7265,
+    7266,
+    7267,
+    7268,
+    7269,
+    7270,
+    7271,
+    7272,
+    7273,
+    7275,
+    7277,
+    7278,
+    7279,
+    7280
+  ],
+  "held": {
+    "7262": "Gn 49.11: fonte עִירֹה, UXLC עִירוֹ; Is 30.24: fonte עֲיָרִם, UXLC עֲיָרִים. Divergências gráficas preservadas.",
+    "7274": "Rótulo Jz 1.31, âncora Isaiah 1:31. Is 1.31 não contém Aco; correção não autorizada.",
+    "7276": "Js 7.26: fonte עָבוֹר, UXLC עָכוֹר (vale de Acor). Não emendar a fonte."
+  },
+  "records": [
+    {
+      "ordinal": 7261,
+      "ref": "BDB, עיר",
+      "headword": "עיר",
+      "tags_compared": 24,
+      "anchors": 0,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7262,
+      "ref": "BDB, עַ֫יִר",
+      "headword": "עַ֫יִר",
+      "tags_compared": 58,
+      "anchors": 11,
+      "status": "RETIDO",
+      "reason": "Gn 49.11: fonte עִירֹה, UXLC עִירוֹ; Is 30.24: fonte עֲיָרִם, UXLC עֲיָרִים. Divergências gráficas preservadas."
+    },
+    {
+      "ordinal": 7263,
+      "ref": "BDB, עִירָא",
+      "headword": "עִירָא",
+      "tags_compared": 38,
+      "anchors": 6,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7264,
+      "ref": "BDB, עִירָד",
+      "headword": "עִירָד",
+      "tags_compared": 10,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7265,
+      "ref": "BDB, עִירוּ",
+      "headword": "עִירוּ",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7266,
+      "ref": "BDB, עִירִי",
+      "headword": "עִירִי",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7267,
+      "ref": "BDB, עִירָם",
+      "headword": "עִירָם",
+      "tags_compared": 10,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7268,
+      "ref": "BDB, עֵירֹם²",
+      "headword": "עֵירֹם²",
+      "tags_compared": 6,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7269,
+      "ref": "BDB, עַ֫יִשׁ",
+      "headword": "עַ֫יִשׁ",
+      "tags_compared": 32,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7270,
+      "ref": "BDB, עַיָּת",
+      "headword": "עַיָּת",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7271,
+      "ref": "BDB, עַכְבּוֹר",
+      "headword": "עַכְבּוֹר",
+      "tags_compared": 44,
+      "anchors": 8,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7272,
+      "ref": "BDB, עַכְבָּר",
+      "headword": "עַכְבָּר",
+      "tags_compared": 58,
+      "anchors": 7,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7273,
+      "ref": "BDB, עַכָּבִישׁ",
+      "headword": "עַכָּבִישׁ",
+      "tags_compared": 36,
+      "anchors": 3,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7274,
+      "ref": "BDB, עַכּוֹ",
+      "headword": "עַכּוֹ",
+      "tags_compared": 34,
+      "anchors": 2,
+      "status": "RETIDO",
+      "reason": "Rótulo Jz 1.31, âncora Isaiah 1:31. Is 1.31 não contém Aco; correção não autorizada."
+    },
+    {
+      "ordinal": 7275,
+      "ref": "BDB, עכן",
+      "headword": "עכן",
+      "tags_compared": 10,
+      "anchors": 0,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7276,
+      "ref": "BDB, עָכָן",
+      "headword": "עָכָן",
+      "tags_compared": 28,
+      "anchors": 9,
+      "status": "RETIDO",
+      "reason": "Js 7.26: fonte עָבוֹר, UXLC עָכוֹר (vale de Acor). Não emendar a fonte."
+    },
+    {
+      "ordinal": 7277,
+      "ref": "BDB, יַעְכָּן²",
+      "headword": "יַעְכָּן²",
+      "tags_compared": 8,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7278,
+      "ref": "BDB, עכס",
+      "headword": "עכס",
+      "tags_compared": 18,
+      "anchors": 0,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7279,
+      "ref": "BDB, עֶ֫כֶס",
+      "headword": "עֶ֫כֶס",
+      "tags_compared": 22,
+      "anchors": 2,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    },
+    {
+      "ordinal": 7280,
+      "ref": "BDB, עָכַס",
+      "headword": "עָכַס",
+      "tags_compared": 17,
+      "anchors": 1,
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "reason": "Tradução confrontada com a fonte digital; referências e remissões pertinentes recuperadas; regressão estrutural aprovada."
+    }
+  ],
+  "census": {
+    "chapters": 35,
+    "biblical_anchors": 54,
+    "lexical_anchors": 5,
+    "parts": [
+      {
+        "sha": "89033fa3cd02385a589b61d017ca6249e5a407ba",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07261-07280-PARCIAL-01.json"
+      },
+      {
+        "sha": "56fbbf1fb9e003203675fc0c8dedb4848d89c537",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07261-07280-PARCIAL-02.json"
+      },
+      {
+        "sha": "3b5e4a868620977930b4fed3b93f1ec0008278ef",
+        "path": "relatorios/bdbh-pt-2026-12-08-censo-07261-07280-PARCIAL-03.json"
+      }
+    ],
+    "lexical_destinations": [
+      {
+        "ref": "BDB, עוּר²",
+        "ordinal": 7127,
+        "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f"
+      },
+      {
+        "ref": "BDB, עִיר³",
+        "ordinal": 7254,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      },
+      {
+        "ref": "BDB, עַי",
+        "ordinal": 7212,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      },
+      {
+        "ref": "BDB, עַכְבָּר",
+        "ordinal": 7272,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      },
+      {
+        "ref": "BDB, עָכָר",
+        "ordinal": 7284,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      }
+    ]
+  },
+  "regression": {
+    "row_card_pairs": 100,
+    "changed_pairs": 59,
+    "unchanged_pairs": 41,
+    "sourceRecords_identical": true,
+    "prior_records_identical": true,
+    "admitted_tags": 357,
+    "admitted_anchors": 37,
+    "total_tags_compared": 477,
+    "canonical_formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "runtime": "Execução JS isolada, pares, IDs, data-ref e spans."
+  },
+  "editorial_revision": [
+    "7272: cf. also → cf. também; jerboa → jerbo."
+  ],
+  "atomic_audit": "PENDENTE",
+  "browser": "NAO_TESTADO",
+  "facsimile": "NAO_TESTADO",
+  "production": "NAO_INTEGRADO",
+  "next_actionable_ordinal": 7281,
+  "next_actionable_ref": "BDB, עַכְסָה"
+}
