@@ -6607,12 +6607,13 @@
         7301,
         7320
       ],
-      "prepared": 18,
+      "prepared": 19,
       "prepared_ordinals": [
         7301,
         7302,
         7303,
         7304,
+        7305,
         7306,
         7307,
         7308,
@@ -6629,7 +6630,6 @@
         7320
       ],
       "pending_translation_ordinals": [
-        7305,
         7310
       ],
       "processed": 0,
@@ -6637,12 +6637,12 @@
       "held": [],
       "status": "RASCUNHOS_PROVISORIOS_PARCIAIS_NAO_ADMITIDOS",
       "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
-      "draft_blob": "5b6622682ae2f250e2eaccc61f602cc4562e7301",
-      "tags_compared": 724,
-      "anchors_identified": 162,
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
+      "tags_compared": 1200,
+      "anchors_identified": 272,
       "census_biblical_anchors_retrieved": 0,
       "census_lexical_anchors_examined": 0,
-      "limits": "18 rascunhos provisórios; 7305 e 7310 pendentes de tradução; censo, revisão, formatador e regressão pendentes. Nenhum novo artigo admitido nem retido."
+      "limits": "19 rascunhos provisórios; ordinal 7310 pendente de tradução, 126380 caracteres HTML e 1306 âncoras identificadas; censo, revisão, formatador e regressão pendentes. Nenhum novo artigo admitido nem retido."
     },
     "limits": "Continuidade editorial expressamente autorizada independentemente de auditoria atômica. Nenhum contador global ou last_confirmed_integration alterado."
   }
