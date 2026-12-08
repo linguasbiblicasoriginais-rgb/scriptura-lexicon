@@ -1,0 +1,549 @@
+{
+  "schema": "BDAG_F02_CHECKPOINT_v1",
+  "date": "2026-12-08",
+  "cycle": "F02-L01",
+  "phase": "F02",
+  "status": "LOTE_CONCLUIDO",
+  "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
+  "branch": "chat-gpt-bdag",
+  "baseHead": "0a83b88ec8a4a1497f2c1b170661dedff7cd6139",
+  "baseTree": "656375f40aafb07b257fc9c22312eaab8168c8d0",
+  "sourceIdentity": {
+    "historicalId": "file_00000000429c820eb5aa2bcab96f1572",
+    "newId": "file_00000000eebc820e8427dc823f848912",
+    "name": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer(2).html",
+    "provenance": "Anexo direto do mantenedor nesta conversa, 2026-12-08; Caminho B expressamente autorizado",
+    "bibliographicEdition": "Third Edition; Frederick William Danker; University of Chicago Press; copyright 1957, 1979, 2000",
+    "providerVersionId": null,
+    "documentaryVersion": "Novo testemunho prospectivo C012",
+    "bytes": 30790409,
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "historicalCandidateSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "candidateMatches": true,
+    "historicalBytesAuthenticated": false,
+    "retrospectiveBinaryIdentityProven": false,
+    "identityVerifiedNow": true,
+    "encoding": "UTF-8 estrito",
+    "bom": false,
+    "crlf": 0,
+    "lineCount": 78663,
+    "unicodeCodePoints": 29331847,
+    "replacementCharacters": 0,
+    "sourceRedistributed": false
+  },
+  "sourceAccessStatus": {
+    "status": "AUTHORIZED_NEW_WITNESS_BYTES_REVERIFIED",
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "bytes": 30790409,
+    "lines": 78663,
+    "substituteUsed": false
+  },
+  "scope": "Reconciliação direta retrospectiva de 240 cabeçalhos; marcadores da linha de cabeçalho e correspondência linha/cartão/ID. Não equivale a colação integral de traduções ou auditoria A–J.",
+  "firstOrdinal": 6226,
+  "lastOrdinal": 6465,
+  "firstLine": 64120,
+  "lastLine": 65955,
+  "moduleRange": "0301–0312",
+  "offsetBefore": 7500,
+  "offsetAfter": 7500,
+  "evidenceBlobs": {
+    "priorF01Checkpoint": "011fd64e70994f07d4135e33e7da95e843d8d46a",
+    "priorManifest": "f51fa71a1c8b4b7804ef2c0665bea4b5cc21d757",
+    "plan": "3da835291e19b3e1f8735e7e02463e8e7f27fa3f",
+    "Rbdag": "fa3d5ec8b6cb5895ab317e369236ab3cedb3b611",
+    "Rauditoria": "17c21241ccdcd51a6450d7db5bd8ed799b0f3e67",
+    "historicalInventory026": "c7a8c297e1f8e0bc68d40dbb98b99229d5d1389e",
+    "lexiconModules": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+    "sublotA": "b984344666eedb695975e20443017a93754a78e1",
+    "sublotB": "f8a20fa825bc8dafbadc0fa497059fafecc54e8f"
+  },
+  "method": {
+    "source": "Python leu bytes, verificou SHA-256, decodificou UTF-8 e enumerou linhas com c71. Extraiu individualmente [ordinal,line,parts,separators,prefix,c10,c72] das 240 linhas. JSON compacto, UTF-16LE sem BOM; SHA-256 por módulo independente recalculado sobre os registros dos blobs e comparado com os obtidos diretamente em Python. FNV auxiliar reproduzido. Sem normalização dos diacríticos.",
+    "remote": "JSON dos módulos parseado sem executar JavaScript; linhas e cartões em ordem, títulos literais e IDs conferidos com inventário 026; c72 da linha de cabeçalho procurados como substrings no corpo textual com espaços normalizados. Presença não certifica multiplicidade, contexto, tradução integral ou funcionalidade.",
+    "moduleEvidence": [
+      {
+        "module": 301,
+        "path": "lexicons/bdag-part-0301.js",
+        "blob": "1c19099196abaf02933fa78ad5a337cbf58dcfdf",
+        "sourceRecordsSha256": "573d40cb6d1d0e3d346ca7f6e17dc9fb66dcda76da3cbbac87dbb5f94948752e",
+        "fnv1a64": "2e3a9620f92000e3",
+        "records": 20,
+        "firstOrdinal": 6226,
+        "lastOrdinal": 6245,
+        "exact": 20,
+        "c72": 91
+      },
+      {
+        "module": 302,
+        "path": "lexicons/bdag-part-0302.js",
+        "blob": "6c8db5d33ea2aa0b80236f1a623480a75e2553b3",
+        "sourceRecordsSha256": "a0c0d53240fc1d31d92ccda946a15ca50d21bf3e534915169fb586adaa2722d3",
+        "fnv1a64": "89be1dfb5b83b0fa",
+        "records": 20,
+        "firstOrdinal": 6246,
+        "lastOrdinal": 6265,
+        "exact": 20,
+        "c72": 75
+      },
+      {
+        "module": 303,
+        "path": "lexicons/bdag-part-0303.js",
+        "blob": "8dfd5555ee50f12bce0a7b181dbf9ab9203aa70e",
+        "sourceRecordsSha256": "653307ae77862404586393eb2d81bfbdcb71c708ecc2652df0ebb72a41c68321",
+        "fnv1a64": "a5e89bd98655dd2a",
+        "records": 20,
+        "firstOrdinal": 6266,
+        "lastOrdinal": 6285,
+        "exact": 20,
+        "c72": 63
+      },
+      {
+        "module": 304,
+        "path": "lexicons/bdag-part-0304.js",
+        "blob": "311ae938cf8ae015f60eecf62b2bcd1559fa959a",
+        "sourceRecordsSha256": "6d4ebe82445df6632cd06c088ccb3cb44da7288ef58a8a0016ef1940b4f050d7",
+        "fnv1a64": "b2b91051a1b65129",
+        "records": 20,
+        "firstOrdinal": 6286,
+        "lastOrdinal": 6305,
+        "exact": 20,
+        "c72": 54
+      },
+      {
+        "module": 305,
+        "path": "lexicons/bdag-part-0305.js",
+        "blob": "b4591bf50c13419909967d5d305c5bda33e7dcdb",
+        "sourceRecordsSha256": "6591bf71d996f2cfa91f3c6523735c219119e11ddf23d94d5ada9063dbd5084a",
+        "fnv1a64": "7d5ca35a5c6229af",
+        "records": 20,
+        "firstOrdinal": 6306,
+        "lastOrdinal": 6325,
+        "exact": 20,
+        "c72": 113
+      },
+      {
+        "module": 306,
+        "path": "lexicons/bdag-part-0306.js",
+        "blob": "a2311327bdd66c4b27d6fcd547519c3878a2f87a",
+        "sourceRecordsSha256": "0bac2c0eb6f4af2a1f3b36e779c15c8f27cf40f2ba800afab5b36386a17974d9",
+        "fnv1a64": "bc7e4d915413f4b7",
+        "records": 20,
+        "firstOrdinal": 6326,
+        "lastOrdinal": 6345,
+        "exact": 19,
+        "c72": 80
+      },
+      {
+        "module": 307,
+        "path": "lexicons/bdag-part-0307.js",
+        "blob": "337a5d6fc49ab092d1fa3df78b1598588b099cae",
+        "sourceRecordsSha256": "69c7ec756ecd95cc0700f7792a907fec99f008ba7096a50bd32a3da273ae2d56",
+        "fnv1a64": "13b6c824958dbc58",
+        "records": 20,
+        "firstOrdinal": 6346,
+        "lastOrdinal": 6365,
+        "exact": 20,
+        "c72": 116
+      },
+      {
+        "module": 308,
+        "path": "lexicons/bdag-part-0308.js",
+        "blob": "ce4224b7a1eaa87866cfb0d4ebc4c59c50b5d0c2",
+        "sourceRecordsSha256": "d00fa71d796d7ef7591c05c1406b0c30c462197809b349976d62fcbbe48d17a7",
+        "fnv1a64": "9fc10d0226d71088",
+        "records": 20,
+        "firstOrdinal": 6366,
+        "lastOrdinal": 6385,
+        "exact": 20,
+        "c72": 69
+      },
+      {
+        "module": 309,
+        "path": "lexicons/bdag-part-0309.js",
+        "blob": "01f8db34c2cb6569a7450da7bdd124f2f586b428",
+        "sourceRecordsSha256": "004b18ab600b8cc32cc5eb11d2c9ab623b80f79cd3b287cc4d46a01daea6b2c3",
+        "fnv1a64": "3b11a1057bf036a8",
+        "records": 20,
+        "firstOrdinal": 6386,
+        "lastOrdinal": 6405,
+        "exact": 20,
+        "c72": 105
+      },
+      {
+        "module": 310,
+        "path": "lexicons/bdag-part-0310.js",
+        "blob": "25cbcf5682a1f89a3b22142898aba2baf2a71c42",
+        "sourceRecordsSha256": "42d67029fdb1f9798bd1fe4ee88cb8cda408254a6d408b5770a70b5b515e64a2",
+        "fnv1a64": "4c0fcac9fa8bda9f",
+        "records": 20,
+        "firstOrdinal": 6406,
+        "lastOrdinal": 6425,
+        "exact": 20,
+        "c72": 67
+      },
+      {
+        "module": 311,
+        "path": "lexicons/bdag-part-0311.js",
+        "blob": "c0f117c0f30c44ddaf3a168a313448ca72fcbfb7",
+        "sourceRecordsSha256": "0819aee78cfcb559bda0e996e47809c88b09f2c91fff99daeb074d62b1afb575",
+        "fnv1a64": "b2f611be47ad2cc1",
+        "records": 20,
+        "firstOrdinal": 6426,
+        "lastOrdinal": 6445,
+        "exact": 20,
+        "c72": 83
+      },
+      {
+        "module": 312,
+        "path": "lexicons/bdag-part-0312.js",
+        "blob": "006b6bce76d195bd78ce9132bd6722f8cf507b8e",
+        "sourceRecordsSha256": "6719d7e505fa955ebcaacb3410ef9efd18b710ac7aa468a81add7968be982cd7",
+        "fnv1a64": "b288c420aa19098e",
+        "records": 20,
+        "firstOrdinal": 6446,
+        "lastOrdinal": 6465,
+        "exact": 20,
+        "c72": 65
+      }
+    ]
+  },
+  "deltaByUnit": {
+    "directRechecks": 240,
+    "modulesConfronted": 12,
+    "exactHeaders": 239,
+    "headerScopeDifferences": 1,
+    "rowCardMatches": 240,
+    "distinctIds": 240,
+    "duplicateIdsWithinBatch": 0,
+    "c71Occurrences": 242,
+    "c71Lines": 240,
+    "c72HeaderLineOccurrences": 981,
+    "c72TextualPresences": 981,
+    "c10Occurrences": 4,
+    "numberedHomonyms": 2,
+    "groupedMarkerLines": 2,
+    "sourceInventoryAdded": 0,
+    "articlesAdded": 0,
+    "atomicAuditsCompleted": 0
+  },
+  "cumulativeBySeries": {
+    "historical": {
+      "historical": 8109,
+      "historicalDenominator": 8287,
+      "sourceMarkerOccurrences": 8287,
+      "sourceLinesWithMarker": 8110,
+      "sourceDoubleMarkerLines": 177,
+      "sections": 25,
+      "sourceInventory": 7330,
+      "modulesRead": 300,
+      "pairsAligned": 6224,
+      "exactLemma": 2019,
+      "caseVariant": 3,
+      "review": 2,
+      "sourceLinesReconciled": 6225,
+      "exactGroupedHeader": 4167,
+      "exactCorrespondence": 6186,
+      "rowCardHeaderScopeDifferences": 14,
+      "sharedSourceLines": 1,
+      "metadataMissing": 2,
+      "groupedRemissions": 87,
+      "additionalMorphologicalDiacriticDifferences": 2,
+      "spacingDiacriticVariation": 1,
+      "abbreviationPunctuationVariation": 1,
+      "groupedMarkerLinesConfronted": 163,
+      "headerPunctuationDifferences": 11,
+      "graphicalDifferences": 37,
+      "remissionTargetDiacriticDifferences": 1,
+      "numberedHeaderScopeDifferences": 4,
+      "distinctConfrontedIds": 6220,
+      "duplicateIdCollisions": 4,
+      "complementaryGroupedRemissions": 1
+    },
+    "includingIndirect": {
+      "modulesRead": 355,
+      "pairsAligned": 7329,
+      "sourceLinesReconciledIncludingInherited": 7330,
+      "exactCorrespondence": 7285,
+      "distinctConfrontedIds": 7325,
+      "duplicateIdCollisions": 4,
+      "graphicalDifferencesIncludingProvisional": 43,
+      "groupedMarkerLinesConfronted": 170,
+      "groupedRemissionsHistorical": 87,
+      "additionalGroupedRemissionCandidates": 8,
+      "partialModules": [
+        {
+          "module": 356,
+          "ordinals": "7326–7330",
+          "pairs": 5,
+          "complete": false
+        }
+      ]
+    },
+    "indicators": {
+      "historicalIncorporation": {
+        "numerator": 8109,
+        "denominator": 8287,
+        "unit": "artigos históricos / ocorrências c71",
+        "method": "razão provisória, unidades diferentes",
+        "provisional": true,
+        "percent": 97.85
+      },
+      "inventoryCoverageProxy": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "cabeçalhos / linhas c71",
+        "method": "proxy documental, não censo definitivo",
+        "provisional": true,
+        "percent": 90.38
+      },
+      "historicalReconciliation": {
+        "numerator": 6225,
+        "denominator": 8110,
+        "unit": "linhas reconciliadas / linhas c71",
+        "method": "série histórica congelada",
+        "provisional": false,
+        "percent": 76.76
+      },
+      "includingIndirectReconciliation": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "linhas reconciliadas / linhas c71",
+        "method": "inclui evidência indireta",
+        "provisional": false,
+        "percent": 90.38
+      },
+      "historicalPairs": {
+        "numerator": 6224,
+        "denominator": 8109,
+        "unit": "pares / artigos históricos",
+        "method": "proxy de cobertura",
+        "provisional": true,
+        "percent": 76.75
+      },
+      "includingIndirectPairs": {
+        "numerator": 7329,
+        "denominator": 8109,
+        "unit": "pares / artigos históricos",
+        "method": "proxy de cobertura",
+        "provisional": true,
+        "percent": 90.38
+      },
+      "exactCorrespondences": {
+        "numerator": 7285,
+        "denominator": 7329,
+        "unit": "pares exatos / pares confrontados",
+        "method": "inclui indiretos",
+        "provisional": false,
+        "percent": 99.4
+      },
+      "availableIndirectCoverage": {
+        "numerator": 7330,
+        "denominator": 7330,
+        "unit": "ordinais cobertos / inventário herdado",
+        "method": "esgotamento, não completude do léxico",
+        "provisional": false,
+        "percent": 100
+      },
+      "historicalModules": {
+        "numerator": 300,
+        "denominator": 395,
+        "unit": "módulos completos",
+        "method": "série histórica",
+        "provisional": false,
+        "percent": 75.95
+      },
+      "includingIndirectModules": {
+        "numerator": 355,
+        "denominator": 395,
+        "unit": "módulos completos",
+        "method": "inclui indiretos, exclui 0356 parcial",
+        "provisional": false,
+        "percent": 89.87
+      },
+      "doubleLines": {
+        "numerator": 170,
+        "denominator": 177,
+        "unit": "linhas duplas",
+        "method": "inclui indiretos",
+        "provisional": false,
+        "percent": 96.05
+      },
+      "directRetrospective": {
+        "numerator": 0,
+        "denominator": 1105,
+        "unit": "cabeçalhos",
+        "method": "nova série F02; não implica inexistência de evidência direta anterior",
+        "provisional": false,
+        "percent": 0
+      },
+      "definitiveIncorporation": {
+        "numerator": null,
+        "denominator": null,
+        "unit": "artigos incorporados / artigos censitados",
+        "method": "a determinar em F05",
+        "provisional": false,
+        "percent": null
+      },
+      "atomicAudit": {
+        "numerator": null,
+        "denominator": null,
+        "unit": "AUDITORIA_CONCLUIDA / artigos censitados",
+        "method": "não certificado; não presumir zero histórico",
+        "provisional": false,
+        "percent": null
+      }
+    },
+    "auditCounters": {
+      "total_incorporado": 8109,
+      "total_triado": null,
+      "total_verificado_estaticamente": null,
+      "total_cotejado_parcialmente": null,
+      "total_correcoes_publicadas": null,
+      "total_aguardando_integracao": null,
+      "total_auditoria_concluida": null,
+      "method": "Não inferir contagens de auditoria a partir de pares, linhas ou títulos; apurar por ficha e integração confirmada."
+    },
+    "directF02": {
+      "directRechecks": 240,
+      "modulesConfronted": 12,
+      "exactHeaders": 239,
+      "headerScopeDifferences": 1,
+      "rowCardMatches": 240,
+      "distinctIds": 240,
+      "duplicateIdsWithinBatch": 0,
+      "c71Occurrences": 242,
+      "c71Lines": 240,
+      "c72HeaderLineOccurrences": 981,
+      "c72TextualPresences": 981,
+      "c10Occurrences": 4,
+      "numberedHomonyms": 2,
+      "groupedMarkerLines": 2,
+      "sourceInventoryAdded": 0,
+      "articlesAdded": 0,
+      "atomicAuditsCompleted": 0,
+      "completedBatches": 1,
+      "remaining": 865,
+      "indicator": {
+        "numerator": 240,
+        "denominator": 1105,
+        "unit": "cabeçalhos",
+        "method": "Série F02 direta independente; leitura dos bytes C012 e confrontos estruturais individuais.",
+        "provisional": false,
+        "percent": 21.72
+      }
+    }
+  },
+  "findings": [
+    {
+      "ordinal": 6339,
+      "line": 65032,
+      "id": "entry-bdag-0306-14",
+      "classification": "DIRECTLY_CONFIRMED_HEADER_SCOPE_C71_C72_FLEXION",
+      "sourceHeader": "πρόσλημψις/πρόσληψις",
+      "rowCardHeader": "πρόσλημψις/πρόσληψις, εως, ἡ",
+      "evidence": "O genitivo e artigo εως, ἡ constam de c72 em negrito na mesma linha fonte; presentes no corpo do cartão. Não é lacuna ou fusão de lemas. Diferença de escopo tipográfico confirmada; sem correção nesta fase.",
+      "correction": null
+    }
+  ],
+  "priorityRevalidation": [
+    {
+      "ordinal": 6271,
+      "status": "GROUPED_HEADER_CONFIRMED",
+      "id": "entry-bdag-0303-06"
+    },
+    {
+      "ordinal": 6295,
+      "status": "HOMONYM_I_FROM_EIMI_CONFIRMED",
+      "id": "entry-bdag-0304-10",
+      "base": "εἰμί"
+    },
+    {
+      "ordinal": 6296,
+      "status": "HOMONYM_II_FROM_EIMI_CONFIRMED",
+      "id": "entry-bdag-0304-11",
+      "base": "εἶμι"
+    },
+    {
+      "ordinal": 6339,
+      "status": "DIRECTLY_CONFIRMED_HEADER_SCOPE_C71_C72_FLEXION",
+      "id": "entry-bdag-0306-14"
+    }
+  ],
+  "unresolved": {
+    "directCheckpoint": {
+      "ordinal": 6466,
+      "module": 313,
+      "line": 65966,
+      "offset": 7500,
+      "pendingInventoried": 865,
+      "lemma": "πωλέω",
+      "status": "READY_FOR_F02_L02"
+    },
+    "remainingPriority": [
+      6473,
+      6474,
+      6535,
+      6556,
+      6557,
+      6744,
+      6878,
+      6887,
+      7010,
+      7074,
+      7075,
+      7141,
+      7251,
+      7252,
+      7285,
+      7329
+    ],
+    "historicalFindingsPreserved": true,
+    "atomicAudit": "NAO_CONCLUIDA",
+    "denominator": "PROVISORIO_INALTERADO"
+  },
+  "tests": {
+    "remoteHeadTree": "OK",
+    "sourceSha256": "OK",
+    "sourceRecordsSha256": "12/12",
+    "moduleRegistration": "12/12",
+    "rowCardId": "240/240",
+    "DOM": "NAO_EXECUTADO",
+    "CI": "NAO_EXECUTADO_NESTA_FASE",
+    "treeComparison": "EXIGIDA_ANTES_E_DEPOIS_DA_PUBLICACAO"
+  },
+  "changedPaths": [
+    "docs/BDAG_F02_L01_EVIDENCIAS_A_20261208.json",
+    "docs/BDAG_F02_L01_EVIDENCIAS_B_20261208.json",
+    "docs/BDAG_F02_CHECKPOINT_L01_20261208.json",
+    "docs/BDAG_ESTADO_DE_CONCLUSAO.json"
+  ],
+  "nextAuthorized": {
+    "phase": "F02",
+    "batch": "F02-L02",
+    "action": "Confrontar individualmente ordinais 6466–6705, módulos 0313–0324, com fonte C012 e SHA-256 revalidado; preservar as séries congeladas e a evidência L01.",
+    "firstOrdinal": 6466,
+    "lastOrdinal": 6705,
+    "moduleStart": 313,
+    "moduleEnd": 324,
+    "offset": 7500,
+    "indirectLot032": false,
+    "corpusMutation": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false
+  },
+  "publication": {
+    "expectedSha": "0a83b88ec8a4a1497f2c1b170661dedff7cd6139",
+    "force": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false,
+    "confirmationRequired": true
+  },
+  "otherLexicons": {
+    "BDAG": "8109 artigos históricos, manifesto remoto",
+    "DGP": "NAO_VERIFICADO",
+    "LEH": "NAO_VERIFICADO",
+    "PEREIRA": "NAO_VERIFICADO"
+  }
+}

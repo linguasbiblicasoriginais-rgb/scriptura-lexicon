@@ -801,12 +801,12 @@
       "percent": 96.05
     },
     "directRetrospective": {
-      "numerator": 0,
+      "numerator": 240,
       "denominator": 1105,
       "unit": "cabeçalhos",
-      "method": "nova série F02; não implica inexistência de evidência direta anterior",
+      "method": "Série F02 direta independente; leitura dos bytes C012 e confrontos estruturais individuais.",
       "provisional": false,
-      "percent": 0
+      "percent": 21.72
     },
     "definitiveIncorporation": {
       "numerator": null,
@@ -885,13 +885,13 @@
     },
     "indirectNext": null,
     "directCheckpoint": {
-      "ordinal": 6226,
-      "module": 301,
-      "line": 64120,
+      "ordinal": 6466,
+      "module": 313,
+      "line": 65966,
       "offset": 7500,
-      "pendingInventoried": 1105,
-      "lemma": "προί̈ημι",
-      "status": "READY_FOR_F02"
+      "pendingInventoried": 865,
+      "lemma": "πωλέω",
+      "status": "READY_FOR_F02_L02"
     },
     "blockedComplementaryOrdinals": []
   },
@@ -916,23 +916,24 @@
     {
       "id": "F02",
       "title": "Reconciliação direta retrospectiva",
-      "status": "PENDENTE",
+      "status": "EM_EXECUCAO",
       "dependsOn": [
         "F01"
       ],
       "unit": "cabeçalhos reconfrontados diretamente nesta nova série",
       "target": 1105,
-      "certified": 0,
+      "certified": 240,
       "batches": [
         {
           "id": "F02-L01",
           "start": 6226,
           "end": 6465,
           "target": 240,
-          "completed": 0,
-          "status": "PENDENTE",
+          "completed": 240,
+          "status": "CONCLUIDA",
           "moduleStart": 301,
-          "moduleEnd": 312
+          "moduleEnd": 312,
+          "checkpoint": "docs/BDAG_F02_CHECKPOINT_L01_20261208.json"
         },
         {
           "id": "F02-L02",
@@ -980,7 +981,7 @@
         "Registrar divergências e classificação com evidência, sem apagar registros históricos nem corrigir corpus nesta fase",
         "Recontar cobertura sem duplicação, conservar módulo 0356 parcial após ordinal 7330; 1105/1105 verificados ou bloqueio explícito"
       ],
-      "next": "F02-L01: 6226–6465, após F01."
+      "next": "F02-L02: 6466–6705"
     },
     {
       "id": "F03",
@@ -1114,12 +1115,12 @@
   ],
   "nextAuthorized": {
     "phase": "F02",
-    "batch": "F02-L01",
-    "action": "Confrontar individualmente 6226–6465, módulos 0301–0312, pela fonte prospectiva C012 efetivamente disponível e com SHA-256 verificado; preservar evidências anteriores e revalidar acesso, HEAD e árvore.",
-    "firstOrdinal": 6226,
-    "lastOrdinal": 6465,
-    "moduleStart": 301,
-    "moduleEnd": 312,
+    "batch": "F02-L02",
+    "action": "Confrontar individualmente ordinais 6466–6705, módulos 0313–0324, com fonte C012 e SHA-256 revalidado; preservar as séries congeladas e a evidência L01.",
+    "firstOrdinal": 6466,
+    "lastOrdinal": 6705,
+    "moduleStart": 313,
+    "moduleEnd": 324,
     "offset": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -1135,7 +1136,10 @@
       "docs/BDAG_PLANO_MESTRE_DE_CONCLUSAO.md",
       "docs/BDAG_ESTADO_DE_CONCLUSAO.json",
       "regras/Rbdag.txt",
-      "docs/BDAG_F01_CHECKPOINT_012_20261208.json"
+      "docs/BDAG_F01_CHECKPOINT_012_20261208.json",
+      "docs/BDAG_F02_L01_EVIDENCIAS_A_20261208.json",
+      "docs/BDAG_F02_L01_EVIDENCIAS_B_20261208.json",
+      "docs/BDAG_F02_CHECKPOINT_L01_20261208.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1211,5 +1215,46 @@
     "criteriaCertified": 5,
     "complementaryRechecks": 5,
     "condition": "Válido com publicação confirmada; não equivale a auditoria atômica ou identidade histórica binária."
+  },
+  "f02DirectSeries": {
+    "completed": 240,
+    "target": 1105,
+    "remaining": 865,
+    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L01_20261208.json",
+    "counts": {
+      "directRechecks": 240,
+      "modulesConfronted": 12,
+      "exactHeaders": 239,
+      "headerScopeDifferences": 1,
+      "rowCardMatches": 240,
+      "distinctIds": 240,
+      "duplicateIdsWithinBatch": 0,
+      "c71Occurrences": 242,
+      "c71Lines": 240,
+      "c72HeaderLineOccurrences": 981,
+      "c72TextualPresences": 981,
+      "c10Occurrences": 4,
+      "numberedHomonyms": 2,
+      "groupedMarkerLines": 2,
+      "sourceInventoryAdded": 0,
+      "articlesAdded": 0,
+      "atomicAuditsCompleted": 0
+    },
+    "confirmedScopeFindings": [
+      {
+        "ordinal": 6339,
+        "line": 65032,
+        "id": "entry-bdag-0306-14",
+        "classification": "DIRECTLY_CONFIRMED_HEADER_SCOPE_C71_C72_FLEXION",
+        "sourceHeader": "πρόσλημψις/πρόσληψις",
+        "rowCardHeader": "πρόσλημψις/πρόσληψις, εως, ἡ",
+        "evidence": "O genitivo e artigo εως, ἡ constam de c72 em negrito na mesma linha fonte; presentes no corpo do cartão. Não é lacuna ou fusão de lemas. Diferença de escopo tipográfico confirmada; sem correção nesta fase.",
+        "correction": null
+      }
+    ],
+    "evidenceBlobs": {
+      "sublotA": "b984344666eedb695975e20443017a93754a78e1",
+      "sublotB": "f8a20fa825bc8dafbadc0fa497059fafecc54e8f"
+    }
   }
 }

@@ -1,0 +1,5213 @@
+{
+  "schema": "BDAG_F02_L01_SUBLOT_v1",
+  "head": "0a83b88ec8a4a1497f2c1b170661dedff7cd6139",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "moduleRange": [
+    301,
+    306
+  ],
+  "results": [
+    {
+      "module": 301,
+      "path": "lexicons/bdag-part-0301.js",
+      "sha": "1c19099196abaf02933fa78ad5a337cbf58dcfdf",
+      "sourceFingerprint": "2e3a9620f92000e3",
+      "records": [
+        {
+          "ordinal": 6226,
+          "line": 64120,
+          "parts": [
+            "προί̈ημι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προήσομαι",
+              "present": true
+            },
+            {
+              "form": "προέσθαι",
+              "present": true
+            },
+            {
+              "form": "προῶμαι",
+              "present": true
+            },
+            {
+              "form": "ῥῆμα",
+              "present": true
+            },
+            {
+              "form": "λόγον",
+              "present": true
+            },
+            {
+              "form": "ῥῆμα",
+              "present": true
+            },
+            {
+              "form": "τινί τι",
+              "present": true
+            },
+            {
+              "form": "προήσομαι ὑμῖν ἐμῆς πνοῆς ῥῆσιν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προί̈ημι",
+          "rowLemma": "προί̈ημι",
+          "cardLemma": "προί̈ημι",
+          "id": "entry-bdag-0301-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προί̈ημι verbo emitir, exteriorizar, expressar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6227,
+          "line": 64124,
+          "parts": [
+            "πρόϊμος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πρώϊμος",
+              "present": true
+            },
+            {
+              "form": "πρώϊμος σπόρος",
+              "present": true
+            },
+            {
+              "form": "πρόϊμος",
+              "present": true
+            },
+            {
+              "form": "ὄψιμος",
+              "present": true
+            },
+            {
+              "form": "πρώϊμον",
+              "present": true
+            },
+            {
+              "form": "ὑετός",
+              "present": true
+            },
+            {
+              "form": "πρ(ό)ϊμον καρπόν",
+              "present": true
+            },
+            {
+              "form": "πρώϊμοι καρποί",
+              "present": true
+            },
+            {
+              "form": "οἱ πρώϊμοι καρποὶ κ. οἱ ὄψιμοι",
+              "present": true
+            },
+            {
+              "form": "τότε ῥαγήσεται",
+              "present": true
+            },
+            {
+              "form": "πρόϊμον τὸ φῶς σου",
+              "present": true
+            },
+            {
+              "form": "πρωϊνός",
+              "present": true
+            },
+            {
+              "form": "πρώην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόϊμος, ον",
+          "rowLemma": "πρόϊμος, ον",
+          "cardLemma": "πρόϊμος, ον",
+          "id": "entry-bdag-0301-02",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόϊμος, ον adjetivo temporão, cedo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6228,
+          "line": 64128,
+          "parts": [
+            "προϊνός"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πρωϊνός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προϊνός",
+          "rowLemma": "προϊνός",
+          "cardLemma": "προϊνός",
+          "id": "entry-bdag-0301-03",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προϊνός adjetivo variante de πρωϊνός BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6229,
+          "line": 64133,
+          "parts": [
+            "προί̈στημι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προστῆναι",
+              "present": true
+            },
+            {
+              "form": "προεστήκασιν",
+              "present": true
+            },
+            {
+              "form": "προεστᾶσιν",
+              "present": true
+            },
+            {
+              "form": "προεστηκώς",
+              "present": true
+            },
+            {
+              "form": "προεστώς",
+              "present": true
+            },
+            {
+              "form": "προιστανόμενος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προί̈στημι",
+          "rowLemma": "προί̈στημι",
+          "cardLemma": "προί̈στημι",
+          "id": "entry-bdag-0301-04",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προί̈στημι verbo liderar, administrar, cuidar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 11
+        },
+        {
+          "ordinal": 6230,
+          "line": 64145,
+          "parts": [
+            "προκάθημαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "προκάθημαι",
+          "rowLemma": "προκάθημαι",
+          "cardLemma": "προκάθημαι",
+          "id": "entry-bdag-0301-05",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκάθημαι verbo presidir, exercer preeminência BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6231,
+          "line": 64156,
+          "parts": [
+            "προκαλέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινά",
+              "present": true
+            },
+            {
+              "form": "προκαλεῖσθαί τινα εἰς μάχην",
+              "present": true
+            },
+            {
+              "form": "ἐς ἀγῶνα προκαλέσασθαι αὐτόν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκαλέω",
+          "rowLemma": "προκαλέω",
+          "cardLemma": "προκαλέω",
+          "id": "entry-bdag-0301-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκαλέω verbo provocar, desafiar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6232,
+          "line": 64160,
+          "parts": [
+            "προκαταγγέλλω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προκατήγγειλα",
+              "present": true
+            },
+            {
+              "form": "προκατηγγελμένος",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "περί τινος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκαταγγέλλω",
+          "rowLemma": "προκαταγγέλλω",
+          "cardLemma": "προκαταγγέλλω",
+          "id": "entry-bdag-0301-07",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκαταγγέλλω verbo anunciar de antemão, predizer BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6233,
+          "line": 64164,
+          "parts": [
+            "προκαταρτίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προκαταρτίσω",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "λίθους",
+              "present": true
+            },
+            {
+              "form": "ἄρτι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκαταρτίζω",
+          "rowLemma": "προκαταρτίζω",
+          "cardLemma": "προκαταρτίζω",
+          "id": "entry-bdag-0301-08",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκαταρτίζω verbo aprontar de antemão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6234,
+          "line": 64168,
+          "parts": [
+            "προκατέχω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "προκατέχεσθαι τῇ πρὸς Ῥωμαίους εὐνοίᾳ",
+              "present": true
+            },
+            {
+              "form": "ἀπὸ τῶν προκατεχόντων σου τὴν διάνοιαν λογισμῶν",
+              "present": true
+            },
+            {
+              "form": "προκατέχομεν περισσόν;",
+              "present": true
+            },
+            {
+              "form": "προέχω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκατέχω",
+          "rowLemma": "προκατέχω",
+          "cardLemma": "προκατέχω",
+          "id": "entry-bdag-0301-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκατέχω verbo apoderar-se anteriormente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6235,
+          "line": 64173,
+          "parts": [
+            "πρόκειμαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "πρόκειμαι",
+          "rowLemma": "πρόκειμαι",
+          "cardLemma": "πρόκειμαι",
+          "id": "entry-bdag-0301-10",
+          "meta": "verbo depoente",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόκειμαι verbo depoente estar exposto, estar diante, estar em perspectiva BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 7
+        },
+        {
+          "ordinal": 6236,
+          "line": 64187,
+          "parts": [
+            "προκηρύσσω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προεκήρυξε",
+              "present": true
+            },
+            {
+              "form": "ξαν",
+              "present": true
+            },
+            {
+              "form": "προκηρύξας",
+              "present": true
+            },
+            {
+              "form": "προκεκηρύχει",
+              "present": true
+            },
+            {
+              "form": "προκεκηρύχθη",
+              "present": true
+            },
+            {
+              "form": "προκηρυχθέντα",
+              "present": true
+            },
+            {
+              "form": "προκεκηρυγμένος",
+              "present": true
+            },
+            {
+              "form": "προκεκηρύχθαι",
+              "present": true
+            },
+            {
+              "form": "προκεκεκήρυκτο",
+              "present": true
+            },
+            {
+              "form": "προ",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "βάπτισμα μετανοίας",
+              "present": true
+            },
+            {
+              "form": "Ἰερεμίας τὰ μέλλοντα τῇ πόλει προεκήρυξε",
+              "present": true
+            },
+            {
+              "form": "τὴν ἔλευσιν τοῦ κυρίου",
+              "present": true
+            },
+            {
+              "form": "προκεχειρισμένον",
+              "present": true
+            },
+            {
+              "form": "κῆρυξ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκηρύσσω",
+          "rowLemma": "προκηρύσσω",
+          "cardLemma": "προκηρύσσω",
+          "id": "entry-bdag-0301-11",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκηρύσσω verbo proclamar publicamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6237,
+          "line": 64191,
+          "parts": [
+            "προκοιμάομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προκεκοιμημένος",
+              "present": true
+            },
+            {
+              "form": "κοιμάω",
+              "present": true
+            },
+            {
+              "form": "προοδοιπορέω",
+              "present": true
+            },
+            {
+              "form": "προκεκοιμημένοι",
+              "present": true
+            },
+            {
+              "form": "κεῖμαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκοιμάομαι",
+          "rowLemma": "προκοιμάομαι",
+          "cardLemma": "προκοιμάομαι",
+          "id": "entry-bdag-0301-12",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκοιμάομαι verbo adormecer anteriormente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6238,
+          "line": 64195,
+          "parts": [
+            "προκοπή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "εἰς πρ. τινος ἔρχεσθαι",
+              "present": true
+            },
+            {
+              "form": "κόπτω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκοπή, ῆς, ἡ",
+          "rowLemma": "προκοπή, ῆς, ἡ",
+          "cardLemma": "προκοπή, ῆς, ἡ",
+          "id": "entry-bdag-0301-13",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκοπή, ῆς, ἡ substantivo feminino progresso, avanço BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 6239,
+          "line": 64200,
+          "parts": [
+            "προκόπτω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προέκοπτον",
+              "present": true
+            },
+            {
+              "form": "προκόψω",
+              "present": true
+            },
+            {
+              "form": "προέκοψα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκόπτω",
+          "rowLemma": "προκόπτω",
+          "cardLemma": "προκόπτω",
+          "id": "entry-bdag-0301-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκόπτω verbo avançar, progredir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 6240,
+          "line": 64211,
+          "parts": [
+            "πρόκριμα, ατος, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προκρίνω",
+              "present": true
+            },
+            {
+              "form": "χωρὶς πρ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόκριμα, ατος, τό",
+          "rowLemma": "πρόκριμα, ατος, τό",
+          "cardLemma": "πρόκριμα, ατος, τό",
+          "id": "entry-bdag-0301-15",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόκριμα, ατος, τό substantivo neutro prejulgamento, discriminação BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6241,
+          "line": 64215,
+          "parts": [
+            "προκρίνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προέκρινα",
+              "present": true
+            },
+            {
+              "form": "προκέκριμαι",
+              "present": true
+            },
+            {
+              "form": "τινός",
+              "present": true
+            },
+            {
+              "form": "προκρίνονται παντὸς",
+              "present": true
+            },
+            {
+              "form": "οὑτινοσοῦν",
+              "present": true
+            },
+            {
+              "form": "οὗτινος οὐχ",
+              "present": true
+            },
+            {
+              "form": "οἱ νόμοι",
+              "present": true
+            },
+            {
+              "form": "ὧν οὐδὲν προκέκριται",
+              "present": true
+            },
+            {
+              "form": "Βίας προκεκριμένος τῶν ἑπτά",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκρίνω",
+          "rowLemma": "προκρίνω",
+          "cardLemma": "προκρίνω",
+          "id": "entry-bdag-0301-16",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκρίνω verbo preferir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6242,
+          "line": 64219,
+          "parts": [
+            "προκυρόω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προκεκυρωμένος",
+              "present": true
+            },
+            {
+              "form": "διαθήκη προκεκυρωμένη ὑπὸ τοῦ θεοῦ",
+              "present": true
+            },
+            {
+              "form": "διαθήκη",
+              "present": true
+            },
+            {
+              "form": "κύριος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προκυρόω",
+          "rowLemma": "προκυρόω",
+          "cardLemma": "προκυρόω",
+          "id": "entry-bdag-0301-17",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προκυρόω verbo ratificar de antemão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6243,
+          "line": 64224,
+          "parts": [
+            "προλαμβάνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προέλαβον",
+              "present": true
+            },
+            {
+              "form": "προελήμφθην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προλαμβάνω",
+          "rowLemma": "προλαμβάνω",
+          "cardLemma": "προλαμβάνω",
+          "id": "entry-bdag-0301-18",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προλαμβάνω verbo antecipar, empreender, surpreender BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 6244,
+          "line": 64245,
+          "parts": [
+            "προλέγω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προλέλεκται",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προλέγω",
+          "rowLemma": "προλέγω",
+          "cardLemma": "προλέγω",
+          "id": "entry-bdag-0301-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προλέγω verbo dizer de antemão, declarar anteriormente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 6245,
+          "line": 64256,
+          "parts": [
+            "προμαρτύρομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "προμαρτυρέομαι",
+              "present": true
+            },
+            {
+              "form": "μάρτυς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προμαρτύρομαι",
+          "rowLemma": "προμαρτύρομαι",
+          "cardLemma": "προμαρτύρομαι",
+          "id": "entry-bdag-0301-20",
+          "meta": "verbo depoente",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προμαρτύρομαι verbo depoente dar testemunho de antemão, predizer BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        }
+      ]
+    },
+    {
+      "module": 302,
+      "path": "lexicons/bdag-part-0302.js",
+      "sha": "6c8db5d33ea2aa0b80236f1a623480a75e2553b3",
+      "sourceFingerprint": "89be1dfb5b83b0fa",
+      "records": [
+        {
+          "ordinal": 6246,
+          "line": 64260,
+          "parts": [
+            "προμελετάω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πρ. ἀπολογηθῆναι",
+              "present": true
+            },
+            {
+              "form": "μέλω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προμελετάω",
+          "rowLemma": "προμελετάω",
+          "cardLemma": "προμελετάω",
+          "id": "entry-bdag-0302-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προμελετάω verbo preparar de antemão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6247,
+          "line": 64264,
+          "parts": [
+            "προμεριμνάω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "μέριμνα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προμεριμνάω",
+          "rowLemma": "προμεριμνάω",
+          "cardLemma": "προμεριμνάω",
+          "id": "entry-bdag-0302-02",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προμεριμνάω verbo preocupar-se de antemão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6248,
+          "line": 64268,
+          "parts": [
+            "προνηστεύω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προενήστευσα",
+              "present": true
+            },
+            {
+              "form": "νῆστις",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προνηστεύω",
+          "rowLemma": "προνηστεύω",
+          "cardLemma": "προνηστεύω",
+          "id": "entry-bdag-0302-03",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προνηστεύω verbo jejuar de antemão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6249,
+          "line": 64273,
+          "parts": [
+            "προνοέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προενόησεν",
+              "present": true
+            },
+            {
+              "form": "προνοῆσαι",
+              "present": true
+            },
+            {
+              "form": "προνενόησθε",
+              "present": true
+            },
+            {
+              "form": "προνοήθητι",
+              "present": true
+            },
+            {
+              "form": "προνοηθῇ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προνοέω",
+          "rowLemma": "προνοέω",
+          "cardLemma": "προνοέω",
+          "id": "entry-bdag-0302-04",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προνοέω verbo considerar, cuidar, prover BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 6250,
+          "line": 64285,
+          "parts": [
+            "πρόνοια, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πρόνοος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόνοια, ας, ἡ",
+          "rowLemma": "πρόνοια, ας, ἡ",
+          "cardLemma": "πρόνοια, ας, ἡ",
+          "id": "entry-bdag-0302-05",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόνοια, ας, ἡ substantivo feminino previsão, previdência, providência BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6251,
+          "line": 64296,
+          "parts": [
+            "προοδοιπορέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προοδοιπορήσας",
+              "present": true
+            },
+            {
+              "form": "οἱ προοδοιπορήσαντες πρεσβύτεροι",
+              "present": true
+            },
+            {
+              "form": "τῶν οὕ]τως προοδυπορ[ούντω]ν",
+              "present": true
+            },
+            {
+              "form": "προοδοιπορούντων",
+              "present": true
+            },
+            {
+              "form": "κοιμάω",
+              "present": true
+            },
+            {
+              "form": "ὁδός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προοδοιπορέω",
+          "rowLemma": "προοδοιπορέω",
+          "cardLemma": "προοδοιπορέω",
+          "id": "entry-bdag-0302-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προοδοιπορέω verbo ir adiante, ter morrido anteriormente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6252,
+          "line": 64300,
+          "parts": [
+            "προοδοιπόρος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ὁδουρός",
+              "present": true
+            },
+            {
+              "form": "ὁ, ἡ προοδοιπόρος",
+              "present": true
+            },
+            {
+              "form": "(ἡ) προοδοιπόρος τῶν ἁμαρτιῶν ἡμῶν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προοδοιπόρος, ον",
+          "rowLemma": "προοδοιπόρος, ον",
+          "cardLemma": "προοδοιπόρος, ον",
+          "id": "entry-bdag-0302-07",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προοδοιπόρος, ον adjetivo que vai adiante, precursor BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6253,
+          "line": 64304,
+          "parts": [
+            "πρόοιδα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προειδώς",
+              "present": true
+            },
+            {
+              "form": "προῇδειν",
+              "present": true
+            },
+            {
+              "form": "τὸ μέλλον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόοιδα",
+          "rowLemma": "πρόοιδα",
+          "cardLemma": "πρόοιδα",
+          "id": "entry-bdag-0302-08",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόοιδα verbo saber de antemão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6254,
+          "line": 64308,
+          "parts": [
+            "προοικονομέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Χριστὸν Ἰησοῦν τὸν προοικονομοῦντα Παύλῳ",
+              "present": true
+            },
+            {
+              "form": "οἶκος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προοικονομέω",
+          "rowLemma": "προοικονομέω",
+          "cardLemma": "προοικονομέω",
+          "id": "entry-bdag-0302-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προοικονομέω verbo dispor de antemão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6255,
+          "line": 64313,
+          "parts": [
+            "προοράω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προεῖδον",
+              "present": true
+            },
+            {
+              "form": "προεώρακα",
+              "present": true
+            },
+            {
+              "form": "προορώμην",
+              "present": true
+            },
+            {
+              "form": "προοραθέν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προοράω",
+          "rowLemma": "προοράω",
+          "cardLemma": "προοράω",
+          "id": "entry-bdag-0302-10",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προοράω verbo prever, ver anteriormente, ter diante dos olhos BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 6256,
+          "line": 64327,
+          "parts": [
+            "προορίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προώρισα",
+              "present": true
+            },
+            {
+              "form": "προωρίσθην",
+              "present": true
+            },
+            {
+              "form": "τινά",
+              "present": true
+            },
+            {
+              "form": "εἰς",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "τινά",
+              "present": true
+            },
+            {
+              "form": "τινά τι",
+              "present": true
+            },
+            {
+              "form": "εἰς τὸ εἶναι",
+              "present": true
+            },
+            {
+              "form": "προγινώσκω",
+              "present": true
+            },
+            {
+              "form": "ὅρος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προορίζω",
+          "rowLemma": "προορίζω",
+          "cardLemma": "προορίζω",
+          "id": "entry-bdag-0302-11",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προορίζω verbo determinar de antemão, predeterminar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 6
+        },
+        {
+          "ordinal": 6257,
+          "line": 64331,
+          "parts": [
+            "προπάσχω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προέπαθον",
+              "present": true
+            },
+            {
+              "form": "προπαθόντες",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προπάσχω",
+          "rowLemma": "προπάσχω",
+          "cardLemma": "προπάσχω",
+          "id": "entry-bdag-0302-12",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προπάσχω verbo sofrer anteriormente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6258,
+          "line": 64336,
+          "parts": [
+            "προπάτωρ, ορος, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Ἰούδας γὰρ προπάτωρ Ἰουδαίων, ἀφ’ οὗ καὶ τὸ Ἰουδαῖοι καλεῖσθαι ἐσχήκασι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προπάτωρ, ορος, ὁ",
+          "rowLemma": "προπάτωρ, ορος, ὁ",
+          "cardLemma": "προπάτωρ, ορος, ὁ",
+          "id": "entry-bdag-0302-13",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προπάτωρ, ορος, ὁ substantivo masculino antepassado, ancestral BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6259,
+          "line": 64348,
+          "parts": [
+            "προπέμπω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προέπεμπον",
+              "present": true
+            },
+            {
+              "form": "προπέμψουσιν",
+              "present": true
+            },
+            {
+              "form": "προέπεμψα",
+              "present": true
+            },
+            {
+              "form": "προεπέμφθην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προπέμπω",
+          "rowLemma": "προπέμπω",
+          "cardLemma": "προπέμπω",
+          "id": "entry-bdag-0302-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προπέμπω verbo acompanhar, auxiliar na viagem BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 8
+        },
+        {
+          "ordinal": 6260,
+          "line": 64359,
+          "parts": [
+            "προπετής, ές"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πρό, πίπτω",
+              "present": true
+            },
+            {
+              "form": "οῦς",
+              "present": true
+            },
+            {
+              "form": "αὐθάδης",
+              "present": true
+            },
+            {
+              "form": "μηδὲν π. πράσσειν",
+              "present": true
+            },
+            {
+              "form": "μὴ προπετές τι πράσσειν",
+              "present": true
+            },
+            {
+              "form": "προπετὲς ποιεῖν μηδέ",
+              "present": true
+            },
+            {
+              "form": "τὶ πράξω προπετές;",
+              "present": true
+            },
+            {
+              "form": "πίπτω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προπετής, ές",
+          "rowLemma": "προπετής, ές",
+          "cardLemma": "προπετής, ές",
+          "id": "entry-bdag-0302-15",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προπετής, ές adjetivo impetuoso, precipitado, temerário BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6261,
+          "line": 64363,
+          "parts": [
+            "προπορεύομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προπορεύσομαι",
+              "present": true
+            },
+            {
+              "form": "ἐνώπιόν τινος",
+              "present": true
+            },
+            {
+              "form": "πρὸ προσώπου τινός",
+              "present": true
+            },
+            {
+              "form": "προπορεύσεται ἔμπροσθέν σου ἡ δικαιοσύνη",
+              "present": true
+            },
+            {
+              "form": "πορεύεσθε ἔμπροσθεν",
+              "present": true
+            },
+            {
+              "form": "πόρος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προπορεύομαι",
+          "rowLemma": "προπορεύομαι",
+          "cardLemma": "προπορεύομαι",
+          "id": "entry-bdag-0302-16",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προπορεύομαι verbo ir adiante BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6262,
+          "line": 64368,
+          "parts": [
+            "πρός"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἀνά",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρός",
+          "rowLemma": "πρός",
+          "cardLemma": "πρός",
+          "id": "entry-bdag-0302-17",
+          "meta": "preposição",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρός preposição para, junto de, em relação a, com, contra BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 148
+        },
+        {
+          "ordinal": 6263,
+          "line": 64463,
+          "parts": [
+            "προσάββατον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "παρασκευή",
+              "present": true
+            },
+            {
+              "form": "σάββατα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσάββατον, ου, τό",
+          "rowLemma": "προσάββατον, ου, τό",
+          "cardLemma": "προσάββατον, ου, τό",
+          "id": "entry-bdag-0302-18",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσάββατον, ου, τό substantivo neutro véspera do sábado, sexta-feira BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6264,
+          "line": 64468,
+          "parts": [
+            "προσαγορεύω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσαγορεύσεις",
+              "present": true
+            },
+            {
+              "form": "προσηγόρευσα",
+              "present": true
+            },
+            {
+              "form": "προσηγορεύθην",
+              "present": true
+            },
+            {
+              "form": "προσηγόρευται",
+              "present": true
+            },
+            {
+              "form": "προσηγόρευτο",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαγορεύω",
+          "rowLemma": "προσαγορεύω",
+          "cardLemma": "προσαγορεύω",
+          "id": "entry-bdag-0302-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαγορεύω verbo saudar, chamar, designar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6265,
+          "line": 64480,
+          "parts": [
+            "προσάγω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσήγαγον",
+              "present": true
+            },
+            {
+              "form": "προσάγαγε",
+              "present": true
+            },
+            {
+              "form": "προσαγαγεῖν",
+              "present": true
+            },
+            {
+              "form": "προσαγειόχασιν",
+              "present": true
+            },
+            {
+              "form": "προσηγόμην",
+              "present": true
+            },
+            {
+              "form": "προσαχθήσεται",
+              "present": true
+            },
+            {
+              "form": "προσήχθην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσάγω",
+          "rowLemma": "προσάγω",
+          "cardLemma": "προσάγω",
+          "id": "entry-bdag-0302-20",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσάγω verbo conduzir, apresentar, aproximar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 6
+        }
+      ]
+    },
+    {
+      "module": 303,
+      "path": "lexicons/bdag-part-0303.js",
+      "sha": "8dfd5555ee50f12bce0a7b181dbf9ab9203aa70e",
+      "sourceFingerprint": "a5e89bd98655dd2a",
+      "records": [
+        {
+          "ordinal": 6266,
+          "line": 64509,
+          "parts": [
+            "προσαγωγή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "εἴς τι",
+              "present": true
+            },
+            {
+              "form": "πρός τινα",
+              "present": true
+            },
+            {
+              "form": "ἄγω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαγωγή, ῆς, ἡ",
+          "rowLemma": "προσαγωγή, ῆς, ἡ",
+          "cardLemma": "προσαγωγή, ῆς, ἡ",
+          "id": "entry-bdag-0303-01",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαγωγή, ῆς, ἡ substantivo feminino acesso, meio de aproximação BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 6267,
+          "line": 64513,
+          "parts": [
+            "προσαιτέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσαιτήσουσιν",
+              "present": true
+            },
+            {
+              "form": "ἄρτον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαιτέω",
+          "rowLemma": "προσαιτέω",
+          "cardLemma": "προσαιτέω",
+          "id": "entry-bdag-0303-02",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαιτέω verbo mendigar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 6268,
+          "line": 64517,
+          "parts": [
+            "προσαίτης, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "αἴτης· πτωχός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαίτης, ου, ὁ",
+          "rowLemma": "προσαίτης, ου, ὁ",
+          "cardLemma": "προσαίτης, ου, ὁ",
+          "id": "entry-bdag-0303-03",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαίτης, ου, ὁ substantivo masculino mendigo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6269,
+          "line": 64521,
+          "parts": [
+            "προσαναβαίνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσαναβήσεται",
+              "present": true
+            },
+            {
+              "form": "προσανέβην",
+              "present": true
+            },
+            {
+              "form": "προσανάβηθι",
+              "present": true
+            },
+            {
+              "form": "ἀνώτερον",
+              "present": true
+            },
+            {
+              "form": "βαίνω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαναβαίνω",
+          "rowLemma": "προσαναβαίνω",
+          "cardLemma": "προσαναβαίνω",
+          "id": "entry-bdag-0303-04",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαναβαίνω verbo subir, passar a um lugar mais elevado BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6270,
+          "line": 64525,
+          "parts": [
+            "προσαναλαμβάνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πάντας ἡμᾶς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαναλαμβάνω",
+          "rowLemma": "προσαναλαμβάνω",
+          "cardLemma": "προσαναλαμβάνω",
+          "id": "entry-bdag-0303-05",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαναλαμβάνω verbo acolher, receber adicionalmente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6271,
+          "line": 64529,
+          "parts": [
+            "προσαναλίσκω",
+            "προσαναλόω"
+          ],
+          "separators": [
+            "/"
+          ],
+          "prefix": "",
+          "roman": null,
+          "c10": [
+            "/"
+          ],
+          "c72": [
+            {
+              "form": "προσαναλώσας",
+              "present": true
+            },
+            {
+              "form": "τὶ τινι",
+              "present": true
+            },
+            {
+              "form": "τί ὑπέρ τινος",
+              "present": true
+            },
+            {
+              "form": "ἰατροῖς προσαναλώσασα ὅλον τὸν βίον",
+              "present": true
+            },
+            {
+              "form": "ἁλίσκομαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαναλίσκω/προσαναλόω",
+          "rowLemma": "προσαναλίσκω/προσαναλόω",
+          "cardLemma": "προσαναλίσκω/προσαναλόω",
+          "id": "entry-bdag-0303-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαναλίσκω/προσαναλόω verbo gastar adicionalmente, gastar profusamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6272,
+          "line": 64533,
+          "parts": [
+            "προσαναπληρόω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσανεπλήρωσα",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "τὰ ὑστερήματά",
+              "present": true
+            },
+            {
+              "form": "τὸ ὑστέρημά",
+              "present": true
+            },
+            {
+              "form": "τινος",
+              "present": true
+            },
+            {
+              "form": "διὰ τ. διηγήσεως ταύτης τὸ λεῖπον τ. ἱστορίας προσανεπλήρωσεν ἡμῖν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαναπληρόω",
+          "rowLemma": "προσαναπληρόω",
+          "cardLemma": "προσαναπληρόω",
+          "id": "entry-bdag-0303-07",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαναπληρόω verbo completar, suprir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6273,
+          "line": 64538,
+          "parts": [
+            "προσανατίθημι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσανεθέμην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσανατίθημι",
+          "rowLemma": "προσανατίθημι",
+          "cardLemma": "προσανατίθημι",
+          "id": "entry-bdag-0303-08",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσανατίθημι verbo acrescentar, contribuir, consultar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6274,
+          "line": 64549,
+          "parts": [
+            "προσανέχω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "τῷ θεῷ",
+              "present": true
+            },
+            {
+              "form": "προσάγειν",
+              "present": true
+            },
+            {
+              "form": "προσεγγίζω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσανέχω",
+          "rowLemma": "προσανέχω",
+          "cardLemma": "προσανέχω",
+          "id": "entry-bdag-0303-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσανέχω verbo erguer-se em direção a BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6275,
+          "line": 64553,
+          "parts": [
+            "προσαπειλέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσαπειλησάμενος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαπειλέω",
+          "rowLemma": "προσαπειλέω",
+          "cardLemma": "προσαπειλέω",
+          "id": "entry-bdag-0303-10",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαπειλέω verbo ameaçar ainda mais BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6276,
+          "line": 64557,
+          "parts": [
+            "προσαχέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσηχέω",
+              "present": true
+            },
+            {
+              "form": "προσάγω",
+              "present": true
+            },
+            {
+              "form": "ἠχή",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσαχέω",
+          "rowLemma": "προσαχέω",
+          "cardLemma": "προσαχέω",
+          "id": "entry-bdag-0303-11",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσαχέω verbo ressoar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6277,
+          "line": 64561,
+          "parts": [
+            "προσβαίνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσέβην",
+              "present": true
+            },
+            {
+              "form": "προσέβην μικρόν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσβαίνω",
+          "rowLemma": "προσβαίνω",
+          "cardLemma": "προσβαίνω",
+          "id": "entry-bdag-0303-12",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσβαίνω verbo aproximar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6278,
+          "line": 64565,
+          "parts": [
+            "προσβιάζομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσβιάσομαι",
+              "present": true
+            },
+            {
+              "form": "προσβιασάμενος",
+              "present": true
+            },
+            {
+              "form": "προσβιάσομαι",
+              "present": true
+            },
+            {
+              "form": "προσβιασάμενος",
+              "present": true
+            },
+            {
+              "form": "βία",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσβιάζομαι",
+          "rowLemma": "προσβιάζομαι",
+          "cardLemma": "προσβιάζομαι",
+          "id": "entry-bdag-0303-13",
+          "meta": "verbo depoente",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσβιάζομαι verbo depoente forçar, compelir, empregar força BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6279,
+          "line": 64570,
+          "parts": [
+            "προσβλέπω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσβλέψω",
+              "present": true
+            },
+            {
+              "form": "πρόσβλεψον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσβλέπω",
+          "rowLemma": "προσβλέπω",
+          "cardLemma": "προσβλέπω",
+          "id": "entry-bdag-0303-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσβλέπω verbo fixar o olhar, considerar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6280,
+          "line": 64581,
+          "parts": [
+            "προσδαπανάω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσεδαπάνησα",
+              "present": true
+            },
+            {
+              "form": "δάπτω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδαπανάω",
+          "rowLemma": "προσδαπανάω",
+          "cardLemma": "προσδαπανάω",
+          "id": "entry-bdag-0303-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδαπανάω verbo gastar adicionalmente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6281,
+          "line": 64585,
+          "parts": [
+            "προσδεκτός, ή, όν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσδέχομαι",
+              "present": true
+            },
+            {
+              "form": "ἐνώπιον τοῦ ποιήσαντος ἡμᾶς",
+              "present": true
+            },
+            {
+              "form": "θυσία",
+              "present": true
+            },
+            {
+              "form": "ἔντευξις",
+              "present": true
+            },
+            {
+              "form": "δέχομαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδεκτός, ή, όν",
+          "rowLemma": "προσδεκτός, ή, όν",
+          "cardLemma": "προσδεκτός, ή, όν",
+          "id": "entry-bdag-0303-16",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδεκτός, ή, όν adjetivo aceitável BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6282,
+          "line": 64589,
+          "parts": [
+            "προσδέομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσδεηθήσεται",
+              "present": true
+            },
+            {
+              "form": "προσεδεήθη",
+              "present": true
+            },
+            {
+              "form": "προς",
+              "present": true
+            },
+            {
+              "form": "πρός",
+              "present": true
+            },
+            {
+              "form": "δεῖται γὰρ ὁ θεὸς, εἴπερ ἔστ’ ὀρθῶς θεός, οὐδενός;",
+              "present": true
+            },
+            {
+              "form": "δέω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδέομαι",
+          "rowLemma": "προσδέομαι",
+          "cardLemma": "προσδέομαι",
+          "id": "entry-bdag-0303-17",
+          "meta": "verbo depoente",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδέομαι verbo depoente necessitar, precisar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6283,
+          "line": 64594,
+          "parts": [
+            "προσδέχομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσεδεχόμην",
+              "present": true
+            },
+            {
+              "form": "προσδέξομαι",
+              "present": true
+            },
+            {
+              "form": "προσεδεξάμην",
+              "present": true
+            },
+            {
+              "form": "προσεδέχθην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδέχομαι",
+          "rowLemma": "προσδέχομαι",
+          "cardLemma": "προσδέχομαι",
+          "id": "entry-bdag-0303-18",
+          "meta": "verbo depoente",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδέχομαι verbo depoente receber, acolher, esperar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 14
+        },
+        {
+          "ordinal": 6284,
+          "line": 64621,
+          "parts": [
+            "προσδέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσέδησα",
+              "present": true
+            },
+            {
+              "form": "προσδεδέσθωσαν",
+              "present": true
+            },
+            {
+              "form": "προσδεδεμένην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδέω",
+          "rowLemma": "προσδέω",
+          "cardLemma": "προσδέω",
+          "id": "entry-bdag-0303-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδέω verbo atar, amarrar, prender BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6285,
+          "line": 64632,
+          "parts": [
+            "προσδηλόω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσδηλώσω",
+              "present": true
+            },
+            {
+              "form": "δῆλος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδηλόω",
+          "rowLemma": "προσδηλόω",
+          "cardLemma": "προσδηλόω",
+          "id": "entry-bdag-0303-20",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδηλόω verbo esclarecer adicionalmente, explicar mais BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        }
+      ]
+    },
+    {
+      "module": 304,
+      "path": "lexicons/bdag-part-0304.js",
+      "sha": "311ae938cf8ae015f60eecf62b2bcd1559fa959a",
+      "sourceFingerprint": "b2b91051a1b65129",
+      "records": [
+        {
+          "ordinal": 6286,
+          "line": 64636,
+          "parts": [
+            "προσδίδωμι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "προσδίδωμι",
+          "rowLemma": "προσδίδωμι",
+          "cardLemma": "προσδίδωμι",
+          "id": "entry-bdag-0304-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδίδωμι verbo distribuir, entregar, repartir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6287,
+          "line": 64641,
+          "parts": [
+            "προσδοκάω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσεδόκων",
+              "present": true
+            },
+            {
+              "form": "προσδοκήσω",
+              "present": true
+            },
+            {
+              "form": "προσεδόκησα",
+              "present": true
+            },
+            {
+              "form": "προσεδοκώμην",
+              "present": true
+            },
+            {
+              "form": "προσδοκηθῆναι",
+              "present": true
+            },
+            {
+              "form": "προσδοκία",
+              "present": true
+            },
+            {
+              "form": "προσδοκέω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδοκάω",
+          "rowLemma": "προσδοκάω",
+          "cardLemma": "προσδοκάω",
+          "id": "entry-bdag-0304-02",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδοκάω verbo aguardar, esperar, estar na expectativa BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 9
+        },
+        {
+          "ordinal": 6288,
+          "line": 64661,
+          "parts": [
+            "προσδοκία, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσδοκάω",
+              "present": true
+            },
+            {
+              "form": "φόβος",
+              "present": true
+            },
+            {
+              "form": "φόβος καὶ προσδοκία τοῦ μέλλοντος",
+              "present": true
+            },
+            {
+              "form": "κακοῦ πρ",
+              "present": true
+            },
+            {
+              "form": "τῶν ἐπερχομένων",
+              "present": true
+            },
+            {
+              "form": "πρ. τοῦ λαοῦ",
+              "present": true
+            },
+            {
+              "form": "δοκάω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδοκία, ας, ἡ",
+          "rowLemma": "προσδοκία, ας, ἡ",
+          "cardLemma": "προσδοκία, ας, ἡ",
+          "id": "entry-bdag-0304-03",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδοκία, ας, ἡ substantivo feminino expectativa BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6289,
+          "line": 64665,
+          "parts": [
+            "προσδραμών"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προστρέχω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσδραμών",
+          "rowLemma": "προσδραμών",
+          "cardLemma": "προσδραμών",
+          "id": "entry-bdag-0304-04",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσδραμών forma verbal remissão a προστρέχω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6290,
+          "line": 64669,
+          "parts": [
+            "προσεάω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινά",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσεάω",
+          "rowLemma": "προσεάω",
+          "cardLemma": "προσεάω",
+          "id": "entry-bdag-0304-05",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσεάω verbo permitir prosseguir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6291,
+          "line": 64673,
+          "parts": [
+            "προσεγγίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσεγγιεῖ",
+              "present": true
+            },
+            {
+              "form": "προσεγγιοῦμεν",
+              "present": true
+            },
+            {
+              "form": "προσήγγισα",
+              "present": true
+            },
+            {
+              "form": "προσάγειν",
+              "present": true
+            },
+            {
+              "form": "προσανέχω",
+              "present": true
+            },
+            {
+              "form": "εἰς τὴν Καισάρειαν",
+              "present": true
+            },
+            {
+              "form": "ἐγγύς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσεγγίζω",
+          "rowLemma": "προσεγγίζω",
+          "cardLemma": "προσεγγίζω",
+          "id": "entry-bdag-0304-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσεγγίζω verbo aproximar-se, chegar perto BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6292,
+          "line": 64677,
+          "parts": [
+            "προσεδρεύω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πρ. ταῖς τῶν θεῶν θεραπείαις",
+              "present": true
+            },
+            {
+              "form": "τ. θεῷ",
+              "present": true
+            },
+            {
+              "form": "τῇ θεραπείᾳ τοῦ θεοῦ",
+              "present": true
+            },
+            {
+              "form": "Σαραπιασταί",
+              "present": true
+            },
+            {
+              "form": "οἱ προσεδρεύοντες τῷ ἱερῷ",
+              "present": true
+            },
+            {
+              "form": "τῷ θυσιαστηρίῳ",
+              "present": true
+            },
+            {
+              "form": "τῷ ναῷ",
+              "present": true
+            },
+            {
+              "form": "παρεδρεύω",
+              "present": true
+            },
+            {
+              "form": "ἕζομαι",
+              "present": true
+            },
+            {
+              "form": "ἕδρα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσεδρεύω",
+          "rowLemma": "προσεδρεύω",
+          "cardLemma": "προσεδρεύω",
+          "id": "entry-bdag-0304-07",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσεδρεύω verbo assistir, servir, estar ao lado BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6293,
+          "line": 64681,
+          "parts": [
+            "προσεθέμην"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προστίθημι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσεθέμην",
+          "rowLemma": "προσεθέμην",
+          "cardLemma": "προσεθέμην",
+          "id": "entry-bdag-0304-08",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσεθέμην forma verbal remissão a προστίθημι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6294,
+          "line": 64685,
+          "parts": [
+            "προσέθηκα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προστίθημι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσέθηκα",
+          "rowLemma": "προσέθηκα",
+          "cardLemma": "προσέθηκα",
+          "id": "entry-bdag-0304-09",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσέθηκα forma verbal remissão a προστίθημι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6295,
+          "line": 64689,
+          "parts": [
+            "πρόσειμι"
+          ],
+          "separators": [],
+          "prefix": "I.",
+          "roman": "I.",
+          "c10": [
+            "I."
+          ],
+          "c72": [
+            {
+              "form": "εἰμί",
+              "present": true
+            },
+            {
+              "form": "προσούσῃ",
+              "present": true
+            },
+            {
+              "form": "προσόντα",
+              "present": true
+            },
+            {
+              "form": "προσῆν",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "πάντα πρόσεστί μοι",
+              "present": true
+            },
+            {
+              "form": "τὰ προσόντα αὐτῷ",
+              "present": true
+            },
+            {
+              "form": "βία οὐ πρόσεστι τῷ θεῷ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "I. πρόσειμι",
+          "rowLemma": "I. πρόσειμι",
+          "cardLemma": "I. πρόσειμι",
+          "id": "entry-bdag-0304-10",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "I. πρόσειμι verbo pertencer, estar presente, ser atributo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6296,
+          "line": 64693,
+          "parts": [
+            "πρόσειμι"
+          ],
+          "separators": [],
+          "prefix": "II.",
+          "roman": "II.",
+          "c10": [
+            "II."
+          ],
+          "c72": [
+            {
+              "form": "εἶμι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "II. πρόσειμι",
+          "rowLemma": "II. πρόσειμι",
+          "cardLemma": "II. πρόσειμι",
+          "id": "entry-bdag-0304-11",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "II. πρόσειμι verbo aproximar-se, avançar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6297,
+          "line": 64697,
+          "parts": [
+            "προσεκλίθην"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκλίνω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσεκλίθην",
+          "rowLemma": "προσεκλίθην",
+          "cardLemma": "προσεκλίθην",
+          "id": "entry-bdag-0304-12",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσεκλίθην forma verbal remissão a προσκλίνω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6298,
+          "line": 64701,
+          "parts": [
+            "προσελαβόμην"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσλαμβάνω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσελαβόμην",
+          "rowLemma": "προσελαβόμην",
+          "cardLemma": "προσελαβόμην",
+          "id": "entry-bdag-0304-13",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσελαβόμην forma verbal remissão a προσλαμβάνω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6299,
+          "line": 64705,
+          "parts": [
+            "προσέλευσις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἕξομεν τὴν προσέλευσιν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσέλευσις, εως, ἡ",
+          "rowLemma": "προσέλευσις, εως, ἡ",
+          "cardLemma": "προσέλευσις, εως, ἡ",
+          "id": "entry-bdag-0304-14",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσέλευσις, εως, ἡ substantivo feminino acesso BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6300,
+          "line": 64709,
+          "parts": [
+            "προσελεύσομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσέρχομαι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσελεύσομαι",
+          "rowLemma": "προσελεύσομαι",
+          "cardLemma": "προσελεύσομαι",
+          "id": "entry-bdag-0304-15",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσελεύσομαι forma verbal remissão a προσέρχομαι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6301,
+          "line": 64713,
+          "parts": [
+            "προσελήλυθα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσέρχομαι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσελήλυθα",
+          "rowLemma": "προσελήλυθα",
+          "cardLemma": "προσελήλυθα",
+          "id": "entry-bdag-0304-16",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσελήλυθα forma verbal remissão a προσέρχομαι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6302,
+          "line": 64717,
+          "parts": [
+            "πρόσελθε"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσέρχομαι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσελθε",
+          "rowLemma": "πρόσελθε",
+          "cardLemma": "πρόσελθε",
+          "id": "entry-bdag-0304-17",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσελθε forma verbal remissão a προσέρχομαι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6303,
+          "line": 64721,
+          "parts": [
+            "προσενέγκαι,προσένεγκε,προσενεγκεῖν, προσένεγκον, προσενεχθείς, προσενήνοχα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσφέρω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσενέγκαι,προσένεγκε,προσενεγκεῖν, προσένεγκον, προσενεχθείς, προσενήνοχα",
+          "rowLemma": "προσενέγκαι,προσένεγκε,προσενεγκεῖν, προσένεγκον, προσενεχθείς, προσενήνοχα",
+          "cardLemma": "προσενέγκαι,προσένεγκε,προσενεγκεῖν, προσένεγκον, προσενεχθείς, προσενήνοχα",
+          "id": "entry-bdag-0304-18",
+          "meta": "formas verbais",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσενέγκαι,προσένεγκε,προσενεγκεῖν, προσένεγκον, προσενεχθείς, προσενήνοχα formas verbais remissão a προσφέρω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6304,
+          "line": 64725,
+          "parts": [
+            "προσεξομολογέομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προεξομολογέομαι.",
+              "present": true
+            },
+            {
+              "form": "ὁμός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσεξομολογέομαι",
+          "rowLemma": "προσεξομολογέομαι",
+          "cardLemma": "προσεξομολογέομαι",
+          "id": "entry-bdag-0304-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσεξομολογέομαι verbo remissão a προεξομολογέομαι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6305,
+          "line": 64729,
+          "parts": [
+            "προσέπεσον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσπίπτω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσέπεσον",
+          "rowLemma": "προσέπεσον",
+          "cardLemma": "προσέπεσον",
+          "id": "entry-bdag-0304-20",
+          "meta": "forma verbal",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσέπεσον forma verbal remissão a προσπίπτω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        }
+      ]
+    },
+    {
+      "module": 305,
+      "path": "lexicons/bdag-part-0305.js",
+      "sha": "b4591bf50c13419909967d5d305c5bda33e7dcdb",
+      "sourceFingerprint": "7d5ca35a5c6229af",
+      "records": [
+        {
+          "ordinal": 6306,
+          "line": 64733,
+          "parts": [
+            "προσεργάζομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσηργασάμην",
+              "present": true
+            },
+            {
+              "form": "προσειργασάμην",
+              "present": true
+            },
+            {
+              "form": "ἡ μνᾶ σου δέκα προσηργάσατο μνᾶς",
+              "present": true
+            },
+            {
+              "form": "ἔργον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσεργάζομαι",
+          "rowLemma": "προσεργάζομαι",
+          "cardLemma": "προσεργάζομαι",
+          "id": "entry-bdag-0305-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσεργάζομαι verbo ganhar adicionalmente, produzir mais BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6307,
+          "line": 64738,
+          "parts": [
+            "προσέρχομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσηρχόμην",
+              "present": true
+            },
+            {
+              "form": "προσελεύσομαι",
+              "present": true
+            },
+            {
+              "form": "προσῆλθον",
+              "present": true
+            },
+            {
+              "form": "προσῆλθα",
+              "present": true
+            },
+            {
+              "form": "προσελήλυθα",
+              "present": true
+            },
+            {
+              "form": "προσεληλύθειμεν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσέρχομαι",
+          "rowLemma": "προσέρχομαι",
+          "cardLemma": "προσέρχομαι",
+          "id": "entry-bdag-0305-02",
+          "meta": "verbo depoente",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσέρχομαι verbo depoente aproximar-se, dirigir-se a, dedicar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 19
+        },
+        {
+          "ordinal": 6308,
+          "line": 64759,
+          "parts": [
+            "προσευχή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "προσευχή, ῆς, ἡ",
+          "rowLemma": "προσευχή, ῆς, ἡ",
+          "cardLemma": "προσευχή, ῆς, ἡ",
+          "id": "entry-bdag-0305-03",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσευχή, ῆς, ἡ substantivo feminino oração, lugar de oração BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 34
+        },
+        {
+          "ordinal": 6309,
+          "line": 64770,
+          "parts": [
+            "προσεύχομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσηυχόμην",
+              "present": true
+            },
+            {
+              "form": "προσεύξομαι",
+              "present": true
+            },
+            {
+              "form": "προσηυξάμην",
+              "present": true
+            },
+            {
+              "form": "Ἄττηος προσεύχεται τοῖς ἐν Ἀβύδῳ θεοῖς",
+              "present": true
+            },
+            {
+              "form": "λέγων",
+              "present": true
+            },
+            {
+              "form": "πρ. τῷ θεῷ",
+              "present": true
+            },
+            {
+              "form": "τοῖς θεοῖς",
+              "present": true
+            },
+            {
+              "form": "θεῷ",
+              "present": true
+            },
+            {
+              "form": "τῇ θεῷ",
+              "present": true
+            },
+            {
+              "form": "τοῖς θεοῖς",
+              "present": true
+            },
+            {
+              "form": "τῷ ἐπὶ πᾶσι θεῷ",
+              "present": true
+            },
+            {
+              "form": "τῷ κυρίῳ πρ",
+              "present": true
+            },
+            {
+              "form": "τῷ πατρὶ πρ",
+              "present": true
+            },
+            {
+              "form": "πρὸς τὸν θεόν",
+              "present": true
+            },
+            {
+              "form": "πρὸς κύριον",
+              "present": true
+            },
+            {
+              "form": "πρ. γλώσσῃ, τῷ πνεύματι, τῷ νοί̈",
+              "present": true
+            },
+            {
+              "form": "ἐν πνεύματι πρ",
+              "present": true
+            },
+            {
+              "form": "προσευχῇ πρ",
+              "present": true
+            },
+            {
+              "form": "ἀδιαλείπτως",
+              "present": true
+            },
+            {
+              "form": "ἀδεῶς",
+              "present": true
+            },
+            {
+              "form": "πρ. ὑπέρ τινος",
+              "present": true
+            },
+            {
+              "form": "πρ. περί τινος",
+              "present": true
+            },
+            {
+              "form": "περί",
+              "present": true
+            },
+            {
+              "form": "ἵνα",
+              "present": true
+            },
+            {
+              "form": "τοῦτο πρ. ἵνα",
+              "present": true
+            },
+            {
+              "form": "περί τινος ἵνα",
+              "present": true
+            },
+            {
+              "form": "περί τινος ὅπως",
+              "present": true
+            },
+            {
+              "form": "ὑπέρ τινος ὅπως",
+              "present": true
+            },
+            {
+              "form": "τοῦ μὴ βρέξαι",
+              "present": true
+            },
+            {
+              "form": "πρ. ἐπί τινα",
+              "present": true
+            },
+            {
+              "form": "ἐπί",
+              "present": true
+            },
+            {
+              "form": "γ",
+              "present": true
+            },
+            {
+              "form": "ταῦτα πρ",
+              "present": true
+            },
+            {
+              "form": "μακρὰ πρ",
+              "present": true
+            },
+            {
+              "form": "πρ. τι",
+              "present": true
+            },
+            {
+              "form": "νίκην",
+              "present": true
+            },
+            {
+              "form": "μόνος ὁ σοφὸς εἰδὼς εὔχεσθαι",
+              "present": true
+            },
+            {
+              "form": "Αγγελος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσεύχομαι",
+          "rowLemma": "προσεύχομαι",
+          "cardLemma": "προσεύχομαι",
+          "id": "entry-bdag-0305-04",
+          "meta": "verbo depoente",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσεύχομαι verbo depoente orar, dirigir petição à divindade BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 39
+        },
+        {
+          "ordinal": 6310,
+          "line": 64775,
+          "parts": [
+            "προσέχω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσεῖχον",
+              "present": true
+            },
+            {
+              "form": "προσέξω",
+              "present": true
+            },
+            {
+              "form": "προσέσχον",
+              "present": true
+            },
+            {
+              "form": "προσέσχηκα",
+              "present": true
+            },
+            {
+              "form": "προσεσχήκειτε",
+              "present": true
+            },
+            {
+              "form": "προσεχτέον",
+              "present": true
+            },
+            {
+              "form": "πρ. τὸν νοῦν τινι",
+              "present": true
+            },
+            {
+              "form": "τὸν νοῦν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσέχω",
+          "rowLemma": "προσέχω",
+          "cardLemma": "προσέχω",
+          "id": "entry-bdag-0305-05",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσέχω verbo acautelar-se, prestar atenção, dedicar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 19
+        },
+        {
+          "ordinal": 6311,
+          "line": 64802,
+          "parts": [
+            "προσήκω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσήξω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσήκω",
+          "rowLemma": "προσήκω",
+          "cardLemma": "προσήκω",
+          "id": "entry-bdag-0305-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσήκω verbo vir, aproximar-se, convir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6312,
+          "line": 64813,
+          "parts": [
+            "προσηλόω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσήλωσα",
+              "present": true
+            },
+            {
+              "form": "προσηλωμένοι",
+              "present": true
+            },
+            {
+              "form": "τί τινι",
+              "present": true
+            },
+            {
+              "form": "πρ. σταυρῷ",
+              "present": true
+            },
+            {
+              "form": "κατάκλειε καὶ προσήλου",
+              "present": true
+            },
+            {
+              "form": "ἧλος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσηλόω",
+          "rowLemma": "προσηλόω",
+          "cardLemma": "προσηλόω",
+          "id": "entry-bdag-0305-07",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσηλόω verbo pregar, fixar com pregos BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6313,
+          "line": 64817,
+          "parts": [
+            "προσήλυτος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἦλθον",
+              "present": true
+            },
+            {
+              "form": "ἔλευσις",
+              "present": true
+            },
+            {
+              "form": "μετοίκους καὶ προσηλύτους",
+              "present": true
+            },
+            {
+              "form": "τούτους δὲ καλεῖ προσηλύτους ἀπὸ τοῦ προσεληλυθέναι καινῇ καὶ φιλοθέῳ πολιτείᾳ",
+              "present": true
+            },
+            {
+              "form": "Σάρρα προσήλυτος",
+              "present": true
+            },
+            {
+              "form": "πρ",
+              "present": true
+            },
+            {
+              "form": "Ἰουδαῖοι",
+              "present": true
+            },
+            {
+              "form": "σεβόμενοι τὸν θεόν",
+              "present": true
+            },
+            {
+              "form": "σεβόμενοι πρ",
+              "present": true
+            },
+            {
+              "form": "σέβω",
+              "present": true
+            },
+            {
+              "form": "ἐλεύσομαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσήλυτος, ου, ὁ",
+          "rowLemma": "προσήλυτος, ου, ὁ",
+          "cardLemma": "προσήλυτος, ου, ὁ",
+          "id": "entry-bdag-0305-08",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσήλυτος, ου, ὁ substantivo masculino prosélito, convertido BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 6314,
+          "line": 64821,
+          "parts": [
+            "προσηνῶς"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἀπηνής",
+              "present": true
+            },
+            {
+              "form": "προσηνής, ές",
+              "present": true
+            },
+            {
+              "form": "ἠπίως",
+              "present": true
+            },
+            {
+              "form": "προσηνής",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσηνῶς",
+          "rowLemma": "προσηνῶς",
+          "cardLemma": "προσηνῶς",
+          "id": "entry-bdag-0305-09",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσηνῶς advérbio bondosamente, gentilmente, amorosamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6315,
+          "line": 64825,
+          "parts": [
+            "προσηχέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσαχέω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσηχέω",
+          "rowLemma": "προσηχέω",
+          "cardLemma": "προσηχέω",
+          "id": "entry-bdag-0305-10",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσηχέω verbo remissão a προσαχέω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6316,
+          "line": 64829,
+          "parts": [
+            "πρόσθεν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ὄπισθεν",
+              "present": true
+            },
+            {
+              "form": "ὁ πρόσθεν χρόνος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσθεν",
+          "rowLemma": "πρόσθεν",
+          "cardLemma": "πρόσθεν",
+          "id": "entry-bdag-0305-11",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσθεν advérbio anteriormente, antes BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6317,
+          "line": 64833,
+          "parts": [
+            "πρόσθεσις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προστίθημι",
+              "present": true
+            },
+            {
+              "form": "πρόσθεσις τοῦ θεοῦ",
+              "present": true
+            },
+            {
+              "form": "ἄρτοι τῆς προσθέσεως",
+              "present": true
+            },
+            {
+              "form": "προθέσεως",
+              "present": true
+            },
+            {
+              "form": "πρόθεσις",
+              "present": true
+            },
+            {
+              "form": "τίθημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσθεσις, εως, ἡ",
+          "rowLemma": "πρόσθεσις, εως, ἡ",
+          "cardLemma": "πρόσθεσις, εως, ἡ",
+          "id": "entry-bdag-0305-12",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσθεσις, εως, ἡ substantivo feminino apresentação BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 6318,
+          "line": 64837,
+          "parts": [
+            "πρόσκαιρος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "αἰώνιος",
+              "present": true
+            },
+            {
+              "form": "ἀθάνατος",
+              "present": true
+            },
+            {
+              "form": "ἀί̈διος",
+              "present": true
+            },
+            {
+              "form": "ὁ μὲν παρὼν κόσμος πρόσκαιρος, ὁ δὲ ἐσόμενος ἀί̈διος",
+              "present": true
+            },
+            {
+              "form": "ἰδοὺ γὰρ πάντα τὰ χρήματα τοῦ πατρός μου Πεντεφρῆ πρόσκαιρά εἰσι κ. ἀφανῆ, τὰ δὲ δώματα τῆς κληρονομίας σου, κύριε, ἄφθαρτά εἰσι κ. αἰώνια",
+              "present": true
+            },
+            {
+              "form": "πρ. ἀπόλαυσις",
+              "present": true
+            },
+            {
+              "form": "ἀπόλαυσις",
+              "present": true
+            },
+            {
+              "form": "τὸ πῦρ τὸ πρ",
+              "present": true
+            },
+            {
+              "form": "πρ. ἐστιν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσκαιρος, ον",
+          "rowLemma": "πρόσκαιρος, ον",
+          "cardLemma": "πρόσκαιρος, ον",
+          "id": "entry-bdag-0305-13",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσκαιρος, ον adjetivo temporário, transitório BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 6319,
+          "line": 64842,
+          "parts": [
+            "προσκαλέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκαλέσεται",
+              "present": true
+            },
+            {
+              "form": "προσεκαλεσάμην",
+              "present": true
+            },
+            {
+              "form": "προσκέκλημαι",
+              "present": true
+            },
+            {
+              "form": "προσεκλήθη",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκαλέω",
+          "rowLemma": "προσκαλέω",
+          "cardLemma": "προσκαλέω",
+          "id": "entry-bdag-0305-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκαλέω verbo chamar, convocar, convidar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 9
+        },
+        {
+          "ordinal": 6320,
+          "line": 64866,
+          "parts": [
+            "προσκαρτερέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκαρτερήσαντες",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκαρτερέω",
+          "rowLemma": "προσκαρτερέω",
+          "cardLemma": "προσκαρτερέω",
+          "id": "entry-bdag-0305-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκαρτερέω verbo permanecer junto, dedicar-se, perseverar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 9
+        },
+        {
+          "ordinal": 6321,
+          "line": 64883,
+          "parts": [
+            "προσκαρτέρησις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκαρτερέω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκαρτέρησις, εως, ἡ",
+          "rowLemma": "προσκαρτέρησις, εως, ἡ",
+          "cardLemma": "προσκαρτέρησις, εως, ἡ",
+          "id": "entry-bdag-0305-16",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκαρτέρησις, εως, ἡ substantivo feminino perseverança, paciência BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6322,
+          "line": 64887,
+          "parts": [
+            "πρόσκειμαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τῷ θεῷ",
+              "present": true
+            },
+            {
+              "form": "τίτλος πρόσκειται",
+              "present": true
+            },
+            {
+              "form": "μαντικῇ",
+              "present": true
+            },
+            {
+              "form": "θειασμῷ",
+              "present": true
+            },
+            {
+              "form": "πρόσκειται ἀνδρὶ ξένῳ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσκειμαι",
+          "rowLemma": "πρόσκειμαι",
+          "cardLemma": "πρόσκειμαι",
+          "id": "entry-bdag-0305-17",
+          "meta": "verbo depoente defectivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσκειμαι verbo depoente defectivo estar ligado, estar absorto, dedicar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6323,
+          "line": 64891,
+          "parts": [
+            "προσκεφάλαιον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "κεφαλή",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκεφάλαιον, ου, τό",
+          "rowLemma": "προσκεφάλαιον, ου, τό",
+          "cardLemma": "προσκεφάλαιον, ου, τό",
+          "id": "entry-bdag-0305-18",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκεφάλαιον, ου, τό substantivo neutro travesseiro, almofada BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6324,
+          "line": 64895,
+          "parts": [
+            "προσκληρόω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσεκληρώθην",
+              "present": true
+            },
+            {
+              "form": "τῷ πατρὶ ἡμῶν προσκληθέντας",
+              "present": true
+            },
+            {
+              "form": "τῶν μὲν τούτῳ τῶν δὲ ἐκείνῳ προσκληρουμένων",
+              "present": true
+            },
+            {
+              "form": "κλῆρος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκληρόω",
+          "rowLemma": "προσκληρόω",
+          "cardLemma": "προσκληρόω",
+          "id": "entry-bdag-0305-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκληρόω verbo associar-se, ligar-se, juntar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6325,
+          "line": 64899,
+          "parts": [
+            "πρόσκλησις"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πρόσκλισις",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσκλησις",
+          "rowLemma": "πρόσκλησις",
+          "cardLemma": "πρόσκλησις",
+          "id": "entry-bdag-0305-20",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσκλησις substantivo feminino remissão a πρόσκλισις BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        }
+      ]
+    },
+    {
+      "module": 306,
+      "path": "lexicons/bdag-part-0306.js",
+      "sha": "a2311327bdd66c4b27d6fcd547519c3878a2f87a",
+      "sourceFingerprint": "bc7e4d915413f4b7",
+      "records": [
+        {
+          "ordinal": 6326,
+          "line": 64903,
+          "parts": [
+            "προσκλίνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσεκλίθην",
+              "present": true
+            },
+            {
+              "form": "προσεκέκλιτο",
+              "present": true
+            },
+            {
+              "form": "τοῖς δικαίοις προσεκλίθη",
+              "present": true
+            },
+            {
+              "form": "προσκολλάω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκλίνω",
+          "rowLemma": "προσκλίνω",
+          "cardLemma": "προσκλίνω",
+          "id": "entry-bdag-0306-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκλίνω verbo inclinar-se para, ligar-se a, juntar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6327,
+          "line": 64907,
+          "parts": [
+            "πρόσκλισις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκλίνω",
+              "present": true
+            },
+            {
+              "form": "κατὰ πρόσκλισιν",
+              "present": true
+            },
+            {
+              "form": "πρόσκλησιν",
+              "present": true
+            },
+            {
+              "form": "δίχα προσκλίσεως ἀνθρωπίνης",
+              "present": true
+            },
+            {
+              "form": "προσκλίσεις ποιεῖσθαι",
+              "present": true
+            },
+            {
+              "form": "κλίνω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσκλισις, εως, ἡ",
+          "rowLemma": "πρόσκλισις, εως, ἡ",
+          "cardLemma": "πρόσκλισις, εως, ἡ",
+          "id": "entry-bdag-0306-02",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσκλισις, εως, ἡ substantivo feminino inclinação, parcialidade BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6328,
+          "line": 64911,
+          "parts": [
+            "προσκολλάω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκολλήσω",
+              "present": true
+            },
+            {
+              "form": "προσκολλήσαι",
+              "present": true
+            },
+            {
+              "form": "προσκολληθήσομαι",
+              "present": true
+            },
+            {
+              "form": "προσεκολλήθη",
+              "present": true
+            },
+            {
+              "form": "προσεκλίθη",
+              "present": true
+            },
+            {
+              "form": "τῇ γυναικί",
+              "present": true
+            },
+            {
+              "form": "πρὸς τὴν γυν",
+              "present": true
+            },
+            {
+              "form": "κόλλα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκολλάω",
+          "rowLemma": "προσκολλάω",
+          "cardLemma": "προσκολλάω",
+          "id": "entry-bdag-0306-03",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκολλάω verbo aderir, dedicar-se fielmente, unir-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 6329,
+          "line": 64916,
+          "parts": [
+            "πρόσκομμα, ατος, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκόπτω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσκομμα, ατος, τό",
+          "rowLemma": "πρόσκομμα, ατος, τό",
+          "cardLemma": "πρόσκομμα, ατος, τό",
+          "id": "entry-bdag-0306-04",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσκομμα, ατος, τό substantivo neutro tropeço, obstáculo, motivo de ofensa BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 6330,
+          "line": 64939,
+          "parts": [
+            "προσκοπή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκόπτω",
+              "present": true
+            },
+            {
+              "form": "πρόσκομμα",
+              "present": true
+            },
+            {
+              "form": "διδόναι προσκοπήν",
+              "present": true
+            },
+            {
+              "form": "κόπτω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκοπή, ῆς, ἡ",
+          "rowLemma": "προσκοπή, ῆς, ἡ",
+          "cardLemma": "προσκοπή, ῆς, ἡ",
+          "id": "entry-bdag-0306-05",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκοπή, ῆς, ἡ substantivo feminino ocasião de ofensa ou tropeço BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6331,
+          "line": 64944,
+          "parts": [
+            "προσκόπτω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκόψει",
+              "present": true
+            },
+            {
+              "form": "προσέκοψα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκόπτω",
+          "rowLemma": "προσκόπτω",
+          "cardLemma": "προσκόπτω",
+          "id": "entry-bdag-0306-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκόπτω verbo bater contra, tropeçar, ofender-se, ofender BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 7
+        },
+        {
+          "ordinal": 6332,
+          "line": 64964,
+          "parts": [
+            "προσκρούω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "προσπίπτω",
+              "present": true
+            },
+            {
+              "form": "προσκόπτω",
+              "present": true
+            },
+            {
+              "form": "κρούω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκρούω",
+          "rowLemma": "προσκρούω",
+          "cardLemma": "προσκρούω",
+          "id": "entry-bdag-0306-07",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκρούω verbo bater violentamente contra BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6333,
+          "line": 64968,
+          "parts": [
+            "προσκυλίω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσεκύλισα",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "λίθον τῇ θύρᾳ",
+              "present": true
+            },
+            {
+              "form": "ἐπὶ τὴν θ",
+              "present": true
+            },
+            {
+              "form": "κυλίνδω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκυλίω",
+          "rowLemma": "προσκυλίω",
+          "cardLemma": "προσκυλίω",
+          "id": "entry-bdag-0306-08",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκυλίω verbo rolar até BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 6334,
+          "line": 64973,
+          "parts": [
+            "προσκυνέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "κυνέω",
+              "present": true
+            },
+            {
+              "form": "προσεκύνουν",
+              "present": true
+            },
+            {
+              "form": "προσκυνήσω",
+              "present": true
+            },
+            {
+              "form": "προσεκύνησα",
+              "present": true
+            },
+            {
+              "form": "πρ. τῷ θεῷ",
+              "present": true
+            },
+            {
+              "form": "τὸν θεὸν πρ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκυνέω",
+          "rowLemma": "προσκυνέω",
+          "cardLemma": "προσκυνέω",
+          "id": "entry-bdag-0306-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκυνέω verbo adorar, prestar homenagem, prostrar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 33
+        },
+        {
+          "ordinal": 6335,
+          "line": 64999,
+          "parts": [
+            "προσκυνητής, οῦ, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσκυνέω",
+              "present": true
+            },
+            {
+              "form": "ἀληθινοὶ πρ",
+              "present": true
+            },
+            {
+              "form": "κυνέω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσκυνητής, οῦ, ὁ",
+          "rowLemma": "προσκυνητής, οῦ, ὁ",
+          "cardLemma": "προσκυνητής, οῦ, ὁ",
+          "id": "entry-bdag-0306-10",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσκυνητής, οῦ, ὁ substantivo masculino adorador BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6336,
+          "line": 65003,
+          "parts": [
+            "προσλαλέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσλαλήσει",
+              "present": true
+            },
+            {
+              "form": "προσελάλησα",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσλαλέω",
+          "rowLemma": "προσλαλέω",
+          "cardLemma": "προσλαλέω",
+          "id": "entry-bdag-0306-11",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσλαλέω verbo falar a, falar com, dirigir-se a BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 6337,
+          "line": 65008,
+          "parts": [
+            "προσλαμβάνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσέλαβον",
+              "present": true
+            },
+            {
+              "form": "προσείληφα",
+              "present": true
+            },
+            {
+              "form": "προσλήψεται",
+              "present": true
+            },
+            {
+              "form": "προσελαβόμην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσλαμβάνω",
+          "rowLemma": "προσλαμβάνω",
+          "cardLemma": "προσλαμβάνω",
+          "id": "entry-bdag-0306-12",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσλαμβάνω verbo tomar, acolher, levar consigo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 7
+        },
+        {
+          "ordinal": 6338,
+          "line": 65028,
+          "parts": [
+            "προσλέγω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ὅτι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσλέγω",
+          "rowLemma": "προσλέγω",
+          "cardLemma": "προσλέγω",
+          "id": "entry-bdag-0306-13",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσλέγω verbo responder, replicar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6339,
+          "line": 65032,
+          "parts": [
+            "πρόσλημψις",
+            "πρόσληψις"
+          ],
+          "separators": [
+            "/"
+          ],
+          "prefix": "",
+          "roman": null,
+          "c10": [
+            "/"
+          ],
+          "c72": [
+            {
+              "form": "λαμβάνειν",
+              "present": true
+            },
+            {
+              "form": "εως, ἡ",
+              "present": true
+            },
+            {
+              "form": "προσλαμβάνω",
+              "present": true
+            },
+            {
+              "form": "λαμβάνω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "πρόσλημψις/πρόσληψις",
+          "rowLemma": "πρόσλημψις/πρόσληψις, εως, ἡ",
+          "cardLemma": "πρόσλημψις/πρόσληψις, εως, ἡ",
+          "id": "entry-bdag-0306-14",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "πρόσλημψις/πρόσληψις, εως, ἡ substantivo feminino aceitação BDAG",
+          "sourceTag": "BDAG",
+          "status": "HEADER_SCOPE_DIFFERENCE",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "REVIEW",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6340,
+          "line": 65037,
+          "parts": [
+            "προσμένω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσμενῶ",
+              "present": true
+            },
+            {
+              "form": "προσέμεινα",
+              "present": true
+            },
+            {
+              "form": "προσμεμενηκέναι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσμένω",
+          "rowLemma": "προσμένω",
+          "cardLemma": "προσμένω",
+          "id": "entry-bdag-0306-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσμένω verbo permanecer, continuar, perseverar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 7
+        },
+        {
+          "ordinal": 6341,
+          "line": 65060,
+          "parts": [
+            "προσομιλέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσωμίλησε(ν",
+              "present": true
+            },
+            {
+              "form": "προσομιλῆσαι",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "κακοῖσι μὴ προσομίλει ἀνδράσιν",
+              "present": true
+            },
+            {
+              "form": "ὅμιλος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσομιλέω",
+          "rowLemma": "προσομιλέω",
+          "cardLemma": "προσομιλέω",
+          "id": "entry-bdag-0306-16",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσομιλέω verbo falar a, conversar com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6342,
+          "line": 65064,
+          "parts": [
+            "προσονομάζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσωνόμασαν",
+              "present": true
+            },
+            {
+              "form": "προσονομάσαι",
+              "present": true
+            },
+            {
+              "form": "ἣ προσονομασθήσεται πέμπτη φυλή",
+              "present": true
+            },
+            {
+              "form": "ὄνομα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσονομάζω",
+          "rowLemma": "προσονομάζω",
+          "cardLemma": "προσονομάζω",
+          "id": "entry-bdag-0306-17",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσονομάζω verbo dar nome a, nomear BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6343,
+          "line": 65068,
+          "parts": [
+            "προσορμίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "προσωρμίσθην",
+              "present": true
+            },
+            {
+              "form": "ὅρμος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσορμίζω",
+          "rowLemma": "προσορμίζω",
+          "cardLemma": "προσορμίζω",
+          "id": "entry-bdag-0306-18",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσορμίζω verbo entrar no porto, ancorar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 6344,
+          "line": 65072,
+          "parts": [
+            "προσοφείλω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινί τι",
+              "present": true
+            },
+            {
+              "form": "τὸ λοιπὸν ὸ̔ προσοφείλεις μοι",
+              "present": true
+            },
+            {
+              "form": "καὶ σεαυτόν μοι προσοφείλεις",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσοφείλω",
+          "rowLemma": "προσοφείλω",
+          "cardLemma": "προσοφείλω",
+          "id": "entry-bdag-0306-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσοφείλω verbo dever ainda, dever adicionalmente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 6345,
+          "line": 65076,
+          "parts": [
+            "προσοχθίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ὀχθίζω",
+              "present": true
+            },
+            {
+              "form": "προσοχθιῶ",
+              "present": true
+            },
+            {
+              "form": "προσώχθισα",
+              "present": true
+            },
+            {
+              "form": "ησα",
+              "present": true
+            },
+            {
+              "form": "προσώχθικα",
+              "present": true
+            },
+            {
+              "form": "προσωχθίσθη",
+              "present": true
+            },
+            {
+              "form": "τῇ γενεᾷ ταύτῃ",
+              "present": true
+            },
+            {
+              "form": "ὀχθέω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "προσοχθίζω",
+          "rowLemma": "προσοχθίζω",
+          "cardLemma": "προσοχθίζω",
+          "id": "entry-bdag-0306-20",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "προσοχθίζω verbo irar-se, indignar-se, sentir-se provocado BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_FINGERPRINT_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        }
+      ]
+    }
+  ]
+}
