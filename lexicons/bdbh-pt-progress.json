@@ -6593,5 +6593,57 @@
     "final_review": "relatorios/bdbh-pt-2026-12-08-revisao-final-073.json",
     "final_review_blob": "8cf1d86362afc11572f3868150e3a825da26aa09",
     "integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-073.md"
+  },
+  "partial_module_074": {
+    "status": "RASCUNHOS_PROVISORIOS_PARCIAIS_NAO_ADMITIDOS",
+    "range": [
+      7301,
+      7400
+    ],
+    "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+    "next_actionable_ordinal": 7301,
+    "first_sublot": {
+      "range": [
+        7301,
+        7320
+      ],
+      "prepared": 18,
+      "prepared_ordinals": [
+        7301,
+        7302,
+        7303,
+        7304,
+        7306,
+        7307,
+        7308,
+        7309,
+        7311,
+        7312,
+        7313,
+        7314,
+        7315,
+        7316,
+        7317,
+        7318,
+        7319,
+        7320
+      ],
+      "pending_translation_ordinals": [
+        7305,
+        7310
+      ],
+      "processed": 0,
+      "admitted": 0,
+      "held": [],
+      "status": "RASCUNHOS_PROVISORIOS_PARCIAIS_NAO_ADMITIDOS",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
+      "draft_blob": "5b6622682ae2f250e2eaccc61f602cc4562e7301",
+      "tags_compared": 724,
+      "anchors_identified": 162,
+      "census_biblical_anchors_retrieved": 0,
+      "census_lexical_anchors_examined": 0,
+      "limits": "18 rascunhos provisórios; 7305 e 7310 pendentes de tradução; censo, revisão, formatador e regressão pendentes. Nenhum novo artigo admitido nem retido."
+    },
+    "limits": "Continuidade editorial expressamente autorizada independentemente de auditoria atômica. Nenhum contador global ou last_confirmed_integration alterado."
   }
 }
