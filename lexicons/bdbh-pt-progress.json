@@ -35,11 +35,11 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 073, sublotes 1–4 concluídos editorialmente; 59 admissões, 21 retenções, não integrado; última produção confirmada módulo 072, 6824 traduções.",
+  "publication_note": "Módulo 073: 80 ordinais concluídos editorialmente, 59 admissões, 21 retenções; quinto sublote provisório preservado; última produção confirmada módulo 072, 6824 traduções.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "5ee0a2b842d8639c38e32c4b80f1748db8315751",
-  "last_round_status": "MODULO_073_PARCIAL_SUBLOTE_4_CONCLUIDO_EDITORIALMENTE",
+  "last_round_status": "MODULO_073_PARCIAL_SUBLOTE_5_CENSO_PARCIAL",
   "registered_translation_records": 6883,
   "editorially_collated": 6883,
   "validated_statically": 6883,
@@ -6036,7 +6036,7 @@
     "final_review_blob": "d70436c3de47e0769c17f36c1207e0b0cd24d088"
   },
   "partial_module_073": {
-    "status": "MODULO_073_PARCIAL_SUBLOTE_4_CONCLUIDO_EDITORIALMENTE",
+    "status": "MODULO_073_PARCIAL_SUBLOTE_5_CENSO_PARCIAL",
     "range": [
       7201,
       7300
@@ -6044,7 +6044,7 @@
     "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
     "prepared_range": [
       7201,
-      7280
+      7300
     ],
     "last_processed_ordinal": 7280,
     "next_actionable_ordinal": 7281,
@@ -6151,7 +6151,7 @@
       "report_blob": "dbe481769aed146a0526a538e22aa69b690870ee",
       "overlay_blob": "f15df1f1a80f2af4e8a9317457deddfe08f45df5"
     },
-    "limits": "21 retenções; 20 ordinais pendentes; revisão final do módulo, integração e produção pendentes; auditoria atômica e navegador NÃO TESTADO.",
+    "limits": "21 retenções, 20 rascunhos do quinto sublote preparados, censo parcial 48/333 grupos, 158/823 âncoras; revisão, integração e produção pendentes; auditoria atômica e navegador NÃO TESTADO.",
     "pending_ordinals": [
       7281,
       7282,
@@ -6414,6 +6414,60 @@
       "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07261-07280-colacao.json",
       "report_blob": "f0b074be6ce55ae514d47334945595f287e3f51a",
       "overlay_blob": "ae12519251867961ff47f525af71fb165606cb0b"
+    },
+    "fifth_sublot": {
+      "status": "RASCUNHOS_PROVISORIOS_PREPARADOS_CENSO_PARCIAL",
+      "range": [
+        7281,
+        7300
+      ],
+      "source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+      "base_head": "00f83f1679f4667edbe45fd5223ab2c6e374aa77",
+      "draft_blob": "b06d4ef410c071bd93be976c48989de3d586d1db",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07281-07300-rascunhos-provisorios.json",
+      "census": [
+        {
+          "sha": "0df2828e4b51c50687fa27ac56224f5902821004",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-01.json"
+        },
+        {
+          "sha": "1e1e69d1a86e88dd24f3c2abc76a0218248719b7",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-02.json"
+        },
+        {
+          "sha": "9342580c76277817b9e35d37f8acfc0ce76536c9",
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-PARCIAL-03.json"
+        }
+      ],
+      "prepared": 20,
+      "processed": 0,
+      "admitted": 0,
+      "chapters": 333,
+      "biblical_anchors": 823,
+      "lexical_anchors": 9,
+      "tags_compared": 2897,
+      "census_completed_chapters": 48,
+      "census_completed_biblical_anchors": 158,
+      "remaining_chapters": 285,
+      "remaining_biblical_anchors": 665,
+      "grouping": "ordinais exceto 7293 e 7297, depois estes dois na ordem; grupos livro+capítulo em ordem de inserção, intervalos de versículos normalizados no mesmo capítulo",
+      "findings_provisional": [
+        {
+          "ordinal": 7282,
+          "observation": "Js 7.25: formas citadas divergentes do UXLC; revisar para retenção."
+        },
+        {
+          "ordinal": 7297,
+          "observation": "Nm 7.76 rótulo e destino 7.75; revisar para retenção."
+        },
+        {
+          "ordinal": 7296,
+          "observation": "Intervalo 1–4: verificar se capítulos ou versículos."
+        }
+      ],
+      "limits": "Sem admissões do quinto sublote; censo, remissões lexicais, colação final e publicação pendentes.",
+      "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07281-07300-censo-parcial.json",
+      "report_blob": "8181d89d1c117e2be54ac09d2c500e2b9283eb73"
     }
   }
 }
