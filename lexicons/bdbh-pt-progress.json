@@ -5251,7 +5251,7 @@
     "final_review_blob": "bc12030214f8e7c48136a370024f083c2ebd0a07"
   },
   "partial_module_072": {
-    "status": "MODULO_072_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_072_SUBLOTE_3_PREPARADO_CENSO_PARCIAL",
     "range": [
       7101,
       7200
@@ -5259,7 +5259,7 @@
     "source_sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
     "prepared_range": [
       7101,
-      7140
+      7160
     ],
     "last_processed_ordinal": 7140,
     "next_actionable_ordinal": 7141,
@@ -5440,6 +5440,44 @@
       "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07121-07140-colacao.json",
       "report_blob": "ca2d9483feeba776a6410cc6571f86322f106b4b",
       "overlay_blob": "fbb69b5aa52fa414dbaff9dfa2bec36ea275e4e0"
+    },
+    "third_sublot": {
+      "range": [
+        7141,
+        7160
+      ],
+      "prepared": 20,
+      "processed": 0,
+      "admitted": 0,
+      "held": [],
+      "status": "RASCUNHOS_INTEGRAIS_CENSO_PARCIAL",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07141-07160-rascunhos-provisorios.json",
+      "draft_blob": "aa3624fd3889e4bdadc59054943ec3e64998c2b3",
+      "tags_compared": 1905,
+      "chapters": 228,
+      "biblical_anchors": 394,
+      "lexical_anchors": 16,
+      "census": [
+        {
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-01.json",
+          "sha": "632b49352215eff7cab416a5f643c29058d93a25"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-02.json",
+          "sha": "8642aad5c030c04ffca3bd41d31b7ba40c170788"
+        },
+        {
+          "path": "relatorios/bdbh-pt-2026-12-08-censo-07141-07160-PARCIAL-03.json",
+          "sha": "b7d17e70e0a10719e9344f1f6d097547aab5bbd9"
+        }
+      ],
+      "census_chapters_retrieved": 42,
+      "census_biblical_anchors_retrieved": 93,
+      "remaining_chapters": 186,
+      "remaining_biblical_anchors": 301,
+      "next_census_chapter_index": 42,
+      "next_actionable_ordinal": 7141,
+      "limits": "Nenhuma admissão no terceiro sublote; revisão contextual e lexical, regressão, integração e publicação pendentes."
     }
   }
 }
