@@ -1,0 +1,145 @@
+{
+  "module": 73,
+  "range": [
+    7201,
+    7300
+  ],
+  "editorial_head": "ed41bd05bd4c368c511c7dde8090806814a8aaaa",
+  "source": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+  "overlay": "ae61e82b62103208478620a84fd15c22330d6fda",
+  "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+  "sublots": [
+    {
+      "range": [
+        7201,
+        7220
+      ],
+      "admitted": 14,
+      "held": [
+        7201,
+        7202,
+        7204,
+        7208,
+        7209,
+        7212
+      ],
+      "census_groups": 62,
+      "biblical_anchors": 105,
+      "lexical_anchors": 11,
+      "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07201-07220-colacao.json",
+      "report_blob": "dbe481769aed146a0526a538e22aa69b690870ee",
+      "draft_blob": "3526b5d845ea332d3b447d90199a8f8c7a0bc8c1"
+    },
+    {
+      "range": [
+        7221,
+        7240
+      ],
+      "admitted": 13,
+      "held": [
+        7224,
+        7226,
+        7228,
+        7230,
+        7232,
+        7233,
+        7236
+      ],
+      "census_groups": 225,
+      "biblical_anchors": 362,
+      "lexical_anchors": 23,
+      "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07221-07240-colacao.json",
+      "report_blob": "de49b2978bc1ced293eeaec2f782a1d047f802d7",
+      "draft_blob": "0ed0ae6bfd6e7c66e8a67e781b0c5517071a8509"
+    },
+    {
+      "range": [
+        7241,
+        7260
+      ],
+      "admitted": 15,
+      "held": [
+        7241,
+        7243,
+        7248,
+        7249,
+        7254
+      ],
+      "census_groups": 119,
+      "biblical_anchors": 185,
+      "lexical_anchors": 15,
+      "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07241-07260-colacao.json",
+      "report_blob": "936f8e230ead6953c96c1d6a85365b7b46c8689d",
+      "draft_blob": "994cae4c0c368116ac9fd0e01a766f751f9a6f86"
+    },
+    {
+      "range": [
+        7261,
+        7280
+      ],
+      "admitted": 17,
+      "held": [
+        7262,
+        7274,
+        7276
+      ],
+      "census_groups": 35,
+      "biblical_anchors": 54,
+      "lexical_anchors": 5,
+      "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07261-07280-colacao.json",
+      "report_blob": "f0b074be6ce55ae514d47334945595f287e3f51a",
+      "draft_blob": "fccfc8ef53ab81b54ad33a5c364b696479c9c587"
+    },
+    {
+      "range": [
+        7281,
+        7300
+      ],
+      "admitted": 16,
+      "held": [
+        7282,
+        7293,
+        7296,
+        7297
+      ],
+      "census_groups": 333,
+      "biblical_anchors": 823,
+      "lexical_anchors": 9,
+      "report": "relatorios/bdbh-pt-2026-12-08-ordinais-07281-07300-colacao.json",
+      "report_blob": "b47e675d57d7124883e0d1079b9d61bc98f99e4e",
+      "draft_blob": "b06d4ef410c071bd93be976c48989de3d586d1db"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "admitted": 75,
+    "changed": 75,
+    "unchanged": 25,
+    "held": 25,
+    "sourceRecords_identical": true,
+    "partition": true,
+    "overlay_ordinals_match": true,
+    "admitted_anchors": 253,
+    "asymmetric": [],
+    "unique_ids": 100
+  },
+  "census": {
+    "groups": 774,
+    "blobs": 54,
+    "biblical_anchors": 1529,
+    "lexical_anchors": 63,
+    "missing": 0,
+    "extra": 0,
+    "duplicates": 0,
+    "empty": 0,
+    "validation": "Releitura dos 54 blobs e comparação por ordinal, índice e referência com os cinco rascunhos.",
+    "complementary_blob": "da222eb92d6b3367a2e0eb2cc000a63f7e2d505d"
+  },
+  "registered": 6899,
+  "impediments": 401,
+  "retained_drafts": 331,
+  "regularizations": 12,
+  "atomic_audit": "NAO_TESTADO",
+  "publication": "PENDENTE",
+  "limits": "Colação documental e regressão estática. 25 retenções, inclusive dois artigos extensos sem homologação semântica exaustiva; fac-símile, navegador e auditoria atômica não certificados. Reinvestigação histórica 3640/3826 preservada, sem nova consulta nesta execução."
+}

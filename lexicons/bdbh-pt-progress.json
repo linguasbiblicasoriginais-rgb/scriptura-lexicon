@@ -35,17 +35,17 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 073 concluído editorialmente; integração pendente; produção confirmada módulo 072.",
+  "publication_note": "Módulo 073 revisão final estática concluída; aguardando integração seletiva e publicação confirmada.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "e857c4da203922cb39c15251f8a42bffb0d10ba0",
-  "last_round_status": "MODULO_073_CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+  "last_round_status": "MODULO_073_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
   "registered_translation_records": 6899,
   "editorially_collated": 6899,
   "validated_statically": 6899,
   "last_round_source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
-  "last_round_parent_head": "e857c4da203922cb39c15251f8a42bffb0d10ba0",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-08-ordinais-07281-07300-colacao.json",
+  "last_round_parent_head": "ed41bd05bd4c368c511c7dde8090806814a8aaaa",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-08-revisao-final-073.json",
   "last_completed_ordinal": 7300,
   "last_completed_ref": "BDB, עֲלִיָּה",
   "last_round_translated_count": 16,
@@ -6072,7 +6072,7 @@
     "final_review_blob": "d70436c3de47e0769c17f36c1207e0b0cd24d088"
   },
   "partial_module_073": {
-    "status": "MODULO_073_CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+    "status": "MODULO_073_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
     "range": [
       7201,
       7300
@@ -6589,6 +6589,8 @@
         "sha": "da222eb92d6b3367a2e0eb2cc000a63f7e2d505d",
         "path": "relatorios/bdbh-pt-2026-12-08-censo-07281-07300-complementar.json"
       }
-    }
+    },
+    "final_review": "relatorios/bdbh-pt-2026-12-08-revisao-final-073.json",
+    "final_review_blob": "8cf1d86362afc11572f3868150e3a825da26aa09"
   }
 }
