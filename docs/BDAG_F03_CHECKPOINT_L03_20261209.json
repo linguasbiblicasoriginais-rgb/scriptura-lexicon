@@ -1,0 +1,213 @@
+{
+  "schema": "BDAG_F03_CHECKPOINT_v1",
+  "date": "2026-12-09",
+  "cycle": "F03-L03",
+  "phase": "F03",
+  "status": "LOTE_DOCUMENTAL_CONCLUIDO_FASE_PARCIAL",
+  "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
+  "branch": "chat-gpt-bdag",
+  "baseHead": "3423d20f72beeb904fe3613861a6df36341156aa",
+  "baseTree": "ac1016a51b9641772dc8985ffb72b38449222ac4",
+  "sourceIdentity": {
+    "historicalId": "file_00000000429c820eb5aa2bcab96f1572",
+    "newId": "file_00000000eebc820e8427dc823f848912",
+    "name": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer(2).html",
+    "provenance": "Anexo direto do mantenedor nesta conversa, 2026-12-08; Caminho B expressamente autorizado",
+    "bibliographicEdition": "Third Edition; Frederick William Danker; University of Chicago Press; copyright 1957, 1979, 2000",
+    "providerVersionId": null,
+    "documentaryVersion": "Novo testemunho prospectivo C012",
+    "bytes": 30790409,
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "historicalCandidateSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "candidateMatches": true,
+    "historicalBytesAuthenticated": false,
+    "retrospectiveBinaryIdentityProven": false,
+    "identityVerifiedNow": true,
+    "encoding": "UTF-8 estrito",
+    "bom": false,
+    "crlf": 0,
+    "lineCount": 78663,
+    "unicodeCodePoints": 29331847,
+    "replacementCharacters": 0,
+    "sourceRedistributed": false
+  },
+  "sourceAccessStatus": {
+    "status": "AUTHORIZED_C012_RAW_BYTES_REVERIFIED_VIA_GOOGLE_DRIVE",
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "bytes": 30790409,
+    "lines": 78663,
+    "substituteUsed": false,
+    "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n",
+    "markers": {
+      "c71": 8287,
+      "c72": 33661,
+      "c69": 25,
+      "c10": 51
+    },
+    "bom": false,
+    "replacementCharacters": 0,
+    "encoding": "UTF-8 estrito",
+    "verifiedInPython": true
+  },
+  "scope": "240 novos cabeçalhos documentais, série independente, sem confronto com corpus ou certificação A–J.",
+  "firstOrdinal": 7811,
+  "lastOrdinal": 8050,
+  "firstLine": 76138,
+  "lastLine": 78047,
+  "moduleRange": null,
+  "offsetBefore": 7984,
+  "offsetAfter": 8227,
+  "evidenceBlobs": {
+    "priorManifest": "da7accd4eec83392bfc9208ce81cd7c30094cd03",
+    "priorF03Checkpoint": "d44fb19c335bcdbd9a711adb7452e0142ef04000",
+    "priorF03Evidence": "c6d7a095302bfde0b830729064bcd043f4f56c81",
+    "priorF02Checkpoint": "90b0db1272cbffe5ed81b3bb05b6e4e81718a5d0",
+    "priorF02Evidence": [
+      "00d857680eaba76e148b137ff58458227b542835",
+      "ec2b80b6601a10e3dd56e89640b10f9a939779ef"
+    ],
+    "Rbdag": "a328226e0917042d01525d7ce260c07483a5d6ef",
+    "Rauditoria": "17c21241ccdcd51a6450d7db5bd8ed799b0f3e67",
+    "plan": "d02478f6a0a4b9d6e194a51997e11a7d27daa2c5",
+    "inventory": "4ed82ae6ffe4b54880ee691a06b96115e6b1bf6b",
+    "priorF03EvidenceL01": "68a53c809cc18eb190a54cde1ff4c74021ab63aa",
+    "priorF03CheckpointL01": "249d0df1439ebc5f5027e632067bb7b21a0e9c7e"
+  },
+  "boundaryBefore": {
+    "sourceLineOrdinal": 7810,
+    "line": 76127,
+    "header": "I. φοῖνιξ/φοίνιξ, ικος, ὁ",
+    "seriesId": "F03-0480",
+    "markerOffset": 7984
+  },
+  "boundaryAfter": {
+    "sourceLineOrdinal": 8051,
+    "line": 78051,
+    "header": "ψευδώνυμος, ον",
+    "markerOffsetBefore": 8227,
+    "admitted": false
+  },
+  "deltaByUnit": {
+    "headings": 240,
+    "c71": 243,
+    "c72": 978,
+    "c69": 2,
+    "c10": 5,
+    "c22": 240,
+    "c25": 269,
+    "articlesWithContent": 228,
+    "simpleRemissions": 12,
+    "groupedRemissions": 0,
+    "prefixHeaders": 0,
+    "orthographicNoteWithRemission": 0,
+    "numberedHomonyms": 4,
+    "multipleC71Lines": 3,
+    "duplicateExactMarkerHeadersPrior": 0,
+    "duplicateExactMarkerHeadersWithin": 0,
+    "articlesAdded": 0,
+    "atomicAuditsCompleted": 0,
+    "modulesCompleted": 0
+  },
+  "cumulativeBySeries": {
+    "historicalInventory": 7330,
+    "f03NewDocumentaryHeadings": 720,
+    "combinedDocumentaryHeadings": 8050,
+    "sourceMarkerOffset": 8227,
+    "provisionalLineProxyDenominator": 8110,
+    "definitiveDenominator": null,
+    "f01Certified": 5,
+    "f02Certified": 1105,
+    "historicalArticles": 8109,
+    "f03Counts": {
+      "headings": 720,
+      "c71": 727,
+      "c72": 2921,
+      "c69": 4,
+      "c10": 8,
+      "c22": 720,
+      "c25": 814,
+      "articlesWithContent": 668,
+      "simpleRemissions": 44,
+      "groupedRemissions": 3,
+      "prefixHeaders": 2,
+      "orthographicNoteWithRemission": 3,
+      "numberedHomonyms": 5,
+      "multipleC71Lines": 7,
+      "duplicateExactMarkerHeadersPrior": 0,
+      "duplicateExactMarkerHeadersWithin": 0,
+      "articlesAdded": 0,
+      "atomicAuditsCompleted": 0,
+      "modulesCompleted": 0
+    }
+  },
+  "unresolved": [
+    "Inventário até Ω não concluído; 60 linhas e 60 ocorrências c71 nominais restantes não são meta de artigos.",
+    "Reconciliação de módulos e censo definitivo reservados a F04 e F05.",
+    "Remissões sem validação funcional; séries históricas preservadas."
+  ],
+  "tests": {
+    "sourceBinary": "PASS",
+    "sourceMarkers": "PASS",
+    "historicalBoundary": "PASS",
+    "independentCompactTransferChecksum": "PASS",
+    "uniqueSourceLines": 240,
+    "uniqueC22Blocks": 240,
+    "exactMarkerHeaderDuplicates": 0,
+    "sectionExcluded": true,
+    "sourceSubdivisionsExcluded": true,
+    "homonymBoundary": "I., II., III. φοῖνιξ/Φοῖνιξ e I., II. χῶρος preservados; blocos distintos",
+    "restBaseTree": "9294 objetos, sem truncamento",
+    "lexicalTests": "Não executados; nenhuma mutação lexical",
+    "uniqueCombinedIds": 720,
+    "uniqueCombinedLines": 720
+  },
+  "changedPaths": [
+    "docs/BDAG_F03_L03_EVIDENCIAS_20261209.json",
+    "docs/BDAG_F03_CHECKPOINT_L03_20261209.json",
+    "docs/BDAG_ESTADO_DE_CONCLUSAO.json"
+  ],
+  "nextAuthorized": {
+    "phase": "F03",
+    "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA_E_REVALIDACAO_CURSOR",
+    "action": "F03-L04 exclusivamente até o limite documental Ω, comprovar término, até 240 cabeçalhos comprovados, sem presumir quantidade.",
+    "offset": 8227,
+    "firstOrdinal": null,
+    "firstCandidate": {
+      "sourceLineOrdinal": 8051,
+      "line": 78051,
+      "header": "ψευδώνυμος, ον",
+      "markerOffsetBefore": 8227,
+      "admitted": false
+    },
+    "indirectLot032": false,
+    "corpusMutation": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false
+  },
+  "publication": {
+    "expectedSha": "3423d20f72beeb904fe3613861a6df36341156aa",
+    "force": false,
+    "allowedBranch": "chat-gpt-bdag",
+    "requireFullRecursiveTreeDiff": true
+  },
+  "otherLexicons": "Não verificados nesta execução.",
+  "sectionBoundaries": [
+    {
+      "line": 76760,
+      "marker": "c69",
+      "header": "Χ",
+      "countAsArticle": false,
+      "before": 7884,
+      "after": 7885
+    },
+    {
+      "line": 77963,
+      "marker": "c69",
+      "header": "Ψ",
+      "countAsArticle": false,
+      "before": 8035,
+      "after": 8036
+    }
+  ]
+}
