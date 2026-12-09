@@ -1018,11 +1018,11 @@
         "Inventariar até Ω e comprovar término documental; reconciliar c71/c72/c69, marcadores múltiplos, remissões e subdivisões, sem transformar seção em artigo",
         "Demonstrar cobertura integral da fonte, não presumir que 780 linhas equivalham a 780 artigos; contar unidades por classificação e registrar lacunas/ambiguidades"
       ],
-      "next": "F03-L02 somente após autorização e revalidação do cursor 7741.",
+      "next": "F03-L03 somente após autorização e revalidação do cursor 7984.",
       "f03Series": {
-        "completed": 240,
+        "completed": 480,
         "baseline": 7330,
-        "combinedDocumentaryHeadings": 7570,
+        "combinedDocumentaryHeadings": 7810,
         "definitiveTarget": null,
         "batches": [
           {
@@ -1039,6 +1039,21 @@
             "evidenceBlob": "68a53c809cc18eb190a54cde1ff4c74021ab63aa",
             "checkpoint": "docs/BDAG_F03_CHECKPOINT_L01_20261209.json",
             "checkpointBlob": "249d0df1439ebc5f5027e632067bb7b21a0e9c7e"
+          },
+          {
+            "id": "F03-L02",
+            "firstOrdinal": 7571,
+            "lastOrdinal": 7810,
+            "firstLine": 74258,
+            "lastLine": 76127,
+            "completed": 240,
+            "status": "CONCLUIDA",
+            "offsetBefore": 7741,
+            "offsetAfter": 7984,
+            "evidence": "docs/BDAG_F03_L02_EVIDENCIAS_20261209.json",
+            "evidenceBlob": "c6d7a095302bfde0b830729064bcd043f4f56c81",
+            "checkpoint": "docs/BDAG_F03_CHECKPOINT_L02_20261209.json",
+            "checkpointBlob": "d44fb19c335bcdbd9a711adb7452e0142ef04000"
           }
         ]
       }
@@ -1150,13 +1165,14 @@
   "nextAuthorized": {
     "phase": "F03",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA_E_REVALIDACAO_CURSOR",
-    "action": "Continuar exclusivamente inventário documental F03-L02, até 240 cabeçalhos comprovados, após revalidação do novo HEAD, fonte e fronteira; não presumir ordinal ou denominador.",
-    "offset": 7741,
+    "action": "Continuar exclusivamente inventário documental F03-L03, até 240 cabeçalhos comprovados; revalidar fronteira numerada e não fundir homógrafos.",
+    "offset": 7984,
     "firstOrdinal": null,
     "firstCandidate": {
-      "line": 74258,
-      "header": "ὑπερδοξάζω",
-      "sourceLineOrdinal": 7571,
+      "sourceLineOrdinal": 7811,
+      "line": 76138,
+      "header": "II. φοῖνιξ/φοίνιξ, ικος, ὁ",
+      "markerOffsetBefore": 7984,
       "admitted": false
     },
     "indirectLot032": false,
@@ -1190,7 +1206,9 @@
       "docs/BDAG_F02_L05_EVIDENCIAS_B_20261209.json",
       "docs/BDAG_F02_CHECKPOINT_L05_20261209.json",
       "docs/BDAG_F03_L01_EVIDENCIAS_20261209.json",
-      "docs/BDAG_F03_CHECKPOINT_L01_20261209.json"
+      "docs/BDAG_F03_CHECKPOINT_L01_20261209.json",
+      "docs/BDAG_F03_L02_EVIDENCIAS_20261209.json",
+      "docs/BDAG_F03_CHECKPOINT_L02_20261209.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1735,9 +1753,9 @@
     "offset": 7500
   },
   "f03DocumentarySeries": {
-    "completed": 240,
+    "completed": 480,
     "baseline": 7330,
-    "combinedDocumentaryHeadings": 7570,
+    "combinedDocumentaryHeadings": 7810,
     "definitiveTarget": null,
     "batches": [
       {
@@ -1754,23 +1772,38 @@
         "evidenceBlob": "68a53c809cc18eb190a54cde1ff4c74021ab63aa",
         "checkpoint": "docs/BDAG_F03_CHECKPOINT_L01_20261209.json",
         "checkpointBlob": "249d0df1439ebc5f5027e632067bb7b21a0e9c7e"
+      },
+      {
+        "id": "F03-L02",
+        "firstOrdinal": 7571,
+        "lastOrdinal": 7810,
+        "firstLine": 74258,
+        "lastLine": 76127,
+        "completed": 240,
+        "status": "CONCLUIDA",
+        "offsetBefore": 7741,
+        "offsetAfter": 7984,
+        "evidence": "docs/BDAG_F03_L02_EVIDENCIAS_20261209.json",
+        "evidenceBlob": "c6d7a095302bfde0b830729064bcd043f4f56c81",
+        "checkpoint": "docs/BDAG_F03_CHECKPOINT_L02_20261209.json",
+        "checkpointBlob": "d44fb19c335bcdbd9a711adb7452e0142ef04000"
       }
     ],
     "counts": {
-      "headings": 240,
-      "c71": 241,
-      "c72": 960,
-      "c69": 1,
-      "c10": 0,
-      "c22": 240,
-      "c25": 279,
-      "articlesWithContent": 214,
-      "simpleRemissions": 22,
-      "groupedRemissions": 2,
-      "prefixHeaders": 1,
-      "orthographicNoteWithRemission": 1,
-      "numberedHomonyms": 0,
-      "multipleC71Lines": 1,
+      "headings": 480,
+      "c71": 484,
+      "c72": 1943,
+      "c69": 2,
+      "c10": 3,
+      "c22": 480,
+      "c25": 545,
+      "articlesWithContent": 440,
+      "simpleRemissions": 32,
+      "groupedRemissions": 3,
+      "prefixHeaders": 2,
+      "orthographicNoteWithRemission": 3,
+      "numberedHomonyms": 1,
+      "multipleC71Lines": 4,
       "duplicateExactMarkerHeadersPrior": 0,
       "duplicateExactMarkerHeadersWithin": 0,
       "articlesAdded": 0,
@@ -1778,12 +1811,12 @@
       "modulesCompleted": 0
     },
     "sourceIdentitySha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
-    "latestCheckpoint": "docs/BDAG_F03_CHECKPOINT_L01_20261209.json",
+    "latestCheckpoint": "docs/BDAG_F03_CHECKPOINT_L02_20261209.json",
     "boundaryAfter": {
-      "sourceLineOrdinal": 7571,
-      "line": 74258,
-      "header": "ὑπερδοξάζω",
-      "markerOffsetBefore": 7741,
+      "sourceLineOrdinal": 7811,
+      "line": 76138,
+      "header": "II. φοῖνιξ/φοίνιξ, ικος, ὁ",
+      "markerOffsetBefore": 7984,
       "admitted": false
     }
   }
