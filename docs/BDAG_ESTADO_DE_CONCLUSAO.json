@@ -1,7 +1,7 @@
 {
   "schema": "BDAG_ESTADO_DE_CONCLUSAO_v1",
   "version": "1.0.0",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
   "branch": "chat-gpt-bdag",
   "baseline": {
@@ -801,12 +801,12 @@
       "percent": 96.05
     },
     "directRetrospective": {
-      "numerator": 480,
+      "numerator": 720,
       "denominator": 1105,
       "unit": "cabeçalhos",
       "method": "Série F02 direta independente; leitura dos bytes C012 e confrontos estruturais individuais.",
       "provisional": false,
-      "percent": 43.44
+      "percent": 65.16
     },
     "definitiveIncorporation": {
       "numerator": null,
@@ -885,13 +885,13 @@
     },
     "indirectNext": null,
     "directCheckpoint": {
-      "ordinal": 6706,
-      "module": 325,
-      "line": 67539,
+      "ordinal": 6946,
+      "module": 337,
+      "line": 69368,
       "offset": 7500,
-      "pendingInventoried": 625,
-      "lemma": "σκεπάζω",
-      "status": "READY_FOR_F02_L03"
+      "pendingInventoried": 385,
+      "lemma": "σῦκον, ου, τό",
+      "status": "READY_FOR_F02_L04"
     },
     "blockedComplementaryOrdinals": []
   },
@@ -922,7 +922,7 @@
       ],
       "unit": "cabeçalhos reconfrontados diretamente nesta nova série",
       "target": 1105,
-      "certified": 480,
+      "certified": 720,
       "batches": [
         {
           "id": "F02-L01",
@@ -951,10 +951,11 @@
           "start": 6706,
           "end": 6945,
           "target": 240,
-          "completed": 0,
-          "status": "PENDENTE",
+          "completed": 240,
+          "status": "CONCLUIDA",
           "moduleStart": 325,
-          "moduleEnd": 336
+          "moduleEnd": 336,
+          "checkpoint": "docs/BDAG_F02_CHECKPOINT_L03_20261209.json"
         },
         {
           "id": "F02-L04",
@@ -982,7 +983,7 @@
         "Registrar divergências e classificação com evidência, sem apagar registros históricos nem corrigir corpus nesta fase",
         "Recontar cobertura sem duplicação, conservar módulo 0356 parcial após ordinal 7330; 1105/1105 verificados ou bloqueio explícito"
       ],
-      "next": "F02-L03: 6706–6945"
+      "next": "F02-L04: 6946–7185"
     },
     {
       "id": "F03",
@@ -1116,12 +1117,12 @@
   ],
   "nextAuthorized": {
     "phase": "F02",
-    "batch": "F02-L03",
-    "action": "Confrontar individualmente ordinais 6706–6945, módulos 0325–0336, com fonte C012 e SHA-256 revalidado; preservar séries congeladas e evidências L01–L02.",
-    "firstOrdinal": 6706,
-    "lastOrdinal": 6945,
-    "moduleStart": 325,
-    "moduleEnd": 336,
+    "batch": "F02-L04",
+    "action": "Confrontar individualmente ordinais 6946–7185, módulos 0337–0348, com fonte C012 e SHA-256 revalidado; preservar séries congeladas e evidências L01–L03.",
+    "firstOrdinal": 6946,
+    "lastOrdinal": 7185,
+    "moduleStart": 337,
+    "moduleEnd": 348,
     "offset": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -1143,7 +1144,10 @@
       "docs/BDAG_F02_CHECKPOINT_L01_20261208.json",
       "docs/BDAG_F02_L02_EVIDENCIAS_A_20261208.json",
       "docs/BDAG_F02_L02_EVIDENCIAS_B_20261208.json",
-      "docs/BDAG_F02_CHECKPOINT_L02_20261208.json"
+      "docs/BDAG_F02_CHECKPOINT_L02_20261208.json",
+      "docs/BDAG_F02_L03_EVIDENCIAS_A_20261209.json",
+      "docs/BDAG_F02_L03_EVIDENCIAS_B_20261209.json",
+      "docs/BDAG_F02_CHECKPOINT_L03_20261209.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1221,25 +1225,25 @@
     "condition": "Válido com publicação confirmada; não equivale a auditoria atômica ou identidade histórica binária."
   },
   "f02DirectSeries": {
-    "completed": 480,
+    "completed": 720,
     "target": 1105,
-    "remaining": 625,
-    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L02_20261208.json",
+    "remaining": 385,
+    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L03_20261209.json",
     "counts": {
-      "directRechecks": 480,
-      "modulesConfronted": 24,
-      "exactHeaders": 478,
-      "headerScopeDifferences": 2,
-      "rowCardMatches": 480,
-      "distinctIds": 480,
+      "directRechecks": 720,
+      "modulesConfronted": 36,
+      "exactHeaders": 717,
+      "headerScopeDifferences": 3,
+      "rowCardMatches": 720,
+      "distinctIds": 720,
       "duplicateIdsWithinBatch": 0,
-      "c71Occurrences": 482,
-      "c71Lines": 480,
-      "c72HeaderLineOccurrences": 1930,
-      "c72TextualPresences": 1930,
-      "c10Occurrences": 4,
+      "c71Occurrences": 724,
+      "c71Lines": 720,
+      "c72HeaderLineOccurrences": 2793,
+      "c72TextualPresences": 2792,
+      "c10Occurrences": 5,
       "numberedHomonyms": 2,
-      "groupedMarkerLines": 2,
+      "groupedMarkerLines": 4,
       "sourceInventoryAdded": 0,
       "articlesAdded": 0,
       "atomicAuditsCompleted": 0
@@ -1264,6 +1268,16 @@
         "rowCardHeader": "ῥοῖζος, ου, ὁ e ἡ",
         "evidence": "ἡ consta em c72 em negrito na mesma linha fonte, precedido por and; quatro segmentos c72 presentes textualmente no corpo. Diferença de escopo confirmada, não invenção de gênero.",
         "correction": null
+      },
+      {
+        "ordinal": 6744,
+        "line": 67872,
+        "id": "entry-bdag-0326-19",
+        "classification": "DIRECTLY_CONFIRMED_HEADER_SCOPE_INFLECTION_PRESENT_IN_PUBLISHED_BODY",
+        "sourceHeader": "σκυθρωπός , (ή), όν",
+        "rowCardHeader": "σκυθρωπός",
+        "evidence": "Dois c71 separados por espaço; o segundo contém , (ή), όν; o primeiro parágrafo do cartão conserva literalmente o cabeçalho completo. Diferença de escopo, não ausência do paradigma no corpo.",
+        "correction": null
       }
     ],
     "evidenceBlobs": {
@@ -1274,6 +1288,10 @@
       "L02": {
         "sublotA": "1f7700e01716ece7859d4c6ed01b07200eb89a17",
         "sublotB": "95c0200b331424799ec1c6ca98065f7790d530b1"
+      },
+      "L03": {
+        "sublotA": "d40a7cebe8132645fefdebef056ba654edf21823",
+        "sublotB": "03d66b36a4c3f80ab9e5c12f432720fdb654fb14"
       }
     },
     "sectionBoundariesDirect": [
@@ -1308,6 +1326,38 @@
           "lemma": "σαβαχθάνι",
           "id": "entry-bdag-0317-12"
         }
+      }
+    ],
+    "additionalReviewFindings": [
+      {
+        "ordinal": 6941,
+        "line": 69348,
+        "id": "entry-bdag-0336-16",
+        "classification": "C72_LITERAL_SUBSTRING_ABSENT_PUNCTUATION_RELOCATED_IN_TRANSLATION",
+        "sourceSegment": "σύζυγος:",
+        "sourceContext": "each one of whom is his opponent’s σύζυγος:",
+        "publishedContext": "cada um dos quais é σύζυγος de seu adversário:",
+        "lexicalFormPresent": true,
+        "literalSegmentPresent": false,
+        "disposition": "Não contar como presença literal; forma grega preservada, pontuação deslocada pela sintaxe portuguesa. Registrar para eventual revisão F06/F07, sem mutação nesta fase."
+      }
+    ],
+    "directRemissionFindings": [
+      {
+        "ordinal": 6887,
+        "line": 68988,
+        "id": "entry-bdag-0334-02",
+        "classification": "EXPLICIT_NEXT_ENTRY_REMISSION_WITHOUT_C72",
+        "sourceText": "s. the following entry.",
+        "publishedText": "v. o verbete seguinte.",
+        "targetOrdinal": 6888,
+        "targetLine": 68993,
+        "targetLemma": "συγγενής, ές",
+        "targetId": "entry-bdag-0334-03",
+        "targetAdjacent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "disposition": "Destino documental determinado por adjacência; não equivale a resolução funcional."
       }
     ]
   }
