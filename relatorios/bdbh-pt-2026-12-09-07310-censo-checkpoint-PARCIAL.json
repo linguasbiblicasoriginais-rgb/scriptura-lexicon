@@ -3,7 +3,7 @@
   "ordinal": 7310,
   "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
-  "status": "CENSO_PARCIAL_RETIDO",
+  "status": "CENSO_RECUPERACAO_COMPLETO_RETIDO",
   "expected": 1267,
   "read": 1267,
   "pending": 0,
@@ -162,16 +162,16 @@
     }
   ],
   "revision": {
-    "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-01.json",
-    "sha": "8cc5d503244636c8ef62e01b63c5d10cc73c6aad",
+    "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-02.json",
+    "sha": "222927587b28905dc41c239a70062c6ea6f66e7d",
     "reviewed_segments": [
       1,
       2,
-      3
+      3,
+      4,
+      5
     ],
     "pending_segments": [
-      4,
-      5,
       6,
       7,
       8,
@@ -179,7 +179,27 @@
       10,
       11,
       12
-    ]
+    ],
+    "previous": {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-01.json",
+      "sha": "8cc5d503244636c8ef62e01b63c5d10cc73c6aad",
+      "reviewed_segments": [
+        1,
+        2,
+        3
+      ],
+      "pending_segments": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
   },
   "next_chapter_offset": 585,
   "remaining_chapter_list_total": 585,
@@ -777,5 +797,8 @@
     "18c88fbc328f3d848c86a19dd8d8387468e7ff44"
   ],
   "remaining_anchors": [],
-  "limits": "Censo de recuperação, não colação contextual completa; artigo retido por divergências anteriores; preservar rascunho integral."
+  "limits": [
+    "Censo de recuperação, não colação contextual completa; artigo retido por divergências anteriores; preservar rascunho integral.",
+    "Recuperação documental: 1267/1267; não equivale a revisão contextual completa. Segmentos 6–12 e remissões pendentes."
+  ]
 }
