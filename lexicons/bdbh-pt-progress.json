@@ -6639,21 +6639,27 @@
       "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
       "tags_compared": 1200,
       "anchors_identified": 272,
-      "census_biblical_anchors_retrieved": 59,
+      "census_biblical_anchors_retrieved": 152,
       "census_lexical_anchors_examined": 5,
-      "limits": "20 rascunhos provisórios, 7310 segmentar integral com 126380 caracteres, 1306 âncoras, 4956 marcadores, 682 spans. Censo bíblico completo de 9 ordinais (59 âncoras; 49 capítulos distintos); seis destinos lexicais confrontados, cinco âncoras e uma remissão textual. Investigação separada de Êx 20.23/26 confirmou divergência impeditiva; 7310, 7313, 7319 e 7320 apresentam divergências documentadas, sem retenção formal ainda. Restam censo, revisão semântica, formatador e regressão. Nenhuma admissão ou retenção formal.",
+      "limits": "20 rascunhos provisórios, 7310 segmentar integral com 126380 caracteres, 1306 âncoras, 4956 marcadores, 682 spans. Censo bíblico completo de 9 ordinais (59 âncoras; 49 capítulos distintos); seis destinos lexicais confrontados, cinco âncoras e uma remissão textual. Investigação separada de Êx 20.23/26 confirmou divergência impeditiva; 7310, 7313, 7319 e 7320 apresentam divergências documentadas, sem retenção formal ainda. Restam censo, revisão semântica, formatador e regressão. Nenhuma admissão ou retenção formal. Continuação: mais 93 âncoras/grupos bíblicos recuperados (92 simples, uma faixa de Sl 120–134), censo de 15 ordinais com âncoras bíblicas concluído; 7305 e 7310 pendentes, demais 7318–7320 apenas remissões lexicais. Revalidação dos 20 rascunhos e formatador preliminar em memória aprovados estruturalmente; sem admissão, retenção formal ou regressão de overlay. Cotejo semântico dos ordinais 7308, 7316 e 7317 registrado; remissão de 7316 ainda pendente.",
       "census_completed_ordinals": [
         7301,
         7302,
         7303,
+        7304,
         7306,
+        7307,
+        7308,
         7309,
         7311,
         7312,
         7313,
-        7315
+        7314,
+        7315,
+        7316,
+        7317
       ],
-      "census_chapter_blobs": 49,
+      "census_chapter_blobs": 115,
       "structural_recheck": {
         "records": 19,
         "tags": 1200,
@@ -6725,6 +6731,49 @@
         "chapter_blobs": 7,
         "lexical_destinations": 6,
         "lexical_anchors": 5
+      },
+      "census_additional_2026_12_09": {
+        "reports": [
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-censo-7308-7316-7317-PARCIAL.json",
+            "sha": "ac235a075855a462609f2930a2699202160fbf16"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-censo-7304-PARCIAL.json",
+            "sha": "9b0a301d39e7b34b1f395360b6284ff1baaff1d1"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-censo-7314-PARCIAL.json",
+            "sha": "83bfd6db8180e9ddd4cd279b269abdce21162331"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-censo-7307-PARCIAL.json",
+            "sha": "f930a1d2c302d95fdfa0b1fc3b46f5b420c2b500"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-censo-7307-faixa-Sl120-134.json",
+            "sha": "4ee60bcba04c4b77a2e56c3378f402e2992d4af2"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07301-07320-revalidacao-formatador-PRELIMINAR.json",
+            "sha": "76862572c0352d0377c7395b61f8a7ab4f6e425b"
+          }
+        ],
+        "biblical_anchors_added": 93,
+        "complete_ordinals_added": [
+          7304,
+          7307,
+          7308,
+          7314,
+          7316,
+          7317
+        ],
+        "range_checked": "Psalms 120-134",
+        "formatter_records": 20,
+        "formatter_pass": 20,
+        "structural_tags": 6156,
+        "structural_anchors": 1578,
+        "structural_spans": 838
       }
     },
     "limits": "Continuidade editorial expressamente autorizada independentemente de auditoria atômica. Nenhum contador global ou last_confirmed_integration alterado."
