@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 875,
-  "pending": 392,
+  "read": 905,
+  "pending": 362,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -99,6 +99,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-22.json",
       "sha": "99f3097a2b90a49c94fc08aaea14c09662e2fd11"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-23.json",
+      "sha": "81e035b26b4088695e83985ac350a38488d957f2"
     }
   ],
   "revision": {
@@ -121,7 +125,7 @@
       12
     ]
   },
-  "next_chapter_offset": 352,
+  "next_chapter_offset": 368,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -484,94 +488,24 @@
     "d3f1b977790d35d27b053bdc6bacae03b7c11337",
     "42d68bbc6b219e986a6787f033846664f2e683fd",
     "e8a7dbb97f865488d673c47abfd399bc15434ebf",
-    "577ff39f32db5f92373c2b673f589815280da406"
+    "577ff39f32db5f92373c2b673f589815280da406",
+    "d575e3c98ef9571e0bdfc758f55dd1c1daf5a303",
+    "bfdd5c40850ab75f0d0ddabf20f0cb1422d4e54c",
+    "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+    "989fd519e49d7326938028407ec0c265a320b5a5",
+    "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+    "e36932ce1308d06ee02c1c354581773bc2bb2040",
+    "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+    "63d3597af43bb444526dc663532448476e53b0db",
+    "64454d2eb004f1ae33320bbb898147abb18613b6",
+    "a15e40c7f37328d1babc16977d963799b01be007",
+    "72d6980f91a266b4a25ddda0d332dc0f9a8695f2",
+    "7188be07e5d818464daea30e30ace9c094e959b4",
+    "1d423f019f8d0228fbb910d47f40c9d1598471f9",
+    "11ecd48669ab18930d8faaad66160b6b1c52e951",
+    "86ae0521ea23607cf43e4c2064ccc73954d04106"
   ],
   "remaining_anchors": [
-    {
-      "index": 584,
-      "ref": "Numbers 13:29",
-      "label": "13:29"
-    },
-    {
-      "index": 585,
-      "ref": "Numbers 22:5",
-      "label": "22:5"
-    },
-    {
-      "index": 587,
-      "ref": "Deuteronomy 3:12",
-      "label": "Dt 3:12"
-    },
-    {
-      "index": 588,
-      "ref": "Deuteronomy 33:8",
-      "label": "33:8"
-    },
-    {
-      "index": 589,
-      "ref": "Judges 5:19",
-      "label": "Ju 5:19"
-    },
-    {
-      "index": 590,
-      "ref": "Judges 7:1",
-      "label": "7:1"
-    },
-    {
-      "index": 591,
-      "ref": "I Samuel 1:9",
-      "label": "1 S 1:9"
-    },
-    {
-      "index": 592,
-      "ref": "Ezekiel 46:2",
-      "label": "Ez 46:2"
-    },
-    {
-      "index": 594,
-      "ref": "II Kings 2:7",
-      "label": "2 K 2:7"
-    },
-    {
-      "index": 595,
-      "ref": "II Kings 25:4",
-      "label": "25:4"
-    },
-    {
-      "index": 598,
-      "ref": "Psalms 1:3",
-      "label": "ψ 1:3"
-    },
-    {
-      "index": 599,
-      "ref": "Jeremiah 17:2",
-      "label": "Je 17:2"
-    },
-    {
-      "index": 600,
-      "ref": "Jeremiah 17:8",
-      "label": "8"
-    },
-    {
-      "index": 602,
-      "ref": "Job 31:9",
-      "label": "31:9"
-    },
-    {
-      "index": 603,
-      "ref": "Proverbs 14:19",
-      "label": "Pr 14:19"
-    },
-    {
-      "index": 605,
-      "ref": "I Samuel 24:4",
-      "label": "1 S 24:4"
-    },
-    {
-      "index": 606,
-      "ref": "Ezekiel 48:24",
-      "label": "Ez 48:24ff."
-    },
     {
       "index": 607,
       "ref": "I Kings 9:18",
@@ -701,11 +635,6 @@
       "index": 656,
       "ref": "Judges 6:28",
       "label": "28"
-    },
-    {
-      "index": 659,
-      "ref": "Jeremiah 17:2",
-      "label": "Je 17:2"
     },
     {
       "index": 661,
@@ -1008,11 +937,6 @@
       "label": "Ex 10:12"
     },
     {
-      "index": 789,
-      "ref": "I Samuel 1:11",
-      "label": "1 S 1:11"
-    },
-    {
       "index": 790,
       "ref": "I Samuel 6:7",
       "label": "6:7"
@@ -1168,11 +1092,6 @@
       "label": "2 K 24:12"
     },
     {
-      "index": 858,
-      "ref": "II Kings 25:20",
-      "label": "25:20"
-    },
-    {
       "index": 859,
       "ref": "Judges 20:34",
       "label": "Ju 20:34"
@@ -1293,11 +1212,6 @@
       "label": "Je 31:12"
     },
     {
-      "index": 900,
-      "ref": "I Samuel 24:23",
-      "label": "1 S 24:23"
-    },
-    {
       "index": 904,
       "ref": "Jeremiah 14:3",
       "label": "Je 14:3"
@@ -1383,11 +1297,6 @@
       "label": "Is 24:22"
     },
     {
-      "index": 931,
-      "ref": "Job 31:5",
-      "label": "Jb 31:5"
-    },
-    {
       "index": 932,
       "ref": "Isaiah 65:6",
       "label": "Is 65:6"
@@ -1433,16 +1342,6 @@
       "label": "Ez 47:18"
     },
     {
-      "index": 943,
-      "ref": "Ezekiel 48:21",
-      "label": "48:21"
-    },
-    {
-      "index": 944,
-      "ref": "Ezekiel 48:28",
-      "label": "28"
-    },
-    {
       "index": 945,
       "ref": "Psalms 48:11",
       "label": "ψ 48:11"
@@ -1481,11 +1380,6 @@
       "index": 953,
       "ref": "Jeremiah 44:20",
       "label": "44:20"
-    },
-    {
-      "index": 954,
-      "ref": "I Samuel 1:13",
-      "label": "1 S 1:13"
     },
     {
       "index": 956,
@@ -1556,11 +1450,6 @@
       "index": 975,
       "ref": "Psalms 36:3",
       "label": "ψ 36:3"
-    },
-    {
-      "index": 976,
-      "ref": "I Samuel 1:10",
-      "label": "1 S 1:10"
     },
     {
       "index": 978,
@@ -1908,11 +1797,6 @@
       "label": "22:9"
     },
     {
-      "index": 1098,
-      "ref": "I Samuel 24:6",
-      "label": "1 S 24:6"
-    },
-    {
       "index": 1100,
       "ref": "II Samuel 6:8",
       "label": "6:8"
@@ -2101,11 +1985,6 @@
       "index": 1176,
       "ref": "Deuteronomy 29:4",
       "label": "29:4"
-    },
-    {
-      "index": 1179,
-      "ref": "I Samuel 1:11",
-      "label": "1 S 1:11"
     },
     {
       "index": 1181,
@@ -2308,11 +2187,6 @@
       "label": "Ju 3:19"
     },
     {
-      "index": 1247,
-      "ref": "II Kings 25:5",
-      "label": "2 K 25:5"
-    },
-    {
       "index": 1248,
       "ref": "Jeremiah 36:21",
       "label": "Je 36:21"
@@ -2416,11 +2290,6 @@
       "index": 1284,
       "ref": "Ezekiel 41:20",
       "label": "20"
-    },
-    {
-      "index": 1285,
-      "ref": "Proverbs 14:14",
-      "label": "Pr 14:14"
     },
     {
       "index": 1288,
