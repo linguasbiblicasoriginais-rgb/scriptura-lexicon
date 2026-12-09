@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 1120,
-  "pending": 147,
+  "read": 1141,
+  "pending": 126,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -131,6 +131,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-30.json",
       "sha": "4a1b03afe47a78e4b07ee61404b8fc6656ea04cc"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-31.json",
+      "sha": "274884499a0d1e3dcf42bab6afc51e560b3cb67f"
     }
   ],
   "revision": {
@@ -153,7 +157,7 @@
       12
     ]
   },
-  "next_chapter_offset": 480,
+  "next_chapter_offset": 496,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -641,104 +645,25 @@
     "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
     "b39355c3c985c1b9c1a63f0f023b6bb5ad704d18",
     "21ec3e5c6a7b20ce7098194935729397bbf1157b",
-    "ad1b2a42011edbf092ef052bdd01d4c7a01a48ee"
+    "ad1b2a42011edbf092ef052bdd01d4c7a01a48ee",
+    "877bc351bf7ba926e222443b727e4464c0b8e582",
+    "0d84fd3faf1439f3b01d185ab936deb4d60db405",
+    "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+    "7e6c7dc43f9fe413f827ae1bdca476b152256457",
+    "435f8d8a061427bcd849219c325bb9898df83216",
+    "4656e0564ee9dc1401ba6a74b7399862543ec157",
+    "fa289832bb5132c2a23883ad6321d64eb2f6a6d2",
+    "021ca7c8428789526ea7a57f02e4bfa3d19e57b6",
+    "b9db45372a07aa61a1faa6c2a51d799313813483",
+    "0d5484e02c34a4bcba42586e574f95aebead3043",
+    "0cba74b34b0353957c36f834fc73cab94d27764b",
+    "4acebce88a2e44585a7a80093b0548ea2e87db8c",
+    "19a23b190e1d1371db577ed4cf12dff161714af7",
+    "29e48ba9d1fac6e756ad513e7ee0ab81fdefa1ee",
+    "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
+    "a987422b89cfbf68221daf59384dfd3d68131eed"
   ],
   "remaining_anchors": [
-    {
-      "index": 909,
-      "ref": "Proverbs 21:1",
-      "label": "Pr 21:1"
-    },
-    {
-      "index": 910,
-      "ref": "II Samuel 6:10",
-      "label": "2 S 6:10"
-    },
-    {
-      "index": 912,
-      "ref": "Isaiah 29:12",
-      "label": "Is 29:12"
-    },
-    {
-      "index": 913,
-      "ref": "Isaiah 29:11",
-      "label": "11"
-    },
-    {
-      "index": 914,
-      "ref": "Micah 1:14",
-      "label": "Mi 1:14"
-    },
-    {
-      "index": 917,
-      "ref": "Numbers 33:7",
-      "label": "Nu 33:7"
-    },
-    {
-      "index": 919,
-      "ref": "Psalms 35:13",
-      "label": "ψ 35:13"
-    },
-    {
-      "index": 922,
-      "ref": "Proverbs 26:11",
-      "label": "Pr 26:11"
-    },
-    {
-      "index": 924,
-      "ref": "I Kings 17:21",
-      "label": "1 K 17:21"
-    },
-    {
-      "index": 925,
-      "ref": "I Kings 17:22",
-      "label": "22"
-    },
-    {
-      "index": 935,
-      "ref": "Psalms 79:12",
-      "label": "ψ 79:12"
-    },
-    {
-      "index": 939,
-      "ref": "Joshua 18:13",
-      "label": "18:13"
-    },
-    {
-      "index": 940,
-      "ref": "Joshua 19:12",
-      "label": "19:12"
-    },
-    {
-      "index": 945,
-      "ref": "Psalms 48:11",
-      "label": "ψ 48:11"
-    },
-    {
-      "index": 946,
-      "ref": "I Chronicles 5:16",
-      "label": "1 Ch 5:16"
-    },
-    {
-      "index": 953,
-      "ref": "Jeremiah 44:20",
-      "label": "44:20"
-    },
-    {
-      "index": 961,
-      "ref": "Jeremiah 25:2",
-      "label": "25:2"
-    },
-    {
-      "index": 964,
-      "ref": "Jeremiah 25:1",
-      "label": "Je 25:1"
-    },
-    {
-      "index": 966,
-      "ref": "I Chronicles 11:10",
-      "label": "11:10"
-    },
     {
       "index": 968,
       "ref": "Isaiah 34:14",
@@ -748,11 +673,6 @@
       "index": 970,
       "ref": "Psalms 18:42",
       "label": "ψ 18:42"
-    },
-    {
-      "index": 971,
-      "ref": "I Kings 17:20",
-      "label": "1 K 17:20"
     },
     {
       "index": 973,
@@ -983,11 +903,6 @@
       "index": 1093,
       "ref": "Deuteronomy 29:24",
       "label": "Dt 29:24"
-    },
-    {
-      "index": 1100,
-      "ref": "II Samuel 6:8",
-      "label": "6:8"
     },
     {
       "index": 1103,
