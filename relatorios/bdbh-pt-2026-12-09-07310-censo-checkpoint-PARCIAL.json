@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 658,
-  "pending": 609,
+  "read": 696,
+  "pending": 571,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -71,6 +71,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-15.json",
       "sha": "656b1f58a0c97c9ec86c75a3b5271c76ab730434"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-16.json",
+      "sha": "d7e721d022eaeeafb11a34921e902d73ef44180f"
     }
   ],
   "revision": {
@@ -93,7 +97,7 @@
       12
     ]
   },
-  "next_chapter_offset": 240,
+  "next_chapter_offset": 256,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -349,99 +353,23 @@
     "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
     "c2828bcdc389f919a8f8e6edee82d8e1872fa1a2",
     "5dce837315e5cef4d438bbe019426178bf537637",
-    "ad00bbf346fb21d06b9aede9c1ab1af947d74a59"
+    "ad00bbf346fb21d06b9aede9c1ab1af947d74a59",
+    "70d73493a1cdc12c60f49878f85e283c5246ee41",
+    "41662fd8392270db48cbb0674af6579cb5047db5",
+    "b195ec90dfb86eab8c519f6eed3dc8392634289c",
+    "dad3c3223337739272d8d4cc92b72826e4aa263e",
+    "9632b9532356d762191a47e08e4929fb7990dc84",
+    "02aef56dfa65339d847dfd1a4e5871d8e0429ea5",
+    "14255244572e13765a41803b8482c86ec6e9202e",
+    "9c442f82c5021d03b374d4e42b8130cf0f641439",
+    "d58f983d5afab3f862d679362d5d27ae14ba2c6e",
+    "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+    "333afbd4609831de92402382406a07af8e8e7959",
+    "b14f5fcedd133b17a885106e7a8e0152eb7751c4",
+    "5d3293859d7a17c0e23e95a79287a1e4dae3b2b8",
+    "ef10096564e5c00d0bc9519791f2d4f95e35c61d"
   ],
   "remaining_anchors": [
-    {
-      "index": 338,
-      "ref": "Esther 4:16",
-      "label": "Est 4:16"
-    },
-    {
-      "index": 339,
-      "ref": "Esther 4:8",
-      "label": "4:8"
-    },
-    {
-      "index": 340,
-      "ref": "Esther 7:7",
-      "label": "7:7"
-    },
-    {
-      "index": 341,
-      "ref": "Esther 8:11",
-      "label": "8:11"
-    },
-    {
-      "index": 343,
-      "ref": "Daniel 12:1",
-      "label": "Dn 12:1"
-    },
-    {
-      "index": 344,
-      "ref": "Job 42:8",
-      "label": "Jb 42:8"
-    },
-    {
-      "index": 345,
-      "ref": "Nehemiah 1:6",
-      "label": "Ne 1:6"
-    },
-    {
-      "index": 346,
-      "ref": "II Chronicles 30:18",
-      "label": "2 Ch 30:18"
-    },
-    {
-      "index": 347,
-      "ref": "II Chronicles 29:21",
-      "label": "29:21"
-    },
-    {
-      "index": 351,
-      "ref": "Exodus 30:16",
-      "label": "30:16"
-    },
-    {
-      "index": 352,
-      "ref": "Deuteronomy 27:13",
-      "label": "Dt 27:13"
-    },
-    {
-      "index": 353,
-      "ref": "Deuteronomy 27:12",
-      "label": "12"
-    },
-    {
-      "index": 354,
-      "ref": "Psalms 89:48",
-      "label": "ψ 89:48"
-    },
-    {
-      "index": 355,
-      "ref": "Proverbs 29:5",
-      "label": "Pr 29:5b"
-    },
-    {
-      "index": 356,
-      "ref": "II Chronicles 23:18",
-      "label": "2 Ch 23:18"
-    },
-    {
-      "index": 357,
-      "ref": "Ecclesiastes 3:17",
-      "label": "Ec 3:17"
-    },
-    {
-      "index": 359,
-      "ref": "Psalms 92:4",
-      "label": "92:4"
-    },
-    {
-      "index": 363,
-      "ref": "Nehemiah 12:22",
-      "label": "Ne 12:22"
-    },
     {
       "index": 365,
       "ref": "Isaiah 64:11",
@@ -511,11 +439,6 @@
       "index": 392,
       "ref": "Psalms 32:5",
       "label": "ψ 32:5"
-    },
-    {
-      "index": 393,
-      "ref": "Nehemiah 1:6",
-      "label": "Ne 1:6"
     },
     {
       "index": 394,
@@ -618,11 +541,6 @@
       "label": "12"
     },
     {
-      "index": 433,
-      "ref": "Psalms 89:8",
-      "label": "89:8"
-    },
-    {
       "index": 434,
       "ref": "Psalms 95:3",
       "label": "95:3"
@@ -661,11 +579,6 @@
       "index": 452,
       "ref": "I Chronicles 27:25",
       "label": "27:25ff."
-    },
-    {
-      "index": 453,
-      "ref": "II Chronicles 30:17",
-      "label": "2 Ch 30:17"
     },
     {
       "index": 454,
@@ -718,11 +631,6 @@
       "label": "Je 21:9"
     },
     {
-      "index": 471,
-      "ref": "Exodus 30:13",
-      "label": "Ex 30:13"
-    },
-    {
       "index": 473,
       "ref": "Isaiah 45:14",
       "label": "Is 45:14"
@@ -736,11 +644,6 @@
       "index": 475,
       "ref": "Habakkuk 2:16",
       "label": "Hb 2:16"
-    },
-    {
-      "index": 477,
-      "ref": "Esther 4:7",
-      "label": "Est 4:7"
     },
     {
       "index": 478,
@@ -1628,11 +1531,6 @@
       "label": "31:4"
     },
     {
-      "index": 771,
-      "ref": "Exodus 30:10",
-      "label": "Ex 30:10a"
-    },
-    {
       "index": 773,
       "ref": "Job 6:27",
       "label": "Jb 6:27"
@@ -1923,11 +1821,6 @@
       "label": "1 Ch 13:2"
     },
     {
-      "index": 872,
-      "ref": "II Chronicles 30:1",
-      "label": "30:1"
-    },
-    {
       "index": 873,
       "ref": "II Chronicles 32:9",
       "label": "32:9"
@@ -1956,11 +1849,6 @@
       "index": 879,
       "ref": "Malachi 3:24",
       "label": "Ml 3:24"
-    },
-    {
-      "index": 881,
-      "ref": "II Chronicles 30:9",
-      "label": "30:9"
     },
     {
       "index": 882,
@@ -2298,11 +2186,6 @@
       "label": "Jb 33:27"
     },
     {
-      "index": 974,
-      "ref": "Proverbs 29:5",
-      "label": "Pr 29:5"
-    },
-    {
       "index": 975,
       "ref": "Psalms 36:3",
       "label": "ψ 36:3"
@@ -2313,19 +2196,9 @@
       "label": "1 S 1:10"
     },
     {
-      "index": 977,
-      "ref": "II Chronicles 30:1",
-      "label": "2 Ch 30:1"
-    },
-    {
       "index": 978,
       "ref": "Ezra 4:7",
       "label": "Ezr 4:7"
-    },
-    {
-      "index": 979,
-      "ref": "Esther 8:8",
-      "label": "Est 8:8"
     },
     {
       "index": 980,
@@ -2591,16 +2464,6 @@
       "index": 1054,
       "ref": "Esther 5:8",
       "label": "8"
-    },
-    {
-      "index": 1055,
-      "ref": "Esther 7:3",
-      "label": "7:3"
-    },
-    {
-      "index": 1056,
-      "ref": "Esther 8:5",
-      "label": "8:5"
     },
     {
       "index": 1058,
@@ -3361,41 +3224,6 @@
       "index": 1297,
       "ref": "II Chronicles 26:19",
       "label": "2 Ch 26:19"
-    },
-    {
-      "index": 1298,
-      "ref": "Nehemiah 12:31",
-      "label": "Ne 12:31"
-    },
-    {
-      "index": 1300,
-      "ref": "Nehemiah 12:38",
-      "label": "38"
-    },
-    {
-      "index": 1301,
-      "ref": "Nehemiah 12:39",
-      "label": "39"
-    },
-    {
-      "index": 1302,
-      "ref": "Nehemiah 12:31",
-      "label": "31"
-    },
-    {
-      "index": 1303,
-      "ref": "Nehemiah 12:38",
-      "label": "38a"
-    },
-    {
-      "index": 1305,
-      "ref": "Nehemiah 12:38",
-      "label": "38b"
-    },
-    {
-      "index": 1306,
-      "ref": "Nehemiah 12:39",
-      "label": "39"
     }
   ],
   "limits": "Censo de recuperação, não colação contextual completa; artigo retido por divergências anteriores; preservar rascunho integral."
