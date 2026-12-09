@@ -1,0 +1,579 @@
+{
+  "status": "SUBLOTE_04_ENCERRADO_COM_RETENCOES_E_CENSOS_RESIDUAIS",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "parent": "913c04b0a51e5933254c2dae92ee20a7e2ef9269",
+  "range": [
+    7361,
+    7380
+  ],
+  "new_admitted": [
+    7372
+  ],
+  "new_held": [
+    {
+      "ordinal": 7361,
+      "reason": "Âncoras 88 e 89: Ex 20.15 aponta a proibição de furtar; Ex 20.18 contém וַיַּעַמְדוּ מֵרָחֹק e Ex 20.21 contém וַיַּעֲמֹד הָעָם מֵרָחֹק, correspondendo aos rótulos documentais 18/21. Âncora 183 Ne 7.64 sem עמד; 7.65 contém עֲמֹד הַכֹּהֵן. Âncora 126 Dt 5.25/5.31 possui correção preexistente, não aplicada neste rascunho. Retenção fundamentada por destinos não autorizados; censo residual não concluído.",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
+      "draft_blob": "122bed9d8fb5b8db06845da99d95d12abe414de2",
+      "census": {
+        "total_biblical": 291,
+        "recovered_anchors": 4,
+        "remaining": 287,
+        "lexical": 4,
+        "contextual_complete": false
+      }
+    },
+    {
+      "ordinal": 7364,
+      "reason": "Âncora 65 Jó 9.5 não contém o lema; 9.6 apresenta וְעַמּוּדֶיהָ no contexto da terra. Censo integral 68/68 em 32 capítulos; retenção por destino não autorizado, sem alterar tabela.",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
+      "draft_blob": "122bed9d8fb5b8db06845da99d95d12abe414de2",
+      "census": {
+        "total_biblical": 68,
+        "recovered_anchors": 68,
+        "remaining": 0,
+        "chapters": 32,
+        "groups": [
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07364-censo-01.json",
+            "sha": "89ee8e55284ded969ca40a546daf94c511894107"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07364-censo-02.json",
+            "sha": "70753e815f87fc3aa7e39263aa76b0cf5122ec7b"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07364-censo-03.json",
+            "sha": "ca48207879c69bf8c7b881be8e88b44f26dfc6b2"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07364-censo-04.json",
+            "sha": "686d395ec4433cf7e690d9c3eae27f8c79293055"
+          }
+        ],
+        "contextual_complete": false
+      }
+    },
+    {
+      "ordinal": 7379,
+      "reason": "Âncora 21: data-ref Ex 20.13, rótulo Ex 20.15, contexto de concordância plural do coletivo עַם; UXLC 20.13 proíbe matar, 20.15 proíbe furtar, 20.18 contém כָּל־הָעָם רֹאִים e a concordância singular subsequente. 20.18 é candidato contextual, sem autorização de alteração. Censo residual pendente.",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07379-traducao-INTEGRAL-PROVISORIA.json",
+      "draft_blob": "5439de71c94737ec6293690d884612649c14adba",
+      "census": {
+        "total_biblical": 188,
+        "recovered_anchors": 1,
+        "remaining": 187,
+        "lexical": 2,
+        "contextual_complete": false
+      }
+    },
+    {
+      "ordinal": 7380,
+      "reason": "Âncora 91 Gn 26.33: nomeação do poço e cidade, sem עִם; Gn 26.28 traz כִּי־הָיָה יְהוָה עִמָּךְ, candidato para acepção de auxílio divino. Âncoras 18/238 Dt 5.25/5.31 possuem correção preexistente; não aplicada ao rascunho retido. Censo residual pendente.",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07380-traducao-INTEGRAL-PROVISORIA.json",
+      "draft_blob": "ae92f4a6ec90b1dbefff45d93c643b163cc5f43f",
+      "census": {
+        "total_biblical": 328,
+        "recovered_anchors": 3,
+        "remaining": 325,
+        "lexical": 3,
+        "contextual_complete": false
+      }
+    }
+  ],
+  "admitted": [
+    7362,
+    7363,
+    7365,
+    7366,
+    7367,
+    7368,
+    7369,
+    7370,
+    7372,
+    7373,
+    7374,
+    7375,
+    7377,
+    7378
+  ],
+  "held": [
+    7361,
+    7364,
+    7371,
+    7376,
+    7379,
+    7380
+  ],
+  "regression": {
+    "pairs": 100,
+    "changed": 58,
+    "unchanged": 42,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedTags": 2389,
+    "admittedAnchors": 409,
+    "changedOrdinals": [
+      7301,
+      7302,
+      7303,
+      7306,
+      7308,
+      7309,
+      7311,
+      7312,
+      7314,
+      7315,
+      7316,
+      7317,
+      7318,
+      7321,
+      7322,
+      7323,
+      7324,
+      7325,
+      7328,
+      7329,
+      7331,
+      7332,
+      7333,
+      7334,
+      7335,
+      7336,
+      7337,
+      7338,
+      7340,
+      7341,
+      7342,
+      7343,
+      7344,
+      7345,
+      7346,
+      7348,
+      7351,
+      7352,
+      7354,
+      7356,
+      7357,
+      7358,
+      7359,
+      7360,
+      7362,
+      7363,
+      7365,
+      7366,
+      7367,
+      7368,
+      7369,
+      7370,
+      7372,
+      7373,
+      7374,
+      7375,
+      7377,
+      7378
+    ]
+  },
+  "overlay_blob": "7063aba455bc822ebca741164f8146203253770c",
+  "admission_7372": {
+    "ordinal": 7372,
+    "headword": "עָמָל",
+    "anchors": 59,
+    "chapters": 37,
+    "groups": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-09-07372-censo-01.json",
+        "sha": "7581269c9120873328fb3a336c1b76ca0f854db3"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-09-07372-censo-02.json",
+        "sha": "8538c2a9b2b70831e066bd4735f925bbeb13a89a"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-09-07372-censo-03.json",
+        "sha": "00c30264a86617db13fb7957efc443cfc22e5f1d"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-09-07372-censo-04.json",
+        "sha": "69d82f18a68a6b3fe8e0e3af00b88e8e974ada28"
+      }
+    ],
+    "formattedAnchors": [
+      "#escrituras/UXLC/JOB.4.8",
+      "#escrituras/UXLC/ECC.10.15",
+      "#escrituras/UXLC/NUM.23.21",
+      "#escrituras/UXLC/JDG.10.16",
+      "#escrituras/UXLC/GEN.41.51",
+      "#escrituras/UXLC/JER.20.18",
+      "#escrituras/UXLC/PSA.10.14",
+      "#escrituras/UXLC/DEU.26.7",
+      "#escrituras/UXLC/PSA.25.18",
+      "#escrituras/UXLC/PSA.90.10",
+      "#escrituras/UXLC/NUM.23.21",
+      "#escrituras/UXLC/JOB.5.6",
+      "#escrituras/UXLC/JOB.7.3",
+      "#escrituras/UXLC/ISA.53.11",
+      "#escrituras/UXLC/PSA.73.16",
+      "#escrituras/UXLC/JOB.3.10",
+      "#escrituras/UXLC/JOB.16.2",
+      "#escrituras/UXLC/JOB.5.7",
+      "#escrituras/UXLC/PSA.73.5",
+      "#escrituras/UXLC/JOB.11.16",
+      "#escrituras/UXLC/GEN.41.51",
+      "#escrituras/UXLC/PRO.31.7",
+      "#escrituras/UXLC/JDG.10.16",
+      "#escrituras/UXLC/PRO.24.2",
+      "#escrituras/UXLC/PSA.94.20",
+      "#escrituras/UXLC/HAB.1.13",
+      "#escrituras/UXLC/PSA.7.17",
+      "#escrituras/UXLC/PSA.10.7",
+      "#escrituras/UXLC/PSA.55.11",
+      "#escrituras/UXLC/ISA.10.1",
+      "#escrituras/UXLC/ISA.59.4",
+      "#escrituras/UXLC/HAB.1.3",
+      "#escrituras/UXLC/PSA.7.15",
+      "#escrituras/UXLC/JOB.4.8",
+      "#escrituras/UXLC/JOB.15.35",
+      "#escrituras/UXLC/PSA.140.10",
+      "#escrituras/UXLC/ECC.2.10",
+      "#escrituras/UXLC/ECC.2.21",
+      "#escrituras/UXLC/ECC.2.24",
+      "#escrituras/UXLC/ECC.3.13",
+      "#escrituras/UXLC/ECC.4.4",
+      "#escrituras/UXLC/ECC.4.6",
+      "#escrituras/UXLC/ECC.4.8",
+      "#escrituras/UXLC/ECC.4.9",
+      "#escrituras/UXLC/ECC.5.14",
+      "#escrituras/UXLC/ECC.5.18",
+      "#escrituras/UXLC/ECC.6.7",
+      "#escrituras/UXLC/ECC.8.15",
+      "#escrituras/UXLC/ECC.10.15",
+      "#escrituras/UXLC/ECC.1.3",
+      "#escrituras/UXLC/ECC.2.11",
+      "#escrituras/UXLC/ECC.2.19",
+      "#escrituras/UXLC/ECC.2.20",
+      "#escrituras/UXLC/ECC.5.17",
+      "#escrituras/UXLC/ECC.2.18",
+      "#escrituras/UXLC/ECC.2.22",
+      "#escrituras/UXLC/ECC.9.9",
+      "#escrituras/UXLC/PSA.105.44",
+      "#escrituras/UXLC/PSA.107.12"
+    ],
+    "contextual_evidence": [
+      {
+        "anchor": 1,
+        "ref": "Job 4:8",
+        "observation": "Jó 4.8: זֹרְעֵי עָמָל, genitivo do objeto, forma masculina no referente; a concordância não é expressa diretamente."
+      },
+      {
+        "anchor": 2,
+        "ref": "Ecclesiastes 10:15",
+        "observation": "Ec 10.15: sujeito עֲמַל הַכְּסִילִים, verbo feminino תְּיַגְּעֶנּוּ, evidência gramatical da fonte."
+      },
+      {
+        "anchor": 3,
+        "ref": "Numbers 23:21",
+        "observation": "Nm 23.21: עָמָל absoluto, paralelo אָוֶן."
+      },
+      {
+        "anchor": 4,
+        "ref": "Judges 10:16",
+        "observation": "Jz 10.16: בַּעֲמַל יִשְׂרָאֵל, construto."
+      },
+      {
+        "anchor": 5,
+        "ref": "Genesis 41:51",
+        "observation": "Gn 41.51: עֲמָלִי, sufixo de 1 sing."
+      },
+      {
+        "anchor": 6,
+        "ref": "Jeremiah 20:18",
+        "observation": "Jr 20.18: sofrimento pessoal coordenado a יָגוֹן."
+      },
+      {
+        "anchor": 7,
+        "ref": "Psalms 10:14",
+        "observation": "Sl 10.14: sofrimento e vexação observados por Deus."
+      },
+      {
+        "anchor": 8,
+        "ref": "Deuteronomy 26:7",
+        "observation": "Dt 26.7: sofrimento coletivo com עָנְיֵנוּ e לַחֲצֵנוּ."
+      },
+      {
+        "anchor": 9,
+        "ref": "Psalms 25:18",
+        "observation": "Sl 25.18: sofrimento pessoal paralelo a עָנְיִי."
+      },
+      {
+        "anchor": 10,
+        "ref": "Psalms 90:10",
+        "observation": "Sl 90.10: עָמָל וָאָוֶן como caracterização da vida."
+      },
+      {
+        "anchor": 11,
+        "ref": "Numbers 23:21",
+        "observation": "Nm 23.21: paralelo אָוֶן."
+      },
+      {
+        "anchor": 12,
+        "ref": "Job 5:6",
+        "observation": "Jó 5.6: paralelismo entre אָוֶן e עָמָל, imagens de brotar."
+      },
+      {
+        "anchor": 13,
+        "ref": "Job 7:3",
+        "observation": "Jó 7.3: noites de sofrimento paralelas a meses de שָׁוְא."
+      },
+      {
+        "anchor": 14,
+        "ref": "Isaiah 53:11",
+        "observation": "Is 53.11: מֵעֲמַל נַפְשׁוֹ, sofrimento da alma."
+      },
+      {
+        "anchor": 15,
+        "ref": "Psalms 73:16",
+        "observation": "Sl 73.16: עָמָל הוּא בְעֵינָי, dificuldade de compreensão."
+      },
+      {
+        "anchor": 16,
+        "ref": "Job 3:10",
+        "observation": "Jó 3.10: ocultar sofrimento dos olhos."
+      },
+      {
+        "anchor": 17,
+        "ref": "Job 16:2",
+        "observation": "Jó 16.2: מְנַחֲמֵי עָמָל, consoladores molestos."
+      },
+      {
+        "anchor": 18,
+        "ref": "Job 5:7",
+        "observation": "Jó 5.7: homem nascido para sofrimento."
+      },
+      {
+        "anchor": 19,
+        "ref": "Psalms 73:5",
+        "observation": "Sl 73.5: ausência da aflição humana."
+      },
+      {
+        "anchor": 20,
+        "ref": "Job 11:16",
+        "observation": "Jó 11.16: esquecer a aflição."
+      },
+      {
+        "anchor": 21,
+        "ref": "Genesis 41:51",
+        "observation": "Gn 41.51: José esquece sofrimento anterior."
+      },
+      {
+        "anchor": 22,
+        "ref": "Proverbs 31:7",
+        "observation": "Pv 31.7: esquecer pobreza e aflição."
+      },
+      {
+        "anchor": 23,
+        "ref": "Judges 10:16",
+        "observation": "Jz 10.16: sofrimento de Israel; compaixão divina."
+      },
+      {
+        "anchor": 24,
+        "ref": "Proverbs 24:2",
+        "observation": "Pv 24.2: maldade dos lábios paralela a שֹׁד."
+      },
+      {
+        "anchor": 25,
+        "ref": "Psalms 94:20",
+        "observation": "Sl 94.20: produzir mal mediante lei."
+      },
+      {
+        "anchor": 26,
+        "ref": "Habakkuk 1:13",
+        "observation": "Hc 1.13: paralelo רָע; opressão."
+      },
+      {
+        "anchor": 27,
+        "ref": "Psalms 7:17",
+        "observation": "Sl 7.17: mal retorna à cabeça do agente."
+      },
+      {
+        "anchor": 28,
+        "ref": "Psalms 10:7",
+        "observation": "Sl 10.7: maldade sob a língua, com אָוֶן."
+      },
+      {
+        "anchor": 29,
+        "ref": "Psalms 55:11",
+        "observation": "Sl 55.11: maldade no interior da cidade."
+      },
+      {
+        "anchor": 30,
+        "ref": "Isaiah 10:1",
+        "observation": "Is 10.1: escrita de decretos de injustiça."
+      },
+      {
+        "anchor": 31,
+        "ref": "Isaiah 59:4",
+        "observation": "Is 59.4: conceber maldade e gerar אָוֶן."
+      },
+      {
+        "anchor": 32,
+        "ref": "Habakkuk 1:3",
+        "observation": "Hc 1.3: maldade paralela a אָוֶן e violência."
+      },
+      {
+        "anchor": 33,
+        "ref": "Psalms 7:15",
+        "observation": "Sl 7.15: conceber maldade e gerar mentira."
+      },
+      {
+        "anchor": 34,
+        "ref": "Job 4:8",
+        "observation": "Jó 4.8: semear maldade e colher."
+      },
+      {
+        "anchor": 35,
+        "ref": "Job 15:35",
+        "observation": "Jó 15.35: conceber maldade e gerar אָוֶן."
+      },
+      {
+        "anchor": 36,
+        "ref": "Psalms 140:10",
+        "observation": "Sl 140.10: עֲמַל שְׂפָתֵימוֹ, maldade de seus lábios."
+      },
+      {
+        "anchor": 37,
+        "ref": "Ecclesiastes 2:10",
+        "observation": "Ec 2.10: duas ocorrências de עֲמָלִי, gozo do trabalho."
+      },
+      {
+        "anchor": 38,
+        "ref": "Ecclesiastes 2:21",
+        "observation": "Ec 2.21: trabalho com sabedoria, fruto dado a outro."
+      },
+      {
+        "anchor": 39,
+        "ref": "Ecclesiastes 2:24",
+        "observation": "Ec 2.24: usufruir do próprio trabalho."
+      },
+      {
+        "anchor": 40,
+        "ref": "Ecclesiastes 3:13",
+        "observation": "Ec 3.13: ver o bem em seu trabalho."
+      },
+      {
+        "anchor": 41,
+        "ref": "Ecclesiastes 4:4",
+        "observation": "Ec 4.4: trabalho e habilidade motivados por inveja."
+      },
+      {
+        "anchor": 42,
+        "ref": "Ecclesiastes 4:6",
+        "observation": "Ec 4.6: contraste com descanso."
+      },
+      {
+        "anchor": 43,
+        "ref": "Ecclesiastes 4:8",
+        "observation": "Ec 4.8: labuta interminável, privação."
+      },
+      {
+        "anchor": 44,
+        "ref": "Ecclesiastes 4:9",
+        "observation": "Ec 4.9: recompensa pelo trabalho conjunto."
+      },
+      {
+        "anchor": 45,
+        "ref": "Ecclesiastes 5:14",
+        "observation": "Ec 5.14: nada leva do trabalho ao morrer."
+      },
+      {
+        "anchor": 46,
+        "ref": "Ecclesiastes 5:18",
+        "observation": "Ec 5.18: alegria no trabalho como dom."
+      },
+      {
+        "anchor": 47,
+        "ref": "Ecclesiastes 6:7",
+        "observation": "Ec 6.7: trabalho para a boca."
+      },
+      {
+        "anchor": 48,
+        "ref": "Ecclesiastes 8:15",
+        "observation": "Ec 8.15: alegria acompanha o trabalho."
+      },
+      {
+        "anchor": 49,
+        "ref": "Ecclesiastes 10:15",
+        "observation": "Ec 10.15: labuta dos tolos os fatiga."
+      },
+      {
+        "anchor": 50,
+        "ref": "Ecclesiastes 1:3",
+        "observation": "Ec 1.3: substantivo + verbo cognato יַעֲמֹל."
+      },
+      {
+        "anchor": 51,
+        "ref": "Ecclesiastes 2:11",
+        "observation": "Ec 2.11: בֶעָמָל שֶׁעָמַלְתִּי."
+      },
+      {
+        "anchor": 52,
+        "ref": "Ecclesiastes 2:19",
+        "observation": "Ec 2.19: domínio sobre o fruto do trabalho realizado."
+      },
+      {
+        "anchor": 53,
+        "ref": "Ecclesiastes 2:20",
+        "observation": "Ec 2.20: desespero pelo trabalho realizado."
+      },
+      {
+        "anchor": 54,
+        "ref": "Ecclesiastes 5:17",
+        "observation": "Ec 5.17: עֲמָלוֹ שֶׁיַעֲמֹל."
+      },
+      {
+        "anchor": 55,
+        "ref": "Ecclesiastes 2:18",
+        "observation": "Ec 2.18: עֲמָלִי שֶׁאֲנִי עָמֵל."
+      },
+      {
+        "anchor": 56,
+        "ref": "Ecclesiastes 2:22",
+        "observation": "Ec 2.22: עֲמָלוֹ ... שְׁהוּא עָמֵל."
+      },
+      {
+        "anchor": 57,
+        "ref": "Ecclesiastes 9:9",
+        "observation": "Ec 9.9: בַּעֲמָלְךָ אֲשֶׁר־אַתָּה עָמֵל."
+      },
+      {
+        "anchor": 58,
+        "ref": "Psalms 105:44",
+        "observation": "Sl 105.44: herdar o fruto do trabalho das nações."
+      },
+      {
+        "anchor": 59,
+        "ref": "Psalms 107:12",
+        "observation": "Sl 107.12: וַיַּכְנַע בֶּעָמָל לִבָּם, humilhar o coração pelo trabalho penoso."
+      }
+    ],
+    "revision": "mind: mente → ânimo, em Sl 107.12, preservando o valor de לִבָּם."
+  },
+  "census_inventory": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07361-07380-inventario-censo.json",
+    "sha": "93d7f9b200ba2347afb7a4a0a2e39243be719561",
+    "chapters": 458,
+    "groups": 46,
+    "biblical": 934,
+    "lexical": 9
+  },
+  "triage": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07361-07380-triagem-destinos.json",
+    "sha": "aa7aecab3642878eb355fec8be614f1addcdb5da"
+  },
+  "triage7380": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07380-triagem-gn26.json",
+    "sha": "f6cf0874fec18ff2b9c8fe773d0f68a8e21b01ad"
+  },
+  "limitations": "Três artigos extensos retidos com censo residual e colação individual pendentes; 7364 tem censo completo e divergência impeditiva, não certificado como integralmente colacionado. Nenhuma auditoria atômica ou integração certificada."
+}

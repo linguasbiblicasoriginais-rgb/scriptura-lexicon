@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 349,
-  "fully_collated": 6956,
+  "registered_translation_drafts": 353,
+  "fully_collated": 6957,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -40,9 +40,9 @@
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "e857c4da203922cb39c15251f8a42bffb0d10ba0",
   "last_round_status": "MODULO_073_PUBLICADO_PRODUCAO_COM_RETENCOES",
-  "registered_translation_records": 6956,
-  "editorially_collated": 6956,
-  "validated_statically": 6956,
+  "registered_translation_records": 6957,
+  "editorially_collated": 6957,
+  "validated_statically": 6957,
   "last_round_source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
   "last_round_parent_head": "ed41bd05bd4c368c511c7dde8090806814a8aaaa",
   "last_round_evidence": "relatorios/bdbh-pt-2026-12-08-revisao-final-073.json",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7361,
+  "next_actionable_ordinal": 7381,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3314,6 +3314,42 @@
       "evidence": "relatorios/bdbh-pt-2026-12-09-07376-colacao-retencao.json",
       "draft_path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
       "draft_blob": "122bed9d8fb5b8db06845da99d95d12abe414de2"
+    },
+    {
+      "ordinal": 7361,
+      "ref": "BDB, עָמַד",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncoras 88 e 89: Ex 20.15 aponta a proibição de furtar; Ex 20.18 contém וַיַּעַמְדוּ מֵרָחֹק e Ex 20.21 contém וַיַּעֲמֹד הָעָם מֵרָחֹק, correspondendo aos rótulos documentais 18/21. Âncora 183 Ne 7.64 sem עמד; 7.65 contém עֲמֹד הַכֹּהֵן. Âncora 126 Dt 5.25/5.31 possui correção preexistente, não aplicada neste rascunho. Retenção fundamentada por destinos não autorizados; censo residual não concluído.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07361-07380-conclusao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
+      "draft_blob": "122bed9d8fb5b8db06845da99d95d12abe414de2"
+    },
+    {
+      "ordinal": 7364,
+      "ref": "BDB, עַמּוּד",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 65 Jó 9.5 não contém o lema; 9.6 apresenta וְעַמּוּדֶיהָ no contexto da terra. Censo integral 68/68 em 32 capítulos; retenção por destino não autorizado, sem alterar tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07361-07380-conclusao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
+      "draft_blob": "122bed9d8fb5b8db06845da99d95d12abe414de2"
+    },
+    {
+      "ordinal": 7379,
+      "ref": "BDB, עַם²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 21: data-ref Ex 20.13, rótulo Ex 20.15, contexto de concordância plural do coletivo עַם; UXLC 20.13 proíbe matar, 20.15 proíbe furtar, 20.18 contém כָּל־הָעָם רֹאִים e a concordância singular subsequente. 20.18 é candidato contextual, sem autorização de alteração. Censo residual pendente.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07361-07380-conclusao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07379-traducao-INTEGRAL-PROVISORIA.json",
+      "draft_blob": "5439de71c94737ec6293690d884612649c14adba"
+    },
+    {
+      "ordinal": 7380,
+      "ref": "BDB, עִם",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 91 Gn 26.33: nomeação do poço e cidade, sem עִם; Gn 26.28 traz כִּי־הָיָה יְהוָה עִמָּךְ, candidato para acepção de auxílio divino. Âncoras 18/238 Dt 5.25/5.31 possuem correção preexistente; não aplicada ao rascunho retido. Censo residual pendente.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07361-07380-conclusao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07380-traducao-INTEGRAL-PROVISORIA.json",
+      "draft_blob": "ae92f4a6ec90b1dbefff45d93c643b163cc5f43f"
     }
   ],
   "last_confirmed_integration": {
@@ -3324,7 +3360,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6899
   },
-  "next_actionable_ref": "BDB, עָמַד",
+  "next_actionable_ref": "BDB, מֵעִם",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -6757,13 +6793,13 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-073.md"
   },
   "partial_module_074": {
-    "status": "SUBLOTE_04_ADMISSAO_PARCIAL",
+    "status": "SUBLOTE_04_ENCERRADO_COM_RETENCOES",
     "range": [
       7301,
       7400
     ],
     "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
-    "next_actionable_ordinal": 7361,
+    "next_actionable_ordinal": 7381,
     "first_sublot": {
       "range": [
         7301,
@@ -7162,8 +7198,8 @@
         }
       }
     },
-    "limits": "7377 admitido; 7376 retido por divergência documental; integração e auditoria atômica pendentes.",
-    "admitted": 57,
+    "limits": "Três artigos extensos retidos com censo residual e colação individual pendentes; 7364 tem censo completo e divergência impeditiva, não certificado como integralmente colacionado. Nenhuma auditoria atômica ou integração certificada.",
+    "admitted": 58,
     "held": [
       7304,
       7305,
@@ -7182,9 +7218,13 @@
       7355,
       7347,
       7371,
-      7376
+      7376,
+      7361,
+      7364,
+      7379,
+      7380
     ],
-    "next_actionable_ref": "BDB, עָמַד",
+    "next_actionable_ref": "BDB, מֵעִם",
     "second_sublot": {
       "range": [
         7321,
@@ -7491,9 +7531,9 @@
         7361,
         7380
       ],
-      "status": "SUBLOTE_04_ADMISSAO_PARCIAL",
-      "prepared": 15,
-      "admitted": 13,
+      "status": "CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+      "prepared": 20,
+      "admitted": 14,
       "admitted_ordinals": [
         7362,
         7363,
@@ -7503,6 +7543,7 @@
         7368,
         7369,
         7370,
+        7372,
         7373,
         7374,
         7375,
@@ -7510,34 +7551,32 @@
         7378
       ],
       "held": [
-        7371,
-        7376
-      ],
-      "pending_ordinals": [
         7361,
         7364,
-        7372,
+        7371,
+        7376,
         7379,
         7380
       ],
+      "pending_ordinals": [],
       "draft": {
         "path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
         "sha": "122bed9d8fb5b8db06845da99d95d12abe414de2",
         "records": 27,
         "provisional_translations": 5
       },
-      "report": "relatorios/bdbh-pt-2026-12-09-07361-07380-admissao-PARCIAL-02.json",
-      "report_blob": "45b8236e9dd0dc23f3d4e6a44139432a9ccd2840",
-      "overlay_blob": "01b9a5c4172b29e05639000f368f6ddb49d02fd5",
+      "report": "relatorios/bdbh-pt-2026-12-09-07361-07380-conclusao.json",
+      "report_blob": "4e7629ed697211dfacb8dcf9cc26357a922150d2",
+      "overlay_blob": "7063aba455bc822ebca741164f8146203253770c",
       "regression": {
         "pairs": 100,
-        "changed": 57,
-        "unchanged": 43,
+        "changed": 58,
+        "unchanged": 42,
         "uniqueIds": 100,
         "sourceRecordsIdentical": true,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-        "admittedTags": 2162,
-        "admittedAnchors": 350,
+        "admittedTags": 2389,
+        "admittedAnchors": 409,
         "changedOrdinals": [
           7301,
           7302,
@@ -7591,6 +7630,7 @@
           7368,
           7369,
           7370,
+          7372,
           7373,
           7374,
           7375,
@@ -7598,7 +7638,7 @@
           7378
         ]
       },
-      "next_actionable_ordinal": 7361,
+      "next_actionable_ordinal": 7381,
       "previous_report": "relatorios/bdbh-pt-2026-12-09-07361-07380-admissao-PARCIAL-01.json",
       "previous_report_blob": "9d2db841c3a26fd7be92c8fac5db4d0171128e74",
       "previous_draft": {
@@ -7626,6 +7666,88 @@
         ],
         "anchors": 28,
         "chapters": 21
+      },
+      "previous_report_02": "relatorios/bdbh-pt-2026-12-09-07361-07380-admissao-PARCIAL-02.json",
+      "previous_report_blob_02": "45b8236e9dd0dc23f3d4e6a44139432a9ccd2840",
+      "residual_censuses": [
+        {
+          "ordinal": 7361,
+          "reason": "Âncoras 88 e 89: Ex 20.15 aponta a proibição de furtar; Ex 20.18 contém וַיַּעַמְדוּ מֵרָחֹק e Ex 20.21 contém וַיַּעֲמֹד הָעָם מֵרָחֹק, correspondendo aos rótulos documentais 18/21. Âncora 183 Ne 7.64 sem עמד; 7.65 contém עֲמֹד הַכֹּהֵן. Âncora 126 Dt 5.25/5.31 possui correção preexistente, não aplicada neste rascunho. Retenção fundamentada por destinos não autorizados; censo residual não concluído.",
+          "draft_path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
+          "draft_blob": "122bed9d8fb5b8db06845da99d95d12abe414de2",
+          "census": {
+            "total_biblical": 291,
+            "recovered_anchors": 4,
+            "remaining": 287,
+            "lexical": 4,
+            "contextual_complete": false
+          }
+        },
+        {
+          "ordinal": 7364,
+          "reason": "Âncora 65 Jó 9.5 não contém o lema; 9.6 apresenta וְעַמּוּדֶיהָ no contexto da terra. Censo integral 68/68 em 32 capítulos; retenção por destino não autorizado, sem alterar tabela.",
+          "draft_path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
+          "draft_blob": "122bed9d8fb5b8db06845da99d95d12abe414de2",
+          "census": {
+            "total_biblical": 68,
+            "recovered_anchors": 68,
+            "remaining": 0,
+            "chapters": 32,
+            "groups": [
+              {
+                "path": "relatorios/bdbh-pt-2026-12-09-07364-censo-01.json",
+                "sha": "89ee8e55284ded969ca40a546daf94c511894107"
+              },
+              {
+                "path": "relatorios/bdbh-pt-2026-12-09-07364-censo-02.json",
+                "sha": "70753e815f87fc3aa7e39263aa76b0cf5122ec7b"
+              },
+              {
+                "path": "relatorios/bdbh-pt-2026-12-09-07364-censo-03.json",
+                "sha": "ca48207879c69bf8c7b881be8e88b44f26dfc6b2"
+              },
+              {
+                "path": "relatorios/bdbh-pt-2026-12-09-07364-censo-04.json",
+                "sha": "686d395ec4433cf7e690d9c3eae27f8c79293055"
+              }
+            ],
+            "contextual_complete": false
+          }
+        },
+        {
+          "ordinal": 7379,
+          "reason": "Âncora 21: data-ref Ex 20.13, rótulo Ex 20.15, contexto de concordância plural do coletivo עַם; UXLC 20.13 proíbe matar, 20.15 proíbe furtar, 20.18 contém כָּל־הָעָם רֹאִים e a concordância singular subsequente. 20.18 é candidato contextual, sem autorização de alteração. Censo residual pendente.",
+          "draft_path": "relatorios/bdbh-pt-2026-12-09-07379-traducao-INTEGRAL-PROVISORIA.json",
+          "draft_blob": "5439de71c94737ec6293690d884612649c14adba",
+          "census": {
+            "total_biblical": 188,
+            "recovered_anchors": 1,
+            "remaining": 187,
+            "lexical": 2,
+            "contextual_complete": false
+          }
+        },
+        {
+          "ordinal": 7380,
+          "reason": "Âncora 91 Gn 26.33: nomeação do poço e cidade, sem עִם; Gn 26.28 traz כִּי־הָיָה יְהוָה עִמָּךְ, candidato para acepção de auxílio divino. Âncoras 18/238 Dt 5.25/5.31 possuem correção preexistente; não aplicada ao rascunho retido. Censo residual pendente.",
+          "draft_path": "relatorios/bdbh-pt-2026-12-09-07380-traducao-INTEGRAL-PROVISORIA.json",
+          "draft_blob": "ae92f4a6ec90b1dbefff45d93c643b163cc5f43f",
+          "census": {
+            "total_biblical": 328,
+            "recovered_anchors": 3,
+            "remaining": 325,
+            "lexical": 3,
+            "contextual_complete": false
+          }
+        }
+      ],
+      "census_inventory": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07361-07380-inventario-censo.json",
+        "sha": "93d7f9b200ba2347afb7a4a0a2e39243be719561",
+        "chapters": 458,
+        "groups": 46,
+        "biblical": 934,
+        "lexical": 9
       }
     }
   }
