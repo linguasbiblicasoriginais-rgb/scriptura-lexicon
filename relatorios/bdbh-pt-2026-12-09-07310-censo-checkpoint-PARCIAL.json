@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 1023,
-  "pending": 244,
+  "read": 1059,
+  "pending": 208,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -119,6 +119,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-27.json",
       "sha": "4c41d33dd3758a6d8d36c417ccc553f13dc6d5f8"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-28.json",
+      "sha": "79adf2bd6325f792178d02fb900e98363dc727c2"
     }
   ],
   "revision": {
@@ -141,7 +145,7 @@
       12
     ]
   },
-  "next_chapter_offset": 432,
+  "next_chapter_offset": 448,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -582,99 +586,24 @@
     "aab651be461957415aaadb828c9e71ec7ad0d72d",
     "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
     "fd16df89072013af1f61a4f863507f6a4c25ba57",
-    "61731e33310fc8bf836b5a260b29f8f62237b85f"
+    "61731e33310fc8bf836b5a260b29f8f62237b85f",
+    "4228cc653eb012f53b6d1ea27fd6bf91462b2aae",
+    "9b89b229c4d3fc1169e62d9da4eb3882bc677957",
+    "44ed4b1a0bde5436daa1ad002a2e06e0fef1f5f5",
+    "ff71bcc3a6c8a89bf32ae68675deaf0db930f616",
+    "c703f5f57205c2531061f30da767bc49bb3b8243",
+    "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+    "16a84105a8335e1e8e1a31ed58eb67af4a408c05",
+    "0911640d5ce64083d4fd20acb1ba9a2d4aa5012f",
+    "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+    "b0d14786c956c1b3939a60958d66e2cddf330f5b",
+    "a1d48beb3987abf427e36d1256939a46ddada037",
+    "7928168e7a545921350b6bd3fadcfef87d4502d4",
+    "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+    "00445897b1e99f263a0623b0544fcfd474aa3f58",
+    "773b66f34e2f008064d91b1a59e4149dacdeced2"
   ],
   "remaining_anchors": [
-    {
-      "index": 773,
-      "ref": "Job 6:27",
-      "label": "Jb 6:27"
-    },
-    {
-      "index": 774,
-      "ref": "Job 40:30",
-      "label": "40:30"
-    },
-    {
-      "index": 778,
-      "ref": "II Kings 16:12",
-      "label": "2 K 16:12b"
-    },
-    {
-      "index": 779,
-      "ref": "II Chronicles 1:6",
-      "label": "2 Ch 1:6"
-    },
-    {
-      "index": 781,
-      "ref": "Leviticus 9:22",
-      "label": "Lv 9:22"
-    },
-    {
-      "index": 782,
-      "ref": "I Kings 1:53",
-      "label": "1 K 1:53"
-    },
-    {
-      "index": 785,
-      "ref": "Isaiah 40:9",
-      "label": "40:9"
-    },
-    {
-      "index": 786,
-      "ref": "Exodus 10:12",
-      "label": "Ex 10:12"
-    },
-    {
-      "index": 790,
-      "ref": "I Samuel 6:7",
-      "label": "6:7"
-    },
-    {
-      "index": 793,
-      "ref": "Isaiah 65:17",
-      "label": "Is 65:17"
-    },
-    {
-      "index": 797,
-      "ref": "Amos 8:10",
-      "label": "Am 8:10"
-    },
-    {
-      "index": 801,
-      "ref": "II Chronicles 3:5",
-      "label": "2 Ch 3:5"
-    },
-    {
-      "index": 802,
-      "ref": "II Chronicles 3:14",
-      "label": "14"
-    },
-    {
-      "index": 804,
-      "ref": "Exodus 15:26",
-      "label": "Ex 15:26b"
-    },
-    {
-      "index": 805,
-      "ref": "II Chronicles 20:34",
-      "label": "2 Ch 20:34"
-    },
-    {
-      "index": 806,
-      "ref": "II Chronicles 32:32",
-      "label": "32:32"
-    },
-    {
-      "index": 807,
-      "ref": "Exodus 9:22",
-      "label": "Ex 9:22"
-    },
-    {
-      "index": 808,
-      "ref": "Exodus 10:21",
-      "label": "10:21"
-    },
     {
       "index": 814,
       "ref": "Ezekiel 32:9",
@@ -724,16 +653,6 @@
       "index": 835,
       "ref": "Psalms 19:7",
       "label": "ψ 19:7"
-    },
-    {
-      "index": 836,
-      "ref": "II Kings 16:12",
-      "label": "2 K 16:12"
-    },
-    {
-      "index": 837,
-      "ref": "II Chronicles 20:24",
-      "label": "2 Ch 20:24"
     },
     {
       "index": 839,
@@ -811,16 +730,6 @@
       "label": "1 Ch 13:2"
     },
     {
-      "index": 873,
-      "ref": "II Chronicles 32:9",
-      "label": "32:9"
-    },
-    {
-      "index": 874,
-      "ref": "II Chronicles 32:31",
-      "label": "31"
-    },
-    {
       "index": 876,
       "ref": "Nehemiah 6:3",
       "label": "Ne 6:3"
@@ -859,16 +768,6 @@
       "index": 893,
       "ref": "Ezekiel 1:12",
       "label": "12"
-    },
-    {
-      "index": 894,
-      "ref": "I Kings 1:38",
-      "label": "1 K 1:38"
-    },
-    {
-      "index": 895,
-      "ref": "I Kings 1:33",
-      "label": "33"
     },
     {
       "index": 896,
@@ -939,16 +838,6 @@
       "index": 925,
       "ref": "I Kings 17:22",
       "label": "22"
-    },
-    {
-      "index": 932,
-      "ref": "Isaiah 65:6",
-      "label": "Is 65:6"
-    },
-    {
-      "index": 933,
-      "ref": "Isaiah 65:7",
-      "label": "7"
     },
     {
       "index": 935,
@@ -1031,11 +920,6 @@
       "label": "Is 34:14"
     },
     {
-      "index": 969,
-      "ref": "II Chronicles 32:18",
-      "label": "2 Ch 32:18"
-    },
-    {
       "index": 970,
       "ref": "Psalms 18:42",
       "label": "ψ 18:42"
@@ -1116,16 +1000,6 @@
       "label": "1 Ch 12:17"
     },
     {
-      "index": 998,
-      "ref": "I Kings 1:20",
-      "label": "1 K 1:20"
-    },
-    {
-      "index": 999,
-      "ref": "II Chronicles 20:12",
-      "label": "2 Ch 20:12"
-    },
-    {
       "index": 1001,
       "ref": "Psalms 146:5",
       "label": "ψ 146:5"
@@ -1154,11 +1028,6 @@
       "index": 1015,
       "ref": "Psalms 14:3",
       "label": "ψ 14:3"
-    },
-    {
-      "index": 1020,
-      "ref": "Exodus 15:24",
-      "label": "Ex 15:24"
     },
     {
       "index": 1024,
@@ -1376,11 +1245,6 @@
       "label": "ψ 119:14"
     },
     {
-      "index": 1114,
-      "ref": "II Chronicles 32:19",
-      "label": "2 Ch 32:19"
-    },
-    {
       "index": 1115,
       "ref": "Isaiah 59:18",
       "label": "Is 59:18"
@@ -1541,11 +1405,6 @@
       "label": "16"
     },
     {
-      "index": 1186,
-      "ref": "Exodus 10:17",
-      "label": "Ex 10:17"
-    },
-    {
       "index": 1187,
       "ref": "Numbers 21:7",
       "label": "Nu 21:7"
@@ -1616,11 +1475,6 @@
       "label": "Am 5:23"
     },
     {
-      "index": 1212,
-      "ref": "I Samuel 6:20",
-      "label": "1 S 6:20"
-    },
-    {
       "index": 1213,
       "ref": "II Samuel 10:14",
       "label": "2 S 10:14"
@@ -1656,16 +1510,6 @@
       "label": "Nu 20:21"
     },
     {
-      "index": 1227,
-      "ref": "II Chronicles 20:10",
-      "label": "2 Ch 20:10"
-    },
-    {
-      "index": 1228,
-      "ref": "Exodus 10:28",
-      "label": "Ex 10:28"
-    },
-    {
       "index": 1231,
       "ref": "Genesis 35:13",
       "label": "35:13"
@@ -1679,11 +1523,6 @@
       "index": 1237,
       "ref": "Numbers 16:27",
       "label": "27"
-    },
-    {
-      "index": 1238,
-      "ref": "I Kings 1:53",
-      "label": "1 K 1:53"
     },
     {
       "index": 1248,
