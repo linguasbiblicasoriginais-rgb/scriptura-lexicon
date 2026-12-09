@@ -335,6 +335,21 @@ window.ScripturaBDBHpt.batch074={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json"
     },
     {
+      "ordinal": 7333,
+      "headword": "עֹל²",
+      "ref": "BDB, עֹל²",
+      "html": "† <big><span dir=\"rtl\">עֹל</span></big><sub>39</sub>  <strong>s.m.</strong> <a data-ref=\"I Kings 12:4\" href=\"/I_Kings.12.4\">1 K 12:4</a> <strong>jugo</strong>;—<span dir=\"rtl\">ע׳</span> abs. <a data-ref=\"Hosea 11:4\" href=\"/Hosea.11.4\">Ho 11:4</a> +; constr. <a data-ref=\"Isaiah 9:3\" href=\"/Isaiah.9.3\">Is 9:3</a> +; suf. <span dir=\"rtl\">עֻלֵּךְ</span> <a data-ref=\"Jeremiah 2:20\" href=\"/Jeremiah.2.20\">Je 2:20</a> <a data-ref=\"Isaiah 47:6\" href=\"/Isaiah.47.6\">Is 47:6</a>, <span dir=\"rtl\">עֻלּוֹ</span> <a data-ref=\"Genesis 27:40\" href=\"/Genesis.27.40\">Gn 27:40</a> +, <span dir=\"rtl\">עֻלְּכֶם</span> <a data-ref=\"I Kings 12:11\" href=\"/I_Kings.12.11\">1 K 12:11</a>, etc.;—<em>jugo</em>, para o gado, <span dir=\"rtl\">עָלָה עֲלֵיהֶם ע׳</span> <a data-ref=\"I Samuel 6:7\" href=\"/I_Samuel.6.7\">1 S 6:7</a>, cf. <a data-ref=\"Numbers 19:2\" href=\"/Numbers.19.2\">Nu 19:2</a> (P), <span dir=\"rtl\">מָֽשְׁכָה בְּע׳</span> <a data-ref=\"Deuteronomy 21:3\" href=\"/Deuteronomy.21.3\">Dt 21:3</a>; geralmente fig. de servidão <a data-ref=\"I Kings 12:4\" href=\"/I_Kings.12.4\">1 K 12:4</a>, <a data-ref=\"I Kings 12:10\" href=\"/I_Kings.12.10\">10</a>, <a data-ref=\"I Kings 12:11\" href=\"/I_Kings.12.11\">11</a><sup>(×2)</sup>, <a data-ref=\"I Kings 12:14\" href=\"/I_Kings.12.14\">14</a><sup>(×2)</sup> = <a data-ref=\"II Chronicles 10:4\" href=\"/II_Chronicles.10.4\">2 Ch 10:4</a>, <a data-ref=\"II Chronicles 10:10\" href=\"/II_Chronicles.10.10\">10</a>, <a data-ref=\"II Chronicles 10:11\" href=\"/II_Chronicles.10.11\">11</a><sup>(×2)</sup>, <a data-ref=\"II Chronicles 10:14\" href=\"/II_Chronicles.10.14\">14</a>; <span dir=\"rtl\">נָתַן ע׳ עַל</span> <a data-ref=\"I Kings 12:4\" href=\"/I_Kings.12.4\">1 K 12:4</a>, <a data-ref=\"I Kings 12:9\" href=\"/I_Kings.12.9\">9</a> = <a data-ref=\"II Chronicles 10:4\" href=\"/II_Chronicles.10.4\">2 Ch 10:4</a>, <a data-ref=\"II Chronicles 10:9\" href=\"/II_Chronicles.10.9\">9</a>; <span dir=\"rtl\">וְנָתַן ע׳ בַּרְזֶל עַל־צַוָּארֶ֑ךָ</span> <a data-ref=\"Deuteronomy 28:48\" href=\"/Deuteronomy.28.48\">Dt 28:48</a>, assim <a data-ref=\"Jeremiah 28:14\" href=\"/Jeremiah.28.14\">Je 28:14</a>; <span dir=\"rtl\">עַל־זָקֵן הִכְבַּדְתְּ ע׳</span> <a data-ref=\"Isaiah 47:6\" href=\"/Isaiah.47.6\">Is 47:6</a>; também <span dir=\"rtl\">אֶת־צַוָּארוֹ בְּעֹל (הֵבִיא) נָתַן</span> <a data-ref=\"Jeremiah 27:8\" href=\"/Jeremiah.27.8\">Je 27:8</a>, <a data-ref=\"Jeremiah 27:11\" href=\"/Jeremiah.27.11\">11</a>, <a data-ref=\"Jeremiah 27:12\" href=\"/Jeremiah.27.12\">12</a>; <span dir=\"rtl\">שָׁבַר ע׳</span> <em>quebrar o jugo</em> <a data-ref=\"Jeremiah 2:20\" href=\"/Jeremiah.2.20\">Je 2:20</a>; <a data-ref=\"Jeremiah 5:5\" href=\"/Jeremiah.5.5\">5:5</a>; <a data-ref=\"Jeremiah 28:2\" href=\"/Jeremiah.28.2\">28:2</a>, <a data-ref=\"Jeremiah 28:4\" href=\"/Jeremiah.28.4\">4</a>, <a data-ref=\"Jeremiah 28:11\" href=\"/Jeremiah.28.11\">11</a>; <a data-ref=\"Jeremiah 30:8\" href=\"/Jeremiah.30.8\">30:8</a> (+ <span dir=\"rtl\">מֵעַל צ׳</span>), assim <span dir=\"rtl\">מֹטֹת ע׳</span> <a data-ref=\"Leviticus 26:13\" href=\"/Leviticus.26.13\">Lv 26:13</a> (H), <a data-ref=\"Ezekiel 34:27\" href=\"/Ezekiel.34.27\">Ez 34:27</a> (v. <a data-ref=\"BDB, מוֹטָה\" href=\"/BDB,_מוֹטָה\", dir=\"rtl\">מוֹטָה</a>); <span dir=\"rtl\">פָּרַק ע׳</span> <a data-ref=\"Genesis 27:40\" href=\"/Genesis.27.40\">Gn 27:40</a> (J; + <span dir=\"rtl\">מֵעַל צ׳</span>); <span dir=\"rtl\">הֵחֵת ע׳</span> <a data-ref=\"Isaiah 9:3\" href=\"/Isaiah.9.3\">Is 9:3</a>; cf. <span dir=\"rtl\">הֵרִים ע׳</span> <a data-ref=\"Hosea 11:4\" href=\"/Hosea.11.4\">Ho 11:4</a>; também <span dir=\"rtl\">יָסוּר ע׳ מֵעַל צ׳</span> <a data-ref=\"Isaiah 10:27\" href=\"/Isaiah.10.27\">Is 10:27</a>, e <a data-ref=\"Isaiah 14:25\" href=\"/Isaiah.14.25\">14:25</a>; fig. de transgressões <a data-ref=\"Lamentations 1:14\" href=\"/Lamentations.1.14\">La 1:14</a>, suprimem <span dir=\"rtl\">ע׳</span> 𝔊 𝔙 Löhr Bu, mas leia-se <span dir=\"rtl\">עֹל</span> v b (v. <em>id.</em>); de sofrimento, <span dir=\"rtl\">נָשָׂא ע׳</span> <a data-ref=\"Lamentations 3:27\" href=\"/Lamentations.3.27\">3:27</a>.",
+      "source_blob_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+      "preview": "† עֹל 39 s.m. 1 K 12:4 jugo ;— ע׳ abs. Ho 11:4 +; constr. Is 9:3 +; suf. עֻלֵּךְ Je 2:20 Is 47:6 , עֻלּוֹ Gn 27:40 +, עֻלְּכֶם 1 K 12:11 , etc.;— jugo , para o gado, עָלָה עֲלֵיהֶם ע׳ 1 S 6:7 , cf. Nu 19:2 (P), מָֽשְׁכָה",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-fechamento.json"
+    },
+    {
       "ordinal": 7334,
       "headword": "עֲלִיל",
       "ref": "BDB, עֲלִיל",
@@ -348,6 +363,21 @@ window.ScripturaBDBHpt.batch074={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json"
+    },
+    {
+      "ordinal": 7335,
+      "headword": "עָלַם",
+      "ref": "BDB, עָלַם",
+      "html": "† I. <big><big>[<span dir=\"rtl\">עָלַם</span>]</big></big>  <strong>v. ocultar (</strong>hebr. pós-bíblico id., especialmente os derivados<strong>)</strong>;—<br><strong>Qal</strong>  part. pass. <span dir=\"rtl\">עֲלֻמֵנוּ</span> <a data-ref=\"Psalms 90:8\" href=\"/Psalms.90.8\">ψ 90:8</a> como subst. <em>nosso segredo</em>, isto é, pecado oculto (‖ <span dir=\"rtl\">עֲוֹנֹת</span>).<br><strong>Niph.</strong>  perf. <em>estar oculto</em>, da sabedoria, 3 f.s. <span dir=\"rtl\">נֶעֶלְמָה מֵעֵינֵי</span> <a data-ref=\"Job 28:21\" href=\"/Job.28.21\">Jb 28:21</a>; de um fato ou condição, <span dir=\"rtl\">נֶעְלַם</span> <a data-ref=\"II Chronicles 9:2\" href=\"/II_Chronicles.9.2\">2 Ch 9:2</a>, <span dir=\"rtl\">וְנ׳</span> consec. <a data-ref=\"Leviticus 5:2\" href=\"/Leviticus.5.2\">Lv 5:2</a>, <a data-ref=\"Leviticus 5:3\" href=\"/Leviticus.5.3\">3</a>, <a data-ref=\"Leviticus 5:4\" href=\"/Leviticus.5.4\">4</a> (todos com <span dir=\"rtl\">מִן</span> de pessoa), <span dir=\"rtl\">וְנ׳ מֵעֵינֵי</span> <a data-ref=\"Leviticus 4:13\" href=\"/Leviticus.4.13\">Lv 4:13</a>; <a data-ref=\"Numbers 5:13\" href=\"/Numbers.5.13\">Nu 5:13</a> (todos P); part. <strong>1.</strong>  <span dir=\"rtl\">נֶעְלָם</span> <em>oculto</em>, com <span dir=\"rtl\">הָיָה</span> em conjug. perifrástica <a data-ref=\"I Kings 10:3\" href=\"/I_Kings.10.3\">1 K 10:3</a> (<span dir=\"rtl\">מִן</span> de pessoa); abs. <span dir=\"rtl\">כָּל־נֶעְלָם</span> <a data-ref=\"Ecclesiastes 12:14\" href=\"/Ecclesiastes.12.14\">Ec 12:14</a>. <strong>2.</strong>  f.s. <span dir=\"rtl\">תְּהִי נַעֲלָמָה</span> <a data-ref=\"Nahum 3:11\" href=\"/Nahum.3.11\">Na 3:11</a> <em>que fiques obscurecida</em> (quanto aos sentidos; fig. de <em>desfalecer</em>), mas muito duvidoso, leia-se talvez <span dir=\"rtl\">נעלפה</span>? [Dr]. <strong>3.</strong>  pl. <span dir=\"rtl\">נַעֲלָמִים</span> <a data-ref=\"Psalms 26:4\" href=\"/Psalms.26.4\">ψ 26:4</a> <em>os que se ocultam</em>, isto é, seus pensamentos, <em>dissimuladores</em> (‖ <span dir=\"rtl\">מְתֵי שָׁוְא</span>).<br><strong>Hiph.</strong>  perf. 3 m.s. <span dir=\"rtl\">הֶעְלִים</span> <a data-ref=\"II Kings 4:27\" href=\"/II_Kings.4.27\">2 K 4:27</a>; 3 pl. <span dir=\"rtl\">הֶעְלִימוּ</span> <a data-ref=\"Ezekiel 22:26\" href=\"/Ezekiel.22.26\">Ez 22:26</a>; imperf. <em>2</em> m.s. <span dir=\"rtl\">תַּעְלִים</span> <a data-ref=\"Psalms 10:1\" href=\"/Psalms.10.1\">ψ 10:1</a>, <span dir=\"rtl\">תַּעְלֵם</span> <a data-ref=\"Lamentations 3:56\" href=\"/Lamentations.3.56\">La 3:56</a>; 3 m.pl. <span dir=\"rtl\">יַעְלִימוּ</span> <a data-ref=\"Leviticus 20:4\" href=\"/Leviticus.20.4\">Lv 20:4</a>, etc.; inf. abs. <span dir=\"rtl\">הַעְלֵם</span> v <a data-ref=\"Leviticus 20:4\" href=\"/Leviticus.20.4\">4</a>; part. <span dir=\"rtl\">מַעְלִים</span> <a data-ref=\"Job 42:3\" href=\"/Job.42.3\">Jb 42:3</a>; <a data-ref=\"Proverbs 28:27\" href=\"/Proverbs.28.27\">Pr 28:27</a>;—<em>ocultar, esconder</em>, com <span dir=\"rtl\">מִן</span> de pessoa <a data-ref=\"II Kings 4:27\" href=\"/II_Kings.4.27\">2 K 4:27</a> (‖ <span dir=\"rtl\">לֹא הִגִּיד לִי</span>); geralmente <em>esconder</em> os olhos de <span dir=\"rtl\">(מִן)</span>, isto é, <em>desconsiderar</em> <a data-ref=\"Isaiah 1:15\" href=\"/Isaiah.1.15\">Is 1:15</a>; <a data-ref=\"Ezekiel 22:26\" href=\"/Ezekiel.22.26\">Ez 22:26</a>, <span dir=\"rtl\">הַעְלֵם יַע׳ וגו׳</span> <a data-ref=\"Leviticus 20:4\" href=\"/Leviticus.20.4\">Lv 20:4</a>, <span dir=\"rtl\">מִן</span> omitido <a data-ref=\"Proverbs 28:27\" href=\"/Proverbs.28.27\">Pr 28:27</a>; <em>esconder</em> os olhos por meio de <span dir=\"rtl\">(ב)</span> um suborno <a data-ref=\"I Samuel 12:3\" href=\"/I_Samuel.12.3\">1 S 12:3</a> (isto é, perverter a justiça, mas v. I. <a data-ref=\"BDB, עַ֫יִן\" href=\"/BDB,_עַ֫יִן\", dir=\"rtl\">עַיִן</a> <strong>3 d</strong>); <em>esconder</em> (tapar) o ouvido <a data-ref=\"Lamentations 3:56\" href=\"/Lamentations.3.56\">La 3:56</a> (fazer-se de surdo); <em>esconder</em> (obscurecer) o conselho <span dir=\"rtl\">(עֵצָה)</span> <a data-ref=\"Job 42:3\" href=\"/Job.42.3\">Jb 42:3</a>; <span dir=\"rtl\">לָמָה תַּע׳</span> <a data-ref=\"Psalms 10:1\" href=\"/Psalms.10.1\">ψ 10:1</a> <em>por que</em> <span dir=\"rtl\">[י׳]</span> <em>escondes</em>, subent. teus olhos (assim a maioria), ou <em>praticar ocultação</em> (= ocultar-te)?<br><strong>Hithp.</strong>  perf. <em>2</em> m.s. consec. <span dir=\"rtl\">וְהִתְעַלַּמְתָּ מֵהֶם</span> <a data-ref=\"Deuteronomy 22:1\" href=\"/Deuteronomy.22.1\">Dt 22:1</a>, <a data-ref=\"Deuteronomy 22:4\" href=\"/Deuteronomy.22.4\">4</a> <em>e te ocultes inteiramente deles</em> (negligenciar totalmente o auxílio), assim inf. constr. (<span dir=\"rtl\">מֵהֶם</span> omitido) <span dir=\"rtl\">לְהִתְעַלֵּם</span> v <a data-ref=\"Deuteronomy 22:3\" href=\"/Deuteronomy.22.3\">3</a>; assim também imperf. com <span dir=\"rtl\">מִן</span>, <span dir=\"rtl\">תִּתְעַלַּם</span> <a data-ref=\"Psalms 55:2\" href=\"/Psalms.55.2\">ψ 55:2</a>, <span dir=\"rtl\">תִּתְעַלָּ֑ם</span> <a data-ref=\"Isaiah 58:7\" href=\"/Isaiah.58.7\">Is 58:7</a>; uma vez lit. <span dir=\"rtl\">יִתְעַלֶּם־שָׁ֑לֶג</span> <a data-ref=\"Job 6:16\" href=\"/Job.6.16\">Jb 6:16</a> em que <em>a neve se oculta</em>.",
+      "source_blob_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+      "preview": "† I. [ עָלַם ] v. ocultar ( hebr. pós-bíblico id., especialmente os derivados ) ;— Qal part. pass. עֲלֻמֵנוּ ψ 90:8 como subst. nosso segredo , isto é, pecado oculto (‖ עֲוֹנֹת ). Niph. perf. estar oculto , da sabedoria,",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-fechamento.json"
     },
     {
       "ordinal": 7336,
@@ -378,6 +408,21 @@ window.ScripturaBDBHpt.batch074={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json"
+    },
+    {
+      "ordinal": 7338,
+      "headword": "עַלְמוֹן דִּבְלָתָ֑יְמָה",
+      "ref": "BDB, עַלְמוֹן דִּבְלָתָ֑יְמָה",
+      "html": "† <big><span dir=\"rtl\">עַלְמוֹן דִּבְלָתָ֑יְמָה</span></big>  <strong>n. pr. de lugar</strong> em Moabe, <a data-ref=\"Numbers 33:46\" href=\"/Numbers.33.46\">Nu 33:46</a>, <a data-ref=\"Numbers 33:47\" href=\"/Numbers.33.47\">47</a> (P), 𝔊 Γελμων Δεβλαθαιμ; = <span dir=\"rtl\">בֵּית ד׳</span> v. esse verbete",
+      "source_blob_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+      "preview": "† עַלְמוֹן דִּבְלָתָ֑יְמָה n. pr. de lugar em Moabe, Nu 33:46 , 47 (P), 𝔊 Γελμων Δεβλαθαιμ; = בֵּית ד׳ v. esse verbete",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-fechamento.json"
     },
     {
       "ordinal": 7340,
