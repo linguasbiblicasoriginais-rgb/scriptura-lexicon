@@ -997,14 +997,14 @@
     {
       "id": "F03",
       "title": "Inventário documental definitivo",
-      "status": "EM_EXECUCAO_PARCIAL",
+      "status": "CONCLUIDA",
       "dependsOn": [
         "F01",
         "F02"
       ],
-      "unit": "cabeçalhos autônomos documentados",
-      "target": null,
-      "certified": null,
+      "unit": "cabeçalhos documentais adicionais (unidade de inventário, não artigos definitivos)",
+      "target": 780,
+      "certified": 780,
       "baselineInventoried": 7330,
       "proxy": {
         "numerator": 7330,
@@ -1018,11 +1018,11 @@
         "Inventariar até Ω e comprovar término documental; reconciliar c71/c72/c69, marcadores múltiplos, remissões e subdivisões, sem transformar seção em artigo",
         "Demonstrar cobertura integral da fonte, não presumir que 780 linhas equivalham a 780 artigos; contar unidades por classificação e registrar lacunas/ambiguidades"
       ],
-      "next": "F03-L04 somente após autorização e revalidação do cursor 8227.",
+      "next": "F04 somente mediante autorização expressa, sem antecipar F05.",
       "f03Series": {
-        "completed": 720,
+        "completed": 780,
         "baseline": 7330,
-        "combinedDocumentaryHeadings": 8050,
+        "combinedDocumentaryHeadings": 8110,
         "definitiveTarget": null,
         "batches": [
           {
@@ -1069,8 +1069,25 @@
             "evidenceBlob": "4ed82ae6ffe4b54880ee691a06b96115e6b1bf6b",
             "checkpoint": "docs/BDAG_F03_CHECKPOINT_L03_20261209.json",
             "checkpointBlob": "4a258d7b84f93763c108923ce5aff1e8569f6a65"
+          },
+          {
+            "id": "F03-L04",
+            "firstOrdinal": 8051,
+            "lastOrdinal": 8110,
+            "firstLine": 78051,
+            "lastLine": 78660,
+            "completed": 60,
+            "status": "CONCLUIDA",
+            "offsetBefore": 8227,
+            "offsetAfter": 8287,
+            "evidence": "docs/BDAG_F03_L04_EVIDENCIAS_20261209.json",
+            "evidenceBlob": "2bc58304bf87cb3306b70c717c5c97ca9e0172f9",
+            "checkpoint": "docs/BDAG_F03_CHECKPOINT_L04_20261209.json",
+            "checkpointBlob": "1be8f5b4e8b2e9ee096632a5419bb37d88f31481"
           }
-        ]
+        ],
+        "documentaryComplete": true,
+        "documentaryTarget": 780
       }
     },
     {
@@ -1178,18 +1195,12 @@
     }
   ],
   "nextAuthorized": {
-    "phase": "F03",
-    "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA_E_REVALIDACAO_CURSOR",
-    "action": "F03-L04 exclusivamente até o limite documental Ω, comprovar término, até 240 cabeçalhos comprovados, sem presumir quantidade.",
-    "offset": 8227,
+    "phase": "F04",
+    "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
+    "action": "Iniciar exclusivamente F04-L01 conforme plano mestre e escopo autorizado pelo mantenedor; reconciliar estrutura fonte→linha→cartão→ID, preservar histórico, resolver documentalmente fronteira módulo 0356 parcial; não executar automaticamente F05 ou alterações lexicais.",
+    "offset": 8287,
     "firstOrdinal": null,
-    "firstCandidate": {
-      "sourceLineOrdinal": 8051,
-      "line": 78051,
-      "header": "ψευδώνυμος, ον",
-      "markerOffsetBefore": 8227,
-      "admitted": false
-    },
+    "firstCandidate": null,
     "indirectLot032": false,
     "corpusMutation": false,
     "pr": false,
@@ -1225,7 +1236,9 @@
       "docs/BDAG_F03_L02_EVIDENCIAS_20261209.json",
       "docs/BDAG_F03_CHECKPOINT_L02_20261209.json",
       "docs/BDAG_F03_L03_EVIDENCIAS_20261209.json",
-      "docs/BDAG_F03_CHECKPOINT_L03_20261209.json"
+      "docs/BDAG_F03_CHECKPOINT_L03_20261209.json",
+      "docs/BDAG_F03_L04_EVIDENCIAS_20261209.json",
+      "docs/BDAG_F03_CHECKPOINT_L04_20261209.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1770,9 +1783,9 @@
     "offset": 7500
   },
   "f03DocumentarySeries": {
-    "completed": 720,
+    "completed": 780,
     "baseline": 7330,
-    "combinedDocumentaryHeadings": 8050,
+    "combinedDocumentaryHeadings": 8110,
     "definitiveTarget": null,
     "batches": [
       {
@@ -1819,21 +1832,37 @@
         "evidenceBlob": "4ed82ae6ffe4b54880ee691a06b96115e6b1bf6b",
         "checkpoint": "docs/BDAG_F03_CHECKPOINT_L03_20261209.json",
         "checkpointBlob": "4a258d7b84f93763c108923ce5aff1e8569f6a65"
+      },
+      {
+        "id": "F03-L04",
+        "firstOrdinal": 8051,
+        "lastOrdinal": 8110,
+        "firstLine": 78051,
+        "lastLine": 78660,
+        "completed": 60,
+        "status": "CONCLUIDA",
+        "offsetBefore": 8227,
+        "offsetAfter": 8287,
+        "evidence": "docs/BDAG_F03_L04_EVIDENCIAS_20261209.json",
+        "evidenceBlob": "2bc58304bf87cb3306b70c717c5c97ca9e0172f9",
+        "checkpoint": "docs/BDAG_F03_CHECKPOINT_L04_20261209.json",
+        "checkpointBlob": "1be8f5b4e8b2e9ee096632a5419bb37d88f31481"
       }
     ],
     "counts": {
-      "headings": 720,
-      "c71": 727,
-      "c72": 2921,
-      "c69": 4,
+      "headings": 780,
+      "c71": 787,
+      "c72": 3120,
+      "c69": 5,
       "c10": 8,
-      "c22": 720,
-      "c25": 814,
-      "articlesWithContent": 668,
-      "simpleRemissions": 44,
+      "c22": 780,
+      "c25": 925,
+      "articlesWithContent": 722,
+      "simpleRemissions": 49,
       "groupedRemissions": 3,
       "prefixHeaders": 2,
       "orthographicNoteWithRemission": 3,
+      "suffixHeaders": 1,
       "numberedHomonyms": 5,
       "multipleC71Lines": 7,
       "duplicateExactMarkerHeadersPrior": 0,
@@ -1843,13 +1872,123 @@
       "modulesCompleted": 0
     },
     "sourceIdentitySha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
-    "latestCheckpoint": "docs/BDAG_F03_CHECKPOINT_L03_20261209.json",
+    "latestCheckpoint": "docs/BDAG_F03_CHECKPOINT_L04_20261209.json",
     "boundaryAfter": {
-      "sourceLineOrdinal": 8051,
-      "line": 78051,
-      "header": "ψευδώνυμος, ον",
-      "markerOffsetBefore": 8227,
-      "admitted": false
+      "terminal": true,
+      "sourceLineOrdinal": 8110,
+      "line": 78660,
+      "header": "ὤφθην",
+      "seriesId": "F03-0780",
+      "markerOffsetAfter": 8287,
+      "nextCandidate": null,
+      "residualC71": 0,
+      "residualC72": 0,
+      "residualC69": 0,
+      "residualC10": 0,
+      "residualC22": 0,
+      "closingLines": [
+        78661,
+        78662,
+        78663
+      ],
+      "trailingLF": true
+    },
+    "documentaryComplete": true,
+    "documentaryTarget": 780,
+    "coverage": {
+      "method": "Enumeração de linhas LF em Python e contraprova DOM lxml em bytes C012; c22 lexical tem exatamente uma linha c71; c69 não contado como artigo; 14 c22 preliminares sem c71 inspecionados, todos anteriores à região lexical. Conferência de igualdade das assinaturas de dados compactos da série F03 persistida e da fronteira histórica 6226–7330, sem reconciliação de corpus.",
+      "sourceLinesWithC71": 8110,
+      "sourceMarkerOccurrences": 8287,
+      "sourceC72": 33661,
+      "sourceC69": 25,
+      "sourceC10": 51,
+      "c22Total": 8124,
+      "c22Lexical": 8110,
+      "c22Preliminary": 14,
+      "preliminaryBlockStartLines": [
+        89,
+        187,
+        274,
+        347,
+        789,
+        798,
+        1122,
+        1398,
+        1425,
+        1881,
+        2514,
+        4494,
+        6105,
+        6153
+      ],
+      "lexicalBlocksWithoutC71": 0,
+      "lexicalBlocksWithMultipleC71Lines": 0,
+      "singleMarkerLines": 7933,
+      "doubleMarkerLines": 177,
+      "firstSourceHeader": {
+        "line": 12155,
+        "header": "Α, α, τό"
+      },
+      "lastSourceHeader": {
+        "terminal": true,
+        "sourceLineOrdinal": 8110,
+        "line": 78660,
+        "header": "ὤφθην",
+        "seriesId": "F03-0780",
+        "markerOffsetAfter": 8287,
+        "nextCandidate": null,
+        "residualC71": 0,
+        "residualC72": 0,
+        "residualC69": 0,
+        "residualC10": 0,
+        "residualC22": 0,
+        "closingLines": [
+          78661,
+          78662,
+          78663
+        ],
+        "trailingLF": true
+      },
+      "historicalSourceRange": {
+        "firstOrdinal": 1,
+        "lastOrdinal": 7330,
+        "lastLine": 72353,
+        "header": "τελώνης, ου, ὁ",
+        "c71": 7500,
+        "c72": 30541,
+        "c10": 40,
+        "c69": 20,
+        "sourceEnumerationFnv1a": "f572a248",
+        "historicalEvidenceBoundaryRange": "6226–7330",
+        "historicalEvidenceBoundarySignature": "f8660ad7",
+        "historicalInventoryBlob": "4506b69ba92476c8211f5ac9e9f0b6cb15d99374",
+        "priorInventoryBlobs": 30,
+        "limitation": "Não recotejados individualmente contra corpus nem relidos todos os registros históricos 1–6225 nesta execução; preservada a fotografia histórica e efetuada enumeração direta integral da fonte C012."
+      },
+      "f03Range": {
+        "firstOrdinal": 7331,
+        "lastOrdinal": 8110,
+        "firstLine": 72357,
+        "lastLine": 78660,
+        "c71": 787,
+        "c72": 3120,
+        "c69": 5,
+        "c10": 8,
+        "c22": 780,
+        "c25": 925,
+        "priorSignature": "a3747231",
+        "fullSignature": "3fc86b2a",
+        "fullSignatureSha256": "cac1303e3ba2629b52f1d4b3985bb23dec959e5a5ab2536477eea769bdcc5dde"
+      },
+      "documentaryCoverage": {
+        "linePositions": 8110,
+        "markerOccurrences": 8287,
+        "residualLines": 0,
+        "residualMarkers": 0,
+        "sourceInventoryComplete": true,
+        "definitiveArticleDenominator": null,
+        "corpusMappingCertified": false
+      }
     }
   }
 }
