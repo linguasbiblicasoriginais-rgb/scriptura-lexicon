@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 1141,
-  "pending": 126,
+  "read": 1160,
+  "pending": 107,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -135,6 +135,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-31.json",
       "sha": "274884499a0d1e3dcf42bab6afc51e560b3cb67f"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-32.json",
+      "sha": "1c8361687bc2ab5264528478e7fe0877e26c490b"
     }
   ],
   "revision": {
@@ -157,7 +161,7 @@
       12
     ]
   },
-  "next_chapter_offset": 496,
+  "next_chapter_offset": 512,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -661,89 +665,25 @@
     "19a23b190e1d1371db577ed4cf12dff161714af7",
     "29e48ba9d1fac6e756ad513e7ee0ab81fdefa1ee",
     "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
-    "a987422b89cfbf68221daf59384dfd3d68131eed"
+    "a987422b89cfbf68221daf59384dfd3d68131eed",
+    "43746cc4d23325d6561d8ad74d8d29770aed111a",
+    "c982f44c520c91cfa8446d960c8c84413627c4da",
+    "cc6e260d82e037639cde4183033e61f61c30a3e8",
+    "b975a59a4384dc93ec07ea81365cc6766341ca11",
+    "c4c3d39bf76e9a81c74cb1ee576eed46d986e4be",
+    "8970adba27bd479d964b2b97c2d5b453ef7df250",
+    "b6911ea091d5707eeacb3b0c54a5c489c513de6b",
+    "48839d7c7063cc04e26271ef260f9e2a85116c0a",
+    "4fec9c2e0f3d68fe5681be6eefa9d09b9466c9e3",
+    "6c1c0041aaaa4de67cc74662556e32da803b5ba1",
+    "273669ce93a6b18a95102372b75f22d94a3b537f",
+    "30edf61d1ac16b182b303ba554cab6ecbdf6e924",
+    "548a16766ca5fa83ee4cdfdf6a279720e31242ea",
+    "4fcd8cd3fde719303c714ac0e15e458f62d78e54",
+    "09ee0e88b6ac1c7a04564b834cce77718d956762",
+    "fa9e96ba871e0565d6c1917762dff0159134e74c"
   ],
   "remaining_anchors": [
-    {
-      "index": 968,
-      "ref": "Isaiah 34:14",
-      "label": "Is 34:14"
-    },
-    {
-      "index": 970,
-      "ref": "Psalms 18:42",
-      "label": "ψ 18:42"
-    },
-    {
-      "index": 973,
-      "ref": "Job 33:27",
-      "label": "Jb 33:27"
-    },
-    {
-      "index": 975,
-      "ref": "Psalms 36:3",
-      "label": "ψ 36:3"
-    },
-    {
-      "index": 978,
-      "ref": "Ezra 4:7",
-      "label": "Ezr 4:7"
-    },
-    {
-      "index": 980,
-      "ref": "II Kings 20:13",
-      "label": "2 K 20:13"
-    },
-    {
-      "index": 981,
-      "ref": "Isaiah 39:2",
-      "label": "Is 39:2"
-    },
-    {
-      "index": 985,
-      "ref": "Jeremiah 35:18",
-      "label": "35:18"
-    },
-    {
-      "index": 986,
-      "ref": "Haggai 1:12",
-      "label": "Hg 1:12"
-    },
-    {
-      "index": 989,
-      "ref": "Ezra 6:22",
-      "label": "Ezr 6:22"
-    },
-    {
-      "index": 990,
-      "ref": "Song of Songs 7:11",
-      "label": "Ct 7:11"
-    },
-    {
-      "index": 992,
-      "ref": "Genesis 4:7",
-      "label": "4:7"
-    },
-    {
-      "index": 1001,
-      "ref": "Psalms 146:5",
-      "label": "ψ 146:5"
-    },
-    {
-      "index": 1004,
-      "ref": "Isaiah 17:7",
-      "label": "Is 17:7"
-    },
-    {
-      "index": 1006,
-      "ref": "Psalms 65:5",
-      "label": "ψ 65:5"
-    },
-    {
-      "index": 1013,
-      "ref": "Job 24:3",
-      "label": "24:3"
-    },
     {
       "index": 1015,
       "ref": "Psalms 14:3",
@@ -838,11 +778,6 @@
       "index": 1066,
       "ref": "Job 22:2",
       "label": "Jb 22:2"
-    },
-    {
-      "index": 1067,
-      "ref": "Job 33:23",
-      "label": "33:23"
     },
     {
       "index": 1072,
@@ -945,11 +880,6 @@
       "label": "Is 63:7"
     },
     {
-      "index": 1120,
-      "ref": "Genesis 4:14",
-      "label": "Gn 4:14"
-    },
-    {
       "index": 1124,
       "ref": "Deuteronomy 6:15",
       "label": "Dt 6:15"
@@ -1033,11 +963,6 @@
       "index": 1170,
       "ref": "Joshua 5:15",
       "label": "Jos 5:15"
-    },
-    {
-      "index": 1172,
-      "ref": "Isaiah 34:16",
-      "label": "Is 34:16"
     },
     {
       "index": 1176,
