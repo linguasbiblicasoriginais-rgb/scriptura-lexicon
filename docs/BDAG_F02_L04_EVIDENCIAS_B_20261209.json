@@ -1,0 +1,5102 @@
+{
+  "schema": "BDAG_F02_L04_EVIDENCE_v1",
+  "head": "6951499897ffb68d782a4386bf6b7e34a44abb50",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "moduleRange": "0343–0348",
+  "results": [
+    {
+      "module": 343,
+      "path": "lexicons/bdag-part-0343.js",
+      "sha": "7f01440a05813f15221baa47bf3caa295c6d8c70",
+      "sourceRecordsSha256": "00ead418d6f36d926339172f752ccf65ea201deaafb4d42491a1073d3d17dc3d",
+      "records": [
+        {
+          "ordinal": 7066,
+          "line": 70304,
+          "parts": [
+            "συνέδριον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἕδρα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνέδριον, ου, τό",
+          "rowLemma": "συνέδριον, ου, τό",
+          "cardLemma": "συνέδριον, ου, τό",
+          "id": "entry-bdag-0343-01",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνέδριον, ου, τό substantivo neutro conselho; Sinédrio; sessão; sala de reuniões BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 12
+        },
+        {
+          "ordinal": 7067,
+          "line": 70327,
+          "parts": [
+            "συνέδριος"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέδριον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνέδριος",
+          "rowLemma": "συνέδριος",
+          "cardLemma": "συνέδριος",
+          "id": "entry-bdag-0343-02",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνέδριος remissão ver σύνεδρος BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7068,
+          "line": 70331,
+          "parts": [
+            "σύνεδρος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέδριον",
+              "present": true
+            },
+            {
+              "form": "ἕζομαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύνεδρος, ου, ὁ",
+          "rowLemma": "σύνεδρος, ου, ὁ",
+          "cardLemma": "σύνεδρος, ου, ὁ",
+          "id": "entry-bdag-0343-03",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύνεδρος, ου, ὁ substantivo masculino membro de conselho BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7069,
+          "line": 70336,
+          "parts": [
+            "συνείδησις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεῖδον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνείδησις, εως, ἡ",
+          "rowLemma": "συνείδησις, εως, ἡ",
+          "cardLemma": "συνείδησις, εως, ἡ",
+          "id": "entry-bdag-0343-04",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνείδησις, εως, ἡ substantivo feminino consciência; consciência moral; conscienciosidade BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 29
+        },
+        {
+          "ordinal": 7070,
+          "line": 70350,
+          "parts": [
+            "συνεῖδον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνοράω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεῖδον",
+          "rowLemma": "συνεῖδον",
+          "cardLemma": "συνεῖδον",
+          "id": "entry-bdag-0343-05",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεῖδον forma verbal; remissão ver συνοράω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7071,
+          "line": 70354,
+          "parts": [
+            "συνειδός, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύνοιδα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνειδός, τό",
+          "rowLemma": "συνειδός, τό",
+          "cardLemma": "συνειδός, τό",
+          "id": "entry-bdag-0343-06",
+          "meta": "substantivo neutro; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνειδός, τό substantivo neutro; remissão ver σύνοιδα 2 BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7072,
+          "line": 70358,
+          "parts": [
+            "συνειδυία"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύνοιδα.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνειδυία",
+          "rowLemma": "συνειδυία",
+          "cardLemma": "συνειδυία",
+          "id": "entry-bdag-0343-07",
+          "meta": "forma participial; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνειδυία forma participial; remissão ver σύνοιδα BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7073,
+          "line": 70362,
+          "parts": [
+            "συνείληφα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συλλαμβάνω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνείληφα",
+          "rowLemma": "συνείληφα",
+          "cardLemma": "συνείληφα",
+          "id": "entry-bdag-0343-08",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνείληφα forma verbal; remissão ver συλλαμβάνω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7074,
+          "line": 70366,
+          "parts": [
+            "σύνειμι"
+          ],
+          "separators": [],
+          "prefix": "I.",
+          "roman": "I.",
+          "c10": [
+            "I."
+          ],
+          "c72": [
+            {
+              "form": "εἰμί",
+              "present": true
+            },
+            {
+              "form": "συνῆν",
+              "present": true
+            },
+            {
+              "form": "συνήμην",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "συναινέω",
+              "present": true
+            },
+            {
+              "form": "συνῆσαν αὐτῷ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "I. σύνειμι",
+          "rowLemma": "I. σύνειμι",
+          "cardLemma": "I. σύνειμι",
+          "id": "entry-bdag-0343-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "I. σύνειμι verbo estar com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7075,
+          "line": 70370,
+          "parts": [
+            "σύνειμι"
+          ],
+          "separators": [],
+          "prefix": "II.",
+          "roman": "II.",
+          "c10": [
+            "II."
+          ],
+          "c72": [
+            {
+              "form": "εἶμι",
+              "present": true
+            },
+            {
+              "form": "συνιόντος ὄχλου εἶπεν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "II. σύνειμι",
+          "rowLemma": "II. σύνειμι",
+          "cardLemma": "II. σύνειμι",
+          "id": "entry-bdag-0343-10",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "II. σύνειμι verbo reunir-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7076,
+          "line": 70374,
+          "parts": [
+            "συνεισέρχομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεισελεύσεται",
+              "present": true
+            },
+            {
+              "form": "συνεισῆλθον",
+              "present": true
+            },
+            {
+              "form": "εἰς",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "εἴς τι",
+              "present": true
+            },
+            {
+              "form": "ἐς οἴκους τινί",
+              "present": true
+            },
+            {
+              "form": "συνεσῆλθεν αὐτοῖς ἐς τὸ στρατόπεδον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεισέρχομαι",
+          "rowLemma": "συνεισέρχομαι",
+          "cardLemma": "συνεισέρχομαι",
+          "id": "entry-bdag-0343-11",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεισέρχομαι verbo entrar com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 7077,
+          "line": 70378,
+          "parts": [
+            "συνέκδημος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἔκδημος",
+              "present": true
+            },
+            {
+              "form": "δῆμος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνέκδημος, ου, ὁ",
+          "rowLemma": "συνέκδημος, ου, ὁ",
+          "cardLemma": "συνέκδημος, ου, ὁ",
+          "id": "entry-bdag-0343-12",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνέκδημος, ου, ὁ substantivo masculino companheiro de viagem BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7078,
+          "line": 70382,
+          "parts": [
+            "συνεκλεκτός, ή, όν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἡ ἐν Βαβυλῶνι συνεκλεκτή",
+              "present": true
+            },
+            {
+              "form": "Βαβυλών",
+              "present": true
+            },
+            {
+              "form": "λέγω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεκλεκτός, ή, όν",
+          "rowLemma": "συνεκλεκτός, ή, όν",
+          "cardLemma": "συνεκλεκτός, ή, όν",
+          "id": "entry-bdag-0343-13",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεκλεκτός, ή, όν adjetivo também escolhido BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7079,
+          "line": 70386,
+          "parts": [
+            "συνεκπορεύομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πόρος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεκπορεύομαι",
+          "rowLemma": "συνεκπορεύομαι",
+          "cardLemma": "συνεκπορεύομαι",
+          "id": "entry-bdag-0343-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεκπορεύομαι verbo sair com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7080,
+          "line": 70390,
+          "parts": [
+            "συνελαύνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνήλασα",
+              "present": true
+            },
+            {
+              "form": "συνελασθέντων",
+              "present": true
+            },
+            {
+              "form": "συνήλαστο",
+              "present": true
+            },
+            {
+              "form": "εἰς",
+              "present": true
+            },
+            {
+              "form": "εἴς τι",
+              "present": true
+            },
+            {
+              "form": "εἰς τὸν τῆς σοφίας ἔρωτα",
+              "present": true
+            },
+            {
+              "form": "ς. τινὰ πρὸς εὐγνωμοσύνην",
+              "present": true
+            },
+            {
+              "form": "ἀπελ",
+              "present": true
+            },
+            {
+              "form": "ἐλαύνω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνελαύνω",
+          "rowLemma": "συνελαύνω",
+          "cardLemma": "συνελαύνω",
+          "id": "entry-bdag-0343-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνελαύνω verbo impelir; forçar; levar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7081,
+          "line": 70394,
+          "parts": [
+            "συνέλευσις, εως ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἐλεύσομαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνέλευσις, εως ἡ",
+          "rowLemma": "συνέλευσις, εως ἡ",
+          "cardLemma": "συνέλευσις, εως ἡ",
+          "id": "entry-bdag-0343-16",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνέλευσις, εως ἡ substantivo feminino união sexual BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7082,
+          "line": 70398,
+          "parts": [
+            "συνεξέρχομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεξελεύσεται",
+              "present": true
+            },
+            {
+              "form": "συνεξῆλθον",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεξέρχομαι",
+          "rowLemma": "συνεξέρχομαι",
+          "cardLemma": "συνεξέρχομαι",
+          "id": "entry-bdag-0343-17",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεξέρχομαι verbo sair com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7083,
+          "line": 70402,
+          "parts": [
+            "συνεπέρχομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεπῆλθον",
+              "present": true
+            },
+            {
+              "form": "συνεπελθόντες",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεπέρχομαι",
+          "rowLemma": "συνεπέρχομαι",
+          "cardLemma": "συνεπέρχομαι",
+          "id": "entry-bdag-0343-18",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεπέρχομαι verbo atacar conjuntamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7084,
+          "line": 70406,
+          "parts": [
+            "συνεπιμαρτυρέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ὅτι",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "μάρτυς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεπιμαρτυρέω",
+          "rowLemma": "συνεπιμαρτυρέω",
+          "cardLemma": "συνεπιμαρτυρέω",
+          "id": "entry-bdag-0343-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεπιμαρτυρέω verbo testemunhar ao mesmo tempo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7085,
+          "line": 70410,
+          "parts": [
+            "συνεπίσκοπος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σὺν ἐπισκόποις",
+              "present": true
+            },
+            {
+              "form": "σκέπτομαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεπίσκοπος, ου, ὁ",
+          "rowLemma": "συνεπίσκοπος, ου, ὁ",
+          "cardLemma": "συνεπίσκοπος, ου, ὁ",
+          "id": "entry-bdag-0343-20",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεπίσκοπος, ου, ὁ substantivo masculino cossupervisor; cossuperintendente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        }
+      ]
+    },
+    {
+      "module": 344,
+      "path": "lexicons/bdag-part-0344.js",
+      "sha": "5c0d8b4e385aef2cf212992634272220b0611763",
+      "sourceRecordsSha256": "90044390a6f83827f4d27ead56d50b4edbae1032ca51e5009605e3ebcbc652d0",
+      "records": [
+        {
+          "ordinal": 7086,
+          "line": 70414,
+          "parts": [
+            "συνεπιτίθημι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεπιτίθεμαι",
+              "present": true
+            },
+            {
+              "form": "συνεπεθέμην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεπιτίθημι",
+          "rowLemma": "συνεπιτίθημι",
+          "cardLemma": "συνεπιτίθημι",
+          "id": "entry-bdag-0344-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεπιτίθημι verbo juntar-se a um ataque BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7087,
+          "line": 70418,
+          "parts": [
+            "συνέπομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνειπόμην",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνέπομαι",
+          "rowLemma": "συνέπομαι",
+          "cardLemma": "συνέπομαι",
+          "id": "entry-bdag-0344-02",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνέπομαι verbo acompanhar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7088,
+          "line": 70422,
+          "parts": [
+            "συνεργέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνήργουν",
+              "present": true
+            },
+            {
+              "form": "συνήργησα",
+              "present": true
+            },
+            {
+              "form": "τοῦ κυρίου συνεργοῦτος",
+              "present": true
+            },
+            {
+              "form": "τοῦ θεοῦ συνεργήσαντος",
+              "present": true
+            },
+            {
+              "form": "συνεργῶν ὁ τῶν ὅλων θεός",
+              "present": true
+            },
+            {
+              "form": "παντί τῷ συνεργοῦντι",
+              "present": true
+            },
+            {
+              "form": "συνεργοῦντες",
+              "present": true
+            },
+            {
+              "form": "θεῷ",
+              "present": true
+            },
+            {
+              "form": "ὑμῖν",
+              "present": true
+            },
+            {
+              "form": "ς. ἐν παντὶ πράγματι",
+              "present": true
+            },
+            {
+              "form": "ς. ταῖς ἐπιθυμίαις",
+              "present": true
+            },
+            {
+              "form": "ὁ θεός",
+              "present": true
+            },
+            {
+              "form": "βλέπεις ὅτι ἡ πίστις συνήργει τοῖς ἔργοις αὐτοῦ",
+              "present": true
+            },
+            {
+              "form": "εἰς",
+              "present": true
+            },
+            {
+              "form": "ἐς τὸν θάνατον ς.",
+              "present": true
+            },
+            {
+              "form": "εἰς θάνατον, εἰς σωτηρίαν",
+              "present": true
+            },
+            {
+              "form": "τοῖς ἀγαπῶσιν τὸν θεὸν πάντα συνεργεῖ εἰς ἀγαθόν",
+              "present": true
+            },
+            {
+              "form": "ς",
+              "present": true
+            },
+            {
+              "form": "ς. εἰς τ. ἐλευθερίαν τῇ πόλει",
+              "present": true
+            },
+            {
+              "form": "οὕτως ἡ φύσις γυναικὶ",
+              "present": true
+            },
+            {
+              "form": "πρὸς εὔνοιαν ἀνδρὸς καὶ φιλίαν μεγάλα συνήργησεν",
+              "present": true
+            },
+            {
+              "form": "πάντα",
+              "present": true
+            },
+            {
+              "form": "ὁ θεός",
+              "present": true
+            },
+            {
+              "form": "συνεργεῖ",
+              "present": true
+            },
+            {
+              "form": "ἡμῖν συνεργεῖν",
+              "present": true
+            },
+            {
+              "form": "πάντα",
+              "present": true
+            },
+            {
+              "form": "πᾶς",
+              "present": true
+            },
+            {
+              "form": "β",
+              "present": true
+            },
+            {
+              "form": "ς.",
+              "present": true
+            },
+            {
+              "form": "εἰς",
+              "present": true
+            },
+            {
+              "form": "εἰς ἀγαθὸν οὐδὲν ὁ Πύθιος τῷ Λαί̈ῳ συνεργεῖ",
+              "present": true
+            },
+            {
+              "form": "πάντα γὰρ τῷ τοιούτῳ",
+              "present": true
+            },
+            {
+              "form": "θεοσεβεῖ",
+              "present": true
+            },
+            {
+              "form": "κἂν τοῖς ἄλλοις τὰ κακά, ἀγαθά ἐστι",
+              "present": true
+            },
+            {
+              "form": "ἔργον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεργέω",
+          "rowLemma": "συνεργέω",
+          "cardLemma": "συνεργέω",
+          "id": "entry-bdag-0344-03",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεργέω verbo cooperar; ajudar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 6
+        },
+        {
+          "ordinal": 7089,
+          "line": 70426,
+          "parts": [
+            "συνεργός, όν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἡ τοῦ θανάτου συνεργός",
+              "present": true
+            },
+            {
+              "form": "ἁμαρτία",
+              "present": true
+            },
+            {
+              "form": "εἰς",
+              "present": true
+            },
+            {
+              "form": "συνεργοὶ εἰς τὴν βασιλείαν τοῦ θεοῦ",
+              "present": true
+            },
+            {
+              "form": "εἰς ὑμᾶς συνεργός",
+              "present": true
+            },
+            {
+              "form": "συνεργὸς τοῦ θεοῦ ἐν τῷ εὐαγγελίῳ",
+              "present": true
+            },
+            {
+              "form": "συνεργοί ἐσμεν τῆς χαρᾶς ὑμῶν",
+              "present": true
+            },
+            {
+              "form": "συνεργοὺς τοῦ κοινοῦ ἀγαθοῦ",
+              "present": true
+            },
+            {
+              "form": "ἵνα συνεργοὶ γινώμεθα τῇ ἀληθείᾳ",
+              "present": true
+            },
+            {
+              "form": "ς. γίνεσθαί τινι",
+              "present": true
+            },
+            {
+              "form": "θεοῦ ἐσμεν συνεργοί",
+              "present": true
+            },
+            {
+              "form": "συν",
+              "present": true
+            },
+            {
+              "form": "ἔργον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεργός, όν",
+          "rowLemma": "συνεργός, όν",
+          "cardLemma": "συνεργός, όν",
+          "id": "entry-bdag-0344-04",
+          "meta": "adjetivo substantivado",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεργός, όν adjetivo substantivado auxiliar; colaborador BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 8
+        },
+        {
+          "ordinal": 7090,
+          "line": 70431,
+          "parts": [
+            "συνέρχομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνηρχόμην",
+              "present": true
+            },
+            {
+              "form": "συνελεύσομαι",
+              "present": true
+            },
+            {
+              "form": "συνῆλθον",
+              "present": true
+            },
+            {
+              "form": "συνῆλθα",
+              "present": true
+            },
+            {
+              "form": "συνεληλυθώς",
+              "present": true
+            },
+            {
+              "form": "συνεληλύθεισαν",
+              "present": true
+            },
+            {
+              "form": "συνεληλυθεῖαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνέρχομαι",
+          "rowLemma": "συνέρχομαι",
+          "cardLemma": "συνέρχομαι",
+          "id": "entry-bdag-0344-05",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνέρχομαι verbo reunir-se; acompanhar; unir-se intimamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 18
+        },
+        {
+          "ordinal": 7091,
+          "line": 70445,
+          "parts": [
+            "συνεσθίω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνήσθιον",
+              "present": true
+            },
+            {
+              "form": "συνέφαγον",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "συμπίνειν",
+              "present": true
+            },
+            {
+              "form": "μετά τινος",
+              "present": true
+            },
+            {
+              "form": "ξυμπίνειν μετά τινος",
+              "present": true
+            },
+            {
+              "form": "ἔδω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεσθίω",
+          "rowLemma": "συνεσθίω",
+          "cardLemma": "συνεσθίω",
+          "id": "entry-bdag-0344-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεσθίω verbo comer com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 7092,
+          "line": 70450,
+          "parts": [
+            "σύνεσις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύνεσις, εως, ἡ",
+          "rowLemma": "σύνεσις, εως, ἡ",
+          "cardLemma": "σύνεσις, εως, ἡ",
+          "id": "entry-bdag-0344-07",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύνεσις, εως, ἡ substantivo feminino inteligência; entendimento; discernimento BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 6
+        },
+        {
+          "ordinal": 7093,
+          "line": 70470,
+          "parts": [
+            "συνεστώς"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίστημι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεστώς",
+          "rowLemma": "συνεστώς",
+          "cardLemma": "συνεστώς",
+          "id": "entry-bdag-0344-08",
+          "meta": "particípio; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεστώς particípio; remissão ver συνίστημι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7094,
+          "line": 70474,
+          "parts": [
+            "συνετίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνετιῶ",
+              "present": true
+            },
+            {
+              "form": "συνέτισον",
+              "present": true
+            },
+            {
+              "form": "συνετίσαι",
+              "present": true
+            },
+            {
+              "form": "τινά",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνετίζω",
+          "rowLemma": "συνετίζω",
+          "cardLemma": "συνετίζω",
+          "id": "entry-bdag-0344-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνετίζω verbo fazer compreender BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7095,
+          "line": 70478,
+          "parts": [
+            "συνετός, ή, όν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίημι",
+              "present": true
+            },
+            {
+              "form": "συνετῶς",
+              "present": true
+            },
+            {
+              "form": "συνετώτατα",
+              "present": true
+            },
+            {
+              "form": "ἀνὴρ ς",
+              "present": true
+            },
+            {
+              "form": "συνετὸν εἶναι",
+              "present": true
+            },
+            {
+              "form": "μακρόθυμος",
+              "present": true
+            },
+            {
+              "form": "(οἱ) συνετοί",
+              "present": true
+            },
+            {
+              "form": "σοφοί",
+              "present": true
+            },
+            {
+              "form": "σοφός",
+              "present": true
+            },
+            {
+              "form": "α",
+              "present": true
+            },
+            {
+              "form": "ἡ σύνεσις τῶν συνετῶν",
+              "present": true
+            },
+            {
+              "form": "συνετὰ συνετοῖς",
+              "present": true
+            },
+            {
+              "form": "οἱ συνετοὶ ἑαυτοῖς",
+              "present": true
+            },
+            {
+              "form": "ἐνώπιον ἑαυτῶν ἐπιστήμονες",
+              "present": true
+            },
+            {
+              "form": "οἱ λεγόμενοι ς",
+              "present": true
+            },
+            {
+              "form": "συνετὸς ἔν τινι",
+              "present": true
+            },
+            {
+              "form": "σοφὸς ἔν τινι",
+              "present": true
+            },
+            {
+              "form": "ἵημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνετός, ή, όν",
+          "rowLemma": "συνετός, ή, όν",
+          "cardLemma": "συνετός, ή, όν",
+          "id": "entry-bdag-0344-10",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνετός, ή, όν adjetivo inteligente; sagaz; sábio BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 7096,
+          "line": 70482,
+          "parts": [
+            "συνευδοκέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνηυδόκησα",
+              "present": true
+            },
+            {
+              "form": "συνευδοκησάσης τῆς ἐκκλησίας πάσης",
+              "present": true
+            },
+            {
+              "form": "ταύτῃ τῇ γνώμῃ ὁ υἱὸς τοῦ δεσπότου συνηυδόκησεν αὐτῷ, ἵνα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνευδοκέω",
+          "rowLemma": "συνευδοκέω",
+          "cardLemma": "συνευδοκέω",
+          "id": "entry-bdag-0344-11",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνευδοκέω verbo aprovar; consentir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 7097,
+          "line": 70486,
+          "parts": [
+            "συνευρυθμίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνευρύθμισται",
+              "present": true
+            },
+            {
+              "form": "συνευρύθμισται ταῖς ἐντολαῖς ὡς χορδαῖς κιθάρα",
+              "present": true
+            },
+            {
+              "form": "συναρμόζω",
+              "present": true
+            },
+            {
+              "form": "ῥυθμός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνευρυθμίζω",
+          "rowLemma": "συνευρυθμίζω",
+          "cardLemma": "συνευρυθμίζω",
+          "id": "entry-bdag-0344-12",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνευρυθμίζω verbo pôr em harmonia com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7098,
+          "line": 70490,
+          "parts": [
+            "συνευφραίνομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνευφράνθητι",
+              "present": true
+            },
+            {
+              "form": "φρήν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνευφραίνομαι",
+          "rowLemma": "συνευφραίνομαι",
+          "cardLemma": "συνευφραίνομαι",
+          "id": "entry-bdag-0344-13",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνευφραίνομαι verbo alegrar-se com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7099,
+          "line": 70494,
+          "parts": [
+            "συνευωχέομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "ὅπως συνευωχηθῇς ἡμῖν",
+              "present": true
+            },
+            {
+              "form": "εὐωχέω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνευωχέομαι",
+          "rowLemma": "συνευωχέομαι",
+          "cardLemma": "συνευωχέομαι",
+          "id": "entry-bdag-0344-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνευωχέομαι verbo banquetear-se juntamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7100,
+          "line": 70498,
+          "parts": [
+            "συνέφαγον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεσθίω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνέφαγον",
+          "rowLemma": "συνέφαγον",
+          "cardLemma": "συνέφαγον",
+          "id": "entry-bdag-0344-15",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνέφαγον forma verbal; remissão ver συνεσθίω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7101,
+          "line": 70502,
+          "parts": [
+            "συνεφίστημι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεπέστην",
+              "present": true
+            },
+            {
+              "form": "κατά τινος",
+              "present": true
+            },
+            {
+              "form": "ἵστημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεφίστημι",
+          "rowLemma": "συνεφίστημι",
+          "cardLemma": "συνεφίστημι",
+          "id": "entry-bdag-0344-16",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεφίστημι verbo participar de insurreição; atacar juntamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7102,
+          "line": 70507,
+          "parts": [
+            "συνέχω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέξω",
+              "present": true
+            },
+            {
+              "form": "συνέσχον",
+              "present": true
+            },
+            {
+              "form": "συνειχόμην",
+              "present": true
+            },
+            {
+              "form": "συσχεθήσονται",
+              "present": true
+            },
+            {
+              "form": "συνεσχέθην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνέχω",
+          "rowLemma": "συνέχω",
+          "cardLemma": "συνέχω",
+          "id": "entry-bdag-0344-17",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνέχω verbo sustentar; fechar; apertar; guardar; afligir; absorver; impelir; controlar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 13
+        },
+        {
+          "ordinal": 7103,
+          "line": 70536,
+          "parts": [
+            "συνεχῶς"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεχής",
+              "present": true
+            },
+            {
+              "form": "ἐκζητεῖν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνεχῶς",
+          "rowLemma": "συνεχῶς",
+          "cardLemma": "συνεχῶς",
+          "id": "entry-bdag-0344-18",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνεχῶς advérbio continuamente; incessantemente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7104,
+          "line": 70540,
+          "parts": [
+            "συνζ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συζ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνζ-",
+          "rowLemma": "συνζ-",
+          "cardLemma": "συνζ-",
+          "id": "entry-bdag-0344-19",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνζ- remissão ver συζ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7105,
+          "line": 70544,
+          "parts": [
+            "συνήγορος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἀγορά",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνήγορος, ου, ὁ",
+          "rowLemma": "συνήγορος, ου, ὁ",
+          "cardLemma": "συνήγορος, ου, ὁ",
+          "id": "entry-bdag-0344-20",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνήγορος, ου, ὁ substantivo masculino defensor; advogado BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        }
+      ]
+    },
+    {
+      "module": 345,
+      "path": "lexicons/bdag-part-0345.js",
+      "sha": "add943ce4af4baefa11aef5d447f4fe5e5af71ad",
+      "sourceRecordsSha256": "fd79b11336467b2b7cc35f7837078506cea2f64534a7ff382b28856577f98c52",
+      "records": [
+        {
+          "ordinal": 7106,
+          "line": 70548,
+          "parts": [
+            "συνήδομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "συνήδομαι τῷ νόμῳ",
+              "present": true
+            },
+            {
+              "form": "τ. ἐπιτάγμασι ς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνήδομαι",
+          "rowLemma": "συνήδομαι",
+          "cardLemma": "συνήδομαι",
+          "id": "entry-bdag-0345-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνήδομαι verbo deleitar-se em; alegrar-se com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7107,
+          "line": 70553,
+          "parts": [
+            "συνήθεια, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἦθος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνήθεια, ας, ἡ",
+          "rowLemma": "συνήθεια, ας, ἡ",
+          "cardLemma": "συνήθεια, ας, ἡ",
+          "id": "entry-bdag-0345-02",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνήθεια, ας, ἡ substantivo feminino amizade; intimidade; costume BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 7108,
+          "line": 70570,
+          "parts": [
+            "συνήθης, ες"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἦθος",
+              "present": true
+            },
+            {
+              "form": "μετὰ τῶν συνήθων αὐτοῖς ὅπλων",
+              "present": true
+            },
+            {
+              "form": "μετὰ τῆς συνήθους στολῆς",
+              "present": true
+            },
+            {
+              "form": "σύνηθές ἐστί τινι",
+              "present": true
+            },
+            {
+              "form": "ὅπερ ἦν σύνηθες αὐτῷ",
+              "present": true
+            },
+            {
+              "form": "καθὰ ἦν αὐτῷ σύνηθες",
+              "present": true
+            },
+            {
+              "form": "ἦθος",
+              "present": true
+            },
+            {
+              "form": "συνήθεια",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνήθης, ες",
+          "rowLemma": "συνήθης, ες",
+          "cardLemma": "συνήθης, ες",
+          "id": "entry-bdag-0345-03",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνήθης, ες adjetivo habitual; costumeiro; usual BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7109,
+          "line": 70574,
+          "parts": [
+            "συνῆκα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίημι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνῆκα",
+          "rowLemma": "συνῆκα",
+          "cardLemma": "συνῆκα",
+          "id": "entry-bdag-0345-04",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνῆκα forma verbal; remissão ver συνίημι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7110,
+          "line": 70578,
+          "parts": [
+            "συνῆλθον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέρχομαι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνῆλθον",
+          "rowLemma": "συνῆλθον",
+          "cardLemma": "συνῆλθον",
+          "id": "entry-bdag-0345-05",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνῆλθον forma verbal; remissão ver συνέρχομαι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7111,
+          "line": 70582,
+          "parts": [
+            "συνηλικιώτης, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύν",
+              "present": true
+            },
+            {
+              "form": "ἡλικία",
+              "present": true
+            },
+            {
+              "form": "ἧλιξ",
+              "present": true
+            },
+            {
+              "form": "ἡλικιώτης",
+              "present": true
+            },
+            {
+              "form": "ἧλιξ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνηλικιώτης, ου, ὁ",
+          "rowLemma": "συνηλικιώτης, ου, ὁ",
+          "cardLemma": "συνηλικιώτης, ου, ὁ",
+          "id": "entry-bdag-0345-06",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνηλικιώτης, ου, ὁ substantivo masculino contemporâneo; pessoa da mesma idade BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7112,
+          "line": 70586,
+          "parts": [
+            "συνηρπάκειν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συναρπάζω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνηρπάκειν",
+          "rowLemma": "συνηρπάκειν",
+          "cardLemma": "συνηρπάκειν",
+          "id": "entry-bdag-0345-07",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνηρπάκειν forma verbal; remissão ver συναρπάζω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7113,
+          "line": 70590,
+          "parts": [
+            "συνῆσαν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύνειμι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνῆσαν",
+          "rowLemma": "συνῆσαν",
+          "cardLemma": "συνῆσαν",
+          "id": "entry-bdag-0345-08",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνῆσαν forma verbal; remissão ver σύνειμι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7114,
+          "line": 70594,
+          "parts": [
+            "συνήσω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίημι.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνήσω",
+          "rowLemma": "συνήσω",
+          "cardLemma": "συνήσω",
+          "id": "entry-bdag-0345-09",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνήσω forma verbal; remissão ver συνίημι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7115,
+          "line": 70598,
+          "parts": [
+            "συνῆτε"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνῆτε",
+          "rowLemma": "συνῆτε",
+          "cardLemma": "συνῆτε",
+          "id": "entry-bdag-0345-10",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνῆτε forma verbal; remissão ver συνίημι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7116,
+          "line": 70602,
+          "parts": [
+            "συνήχθην"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνάγω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνήχθην",
+          "rowLemma": "συνήχθην",
+          "cardLemma": "συνήχθην",
+          "id": "entry-bdag-0345-11",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνήχθην forma verbal; remissão ver συνάγω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7117,
+          "line": 70606,
+          "parts": [
+            "συνθάπτω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνετάφην",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "συνθάπτεται τῷ ἀνδρί",
+              "present": true
+            },
+            {
+              "form": "συνετάφη τοῖς τούτων σώμασιν ἡ τῶν Ἑλλήνων ἐλευθερία",
+              "present": true
+            },
+            {
+              "form": "συνταφέντες αὐτῷ",
+              "present": true
+            },
+            {
+              "form": "τῷ Χριστῷ",
+              "present": true
+            },
+            {
+              "form": "ἐν τῷ βαπτισμῷ",
+              "present": true
+            },
+            {
+              "form": "βαπτίσματι",
+              "present": true
+            },
+            {
+              "form": "ἐν ταῖς οἰκίαις",
+              "present": true
+            },
+            {
+              "form": "συνετάφησαν τοῖς οἰκείοις",
+              "present": true
+            },
+            {
+              "form": "διὰ τοῦ βαπτίσματος",
+              "present": true
+            },
+            {
+              "form": "σύμφυτος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνθάπτω",
+          "rowLemma": "συνθάπτω",
+          "cardLemma": "συνθάπτω",
+          "id": "entry-bdag-0345-12",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνθάπτω verbo sepultar juntamente com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7118,
+          "line": 70610,
+          "parts": [
+            "σύνθεσις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύνθεσις ἱματίων",
+              "present": true
+            },
+            {
+              "form": "συνθεσίδιον",
+              "present": true
+            },
+            {
+              "form": "τίθημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύνθεσις, εως, ἡ",
+          "rowLemma": "σύνθεσις, εως, ἡ",
+          "cardLemma": "σύνθεσις, εως, ἡ",
+          "id": "entry-bdag-0345-13",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύνθεσις, εως, ἡ substantivo feminino combinação; conjunto BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7119,
+          "line": 70614,
+          "parts": [
+            "συνθλάω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνθλάσω",
+              "present": true
+            },
+            {
+              "form": "συνέθλασα",
+              "present": true
+            },
+            {
+              "form": "συνθλασθήσομαι",
+              "present": true
+            },
+            {
+              "form": "συντεθλασμένον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνθλάω",
+          "rowLemma": "συνθλάω",
+          "cardLemma": "συνθλάω",
+          "id": "entry-bdag-0345-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνθλάω verbo esmagar; despedaçar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7120,
+          "line": 70618,
+          "parts": [
+            "συνθλίβω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέθλιβον",
+              "present": true
+            },
+            {
+              "form": "συνθλίβῃ",
+              "present": true
+            },
+            {
+              "form": "τινά",
+              "present": true
+            },
+            {
+              "form": "συνθλιβεὶς ἐν πλήθει",
+              "present": true
+            },
+            {
+              "form": "τ. πλήθους συνθλιβομένου περὶ τῷ στρατηγῷ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνθλίβω",
+          "rowLemma": "συνθλίβω",
+          "cardLemma": "συνθλίβω",
+          "id": "entry-bdag-0345-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνθλίβω verbo comprimir; apertar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7121,
+          "line": 70622,
+          "parts": [
+            "συνθραύω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σκεῦος θραύεται",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνθραύω",
+          "rowLemma": "συνθραύω",
+          "cardLemma": "συνθραύω",
+          "id": "entry-bdag-0345-16",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνθραύω verbo quebrar em pedaços; despedaçar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7122,
+          "line": 70626,
+          "parts": [
+            "συνθρύπτω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τὴν καρδίαν τινός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνθρύπτω",
+          "rowLemma": "συνθρύπτω",
+          "cardLemma": "συνθρύπτω",
+          "id": "entry-bdag-0345-17",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνθρύπτω verbo quebrar em pedaços; partir o coração BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7123,
+          "line": 70630,
+          "parts": [
+            "συνιδών"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνοράω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνιδών",
+          "rowLemma": "συνιδών",
+          "cardLemma": "συνιδών",
+          "id": "entry-bdag-0345-18",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνιδών forma verbal; remissão ver συνοράω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7124,
+          "line": 70634,
+          "parts": [
+            "συνίημι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "μι:",
+              "present": true
+            },
+            {
+              "form": "συνιέναι",
+              "present": true
+            },
+            {
+              "form": "συνιᾶσιν",
+              "present": true
+            },
+            {
+              "form": "συνίειν",
+              "present": true
+            },
+            {
+              "form": "συνιέναι",
+              "present": true
+            },
+            {
+              "form": "συνιείς",
+              "present": true
+            },
+            {
+              "form": "έντος",
+              "present": true
+            },
+            {
+              "form": "συνίημι",
+              "present": true
+            },
+            {
+              "form": "συνίω",
+              "present": true
+            },
+            {
+              "form": "συνίουσιν",
+              "present": true
+            },
+            {
+              "form": "συνιοῦσιν",
+              "present": true
+            },
+            {
+              "form": "σύνιε",
+              "present": true
+            },
+            {
+              "form": "συνιεῖς",
+              "present": true
+            },
+            {
+              "form": "συνίων",
+              "present": true
+            },
+            {
+              "form": "συνιῶν",
+              "present": true
+            },
+            {
+              "form": "συνιών",
+              "present": true
+            },
+            {
+              "form": "συνίειν",
+              "present": true
+            },
+            {
+              "form": "μι",
+              "present": true
+            },
+            {
+              "form": "ω",
+              "present": true
+            },
+            {
+              "form": "συνίετε",
+              "present": true
+            },
+            {
+              "form": "συνιέτω",
+              "present": true
+            },
+            {
+              "form": "συνιωσιν",
+              "present": true
+            },
+            {
+              "form": "συνιῶσιν",
+              "present": true
+            },
+            {
+              "form": "συνίωσιν",
+              "present": true
+            },
+            {
+              "form": "συνιωμεν",
+              "present": true
+            },
+            {
+              "form": "συνιητε",
+              "present": true
+            },
+            {
+              "form": "συνήσω",
+              "present": true
+            },
+            {
+              "form": "συνιεῖς",
+              "present": true
+            },
+            {
+              "form": "συνῆκα",
+              "present": true
+            },
+            {
+              "form": "συνῶ",
+              "present": true
+            },
+            {
+              "form": "συνῆτε, συνῶσιν",
+              "present": true
+            },
+            {
+              "form": "σύνες",
+              "present": true
+            },
+            {
+              "form": "σύνετε",
+              "present": true
+            },
+            {
+              "form": "συνεῖναι",
+              "present": true
+            },
+            {
+              "form": "συνείς",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "τὴν γνώμην τ. θεοῦ",
+              "present": true
+            },
+            {
+              "form": "ὅτι",
+              "present": true
+            },
+            {
+              "form": "ς. ἐπί τινι",
+              "present": true
+            },
+            {
+              "form": "ἐπὶ τοῖς ἄρτοις",
+              "present": true
+            },
+            {
+              "form": "ἐπὶ τῷ πλούτῳ αὐτοῦ",
+              "present": true
+            },
+            {
+              "form": "κ. ἀκούετε κ. ξυνίετε",
+              "present": true
+            },
+            {
+              "form": "συνιέναι τῇ καρδίᾳ",
+              "present": true
+            },
+            {
+              "form": "καρδία",
+              "present": true
+            },
+            {
+              "form": "β",
+              "present": true
+            },
+            {
+              "form": "οὐ συνιᾶσιν",
+              "present": true
+            },
+            {
+              "form": "συνιοῦσιν",
+              "present": true
+            },
+            {
+              "form": "ἡμεῖς δέ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνίημι",
+          "rowLemma": "συνίημι",
+          "cardLemma": "συνίημι",
+          "id": "entry-bdag-0345-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνίημι verbo entender; compreender BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 31
+        },
+        {
+          "ordinal": 7125,
+          "line": 70639,
+          "parts": [
+            "συνίστημι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνιστάνω",
+              "present": true
+            },
+            {
+              "form": "συνιστάω",
+              "present": true
+            },
+            {
+              "form": "συνίστων",
+              "present": true
+            },
+            {
+              "form": "συνέστησα",
+              "present": true
+            },
+            {
+              "form": "συνέστην",
+              "present": true
+            },
+            {
+              "form": "συνέστηκα",
+              "present": true
+            },
+            {
+              "form": "συνεστηκώς",
+              "present": true
+            },
+            {
+              "form": "συνεστώς",
+              "present": true
+            },
+            {
+              "form": "συνεστάναι",
+              "present": true
+            },
+            {
+              "form": "συνεστησάμην",
+              "present": true
+            },
+            {
+              "form": "συσταθείς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνίστημι",
+          "rowLemma": "συνίστημι",
+          "cardLemma": "συνίστημι",
+          "id": "entry-bdag-0345-20",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνίστημι verbo reunir; recomendar; demonstrar; constituir; subsistir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 15
+        }
+      ]
+    },
+    {
+      "module": 346,
+      "path": "lexicons/bdag-part-0346.js",
+      "sha": "7c169eaa441f746b8fc09ca8acf830dd69f575ad",
+      "sourceRecordsSha256": "1acd0fab12d4f8ee73fdf03f330fee4bdf0675ea3cf8f3a40f72f2a900737650",
+      "records": [
+        {
+          "ordinal": 7126,
+          "line": 70671,
+          "parts": [
+            "συνίω, συνίων"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνίω, συνίων",
+          "rowLemma": "συνίω, συνίων",
+          "cardLemma": "συνίω, συνίων",
+          "id": "entry-bdag-0346-01",
+          "meta": "formas verbais; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνίω, συνίων formas verbais; remissão ver συνίημι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7127,
+          "line": 70675,
+          "parts": [
+            "συνιών, συνιῶσιν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύνειμι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνιών, συνιῶσιν",
+          "rowLemma": "συνιών, συνιῶσιν",
+          "cardLemma": "συνιών, συνιῶσιν",
+          "id": "entry-bdag-0346-02",
+          "meta": "formas verbais; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνιών, συνιῶσιν formas verbais; remissão ver σύνειμι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7128,
+          "line": 70679,
+          "parts": [
+            "συνκ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συγκ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνκ-",
+          "rowLemma": "συνκ-",
+          "cardLemma": "συνκ-",
+          "id": "entry-bdag-0346-03",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνκ- remissão ver συγκ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7129,
+          "line": 70683,
+          "parts": [
+            "συνκεκέραμμαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συγκεκέρασμαι",
+              "present": true
+            },
+            {
+              "form": "συγκεράννυμι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνκεκέραμμαι",
+          "rowLemma": "συνκεκέραμμαι",
+          "cardLemma": "συνκεκέραμμαι",
+          "id": "entry-bdag-0346-04",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνκεκέραμμαι forma verbal; remissão ver συγκεράννυμι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7130,
+          "line": 70687,
+          "parts": [
+            "συνκεκέρασμαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συγκεκέρασμαι",
+              "present": true
+            },
+            {
+              "form": "συγκεράννυμι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνκεκέρασμαι",
+          "rowLemma": "συνκεκέρασμαι",
+          "cardLemma": "συνκεκέρασμαι",
+          "id": "entry-bdag-0346-05",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνκεκέρασμαι forma verbal; remissão ver συγκεράννυμι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7131,
+          "line": 70691,
+          "parts": [
+            "συνκέκραμαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συγκεκέρασμαι",
+              "present": true
+            },
+            {
+              "form": "συγκεράννυμι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνκέκραμαι",
+          "rowLemma": "συνκέκραμαι",
+          "cardLemma": "συνκέκραμαι",
+          "id": "entry-bdag-0346-06",
+          "meta": "forma verbal; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνκέκραμαι forma verbal; remissão ver συγκεράννυμι BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7132,
+          "line": 70695,
+          "parts": [
+            "συνλ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συλλ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνλ-",
+          "rowLemma": "συνλ-",
+          "cardLemma": "συνλ-",
+          "id": "entry-bdag-0346-07",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνλ- remissão ver συλλ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7133,
+          "line": 70699,
+          "parts": [
+            "συνμ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συμμ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνμ-",
+          "rowLemma": "συνμ-",
+          "cardLemma": "συνμ-",
+          "id": "entry-bdag-0346-08",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνμ- remissão ver συμμ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7134,
+          "line": 70704,
+          "parts": [
+            "συνοδεύω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνοδεύσω",
+              "present": true
+            },
+            {
+              "form": "συνώδευσα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνοδεύω",
+          "rowLemma": "συνοδεύω",
+          "cardLemma": "συνοδεύω",
+          "id": "entry-bdag-0346-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνοδεύω verbo viajar juntamente com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7135,
+          "line": 70715,
+          "parts": [
+            "συνοδία, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνοδία",
+              "present": true
+            },
+            {
+              "form": "ὁδός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνοδία, ας, ἡ",
+          "rowLemma": "συνοδία, ας, ἡ",
+          "cardLemma": "συνοδία, ας, ἡ",
+          "id": "entry-bdag-0346-10",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνοδία, ας, ἡ substantivo feminino caravana; grupo de viajantes BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7136,
+          "line": 70719,
+          "parts": [
+            "σύνοδος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ὁδός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύνοδος, ου, ὁ",
+          "rowLemma": "σύνοδος, ου, ὁ",
+          "cardLemma": "σύνοδος, ου, ὁ",
+          "id": "entry-bdag-0346-11",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύνοδος, ου, ὁ substantivo masculino companheiro de viagem BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7137,
+          "line": 70723,
+          "parts": [
+            "σύνοδος, ου, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "διὰ τί οὐκ ἐφάνης τῇ συνόδῳ ἡμῶν;",
+              "present": true
+            },
+            {
+              "form": "συναγωγῇ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύνοδος, ου, ἡ",
+          "rowLemma": "σύνοδος, ου, ἡ",
+          "cardLemma": "σύνοδος, ου, ἡ",
+          "id": "entry-bdag-0346-12",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύνοδος, ου, ἡ substantivo feminino assembleia; reunião BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7138,
+          "line": 70728,
+          "parts": [
+            "σύνοιδα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίσασιν",
+              "present": true
+            },
+            {
+              "form": "συνειδυίης",
+              "present": true
+            },
+            {
+              "form": "εἰδυίης",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύνοιδα",
+          "rowLemma": "σύνοιδα",
+          "cardLemma": "σύνοιδα",
+          "id": "entry-bdag-0346-13",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύνοιδα verbo estar a par; saber; ter consciência de BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7139,
+          "line": 70739,
+          "parts": [
+            "συνοικέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνοικήσει",
+              "present": true
+            },
+            {
+              "form": "συνῴκησα",
+              "present": true
+            },
+            {
+              "form": "συνῳκηκυῖα",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "οἶκος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνοικέω",
+          "rowLemma": "συνοικέω",
+          "cardLemma": "συνοικέω",
+          "id": "entry-bdag-0346-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνοικέω verbo viver com; coabitar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7140,
+          "line": 70744,
+          "parts": [
+            "συνοικοδομέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνῳκοδομήθην",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνοικοδομέω",
+          "rowLemma": "συνοικοδομέω",
+          "cardLemma": "συνοικοδομέω",
+          "id": "entry-bdag-0346-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνοικοδομέω verbo edificar conjuntamente; incorporar à construção BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7141,
+          "line": 70755,
+          "parts": [
+            "σύνολος",
+            ", η, ον"
+          ],
+          "separators": [
+            " "
+          ],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνόλως",
+              "present": true
+            },
+            {
+              "form": "τὸ σύνολον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύνολος , η, ον",
+          "rowLemma": "σύνολος , η, ον",
+          "cardLemma": "σύνολος , η, ον",
+          "id": "entry-bdag-0346-16",
+          "meta": "adjetivo; uso adverbial",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύνολος , η, ον adjetivo; uso adverbial de modo algum; absolutamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7142,
+          "line": 70760,
+          "parts": [
+            "συνομιλέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "συνομιλέω",
+          "rowLemma": "συνομιλέω",
+          "cardLemma": "συνομιλέω",
+          "id": "entry-bdag-0346-17",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνομιλέω verbo conversar; conviver; ter relações sexuais BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 7143,
+          "line": 70774,
+          "parts": [
+            "συνομορέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύν",
+              "present": true
+            },
+            {
+              "form": "ὁμός",
+              "present": true
+            },
+            {
+              "form": "ὅρος",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "ὅρος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνομορέω",
+          "rowLemma": "συνομορέω",
+          "cardLemma": "συνομορέω",
+          "id": "entry-bdag-0346-18",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνομορέω verbo confinar com; ser contíguo a BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7144,
+          "line": 70779,
+          "parts": [
+            "συνοράω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεῖδον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνοράω",
+          "rowLemma": "συνοράω",
+          "cardLemma": "συνοράω",
+          "id": "entry-bdag-0346-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνοράω verbo perceber; compreender BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7145,
+          "line": 70790,
+          "parts": [
+            "συνορία, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ὅρος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνορία, ας, ἡ",
+          "rowLemma": "συνορία, ας, ἡ",
+          "cardLemma": "συνορία, ας, ἡ",
+          "id": "entry-bdag-0346-20",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνορία, ας, ἡ substantivo feminino região vizinha BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        }
+      ]
+    },
+    {
+      "module": 347,
+      "path": "lexicons/bdag-part-0347.js",
+      "sha": "0de01e1a844c8e8dfabd8e39cddcfa2374f396b6",
+      "sourceRecordsSha256": "791e9d7e0ec5e58035019144e499cf7dbb21aa2a80c584901195d68950ef6c5e",
+      "records": [
+        {
+          "ordinal": 7146,
+          "line": 70795,
+          "parts": [
+            "συνοχή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέχω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνοχή, ῆς, ἡ",
+          "rowLemma": "συνοχή, ῆς, ἡ",
+          "cardLemma": "συνοχή, ῆς, ἡ",
+          "id": "entry-bdag-0347-01",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνοχή, ῆς, ἡ substantivo feminino prisão; aflição; angústia BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7147,
+          "line": 70806,
+          "parts": [
+            "συνοψίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνώψισα",
+              "present": true
+            },
+            {
+              "form": "σύν",
+              "present": true
+            },
+            {
+              "form": "ὀψίζω",
+              "present": true
+            },
+            {
+              "form": "ὄψις",
+              "present": true
+            },
+            {
+              "form": "τὰς ὥρας",
+              "present": true
+            },
+            {
+              "form": "συνεψήφισα",
+              "present": true
+            },
+            {
+              "form": "τὴν ποσότητα τῆς δαπάνης",
+              "present": true
+            },
+            {
+              "form": "συμψηφίσας",
+              "present": true
+            },
+            {
+              "form": "ὄπωπα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνοψίζω",
+          "rowLemma": "συνοψίζω",
+          "cardLemma": "συνοψίζω",
+          "id": "entry-bdag-0347-02",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνοψίζω verbo calcular; estimar; contar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7148,
+          "line": 70810,
+          "parts": [
+            "συνπ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συμπ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνπ-",
+          "rowLemma": "συνπ-",
+          "cardLemma": "συνπ-",
+          "id": "entry-bdag-0347-03",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνπ- remissão ver συμπ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7149,
+          "line": 70814,
+          "parts": [
+            "συνρ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συρρ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνρ-",
+          "rowLemma": "συνρ-",
+          "cardLemma": "συνρ-",
+          "id": "entry-bdag-0347-04",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνρ- remissão ver συρρ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7150,
+          "line": 70818,
+          "parts": [
+            "συνσ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συσς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνσ-",
+          "rowLemma": "συνσ-",
+          "cardLemma": "συνσ-",
+          "id": "entry-bdag-0347-05",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνσ- remissão ver συσς- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7151,
+          "line": 70822,
+          "parts": [
+            "συνσπ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συσπ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνσπ-",
+          "rowLemma": "συνσπ-",
+          "cardLemma": "συνσπ-",
+          "id": "entry-bdag-0347-06",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνσπ- remissão ver συσπ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7152,
+          "line": 70826,
+          "parts": [
+            "συνστ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συστ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνστ-",
+          "rowLemma": "συνστ-",
+          "cardLemma": "συνστ-",
+          "id": "entry-bdag-0347-07",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνστ- remissão ver συστ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7153,
+          "line": 70830,
+          "parts": [
+            "σύνταξις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "οὐχ ὥσπερ σύνταξιν τῶν κυριακῶν ποιούμενος λογίων",
+              "present": true
+            },
+            {
+              "form": "τάσσω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύνταξις, εως, ἡ",
+          "rowLemma": "σύνταξις, εως, ἡ",
+          "cardLemma": "σύνταξις, εως, ἡ",
+          "id": "entry-bdag-0347-08",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύνταξις, εως, ἡ substantivo feminino disposição sistemática; exposição organizada BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7154,
+          "line": 70834,
+          "parts": [
+            "συνταράσσω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνταράξω",
+              "present": true
+            },
+            {
+              "form": "συνετάραξα",
+              "present": true
+            },
+            {
+              "form": "συνταραχθήσονται",
+              "present": true
+            },
+            {
+              "form": "συνεταράχθν",
+              "present": true
+            },
+            {
+              "form": "συνταραχθεὶς ὑπὸ νόσων",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνταράσσω",
+          "rowLemma": "συνταράσσω",
+          "cardLemma": "συνταράσσω",
+          "id": "entry-bdag-0347-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνταράσσω verbo perturbar; lançar em confusão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7155,
+          "line": 70839,
+          "parts": [
+            "συντάσσω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συντάξει",
+              "present": true
+            },
+            {
+              "form": "συνέταξα",
+              "present": true
+            },
+            {
+              "form": "συνεταξάμην",
+              "present": true
+            },
+            {
+              "form": "συντέταχα",
+              "present": true
+            },
+            {
+              "form": "συνταγέντος",
+              "present": true
+            },
+            {
+              "form": "συντέτακται",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντάσσω",
+          "rowLemma": "συντάσσω",
+          "cardLemma": "συντάσσω",
+          "id": "entry-bdag-0347-10",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντάσσω verbo ordenar; prescrever; organizar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7156,
+          "line": 70850,
+          "parts": [
+            "συνταφείς"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνθάπτω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνταφείς",
+          "rowLemma": "συνταφείς",
+          "cardLemma": "συνταφείς",
+          "id": "entry-bdag-0347-11",
+          "meta": "particípio; remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνταφείς particípio; remissão ver συνθάπτω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7157,
+          "line": 70854,
+          "parts": [
+            "συντέλεια, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ς. τοῦ ἔτους",
+              "present": true
+            },
+            {
+              "form": "συντέλεια (τοῦ) αἰῶνος",
+              "present": true
+            },
+            {
+              "form": "αἰών",
+              "present": true
+            },
+            {
+              "form": "τοῦ αἰῶνος τούτου",
+              "present": true
+            },
+            {
+              "form": "τῶν αἰώνων",
+              "present": true
+            },
+            {
+              "form": "ς. καὶ ἐκπύρωσις τοῦ παντός",
+              "present": true
+            },
+            {
+              "form": "τῶν καιρῶν",
+              "present": true
+            },
+            {
+              "form": "τοῦ κόσμου",
+              "present": true
+            },
+            {
+              "form": "ἐπ’ ἐσχάτων τῶν ἡμερῶν τῆς συντελείας",
+              "present": true
+            },
+            {
+              "form": "καιρὸς",
+              "present": true
+            },
+            {
+              "form": "συντελείας",
+              "present": true
+            },
+            {
+              "form": "τὴν ἡμέραν τῆς συντελείας",
+              "present": true
+            },
+            {
+              "form": "τέλος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντέλεια, ας, ἡ",
+          "rowLemma": "συντέλεια, ας, ἡ",
+          "cardLemma": "συντέλεια, ας, ἡ",
+          "id": "entry-bdag-0347-12",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντέλεια, ας, ἡ substantivo feminino consumação; conclusão; fim BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 7158,
+          "line": 70859,
+          "parts": [
+            "συντελέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συντελέσω",
+              "present": true
+            },
+            {
+              "form": "συνετέλεσα",
+              "present": true
+            },
+            {
+              "form": "συντελεσθήσομαι",
+              "present": true
+            },
+            {
+              "form": "συνετελέσθην",
+              "present": true
+            },
+            {
+              "form": "συντετέλεσθε",
+              "present": true
+            },
+            {
+              "form": "συντετέλεσται",
+              "present": true
+            },
+            {
+              "form": "συντετελεσμένος",
+              "present": true
+            },
+            {
+              "form": "συντετελέσθαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντελέω",
+          "rowLemma": "συντελέω",
+          "cardLemma": "συντελέω",
+          "id": "entry-bdag-0347-13",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντελέω verbo concluir; cumprir; esgotar-se; terminar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 9
+        },
+        {
+          "ordinal": 7159,
+          "line": 70876,
+          "parts": [
+            "συντέμνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συντέτμηκα",
+              "present": true
+            },
+            {
+              "form": "συνετμήθησαν",
+              "present": true
+            },
+            {
+              "form": "συντέτμηται",
+              "present": true
+            },
+            {
+              "form": "συντετμημένος",
+              "present": true
+            },
+            {
+              "form": "ὁ τὸν ἐνιαυτὸν συντεμὼν εἰς μῆν’ ἕνα",
+              "present": true
+            },
+            {
+              "form": "τοὺς καιρούς",
+              "present": true
+            },
+            {
+              "form": "λόγον συντελῶν καὶ συντέμνων ποιήσει ὁ κύριος",
+              "present": true
+            },
+            {
+              "form": "συν",
+              "present": true
+            },
+            {
+              "form": "συντελέω",
+              "present": true
+            },
+            {
+              "form": "σύντεμνε",
+              "present": true
+            },
+            {
+              "form": "ἵνα συντεμὼν εἴπω",
+              "present": true
+            },
+            {
+              "form": "συντεμὼν τὸν λόγον",
+              "present": true
+            },
+            {
+              "form": "λόγους ξυντεμεῖν πάντας",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντέμνω",
+          "rowLemma": "συντέμνω",
+          "cardLemma": "συντέμνω",
+          "id": "entry-bdag-0347-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντέμνω verbo abreviar; encurtar; limitar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7160,
+          "line": 70880,
+          "parts": [
+            "συντεχνίτης, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἄνδρες συντεχνῖται",
+              "present": true
+            },
+            {
+              "form": "τέχνη",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντεχνίτης, ου, ὁ",
+          "rowLemma": "συντεχνίτης, ου, ὁ",
+          "cardLemma": "συντεχνίτης, ου, ὁ",
+          "id": "entry-bdag-0347-15",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντεχνίτης, ου, ὁ substantivo masculino companheiro de ofício BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7161,
+          "line": 70885,
+          "parts": [
+            "συντηρέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνετήρουν",
+              "present": true
+            },
+            {
+              "form": "συντηρήσω",
+              "present": true
+            },
+            {
+              "form": "συνετήρησα",
+              "present": true
+            },
+            {
+              "form": "ἐσυνετήρησα",
+              "present": true
+            },
+            {
+              "form": "συντηρηθήσεται",
+              "present": true
+            },
+            {
+              "form": "συνετηρήθησαν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντηρέω",
+          "rowLemma": "συντηρέω",
+          "cardLemma": "συντηρέω",
+          "id": "entry-bdag-0347-16",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντηρέω verbo proteger; preservar; guardar na memória BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 7162,
+          "line": 70900,
+          "parts": [
+            "συντίθημι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέθηκα",
+              "present": true
+            },
+            {
+              "form": "συνεθέμην",
+              "present": true
+            },
+            {
+              "form": "συνετεθείμην",
+              "present": true
+            },
+            {
+              "form": "συντεθειμένος",
+              "present": true
+            },
+            {
+              "form": "συνετέθης",
+              "present": true
+            },
+            {
+              "form": "συντεθέντες",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντίθημι",
+          "rowLemma": "συντίθημι",
+          "cardLemma": "συντίθημι",
+          "id": "entry-bdag-0347-17",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντίθημι verbo colocar junto; acordar; decidir; concordar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 7163,
+          "line": 70918,
+          "parts": [
+            "σύντομος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "σύντομος, ον",
+          "rowLemma": "σύντομος, ον",
+          "cardLemma": "σύντομος, ον",
+          "id": "entry-bdag-0347-18",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύντομος, ον adjetivo breve; rápido; pronto BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7164,
+          "line": 70930,
+          "parts": [
+            "συντόμως"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύντομος",
+              "present": true
+            },
+            {
+              "form": "συντέμνω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντόμως",
+          "rowLemma": "συντόμως",
+          "cardLemma": "συντόμως",
+          "id": "entry-bdag-0347-19",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντόμως advérbio prontamente; brevemente; concisamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7165,
+          "line": 70941,
+          "parts": [
+            "σύντονος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τὸ σύντονον",
+              "present": true
+            },
+            {
+              "form": "τὸ ς. τῆς σπουδῆς",
+              "present": true
+            },
+            {
+              "form": "ὑμῶν τὸ σύντονον τῆς ἀληθείας",
+              "present": true
+            },
+            {
+              "form": "συντονώτερον γράφειν",
+              "present": true
+            },
+            {
+              "form": "τείνω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύντονος, ον",
+          "rowLemma": "σύντονος, ον",
+          "cardLemma": "σύντονος, ον",
+          "id": "entry-bdag-0347-20",
+          "meta": "adjetivo; uso substantivado e adverbial",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύντονος, ον adjetivo; uso substantivado e adverbial desejo intenso; zelo; mais incisivamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        }
+      ]
+    },
+    {
+      "module": 348,
+      "path": "lexicons/bdag-part-0348.js",
+      "sha": "bf872e874404113277ff7226ab95a62d9a81add3",
+      "sourceRecordsSha256": "116b59b8aa6b544b47a4db433f222a88134f69910d886c8bb6ff47f765c6a6fa",
+      "records": [
+        {
+          "ordinal": 7166,
+          "line": 70946,
+          "parts": [
+            "συντρέχω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνδραμοῦνται",
+              "present": true
+            },
+            {
+              "form": "συνέδραμον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντρέχω",
+          "rowLemma": "συντρέχω",
+          "cardLemma": "συντρέχω",
+          "id": "entry-bdag-0348-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντρέχω verbo correr juntamente; associar-se; concordar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 7167,
+          "line": 70960,
+          "parts": [
+            "συντριβή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "εἰς συντριβήν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντριβή, ῆς, ἡ",
+          "rowLemma": "συντριβή, ῆς, ἡ",
+          "cardLemma": "συντριβή, ῆς, ἡ",
+          "id": "entry-bdag-0348-02",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντριβή, ῆς, ἡ substantivo feminino esmagamento; destruição BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7168,
+          "line": 70965,
+          "parts": [
+            "συντρίβω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συντρίψω",
+              "present": true
+            },
+            {
+              "form": "συνέτριψα",
+              "present": true
+            },
+            {
+              "form": "συντριβήσομαι",
+              "present": true
+            },
+            {
+              "form": "συνετρίβην",
+              "present": true
+            },
+            {
+              "form": "συντετρῖφθαι",
+              "present": true
+            },
+            {
+              "form": "συντετριμμένος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντρίβω",
+          "rowLemma": "συντρίβω",
+          "cardLemma": "συντρίβω",
+          "id": "entry-bdag-0348-03",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντρίβω verbo quebrar; esmagar; maltratar; aniquilar; quebrantar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 8
+        },
+        {
+          "ordinal": 7169,
+          "line": 70982,
+          "parts": [
+            "σύντριμμα, ατος, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συντρίβω",
+              "present": true
+            },
+            {
+              "form": "τρίβω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύντριμμα, ατος, τό",
+          "rowLemma": "σύντριμμα, ατος, τό",
+          "cardLemma": "σύντριμμα, ατος, τό",
+          "id": "entry-bdag-0348-04",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύντριμμα, ατος, τό substantivo neutro destruição; ruína BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7170,
+          "line": 70986,
+          "parts": [
+            "σύντροφος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συντρέφομαι",
+              "present": true
+            },
+            {
+              "form": "ὁ ς",
+              "present": true
+            },
+            {
+              "form": "τινός",
+              "present": true
+            },
+            {
+              "form": "σύντροφος τοῦ βασιλέως",
+              "present": true
+            },
+            {
+              "form": "Μαναήν",
+              "present": true
+            },
+            {
+              "form": "σύντρ",
+              "present": true
+            },
+            {
+              "form": "τρέφω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύντροφος, ον",
+          "rowLemma": "σύντροφος, ον",
+          "cardLemma": "σύντροφος, ον",
+          "id": "entry-bdag-0348-05",
+          "meta": "adjetivo substantivado",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύντροφος, ον adjetivo substantivado irmão de criação; companheiro de juventude; amigo íntimo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7171,
+          "line": 70990,
+          "parts": [
+            "συντυγχάνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέτυχον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντυγχάνω",
+          "rowLemma": "συντυγχάνω",
+          "cardLemma": "συντυγχάνω",
+          "id": "entry-bdag-0348-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντυγχάνω verbo encontrar-se com; juntar-se a BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7172,
+          "line": 70994,
+          "parts": [
+            "Συντύχη, ης, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "Συντύχη, ης, ἡ",
+          "rowLemma": "Συντύχη, ης, ἡ",
+          "cardLemma": "Συντύχη, ης, ἡ",
+          "id": "entry-bdag-0348-07",
+          "meta": "nome próprio feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Συντύχη, ης, ἡ nome próprio feminino Síntique BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7173,
+          "line": 70998,
+          "parts": [
+            "συντυχία, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "κατὰ ς",
+              "present": true
+            },
+            {
+              "form": "κατὰ τὴν ς",
+              "present": true
+            },
+            {
+              "form": "εία)",
+              "present": true
+            },
+            {
+              "form": "συγκυρία",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συντυχία, ας, ἡ",
+          "rowLemma": "συντυχία, ας, ἡ",
+          "cardLemma": "συντυχία, ας, ἡ",
+          "id": "entry-bdag-0348-08",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συντυχία, ας, ἡ substantivo feminino coincidência; acaso BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7174,
+          "line": 71002,
+          "parts": [
+            "συνυποκρίνομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνυπεκρίθην",
+              "present": true
+            },
+            {
+              "form": "κρίνω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνυποκρίνομαι",
+          "rowLemma": "συνυποκρίνομαι",
+          "cardLemma": "συνυποκρίνομαι",
+          "id": "entry-bdag-0348-09",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνυποκρίνομαι verbo participar da dissimulação; unir-se na hipocrisia BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7175,
+          "line": 71006,
+          "parts": [
+            "συνυπουργέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "συνυπουργούντων ὑμῶν ὑπὲρ ἡμῶν τῇ δεήσει",
+              "present": true
+            },
+            {
+              "form": "ἔργον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνυπουργέω",
+          "rowLemma": "συνυπουργέω",
+          "cardLemma": "συνυπουργέω",
+          "id": "entry-bdag-0348-10",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνυπουργέω verbo cooperar; ajudar juntamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7176,
+          "line": 71010,
+          "parts": [
+            "συνφ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συμφ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνφ-",
+          "rowLemma": "συνφ-",
+          "cardLemma": "συνφ-",
+          "id": "entry-bdag-0348-11",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνφ- remissão ver συμφ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7177,
+          "line": 71014,
+          "parts": [
+            "συνχ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συγχ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνχ-",
+          "rowLemma": "συνχ-",
+          "cardLemma": "συνχ-",
+          "id": "entry-bdag-0348-12",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνχ- remissão ver συγχ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7178,
+          "line": 71018,
+          "parts": [
+            "συνψ-"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συμψ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνψ-",
+          "rowLemma": "συνψ-",
+          "cardLemma": "συνψ-",
+          "id": "entry-bdag-0348-13",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνψ- remissão ver συμψ- BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7179,
+          "line": 71022,
+          "parts": [
+            "συνωδίνω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ὠδίνω",
+              "present": true
+            },
+            {
+              "form": "πᾶσα ἡ κτίσις συστενάζει καὶ συνωδίνει",
+              "present": true
+            },
+            {
+              "form": "στενάζειν",
+              "present": true
+            },
+            {
+              "form": "ὠδῖνες",
+              "present": true
+            },
+            {
+              "form": "κτίσις",
+              "present": true
+            },
+            {
+              "form": "ἐπειδὰν ἡ μεμυκυῖα γῆ τὰς κυοφορουμένας ἔνδον ὠδῖνας ἐκφήνῃ",
+              "present": true
+            },
+            {
+              "form": "στενάξαι",
+              "present": true
+            },
+            {
+              "form": "ὠδίς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνωδίνω",
+          "rowLemma": "συνωδίνω",
+          "cardLemma": "συνωδίνω",
+          "id": "entry-bdag-0348-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνωδίνω verbo sofrer dores juntamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7180,
+          "line": 71026,
+          "parts": [
+            "συνωμοσία, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνόμνυμι",
+              "present": true
+            },
+            {
+              "form": "συνωμοσίαν ποιεῖσθαι",
+              "present": true
+            },
+            {
+              "form": "ὄμνυμι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συνωμοσία, ας, ἡ",
+          "rowLemma": "συνωμοσία, ας, ἡ",
+          "cardLemma": "συνωμοσία, ας, ἡ",
+          "id": "entry-bdag-0348-15",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συνωμοσία, ας, ἡ substantivo feminino conspiração; complô BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7181,
+          "line": 71030,
+          "parts": [
+            "Σύρα, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Συροφοινίκισσα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Σύρα, ας, ἡ",
+          "rowLemma": "Σύρα, ας, ἡ",
+          "cardLemma": "Σύρα, ας, ἡ",
+          "id": "entry-bdag-0348-16",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Σύρα, ας, ἡ substantivo feminino mulher síria BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7182,
+          "line": 71034,
+          "parts": [
+            "Συράκουσαι, ῶν, αἱ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "Συράκουσαι, ῶν, αἱ",
+          "rowLemma": "Συράκουσαι, ῶν, αἱ",
+          "cardLemma": "Συράκουσαι, ῶν, αἱ",
+          "id": "entry-bdag-0348-17",
+          "meta": "topônimo feminino plural",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Συράκουσαι, ῶν, αἱ topônimo feminino plural Siracusa BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7183,
+          "line": 71038,
+          "parts": [
+            "Συρία, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Συρίη",
+              "present": true
+            },
+            {
+              "form": "Ἀντιόχεια τῆς Σ",
+              "present": true
+            },
+            {
+              "form": "Ἀντιόχεια",
+              "present": true
+            },
+            {
+              "form": "ἡγεμονεύω",
+              "present": true
+            },
+            {
+              "form": "Κυρήνιος",
+              "present": true
+            },
+            {
+              "form": "ἡ ἐκκλησία ἡ ἐν Συρίᾳ",
+              "present": true
+            },
+            {
+              "form": "ὁ ἐπίσκοπος Συρίας",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Συρία, ας, ἡ",
+          "rowLemma": "Συρία, ας, ἡ",
+          "cardLemma": "Συρία, ας, ἡ",
+          "id": "entry-bdag-0348-18",
+          "meta": "topônimo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Συρία, ας, ἡ topônimo feminino Síria BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 7184,
+          "line": 71042,
+          "parts": [
+            "Σύρος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "Σύρος, ου, ὁ",
+          "rowLemma": "Σύρος, ου, ὁ",
+          "cardLemma": "Σύρος, ου, ὁ",
+          "id": "entry-bdag-0348-19",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Σύρος, ου, ὁ substantivo masculino homem sírio BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7185,
+          "line": 71046,
+          "parts": [
+            "Συροφοινίκισσα, ης, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Συροφοίνιξ",
+              "present": true
+            },
+            {
+              "form": "ἡ Φοινίκη Συρία",
+              "present": true
+            },
+            {
+              "form": "Συροφοινίκη:",
+              "present": true
+            },
+            {
+              "form": "Λιβυφοίνικες",
+              "present": true
+            },
+            {
+              "form": "Συροφοίνισσα, Σύρα Φοινίκισσα",
+              "present": true
+            },
+            {
+              "form": "Χαναναῖος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Συροφοινίκισσα, ης, ἡ",
+          "rowLemma": "Συροφοινίκισσα, ης, ἡ",
+          "cardLemma": "Συροφοινίκισσα, ης, ἡ",
+          "id": "entry-bdag-0348-20",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Συροφοινίκισσα, ης, ἡ substantivo feminino mulher siro-fenícia BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        }
+      ]
+    }
+  ]
+}

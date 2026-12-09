@@ -801,12 +801,12 @@
       "percent": 96.05
     },
     "directRetrospective": {
-      "numerator": 720,
+      "numerator": 960,
       "denominator": 1105,
       "unit": "cabeçalhos",
       "method": "Série F02 direta independente; leitura dos bytes C012 e confrontos estruturais individuais.",
       "provisional": false,
-      "percent": 65.16
+      "percent": 86.88
     },
     "definitiveIncorporation": {
       "numerator": null,
@@ -922,7 +922,7 @@
       ],
       "unit": "cabeçalhos reconfrontados diretamente nesta nova série",
       "target": 1105,
-      "certified": 720,
+      "certified": 960,
       "batches": [
         {
           "id": "F02-L01",
@@ -962,10 +962,11 @@
           "start": 6946,
           "end": 7185,
           "target": 240,
-          "completed": 0,
-          "status": "PENDENTE",
+          "completed": 240,
+          "status": "CONCLUIDA",
           "moduleStart": 337,
-          "moduleEnd": 348
+          "moduleEnd": 348,
+          "checkpoint": "docs/BDAG_F02_CHECKPOINT_L04_20261209.json"
         },
         {
           "id": "F02-L05",
@@ -983,7 +984,7 @@
         "Registrar divergências e classificação com evidência, sem apagar registros históricos nem corrigir corpus nesta fase",
         "Recontar cobertura sem duplicação, conservar módulo 0356 parcial após ordinal 7330; 1105/1105 verificados ou bloqueio explícito"
       ],
-      "next": "F02-L04: 6946–7185"
+      "next": "F02-L05: 7186–7330"
     },
     {
       "id": "F03",
@@ -1117,12 +1118,12 @@
   ],
   "nextAuthorized": {
     "phase": "F02",
-    "batch": "F02-L04",
-    "action": "Confrontar individualmente ordinais 6946–7185, módulos 0337–0348, com fonte C012 e SHA-256 revalidado; preservar séries congeladas e evidências L01–L03.",
-    "firstOrdinal": 6946,
-    "lastOrdinal": 7185,
-    "moduleStart": 337,
-    "moduleEnd": 348,
+    "batch": "F02-L05",
+    "action": "Confrontar individualmente ordinais 7186–7330, módulos 0349–0356 (0356 parcial cinco pares), fonte C012 pelo Caminho C com SHA-256 revalidado, prioridades 7251, 7252, 7285, 7329 e fronteira Τ; preservar offset 7500. Não executar F03.",
+    "firstOrdinal": 7186,
+    "lastOrdinal": 7330,
+    "moduleStart": 349,
+    "moduleEnd": 356,
     "offset": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -1147,7 +1148,10 @@
       "docs/BDAG_F02_CHECKPOINT_L02_20261208.json",
       "docs/BDAG_F02_L03_EVIDENCIAS_A_20261209.json",
       "docs/BDAG_F02_L03_EVIDENCIAS_B_20261209.json",
-      "docs/BDAG_F02_CHECKPOINT_L03_20261209.json"
+      "docs/BDAG_F02_CHECKPOINT_L03_20261209.json",
+      "docs/BDAG_F02_L04_EVIDENCIAS_A_20261209.json",
+      "docs/BDAG_F02_L04_EVIDENCIAS_B_20261209.json",
+      "docs/BDAG_F02_CHECKPOINT_L04_20261209.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1225,25 +1229,25 @@
     "condition": "Válido com publicação confirmada; não equivale a auditoria atômica ou identidade histórica binária."
   },
   "f02DirectSeries": {
-    "completed": 720,
+    "completed": 960,
     "target": 1105,
-    "remaining": 385,
-    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L03_20261209.json",
+    "remaining": 145,
+    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L04_20261209.json",
     "counts": {
-      "directRechecks": 720,
-      "modulesConfronted": 36,
-      "exactHeaders": 717,
-      "headerScopeDifferences": 3,
-      "rowCardMatches": 720,
-      "distinctIds": 720,
+      "directRechecks": 960,
+      "modulesConfronted": 48,
+      "exactHeaders": 956,
+      "headerScopeDifferences": 4,
+      "rowCardMatches": 960,
+      "distinctIds": 960,
       "duplicateIdsWithinBatch": 0,
-      "c71Occurrences": 724,
-      "c71Lines": 720,
-      "c72HeaderLineOccurrences": 2793,
-      "c72TextualPresences": 2792,
-      "c10Occurrences": 5,
-      "numberedHomonyms": 2,
-      "groupedMarkerLines": 4,
+      "c71Occurrences": 966,
+      "c71Lines": 960,
+      "c72HeaderLineOccurrences": 3709,
+      "c72TextualPresences": 3708,
+      "c10Occurrences": 7,
+      "numberedHomonyms": 4,
+      "groupedMarkerLines": 6,
       "sourceInventoryAdded": 0,
       "articlesAdded": 0,
       "atomicAuditsCompleted": 0
@@ -1278,6 +1282,16 @@
         "rowCardHeader": "σκυθρωπός",
         "evidence": "Dois c71 separados por espaço; o segundo contém , (ή), όν; o primeiro parágrafo do cartão conserva literalmente o cabeçalho completo. Diferença de escopo, não ausência do paradigma no corpo.",
         "correction": null
+      },
+      {
+        "ordinal": 7010,
+        "line": 69825,
+        "id": "entry-bdag-0340-05",
+        "classification": "DIRECTLY_CONFIRMED_HEADER_SPACING_BEFORE_COMMA_IN_BODY",
+        "sourceHeader": "συμφύγιον , ου, τό",
+        "rowCardHeader": "συμφύγιον, ου, τό",
+        "evidence": "Dois c71 separados por espaço; linha/cartão omitem espaço antes da vírgula; corpo conserva literalmente o cabeçalho completo e os cinco c72. Diferença gráfica, não perda flexional. Não é cabeçalho exato.",
+        "correction": null
       }
     ],
     "evidenceBlobs": {
@@ -1292,6 +1306,10 @@
       "L03": {
         "sublotA": "d40a7cebe8132645fefdebef056ba654edf21823",
         "sublotB": "03d66b36a4c3f80ab9e5c12f432720fdb654fb14"
+      },
+      "L04": {
+        "sublotA": "0cdf303b73e4b02f24e3a48af961291d6c7ac8e3",
+        "sublotB": "e326c5e5a5fa4f9de8572dd53cada6c7222fc8b5"
       }
     },
     "sectionBoundariesDirect": [
