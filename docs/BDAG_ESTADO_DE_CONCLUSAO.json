@@ -801,12 +801,12 @@
       "percent": 96.05
     },
     "directRetrospective": {
-      "numerator": 240,
+      "numerator": 480,
       "denominator": 1105,
       "unit": "cabeçalhos",
       "method": "Série F02 direta independente; leitura dos bytes C012 e confrontos estruturais individuais.",
       "provisional": false,
-      "percent": 21.72
+      "percent": 43.44
     },
     "definitiveIncorporation": {
       "numerator": null,
@@ -885,13 +885,13 @@
     },
     "indirectNext": null,
     "directCheckpoint": {
-      "ordinal": 6466,
-      "module": 313,
-      "line": 65966,
+      "ordinal": 6706,
+      "module": 325,
+      "line": 67539,
       "offset": 7500,
-      "pendingInventoried": 865,
-      "lemma": "πωλέω",
-      "status": "READY_FOR_F02_L02"
+      "pendingInventoried": 625,
+      "lemma": "σκεπάζω",
+      "status": "READY_FOR_F02_L03"
     },
     "blockedComplementaryOrdinals": []
   },
@@ -922,7 +922,7 @@
       ],
       "unit": "cabeçalhos reconfrontados diretamente nesta nova série",
       "target": 1105,
-      "certified": 240,
+      "certified": 480,
       "batches": [
         {
           "id": "F02-L01",
@@ -940,10 +940,11 @@
           "start": 6466,
           "end": 6705,
           "target": 240,
-          "completed": 0,
-          "status": "PENDENTE",
+          "completed": 240,
+          "status": "CONCLUIDA",
           "moduleStart": 313,
-          "moduleEnd": 324
+          "moduleEnd": 324,
+          "checkpoint": "docs/BDAG_F02_CHECKPOINT_L02_20261208.json"
         },
         {
           "id": "F02-L03",
@@ -981,7 +982,7 @@
         "Registrar divergências e classificação com evidência, sem apagar registros históricos nem corrigir corpus nesta fase",
         "Recontar cobertura sem duplicação, conservar módulo 0356 parcial após ordinal 7330; 1105/1105 verificados ou bloqueio explícito"
       ],
-      "next": "F02-L02: 6466–6705"
+      "next": "F02-L03: 6706–6945"
     },
     {
       "id": "F03",
@@ -1115,12 +1116,12 @@
   ],
   "nextAuthorized": {
     "phase": "F02",
-    "batch": "F02-L02",
-    "action": "Confrontar individualmente ordinais 6466–6705, módulos 0313–0324, com fonte C012 e SHA-256 revalidado; preservar as séries congeladas e a evidência L01.",
-    "firstOrdinal": 6466,
-    "lastOrdinal": 6705,
-    "moduleStart": 313,
-    "moduleEnd": 324,
+    "batch": "F02-L03",
+    "action": "Confrontar individualmente ordinais 6706–6945, módulos 0325–0336, com fonte C012 e SHA-256 revalidado; preservar séries congeladas e evidências L01–L02.",
+    "firstOrdinal": 6706,
+    "lastOrdinal": 6945,
+    "moduleStart": 325,
+    "moduleEnd": 336,
     "offset": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -1139,7 +1140,10 @@
       "docs/BDAG_F01_CHECKPOINT_012_20261208.json",
       "docs/BDAG_F02_L01_EVIDENCIAS_A_20261208.json",
       "docs/BDAG_F02_L01_EVIDENCIAS_B_20261208.json",
-      "docs/BDAG_F02_CHECKPOINT_L01_20261208.json"
+      "docs/BDAG_F02_CHECKPOINT_L01_20261208.json",
+      "docs/BDAG_F02_L02_EVIDENCIAS_A_20261208.json",
+      "docs/BDAG_F02_L02_EVIDENCIAS_B_20261208.json",
+      "docs/BDAG_F02_CHECKPOINT_L02_20261208.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1217,22 +1221,22 @@
     "condition": "Válido com publicação confirmada; não equivale a auditoria atômica ou identidade histórica binária."
   },
   "f02DirectSeries": {
-    "completed": 240,
+    "completed": 480,
     "target": 1105,
-    "remaining": 865,
-    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L01_20261208.json",
+    "remaining": 625,
+    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L02_20261208.json",
     "counts": {
-      "directRechecks": 240,
-      "modulesConfronted": 12,
-      "exactHeaders": 239,
-      "headerScopeDifferences": 1,
-      "rowCardMatches": 240,
-      "distinctIds": 240,
+      "directRechecks": 480,
+      "modulesConfronted": 24,
+      "exactHeaders": 478,
+      "headerScopeDifferences": 2,
+      "rowCardMatches": 480,
+      "distinctIds": 480,
       "duplicateIdsWithinBatch": 0,
-      "c71Occurrences": 242,
-      "c71Lines": 240,
-      "c72HeaderLineOccurrences": 981,
-      "c72TextualPresences": 981,
+      "c71Occurrences": 482,
+      "c71Lines": 480,
+      "c72HeaderLineOccurrences": 1930,
+      "c72TextualPresences": 1930,
       "c10Occurrences": 4,
       "numberedHomonyms": 2,
       "groupedMarkerLines": 2,
@@ -1250,11 +1254,61 @@
         "rowCardHeader": "πρόσλημψις/πρόσληψις, εως, ἡ",
         "evidence": "O genitivo e artigo εως, ἡ constam de c72 em negrito na mesma linha fonte; presentes no corpo do cartão. Não é lacuna ou fusão de lemas. Diferença de escopo tipográfico confirmada; sem correção nesta fase.",
         "correction": null
+      },
+      {
+        "ordinal": 6535,
+        "line": 66407,
+        "id": "entry-bdag-0316-10",
+        "classification": "DIRECTLY_CONFIRMED_HEADER_SCOPE_C71_C72_FEMININE_ARTICLE",
+        "sourceHeader": "ῥοῖζος, ου, ὁ",
+        "rowCardHeader": "ῥοῖζος, ου, ὁ e ἡ",
+        "evidence": "ἡ consta em c72 em negrito na mesma linha fonte, precedido por and; quatro segmentos c72 presentes textualmente no corpo. Diferença de escopo confirmada, não invenção de gênero.",
+        "correction": null
       }
     ],
     "evidenceBlobs": {
-      "sublotA": "b984344666eedb695975e20443017a93754a78e1",
-      "sublotB": "f8a20fa825bc8dafbadc0fa497059fafecc54e8f"
-    }
+      "L01": {
+        "sublotA": "b984344666eedb695975e20443017a93754a78e1",
+        "sublotB": "f8a20fa825bc8dafbadc0fa497059fafecc54e8f"
+      },
+      "L02": {
+        "sublotA": "1f7700e01716ece7859d4c6ed01b07200eb89a17",
+        "sublotB": "95c0200b331424799ec1c6ca98065f7790d530b1"
+      }
+    },
+    "sectionBoundariesDirect": [
+      {
+        "section": "Ρ",
+        "line": 66058,
+        "previous": {
+          "ordinal": 6473,
+          "line": 66038,
+          "lemma": "πώς",
+          "id": "entry-bdag-0313-08"
+        },
+        "following": {
+          "ordinal": 6474,
+          "line": 66062,
+          "lemma": "ρ´",
+          "id": "entry-bdag-0313-09"
+        }
+      },
+      {
+        "section": "Σ",
+        "line": 66525,
+        "previous": {
+          "ordinal": 6556,
+          "line": 66521,
+          "lemma": "ῥώννυμι",
+          "id": "entry-bdag-0317-11"
+        },
+        "following": {
+          "ordinal": 6557,
+          "line": 66529,
+          "lemma": "σαβαχθάνι",
+          "id": "entry-bdag-0317-12"
+        }
+      }
+    ]
   }
 }
