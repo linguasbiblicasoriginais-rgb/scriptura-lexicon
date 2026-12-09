@@ -1,0 +1,4397 @@
+{
+  "status": "SUBLOTE_05_ENCERRADO_COM_RETENCOES",
+  "parent": "b436b3d30b8aca8f46f7c9473139eaf172ea7adf",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "range": [
+    7381,
+    7400
+  ],
+  "new_admitted": [
+    7382,
+    7383,
+    7384,
+    7385,
+    7386,
+    7388,
+    7390,
+    7392,
+    7393,
+    7394,
+    7395,
+    7396,
+    7397,
+    7398,
+    7399,
+    7400
+  ],
+  "new_held": [
+    {
+      "ordinal": 7381,
+      "ref": "BDB, מֵעִם",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 16: 1Sm 20.23 não contém שׁאל Niph. nem מֵעִם; 20.28 contém נִשְׁאֹל נִשְׁאַל דָּוִד מֵעִמָּדִי. Âncora 57: rótulo Et 7:17, data-ref Esther 7:7; o capítulo termina no v. 10; 7.7 contém מֵאֵת, comparando outra preposição. Nenhuma alteração de fonte ou tabela autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07381-07400-conclusao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07381-07400-rascunhos-INTEGRAIS.json",
+      "draft_blob": "ea2b673946c1ed32b500e26aa794f447a6361fa0"
+    },
+    {
+      "ordinal": 7387,
+      "ref": "BDB, עַמּוֹנִי",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 5: 2Sm 23.37 apresenta הָעַמֹּנִי (grafia defectiva), diferentemente da forma plena הָעַמּוֹנִי sob a qual o BDB inclui a citação; o paralelo 1Cr 11.39 confirma a forma plena. O referente é o mesmo, mas a classificação ortográfica não é certificável literalmente no UXLC. Retenção conservadora, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07381-07400-conclusao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07381-07400-rascunhos-INTEGRAIS.json",
+      "draft_blob": "ea2b673946c1ed32b500e26aa794f447a6361fa0"
+    },
+    {
+      "ordinal": 7389,
+      "ref": "BDB, עַמִּיהוּד",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 1: Qere עַמִּיהוּד confirmado em 2Sm 13.37, mas a variante Ketiv do UXLC é עמיחוד, não עמיחור como cita BDB. Não emendar testemunho histórico.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07381-07400-conclusao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07381-07400-rascunhos-INTEGRAIS.json",
+      "draft_blob": "ea2b673946c1ed32b500e26aa794f447a6361fa0"
+    },
+    {
+      "ordinal": 7391,
+      "ref": "BDB, עמיחור",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 1: Ketiv עמיחור citado pelo BDB diverge do Ketiv עמיחוד registrado no UXLC de 2Sm 13.37. Qere עַמִּיהוּד e remissão ao ordinal 7389 confirmados; retenção sem substituir a variante.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07381-07400-conclusao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07381-07400-rascunhos-INTEGRAIS.json",
+      "draft_blob": "ea2b673946c1ed32b500e26aa794f447a6361fa0"
+    }
+  ],
+  "prepared": 20,
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07381-07400-rascunhos-INTEGRAIS.json",
+    "sha": "ea2b673946c1ed32b500e26aa794f447a6361fa0"
+  },
+  "census": {
+    "inventory": "bc182abc78080bd246e2ae790fa529329dda68b9",
+    "groups": [
+      "46fdb3d17c1945d19f8758857546799442b077b5",
+      "1ccee39593c30454d2d22cc51216d0fc7f61e0cb",
+      "153017c05f11fe7ee8dbfd7b516e1e3f4134b1d6",
+      "cfbef0f1fc3e1c8e91ab99e1df4834922815d3cc",
+      "6779f63fe79303e599e1d02ac96536a2303889db",
+      "0241990c7db4fb1c596482abfe446546fce80265",
+      "e4a9cde468e22716d6bbe40d4b4dec9e2e12f50a",
+      "d701bec650a46c0b73db87f07227ac39fe2b9790",
+      "6c6f232ed47042abd4aaa17749acf7cbb6309477",
+      "5b4879b3d29f4ab7505e31e47671eefd879d7d81",
+      "5d2ed8b1e385f8fb4d6dabce9e571cfd89f36c51",
+      "72554c3ba926b78667ae398c0da71de0ab895bf7",
+      "e48a81507468a311ae188f71bc20d5259c7ad0fd",
+      "b7c951d5b97fb9cc5613a668e80caeb59218d68c",
+      "c1cbd9ca35784eba1805074bb2e62406b717cc8e",
+      "37f96e9455ea23320eef6602494f26bce87f5146"
+    ],
+    "consolidated": [
+      "da8882ec29c8d3333803abd981077590464d9d73",
+      "e17e19c3de81fbecec14598c3d5f86cc5ffa5ef1"
+    ],
+    "biblical": 268,
+    "recovered": 268,
+    "unique_start_chapters": 157,
+    "supplemental_chapters": 4,
+    "supplement_blob": "e8f165ecb12e2eeb9f7a137b6bd95d6ceab07349",
+    "lexical": 13,
+    "lexical_blob": "d91f60beb53880334771bf18f2f43123408cde08",
+    "variants_blob": "0780227faa8412239a6ff966c5079f4105e68035",
+    "triage_blob": "1a1ba7281c0269bb0e25b051bf0d3514739f6320"
+  },
+  "contextual_evidence": [
+    {
+      "ordinal": 7381,
+      "headword": "מֵעִם",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Genesis 13:14",
+          "label": "Gn 13:14",
+          "href": "#escrituras/UXLC/GEN.13.14",
+          "document": {
+            "path": "uxlc-genesis-13.js",
+            "blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 2,
+          "ref": "Genesis 26:16",
+          "label": "26:16",
+          "href": "#escrituras/UXLC/GEN.26.16",
+          "document": {
+            "path": "uxlc-genesis-26.js",
+            "blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+            "verse": 16,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 3,
+          "ref": "I Samuel 10:2",
+          "label": "1 S 10:2",
+          "href": "#escrituras/UXLC/1SA.10.2",
+          "document": {
+            "path": "uxlc-1-samuel-10.js",
+            "blob": "c1bb357b6ada689e6f0061f6c5769e684187ce20",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 4,
+          "ref": "I Samuel 10:9",
+          "label": "9",
+          "href": "#escrituras/UXLC/1SA.10.9",
+          "document": {
+            "path": "uxlc-1-samuel-10.js",
+            "blob": "c1bb357b6ada689e6f0061f6c5769e684187ce20",
+            "verse": 9,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 5,
+          "ref": "I Samuel 14:17",
+          "label": "14:17",
+          "href": "#escrituras/UXLC/1SA.14.17",
+          "document": {
+            "path": "uxlc-1-samuel-14.js",
+            "blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+            "verse": 17,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 6,
+          "ref": "II Samuel 1:2",
+          "label": "2 S 1:2",
+          "href": "#escrituras/UXLC/2SA.1.2",
+          "document": {
+            "path": "uxlc-2-samuel-1.js",
+            "blob": "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 7,
+          "ref": "I Samuel 16:14",
+          "label": "1 S 16:14",
+          "href": "#escrituras/UXLC/1SA.16.14",
+          "document": {
+            "path": "uxlc-1-samuel-16.js",
+            "blob": "c2651a2adda92ca57b1bbc8fbfbad64cfef1587c",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 8,
+          "ref": "I Samuel 18:12",
+          "label": "18:12",
+          "href": "#escrituras/UXLC/1SA.18.12",
+          "document": {
+            "path": "uxlc-1-samuel-18.js",
+            "blob": "849527710e1c568e0bf4211455575e7d95dded51",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 9,
+          "ref": "II Kings 2:9",
+          "label": "2 K 2:9",
+          "href": "#escrituras/UXLC/2KI.2.9",
+          "document": {
+            "path": "uxlc-2-kings-2.js",
+            "blob": "64454d2eb004f1ae33320bbb898147abb18613b6",
+            "verse": 9,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 10,
+          "ref": "II Samuel 15:28",
+          "label": "2 S 15:28",
+          "href": "#escrituras/UXLC/2SA.15.28",
+          "document": {
+            "path": "uxlc-2-samuel-15.js",
+            "blob": "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+            "verse": 28,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação/partida, retirada ou procedência de pessoa; forma de מֵעִם/sufixada no contexto de movimento ou informação."
+        },
+        {
+          "anchor": 11,
+          "ref": "Deuteronomy 29:17",
+          "label": "Dt 29:17",
+          "href": "#escrituras/UXLC/DEU.29.17",
+          "document": {
+            "path": "uxlc-deuteronomy-29.js",
+            "blob": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+            "verse": 17,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Desvio do coração de junto de YHWH."
+        },
+        {
+          "anchor": 12,
+          "ref": "I Kings 11:9",
+          "label": "1 K 11:9",
+          "href": "#escrituras/UXLC/1KI.11.9",
+          "document": {
+            "path": "uxlc-1-kings-11.js",
+            "blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+            "verse": 9,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Desvio do coração de junto de YHWH."
+        },
+        {
+          "anchor": 13,
+          "ref": "Exodus 22:13",
+          "label": "Ex 22:13",
+          "href": "#escrituras/UXLC/EXO.22.13",
+          "document": {
+            "path": "uxlc-exodus-22.js",
+            "blob": "7610ec7b7608a7de2932cc67716fb2f93db955ef",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pedido/empréstimo de alguém."
+        },
+        {
+          "anchor": 14,
+          "ref": "Deuteronomy 10:12",
+          "label": "Dt 10:12",
+          "href": "#escrituras/UXLC/DEU.10.12",
+          "document": {
+            "path": "uxlc-deuteronomy-10.js",
+            "blob": "b91e5e2902cc64c84e6710990efacb78e69bb262",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pedido divino, שׁאל מֵעִמָּךְ."
+        },
+        {
+          "anchor": 15,
+          "ref": "I Samuel 1:17",
+          "label": "1 S 1:17",
+          "href": "#escrituras/UXLC/1SA.1.17",
+          "document": {
+            "path": "uxlc-1-samuel-1.js",
+            "blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+            "verse": 17,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pedido de Ana, שׁאלת מֵעִמּוֹ."
+        },
+        {
+          "anchor": 16,
+          "ref": "I Samuel 20:23",
+          "label": "20:23",
+          "href": "#escrituras/UXLC/1SA.20.23",
+          "document": {
+            "path": "uxlc-1-samuel-20.js",
+            "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+            "verse": 23,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "DIVERGÊNCIA: não contém שׁאל Niph. nem מֵעִם; candidato 20.28."
+        },
+        {
+          "anchor": 17,
+          "ref": "Isaiah 7:11",
+          "label": "Is 7:11",
+          "href": "#escrituras/UXLC/ISA.7.11",
+          "document": {
+            "path": "uxlc-isaiah-7.js",
+            "blob": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pedido de sinal a YHWH."
+        },
+        {
+          "anchor": 18,
+          "ref": "Deuteronomy 18:19",
+          "label": "Dt 18:19",
+          "href": "#escrituras/UXLC/DEU.18.19",
+          "document": {
+            "path": "uxlc-deuteronomy-18.js",
+            "blob": "32cad88ca6d53d71686338e751567b3fa9aecfcc",
+            "verse": 19,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Exigência divina com דרשׁ."
+        },
+        {
+          "anchor": 19,
+          "ref": "Deuteronomy 23:22",
+          "label": "23:22",
+          "href": "#escrituras/UXLC/DEU.23.22",
+          "document": {
+            "path": "uxlc-deuteronomy-23.js",
+            "blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+            "verse": 22,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Exigência de voto com דרשׁ."
+        },
+        {
+          "anchor": 20,
+          "ref": "I Kings 14:5",
+          "label": "1 K 14:5",
+          "href": "#escrituras/UXLC/1KI.14.5",
+          "document": {
+            "path": "uxlc-1-kings-14.js",
+            "blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+            "verse": 5,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Consulta de palavra ao profeta."
+        },
+        {
+          "anchor": 21,
+          "ref": "Exodus 8:8",
+          "label": "Ex 8:8",
+          "href": "#escrituras/UXLC/EXO.8.8",
+          "document": {
+            "path": "uxlc-exodus-8.js",
+            "blob": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Saída de junto de faraó."
+        },
+        {
+          "anchor": 22,
+          "ref": "Exodus 8:25",
+          "label": "25",
+          "href": "#escrituras/UXLC/EXO.8.25",
+          "document": {
+            "path": "uxlc-exodus-8.js",
+            "blob": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+            "verse": 25,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Saída de junto de faraó."
+        },
+        {
+          "anchor": 23,
+          "ref": "Exodus 8:26",
+          "label": "26",
+          "href": "#escrituras/UXLC/EXO.8.26",
+          "document": {
+            "path": "uxlc-exodus-8.js",
+            "blob": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+            "verse": 26,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Saída de junto de faraó."
+        },
+        {
+          "anchor": 24,
+          "ref": "Exodus 9:33",
+          "label": "9:33",
+          "href": "#escrituras/UXLC/EXO.9.33",
+          "document": {
+            "path": "uxlc-exodus-9.js",
+            "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Saída de junto de faraó."
+        },
+        {
+          "anchor": 25,
+          "ref": "II Samuel 3:26",
+          "label": "2 S 3:26",
+          "href": "#escrituras/UXLC/2SA.3.26",
+          "document": {
+            "path": "uxlc-2-samuel-3.js",
+            "blob": "6e67d69a78c32c6a13a405c55c839ef04b2e3cbc",
+            "verse": 26,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Saída de Joabe de junto de Davi."
+        },
+        {
+          "anchor": 26,
+          "ref": "I Samuel 18:13",
+          "label": "1 S 18:13",
+          "href": "#escrituras/UXLC/1SA.18.13",
+          "document": {
+            "path": "uxlc-1-samuel-18.js",
+            "blob": "849527710e1c568e0bf4211455575e7d95dded51",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Retirada de Davi de junto de Saul."
+        },
+        {
+          "anchor": 27,
+          "ref": "Genesis 44:29",
+          "label": "Gn 44:29",
+          "href": "#escrituras/UXLC/GEN.44.29",
+          "document": {
+            "path": "uxlc-genesis-44.js",
+            "blob": "c59a0401187f205c51c0aafe87ab7e48c2fd4edd",
+            "verse": 29,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Tomar de diante de alguém, מֵעִם פָּנַי."
+        },
+        {
+          "anchor": 28,
+          "ref": "Job 1:12",
+          "label": "Jb 1:12",
+          "href": "#escrituras/UXLC/JOB.1.12",
+          "document": {
+            "path": "uxlc-job-1.js",
+            "blob": "5f32b8493689ea90a5624782d5a12934e086ce6a",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Saída de diante de YHWH."
+        },
+        {
+          "anchor": 29,
+          "ref": "Genesis 48:12",
+          "label": "Gn 48:12",
+          "href": "#escrituras/UXLC/GEN.48.12",
+          "document": {
+            "path": "uxlc-genesis-48.js",
+            "blob": "c4827686d4e953ee20b49eba296e0740c7ac7a21",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Retirada de junto dos joelhos."
+        },
+        {
+          "anchor": 30,
+          "ref": "Exodus 21:14",
+          "label": "Ex 21:14",
+          "href": "#escrituras/UXLC/EXO.21.14",
+          "document": {
+            "path": "uxlc-exodus-21.js",
+            "blob": "87d61ad1b87b758add5287cda2285f73a4657ed3",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Tomar de junto do altar."
+        },
+        {
+          "anchor": 31,
+          "ref": "I Samuel 2:33",
+          "label": "1 S 2:33",
+          "href": "#escrituras/UXLC/1SA.2.33",
+          "document": {
+            "path": "uxlc-1-samuel-2.js",
+            "blob": "27cd05827205b7097e0ada3caca73ca2072733b1",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Não eliminar de junto do altar."
+        },
+        {
+          "anchor": 32,
+          "ref": "Judges 9:37",
+          "label": "Ju 9:37",
+          "href": "#escrituras/UXLC/JDG.9.37",
+          "document": {
+            "path": "uxlc-judges-9.js",
+            "blob": "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+            "verse": 37,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Procedência espacial junto ao umbigo da terra."
+        },
+        {
+          "anchor": 33,
+          "ref": "I Samuel 20:34",
+          "label": "1 S 20:34",
+          "href": "#escrituras/UXLC/1SA.20.34",
+          "document": {
+            "path": "uxlc-1-samuel-20.js",
+            "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+            "verse": 34,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Erguer-se de junto da mesa."
+        },
+        {
+          "anchor": 34,
+          "ref": "Job 28:4",
+          "label": "Jb 28:4",
+          "href": "#escrituras/UXLC/JOB.28.4",
+          "document": {
+            "path": "uxlc-job-28.js",
+            "blob": "84b1fbf388272c5b18875f1c8a83a85d35881f3d",
+            "verse": 4,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Expressão de afastamento; leitura dubitativa preservada."
+        },
+        {
+          "anchor": 35,
+          "ref": "Genesis 24:27",
+          "label": "Gn 24:27",
+          "href": "#escrituras/UXLC/GEN.24.27",
+          "document": {
+            "path": "uxlc-genesis-24.js",
+            "blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+            "verse": 27,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Não abandonar misericórdia de junto de alguém."
+        },
+        {
+          "anchor": 36,
+          "ref": "I Samuel 20:15",
+          "label": "1 S 20:15",
+          "href": "#escrituras/UXLC/1SA.20.15",
+          "document": {
+            "path": "uxlc-1-samuel-20.js",
+            "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Não cortar misericórdia de junto da casa."
+        },
+        {
+          "anchor": 37,
+          "ref": "II Samuel 7:15",
+          "label": "2 S 7:15",
+          "href": "#escrituras/UXLC/2SA.7.15",
+          "document": {
+            "path": "uxlc-2-samuel-7.js",
+            "blob": "5c0f95ac3b1e228c1b3a9be9fb5e948bd0787dba",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Remover misericórdia de junto de Saul."
+        },
+        {
+          "anchor": 38,
+          "ref": "I Chronicles 17:13",
+          "label": "1 Ch 17:13",
+          "href": "#escrituras/UXLC/1CH.17.13",
+          "document": {
+            "path": "uxlc-1-chronicles-17.js",
+            "blob": "040f8e11c049153437353705aad17b86638e8c85",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Remover misericórdia de junto dele."
+        },
+        {
+          "anchor": 39,
+          "ref": "II Samuel 7:15",
+          "label": "2 S 7:15",
+          "href": "#escrituras/UXLC/2SA.7.15",
+          "document": {
+            "path": "uxlc-2-samuel-7.js",
+            "blob": "5c0f95ac3b1e228c1b3a9be9fb5e948bd0787dba",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paralelo com מן; distinção explicitada na fonte."
+        },
+        {
+          "anchor": 40,
+          "ref": "Psalms 89:34",
+          "label": "ψ 89:34",
+          "href": "#escrituras/UXLC/PSA.89.34",
+          "document": {
+            "path": "uxlc-psalms-89.js",
+            "blob": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+            "verse": 34,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Não invalidar misericórdia de junto dele."
+        },
+        {
+          "anchor": 41,
+          "ref": "Ruth 4:10",
+          "label": "Ru 4:10",
+          "href": "#escrituras/UXLC/RUT.4.10",
+          "document": {
+            "path": "uxlc-ruth-4.js",
+            "blob": "51739205444102097de7d93443b9bed370f1990a",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Nome não eliminado de junto dos irmãos."
+        },
+        {
+          "anchor": 42,
+          "ref": "Genesis 31:31",
+          "label": "Gn 31:31",
+          "href": "#escrituras/UXLC/GEN.31.31",
+          "document": {
+            "path": "uxlc-genesis-31.js",
+            "blob": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+            "verse": 31,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Tomar à força, de junto de Jacó."
+        },
+        {
+          "anchor": 43,
+          "ref": "Genesis 44:32",
+          "label": "44:32",
+          "href": "#escrituras/UXLC/GEN.44.32",
+          "document": {
+            "path": "uxlc-genesis-44.js",
+            "blob": "c59a0401187f205c51c0aafe87ab7e48c2fd4edd",
+            "verse": 32,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Garantia do jovem junto ao pai."
+        },
+        {
+          "anchor": 44,
+          "ref": "Exodus 22:11",
+          "label": "Ex 22:11",
+          "href": "#escrituras/UXLC/EXO.22.11",
+          "document": {
+            "path": "uxlc-exodus-22.js",
+            "blob": "7610ec7b7608a7de2932cc67716fb2f93db955ef",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Furto de coisa sob custódia."
+        },
+        {
+          "anchor": 45,
+          "ref": "Leviticus 25:41",
+          "label": "Lv 25:41",
+          "href": "#escrituras/UXLC/LEV.25.41",
+          "document": {
+            "path": "uxlc-leviticus-25.js",
+            "blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+            "verse": 41,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Saída do escravo de junto do senhor."
+        },
+        {
+          "anchor": 46,
+          "ref": "Deuteronomy 15:16",
+          "label": "Dt 15:16",
+          "href": "#escrituras/UXLC/DEU.15.16",
+          "document": {
+            "path": "uxlc-deuteronomy-15.js",
+            "blob": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+            "verse": 16,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Recusa do escravo de sair de junto do senhor."
+        },
+        {
+          "anchor": 47,
+          "ref": "Deuteronomy 15:12",
+          "label": "Dt 15:12",
+          "href": "#escrituras/UXLC/DEU.15.12",
+          "document": {
+            "path": "uxlc-deuteronomy-15.js",
+            "blob": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Liberação do escravo."
+        },
+        {
+          "anchor": 48,
+          "ref": "Deuteronomy 15:13",
+          "label": "13",
+          "href": "#escrituras/UXLC/DEU.15.13",
+          "document": {
+            "path": "uxlc-deuteronomy-15.js",
+            "blob": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Liberação do escravo."
+        },
+        {
+          "anchor": 49,
+          "ref": "Deuteronomy 15:18",
+          "label": "18",
+          "href": "#escrituras/UXLC/DEU.15.18",
+          "document": {
+            "path": "uxlc-deuteronomy-15.js",
+            "blob": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+            "verse": 18,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Liberação do escravo."
+        },
+        {
+          "anchor": 50,
+          "ref": "Jeremiah 34:14",
+          "label": "Je 34:14",
+          "href": "#escrituras/UXLC/JER.34.14",
+          "document": {
+            "path": "uxlc-jeremiah-34.js",
+            "blob": "8cd9ca853f86852b5a5cda2d17d8bfd484c42c4f",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Liberação do escravo."
+        },
+        {
+          "anchor": 51,
+          "ref": "Deuteronomy 23:16",
+          "label": "Dt 23:16",
+          "href": "#escrituras/UXLC/DEU.23.16",
+          "document": {
+            "path": "uxlc-deuteronomy-23.js",
+            "blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+            "verse": 16,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Escravo escapado de junto de seu senhor."
+        },
+        {
+          "anchor": 52,
+          "ref": "II Samuel 3:15",
+          "label": "2 S 3:15",
+          "href": "#escrituras/UXLC/2SA.3.15",
+          "document": {
+            "path": "uxlc-2-samuel-3.js",
+            "blob": "6e67d69a78c32c6a13a405c55c839ef04b2e3cbc",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Tomar de junto do marido."
+        },
+        {
+          "anchor": 53,
+          "ref": "II Samuel 24:21",
+          "label": "24:21",
+          "href": "#escrituras/UXLC/2SA.24.21",
+          "document": {
+            "path": "uxlc-2-samuel-24.js",
+            "blob": "e31c8cada383c8e56b1194a2cd91ea246dc07ed2",
+            "verse": 21,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Comprar a eira de alguém."
+        },
+        {
+          "anchor": 54,
+          "ref": "I Samuel 20:7",
+          "label": "1 S 20:7",
+          "href": "#escrituras/UXLC/1SA.20.7",
+          "document": {
+            "path": "uxlc-1-samuel-20.js",
+            "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+            "verse": 7,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Origem da decisão má."
+        },
+        {
+          "anchor": 55,
+          "ref": "I Samuel 20:9",
+          "label": "9",
+          "href": "#escrituras/UXLC/1SA.20.9",
+          "document": {
+            "path": "uxlc-1-samuel-20.js",
+            "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+            "verse": 9,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Origem da decisão má."
+        },
+        {
+          "anchor": 56,
+          "ref": "I Samuel 20:33",
+          "label": "33",
+          "href": "#escrituras/UXLC/1SA.20.33",
+          "document": {
+            "path": "uxlc-1-samuel-20.js",
+            "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Origem da decisão má."
+        },
+        {
+          "anchor": 57,
+          "ref": "Esther 7:7",
+          "label": "Est 7:17",
+          "href": "#escrituras/UXLC/EST.7.7",
+          "document": {
+            "path": "uxlc-esther-7.js",
+            "blob": "41662fd8392270db48cbb0674af6579cb5047db5",
+            "verse": 7,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "DIVERGÊNCIA de rótulo; Et 7.7 contém מֵאֵת comparativo, não 7.17."
+        },
+        {
+          "anchor": 58,
+          "ref": "Genesis 41:32",
+          "label": "Gn 41:32",
+          "href": "#escrituras/UXLC/GEN.41.32",
+          "document": {
+            "path": "uxlc-genesis-41.js",
+            "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+            "verse": 32,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Origem divina do decreto."
+        },
+        {
+          "anchor": 59,
+          "ref": "I Kings 2:33",
+          "label": "1 K 2:33",
+          "href": "#escrituras/UXLC/1KI.2.33",
+          "document": {
+            "path": "uxlc-1-kings-2.js",
+            "blob": "5dce837315e5cef4d438bbe019426178bf537637",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paz proveniente de YHWH."
+        },
+        {
+          "anchor": 60,
+          "ref": "I Kings 12:15",
+          "label": "12:15",
+          "href": "#escrituras/UXLC/1KI.12.15",
+          "document": {
+            "path": "uxlc-1-kings-12.js",
+            "blob": "6571fa69e70f747025dc08dddd2805fa0626813e",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Decisão proveniente de YHWH."
+        },
+        {
+          "anchor": 61,
+          "ref": "II Chronicles 10:15",
+          "label": "2 Ch 10:15",
+          "href": "#escrituras/UXLC/2CH.10.15",
+          "document": {
+            "path": "uxlc-2-chronicles-10.js",
+            "blob": "de0afe99475d725479b85605e756491824a91b15",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paralelo da decisão proveniente de Deus."
+        },
+        {
+          "anchor": 62,
+          "ref": "Isaiah 8:18",
+          "label": "Is 8:18",
+          "href": "#escrituras/UXLC/ISA.8.18",
+          "document": {
+            "path": "uxlc-isaiah-8.js",
+            "blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+            "verse": 18,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Sinais provenientes de YHWH."
+        },
+        {
+          "anchor": 63,
+          "ref": "Isaiah 28:29",
+          "label": "28:29",
+          "href": "#escrituras/UXLC/ISA.28.29",
+          "document": {
+            "path": "uxlc-isaiah-28.js",
+            "blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+            "verse": 29,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Conselho procedente de YHWH."
+        },
+        {
+          "anchor": 64,
+          "ref": "Isaiah 29:6",
+          "label": "29:6",
+          "href": "#escrituras/UXLC/ISA.29.6",
+          "document": {
+            "path": "uxlc-isaiah-29.js",
+            "blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+            "verse": 6,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Visitação procedente de YHWH."
+        },
+        {
+          "anchor": 65,
+          "ref": "Psalms 121:2",
+          "label": "ψ 121:2",
+          "href": "#escrituras/UXLC/PSA.121.2",
+          "document": {
+            "path": "uxlc-psalms-121.js",
+            "blob": "751af4558e70a95a6cbda301af306b0bfb5706e6",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Auxílio proveniente de YHWH."
+        },
+        {
+          "anchor": 66,
+          "ref": "Ruth 2:12",
+          "label": "Ru 2:12",
+          "href": "#escrituras/UXLC/RUT.2.12",
+          "document": {
+            "path": "uxlc-ruth-2.js",
+            "blob": "0a9f91c7e19e44e4c3c9ac074f9ab318fc38be09",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Recompensa da parte de YHWH."
+        },
+        {
+          "anchor": 67,
+          "ref": "II Samuel 3:28",
+          "label": "2 S 3:28",
+          "href": "#escrituras/UXLC/2SA.3.28",
+          "document": {
+            "path": "uxlc-2-samuel-3.js",
+            "blob": "6e67d69a78c32c6a13a405c55c839ef04b2e3cbc",
+            "verse": 28,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Juízo de inocência perante YHWH."
+        },
+        {
+          "anchor": 68,
+          "ref": "Job 34:33",
+          "label": "Jb 34:33",
+          "href": "#escrituras/UXLC/JOB.34.33",
+          "document": {
+            "path": "uxlc-job-34.js",
+            "blob": "918d624800978f8dec9bdbbc1ef94ce3c6e97319",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Juízo de quem fala, הֲמֵעִמְּךָ."
+        }
+      ],
+      "markers": 298,
+      "protectedBlocks": 120,
+      "decision": "RETIDO",
+      "reason": "Âncora 16: 1Sm 20.23 não contém שׁאל Niph. nem מֵעִם; 20.28 contém נִשְׁאֹל נִשְׁאַל דָּוִד מֵעִמָּדִי. Âncora 57: rótulo Et 7:17, data-ref Esther 7:7; o capítulo termina no v. 10; 7.7 contém מֵאֵת, comparando outra preposição. Nenhuma alteração de fonte ou tabela autorizada.",
+      "revision": []
+    },
+    {
+      "ordinal": 7382,
+      "headword": "עִמָּנוּאֵל",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Isaiah 7:14",
+          "label": "Is 7:14",
+          "href": "#escrituras/UXLC/ISA.7.14",
+          "document": {
+            "path": "uxlc-isaiah-7.js",
+            "blob": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Nome da criança: UXLC escreve עִמָּנוּ אֵל separado; diferença editorial Gi/Baer preservada."
+        },
+        {
+          "anchor": 2,
+          "ref": "Isaiah 8:8",
+          "label": "8:8",
+          "href": "#escrituras/UXLC/ISA.8.8",
+          "document": {
+            "path": "uxlc-isaiah-8.js",
+            "blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Nome invocado sobre a terra, עִמָּנוּ אֵל."
+        },
+        {
+          "anchor": 3,
+          "ref": "Isaiah 8:10",
+          "label": "10",
+          "href": "#escrituras/UXLC/ISA.8.10",
+          "document": {
+            "path": "uxlc-isaiah-8.js",
+            "blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Declaração de confiança, כִּי עִמָּנוּ אֵל."
+        },
+        {
+          "anchor": 4,
+          "ref": "I Kings 8:57",
+          "label": "1 K 8:57",
+          "href": "#escrituras/UXLC/1KI.8.57",
+          "document": {
+            "path": "uxlc-1-kings-8.js",
+            "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+            "verse": 57,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paralelo de presença divina, יְהוָה אֱלֹהֵינוּ עִמָּנוּ."
+        },
+        {
+          "anchor": 5,
+          "ref": "Psalms 46:8",
+          "label": "ψ 46:8",
+          "href": "#escrituras/UXLC/PSA.46.8",
+          "document": {
+            "path": "uxlc-psalms-46.js",
+            "blob": "e3a776208b77cdf9a6311eaaf801c3bec59b5255",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Refrão de confiança, יְהוָה צְבָאוֹת עִמָּנוּ."
+        },
+        {
+          "anchor": 6,
+          "ref": "Psalms 46:12",
+          "label": "12",
+          "href": "#escrituras/UXLC/PSA.46.12",
+          "document": {
+            "path": "uxlc-psalms-46.js",
+            "blob": "e3a776208b77cdf9a6311eaaf801c3bec59b5255",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Repetição do refrão."
+        },
+        {
+          "anchor": 7,
+          "ref": "BDB, עִם",
+          "label": "עִם",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 7380,
+            "ref": "BDB, עִם",
+            "headword": "עִם",
+            "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+            "excerpt": "עִם  prep. with (Aramaic עִם, ܥܰܡ, Sab. עם DHMEpigr. Denkm. 12 HomChrest. 51; cf. Arabic مَعَ, مَعْ (but v. PrätBAS. i. 26)), sf. עִמִּי46 and עִמָּדִי45 (prob. akin to Arabic عِنْدٌ side, عِنْدَ beside: cf. √ ענד), without difference of meaning (עמי in Pent. Gn 31:31; 39:7, 12, 14; Ex 33:12 Lv 26:21, 23, 27, 40 [H] Nu 22:19; Jos-K. 13 times; ψ 42:9; 86:17; Jb 10:17; Ru 1:11; Est 7:8; in Dn 7 times, Ezr Ne Ch 11 times: עמדי in Pent. Gn [JE] 14 times, Ex 17:2; Lv 25:23; Dt 5:28; 32:34, 39; Ju S 7 times; ψ 23:4; 50:11; 50:19; 101:6; Jb 14 times, Ru 1:8); עִמְּךָ, †עִמְּכָה 1 S 1:26, עִמָּ֑ךְ; עִמּוֹ, עִמָּהּ; עִמָּ֫נוּ; עִמָּכֶם; עִמָּם27 (Gn 18:16, etc.: Gn-K 20 times; Ne 13:25; not Ezr Ch), and עִמָּהֶם23 (chiefly late: Nu 22:12; Dt 29:16 (v 24 עמם), Jon 1:3; Jb 1:4, and 19 times Ne Ezr Ch):1.  of fellowship and companionship (Lat. cum), as Gn 13:1 ולוט עמו and Lot with him, 18:16; 19:30; 24:54 הוא והאנשׁים אשׁר עמו, וכל ישׂראל עמו Jos 7:24 al.; + often Peculiar to Ch Ezr are clauses introd. by ועמהם … 1 Ch 12:34; 13:2; 15:18 +, Ezr 8:13, 14 (Aramaic 5:2) +; so ועמו … 1 Ch 12:28; 2 Ch 17:14–18; 26:17; Ezr 8:3–12, 33. Coupling substantives, together with, chiefly in poetry: Dt 12:23 לא תאכל הנפשׁ עם הבשׂר, Jos 11:21; Ju 16:3; Ec 7:11; 2 S 1:24 שָׁנִי עִם עֲדָנִים, Dt 32:14 עִם חֵלֶב כרים, v 14, 24, 25 Am 4:10; Is 25:11; 34:7; Je 6:11; 51:40; Na 3:12 ψ 66:15 אעשׂה בקר עם עתודים, 81:3; 83:8; 87:4; 89:14; 104:25 +, Ct 1:11; 4:13(×2) כפרים עם נרדים, v 14(×2); 5:1(×3). Unusually, E"
+          },
+          "context": "Remissão à preposição עִם, ordinal 7380."
+        }
+      ],
+      "markers": 34,
+      "protectedBlocks": 12,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7383,
+      "headword": "עַם³",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "BDB, עָמַם",
+          "label": "I. עמם",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 7378,
+            "ref": "BDB, עָמַם",
+            "headword": "עָמַם",
+            "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+            "excerpt": "† I. עָמַם  vb. (√ of foll. cf. Arabic عَمَّ be comprehensive, include; عَمٌّ company; also paternal uncle; perhaps Assyrian ummanu, people; Sab. עם either (a) people, or (b) paternal uncle CISiv. p. 20; pl. sf. אעממהו = (b) MordtmHimj. Inschr. 45. 70; also often in n.pr. CISiv. No. 5, 1. 99, 7 etc., PrätNeue Beitr. 25 HomChrest. 12, 133; A. und A. 6 WeGGN 1893, 480)."
+          },
+          "context": "Raiz I עמם, ordinal 7378; etimologia do parentesco paterno."
+        },
+        {
+          "anchor": 2,
+          "ref": "Numbers 27:13",
+          "label": "Nu 27:13",
+          "href": "#escrituras/UXLC/NUM.27.13",
+          "document": {
+            "path": "uxlc-numbers-27.js",
+            "blob": "65f7db705c346d737b576c54d851e957b2d89bf8",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural com sufixo 2ms, reunião aos parentes."
+        },
+        {
+          "anchor": 3,
+          "ref": "Numbers 31:2",
+          "label": "31:2",
+          "href": "#escrituras/UXLC/NUM.31.2",
+          "document": {
+            "path": "uxlc-numbers-31.js",
+            "blob": "d00ec4d73f961dd2c1ba7e39435d34748178c581",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural com sufixo 2ms, reunião aos parentes."
+        },
+        {
+          "anchor": 4,
+          "ref": "Leviticus 19:16",
+          "label": "Lv 19:16",
+          "href": "#escrituras/UXLC/LEV.19.16",
+          "document": {
+            "path": "uxlc-leviticus-19.js",
+            "blob": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+            "verse": 16,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural com sufixo 2ms no TM; conjectura singular explícita da fonte."
+        },
+        {
+          "anchor": 5,
+          "ref": "Judges 5:14",
+          "label": "Ju 5:14",
+          "href": "#escrituras/UXLC/JDG.5.14",
+          "document": {
+            "path": "uxlc-judges-5.js",
+            "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "עֲמָמֶיךָ; hipótese de parentesco preservada."
+        },
+        {
+          "anchor": 6,
+          "ref": "Genesis 25:8",
+          "label": "Gn 25:8",
+          "href": "#escrituras/UXLC/GEN.25.8",
+          "document": {
+            "path": "uxlc-genesis-25.js",
+            "blob": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural sufixado 3ms, reunião aos parentes."
+        },
+        {
+          "anchor": 7,
+          "ref": "Genesis 17:14",
+          "label": "17:14",
+          "href": "#escrituras/UXLC/GEN.17.14",
+          "document": {
+            "path": "uxlc-genesis-17.js",
+            "blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural sufixado 3fs, separação dos parentes."
+        },
+        {
+          "anchor": 8,
+          "ref": "Genesis 49:29",
+          "label": "Gn 49:29",
+          "href": "#escrituras/UXLC/GEN.49.29",
+          "document": {
+            "path": "uxlc-genesis-49.js",
+            "blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+            "verse": 29,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Singular sufixado no TM; conjectura plural do BDB preservada."
+        },
+        {
+          "anchor": 9,
+          "ref": "Judges 14:3",
+          "label": "Ju 14:3",
+          "href": "#escrituras/UXLC/JDG.14.3",
+          "document": {
+            "path": "uxlc-judges-14.js",
+            "blob": "8b774cf26726296ec1819603cfeb67cbb49b9f82",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Singular sufixado no TM; hipótese de plural preservada."
+        },
+        {
+          "anchor": 10,
+          "ref": "Leviticus 21:14",
+          "label": "Lv 21:14",
+          "href": "#escrituras/UXLC/LEV.21.14",
+          "document": {
+            "path": "uxlc-leviticus-21.js",
+            "blob": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "מֵעַמָּיו no contexto de casamento sacerdotal."
+        },
+        {
+          "anchor": 11,
+          "ref": "II Kings 4:13",
+          "label": "2 K 4:13",
+          "href": "#escrituras/UXLC/2KI.4.13",
+          "document": {
+            "path": "uxlc-2-kings-4.js",
+            "blob": "ad00bbf346fb21d06b9aede9c1ab1af947d74a59",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Singular עַמִּי no TM; conjectura de Buhl/Kit preservada."
+        },
+        {
+          "anchor": 12,
+          "ref": "Genesis 25:8",
+          "label": "Gn 25:8",
+          "href": "#escrituras/UXLC/GEN.25.8",
+          "document": {
+            "path": "uxlc-genesis-25.js",
+            "blob": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 13,
+          "ref": "Genesis 25:17",
+          "label": "17",
+          "href": "#escrituras/UXLC/GEN.25.17",
+          "document": {
+            "path": "uxlc-genesis-25.js",
+            "blob": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+            "verse": 17,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 14,
+          "ref": "Genesis 35:29",
+          "label": "35:29",
+          "href": "#escrituras/UXLC/GEN.35.29",
+          "document": {
+            "path": "uxlc-genesis-35.js",
+            "blob": "a08ebf56e957c904a09ae21bbcfa30813a323e59",
+            "verse": 29,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 15,
+          "ref": "Genesis 49:33",
+          "label": "49:33",
+          "href": "#escrituras/UXLC/GEN.49.33",
+          "document": {
+            "path": "uxlc-genesis-49.js",
+            "blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 16,
+          "ref": "Numbers 20:24",
+          "label": "Nu 20:24",
+          "href": "#escrituras/UXLC/NUM.20.24",
+          "document": {
+            "path": "uxlc-numbers-20.js",
+            "blob": "27372498104ead68531be07d4e68d825d77d02bb",
+            "verse": 24,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 17,
+          "ref": "Deuteronomy 32:50",
+          "label": "Dt 32:50",
+          "href": "#escrituras/UXLC/DEU.32.50",
+          "document": {
+            "path": "uxlc-deuteronomy-32.js",
+            "blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+            "verse": 50,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 18,
+          "ref": "Genesis 49:29",
+          "label": "Gn 49:29",
+          "href": "#escrituras/UXLC/GEN.49.29",
+          "document": {
+            "path": "uxlc-genesis-49.js",
+            "blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+            "verse": 29,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 19,
+          "ref": "Numbers 27:13",
+          "label": "Nu 27:13",
+          "href": "#escrituras/UXLC/NUM.27.13",
+          "document": {
+            "path": "uxlc-numbers-27.js",
+            "blob": "65f7db705c346d737b576c54d851e957b2d89bf8",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 20,
+          "ref": "Numbers 31:2",
+          "label": "31:2",
+          "href": "#escrituras/UXLC/NUM.31.2",
+          "document": {
+            "path": "uxlc-numbers-31.js",
+            "blob": "d00ec4d73f961dd2c1ba7e39435d34748178c581",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 21,
+          "ref": "Deuteronomy 32:50",
+          "label": "Dt 32:50",
+          "href": "#escrituras/UXLC/DEU.32.50",
+          "document": {
+            "path": "uxlc-deuteronomy-32.js",
+            "blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+            "verse": 50,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Reunião aos parentes na morte; forma sufixada e construção com אסף confirmadas, inclusive as variantes conjecturais já explicitadas."
+        },
+        {
+          "anchor": 22,
+          "ref": "Genesis 17:14",
+          "label": "Gn 17:14",
+          "href": "#escrituras/UXLC/GEN.17.14",
+          "document": {
+            "path": "uxlc-genesis-17.js",
+            "blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 23,
+          "ref": "Leviticus 7:20",
+          "label": "Lv 7:20",
+          "href": "#escrituras/UXLC/LEV.7.20",
+          "document": {
+            "path": "uxlc-leviticus-7.js",
+            "blob": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 24,
+          "ref": "Leviticus 7:21",
+          "label": "21",
+          "href": "#escrituras/UXLC/LEV.7.21",
+          "document": {
+            "path": "uxlc-leviticus-7.js",
+            "blob": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+            "verse": 21,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 25,
+          "ref": "Leviticus 7:25",
+          "label": "25",
+          "href": "#escrituras/UXLC/LEV.7.25",
+          "document": {
+            "path": "uxlc-leviticus-7.js",
+            "blob": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+            "verse": 25,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 26,
+          "ref": "Leviticus 7:27",
+          "label": "27",
+          "href": "#escrituras/UXLC/LEV.7.27",
+          "document": {
+            "path": "uxlc-leviticus-7.js",
+            "blob": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+            "verse": 27,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 27,
+          "ref": "Leviticus 19:8",
+          "label": "19:8",
+          "href": "#escrituras/UXLC/LEV.19.8",
+          "document": {
+            "path": "uxlc-leviticus-19.js",
+            "blob": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 28,
+          "ref": "Leviticus 23:29",
+          "label": "23:29",
+          "href": "#escrituras/UXLC/LEV.23.29",
+          "document": {
+            "path": "uxlc-leviticus-23.js",
+            "blob": "b0fcc0058f3aa50aac2e3181202637247aa9688d",
+            "verse": 29,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 29,
+          "ref": "Numbers 9:13",
+          "label": "Nu 9:13",
+          "href": "#escrituras/UXLC/NUM.9.13",
+          "document": {
+            "path": "uxlc-numbers-9.js",
+            "blob": "77a5987eb3ec8d7e200645951d6ff12e20506bda",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 30,
+          "ref": "Exodus 31:14",
+          "label": "Ex 31:14",
+          "href": "#escrituras/UXLC/EXO.31.14",
+          "document": {
+            "path": "uxlc-exodus-31.js",
+            "blob": "daf534b29750a22ea51568e90a1cd0f03e1ef03b",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 31,
+          "ref": "Exodus 30:33",
+          "label": "30:33",
+          "href": "#escrituras/UXLC/EXO.30.33",
+          "document": {
+            "path": "uxlc-exodus-30.js",
+            "blob": "caaab219b2cf854607619882e330323fcfc6da5a",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 32,
+          "ref": "Exodus 30:38",
+          "label": "38",
+          "href": "#escrituras/UXLC/EXO.30.38",
+          "document": {
+            "path": "uxlc-exodus-30.js",
+            "blob": "caaab219b2cf854607619882e330323fcfc6da5a",
+            "verse": 38,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 33,
+          "ref": "Leviticus 17:9",
+          "label": "Lv 17:9",
+          "href": "#escrituras/UXLC/LEV.17.9",
+          "document": {
+            "path": "uxlc-leviticus-17.js",
+            "blob": "2d14db446261d0fdf461a118c4532c4c70c59329",
+            "verse": 9,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Separação dos parentes vivos por exclusão; כרת com formas sufixadas de עם, com ou sem מִקֶּרֶב."
+        },
+        {
+          "anchor": 34,
+          "ref": "Leviticus 21:14",
+          "label": "21:14",
+          "href": "#escrituras/UXLC/LEV.21.14",
+          "document": {
+            "path": "uxlc-leviticus-21.js",
+            "blob": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Escolha da esposa dentre os parentes, מֵעַמָּיו."
+        },
+        {
+          "anchor": 35,
+          "ref": "Judges 14:3",
+          "label": "Ju 14:3",
+          "href": "#escrituras/UXLC/JDG.14.3",
+          "document": {
+            "path": "uxlc-judges-14.js",
+            "blob": "8b774cf26726296ec1819603cfeb67cbb49b9f82",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Casamento dentro do grupo; hipótese de plural preservada."
+        },
+        {
+          "anchor": 36,
+          "ref": "Leviticus 17:4",
+          "label": "Lv 17:4",
+          "href": "#escrituras/UXLC/LEV.17.4",
+          "document": {
+            "path": "uxlc-leviticus-17.js",
+            "blob": "2d14db446261d0fdf461a118c4532c4c70c59329",
+            "verse": 4,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Singular sufixado 3ms, separação do grupo."
+        },
+        {
+          "anchor": 37,
+          "ref": "Leviticus 17:10",
+          "label": "10",
+          "href": "#escrituras/UXLC/LEV.17.10",
+          "document": {
+            "path": "uxlc-leviticus-17.js",
+            "blob": "2d14db446261d0fdf461a118c4532c4c70c59329",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Singular sufixado 3fs, separação do grupo."
+        },
+        {
+          "anchor": 38,
+          "ref": "Leviticus 18:29",
+          "label": "18:29",
+          "href": "#escrituras/UXLC/LEV.18.29",
+          "document": {
+            "path": "uxlc-leviticus-18.js",
+            "blob": "e69330ec64f9f59ad4e0f4a31bc8d3b61f1d2c97",
+            "verse": 29,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Singular sufixado 3mp, separação do grupo."
+        },
+        {
+          "anchor": 39,
+          "ref": "Judges 5:14",
+          "label": "Ju 5:14",
+          "href": "#escrituras/UXLC/JDG.5.14",
+          "document": {
+            "path": "uxlc-judges-5.js",
+            "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Forma עֲמָמֶיךָ no TM; conjectura de leitura preservada."
+        },
+        {
+          "anchor": 40,
+          "ref": "Leviticus 21:1",
+          "label": "Lv 21:1",
+          "href": "#escrituras/UXLC/LEV.21.1",
+          "document": {
+            "path": "uxlc-leviticus-21.js",
+            "blob": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Impureza sacerdotal entre parentes."
+        },
+        {
+          "anchor": 41,
+          "ref": "Leviticus 21:4",
+          "label": "4",
+          "href": "#escrituras/UXLC/LEV.21.4",
+          "document": {
+            "path": "uxlc-leviticus-21.js",
+            "blob": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0",
+            "verse": 4,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Impureza sacerdotal entre parentes."
+        },
+        {
+          "anchor": 42,
+          "ref": "Leviticus 21:15",
+          "label": "15",
+          "href": "#escrituras/UXLC/LEV.21.15",
+          "document": {
+            "path": "uxlc-leviticus-21.js",
+            "blob": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Descendência entre parentes."
+        },
+        {
+          "anchor": 43,
+          "ref": "Ezekiel 18:18",
+          "label": "Ez 18:18",
+          "href": "#escrituras/UXLC/EZK.18.18",
+          "document": {
+            "path": "uxlc-ezekiel-18.js",
+            "blob": "ed915709b459914721e6a5c5e8db2bc878038474",
+            "verse": 18,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Conduta entre parentes, בְּתוֹךְ עַמָּיו."
+        },
+        {
+          "anchor": 44,
+          "ref": "II Kings 4:13",
+          "label": "2 K 4:13",
+          "href": "#escrituras/UXLC/2KI.4.13",
+          "document": {
+            "path": "uxlc-2-kings-4.js",
+            "blob": "ad00bbf346fb21d06b9aede9c1ab1af947d74a59",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Habitação entre o próprio povo; hipótese de parentesco preservada."
+        }
+      ],
+      "markers": 182,
+      "protectedBlocks": 77,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7384,
+      "headword": "עֻמָּה",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Ecclesiastes 5:15",
+          "label": "Ec 5:15",
+          "href": "#escrituras/UXLC/ECC.5.15",
+          "document": {
+            "path": "uxlc-ecclesiastes-5.js",
+            "blob": "f940daa29474c9216e69c72fb5c4e0ebd073e5df",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Construto sem לְ; introduz comparação."
+        },
+        {
+          "anchor": 2,
+          "ref": "Ezekiel 45:7",
+          "label": "Ez 45:7",
+          "href": "#escrituras/UXLC/EZK.45.7",
+          "document": {
+            "path": "uxlc-ezekiel-45.js",
+            "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+            "verse": 7,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural construto לְעֻמּוֹת."
+        },
+        {
+          "anchor": 3,
+          "ref": "Exodus 25:27",
+          "label": "Ex 25:27",
+          "href": "#escrituras/UXLC/EXO.25.27",
+          "document": {
+            "path": "uxlc-exodus-25.js",
+            "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+            "verse": 27,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Argolas junto à moldura."
+        },
+        {
+          "anchor": 4,
+          "ref": "Exodus 37:14",
+          "label": "37:14",
+          "href": "#escrituras/UXLC/EXO.37.14",
+          "document": {
+            "path": "uxlc-exodus-37.js",
+            "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paralelo das argolas junto à moldura."
+        },
+        {
+          "anchor": 5,
+          "ref": "Exodus 28:27",
+          "label": "28:27",
+          "href": "#escrituras/UXLC/EXO.28.27",
+          "document": {
+            "path": "uxlc-exodus-28.js",
+            "blob": "f886e067453403ad95d8a114c19ace7ee97b42fd",
+            "verse": 27,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Argolas do éfode junto à junção."
+        },
+        {
+          "anchor": 6,
+          "ref": "Exodus 39:20",
+          "label": "39:20",
+          "href": "#escrituras/UXLC/EXO.39.20",
+          "document": {
+            "path": "uxlc-exodus-39.js",
+            "blob": "b03bee7400163a9ae23c0d17e856663c5656b801",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paralelo das argolas do éfode."
+        },
+        {
+          "anchor": 7,
+          "ref": "Leviticus 3:9",
+          "label": "Lv 3:9",
+          "href": "#escrituras/UXLC/LEV.3.9",
+          "document": {
+            "path": "uxlc-leviticus-3.js",
+            "blob": "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+            "verse": 9,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Retirada junto à espinha dorsal."
+        },
+        {
+          "anchor": 8,
+          "ref": "Ezekiel 42:7",
+          "label": "Ez 42:7",
+          "href": "#escrituras/UXLC/EZK.42.7",
+          "document": {
+            "path": "uxlc-ezekiel-42.js",
+            "blob": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+            "verse": 7,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Muro paralelo aos aposentos."
+        },
+        {
+          "anchor": 9,
+          "ref": "Ezekiel 45:6",
+          "label": "Ez 45:6",
+          "href": "#escrituras/UXLC/EZK.45.6",
+          "document": {
+            "path": "uxlc-ezekiel-45.js",
+            "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+            "verse": 6,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Porção urbana contígua à porção sagrada."
+        },
+        {
+          "anchor": 10,
+          "ref": "Ezekiel 45:7",
+          "label": "7",
+          "href": "#escrituras/UXLC/EZK.45.7",
+          "document": {
+            "path": "uxlc-ezekiel-45.js",
+            "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+            "verse": 7,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Porção do príncipe paralela às demais."
+        },
+        {
+          "anchor": 11,
+          "ref": "Ezekiel 48:13",
+          "label": "48:13",
+          "href": "#escrituras/UXLC/EZK.48.13",
+          "document": {
+            "path": "uxlc-ezekiel-48.js",
+            "blob": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Porção dos levitas contígua à dos sacerdotes."
+        },
+        {
+          "anchor": 12,
+          "ref": "Ezekiel 48:18",
+          "label": "18",
+          "href": "#escrituras/UXLC/EZK.48.18",
+          "document": {
+            "path": "uxlc-ezekiel-48.js",
+            "blob": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+            "verse": 18,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Duas ocorrências relativas à porção sagrada."
+        },
+        {
+          "anchor": 13,
+          "ref": "Ezekiel 48:21",
+          "label": "21",
+          "href": "#escrituras/UXLC/EZK.48.21",
+          "document": {
+            "path": "uxlc-ezekiel-48.js",
+            "blob": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+            "verse": 21,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Porção do príncipe em correspondência às demais."
+        },
+        {
+          "anchor": 14,
+          "ref": "II Samuel 16:13",
+          "label": "2 S 16:13",
+          "href": "#escrituras/UXLC/2SA.16.13",
+          "document": {
+            "path": "uxlc-2-samuel-16.js",
+            "blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Simei caminha paralelamente a Davi."
+        },
+        {
+          "anchor": 15,
+          "ref": "II Samuel 16:13",
+          "label": "13",
+          "href": "#escrituras/UXLC/2SA.16.13",
+          "document": {
+            "path": "uxlc-2-samuel-16.js",
+            "blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Simei apedreja ao lado dele; segunda ocorrência."
+        },
+        {
+          "anchor": 16,
+          "ref": "Ezekiel 1:20",
+          "label": "Ez 1:20",
+          "href": "#escrituras/UXLC/EZK.1.20",
+          "document": {
+            "path": "uxlc-ezekiel-1.js",
+            "blob": "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Rodas elevadas ao lado dos seres."
+        },
+        {
+          "anchor": 17,
+          "ref": "Ezekiel 1:21",
+          "label": "21",
+          "href": "#escrituras/UXLC/EZK.1.21",
+          "document": {
+            "path": "uxlc-ezekiel-1.js",
+            "blob": "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
+            "verse": 21,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Rodas elevadas ao lado dos seres."
+        },
+        {
+          "anchor": 18,
+          "ref": "Ezekiel 3:13",
+          "label": "3:13",
+          "href": "#escrituras/UXLC/EZK.3.13",
+          "document": {
+            "path": "uxlc-ezekiel-3.js",
+            "blob": "8b820eb181f5629710fe4085438d13f07344dfcc",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Rodas ao lado dos seres."
+        },
+        {
+          "anchor": 19,
+          "ref": "Ezekiel 10:19",
+          "label": "10:19",
+          "href": "#escrituras/UXLC/EZK.10.19",
+          "document": {
+            "path": "uxlc-ezekiel-10.js",
+            "blob": "54d4971e8462b82950a6d49a7e3eb73f4bda43de",
+            "verse": 19,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Rodas ao lado dos querubins."
+        },
+        {
+          "anchor": 20,
+          "ref": "Ezekiel 11:22",
+          "label": "11:22",
+          "href": "#escrituras/UXLC/EZK.11.22",
+          "document": {
+            "path": "uxlc-ezekiel-11.js",
+            "blob": "ab3e9b325d362252e5ac34211c34e22710b39f9e",
+            "verse": 22,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Rodas ao lado dos querubins."
+        },
+        {
+          "anchor": 21,
+          "ref": "Ezekiel 3:8",
+          "label": "3:8",
+          "href": "#escrituras/UXLC/EZK.3.8",
+          "document": {
+            "path": "uxlc-ezekiel-3.js",
+            "blob": "8b820eb181f5629710fe4085438d13f07344dfcc",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Rosto firme em oposição a seus rostos."
+        },
+        {
+          "anchor": 22,
+          "ref": "Ezekiel 3:8",
+          "label": "8",
+          "href": "#escrituras/UXLC/EZK.3.8",
+          "document": {
+            "path": "uxlc-ezekiel-3.js",
+            "blob": "8b820eb181f5629710fe4085438d13f07344dfcc",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Testa firme em oposição à testa deles."
+        },
+        {
+          "anchor": 23,
+          "ref": "Exodus 38:18",
+          "label": "Ex 38:18",
+          "href": "#escrituras/UXLC/EXO.38.18",
+          "document": {
+            "path": "uxlc-exodus-38.js",
+            "blob": "3dffe457ec8cab4187eedca6038d9076f8b1de72",
+            "verse": 18,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Altura do anteparo correspondente à do pátio."
+        },
+        {
+          "anchor": 24,
+          "ref": "Ezekiel 40:18",
+          "label": "Ez 40:18",
+          "href": "#escrituras/UXLC/EZK.40.18",
+          "document": {
+            "path": "uxlc-ezekiel-40.js",
+            "blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+            "verse": 18,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pavimento correspondente ao comprimento das portas."
+        },
+        {
+          "anchor": 25,
+          "ref": "I Chronicles 26:16",
+          "label": "1 Ch 26:16",
+          "href": "#escrituras/UXLC/1CH.26.16",
+          "document": {
+            "path": "uxlc-1-chronicles-26.js",
+            "blob": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+            "verse": 16,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Turno correspondente a turno."
+        },
+        {
+          "anchor": 26,
+          "ref": "Nehemiah 12:24",
+          "label": "Ne 12:24",
+          "href": "#escrituras/UXLC/NEH.12.24",
+          "document": {
+            "path": "uxlc-nehemiah-12.js",
+            "blob": "70faab550a45c10cbbb235443258bffc4247b9d0",
+            "verse": 24,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Turno correspondente a turno."
+        },
+        {
+          "anchor": 27,
+          "ref": "I Chronicles 24:31",
+          "label": "1 Ch 24:31",
+          "href": "#escrituras/UXLC/1CH.24.31",
+          "document": {
+            "path": "uxlc-1-chronicles-24.js",
+            "blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+            "verse": 31,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Sorteio correspondente aos irmãos; chefe ao irmão mais novo."
+        },
+        {
+          "anchor": 28,
+          "ref": "I Chronicles 26:12",
+          "label": "26:12",
+          "href": "#escrituras/UXLC/1CH.26.12",
+          "document": {
+            "path": "uxlc-1-chronicles-26.js",
+            "blob": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Encargos correspondentes aos irmãos."
+        },
+        {
+          "anchor": 29,
+          "ref": "Ecclesiastes 7:14",
+          "label": "Ec 7:14",
+          "href": "#escrituras/UXLC/ECC.7.14",
+          "document": {
+            "path": "uxlc-ecclesiastes-7.js",
+            "blob": "f947a3cc98276a50a46d28a96d1bc3e01092470b",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Correspondência entre dia bom e dia adverso."
+        },
+        {
+          "anchor": 30,
+          "ref": "I Chronicles 25:8",
+          "label": "1 Ch 25:8",
+          "href": "#escrituras/UXLC/1CH.25.8",
+          "document": {
+            "path": "uxlc-1-chronicles-25.js",
+            "blob": "f4fc1a68b614019119f96545cdedcc8b06476b91",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Correspondência do pequeno ao grande."
+        },
+        {
+          "anchor": 31,
+          "ref": "Ecclesiastes 5:15",
+          "label": "Ec 5:15",
+          "href": "#escrituras/UXLC/ECC.5.15",
+          "document": {
+            "path": "uxlc-ecclesiastes-5.js",
+            "blob": "f940daa29474c9216e69c72fb5c4e0ebd073e5df",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Comparação em oração, como veio assim partirá."
+        },
+        {
+          "anchor": 32,
+          "ref": "I Kings 7:20",
+          "label": "1 K 7:20",
+          "href": "#escrituras/UXLC/1KI.7.20",
+          "document": {
+            "path": "uxlc-1-kings-7.js",
+            "blob": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Com מִן, junto de; descrição dos capitéis."
+        }
+      ],
+      "markers": 171,
+      "protectedBlocks": 53,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": [
+        [
+          "ao lado de</em> seu rosto",
+          "ao lado de</em> seu rosto"
+        ]
+      ]
+    },
+    {
+      "ordinal": 7385,
+      "headword": "עֻמָּה²",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Joshua 19:30",
+          "label": "Jos 19:30",
+          "href": "#escrituras/UXLC/JOS.19.30",
+          "document": {
+            "path": "uxlc-joshua-19.js",
+            "blob": "0cba74b34b0353957c36f834fc73cab94d27764b",
+            "verse": 30,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Nome de lugar עֻמָּה na lista territorial de Aser."
+        },
+        {
+          "anchor": 2,
+          "ref": "BDB, עַכּוֹ",
+          "label": "עַכּוֹ",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 7274,
+            "ref": "BDB, עַכּוֹ",
+            "headword": "עַכּוֹ",
+            "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+            "excerpt": "† עַכּוֹ  n.pr.loc. Ακχω, Acco, in Asher, Ju 1:31, + Jos 19:30 (P), reading ע׳ for MT עֻמָּה, Di Kau Benn Ency. Bib., after 𝔊 Codd.; a seaport N. of Carmel (= Acre, Ptolemais), mod. ʿAkka, cf. BuhlGeogr. 228 (Egyptian ʿA-ka, ’Ακη WMMAs. u. Eur. 181; Assyrian Akkû, COTGloss, TelAm. Ak-ka)."
+          },
+          "context": "Remissão a Acco (7274): a fonte propõe ler עכו em Js 19.30; conjectura preservada."
+        }
+      ],
+      "markers": 10,
+      "protectedBlocks": 3,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7386,
+      "headword": "עַמּוֹן",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "I Samuel 11:11",
+          "label": "1 S 11:11",
+          "href": "#escrituras/UXLC/1SA.11.11",
+          "document": {
+            "path": "uxlc-1-samuel-11.js",
+            "blob": "346e7aad4e37444f3bcf046d4902008b06771343",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Nome isolado Amom, exceção de בְּנֵי עַמּוֹן."
+        },
+        {
+          "anchor": 2,
+          "ref": "Psalms 83:8",
+          "label": "ψ 83:8",
+          "href": "#escrituras/UXLC/PSA.83.8",
+          "document": {
+            "path": "uxlc-psalms-83.js",
+            "blob": "9894941a346ad2c9902b80d43e41d77878c89fd5",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Amom isolado em lista de povos."
+        },
+        {
+          "anchor": 3,
+          "ref": "Genesis 19:38",
+          "label": "Gn 19:38",
+          "href": "#escrituras/UXLC/GEN.19.38",
+          "document": {
+            "path": "uxlc-genesis-19.js",
+            "blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+            "verse": 38,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Genealogia de Ben-Ami, filho de Ló; vínculo etimológico proposto pela fonte."
+        },
+        {
+          "anchor": 4,
+          "ref": "BDB, עַם³",
+          "label": "עַם",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 7383,
+            "ref": "BDB, עַם³",
+            "headword": "עַם³",
+            "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+            "excerpt": "† II. [עַם]  n.[m.] kinsman* kinsman, later development of i. עַם RSK 58; 2nd ed. 72. (on father’s side) (Arabic عَمٌّ paternal uncle, etc. v. I. עמם; cf. perhaps TelAm. ammu, kinsmen (?); on Nab. עם ancestor cf. Lzb151, 499; v. also especially NesEg 187, ZAW xvi (1896), 322 f. Krenkelib. viii (1888), 280–84);—sf. עַמִּי in בֶּן־עַמִּי (q.v.), and n.pr. sqq.; elsewhere pl. sf. עַמֶּיךָ Nu 27:13; 31:2 (Lv 19:16 read עַמְּךָ 𝔊 Sam), + (poss.) עֲמָמֶיךָ Ju 5:14; עַמָּיו Gn 25:8 + 15 times, עַמֶּיהָ 17:14 + 3 times; read עַמַּי (for MT עַמִּי, 1עַם; cf. Krenkell.c. 281) Gn 49:29 and perhaps Ju 14:3 (cf. Lv 21:14); according to Buhl Kit also 2 K 4:13;—father’s kinsmen: וַיֵּאָסֵף אֶל־עַמָּיו Gn 25:8 (of joining kinsmen in Sheʾôl), so v 17; 35:29; 49:33; Nu 20:24; Dt 32:50, cf. Gn 49:29 (v. supr.), Nu 27:13; 31:2; Dt 32:50 (all P); וְנִכְרְתָה הַנֶּפֶשׁ מֵעַמֶּיהָ Gn 17:14 (severed from living kinsmen), so Lv 7:20, 21, 25, 27; 19:8; 23:29; Nu 9:13, מִקֶּרֶב עַמֶּיהָ Ex 31:14, cf. 30:33, 38; Lv 17:9 (all PH); מֵעַמָּיו יִקַּח אִשָּׁה 21:14 (H), and perhaps Ju 14:3 (sim. 1עַם: [ם—ָ, הּ—ָ] מִקֶּרֶב עַמּוֹ Lv 17:4, 10; 18:29 +); other combin. Ju 5:14 (si vera l., read perhaps בְּעַמֶּ֑ךָ, v. 1.עַם 2 d), Lv 21:1, 4, 15 (H), Ez 18:18 and (perhaps) 2 K 4:13.—בֶּן־עַמִּי (v. p. 122 b) perhaps = son of my kinsman; on n.pr. c. עַם v. GrayProp. N. 41 ff.."
+          },
+          "context": "Remissão ao sentido de parente, ordinal 7383."
+        },
+        {
+          "anchor": 5,
+          "ref": "Numbers 21:24",
+          "label": "Nu 21:24",
+          "href": "#escrituras/UXLC/NUM.21.24",
+          "document": {
+            "path": "uxlc-numbers-21.js",
+            "blob": "774eec41a9542ca5cc21af22c7fc819dd3d8ab7a",
+            "verse": 24,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Limite territorial dos filhos de Amom, duas ocorrências."
+        },
+        {
+          "anchor": 6,
+          "ref": "Deuteronomy 2:19",
+          "label": "Dt 2:19",
+          "href": "#escrituras/UXLC/DEU.2.19",
+          "document": {
+            "path": "uxlc-deuteronomy-2.js",
+            "blob": "85a271df74b699ac7526a731a5280bb2b5a58799",
+            "verse": 19,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Território dos filhos de Amom, duas ocorrências."
+        },
+        {
+          "anchor": 7,
+          "ref": "Deuteronomy 2:37",
+          "label": "37",
+          "href": "#escrituras/UXLC/DEU.2.37",
+          "document": {
+            "path": "uxlc-deuteronomy-2.js",
+            "blob": "85a271df74b699ac7526a731a5280bb2b5a58799",
+            "verse": 37,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Limite do território amonita."
+        },
+        {
+          "anchor": 8,
+          "ref": "Deuteronomy 3:11",
+          "label": "3:11",
+          "href": "#escrituras/UXLC/DEU.3.11",
+          "document": {
+            "path": "uxlc-deuteronomy-3.js",
+            "blob": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Região de Ogue e território amonita."
+        },
+        {
+          "anchor": 9,
+          "ref": "Deuteronomy 3:16",
+          "label": "16",
+          "href": "#escrituras/UXLC/DEU.3.16",
+          "document": {
+            "path": "uxlc-deuteronomy-3.js",
+            "blob": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+            "verse": 16,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Limite pelo Jaboque."
+        },
+        {
+          "anchor": 10,
+          "ref": "Joshua 12:2",
+          "label": "Jos 12:2",
+          "href": "#escrituras/UXLC/JOS.12.2",
+          "document": {
+            "path": "uxlc-joshua-12.js",
+            "blob": "79c4adca5aaab6f5338724144ce6dabea2846d32",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Limite oriental junto a Amom."
+        },
+        {
+          "anchor": 11,
+          "ref": "Joshua 13:10",
+          "label": "13:10",
+          "href": "#escrituras/UXLC/JOS.13.10",
+          "document": {
+            "path": "uxlc-joshua-13.js",
+            "blob": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Terras dos reis junto a Amom."
+        },
+        {
+          "anchor": 12,
+          "ref": "Joshua 13:25",
+          "label": "25",
+          "href": "#escrituras/UXLC/JOS.13.25",
+          "document": {
+            "path": "uxlc-joshua-13.js",
+            "blob": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+            "verse": 25,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Metade da terra dos filhos de Amom."
+        },
+        {
+          "anchor": 13,
+          "ref": "Judges 3:13",
+          "label": "Ju 3:13",
+          "href": "#escrituras/UXLC/JDG.3.13",
+          "document": {
+            "path": "uxlc-judges-3.js",
+            "blob": "8b9300beb9f077ad4c89307707646df096b8d482",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Aliança militar com Amom."
+        },
+        {
+          "anchor": 14,
+          "ref": "Judges 10:6",
+          "label": "10:6",
+          "href": "#escrituras/UXLC/JDG.10.6",
+          "document": {
+            "path": "uxlc-judges-10.js",
+            "blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+            "verse": 6,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Amom entre povos cujos deuses Israel serviu."
+        },
+        {
+          "anchor": 15,
+          "ref": "Judges 10-12",
+          "label": "Ju 10–12",
+          "href": "#escrituras/UXLC/JDG.10.1",
+          "document": {
+            "path": "uxlc-judges-10.js",
+            "blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+            "verse": null,
+            "chapter_range_end": 12,
+            "chapter_only": true
+          },
+          "context": "Intervalo Jz 10–12: três capítulos recuperados, contexto das relações militares com os amonitas."
+        },
+        {
+          "anchor": 16,
+          "ref": "I Samuel 11:11",
+          "label": "1 S 11:11",
+          "href": "#escrituras/UXLC/1SA.11.11",
+          "document": {
+            "path": "uxlc-1-samuel-11.js",
+            "blob": "346e7aad4e37444f3bcf046d4902008b06771343",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Vitória contra Amom; nome isolado."
+        },
+        {
+          "anchor": 17,
+          "ref": "I Samuel 12:12",
+          "label": "12:12",
+          "href": "#escrituras/UXLC/1SA.12.12",
+          "document": {
+            "path": "uxlc-1-samuel-12.js",
+            "blob": "2273db01acb0eb13103411ef5593a1dadc027175",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Nahás rei dos filhos de Amom."
+        },
+        {
+          "anchor": 18,
+          "ref": "I Samuel 14:47",
+          "label": "14:47",
+          "href": "#escrituras/UXLC/1SA.14.47",
+          "document": {
+            "path": "uxlc-1-samuel-14.js",
+            "blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+            "verse": 47,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Saul combate os filhos de Amom."
+        },
+        {
+          "anchor": 19,
+          "ref": "II Samuel 8:12",
+          "label": "2 S 8:12",
+          "href": "#escrituras/UXLC/2SA.8.12",
+          "document": {
+            "path": "uxlc-2-samuel-8.js",
+            "blob": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Povos dos quais Davi consagrou despojos."
+        },
+        {
+          "anchor": 20,
+          "ref": "II Samuel 10:1",
+          "label": "10:1",
+          "href": "#escrituras/UXLC/2SA.10.1",
+          "document": {
+            "path": "uxlc-2-samuel-10.js",
+            "blob": "fbaeef8ef20349d69bbba25fe4f5c2cd546360bd",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Morte do rei dos filhos de Amom."
+        },
+        {
+          "anchor": 21,
+          "ref": "II Samuel 10-12",
+          "label": "2 S 10–12",
+          "href": "#escrituras/UXLC/2SA.10.1",
+          "document": {
+            "path": "uxlc-2-samuel-10.js",
+            "blob": "fbaeef8ef20349d69bbba25fe4f5c2cd546360bd",
+            "verse": null,
+            "chapter_range_end": 12,
+            "chapter_only": true
+          },
+          "context": "Intervalo 2Sm 10–12: três capítulos recuperados, guerra de Davi contra Amom."
+        },
+        {
+          "anchor": 22,
+          "ref": "II Samuel 17:27",
+          "label": "17:27",
+          "href": "#escrituras/UXLC/2SA.17.27",
+          "document": {
+            "path": "uxlc-2-samuel-17.js",
+            "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+            "verse": 27,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Sobi de Rabá dos filhos de Amom."
+        },
+        {
+          "anchor": 23,
+          "ref": "I Kings 11:7",
+          "label": "1 K 11:7",
+          "href": "#escrituras/UXLC/1KI.11.7",
+          "document": {
+            "path": "uxlc-1-kings-11.js",
+            "blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+            "verse": 7,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Culto a Moloque, abominação de Amom."
+        },
+        {
+          "anchor": 24,
+          "ref": "I Kings 11:33",
+          "label": "33",
+          "href": "#escrituras/UXLC/1KI.11.33",
+          "document": {
+            "path": "uxlc-1-kings-11.js",
+            "blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Milcom, deus dos filhos de Amom."
+        },
+        {
+          "anchor": 25,
+          "ref": "II Kings 23:13",
+          "label": "2 K 23:13",
+          "href": "#escrituras/UXLC/2KI.23.13",
+          "document": {
+            "path": "uxlc-2-kings-23.js",
+            "blob": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Milcom, abominação dos filhos de Amom."
+        },
+        {
+          "anchor": 26,
+          "ref": "II Kings 24:2",
+          "label": "24:2",
+          "href": "#escrituras/UXLC/2KI.24.2",
+          "document": {
+            "path": "uxlc-2-kings-24.js",
+            "blob": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Bandos amonitas contra Judá."
+        },
+        {
+          "anchor": 27,
+          "ref": "I Chronicles 18:11",
+          "label": "1 Ch 18:11",
+          "href": "#escrituras/UXLC/1CH.18.11",
+          "document": {
+            "path": "uxlc-1-chronicles-18.js",
+            "blob": "2fa297d802f9a2d8de66c468c1ccf5e6cad04aff",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Despojos dos filhos de Amom."
+        },
+        {
+          "anchor": 28,
+          "ref": "Amos 1:13",
+          "label": "Am 1:13",
+          "href": "#escrituras/UXLC/AMO.1.13",
+          "document": {
+            "path": "uxlc-amos-1.js",
+            "blob": "77d6ad8550736e7cd8b3aabd4f01fef059b7269e",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Oráculo contra os filhos de Amom."
+        },
+        {
+          "anchor": 29,
+          "ref": "Isaiah 11:14",
+          "label": "Is 11:14",
+          "href": "#escrituras/UXLC/ISA.11.14",
+          "document": {
+            "path": "uxlc-isaiah-11.js",
+            "blob": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Filhos de Amom sob domínio israelita."
+        },
+        {
+          "anchor": 30,
+          "ref": "Jeremiah 9:25",
+          "label": "Je 9:25",
+          "href": "#escrituras/UXLC/JER.9.25",
+          "document": {
+            "path": "uxlc-jeremiah-9.js",
+            "blob": "fbab66e4c0bf56e9d6fada4cde7a91e71a9ce134",
+            "verse": 25,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Amom enumerado entre povos."
+        },
+        {
+          "anchor": 31,
+          "ref": "Zephaniah 2:8",
+          "label": "Zp 2:8",
+          "href": "#escrituras/UXLC/ZEP.2.8",
+          "document": {
+            "path": "uxlc-zephaniah-2.js",
+            "blob": "c86fa2779123238aeee1c7e396e99fdd5122a5d1",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Insultos dos filhos de Amom."
+        },
+        {
+          "anchor": 32,
+          "ref": "Zephaniah 2:9",
+          "label": "9",
+          "href": "#escrituras/UXLC/ZEP.2.9",
+          "document": {
+            "path": "uxlc-zephaniah-2.js",
+            "blob": "c86fa2779123238aeee1c7e396e99fdd5122a5d1",
+            "verse": 9,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Amonitas comparados a Gomorra."
+        },
+        {
+          "anchor": 33,
+          "ref": "Ezekiel 21:25",
+          "label": "Ez 21:25",
+          "href": "#escrituras/UXLC/EZK.21.25",
+          "document": {
+            "path": "uxlc-ezekiel-21.js",
+            "blob": "22c9c6da449ae9edeee1628fe02f5f4991e50c70",
+            "verse": 25,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Rabá dos filhos de Amom."
+        },
+        {
+          "anchor": 34,
+          "ref": "Ezekiel 21:33",
+          "label": "33",
+          "href": "#escrituras/UXLC/EZK.21.33",
+          "document": {
+            "path": "uxlc-ezekiel-21.js",
+            "blob": "22c9c6da449ae9edeee1628fe02f5f4991e50c70",
+            "verse": 33,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Oráculo contra os filhos de Amom."
+        },
+        {
+          "anchor": 35,
+          "ref": "Ezekiel 25",
+          "label": "Ez 25",
+          "href": "#escrituras/UXLC/EZK.25.1",
+          "document": {
+            "path": "uxlc-ezekiel-25.js",
+            "blob": "88f977eabce66903f338fb4f45925126a4c81a8b",
+            "verse": null,
+            "chapter_range_end": null,
+            "chapter_only": true
+          },
+          "context": "Ez 25: capítulo recuperado, oráculo sobre os filhos de Amom."
+        },
+        {
+          "anchor": 36,
+          "ref": "Daniel 11:41",
+          "label": "Dn 11:41",
+          "href": "#escrituras/UXLC/DAN.11.41",
+          "document": {
+            "path": "uxlc-daniel-11.js",
+            "blob": "f7566b43e8b9cf8667af1fc0b05a62141249d8b3",
+            "verse": 41,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Filhos de Amom entre os que escapam."
+        }
+      ],
+      "markers": 102,
+      "protectedBlocks": 46,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7387,
+      "headword": "עַמּוֹנִי",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Deuteronomy 23:4",
+          "label": "Dt 23:4",
+          "href": "#escrituras/UXLC/DEU.23.4",
+          "document": {
+            "path": "uxlc-deuteronomy-23.js",
+            "blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+            "verse": 4,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Masculino singular genérico, grafia plena."
+        },
+        {
+          "anchor": 2,
+          "ref": "Nehemiah 13:1",
+          "label": "Ne 13:1",
+          "href": "#escrituras/UXLC/NEH.13.1",
+          "document": {
+            "path": "uxlc-nehemiah-13.js",
+            "blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Masculino singular genérico, defectiva."
+        },
+        {
+          "anchor": 3,
+          "ref": "I Samuel 11:1",
+          "label": "1 S 11:1",
+          "href": "#escrituras/UXLC/1SA.11.1",
+          "document": {
+            "path": "uxlc-1-samuel-11.js",
+            "blob": "346e7aad4e37444f3bcf046d4902008b06771343",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Nahás, gentílico definido pleno."
+        },
+        {
+          "anchor": 4,
+          "ref": "I Samuel 11:2",
+          "label": "2",
+          "href": "#escrituras/UXLC/1SA.11.2",
+          "document": {
+            "path": "uxlc-1-samuel-11.js",
+            "blob": "346e7aad4e37444f3bcf046d4902008b06771343",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Nahás, gentílico definido pleno."
+        },
+        {
+          "anchor": 5,
+          "ref": "II Samuel 23:37",
+          "label": "2 S 23:37",
+          "href": "#escrituras/UXLC/2SA.23.37",
+          "document": {
+            "path": "uxlc-2-samuel-23.js",
+            "blob": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+            "verse": 37,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "DIVERGÊNCIA: gentílico defectivo הָעַמֹּנִי, incluído pelo BDB no grupo pleno."
+        },
+        {
+          "anchor": 6,
+          "ref": "I Chronicles 11:39",
+          "label": "1 Ch 11:39",
+          "href": "#escrituras/UXLC/1CH.11.39",
+          "document": {
+            "path": "uxlc-1-chronicles-11.js",
+            "blob": "a987422b89cfbf68221daf59384dfd3d68131eed",
+            "verse": 39,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paralelo com Zeleque, pleno."
+        },
+        {
+          "anchor": 7,
+          "ref": "Nehemiah 2:19",
+          "label": "Ne 2:19",
+          "href": "#escrituras/UXLC/NEH.2.19",
+          "document": {
+            "path": "uxlc-nehemiah-2.js",
+            "blob": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+            "verse": 19,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Tobias, gentílico pleno."
+        },
+        {
+          "anchor": 8,
+          "ref": "Nehemiah 2:10",
+          "label": "2:10",
+          "href": "#escrituras/UXLC/NEH.2.10",
+          "document": {
+            "path": "uxlc-nehemiah-2.js",
+            "blob": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Tobias, gentílico defectivo."
+        },
+        {
+          "anchor": 9,
+          "ref": "Nehemiah 3:35",
+          "label": "3:35",
+          "href": "#escrituras/UXLC/NEH.3.35",
+          "document": {
+            "path": "uxlc-nehemiah-3.js",
+            "blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+            "verse": 35,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Tobias, gentílico defectivo."
+        },
+        {
+          "anchor": 10,
+          "ref": "I Kings 14:21",
+          "label": "1 K 14:21",
+          "href": "#escrituras/UXLC/1KI.14.21",
+          "document": {
+            "path": "uxlc-1-kings-14.js",
+            "blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+            "verse": 21,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Naamá, feminino singular defectivo."
+        },
+        {
+          "anchor": 11,
+          "ref": "II Chronicles 12:13",
+          "label": "2 Ch 12:13",
+          "href": "#escrituras/UXLC/2CH.12.13",
+          "document": {
+            "path": "uxlc-2-chronicles-12.js",
+            "blob": "ba94aa63858496971933ad55c862ed462e321145",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paralelo de Naamá, defectivo."
+        },
+        {
+          "anchor": 12,
+          "ref": "I Kings 14:31",
+          "label": "1 K 14:31",
+          "href": "#escrituras/UXLC/1KI.14.31",
+          "document": {
+            "path": "uxlc-1-kings-14.js",
+            "blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+            "verse": 31,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Naamá, feminino singular defectivo."
+        },
+        {
+          "anchor": 13,
+          "ref": "II Chronicles 24:26",
+          "label": "2 Ch 24:26",
+          "href": "#escrituras/UXLC/2CH.24.26",
+          "document": {
+            "path": "uxlc-2-chronicles-24.js",
+            "blob": "fa9bd1512af21c6604443a7909061c03e9a6e0a8",
+            "verse": 26,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Simeate, feminino singular pleno."
+        },
+        {
+          "anchor": 14,
+          "ref": "Ezra 9:1",
+          "label": "Ezr 9:1",
+          "href": "#escrituras/UXLC/EZR.9.1",
+          "document": {
+            "path": "uxlc-ezra-9.js",
+            "blob": "0247f125f3edf2c39efe569514e0b90ad11eafe9",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Gentílico singular coletivo defectivo."
+        },
+        {
+          "anchor": 15,
+          "ref": "I Kings 11:5",
+          "label": "1 K 11:5",
+          "href": "#escrituras/UXLC/1KI.11.5",
+          "document": {
+            "path": "uxlc-1-kings-11.js",
+            "blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+            "verse": 5,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural masculino defectivo."
+        },
+        {
+          "anchor": 16,
+          "ref": "Deuteronomy 2:20",
+          "label": "Dt 2:20",
+          "href": "#escrituras/UXLC/DEU.2.20",
+          "document": {
+            "path": "uxlc-deuteronomy-2.js",
+            "blob": "85a271df74b699ac7526a731a5280bb2b5a58799",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural definido defectivo."
+        },
+        {
+          "anchor": 17,
+          "ref": "Nehemiah 4:1",
+          "label": "Ne 4:1",
+          "href": "#escrituras/UXLC/NEH.4.1",
+          "document": {
+            "path": "uxlc-nehemiah-4.js",
+            "blob": "dbe56008916b228387cfad57381928ca7cc2d91d",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural definido defectivo."
+        },
+        {
+          "anchor": 18,
+          "ref": "II Chronicles 26:8",
+          "label": "2 Ch 26:8",
+          "href": "#escrituras/UXLC/2CH.26.8",
+          "document": {
+            "path": "uxlc-2-chronicles-26.js",
+            "blob": "18c88fbc328f3d848c86a19dd8d8387468e7ff44",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Plural definido pleno."
+        },
+        {
+          "anchor": 19,
+          "ref": "II Chronicles 20:1",
+          "label": "20:1",
+          "href": "#escrituras/UXLC/2CH.20.1",
+          "document": {
+            "path": "uxlc-2-chronicles-20.js",
+            "blob": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Forma plena plural; conjectura de meunitas explicitada na remissão."
+        },
+        {
+          "anchor": 20,
+          "ref": "BDB, מְעוּנִים",
+          "label": "מְעוּנִים",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 5607,
+            "ref": "BDB, מְעוּנִים",
+            "headword": "מְעוּנִים",
+            "sha": "46396c969e0d3fef7fb1781a1723564f4b0ba0e1",
+            "excerpt": "† מְעוּנִים  n.pr.gent. Meʿunim, Meʿunites (usually connected with מָעוֹן (v. עון), but dub., cf. Buhl Edom. 41 f.);—a people S. (SE?) of Canaan (cf. Buhl l.c.);—הַמּ׳ 2 Ch 26:7 and 1 Ch 4:41 Qr (Kt המעינים, 𝔊B τοὺς Μιναίους, 𝔊L τ. κιναίους); read also מֵהַמְּעוּנִים 2 Ch 20:1 (for MT מֵהָעַמּוֹנִים), so 𝔊Biblical Aramaic (𝔊L Αμμανιειμ), Ew Be Ke Öt Kau Kit; בְּנֵי־מְעוּנִים (among Nethinim who went back with Zerub.) Ezr 2:50=Neh 7:52 are perhaps descendants of those named above (2 Ch 26:7). 𝔊 οἱ Μιναῖοι, but against מ׳=Minæans (GlaserSkizze ii. 450 f. al.) v. SprengerZMG xliv (1890), 505."
+          },
+          "context": "Destino 5607: meunitas e conjectura para 2Cr 20.1."
+        },
+        {
+          "anchor": 21,
+          "ref": "I Kings 11:1",
+          "label": "1 K 11:1",
+          "href": "#escrituras/UXLC/1KI.11.1",
+          "document": {
+            "path": "uxlc-1-kings-11.js",
+            "blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Feminino plural em lista de mulheres estrangeiras."
+        },
+        {
+          "anchor": 22,
+          "ref": "Nehemiah 13:23",
+          "label": "Ne 13:23",
+          "href": "#escrituras/UXLC/NEH.13.23",
+          "document": {
+            "path": "uxlc-nehemiah-13.js",
+            "blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+            "verse": 23,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Qere עַמֳּנִיּוֹת, Ketiv עמוניות, ambos confirmados nos dados de variantes."
+        }
+      ],
+      "markers": 78,
+      "protectedBlocks": 36,
+      "decision": "RETIDO",
+      "reason": "Âncora 5: 2Sm 23.37 apresenta הָעַמֹּנִי (grafia defectiva), diferentemente da forma plena הָעַמּוֹנִי sob a qual o BDB inclui a citação; o paralelo 1Cr 11.39 confirma a forma plena. O referente é o mesmo, mas a classificação ortográfica não é certificável literalmente no UXLC. Retenção conservadora, sem emenda.",
+      "revision": []
+    },
+    {
+      "ordinal": 7388,
+      "headword": "עַמִּיאֵל²",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "II Samuel 9:4",
+          "label": "2 S 9:4",
+          "href": "#escrituras/UXLC/2SA.9.4",
+          "document": {
+            "path": "uxlc-2-samuel-9.js",
+            "blob": "a65d0210d16018b0fea521fb2eb4377097deebe9",
+            "verse": 4,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Maquir de Lo-Debar."
+        },
+        {
+          "anchor": 2,
+          "ref": "II Samuel 9:5",
+          "label": "5",
+          "href": "#escrituras/UXLC/2SA.9.5",
+          "document": {
+            "path": "uxlc-2-samuel-9.js",
+            "blob": "a65d0210d16018b0fea521fb2eb4377097deebe9",
+            "verse": 5,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Maquir de Lo-Debar."
+        },
+        {
+          "anchor": 3,
+          "ref": "II Samuel 17:27",
+          "label": "17:27",
+          "href": "#escrituras/UXLC/2SA.17.27",
+          "document": {
+            "path": "uxlc-2-samuel-17.js",
+            "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+            "verse": 27,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Maquir em contexto transjordânico."
+        },
+        {
+          "anchor": 4,
+          "ref": "Numbers 13:12",
+          "label": "Nu 13:12",
+          "href": "#escrituras/UXLC/NUM.13.12",
+          "document": {
+            "path": "uxlc-numbers-13.js",
+            "blob": "d575e3c98ef9571e0bdfc758f55dd1c1daf5a303",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Danita, filho de Gemali."
+        },
+        {
+          "anchor": 5,
+          "ref": "I Chronicles 3:5",
+          "label": "1 Ch 3:5",
+          "href": "#escrituras/UXLC/1CH.3.5",
+          "document": {
+            "path": "uxlc-1-chronicles-3.js",
+            "blob": "5db44faf9483f193e7f220397397b4ca0be9afad",
+            "verse": 5,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Bate-Sua, esposa de Davi."
+        },
+        {
+          "anchor": 6,
+          "ref": "II Samuel 11:3",
+          "label": "2 S 11:3",
+          "href": "#escrituras/UXLC/2SA.11.3",
+          "document": {
+            "path": "uxlc-2-samuel-11.js",
+            "blob": "d28fa4d738aa2c59c7d52e0e621821d05c3fc5a6",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Paralelo Eliã, pai de Bate-Seba."
+        },
+        {
+          "anchor": 7,
+          "ref": "I Chronicles 26:5",
+          "label": "1 Ch 26:5",
+          "href": "#escrituras/UXLC/1CH.26.5",
+          "document": {
+            "path": "uxlc-1-chronicles-26.js",
+            "blob": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+            "verse": 5,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Sexto filho de Obede-Edom."
+        }
+      ],
+      "markers": 40,
+      "protectedBlocks": 10,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": [
+        [
+          "nome da região a leste do Jordão",
+          "nome pessoal da região a leste do Jordão"
+        ]
+      ]
+    },
+    {
+      "ordinal": 7389,
+      "headword": "עַמִּיהוּד",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "II Samuel 13:37",
+          "label": "2 S 13:37",
+          "href": "#escrituras/UXLC/2SA.13.37",
+          "document": {
+            "path": "uxlc-2-samuel-13.js",
+            "blob": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+            "verse": 37,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "DIVERGÊNCIA Ketiv עמיחוד versus עמיחור; Qere עַמִּיהוּד confirmado, pai de Talmai."
+        },
+        {
+          "anchor": 2,
+          "ref": "Numbers 1:10",
+          "label": "Nu 1:10",
+          "href": "#escrituras/UXLC/NUM.1.10",
+          "document": {
+            "path": "uxlc-numbers-1.js",
+            "blob": "dd63914662ae3d9e2da01b172e41c08f4b9f1692",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Elisama, efraimita."
+        },
+        {
+          "anchor": 3,
+          "ref": "Numbers 2:18",
+          "label": "2:18",
+          "href": "#escrituras/UXLC/NUM.2.18",
+          "document": {
+            "path": "uxlc-numbers-2.js",
+            "blob": "f509eb0956466ce9aaed9ced7c4f21ad91c80f78",
+            "verse": 18,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Elisama, efraimita."
+        },
+        {
+          "anchor": 4,
+          "ref": "Numbers 7:48",
+          "label": "7:48",
+          "href": "#escrituras/UXLC/NUM.7.48",
+          "document": {
+            "path": "uxlc-numbers-7.js",
+            "blob": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+            "verse": 48,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Elisama, efraimita."
+        },
+        {
+          "anchor": 5,
+          "ref": "Numbers 7:53",
+          "label": "53",
+          "href": "#escrituras/UXLC/NUM.7.53",
+          "document": {
+            "path": "uxlc-numbers-7.js",
+            "blob": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+            "verse": 53,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Elisama, efraimita."
+        },
+        {
+          "anchor": 6,
+          "ref": "Numbers 10:22",
+          "label": "10:22",
+          "href": "#escrituras/UXLC/NUM.10.22",
+          "document": {
+            "path": "uxlc-numbers-10.js",
+            "blob": "e7d6398452b9230fffbb8d4ba0945893f7c2231f",
+            "verse": 22,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Elisama, efraimita."
+        },
+        {
+          "anchor": 7,
+          "ref": "I Chronicles 7:26",
+          "label": "1 Ch 7:26",
+          "href": "#escrituras/UXLC/1CH.7.26",
+          "document": {
+            "path": "uxlc-1-chronicles-7.js",
+            "blob": "e6496f6039f0fc3b61d29598d3598b77b9fc294b",
+            "verse": 26,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Genealogia de Efraim: pai de Elisama."
+        },
+        {
+          "anchor": 8,
+          "ref": "Numbers 34:20",
+          "label": "Nu 34:20",
+          "href": "#escrituras/UXLC/NUM.34.20",
+          "document": {
+            "path": "uxlc-numbers-34.js",
+            "blob": "d276bc5ac35b98ecbc8b0c3b4ca236c5ecf4facb",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Samuel, simeonita."
+        },
+        {
+          "anchor": 9,
+          "ref": "Numbers 34:28",
+          "label": "Nu 34:28",
+          "href": "#escrituras/UXLC/NUM.34.28",
+          "document": {
+            "path": "uxlc-numbers-34.js",
+            "blob": "d276bc5ac35b98ecbc8b0c3b4ca236c5ecf4facb",
+            "verse": 28,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Pedael, naftalita."
+        },
+        {
+          "anchor": 10,
+          "ref": "I Chronicles 9:4",
+          "label": "1 Ch 9:4",
+          "href": "#escrituras/UXLC/1CH.9.4",
+          "document": {
+            "path": "uxlc-1-chronicles-9.js",
+            "blob": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+            "verse": 4,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Utai, judaíta."
+        }
+      ],
+      "markers": 49,
+      "protectedBlocks": 13,
+      "decision": "RETIDO",
+      "reason": "Âncora 1: Qere עַמִּיהוּד confirmado em 2Sm 13.37, mas a variante Ketiv do UXLC é עמיחוד, não עמיחור como cita BDB. Não emendar testemunho histórico.",
+      "revision": []
+    },
+    {
+      "ordinal": 7390,
+      "headword": "עַמִּיזָבָד",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "BDB, זָבָד",
+          "label": "זָבָד",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 2537,
+            "ref": "BDB, זָבָד",
+            "headword": "זָבָד",
+            "sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
+            "excerpt": "† זָבָד  n.pr.m. (he hath given, or a gift; cf. Sab. n.pr. זבדם Hal 168 DHMZMG 1883, 15, זביד DHMEpigr. Denkm. 50 = زُبَيْد; also NH n.pr. זביד)—1.  a descendant of Judah 1 Ch 2:36, 37.2.  an Ephraimite 1 Ch 7:21.3.  one of David’s valiant men 1 Ch 11:41.4.  one of the murderers of Joash of Judah 2 Ch 24:26 (𝔊 Ζαβελ, Ζαβεθ, Ζαβαθ), called יוֹזָכָר (q.v. sub הוה, יהוה) 2 K 12:22.5.  name of three returned exiles who had taken strange wives: a.  Ezr 10:27; b.  v 33; c.  v 43."
+          },
+          "context": "Zabad (2537), etimologia conceder/dom."
+        },
+        {
+          "anchor": 2,
+          "ref": "BDB, אֶלְזָבָד",
+          "label": "אֶלְזָבָד",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 485,
+            "ref": "BDB, אֶלְזָבָד",
+            "headword": "אֶלְזָבָד",
+            "sha": "38ffe6df0040a2ab08f08aaa86d34cf123aa1613",
+            "excerpt": "† אֶלְזָבָד  n.pr.m. (God has given, cf. Θεόδωρος, זַבְדִּיאֵל, זְבַדְיָה) a.  one of David’s band of Gadites 1 Ch 12:12.b.  a Korahite 1 Ch 26:7."
+          },
+          "context": "Elzabad (485), Deus concedeu."
+        },
+        {
+          "anchor": 3,
+          "ref": "BDB, יְהוֹזָבָד",
+          "label": "יְהוֹזָבָד",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 2332,
+            "ref": "BDB, יְהוֹזָבָד",
+            "headword": "יְהוֹזָבָד",
+            "sha": "7ee53a2645645e7ee8482e81b496985d32911fdc",
+            "excerpt": "† יְהוֹזָבָד, יוֹזָבָד  n.pr.m. 𝔊 usually Ἰωζαβαδ (י׳ hath bestowed; cf. Palm. נבוזבד Vog 73; v. also זְבַדְיָהוּ, זַבְדִּיאֵל)—1.  יְהוֹזָבָד servant & murderer of Joash of Judah 2 K 12:22 (𝔊 Ἰεζεβουθ) = 2 Ch 24:26 (𝔊 Ζωζαβεδ, Ἰωζαβεδ, Ἰωζαβεθ).2.  יוֹזָבָד three of David’s mighty men, a.  1 Ch 12:5; b.  v 21; c.  v 21 (𝔊 Ἰωζαβειθ, Ἰωζαβειδ).3.  יְהוֹזָבָד a Benjamite chief 2 Ch 17:18.4.  priests & Levites, a.  יְהוֹזָבָד 1 Ch 26:4; b.  יוֹזָבָד 2 Ch 31:13 (𝔊 Ἐζαβαθ, Ἰωαζαβαθ; 𝔊L Ἰωαζαβαδ); c.  35:9 (𝔊 Ἰωζαβαδ; 𝔊L as foreg.); d.  Ezr 8:33; e.  Ezr 10:22; f.  Ezr 10:23; g.  Ne 8:7; h.  Ne 11:16; (d. f. g. & h. perhaps the same man)."
+          },
+          "context": "Jehozabad (2332), YHWH concedeu."
+        },
+        {
+          "anchor": 4,
+          "ref": "BDB, זַבְדִּיאֵל",
+          "label": "זַבְדִּיאֵל",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 2542,
+            "ref": "BDB, זַבְדִּיאֵל",
+            "headword": "זַבְדִּיאֵל",
+            "sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
+            "excerpt": "† זַבְדִּיאֵל  n.pr.m. (my gift is God)—1.  father of one of David’s officers 1 Ch 27:2.2.  a prominent Hebrew in Nehemiah’s time Ne 11:14."
+          },
+          "context": "Zabdiel (2542), meu dom é Deus."
+        },
+        {
+          "anchor": 5,
+          "ref": "BDB, זְבַדְיָהוּ",
+          "label": "זְבַדְיָה",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 2543,
+            "ref": "BDB, זְבַדְיָהוּ",
+            "headword": "זְבַדְיָהוּ",
+            "sha": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
+            "excerpt": "זְבַדְיָהוּ, זְבַדְיָה  n.pr.m. (י׳ hath bestowed, cf. יְהוֹזָבָד, & reff., also זַבְדִּיאֵל supr.)—זְבַדְיָהוּ1.  Levites, a.  1 Ch 26:2; b.  2 Ch 17:8.2.  an officer of Jehoshaphat 2 Ch 19:11. זְבַדְיָה3.  Benjamites, a.  1 Ch 8:15; b.  1 Ch 8:17.4.  one of David’s men 1 Ch 12:8.5.  an officer of David 1 Ch 27:7.6.  a returning exile Ezr 8:8.7.  one of priestly house Ezr 10:20."
+          },
+          "context": "Zebadiah é variante expressa no destino Zebadiah(u), 2543."
+        },
+        {
+          "anchor": 6,
+          "ref": "I Chronicles 27:6",
+          "label": "1 Ch 27:6",
+          "href": "#escrituras/UXLC/1CH.27.6",
+          "document": {
+            "path": "uxlc-1-chronicles-27.js",
+            "blob": "30c8eb15cdb3ee1053f87d37c8a9d4a21ecc6c03",
+            "verse": 6,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Amizabade, filho de Benaia."
+        }
+      ],
+      "markers": 28,
+      "protectedBlocks": 10,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7391,
+      "headword": "עמיחור",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "II Samuel 13:37",
+          "label": "2 S 13:37",
+          "href": "#escrituras/UXLC/2SA.13.37",
+          "document": {
+            "path": "uxlc-2-samuel-13.js",
+            "blob": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+            "verse": 37,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "DIVERGÊNCIA: UXLC Ketiv עמיחוד, Qere עַמִּיהוּד."
+        },
+        {
+          "anchor": 2,
+          "ref": "BDB, עַמִּיהוּד",
+          "label": "עַמִּיהוּד",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 7389,
+            "ref": "BDB, עַמִּיהוּד",
+            "headword": "עַמִּיהוּד",
+            "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+            "excerpt": "† עַמִּיהוּד  n.pr.m. (my kinsman is majesty);—𝔊 (Σ)εμιουδ, Αμιουδ, etc.:1.  a Geshurite 2 S 13:37 Qr (> Kt עַמִּיחוּר, cf. Dr al., GrayProp. N. 43).2.  an Ephraimite Nu 1:10; 2:18; 7:48, 53; 10:22 (all P), 1 Ch 7:26.3.  a Simeonite Nu 34:20.4.  a Naphtalite Nu 34:28.5.  a Judahite 1 Ch 9:4."
+          },
+          "context": "Remissão ao ordinal 7389: Qere confirmado, Ketiv histórico divergente."
+        }
+      ],
+      "markers": 8,
+      "protectedBlocks": 3,
+      "decision": "RETIDO",
+      "reason": "Âncora 1: Ketiv עמיחור citado pelo BDB diverge do Ketiv עמיחוד registrado no UXLC de 2Sm 13.37. Qere עַמִּיהוּד e remissão ao ordinal 7389 confirmados; retenção sem substituir a variante.",
+      "revision": []
+    },
+    {
+      "ordinal": 7392,
+      "headword": "עַמִּינָדָב",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Exodus 6:23",
+          "label": "Ex 6:23",
+          "href": "#escrituras/UXLC/EXO.6.23",
+          "document": {
+            "path": "uxlc-exodus-6.js",
+            "blob": "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+            "verse": 23,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Eliseba e sogro de Arão."
+        },
+        {
+          "anchor": 2,
+          "ref": "Numbers 1:7",
+          "label": "Nu 1:7",
+          "href": "#escrituras/UXLC/NUM.1.7",
+          "document": {
+            "path": "uxlc-numbers-1.js",
+            "blob": "dd63914662ae3d9e2da01b172e41c08f4b9f1692",
+            "verse": 7,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Naassom."
+        },
+        {
+          "anchor": 3,
+          "ref": "Numbers 2:3",
+          "label": "2:3",
+          "href": "#escrituras/UXLC/NUM.2.3",
+          "document": {
+            "path": "uxlc-numbers-2.js",
+            "blob": "f509eb0956466ce9aaed9ced7c4f21ad91c80f78",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Naassom."
+        },
+        {
+          "anchor": 4,
+          "ref": "Numbers 7:12",
+          "label": "7:12",
+          "href": "#escrituras/UXLC/NUM.7.12",
+          "document": {
+            "path": "uxlc-numbers-7.js",
+            "blob": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Naassom."
+        },
+        {
+          "anchor": 5,
+          "ref": "Numbers 7:17",
+          "label": "17",
+          "href": "#escrituras/UXLC/NUM.7.17",
+          "document": {
+            "path": "uxlc-numbers-7.js",
+            "blob": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+            "verse": 17,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Naassom."
+        },
+        {
+          "anchor": 6,
+          "ref": "Numbers 10:14",
+          "label": "10:14",
+          "href": "#escrituras/UXLC/NUM.10.14",
+          "document": {
+            "path": "uxlc-numbers-10.js",
+            "blob": "e7d6398452b9230fffbb8d4ba0945893f7c2231f",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Naassom."
+        },
+        {
+          "anchor": 7,
+          "ref": "Ruth 4:19",
+          "label": "Ru 4:19",
+          "href": "#escrituras/UXLC/RUT.4.19",
+          "document": {
+            "path": "uxlc-ruth-4.js",
+            "blob": "51739205444102097de7d93443b9bed370f1990a",
+            "verse": 19,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Genealogia, filho de Rão."
+        },
+        {
+          "anchor": 8,
+          "ref": "Ruth 4:20",
+          "label": "20",
+          "href": "#escrituras/UXLC/RUT.4.20",
+          "document": {
+            "path": "uxlc-ruth-4.js",
+            "blob": "51739205444102097de7d93443b9bed370f1990a",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Genealogia, pai de Naassom."
+        },
+        {
+          "anchor": 9,
+          "ref": "I Chronicles 2:10",
+          "label": "1 Ch 2:10",
+          "href": "#escrituras/UXLC/1CH.2.10",
+          "document": {
+            "path": "uxlc-1-chronicles-2.js",
+            "blob": "5fde1b6176d4c5470675fe6b290a6c28de3e4fa2",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Duas ocorrências na genealogia judaíta."
+        },
+        {
+          "anchor": 10,
+          "ref": "I Chronicles 6:7",
+          "label": "1 Ch 6:7",
+          "href": "#escrituras/UXLC/1CH.6.7",
+          "document": {
+            "path": "uxlc-1-chronicles-6.js",
+            "blob": "b6973c0d812eecdaa32a89988924796cda5580ad",
+            "verse": 7,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Levitas: filho de Coate, pai de Corá."
+        },
+        {
+          "anchor": 11,
+          "ref": "I Chronicles 15:10",
+          "label": "15:10",
+          "href": "#escrituras/UXLC/1CH.15.10",
+          "document": {
+            "path": "uxlc-1-chronicles-15.js",
+            "blob": "2e06942503575d9e99ca912bddc197deecaa448f",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Levitas: chefe dos filhos de Uziel."
+        },
+        {
+          "anchor": 12,
+          "ref": "I Chronicles 15:11",
+          "label": "11",
+          "href": "#escrituras/UXLC/1CH.15.11",
+          "document": {
+            "path": "uxlc-1-chronicles-15.js",
+            "blob": "2e06942503575d9e99ca912bddc197deecaa448f",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Levitas: convocado por Davi."
+        }
+      ],
+      "markers": 46,
+      "protectedBlocks": 14,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7393,
+      "headword": "עַמִּישַׁדָּ֑י",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Numbers 1:12",
+          "label": "Nu 1:12",
+          "href": "#escrituras/UXLC/NUM.1.12",
+          "document": {
+            "path": "uxlc-numbers-1.js",
+            "blob": "dd63914662ae3d9e2da01b172e41c08f4b9f1692",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Aiezer, danita."
+        },
+        {
+          "anchor": 2,
+          "ref": "Numbers 2:25",
+          "label": "2:25",
+          "href": "#escrituras/UXLC/NUM.2.25",
+          "document": {
+            "path": "uxlc-numbers-2.js",
+            "blob": "f509eb0956466ce9aaed9ced7c4f21ad91c80f78",
+            "verse": 25,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Aiezer, chefe de Dã."
+        },
+        {
+          "anchor": 3,
+          "ref": "Numbers 7:66",
+          "label": "7:66",
+          "href": "#escrituras/UXLC/NUM.7.66",
+          "document": {
+            "path": "uxlc-numbers-7.js",
+            "blob": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+            "verse": 66,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Aiezer, príncipe de Dã."
+        },
+        {
+          "anchor": 4,
+          "ref": "Numbers 7:71",
+          "label": "71",
+          "href": "#escrituras/UXLC/NUM.7.71",
+          "document": {
+            "path": "uxlc-numbers-7.js",
+            "blob": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+            "verse": 71,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Aiezer, ofertante."
+        },
+        {
+          "anchor": 5,
+          "ref": "Numbers 10:25",
+          "label": "10:25",
+          "href": "#escrituras/UXLC/NUM.10.25",
+          "document": {
+            "path": "uxlc-numbers-10.js",
+            "blob": "e7d6398452b9230fffbb8d4ba0945893f7c2231f",
+            "verse": 25,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Pai de Aiezer, comandante de Dã."
+        }
+      ],
+      "markers": 20,
+      "protectedBlocks": 6,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7394,
+      "headword": "עָמַם²",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Ezekiel 31:8",
+          "label": "Ez 31:8",
+          "href": "#escrituras/UXLC/EZK.31.8",
+          "document": {
+            "path": "uxlc-ezekiel-31.js",
+            "blob": "dcbf3b0c35e25ee905cae498414041444595affc",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Qal perfeito 3pl sufixado, cedros não o ofuscaram; hipótese preservada."
+        },
+        {
+          "anchor": 2,
+          "ref": "Ezekiel 28:3",
+          "label": "28:3",
+          "href": "#escrituras/UXLC/EZK.28.3",
+          "document": {
+            "path": "uxlc-ezekiel-28.js",
+            "blob": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Qal perfeito 3pl sufixado, nenhum segredo oculto; interpretação impessoal."
+        },
+        {
+          "anchor": 3,
+          "ref": "Lamentations 4:1",
+          "label": "La 4:1",
+          "href": "#escrituras/UXLC/LAM.4.1",
+          "document": {
+            "path": "uxlc-lamentations-4.js",
+            "blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Hoph imperfeito 3ms, ouro obscurecido, uso figurado."
+        }
+      ],
+      "markers": 48,
+      "protectedBlocks": 10,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": [
+        [
+          "como se obscureceu o ouro!",
+          "como está obscurecido o ouro!"
+        ]
+      ]
+    },
+    {
+      "ordinal": 7395,
+      "headword": "עֲמָמִים",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "BDB, עַם²",
+          "label": "עַם",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 7379,
+            "ref": "BDB, עַם²",
+            "headword": "עַם²",
+            "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+            "excerpt": "I. עַם, עָם  n.m. Gn 11:6 (v. infr.) people (NH id., plebeian, common man; 𝔗 עַמָּא people, pl. peoples, tribes, etc.; Syriac ܥܰܡܳܐ; Arabic عَمٌّ v. supr.; orig. meaning prob. those united, connected, related, cf. WeGGN 1893, 480);—abs. עַם Gn 11:6 +, עַם Ju 9:36 +, הָעָם Jos 8:11 +; cstr. עַם Nu 21:29 +; sf. עַמִּי Ex 3:7 +, עַמְּךָ 22:27 +, etc.; pl. עַמִּים Is 2:3 +, עֲמָמִים (cf. Biblical Aramaic) Ne 9:22; cstr. עַמֵּי 1 K 8:43 +, עַמְמֵי Ne 9:24; pl. c. sf. v. ii. עַם;—(Thes cites foll. as f. וְחָטָאת עַמֶּ֑ךָ Ex 5:16 [but corrupt and unintellig.; read perhaps וְחַטָאתָ לְע׳, so 𝔊 𝔖 Di]; Ju 18:7 [but ישֶׁבֶת must agree with lost word city, or the like, v. GFM]; Je 8:5 [but read שׁוֹבַב for שׁוֹבְבָה Gie]);—1.  a people, nation (sometimes ‖ גּוֹי), n. coll. (sg. Ex 21:8 Jos 17:14, 15, 17; 2 S 17:29 + often, or pl. Ex 20:15; 24:2; Je 5:31 + often, or both in same clause Ex 1:20; 2 S 13:24): עַם אֶחָד = all mankind Gn 11:6 (J); peoples in gen. 27:29 (J; ‖ לְאֻמִּים), Ex 19:5 (E), Dt 2:25; 4:6 + often Dt, Ne 13:24 + often; קְהַל עַמִּים Gn 28:3 (P) an assembly (multitude) of peoples, 48:4 (P), Ez 23:24; 32:3 (+ דַבִּים); one’s own people Je 46:16 ψ 45:11; Ru 1:10, 15, 16(×2) + (on עַמִּי נָדִיב Ct 6:12 v. especially Bu); particular peoples, Egypt Gn 41:40 (E), Ex 1:22 (E), Ne 9:10 +; עַם־אֲרָם Am 1:5; עַם־כְּמוֹשׁ (i.e. Moab) Nu 21:29 (JE), Je 48:46; but especially Isr. Ex 1:20 (E) + often; עַם־בְּנֵי יִשׂ׳ v 9 (J); called ע׳ יהוה Nu 11:29 (E), 1 S 2:24 +, and (by י׳) עַמ"
+          },
+          "context": "Remissão ao plural do substantivo עַם², ordinal 7379."
+        }
+      ],
+      "markers": 8,
+      "protectedBlocks": 3,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7396,
+      "headword": "עִמָּנוּאֵל²",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "BDB, עִם",
+          "label": "עִם",
+          "href": "#hebraico",
+          "document": {
+            "ordinal": 7380,
+            "ref": "BDB, עִם",
+            "headword": "עִם",
+            "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+            "excerpt": "עִם  prep. with (Aramaic עִם, ܥܰܡ, Sab. עם DHMEpigr. Denkm. 12 HomChrest. 51; cf. Arabic مَعَ, مَعْ (but v. PrätBAS. i. 26)), sf. עִמִּי46 and עִמָּדִי45 (prob. akin to Arabic عِنْدٌ side, عِنْدَ beside: cf. √ ענד), without difference of meaning (עמי in Pent. Gn 31:31; 39:7, 12, 14; Ex 33:12 Lv 26:21, 23, 27, 40 [H] Nu 22:19; Jos-K. 13 times; ψ 42:9; 86:17; Jb 10:17; Ru 1:11; Est 7:8; in Dn 7 times, Ezr Ne Ch 11 times: עמדי in Pent. Gn [JE] 14 times, Ex 17:2; Lv 25:23; Dt 5:28; 32:34, 39; Ju S 7 times; ψ 23:4; 50:11; 50:19; 101:6; Jb 14 times, Ru 1:8); עִמְּךָ, †עִמְּכָה 1 S 1:26, עִמָּ֑ךְ; עִמּוֹ, עִמָּהּ; עִמָּ֫נוּ; עִמָּכֶם; עִמָּם27 (Gn 18:16, etc.: Gn-K 20 times; Ne 13:25; not Ezr Ch), and עִמָּהֶם23 (chiefly late: Nu 22:12; Dt 29:16 (v 24 עמם), Jon 1:3; Jb 1:4, and 19 times Ne Ezr Ch):1.  of fellowship and companionship (Lat. cum), as Gn 13:1 ולוט עמו and Lot with him, 18:16; 19:30; 24:54 הוא והאנשׁים אשׁר עמו, וכל ישׂראל עמו Jos 7:24 al.; + often Peculiar to Ch Ezr are clauses introd. by ועמהם … 1 Ch 12:34; 13:2; 15:18 +, Ezr 8:13, 14 (Aramaic 5:2) +; so ועמו … 1 Ch 12:28; 2 Ch 17:14–18; 26:17; Ezr 8:3–12, 33. Coupling substantives, together with, chiefly in poetry: Dt 12:23 לא תאכל הנפשׁ עם הבשׂר, Jos 11:21; Ju 16:3; Ec 7:11; 2 S 1:24 שָׁנִי עִם עֲדָנִים, Dt 32:14 עִם חֵלֶב כרים, v 14, 24, 25 Am 4:10; Is 25:11; 34:7; Je 6:11; 51:40; Na 3:12 ψ 66:15 אעשׂה בקר עם עתודים, 81:3; 83:8; 87:4; 89:14; 104:25 +, Ct 1:11; 4:13(×2) כפרים עם נרדים, v 14(×2); 5:1(×3). Unusually, E"
+          },
+          "context": "Remissão à preposição עִם, ordinal 7380, sob a qual aparece o nome Emanuel."
+        }
+      ],
+      "markers": 6,
+      "protectedBlocks": 2,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7397,
+      "headword": "עָמַס",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Genesis 44:13",
+          "label": "Gn 44:13",
+          "href": "#escrituras/UXLC/GEN.44.13",
+          "document": {
+            "path": "uxlc-genesis-44.js",
+            "blob": "c59a0401187f205c51c0aafe87ab7e48c2fd4edd",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Qal imperfeito 3ms; carregar sobre jumento."
+        },
+        {
+          "anchor": 2,
+          "ref": "Psalms 68:20",
+          "label": "ψ 68:20",
+          "href": "#escrituras/UXLC/PSA.68.20",
+          "document": {
+            "path": "uxlc-psalms-68.js",
+            "blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Qal imperfeito 3ms; transportar carga em favor de nós."
+        },
+        {
+          "anchor": 3,
+          "ref": "Nehemiah 13:15",
+          "label": "Ne 13:15",
+          "href": "#escrituras/UXLC/NEH.13.15",
+          "document": {
+            "path": "uxlc-nehemiah-13.js",
+            "blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Particípio ativo plural, carregar sobre jumentos."
+        },
+        {
+          "anchor": 4,
+          "ref": "Nehemiah 4:11",
+          "label": "4:11",
+          "href": "#escrituras/UXLC/NEH.4.11",
+          "document": {
+            "path": "uxlc-nehemiah-4.js",
+            "blob": "dbe56008916b228387cfad57381928ca7cc2d91d",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Particípio com שׂ, conjectura alternativa preservada."
+        },
+        {
+          "anchor": 5,
+          "ref": "Zechariah 12:3",
+          "label": "Zc 12:3",
+          "href": "#escrituras/UXLC/ZEC.12.3",
+          "document": {
+            "path": "uxlc-zechariah-12.js",
+            "blob": "4d57a0a86fa335608f9b24c5e73ed23a19a88464",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Particípio ativo com sufixo feminino, pedra pesada."
+        },
+        {
+          "anchor": 6,
+          "ref": "Isaiah 46:3",
+          "label": "Is 46:3",
+          "href": "#escrituras/UXLC/ISA.46.3",
+          "document": {
+            "path": "uxlc-isaiah-46.js",
+            "blob": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Particípio passivo masculino plural, Israel transportado."
+        },
+        {
+          "anchor": 7,
+          "ref": "Isaiah 46:1",
+          "label": "1",
+          "href": "#escrituras/UXLC/ISA.46.1",
+          "document": {
+            "path": "uxlc-isaiah-46.js",
+            "blob": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Particípio passivo feminino plural, ídolos carregados."
+        },
+        {
+          "anchor": 8,
+          "ref": "Genesis 44:13",
+          "label": "Gn 44:13",
+          "href": "#escrituras/UXLC/GEN.44.13",
+          "document": {
+            "path": "uxlc-genesis-44.js",
+            "blob": "c59a0401187f205c51c0aafe87ab7e48c2fd4edd",
+            "verse": 13,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Acepção carregar sobre jumento."
+        },
+        {
+          "anchor": 9,
+          "ref": "Nehemiah 13:15",
+          "label": "Ne 13:15",
+          "href": "#escrituras/UXLC/NEH.13.15",
+          "document": {
+            "path": "uxlc-nehemiah-13.js",
+            "blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+            "verse": 15,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Acepção carregar sobre jumentos."
+        },
+        {
+          "anchor": 10,
+          "ref": "Nehemiah 4:11",
+          "label": "4:11",
+          "href": "#escrituras/UXLC/NEH.4.11",
+          "document": {
+            "path": "uxlc-nehemiah-4.js",
+            "blob": "dbe56008916b228387cfad57381928ca7cc2d91d",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Acepção carregar sem objeto explícito; hipótese חֲמֻשִׁים preservada."
+        },
+        {
+          "anchor": 11,
+          "ref": "Psalms 68:20",
+          "label": "ψ 68:20",
+          "href": "#escrituras/UXLC/PSA.68.20",
+          "document": {
+            "path": "uxlc-psalms-68.js",
+            "blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+            "verse": 20,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Acepção carregar em favor do povo."
+        },
+        {
+          "anchor": 12,
+          "ref": "Zechariah 12:3",
+          "label": "Zc 12:3",
+          "href": "#escrituras/UXLC/ZEC.12.3",
+          "document": {
+            "path": "uxlc-zechariah-12.js",
+            "blob": "4d57a0a86fa335608f9b24c5e73ed23a19a88464",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Acepção transportar como carga, imagem de Jerusalém."
+        },
+        {
+          "anchor": 13,
+          "ref": "Isaiah 46:1",
+          "label": "Is 46:1",
+          "href": "#escrituras/UXLC/ISA.46.1",
+          "document": {
+            "path": "uxlc-isaiah-46.js",
+            "blob": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Particípio passivo, literal."
+        },
+        {
+          "anchor": 14,
+          "ref": "Isaiah 46:3",
+          "label": "3",
+          "href": "#escrituras/UXLC/ISA.46.3",
+          "document": {
+            "path": "uxlc-isaiah-46.js",
+            "blob": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Particípio passivo, figurado."
+        }
+      ],
+      "markers": 98,
+      "protectedBlocks": 31,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7398,
+      "headword": "עָמוֹס",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Amos 1:1",
+          "label": "Am 1:1",
+          "href": "#escrituras/UXLC/AMO.1.1",
+          "document": {
+            "path": "uxlc-amos-1.js",
+            "blob": "77d6ad8550736e7cd8b3aabd4f01fef059b7269e",
+            "verse": 1,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Título do livro: palavras de Amós."
+        },
+        {
+          "anchor": 2,
+          "ref": "Amos 7:8",
+          "label": "7:8",
+          "href": "#escrituras/UXLC/AMO.7.8",
+          "document": {
+            "path": "uxlc-amos-7.js",
+            "blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+            "verse": 8,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "YHWH dirige-se a Amós na visão."
+        },
+        {
+          "anchor": 3,
+          "ref": "Amos 7:10",
+          "label": "10",
+          "href": "#escrituras/UXLC/AMO.7.10",
+          "document": {
+            "path": "uxlc-amos-7.js",
+            "blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+            "verse": 10,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Acusação de Amazias contra Amós."
+        },
+        {
+          "anchor": 4,
+          "ref": "Amos 7:11",
+          "label": "11",
+          "href": "#escrituras/UXLC/AMO.7.11",
+          "document": {
+            "path": "uxlc-amos-7.js",
+            "blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+            "verse": 11,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Relato de palavra de Amós."
+        },
+        {
+          "anchor": 5,
+          "ref": "Amos 7:12",
+          "label": "12",
+          "href": "#escrituras/UXLC/AMO.7.12",
+          "document": {
+            "path": "uxlc-amos-7.js",
+            "blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+            "verse": 12,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Amazias dirige-se ao vidente."
+        },
+        {
+          "anchor": 6,
+          "ref": "Amos 7:14",
+          "label": "14",
+          "href": "#escrituras/UXLC/AMO.7.14",
+          "document": {
+            "path": "uxlc-amos-7.js",
+            "blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+            "verse": 14,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Resposta de Amós sobre sua atividade."
+        },
+        {
+          "anchor": 7,
+          "ref": "Amos 8:2",
+          "label": "8:2",
+          "href": "#escrituras/UXLC/AMO.8.2",
+          "document": {
+            "path": "uxlc-amos-8.js",
+            "blob": "b0d14786c956c1b3939a60958d66e2cddf330f5b",
+            "verse": 2,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "YHWH dirige-se a Amós na visão do cesto."
+        }
+      ],
+      "markers": 20,
+      "protectedBlocks": 8,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7399,
+      "headword": "עֲמַסְיָה",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "II Chronicles 17:16",
+          "label": "2 Ch 17:16",
+          "href": "#escrituras/UXLC/2CH.17.16",
+          "document": {
+            "path": "uxlc-2-chronicles-17.js",
+            "blob": "3debebd236c707fbc38bccf5f3ebf29c2faa915f",
+            "verse": 16,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "Amasias, filho de Zicri, voluntário para YHWH."
+        }
+      ],
+      "markers": 20,
+      "protectedBlocks": 6,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    },
+    {
+      "ordinal": 7400,
+      "headword": "מַעֲמָסָה²",
+      "anchors": [
+        {
+          "anchor": 1,
+          "ref": "Zechariah 12:3",
+          "label": "Zc 12:3",
+          "href": "#escrituras/UXLC/ZEC.12.3",
+          "document": {
+            "path": "uxlc-zechariah-12.js",
+            "blob": "4d57a0a86fa335608f9b24c5e73ed23a19a88464",
+            "verse": 3,
+            "chapter_range_end": null,
+            "chapter_only": false
+          },
+          "context": "אֶבֶן מַעֲמָסָה, Jerusalém como pedra pesada para os povos."
+        }
+      ],
+      "markers": 12,
+      "protectedBlocks": 3,
+      "decision": "ADMITIDO",
+      "reason": null,
+      "revision": []
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "changed": 74,
+    "unchanged": 26,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedTags": 3234,
+    "admittedAnchors": 588,
+    "changedOrdinals": [
+      7301,
+      7302,
+      7303,
+      7306,
+      7308,
+      7309,
+      7311,
+      7312,
+      7314,
+      7315,
+      7316,
+      7317,
+      7318,
+      7321,
+      7322,
+      7323,
+      7324,
+      7325,
+      7328,
+      7329,
+      7331,
+      7332,
+      7333,
+      7334,
+      7335,
+      7336,
+      7337,
+      7338,
+      7340,
+      7341,
+      7342,
+      7343,
+      7344,
+      7345,
+      7346,
+      7348,
+      7351,
+      7352,
+      7354,
+      7356,
+      7357,
+      7358,
+      7359,
+      7360,
+      7362,
+      7363,
+      7365,
+      7366,
+      7367,
+      7368,
+      7369,
+      7370,
+      7372,
+      7373,
+      7374,
+      7375,
+      7377,
+      7378,
+      7382,
+      7383,
+      7384,
+      7385,
+      7386,
+      7388,
+      7390,
+      7392,
+      7393,
+      7394,
+      7395,
+      7396,
+      7397,
+      7398,
+      7399,
+      7400
+    ],
+    "browser": "NÃO TESTADO",
+    "atomicAudit": "NÃO CERTIFICADA"
+  },
+  "overlay_blob": "bb4f6940b32eda6fcaa5741a702e3fe73595ea07",
+  "module": {
+    "admitted": 74,
+    "held": [
+      7304,
+      7305,
+      7307,
+      7310,
+      7313,
+      7319,
+      7320,
+      7326,
+      7327,
+      7330,
+      7339,
+      7347,
+      7349,
+      7350,
+      7353,
+      7355,
+      7361,
+      7364,
+      7371,
+      7376,
+      7379,
+      7380,
+      7381,
+      7387,
+      7389,
+      7391
+    ],
+    "remaining": 0
+  },
+  "limitations": "Censo quinto sublote integral e destinos colacionados; quatro retenções. Censos residuais de artigos já retidos no quarto sublote e históricos 7310/7347 permanecem pendentes. Navegador, auditoria atômica, integração e produção não certificados neste commit."
+}

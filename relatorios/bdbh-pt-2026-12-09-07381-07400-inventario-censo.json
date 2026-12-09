@@ -1,0 +1,3798 @@
+{
+  "status": "PLANO_CENSO_DOCUMENTAL_INVENTARIADO",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "uxlc_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "draft_blob": "ea2b673946c1ed32b500e26aa794f447a6361fa0",
+  "scope": [
+    7381,
+    7400
+  ],
+  "anchors": 281,
+  "biblical": 268,
+  "lexical": [
+    {
+      "ref": "BDB, עִם",
+      "label": "עִם",
+      "ordinal": 7382,
+      "anchor": 7
+    },
+    {
+      "ref": "BDB, עָמַם",
+      "label": "I. עמם",
+      "ordinal": 7383,
+      "anchor": 1
+    },
+    {
+      "ref": "BDB, עַכּוֹ",
+      "label": "עַכּוֹ",
+      "ordinal": 7385,
+      "anchor": 2
+    },
+    {
+      "ref": "BDB, עַם³",
+      "label": "עַם",
+      "ordinal": 7386,
+      "anchor": 4
+    },
+    {
+      "ref": "BDB, מְעוּנִים",
+      "label": "מְעוּנִים",
+      "ordinal": 7387,
+      "anchor": 20
+    },
+    {
+      "ref": "BDB, זָבָד",
+      "label": "זָבָד",
+      "ordinal": 7390,
+      "anchor": 1
+    },
+    {
+      "ref": "BDB, אֶלְזָבָד",
+      "label": "אֶלְזָבָד",
+      "ordinal": 7390,
+      "anchor": 2
+    },
+    {
+      "ref": "BDB, יְהוֹזָבָד",
+      "label": "יְהוֹזָבָד",
+      "ordinal": 7390,
+      "anchor": 3
+    },
+    {
+      "ref": "BDB, זַבְדִּיאֵל",
+      "label": "זַבְדִּיאֵל",
+      "ordinal": 7390,
+      "anchor": 4
+    },
+    {
+      "ref": "BDB, זְבַדְיָהוּ",
+      "label": "זְבַדְיָה",
+      "ordinal": 7390,
+      "anchor": 5
+    },
+    {
+      "ref": "BDB, עַמִּיהוּד",
+      "label": "עַמִּיהוּד",
+      "ordinal": 7391,
+      "anchor": 2
+    },
+    {
+      "ref": "BDB, עַם²",
+      "label": "עַם",
+      "ordinal": 7395,
+      "anchor": 1
+    },
+    {
+      "ref": "BDB, עִם",
+      "label": "עִם",
+      "ordinal": 7396,
+      "anchor": 1
+    }
+  ],
+  "unmapped": [],
+  "unique_chapters": 157,
+  "groups": [
+    {
+      "group": 1,
+      "chapters": [
+        {
+          "path": "uxlc-genesis-13.js",
+          "sha": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+          "rows": [
+            {
+              "ref": "Genesis 13:14",
+              "label": "Gn 13:14",
+              "ordinal": 7381,
+              "anchor": 1,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-26.js",
+          "sha": "06856606228f4e0254b71ab3905b03eb54ccb714",
+          "rows": [
+            {
+              "ref": "Genesis 26:16",
+              "label": "26:16",
+              "ordinal": 7381,
+              "anchor": 2,
+              "chapter": 26,
+              "chapterEnd": null,
+              "verse": 16,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-10.js",
+          "sha": "c1bb357b6ada689e6f0061f6c5769e684187ce20",
+          "rows": [
+            {
+              "ref": "I Samuel 10:2",
+              "label": "1 S 10:2",
+              "ordinal": 7381,
+              "anchor": 3,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 10:9",
+              "label": "9",
+              "ordinal": 7381,
+              "anchor": 4,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 9,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-14.js",
+          "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+          "rows": [
+            {
+              "ref": "I Samuel 14:17",
+              "label": "14:17",
+              "ordinal": 7381,
+              "anchor": 5,
+              "chapter": 14,
+              "chapterEnd": null,
+              "verse": 17,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 14:47",
+              "label": "14:47",
+              "ordinal": 7386,
+              "anchor": 18,
+              "chapter": 14,
+              "chapterEnd": null,
+              "verse": 47,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-1.js",
+          "sha": "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+          "rows": [
+            {
+              "ref": "II Samuel 1:2",
+              "label": "2 S 1:2",
+              "ordinal": 7381,
+              "anchor": 6,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-16.js",
+          "sha": "c2651a2adda92ca57b1bbc8fbfbad64cfef1587c",
+          "rows": [
+            {
+              "ref": "I Samuel 16:14",
+              "label": "1 S 16:14",
+              "ordinal": 7381,
+              "anchor": 7,
+              "chapter": 16,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-18.js",
+          "sha": "849527710e1c568e0bf4211455575e7d95dded51",
+          "rows": [
+            {
+              "ref": "I Samuel 18:12",
+              "label": "18:12",
+              "ordinal": 7381,
+              "anchor": 8,
+              "chapter": 18,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 18:13",
+              "label": "1 S 18:13",
+              "ordinal": 7381,
+              "anchor": 26,
+              "chapter": 18,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-kings-2.js",
+          "sha": "64454d2eb004f1ae33320bbb898147abb18613b6",
+          "rows": [
+            {
+              "ref": "II Kings 2:9",
+              "label": "2 K 2:9",
+              "ordinal": 7381,
+              "anchor": 9,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 9,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-15.js",
+          "sha": "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+          "rows": [
+            {
+              "ref": "II Samuel 15:28",
+              "label": "2 S 15:28",
+              "ordinal": 7381,
+              "anchor": 10,
+              "chapter": 15,
+              "chapterEnd": null,
+              "verse": 28,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-deuteronomy-29.js",
+          "sha": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+          "rows": [
+            {
+              "ref": "Deuteronomy 29:17",
+              "label": "Dt 29:17",
+              "ordinal": 7381,
+              "anchor": 11,
+              "chapter": 29,
+              "chapterEnd": null,
+              "verse": 17,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "chapters": [
+        {
+          "path": "uxlc-1-kings-11.js",
+          "sha": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+          "rows": [
+            {
+              "ref": "I Kings 11:9",
+              "label": "1 K 11:9",
+              "ordinal": 7381,
+              "anchor": 12,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 9,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Kings 11:7",
+              "label": "1 K 11:7",
+              "ordinal": 7386,
+              "anchor": 23,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 7,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Kings 11:33",
+              "label": "33",
+              "ordinal": 7386,
+              "anchor": 24,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Kings 11:5",
+              "label": "1 K 11:5",
+              "ordinal": 7387,
+              "anchor": 15,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 5,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Kings 11:1",
+              "label": "1 K 11:1",
+              "ordinal": 7387,
+              "anchor": 21,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-22.js",
+          "sha": "7610ec7b7608a7de2932cc67716fb2f93db955ef",
+          "rows": [
+            {
+              "ref": "Exodus 22:13",
+              "label": "Ex 22:13",
+              "ordinal": 7381,
+              "anchor": 13,
+              "chapter": 22,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "Exodus 22:11",
+              "label": "Ex 22:11",
+              "ordinal": 7381,
+              "anchor": 44,
+              "chapter": 22,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-deuteronomy-10.js",
+          "sha": "b91e5e2902cc64c84e6710990efacb78e69bb262",
+          "rows": [
+            {
+              "ref": "Deuteronomy 10:12",
+              "label": "Dt 10:12",
+              "ordinal": 7381,
+              "anchor": 14,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-1.js",
+          "sha": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+          "rows": [
+            {
+              "ref": "I Samuel 1:17",
+              "label": "1 S 1:17",
+              "ordinal": 7381,
+              "anchor": 15,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 17,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-20.js",
+          "sha": "b673225d072021eee5ae4d851c8190300e2798bd",
+          "rows": [
+            {
+              "ref": "I Samuel 20:23",
+              "label": "20:23",
+              "ordinal": 7381,
+              "anchor": 16,
+              "chapter": 20,
+              "chapterEnd": null,
+              "verse": 23,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 20:34",
+              "label": "1 S 20:34",
+              "ordinal": 7381,
+              "anchor": 33,
+              "chapter": 20,
+              "chapterEnd": null,
+              "verse": 34,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 20:15",
+              "label": "1 S 20:15",
+              "ordinal": 7381,
+              "anchor": 36,
+              "chapter": 20,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 20:7",
+              "label": "1 S 20:7",
+              "ordinal": 7381,
+              "anchor": 54,
+              "chapter": 20,
+              "chapterEnd": null,
+              "verse": 7,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 20:9",
+              "label": "9",
+              "ordinal": 7381,
+              "anchor": 55,
+              "chapter": 20,
+              "chapterEnd": null,
+              "verse": 9,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 20:33",
+              "label": "33",
+              "ordinal": 7381,
+              "anchor": 56,
+              "chapter": 20,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-isaiah-7.js",
+          "sha": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+          "rows": [
+            {
+              "ref": "Isaiah 7:11",
+              "label": "Is 7:11",
+              "ordinal": 7381,
+              "anchor": 17,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            },
+            {
+              "ref": "Isaiah 7:14",
+              "label": "Is 7:14",
+              "ordinal": 7382,
+              "anchor": 1,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-deuteronomy-18.js",
+          "sha": "32cad88ca6d53d71686338e751567b3fa9aecfcc",
+          "rows": [
+            {
+              "ref": "Deuteronomy 18:19",
+              "label": "Dt 18:19",
+              "ordinal": 7381,
+              "anchor": 18,
+              "chapter": 18,
+              "chapterEnd": null,
+              "verse": 19,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-deuteronomy-23.js",
+          "sha": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+          "rows": [
+            {
+              "ref": "Deuteronomy 23:22",
+              "label": "23:22",
+              "ordinal": 7381,
+              "anchor": 19,
+              "chapter": 23,
+              "chapterEnd": null,
+              "verse": 22,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 23:16",
+              "label": "Dt 23:16",
+              "ordinal": 7381,
+              "anchor": 51,
+              "chapter": 23,
+              "chapterEnd": null,
+              "verse": 16,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 23:4",
+              "label": "Dt 23:4",
+              "ordinal": 7387,
+              "anchor": 1,
+              "chapter": 23,
+              "chapterEnd": null,
+              "verse": 4,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-kings-14.js",
+          "sha": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+          "rows": [
+            {
+              "ref": "I Kings 14:5",
+              "label": "1 K 14:5",
+              "ordinal": 7381,
+              "anchor": 20,
+              "chapter": 14,
+              "chapterEnd": null,
+              "verse": 5,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Kings 14:21",
+              "label": "1 K 14:21",
+              "ordinal": 7387,
+              "anchor": 10,
+              "chapter": 14,
+              "chapterEnd": null,
+              "verse": 21,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Kings 14:31",
+              "label": "1 K 14:31",
+              "ordinal": 7387,
+              "anchor": 12,
+              "chapter": 14,
+              "chapterEnd": null,
+              "verse": 31,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-8.js",
+          "sha": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+          "rows": [
+            {
+              "ref": "Exodus 8:8",
+              "label": "Ex 8:8",
+              "ordinal": 7381,
+              "anchor": 21,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            },
+            {
+              "ref": "Exodus 8:25",
+              "label": "25",
+              "ordinal": 7381,
+              "anchor": 22,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 25,
+              "verseEnd": null
+            },
+            {
+              "ref": "Exodus 8:26",
+              "label": "26",
+              "ordinal": 7381,
+              "anchor": 23,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 26,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 3,
+      "chapters": [
+        {
+          "path": "uxlc-exodus-9.js",
+          "sha": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+          "rows": [
+            {
+              "ref": "Exodus 9:33",
+              "label": "9:33",
+              "ordinal": 7381,
+              "anchor": 24,
+              "chapter": 9,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-3.js",
+          "sha": "6e67d69a78c32c6a13a405c55c839ef04b2e3cbc",
+          "rows": [
+            {
+              "ref": "II Samuel 3:26",
+              "label": "2 S 3:26",
+              "ordinal": 7381,
+              "anchor": 25,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 26,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Samuel 3:15",
+              "label": "2 S 3:15",
+              "ordinal": 7381,
+              "anchor": 52,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Samuel 3:28",
+              "label": "2 S 3:28",
+              "ordinal": 7381,
+              "anchor": 67,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 28,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-44.js",
+          "sha": "c59a0401187f205c51c0aafe87ab7e48c2fd4edd",
+          "rows": [
+            {
+              "ref": "Genesis 44:29",
+              "label": "Gn 44:29",
+              "ordinal": 7381,
+              "anchor": 27,
+              "chapter": 44,
+              "chapterEnd": null,
+              "verse": 29,
+              "verseEnd": null
+            },
+            {
+              "ref": "Genesis 44:32",
+              "label": "44:32",
+              "ordinal": 7381,
+              "anchor": 43,
+              "chapter": 44,
+              "chapterEnd": null,
+              "verse": 32,
+              "verseEnd": null
+            },
+            {
+              "ref": "Genesis 44:13",
+              "label": "Gn 44:13",
+              "ordinal": 7397,
+              "anchor": 1,
+              "chapter": 44,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "Genesis 44:13",
+              "label": "Gn 44:13",
+              "ordinal": 7397,
+              "anchor": 8,
+              "chapter": 44,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-job-1.js",
+          "sha": "5f32b8493689ea90a5624782d5a12934e086ce6a",
+          "rows": [
+            {
+              "ref": "Job 1:12",
+              "label": "Jb 1:12",
+              "ordinal": 7381,
+              "anchor": 28,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-48.js",
+          "sha": "c4827686d4e953ee20b49eba296e0740c7ac7a21",
+          "rows": [
+            {
+              "ref": "Genesis 48:12",
+              "label": "Gn 48:12",
+              "ordinal": 7381,
+              "anchor": 29,
+              "chapter": 48,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-21.js",
+          "sha": "87d61ad1b87b758add5287cda2285f73a4657ed3",
+          "rows": [
+            {
+              "ref": "Exodus 21:14",
+              "label": "Ex 21:14",
+              "ordinal": 7381,
+              "anchor": 30,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-2.js",
+          "sha": "27cd05827205b7097e0ada3caca73ca2072733b1",
+          "rows": [
+            {
+              "ref": "I Samuel 2:33",
+              "label": "1 S 2:33",
+              "ordinal": 7381,
+              "anchor": 31,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-judges-9.js",
+          "sha": "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+          "rows": [
+            {
+              "ref": "Judges 9:37",
+              "label": "Ju 9:37",
+              "ordinal": 7381,
+              "anchor": 32,
+              "chapter": 9,
+              "chapterEnd": null,
+              "verse": 37,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-job-28.js",
+          "sha": "84b1fbf388272c5b18875f1c8a83a85d35881f3d",
+          "rows": [
+            {
+              "ref": "Job 28:4",
+              "label": "Jb 28:4",
+              "ordinal": 7381,
+              "anchor": 34,
+              "chapter": 28,
+              "chapterEnd": null,
+              "verse": 4,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-24.js",
+          "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "rows": [
+            {
+              "ref": "Genesis 24:27",
+              "label": "Gn 24:27",
+              "ordinal": 7381,
+              "anchor": 35,
+              "chapter": 24,
+              "chapterEnd": null,
+              "verse": 27,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 4,
+      "chapters": [
+        {
+          "path": "uxlc-2-samuel-7.js",
+          "sha": "5c0f95ac3b1e228c1b3a9be9fb5e948bd0787dba",
+          "rows": [
+            {
+              "ref": "II Samuel 7:15",
+              "label": "2 S 7:15",
+              "ordinal": 7381,
+              "anchor": 37,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Samuel 7:15",
+              "label": "2 S 7:15",
+              "ordinal": 7381,
+              "anchor": 39,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-17.js",
+          "sha": "040f8e11c049153437353705aad17b86638e8c85",
+          "rows": [
+            {
+              "ref": "I Chronicles 17:13",
+              "label": "1 Ch 17:13",
+              "ordinal": 7381,
+              "anchor": 38,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-psalms-89.js",
+          "sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+          "rows": [
+            {
+              "ref": "Psalms 89:34",
+              "label": "ψ 89:34",
+              "ordinal": 7381,
+              "anchor": 40,
+              "chapter": 89,
+              "chapterEnd": null,
+              "verse": 34,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ruth-4.js",
+          "sha": "51739205444102097de7d93443b9bed370f1990a",
+          "rows": [
+            {
+              "ref": "Ruth 4:10",
+              "label": "Ru 4:10",
+              "ordinal": 7381,
+              "anchor": 41,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ruth 4:19",
+              "label": "Ru 4:19",
+              "ordinal": 7392,
+              "anchor": 7,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 19,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ruth 4:20",
+              "label": "20",
+              "ordinal": 7392,
+              "anchor": 8,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-31.js",
+          "sha": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+          "rows": [
+            {
+              "ref": "Genesis 31:31",
+              "label": "Gn 31:31",
+              "ordinal": 7381,
+              "anchor": 42,
+              "chapter": 31,
+              "chapterEnd": null,
+              "verse": 31,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-leviticus-25.js",
+          "sha": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+          "rows": [
+            {
+              "ref": "Leviticus 25:41",
+              "label": "Lv 25:41",
+              "ordinal": 7381,
+              "anchor": 45,
+              "chapter": 25,
+              "chapterEnd": null,
+              "verse": 41,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-deuteronomy-15.js",
+          "sha": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+          "rows": [
+            {
+              "ref": "Deuteronomy 15:16",
+              "label": "Dt 15:16",
+              "ordinal": 7381,
+              "anchor": 46,
+              "chapter": 15,
+              "chapterEnd": null,
+              "verse": 16,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 15:12",
+              "label": "Dt 15:12",
+              "ordinal": 7381,
+              "anchor": 47,
+              "chapter": 15,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 15:13",
+              "label": "13",
+              "ordinal": 7381,
+              "anchor": 48,
+              "chapter": 15,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 15:18",
+              "label": "18",
+              "ordinal": 7381,
+              "anchor": 49,
+              "chapter": 15,
+              "chapterEnd": null,
+              "verse": 18,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-jeremiah-34.js",
+          "sha": "8cd9ca853f86852b5a5cda2d17d8bfd484c42c4f",
+          "rows": [
+            {
+              "ref": "Jeremiah 34:14",
+              "label": "Je 34:14",
+              "ordinal": 7381,
+              "anchor": 50,
+              "chapter": 34,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-24.js",
+          "sha": "e31c8cada383c8e56b1194a2cd91ea246dc07ed2",
+          "rows": [
+            {
+              "ref": "II Samuel 24:21",
+              "label": "24:21",
+              "ordinal": 7381,
+              "anchor": 53,
+              "chapter": 24,
+              "chapterEnd": null,
+              "verse": 21,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-esther-7.js",
+          "sha": "41662fd8392270db48cbb0674af6579cb5047db5",
+          "rows": [
+            {
+              "ref": "Esther 7:7",
+              "label": "Est 7:17",
+              "ordinal": 7381,
+              "anchor": 57,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 7,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 5,
+      "chapters": [
+        {
+          "path": "uxlc-genesis-41.js",
+          "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+          "rows": [
+            {
+              "ref": "Genesis 41:32",
+              "label": "Gn 41:32",
+              "ordinal": 7381,
+              "anchor": 58,
+              "chapter": 41,
+              "chapterEnd": null,
+              "verse": 32,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-kings-2.js",
+          "sha": "5dce837315e5cef4d438bbe019426178bf537637",
+          "rows": [
+            {
+              "ref": "I Kings 2:33",
+              "label": "1 K 2:33",
+              "ordinal": 7381,
+              "anchor": 59,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-kings-12.js",
+          "sha": "6571fa69e70f747025dc08dddd2805fa0626813e",
+          "rows": [
+            {
+              "ref": "I Kings 12:15",
+              "label": "12:15",
+              "ordinal": 7381,
+              "anchor": 60,
+              "chapter": 12,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-chronicles-10.js",
+          "sha": "de0afe99475d725479b85605e756491824a91b15",
+          "rows": [
+            {
+              "ref": "II Chronicles 10:15",
+              "label": "2 Ch 10:15",
+              "ordinal": 7381,
+              "anchor": 61,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-isaiah-8.js",
+          "sha": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+          "rows": [
+            {
+              "ref": "Isaiah 8:18",
+              "label": "Is 8:18",
+              "ordinal": 7381,
+              "anchor": 62,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 18,
+              "verseEnd": null
+            },
+            {
+              "ref": "Isaiah 8:8",
+              "label": "8:8",
+              "ordinal": 7382,
+              "anchor": 2,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            },
+            {
+              "ref": "Isaiah 8:10",
+              "label": "10",
+              "ordinal": 7382,
+              "anchor": 3,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-isaiah-28.js",
+          "sha": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "rows": [
+            {
+              "ref": "Isaiah 28:29",
+              "label": "28:29",
+              "ordinal": 7381,
+              "anchor": 63,
+              "chapter": 28,
+              "chapterEnd": null,
+              "verse": 29,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-isaiah-29.js",
+          "sha": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "rows": [
+            {
+              "ref": "Isaiah 29:6",
+              "label": "29:6",
+              "ordinal": 7381,
+              "anchor": 64,
+              "chapter": 29,
+              "chapterEnd": null,
+              "verse": 6,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-psalms-121.js",
+          "sha": "751af4558e70a95a6cbda301af306b0bfb5706e6",
+          "rows": [
+            {
+              "ref": "Psalms 121:2",
+              "label": "ψ 121:2",
+              "ordinal": 7381,
+              "anchor": 65,
+              "chapter": 121,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ruth-2.js",
+          "sha": "0a9f91c7e19e44e4c3c9ac074f9ab318fc38be09",
+          "rows": [
+            {
+              "ref": "Ruth 2:12",
+              "label": "Ru 2:12",
+              "ordinal": 7381,
+              "anchor": 66,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-job-34.js",
+          "sha": "918d624800978f8dec9bdbbc1ef94ce3c6e97319",
+          "rows": [
+            {
+              "ref": "Job 34:33",
+              "label": "Jb 34:33",
+              "ordinal": 7381,
+              "anchor": 68,
+              "chapter": 34,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 6,
+      "chapters": [
+        {
+          "path": "uxlc-1-kings-8.js",
+          "sha": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+          "rows": [
+            {
+              "ref": "I Kings 8:57",
+              "label": "1 K 8:57",
+              "ordinal": 7382,
+              "anchor": 4,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 57,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-psalms-46.js",
+          "sha": "e3a776208b77cdf9a6311eaaf801c3bec59b5255",
+          "rows": [
+            {
+              "ref": "Psalms 46:8",
+              "label": "ψ 46:8",
+              "ordinal": 7382,
+              "anchor": 5,
+              "chapter": 46,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            },
+            {
+              "ref": "Psalms 46:12",
+              "label": "12",
+              "ordinal": 7382,
+              "anchor": 6,
+              "chapter": 46,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-27.js",
+          "sha": "65f7db705c346d737b576c54d851e957b2d89bf8",
+          "rows": [
+            {
+              "ref": "Numbers 27:13",
+              "label": "Nu 27:13",
+              "ordinal": 7383,
+              "anchor": 2,
+              "chapter": 27,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 27:13",
+              "label": "Nu 27:13",
+              "ordinal": 7383,
+              "anchor": 19,
+              "chapter": 27,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-31.js",
+          "sha": "d00ec4d73f961dd2c1ba7e39435d34748178c581",
+          "rows": [
+            {
+              "ref": "Numbers 31:2",
+              "label": "31:2",
+              "ordinal": 7383,
+              "anchor": 3,
+              "chapter": 31,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 31:2",
+              "label": "31:2",
+              "ordinal": 7383,
+              "anchor": 20,
+              "chapter": 31,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-leviticus-19.js",
+          "sha": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+          "rows": [
+            {
+              "ref": "Leviticus 19:16",
+              "label": "Lv 19:16",
+              "ordinal": 7383,
+              "anchor": 4,
+              "chapter": 19,
+              "chapterEnd": null,
+              "verse": 16,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 19:8",
+              "label": "19:8",
+              "ordinal": 7383,
+              "anchor": 27,
+              "chapter": 19,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-judges-5.js",
+          "sha": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+          "rows": [
+            {
+              "ref": "Judges 5:14",
+              "label": "Ju 5:14",
+              "ordinal": 7383,
+              "anchor": 5,
+              "chapter": 5,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            },
+            {
+              "ref": "Judges 5:14",
+              "label": "Ju 5:14",
+              "ordinal": 7383,
+              "anchor": 39,
+              "chapter": 5,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-25.js",
+          "sha": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+          "rows": [
+            {
+              "ref": "Genesis 25:8",
+              "label": "Gn 25:8",
+              "ordinal": 7383,
+              "anchor": 6,
+              "chapter": 25,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            },
+            {
+              "ref": "Genesis 25:8",
+              "label": "Gn 25:8",
+              "ordinal": 7383,
+              "anchor": 12,
+              "chapter": 25,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            },
+            {
+              "ref": "Genesis 25:17",
+              "label": "17",
+              "ordinal": 7383,
+              "anchor": 13,
+              "chapter": 25,
+              "chapterEnd": null,
+              "verse": 17,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-17.js",
+          "sha": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+          "rows": [
+            {
+              "ref": "Genesis 17:14",
+              "label": "17:14",
+              "ordinal": 7383,
+              "anchor": 7,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            },
+            {
+              "ref": "Genesis 17:14",
+              "label": "Gn 17:14",
+              "ordinal": 7383,
+              "anchor": 22,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-49.js",
+          "sha": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+          "rows": [
+            {
+              "ref": "Genesis 49:29",
+              "label": "Gn 49:29",
+              "ordinal": 7383,
+              "anchor": 8,
+              "chapter": 49,
+              "chapterEnd": null,
+              "verse": 29,
+              "verseEnd": null
+            },
+            {
+              "ref": "Genesis 49:33",
+              "label": "49:33",
+              "ordinal": 7383,
+              "anchor": 15,
+              "chapter": 49,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            },
+            {
+              "ref": "Genesis 49:29",
+              "label": "Gn 49:29",
+              "ordinal": 7383,
+              "anchor": 18,
+              "chapter": 49,
+              "chapterEnd": null,
+              "verse": 29,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-judges-14.js",
+          "sha": "8b774cf26726296ec1819603cfeb67cbb49b9f82",
+          "rows": [
+            {
+              "ref": "Judges 14:3",
+              "label": "Ju 14:3",
+              "ordinal": 7383,
+              "anchor": 9,
+              "chapter": 14,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            },
+            {
+              "ref": "Judges 14:3",
+              "label": "Ju 14:3",
+              "ordinal": 7383,
+              "anchor": 35,
+              "chapter": 14,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 7,
+      "chapters": [
+        {
+          "path": "uxlc-leviticus-21.js",
+          "sha": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0",
+          "rows": [
+            {
+              "ref": "Leviticus 21:14",
+              "label": "Lv 21:14",
+              "ordinal": 7383,
+              "anchor": 10,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 21:14",
+              "label": "21:14",
+              "ordinal": 7383,
+              "anchor": 34,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 21:1",
+              "label": "Lv 21:1",
+              "ordinal": 7383,
+              "anchor": 40,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 21:4",
+              "label": "4",
+              "ordinal": 7383,
+              "anchor": 41,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 4,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 21:15",
+              "label": "15",
+              "ordinal": 7383,
+              "anchor": 42,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-kings-4.js",
+          "sha": "ad00bbf346fb21d06b9aede9c1ab1af947d74a59",
+          "rows": [
+            {
+              "ref": "II Kings 4:13",
+              "label": "2 K 4:13",
+              "ordinal": 7383,
+              "anchor": 11,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Kings 4:13",
+              "label": "2 K 4:13",
+              "ordinal": 7383,
+              "anchor": 44,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-35.js",
+          "sha": "a08ebf56e957c904a09ae21bbcfa30813a323e59",
+          "rows": [
+            {
+              "ref": "Genesis 35:29",
+              "label": "35:29",
+              "ordinal": 7383,
+              "anchor": 14,
+              "chapter": 35,
+              "chapterEnd": null,
+              "verse": 29,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-20.js",
+          "sha": "27372498104ead68531be07d4e68d825d77d02bb",
+          "rows": [
+            {
+              "ref": "Numbers 20:24",
+              "label": "Nu 20:24",
+              "ordinal": 7383,
+              "anchor": 16,
+              "chapter": 20,
+              "chapterEnd": null,
+              "verse": 24,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-deuteronomy-32.js",
+          "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+          "rows": [
+            {
+              "ref": "Deuteronomy 32:50",
+              "label": "Dt 32:50",
+              "ordinal": 7383,
+              "anchor": 17,
+              "chapter": 32,
+              "chapterEnd": null,
+              "verse": 50,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 32:50",
+              "label": "Dt 32:50",
+              "ordinal": 7383,
+              "anchor": 21,
+              "chapter": 32,
+              "chapterEnd": null,
+              "verse": 50,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-leviticus-7.js",
+          "sha": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+          "rows": [
+            {
+              "ref": "Leviticus 7:20",
+              "label": "Lv 7:20",
+              "ordinal": 7383,
+              "anchor": 23,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 7:21",
+              "label": "21",
+              "ordinal": 7383,
+              "anchor": 24,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 21,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 7:25",
+              "label": "25",
+              "ordinal": 7383,
+              "anchor": 25,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 25,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 7:27",
+              "label": "27",
+              "ordinal": 7383,
+              "anchor": 26,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 27,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-leviticus-23.js",
+          "sha": "b0fcc0058f3aa50aac2e3181202637247aa9688d",
+          "rows": [
+            {
+              "ref": "Leviticus 23:29",
+              "label": "23:29",
+              "ordinal": 7383,
+              "anchor": 28,
+              "chapter": 23,
+              "chapterEnd": null,
+              "verse": 29,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-9.js",
+          "sha": "77a5987eb3ec8d7e200645951d6ff12e20506bda",
+          "rows": [
+            {
+              "ref": "Numbers 9:13",
+              "label": "Nu 9:13",
+              "ordinal": 7383,
+              "anchor": 29,
+              "chapter": 9,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-31.js",
+          "sha": "daf534b29750a22ea51568e90a1cd0f03e1ef03b",
+          "rows": [
+            {
+              "ref": "Exodus 31:14",
+              "label": "Ex 31:14",
+              "ordinal": 7383,
+              "anchor": 30,
+              "chapter": 31,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-30.js",
+          "sha": "caaab219b2cf854607619882e330323fcfc6da5a",
+          "rows": [
+            {
+              "ref": "Exodus 30:33",
+              "label": "30:33",
+              "ordinal": 7383,
+              "anchor": 31,
+              "chapter": 30,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            },
+            {
+              "ref": "Exodus 30:38",
+              "label": "38",
+              "ordinal": 7383,
+              "anchor": 32,
+              "chapter": 30,
+              "chapterEnd": null,
+              "verse": 38,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 8,
+      "chapters": [
+        {
+          "path": "uxlc-leviticus-17.js",
+          "sha": "2d14db446261d0fdf461a118c4532c4c70c59329",
+          "rows": [
+            {
+              "ref": "Leviticus 17:9",
+              "label": "Lv 17:9",
+              "ordinal": 7383,
+              "anchor": 33,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 9,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 17:4",
+              "label": "Lv 17:4",
+              "ordinal": 7383,
+              "anchor": 36,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 4,
+              "verseEnd": null
+            },
+            {
+              "ref": "Leviticus 17:10",
+              "label": "10",
+              "ordinal": 7383,
+              "anchor": 37,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-leviticus-18.js",
+          "sha": "e69330ec64f9f59ad4e0f4a31bc8d3b61f1d2c97",
+          "rows": [
+            {
+              "ref": "Leviticus 18:29",
+              "label": "18:29",
+              "ordinal": 7383,
+              "anchor": 38,
+              "chapter": 18,
+              "chapterEnd": null,
+              "verse": 29,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-18.js",
+          "sha": "ed915709b459914721e6a5c5e8db2bc878038474",
+          "rows": [
+            {
+              "ref": "Ezekiel 18:18",
+              "label": "Ez 18:18",
+              "ordinal": 7383,
+              "anchor": 43,
+              "chapter": 18,
+              "chapterEnd": null,
+              "verse": 18,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ecclesiastes-5.js",
+          "sha": "f940daa29474c9216e69c72fb5c4e0ebd073e5df",
+          "rows": [
+            {
+              "ref": "Ecclesiastes 5:15",
+              "label": "Ec 5:15",
+              "ordinal": 7384,
+              "anchor": 1,
+              "chapter": 5,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ecclesiastes 5:15",
+              "label": "Ec 5:15",
+              "ordinal": 7384,
+              "anchor": 31,
+              "chapter": 5,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-45.js",
+          "sha": "4354cf561a8316ab26e91fddc3f5207078e461de",
+          "rows": [
+            {
+              "ref": "Ezekiel 45:7",
+              "label": "Ez 45:7",
+              "ordinal": 7384,
+              "anchor": 2,
+              "chapter": 45,
+              "chapterEnd": null,
+              "verse": 7,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ezekiel 45:6",
+              "label": "Ez 45:6",
+              "ordinal": 7384,
+              "anchor": 9,
+              "chapter": 45,
+              "chapterEnd": null,
+              "verse": 6,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ezekiel 45:7",
+              "label": "7",
+              "ordinal": 7384,
+              "anchor": 10,
+              "chapter": 45,
+              "chapterEnd": null,
+              "verse": 7,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-25.js",
+          "sha": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+          "rows": [
+            {
+              "ref": "Exodus 25:27",
+              "label": "Ex 25:27",
+              "ordinal": 7384,
+              "anchor": 3,
+              "chapter": 25,
+              "chapterEnd": null,
+              "verse": 27,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-37.js",
+          "sha": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+          "rows": [
+            {
+              "ref": "Exodus 37:14",
+              "label": "37:14",
+              "ordinal": 7384,
+              "anchor": 4,
+              "chapter": 37,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-28.js",
+          "sha": "f886e067453403ad95d8a114c19ace7ee97b42fd",
+          "rows": [
+            {
+              "ref": "Exodus 28:27",
+              "label": "28:27",
+              "ordinal": 7384,
+              "anchor": 5,
+              "chapter": 28,
+              "chapterEnd": null,
+              "verse": 27,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-39.js",
+          "sha": "b03bee7400163a9ae23c0d17e856663c5656b801",
+          "rows": [
+            {
+              "ref": "Exodus 39:20",
+              "label": "39:20",
+              "ordinal": 7384,
+              "anchor": 6,
+              "chapter": 39,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-leviticus-3.js",
+          "sha": "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+          "rows": [
+            {
+              "ref": "Leviticus 3:9",
+              "label": "Lv 3:9",
+              "ordinal": 7384,
+              "anchor": 7,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 9,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 9,
+      "chapters": [
+        {
+          "path": "uxlc-ezekiel-42.js",
+          "sha": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+          "rows": [
+            {
+              "ref": "Ezekiel 42:7",
+              "label": "Ez 42:7",
+              "ordinal": 7384,
+              "anchor": 8,
+              "chapter": 42,
+              "chapterEnd": null,
+              "verse": 7,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-48.js",
+          "sha": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+          "rows": [
+            {
+              "ref": "Ezekiel 48:13",
+              "label": "48:13",
+              "ordinal": 7384,
+              "anchor": 11,
+              "chapter": 48,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ezekiel 48:18",
+              "label": "18",
+              "ordinal": 7384,
+              "anchor": 12,
+              "chapter": 48,
+              "chapterEnd": null,
+              "verse": 18,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ezekiel 48:21",
+              "label": "21",
+              "ordinal": 7384,
+              "anchor": 13,
+              "chapter": 48,
+              "chapterEnd": null,
+              "verse": 21,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-16.js",
+          "sha": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+          "rows": [
+            {
+              "ref": "II Samuel 16:13",
+              "label": "2 S 16:13",
+              "ordinal": 7384,
+              "anchor": 14,
+              "chapter": 16,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Samuel 16:13",
+              "label": "13",
+              "ordinal": 7384,
+              "anchor": 15,
+              "chapter": 16,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-1.js",
+          "sha": "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
+          "rows": [
+            {
+              "ref": "Ezekiel 1:20",
+              "label": "Ez 1:20",
+              "ordinal": 7384,
+              "anchor": 16,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ezekiel 1:21",
+              "label": "21",
+              "ordinal": 7384,
+              "anchor": 17,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 21,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-3.js",
+          "sha": "8b820eb181f5629710fe4085438d13f07344dfcc",
+          "rows": [
+            {
+              "ref": "Ezekiel 3:13",
+              "label": "3:13",
+              "ordinal": 7384,
+              "anchor": 18,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ezekiel 3:8",
+              "label": "3:8",
+              "ordinal": 7384,
+              "anchor": 21,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ezekiel 3:8",
+              "label": "8",
+              "ordinal": 7384,
+              "anchor": 22,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-10.js",
+          "sha": "54d4971e8462b82950a6d49a7e3eb73f4bda43de",
+          "rows": [
+            {
+              "ref": "Ezekiel 10:19",
+              "label": "10:19",
+              "ordinal": 7384,
+              "anchor": 19,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 19,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-11.js",
+          "sha": "ab3e9b325d362252e5ac34211c34e22710b39f9e",
+          "rows": [
+            {
+              "ref": "Ezekiel 11:22",
+              "label": "11:22",
+              "ordinal": 7384,
+              "anchor": 20,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 22,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-38.js",
+          "sha": "3dffe457ec8cab4187eedca6038d9076f8b1de72",
+          "rows": [
+            {
+              "ref": "Exodus 38:18",
+              "label": "Ex 38:18",
+              "ordinal": 7384,
+              "anchor": 23,
+              "chapter": 38,
+              "chapterEnd": null,
+              "verse": 18,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-40.js",
+          "sha": "bf431de7b4b2944a66824ae595972e4fec652691",
+          "rows": [
+            {
+              "ref": "Ezekiel 40:18",
+              "label": "Ez 40:18",
+              "ordinal": 7384,
+              "anchor": 24,
+              "chapter": 40,
+              "chapterEnd": null,
+              "verse": 18,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-26.js",
+          "sha": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+          "rows": [
+            {
+              "ref": "I Chronicles 26:16",
+              "label": "1 Ch 26:16",
+              "ordinal": 7384,
+              "anchor": 25,
+              "chapter": 26,
+              "chapterEnd": null,
+              "verse": 16,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Chronicles 26:12",
+              "label": "26:12",
+              "ordinal": 7384,
+              "anchor": 28,
+              "chapter": 26,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Chronicles 26:5",
+              "label": "1 Ch 26:5",
+              "ordinal": 7388,
+              "anchor": 7,
+              "chapter": 26,
+              "chapterEnd": null,
+              "verse": 5,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 10,
+      "chapters": [
+        {
+          "path": "uxlc-nehemiah-12.js",
+          "sha": "70faab550a45c10cbbb235443258bffc4247b9d0",
+          "rows": [
+            {
+              "ref": "Nehemiah 12:24",
+              "label": "Ne 12:24",
+              "ordinal": 7384,
+              "anchor": 26,
+              "chapter": 12,
+              "chapterEnd": null,
+              "verse": 24,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-24.js",
+          "sha": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+          "rows": [
+            {
+              "ref": "I Chronicles 24:31",
+              "label": "1 Ch 24:31",
+              "ordinal": 7384,
+              "anchor": 27,
+              "chapter": 24,
+              "chapterEnd": null,
+              "verse": 31,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ecclesiastes-7.js",
+          "sha": "f947a3cc98276a50a46d28a96d1bc3e01092470b",
+          "rows": [
+            {
+              "ref": "Ecclesiastes 7:14",
+              "label": "Ec 7:14",
+              "ordinal": 7384,
+              "anchor": 29,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-25.js",
+          "sha": "f4fc1a68b614019119f96545cdedcc8b06476b91",
+          "rows": [
+            {
+              "ref": "I Chronicles 25:8",
+              "label": "1 Ch 25:8",
+              "ordinal": 7384,
+              "anchor": 30,
+              "chapter": 25,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-kings-7.js",
+          "sha": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+          "rows": [
+            {
+              "ref": "I Kings 7:20",
+              "label": "1 K 7:20",
+              "ordinal": 7384,
+              "anchor": 32,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-joshua-19.js",
+          "sha": "0cba74b34b0353957c36f834fc73cab94d27764b",
+          "rows": [
+            {
+              "ref": "Joshua 19:30",
+              "label": "Jos 19:30",
+              "ordinal": 7385,
+              "anchor": 1,
+              "chapter": 19,
+              "chapterEnd": null,
+              "verse": 30,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-11.js",
+          "sha": "346e7aad4e37444f3bcf046d4902008b06771343",
+          "rows": [
+            {
+              "ref": "I Samuel 11:11",
+              "label": "1 S 11:11",
+              "ordinal": 7386,
+              "anchor": 1,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 11:11",
+              "label": "1 S 11:11",
+              "ordinal": 7386,
+              "anchor": 16,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 11:1",
+              "label": "1 S 11:1",
+              "ordinal": 7387,
+              "anchor": 3,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Samuel 11:2",
+              "label": "2",
+              "ordinal": 7387,
+              "anchor": 4,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-psalms-83.js",
+          "sha": "9894941a346ad2c9902b80d43e41d77878c89fd5",
+          "rows": [
+            {
+              "ref": "Psalms 83:8",
+              "label": "ψ 83:8",
+              "ordinal": 7386,
+              "anchor": 2,
+              "chapter": 83,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-genesis-19.js",
+          "sha": "007fa23ea5d90612b66ccbc30396f506af709850",
+          "rows": [
+            {
+              "ref": "Genesis 19:38",
+              "label": "Gn 19:38",
+              "ordinal": 7386,
+              "anchor": 3,
+              "chapter": 19,
+              "chapterEnd": null,
+              "verse": 38,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-21.js",
+          "sha": "774eec41a9542ca5cc21af22c7fc819dd3d8ab7a",
+          "rows": [
+            {
+              "ref": "Numbers 21:24",
+              "label": "Nu 21:24",
+              "ordinal": 7386,
+              "anchor": 5,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 24,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 11,
+      "chapters": [
+        {
+          "path": "uxlc-deuteronomy-2.js",
+          "sha": "85a271df74b699ac7526a731a5280bb2b5a58799",
+          "rows": [
+            {
+              "ref": "Deuteronomy 2:19",
+              "label": "Dt 2:19",
+              "ordinal": 7386,
+              "anchor": 6,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 19,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 2:37",
+              "label": "37",
+              "ordinal": 7386,
+              "anchor": 7,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 37,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 2:20",
+              "label": "Dt 2:20",
+              "ordinal": 7387,
+              "anchor": 16,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-deuteronomy-3.js",
+          "sha": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+          "rows": [
+            {
+              "ref": "Deuteronomy 3:11",
+              "label": "3:11",
+              "ordinal": 7386,
+              "anchor": 8,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            },
+            {
+              "ref": "Deuteronomy 3:16",
+              "label": "16",
+              "ordinal": 7386,
+              "anchor": 9,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 16,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-joshua-12.js",
+          "sha": "79c4adca5aaab6f5338724144ce6dabea2846d32",
+          "rows": [
+            {
+              "ref": "Joshua 12:2",
+              "label": "Jos 12:2",
+              "ordinal": 7386,
+              "anchor": 10,
+              "chapter": 12,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-joshua-13.js",
+          "sha": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+          "rows": [
+            {
+              "ref": "Joshua 13:10",
+              "label": "13:10",
+              "ordinal": 7386,
+              "anchor": 11,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            },
+            {
+              "ref": "Joshua 13:25",
+              "label": "25",
+              "ordinal": 7386,
+              "anchor": 12,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 25,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-judges-3.js",
+          "sha": "8b9300beb9f077ad4c89307707646df096b8d482",
+          "rows": [
+            {
+              "ref": "Judges 3:13",
+              "label": "Ju 3:13",
+              "ordinal": 7386,
+              "anchor": 13,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-judges-10.js",
+          "sha": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+          "rows": [
+            {
+              "ref": "Judges 10:6",
+              "label": "10:6",
+              "ordinal": 7386,
+              "anchor": 14,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 6,
+              "verseEnd": null
+            },
+            {
+              "ref": "Judges 10-12",
+              "label": "Ju 10–12",
+              "ordinal": 7386,
+              "anchor": 15,
+              "chapter": 10,
+              "chapterEnd": 12,
+              "verse": null,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-samuel-12.js",
+          "sha": "2273db01acb0eb13103411ef5593a1dadc027175",
+          "rows": [
+            {
+              "ref": "I Samuel 12:12",
+              "label": "12:12",
+              "ordinal": 7386,
+              "anchor": 17,
+              "chapter": 12,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-8.js",
+          "sha": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+          "rows": [
+            {
+              "ref": "II Samuel 8:12",
+              "label": "2 S 8:12",
+              "ordinal": 7386,
+              "anchor": 19,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-10.js",
+          "sha": "fbaeef8ef20349d69bbba25fe4f5c2cd546360bd",
+          "rows": [
+            {
+              "ref": "II Samuel 10:1",
+              "label": "10:1",
+              "ordinal": 7386,
+              "anchor": 20,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Samuel 10-12",
+              "label": "2 S 10–12",
+              "ordinal": 7386,
+              "anchor": 21,
+              "chapter": 10,
+              "chapterEnd": 12,
+              "verse": null,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-17.js",
+          "sha": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+          "rows": [
+            {
+              "ref": "II Samuel 17:27",
+              "label": "17:27",
+              "ordinal": 7386,
+              "anchor": 22,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 27,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Samuel 17:27",
+              "label": "17:27",
+              "ordinal": 7388,
+              "anchor": 3,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 27,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 12,
+      "chapters": [
+        {
+          "path": "uxlc-2-kings-23.js",
+          "sha": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+          "rows": [
+            {
+              "ref": "II Kings 23:13",
+              "label": "2 K 23:13",
+              "ordinal": 7386,
+              "anchor": 25,
+              "chapter": 23,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-kings-24.js",
+          "sha": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+          "rows": [
+            {
+              "ref": "II Kings 24:2",
+              "label": "24:2",
+              "ordinal": 7386,
+              "anchor": 26,
+              "chapter": 24,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-18.js",
+          "sha": "2fa297d802f9a2d8de66c468c1ccf5e6cad04aff",
+          "rows": [
+            {
+              "ref": "I Chronicles 18:11",
+              "label": "1 Ch 18:11",
+              "ordinal": 7386,
+              "anchor": 27,
+              "chapter": 18,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-amos-1.js",
+          "sha": "77d6ad8550736e7cd8b3aabd4f01fef059b7269e",
+          "rows": [
+            {
+              "ref": "Amos 1:13",
+              "label": "Am 1:13",
+              "ordinal": 7386,
+              "anchor": 28,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            },
+            {
+              "ref": "Amos 1:1",
+              "label": "Am 1:1",
+              "ordinal": 7398,
+              "anchor": 1,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-isaiah-11.js",
+          "sha": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+          "rows": [
+            {
+              "ref": "Isaiah 11:14",
+              "label": "Is 11:14",
+              "ordinal": 7386,
+              "anchor": 29,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-jeremiah-9.js",
+          "sha": "fbab66e4c0bf56e9d6fada4cde7a91e71a9ce134",
+          "rows": [
+            {
+              "ref": "Jeremiah 9:25",
+              "label": "Je 9:25",
+              "ordinal": 7386,
+              "anchor": 30,
+              "chapter": 9,
+              "chapterEnd": null,
+              "verse": 25,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-zephaniah-2.js",
+          "sha": "c86fa2779123238aeee1c7e396e99fdd5122a5d1",
+          "rows": [
+            {
+              "ref": "Zephaniah 2:8",
+              "label": "Zp 2:8",
+              "ordinal": 7386,
+              "anchor": 31,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            },
+            {
+              "ref": "Zephaniah 2:9",
+              "label": "9",
+              "ordinal": 7386,
+              "anchor": 32,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 9,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-21.js",
+          "sha": "22c9c6da449ae9edeee1628fe02f5f4991e50c70",
+          "rows": [
+            {
+              "ref": "Ezekiel 21:25",
+              "label": "Ez 21:25",
+              "ordinal": 7386,
+              "anchor": 33,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 25,
+              "verseEnd": null
+            },
+            {
+              "ref": "Ezekiel 21:33",
+              "label": "33",
+              "ordinal": 7386,
+              "anchor": 34,
+              "chapter": 21,
+              "chapterEnd": null,
+              "verse": 33,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-25.js",
+          "sha": "88f977eabce66903f338fb4f45925126a4c81a8b",
+          "rows": [
+            {
+              "ref": "Ezekiel 25",
+              "label": "Ez 25",
+              "ordinal": 7386,
+              "anchor": 35,
+              "chapter": 25,
+              "chapterEnd": null,
+              "verse": null,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-daniel-11.js",
+          "sha": "f7566b43e8b9cf8667af1fc0b05a62141249d8b3",
+          "rows": [
+            {
+              "ref": "Daniel 11:41",
+              "label": "Dn 11:41",
+              "ordinal": 7386,
+              "anchor": 36,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 41,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 13,
+      "chapters": [
+        {
+          "path": "uxlc-nehemiah-13.js",
+          "sha": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+          "rows": [
+            {
+              "ref": "Nehemiah 13:1",
+              "label": "Ne 13:1",
+              "ordinal": 7387,
+              "anchor": 2,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            },
+            {
+              "ref": "Nehemiah 13:23",
+              "label": "Ne 13:23",
+              "ordinal": 7387,
+              "anchor": 22,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 23,
+              "verseEnd": null
+            },
+            {
+              "ref": "Nehemiah 13:15",
+              "label": "Ne 13:15",
+              "ordinal": 7397,
+              "anchor": 3,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            },
+            {
+              "ref": "Nehemiah 13:15",
+              "label": "Ne 13:15",
+              "ordinal": 7397,
+              "anchor": 9,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 15,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-23.js",
+          "sha": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+          "rows": [
+            {
+              "ref": "II Samuel 23:37",
+              "label": "2 S 23:37",
+              "ordinal": 7387,
+              "anchor": 5,
+              "chapter": 23,
+              "chapterEnd": null,
+              "verse": 37,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-11.js",
+          "sha": "a987422b89cfbf68221daf59384dfd3d68131eed",
+          "rows": [
+            {
+              "ref": "I Chronicles 11:39",
+              "label": "1 Ch 11:39",
+              "ordinal": 7387,
+              "anchor": 6,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 39,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-nehemiah-2.js",
+          "sha": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+          "rows": [
+            {
+              "ref": "Nehemiah 2:19",
+              "label": "Ne 2:19",
+              "ordinal": 7387,
+              "anchor": 7,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 19,
+              "verseEnd": null
+            },
+            {
+              "ref": "Nehemiah 2:10",
+              "label": "2:10",
+              "ordinal": 7387,
+              "anchor": 8,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-nehemiah-3.js",
+          "sha": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+          "rows": [
+            {
+              "ref": "Nehemiah 3:35",
+              "label": "3:35",
+              "ordinal": 7387,
+              "anchor": 9,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 35,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-chronicles-12.js",
+          "sha": "ba94aa63858496971933ad55c862ed462e321145",
+          "rows": [
+            {
+              "ref": "II Chronicles 12:13",
+              "label": "2 Ch 12:13",
+              "ordinal": 7387,
+              "anchor": 11,
+              "chapter": 12,
+              "chapterEnd": null,
+              "verse": 13,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-chronicles-24.js",
+          "sha": "fa9bd1512af21c6604443a7909061c03e9a6e0a8",
+          "rows": [
+            {
+              "ref": "II Chronicles 24:26",
+              "label": "2 Ch 24:26",
+              "ordinal": 7387,
+              "anchor": 13,
+              "chapter": 24,
+              "chapterEnd": null,
+              "verse": 26,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezra-9.js",
+          "sha": "0247f125f3edf2c39efe569514e0b90ad11eafe9",
+          "rows": [
+            {
+              "ref": "Ezra 9:1",
+              "label": "Ezr 9:1",
+              "ordinal": 7387,
+              "anchor": 14,
+              "chapter": 9,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-nehemiah-4.js",
+          "sha": "dbe56008916b228387cfad57381928ca7cc2d91d",
+          "rows": [
+            {
+              "ref": "Nehemiah 4:1",
+              "label": "Ne 4:1",
+              "ordinal": 7387,
+              "anchor": 17,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            },
+            {
+              "ref": "Nehemiah 4:11",
+              "label": "4:11",
+              "ordinal": 7397,
+              "anchor": 4,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            },
+            {
+              "ref": "Nehemiah 4:11",
+              "label": "4:11",
+              "ordinal": 7397,
+              "anchor": 10,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-chronicles-26.js",
+          "sha": "18c88fbc328f3d848c86a19dd8d8387468e7ff44",
+          "rows": [
+            {
+              "ref": "II Chronicles 26:8",
+              "label": "2 Ch 26:8",
+              "ordinal": 7387,
+              "anchor": 18,
+              "chapter": 26,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 14,
+      "chapters": [
+        {
+          "path": "uxlc-2-chronicles-20.js",
+          "sha": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+          "rows": [
+            {
+              "ref": "II Chronicles 20:1",
+              "label": "20:1",
+              "ordinal": 7387,
+              "anchor": 19,
+              "chapter": 20,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-9.js",
+          "sha": "a65d0210d16018b0fea521fb2eb4377097deebe9",
+          "rows": [
+            {
+              "ref": "II Samuel 9:4",
+              "label": "2 S 9:4",
+              "ordinal": 7388,
+              "anchor": 1,
+              "chapter": 9,
+              "chapterEnd": null,
+              "verse": 4,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Samuel 9:5",
+              "label": "5",
+              "ordinal": 7388,
+              "anchor": 2,
+              "chapter": 9,
+              "chapterEnd": null,
+              "verse": 5,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-13.js",
+          "sha": "d575e3c98ef9571e0bdfc758f55dd1c1daf5a303",
+          "rows": [
+            {
+              "ref": "Numbers 13:12",
+              "label": "Nu 13:12",
+              "ordinal": 7388,
+              "anchor": 4,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-3.js",
+          "sha": "5db44faf9483f193e7f220397397b4ca0be9afad",
+          "rows": [
+            {
+              "ref": "I Chronicles 3:5",
+              "label": "1 Ch 3:5",
+              "ordinal": 7388,
+              "anchor": 5,
+              "chapter": 3,
+              "chapterEnd": null,
+              "verse": 5,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-11.js",
+          "sha": "d28fa4d738aa2c59c7d52e0e621821d05c3fc5a6",
+          "rows": [
+            {
+              "ref": "II Samuel 11:3",
+              "label": "2 S 11:3",
+              "ordinal": 7388,
+              "anchor": 6,
+              "chapter": 11,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-samuel-13.js",
+          "sha": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+          "rows": [
+            {
+              "ref": "II Samuel 13:37",
+              "label": "2 S 13:37",
+              "ordinal": 7389,
+              "anchor": 1,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 37,
+              "verseEnd": null
+            },
+            {
+              "ref": "II Samuel 13:37",
+              "label": "2 S 13:37",
+              "ordinal": 7391,
+              "anchor": 1,
+              "chapter": 13,
+              "chapterEnd": null,
+              "verse": 37,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-1.js",
+          "sha": "dd63914662ae3d9e2da01b172e41c08f4b9f1692",
+          "rows": [
+            {
+              "ref": "Numbers 1:10",
+              "label": "Nu 1:10",
+              "ordinal": 7389,
+              "anchor": 2,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 1:7",
+              "label": "Nu 1:7",
+              "ordinal": 7392,
+              "anchor": 2,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 7,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 1:12",
+              "label": "Nu 1:12",
+              "ordinal": 7393,
+              "anchor": 1,
+              "chapter": 1,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-2.js",
+          "sha": "f509eb0956466ce9aaed9ced7c4f21ad91c80f78",
+          "rows": [
+            {
+              "ref": "Numbers 2:18",
+              "label": "2:18",
+              "ordinal": 7389,
+              "anchor": 3,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 18,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 2:3",
+              "label": "2:3",
+              "ordinal": 7392,
+              "anchor": 3,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 2:25",
+              "label": "2:25",
+              "ordinal": 7393,
+              "anchor": 2,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 25,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-7.js",
+          "sha": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+          "rows": [
+            {
+              "ref": "Numbers 7:48",
+              "label": "7:48",
+              "ordinal": 7389,
+              "anchor": 4,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 48,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 7:53",
+              "label": "53",
+              "ordinal": 7389,
+              "anchor": 5,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 53,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 7:12",
+              "label": "7:12",
+              "ordinal": 7392,
+              "anchor": 4,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 7:17",
+              "label": "17",
+              "ordinal": 7392,
+              "anchor": 5,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 17,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 7:66",
+              "label": "7:66",
+              "ordinal": 7393,
+              "anchor": 3,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 66,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 7:71",
+              "label": "71",
+              "ordinal": 7393,
+              "anchor": 4,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 71,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-10.js",
+          "sha": "e7d6398452b9230fffbb8d4ba0945893f7c2231f",
+          "rows": [
+            {
+              "ref": "Numbers 10:22",
+              "label": "10:22",
+              "ordinal": 7389,
+              "anchor": 6,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 22,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 10:14",
+              "label": "10:14",
+              "ordinal": 7392,
+              "anchor": 6,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 10:25",
+              "label": "10:25",
+              "ordinal": 7393,
+              "anchor": 5,
+              "chapter": 10,
+              "chapterEnd": null,
+              "verse": 25,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 15,
+      "chapters": [
+        {
+          "path": "uxlc-1-chronicles-7.js",
+          "sha": "e6496f6039f0fc3b61d29598d3598b77b9fc294b",
+          "rows": [
+            {
+              "ref": "I Chronicles 7:26",
+              "label": "1 Ch 7:26",
+              "ordinal": 7389,
+              "anchor": 7,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 26,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-numbers-34.js",
+          "sha": "d276bc5ac35b98ecbc8b0c3b4ca236c5ecf4facb",
+          "rows": [
+            {
+              "ref": "Numbers 34:20",
+              "label": "Nu 34:20",
+              "ordinal": 7389,
+              "anchor": 8,
+              "chapter": 34,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            },
+            {
+              "ref": "Numbers 34:28",
+              "label": "Nu 34:28",
+              "ordinal": 7389,
+              "anchor": 9,
+              "chapter": 34,
+              "chapterEnd": null,
+              "verse": 28,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-9.js",
+          "sha": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+          "rows": [
+            {
+              "ref": "I Chronicles 9:4",
+              "label": "1 Ch 9:4",
+              "ordinal": 7389,
+              "anchor": 10,
+              "chapter": 9,
+              "chapterEnd": null,
+              "verse": 4,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-27.js",
+          "sha": "30c8eb15cdb3ee1053f87d37c8a9d4a21ecc6c03",
+          "rows": [
+            {
+              "ref": "I Chronicles 27:6",
+              "label": "1 Ch 27:6",
+              "ordinal": 7390,
+              "anchor": 6,
+              "chapter": 27,
+              "chapterEnd": null,
+              "verse": 6,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-exodus-6.js",
+          "sha": "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+          "rows": [
+            {
+              "ref": "Exodus 6:23",
+              "label": "Ex 6:23",
+              "ordinal": 7392,
+              "anchor": 1,
+              "chapter": 6,
+              "chapterEnd": null,
+              "verse": 23,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-2.js",
+          "sha": "5fde1b6176d4c5470675fe6b290a6c28de3e4fa2",
+          "rows": [
+            {
+              "ref": "I Chronicles 2:10",
+              "label": "1 Ch 2:10",
+              "ordinal": 7392,
+              "anchor": 9,
+              "chapter": 2,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-6.js",
+          "sha": "b6973c0d812eecdaa32a89988924796cda5580ad",
+          "rows": [
+            {
+              "ref": "I Chronicles 6:7",
+              "label": "1 Ch 6:7",
+              "ordinal": 7392,
+              "anchor": 10,
+              "chapter": 6,
+              "chapterEnd": null,
+              "verse": 7,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-1-chronicles-15.js",
+          "sha": "2e06942503575d9e99ca912bddc197deecaa448f",
+          "rows": [
+            {
+              "ref": "I Chronicles 15:10",
+              "label": "15:10",
+              "ordinal": 7392,
+              "anchor": 11,
+              "chapter": 15,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            },
+            {
+              "ref": "I Chronicles 15:11",
+              "label": "11",
+              "ordinal": 7392,
+              "anchor": 12,
+              "chapter": 15,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-31.js",
+          "sha": "dcbf3b0c35e25ee905cae498414041444595affc",
+          "rows": [
+            {
+              "ref": "Ezekiel 31:8",
+              "label": "Ez 31:8",
+              "ordinal": 7394,
+              "anchor": 1,
+              "chapter": 31,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-ezekiel-28.js",
+          "sha": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+          "rows": [
+            {
+              "ref": "Ezekiel 28:3",
+              "label": "28:3",
+              "ordinal": 7394,
+              "anchor": 2,
+              "chapter": 28,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": 16,
+      "chapters": [
+        {
+          "path": "uxlc-lamentations-4.js",
+          "sha": "9547052645409c269634c0308640f8e8c1f8e7fe",
+          "rows": [
+            {
+              "ref": "Lamentations 4:1",
+              "label": "La 4:1",
+              "ordinal": 7394,
+              "anchor": 3,
+              "chapter": 4,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-psalms-68.js",
+          "sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+          "rows": [
+            {
+              "ref": "Psalms 68:20",
+              "label": "ψ 68:20",
+              "ordinal": 7397,
+              "anchor": 2,
+              "chapter": 68,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            },
+            {
+              "ref": "Psalms 68:20",
+              "label": "ψ 68:20",
+              "ordinal": 7397,
+              "anchor": 11,
+              "chapter": 68,
+              "chapterEnd": null,
+              "verse": 20,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-zechariah-12.js",
+          "sha": "4d57a0a86fa335608f9b24c5e73ed23a19a88464",
+          "rows": [
+            {
+              "ref": "Zechariah 12:3",
+              "label": "Zc 12:3",
+              "ordinal": 7397,
+              "anchor": 5,
+              "chapter": 12,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            },
+            {
+              "ref": "Zechariah 12:3",
+              "label": "Zc 12:3",
+              "ordinal": 7397,
+              "anchor": 12,
+              "chapter": 12,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            },
+            {
+              "ref": "Zechariah 12:3",
+              "label": "Zc 12:3",
+              "ordinal": 7400,
+              "anchor": 1,
+              "chapter": 12,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-isaiah-46.js",
+          "sha": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+          "rows": [
+            {
+              "ref": "Isaiah 46:3",
+              "label": "Is 46:3",
+              "ordinal": 7397,
+              "anchor": 6,
+              "chapter": 46,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            },
+            {
+              "ref": "Isaiah 46:1",
+              "label": "1",
+              "ordinal": 7397,
+              "anchor": 7,
+              "chapter": 46,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            },
+            {
+              "ref": "Isaiah 46:1",
+              "label": "Is 46:1",
+              "ordinal": 7397,
+              "anchor": 13,
+              "chapter": 46,
+              "chapterEnd": null,
+              "verse": 1,
+              "verseEnd": null
+            },
+            {
+              "ref": "Isaiah 46:3",
+              "label": "3",
+              "ordinal": 7397,
+              "anchor": 14,
+              "chapter": 46,
+              "chapterEnd": null,
+              "verse": 3,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-amos-7.js",
+          "sha": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+          "rows": [
+            {
+              "ref": "Amos 7:8",
+              "label": "7:8",
+              "ordinal": 7398,
+              "anchor": 2,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 8,
+              "verseEnd": null
+            },
+            {
+              "ref": "Amos 7:10",
+              "label": "10",
+              "ordinal": 7398,
+              "anchor": 3,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 10,
+              "verseEnd": null
+            },
+            {
+              "ref": "Amos 7:11",
+              "label": "11",
+              "ordinal": 7398,
+              "anchor": 4,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 11,
+              "verseEnd": null
+            },
+            {
+              "ref": "Amos 7:12",
+              "label": "12",
+              "ordinal": 7398,
+              "anchor": 5,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 12,
+              "verseEnd": null
+            },
+            {
+              "ref": "Amos 7:14",
+              "label": "14",
+              "ordinal": 7398,
+              "anchor": 6,
+              "chapter": 7,
+              "chapterEnd": null,
+              "verse": 14,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-amos-8.js",
+          "sha": "b0d14786c956c1b3939a60958d66e2cddf330f5b",
+          "rows": [
+            {
+              "ref": "Amos 8:2",
+              "label": "8:2",
+              "ordinal": 7398,
+              "anchor": 7,
+              "chapter": 8,
+              "chapterEnd": null,
+              "verse": 2,
+              "verseEnd": null
+            }
+          ]
+        },
+        {
+          "path": "uxlc-2-chronicles-17.js",
+          "sha": "3debebd236c707fbc38bccf5f3ebf29c2faa915f",
+          "rows": [
+            {
+              "ref": "II Chronicles 17:16",
+              "label": "2 Ch 17:16",
+              "ordinal": 7399,
+              "anchor": 1,
+              "chapter": 17,
+              "chapterEnd": null,
+              "verse": 16,
+              "verseEnd": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
