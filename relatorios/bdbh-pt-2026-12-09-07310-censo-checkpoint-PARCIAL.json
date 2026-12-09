@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 696,
-  "pending": 571,
+  "read": 727,
+  "pending": 540,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -75,6 +75,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-16.json",
       "sha": "d7e721d022eaeeafb11a34921e902d73ef44180f"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-17.json",
+      "sha": "339d7a336990b46587f8c127af53b16c64f0845e"
     }
   ],
   "revision": {
@@ -97,7 +101,7 @@
       12
     ]
   },
-  "next_chapter_offset": 256,
+  "next_chapter_offset": 272,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -367,89 +371,25 @@
     "333afbd4609831de92402382406a07af8e8e7959",
     "b14f5fcedd133b17a885106e7a8e0152eb7751c4",
     "5d3293859d7a17c0e23e95a79287a1e4dae3b2b8",
-    "ef10096564e5c00d0bc9519791f2d4f95e35c61d"
+    "ef10096564e5c00d0bc9519791f2d4f95e35c61d",
+    "1f7b5006481e1afefb9db11f3b451ac5dd697ee4",
+    "e76baaf027f8a197e648c83a281da08721152367",
+    "836a7849096b1c793548d214d650dcef197614d8",
+    "794e1974119db59d658cb6e006065f902f457703",
+    "388c89759003c4993a6a155f2ec364deb3a6e983",
+    "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+    "1e4225445c59741667b9137139c7b43c020ee813",
+    "6cdf92b3681b79f50720da762cd93ef90977c42d",
+    "8becb8788521d8f0fc115f3c325fa8444a5efbb6",
+    "b4980cf80c48118a32a36749aa17aed69c72ef88",
+    "7e3ba55c8bfb4e8a07322dfca1df5569f4c73751",
+    "2f4d238746812de579d504974a68ddbf79bc67f8",
+    "180bad159dd29bf7a34050a523282772ac1c4900",
+    "b2ac1f80481049f3c5899fadd30e57ff80be8b9b",
+    "fd3a3acfa962c158e18cbff83a8ff06f4824bd40",
+    "908f619bbb451855c80fd7554eae55d55e6dce1d"
   ],
   "remaining_anchors": [
-    {
-      "index": 365,
-      "ref": "Isaiah 64:11",
-      "label": "64:11"
-    },
-    {
-      "index": 369,
-      "ref": "Jeremiah 6:14",
-      "label": "Je 6:14"
-    },
-    {
-      "index": 371,
-      "ref": "Psalms 31:24",
-      "label": "ψ 31:24"
-    },
-    {
-      "index": 372,
-      "ref": "Isaiah 60:7",
-      "label": "Is 60:7"
-    },
-    {
-      "index": 376,
-      "ref": "I Kings 5:13",
-      "label": "1 K 5:13"
-    },
-    {
-      "index": 378,
-      "ref": "Jeremiah 27:19",
-      "label": "27:19"
-    },
-    {
-      "index": 381,
-      "ref": "I Kings 10:6",
-      "label": "1 K 10:6"
-    },
-    {
-      "index": 382,
-      "ref": "Isaiah 37:9",
-      "label": "Is 37:9"
-    },
-    {
-      "index": 383,
-      "ref": "II Kings 19:9",
-      "label": "2 K 19:9"
-    },
-    {
-      "index": 385,
-      "ref": "I Samuel 27:11",
-      "label": "1 S 27:11"
-    },
-    {
-      "index": 386,
-      "ref": "Joel 1:3",
-      "label": "Jo 1:3"
-    },
-    {
-      "index": 387,
-      "ref": "II Samuel 14:8",
-      "label": "2 S 14:8"
-    },
-    {
-      "index": 391,
-      "ref": "II Kings 8:5",
-      "label": "8:5"
-    },
-    {
-      "index": 392,
-      "ref": "Psalms 32:5",
-      "label": "ψ 32:5"
-    },
-    {
-      "index": 394,
-      "ref": "I Kings 22:8",
-      "label": "1 K 22:8"
-    },
-    {
-      "index": 396,
-      "ref": "Isaiah 2:1",
-      "label": "2:1"
-    },
     {
       "index": 399,
       "ref": "Ruth 4:7",
@@ -566,11 +506,6 @@
       "label": "Ex 1:11"
     },
     {
-      "index": 448,
-      "ref": "I Kings 5:30",
-      "label": "5:30"
-    },
-    {
       "index": 449,
       "ref": "Numbers 10:14",
       "label": "Nu 10:14 ff."
@@ -634,11 +569,6 @@
       "index": 473,
       "ref": "Isaiah 45:14",
       "label": "Is 45:14"
-    },
-    {
-      "index": 474,
-      "ref": "Isaiah 60:5",
-      "label": "60:5"
     },
     {
       "index": 475,
@@ -844,16 +774,6 @@
       "index": 554,
       "ref": "Isaiah 4:5",
       "label": "Is 4:5"
-    },
-    {
-      "index": 555,
-      "ref": "Isaiah 60:1",
-      "label": "60:1"
-    },
-    {
-      "index": 556,
-      "ref": "Isaiah 60:2",
-      "label": "2"
     },
     {
       "index": 557,
@@ -1136,11 +1056,6 @@
       "label": "17"
     },
     {
-      "index": 645,
-      "ref": "I Kings 22:19",
-      "label": "1 K 22:19"
-    },
-    {
       "index": 647,
       "ref": "Zechariah 4:14",
       "label": "Zc 4:14"
@@ -1381,11 +1296,6 @@
       "label": "Je 51:35"
     },
     {
-      "index": 726,
-      "ref": "II Samuel 14:9",
-      "label": "14:9"
-    },
-    {
       "index": 727,
       "ref": "Isaiah 24:17",
       "label": "Is 24:17"
@@ -1586,16 +1496,6 @@
       "label": "6:7"
     },
     {
-      "index": 791,
-      "ref": "I Kings 10:16",
-      "label": "1 K 10:16"
-    },
-    {
-      "index": 792,
-      "ref": "I Kings 10:17",
-      "label": "17"
-    },
-    {
       "index": 793,
       "ref": "Isaiah 65:17",
       "label": "Is 65:17"
@@ -1674,11 +1574,6 @@
       "index": 821,
       "ref": "Jeremiah 24:6",
       "label": "24:6"
-    },
-    {
-      "index": 822,
-      "ref": "Jeremiah 27:22",
-      "label": "27:22"
     },
     {
       "index": 824,
@@ -1891,11 +1786,6 @@
       "label": "Mi 4:1"
     },
     {
-      "index": 897,
-      "ref": "Isaiah 2:2",
-      "label": "Is 2:2"
-    },
-    {
       "index": 898,
       "ref": "Jeremiah 31:12",
       "label": "Je 31:12"
@@ -1999,11 +1889,6 @@
       "index": 925,
       "ref": "I Kings 17:22",
       "label": "22"
-    },
-    {
-      "index": 928,
-      "ref": "Isaiah 60:14",
-      "label": "Is 60:14"
     },
     {
       "index": 929,
@@ -2126,11 +2011,6 @@
       "label": "Ho 12:11"
     },
     {
-      "index": 958,
-      "ref": "Jeremiah 6:10",
-      "label": "Je 6:10"
-    },
-    {
       "index": 960,
       "ref": "Jeremiah 11:2",
       "label": "11:2"
@@ -2231,11 +2111,6 @@
       "label": "Hg 1:12"
     },
     {
-      "index": 987,
-      "ref": "II Samuel 14:1",
-      "label": "2 S 14:1"
-    },
-    {
       "index": 988,
       "ref": "Malachi 3:24",
       "label": "Mal 3:24"
@@ -2316,11 +2191,6 @@
       "label": "ψ 65:5"
     },
     {
-      "index": 1007,
-      "ref": "Psalms 31:17",
-      "label": "ψ 31:17"
-    },
-    {
       "index": 1011,
       "ref": "Amos 9:4",
       "label": "Am 9:4"
@@ -2369,11 +2239,6 @@
       "index": 1028,
       "ref": "Zechariah 10:3",
       "label": "Zc 10:3"
-    },
-    {
-      "index": 1029,
-      "ref": "Isaiah 37:33",
-      "label": "Is 37:33"
     },
     {
       "index": 1030,
