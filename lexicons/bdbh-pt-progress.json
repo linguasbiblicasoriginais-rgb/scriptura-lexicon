@@ -6640,14 +6640,15 @@
       "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
       "tags_compared": 1200,
       "anchors_identified": 272,
-      "census_biblical_anchors_retrieved": 20,
+      "census_biblical_anchors_retrieved": 50,
       "census_lexical_anchors_examined": 0,
-      "limits": "19 rascunhos provisórios preservados; 7310 pendente de tradução (126380 caracteres, 1306 âncoras). Censo contextual e revisão complementar provisória de 7301 e 7303 recuperados em 19 capítulos/20 âncoras, sem ausências, excessos, duplicidades ou vazios. Restam censo e revisão dos demais ordinais, formatador e regressão. Nenhum novo artigo admitido nem retido.",
+      "limits": "19 rascunhos integrais provisórios preservados; 7310 parcialmente traduzido em 2 segmentos contíguos (19928/126380 caracteres UTF-16, 195 âncoras, 792 marcadores; 106452 caracteres pendentes), censo e revisão semântica provisória completos para 7301, 7302 e 7303 (42 capítulos/50 âncoras). Restam revisão, censo, tradução integral de 7310, formatador e regressão. Nenhum artigo novo admitido ou retido.",
       "census_completed_ordinals": [
         7301,
+        7302,
         7303
       ],
-      "census_chapter_blobs": 19,
+      "census_chapter_blobs": 42,
       "structural_recheck": {
         "records": 19,
         "tags": 1200,
@@ -6661,6 +6662,24 @@
           7303
         ],
         "revisions_7301": 7
+      },
+      "translation_7310": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07310-traducao-segmentar-PARCIAL.json",
+        "sha": "bbfb4918395f6d1feddf98274ddfc48e60f59ef9",
+        "status": "TRADUCAO_SEGMENTAR_PROVISORIA_NAO_ADMITIDA",
+        "source_total_utf16": 126380,
+        "next_start_utf16": 19928,
+        "remaining_utf16": 106452,
+        "segments": 2,
+        "anchors": 195,
+        "markers": 792
+      },
+      "census_7302": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07302-censo-revisao-PARCIAL.json",
+        "sha": "587e322c635668c3a8a74a9817f3b676401e2028",
+        "groups": 30,
+        "biblical_anchors": 30,
+        "chapter_blobs": 23
       }
     },
     "limits": "Continuidade editorial expressamente autorizada independentemente de auditoria atômica. Nenhum contador global ou last_confirmed_integration alterado."
