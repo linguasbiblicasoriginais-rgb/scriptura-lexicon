@@ -1,0 +1,352 @@
+{
+  "status": "SUBLOTE_04_ADMISSAO_PARCIAL",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "parent": "5f24e9cb3fb783bb2ac6bc70e3186f9ec77c89ae",
+  "range": [
+    7361,
+    7380
+  ],
+  "admitted": [
+    7362,
+    7363,
+    7365,
+    7366,
+    7367,
+    7368,
+    7369,
+    7370,
+    7373,
+    7374,
+    7375,
+    7378
+  ],
+  "held": [
+    7371
+  ],
+  "pending": [
+    7361,
+    7364,
+    7372,
+    7376,
+    7377,
+    7379,
+    7380
+  ],
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07361-07380-rascunhos-PARCIAL-01.json",
+    "sha": "f1144b596581122f05c9026d618c1a41f9190984"
+  },
+  "overlay_blob": "2999894d6cf00c870c2e102f3c3e14c87ff4f737",
+  "regression": {
+    "pairs": 100,
+    "changed": 56,
+    "unchanged": 44,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedTags": 2108,
+    "admittedAnchors": 336
+  },
+  "contextual_evidence": [
+    {
+      "ordinal": 7362,
+      "headword": "עֹ֫מֶד",
+      "ref": "BDB, עֹ֫מֶד",
+      "anchors": [
+        "Nehemiah 9:3",
+        "Nehemiah 8:7",
+        "II Chronicles 30:16",
+        "II Chronicles 35:10",
+        "II Chronicles 34:31",
+        "Nehemiah 13:11",
+        "Daniel 8:18",
+        "Daniel 8:17",
+        "Daniel 10:11"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/NEH.9.3",
+        "#escrituras/UXLC/NEH.8.7",
+        "#escrituras/UXLC/2CH.30.16",
+        "#escrituras/UXLC/2CH.35.10",
+        "#escrituras/UXLC/2CH.34.31",
+        "#escrituras/UXLC/NEH.13.11",
+        "#escrituras/UXLC/DAN.8.18",
+        "#escrituras/UXLC/DAN.8.17",
+        "#escrituras/UXLC/DAN.10.11"
+      ],
+      "markers": 46,
+      "protectedBlocks": 18,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Nove âncoras: Ne 9.3, 8.7, 13.11, 2Cr 30.16, 35.10, 34.31, Dn 8.18, 8.17, 10.11. Nome sufixado designa posição/lugar, inclusive אֵצֶל; Ne 8.7 sem verbo expresso."
+    },
+    {
+      "ordinal": 7363,
+      "headword": "עֶמְדָּה",
+      "ref": "BDB, עֶמְדָּה",
+      "anchors": [
+        "Micah 1:11"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/MIC.1.11"
+      ],
+      "markers": 10,
+      "protectedBlocks": 3,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Mq 1.11: עֶמְדָּתוֹ com sufixo de 3ms; dúvida textual preservada."
+    },
+    {
+      "ordinal": 7365,
+      "headword": "מַעֲמָד²",
+      "ref": "BDB, מַעֲמָד²",
+      "anchors": [
+        "Isaiah 22:19",
+        "II Chronicles 35:15",
+        "I Chronicles 23:28",
+        "I Kings 10:5",
+        "II Chronicles 9:4"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/ISA.22.19",
+        "#escrituras/UXLC/2CH.35.15",
+        "#escrituras/UXLC/1CH.23.28",
+        "#escrituras/UXLC/1KI.10.5",
+        "#escrituras/UXLC/2CH.9.4"
+      ],
+      "markers": 49,
+      "protectedBlocks": 10,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Is 22.19 cargo com paralelo מַצָּב; 2Cr 35.15 posto dos cantores; 1Cr 23.28 função levítica; 1Rs 10.5 e 2Cr 9.4 serviço dos assistentes à mesa."
+    },
+    {
+      "ordinal": 7366,
+      "headword": "מָעֳמָ֑ד",
+      "ref": "BDB, מָעֳמָ֑ד",
+      "anchors": [
+        "Psalms 69:3"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/PSA.69.3"
+      ],
+      "markers": 12,
+      "protectedBlocks": 2,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Sl 69.3: וְאֵין מָעֳמָד em imagem de afundar na lama, apoio para os pés."
+    },
+    {
+      "ordinal": 7367,
+      "headword": "עִמָּדִי",
+      "ref": "BDB, עִמָּדִי",
+      "anchors": [
+        "BDB, עִם",
+        "BDB, עָמַם"
+      ],
+      "formattedAnchors": [
+        "#hebraico",
+        "#hebraico"
+      ],
+      "markers": 8,
+      "protectedBlocks": 3,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Remissões lexicais confrontadas na mesma fonte: עִם 7380, עָמַם 7378; cadeia sob I עמם."
+    },
+    {
+      "ordinal": 7368,
+      "headword": "עמה",
+      "ref": "BDB, עמה",
+      "anchors": [],
+      "formattedAnchors": [],
+      "markers": 16,
+      "protectedBlocks": 2,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Raiz dos seguintes; etimologia assíria e equivalência NH/BH reproduzidas sem alegar verificação independente dos cognatos."
+    },
+    {
+      "ordinal": 7369,
+      "headword": "עָמִית",
+      "ref": "BDB, עָמִית",
+      "anchors": [
+        "Leviticus 19:17",
+        "Leviticus 25:15",
+        "BDB, פֶּחָה",
+        "Zechariah 13:7",
+        "Leviticus 5:21",
+        "Leviticus 19:11",
+        "Leviticus 24:19",
+        "Leviticus 25:17",
+        "Leviticus 18:20",
+        "Leviticus 19:15",
+        "Leviticus 19:17",
+        "Leviticus 25:14",
+        "Leviticus 25:15"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/LEV.19.17",
+        "#escrituras/UXLC/LEV.25.15",
+        "#hebraico",
+        "#escrituras/UXLC/ZEC.13.7",
+        "#escrituras/UXLC/LEV.5.21",
+        "#escrituras/UXLC/LEV.19.11",
+        "#escrituras/UXLC/LEV.24.19",
+        "#escrituras/UXLC/LEV.25.17",
+        "#escrituras/UXLC/LEV.18.20",
+        "#escrituras/UXLC/LEV.19.15",
+        "#escrituras/UXLC/LEV.19.17",
+        "#escrituras/UXLC/LEV.25.14",
+        "#escrituras/UXLC/LEV.25.15"
+      ],
+      "markers": 56,
+      "protectedBlocks": 21,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Lv 19.17, 25.15, 5.21 (duas ocorrências), 19.11, 24.19, 25.17, 18.20, 19.15, 19.17, 25.14 (duas), 25.15; Zc 13.7. Formas sufixadas verificadas; comparação morfológica com nome m. פֶּחָה 7847, blob aba1924df20ed2adb08a366707836f14869bdb06, conservada como conjectura de origem f. abstrata."
+    },
+    {
+      "ordinal": 7370,
+      "headword": "עַמִּיאֵל",
+      "ref": "BDB, עַמִּיאֵל",
+      "anchors": [
+        "BDB, עָמַם"
+      ],
+      "formattedAnchors": [
+        "#hebraico"
+      ],
+      "markers": 6,
+      "protectedBlocks": 2,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "I עמם, ordinal 7378, alvo da remissão aos nomes próprios."
+    },
+    {
+      "ordinal": 7371,
+      "headword": "עָמַל",
+      "ref": "BDB, עָמַל",
+      "anchors": [
+        "Ecclesiastes 2:21",
+        "Proverbs 16:26",
+        "Jonah 4:10",
+        "Ecclesiastes 2:11",
+        "Psalms 127:1",
+        "Ecclesiastes 1:3",
+        "Psalms 127:1",
+        "Jonah 4:10",
+        "Ecclesiastes 2:21",
+        "Proverbs 16:26",
+        "Ecclesiastes 5:15",
+        "Ecclesiastes 8:17",
+        "Ecclesiastes 1:3",
+        "Ecclesiastes 5:17",
+        "Ecclesiastes 2:11",
+        "Ecclesiastes 2:19",
+        "Exodus 2:20"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/ECC.2.21",
+        "#escrituras/UXLC/PRO.16.26",
+        "#escrituras/UXLC/JON.4.10",
+        "#escrituras/UXLC/ECC.2.11",
+        "#escrituras/UXLC/PSA.127.1",
+        "#escrituras/UXLC/ECC.1.3",
+        "#escrituras/UXLC/PSA.127.1",
+        "#escrituras/UXLC/JON.4.10",
+        "#escrituras/UXLC/ECC.2.21",
+        "#escrituras/UXLC/PRO.16.26",
+        "#escrituras/UXLC/ECC.5.15",
+        "#escrituras/UXLC/ECC.8.17",
+        "#escrituras/UXLC/ECC.1.3",
+        "#escrituras/UXLC/ECC.5.17",
+        "#escrituras/UXLC/ECC.2.11",
+        "#escrituras/UXLC/ECC.2.19",
+        "#escrituras/UXLC/EXO.2.20"
+      ],
+      "markers": 95,
+      "protectedBlocks": 36,
+      "decision": "RETIDO_DIVERGENCIA_DOCUMENTAL",
+      "contextual_evidence": "Âncora final rotulada 20, depois Ec 2.19: data-ref Exodus 2:20, formatador EXO.2.20; Êx 2.20 não contém o lema, Ec 2.20 contém שֶׁעָמַלְתִּי. Outros destinos recuperados e formas/regências confrontadas. Retenção sem modificação da tabela."
+    },
+    {
+      "ordinal": 7373,
+      "headword": "עָמָל²",
+      "ref": "BDB, עָמָל²",
+      "anchors": [
+        "I Chronicles 7:35"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/1CH.7.35"
+      ],
+      "markers": 8,
+      "protectedBlocks": 2,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "1Cr 7.35: וְעָמָל nome na genealogia de Aser; variantes gregas conservadas como citadas."
+    },
+    {
+      "ordinal": 7374,
+      "headword": "עָמֵל",
+      "ref": "BDB, עָמֵל",
+      "anchors": [
+        "Proverbs 16:26",
+        "Proverbs 16:26",
+        "Judges 5:26",
+        "Judges 5:26",
+        "Proverbs 16:26",
+        "Job 3:20",
+        "Job 20:22"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/PRO.16.26",
+        "#escrituras/UXLC/PRO.16.26",
+        "#escrituras/UXLC/JDG.5.26",
+        "#escrituras/UXLC/JDG.5.26",
+        "#escrituras/UXLC/PRO.16.26",
+        "#escrituras/UXLC/JOB.3.20",
+        "#escrituras/UXLC/JOB.20.22"
+      ],
+      "markers": 40,
+      "protectedBlocks": 11,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Pv 16.26 trabalhador; Jz 5.26 plural em martelo dos trabalhadores; Jó 3.20 sofredor em paralelo a amargurados de alma; Jó 20.22 mão de sofredor. Sete âncoras com repetições."
+    },
+    {
+      "ordinal": 7375,
+      "headword": "עָמֵל²",
+      "ref": "BDB, עָמֵל²",
+      "anchors": [
+        "Ecclesiastes 2:18",
+        "Ecclesiastes 2:22",
+        "Ecclesiastes 3:9",
+        "Ecclesiastes 4:8",
+        "Ecclesiastes 9:9"
+      ],
+      "formattedAnchors": [
+        "#escrituras/UXLC/ECC.2.18",
+        "#escrituras/UXLC/ECC.2.22",
+        "#escrituras/UXLC/ECC.3.9",
+        "#escrituras/UXLC/ECC.4.8",
+        "#escrituras/UXLC/ECC.9.9"
+      ],
+      "markers": 16,
+      "protectedBlocks": 6,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Ec 2.18, 2.22, 3.9, 4.8, 9.9: עָמֵל predicativo em todos."
+    },
+    {
+      "ordinal": 7378,
+      "headword": "עָמַם",
+      "ref": "BDB, עָמַם",
+      "anchors": [],
+      "formattedAnchors": [],
+      "markers": 50,
+      "protectedBlocks": 11,
+      "decision": "ADMITIDO",
+      "contextual_evidence": "Raiz I; conjecturas árabe, assíria e sabeia; distinção entre povo e tio paterno preservada. Sem âncoras formais."
+    }
+  ],
+  "documentary_divergence": {
+    "ordinal": 7371,
+    "source_anchor": "Exodus 2:20",
+    "source_label": "20",
+    "formatter_destination": "#escrituras/UXLC/EXO.2.20",
+    "wrong_chapter_blob": "14787fa1550ab01d0ff2db40b0d9075a413be85a",
+    "correct_chapter_blob": "259380062ffcdc80e230c3bb9424c3193e76c041",
+    "correct_context": "Ec 2.20 שֶׁעָמַלְתִּי",
+    "table_untouched": true
+  },
+  "limits": "13 artigos independentes traduzidos integralmente; 12 colacionados e admitidos; 1 retido. Não concluído o quarto sublote, nem auditoria ou integração."
+}
