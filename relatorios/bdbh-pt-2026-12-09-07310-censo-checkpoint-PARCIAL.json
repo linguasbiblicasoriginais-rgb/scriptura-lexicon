@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 596,
-  "pending": 671,
+  "read": 658,
+  "pending": 609,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -67,6 +67,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-14.json",
       "sha": "fbe3a925bb243ef69c364ef3d2d266e1b18a0b29"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-15.json",
+      "sha": "656b1f58a0c97c9ec86c75a3b5271c76ab730434"
     }
   ],
   "revision": {
@@ -89,7 +93,7 @@
       12
     ]
   },
-  "next_chapter_offset": 224,
+  "next_chapter_offset": 240,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -329,94 +333,25 @@
     "b758ad4bdf254e8475959e3a4c2e9a57f4bcb383",
     "77d6ad8550736e7cd8b3aabd4f01fef059b7269e",
     "6e87e462ca4ec32cc5fa0c79ef6dd051f8b84400",
-    "fbab66e4c0bf56e9d6fada4cde7a91e71a9ce134"
+    "fbab66e4c0bf56e9d6fada4cde7a91e71a9ce134",
+    "45974e343516549f2dc777a57f40ff7655b99e16",
+    "e523414295873661bc364a9d657747d02847d0a2",
+    "892e9e45be59f41746828c8a1b7b2abd613b851f",
+    "a5d6a63fb662c937946711098e7df5dd9b15946d",
+    "a7bccd49a86464814613cf94c586aa1ecef6b234",
+    "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+    "6e67d69a78c32c6a13a405c55c839ef04b2e3cbc",
+    "306b5ee760d7c689bee09895c334f3f76a5677ec",
+    "6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86",
+    "d16cd808a53b110681b49700a09b11d6dc52077d",
+    "5bd9c227cac9afa1eb8651286ab6e05e4aca2837",
+    "007fa23ea5d90612b66ccbc30396f506af709850",
+    "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+    "c2828bcdc389f919a8f8e6edee82d8e1872fa1a2",
+    "5dce837315e5cef4d438bbe019426178bf537637",
+    "ad00bbf346fb21d06b9aede9c1ab1af947d74a59"
   ],
   "remaining_anchors": [
-    {
-      "index": 321,
-      "ref": "Jeremiah 16:18",
-      "label": "16:18"
-    },
-    {
-      "index": 322,
-      "ref": "Exodus 18:9",
-      "label": "Ex 18:9"
-    },
-    {
-      "index": 323,
-      "ref": "Exodus 32:14",
-      "label": "32:14"
-    },
-    {
-      "index": 324,
-      "ref": "I Samuel 4:13",
-      "label": "1 S 4:13"
-    },
-    {
-      "index": 325,
-      "ref": "I Samuel 30:6",
-      "label": "30:6"
-    },
-    {
-      "index": 326,
-      "ref": "II Samuel 1:26",
-      "label": "2 S 1:26"
-    },
-    {
-      "index": 327,
-      "ref": "II Samuel 3:8",
-      "label": "3:8"
-    },
-    {
-      "index": 328,
-      "ref": "I Kings 21:4",
-      "label": "1 K 21:4"
-    },
-    {
-      "index": 329,
-      "ref": "II Kings 6:11",
-      "label": "2 K 6:11"
-    },
-    {
-      "index": 330,
-      "ref": "Jeremiah 10:19",
-      "label": "Je 10:19"
-    },
-    {
-      "index": 331,
-      "ref": "Amos 6:6",
-      "label": "Am 6:6"
-    },
-    {
-      "index": 332,
-      "ref": "Genesis 19:17",
-      "label": "Gn 19:17"
-    },
-    {
-      "index": 333,
-      "ref": "Judges 9:17",
-      "label": "Ju 9:17"
-    },
-    {
-      "index": 334,
-      "ref": "II Kings 10:3",
-      "label": "2 K 10:3"
-    },
-    {
-      "index": 335,
-      "ref": "I Kings 2:18",
-      "label": "1 K 2:18"
-    },
-    {
-      "index": 336,
-      "ref": "I Kings 2:19",
-      "label": "19"
-    },
-    {
-      "index": 337,
-      "ref": "II Kings 4:13",
-      "label": "2 K 4:13"
-    },
     {
       "index": 338,
       "ref": "Esther 4:16",
@@ -513,11 +448,6 @@
       "label": "64:11"
     },
     {
-      "index": 367,
-      "ref": "Jeremiah 16:7",
-      "label": "16:7"
-    },
-    {
       "index": 369,
       "ref": "Jeremiah 6:14",
       "label": "Je 6:14"
@@ -533,19 +463,9 @@
       "label": "Is 60:7"
     },
     {
-      "index": 375,
-      "ref": "Judges 9:3",
-      "label": "Ju 9:3"
-    },
-    {
       "index": 376,
       "ref": "I Kings 5:13",
       "label": "1 K 5:13"
-    },
-    {
-      "index": 377,
-      "ref": "Jeremiah 16:3",
-      "label": "Je 16:3"
     },
     {
       "index": 378,
@@ -581,16 +501,6 @@
       "index": 387,
       "ref": "II Samuel 14:8",
       "label": "2 S 14:8"
-    },
-    {
-      "index": 389,
-      "ref": "I Kings 21:4",
-      "label": "21:4"
-    },
-    {
-      "index": 390,
-      "ref": "II Kings 6:11",
-      "label": "2 K 6:11"
     },
     {
       "index": 391,
@@ -738,11 +648,6 @@
       "label": "Ex 1:11"
     },
     {
-      "index": 443,
-      "ref": "Exodus 18:21",
-      "label": "18:21"
-    },
-    {
       "index": 448,
       "ref": "I Kings 5:30",
       "label": "5:30"
@@ -791,16 +696,6 @@
       "index": 461,
       "ref": "I Kings 12:18",
       "label": "1 K 12:18"
-    },
-    {
-      "index": 462,
-      "ref": "II Kings 10:5",
-      "label": "2 K 10:5"
-    },
-    {
-      "index": 463,
-      "ref": "II Kings 10:22",
-      "label": "22"
     },
     {
       "index": 464,
@@ -1018,11 +913,6 @@
       "label": "1 Ch 7:4"
     },
     {
-      "index": 546,
-      "ref": "Genesis 19:23",
-      "label": "19:23"
-    },
-    {
       "index": 549,
       "ref": "Micah 3:6",
       "label": "Mi 3:6"
@@ -1198,11 +1088,6 @@
       "label": "Ez 46:2"
     },
     {
-      "index": 593,
-      "ref": "I Samuel 4:1",
-      "label": "4:1"
-    },
-    {
       "index": 594,
       "ref": "II Kings 2:7",
       "label": "2 K 2:7"
@@ -1278,11 +1163,6 @@
       "label": "Gn 18:5"
     },
     {
-      "index": 619,
-      "ref": "II Kings 4:9",
-      "label": "2 K 4:9"
-    },
-    {
       "index": 620,
       "ref": "II Samuel 9:7",
       "label": "2 S 9:7"
@@ -1301,11 +1181,6 @@
       "index": 623,
       "ref": "I Samuel 20:24",
       "label": "1 S 20:24"
-    },
-    {
-      "index": 625,
-      "ref": "I Samuel 30:24",
-      "label": "30:24"
     },
     {
       "index": 626,
@@ -1338,16 +1213,6 @@
       "label": "28:13"
     },
     {
-      "index": 633,
-      "ref": "I Samuel 4:20",
-      "label": "1 S 4:20"
-    },
-    {
-      "index": 634,
-      "ref": "II Samuel 1:9",
-      "label": "2 S 1:9"
-    },
-    {
       "index": 639,
       "ref": "Judges 3:19",
       "label": "Ju 3:19"
@@ -1366,16 +1231,6 @@
       "index": 642,
       "ref": "I Samuel 22:17",
       "label": "17"
-    },
-    {
-      "index": 643,
-      "ref": "Exodus 18:13",
-      "label": "Ex 18:13"
-    },
-    {
-      "index": 644,
-      "ref": "Exodus 18:14",
-      "label": "14"
     },
     {
       "index": 645,
@@ -1456,11 +1311,6 @@
       "index": 662,
       "ref": "II Samuel 2:13",
       "label": "2 S 2:13"
-    },
-    {
-      "index": 664,
-      "ref": "Genesis 19:24",
-      "label": "19:24"
     },
     {
       "index": 665,
@@ -1553,16 +1403,6 @@
       "label": "2 S 21:2"
     },
     {
-      "index": 699,
-      "ref": "Judges 9:24",
-      "label": "Ju 9:24"
-    },
-    {
-      "index": 700,
-      "ref": "I Kings 2:32",
-      "label": "1 K 2:32"
-    },
-    {
       "index": 701,
       "ref": "II Samuel 16:8",
       "label": "2 S 16:8"
@@ -1571,11 +1411,6 @@
       "index": 702,
       "ref": "Hosea 12:15",
       "label": "Ho 12:15"
-    },
-    {
-      "index": 703,
-      "ref": "II Samuel 3:29",
-      "label": "2 S 3:29"
     },
     {
       "index": 705,
@@ -1643,11 +1478,6 @@
       "label": "Je 51:35"
     },
     {
-      "index": 725,
-      "ref": "II Samuel 1:16",
-      "label": "2 S 1:16"
-    },
-    {
       "index": 726,
       "ref": "II Samuel 14:9",
       "label": "14:9"
@@ -1666,11 +1496,6 @@
       "index": 729,
       "ref": "Jeremiah 50:27",
       "label": "50:27"
-    },
-    {
-      "index": 732,
-      "ref": "Exodus 32:29",
-      "label": "Ex 32:29"
     },
     {
       "index": 733,
@@ -1731,16 +1556,6 @@
       "index": 746,
       "ref": "I Chronicles 22:9",
       "label": "1 Ch 22:9"
-    },
-    {
-      "index": 747,
-      "ref": "Exodus 18:9",
-      "label": "Ex 18:9"
-    },
-    {
-      "index": 748,
-      "ref": "Exodus 18:1",
-      "label": "1 f"
     },
     {
       "index": 749,
@@ -1853,11 +1668,6 @@
       "label": "1 K 1:53"
     },
     {
-      "index": 783,
-      "ref": "Judges 9:51",
-      "label": "Ju 9:51"
-    },
-    {
       "index": 785,
       "ref": "Isaiah 40:9",
       "label": "40:9"
@@ -1896,11 +1706,6 @@
       "index": 797,
       "ref": "Amos 8:10",
       "label": "Am 8:10"
-    },
-    {
-      "index": 798,
-      "ref": "II Samuel 1:24",
-      "label": "2 S 1:24"
     },
     {
       "index": 801,
@@ -1943,16 +1748,6 @@
       "label": "10:21"
     },
     {
-      "index": 811,
-      "ref": "Exodus 18:23",
-      "label": "18:23"
-    },
-    {
-      "index": 813,
-      "ref": "I Kings 2:26",
-      "label": "1 K 2:26"
-    },
-    {
       "index": 814,
       "ref": "Ezekiel 32:9",
       "label": "Ez 32:9"
@@ -1963,19 +1758,9 @@
       "label": "Je 3:18b"
     },
     {
-      "index": 816,
-      "ref": "Jeremiah 16:13",
-      "label": "16:13"
-    },
-    {
       "index": 817,
       "ref": "Jeremiah 22:26",
       "label": "22:26"
-    },
-    {
-      "index": 818,
-      "ref": "Jeremiah 16:15",
-      "label": "16:15"
     },
     {
       "index": 819,
@@ -2011,11 +1796,6 @@
       "index": 828,
       "ref": "Leviticus 21:11",
       "label": "Lv 21:11"
-    },
-    {
-      "index": 830,
-      "ref": "Genesis 19:31",
-      "label": "Gn 19:31"
     },
     {
       "index": 831,
@@ -2056,11 +1836,6 @@
       "index": 840,
       "ref": "Isaiah 49:22",
       "label": "49:22"
-    },
-    {
-      "index": 841,
-      "ref": "Exodus 32:1",
-      "label": "Ex 32:1"
     },
     {
       "index": 842,
@@ -2203,11 +1978,6 @@
       "label": "2 S 2:19"
     },
     {
-      "index": 889,
-      "ref": "I Kings 21:4",
-      "label": "21:4"
-    },
-    {
       "index": 892,
       "ref": "Ezekiel 1:20",
       "label": "Ez 1:20"
@@ -2343,11 +2113,6 @@
       "label": "22"
     },
     {
-      "index": 926,
-      "ref": "I Samuel 30:12",
-      "label": "1 S 30:12"
-    },
-    {
       "index": 928,
       "ref": "Isaiah 60:14",
       "label": "Is 60:14"
@@ -2476,11 +2241,6 @@
       "index": 958,
       "ref": "Jeremiah 6:10",
       "label": "Je 6:10"
-    },
-    {
-      "index": 959,
-      "ref": "Jeremiah 10:1",
-      "label": "10:1"
     },
     {
       "index": 960,
@@ -2653,11 +2413,6 @@
       "label": "2 Ch 20:12"
     },
     {
-      "index": 1000,
-      "ref": "I Kings 2:15",
-      "label": "1 K 2:15"
-    },
-    {
       "index": 1001,
       "ref": "Psalms 146:5",
       "label": "ψ 146:5"
@@ -2801,11 +2556,6 @@
       "index": 1042,
       "ref": "Numbers 31:3",
       "label": "Nu 31:3"
-    },
-    {
-      "index": 1043,
-      "ref": "Judges 9:31",
-      "label": "Ju 9:31"
     },
     {
       "index": 1044,
@@ -2953,11 +2703,6 @@
       "label": "12"
     },
     {
-      "index": 1091,
-      "ref": "Exodus 32:35",
-      "label": "Ex 32:35"
-    },
-    {
       "index": 1092,
       "ref": "Numbers 20:24",
       "label": "Nu 20:24"
@@ -2973,11 +2718,6 @@
       "label": "1 K 9:9"
     },
     {
-      "index": 1095,
-      "ref": "Jeremiah 16:11",
-      "label": "Je 16:11"
-    },
-    {
       "index": 1096,
       "ref": "Jeremiah 22:9",
       "label": "22:9"
@@ -2986,11 +2726,6 @@
       "index": 1098,
       "ref": "I Samuel 24:6",
       "label": "1 S 24:6"
-    },
-    {
-      "index": 1099,
-      "ref": "II Samuel 3:30",
-      "label": "2 S 3:30"
     },
     {
       "index": 1100,
@@ -3073,11 +2808,6 @@
       "label": "Gn 4:14"
     },
     {
-      "index": 1123,
-      "ref": "Exodus 32:12",
-      "label": "Ex 32:12"
-    },
-    {
       "index": 1124,
       "ref": "Deuteronomy 6:15",
       "label": "Dt 6:15"
@@ -3121,11 +2851,6 @@
       "index": 1138,
       "ref": "Judges 3:20",
       "label": "Ju 3:20"
-    },
-    {
-      "index": 1139,
-      "ref": "I Kings 2:4",
-      "label": "1 K 2:4"
     },
     {
       "index": 1140,
@@ -3328,11 +3053,6 @@
       "label": "Zc 3:4"
     },
     {
-      "index": 1200,
-      "ref": "I Kings 2:31",
-      "label": "1 K 2:31"
-    },
-    {
       "index": 1201,
       "ref": "Judges 8:3",
       "label": "Ju 8:3"
@@ -3356,11 +3076,6 @@
       "index": 1205,
       "ref": "Numbers 17:25",
       "label": "25"
-    },
-    {
-      "index": 1206,
-      "ref": "Exodus 18:22",
-      "label": "Ex 18:22"
     },
     {
       "index": 1207,
@@ -3531,11 +3246,6 @@
       "index": 1259,
       "ref": "Deuteronomy 13:11",
       "label": "Dt 13:11"
-    },
-    {
-      "index": 1260,
-      "ref": "II Kings 10:31",
-      "label": "2 K 10:31"
     },
     {
       "index": 1262,
