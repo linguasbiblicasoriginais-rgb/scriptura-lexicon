@@ -1360,5 +1360,40 @@
         "disposition": "Destino documental determinado por adjacência; não equivale a resolução funcional."
       }
     ]
+  },
+  "sourceAccessPathC": {
+    "name": "Caminho C — Recuperação documental pelo Google Drive",
+    "date": "2026-12-09",
+    "status": "AUTHORIZED_C012_RAW_BYTES_VERIFIED",
+    "witness": "F01-C012",
+    "driveFolderId": "12P-NKM-eJCTtWfLTAVlsDMF1uYcKuEUR",
+    "bdagFolderId": "1lu577F54VJNFgfEMWufV0G4cGLsNC6KY",
+    "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n",
+    "url": "https://drive.google.com/file/d/18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n/view",
+    "bytes": 30790409,
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "lfCount": 78663,
+    "encoding": "UTF-8 estrito",
+    "bom": false,
+    "replacementCharacters": 0,
+    "markers": {
+      "c71": 8287,
+      "c72": 33661,
+      "c69": 25,
+      "c10": 51
+    },
+    "firstL04": {
+      "ordinal": 6946,
+      "line": 69368,
+      "lemma": "σῦκον, ου, τό"
+    },
+    "historicalBytesAuthenticated": false,
+    "sourceRedistributed": false,
+    "baseHead": "eb731e7144a608b713d72956192eaac9fe7dbf8b",
+    "baseTree": "63d3be8de84aae0836659112554398f56374ef22",
+    "priorC012Checkpoint": "011fd64e70994f07d4135e33e7da95e843d8d46a",
+    "priorL03Checkpoint": "dcc8dbc95589bcd9747ab585f1a6bf34bb335623",
+    "nextCycle": "F02-L04",
+    "offset": 7500
   }
 }
