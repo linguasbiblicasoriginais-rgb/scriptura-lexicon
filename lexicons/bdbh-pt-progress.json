@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 348,
+  "registered_translation_drafts": 349,
   "fully_collated": 6956,
   "validated": 0,
   "validated_published": 0,
@@ -3305,6 +3305,15 @@
       "evidence": "relatorios/bdbh-pt-2026-12-09-07361-07380-admissao-PARCIAL-01.json",
       "draft_path": "relatorios/bdbh-pt-2026-12-09-07361-07380-rascunhos-PARCIAL-01.json",
       "draft_blob": "f1144b596581122f05c9026d618c1a41f9190984"
+    },
+    {
+      "ordinal": 7376,
+      "ref": "BDB, עֲמָלֵק",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 16: 1Sm 14.28 aponta para o juramento de Saul, sem Amaleque; âncora 17: capítulo 1Sm 18, sem ocorrência de עמלק, formatado para 1Sm 18.1. O contexto de 1Sm 15 contém עמלק em 15.2,3,5,6,7,8,18,20,32 (e gentílico em 15.6,15); 15.18 é candidato para rótulo 18, não emenda autorizada. A fonte e a tabela permanecem intactas.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07376-colacao-retencao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
+      "draft_blob": "122bed9d8fb5b8db06845da99d95d12abe414de2"
     }
   ],
   "last_confirmed_integration": {
@@ -7153,7 +7162,7 @@
         }
       }
     },
-    "limits": "Continuidade editorial autorizada; 7377 admitido após censo e colação; demais pendências preservadas; integração e auditoria atômica pendentes.",
+    "limits": "7377 admitido; 7376 retido por divergência documental; integração e auditoria atômica pendentes.",
     "admitted": 57,
     "held": [
       7304,
@@ -7172,7 +7181,8 @@
       7353,
       7355,
       7347,
-      7371
+      7371,
+      7376
     ],
     "next_actionable_ref": "BDB, עָמַד",
     "second_sublot": {
@@ -7482,7 +7492,7 @@
         7380
       ],
       "status": "SUBLOTE_04_ADMISSAO_PARCIAL",
-      "prepared": 14,
+      "prepared": 15,
       "admitted": 13,
       "admitted_ordinals": [
         7362,
@@ -7500,13 +7510,13 @@
         7378
       ],
       "held": [
-        7371
+        7371,
+        7376
       ],
       "pending_ordinals": [
         7361,
         7364,
         7372,
-        7376,
         7379,
         7380
       ],
@@ -7600,6 +7610,22 @@
         "sha": "52f689b5dbd79ec54bcaf7bf6b6839f9142757b8",
         "chapters": 8,
         "anchors": 14
+      },
+      "retention_7376": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07376-colacao-retencao.json",
+        "sha": "1092427bc9e54d28b5115b37f4d93481c22e970b",
+        "groups": [
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07376-censo-01.json",
+            "sha": "27efefc0bc3046915016a9f6d520343284f7369b"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07376-censo-02.json",
+            "sha": "cdc24c289770300fadff87988a69d31562a6e6be"
+          }
+        ],
+        "anchors": 28,
+        "chapters": 21
       }
     }
   }
