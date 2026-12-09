@@ -1,0 +1,66 @@
+{
+  "module": 74,
+  "sublot": 3,
+  "range": [
+    7341,
+    7360
+  ],
+  "status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "parent_head": "84424b6eab6d32cb54f8732bf6b8883f2849d93b",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "admitted": [
+    7341,
+    7342,
+    7343,
+    7344,
+    7345,
+    7346,
+    7348,
+    7351,
+    7352,
+    7354,
+    7356,
+    7357,
+    7358,
+    7359,
+    7360
+  ],
+  "held": [
+    7347,
+    7349,
+    7350,
+    7353,
+    7355
+  ],
+  "previous_report": "relatorios/bdbh-pt-2026-12-09-07341-07360-revisao-admissao-PARCIAL-01.json",
+  "previous_report_blob": "37d7bdc11373d2ae90475da9f776a2c9506728d1",
+  "census_7347": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07347-censo-consolidado-retencao.json",
+    "sha": "0a520c15ba4f06837c25bc1b0ae1ded414804802"
+  },
+  "draft_7347": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07347-traducao-INTEGRAL-PROVISORIA.json",
+    "sha": "e2cc95b2199c1373396ecf81b739089108cae344",
+    "status": "RASCUNHO_INTEGRAL_PROVISORIO_NAO_ADMITIDO",
+    "source_length": 31480,
+    "translated_length": 31762,
+    "anchors": 385,
+    "markers": 1170,
+    "protected_blocks": 523
+  },
+  "regression": {
+    "pairs": 100,
+    "changed": 44,
+    "unchanged": 56,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedTags": 1791,
+    "admittedAnchors": 291
+  },
+  "next_ordinal": 7361,
+  "next_ref": "BDB, עָמַד",
+  "limitations": [
+    "Sem colação contextual individual completa dos 384 destinos; não repetir recuperação dos 19 grupos. Sem auditoria atômica e sem integração."
+  ]
+}
