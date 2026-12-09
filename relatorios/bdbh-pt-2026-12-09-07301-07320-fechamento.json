@@ -1,0 +1,194 @@
+{
+  "module": 74,
+  "sublot": 1,
+  "range": [
+    7301,
+    7320
+  ],
+  "first_ref": "BDB, עֶלְיוֹן",
+  "last_ref": "BDB, עַלְיָה",
+  "next_ordinal": 7321,
+  "next_ref": "BDB, עָלַל",
+  "status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "overlay_sha": "c5bf75867e25593116a56f02eeb80d896767055f",
+  "previous_progress_blob": "24ded25f263a05df7c971f05b696dce734f41bbe",
+  "previous_admission_report": "858cb9c7588f97e7435fb74f5280edae9921d011",
+  "census_7310": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-checkpoint-PARCIAL.json",
+    "sha": "8e062d236e4585cabdb35890bd46c1106daf8210",
+    "read": 1267,
+    "pending": 0
+  },
+  "semantic_revision": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-03.json",
+    "sha": "f314cdaf31550d28d71fd61531515e89658dd0d7",
+    "reviewed_segments": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "pending_segments": [],
+    "previous": {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-02.json",
+      "sha": "222927587b28905dc41c239a70062c6ea6f66e7d",
+      "reviewed_segments": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pending_segments": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "previous": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-01.json",
+        "sha": "8cc5d503244636c8ef62e01b63c5d10cc73c6aad",
+        "reviewed_segments": [
+          1,
+          2,
+          3
+        ],
+        "pending_segments": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    }
+  },
+  "contextual_triage": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07310-triagem-contextual-remissoes.json",
+    "sha": "2902b7c8d3b86501d937a2f6374599db6edd713f"
+  },
+  "admitted": [
+    7301,
+    7302,
+    7303,
+    7306,
+    7308,
+    7309,
+    7311,
+    7312,
+    7314,
+    7315,
+    7316,
+    7317,
+    7318
+  ],
+  "held": [
+    7304,
+    7305,
+    7307,
+    7310,
+    7313,
+    7319,
+    7320
+  ],
+  "retentions": [
+    {
+      "ordinal": 7304,
+      "ref": "BDB, מַעֲלֶה",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Remissões a גּוּר 1733 (verbo sojourn) e צִיץ² (remissão a צוּץ), incompatíveis com os topônimos גּוּר² (2Rs 9.27) e צִיץ⁴ (2Cr 20.16).",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07301-07320-admissao-PARCIAL.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7307,
+      "ref": "BDB, מַעֲלָה²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Êx 20.26 no rótulo, data-ref Êx 20.23 (proibição de imagens), não degraus do altar; tabela não autoriza emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07301-07320-admissao-PARCIAL.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7310,
+      "ref": "BDB, עַל²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Êx 20.26→20.23 e remissão לב→לָעַב; censo e revisão semântica dos 12 segmentos pendentes, rascunho integral preservado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07301-07320-admissao-PARCIAL.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07310-traducao-segmentar-INTEGRAL-PROVISORIA.json",
+      "draft_blob": "63f2129653b87a8d1a858ef8f5e4a8b61f53af6e",
+      "additional_evidence": "relatorios/bdbh-pt-2026-12-09-07310-triagem-contextual-remissoes.json",
+      "additional_note": "Censo de recuperação 1267/1267 e revisão segmentar provisória 12/12; 13 divergências/suspeitas bíblicas e 14 dúvidas/divergências lexicais; falta colação contextual de 1207 ocorrências candidatas; nenhuma emenda autorizada."
+    },
+    {
+      "ordinal": 7313,
+      "ref": "BDB, עַלְוָן",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "1Cr 1.40 UXLC עַלְיָן sem Kt/Qr instalado, BDB indica Qr e Kt עלין.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07301-07320-admissao-PARCIAL.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7319,
+      "ref": "BDB, עֲלֵי",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Destino 7287 encaminha a עָלָה, não ao artigo prepositivo 7310.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07301-07320-admissao-PARCIAL.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7320,
+      "ref": "BDB, עַלְיָה",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Rótulos עלוה/עלון apontam a raízes לוה (torcer) e לוּן (pernoitar), incompatíveis com nomes edomitas.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07301-07320-admissao-PARCIAL.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7305,
+      "ref": "BDB, מַ֫עַל³",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 73 (Ed 2.1) indevidamente vincula Aboth 2.1; âncora 88 (Gn 7.15) transforma numeral de 15 côvados em referência; âncora 108 Ez 37.3 não contém a forma esperada, exige investigação. Não alterar fonte ou tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07305-censo-consolidado-retencao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "changed": 13,
+    "unchanged": 87,
+    "tags": 493,
+    "anchors": 107,
+    "sourceRecordsIdentical": true,
+    "uniqueIds": 100,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução em memória dos três blobs JS canônicos via Function(window), comparação exata dos 100 cartões e linhas originais/resultantes, marcadores e elementos protegidos dos 13 admitidos."
+  },
+  "new_admissions": 0,
+  "new_retentions": 0,
+  "limitations": [
+    "Encerramento de decisões editoriais do sublote com retenções; não certifica auditoria atômica ou colação completa do artigo retido.",
+    "Não testado navegador, CI e build Vercel nesta execução; não houve integração ou publicação em produção."
+  ]
+}

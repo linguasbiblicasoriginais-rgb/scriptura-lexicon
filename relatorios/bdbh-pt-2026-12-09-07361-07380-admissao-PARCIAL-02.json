@@ -1,0 +1,219 @@
+{
+  "status": "SUBLOTE_04_ADMISSAO_PARCIAL",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "parent": "8d2d07e1cc90a83d3e8680bbfba54a443f59779d",
+  "range": [
+    7361,
+    7380
+  ],
+  "new_admitted": [
+    7377
+  ],
+  "admitted": [
+    7362,
+    7363,
+    7365,
+    7366,
+    7367,
+    7368,
+    7369,
+    7370,
+    7373,
+    7374,
+    7375,
+    7377,
+    7378
+  ],
+  "held": [
+    7371
+  ],
+  "pending": [
+    7361,
+    7364,
+    7372,
+    7376,
+    7379,
+    7380
+  ],
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-09-074-mascaramento-rascunhos-PARCIAL-02.json",
+    "sha": "122bed9d8fb5b8db06845da99d95d12abe414de2",
+    "records": 27,
+    "provisional_translations": 5
+  },
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07377-censo.json",
+    "sha": "52f689b5dbd79ec54bcaf7bf6b6839f9142757b8",
+    "chapters": 8,
+    "anchors": 14
+  },
+  "overlay_blob": "01b9a5c4172b29e05639000f368f6ddb49d02fd5",
+  "regression": {
+    "pairs": 100,
+    "changed": 57,
+    "unchanged": 43,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedTags": 2162,
+    "admittedAnchors": 350,
+    "changedOrdinals": [
+      7301,
+      7302,
+      7303,
+      7306,
+      7308,
+      7309,
+      7311,
+      7312,
+      7314,
+      7315,
+      7316,
+      7317,
+      7318,
+      7321,
+      7322,
+      7323,
+      7324,
+      7325,
+      7328,
+      7329,
+      7331,
+      7332,
+      7333,
+      7334,
+      7335,
+      7336,
+      7337,
+      7338,
+      7340,
+      7341,
+      7342,
+      7343,
+      7344,
+      7345,
+      7346,
+      7348,
+      7351,
+      7352,
+      7354,
+      7356,
+      7357,
+      7358,
+      7359,
+      7360,
+      7362,
+      7363,
+      7365,
+      7366,
+      7367,
+      7368,
+      7369,
+      7370,
+      7373,
+      7374,
+      7375,
+      7377,
+      7378
+    ]
+  },
+  "contextual_evidence": {
+    "ordinal": 7377,
+    "headword": "עֲמָלֵקִי",
+    "ref": "BDB, עֲמָלֵקִי",
+    "anchors": [
+      {
+        "ref": "I Samuel 30:13",
+        "label": "1 S 30:13"
+      },
+      {
+        "ref": "II Samuel 1:13",
+        "label": "2 S 1:13"
+      },
+      {
+        "ref": "II Samuel 1:8",
+        "label": "8"
+      },
+      {
+        "ref": "I Samuel 15:6",
+        "label": "1 S 15:6"
+      },
+      {
+        "ref": "I Samuel 15:15",
+        "label": "15"
+      },
+      {
+        "ref": "I Samuel 30:1",
+        "label": "30:1"
+      },
+      {
+        "ref": "Numbers 14:25",
+        "label": "Nu 14:25"
+      },
+      {
+        "ref": "Numbers 14:43",
+        "label": "43"
+      },
+      {
+        "ref": "Numbers 14:45",
+        "label": "45"
+      },
+      {
+        "ref": "I Samuel 27:8",
+        "label": "1 S 27:8"
+      },
+      {
+        "ref": "Genesis 14:7",
+        "label": "Gn 14:7"
+      },
+      {
+        "ref": "Judges 12:15",
+        "label": "Ju 12:15"
+      },
+      {
+        "ref": "Judges 1:16",
+        "label": "Ju 1:16"
+      },
+      {
+        "ref": "II Samuel 1:1",
+        "label": "2 S 1:1"
+      }
+    ],
+    "formattedAnchors": [
+      "#escrituras/UXLC/1SA.30.13",
+      "#escrituras/UXLC/2SA.1.13",
+      "#escrituras/UXLC/2SA.1.8",
+      "#escrituras/UXLC/1SA.15.6",
+      "#escrituras/UXLC/1SA.15.15",
+      "#escrituras/UXLC/1SA.30.1",
+      "#escrituras/UXLC/NUM.14.25",
+      "#escrituras/UXLC/NUM.14.43",
+      "#escrituras/UXLC/NUM.14.45",
+      "#escrituras/UXLC/1SA.27.8",
+      "#escrituras/UXLC/GEN.14.7",
+      "#escrituras/UXLC/JDG.12.15",
+      "#escrituras/UXLC/JDG.1.16",
+      "#escrituras/UXLC/2SA.1.1"
+    ],
+    "markers": 54,
+    "protectedBlocks": 23,
+    "individual": [
+      "1Sm 30.13: אִישׁ עֲמָלֵקִי, gentílico individual.",
+      "2Sm 1.13: גֵּר עֲמָלֵקִי, gentílico individual.",
+      "2Sm 1.8: עֲמָלֵקִי אָנֹכִי, predicativo.",
+      "1Sm 15.6: מִתּוֹךְ עֲמָלֵקִי, coletivo sem artigo; paralelo עֲמָלֵק.",
+      "1Sm 15.15: מֵעֲמָלֵקִי, coletivo sem artigo.",
+      "1Sm 30.1: עֲמָלֵקִי com verbo plural פָשְׁטוּ, coletivo.",
+      "Nm 14.25: הָעֲמָלֵקִי coordenado a הַכְּנַעֲנִי.",
+      "Nm 14.43: mesma coordenação com artigo.",
+      "Nm 14.45: mesma coordenação com artigo e verbo singular.",
+      "1Sm 27.8: הָעֲמָלֵקִי em enumeração de povos.",
+      "Gn 14.7: שְׂדֵה הָעֲמָלֵקִי, território.",
+      "Jz 12.15: הַר הָעֲמָלֵקִי na terra de Efraim.",
+      "Jz 1.16: UXLC traz הָעָם; BDB propõe explicitamente emenda הָע׳, preservada como conjectura e não como texto massorético.",
+      "2Sm 1.1: אֶת־הָעֲמָלֵק; remissão à discussão do artigo precedente 7376, que propõe leituras alternativas; sem alteração do texto."
+    ],
+    "decision": "ADMITIDO"
+  },
+  "limitations": "Demais rascunhos sem colação contextual; build, navegador, integração e auditoria atômica não certificados. Controle inicial de href corrigido para distinguir o atributo href de data-bdbh-source-href; formatador intacto."
+}

@@ -1,0 +1,511 @@
+{
+  "module": 74,
+  "sublot": 2,
+  "range": [
+    7321,
+    7340
+  ],
+  "status": "ADMISSAO_PARCIAL_ORIGEM_COM_RETENCOES",
+  "parent_head": "360da724aa5ae038d3e0d685bfb2a58f57e597de",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "previous_report": "a8424d6fe22616779d5cc07ad75640e83a584766",
+  "admitted": [
+    7324,
+    7328,
+    7329,
+    7331,
+    7332,
+    7334,
+    7336,
+    7337,
+    7340
+  ],
+  "held": [
+    {
+      "ordinal": 7326,
+      "ref": "BDB, מַעֲלָל",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Sl 78.1 não contém מַעַלְלֵי (78.7 contém); Os 5.5 não contém a forma (5.4 contém); Zc 1.4 Kt instalado ומעליליכם, BDB מעליליהם. Formatador conserva os destinos divergentes.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+      "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97"
+    },
+    {
+      "ordinal": 7327,
+      "ref": "BDB, מעליל",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Zc 1.4 Kt instalado ומעליליכם e Qr וּמַֽעֲלְלֵיכֶ֖ם, BDB מעליליהם. Remissão textual ao ordinal 7326.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+      "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97"
+    },
+    {
+      "ordinal": 7330,
+      "ref": "BDB, עוֹלֵל²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "2Rs 8.2 não contém עֹלְלֵיהֶם, 8.12 contém; formatador conserva 8.2. Transcrições digitais registram by foe; 30 âncoras restantes sem colação contextual.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+      "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97"
+    },
+    {
+      "ordinal": 7339,
+      "ref": "BDB, עֲלָמוֹת",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Remissão a עַלְמָה correta (7344), II. עלם corresponde ao ordinal 7342, mas destino digital e formatador apontam יָאַל². Tabela protegida intacta.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+      "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97"
+    }
+  ],
+  "pending": [
+    7333,
+    7335,
+    7338
+  ],
+  "records": [
+    {
+      "ordinal": 7324,
+      "ref": "BDB, עֲלִילָה",
+      "note": "Acepções arbitrariedade/acusações e ato; distinção atos humanos, divinos e práticas más; paralelos Is/Cr conservados com formulação histórica.",
+      "revisions": [],
+      "anchors": [
+        {
+          "ref": "Psalms 14:1",
+          "chapter_sha": "700c6aee773307e215c65a63aa5ab96d20a1145b",
+          "context": "עֲלִילָ֗ה — ato abominável"
+        },
+        {
+          "ref": "Psalms 66:5",
+          "chapter_sha": "4e2da7d1cd953e46e2b58d1dd41c728e0615e5aa",
+          "context": "נוֹרָ֥א עֲ֝לִילָ֗ה — ato divino temível"
+        },
+        {
+          "ref": "I Samuel 2:3",
+          "chapter_sha": "27cd05827205b7097e0ada3caca73ca2072733b1",
+          "context": "נִתְכְּנ֖וּ עֲלִלֽוֹת — atos avaliados"
+        },
+        {
+          "ref": "Psalms 141:4",
+          "chapter_sha": "e71eb92682b40a5afd5f58b54cbf9b89ec122538",
+          "context": "לְהִתְע֘וֹלֵ֤ל עֲלִל֨וֹת — práticas perversas"
+        },
+        {
+          "ref": "Deuteronomy 22:14",
+          "chapter_sha": "2107f8de531f80ff75787b3055c422d03f4651ab",
+          "context": "עֲלִילֹ֣ת דְּבָרִ֔ים — acusação"
+        },
+        {
+          "ref": "Deuteronomy 22:17",
+          "chapter_sha": "2107f8de531f80ff75787b3055c422d03f4651ab",
+          "context": "עֲלִילֹ֨ת דְּבָרִ֜ים — repetição da acusação"
+        },
+        {
+          "ref": "Psalms 77:13",
+          "chapter_sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+          "context": "וּֽבַעֲלִ֖ילוֹתֶ֣יךָ — atos divinos, sufixo 2ms"
+        },
+        {
+          "ref": "Zephaniah 3:7",
+          "chapter_sha": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+          "context": "הִשְׁחִ֔יתוּ כֹּ֖ל עֲלִילוֹתָֽם — práticas corruptas"
+        },
+        {
+          "ref": "Deuteronomy 22:14",
+          "chapter_sha": "2107f8de531f80ff75787b3055c422d03f4651ab",
+          "context": "עֲלִילֹ֣ת דְּבָרִ֔ים — acusação"
+        },
+        {
+          "ref": "Deuteronomy 22:17",
+          "chapter_sha": "2107f8de531f80ff75787b3055c422d03f4651ab",
+          "context": "עֲלִילֹ֨ת דְּבָרִ֜ים — repetição da acusação"
+        },
+        {
+          "ref": "I Samuel 2:3",
+          "chapter_sha": "27cd05827205b7097e0ada3caca73ca2072733b1",
+          "context": "נִתְכְּנ֖וּ עֲלִלֽוֹת — atos avaliados"
+        },
+        {
+          "ref": "Psalms 9:12",
+          "chapter_sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+          "context": "עֲלִֽילוֹתָֽיו — proclamação de atos divinos"
+        },
+        {
+          "ref": "Psalms 105:1",
+          "chapter_sha": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+          "context": "עֲלִילוֹתָֽיו — atos divinos"
+        },
+        {
+          "ref": "Isaiah 12:4",
+          "chapter_sha": "5697a7f51379231172d5e400017c79461887b9e5",
+          "context": "עֲלִֽילֹתָ֑יו — paralelo"
+        },
+        {
+          "ref": "I Chronicles 16:8",
+          "chapter_sha": "e4f5f69d3373ab46327f3cd51e8b3149e5eb9a34",
+          "context": "עֲלִילֹתָֽיו — paralelo"
+        },
+        {
+          "ref": "Psalms 77:13",
+          "chapter_sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+          "context": "וּֽבַעֲלִ֖ילוֹתֶ֣יךָ — atos divinos, sufixo 2ms"
+        },
+        {
+          "ref": "Psalms 78:11",
+          "chapter_sha": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "context": "עֲלִילוֹתָ֑יו וְ֝נִפְלְאוֹתָ֗יו — maravilhas"
+        },
+        {
+          "ref": "Psalms 103:7",
+          "chapter_sha": "b7c87a166f7bc48e6ffaa14786def901384c410d",
+          "context": "עֲלִילֽוֹתָיו — atos de Deus"
+        },
+        {
+          "ref": "Psalms 66:5",
+          "chapter_sha": "4e2da7d1cd953e46e2b58d1dd41c728e0615e5aa",
+          "context": "נוֹרָ֥א עֲ֝לִילָ֗ה — ato divino temível"
+        },
+        {
+          "ref": "Ezekiel 14:22",
+          "chapter_sha": "4e92fc0dfbf1326f4097fd2fcfa1301982694686",
+          "context": "עֲלִֽילוֹתָ֑ם — paralelo caminhos"
+        },
+        {
+          "ref": "Ezekiel 14:23",
+          "chapter_sha": "4e92fc0dfbf1326f4097fd2fcfa1301982694686",
+          "context": "עֲלִֽילוֹתָ֑ם — repetição"
+        },
+        {
+          "ref": "Ezekiel 20:43",
+          "chapter_sha": "677007d3a0fb5f93189111886cea14f90d5507ce",
+          "context": "עֲלִיל֣וֹתֵיכֶ֔ם — práticas contaminantes"
+        },
+        {
+          "ref": "Ezekiel 24:14",
+          "chapter_sha": "5ca2f13cbd7d733bd16adf8bdbb18d3df4aec86d",
+          "context": "וְכַעֲלִילוֹתַ֙יִךְ֙ — juízo segundo atos"
+        },
+        {
+          "ref": "Ezekiel 36:17",
+          "chapter_sha": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+          "context": "וּבַעֲלִֽילוֹתָ֑ם — contaminação"
+        },
+        {
+          "ref": "Ezekiel 36:19",
+          "chapter_sha": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+          "context": "וְכַעֲלִילוֹתָ֖ם — juízo"
+        },
+        {
+          "ref": "Ezekiel 20:44",
+          "chapter_sha": "677007d3a0fb5f93189111886cea14f90d5507ce",
+          "context": "וְכַעֲלִילֽוֹתֵיכֶ֤ם הַנִּשְׁחָתוֹת֙ — práticas corruptas"
+        },
+        {
+          "ref": "Ezekiel 21:29",
+          "chapter_sha": "22c9c6da449ae9edeee1628fe02f5f4991e50c70",
+          "context": "עֲלִילֽוֹתֵיכֶ֑ם — pecados manifestos"
+        },
+        {
+          "ref": "Zephaniah 3:11",
+          "chapter_sha": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+          "context": "עֲלִילֹתַ֔יִךְ — práticas de rebelião"
+        },
+        {
+          "ref": "Zephaniah 3:7",
+          "chapter_sha": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+          "context": "הִשְׁחִ֔יתוּ כֹּ֖ל עֲלִילוֹתָֽם — práticas corruptas"
+        }
+      ],
+      "tags": 116,
+      "atomic_audit": "BLOQUEADA"
+    },
+    {
+      "ordinal": 7328,
+      "ref": "BDB, תַּעֲלוּלִים",
+      "note": "Abstrato plural, capricho e tratamento infligido.",
+      "revisions": [],
+      "anchors": [
+        {
+          "ref": "Isaiah 3:4",
+          "chapter_sha": "d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0",
+          "context": "תַעֲלוּלִ֖ים יִמְשְׁלוּ־בָֽם — capricho governante"
+        },
+        {
+          "ref": "Isaiah 66:4",
+          "chapter_sha": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+          "context": "בְּתַעֲלֻלֵיהֶ֗ם — tratamento infligido"
+        }
+      ],
+      "tags": 18,
+      "atomic_audit": "BLOQUEADA"
+    },
+    {
+      "ordinal": 7329,
+      "ref": "BDB, עלל",
+      "note": "Raiz II, artigos seguintes 7330 e 7331, hipótese de identidade com I 7321, derivação alternativa de עול e incerteza preservadas.",
+      "revisions": [
+        [
+          " > os seguintes a partir de ",
+          " > derivar os seguintes de ",
+          "clareza da hipótese comparada"
+        ]
+      ],
+      "anchors": [],
+      "tags": 18,
+      "atomic_audit": "BLOQUEADA"
+    },
+    {
+      "ordinal": 7331,
+      "ref": "BDB, עָלַל³",
+      "note": "Denominativo Pōʿ., particípio; interpretação do governante como criança.",
+      "revisions": [
+        [
+          "</strong> Pt. ",
+          "</strong> part. ",
+          "abreviação em português"
+        ]
+      ],
+      "anchors": [
+        {
+          "ref": "Isaiah 3:12",
+          "chapter_sha": "d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0",
+          "context": "נֹגְשָׂ֣יו מְעוֹלֵ֔ל — particípio, interpretação BDB"
+        }
+      ],
+      "tags": 18,
+      "atomic_audit": "BLOQUEADA"
+    },
+    {
+      "ordinal": 7332,
+      "ref": "BDB, עָלַל⁴",
+      "note": "Raiz III, inserir/introduzir à força, cognatos árabe, aramaico e siríaco, figura de humilhação.",
+      "revisions": [
+        [
+          "todos <em>entrar",
+          "todos com o sentido de <em>entrar",
+          "clareza da glosa dos cognatos"
+        ]
+      ],
+      "anchors": [
+        {
+          "ref": "Job 16:15",
+          "chapter_sha": "88b146a0829f5074f451fe5fb112cc80ce15bc02",
+          "context": "וְעֹלַ֖לְתִּי בֶעָפָ֣ר קַרְנִֽי — perfeito 1s, humilhação"
+        }
+      ],
+      "tags": 30,
+      "atomic_audit": "BLOQUEADA"
+    },
+    {
+      "ordinal": 7334,
+      "ref": "BDB, עֲלִיל",
+      "note": "Gênero conjectural, fornalha/crisol/oficina, raízes I 7321 e III 7332, glosa proposta e incerteza.",
+      "revisions": [],
+      "anchors": [
+        {
+          "ref": "Psalms 12:7",
+          "chapter_sha": "657a40d2f796266fe754b8dcb00c58cec222838a",
+          "context": "כֶּ֣סֶף צָ֭רוּף בַּעֲלִ֣יל לָאָ֑רֶץ — refino de prata, interpretação duvidosa"
+        }
+      ],
+      "tags": 30,
+      "atomic_audit": "BLOQUEADA"
+    },
+    {
+      "ordinal": 7336,
+      "ref": "BDB, תַּעֲלֻמָהֿ",
+      "note": "Coisa oculta e segredo; rafe/mappiq explicitamente documentados na fonte.",
+      "revisions": [],
+      "anchors": [
+        {
+          "ref": "Job 28:11",
+          "chapter_sha": "84b1fbf388272c5b18875f1c8a83a85d35881f3d",
+          "context": "וְ֝תַעֲלֻמָ֗הּ — mappiq conforme variante mencionada"
+        },
+        {
+          "ref": "Job 11:6",
+          "chapter_sha": "aa9f0d798d8a5de74fcab872fa0f52345f9bfde6",
+          "context": "תַּֽעֲלֻמ֣וֹת חָכְמָה֮ — segredos da sabedoria"
+        },
+        {
+          "ref": "Psalms 44:22",
+          "chapter_sha": "14e3078d499788190f4f677a24e6eb25ceda13a5",
+          "context": "תַּעֲלֻמ֥וֹת לֵֽב — segredos do coração"
+        }
+      ],
+      "tags": 26,
+      "atomic_audit": "BLOQUEADA"
+    },
+    {
+      "ordinal": 7337,
+      "ref": "BDB, עַלְמוֹן",
+      "note": "Topônimo de Benjamim, paralelo 7340, testemunhos gregos e localização histórica.",
+      "revisions": [],
+      "anchors": [
+        {
+          "ref": "Joshua 21:18",
+          "chapter_sha": "4d50cd2d4ae2a5eb0d3fa16a98e855572e79c709",
+          "context": "עַלְמ֖וֹן — cidade sacerdotal"
+        },
+        {
+          "ref": "I Chronicles 6:45",
+          "chapter_sha": "b6973c0d812eecdaa32a89988924796cda5580ad",
+          "context": "עָלֶ֣מֶת — topônimo paralelo, variante Baer/Ginsb"
+        }
+      ],
+      "tags": 22,
+      "atomic_audit": "BLOQUEADA"
+    },
+    {
+      "ordinal": 7340,
+      "ref": "BDB, עָלֶ֫מֶת",
+      "note": "Antropônimo e topônimo, remissão recíproca a 7337, vocalização e variantes preservadas.",
+      "revisions": [
+        [
+          "</span> v.)",
+          "</span> v. esse verbete)",
+          "explicitar q.v."
+        ]
+      ],
+      "anchors": [
+        {
+          "ref": "I Chronicles 8:36",
+          "chapter_sha": "a02f090218e76794730b59852da772c1a3e7ac80",
+          "context": "עָלֶ֥מֶת — antropônimo"
+        },
+        {
+          "ref": "I Chronicles 9:42",
+          "chapter_sha": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+          "context": "עָלֶ֥מֶת — genealogia paralela"
+        },
+        {
+          "ref": "I Chronicles 7:8",
+          "chapter_sha": "e6496f6039f0fc3b61d29598d3598b77b9fc294b",
+          "context": "עָלָ֑מֶת — filho de Bequer, vocalização variante"
+        },
+        {
+          "ref": "I Chronicles 6:45",
+          "chapter_sha": "b6973c0d812eecdaa32a89988924796cda5580ad",
+          "context": "עָלֶ֣מֶת — topônimo paralelo, variante Baer/Ginsb"
+        }
+      ],
+      "tags": 27,
+      "atomic_audit": "BLOQUEADA"
+    }
+  ],
+  "evidence_7326": {
+    "anchors": [
+      "Nehemiah 9:35",
+      "I Samuel 25:3",
+      "Psalms 77:12",
+      "Psalms 78:1",
+      "Deuteronomy 28:20",
+      "Hosea 4:9",
+      "Isaiah 1:16",
+      "Isaiah 3:10",
+      "I Samuel 25:3",
+      "Judges 2:19",
+      "Hosea 5:5",
+      "Hosea 7:2",
+      "Isaiah 3:8",
+      "Jeremiah 11:18",
+      "Psalms 106:29",
+      "Psalms 106:39",
+      "Nehemiah 9:35",
+      "Hosea 9:15",
+      "Isaiah 1:16",
+      "Jeremiah 4:4",
+      "Jeremiah 21:12",
+      "Zechariah 1:4",
+      "Ezekiel 36:31",
+      "Micah 3:4",
+      "Isaiah 3:10",
+      "Jeremiah 17:10",
+      "Jeremiah 21:14",
+      "Jeremiah 32:19",
+      "Psalms 77:12",
+      "Psalms 78:7",
+      "Micah 2:7",
+      "Proverbs 20:11"
+    ],
+    "chapter_sha_by_book": {
+      "Nehemiah 9": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "I Samuel 25": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "Psalms 77": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+      "Psalms 78": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+      "Deuteronomy 28": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "Hosea 4": "d7352225d48ebf8b60f5ef38b0df31dc5cb509de",
+      "Isaiah 1": "33881a922c98f18f7f343e332a0dd4f62063823f",
+      "Isaiah 3": "d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0",
+      "Judges 2": "27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52",
+      "Hosea 5": "250f1301846854f8bae82f99c3314a5eec091b49",
+      "Hosea 7": "29406266ec83e9af4272b5dd9ec014536302f753",
+      "Jeremiah 11": "aab651be461957415aaadb828c9e71ec7ad0d72d",
+      "Psalms 106": "45efa209cb4ca442d59d4539d059ef97b14f0ca9",
+      "Hosea 9": "e7e6cd0f3a9136b56523859812107740242a5a59",
+      "Jeremiah 4": "044a3520aa8a01da69cf3e654283dee3aa0e07f4",
+      "Jeremiah 21": "68c9c5ddd9a0a3efc6bf5812655ab898abb72078",
+      "Zechariah 1": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+      "Ezekiel 36": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "Micah 3": "af2c38a33224d46d74e85ba89d482e71132091ae",
+      "Jeremiah 17": "72d6980f91a266b4a25ddda0d332dc0f9a8695f2",
+      "Jeremiah 32": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "Micah 2": "72292a388b666cd30a889befb79cd9c94aab166a",
+      "Proverbs 20": "44edd0829107c45768c55ee7b4d74017a9986582"
+    },
+    "notes": "32 âncoras recuperadas; divergências Sl 78.1, Os 5.5 e Zc 1.4. Jr 21.12 Kt מעלליהם/Qr מַעַלְלֵיכֶם conforme BDB. Demais ocorrências compatíveis com atos e consequências."
+  },
+  "evidence_7327": {
+    "sha": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+    "kt": "ומעליליכם",
+    "qr": "וּמַֽעֲלְלֵיכֶ֖ם"
+  },
+  "evidence_7330": {
+    "chapter_sha": "180bad159dd29bf7a34050a523282772ac1c4900",
+    "witnesses": [
+      "https://biblehub.com/bdb/5768.htm",
+      "https://www.blueletterbible.org/lexicon/h5768/kjv/wlc/0-3/"
+    ],
+    "reading": "by foe",
+    "remaining_anchors": 30
+  },
+  "evidence_7335": {
+    "witnesses": [
+      "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/785",
+      "https://biblehub.com/bdb/5956.htm"
+    ],
+    "reading": "a bribe",
+    "chapter_sha": "2273db01acb0eb13103411ef5593a1dadc027175",
+    "status": "PENDENTE_COLACAO_RESTANTE_E_REMISSAO"
+  },
+  "evidence_7339": {
+    "correct_ordinal_1": 7344,
+    "correct_ordinal_2": 7342,
+    "source_anchor_2": "BDB, יָאַל²",
+    "format_destination_2": "יָאַל²"
+  },
+  "evidence_7338": {
+    "chapter_sha": "435f8d8a061427bcd849219c325bb9898df83216",
+    "refs": [
+      "Numbers 33:46",
+      "Numbers 33:47"
+    ],
+    "context": "עַלְמֹן דִּבְלָתָיְמָה em ambos",
+    "pending": "remissão textual בֵּית ד׳"
+  },
+  "regression": {
+    "pairs": 100,
+    "changed": 26,
+    "unchanged": 74,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedTags": 1015,
+    "admittedAnchors": 174
+  },
+  "limitations": [
+    "Testemunhos externos são transcrições digitais, não inspeção visual de fac-símile; independência genealógica não estabelecida. Não testados navegador, CI, build, integração ou auditoria atômica."
+  ]
+}

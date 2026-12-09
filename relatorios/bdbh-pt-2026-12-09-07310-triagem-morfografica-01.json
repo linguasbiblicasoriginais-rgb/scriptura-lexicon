@@ -1,0 +1,4862 @@
+{
+  "module": 74,
+  "ordinal": 7310,
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "checkpoint": "b953168eeee5796e1d30141c3381573612352d77",
+  "phase": "TRIAGEM_MORFOGRAFICA_NAO_COLACAO_CONTEXTUAL",
+  "range": "reutilizacao + grupos 1–12",
+  "report_sources": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
+      "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-01.json",
+      "sha": "4012ed13caf628b49ac428888f84e506c793da21"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-02.json",
+      "sha": "5fc242c6d8926f16158355ac09e65081f00cd4b5"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-03.json",
+      "sha": "e1a6cc37669a025496a2c3c0660c14c69fa48e80"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-04.json",
+      "sha": "4044a06cbecce6843cecbfadd51217670730ee5f"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-05.json",
+      "sha": "f3bf4e37ff4991c91b256d0542457e397a1254a2"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-06.json",
+      "sha": "cb3cb99666f4a59946a5560b9d0d1579694b6594"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-07.json",
+      "sha": "006e7cd32e8ee7333879d8906bd39024b8bf46bb"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-08.json",
+      "sha": "8a928014e24b3bd26e7d6400936291d4652d5dc2"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-09.json",
+      "sha": "dbf9f7dc3a39510f1cb42e62baaa19ef3b515c58"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-10.json",
+      "sha": "bd351308803606d5bb0613c690a1496788c0f944"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-11.json",
+      "sha": "c416957aeb485828b90f2fea021bd8b792fbcb68"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-12.json",
+      "sha": "883c239ba6cd4ac858b47e71ab27ca29c4590666"
+    }
+  ],
+  "rows": [
+    {
+      "index": 7,
+      "ref": "Exodus 20:4",
+      "label": "Ex 20:4",
+      "sha": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+      "forms": [
+        "ממעל"
+      ]
+    },
+    {
+      "index": 45,
+      "ref": "II Chronicles 1:1",
+      "label": "2 Ch 1:1",
+      "sha": "cabfa43ece90dee7a9f860c423f80da404d1077e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 98,
+      "ref": "Ezra 7:9",
+      "label": "9",
+      "sha": "6008a3687327b5e02816e157fd774c21ae4b85df",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 428,
+      "ref": "Deuteronomy 26:19",
+      "label": "Dt 26:19",
+      "sha": "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 429,
+      "ref": "Deuteronomy 28:43",
+      "label": "28:43",
+      "sha": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 472,
+      "ref": "Exodus 30:14",
+      "label": "14",
+      "sha": "caaab219b2cf854607619882e330323fcfc6da5a",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 646,
+      "ref": "Isaiah 6:2",
+      "label": "Is 6:2",
+      "sha": "5a7ea2ddd7bf21994ef9067c4cc3f1e552db6d02",
+      "forms": [
+        "ממעל"
+      ]
+    },
+    {
+      "index": 672,
+      "ref": "Genesis 22:9",
+      "label": "9",
+      "sha": "30eecc5a9a8963e09334ac5e784a14b47850df61",
+      "forms": [
+        "על",
+        "ממעל"
+      ]
+    },
+    {
+      "index": 775,
+      "ref": "Exodus 20:23",
+      "label": "Ex 20:26",
+      "sha": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+      "forms": [],
+      "hebrew": "לֹ֥א תַעֲשׂ֖וּן אִתִּ֑י אֱלֹ֤הֵי כֶ֙סֶף֙ וֵאלֹהֵ֣י זָהָ֔ב לֹ֥א תַעֲשׂ֖וּ לָכֶֽם׃"
+    },
+    {
+      "index": 784,
+      "ref": "Isaiah 14:14",
+      "label": "Is 14:14",
+      "sha": "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 832,
+      "ref": "Joshua 3:16",
+      "label": "Jos 3:16",
+      "sha": "68ae8eb98b3d088286843b3673ef08d653f86551",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 903,
+      "ref": "Ezekiel 41:7",
+      "label": "Ez 41:7",
+      "sha": "4ad64753146f293762c334420ef64f3dce68c124",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1106,
+      "ref": "Jeremiah 4:28",
+      "label": "Je 4:28",
+      "sha": "044a3520aa8a01da69cf3e654283dee3aa0e07f4",
+      "forms": [
+        "על",
+        "ממעל"
+      ]
+    },
+    {
+      "index": 1273,
+      "ref": "II Kings 25:28",
+      "label": "2 K 25:28",
+      "sha": "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1274,
+      "ref": "Jeremiah 52:32",
+      "label": "Je 52:32",
+      "sha": "57abf023b2cea7720b589ae561fba05e749de235",
+      "forms": [
+        "ממעל"
+      ]
+    },
+    {
+      "index": 1282,
+      "ref": "II Chronicles 34:4",
+      "label": "2 Ch 34:4",
+      "sha": "8752da3f481f7812d12d688c07273cf8745c30eb",
+      "forms": [
+        "מעליהם",
+        "על"
+      ]
+    },
+    {
+      "index": 1286,
+      "ref": "Haggai 2:15",
+      "label": "Hg 2:15",
+      "sha": "49f56ab05ec815c0cc0be10cc59cf5c6331797a4",
+      "forms": [],
+      "hebrew": "וְעַתָּה֙ שִֽׂימוּ־נָ֣א לְבַבְכֶ֔ם מִן־הַיּ֥וֹם הַזֶּ֖ה וָמָ֑עְלָה מִטֶּ֧רֶם שֽׂוּם־אֶ֛בֶן אֶל־אֶ֖בֶן בְּהֵיכַ֥ל יְהוָֽה׃"
+    },
+    {
+      "index": 1287,
+      "ref": "Haggai 2:18",
+      "label": "18",
+      "sha": "49f56ab05ec815c0cc0be10cc59cf5c6331797a4",
+      "forms": [],
+      "hebrew": "שִׂימוּ־נָ֣א לְבַבְכֶ֔ם מִן־הַיּ֥וֹם הַזֶּ֖ה וָמָ֑עְלָה מִיּוֹם֩ עֶשְׂרִ֨ים וְאַרְבָּעָ֜ה לַתְּשִׁיעִ֗י לְמִן־הַיּ֛וֹם אֲשֶׁר־יֻסַּ֥ד הֵֽיכַל־יְהוָ֖ה שִׂ֥ימוּ לְבַבְכֶֽם׃"
+    },
+    {
+      "index": 1290,
+      "ref": "Ezekiel 1:26",
+      "label": "Ez 1:26",
+      "sha": "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
+      "forms": [
+        "וממעל",
+        "על",
+        "ועל",
+        "עליו"
+      ]
+    },
+    {
+      "index": 1299,
+      "ref": "Nehemiah 12:37",
+      "label": "37",
+      "sha": "70faab550a45c10cbbb235443258bffc4247b9d0",
+      "forms": [
+        "ועל",
+        "עלו",
+        "על",
+        "מעל"
+      ]
+    },
+    {
+      "index": 1304,
+      "ref": "Nehemiah 12:37",
+      "label": "37",
+      "sha": "70faab550a45c10cbbb235443258bffc4247b9d0",
+      "forms": [
+        "ועל",
+        "עלו",
+        "על",
+        "מעל"
+      ]
+    },
+    {
+      "index": 1,
+      "ref": "Hosea 7:16",
+      "label": "Ho 7:16",
+      "sha": "29406266ec83e9af4272b5dd9ec014536302f753",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 2,
+      "ref": "Hosea 11:7",
+      "label": "11:7",
+      "sha": "19d715420d3373edb43a0255f944bd444676d052",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 3,
+      "ref": "II Samuel 23:1",
+      "label": "2 S 23:1",
+      "sha": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 4,
+      "ref": "Genesis 27:39",
+      "label": "Gn 27:39",
+      "sha": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 5,
+      "ref": "Genesis 49:25",
+      "label": "49:25",
+      "sha": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 6,
+      "ref": "Psalms 50:4",
+      "label": "ψ 50:4",
+      "sha": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 9,
+      "ref": "Genesis 49:17",
+      "label": "Gn 49:17",
+      "sha": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 10,
+      "ref": "Genesis 49:22",
+      "label": "22",
+      "sha": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 11,
+      "ref": "Numbers 24:6",
+      "label": "Nu 24:6",
+      "sha": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 12,
+      "ref": "Deuteronomy 32:2",
+      "label": "Dt 32:2",
+      "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 13,
+      "ref": "Isaiah 18:4",
+      "label": "Is 18:4",
+      "sha": "d48e84c6d374e50d95e5236f437ae70aa6c9a075",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 14,
+      "ref": "Jeremiah 8:18",
+      "label": "Je 8:18",
+      "sha": "1dfcb6921a79b26a71b3aa53b918dc3ea11fadd8",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 15,
+      "ref": "Micah 5:6",
+      "label": "Mi 5:6",
+      "sha": "6752bda43ce5439d878a79113930e99e1811bfb0",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 16,
+      "ref": "Lamentations 4:5",
+      "label": "La 4:5",
+      "sha": "9547052645409c269634c0308640f8e8c1f8e7fe",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 17,
+      "ref": "I Kings 20:41",
+      "label": "1 K 20:41",
+      "sha": "7db2a833f50073d5f57c39416384550136df3874",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 18,
+      "ref": "Job 7:1",
+      "label": "Jb 7:1",
+      "sha": "08bcbd66ad37ffd87c443cfeb686bdd35e9a1fa8",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 19,
+      "ref": "Psalms 116:7",
+      "label": "ψ 116:7",
+      "sha": "ec63f50012fca63e4e6e52f436ce95666c3da999",
+      "forms": [
+        "עליכי"
+      ]
+    },
+    {
+      "index": 20,
+      "ref": "I Samuel 2:10",
+      "label": "1 S 2:10",
+      "sha": "27cd05827205b7097e0ada3caca73ca2072733b1",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 46,
+      "ref": "Hosea 11:11",
+      "label": "Ho 11:11",
+      "sha": "19d715420d3373edb43a0255f944bd444676d052",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 66,
+      "ref": "II Samuel 23:2",
+      "label": "2 S 23:2",
+      "sha": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 72,
+      "ref": "Psalms 50:16",
+      "label": "50:16",
+      "sha": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 111,
+      "ref": "Job 7:20",
+      "label": "Jb 7:20",
+      "sha": "08bcbd66ad37ffd87c443cfeb686bdd35e9a1fa8",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 205,
+      "ref": "Jeremiah 8:18",
+      "label": "Je 8:18",
+      "sha": "1dfcb6921a79b26a71b3aa53b918dc3ea11fadd8",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 207,
+      "ref": "Hosea 11:8",
+      "label": "Hos 11:8",
+      "sha": "19d715420d3373edb43a0255f944bd444676d052",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 231,
+      "ref": "Genesis 27:40",
+      "label": "Gn 27:40",
+      "sha": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "forms": [
+        "ועל",
+        "עלו",
+        "מעל"
+      ]
+    },
+    {
+      "index": 288,
+      "ref": "Genesis 27:41",
+      "label": "27:41",
+      "sha": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 307,
+      "ref": "Psalms 50:8",
+      "label": "50:8",
+      "sha": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 358,
+      "ref": "Psalms 50:5",
+      "label": "ψ 50:5",
+      "sha": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 364,
+      "ref": "Isaiah 18:4",
+      "label": "Is 18:4",
+      "sha": "d48e84c6d374e50d95e5236f437ae70aa6c9a075",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 366,
+      "ref": "Jeremiah 8:18",
+      "label": "Je 8:18",
+      "sha": "1dfcb6921a79b26a71b3aa53b918dc3ea11fadd8",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 370,
+      "ref": "Jeremiah 8:11",
+      "label": "8:11",
+      "sha": "1dfcb6921a79b26a71b3aa53b918dc3ea11fadd8",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 476,
+      "ref": "Lamentations 4:21",
+      "label": "La 4:21",
+      "sha": "9547052645409c269634c0308640f8e8c1f8e7fe",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 512,
+      "ref": "Micah 5:2",
+      "label": "Mi 5:2",
+      "sha": "6752bda43ce5439d878a79113930e99e1811bfb0",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 563,
+      "ref": "Deuteronomy 32:38",
+      "label": "Dt 32:38",
+      "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "forms": [
+        "עליכם"
+      ]
+    },
+    {
+      "index": 586,
+      "ref": "Numbers 24:6",
+      "label": "24:6",
+      "sha": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 688,
+      "ref": "Genesis 27:12",
+      "label": "Gn 27:12",
+      "sha": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 723,
+      "ref": "Genesis 27:13",
+      "label": "Gn 27:13",
+      "sha": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 741,
+      "ref": "Psalms 116:12",
+      "label": "116:12",
+      "sha": "ec63f50012fca63e4e6e52f436ce95666c3da999",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 776,
+      "ref": "I Samuel 2:28",
+      "label": "1 S 2:28",
+      "sha": "27cd05827205b7097e0ada3caca73ca2072733b1",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 796,
+      "ref": "I Kings 20:23",
+      "label": "1 K 20:23",
+      "sha": "7db2a833f50073d5f57c39416384550136df3874",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 887,
+      "ref": "I Samuel 2:11",
+      "label": "1 S 2:11",
+      "sha": "27cd05827205b7097e0ada3caca73ca2072733b1",
+      "forms": [
+        "על",
+        "עלי"
+      ]
+    },
+    {
+      "index": 888,
+      "ref": "I Kings 20:43",
+      "label": "1 K 20:43",
+      "sha": "7db2a833f50073d5f57c39416384550136df3874",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 937,
+      "ref": "Genesis 49:13",
+      "label": "Gn 49:13",
+      "sha": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1097,
+      "ref": "Deuteronomy 32:51",
+      "label": "32:51",
+      "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1158,
+      "ref": "Genesis 27:40",
+      "label": "Gn 27:40",
+      "sha": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "forms": [
+        "ועל",
+        "עלו",
+        "מעל"
+      ]
+    },
+    {
+      "index": 1163,
+      "ref": "I Kings 20:41",
+      "label": "1 K 20:41",
+      "sha": "7db2a833f50073d5f57c39416384550136df3874",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1165,
+      "ref": "I Kings 20:38",
+      "label": "38",
+      "sha": "7db2a833f50073d5f57c39416384550136df3874",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 21,
+      "ref": "Exodus 12:13",
+      "label": "Ex 12:13",
+      "sha": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 22,
+      "ref": "Ezekiel 23:49",
+      "label": "Ez 23:49",
+      "sha": "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+      "forms": [
+        "עליכן"
+      ]
+    },
+    {
+      "index": 23,
+      "ref": "Genesis 45:15",
+      "label": "Gn 45:15",
+      "sha": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 24,
+      "ref": "Deuteronomy 22:23",
+      "label": "Dt 22:23",
+      "sha": "2107f8de531f80ff75787b3055c422d03f4651ab",
+      "forms": [],
+      "hebrew": "כִּ֤י יִהְיֶה֙ נַעֲרָ֣ה בְתוּלָ֔ה מְאֹרָשָׂ֖ה לְאִ֑ישׁ וּמְצָאָ֥הּ אִ֛ישׁ בָּעִ֖יר וְשָׁכַ֥ב עִמָּֽהּ׃"
+    },
+    {
+      "index": 25,
+      "ref": "Exodus 29:13",
+      "label": "Ex 29:13",
+      "sha": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "forms": [
+        "על",
+        "עליהן"
+      ]
+    },
+    {
+      "index": 26,
+      "ref": "Exodus 29:22",
+      "label": "Ex 29:22",
+      "sha": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "forms": [
+        "עלהן"
+      ]
+    },
+    {
+      "index": 27,
+      "ref": "Leviticus 3:4",
+      "label": "Lv 3:4",
+      "sha": "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+      "forms": [
+        "עלהן",
+        "על"
+      ]
+    },
+    {
+      "index": 28,
+      "ref": "Leviticus 3:10",
+      "label": "10",
+      "sha": "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+      "forms": [
+        "עלהן",
+        "על"
+      ]
+    },
+    {
+      "index": 29,
+      "ref": "Leviticus 3:16",
+      "label": "16",
+      "sha": "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+      "forms": [],
+      "hebrew": "וְהִקְטִירָ֥ם הַכֹּהֵ֖ן הַמִּזְבֵּ֑חָה לֶ֤חֶם אִשֶּׁה֙ לְרֵ֣יחַ נִיחֹ֔חַ כָּל־חֵ֖לֶב לַיהוָֽה׃"
+    },
+    {
+      "index": 31,
+      "ref": "Genesis 1:11",
+      "label": "Gn 1:11",
+      "sha": "f92af8755ce50b61869424deb991029ee93b2409",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 32,
+      "ref": "Genesis 1:26",
+      "label": "26",
+      "sha": "f92af8755ce50b61869424deb991029ee93b2409",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 33,
+      "ref": "Genesis 7:6",
+      "label": "7:6",
+      "sha": "a052e67153ff3460697ccfe255511f1c1340fb52",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 34,
+      "ref": "Psalms 110:6",
+      "label": "ψ 110:6",
+      "sha": "f7054e95a70c6f649e52491b38a725918ba97152",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 35,
+      "ref": "Exodus 20:12",
+      "label": "Ex 20:12",
+      "sha": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 36,
+      "ref": "Amos 7:12",
+      "label": "Am 7:12",
+      "sha": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+      "forms": [],
+      "hebrew": "וַיֹּ֤אמֶר אֲמַצְיָה֙ אֶל־עָמ֔וֹס חֹזֶ֕ה לֵ֥ךְ בְּרַח־לְךָ֖ אֶל־אֶ֣רֶץ יְהוּדָ֑ה וֶאֱכָל־שָׁ֣ם לֶ֔חֶם וְשָׁ֖ם תִּנָּבֵֽא׃"
+    },
+    {
+      "index": 37,
+      "ref": "Isaiah 14:2",
+      "label": "Is 14:2",
+      "sha": "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 38,
+      "ref": "Psalms 137:4",
+      "label": "ψ 137:4",
+      "sha": "5a6aa0ae4bccfc62d3a51a4b7aa140943cfa2b80",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 39,
+      "ref": "Genesis 6:1",
+      "label": "Gn 6:1",
+      "sha": "fc243bc1fee2dae72541304f33b260d048c63063",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 40,
+      "ref": "Numbers 12:3",
+      "label": "Nu 12:3",
+      "sha": "35ada341c966e6a94a68499424bc5ac9b04dd7f3",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 41,
+      "ref": "Leviticus 14:28",
+      "label": "Lv 14:28",
+      "sha": "9168eea02defd161f8fbf2bbe47c1195ecc04009",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 84,
+      "ref": "Deuteronomy 22:5",
+      "label": "Dt 22:5",
+      "sha": "2107f8de531f80ff75787b3055c422d03f4651ab",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 249,
+      "ref": "Genesis 45:21",
+      "label": "Gn 45:21",
+      "sha": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 258,
+      "ref": "Exodus 12:51",
+      "label": "12:51",
+      "sha": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 267,
+      "ref": "Psalms 110:4",
+      "label": "ψ 110:4",
+      "sha": "f7054e95a70c6f649e52491b38a725918ba97152",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 349,
+      "ref": "Exodus 12:4",
+      "label": "Ex 12:4",
+      "sha": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 350,
+      "ref": "Exodus 29:36",
+      "label": "29:36",
+      "sha": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "forms": [
+        "על",
+        "עליו"
+      ]
+    },
+    {
+      "index": 469,
+      "ref": "Isaiah 14:1",
+      "label": "Is 14:1",
+      "sha": "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+      "forms": [
+        "על",
+        "עליהם"
+      ]
+    },
+    {
+      "index": 515,
+      "ref": "Deuteronomy 22:6",
+      "label": "Dt 22:6",
+      "sha": "2107f8de531f80ff75787b3055c422d03f4651ab",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 516,
+      "ref": "Exodus 12:8",
+      "label": "Ex 12:8",
+      "sha": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 517,
+      "ref": "Exodus 12:9",
+      "label": "9",
+      "sha": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 530,
+      "ref": "Leviticus 3:4",
+      "label": "3:4",
+      "sha": "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+      "forms": [
+        "עלהן",
+        "על"
+      ]
+    },
+    {
+      "index": 531,
+      "ref": "Leviticus 3:10",
+      "label": "10",
+      "sha": "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+      "forms": [
+        "עלהן",
+        "על"
+      ]
+    },
+    {
+      "index": 532,
+      "ref": "Leviticus 3:15",
+      "label": "15",
+      "sha": "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+      "forms": [
+        "עלהן",
+        "על"
+      ]
+    },
+    {
+      "index": 539,
+      "ref": "Leviticus 14:31",
+      "label": "14:31",
+      "sha": "9168eea02defd161f8fbf2bbe47c1195ecc04009",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 545,
+      "ref": "Genesis 1:20",
+      "label": "Gn 1:20",
+      "sha": "f92af8755ce50b61869424deb991029ee93b2409",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 610,
+      "ref": "Psalms 110:5",
+      "label": "ψ 110:5",
+      "sha": "f7054e95a70c6f649e52491b38a725918ba97152",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 637,
+      "ref": "Amos 7:7",
+      "label": "Am 7:7",
+      "sha": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 638,
+      "ref": "Genesis 45:1",
+      "label": "Gn 45:1",
+      "sha": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+      "forms": [
+        "עליו",
+        "מעלי"
+      ]
+    },
+    {
+      "index": 694,
+      "ref": "Numbers 12:11",
+      "label": "Nu 12:11",
+      "sha": "35ada341c966e6a94a68499424bc5ac9b04dd7f3",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 712,
+      "ref": "Ezekiel 23:49",
+      "label": "23:49",
+      "sha": "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+      "forms": [
+        "עליכן"
+      ]
+    },
+    {
+      "index": 757,
+      "ref": "Isaiah 14:26",
+      "label": "Is 14:26",
+      "sha": "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 763,
+      "ref": "Genesis 45:14",
+      "label": "Gn 45:14",
+      "sha": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 764,
+      "ref": "Genesis 45:15",
+      "label": "15",
+      "sha": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 800,
+      "ref": "Psalms 137:6",
+      "label": "ψ 137:6",
+      "sha": "5a6aa0ae4bccfc62d3a51a4b7aa140943cfa2b80",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1023,
+      "ref": "Amos 7:9",
+      "label": "Am 7:9",
+      "sha": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1121,
+      "ref": "Genesis 6:7",
+      "label": "6:7",
+      "sha": "fc243bc1fee2dae72541304f33b260d048c63063",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1122,
+      "ref": "Genesis 7:4",
+      "label": "7:4",
+      "sha": "a052e67153ff3460697ccfe255511f1c1340fb52",
+      "forms": [
+        "על",
+        "מעל"
+      ]
+    },
+    {
+      "index": 1127,
+      "ref": "Genesis 7:17",
+      "label": "Gn 7:17",
+      "sha": "a052e67153ff3460697ccfe255511f1c1340fb52",
+      "forms": [
+        "על",
+        "מעל"
+      ]
+    },
+    {
+      "index": 1136,
+      "ref": "Numbers 12:10",
+      "label": "12:10",
+      "sha": "35ada341c966e6a94a68499424bc5ac9b04dd7f3",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1240,
+      "ref": "Genesis 45:1",
+      "label": "Gn 45:1",
+      "sha": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+      "forms": [
+        "עליו",
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1263,
+      "ref": "Ezekiel 23:18",
+      "label": "23:18",
+      "sha": "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+      "forms": [
+        "מעליה",
+        "מעל"
+      ]
+    },
+    {
+      "index": 1268,
+      "ref": "Psalms 110:5",
+      "label": "ψ 110:5",
+      "sha": "f7054e95a70c6f649e52491b38a725918ba97152",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1289,
+      "ref": "Genesis 1:7",
+      "label": "Gn 1:7",
+      "sha": "f92af8755ce50b61869424deb991029ee93b2409",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 42,
+      "ref": "Jeremiah 45:5",
+      "label": "Je 45:5",
+      "sha": "8c2547a4da543b4592d048482d2b48c3242459ae",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 43,
+      "ref": "Deuteronomy 17:20",
+      "label": "Dt 17:20",
+      "sha": "dd3e78fe0a74793819b1180f58b3540f38c0c485",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 44,
+      "ref": "Isaiah 9:6",
+      "label": "Is 9:6",
+      "sha": "b86606317b147081d869c56c51e4b2973050ef95",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 47,
+      "ref": "Genesis 8:4",
+      "label": "Gn 8:4",
+      "sha": "d13f7a280d806502f9ebc65edd51078888ec6d48",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 48,
+      "ref": "Exodus 11:5",
+      "label": "Ex 11:5",
+      "sha": "b740b3a5363c980bdae6fcfefdbcfbf11e6f87b4",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 49,
+      "ref": "Joshua 10:13",
+      "label": "Jos 10:13",
+      "sha": "b3746bcd22fffc8dbd6b38f4b4a75f5f4a399c88",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 50,
+      "ref": "Genesis 41:45",
+      "label": "Gn 41:45",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 51,
+      "ref": "Zechariah 5:3",
+      "label": "Zc 5:3",
+      "sha": "dc2d94dcd5d7df3116ffd7afe598f5decf699b66",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 52,
+      "ref": "Psalms 81:6",
+      "label": "ψ 81:6",
+      "sha": "24e29fe0031b5421c86f0df8fab833c8bfeddc33",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 53,
+      "ref": "Genesis 3:14",
+      "label": "Gn 3:14",
+      "sha": "0fcf5255086f8ad4a7c51a35a58e20abf8406a8e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 54,
+      "ref": "Genesis 32:32",
+      "label": "32:32",
+      "sha": "be4653f63da4696c5d132b9ff73b95dc0271a24e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 55,
+      "ref": "I Samuel 14:13",
+      "label": "1 S 14:13",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 56,
+      "ref": "Ezekiel 37:10",
+      "label": "Ez 37:10",
+      "sha": "c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 57,
+      "ref": "Judges 15:8",
+      "label": "Ju 15:8",
+      "sha": "87c184efa58d1bd1a8e4bcefe4e96ee8c3676f79",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 58,
+      "ref": "Amos 3:15",
+      "label": "Am 3:15",
+      "sha": "c1577618b7f24df8b2c274c69704d502938a7251",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 59,
+      "ref": "Leviticus 1:5",
+      "label": "Lv 1:5",
+      "sha": "6f00319afe917e653b54ab2b2a57ce2e1f8a30c5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 62,
+      "ref": "Joshua 10:27",
+      "label": "Jos 10:27",
+      "sha": "b3746bcd22fffc8dbd6b38f4b4a75f5f4a399c88",
+      "forms": [
+        "מעל",
+        "על"
+      ]
+    },
+    {
+      "index": 191,
+      "ref": "Isaiah 9:5",
+      "label": "Is 9:5",
+      "sha": "b86606317b147081d869c56c51e4b2973050ef95",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 245,
+      "ref": "Deuteronomy 17:11",
+      "label": "Dt 17:11",
+      "sha": "dd3e78fe0a74793819b1180f58b3540f38c0c485",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 250,
+      "ref": "Deuteronomy 17:6",
+      "label": "Dt 17:6",
+      "sha": "dd3e78fe0a74793819b1180f58b3540f38c0c485",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 281,
+      "ref": "Psalms 81:1",
+      "label": "81:1",
+      "sha": "24e29fe0031b5421c86f0df8fab833c8bfeddc33",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 380,
+      "ref": "Genesis 41:15",
+      "label": "Gn 41:15",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 397,
+      "ref": "Genesis 41:32",
+      "label": "Gn 41:32",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 437,
+      "ref": "Genesis 41:33",
+      "label": "Gn 41:33",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 438,
+      "ref": "Genesis 41:40",
+      "label": "40",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 439,
+      "ref": "Genesis 41:43",
+      "label": "43",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 441,
+      "ref": "Genesis 41:34",
+      "label": "Gn 41:34",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 513,
+      "ref": "Genesis 32:12",
+      "label": "Gn 32:12",
+      "sha": "be4653f63da4696c5d132b9ff73b95dc0271a24e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 523,
+      "ref": "I Samuel 14:32",
+      "label": "1 S 14:32",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 524,
+      "ref": "I Samuel 14:33",
+      "label": "33",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 525,
+      "ref": "I Samuel 14:34",
+      "label": "34",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [],
+      "hebrew": "וַיֹּ֣אמֶר שָׁא֣וּל פֻּ֣צוּ בָעָ֡ם וַאֲמַרְתֶּ֣ם לָהֶ֡ם הַגִּ֣ישׁוּ אֵלַי֩ אִ֨ישׁ שׁוֹר֜וֹ וְאִ֣ישׁ שְׂיֵ֗הוּ וּשְׁחַטְתֶּ֤ם בָּזֶה֙ וַאֲכַלְתֶּ֔ם וְלֹֽא־תֶחֶטְא֥וּ לַֽיהוָ֖ה לֶאֱכֹ֣ל אֶל־הַדָּ֑ם וַיַּגִּ֨שׁוּ כָל־הָעָ֜ם אִ֣ישׁ שׁוֹר֧וֹ בְיָד֛וֹ הַלַּ֖יְלָה וַיִּשְׁחֲטוּ־שָֽׁם׃"
+    },
+    {
+      "index": 572,
+      "ref": "Amos 3:9",
+      "label": "Am 3:9",
+      "sha": "c1577618b7f24df8b2c274c69704d502938a7251",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 582,
+      "ref": "Genesis 41:1",
+      "label": "41:1",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 799,
+      "ref": "Ezekiel 37:6",
+      "label": "Ez 37:6",
+      "sha": "c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e",
+      "forms": [
+        "עליכם"
+      ]
+    },
+    {
+      "index": 826,
+      "ref": "Genesis 41:13",
+      "label": "41:13",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 850,
+      "ref": "I Samuel 14:10",
+      "label": "1 S 14:10",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [
+        "עלו",
+        "עלינו",
+        "ועלינו"
+      ]
+    },
+    {
+      "index": 851,
+      "ref": "I Samuel 14:9",
+      "label": "9",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [],
+      "hebrew": "אִם־כֹּ֤ה יֹֽאמְרוּ֙ אֵלֵ֔ינוּ דֹּ֕מּוּ עַד־הַגִּיעֵ֖נוּ אֲלֵיכֶ֑ם וְעָמַ֣דְנוּ תַחְתֵּ֔ינוּ וְלֹ֥א נַעֲלֶ֖ה אֲלֵיהֶֽם׃"
+    },
+    {
+      "index": 852,
+      "ref": "I Samuel 14:12",
+      "label": "12",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [
+        "עלו"
+      ]
+    },
+    {
+      "index": 853,
+      "ref": "I Samuel 14:4",
+      "label": "1 S 14:4",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 854,
+      "ref": "I Samuel 14:1",
+      "label": "1",
+      "sha": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "forms": [],
+      "hebrew": "וַיְהִ֣י הַיּ֗וֹם וַיֹּ֨אמֶר יוֹנָתָ֤ן בֶּן־שָׁאוּל֙ אֶל־הַנַּ֙עַר֙ נֹשֵׂ֣א כֵלָ֔יו לְכָ֗ה וְנַעְבְּרָה֙ אֶל־מַצַּ֣ב פְּלִשְׁתִּ֔ים אֲשֶׁ֖ר מֵעֵ֣בֶר הַלָּ֑ז וּלְאָבִ֖יו לֹ֥א הִגִּֽיד׃"
+    },
+    {
+      "index": 921,
+      "ref": "Genesis 3:19",
+      "label": "Gn 3:19",
+      "sha": "0fcf5255086f8ad4a7c51a35a58e20abf8406a8e",
+      "forms": [],
+      "hebrew": "בְּזֵעַ֤ת אַפֶּ֙יךָ֙ תֹּ֣אכַל לֶ֔חֶם עַ֤ד שֽׁוּבְךָ֙ אֶל־הָ֣אֲדָמָ֔ה כִּ֥י מִמֶּ֖נָּה לֻקָּ֑חְתָּ כִּֽי־עָפָ֣ר אַ֔תָּה וְאֶל־עָפָ֖ר תָּשֽׁוּב׃"
+    },
+    {
+      "index": 991,
+      "ref": "Genesis 3:16",
+      "label": "Gn 3:16",
+      "sha": "0fcf5255086f8ad4a7c51a35a58e20abf8406a8e",
+      "forms": [],
+      "hebrew": "אֶֽל־הָאִשָּׁ֣ה אָמַ֗ר הַרְבָּ֤ה אַרְבֶּה֙ עִצְּבוֹנֵ֣ךְ וְהֵֽרֹנֵ֔ךְ בְּעֶ֖צֶב תֵּֽלְדִ֣י בָנִ֑ים וְאֶל־אִישֵׁךְ֙ תְּשׁ֣וּקָתֵ֔ךְ וְה֖וּא יִמְשָׁל־בָּֽךְ׃"
+    },
+    {
+      "index": 1045,
+      "ref": "Isaiah 9:20",
+      "label": "Is 9:20",
+      "sha": "b86606317b147081d869c56c51e4b2973050ef95",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1130,
+      "ref": "Genesis 8:3",
+      "label": "Gn 8:3",
+      "sha": "d13f7a280d806502f9ebc65edd51078888ec6d48",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1131,
+      "ref": "Genesis 8:7",
+      "label": "7",
+      "sha": "d13f7a280d806502f9ebc65edd51078888ec6d48",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1132,
+      "ref": "Genesis 8:11",
+      "label": "11",
+      "sha": "d13f7a280d806502f9ebc65edd51078888ec6d48",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1133,
+      "ref": "Genesis 8:13",
+      "label": "13",
+      "sha": "d13f7a280d806502f9ebc65edd51078888ec6d48",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1171,
+      "ref": "Genesis 41:42",
+      "label": "Gn 41:42",
+      "sha": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "forms": [
+        "מעל",
+        "על"
+      ]
+    },
+    {
+      "index": 60,
+      "ref": "I Kings 6:5",
+      "label": "1 K 6:5",
+      "sha": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 61,
+      "ref": "I Kings 6:18",
+      "label": "18",
+      "sha": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "forms": [],
+      "hebrew": "וְאֶ֤רֶז אֶל־הַבַּ֙יִת֙ פְּנִ֔ימָה מִקְלַ֣עַת פְּקָעִ֔ים וּפְטוּרֵ֖י צִצִּ֑ים הַכֹּ֣ל אֶ֔רֶז אֵ֥ין אֶ֖בֶן נִרְאָֽה׃"
+    },
+    {
+      "index": 63,
+      "ref": "Exodus 23:13",
+      "label": "Ex 23:13",
+      "sha": "f19d883b4b8f4c0fed4a227ffe15e6df655e9124",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 64,
+      "ref": "Proverbs 22:18",
+      "label": "Pr 22:18",
+      "sha": "6648e761b6c589e68a77416cd86a7f04278ff23e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 65,
+      "ref": "Psalms 15:3",
+      "label": "ψ 15:3",
+      "sha": "385b31e945e6e74637938edb414baeb234e70bfb",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 67,
+      "ref": "Proverbs 16:23",
+      "label": "Pr 16:23",
+      "sha": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 68,
+      "ref": "Proverbs 16:27",
+      "label": "27",
+      "sha": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 69,
+      "ref": "Proverbs 31:26",
+      "label": "31:26",
+      "sha": "14909a89bda6e215851b0d63363d91ce67de5b7d",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 70,
+      "ref": "Ecclesiastes 5:1",
+      "label": "Ec 5:1",
+      "sha": "f940daa29474c9216e69c72fb5c4e0ebd073e5df",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 71,
+      "ref": "Psalms 16:4",
+      "label": "ψ 16:4",
+      "sha": "9bc5521bb7dfee95da107c350f45f5b0bd608238",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 73,
+      "ref": "Ezekiel 36:3",
+      "label": "Ez 36:3b",
+      "sha": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 74,
+      "ref": "Genesis 37:23",
+      "label": "Gn 37:23",
+      "sha": "b8bbd194acedc532de0a160dde973f927bc45b12",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 75,
+      "ref": "Joshua 9:5",
+      "label": "Jos 9:5",
+      "sha": "08ef30cf07409b60c8de00e073f123892d0bdded",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 76,
+      "ref": "I Kings 11:30",
+      "label": "1 K 11:30",
+      "sha": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 77,
+      "ref": "Ruth 3:15",
+      "label": "Ru 3:15",
+      "sha": "cbb075aae08daa49ff5c6f7710d5065338f9a4b3",
+      "forms": [
+        "עליך",
+        "עליה"
+      ]
+    },
+    {
+      "index": 78,
+      "ref": "Genesis 24:30",
+      "label": "Gn 24:30",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 79,
+      "ref": "Genesis 38:30",
+      "label": "38:30",
+      "sha": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 80,
+      "ref": "II Samuel 13:18",
+      "label": "2 S 13:18",
+      "sha": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+      "forms": [
+        "ועליה"
+      ]
+    },
+    {
+      "index": 234,
+      "ref": "Genesis 24:9",
+      "label": "Gn 24:9",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 300,
+      "ref": "Joshua 9:20",
+      "label": "Jos 9:20",
+      "sha": "08ef30cf07409b60c8de00e073f123892d0bdded",
+      "forms": [
+        "עלינו",
+        "על"
+      ]
+    },
+    {
+      "index": 360,
+      "ref": "Exodus 23:2",
+      "label": "Ex 23:2",
+      "sha": "f19d883b4b8f4c0fed4a227ffe15e6df655e9124",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 388,
+      "ref": "I Kings 11:10",
+      "label": "1 K 11:10",
+      "sha": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 425,
+      "ref": "Psalms 16:2",
+      "label": "ψ 16:2",
+      "sha": "9bc5521bb7dfee95da107c350f45f5b0bd608238",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 430,
+      "ref": "Proverbs 31:29",
+      "label": "Pr 31:29",
+      "sha": "14909a89bda6e215851b0d63363d91ce67de5b7d",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 520,
+      "ref": "Exodus 23:18",
+      "label": "Ex 23:18",
+      "sha": "f19d883b4b8f4c0fed4a227ffe15e6df655e9124",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 579,
+      "ref": "Genesis 24:13",
+      "label": "24:13",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 580,
+      "ref": "Genesis 24:30",
+      "label": "30",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 604,
+      "ref": "Genesis 38:21",
+      "label": "Gn 38:21",
+      "sha": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 631,
+      "ref": "Genesis 24:30",
+      "label": "24:30",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 673,
+      "ref": "Genesis 24:47",
+      "label": "24:47",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 674,
+      "ref": "Genesis 24:22",
+      "label": "22",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 713,
+      "ref": "Ezekiel 36:29",
+      "label": "36:29",
+      "sha": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "forms": [
+        "עליכם"
+      ]
+    },
+    {
+      "index": 724,
+      "ref": "Genesis 38:29",
+      "label": "38:29",
+      "sha": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 768,
+      "ref": "Ezekiel 36:2",
+      "label": "Ez 36:2",
+      "sha": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "forms": [
+        "עליכם"
+      ]
+    },
+    {
+      "index": 844,
+      "ref": "I Kings 11:24",
+      "label": "11:24",
+      "sha": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 848,
+      "ref": "Genesis 38:12",
+      "label": "Gn 38:12",
+      "sha": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 885,
+      "ref": "Genesis 24:49",
+      "label": "Gn 24:49",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 902,
+      "ref": "I Kings 6:8",
+      "label": "1 K 6:8",
+      "sha": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 955,
+      "ref": "Genesis 24:45",
+      "label": "Gn 24:45",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1060,
+      "ref": "Psalms 16:6",
+      "label": "ψ 16:6",
+      "sha": "9bc5521bb7dfee95da107c350f45f5b0bd608238",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 1141,
+      "ref": "Genesis 24:64",
+      "label": "Gn 24:64",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1166,
+      "ref": "Genesis 38:14",
+      "label": "Gn 38:14",
+      "sha": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "forms": [
+        "מעליה",
+        "על"
+      ]
+    },
+    {
+      "index": 1167,
+      "ref": "Genesis 38:19",
+      "label": "19",
+      "sha": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "forms": [
+        "מעליה"
+      ]
+    },
+    {
+      "index": 1229,
+      "ref": "II Samuel 13:17",
+      "label": "2 S 13:17",
+      "sha": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1244,
+      "ref": "II Samuel 13:9",
+      "label": "2 S 13:9",
+      "sha": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+      "forms": [
+        "מעלי",
+        "מעליו"
+      ]
+    },
+    {
+      "index": 1279,
+      "ref": "Ecclesiastes 5:7",
+      "label": "Ec 5:7",
+      "sha": "f940daa29474c9216e69c72fb5c4e0ebd073e5df",
+      "forms": [
+        "על",
+        "מעל",
+        "עליהם"
+      ]
+    },
+    {
+      "index": 81,
+      "ref": "II Samuel 20:8",
+      "label": "20:8",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "forms": [
+        "ועלו",
+        "על"
+      ]
+    },
+    {
+      "index": 82,
+      "ref": "Song of Songs 3:8",
+      "label": "Ct 3:8",
+      "sha": "57a0da7fa3ebb2d79249fef172668c2eef0007d0",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 83,
+      "ref": "Leviticus 16:4",
+      "label": "Lv 16:4",
+      "sha": "330c0b0a8dac154fb42e5a2627e3c74b363b98e0",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 85,
+      "ref": "Ezekiel 44:18",
+      "label": "Ez 44:18",
+      "sha": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 86,
+      "ref": "I Chronicles 15:27",
+      "label": "1 Ch 15:27",
+      "sha": "2e06942503575d9e99ca912bddc197deecaa448f",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 87,
+      "ref": "I Chronicles 18:7",
+      "label": "18:7",
+      "sha": "2fa297d802f9a2d8de66c468c1ccf5e6cad04aff",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 88,
+      "ref": "II Samuel 8:7",
+      "label": "2 S 8:7",
+      "sha": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+      "forms": [],
+      "hebrew": "וַיִּקַּ֣ח דָּוִ֗ד אֵ֚ת שִׁלְטֵ֣י הַזָּהָ֔ב אֲשֶׁ֣ר הָי֔וּ אֶ֖ל עַבְדֵ֣י הֲדַדְעָ֑זֶר וַיְבִיאֵ֖ם יְרוּשָׁלָֽ͏ִם׃"
+    },
+    {
+      "index": 89,
+      "ref": "Leviticus 19:19",
+      "label": "Lv 19:19",
+      "sha": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 90,
+      "ref": "Ezekiel 44:17",
+      "label": "Ez 44:17",
+      "sha": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 95,
+      "ref": "Nehemiah 2:8",
+      "label": "Ne 2:8",
+      "sha": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 96,
+      "ref": "Nehemiah 2:18",
+      "label": "18",
+      "sha": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 97,
+      "ref": "Ezra 7:6",
+      "label": "Ezr 7:6",
+      "sha": "6008a3687327b5e02816e157fd774c21ae4b85df",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 99,
+      "ref": "Ezra 8:18",
+      "label": "8:18",
+      "sha": "04772adecedc49404883bd9007eff9bfff224286",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 100,
+      "ref": "Ezra 8:22",
+      "label": "22",
+      "sha": "04772adecedc49404883bd9007eff9bfff224286",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 101,
+      "ref": "Ezra 8:31",
+      "label": "31",
+      "sha": "04772adecedc49404883bd9007eff9bfff224286",
+      "forms": [
+        "עלינו",
+        "על"
+      ]
+    },
+    {
+      "index": 102,
+      "ref": "Exodus 27:21",
+      "label": "Ex 27:21",
+      "sha": "efe589d9e7464376aa4f2e0106beacd28d9b9d17",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 103,
+      "ref": "I Samuel 25:16",
+      "label": "1 S 25:16",
+      "sha": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 104,
+      "ref": "Exodus 14:3",
+      "label": "Ex 14:3",
+      "sha": "dd6e673be2648d9c27a3bd5bb36eb3d7d1182358",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 105,
+      "ref": "Job 12:14",
+      "label": "Jb 12:14",
+      "sha": "7ff3a0d4c29a7f083c7a275131bb45932706eec9",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 106,
+      "ref": "Ezekiel 13:5",
+      "label": "Ez 13:5",
+      "sha": "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 189,
+      "ref": "Ezra 7:11",
+      "label": "Ezr 7:11",
+      "sha": "6008a3687327b5e02816e157fd774c21ae4b85df",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 209,
+      "ref": "I Samuel 25:36",
+      "label": "25:36",
+      "sha": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 270,
+      "ref": "I Chronicles 15:21",
+      "label": "1 Ch 15:21",
+      "sha": "2e06942503575d9e99ca912bddc197deecaa448f",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 276,
+      "ref": "I Chronicles 15:20",
+      "label": "1 Ch 15:20",
+      "sha": "2e06942503575d9e99ca912bddc197deecaa448f",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 293,
+      "ref": "Leviticus 19:17",
+      "label": "19:17",
+      "sha": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 348,
+      "ref": "Ezra 8:35",
+      "label": "Ezr 8:35",
+      "sha": "04772adecedc49404883bd9007eff9bfff224286",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 361,
+      "ref": "Ezekiel 44:24",
+      "label": "Ez 44:24",
+      "sha": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 362,
+      "ref": "I Samuel 25:8",
+      "label": "1 S 25:8",
+      "sha": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 444,
+      "ref": "II Samuel 8:16",
+      "label": "2 S 8:16",
+      "sha": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 445,
+      "ref": "II Samuel 20:23",
+      "label": "20:23b",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 446,
+      "ref": "II Samuel 20:24",
+      "label": "24",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 507,
+      "ref": "Ezekiel 44:7",
+      "label": "44:7",
+      "sha": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+      "forms": [],
+      "hebrew": "בַּהֲבִיאֲכֶ֣ם בְּנֵֽי־נֵכָ֗ר עַרְלֵי־לֵב֙ וְעַרְלֵ֣י בָשָׂ֔ר לִהְי֥וֹת בְּמִקְדָּשִׁ֖י לְחַלְּל֣וֹ אֶת־בֵּיתִ֑י בְּהַקְרִֽיבְכֶ֤ם אֶת־לַחְמִי֙ חֵ֣לֶב וָדָ֔ם וַיָּפֵ֙רוּ֙ אֶת־בְּרִיתִ֔י אֶ֖ל כָּל־תּוֹעֲבוֹתֵיכֶֽם׃"
+    },
+    {
+      "index": 526,
+      "ref": "Leviticus 19:26",
+      "label": "Lv 19:26",
+      "sha": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 566,
+      "ref": "Exodus 14:16",
+      "label": "Ex 14:16",
+      "sha": "dd6e673be2648d9c27a3bd5bb36eb3d7d1182358",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 624,
+      "ref": "I Samuel 25:13",
+      "label": "25:13",
+      "sha": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 635,
+      "ref": "II Samuel 20:11",
+      "label": "20:11",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 636,
+      "ref": "II Samuel 20:12",
+      "label": "12",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 677,
+      "ref": "II Samuel 20:12",
+      "label": "2 S 20:12",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 730,
+      "ref": "Ezekiel 13:3",
+      "label": "Ez 13:3",
+      "sha": "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 751,
+      "ref": "Ezekiel 13:17",
+      "label": "13:17",
+      "sha": "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+      "forms": [
+        "עליהן"
+      ]
+    },
+    {
+      "index": 770,
+      "ref": "Leviticus 16:21",
+      "label": "Lv 16:21",
+      "sha": "330c0b0a8dac154fb42e5a2627e3c74b363b98e0",
+      "forms": [
+        "על",
+        "עליו"
+      ]
+    },
+    {
+      "index": 787,
+      "ref": "Leviticus 16:9",
+      "label": "Lv 16:9",
+      "sha": "330c0b0a8dac154fb42e5a2627e3c74b363b98e0",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 788,
+      "ref": "Leviticus 19:19",
+      "label": "19:19",
+      "sha": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 883,
+      "ref": "Nehemiah 2:7",
+      "label": "Ne 2:7",
+      "sha": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 899,
+      "ref": "Ezekiel 44:13",
+      "label": "Ez 44:13",
+      "sha": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 995,
+      "ref": "I Samuel 25:25",
+      "label": "1 S 25:25",
+      "sha": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1021,
+      "ref": "Leviticus 19:16",
+      "label": "Lv 19:16",
+      "sha": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1049,
+      "ref": "Nehemiah 2:5",
+      "label": "Ne 2:5",
+      "sha": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1050,
+      "ref": "Nehemiah 2:7",
+      "label": "7",
+      "sha": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1059,
+      "ref": "Ezra 7:18",
+      "label": "7:18",
+      "sha": "6008a3687327b5e02816e157fd774c21ae4b85df",
+      "forms": [
+        "עלך",
+        "ועל"
+      ]
+    },
+    {
+      "index": 1071,
+      "ref": "Ezra 7:28",
+      "label": "Ezr 7:28",
+      "sha": "6008a3687327b5e02816e157fd774c21ae4b85df",
+      "forms": [
+        "ועלי",
+        "עלי"
+      ]
+    },
+    {
+      "index": 1101,
+      "ref": "II Samuel 8:10",
+      "label": "8:10",
+      "sha": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1143,
+      "ref": "I Samuel 25:23",
+      "label": "1 S 25:23",
+      "sha": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "forms": [
+        "מעל",
+        "על"
+      ]
+    },
+    {
+      "index": 1148,
+      "ref": "Leviticus 16:12",
+      "label": "Lv 16:12",
+      "sha": "330c0b0a8dac154fb42e5a2627e3c74b363b98e0",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1214,
+      "ref": "II Samuel 20:21",
+      "label": "20:21",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1215,
+      "ref": "II Samuel 20:22",
+      "label": "22",
+      "sha": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1252,
+      "ref": "Ezekiel 44:10",
+      "label": "44:10",
+      "sha": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1256,
+      "ref": "Ezekiel 44:10",
+      "label": "Ez 44:10",
+      "sha": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1257,
+      "ref": "Ezekiel 44:15",
+      "label": "15",
+      "sha": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 107,
+      "ref": "Job 13:27",
+      "label": "Jb 13:27",
+      "sha": "d3fd2115180fe97b9318f9c99ee7c86ae570c703",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 108,
+      "ref": "Job 26:9",
+      "label": "26:9",
+      "sha": "ff85a33d7ab39def06a0ece7c59ebfaba55b6402",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 109,
+      "ref": "Job 36:30",
+      "label": "36:30",
+      "sha": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 110,
+      "ref": "Isaiah 1:14",
+      "label": "Is 1:14",
+      "sha": "33881a922c98f18f7f343e332a0dd4f62063823f",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 112,
+      "ref": "II Samuel 15:33",
+      "label": "2 S 15:33",
+      "sha": "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 113,
+      "ref": "II Samuel 19:36",
+      "label": "19:36",
+      "sha": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "forms": [],
+      "hebrew": "בֶּן־שְׁמֹנִ֣ים שָׁנָה֩ אָנֹכִ֨י הַיּ֜וֹם הַאֵדַ֣ע ׀ בֵּין־ט֣וֹב לְרָ֗ע אִם־יִטְעַ֤ם עַבְדְּךָ֙ אֶת־אֲשֶׁ֤ר אֹכַל֙ וְאֶת־אֲשֶׁ֣ר אֶשְׁתֶּ֔ה אִם־אֶשְׁמַ֣ע ע֔וֹד בְּק֖וֹל שָׁרִ֣ים וְשָׁר֑וֹת וְלָמָּה֩ יִֽהְיֶ֨ה עַבְדְּךָ֥ עוֹד֙ לְמַשָּׂ֔א אֶל־אֲדֹנִ֖י הַמֶּֽלֶךְ׃"
+    },
+    {
+      "index": 114,
+      "ref": "Exodus 5:9",
+      "label": "Ex 5:9",
+      "sha": "f42bd75c90c3dbc95d4392f04254436e4dc50d0d",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 116,
+      "ref": "Isaiah 53:5",
+      "label": "Is 53:5",
+      "sha": "d952fd9f127b3cc7d0078c4bf4ccb6eb498d1e31",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 117,
+      "ref": "Ezekiel 33:10",
+      "label": "Ez 33:10",
+      "sha": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 118,
+      "ref": "Psalms 88:8",
+      "label": "ψ 88:8",
+      "sha": "70305dd3f2ebe81a26550f17a2fea96a95011e14",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 119,
+      "ref": "Job 21:9",
+      "label": "Jb 21:9",
+      "sha": "c7bb7e8ccdcd7ab8300e79d454d340af14004838",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 120,
+      "ref": "II Chronicles 15:5",
+      "label": "2 Ch 15:5",
+      "sha": "8f546d4720786fb7732686bbe2f13f11bc79927e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 121,
+      "ref": "II Chronicles 28:13",
+      "label": "28:13",
+      "sha": "50372f66f7a014ec72dc88d89f9ed103479b1c44",
+      "forms": [
+        "עלינו",
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 122,
+      "ref": "Ecclesiastes 6:1",
+      "label": "Ec 6:1",
+      "sha": "3cfb876c276f0b3dd965914399a3ed45640dbd0e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 123,
+      "ref": "Ecclesiastes 8:6",
+      "label": "8:6",
+      "sha": "b0cfbef75f26f4fee0e3b28ae6c6b56c10c6b8fc",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 124,
+      "ref": "Leviticus 7:20",
+      "label": "Lv 7:20",
+      "sha": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 134,
+      "ref": "Exodus 5:8",
+      "label": "Ex 5:8",
+      "sha": "f42bd75c90c3dbc95d4392f04254436e4dc50d0d",
+      "forms": [
+        "עליהם",
+        "על"
+      ]
+    },
+    {
+      "index": 166,
+      "ref": "II Samuel 19:39",
+      "label": "2 S 19:39",
+      "sha": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 232,
+      "ref": "Ezekiel 33:19",
+      "label": "Ez 33:19",
+      "sha": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 233,
+      "ref": "Ezekiel 33:26",
+      "label": "26",
+      "sha": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 235,
+      "ref": "Leviticus 7:12",
+      "label": "Lv 7:12",
+      "sha": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 283,
+      "ref": "Psalms 88:1",
+      "label": "88:1",
+      "sha": "70305dd3f2ebe81a26550f17a2fea96a95011e14",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 304,
+      "ref": "Ezekiel 33:18",
+      "label": "33:18",
+      "sha": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "forms": [],
+      "hebrew": "בְּשׁוּב־צַדִּ֥יק מִצִּדְקָת֖וֹ וְעָ֣שָׂה עָ֑וֶל וּמֵ֖ת בָּהֶֽם׃"
+    },
+    {
+      "index": 395,
+      "ref": "Isaiah 1:1",
+      "label": "Is 1:1",
+      "sha": "33881a922c98f18f7f343e332a0dd4f62063823f",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 497,
+      "ref": "Leviticus 7:12",
+      "label": "Lv 7:12",
+      "sha": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 527,
+      "ref": "Ezekiel 33:25",
+      "label": "Ez 33:25",
+      "sha": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 534,
+      "ref": "Leviticus 7:4",
+      "label": "7:4",
+      "sha": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+      "forms": [
+        "עליהן",
+        "על"
+      ]
+    },
+    {
+      "index": 536,
+      "ref": "Leviticus 7:13",
+      "label": "7:13a",
+      "sha": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 537,
+      "ref": "Leviticus 7:30",
+      "label": "30",
+      "sha": "f245b0d2154de8e910d46d6e93cfdf7170528976",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 704,
+      "ref": "II Samuel 15:14",
+      "label": "15:14",
+      "sha": "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 838,
+      "ref": "Isaiah 53:1",
+      "label": "Is 53:1",
+      "sha": "d952fd9f127b3cc7d0078c4bf4ccb6eb498d1e31",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 855,
+      "ref": "II Samuel 15:4",
+      "label": "2 S 15:4",
+      "sha": "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+      "forms": [
+        "ועלי"
+      ]
+    },
+    {
+      "index": 871,
+      "ref": "II Chronicles 28:16",
+      "label": "2 Ch 28:16",
+      "sha": "50372f66f7a014ec72dc88d89f9ed103479b1c44",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 880,
+      "ref": "II Chronicles 15:4",
+      "label": "2 Ch 15:4",
+      "sha": "8f546d4720786fb7732686bbe2f13f11bc79927e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 890,
+      "ref": "II Samuel 15:20",
+      "label": "2 S 15:20",
+      "sha": "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 901,
+      "ref": "II Samuel 19:1",
+      "label": "2 S 19:1",
+      "sha": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 967,
+      "ref": "II Samuel 19:43",
+      "label": "2 S 19:43",
+      "sha": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1009,
+      "ref": "Exodus 5:21",
+      "label": "Ex 5:21",
+      "sha": "f42bd75c90c3dbc95d4392f04254436e4dc50d0d",
+      "forms": [
+        "עליכם"
+      ]
+    },
+    {
+      "index": 1039,
+      "ref": "Job 21:27",
+      "label": "21:27",
+      "sha": "c7bb7e8ccdcd7ab8300e79d454d340af14004838",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 1111,
+      "ref": "Isaiah 53:9",
+      "label": "Is 53:9",
+      "sha": "d952fd9f127b3cc7d0078c4bf4ccb6eb498d1e31",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1193,
+      "ref": "Job 13:21",
+      "label": "13:21",
+      "sha": "d3fd2115180fe97b9318f9c99ee7c86ae570c703",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1222,
+      "ref": "II Samuel 19:10",
+      "label": "2 S 19:10",
+      "sha": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 125,
+      "ref": "Leviticus 22:3",
+      "label": "22:3",
+      "sha": "50469a59c14d18a671ee6127ca54adc45181c0a6",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 126,
+      "ref": "Genesis 48:7",
+      "label": "Gn 48:7",
+      "sha": "c4827686d4e953ee20b49eba296e0740c7ac7a21",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 127,
+      "ref": "Genesis 33:13",
+      "label": "33:13",
+      "sha": "e5b742e3abf9dd476abf1924a0392099dd991024",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 128,
+      "ref": "Numbers 11:13",
+      "label": "Nu 11:13",
+      "sha": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 129,
+      "ref": "Judges 14:16",
+      "label": "Ju 14:16",
+      "sha": "8b774cf26726296ec1819603cfeb67cbb49b9f82",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 130,
+      "ref": "Judges 14:17",
+      "label": "17",
+      "sha": "8b774cf26726296ec1819603cfeb67cbb49b9f82",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 131,
+      "ref": "Judges 19:2",
+      "label": "19:2",
+      "sha": "8add5d90bed88ea8d97d4983f74599f90963eafa",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 132,
+      "ref": "I Samuel 21:16",
+      "label": "1 S 21:16",
+      "sha": "cb62eb39c1f66a2e42affceb25982cf598ea0173",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 133,
+      "ref": "Jeremiah 12:11",
+      "label": "Je 12:11",
+      "sha": "f2184e3727277e715b5109e4531c5b54fdec6d36",
+      "forms": [
+        "עלי",
+        "על"
+      ]
+    },
+    {
+      "index": 135,
+      "ref": "Exodus 21:22",
+      "label": "21:22",
+      "sha": "87d61ad1b87b758add5287cda2285f73a4657ed3",
+      "forms": [
+        "עליו",
+        "בעל"
+      ]
+    },
+    {
+      "index": 136,
+      "ref": "Exodus 21:30",
+      "label": "30",
+      "sha": "87d61ad1b87b758add5287cda2285f73a4657ed3",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 137,
+      "ref": "Exodus 22:24",
+      "label": "22:24",
+      "sha": "7610ec7b7608a7de2932cc67716fb2f93db955ef",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 138,
+      "ref": "Genesis 47:26",
+      "label": "Gn 47:26",
+      "sha": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 139,
+      "ref": "II Chronicles 35:25",
+      "label": "2 Ch 35:25",
+      "sha": "896ca1ada8637685673217248ab655df0dfdc1bd",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 140,
+      "ref": "Job 38:10",
+      "label": "Jb 38:10",
+      "sha": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 141,
+      "ref": "Deuteronomy 24:5",
+      "label": "Dt 24:5",
+      "sha": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 142,
+      "ref": "Deuteronomy 26:6",
+      "label": "26:6",
+      "sha": "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 143,
+      "ref": "II Kings 15:20",
+      "label": "2 K 15:20",
+      "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 167,
+      "ref": "Judges 19:20",
+      "label": "Ju 19:20",
+      "sha": "8add5d90bed88ea8d97d4983f74599f90963eafa",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 253,
+      "ref": "Genesis 48:6",
+      "label": "Gn 48:6",
+      "sha": "c4827686d4e953ee20b49eba296e0740c7ac7a21",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 298,
+      "ref": "Deuteronomy 24:16",
+      "label": "24:16",
+      "sha": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 398,
+      "ref": "Exodus 22:8",
+      "label": "Ex 22:8",
+      "sha": "7610ec7b7608a7de2932cc67716fb2f93db955ef",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 412,
+      "ref": "Genesis 48:22",
+      "label": "Gn 48:22",
+      "sha": "c4827686d4e953ee20b49eba296e0740c7ac7a21",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 509,
+      "ref": "Job 38:32",
+      "label": "Jb 38:32",
+      "sha": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 547,
+      "ref": "Exodus 22:2",
+      "label": "Ex 22:2",
+      "sha": "7610ec7b7608a7de2932cc67716fb2f93db955ef",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 548,
+      "ref": "Deuteronomy 24:15",
+      "label": "Dt 24:15",
+      "sha": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+      "forms": [
+        "עליו",
+        "עליך"
+      ]
+    },
+    {
+      "index": 667,
+      "ref": "Genesis 33:4",
+      "label": "Gn 33:4",
+      "sha": "e5b742e3abf9dd476abf1924a0392099dd991024",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 812,
+      "ref": "Numbers 11:12",
+      "label": "Nu 11:12",
+      "sha": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1249,
+      "ref": "II Chronicles 35:15",
+      "label": "2 Ch 35:15",
+      "sha": "896ca1ada8637685673217248ab655df0dfdc1bd",
+      "forms": [
+        "על",
+        "מעל"
+      ]
+    },
+    {
+      "index": 1261,
+      "ref": "II Kings 15:18",
+      "label": "15:18",
+      "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 144,
+      "ref": "II Kings 18:14",
+      "label": "18:14",
+      "sha": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "forms": [
+        "מעלי",
+        "עלי",
+        "על"
+      ]
+    },
+    {
+      "index": 145,
+      "ref": "II Kings 23:33",
+      "label": "23:33",
+      "sha": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 146,
+      "ref": "Nehemiah 10:33",
+      "label": "Ne 10:33",
+      "sha": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 147,
+      "ref": "Esther 1:8",
+      "label": "Est 1:8",
+      "sha": "f4002142f32a5abee9d486d004b1e416c6be1c95",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 148,
+      "ref": "Esther 9:21",
+      "label": "9:21",
+      "sha": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 149,
+      "ref": "Esther 9:27",
+      "label": "27",
+      "sha": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "forms": [
+        "עליהם",
+        "ועל"
+      ]
+    },
+    {
+      "index": 150,
+      "ref": "Esther 9:31",
+      "label": "31",
+      "sha": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "forms": [
+        "עליהם",
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 151,
+      "ref": "Genesis 2:16",
+      "label": "Gn 2:16",
+      "sha": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 152,
+      "ref": "II Kings 22:13",
+      "label": "2 K 22:13",
+      "sha": "0e8e60cf1178512a872b943c94c6f3b5f0717ae9",
+      "forms": [
+        "על",
+        "עלינו"
+      ]
+    },
+    {
+      "index": 153,
+      "ref": "Psalms 40:8",
+      "label": "ψ 40:8",
+      "sha": "7629be3677b9cfb6ef6fcd6f0014c37c5840d926",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 154,
+      "ref": "I Samuel 17:20",
+      "label": "1 S 17:20",
+      "sha": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 155,
+      "ref": "I Samuel 17:22",
+      "label": "22",
+      "sha": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "forms": [
+        "מעליו",
+        "על"
+      ]
+    },
+    {
+      "index": 156,
+      "ref": "Genesis 42:37",
+      "label": "Gn 42:37",
+      "sha": "1dee1a86e6c1587a43f15ae90d2301d36f4a8a2e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 157,
+      "ref": "II Kings 12:12",
+      "label": "2 K 12:12",
+      "sha": "10824a34c1d24308851ba20b9c43beb1a136e348",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 158,
+      "ref": "II Kings 22:5",
+      "label": "22:5",
+      "sha": "0e8e60cf1178512a872b943c94c6f3b5f0717ae9",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 159,
+      "ref": "I Kings 14:27",
+      "label": "1 K 14:27",
+      "sha": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 160,
+      "ref": "Psalms 10:14",
+      "label": "ψ 10:14",
+      "sha": "90869ea97754d36c0437aff65e8662361bc9a6b3",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 161,
+      "ref": "Psalms 37:5",
+      "label": "37:5",
+      "sha": "321239343e2ecb681dcfd58396f87d4f1c193967",
+      "forms": [
+        "על",
+        "עליו"
+      ]
+    },
+    {
+      "index": 162,
+      "ref": "Psalms 55:23",
+      "label": "55:23",
+      "sha": "7072e542a279467e83b19a1956265edbecbde24a",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 163,
+      "ref": "Job 34:13",
+      "label": "Jb 34:13",
+      "sha": "918d624800978f8dec9bdbbc1ef94ce3c6e97319",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 208,
+      "ref": "I Samuel 17:32",
+      "label": "1 S 17:32",
+      "sha": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 289,
+      "ref": "Genesis 42:21",
+      "label": "42:21",
+      "sha": "1dee1a86e6c1587a43f15ae90d2301d36f4a8a2e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 342,
+      "ref": "Esther 9:16",
+      "label": "9:16",
+      "sha": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 374,
+      "ref": "Job 34:6",
+      "label": "34:6",
+      "sha": "918d624800978f8dec9bdbbc1ef94ce3c6e97319",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 663,
+      "ref": "Genesis 2:5",
+      "label": "Gn 2:5",
+      "sha": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 681,
+      "ref": "Genesis 2:21",
+      "label": "Gn 2:21",
+      "sha": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 695,
+      "ref": "Genesis 42:36",
+      "label": "Gn 42:36",
+      "sha": "1dee1a86e6c1587a43f15ae90d2301d36f4a8a2e",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 731,
+      "ref": "Psalms 55:16",
+      "label": "ψ 55:16",
+      "sha": "7072e542a279467e83b19a1956265edbecbde24a",
+      "forms": [
+        "עלימו"
+      ]
+    },
+    {
+      "index": 780,
+      "ref": "II Kings 23:9",
+      "label": "2 K 23:9",
+      "sha": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+      "forms": [],
+      "hebrew": "אַ֗ךְ לֹ֤א יַֽעֲלוּ֙ כֹּהֲנֵ֣י הַבָּמ֔וֹת אֶל־מִזְבַּ֥ח יְהוָ֖ה בִּירוּשָׁלָ֑͏ִם כִּ֛י אִם־אָכְל֥וּ מַצּ֖וֹת בְּת֥וֹךְ אֲחֵיהֶֽם׃"
+    },
+    {
+      "index": 845,
+      "ref": "II Kings 22:20",
+      "label": "2 K 22:20",
+      "sha": "0e8e60cf1178512a872b943c94c6f3b5f0717ae9",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 866,
+      "ref": "II Kings 18:27",
+      "label": "2 K 18:27",
+      "sha": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "forms": [
+        "העל",
+        "על"
+      ]
+    },
+    {
+      "index": 916,
+      "ref": "Genesis 42:37",
+      "label": "Gn 42:37",
+      "sha": "1dee1a86e6c1587a43f15ae90d2301d36f4a8a2e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 920,
+      "ref": "Job 34:15",
+      "label": "Jb 34:15",
+      "sha": "918d624800978f8dec9bdbbc1ef94ce3c6e97319",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 947,
+      "ref": "II Kings 22:8",
+      "label": "2 K 22:8",
+      "sha": "0e8e60cf1178512a872b943c94c6f3b5f0717ae9",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 963,
+      "ref": "Esther 1:17",
+      "label": "Est 1:17",
+      "sha": "f4002142f32a5abee9d486d004b1e416c6be1c95",
+      "forms": [
+        "על",
+        "בעליהן"
+      ]
+    },
+    {
+      "index": 1014,
+      "ref": "Job 34:21",
+      "label": "34:21",
+      "sha": "918d624800978f8dec9bdbbc1ef94ce3c6e97319",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1051,
+      "ref": "Esther 1:19",
+      "label": "Est 1:19",
+      "sha": "f4002142f32a5abee9d486d004b1e416c6be1c95",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1057,
+      "ref": "Esther 9:13",
+      "label": "9:13",
+      "sha": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1087,
+      "ref": "Esther 9:26",
+      "label": "Est 9:26",
+      "sha": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1217,
+      "ref": "II Kings 18:14",
+      "label": "18:14",
+      "sha": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "forms": [
+        "מעלי",
+        "עלי",
+        "על"
+      ]
+    },
+    {
+      "index": 1235,
+      "ref": "Genesis 42:24",
+      "label": "42:24",
+      "sha": "1dee1a86e6c1587a43f15ae90d2301d36f4a8a2e",
+      "forms": [
+        "מעליהם"
+      ]
+    },
+    {
+      "index": 1243,
+      "ref": "I Samuel 17:15",
+      "label": "1 S 17:15",
+      "sha": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 1292,
+      "ref": "I Samuel 17:39",
+      "label": "1 S 17:39",
+      "sha": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "forms": [
+        "מעל",
+        "מעליו"
+      ]
+    },
+    {
+      "index": 164,
+      "ref": "Genesis 30:28",
+      "label": "Gn 30:28",
+      "sha": "15bd64f2d253c3be5ff4f5495991a14440f76402",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 165,
+      "ref": "Genesis 34:12",
+      "label": "34:12",
+      "sha": "0ed2351735f311cd97fd1fe50285e6755403867c",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 168,
+      "ref": "Ezra 10:4",
+      "label": "Ezr 10:4",
+      "sha": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 169,
+      "ref": "Psalms 56:13",
+      "label": "ψ 56:13",
+      "sha": "9929fd07515a151bd04fdc08b13ff54b16490578",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 170,
+      "ref": "Numbers 30:7",
+      "label": "Nu 30:7",
+      "sha": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "forms": [
+        "עליה",
+        "על"
+      ]
+    },
+    {
+      "index": 171,
+      "ref": "Numbers 30:9",
+      "label": "9",
+      "sha": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "forms": [
+        "עליה",
+        "על"
+      ]
+    },
+    {
+      "index": 172,
+      "ref": "Numbers 30:15",
+      "label": "15",
+      "sha": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "forms": [
+        "עליה"
+      ]
+    },
+    {
+      "index": 173,
+      "ref": "Proverbs 7:14",
+      "label": "Pr 7:14",
+      "sha": "5a51e4dde1a59990c4455e6751a116d5c8e3d9ec",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 174,
+      "ref": "Psalms 62:1",
+      "label": "ψ 62:1",
+      "sha": "20cd83693489a4cab32839aea75e34e22e7d9ad0",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 175,
+      "ref": "Psalms 77:1",
+      "label": "77:1",
+      "sha": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 176,
+      "ref": "II Samuel 18:11",
+      "label": "2 S 18:11",
+      "sha": "c096c134761b2b4c65caee782f3ab84c7933411e",
+      "forms": [
+        "ועלי"
+      ]
+    },
+    {
+      "index": 177,
+      "ref": "I Kings 4:7",
+      "label": "1 K 4:7",
+      "sha": "3ffd935ccde28385aca7571ab72ba505aab424e2",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 178,
+      "ref": "Ezra 10:12",
+      "label": "Ezr 10:12",
+      "sha": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 179,
+      "ref": "Nehemiah 13:13",
+      "label": "Ne 13:13",
+      "sha": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+      "forms": [
+        "על",
+        "ועל",
+        "ועליהם"
+      ]
+    },
+    {
+      "index": 180,
+      "ref": "Zechariah 12:2",
+      "label": "Zc 12:2",
+      "sha": "4d57a0a86fa335608f9b24c5e73ed23a19a88464",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 181,
+      "ref": "Numbers 7:9",
+      "label": "Nu 7:9",
+      "sha": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+      "forms": [
+        "עלהם"
+      ]
+    },
+    {
+      "index": 182,
+      "ref": "Ezekiel 45:17",
+      "label": "Ez 45:17",
+      "sha": "4354cf561a8316ab26e91fddc3f5207078e461de",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 183,
+      "ref": "I Chronicles 9:27",
+      "label": "1 Ch 9:27",
+      "sha": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+      "forms": [
+        "עליהם",
+        "על"
+      ]
+    },
+    {
+      "index": 184,
+      "ref": "I Chronicles 9:33",
+      "label": "33",
+      "sha": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 185,
+      "ref": "I Chronicles 23:31",
+      "label": "23:31",
+      "sha": "78e37e103a44baa9e6af8a6d053be972a2b4fcc1",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 195,
+      "ref": "Psalms 62:8",
+      "label": "62:8",
+      "sha": "20cd83693489a4cab32839aea75e34e22e7d9ad0",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 255,
+      "ref": "II Samuel 18:18",
+      "label": "2 S 18:18",
+      "sha": "c096c134761b2b4c65caee782f3ab84c7933411e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 256,
+      "ref": "I Chronicles 23:14",
+      "label": "1 Ch 23:14",
+      "sha": "78e37e103a44baa9e6af8a6d053be972a2b4fcc1",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 263,
+      "ref": "Numbers 7:3",
+      "label": "7:3",
+      "sha": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 278,
+      "ref": "Psalms 56:1",
+      "label": "56:1",
+      "sha": "9929fd07515a151bd04fdc08b13ff54b16490578",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 409,
+      "ref": "Nehemiah 13:26",
+      "label": "Ne 13:26",
+      "sha": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 447,
+      "ref": "I Kings 4:4-6",
+      "label": "1 K 4:4–6",
+      "sha": "3ffd935ccde28385aca7571ab72ba505aab424e2",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 450,
+      "ref": "I Chronicles 9:23",
+      "label": "1 Ch 9:23",
+      "sha": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 451,
+      "ref": "I Chronicles 9:26",
+      "label": "26ff.",
+      "sha": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 466,
+      "ref": "Genesis 30:40",
+      "label": "Gn 30:40",
+      "sha": "15bd64f2d253c3be5ff4f5495991a14440f76402",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 827,
+      "ref": "Genesis 30:33",
+      "label": "30:33",
+      "sha": "15bd64f2d253c3be5ff4f5495991a14440f76402",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1016,
+      "ref": "Genesis 34:25",
+      "label": "Gn 34:25",
+      "sha": "0ed2351735f311cd97fd1fe50285e6755403867c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1017,
+      "ref": "Genesis 34:27",
+      "label": "27",
+      "sha": "0ed2351735f311cd97fd1fe50285e6755403867c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1018,
+      "ref": "Genesis 34:30",
+      "label": "30",
+      "sha": "0ed2351735f311cd97fd1fe50285e6755403867c",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 1155,
+      "ref": "Numbers 7:89",
+      "label": "Nu 7:89",
+      "sha": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+      "forms": [
+        "מעל",
+        "על"
+      ]
+    },
+    {
+      "index": 1223,
+      "ref": "Nehemiah 13:28",
+      "label": "Ne 13:28",
+      "sha": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 186,
+      "ref": "II Chronicles 2:3",
+      "label": "2 Ch 2:3",
+      "sha": "59344a8297fd7773c3e7ace16d977fb33ab34cb4",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 187,
+      "ref": "II Chronicles 8:15",
+      "label": "8:15",
+      "sha": "241b0a544495fdc029fc6bffa74fb3bc60451e71",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 188,
+      "ref": "II Chronicles 24:9",
+      "label": "24:9",
+      "sha": "fa9bd1512af21c6604443a7909061c03e9a6e0a8",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 190,
+      "ref": "Nehemiah 11:23",
+      "label": "Ne 11:23",
+      "sha": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+      "forms": [
+        "עליהם",
+        "על"
+      ]
+    },
+    {
+      "index": 192,
+      "ref": "Isaiah 22:22",
+      "label": "22:22",
+      "sha": "77df8cc969080365b12933e904a14c9606945008",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 193,
+      "ref": "II Chronicles 25:3",
+      "label": "2 Ch 25:3",
+      "sha": "ab1d5446698aa68703f827435d4e525968c06642",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 194,
+      "ref": "Psalms 7:11",
+      "label": "ψ 7:11",
+      "sha": "3ec6f097ef985a1e82db423d6cf59c54cfffd032",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 196,
+      "ref": "Psalms 42:6",
+      "label": "ψ 42:6",
+      "sha": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 197,
+      "ref": "Psalms 42:7",
+      "label": "7",
+      "sha": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "forms": [
+        "עלי",
+        "על"
+      ]
+    },
+    {
+      "index": 198,
+      "ref": "Psalms 42:12",
+      "label": "12",
+      "sha": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 199,
+      "ref": "Psalms 43:5",
+      "label": "43:5",
+      "sha": "709ffec56be8786ecc033f1542bcf6b447a2be43",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 200,
+      "ref": "Lamentations 3:20",
+      "label": "La 3:20",
+      "sha": "cf76cf0e3441f85ea214b36a81d73af580be6507",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 201,
+      "ref": "Psalms 131:2",
+      "label": "ψ 131:2",
+      "sha": "8da9f3a19b6cbc27ea477c7cb8dafce507ab8ca1",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 202,
+      "ref": "Psalms 142:4",
+      "label": "142:4",
+      "sha": "e3bfde97ed2123869d74404a7e65f1faa8b9b882",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 203,
+      "ref": "Psalms 143:4",
+      "label": "143:4",
+      "sha": "1b387a3193337c50a8b7607be1512b9217dc54e0",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 204,
+      "ref": "Jonah 2:8",
+      "label": "Jon 2:8",
+      "sha": "790c55ea020f26babcccf8e8a0375bb2a58bdd62",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 206,
+      "ref": "Job 14:22",
+      "label": "Jb 14:22",
+      "sha": "137d58e452e7d547c6fdcb6d188d6cf68c11d1f9",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 210,
+      "ref": "Nehemiah 5:7",
+      "label": "Ne 5:7",
+      "sha": "d0e5aa668418419bc24b8b58e98eb65a8489be32",
+      "forms": [
+        "עלי",
+        "עליהם"
+      ]
+    },
+    {
+      "index": 211,
+      "ref": "Psalms 42:5",
+      "label": "ψ 42:5",
+      "sha": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 224,
+      "ref": "Psalms 7:9",
+      "label": "ψ 7:9",
+      "sha": "3ec6f097ef985a1e82db423d6cf59c54cfffd032",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 459,
+      "ref": "Isaiah 22:15",
+      "label": "Is 22:15",
+      "sha": "77df8cc969080365b12933e904a14c9606945008",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 559,
+      "ref": "Psalms 7:8",
+      "label": "ψ 7:8",
+      "sha": "3ec6f097ef985a1e82db423d6cf59c54cfffd032",
+      "forms": [
+        "ועליה"
+      ]
+    },
+    {
+      "index": 714,
+      "ref": "Psalms 7:17",
+      "label": "ψ 7:17",
+      "sha": "3ec6f097ef985a1e82db423d6cf59c54cfffd032",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 864,
+      "ref": "Isaiah 22:15",
+      "label": "22:15",
+      "sha": "77df8cc969080365b12933e904a14c9606945008",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 982,
+      "ref": "Isaiah 22:13",
+      "label": "22:13",
+      "sha": "77df8cc969080365b12933e904a14c9606945008",
+      "forms": [],
+      "hebrew": "וְהִנֵּ֣ה ׀ שָׂשׂ֣וֹן וְשִׂמְחָ֗ה הָרֹ֤ג ׀ בָּקָר֙ וְשָׁחֹ֣ט צֹ֔אן אָכֹ֥ל בָּשָׂ֖ר וְשָׁת֣וֹת יָ֑יִן אָכ֣וֹל וְשָׁת֔וֹ כִּ֥י מָחָ֖ר נָמֽוּת׃"
+    },
+    {
+      "index": 1012,
+      "ref": "Job 14:3",
+      "label": "Jb 14:3",
+      "sha": "137d58e452e7d547c6fdcb6d188d6cf68c11d1f9",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1069,
+      "ref": "Nehemiah 5:19",
+      "label": "Ne 5:19",
+      "sha": "d0e5aa668418419bc24b8b58e98eb65a8489be32",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1210,
+      "ref": "Job 14:6",
+      "label": "Jb 14:6",
+      "sha": "137d58e452e7d547c6fdcb6d188d6cf68c11d1f9",
+      "forms": [
+        "מעליו"
+      ]
+    },
+    {
+      "index": 1296,
+      "ref": "II Chronicles 24:20",
+      "label": "24:20",
+      "sha": "fa9bd1512af21c6604443a7909061c03e9a6e0a8",
+      "forms": [
+        "מעל"
+      ]
+    },
+    {
+      "index": 212,
+      "ref": "Job 30:16",
+      "label": "Jb 30:16",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 213,
+      "ref": "Job 10:1",
+      "label": "10:1",
+      "sha": "5d87d3e0da0528ba8b8ce93a3d60145f98d99e44",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 214,
+      "ref": "Job 30:2",
+      "label": "Jb 30:2",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "forms": [
+        "עלימו"
+      ]
+    },
+    {
+      "index": 215,
+      "ref": "Daniel 2:1",
+      "label": "Dn 2:1",
+      "sha": "052df7c318f253ecd45f25942b718082431e8692",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 216,
+      "ref": "Daniel 6:19",
+      "label": "6:19",
+      "sha": "632da16e0d17a08940674a3da8cae1d5606d7f3b",
+      "forms": [],
+      "hebrew": "אֱ֠דַיִן אֲזַ֨ל מַלְכָּ֤א לְהֵֽיכְלֵהּ֙ וּבָ֣ת טְוָ֔ת וְדַחֲוָ֖ן לָא־הַנְעֵ֣ל קָֽדָמ֑וֹהִי וְשִׁנְתֵּ֖הּ נַדַּ֥ת עֲלֽוֹהִי׃"
+    },
+    {
+      "index": 217,
+      "ref": "Daniel 10:8",
+      "label": "10:8",
+      "sha": "249a54c3081124298b9d39ddcee0b664eeeefddc",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 218,
+      "ref": "Daniel 5:9",
+      "label": "5:9",
+      "sha": "a96f0ddd8e0070ffa4fbdd7d09b99e241b47cf98",
+      "forms": [],
+      "hebrew": "אֱ֠דַיִן מַלְכָּ֤א בֵלְשַׁאצַּר֙ שַׂגִּ֣יא מִתְבָּהַ֔ל וְזִיוֺ֖הִי שָׁנַ֣יִן עֲל֑וֹהִי וְרַבְרְבָנ֖וֹהִי מִֽשְׁתַּבְּשִֽׁין׃"
+    },
+    {
+      "index": 219,
+      "ref": "Daniel 7:28",
+      "label": "7:28",
+      "sha": "12b8fb2fe6015b84a2dda92b622e1fa8b2601160",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 220,
+      "ref": "Leviticus 18:18",
+      "label": "Lv 18:18b",
+      "sha": "e69330ec64f9f59ad4e0f4a31bc8d3b61f1d2c97",
+      "forms": [
+        "עליה"
+      ]
+    },
+    {
+      "index": 221,
+      "ref": "Jeremiah 49:20",
+      "label": "Je 49:20",
+      "sha": "e49930aee967db6074704f10e51163517d7bf2c8",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 222,
+      "ref": "Micah 7:13",
+      "label": "Mi 7:13",
+      "sha": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 223,
+      "ref": "Psalms 90:17",
+      "label": "ψ 90:17b",
+      "sha": "938166ab98a3da65684c02cc4c06285a6a515a3e",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 225,
+      "ref": "Ezekiel 18:20",
+      "label": "Ez 18:20",
+      "sha": "ed915709b459914721e6a5c5e8db2bc878038474",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 226,
+      "ref": "Ezekiel 22:3",
+      "label": "22:3",
+      "sha": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "forms": [
+        "עליה"
+      ]
+    },
+    {
+      "index": 227,
+      "ref": "II Chronicles 36:8",
+      "label": "2 Ch 36:8",
+      "sha": "bacea82ce490a7c1546cb74de9a72ee473dd9eeb",
+      "forms": [
+        "עליו",
+        "על"
+      ]
+    },
+    {
+      "index": 228,
+      "ref": "Isaiah 3:1",
+      "label": "Is 3:1",
+      "sha": "d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0",
+      "forms": [],
+      "hebrew": "כִּי֩ הִנֵּ֨ה הָאָד֜וֹן יְהוָ֣ה צְבָא֗וֹת מֵסִ֤יר מִירוּשָׁלִַ֙ם֙ וּמִ֣יהוּדָ֔ה מַשְׁעֵ֖ן וּמַשְׁעֵנָ֑ה כֹּ֚ל מִשְׁעַן־לֶ֔חֶם וְכֹ֖ל מִשְׁעַן־מָֽיִם׃"
+    },
+    {
+      "index": 229,
+      "ref": "Deuteronomy 8:3",
+      "label": "Dt 8:3",
+      "sha": "cae63630361302f8eb5f1079f72f777861dc12ad",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 303,
+      "ref": "Ezekiel 18:26",
+      "label": "Ez 18:26",
+      "sha": "ed915709b459914721e6a5c5e8db2bc878038474",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 373,
+      "ref": "Job 10:7",
+      "label": "Jb 10:7",
+      "sha": "5d87d3e0da0528ba8b8ce93a3d60145f98d99e44",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 485,
+      "ref": "Leviticus 18:18",
+      "label": "Lv 18:18",
+      "sha": "e69330ec64f9f59ad4e0f4a31bc8d3b61f1d2c97",
+      "forms": [
+        "עליה"
+      ]
+    },
+    {
+      "index": 601,
+      "ref": "Job 30:4",
+      "label": "Jb 30:4",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 609,
+      "ref": "Micah 7:18",
+      "label": "Mi 7:18",
+      "sha": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 737,
+      "ref": "Psalms 90:17",
+      "label": "90:17",
+      "sha": "938166ab98a3da65684c02cc4c06285a6a515a3e",
+      "forms": [
+        "עלינו"
+      ]
+    },
+    {
+      "index": 765,
+      "ref": "Ezekiel 22:13",
+      "label": "Ez 22:13",
+      "sha": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 769,
+      "ref": "Job 30:5",
+      "label": "Jb 30:5",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "forms": [
+        "עלימו"
+      ]
+    },
+    {
+      "index": 875,
+      "ref": "II Chronicles 36:15",
+      "label": "36:15",
+      "sha": "bacea82ce490a7c1546cb74de9a72ee473dd9eeb",
+      "forms": [
+        "עליהם",
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 936,
+      "ref": "Psalms 90:16",
+      "label": "ψ 90:16",
+      "sha": "938166ab98a3da65684c02cc4c06285a6a515a3e",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1010,
+      "ref": "Job 10:3",
+      "label": "Jb 10:3",
+      "sha": "5d87d3e0da0528ba8b8ce93a3d60145f98d99e44",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 1040,
+      "ref": "Job 30:12",
+      "label": "30:12",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "forms": [
+        "על",
+        "עלי"
+      ]
+    },
+    {
+      "index": 1065,
+      "ref": "Daniel 6:15",
+      "label": "Dn 6:15",
+      "sha": "632da16e0d17a08940674a3da8cae1d5606d7f3b",
+      "forms": [
+        "ועל",
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1175,
+      "ref": "Deuteronomy 8:4",
+      "label": "Dt 8:4",
+      "sha": "cae63630361302f8eb5f1079f72f777861dc12ad",
+      "forms": [
+        "מעליך"
+      ]
+    },
+    {
+      "index": 1177,
+      "ref": "Job 30:17",
+      "label": "Jb 30:17",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1178,
+      "ref": "Job 30:30",
+      "label": "30",
+      "sha": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "forms": [
+        "מעלי"
+      ]
+    },
+    {
+      "index": 1198,
+      "ref": "Ezekiel 18:31",
+      "label": "Ez 18:31",
+      "sha": "ed915709b459914721e6a5c5e8db2bc878038474",
+      "forms": [
+        "מעליכם"
+      ]
+    },
+    {
+      "index": 230,
+      "ref": "Isaiah 38:16",
+      "label": "Is 38:16",
+      "sha": "02d54778b0f026b823cdcbfcbe70aa04d83e79a9",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 236,
+      "ref": "Numbers 6:21",
+      "label": "Nu 6:21",
+      "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 237,
+      "ref": "Ezekiel 16:15",
+      "label": "Ez 16:15",
+      "sha": "8c759f84df5048b91a92e47180c518a689881999",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 238,
+      "ref": "Ezekiel 28:17",
+      "label": "28:17",
+      "sha": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 239,
+      "ref": "Daniel 8:25",
+      "label": "Dn 8:25",
+      "sha": "f532f7825b2a202b5a096991bcf7c961a60fb99b",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 240,
+      "ref": "Daniel 9:18",
+      "label": "9:18",
+      "sha": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+      "forms": [
+        "עליה",
+        "על"
+      ]
+    },
+    {
+      "index": 241,
+      "ref": "Exodus 24:8",
+      "label": "Ex 24:8",
+      "sha": "efa4fec079c827abf99ba29f38169103b24542b2",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 243,
+      "ref": "Exodus 34:27",
+      "label": "34:27",
+      "sha": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 244,
+      "ref": "Numbers 35:24",
+      "label": "Nu 35:24",
+      "sha": "ac92d277f8d29a3af5bdab8c2905d5d78f758370",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 246,
+      "ref": "Jeremiah 30:18",
+      "label": "Je 30:18",
+      "sha": "48f9c91097acca702c973a8eda04ffe2c4bade5c",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 248,
+      "ref": "Psalms 94:20",
+      "label": "ψ 94:20",
+      "sha": "209765d26667bff6434830413f66dcc663c196c0",
+      "forms": [
+        "עלי"
+      ]
+    },
+    {
+      "index": 251,
+      "ref": "Deuteronomy 19:15",
+      "label": "19:15",
+      "sha": "ad2310ca2682244f563c85b269009c6a58d9ad13",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 252,
+      "ref": "Deuteronomy 21:5",
+      "label": "21:5",
+      "sha": "c092720b73cf7c9ebe7a00341b57b852b07b23bc",
+      "forms": [
+        "ועל"
+      ]
+    },
+    {
+      "index": 254,
+      "ref": "Exodus 28:21",
+      "label": "Ex 28:21",
+      "sha": "f886e067453403ad95d8a114c19ace7ee97b42fd",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 257,
+      "ref": "Exodus 6:26",
+      "label": "Ex 6:26",
+      "sha": "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 259,
+      "ref": "Numbers 1:18",
+      "label": "Nu 1:18",
+      "sha": "dd63914662ae3d9e2da01b172e41c08f4b9f1692",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 260,
+      "ref": "Numbers 1:52",
+      "label": "52",
+      "sha": "dd63914662ae3d9e2da01b172e41c08f4b9f1692",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 402,
+      "ref": "Daniel 9:14",
+      "label": "Dn 9:14b",
+      "sha": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+      "forms": [
+        "על",
+        "עלינו"
+      ]
+    },
+    {
+      "index": 408,
+      "ref": "Numbers 6:11",
+      "label": "Nu 6:11",
+      "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+      "forms": [
+        "עליו",
+        "על"
+      ]
+    },
+    {
+      "index": 489,
+      "ref": "Ezekiel 16:37",
+      "label": "Ez 16:37",
+      "sha": "8c759f84df5048b91a92e47180c518a689881999",
+      "forms": [
+        "עליהם",
+        "על",
+        "עליך"
+      ]
+    },
+    {
+      "index": 490,
+      "ref": "Ezekiel 16:43",
+      "label": "43",
+      "sha": "8c759f84df5048b91a92e47180c518a689881999",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 498,
+      "ref": "Numbers 6:20",
+      "label": "Nu 6:20",
+      "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+      "forms": [
+        "על",
+        "ועל"
+      ]
+    },
+    {
+      "index": 505,
+      "ref": "Numbers 35:6",
+      "label": "35:6",
+      "sha": "ac92d277f8d29a3af5bdab8c2905d5d78f758370",
+      "forms": [
+        "ועליהם"
+      ]
+    },
+    {
+      "index": 506,
+      "ref": "Ezekiel 16:43",
+      "label": "Ez 16:43",
+      "sha": "8c759f84df5048b91a92e47180c518a689881999",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 521,
+      "ref": "Exodus 34:25",
+      "label": "34:25",
+      "sha": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 542,
+      "ref": "Numbers 6:17",
+      "label": "Nu 6:17",
+      "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 597,
+      "ref": "Isaiah 38:20",
+      "label": "38:20",
+      "sha": "02d54778b0f026b823cdcbfcbe70aa04d83e79a9",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 615,
+      "ref": "Numbers 6:9",
+      "label": "6:9",
+      "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+      "forms": [
+        "עליו"
+      ]
+    },
+    {
+      "index": 697,
+      "ref": "Deuteronomy 19:10",
+      "label": "Dt 19:10",
+      "sha": "ad2310ca2682244f563c85b269009c6a58d9ad13",
+      "forms": [
+        "עליך"
+      ]
+    },
+    {
+      "index": 715,
+      "ref": "Psalms 94:2",
+      "label": "94:2",
+      "sha": "209765d26667bff6434830413f66dcc663c196c0",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 716,
+      "ref": "Psalms 94:23",
+      "label": "23",
+      "sha": "209765d26667bff6434830413f66dcc663c196c0",
+      "forms": [
+        "עליהם"
+      ]
+    },
+    {
+      "index": 772,
+      "ref": "Deuteronomy 21:6",
+      "label": "Dt 21:6",
+      "sha": "c092720b73cf7c9ebe7a00341b57b852b07b23bc",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 810,
+      "ref": "Exodus 34:12",
+      "label": "Ex 34:12",
+      "sha": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "forms": [
+        "עליה"
+      ]
+    },
+    {
+      "index": 823,
+      "ref": "Jeremiah 30:3",
+      "label": "30:3",
+      "sha": "48f9c91097acca702c973a8eda04ffe2c4bade5c",
+      "forms": [],
+      "hebrew": "כִּ֠י הִנֵּ֨ה יָמִ֤ים בָּאִים֙ נְאֻם־יְהוָ֔ה וְ֠שַׁבְתִּי אֶת־שְׁב֨וּת עַמִּ֧י יִשְׂרָאֵ֛ל וִֽיהוּדָ֖ה אָמַ֣ר יְהוָ֑ה וַהֲשִׁבֹתִ֗ים אֶל־הָאָ֛רֶץ אֲשֶׁר־נָתַ֥תִּי לַאֲבוֹתָ֖ם וִֽירֵשֽׁוּהָ׃"
+    },
+    {
+      "index": 829,
+      "ref": "Numbers 6:6",
+      "label": "Nu 6:6",
+      "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+      "forms": [
+        "על"
+      ]
+    },
+    {
+      "index": 1008,
+      "ref": "Numbers 6:25",
+      "label": "Nu 6:25",
+      "sha": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+      "forms": [],
+      "hebrew": "יָאֵ֨ר יְהוָ֧ה ׀ פָּנָ֛יו אֵלֶ֖יךָ וִֽיחֻנֶּֽךָּ׃"
+    },
+    {
+      "index": 1022,
+      "ref": "Deuteronomy 19:11",
+      "label": "Dt 19:11",
+      "sha": "ad2310ca2682244f563c85b269009c6a58d9ad13",
+      "forms": [
+        "עליו"
+      ]
+    }
+  ]
+}
