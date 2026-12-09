@@ -1,0 +1,6606 @@
+{
+  "schema": "BDAG_F04_STRUCTURAL_SUBEVIDENCE_v2",
+  "cycle": "F04-L02",
+  "part": "A",
+  "baseHead": "de8a84b5518e017be4b27ab4c0c6111321b372a9",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "sourceFnv": "bdd0d980",
+  "method": "Raw connector file re-read through Files backing text, signature matched independently computed Python raw bytes. Individual c72 occurrences searched in translation body (literal, then NFC and whitespace); not proof of context or multiplicity. Candidate matching by source header, then ID, order and metadata; no global bijection.",
+  "counts": {
+    "headers": 120,
+    "exact": 118,
+    "forms": 505,
+    "present": 505,
+    "missing": 0,
+    "remissions": 6,
+    "remissionLiteral": 6
+  },
+  "modules": [
+    {
+      "module": 368,
+      "path": "lexicons/bdag-part-0368.js",
+      "sha": "5bfbbbd5de7ebe6b46ed76264b4d28b53fbee38f",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7566,
+      "lastOrdinal": 7585,
+      "completeStructuralConfront": true,
+      "sourceFnv": "2e9726aa"
+    },
+    {
+      "module": 369,
+      "path": "lexicons/bdag-part-0369.js",
+      "sha": "c30878154a0edaba104bae5d2fc727fed3cf2c53",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7586,
+      "lastOrdinal": 7605,
+      "completeStructuralConfront": true,
+      "sourceFnv": "898cbe5a"
+    },
+    {
+      "module": 370,
+      "path": "lexicons/bdag-part-0370.js",
+      "sha": "4257d5c4e242ba5ad3700424ebb6e2ca7674f8d9",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7606,
+      "lastOrdinal": 7625,
+      "completeStructuralConfront": true,
+      "sourceFnv": "4205db1c"
+    },
+    {
+      "module": 371,
+      "path": "lexicons/bdag-part-0371.js",
+      "sha": "11368791cabca418da8d61ad18192f8e2eb36a6b",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7626,
+      "lastOrdinal": 7645,
+      "completeStructuralConfront": true,
+      "sourceFnv": "56801dc1"
+    },
+    {
+      "module": 372,
+      "path": "lexicons/bdag-part-0372.js",
+      "sha": "0836d2b368e41178af29f9ea07373f1404a67228",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7646,
+      "lastOrdinal": 7665,
+      "completeStructuralConfront": true,
+      "sourceFnv": "562f1e74"
+    },
+    {
+      "module": 373,
+      "path": "lexicons/bdag-part-0373.js",
+      "sha": "d4885b01c5e57146f6ea90c19ee79c3a8123d55a",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7666,
+      "lastOrdinal": 7685,
+      "completeStructuralConfront": true,
+      "sourceFnv": "cca73dca"
+    }
+  ],
+  "records": [
+    {
+      "seriesId": "F04-0241",
+      "ordinal": 7566,
+      "line": 74230,
+      "sourceParts": [
+        "ὑπεραυξάνω"
+      ],
+      "sourceHeader": "ὑπεραυξάνω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0236",
+      "module": 368,
+      "card": 1,
+      "id": "entry-bdag-0368-01",
+      "rowLemma": "ὑπεραυξάνω",
+      "cardLemma": "ὑπεραυξάνω",
+      "metadata": "verbo",
+      "search": "ὑπεραυξάνω verbo crescer extraordinariamente; aumentar abundantemente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αὔζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0242",
+      "ordinal": 7567,
+      "line": 74235,
+      "sourceParts": [
+        "ὑπερβαίνω"
+      ],
+      "sourceHeader": "ὑπερβαίνω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0237",
+      "module": 368,
+      "card": 2,
+      "id": "entry-bdag-0368-02",
+      "rowLemma": "ὑπερβαίνω",
+      "cardLemma": "ὑπερβαίνω",
+      "metadata": "verbo",
+      "search": "ὑπερβαίνω verbo ultrapassar; transgredir; pecar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερβήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερέβην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερβεβήκατε",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0243",
+      "ordinal": 7568,
+      "line": 74246,
+      "sourceParts": [
+        "ὑπερβαλλόντως"
+      ],
+      "sourceHeader": "ὑπερβαλλόντως",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0238",
+      "module": 368,
+      "card": 3,
+      "id": "entry-bdag-0368-03",
+      "rowLemma": "ὑπερβαλλόντως",
+      "cardLemma": "ὑπερβαλλόντως",
+      "metadata": "advérbio",
+      "search": "ὑπερβαλλόντως advérbio extraordinariamente; em grau muito maior BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερβάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0244",
+      "ordinal": 7569,
+      "line": 74250,
+      "sourceParts": [
+        "ὑπερβάλλω"
+      ],
+      "sourceHeader": "ὑπερβάλλω",
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0239",
+      "module": 368,
+      "card": 4,
+      "id": "entry-bdag-0368-04",
+      "rowLemma": "ὑπερβάλλω",
+      "cardLemma": "ὑπερβάλλω",
+      "metadata": "verbo",
+      "search": "ὑπερβάλλω verbo ultrapassar; superar; exceder BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερέβαλεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἦν ὑπερβάλλων τὸ φῶς αὐτοῦ ὑπὲρ πάντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὐπερβάλλων, ουσα, ον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπερβάλλουσα εὐδαιμονία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὸ ὑ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μέγεθος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πλοῦτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "χάρις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "φιλανθρωπία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "δόξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "δωρεαί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὑπ. τούτων) ὑπερβάλλουσα τῆς γνώσεως ἀγάπη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0245",
+      "ordinal": 7570,
+      "line": 74254,
+      "sourceParts": [
+        "ὑπερβολή, ῆς, ἡ"
+      ],
+      "sourceHeader": "ὑπερβολή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 14,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0240",
+      "module": 368,
+      "card": 5,
+      "id": "entry-bdag-0368-05",
+      "rowLemma": "ὑπερβολή, ῆς, ἡ",
+      "cardLemma": "ὑπερβολή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπερβολή, ῆς, ἡ substantivo feminino excesso; qualidade extraordinária BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερβάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εὐσεβείας ὑπερβολή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπ. τυραννίδος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἡ ὑπ. τῆς δυνάμεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἡ ὑπ. τῶν ἀποκαλύψεων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἡ ὑπ. τῆς ἀγαθότητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑπ. τῆς θείας ἀγαθότητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὑπ. φαυλότητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "καθ’ ὑπερβολήν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ὑπὲρ δύναμιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "καθ’ ὑπ. ἁμαρτωλός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἔτι καθ’ ὑπερβολὴν ὁδὸν δείκνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "εἰς ὑπερβολήν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "βάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 6,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0246",
+      "ordinal": 7571,
+      "line": 74258,
+      "sourceParts": [
+        "ὑπερδοξάζω"
+      ],
+      "sourceHeader": "ὑπερδοξάζω",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0241",
+      "module": 368,
+      "card": 6,
+      "id": "entry-bdag-0368-06",
+      "rowLemma": "ὑπερδοξάζω",
+      "cardLemma": "ὑπερδοξάζω",
+      "metadata": "verbo",
+      "search": "ὑπερδοξάζω verbo gloriar-se; irromper em louvor BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0247",
+      "ordinal": 7572,
+      "line": 74262,
+      "sourceParts": [
+        "ὑπερεγώ"
+      ],
+      "sourceHeader": "ὑπερεγώ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ORTHOGRAPHIC_NOTE_WITH_REMISSION",
+      "sourceSeries": "F03-0242",
+      "module": 368,
+      "card": 7,
+      "id": "entry-bdag-0368-07",
+      "rowLemma": "ὑπερεγώ",
+      "cardLemma": "ὑπερεγώ",
+      "metadata": "forma gráfica",
+      "search": "ὑπερεγώ forma gráfica ὑπὲρ ἐγώ; eu ainda mais BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπὲρ ἐγώ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπέρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "ὑπέρ C",
+      "targetLiteralPresent": true,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0248",
+      "ordinal": 7573,
+      "line": 74266,
+      "sourceParts": [
+        "ὑπερεῖδον"
+      ],
+      "sourceHeader": "ὑπερεῖδον",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0243",
+      "module": 368,
+      "card": 8,
+      "id": "entry-bdag-0368-08",
+      "rowLemma": "ὑπερεῖδον",
+      "cardLemma": "ὑπερεῖδον",
+      "metadata": "forma verbal",
+      "search": "ὑπερεῖδον forma verbal segundo aoristo de ὑπεροράω BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπεροράω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "ὑπεροράω",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0249",
+      "ordinal": 7574,
+      "line": 74270,
+      "sourceParts": [
+        "ὑπερέκεινα"
+      ],
+      "sourceHeader": "ὑπερέκεινα",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0244",
+      "module": 368,
+      "card": 9,
+      "id": "entry-bdag-0368-09",
+      "rowLemma": "ὑπερέκεινα",
+      "cardLemma": "ὑπερέκεινα",
+      "metadata": "advérbio",
+      "search": "ὑπερέκεινα advérbio além BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐκεῖνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐπέκεινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπέκεινα ῥήτορες λέγουσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπερέκεινα δὲ μόνοι οἱ σύρφακες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὰ ὑπερέκεινα ὑμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μέρη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐκεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0250",
+      "ordinal": 7575,
+      "line": 74274,
+      "sourceParts": [
+        "ὑπερεκπερισσοῦ"
+      ],
+      "sourceHeader": "ὑπερεκπερισσοῦ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0245",
+      "module": 368,
+      "card": 10,
+      "id": "entry-bdag-0368-10",
+      "rowLemma": "ὑπερεκπερισσοῦ",
+      "cardLemma": "ὑπερεκπερισσοῦ",
+      "metadata": "advérbio",
+      "search": "ὑπερεκπερισσοῦ advérbio além de toda medida; infinitamente mais BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπ. δεῖσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερεκπερισσῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπ. ὧν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τούτων ἅ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "περί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0251",
+      "ordinal": 7576,
+      "line": 74278,
+      "sourceParts": [
+        "ὑπερεκπερισσῶς"
+      ],
+      "sourceHeader": "ὑπερεκπερισσῶς",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0246",
+      "module": 368,
+      "card": 11,
+      "id": "entry-bdag-0368-11",
+      "rowLemma": "ὑπερεκπερισσῶς",
+      "cardLemma": "ὑπερεκπερισσῶς",
+      "metadata": "advérbio",
+      "search": "ὑπερεκπερισσῶς advérbio além de toda medida BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἡγέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερεκπερισσοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0252",
+      "ordinal": 7577,
+      "line": 74282,
+      "sourceParts": [
+        "ὑπερεκτείνω"
+      ],
+      "sourceHeader": "ὑπερεκτείνω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0247",
+      "module": 368,
+      "card": 12,
+      "id": "entry-bdag-0368-12",
+      "rowLemma": "ὑπερεκτείνω",
+      "cardLemma": "ὑπερεκτείνω",
+      "metadata": "verbo",
+      "search": "ὑπερεκτείνω verbo estender para além; exceder os limites BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερεκτείνομεν ἑαυτούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τανυ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0253",
+      "ordinal": 7578,
+      "line": 74286,
+      "sourceParts": [
+        "ὑπερεκχύν(ν)ω"
+      ],
+      "sourceHeader": "ὑπερεκχύν(ν)ω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0248",
+      "module": 368,
+      "card": 13,
+      "id": "entry-bdag-0368-13",
+      "rowLemma": "ὑπερεκχύν(ν)ω",
+      "cardLemma": "ὑπερεκχύν(ν)ω",
+      "metadata": "verbo",
+      "search": "ὑπερεκχύν(ν)ω verbo derramar por cima; transbordar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερεκχέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐκχέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερεκχέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπερεκχυννόμενον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0254",
+      "ordinal": 7579,
+      "line": 74290,
+      "sourceParts": [
+        "ὑπερεντυγχάνω"
+      ],
+      "sourceHeader": "ὑπερεντυγχάνω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0249",
+      "module": 368,
+      "card": 14,
+      "id": "entry-bdag-0368-14",
+      "rowLemma": "ὑπερεντυγχάνω",
+      "cardLemma": "ὑπερεντυγχάνω",
+      "metadata": "verbo",
+      "search": "ὑπερεντυγχάνω verbo interceder; suplicar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπὲρ ἡμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐντυγχάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0255",
+      "ordinal": 7580,
+      "line": 74294,
+      "sourceParts": [
+        "ὑπερεπαινέω"
+      ],
+      "sourceHeader": "ὑπερεπαινέω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0250",
+      "module": 368,
+      "card": 15,
+      "id": "entry-bdag-0368-15",
+      "rowLemma": "ὑπερεπαινέω",
+      "cardLemma": "ὑπερεπαινέω",
+      "metadata": "verbo",
+      "search": "ὑπερεπαινέω verbo louvar grandemente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "αἶνος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0256",
+      "ordinal": 7581,
+      "line": 74298,
+      "sourceParts": [
+        "ὑπερευφραίνομαι"
+      ],
+      "sourceHeader": "ὑπερευφραίνομαι",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0251",
+      "module": 368,
+      "card": 16,
+      "id": "entry-bdag-0368-16",
+      "rowLemma": "ὑπερευφραίνομαι",
+      "cardLemma": "ὑπερευφραίνομαι",
+      "metadata": "verbo",
+      "search": "ὑπερευφραίνομαι verbo alegrar-se extraordinariamente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐπί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "φρήν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0257",
+      "ordinal": 7582,
+      "line": 74302,
+      "sourceParts": [
+        "ὑπερευχαριστέω"
+      ],
+      "sourceHeader": "ὑπερευχαριστέω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0252",
+      "module": 368,
+      "card": 17,
+      "id": "entry-bdag-0368-17",
+      "rowLemma": "ὑπερευχαριστέω",
+      "cardLemma": "ὑπερευχαριστέω",
+      "metadata": "verbo",
+      "search": "ὑπερευχαριστέω verbo dar sinceras graças BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χάρις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0258",
+      "ordinal": 7583,
+      "line": 74307,
+      "sourceParts": [
+        "ὑπερέχω"
+      ],
+      "sourceHeader": "ὑπερέχω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0253",
+      "module": 368,
+      "card": 18,
+      "id": "entry-bdag-0368-18",
+      "rowLemma": "ὑπερέχω",
+      "cardLemma": "ὑπερέχω",
+      "metadata": "verbo",
+      "search": "ὑπερέχω verbo elevar-se acima; exercer autoridade; superar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερέξω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 5,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0259",
+      "ordinal": 7584,
+      "line": 74328,
+      "sourceParts": [
+        "ὑπερηφανέω"
+      ],
+      "sourceHeader": "ὑπερηφανέω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0254",
+      "module": 368,
+      "card": 19,
+      "id": "entry-bdag-0368-19",
+      "rowLemma": "ὑπερηφανέω",
+      "cardLemma": "ὑπερηφανέω",
+      "metadata": "verbo",
+      "search": "ὑπερηφανέω verbo ser arrogante; desprezar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερήφανος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερηφάνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0260",
+      "ordinal": 7585,
+      "line": 74339,
+      "sourceParts": [
+        "ὑπερηφανία, ας, ἡ"
+      ],
+      "sourceHeader": "ὑπερηφανία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0255",
+      "module": 368,
+      "card": 20,
+      "id": "entry-bdag-0368-20",
+      "rowLemma": "ὑπερηφανία, ας, ἡ",
+      "cardLemma": "ὑπερηφανία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπερηφανία, ας, ἡ substantivo feminino arrogância; altivez; orgulho BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ῥιφεὶς ἐπὶ γῆς διὰ τὴν ὑ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀλαζονεία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀλαζονεία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀλαζ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "βδελυκτὴ ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑπερηφανίαν μεγάλην ἐνδύσασθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "φαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0261",
+      "ordinal": 7586,
+      "line": 74343,
+      "sourceParts": [
+        "ὑπερήφανος, ον"
+      ],
+      "sourceHeader": "ὑπερήφανος, ον",
+      "c71": 1,
+      "c72Count": 14,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0256",
+      "module": 369,
+      "card": 1,
+      "id": "entry-bdag-0369-01",
+      "rowLemma": "ὑπερήφανος, ον",
+      "cardLemma": "ὑπερήφανος, ον",
+      "metadata": "adjetivo",
+      "search": "ὑπερήφανος, ον adjetivo arrogante; altivo; orgulhoso BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "φαίνομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀσεβής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τοὺς ὑπερηφανοῦντας παρὰ θεοῖς μισουμένους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "διανοίᾳ καρδίας αὐτῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "διάνοια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀλαζών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὑβριστής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ταπεινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ταπεινοῖ τοὺς ὑπερηφάνους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὑπ. αὐθάδεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "οὐδὲν ὑπερήφανον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "φαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 5,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0262",
+      "ordinal": 7587,
+      "line": 74347,
+      "sourceParts": [
+        "ὑπέρλαμπρος, ον"
+      ],
+      "sourceHeader": "ὑπέρλαμπρος, ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0257",
+      "module": 369,
+      "card": 2,
+      "id": "entry-bdag-0369-02",
+      "rowLemma": "ὑπέρλαμπρος, ον",
+      "cardLemma": "ὑπέρλαμπρος, ον",
+      "metadata": "adjetivo",
+      "search": "ὑπέρλαμπρος, ον adjetivo extraordinariamente brilhante BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀκτῖνες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χῶρος ὑπέρλαμπρος τῷ φωτί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "λάμπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0263",
+      "ordinal": 7588,
+      "line": 74351,
+      "sourceParts": [
+        "ὑπερλίαν"
+      ],
+      "sourceHeader": "ὑπερλίαν",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0258",
+      "module": 369,
+      "card": 3,
+      "id": "entry-bdag-0369-03",
+      "rowLemma": "ὑπερλίαν",
+      "cardLemma": "ὑπερλίαν",
+      "metadata": "advérbio",
+      "search": "ὑπερλίαν advérbio extraordinariamente; além da medida BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οἱ ὑπερλίαν ἀπόστολοι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0264",
+      "ordinal": 7589,
+      "line": 74355,
+      "sourceParts": [
+        "ὑπέρμαχος, ου, ὁ"
+      ],
+      "sourceHeader": "ὑπέρμαχος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0259",
+      "module": 369,
+      "card": 4,
+      "id": "entry-bdag-0369-04",
+      "rowLemma": "ὑπέρμαχος, ου, ὁ",
+      "cardLemma": "ὑπέρμαχος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ὑπέρμαχος, ου, ὁ substantivo masculino paladino; defensor BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μάχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0265",
+      "ordinal": 7590,
+      "line": 74359,
+      "sourceParts": [
+        "ὑπερνικάω"
+      ],
+      "sourceHeader": "ὑπερνικάω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0260",
+      "module": 369,
+      "card": 5,
+      "id": "entry-bdag-0369-05",
+      "rowLemma": "ὑπερνικάω",
+      "cardLemma": "ὑπερνικάω",
+      "metadata": "verbo",
+      "search": "ὑπερνικάω verbo prevalecer completamente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καλὸν τὸ νικᾶν, ὑπερνικᾶν δὲ σφαλερόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "νικᾷ, καὶ μὴ ὑπερνικᾷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερνικάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἁμιλλάομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "νικᾶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑπερνικῶμεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "νίκην κ. ὑπέρτερον εὖχος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "νίκη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0266",
+      "ordinal": 7591,
+      "line": 74363,
+      "sourceParts": [
+        "ὑπέρογκος, ον"
+      ],
+      "sourceHeader": "ὑπέρογκος, ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0261",
+      "module": 369,
+      "card": 6,
+      "id": "entry-bdag-0369-06",
+      "rowLemma": "ὑπέρογκος, ον",
+      "cardLemma": "ὑπέρογκος, ον",
+      "metadata": "adjetivo",
+      "search": "ὑπέρογκος, ον adjetivo altivo; pomposo; bombástico BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "γλῶσσα ὑπέρογκος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λαλεῖν ὑπέρογκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὄγκος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0267",
+      "ordinal": 7592,
+      "line": 74368,
+      "sourceParts": [
+        "ὑπεροράω"
+      ],
+      "sourceHeader": "ὑπεροράω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0262",
+      "module": 369,
+      "card": 7,
+      "id": "entry-bdag-0369-07",
+      "rowLemma": "ὑπεροράω",
+      "cardLemma": "ὑπεροράω",
+      "metadata": "verbo",
+      "search": "ὑπεροράω verbo desdenhar; desprezar; relevar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερόψομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερεῖδον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπεροφθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπερεωραμένη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0268",
+      "ordinal": 7593,
+      "line": 74380,
+      "sourceParts": [
+        "ὑπεροχή, ῆς, ἡ"
+      ],
+      "sourceHeader": "ὑπεροχή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0263",
+      "module": 369,
+      "card": 8,
+      "id": "entry-bdag-0369-08",
+      "rowLemma": "ὑπεροχή, ῆς, ἡ",
+      "cardLemma": "ὑπεροχή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπεροχή, ῆς, ἡ substantivo feminino superioridade; preeminência; autoridade BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0269",
+      "ordinal": 7594,
+      "line": 74392,
+      "sourceParts": [
+        "ὑπερπερισσεύω"
+      ],
+      "sourceHeader": "ὑπερπερισσεύω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0264",
+      "module": 369,
+      "card": 9,
+      "id": "entry-bdag-0369-09",
+      "rowLemma": "ὑπερπερισσεύω",
+      "cardLemma": "ὑπερπερισσεύω",
+      "metadata": "verbo",
+      "search": "ὑπερπερισσεύω verbo superabundar; suprir prodigamente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερεπερίσσευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0270",
+      "ordinal": 7595,
+      "line": 74403,
+      "sourceParts": [
+        "ὑπερπερισσῶς"
+      ],
+      "sourceHeader": "ὑπερπερισσῶς",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0265",
+      "module": 369,
+      "card": 10,
+      "id": "entry-bdag-0369-10",
+      "rowLemma": "ὑπερπερισσῶς",
+      "cardLemma": "ὑπερπερισσῶς",
+      "metadata": "advérbio",
+      "search": "ὑπερπερισσῶς advérbio além de toda medida BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0271",
+      "ordinal": 7596,
+      "line": 74407,
+      "sourceParts": [
+        "ὑπερπλεονάζω"
+      ],
+      "sourceHeader": "ὑπερπλεονάζω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0266",
+      "module": 369,
+      "card": 11,
+      "id": "entry-bdag-0369-11",
+      "rowLemma": "ὑπερπλεονάζω",
+      "cardLemma": "ὑπερπλεονάζω",
+      "metadata": "verbo",
+      "search": "ὑπερπλεονάζω verbo abundar extraordinariamente; transbordar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερεπλεόνασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πλείων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0272",
+      "ordinal": 7597,
+      "line": 74411,
+      "sourceParts": [
+        "ὑπερσπουδάζω"
+      ],
+      "sourceHeader": "ὑπερσπουδάζω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0267",
+      "module": 369,
+      "card": 12,
+      "id": "entry-bdag-0369-12",
+      "rowLemma": "ὑπερσπουδάζω",
+      "cardLemma": "ὑπερσπουδάζω",
+      "metadata": "verbo",
+      "search": "ὑπερσπουδάζω verbo empenhar-se muito; esforçar-se BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερεσπουδακώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερεσπουδακώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερεσπουδακότα μανθάνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "σπεύδω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0273",
+      "ordinal": 7598,
+      "line": 74415,
+      "sourceParts": [
+        "ὑπέρτατος, η, ον"
+      ],
+      "sourceHeader": "ὑπέρτατος, η, ον",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0268",
+      "module": 369,
+      "card": 13,
+      "id": "entry-bdag-0369-13",
+      "rowLemma": "ὑπέρτατος, η, ον",
+      "cardLemma": "ὑπέρτατος, η, ον",
+      "metadata": "adjetivo",
+      "search": "ὑπέρτατος, η, ον adjetivo o mais elevado; supremo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερτάτη ὄψις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τῇ ὑπερτάτῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τάτῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "αὐτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "βουλήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑπέρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0274",
+      "ordinal": 7599,
+      "line": 74419,
+      "sourceParts": [
+        "ὑπερτίθημι"
+      ],
+      "sourceHeader": "ὑπερτίθημι",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0269",
+      "module": 369,
+      "card": 14,
+      "id": "entry-bdag-0369-14",
+      "rowLemma": "ὑπερτίθημι",
+      "cardLemma": "ὑπερτίθημι",
+      "metadata": "verbo",
+      "search": "ὑπερτίθημι verbo pôr de lado; eliminar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερεθέμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0275",
+      "ordinal": 7600,
+      "line": 74424,
+      "sourceParts": [
+        "ὑπερυψόω"
+      ],
+      "sourceHeader": "ὑπερυψόω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0270",
+      "module": 369,
+      "card": 15,
+      "id": "entry-bdag-0369-15",
+      "rowLemma": "ὑπερυψόω",
+      "cardLemma": "ὑπερυψόω",
+      "metadata": "verbo",
+      "search": "ὑπερυψόω verbo elevar; exaltar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερύψωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερύψωθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερυψώθης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπερυψωμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑψόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑψούμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὕψωμα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0276",
+      "ordinal": 7601,
+      "line": 74435,
+      "sourceParts": [
+        "ὑπερφρονέω"
+      ],
+      "sourceHeader": "ὑπερφρονέω",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0271",
+      "module": 369,
+      "card": 16,
+      "id": "entry-bdag-0369-16",
+      "rowLemma": "ὑπερφρονέω",
+      "cardLemma": "ὑπερφρονέω",
+      "metadata": "verbo",
+      "search": "ὑπερφρονέω verbo ter opinião excessivamente elevada de si mesmo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερεφρόνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "φρονεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "παραφρονεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "φρονεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐσωφρόνει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑπερεφρόνει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑπερφρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "καταφρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "φρήν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0277",
+      "ordinal": 7602,
+      "line": 74439,
+      "sourceParts": [
+        "ὑπερῷον, ου, τό"
+      ],
+      "sourceHeader": "ὑπερῷον, ου, τό",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0272",
+      "module": 369,
+      "card": 17,
+      "id": "entry-bdag-0369-17",
+      "rowLemma": "ὑπερῷον, ου, τό",
+      "cardLemma": "ὑπερῷον, ου, τό",
+      "metadata": "substantivo neutro",
+      "search": "ὑπερῷον, ου, τό substantivo neutro andar superior; aposento no andar de cima BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερῷος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἴκημα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερῴα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0278",
+      "ordinal": 7603,
+      "line": 74443,
+      "sourceParts": [
+        "ὑπερῷος, (α), ον"
+      ],
+      "sourceHeader": "ὑπερῷος, (α), ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0273",
+      "module": 369,
+      "card": 18,
+      "id": "entry-bdag-0369-18",
+      "rowLemma": "ὑπερῷος, (α), ον",
+      "cardLemma": "ὑπερῷος, (α), ον",
+      "metadata": "adjetivo",
+      "search": "ὑπερῷος, (α), ον adjetivo no andar superior; sob o telhado BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δωμάτιον ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δωμάτιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερῴα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0279",
+      "ordinal": 7604,
+      "line": 74447,
+      "sourceParts": [
+        "ὑπέχω"
+      ],
+      "sourceHeader": "ὑπέχω",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0274",
+      "module": 369,
+      "card": 19,
+      "id": "entry-bdag-0369-19",
+      "rowLemma": "ὑπέχω",
+      "cardLemma": "ὑπέχω",
+      "metadata": "verbo",
+      "search": "ὑπέχω verbo sofrer punição BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑφέξειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπέσχον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑφέξεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δίκην ὑπέχειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δίκη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὅπως τὴν προσήκουσαν δίκην ὑπόσχωσι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑπ. τιμωρίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ζημίαν ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὑπ. κόλασιν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0280",
+      "ordinal": 7605,
+      "line": 74451,
+      "sourceParts": [
+        "ὑπήκοος, ον"
+      ],
+      "sourceHeader": "ὑπήκοος, ον",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0275",
+      "module": 369,
+      "card": 20,
+      "id": "entry-bdag-0369-20",
+      "rowLemma": "ὑπήκοος, ον",
+      "cardLemma": "ὑπήκοος, ον",
+      "metadata": "adjetivo",
+      "search": "ὑπήκοος, ον adjetivo obediente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπακούω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῇ ἐντολῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπ. γενέσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εἰς πάντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀκούω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0281",
+      "ordinal": 7606,
+      "line": 74455,
+      "sourceParts": [
+        "ὑπήνεγκα"
+      ],
+      "sourceHeader": "ὑπήνεγκα",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0276",
+      "module": 370,
+      "card": 1,
+      "id": "entry-bdag-0370-01",
+      "rowLemma": "ὑπήνεγκα",
+      "cardLemma": "ὑπήνεγκα",
+      "metadata": "remissão",
+      "search": "ὑπήνεγκα remissão v. ὑποφέρω. BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποφέρω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "ὑποφέρω.",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0282",
+      "ordinal": 7607,
+      "line": 74459,
+      "sourceParts": [
+        "ὑπηρεσία, ας, ἡ"
+      ],
+      "sourceHeader": "ὑπηρεσία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0277",
+      "module": 370,
+      "card": 2,
+      "id": "entry-bdag-0370-02",
+      "rowLemma": "ὑπηρεσία, ας, ἡ",
+      "cardLemma": "ὑπηρεσία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπηρεσία, ας, ἡ substantivo feminino serviço BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπηρέτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπηρετέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἡ τῷ θεῷ ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πρὸς τὴν ἀτιμοτάτην ὑπηρεσίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπηρέτης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0283",
+      "ordinal": 7608,
+      "line": 74463,
+      "sourceParts": [
+        "ὑπηρετέω"
+      ],
+      "sourceHeader": "ὑπηρετέω",
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0278",
+      "module": 370,
+      "card": 3,
+      "id": "entry-bdag-0370-03",
+      "rowLemma": "ὑπηρετέω",
+      "cardLemma": "ὑπηρετέω",
+      "metadata": "verbo",
+      "search": "ὑπηρετέω verbo servir; prestar serviço; ser útil BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπηρετήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπηρέτησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπηρεσία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Δαυὶδ ὑπηρετήσας τῇ τοῦ θεοῦ βουλῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπ. θεῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐν λόγῳ θεοῦ ὑπηρετεῖ μοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑπ. τί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ταῖς χρείαις μου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τῇ διακονία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ὑπηρέτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ὑπηρέτης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0284",
+      "ordinal": 7609,
+      "line": 74467,
+      "sourceParts": [
+        "ὑπηρέτης, ου, ὁ"
+      ],
+      "sourceHeader": "ὑπηρέτης, ου, ὁ",
+      "c71": 1,
+      "c72Count": 22,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0279",
+      "module": 370,
+      "card": 4,
+      "id": "entry-bdag-0370-04",
+      "rowLemma": "ὑπηρέτης, ου, ὁ",
+      "cardLemma": "ὑπηρέτης, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ὑπηρέτης, ου, ὁ substantivo masculino auxiliar; assistente; servidor BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἡγούμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "παρέδωκε τοῖς ὑπηρέταις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀποκτεῖναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "παρέδωκεν τοῖς ὑπ. ἀνελεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πέμψας ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὁ δικαστὴς παραδίδωσι τ. ὑπηρέταις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δοῦλοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ὑπηρέτης ἐς τὰ μαντεύματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ὑπ. τῶν τελετῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὑπ. τοῦ Διός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ὑπ. τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "τὸν εὐεργετοῦντά σε εἰς ψυχὴν ὡς ὑπηρέτην θεοῦ μετὰ θεὸν τίμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "θεοῦ ὑπηρέται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "οἰκονόμοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "πάρεδροι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "τῆς πατρίδος ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "ὑπηρέται τοῦ λόγου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "ἐκκλησίας θεοῦ ὑπηρέται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "οἱ τῶν ἐχθρῶν ὑπηρέται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 10,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0285",
+      "ordinal": 7610,
+      "line": 74471,
+      "sourceParts": [
+        "ὑπισχνέομαι"
+      ],
+      "sourceHeader": "ὑπισχνέομαι",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0280",
+      "module": 370,
+      "card": 5,
+      "id": "entry-bdag-0370-05",
+      "rowLemma": "ὑπισχνέομαι",
+      "cardLemma": "ὑπισχνέομαι",
+      "metadata": "verbo",
+      "search": "ὑπισχνέομαι verbo prometer BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπισχνέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπόσχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπεσχόμην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0286",
+      "ordinal": 7611,
+      "line": 74475,
+      "sourceParts": [
+        "ὕπνος, ου, ὁ"
+      ],
+      "sourceHeader": "ὕπνος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0281",
+      "module": 370,
+      "card": 6,
+      "id": "entry-bdag-0370-06",
+      "rowLemma": "ὕπνος, ου, ὁ",
+      "cardLemma": "ὕπνος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ὕπνος, ου, ὁ substantivo masculino sono BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατ’ ὕπνον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταφερόμενος ὕπνῳ βαθεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξ ὕπνου ἐγερθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξ ὕπνου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 5,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0287",
+      "ordinal": 7612,
+      "line": 74479,
+      "sourceParts": [
+        "ὑπνόω"
+      ],
+      "sourceHeader": "ὑπνόω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0282",
+      "module": 370,
+      "card": 7,
+      "id": "entry-bdag-0370-07",
+      "rowLemma": "ὑπνόω",
+      "cardLemma": "ὑπνόω",
+      "metadata": "verbo",
+      "search": "ὑπνόω verbo dormir; adormecer BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπνώσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὕπνωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὕπνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὕπνος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0288",
+      "ordinal": 7613,
+      "line": 74484,
+      "sourceParts": [
+        "ὑπό"
+      ],
+      "sourceHeader": "ὑπό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0283",
+      "module": 370,
+      "card": 8,
+      "id": "entry-bdag-0370-08",
+      "rowLemma": "ὑπό",
+      "cardLemma": "ὑπό",
+      "metadata": "preposição",
+      "search": "ὑπό preposição por; sob; abaixo de; por volta de BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0289",
+      "ordinal": 7614,
+      "line": 74537,
+      "sourceParts": [
+        "ὑποβάλλω"
+      ],
+      "sourceHeader": "ὑποβάλλω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0284",
+      "module": 370,
+      "card": 9,
+      "id": "entry-bdag-0370-09",
+      "rowLemma": "ὑποβάλλω",
+      "cardLemma": "ὑποβάλλω",
+      "metadata": "verbo",
+      "search": "ὑποβάλλω verbo instigar; subornar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέβαλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπεβλήθησαν κατήγοροι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπόβλητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ταῦτα ὑποβαλλόντων Ἰουδαίων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0290",
+      "ordinal": 7615,
+      "line": 74541,
+      "sourceParts": [
+        "ὑπογραμμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "ὑπογραμμός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0285",
+      "module": 370,
+      "card": 10,
+      "id": "entry-bdag-0370-10",
+      "rowLemma": "ὑπογραμμός, οῦ, ὁ",
+      "cardLemma": "ὑπογραμμός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ὑπογραμμός, οῦ, ὁ substantivo masculino modelo; exemplo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπογράφειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πάντα ὑπογράφειν τῷ πράττειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπομονῆς γενόμενος μέγιστος ὑπογραμμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τοῦτον ἡμῖν τὸν ὑπογραμμὸν ἔθηκε δι’ ἑαυτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "γράφω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0291",
+      "ordinal": 7616,
+      "line": 74546,
+      "sourceParts": [
+        "ὑποδεής, ές"
+      ],
+      "sourceHeader": "ὑποδεής, ές",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0286",
+      "module": 370,
+      "card": 11,
+      "id": "entry-bdag-0370-11",
+      "rowLemma": "ὑποδεής, ές",
+      "cardLemma": "ὑποδεής, ές",
+      "metadata": "adjetivo",
+      "search": "ὑποδεής, ές adjetivo inferior; subordinado BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0292",
+      "ordinal": 7617,
+      "line": 74558,
+      "sourceParts": [
+        "ὑπόδειγμα, ατος, τό"
+      ],
+      "sourceHeader": "ὑπόδειγμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0287",
+      "module": 370,
+      "card": 12,
+      "id": "entry-bdag-0370-12",
+      "rowLemma": "ὑπόδειγμα, ατος, τό",
+      "cardLemma": "ὑπόδειγμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "search": "ὑπόδειγμα, ατος, τό substantivo neutro exemplo; modelo; esboço; símbolo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποδείκνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "παράδειγμα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0293",
+      "ordinal": 7618,
+      "line": 74570,
+      "sourceParts": [
+        "ὑποδείκνυμι"
+      ],
+      "sourceHeader": "ὑποδείκνυμι",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0288",
+      "module": 370,
+      "card": 13,
+      "id": "entry-bdag-0370-13",
+      "rowLemma": "ὑποδείκνυμι ou ύω",
+      "cardLemma": "ὑποδείκνυμι ou ύω",
+      "metadata": "verbo",
+      "search": "ὑποδείκνυμι ou ύω verbo indicar; mostrar; instruir; advertir BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "HEADER_EXTENSION_DOCUMENTED",
+      "relation": "CONFIRMED_BY_SOURCE_HEADER_AND_IMMEDIATE_CONTEXT",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποδείξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπέδειξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑποδειχθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπεδείχθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑποδεδειγμένα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "note": "A alternativa ύω figura imediatamente após o c71, introduzida por or, traduzido por ou. Ampliação fiel do cabeçalho, não novo artigo."
+    },
+    {
+      "seriesId": "F04-0294",
+      "ordinal": 7619,
+      "line": 74581,
+      "sourceParts": [
+        "ὑποδέχομαι"
+      ],
+      "sourceHeader": "ὑποδέχομαι",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0289",
+      "module": 370,
+      "card": 14,
+      "id": "entry-bdag-0370-14",
+      "rowLemma": "ὑποδέχομαι",
+      "cardLemma": "ὑποδέχομαι",
+      "metadata": "verbo",
+      "search": "ὑποδέχομαι verbo acolher; receber hospitaleiramente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποδέξονται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπεδεξάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑποδέδεγμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινὰ εἰς τὴν οἰκίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "εἰς τὴν οἰκίαν ὑποδέχεσθαι αὐτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "οἰκία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὑπ. τινα εἰς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0295",
+      "ordinal": 7620,
+      "line": 74585,
+      "sourceParts": [
+        "ὑποδέω"
+      ],
+      "sourceHeader": "ὑποδέω",
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0290",
+      "module": 370,
+      "card": 15,
+      "id": "entry-bdag-0370-15",
+      "rowLemma": "ὑποδέω",
+      "cardLemma": "ὑποδέω",
+      "metadata": "verbo",
+      "search": "ὑποδέω verbo atar por baixo; calçar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέδησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποδέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπεδησάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑποδεδεμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑποδήματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "σάνδαλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑποδήματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὑπόδησαι τὰ σανδάλιά σου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τὸν ἀριστερὸν πόδα ὑποδεδεμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "τοὺς πόδας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "δέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0296",
+      "ordinal": 7621,
+      "line": 74589,
+      "sourceParts": [
+        "ὑπόδημα, ατος, τό"
+      ],
+      "sourceHeader": "ὑπόδημα, ατος, τό",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0291",
+      "module": 370,
+      "card": 16,
+      "id": "entry-bdag-0370-16",
+      "rowLemma": "ὑπόδημα, ατος, τό",
+      "cardLemma": "ὑπόδημα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "search": "ὑπόδημα, ατος, τό substantivo neutro sandália; calçado BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποδέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "(τὰ) ὑποδήματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Αγγελος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τῶν ποδῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ποδός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὸ ὑπόδημα τῶν ποδῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 7,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0297",
+      "ordinal": 7622,
+      "line": 74593,
+      "sourceParts": [
+        "ὑπόδικος, ον"
+      ],
+      "sourceHeader": "ὑπόδικος, ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0292",
+      "module": 370,
+      "card": 17,
+      "id": "entry-bdag-0370-17",
+      "rowLemma": "ὑπόδικος, ον",
+      "cardLemma": "ὑπόδικος, ον",
+      "metadata": "adjetivo",
+      "search": "ὑπόδικος, ον adjetivo sujeito a julgamento; responsável BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τῷ ἀδικουμένῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῷ θεῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δίκη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0298",
+      "ordinal": 7623,
+      "line": 74597,
+      "sourceParts": [
+        "ὑπόδουλος, ον"
+      ],
+      "sourceHeader": "ὑπόδουλος, ον",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0293",
+      "module": 370,
+      "card": 18,
+      "id": "entry-bdag-0370-18",
+      "rowLemma": "ὑπόδουλος, ον",
+      "cardLemma": "ὑπόδουλος, ον",
+      "metadata": "adjetivo",
+      "search": "ὑπόδουλος, ον adjetivo escravizado; submetido como escravo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "γίνεσθαί τινι ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0299",
+      "ordinal": 7624,
+      "line": 74601,
+      "sourceParts": [
+        "ὑποδραμών"
+      ],
+      "sourceHeader": "ὑποδραμών",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0294",
+      "module": 370,
+      "card": 19,
+      "id": "entry-bdag-0370-19",
+      "rowLemma": "ὑποδραμών",
+      "cardLemma": "ὑποδραμών",
+      "metadata": "remissão",
+      "search": "ὑποδραμών remissão v. ὑποτρέχω BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποτρέχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "ὑποτρέχω",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0300",
+      "ordinal": 7625,
+      "line": 74605,
+      "sourceParts": [
+        "ὑποδύομαι"
+      ],
+      "sourceHeader": "ὑποδύομαι",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0295",
+      "module": 370,
+      "card": 20,
+      "id": "entry-bdag-0370-20",
+      "rowLemma": "ὑποδύομαι",
+      "cardLemma": "ὑποδύομαι",
+      "metadata": "verbo",
+      "search": "ὑποδύομαι verbo colocar-se debaixo; tomar posição sob BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποδύσαντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποδέδυκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑποδεδύκειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπό τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπὸ τὰς γωνίας τοῦ λίθου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐκ τῶν πλευρῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δύω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0301",
+      "ordinal": 7626,
+      "line": 74609,
+      "sourceParts": [
+        "ὑποζύγιον, ου, τό"
+      ],
+      "sourceHeader": "ὑποζύγιον, ου, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0296",
+      "module": 371,
+      "card": 1,
+      "id": "entry-bdag-0371-01",
+      "rowLemma": "ὑποζύγιον, ου, τό",
+      "cardLemma": "ὑποζύγιον, ου, τό",
+      "metadata": "substantivo neutro",
+      "search": "ὑποζύγιον, ου, τό substantivo neutro jumento; animal de carga BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ζεύγνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0302",
+      "ordinal": 7627,
+      "line": 74613,
+      "sourceParts": [
+        "ὑποζώννυμι"
+      ],
+      "sourceHeader": "ὑποζώννυμι",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0297",
+      "module": 371,
+      "card": 2,
+      "id": "entry-bdag-0371-02",
+      "rowLemma": "ὑποζώννυμι",
+      "cardLemma": "ὑποζώννυμι",
+      "metadata": "verbo",
+      "search": "ὑποζώννυμι verbo cingir por baixo; reforçar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποζωννύς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπόζωσον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπεζωσμέναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑποζώματα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0303",
+      "ordinal": 7628,
+      "line": 74617,
+      "sourceParts": [
+        "ὑποκάτω"
+      ],
+      "sourceHeader": "ὑποκάτω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0298",
+      "module": 371,
+      "card": 3,
+      "id": "entry-bdag-0371-03",
+      "rowLemma": "ὑποκάτω",
+      "cardLemma": "ὑποκάτω",
+      "metadata": "advérbio; preposição",
+      "search": "ὑποκάτω advérbio; preposição sob; abaixo de BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑ. σελήνης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπὸ τὴν συκῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 6,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0304",
+      "ordinal": 7629,
+      "line": 74621,
+      "sourceParts": [
+        "ὑποκάτωθεν"
+      ],
+      "sourceHeader": "ὑποκάτωθεν",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0299",
+      "module": 371,
+      "card": 4,
+      "id": "entry-bdag-0371-04",
+      "rowLemma": "ὑποκάτωθεν",
+      "cardLemma": "ὑποκάτωθεν",
+      "metadata": "advérbio; preposição",
+      "search": "ὑποκάτωθεν advérbio; preposição de baixo; de sob BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπ. τοῦ οὐρανοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0305",
+      "ordinal": 7630,
+      "line": 74626,
+      "sourceParts": [
+        "ὑπόκειμαι"
+      ],
+      "sourceHeader": "ὑπόκειμαι",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0300",
+      "module": 371,
+      "card": 5,
+      "id": "entry-bdag-0371-05",
+      "rowLemma": "ὑπόκειμαι",
+      "cardLemma": "ὑπόκειμαι",
+      "metadata": "verbo",
+      "search": "ὑπόκειμαι verbo jazer abaixo; estar sujeito BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διατίθημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0306",
+      "ordinal": 7631,
+      "line": 74643,
+      "sourceParts": [
+        "ὑποκρίνομαι"
+      ],
+      "sourceHeader": "ὑποκρίνομαι",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0301",
+      "module": 371,
+      "card": 6,
+      "id": "entry-bdag-0371-06",
+      "rowLemma": "ὑποκρίνομαι",
+      "cardLemma": "ὑποκρίνομαι",
+      "metadata": "verbo",
+      "search": "ὑποκρίνομαι verbo fingir; dissimular BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποκρίνασθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπεκρίθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀποκρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0307",
+      "ordinal": 7632,
+      "line": 74647,
+      "sourceParts": [
+        "ὑπόκρισις, εως, ἡ"
+      ],
+      "sourceHeader": "ὑπόκρισις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0302",
+      "module": 371,
+      "card": 7,
+      "id": "entry-bdag-0371-07",
+      "rowLemma": "ὑπόκρισις, εως, ἡ",
+      "cardLemma": "ὑπόκρισις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπόκρισις, εως, ἡ substantivo feminino fingimento; dissimulação; hipocrisia BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποκρίνομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πᾶσαν ὑπόκρισιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν ὑποκρίσει ψευδολόγων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐν ὑποκρίσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μεθ’ ὑποκρίσεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κατὰ μηδεμίαν ὑπόκρισιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κατὰ ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἄτερ ὑποκρίσεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 7,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0308",
+      "ordinal": 7633,
+      "line": 74651,
+      "sourceParts": [
+        "ὑποκριτής, οῦ, ὁ"
+      ],
+      "sourceHeader": "ὑποκριτής, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0303",
+      "module": 371,
+      "card": 8,
+      "id": "entry-bdag-0371-08",
+      "rowLemma": "ὑποκριτής, οῦ, ὁ",
+      "cardLemma": "ὑποκριτής, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ὑποκριτής, οῦ, ὁ substantivo masculino fingidor; dissimulador; hipócrita BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποκρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποκριτὴς φιλανθρωπίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀσεβής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "παράνομος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Ὑποκριτής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ΥΠΟΚΡΙΤΗΣ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0309",
+      "ordinal": 7634,
+      "line": 74656,
+      "sourceParts": [
+        "ὑπολαμβάνω"
+      ],
+      "sourceHeader": "ὑπολαμβάνω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0304",
+      "module": 371,
+      "card": 9,
+      "id": "entry-bdag-0371-09",
+      "rowLemma": "ὑπολαμβάνω",
+      "cardLemma": "ὑπολαμβάνω",
+      "metadata": "verbo",
+      "search": "ὑπολαμβάνω verbo elevar; acolher; responder; supor BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέλαβον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπείληφα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπειληφότες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπειλήφθω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0310",
+      "ordinal": 7635,
+      "line": 74673,
+      "sourceParts": [
+        "ὑπολαμπάς, άδος, ἡ"
+      ],
+      "sourceHeader": "ὑπολαμπάς, άδος, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0305",
+      "module": 371,
+      "card": 10,
+      "id": "entry-bdag-0371-10",
+      "rowLemma": "ὑπολαμπάς, άδος, ἡ",
+      "cardLemma": "ὑπολαμπάς, άδος, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπολαμπάς, άδος, ἡ substantivo feminino abertura; janela; tocha BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἦσαν λαμπάδες ἱκαναὶ ἐν τῷ ὑπερῴῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἦσαν ὑπολαμπάδες κτλ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπολαμπάδος καιομένης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λάμπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0311",
+      "ordinal": 7636,
+      "line": 74677,
+      "sourceParts": [
+        "ὑπόλειμμα"
+      ],
+      "sourceHeader": "ὑπόλειμμα",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0306",
+      "module": 371,
+      "card": 11,
+      "id": "entry-bdag-0371-11",
+      "rowLemma": "ὑπόλειμμα",
+      "cardLemma": "ὑπόλειμμα",
+      "metadata": "substantivo neutro",
+      "search": "ὑπόλειμμα substantivo neutro remanescente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπόλιμμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ατος, τό",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατάλειμμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λείπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0312",
+      "ordinal": 7637,
+      "line": 74681,
+      "sourceParts": [
+        "ὑπολείπω"
+      ],
+      "sourceHeader": "ὑπολείπω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0307",
+      "module": 371,
+      "card": 12,
+      "id": "entry-bdag-0371-12",
+      "rowLemma": "ὑπολείπω",
+      "cardLemma": "ὑπολείπω",
+      "metadata": "verbo",
+      "search": "ὑπολείπω verbo deixar subsistir; restar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπολίπωμεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπολείψομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπολιπόμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπολειφθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπελείφθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑπολέλειμμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0313",
+      "ordinal": 7638,
+      "line": 74685,
+      "sourceParts": [
+        "ὑπολήνιον, ου, τό"
+      ],
+      "sourceHeader": "ὑπολήνιον, ου, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0308",
+      "module": 371,
+      "card": 13,
+      "id": "entry-bdag-0371-13",
+      "rowLemma": "ὑπολήνιον, ου, τό",
+      "cardLemma": "ὑπολήνιον, ου, τό",
+      "metadata": "substantivo neutro",
+      "search": "ὑπολήνιον, ου, τό substantivo neutro cuba; recipiente de lagar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ληνός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0314",
+      "ordinal": 7639,
+      "line": 74689,
+      "sourceParts": [
+        "ὑπόλιμμα"
+      ],
+      "sourceHeader": "ὑπόλιμμα",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0309",
+      "module": 371,
+      "card": 14,
+      "id": "entry-bdag-0371-14",
+      "rowLemma": "ὑπόλιμμα",
+      "cardLemma": "ὑπόλιμμα",
+      "metadata": "remissão",
+      "search": "ὑπόλιμμα remissão v. ὑπόλειμμα BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπόλειμμα.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "ὑπόλειμμα.",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0315",
+      "ordinal": 7640,
+      "line": 74693,
+      "sourceParts": [
+        "ὑπολιμπάνω"
+      ],
+      "sourceHeader": "ὑπολιμπάνω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0310",
+      "module": 371,
+      "card": 15,
+      "id": "entry-bdag-0371-15",
+      "rowLemma": "ὑπολιμπάνω",
+      "cardLemma": "ὑπολιμπάνω",
+      "metadata": "verbo",
+      "search": "ὑπολιμπάνω verbo deixar; deixar para alguém BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λιμπάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λείπω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπολείπω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λιμπάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινί τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀπολιμπάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "λείπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0316",
+      "ordinal": 7641,
+      "line": 74697,
+      "sourceParts": [
+        "ὑπολύω"
+      ],
+      "sourceHeader": "ὑπολύω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0311",
+      "module": 371,
+      "card": 16,
+      "id": "entry-bdag-0371-16",
+      "rowLemma": "ὑπολύω",
+      "cardLemma": "ὑπολύω",
+      "metadata": "verbo",
+      "search": "ὑπολύω verbo desatar; descalçar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπ. αὐτὸν τὰ σάνδαλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπολύειν ἑαυτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0317",
+      "ordinal": 7642,
+      "line": 74701,
+      "sourceParts": [
+        "ὑπομειδιάω"
+      ],
+      "sourceHeader": "ὑπομειδιάω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0312",
+      "module": 371,
+      "card": 17,
+      "id": "entry-bdag-0371-17",
+      "rowLemma": "ὑπομειδιάω",
+      "cardLemma": "ὑπομειδιάω",
+      "metadata": "verbo",
+      "search": "ὑπομειδιάω verbo sorrir ligeiramente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπεμειδίασα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0318",
+      "ordinal": 7643,
+      "line": 74706,
+      "sourceParts": [
+        "ὑπομένω"
+      ],
+      "sourceHeader": "ὑπομένω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0313",
+      "module": 371,
+      "card": 18,
+      "id": "entry-bdag-0371-18",
+      "rowLemma": "ὑπομένω",
+      "cardLemma": "ὑπομένω",
+      "metadata": "verbo",
+      "search": "ὑπομένω verbo permanecer; perseverar; suportar; esperar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέμενον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπομενῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπέμεινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπομεμενηκώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπομεμενηκέναι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0319",
+      "ordinal": 7644,
+      "line": 74721,
+      "sourceParts": [
+        "ὑπομιμνῄσκω"
+      ],
+      "sourceHeader": "ὑπομιμνῄσκω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0314",
+      "module": 371,
+      "card": 19,
+      "id": "entry-bdag-0371-19",
+      "rowLemma": "ὑπομιμνῄσκω",
+      "cardLemma": "ὑπομιμνῄσκω",
+      "metadata": "verbo",
+      "search": "ὑπομιμνῄσκω verbo lembrar; trazer à memória; recordar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπομνήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπέμνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπεμνήσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0320",
+      "ordinal": 7645,
+      "line": 74745,
+      "sourceParts": [
+        "ὑπόμνησις, εως, ἡ"
+      ],
+      "sourceHeader": "ὑπόμνησις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0315",
+      "module": 371,
+      "card": 20,
+      "id": "entry-bdag-0371-20",
+      "rowLemma": "ὑπόμνησις, εως, ἡ",
+      "cardLemma": "ὑπόμνησις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπόμνησις, εως, ἡ substantivo feminino ato de lembrar; recordação BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπομιμνῄσκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0321",
+      "ordinal": 7646,
+      "line": 74757,
+      "sourceParts": [
+        "ὑπομονή, ῆς, ἡ"
+      ],
+      "sourceHeader": "ὑπομονή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0316",
+      "module": 372,
+      "card": 1,
+      "id": "entry-bdag-0372-01",
+      "rowLemma": "ὑπομονή, ῆς, ἡ",
+      "cardLemma": "ὑπομονή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπομονή, ῆς, ἡ substantivo feminino paciência; perseverança; expectativa BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπομένω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0322",
+      "ordinal": 7647,
+      "line": 74768,
+      "sourceParts": [
+        "ὑπομονητικός, ή, όν"
+      ],
+      "sourceHeader": "ὑπομονητικός, ή, όν",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0317",
+      "module": 372,
+      "card": 2,
+      "id": "entry-bdag-0372-02",
+      "rowLemma": "ὑπομονητικός, ή, όν",
+      "cardLemma": "ὑπομονητικός, ή, όν",
+      "metadata": "adjetivo",
+      "search": "ὑπομονητικός, ή, όν adjetivo paciente; perseverante BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπομονή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὸ ὑπομονητικόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μένω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0323",
+      "ordinal": 7648,
+      "line": 74772,
+      "sourceParts": [
+        "ὑπονοέω"
+      ],
+      "sourceHeader": "ὑπονοέω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0318",
+      "module": 372,
+      "card": 3,
+      "id": "entry-bdag-0372-03",
+      "rowLemma": "ὑπονοέω",
+      "cardLemma": "ὑπονοέω",
+      "metadata": "verbo",
+      "search": "ὑπονοέω verbo suspeitar; supor BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπενόουν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπονοήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπενόησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξ οὗ μείζονας ὑπονοίας ἀναγκασθήσομαι λαβεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "νόος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0324",
+      "ordinal": 7649,
+      "line": 74776,
+      "sourceParts": [
+        "ὑπόνοια, ας, ἡ"
+      ],
+      "sourceHeader": "ὑπόνοια, ας, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0319",
+      "module": 372,
+      "card": 4,
+      "id": "entry-bdag-0372-04",
+      "rowLemma": "ὑπόνοια, ας, ἡ",
+      "cardLemma": "ὑπόνοια, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπόνοια, ας, ἡ substantivo feminino suspeita; conjectura BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπονοέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπόνοιαι πονηραί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπόνοια πονηρά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "νόος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0325",
+      "ordinal": 7650,
+      "line": 74780,
+      "sourceParts": [
+        "ὑποπιάζω"
+      ],
+      "sourceHeader": "ὑποπιάζω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0320",
+      "module": 372,
+      "card": 5,
+      "id": "entry-bdag-0372-05",
+      "rowLemma": "ὑποπιάζω",
+      "cardLemma": "ὑποπιάζω",
+      "metadata": "remissão",
+      "search": "ὑποπιάζω remissão v. ὑπωπιάζω BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπωπιάζω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "ὑπωπιάζω.",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0326",
+      "ordinal": 7651,
+      "line": 74785,
+      "sourceParts": [
+        "ὑποπίπτω"
+      ],
+      "sourceHeader": "ὑποπίπτω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0321",
+      "module": 372,
+      "card": 6,
+      "id": "entry-bdag-0372-06",
+      "rowLemma": "ὑποπίπτω",
+      "cardLemma": "ὑποπίπτω",
+      "metadata": "verbo",
+      "search": "ὑποπίπτω verbo prostrar-se; enquadrar-se BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέπεσον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0327",
+      "ordinal": 7652,
+      "line": 74796,
+      "sourceParts": [
+        "ὑποπλέω"
+      ],
+      "sourceHeader": "ὑποπλέω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0322",
+      "module": 372,
+      "card": 7,
+      "id": "entry-bdag-0372-07",
+      "rowLemma": "ὑποπλέω",
+      "cardLemma": "ὑποπλέω",
+      "metadata": "verbo",
+      "search": "ὑποπλέω verbo navegar a sotavento BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέπλευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0328",
+      "ordinal": 7653,
+      "line": 74800,
+      "sourceParts": [
+        "ὑποπνέω"
+      ],
+      "sourceHeader": "ὑποπνέω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0323",
+      "module": 372,
+      "card": 8,
+      "id": "entry-bdag-0372-08",
+      "rowLemma": "ὑποπνέω",
+      "cardLemma": "ὑποπνέω",
+      "metadata": "verbo",
+      "search": "ὑποπνέω verbo soprar suavemente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέπνευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποπνεύσαντος νότου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0329",
+      "ordinal": 7654,
+      "line": 74804,
+      "sourceParts": [
+        "ὑποπόδιον, ου, τό"
+      ],
+      "sourceHeader": "ὑποπόδιον, ου, τό",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0324",
+      "module": 372,
+      "card": 9,
+      "id": "entry-bdag-0372-09",
+      "rowLemma": "ὑποπόδιον, ου, τό",
+      "cardLemma": "ὑποπόδιον, ου, τό",
+      "metadata": "substantivo neutro",
+      "search": "ὑποπόδιον, ου, τό substantivo neutro escabelo; apoio para os pés BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τιθέναι τινὰ ὑποπόδιον τῶν ποδῶν τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πούς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 8,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0330",
+      "ordinal": 7655,
+      "line": 74808,
+      "sourceParts": [
+        "ὑποπτεύω"
+      ],
+      "sourceHeader": "ὑποπτεύω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0325",
+      "module": 372,
+      "card": 10,
+      "id": "entry-bdag-0372-10",
+      "rowLemma": "ὑποπτεύω",
+      "cardLemma": "ὑποπτεύω",
+      "metadata": "verbo",
+      "search": "ὑποπτεύω verbo suspeitar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑφοράω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπόψομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑποψία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπώπτευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑποπτευθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὄπωπα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0331",
+      "ordinal": 7656,
+      "line": 74812,
+      "sourceParts": [
+        "ὑπορθόω"
+      ],
+      "sourceHeader": "ὑπορθόω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0326",
+      "module": 372,
+      "card": 11,
+      "id": "entry-bdag-0372-11",
+      "rowLemma": "ὑπορθόω",
+      "cardLemma": "ὑπορθόω",
+      "metadata": "verbo",
+      "search": "ὑπορθόω verbo sustentar; ajudar a ficar ereto BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὀρθός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0332",
+      "ordinal": 7657,
+      "line": 74817,
+      "sourceParts": [
+        "ὑπόστασις, εως, ἡ"
+      ],
+      "sourceHeader": "ὑπόστασις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0327",
+      "module": 372,
+      "card": 12,
+      "id": "entry-bdag-0372-12",
+      "rowLemma": "ὑπόστασις, εως, ἡ",
+      "cardLemma": "ὑπόστασις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑπόστασις, εως, ἡ substantivo feminino essência; realidade; empreendimento; condição; título de propriedade BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑφίστημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0333",
+      "ordinal": 7658,
+      "line": 74841,
+      "sourceParts": [
+        "ὑποστέλλω"
+      ],
+      "sourceHeader": "ὑποστέλλω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0328",
+      "module": 372,
+      "card": 13,
+      "id": "entry-bdag-0372-13",
+      "rowLemma": "ὑποστέλλω",
+      "cardLemma": "ὑποστέλλω",
+      "metadata": "verbo",
+      "search": "ὑποστέλλω verbo recuar; retirar-se; esquivar-se; calar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέστελλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπεστειλάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑποστολή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0334",
+      "ordinal": 7659,
+      "line": 74867,
+      "sourceParts": [
+        "ὑποστολή, ῆς, ἡ"
+      ],
+      "sourceHeader": "ὑποστολή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0329",
+      "module": 372,
+      "card": 14,
+      "id": "entry-bdag-0372-14",
+      "rowLemma": "ὑποστολή, ῆς, ἡ",
+      "cardLemma": "ὑποστολή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑποστολή, ῆς, ἡ substantivo feminino hesitação; timidez BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποστέλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οὐκ ἐσμὲν ὑποστολῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "στέλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0335",
+      "ordinal": 7660,
+      "line": 74871,
+      "sourceParts": [
+        "ὑποστρέφω"
+      ],
+      "sourceHeader": "ὑποστρέφω",
+      "c71": 1,
+      "c72Count": 23,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0330",
+      "module": 372,
+      "card": 15,
+      "id": "entry-bdag-0372-15",
+      "rowLemma": "ὑποστρέφω",
+      "cardLemma": "ὑποστρέφω",
+      "metadata": "verbo",
+      "search": "ὑποστρέφω verbo voltar; retornar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέστρεφον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποστρέψω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπέστρεψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εἰς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "εἰς Ἱερος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "εἰς τὸν τόπον αὐτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "εἰς τὴν οἰκίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "εἰς τὰ ἴδια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἴδιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "εἰς διαφθοράν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "διά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἀπό",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἀπὸ τ. πολιορκίας ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἀπὸ τῆς κοπῆς τῶν βασιλέων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "εἰς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἀπό",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "ἐκ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "ἐκ τῆς ἁγίας ἐντολῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "ἐντολή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "ζ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "ἀνακάμπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "ἐπιστρέφω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "ἐπί τινα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 14,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0336",
+      "ordinal": 7661,
+      "line": 74875,
+      "sourceParts": [
+        "ὑποστρωννύω",
+        "ὑποστρώννυμι"
+      ],
+      "sourceHeader": "ὑποστρωννύω/ὑποστρώννυμι",
+      "c71": 2,
+      "c72Count": 15,
+      "c10": [
+        "/"
+      ],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0331",
+      "module": 372,
+      "card": 16,
+      "id": "entry-bdag-0372-16",
+      "rowLemma": "ὑποστρωννύω/ὑποστρώννυμι",
+      "cardLemma": "ὑποστρωννύω/ὑποστρώννυμι",
+      "metadata": "verbo",
+      "search": "ὑποστρωννύω/ὑποστρώννυμι verbo estender por baixo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "στρωννύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποστορέννυμι, ὑποστόρνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑποστρωννύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑποστρώννυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπεστρώννυον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑπέστρωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "σινδόνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὑπεστρώννυον τὰ ἱμάτια ἐν τῇ ὁδῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἕκαστος ὑπεστρώννυεν αὐτῷ τὸ ἱμάτιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ὑποστρώσας τὸ ἱμάτιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "σποδόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "κήρυκας ὑποστρωννύμενοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "κῆρυξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "στόρνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "markerRelationNote": "Two c71 separated by c10 slash; combined variant heading, one documentary position and one card."
+    },
+    {
+      "seriesId": "F04-0337",
+      "ordinal": 7662,
+      "line": 74879,
+      "sourceParts": [
+        "ὑποταγή, ῆς, ἡ"
+      ],
+      "sourceHeader": "ὑποταγή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 14,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0332",
+      "module": 372,
+      "card": 17,
+      "id": "entry-bdag-0372-17",
+      "rowLemma": "ὑποταγή, ῆς, ἡ",
+      "cardLemma": "ὑποταγή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑποταγή, ῆς, ἡ substantivo feminino submissão; sujeição; subordinação BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ταγή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποτάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν ὑποταγῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὸν ἐν ὑποταγῇ τυγχάνοντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐν ὑπ. μένειν τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἡ ὑποταγὴ τῆς ὁμολογίας ὑμῶν εἰς τὸ εὐαγγέλιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὁμολογία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐν πάσῃ ὑποταγῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τέκνα ἔχειν ἐν ὑποταγῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἐν μιᾷ ὑποταγῇ κατηρτισμένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "εἴξαμεν τῇ ὑποταγῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὑποταγῇ μιᾷ χρῆται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ὁ κανὼν τῆς ὑποταγῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "τάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0338",
+      "ordinal": 7663,
+      "line": 74884,
+      "sourceParts": [
+        "ὑποτάσσω"
+      ],
+      "sourceHeader": "ὑποτάσσω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0333",
+      "module": 372,
+      "card": 18,
+      "id": "entry-bdag-0372-18",
+      "rowLemma": "ὑποτάσσω",
+      "cardLemma": "ὑποτάσσω",
+      "metadata": "verbo",
+      "search": "ὑποτάσσω verbo sujeitar; subordinar; obedecer; anexar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέταξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποταγήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπετάγην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑποτέταγμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0339",
+      "ordinal": 7664,
+      "line": 74907,
+      "sourceParts": [
+        "ὑποτεταγμένως"
+      ],
+      "sourceHeader": "ὑποτεταγμένως",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0334",
+      "module": 372,
+      "card": 19,
+      "id": "entry-bdag-0372-19",
+      "rowLemma": "ὑποτεταγμένως",
+      "cardLemma": "ὑποτεταγμένως",
+      "metadata": "advérbio",
+      "search": "ὑποτεταγμένως advérbio submissamente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποτάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0340",
+      "ordinal": 7665,
+      "line": 74912,
+      "sourceParts": [
+        "ὑποτίθημι"
+      ],
+      "sourceHeader": "ὑποτίθημι",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0335",
+      "module": 372,
+      "card": 20,
+      "id": "entry-bdag-0372-20",
+      "rowLemma": "ὑποτίθημι",
+      "cardLemma": "ὑποτίθημι",
+      "metadata": "verbo",
+      "search": "ὑποτίθημι verbo depor; arriscar; instruir BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποθήσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπέθηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑποθεῖναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπόθου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0341",
+      "ordinal": 7666,
+      "line": 74929,
+      "sourceParts": [
+        "ὑποτρέχω"
+      ],
+      "sourceHeader": "ὑποτρέχω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0336",
+      "module": 373,
+      "card": 1,
+      "id": "entry-bdag-0373-01",
+      "rowLemma": "ὑποτρέχω",
+      "cardLemma": "ὑποτρέχω",
+      "metadata": "verbo",
+      "search": "ὑποτρέχω verbo correr; navegar a sotavento BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέδραμον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὅρμοις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄκραν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἄκρᾳ τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "νησίον τι ὑπ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0342",
+      "ordinal": 7667,
+      "line": 74934,
+      "sourceParts": [
+        "ὑποτύπωσις, εως, ἡ"
+      ],
+      "sourceHeader": "ὑποτύπωσις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0337",
+      "module": 373,
+      "card": 2,
+      "id": "entry-bdag-0373-02",
+      "rowLemma": "ὑποτύπωσις, εως, ἡ",
+      "cardLemma": "ὑποτύπωσις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑποτύπωσις, εως, ἡ substantivo feminino modelo; padrão BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τυπόομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0343",
+      "ordinal": 7668,
+      "line": 74945,
+      "sourceParts": [
+        "ὑπουργέω"
+      ],
+      "sourceHeader": "ὑπουργέω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0338",
+      "module": 373,
+      "card": 3,
+      "id": "entry-bdag-0373-03",
+      "rowLemma": "ὑπουργέω",
+      "cardLemma": "ὑπουργέω",
+      "metadata": "verbo",
+      "search": "ὑπουργέω verbo auxiliar; prestar serviço BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπουργός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποεργός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπουργία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπουργήσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἔργον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0344",
+      "ordinal": 7669,
+      "line": 74950,
+      "sourceParts": [
+        "ὑποφέρω"
+      ],
+      "sourceHeader": "ὑποφέρω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0339",
+      "module": 373,
+      "card": 4,
+      "id": "entry-bdag-0373-04",
+      "rowLemma": "ὑποφέρω",
+      "cardLemma": "ὑποφέρω",
+      "metadata": "verbo",
+      "search": "ὑποφέρω verbo suportar; proporcionar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποίσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπήνεγκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπενεγκεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπενέγκαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0345",
+      "ordinal": 7670,
+      "line": 74961,
+      "sourceParts": [
+        "ὑποχθόνιος, (ία), ιον"
+      ],
+      "sourceHeader": "ὑποχθόνιος, (ία), ιον",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0340",
+      "module": 373,
+      "card": 5,
+      "id": "entry-bdag-0373-05",
+      "rowLemma": "ὑποχθόνιος, (ία), ιον",
+      "cardLemma": "ὑποχθόνιος, (ία), ιον",
+      "metadata": "adjetivo",
+      "search": "ὑποχθόνιος, (ία), ιον adjetivo subterrâneo; debaixo da terra BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χθόνιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἱ ὑποχθόνιοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οἱ ἐπουράνιοι καὶ ἐπίγειοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπίγειος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "β",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "χθών",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0346",
+      "ordinal": 7671,
+      "line": 74966,
+      "sourceParts": [
+        "ὑποχωρέω"
+      ],
+      "sourceHeader": "ὑποχωρέω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0341",
+      "module": 373,
+      "card": 6,
+      "id": "entry-bdag-0373-06",
+      "rowLemma": "ὑποχωρέω",
+      "cardLemma": "ὑποχωρέω",
+      "metadata": "verbo",
+      "search": "ὑποχωρέω verbo retirar-se; afastar-se BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπεχώρησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐκ τοῦ σώματος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπό τινων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0347",
+      "ordinal": 7672,
+      "line": 74977,
+      "sourceParts": [
+        "ὑποψία, ας, ἡ"
+      ],
+      "sourceHeader": "ὑποψία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0342",
+      "module": 373,
+      "card": 7,
+      "id": "entry-bdag-0373-07",
+      "rowLemma": "ὑποψία, ας, ἡ",
+      "cardLemma": "ὑποψία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑποψία, ας, ἡ substantivo feminino suspeita BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑφοράω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποπτεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διὰ τὴν ὑποψίαν τὴν πρὸς τὴν γυναῖκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὄπωπα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0348",
+      "ordinal": 7673,
+      "line": 74982,
+      "sourceParts": [
+        "ὑπωπιάζω"
+      ],
+      "sourceHeader": "ὑπωπιάζω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0343",
+      "module": 373,
+      "card": 8,
+      "id": "entry-bdag-0373-08",
+      "rowLemma": "ὑπωπιάζω",
+      "cardLemma": "ὑπωπιάζω",
+      "metadata": "verbo",
+      "search": "ὑπωπιάζω verbo ferir no rosto; importunar; disciplinar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποπιάζειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑποπ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0349",
+      "ordinal": 7674,
+      "line": 74996,
+      "sourceParts": [
+        "ὗς, ὑός, ἡ"
+      ],
+      "sourceHeader": "ὗς, ὑός, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0344",
+      "module": 373,
+      "card": 9,
+      "id": "entry-bdag-0373-09",
+      "rowLemma": "ὗς, ὑός, ἡ",
+      "cardLemma": "ὗς, ὑός, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὗς, ὑός, ἡ substantivo feminino porca BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ ὗς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὗς λουσαμένη εἰς κυλισμὸν βορβόρου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "βόρβορος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0350",
+      "ordinal": 7675,
+      "line": 75000,
+      "sourceParts": [
+        "ὑσσός, οῦ, ὁ"
+      ],
+      "sourceHeader": "ὑσσός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0345",
+      "module": 373,
+      "card": 10,
+      "id": "entry-bdag-0373-10",
+      "rowLemma": "ὑσσός, οῦ, ὁ",
+      "cardLemma": "ὑσσός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ὑσσός, οῦ, ὁ substantivo masculino dardo; pilum BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὕσσωπος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0351",
+      "ordinal": 7676,
+      "line": 75004,
+      "sourceParts": [
+        "ὕσσωπος, ου, ἡ"
+      ],
+      "sourceHeader": "ὕσσωπος, ου, ἡ",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0346",
+      "module": 373,
+      "card": 11,
+      "id": "entry-bdag-0373-11",
+      "rowLemma": "ὕσσωπος, ου, ἡ e ὁ, também ὕσσωπον, τό",
+      "cardLemma": "ὕσσωπος, ου, ἡ e ὁ, também ὕσσωπον, τό",
+      "metadata": "substantivo feminino, masculino ou neutro",
+      "search": "ὕσσωπος, ου, ἡ e ὁ, também ὕσσωπον, τό substantivo feminino, masculino ou neutro hissopo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "HEADER_EXTENSION_DOCUMENTED",
+      "relation": "CONFIRMED_BY_SOURCE_HEADER_AND_IMMEDIATE_CONTEXT",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ,",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὕσσωπον, τό",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑσσῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑσσός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑσσῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "προπεριθέντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑσσός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "note": "Os gêneros alternativos e ὕσσωπον, τό constam imediatamente após o c71, introduzidos por and/also. Ampliação editorial documentada."
+    },
+    {
+      "seriesId": "F04-0352",
+      "ordinal": 7677,
+      "line": 75009,
+      "sourceParts": [
+        "ὑστερέω"
+      ],
+      "sourceHeader": "ὑστερέω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0347",
+      "module": 373,
+      "card": 12,
+      "id": "entry-bdag-0373-12",
+      "rowLemma": "ὑστερέω",
+      "cardLemma": "ὑστερέω",
+      "metadata": "verbo",
+      "search": "ὑστερέω verbo não alcançar; faltar; carecer; ser inferior BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑστερήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑστέρησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑστέρηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑστερηθήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑστερήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὕστερος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0353",
+      "ordinal": 7678,
+      "line": 75042,
+      "sourceParts": [
+        "ὑστέρημα, ατος, τό"
+      ],
+      "sourceHeader": "ὑστέρημα, ατος, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0348",
+      "module": 373,
+      "card": 13,
+      "id": "entry-bdag-0373-13",
+      "rowLemma": "ὑστέρημα, ατος, τό",
+      "cardLemma": "ὑστέρημα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "search": "ὑστέρημα, ατος, τό substantivo neutro necessidade; deficiência; falta BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑστερέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0354",
+      "ordinal": 7679,
+      "line": 75053,
+      "sourceParts": [
+        "ὑστέρησις, εως, ἡ"
+      ],
+      "sourceHeader": "ὑστέρησις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0349",
+      "module": 373,
+      "card": 14,
+      "id": "entry-bdag-0373-14",
+      "rowLemma": "ὑστέρησις, εως, ἡ",
+      "cardLemma": "ὑστέρησις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ὑστέρησις, εως, ἡ substantivo feminino necessidade; privação; pobreza BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑστερέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καθ’ ὑστέρησιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὕστερος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0355",
+      "ordinal": 7680,
+      "line": 75058,
+      "sourceParts": [
+        "ὕστερος, α, ον"
+      ],
+      "sourceHeader": "ὕστερος, α, ον",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0350",
+      "module": 373,
+      "card": 15,
+      "id": "entry-bdag-0373-15",
+      "rowLemma": "ὕστερος, α, ον",
+      "cardLemma": "ὕστερος, α, ον",
+      "metadata": "adjetivo; advérbio",
+      "search": "ὕστερος, α, ον adjetivo; advérbio posterior; segundo; depois; último BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0356",
+      "ordinal": 7681,
+      "line": 75081,
+      "sourceParts": [
+        "ὑφαίνω"
+      ],
+      "sourceHeader": "ὑφαίνω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0351",
+      "module": 373,
+      "card": 16,
+      "id": "entry-bdag-0373-16",
+      "rowLemma": "ὑφαίνω",
+      "cardLemma": "ὑφαίνω",
+      "metadata": "verbo",
+      "search": "ὑφαίνω verbo tecer BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὕφανεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑφᾶναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑφάνθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑφασμένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κοπιᾷ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0357",
+      "ordinal": 7682,
+      "line": 75085,
+      "sourceParts": [
+        "ὑφαντός, ή, όν"
+      ],
+      "sourceHeader": "ὑφαντός, ή, όν",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0352",
+      "module": 373,
+      "card": 17,
+      "id": "entry-bdag-0373-17",
+      "rowLemma": "ὑφαντός, ή, όν",
+      "cardLemma": "ὑφαντός, ή, όν",
+      "metadata": "adjetivo",
+      "search": "ὑφαντός, ή, όν adjetivo tecido BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑφαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0358",
+      "ordinal": 7683,
+      "line": 75090,
+      "sourceParts": [
+        "ὑφίστημι"
+      ],
+      "sourceHeader": "ὑφίστημι",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0353",
+      "module": 373,
+      "card": 18,
+      "id": "entry-bdag-0373-18",
+      "rowLemma": "ὑφίστημι",
+      "cardLemma": "ὑφίστημι",
+      "metadata": "verbo",
+      "search": "ὑφίστημι verbo resistir; assumir forma BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέστησεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπέστην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑποστήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0359",
+      "ordinal": 7684,
+      "line": 75102,
+      "sourceParts": [
+        "ὑψηλός, ή, όν"
+      ],
+      "sourceHeader": "ὑψηλός, ή, όν",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0354",
+      "module": 373,
+      "card": 19,
+      "id": "entry-bdag-0373-19",
+      "rowLemma": "ὑψηλός, ή, όν",
+      "cardLemma": "ὑψηλός, ή, όν",
+      "metadata": "adjetivo",
+      "search": "ὑψηλός, ή, όν adjetivo alto; elevado; soberbo; sublime BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0360",
+      "ordinal": 7685,
+      "line": 75116,
+      "sourceParts": [
+        "ὑψηλόφθαλμος, ον"
+      ],
+      "sourceHeader": "ὑψηλόφθαλμος, ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0355",
+      "module": 373,
+      "card": 20,
+      "id": "entry-bdag-0373-20",
+      "rowLemma": "ὑψηλόφθαλμος, ον",
+      "cardLemma": "ὑψηλόφθαλμος, ον",
+      "metadata": "adjetivo",
+      "search": "ὑψηλόφθαλμος, ον adjetivo que ergue os olhos BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑψηλοὶ ὀφθαλμοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ῥιψόφθαλμος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὕψι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    }
+  ],
+  "alerts": [],
+  "resolvedAlerts": [
+    {
+      "ordinal": 7618,
+      "id": "entry-bdag-0370-13",
+      "header": {
+        "source": "ὑποδείκνυμι",
+        "card": "ὑποδείκνυμι ou ύω",
+        "relation": "HEADER_EXTENSION_REVIEW"
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "A alternativa ύω figura imediatamente após o c71, introduzida por or, traduzido por ou. Ampliação fiel do cabeçalho, não novo artigo."
+    },
+    {
+      "ordinal": 7676,
+      "id": "entry-bdag-0373-11",
+      "header": {
+        "source": "ὕσσωπος, ου, ἡ",
+        "card": "ὕσσωπος, ου, ἡ e ὁ, também ὕσσωπον, τό",
+        "relation": "HEADER_EXTENSION_REVIEW"
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "Os gêneros alternativos e ὕσσωπον, τό constam imediatamente após o c71, introduzidos por and/also. Ampliação editorial documentada."
+    }
+  ],
+  "limits": [
+    "Textual substring checks per source occurrence do not prove repetition count, context, sense or integral translation.",
+    "Remission destination wording present, no functional navigation certified.",
+    "F04 scope only, no global bijection."
+  ]
+}
