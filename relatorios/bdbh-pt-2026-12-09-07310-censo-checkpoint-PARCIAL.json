@@ -1,0 +1,5123 @@
+{
+  "module": 74,
+  "ordinal": 7310,
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
+  "status": "CENSO_PARCIAL_RETIDO",
+  "expected": 1267,
+  "read": 274,
+  "pending": 993,
+  "reuse": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
+    "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
+  },
+  "parts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-01.json",
+      "sha": "4012ed13caf628b49ac428888f84e506c793da21"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-02.json",
+      "sha": "5fc242c6d8926f16158355ac09e65081f00cd4b5"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-03.json",
+      "sha": "e1a6cc37669a025496a2c3c0660c14c69fa48e80"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-04.json",
+      "sha": "4044a06cbecce6843cecbfadd51217670730ee5f"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-05.json",
+      "sha": "f3bf4e37ff4991c91b256d0542457e397a1254a2"
+    }
+  ],
+  "revision": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-01.json",
+    "sha": "8cc5d503244636c8ef62e01b63c5d10cc73c6aad",
+    "reviewed_segments": [
+      1,
+      2,
+      3
+    ],
+    "pending_segments": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "next_chapter_offset": 80,
+  "remaining_chapter_list_total": 585,
+  "chapter_blobs": [
+    "29406266ec83e9af4272b5dd9ec014536302f753",
+    "19d715420d3373edb43a0255f944bd444676d052",
+    "530d2777c3c064157a6bd2008a3b8a882a893df2",
+    "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+    "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+    "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+    "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+    "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+    "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+    "d48e84c6d374e50d95e5236f437ae70aa6c9a075",
+    "1dfcb6921a79b26a71b3aa53b918dc3ea11fadd8",
+    "6752bda43ce5439d878a79113930e99e1811bfb0",
+    "9547052645409c269634c0308640f8e8c1f8e7fe",
+    "7db2a833f50073d5f57c39416384550136df3874",
+    "08bcbd66ad37ffd87c443cfeb686bdd35e9a1fa8",
+    "ec63f50012fca63e4e6e52f436ce95666c3da999",
+    "27cd05827205b7097e0ada3caca73ca2072733b1",
+    "b2bc45a030c3e28716a674acad4a1295b055cf94",
+    "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+    "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+    "2107f8de531f80ff75787b3055c422d03f4651ab",
+    "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+    "52d8d1105679dc6ec9a2ebdceabd062de3c61714",
+    "f92af8755ce50b61869424deb991029ee93b2409",
+    "a052e67153ff3460697ccfe255511f1c1340fb52",
+    "f7054e95a70c6f649e52491b38a725918ba97152",
+    "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+    "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+    "5a6aa0ae4bccfc62d3a51a4b7aa140943cfa2b80",
+    "fc243bc1fee2dae72541304f33b260d048c63063",
+    "35ada341c966e6a94a68499424bc5ac9b04dd7f3",
+    "9168eea02defd161f8fbf2bbe47c1195ecc04009",
+    "8c2547a4da543b4592d048482d2b48c3242459ae",
+    "dd3e78fe0a74793819b1180f58b3540f38c0c485",
+    "b86606317b147081d869c56c51e4b2973050ef95",
+    "cabfa43ece90dee7a9f860c423f80da404d1077e",
+    "d13f7a280d806502f9ebc65edd51078888ec6d48",
+    "b740b3a5363c980bdae6fcfefdbcfbf11e6f87b4",
+    "b3746bcd22fffc8dbd6b38f4b4a75f5f4a399c88",
+    "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+    "dc2d94dcd5d7df3116ffd7afe598f5decf699b66",
+    "24e29fe0031b5421c86f0df8fab833c8bfeddc33",
+    "0fcf5255086f8ad4a7c51a35a58e20abf8406a8e",
+    "be4653f63da4696c5d132b9ff73b95dc0271a24e",
+    "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+    "c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e",
+    "87c184efa58d1bd1a8e4bcefe4e96ee8c3676f79",
+    "c1577618b7f24df8b2c274c69704d502938a7251",
+    "6f00319afe917e653b54ab2b2a57ce2e1f8a30c5",
+    "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+    "f19d883b4b8f4c0fed4a227ffe15e6df655e9124",
+    "6648e761b6c589e68a77416cd86a7f04278ff23e",
+    "385b31e945e6e74637938edb414baeb234e70bfb",
+    "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+    "14909a89bda6e215851b0d63363d91ce67de5b7d",
+    "f940daa29474c9216e69c72fb5c4e0ebd073e5df",
+    "9bc5521bb7dfee95da107c350f45f5b0bd608238",
+    "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+    "b8bbd194acedc532de0a160dde973f927bc45b12",
+    "08ef30cf07409b60c8de00e073f123892d0bdded",
+    "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+    "cbb075aae08daa49ff5c6f7710d5065338f9a4b3",
+    "da7de4be4df352f1ef6cbff6872830e090fceef5",
+    "87c4235e620785b00c86dc32926c37638f4c1c4c",
+    "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+    "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+    "57a0da7fa3ebb2d79249fef172668c2eef0007d0",
+    "330c0b0a8dac154fb42e5a2627e3c74b363b98e0",
+    "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+    "2e06942503575d9e99ca912bddc197deecaa448f",
+    "2fa297d802f9a2d8de66c468c1ccf5e6cad04aff",
+    "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+    "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+    "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+    "6008a3687327b5e02816e157fd774c21ae4b85df",
+    "04772adecedc49404883bd9007eff9bfff224286",
+    "efe589d9e7464376aa4f2e0106beacd28d9b9d17",
+    "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+    "dd6e673be2648d9c27a3bd5bb36eb3d7d1182358",
+    "7ff3a0d4c29a7f083c7a275131bb45932706eec9",
+    "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+    "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+    "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+    "caaab219b2cf854607619882e330323fcfc6da5a",
+    "5a7ea2ddd7bf21994ef9067c4cc3f1e552db6d02",
+    "30eecc5a9a8963e09334ac5e784a14b47850df61",
+    "68ae8eb98b3d088286843b3673ef08d653f86551",
+    "4ad64753146f293762c334420ef64f3dce68c124",
+    "044a3520aa8a01da69cf3e654283dee3aa0e07f4",
+    "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+    "57abf023b2cea7720b589ae561fba05e749de235",
+    "8752da3f481f7812d12d688c07273cf8745c30eb",
+    "49f56ab05ec815c0cc0be10cc59cf5c6331797a4",
+    "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
+    "70faab550a45c10cbbb235443258bffc4247b9d0"
+  ],
+  "remaining_anchors": [
+    {
+      "index": 107,
+      "ref": "Job 13:27",
+      "label": "Jb 13:27"
+    },
+    {
+      "index": 108,
+      "ref": "Job 26:9",
+      "label": "26:9"
+    },
+    {
+      "index": 109,
+      "ref": "Job 36:30",
+      "label": "36:30"
+    },
+    {
+      "index": 110,
+      "ref": "Isaiah 1:14",
+      "label": "Is 1:14"
+    },
+    {
+      "index": 112,
+      "ref": "II Samuel 15:33",
+      "label": "2 S 15:33"
+    },
+    {
+      "index": 113,
+      "ref": "II Samuel 19:36",
+      "label": "19:36"
+    },
+    {
+      "index": 114,
+      "ref": "Exodus 5:9",
+      "label": "Ex 5:9"
+    },
+    {
+      "index": 116,
+      "ref": "Isaiah 53:5",
+      "label": "Is 53:5"
+    },
+    {
+      "index": 117,
+      "ref": "Ezekiel 33:10",
+      "label": "Ez 33:10"
+    },
+    {
+      "index": 118,
+      "ref": "Psalms 88:8",
+      "label": "ψ 88:8"
+    },
+    {
+      "index": 119,
+      "ref": "Job 21:9",
+      "label": "Jb 21:9"
+    },
+    {
+      "index": 120,
+      "ref": "II Chronicles 15:5",
+      "label": "2 Ch 15:5"
+    },
+    {
+      "index": 121,
+      "ref": "II Chronicles 28:13",
+      "label": "28:13"
+    },
+    {
+      "index": 122,
+      "ref": "Ecclesiastes 6:1",
+      "label": "Ec 6:1"
+    },
+    {
+      "index": 123,
+      "ref": "Ecclesiastes 8:6",
+      "label": "8:6"
+    },
+    {
+      "index": 124,
+      "ref": "Leviticus 7:20",
+      "label": "Lv 7:20"
+    },
+    {
+      "index": 125,
+      "ref": "Leviticus 22:3",
+      "label": "22:3"
+    },
+    {
+      "index": 126,
+      "ref": "Genesis 48:7",
+      "label": "Gn 48:7"
+    },
+    {
+      "index": 127,
+      "ref": "Genesis 33:13",
+      "label": "33:13"
+    },
+    {
+      "index": 128,
+      "ref": "Numbers 11:13",
+      "label": "Nu 11:13"
+    },
+    {
+      "index": 129,
+      "ref": "Judges 14:16",
+      "label": "Ju 14:16"
+    },
+    {
+      "index": 130,
+      "ref": "Judges 14:17",
+      "label": "17"
+    },
+    {
+      "index": 131,
+      "ref": "Judges 19:2",
+      "label": "19:2"
+    },
+    {
+      "index": 132,
+      "ref": "I Samuel 21:16",
+      "label": "1 S 21:16"
+    },
+    {
+      "index": 133,
+      "ref": "Jeremiah 12:11",
+      "label": "Je 12:11"
+    },
+    {
+      "index": 134,
+      "ref": "Exodus 5:8",
+      "label": "Ex 5:8"
+    },
+    {
+      "index": 135,
+      "ref": "Exodus 21:22",
+      "label": "21:22"
+    },
+    {
+      "index": 136,
+      "ref": "Exodus 21:30",
+      "label": "30"
+    },
+    {
+      "index": 137,
+      "ref": "Exodus 22:24",
+      "label": "22:24"
+    },
+    {
+      "index": 138,
+      "ref": "Genesis 47:26",
+      "label": "Gn 47:26"
+    },
+    {
+      "index": 139,
+      "ref": "II Chronicles 35:25",
+      "label": "2 Ch 35:25"
+    },
+    {
+      "index": 140,
+      "ref": "Job 38:10",
+      "label": "Jb 38:10"
+    },
+    {
+      "index": 141,
+      "ref": "Deuteronomy 24:5",
+      "label": "Dt 24:5"
+    },
+    {
+      "index": 142,
+      "ref": "Deuteronomy 26:6",
+      "label": "26:6"
+    },
+    {
+      "index": 143,
+      "ref": "II Kings 15:20",
+      "label": "2 K 15:20"
+    },
+    {
+      "index": 144,
+      "ref": "II Kings 18:14",
+      "label": "18:14"
+    },
+    {
+      "index": 145,
+      "ref": "II Kings 23:33",
+      "label": "23:33"
+    },
+    {
+      "index": 146,
+      "ref": "Nehemiah 10:33",
+      "label": "Ne 10:33"
+    },
+    {
+      "index": 147,
+      "ref": "Esther 1:8",
+      "label": "Est 1:8"
+    },
+    {
+      "index": 148,
+      "ref": "Esther 9:21",
+      "label": "9:21"
+    },
+    {
+      "index": 149,
+      "ref": "Esther 9:27",
+      "label": "27"
+    },
+    {
+      "index": 150,
+      "ref": "Esther 9:31",
+      "label": "31"
+    },
+    {
+      "index": 151,
+      "ref": "Genesis 2:16",
+      "label": "Gn 2:16"
+    },
+    {
+      "index": 152,
+      "ref": "II Kings 22:13",
+      "label": "2 K 22:13"
+    },
+    {
+      "index": 153,
+      "ref": "Psalms 40:8",
+      "label": "ψ 40:8"
+    },
+    {
+      "index": 154,
+      "ref": "I Samuel 17:20",
+      "label": "1 S 17:20"
+    },
+    {
+      "index": 155,
+      "ref": "I Samuel 17:22",
+      "label": "22"
+    },
+    {
+      "index": 156,
+      "ref": "Genesis 42:37",
+      "label": "Gn 42:37"
+    },
+    {
+      "index": 157,
+      "ref": "II Kings 12:12",
+      "label": "2 K 12:12"
+    },
+    {
+      "index": 158,
+      "ref": "II Kings 22:5",
+      "label": "22:5"
+    },
+    {
+      "index": 159,
+      "ref": "I Kings 14:27",
+      "label": "1 K 14:27"
+    },
+    {
+      "index": 160,
+      "ref": "Psalms 10:14",
+      "label": "ψ 10:14"
+    },
+    {
+      "index": 161,
+      "ref": "Psalms 37:5",
+      "label": "37:5"
+    },
+    {
+      "index": 162,
+      "ref": "Psalms 55:23",
+      "label": "55:23"
+    },
+    {
+      "index": 163,
+      "ref": "Job 34:13",
+      "label": "Jb 34:13"
+    },
+    {
+      "index": 164,
+      "ref": "Genesis 30:28",
+      "label": "Gn 30:28"
+    },
+    {
+      "index": 165,
+      "ref": "Genesis 34:12",
+      "label": "34:12"
+    },
+    {
+      "index": 166,
+      "ref": "II Samuel 19:39",
+      "label": "2 S 19:39"
+    },
+    {
+      "index": 167,
+      "ref": "Judges 19:20",
+      "label": "Ju 19:20"
+    },
+    {
+      "index": 168,
+      "ref": "Ezra 10:4",
+      "label": "Ezr 10:4"
+    },
+    {
+      "index": 169,
+      "ref": "Psalms 56:13",
+      "label": "ψ 56:13"
+    },
+    {
+      "index": 170,
+      "ref": "Numbers 30:7",
+      "label": "Nu 30:7"
+    },
+    {
+      "index": 171,
+      "ref": "Numbers 30:9",
+      "label": "9"
+    },
+    {
+      "index": 172,
+      "ref": "Numbers 30:15",
+      "label": "15"
+    },
+    {
+      "index": 173,
+      "ref": "Proverbs 7:14",
+      "label": "Pr 7:14"
+    },
+    {
+      "index": 174,
+      "ref": "Psalms 62:1",
+      "label": "ψ 62:1"
+    },
+    {
+      "index": 175,
+      "ref": "Psalms 77:1",
+      "label": "77:1"
+    },
+    {
+      "index": 176,
+      "ref": "II Samuel 18:11",
+      "label": "2 S 18:11"
+    },
+    {
+      "index": 177,
+      "ref": "I Kings 4:7",
+      "label": "1 K 4:7"
+    },
+    {
+      "index": 178,
+      "ref": "Ezra 10:12",
+      "label": "Ezr 10:12"
+    },
+    {
+      "index": 179,
+      "ref": "Nehemiah 13:13",
+      "label": "Ne 13:13"
+    },
+    {
+      "index": 180,
+      "ref": "Zechariah 12:2",
+      "label": "Zc 12:2"
+    },
+    {
+      "index": 181,
+      "ref": "Numbers 7:9",
+      "label": "Nu 7:9"
+    },
+    {
+      "index": 182,
+      "ref": "Ezekiel 45:17",
+      "label": "Ez 45:17"
+    },
+    {
+      "index": 183,
+      "ref": "I Chronicles 9:27",
+      "label": "1 Ch 9:27"
+    },
+    {
+      "index": 184,
+      "ref": "I Chronicles 9:33",
+      "label": "33"
+    },
+    {
+      "index": 185,
+      "ref": "I Chronicles 23:31",
+      "label": "23:31"
+    },
+    {
+      "index": 186,
+      "ref": "II Chronicles 2:3",
+      "label": "2 Ch 2:3"
+    },
+    {
+      "index": 187,
+      "ref": "II Chronicles 8:15",
+      "label": "8:15"
+    },
+    {
+      "index": 188,
+      "ref": "II Chronicles 24:9",
+      "label": "24:9"
+    },
+    {
+      "index": 190,
+      "ref": "Nehemiah 11:23",
+      "label": "Ne 11:23"
+    },
+    {
+      "index": 192,
+      "ref": "Isaiah 22:22",
+      "label": "22:22"
+    },
+    {
+      "index": 193,
+      "ref": "II Chronicles 25:3",
+      "label": "2 Ch 25:3"
+    },
+    {
+      "index": 194,
+      "ref": "Psalms 7:11",
+      "label": "ψ 7:11"
+    },
+    {
+      "index": 195,
+      "ref": "Psalms 62:8",
+      "label": "62:8"
+    },
+    {
+      "index": 196,
+      "ref": "Psalms 42:6",
+      "label": "ψ 42:6"
+    },
+    {
+      "index": 197,
+      "ref": "Psalms 42:7",
+      "label": "7"
+    },
+    {
+      "index": 198,
+      "ref": "Psalms 42:12",
+      "label": "12"
+    },
+    {
+      "index": 199,
+      "ref": "Psalms 43:5",
+      "label": "43:5"
+    },
+    {
+      "index": 200,
+      "ref": "Lamentations 3:20",
+      "label": "La 3:20"
+    },
+    {
+      "index": 201,
+      "ref": "Psalms 131:2",
+      "label": "ψ 131:2"
+    },
+    {
+      "index": 202,
+      "ref": "Psalms 142:4",
+      "label": "142:4"
+    },
+    {
+      "index": 203,
+      "ref": "Psalms 143:4",
+      "label": "143:4"
+    },
+    {
+      "index": 204,
+      "ref": "Jonah 2:8",
+      "label": "Jon 2:8"
+    },
+    {
+      "index": 206,
+      "ref": "Job 14:22",
+      "label": "Jb 14:22"
+    },
+    {
+      "index": 208,
+      "ref": "I Samuel 17:32",
+      "label": "1 S 17:32"
+    },
+    {
+      "index": 210,
+      "ref": "Nehemiah 5:7",
+      "label": "Ne 5:7"
+    },
+    {
+      "index": 211,
+      "ref": "Psalms 42:5",
+      "label": "ψ 42:5"
+    },
+    {
+      "index": 212,
+      "ref": "Job 30:16",
+      "label": "Jb 30:16"
+    },
+    {
+      "index": 213,
+      "ref": "Job 10:1",
+      "label": "10:1"
+    },
+    {
+      "index": 214,
+      "ref": "Job 30:2",
+      "label": "Jb 30:2"
+    },
+    {
+      "index": 215,
+      "ref": "Daniel 2:1",
+      "label": "Dn 2:1"
+    },
+    {
+      "index": 216,
+      "ref": "Daniel 6:19",
+      "label": "6:19"
+    },
+    {
+      "index": 217,
+      "ref": "Daniel 10:8",
+      "label": "10:8"
+    },
+    {
+      "index": 218,
+      "ref": "Daniel 5:9",
+      "label": "5:9"
+    },
+    {
+      "index": 219,
+      "ref": "Daniel 7:28",
+      "label": "7:28"
+    },
+    {
+      "index": 220,
+      "ref": "Leviticus 18:18",
+      "label": "Lv 18:18b"
+    },
+    {
+      "index": 221,
+      "ref": "Jeremiah 49:20",
+      "label": "Je 49:20"
+    },
+    {
+      "index": 222,
+      "ref": "Micah 7:13",
+      "label": "Mi 7:13"
+    },
+    {
+      "index": 223,
+      "ref": "Psalms 90:17",
+      "label": "ψ 90:17b"
+    },
+    {
+      "index": 224,
+      "ref": "Psalms 7:9",
+      "label": "ψ 7:9"
+    },
+    {
+      "index": 225,
+      "ref": "Ezekiel 18:20",
+      "label": "Ez 18:20"
+    },
+    {
+      "index": 226,
+      "ref": "Ezekiel 22:3",
+      "label": "22:3"
+    },
+    {
+      "index": 227,
+      "ref": "II Chronicles 36:8",
+      "label": "2 Ch 36:8"
+    },
+    {
+      "index": 228,
+      "ref": "Isaiah 3:1",
+      "label": "Is 3:1"
+    },
+    {
+      "index": 229,
+      "ref": "Deuteronomy 8:3",
+      "label": "Dt 8:3"
+    },
+    {
+      "index": 230,
+      "ref": "Isaiah 38:16",
+      "label": "Is 38:16"
+    },
+    {
+      "index": 232,
+      "ref": "Ezekiel 33:19",
+      "label": "Ez 33:19"
+    },
+    {
+      "index": 233,
+      "ref": "Ezekiel 33:26",
+      "label": "26"
+    },
+    {
+      "index": 235,
+      "ref": "Leviticus 7:12",
+      "label": "Lv 7:12"
+    },
+    {
+      "index": 236,
+      "ref": "Numbers 6:21",
+      "label": "Nu 6:21"
+    },
+    {
+      "index": 237,
+      "ref": "Ezekiel 16:15",
+      "label": "Ez 16:15"
+    },
+    {
+      "index": 238,
+      "ref": "Ezekiel 28:17",
+      "label": "28:17"
+    },
+    {
+      "index": 239,
+      "ref": "Daniel 8:25",
+      "label": "Dn 8:25"
+    },
+    {
+      "index": 240,
+      "ref": "Daniel 9:18",
+      "label": "9:18"
+    },
+    {
+      "index": 241,
+      "ref": "Exodus 24:8",
+      "label": "Ex 24:8"
+    },
+    {
+      "index": 243,
+      "ref": "Exodus 34:27",
+      "label": "34:27"
+    },
+    {
+      "index": 244,
+      "ref": "Numbers 35:24",
+      "label": "Nu 35:24"
+    },
+    {
+      "index": 246,
+      "ref": "Jeremiah 30:18",
+      "label": "Je 30:18"
+    },
+    {
+      "index": 248,
+      "ref": "Psalms 94:20",
+      "label": "ψ 94:20"
+    },
+    {
+      "index": 251,
+      "ref": "Deuteronomy 19:15",
+      "label": "19:15"
+    },
+    {
+      "index": 252,
+      "ref": "Deuteronomy 21:5",
+      "label": "21:5"
+    },
+    {
+      "index": 253,
+      "ref": "Genesis 48:6",
+      "label": "Gn 48:6"
+    },
+    {
+      "index": 254,
+      "ref": "Exodus 28:21",
+      "label": "Ex 28:21"
+    },
+    {
+      "index": 255,
+      "ref": "II Samuel 18:18",
+      "label": "2 S 18:18"
+    },
+    {
+      "index": 256,
+      "ref": "I Chronicles 23:14",
+      "label": "1 Ch 23:14"
+    },
+    {
+      "index": 257,
+      "ref": "Exodus 6:26",
+      "label": "Ex 6:26"
+    },
+    {
+      "index": 259,
+      "ref": "Numbers 1:18",
+      "label": "Nu 1:18"
+    },
+    {
+      "index": 260,
+      "ref": "Numbers 1:52",
+      "label": "52"
+    },
+    {
+      "index": 261,
+      "ref": "Numbers 2:2",
+      "label": "2:2"
+    },
+    {
+      "index": 262,
+      "ref": "Numbers 2:34",
+      "label": "34"
+    },
+    {
+      "index": 263,
+      "ref": "Numbers 7:3",
+      "label": "7:3"
+    },
+    {
+      "index": 264,
+      "ref": "Deuteronomy 18:8",
+      "label": "Dt 18:8"
+    },
+    {
+      "index": 265,
+      "ref": "Jeremiah 5:31",
+      "label": "Je 5:31"
+    },
+    {
+      "index": 266,
+      "ref": "Jeremiah 33:13",
+      "label": "33:13"
+    },
+    {
+      "index": 268,
+      "ref": "Proverbs 25:11",
+      "label": "Pr 25:11"
+    },
+    {
+      "index": 269,
+      "ref": "Psalms 6:1",
+      "label": "ψ 6:1"
+    },
+    {
+      "index": 271,
+      "ref": "Psalms 8:1",
+      "label": "8:1"
+    },
+    {
+      "index": 272,
+      "ref": "Psalms 9:1",
+      "label": "9:1"
+    },
+    {
+      "index": 273,
+      "ref": "Psalms 12:1",
+      "label": "12:1"
+    },
+    {
+      "index": 274,
+      "ref": "Psalms 45:1",
+      "label": "45:1"
+    },
+    {
+      "index": 275,
+      "ref": "Psalms 46:1",
+      "label": "46:1"
+    },
+    {
+      "index": 277,
+      "ref": "Psalms 53:1",
+      "label": "53:1"
+    },
+    {
+      "index": 278,
+      "ref": "Psalms 56:1",
+      "label": "56:1"
+    },
+    {
+      "index": 279,
+      "ref": "Psalms 60:1",
+      "label": "60:1"
+    },
+    {
+      "index": 280,
+      "ref": "Psalms 69:1",
+      "label": "69:1"
+    },
+    {
+      "index": 282,
+      "ref": "Psalms 84:1",
+      "label": "84:1"
+    },
+    {
+      "index": 283,
+      "ref": "Psalms 88:1",
+      "label": "88:1"
+    },
+    {
+      "index": 284,
+      "ref": "Genesis 20:3",
+      "label": "Gn 20:3"
+    },
+    {
+      "index": 285,
+      "ref": "Genesis 21:12",
+      "label": "21:12"
+    },
+    {
+      "index": 286,
+      "ref": "Genesis 26:7",
+      "label": "26:7"
+    },
+    {
+      "index": 287,
+      "ref": "Genesis 26:9",
+      "label": "9"
+    },
+    {
+      "index": 289,
+      "ref": "Genesis 42:21",
+      "label": "42:21"
+    },
+    {
+      "index": 290,
+      "ref": "Leviticus 4:3",
+      "label": "Lv 4:3"
+    },
+    {
+      "index": 291,
+      "ref": "Leviticus 4:28",
+      "label": "28"
+    },
+    {
+      "index": 292,
+      "ref": "Leviticus 5:18",
+      "label": "5:18"
+    },
+    {
+      "index": 294,
+      "ref": "Leviticus 26:18",
+      "label": "26:18"
+    },
+    {
+      "index": 295,
+      "ref": "Leviticus 26:24",
+      "label": "24"
+    },
+    {
+      "index": 296,
+      "ref": "Leviticus 26:28",
+      "label": "28"
+    },
+    {
+      "index": 297,
+      "ref": "Deuteronomy 9:18",
+      "label": "Dt 9:18"
+    },
+    {
+      "index": 298,
+      "ref": "Deuteronomy 24:16",
+      "label": "24:16"
+    },
+    {
+      "index": 299,
+      "ref": "Deuteronomy 31:18",
+      "label": "31:18"
+    },
+    {
+      "index": 301,
+      "ref": "Jeremiah 1:16",
+      "label": "Je 1:16"
+    },
+    {
+      "index": 302,
+      "ref": "Jeremiah 5:9",
+      "label": "5:9"
+    },
+    {
+      "index": 303,
+      "ref": "Ezekiel 18:26",
+      "label": "Ez 18:26"
+    },
+    {
+      "index": 304,
+      "ref": "Ezekiel 33:18",
+      "label": "33:18"
+    },
+    {
+      "index": 305,
+      "ref": "Proverbs 28:21",
+      "label": "Pr 28:21"
+    },
+    {
+      "index": 306,
+      "ref": "Psalms 39:12",
+      "label": "ψ 39:12"
+    },
+    {
+      "index": 308,
+      "ref": "Psalms 44:23",
+      "label": "ψ 44:23"
+    },
+    {
+      "index": 309,
+      "ref": "Psalms 69:8",
+      "label": "69:8"
+    },
+    {
+      "index": 310,
+      "ref": "Jeremiah 15:15",
+      "label": "Je 15:15"
+    },
+    {
+      "index": 313,
+      "ref": "Exodus 17:7",
+      "label": "Ex 17:7"
+    },
+    {
+      "index": 314,
+      "ref": "Amos 1:3",
+      "label": "Am 1:3"
+    },
+    {
+      "index": 315,
+      "ref": "Amos 1:6",
+      "label": "6"
+    },
+    {
+      "index": 316,
+      "ref": "Amos 1:9",
+      "label": "9"
+    },
+    {
+      "index": 317,
+      "ref": "Amos 1:11",
+      "label": "11"
+    },
+    {
+      "index": 318,
+      "ref": "Amos 1:13",
+      "label": "13"
+    },
+    {
+      "index": 319,
+      "ref": "Jeremiah 2:35",
+      "label": "Je 2:35"
+    },
+    {
+      "index": 320,
+      "ref": "Jeremiah 9:12",
+      "label": "9:12"
+    },
+    {
+      "index": 321,
+      "ref": "Jeremiah 16:18",
+      "label": "16:18"
+    },
+    {
+      "index": 322,
+      "ref": "Exodus 18:9",
+      "label": "Ex 18:9"
+    },
+    {
+      "index": 323,
+      "ref": "Exodus 32:14",
+      "label": "32:14"
+    },
+    {
+      "index": 324,
+      "ref": "I Samuel 4:13",
+      "label": "1 S 4:13"
+    },
+    {
+      "index": 325,
+      "ref": "I Samuel 30:6",
+      "label": "30:6"
+    },
+    {
+      "index": 326,
+      "ref": "II Samuel 1:26",
+      "label": "2 S 1:26"
+    },
+    {
+      "index": 327,
+      "ref": "II Samuel 3:8",
+      "label": "3:8"
+    },
+    {
+      "index": 328,
+      "ref": "I Kings 21:4",
+      "label": "1 K 21:4"
+    },
+    {
+      "index": 329,
+      "ref": "II Kings 6:11",
+      "label": "2 K 6:11"
+    },
+    {
+      "index": 330,
+      "ref": "Jeremiah 10:19",
+      "label": "Je 10:19"
+    },
+    {
+      "index": 331,
+      "ref": "Amos 6:6",
+      "label": "Am 6:6"
+    },
+    {
+      "index": 332,
+      "ref": "Genesis 19:17",
+      "label": "Gn 19:17"
+    },
+    {
+      "index": 333,
+      "ref": "Judges 9:17",
+      "label": "Ju 9:17"
+    },
+    {
+      "index": 334,
+      "ref": "II Kings 10:3",
+      "label": "2 K 10:3"
+    },
+    {
+      "index": 335,
+      "ref": "I Kings 2:18",
+      "label": "1 K 2:18"
+    },
+    {
+      "index": 336,
+      "ref": "I Kings 2:19",
+      "label": "19"
+    },
+    {
+      "index": 337,
+      "ref": "II Kings 4:13",
+      "label": "2 K 4:13"
+    },
+    {
+      "index": 338,
+      "ref": "Esther 4:16",
+      "label": "Est 4:16"
+    },
+    {
+      "index": 339,
+      "ref": "Esther 4:8",
+      "label": "4:8"
+    },
+    {
+      "index": 340,
+      "ref": "Esther 7:7",
+      "label": "7:7"
+    },
+    {
+      "index": 341,
+      "ref": "Esther 8:11",
+      "label": "8:11"
+    },
+    {
+      "index": 342,
+      "ref": "Esther 9:16",
+      "label": "9:16"
+    },
+    {
+      "index": 343,
+      "ref": "Daniel 12:1",
+      "label": "Dn 12:1"
+    },
+    {
+      "index": 344,
+      "ref": "Job 42:8",
+      "label": "Jb 42:8"
+    },
+    {
+      "index": 345,
+      "ref": "Nehemiah 1:6",
+      "label": "Ne 1:6"
+    },
+    {
+      "index": 346,
+      "ref": "II Chronicles 30:18",
+      "label": "2 Ch 30:18"
+    },
+    {
+      "index": 347,
+      "ref": "II Chronicles 29:21",
+      "label": "29:21"
+    },
+    {
+      "index": 351,
+      "ref": "Exodus 30:16",
+      "label": "30:16"
+    },
+    {
+      "index": 352,
+      "ref": "Deuteronomy 27:13",
+      "label": "Dt 27:13"
+    },
+    {
+      "index": 353,
+      "ref": "Deuteronomy 27:12",
+      "label": "12"
+    },
+    {
+      "index": 354,
+      "ref": "Psalms 89:48",
+      "label": "ψ 89:48"
+    },
+    {
+      "index": 355,
+      "ref": "Proverbs 29:5",
+      "label": "Pr 29:5b"
+    },
+    {
+      "index": 356,
+      "ref": "II Chronicles 23:18",
+      "label": "2 Ch 23:18"
+    },
+    {
+      "index": 357,
+      "ref": "Ecclesiastes 3:17",
+      "label": "Ec 3:17"
+    },
+    {
+      "index": 359,
+      "ref": "Psalms 92:4",
+      "label": "92:4"
+    },
+    {
+      "index": 363,
+      "ref": "Nehemiah 12:22",
+      "label": "Ne 12:22"
+    },
+    {
+      "index": 365,
+      "ref": "Isaiah 64:11",
+      "label": "64:11"
+    },
+    {
+      "index": 367,
+      "ref": "Jeremiah 16:7",
+      "label": "16:7"
+    },
+    {
+      "index": 368,
+      "ref": "Leviticus 5:22",
+      "label": "Lv 5:22"
+    },
+    {
+      "index": 369,
+      "ref": "Jeremiah 6:14",
+      "label": "Je 6:14"
+    },
+    {
+      "index": 371,
+      "ref": "Psalms 31:24",
+      "label": "ψ 31:24"
+    },
+    {
+      "index": 372,
+      "ref": "Isaiah 60:7",
+      "label": "Is 60:7"
+    },
+    {
+      "index": 373,
+      "ref": "Job 10:7",
+      "label": "Jb 10:7"
+    },
+    {
+      "index": 374,
+      "ref": "Job 34:6",
+      "label": "34:6"
+    },
+    {
+      "index": 375,
+      "ref": "Judges 9:3",
+      "label": "Ju 9:3"
+    },
+    {
+      "index": 376,
+      "ref": "I Kings 5:13",
+      "label": "1 K 5:13"
+    },
+    {
+      "index": 377,
+      "ref": "Jeremiah 16:3",
+      "label": "Je 16:3"
+    },
+    {
+      "index": 378,
+      "ref": "Jeremiah 27:19",
+      "label": "27:19"
+    },
+    {
+      "index": 379,
+      "ref": "Jeremiah 33:4",
+      "label": "33:4"
+    },
+    {
+      "index": 381,
+      "ref": "I Kings 10:6",
+      "label": "1 K 10:6"
+    },
+    {
+      "index": 382,
+      "ref": "Isaiah 37:9",
+      "label": "Is 37:9"
+    },
+    {
+      "index": 383,
+      "ref": "II Kings 19:9",
+      "label": "2 K 19:9"
+    },
+    {
+      "index": 384,
+      "ref": "Genesis 26:21",
+      "label": "Gn 26:21"
+    },
+    {
+      "index": 385,
+      "ref": "I Samuel 27:11",
+      "label": "1 S 27:11"
+    },
+    {
+      "index": 386,
+      "ref": "Joel 1:3",
+      "label": "Jo 1:3"
+    },
+    {
+      "index": 387,
+      "ref": "II Samuel 14:8",
+      "label": "2 S 14:8"
+    },
+    {
+      "index": 389,
+      "ref": "I Kings 21:4",
+      "label": "21:4"
+    },
+    {
+      "index": 390,
+      "ref": "II Kings 6:11",
+      "label": "2 K 6:11"
+    },
+    {
+      "index": 391,
+      "ref": "II Kings 8:5",
+      "label": "8:5"
+    },
+    {
+      "index": 392,
+      "ref": "Psalms 32:5",
+      "label": "ψ 32:5"
+    },
+    {
+      "index": 393,
+      "ref": "Nehemiah 1:6",
+      "label": "Ne 1:6"
+    },
+    {
+      "index": 394,
+      "ref": "I Kings 22:8",
+      "label": "1 K 22:8"
+    },
+    {
+      "index": 395,
+      "ref": "Isaiah 1:1",
+      "label": "Is 1:1"
+    },
+    {
+      "index": 396,
+      "ref": "Isaiah 2:1",
+      "label": "2:1"
+    },
+    {
+      "index": 398,
+      "ref": "Exodus 22:8",
+      "label": "Ex 22:8"
+    },
+    {
+      "index": 399,
+      "ref": "Ruth 4:7",
+      "label": "Ru 4:7"
+    },
+    {
+      "index": 400,
+      "ref": "Leviticus 5:22",
+      "label": "Lv 5:22"
+    },
+    {
+      "index": 401,
+      "ref": "Leviticus 5:26",
+      "label": "26"
+    },
+    {
+      "index": 402,
+      "ref": "Daniel 9:14",
+      "label": "Dn 9:14b"
+    },
+    {
+      "index": 403,
+      "ref": "Nehemiah 9:33",
+      "label": "Ne 9:33"
+    },
+    {
+      "index": 404,
+      "ref": "Leviticus 4:14",
+      "label": "Lv 4:14"
+    },
+    {
+      "index": 405,
+      "ref": "Leviticus 4:23",
+      "label": "23"
+    },
+    {
+      "index": 406,
+      "ref": "Leviticus 4:28",
+      "label": "28"
+    },
+    {
+      "index": 407,
+      "ref": "Leviticus 5:5",
+      "label": "5:5"
+    },
+    {
+      "index": 408,
+      "ref": "Numbers 6:11",
+      "label": "Nu 6:11"
+    },
+    {
+      "index": 409,
+      "ref": "Nehemiah 13:26",
+      "label": "Ne 13:26"
+    },
+    {
+      "index": 410,
+      "ref": "Numbers 25:18",
+      "label": "Nu 25:18"
+    },
+    {
+      "index": 411,
+      "ref": "Numbers 31:16",
+      "label": "31:16"
+    },
+    {
+      "index": 412,
+      "ref": "Genesis 48:22",
+      "label": "Gn 48:22"
+    },
+    {
+      "index": 413,
+      "ref": "Exodus 16:5",
+      "label": "Ex 16:5"
+    },
+    {
+      "index": 414,
+      "ref": "Numbers 3:46",
+      "label": "Nu 3:46"
+    },
+    {
+      "index": 415,
+      "ref": "Deuteronomy 25:3",
+      "label": "Dt 25:3"
+    },
+    {
+      "index": 416,
+      "ref": "Joshua 3:15",
+      "label": "Jos 3:15"
+    },
+    {
+      "index": 417,
+      "ref": "Joshua 4:18",
+      "label": "4:18"
+    },
+    {
+      "index": 418,
+      "ref": "Isaiah 8:7",
+      "label": "Is 8:7b"
+    },
+    {
+      "index": 420,
+      "ref": "Psalms 138:2",
+      "label": "ψ 138:2"
+    },
+    {
+      "index": 421,
+      "ref": "Ecclesiastes 1:16",
+      "label": "Ec 1:16"
+    },
+    {
+      "index": 422,
+      "ref": "Daniel 1:20",
+      "label": "Dn 1:20"
+    },
+    {
+      "index": 423,
+      "ref": "Ezra 1:6",
+      "label": "Ezr 1:6"
+    },
+    {
+      "index": 426,
+      "ref": "Leviticus 15:25",
+      "label": "Lv 15:25"
+    },
+    {
+      "index": 427,
+      "ref": "Isaiah 32:10",
+      "label": "Is 32:10"
+    },
+    {
+      "index": 431,
+      "ref": "Psalms 57:6",
+      "label": "ψ 57:6"
+    },
+    {
+      "index": 432,
+      "ref": "Psalms 57:12",
+      "label": "12"
+    },
+    {
+      "index": 433,
+      "ref": "Psalms 89:8",
+      "label": "89:8"
+    },
+    {
+      "index": 434,
+      "ref": "Psalms 95:3",
+      "label": "95:3"
+    },
+    {
+      "index": 435,
+      "ref": "Psalms 96:4",
+      "label": "96:4"
+    },
+    {
+      "index": 436,
+      "ref": "Nehemiah 9:5",
+      "label": "Ne 9:5"
+    },
+    {
+      "index": 440,
+      "ref": "I Samuel 18:5",
+      "label": "1 S 18:5"
+    },
+    {
+      "index": 442,
+      "ref": "Exodus 1:11",
+      "label": "Ex 1:11"
+    },
+    {
+      "index": 443,
+      "ref": "Exodus 18:21",
+      "label": "18:21"
+    },
+    {
+      "index": 447,
+      "ref": "I Kings 4:4-6",
+      "label": "1 K 4:4–6"
+    },
+    {
+      "index": 448,
+      "ref": "I Kings 5:30",
+      "label": "5:30"
+    },
+    {
+      "index": 449,
+      "ref": "Numbers 10:14",
+      "label": "Nu 10:14 ff."
+    },
+    {
+      "index": 450,
+      "ref": "I Chronicles 9:23",
+      "label": "1 Ch 9:23"
+    },
+    {
+      "index": 451,
+      "ref": "I Chronicles 9:26",
+      "label": "26ff."
+    },
+    {
+      "index": 452,
+      "ref": "I Chronicles 27:25",
+      "label": "27:25ff."
+    },
+    {
+      "index": 453,
+      "ref": "II Chronicles 30:17",
+      "label": "2 Ch 30:17"
+    },
+    {
+      "index": 454,
+      "ref": "II Chronicles 31:12",
+      "label": "31:12"
+    },
+    {
+      "index": 455,
+      "ref": "Genesis 43:16",
+      "label": "Gn 43:16"
+    },
+    {
+      "index": 456,
+      "ref": "Genesis 43:19",
+      "label": "19"
+    },
+    {
+      "index": 457,
+      "ref": "Genesis 44:1",
+      "label": "44:1"
+    },
+    {
+      "index": 458,
+      "ref": "Genesis 44:4",
+      "label": "4"
+    },
+    {
+      "index": 459,
+      "ref": "Isaiah 22:15",
+      "label": "Is 22:15"
+    },
+    {
+      "index": 461,
+      "ref": "I Kings 12:18",
+      "label": "1 K 12:18"
+    },
+    {
+      "index": 462,
+      "ref": "II Kings 10:5",
+      "label": "2 K 10:5"
+    },
+    {
+      "index": 463,
+      "ref": "II Kings 10:22",
+      "label": "22"
+    },
+    {
+      "index": 464,
+      "ref": "Psalms 61:7",
+      "label": "ψ 61:7"
+    },
+    {
+      "index": 466,
+      "ref": "Genesis 30:40",
+      "label": "Gn 30:40"
+    },
+    {
+      "index": 467,
+      "ref": "Numbers 18:2",
+      "label": "Nu 18:2"
+    },
+    {
+      "index": 468,
+      "ref": "Numbers 18:4",
+      "label": "4"
+    },
+    {
+      "index": 470,
+      "ref": "Jeremiah 21:9",
+      "label": "Je 21:9"
+    },
+    {
+      "index": 471,
+      "ref": "Exodus 30:13",
+      "label": "Ex 30:13"
+    },
+    {
+      "index": 473,
+      "ref": "Isaiah 45:14",
+      "label": "Is 45:14"
+    },
+    {
+      "index": 474,
+      "ref": "Isaiah 60:5",
+      "label": "60:5"
+    },
+    {
+      "index": 475,
+      "ref": "Habakkuk 2:16",
+      "label": "Hb 2:16"
+    },
+    {
+      "index": 477,
+      "ref": "Esther 4:7",
+      "label": "Est 4:7"
+    },
+    {
+      "index": 478,
+      "ref": "Leviticus 25:31",
+      "label": "Lv 25:31"
+    },
+    {
+      "index": 479,
+      "ref": "II Samuel 4:2",
+      "label": "2 S 4:2"
+    },
+    {
+      "index": 480,
+      "ref": "Numbers 36:12",
+      "label": "Nu 36:12"
+    },
+    {
+      "index": 481,
+      "ref": "Psalms 69:28",
+      "label": "ψ 69:28"
+    },
+    {
+      "index": 482,
+      "ref": "Isaiah 56:8",
+      "label": "Is 56:8"
+    },
+    {
+      "index": 483,
+      "ref": "Genesis 28:9",
+      "label": "Gn 28:9"
+    },
+    {
+      "index": 484,
+      "ref": "Genesis 31:50",
+      "label": "31:50"
+    },
+    {
+      "index": 485,
+      "ref": "Leviticus 18:18",
+      "label": "Lv 18:18"
+    },
+    {
+      "index": 486,
+      "ref": "Numbers 31:8",
+      "label": "Nu 31:8"
+    },
+    {
+      "index": 487,
+      "ref": "Joshua 13:22",
+      "label": "Jos 13:22"
+    },
+    {
+      "index": 488,
+      "ref": "Deuteronomy 23:14",
+      "label": "Dt 23:14"
+    },
+    {
+      "index": 489,
+      "ref": "Ezekiel 16:37",
+      "label": "Ez 16:37"
+    },
+    {
+      "index": 490,
+      "ref": "Ezekiel 16:43",
+      "label": "43"
+    },
+    {
+      "index": 491,
+      "ref": "Ezekiel 25:10",
+      "label": "25:10"
+    },
+    {
+      "index": 492,
+      "ref": "Isaiah 32:10",
+      "label": "Is 32:10"
+    },
+    {
+      "index": 493,
+      "ref": "II Chronicles 21:15",
+      "label": "2 Ch 21:15"
+    },
+    {
+      "index": 494,
+      "ref": "Ezekiel 7:26",
+      "label": "Ez 7:26"
+    },
+    {
+      "index": 495,
+      "ref": "Jeremiah 4:20",
+      "label": "Je 4:20"
+    },
+    {
+      "index": 496,
+      "ref": "Job 16:14",
+      "label": "Jb 16:14"
+    },
+    {
+      "index": 497,
+      "ref": "Leviticus 7:12",
+      "label": "Lv 7:12"
+    },
+    {
+      "index": 498,
+      "ref": "Numbers 6:20",
+      "label": "Nu 6:20"
+    },
+    {
+      "index": 499,
+      "ref": "Numbers 15:9",
+      "label": "15:9"
+    },
+    {
+      "index": 500,
+      "ref": "Numbers 28:10",
+      "label": "28:10"
+    },
+    {
+      "index": 501,
+      "ref": "Numbers 28:15",
+      "label": "15"
+    },
+    {
+      "index": 502,
+      "ref": "Numbers 28:24",
+      "label": "24"
+    },
+    {
+      "index": 504,
+      "ref": "Numbers 29:6",
+      "label": "29:6"
+    },
+    {
+      "index": 505,
+      "ref": "Numbers 35:6",
+      "label": "35:6"
+    },
+    {
+      "index": 506,
+      "ref": "Ezekiel 16:43",
+      "label": "Ez 16:43"
+    },
+    {
+      "index": 508,
+      "ref": "Exodus 35:22",
+      "label": "Ex 35:22"
+    },
+    {
+      "index": 509,
+      "ref": "Job 38:32",
+      "label": "Jb 38:32"
+    },
+    {
+      "index": 510,
+      "ref": "I Kings 15:20",
+      "label": "1 K 15:20"
+    },
+    {
+      "index": 511,
+      "ref": "Jeremiah 3:18",
+      "label": "Je 3:18"
+    },
+    {
+      "index": 514,
+      "ref": "Hosea 10:14",
+      "label": "Ho 10:14"
+    },
+    {
+      "index": 518,
+      "ref": "Numbers 9:11",
+      "label": "Nu 9:11"
+    },
+    {
+      "index": 519,
+      "ref": "Deuteronomy 16:3",
+      "label": "Dt 16:3"
+    },
+    {
+      "index": 521,
+      "ref": "Exodus 34:25",
+      "label": "34:25"
+    },
+    {
+      "index": 522,
+      "ref": "Deuteronomy 16:3",
+      "label": "3"
+    },
+    {
+      "index": 527,
+      "ref": "Ezekiel 33:25",
+      "label": "Ez 33:25"
+    },
+    {
+      "index": 528,
+      "ref": "Leviticus 2:2",
+      "label": "Lv 2:2"
+    },
+    {
+      "index": 529,
+      "ref": "Leviticus 2:16",
+      "label": "16"
+    },
+    {
+      "index": 533,
+      "ref": "Leviticus 4:9",
+      "label": "4:9"
+    },
+    {
+      "index": 534,
+      "ref": "Leviticus 7:4",
+      "label": "7:4"
+    },
+    {
+      "index": 535,
+      "ref": "Leviticus 4:11",
+      "label": "4:11"
+    },
+    {
+      "index": 536,
+      "ref": "Leviticus 7:13",
+      "label": "7:13a"
+    },
+    {
+      "index": 537,
+      "ref": "Leviticus 7:30",
+      "label": "30"
+    },
+    {
+      "index": 538,
+      "ref": "Leviticus 10:15",
+      "label": "10:15"
+    },
+    {
+      "index": 540,
+      "ref": "Leviticus 23:18",
+      "label": "23:18"
+    },
+    {
+      "index": 541,
+      "ref": "Leviticus 23:20",
+      "label": "20"
+    },
+    {
+      "index": 542,
+      "ref": "Numbers 6:17",
+      "label": "Nu 6:17"
+    },
+    {
+      "index": 543,
+      "ref": "Numbers 19:5",
+      "label": "19:5"
+    },
+    {
+      "index": 544,
+      "ref": "I Chronicles 7:4",
+      "label": "1 Ch 7:4"
+    },
+    {
+      "index": 546,
+      "ref": "Genesis 19:23",
+      "label": "19:23"
+    },
+    {
+      "index": 547,
+      "ref": "Exodus 22:2",
+      "label": "Ex 22:2"
+    },
+    {
+      "index": 548,
+      "ref": "Deuteronomy 24:15",
+      "label": "Dt 24:15"
+    },
+    {
+      "index": 549,
+      "ref": "Micah 3:6",
+      "label": "Mi 3:6"
+    },
+    {
+      "index": 550,
+      "ref": "Job 25:3",
+      "label": "Jb 25:3"
+    },
+    {
+      "index": 551,
+      "ref": "Numbers 10:34",
+      "label": "Nu 10:34"
+    },
+    {
+      "index": 552,
+      "ref": "Numbers 14:14",
+      "label": "14:14"
+    },
+    {
+      "index": 553,
+      "ref": "Deuteronomy 28:23",
+      "label": "Dt 28:23"
+    },
+    {
+      "index": 554,
+      "ref": "Isaiah 4:5",
+      "label": "Is 4:5"
+    },
+    {
+      "index": 555,
+      "ref": "Isaiah 60:1",
+      "label": "60:1"
+    },
+    {
+      "index": 556,
+      "ref": "Isaiah 60:2",
+      "label": "2"
+    },
+    {
+      "index": 557,
+      "ref": "Zephaniah 2:11",
+      "label": "Zp 2:11"
+    },
+    {
+      "index": 558,
+      "ref": "Zechariah 9:14",
+      "label": "Zc 9:14"
+    },
+    {
+      "index": 559,
+      "ref": "Psalms 7:8",
+      "label": "ψ 7:8"
+    },
+    {
+      "index": 560,
+      "ref": "Job 29:3",
+      "label": "Jb 29:3"
+    },
+    {
+      "index": 561,
+      "ref": "Job 18:6",
+      "label": "18:6"
+    },
+    {
+      "index": 562,
+      "ref": "Song of Songs 2:4",
+      "label": "Ct 2:4"
+    },
+    {
+      "index": 564,
+      "ref": "Psalms 68:35",
+      "label": "ψ 68:35"
+    },
+    {
+      "index": 565,
+      "ref": "I Samuel 13:18",
+      "label": "1 S 13:18"
+    },
+    {
+      "index": 567,
+      "ref": "Isaiah 23:11",
+      "label": "Is 23:11"
+    },
+    {
+      "index": 568,
+      "ref": "Psalms 21:12",
+      "label": "ψ 21:12"
+    },
+    {
+      "index": 569,
+      "ref": "Isaiah 11:15",
+      "label": "Is 11:15"
+    },
+    {
+      "index": 570,
+      "ref": "Isaiah 19:16",
+      "label": "19:16"
+    },
+    {
+      "index": 571,
+      "ref": "Jeremiah 4:16",
+      "label": "Je 4:16"
+    },
+    {
+      "index": 573,
+      "ref": "Numbers 10:10",
+      "label": "Nu 10:10"
+    },
+    {
+      "index": 574,
+      "ref": "II Chronicles 13:12",
+      "label": "2 Ch 13:12"
+    },
+    {
+      "index": 575,
+      "ref": "II Samuel 12:28",
+      "label": "2 S 12:28"
+    },
+    {
+      "index": 577,
+      "ref": "Genesis 14:6",
+      "label": "Gn 14:6"
+    },
+    {
+      "index": 578,
+      "ref": "Genesis 16:7",
+      "label": "16:7"
+    },
+    {
+      "index": 581,
+      "ref": "Genesis 29:2",
+      "label": "29:2"
+    },
+    {
+      "index": 583,
+      "ref": "Numbers 3:26",
+      "label": "Nu 3:26"
+    },
+    {
+      "index": 584,
+      "ref": "Numbers 13:29",
+      "label": "13:29"
+    },
+    {
+      "index": 585,
+      "ref": "Numbers 22:5",
+      "label": "22:5"
+    },
+    {
+      "index": 587,
+      "ref": "Deuteronomy 3:12",
+      "label": "Dt 3:12"
+    },
+    {
+      "index": 588,
+      "ref": "Deuteronomy 33:8",
+      "label": "33:8"
+    },
+    {
+      "index": 589,
+      "ref": "Judges 5:19",
+      "label": "Ju 5:19"
+    },
+    {
+      "index": 590,
+      "ref": "Judges 7:1",
+      "label": "7:1"
+    },
+    {
+      "index": 591,
+      "ref": "I Samuel 1:9",
+      "label": "1 S 1:9"
+    },
+    {
+      "index": 592,
+      "ref": "Ezekiel 46:2",
+      "label": "Ez 46:2"
+    },
+    {
+      "index": 593,
+      "ref": "I Samuel 4:1",
+      "label": "4:1"
+    },
+    {
+      "index": 594,
+      "ref": "II Kings 2:7",
+      "label": "2 K 2:7"
+    },
+    {
+      "index": 595,
+      "ref": "II Kings 25:4",
+      "label": "25:4"
+    },
+    {
+      "index": 596,
+      "ref": "Isaiah 19:7",
+      "label": "Is 19:7"
+    },
+    {
+      "index": 597,
+      "ref": "Isaiah 38:20",
+      "label": "38:20"
+    },
+    {
+      "index": 598,
+      "ref": "Psalms 1:3",
+      "label": "ψ 1:3"
+    },
+    {
+      "index": 599,
+      "ref": "Jeremiah 17:2",
+      "label": "Je 17:2"
+    },
+    {
+      "index": 600,
+      "ref": "Jeremiah 17:8",
+      "label": "8"
+    },
+    {
+      "index": 601,
+      "ref": "Job 30:4",
+      "label": "Jb 30:4"
+    },
+    {
+      "index": 602,
+      "ref": "Job 31:9",
+      "label": "31:9"
+    },
+    {
+      "index": 603,
+      "ref": "Proverbs 14:19",
+      "label": "Pr 14:19"
+    },
+    {
+      "index": 605,
+      "ref": "I Samuel 24:4",
+      "label": "1 S 24:4"
+    },
+    {
+      "index": 606,
+      "ref": "Ezekiel 48:24",
+      "label": "Ez 48:24ff."
+    },
+    {
+      "index": 607,
+      "ref": "I Kings 9:18",
+      "label": "1 K 9:18"
+    },
+    {
+      "index": 608,
+      "ref": "Jeremiah 18:16",
+      "label": "Je 18:16"
+    },
+    {
+      "index": 609,
+      "ref": "Micah 7:18",
+      "label": "Mi 7:18"
+    },
+    {
+      "index": 611,
+      "ref": "Numbers 2:5",
+      "label": "Nu 2:5"
+    },
+    {
+      "index": 612,
+      "ref": "Numbers 2:12",
+      "label": "12"
+    },
+    {
+      "index": 613,
+      "ref": "Numbers 2:20",
+      "label": "20"
+    },
+    {
+      "index": 614,
+      "ref": "Numbers 2:27",
+      "label": "27"
+    },
+    {
+      "index": 615,
+      "ref": "Numbers 6:9",
+      "label": "6:9"
+    },
+    {
+      "index": 616,
+      "ref": "II Kings 11:11",
+      "label": "2 K 11:11"
+    },
+    {
+      "index": 617,
+      "ref": "Numbers 3:26",
+      "label": "Nu 3:26"
+    },
+    {
+      "index": 618,
+      "ref": "Genesis 18:5",
+      "label": "Gn 18:5"
+    },
+    {
+      "index": 619,
+      "ref": "II Kings 4:9",
+      "label": "2 K 4:9"
+    },
+    {
+      "index": 620,
+      "ref": "II Samuel 9:7",
+      "label": "2 S 9:7"
+    },
+    {
+      "index": 621,
+      "ref": "II Samuel 9:10",
+      "label": "10"
+    },
+    {
+      "index": 622,
+      "ref": "Exodus 16:3",
+      "label": "Ex 16:3"
+    },
+    {
+      "index": 623,
+      "ref": "I Samuel 20:24",
+      "label": "1 S 20:24"
+    },
+    {
+      "index": 625,
+      "ref": "I Samuel 30:24",
+      "label": "30:24"
+    },
+    {
+      "index": 626,
+      "ref": "Proverbs 23:30",
+      "label": "Pr 23:30"
+    },
+    {
+      "index": 627,
+      "ref": "Job 39:9",
+      "label": "Jb 39:9"
+    },
+    {
+      "index": 628,
+      "ref": "Isaiah 28:6",
+      "label": "Is 28:6"
+    },
+    {
+      "index": 629,
+      "ref": "Genesis 18:2",
+      "label": "Gn 18:2"
+    },
+    {
+      "index": 630,
+      "ref": "Genesis 18:8",
+      "label": "8"
+    },
+    {
+      "index": 632,
+      "ref": "Genesis 28:13",
+      "label": "28:13"
+    },
+    {
+      "index": 633,
+      "ref": "I Samuel 4:20",
+      "label": "1 S 4:20"
+    },
+    {
+      "index": 634,
+      "ref": "II Samuel 1:9",
+      "label": "2 S 1:9"
+    },
+    {
+      "index": 639,
+      "ref": "Judges 3:19",
+      "label": "Ju 3:19"
+    },
+    {
+      "index": 640,
+      "ref": "I Samuel 22:6",
+      "label": "1 S 22:6"
+    },
+    {
+      "index": 641,
+      "ref": "I Samuel 22:7",
+      "label": "7"
+    },
+    {
+      "index": 642,
+      "ref": "I Samuel 22:17",
+      "label": "17"
+    },
+    {
+      "index": 643,
+      "ref": "Exodus 18:13",
+      "label": "Ex 18:13"
+    },
+    {
+      "index": 644,
+      "ref": "Exodus 18:14",
+      "label": "14"
+    },
+    {
+      "index": 645,
+      "ref": "I Kings 22:19",
+      "label": "1 K 22:19"
+    },
+    {
+      "index": 647,
+      "ref": "Zechariah 4:14",
+      "label": "Zc 4:14"
+    },
+    {
+      "index": 648,
+      "ref": "Zechariah 6:5",
+      "label": "6:5"
+    },
+    {
+      "index": 649,
+      "ref": "Job 1:6",
+      "label": "Jb 1:6"
+    },
+    {
+      "index": 650,
+      "ref": "Job 2:1",
+      "label": "2:1"
+    },
+    {
+      "index": 651,
+      "ref": "Numbers 23:3",
+      "label": "Nu 23:3"
+    },
+    {
+      "index": 652,
+      "ref": "Numbers 23:6",
+      "label": "6"
+    },
+    {
+      "index": 653,
+      "ref": "I Kings 13:1",
+      "label": "1 K 13:1"
+    },
+    {
+      "index": 654,
+      "ref": "Amos 9:1",
+      "label": "Am 9:1"
+    },
+    {
+      "index": 655,
+      "ref": "Judges 6:25",
+      "label": "Ju 6:25"
+    },
+    {
+      "index": 656,
+      "ref": "Judges 6:28",
+      "label": "28"
+    },
+    {
+      "index": 658,
+      "ref": "Deuteronomy 16:21",
+      "label": "Dt 16:21"
+    },
+    {
+      "index": 659,
+      "ref": "Jeremiah 17:2",
+      "label": "Je 17:2"
+    },
+    {
+      "index": 660,
+      "ref": "II Samuel 12:17",
+      "label": "2 S 12:17"
+    },
+    {
+      "index": 661,
+      "ref": "Exodus 2:15",
+      "label": "Ex 2:15"
+    },
+    {
+      "index": 662,
+      "ref": "II Samuel 2:13",
+      "label": "2 S 2:13"
+    },
+    {
+      "index": 663,
+      "ref": "Genesis 2:5",
+      "label": "Gn 2:5"
+    },
+    {
+      "index": 664,
+      "ref": "Genesis 19:24",
+      "label": "19:24"
+    },
+    {
+      "index": 665,
+      "ref": "Genesis 15:11",
+      "label": "15:11"
+    },
+    {
+      "index": 666,
+      "ref": "Genesis 28:18",
+      "label": "Gn 28:18"
+    },
+    {
+      "index": 667,
+      "ref": "Genesis 33:4",
+      "label": "Gn 33:4"
+    },
+    {
+      "index": 668,
+      "ref": "Genesis 17:3",
+      "label": "17:3"
+    },
+    {
+      "index": 669,
+      "ref": "Genesis 17:17",
+      "label": "17"
+    },
+    {
+      "index": 670,
+      "ref": "Genesis 21:14",
+      "label": "21:14"
+    },
+    {
+      "index": 671,
+      "ref": "Genesis 22:6",
+      "label": "22:6"
+    },
+    {
+      "index": 675,
+      "ref": "Genesis 40:11",
+      "label": "40:11"
+    },
+    {
+      "index": 676,
+      "ref": "Genesis 40:21",
+      "label": "21"
+    },
+    {
+      "index": 678,
+      "ref": "Job 29:22",
+      "label": "Jb 29:22"
+    },
+    {
+      "index": 679,
+      "ref": "Micah 3:5",
+      "label": "Mi 3:5"
+    },
+    {
+      "index": 680,
+      "ref": "Nahum 3:12",
+      "label": "Na 3:12"
+    },
+    {
+      "index": 681,
+      "ref": "Genesis 2:21",
+      "label": "Gn 2:21"
+    },
+    {
+      "index": 682,
+      "ref": "Genesis 15:12",
+      "label": "15:12"
+    },
+    {
+      "index": 683,
+      "ref": "Genesis 9:2",
+      "label": "9:2"
+    },
+    {
+      "index": 684,
+      "ref": "I Samuel 11:7",
+      "label": "1 S 11:7"
+    },
+    {
+      "index": 689,
+      "ref": "Deuteronomy 28:2",
+      "label": "Dt 28:2"
+    },
+    {
+      "index": 690,
+      "ref": "Deuteronomy 28:15",
+      "label": "15"
+    },
+    {
+      "index": 691,
+      "ref": "Jeremiah 5:12",
+      "label": "Je 5:12"
+    },
+    {
+      "index": 692,
+      "ref": "Jeremiah 19:3",
+      "label": "19:3"
+    },
+    {
+      "index": 693,
+      "ref": "Genesis 20:9",
+      "label": "Gn 20:9"
+    },
+    {
+      "index": 695,
+      "ref": "Genesis 42:36",
+      "label": "Gn 42:36"
+    },
+    {
+      "index": 696,
+      "ref": "Numbers 18:5",
+      "label": "Nu 18:5"
+    },
+    {
+      "index": 697,
+      "ref": "Deuteronomy 19:10",
+      "label": "Dt 19:10"
+    },
+    {
+      "index": 698,
+      "ref": "II Samuel 21:2",
+      "label": "2 S 21:2"
+    },
+    {
+      "index": 699,
+      "ref": "Judges 9:24",
+      "label": "Ju 9:24"
+    },
+    {
+      "index": 700,
+      "ref": "I Kings 2:32",
+      "label": "1 K 2:32"
+    },
+    {
+      "index": 701,
+      "ref": "II Samuel 16:8",
+      "label": "2 S 16:8"
+    },
+    {
+      "index": 702,
+      "ref": "Hosea 12:15",
+      "label": "Ho 12:15"
+    },
+    {
+      "index": 703,
+      "ref": "II Samuel 3:29",
+      "label": "2 S 3:29"
+    },
+    {
+      "index": 704,
+      "ref": "II Samuel 15:14",
+      "label": "15:14"
+    },
+    {
+      "index": 705,
+      "ref": "I Samuel 11:2",
+      "label": "1 S 11:2"
+    },
+    {
+      "index": 706,
+      "ref": "Jeremiah 14:16",
+      "label": "Je 14:16"
+    },
+    {
+      "index": 707,
+      "ref": "Jeremiah 26:15",
+      "label": "26:15"
+    },
+    {
+      "index": 708,
+      "ref": "Jonah 1:14",
+      "label": "Jon 1:14"
+    },
+    {
+      "index": 709,
+      "ref": "Ezekiel 7:3",
+      "label": "Ez 7:3"
+    },
+    {
+      "index": 710,
+      "ref": "Ezekiel 7:4",
+      "label": "4"
+    },
+    {
+      "index": 711,
+      "ref": "Ezekiel 7:8",
+      "label": "8"
+    },
+    {
+      "index": 714,
+      "ref": "Psalms 7:17",
+      "label": "ψ 7:17"
+    },
+    {
+      "index": 715,
+      "ref": "Psalms 94:2",
+      "label": "94:2"
+    },
+    {
+      "index": 716,
+      "ref": "Psalms 94:23",
+      "label": "23"
+    },
+    {
+      "index": 717,
+      "ref": "Psalms 109:5",
+      "label": "109:5"
+    },
+    {
+      "index": 718,
+      "ref": "Proverbs 17:13",
+      "label": "Pr 17:13"
+    },
+    {
+      "index": 719,
+      "ref": "Psalms 140:11",
+      "label": "140:11"
+    },
+    {
+      "index": 720,
+      "ref": "Ezekiel 7:8",
+      "label": "Ez 7:8"
+    },
+    {
+      "index": 721,
+      "ref": "Genesis 16:5",
+      "label": "Gn 16:5"
+    },
+    {
+      "index": 722,
+      "ref": "Jeremiah 51:35",
+      "label": "Je 51:35"
+    },
+    {
+      "index": 725,
+      "ref": "II Samuel 1:16",
+      "label": "2 S 1:16"
+    },
+    {
+      "index": 726,
+      "ref": "II Samuel 14:9",
+      "label": "14:9"
+    },
+    {
+      "index": 727,
+      "ref": "Isaiah 24:17",
+      "label": "Is 24:17"
+    },
+    {
+      "index": 728,
+      "ref": "Jeremiah 48:43",
+      "label": "Je 48:43"
+    },
+    {
+      "index": 729,
+      "ref": "Jeremiah 50:27",
+      "label": "50:27"
+    },
+    {
+      "index": 731,
+      "ref": "Psalms 55:16",
+      "label": "ψ 55:16"
+    },
+    {
+      "index": 732,
+      "ref": "Exodus 32:29",
+      "label": "Ex 32:29"
+    },
+    {
+      "index": 733,
+      "ref": "Psalms 3:9",
+      "label": "ψ 3:9"
+    },
+    {
+      "index": 734,
+      "ref": "Deuteronomy 30:7",
+      "label": "Dt 30:7"
+    },
+    {
+      "index": 735,
+      "ref": "Psalms 33:22",
+      "label": "ψ 33:22"
+    },
+    {
+      "index": 736,
+      "ref": "Psalms 86:13",
+      "label": "86:13"
+    },
+    {
+      "index": 737,
+      "ref": "Psalms 90:17",
+      "label": "90:17"
+    },
+    {
+      "index": 738,
+      "ref": "Psalms 103:17",
+      "label": "103:17"
+    },
+    {
+      "index": 739,
+      "ref": "Psalms 103:11",
+      "label": "11"
+    },
+    {
+      "index": 740,
+      "ref": "Psalms 117:2",
+      "label": "117:2"
+    },
+    {
+      "index": 742,
+      "ref": "Psalms 145:9",
+      "label": "145:9"
+    },
+    {
+      "index": 743,
+      "ref": "Ezra 3:11",
+      "label": "Ezr 3:11"
+    },
+    {
+      "index": 744,
+      "ref": "Psalms 125:5",
+      "label": "ψ 125:5"
+    },
+    {
+      "index": 745,
+      "ref": "Psalms 128:6",
+      "label": "128:6"
+    },
+    {
+      "index": 746,
+      "ref": "I Chronicles 22:9",
+      "label": "1 Ch 22:9"
+    },
+    {
+      "index": 747,
+      "ref": "Exodus 18:9",
+      "label": "Ex 18:9"
+    },
+    {
+      "index": 748,
+      "ref": "Exodus 18:1",
+      "label": "1 f"
+    },
+    {
+      "index": 749,
+      "ref": "Judges 11:37",
+      "label": "Ju 11:37"
+    },
+    {
+      "index": 750,
+      "ref": "Ezekiel 11:4",
+      "label": "Ez 11:4"
+    },
+    {
+      "index": 752,
+      "ref": "I Kings 3:26",
+      "label": "1 K 3:26"
+    },
+    {
+      "index": 753,
+      "ref": "Genesis 43:30",
+      "label": "Gn 43:30"
+    },
+    {
+      "index": 754,
+      "ref": "Song of Songs 5:4",
+      "label": "Ct 5:4"
+    },
+    {
+      "index": 755,
+      "ref": "Jeremiah 31:20",
+      "label": "Je 31:20"
+    },
+    {
+      "index": 756,
+      "ref": "Job 8:6",
+      "label": "Jb 8:6"
+    },
+    {
+      "index": 758,
+      "ref": "Jeremiah 29:11",
+      "label": "Je 29:11"
+    },
+    {
+      "index": 759,
+      "ref": "Jeremiah 11:17",
+      "label": "Je 11:17"
+    },
+    {
+      "index": 760,
+      "ref": "Jeremiah 18:20",
+      "label": "18:20"
+    },
+    {
+      "index": 761,
+      "ref": "Jeremiah 32:42",
+      "label": "32:42"
+    },
+    {
+      "index": 762,
+      "ref": "Jeremiah 29:10",
+      "label": "Je 29:10"
+    },
+    {
+      "index": 765,
+      "ref": "Ezekiel 22:13",
+      "label": "Ez 22:13"
+    },
+    {
+      "index": 766,
+      "ref": "Isaiah 5:30",
+      "label": "Is 5:30"
+    },
+    {
+      "index": 767,
+      "ref": "Isaiah 31:4",
+      "label": "31:4"
+    },
+    {
+      "index": 769,
+      "ref": "Job 30:5",
+      "label": "Jb 30:5"
+    },
+    {
+      "index": 771,
+      "ref": "Exodus 30:10",
+      "label": "Ex 30:10a"
+    },
+    {
+      "index": 772,
+      "ref": "Deuteronomy 21:6",
+      "label": "Dt 21:6"
+    },
+    {
+      "index": 773,
+      "ref": "Job 6:27",
+      "label": "Jb 6:27"
+    },
+    {
+      "index": 774,
+      "ref": "Job 40:30",
+      "label": "40:30"
+    },
+    {
+      "index": 777,
+      "ref": "I Kings 12:33",
+      "label": "1 K 12:33b"
+    },
+    {
+      "index": 778,
+      "ref": "II Kings 16:12",
+      "label": "2 K 16:12b"
+    },
+    {
+      "index": 779,
+      "ref": "II Chronicles 1:6",
+      "label": "2 Ch 1:6"
+    },
+    {
+      "index": 780,
+      "ref": "II Kings 23:9",
+      "label": "2 K 23:9"
+    },
+    {
+      "index": 781,
+      "ref": "Leviticus 9:22",
+      "label": "Lv 9:22"
+    },
+    {
+      "index": 782,
+      "ref": "I Kings 1:53",
+      "label": "1 K 1:53"
+    },
+    {
+      "index": 783,
+      "ref": "Judges 9:51",
+      "label": "Ju 9:51"
+    },
+    {
+      "index": 785,
+      "ref": "Isaiah 40:9",
+      "label": "40:9"
+    },
+    {
+      "index": 786,
+      "ref": "Exodus 10:12",
+      "label": "Ex 10:12"
+    },
+    {
+      "index": 789,
+      "ref": "I Samuel 1:11",
+      "label": "1 S 1:11"
+    },
+    {
+      "index": 790,
+      "ref": "I Samuel 6:7",
+      "label": "6:7"
+    },
+    {
+      "index": 791,
+      "ref": "I Kings 10:16",
+      "label": "1 K 10:16"
+    },
+    {
+      "index": 792,
+      "ref": "I Kings 10:17",
+      "label": "17"
+    },
+    {
+      "index": 793,
+      "ref": "Isaiah 65:17",
+      "label": "Is 65:17"
+    },
+    {
+      "index": 797,
+      "ref": "Amos 8:10",
+      "label": "Am 8:10"
+    },
+    {
+      "index": 798,
+      "ref": "II Samuel 1:24",
+      "label": "2 S 1:24"
+    },
+    {
+      "index": 801,
+      "ref": "II Chronicles 3:5",
+      "label": "2 Ch 3:5"
+    },
+    {
+      "index": 802,
+      "ref": "II Chronicles 3:14",
+      "label": "14"
+    },
+    {
+      "index": 803,
+      "ref": "Deuteronomy 28:61",
+      "label": "Dt 28:61"
+    },
+    {
+      "index": 804,
+      "ref": "Exodus 15:26",
+      "label": "Ex 15:26b"
+    },
+    {
+      "index": 805,
+      "ref": "II Chronicles 20:34",
+      "label": "2 Ch 20:34"
+    },
+    {
+      "index": 806,
+      "ref": "II Chronicles 32:32",
+      "label": "32:32"
+    },
+    {
+      "index": 807,
+      "ref": "Exodus 9:22",
+      "label": "Ex 9:22"
+    },
+    {
+      "index": 808,
+      "ref": "Exodus 10:21",
+      "label": "10:21"
+    },
+    {
+      "index": 809,
+      "ref": "Exodus 17:16",
+      "label": "17:16"
+    },
+    {
+      "index": 810,
+      "ref": "Exodus 34:12",
+      "label": "Ex 34:12"
+    },
+    {
+      "index": 811,
+      "ref": "Exodus 18:23",
+      "label": "18:23"
+    },
+    {
+      "index": 812,
+      "ref": "Numbers 11:12",
+      "label": "Nu 11:12"
+    },
+    {
+      "index": 813,
+      "ref": "I Kings 2:26",
+      "label": "1 K 2:26"
+    },
+    {
+      "index": 814,
+      "ref": "Ezekiel 32:9",
+      "label": "Ez 32:9"
+    },
+    {
+      "index": 815,
+      "ref": "Jeremiah 3:18",
+      "label": "Je 3:18b"
+    },
+    {
+      "index": 816,
+      "ref": "Jeremiah 16:13",
+      "label": "16:13"
+    },
+    {
+      "index": 817,
+      "ref": "Jeremiah 22:26",
+      "label": "22:26"
+    },
+    {
+      "index": 818,
+      "ref": "Jeremiah 16:15",
+      "label": "16:15"
+    },
+    {
+      "index": 819,
+      "ref": "Jeremiah 22:27",
+      "label": "22:27"
+    },
+    {
+      "index": 820,
+      "ref": "Jeremiah 23:3",
+      "label": "23:3"
+    },
+    {
+      "index": 821,
+      "ref": "Jeremiah 24:6",
+      "label": "24:6"
+    },
+    {
+      "index": 822,
+      "ref": "Jeremiah 27:22",
+      "label": "27:22"
+    },
+    {
+      "index": 823,
+      "ref": "Jeremiah 30:3",
+      "label": "30:3"
+    },
+    {
+      "index": 824,
+      "ref": "Ezekiel 29:14",
+      "label": "Ez 29:14"
+    },
+    {
+      "index": 825,
+      "ref": "Genesis 40:13",
+      "label": "Gn 40:13"
+    },
+    {
+      "index": 827,
+      "ref": "Genesis 30:33",
+      "label": "30:33"
+    },
+    {
+      "index": 828,
+      "ref": "Leviticus 21:11",
+      "label": "Lv 21:11"
+    },
+    {
+      "index": 829,
+      "ref": "Numbers 6:6",
+      "label": "Nu 6:6"
+    },
+    {
+      "index": 830,
+      "ref": "Genesis 19:31",
+      "label": "Gn 19:31"
+    },
+    {
+      "index": 831,
+      "ref": "Deuteronomy 25:5",
+      "label": "Dt 25:5"
+    },
+    {
+      "index": 833,
+      "ref": "Ezekiel 47:8",
+      "label": "Ez 47:8"
+    },
+    {
+      "index": 834,
+      "ref": "I Kings 18:12",
+      "label": "1 K 18:12"
+    },
+    {
+      "index": 835,
+      "ref": "Psalms 19:7",
+      "label": "ψ 19:7"
+    },
+    {
+      "index": 836,
+      "ref": "II Kings 16:12",
+      "label": "2 K 16:12"
+    },
+    {
+      "index": 837,
+      "ref": "II Chronicles 20:24",
+      "label": "2 Ch 20:24"
+    },
+    {
+      "index": 838,
+      "ref": "Isaiah 53:1",
+      "label": "Is 53:1"
+    },
+    {
+      "index": 839,
+      "ref": "Isaiah 62:10",
+      "label": "62:10"
+    },
+    {
+      "index": 840,
+      "ref": "Isaiah 49:22",
+      "label": "49:22"
+    },
+    {
+      "index": 841,
+      "ref": "Exodus 32:1",
+      "label": "Ex 32:1"
+    },
+    {
+      "index": 842,
+      "ref": "II Samuel 17:11",
+      "label": "2 S 17:11"
+    },
+    {
+      "index": 843,
+      "ref": "I Kings 8:5",
+      "label": "1 K 8:5"
+    },
+    {
+      "index": 845,
+      "ref": "II Kings 22:20",
+      "label": "2 K 22:20"
+    },
+    {
+      "index": 846,
+      "ref": "II Chronicles 34:28",
+      "label": "2 Ch 34:28"
+    },
+    {
+      "index": 847,
+      "ref": "II Chronicles 13:7",
+      "label": "2 Ch 13:7"
+    },
+    {
+      "index": 849,
+      "ref": "Joshua 2:8",
+      "label": "Jos 2:8"
+    },
+    {
+      "index": 855,
+      "ref": "II Samuel 15:4",
+      "label": "2 S 15:4"
+    },
+    {
+      "index": 856,
+      "ref": "I Chronicles 12:23",
+      "label": "1 Ch 12:23f."
+    },
+    {
+      "index": 857,
+      "ref": "II Kings 24:12",
+      "label": "2 K 24:12"
+    },
+    {
+      "index": 858,
+      "ref": "II Kings 25:20",
+      "label": "25:20"
+    },
+    {
+      "index": 859,
+      "ref": "Judges 20:34",
+      "label": "Ju 20:34"
+    },
+    {
+      "index": 860,
+      "ref": "Judges 20:41",
+      "label": "41"
+    },
+    {
+      "index": 861,
+      "ref": "Isaiah 6:7",
+      "label": "Is 6:7"
+    },
+    {
+      "index": 862,
+      "ref": "Jeremiah 1:9",
+      "label": "Je 1:9"
+    },
+    {
+      "index": 863,
+      "ref": "Isaiah 10:3",
+      "label": "Is 10:3"
+    },
+    {
+      "index": 864,
+      "ref": "Isaiah 22:15",
+      "label": "22:15"
+    },
+    {
+      "index": 865,
+      "ref": "Isaiah 30:6",
+      "label": "30:6"
+    },
+    {
+      "index": 866,
+      "ref": "II Kings 18:27",
+      "label": "2 K 18:27"
+    },
+    {
+      "index": 867,
+      "ref": "Isaiah 36:12",
+      "label": "Is 36:12"
+    },
+    {
+      "index": 868,
+      "ref": "Jeremiah 26:15",
+      "label": "Je 26:15"
+    },
+    {
+      "index": 869,
+      "ref": "Jeremiah 29:31",
+      "label": "29:31"
+    },
+    {
+      "index": 870,
+      "ref": "I Chronicles 13:2",
+      "label": "1 Ch 13:2"
+    },
+    {
+      "index": 871,
+      "ref": "II Chronicles 28:16",
+      "label": "2 Ch 28:16"
+    },
+    {
+      "index": 872,
+      "ref": "II Chronicles 30:1",
+      "label": "30:1"
+    },
+    {
+      "index": 873,
+      "ref": "II Chronicles 32:9",
+      "label": "32:9"
+    },
+    {
+      "index": 874,
+      "ref": "II Chronicles 32:31",
+      "label": "31"
+    },
+    {
+      "index": 875,
+      "ref": "II Chronicles 36:15",
+      "label": "36:15"
+    },
+    {
+      "index": 876,
+      "ref": "Nehemiah 6:3",
+      "label": "Ne 6:3"
+    },
+    {
+      "index": 877,
+      "ref": "Ezekiel 9:6",
+      "label": "Ez 9:6"
+    },
+    {
+      "index": 878,
+      "ref": "Nehemiah 4:6",
+      "label": "Ne 4:6"
+    },
+    {
+      "index": 879,
+      "ref": "Malachi 3:24",
+      "label": "Ml 3:24"
+    },
+    {
+      "index": 880,
+      "ref": "II Chronicles 15:4",
+      "label": "2 Ch 15:4"
+    },
+    {
+      "index": 881,
+      "ref": "II Chronicles 30:9",
+      "label": "30:9"
+    },
+    {
+      "index": 882,
+      "ref": "II Chronicles 11:13",
+      "label": "2 Ch 11:13"
+    },
+    {
+      "index": 884,
+      "ref": "Nehemiah 6:17",
+      "label": "6:17a"
+    },
+    {
+      "index": 886,
+      "ref": "II Samuel 2:19",
+      "label": "2 S 2:19"
+    },
+    {
+      "index": 889,
+      "ref": "I Kings 21:4",
+      "label": "21:4"
+    },
+    {
+      "index": 890,
+      "ref": "II Samuel 15:20",
+      "label": "2 S 15:20"
+    },
+    {
+      "index": 891,
+      "ref": "Jeremiah 1:7",
+      "label": "Je 1:7"
+    },
+    {
+      "index": 892,
+      "ref": "Ezekiel 1:20",
+      "label": "Ez 1:20"
+    },
+    {
+      "index": 893,
+      "ref": "Ezekiel 1:12",
+      "label": "12"
+    },
+    {
+      "index": 894,
+      "ref": "I Kings 1:38",
+      "label": "1 K 1:38"
+    },
+    {
+      "index": 895,
+      "ref": "I Kings 1:33",
+      "label": "33"
+    },
+    {
+      "index": 896,
+      "ref": "Micah 4:1",
+      "label": "Mi 4:1"
+    },
+    {
+      "index": 897,
+      "ref": "Isaiah 2:2",
+      "label": "Is 2:2"
+    },
+    {
+      "index": 898,
+      "ref": "Jeremiah 31:12",
+      "label": "Je 31:12"
+    },
+    {
+      "index": 900,
+      "ref": "I Samuel 24:23",
+      "label": "1 S 24:23"
+    },
+    {
+      "index": 901,
+      "ref": "II Samuel 19:1",
+      "label": "2 S 19:1"
+    },
+    {
+      "index": 904,
+      "ref": "Jeremiah 14:3",
+      "label": "Je 14:3"
+    },
+    {
+      "index": 905,
+      "ref": "Jeremiah 51:51",
+      "label": "51:51"
+    },
+    {
+      "index": 906,
+      "ref": "Isaiah 66:20",
+      "label": "Is 66:20"
+    },
+    {
+      "index": 907,
+      "ref": "Isaiah 56:7",
+      "label": "56:7"
+    },
+    {
+      "index": 908,
+      "ref": "Jeremiah 36:12",
+      "label": "Je 36:12"
+    },
+    {
+      "index": 909,
+      "ref": "Proverbs 21:1",
+      "label": "Pr 21:1"
+    },
+    {
+      "index": 910,
+      "ref": "II Samuel 6:10",
+      "label": "2 S 6:10"
+    },
+    {
+      "index": 911,
+      "ref": "I Chronicles 13:13",
+      "label": "1 Ch 13:13"
+    },
+    {
+      "index": 912,
+      "ref": "Isaiah 29:12",
+      "label": "Is 29:12"
+    },
+    {
+      "index": 913,
+      "ref": "Isaiah 29:11",
+      "label": "11"
+    },
+    {
+      "index": 914,
+      "ref": "Micah 1:14",
+      "label": "Mi 1:14"
+    },
+    {
+      "index": 915,
+      "ref": "Micah 3:5",
+      "label": "3:5"
+    },
+    {
+      "index": 916,
+      "ref": "Genesis 42:37",
+      "label": "Gn 42:37"
+    },
+    {
+      "index": 917,
+      "ref": "Numbers 33:7",
+      "label": "Nu 33:7"
+    },
+    {
+      "index": 918,
+      "ref": "Jeremiah 11:10",
+      "label": "Je 11:10"
+    },
+    {
+      "index": 919,
+      "ref": "Psalms 35:13",
+      "label": "ψ 35:13"
+    },
+    {
+      "index": 920,
+      "ref": "Job 34:15",
+      "label": "Jb 34:15"
+    },
+    {
+      "index": 922,
+      "ref": "Proverbs 26:11",
+      "label": "Pr 26:11"
+    },
+    {
+      "index": 923,
+      "ref": "Ecclesiastes 1:6",
+      "label": "Ec 1:6"
+    },
+    {
+      "index": 924,
+      "ref": "I Kings 17:21",
+      "label": "1 K 17:21"
+    },
+    {
+      "index": 925,
+      "ref": "I Kings 17:22",
+      "label": "22"
+    },
+    {
+      "index": 926,
+      "ref": "I Samuel 30:12",
+      "label": "1 S 30:12"
+    },
+    {
+      "index": 927,
+      "ref": "Leviticus 26:1",
+      "label": "Lv 26:1"
+    },
+    {
+      "index": 928,
+      "ref": "Isaiah 60:14",
+      "label": "Is 60:14"
+    },
+    {
+      "index": 929,
+      "ref": "Isaiah 24:22",
+      "label": "Is 24:22"
+    },
+    {
+      "index": 931,
+      "ref": "Job 31:5",
+      "label": "Jb 31:5"
+    },
+    {
+      "index": 932,
+      "ref": "Isaiah 65:6",
+      "label": "Is 65:6"
+    },
+    {
+      "index": 933,
+      "ref": "Isaiah 65:7",
+      "label": "7"
+    },
+    {
+      "index": 934,
+      "ref": "Jeremiah 32:18",
+      "label": "Je 32:18"
+    },
+    {
+      "index": 935,
+      "ref": "Psalms 79:12",
+      "label": "ψ 79:12"
+    },
+    {
+      "index": 936,
+      "ref": "Psalms 90:16",
+      "label": "ψ 90:16"
+    },
+    {
+      "index": 938,
+      "ref": "Joshua 2:7",
+      "label": "Jos 2:7"
+    },
+    {
+      "index": 939,
+      "ref": "Joshua 18:13",
+      "label": "18:13"
+    },
+    {
+      "index": 940,
+      "ref": "Joshua 19:12",
+      "label": "19:12"
+    },
+    {
+      "index": 941,
+      "ref": "Jeremiah 31:39",
+      "label": "Je 31:39"
+    },
+    {
+      "index": 942,
+      "ref": "Ezekiel 47:18",
+      "label": "Ez 47:18"
+    },
+    {
+      "index": 943,
+      "ref": "Ezekiel 48:21",
+      "label": "48:21"
+    },
+    {
+      "index": 944,
+      "ref": "Ezekiel 48:28",
+      "label": "28"
+    },
+    {
+      "index": 945,
+      "ref": "Psalms 48:11",
+      "label": "ψ 48:11"
+    },
+    {
+      "index": 946,
+      "ref": "I Chronicles 5:16",
+      "label": "1 Ch 5:16"
+    },
+    {
+      "index": 947,
+      "ref": "II Kings 22:8",
+      "label": "2 K 22:8"
+    },
+    {
+      "index": 948,
+      "ref": "Jeremiah 18:11",
+      "label": "Je 18:11"
+    },
+    {
+      "index": 949,
+      "ref": "Jeremiah 22:6",
+      "label": "22:6"
+    },
+    {
+      "index": 950,
+      "ref": "Jeremiah 23:2",
+      "label": "23:2"
+    },
+    {
+      "index": 951,
+      "ref": "Jeremiah 23:35",
+      "label": "35"
+    },
+    {
+      "index": 952,
+      "ref": "Jeremiah 36:29",
+      "label": "36:29"
+    },
+    {
+      "index": 953,
+      "ref": "Jeremiah 44:20",
+      "label": "44:20"
+    },
+    {
+      "index": 954,
+      "ref": "I Samuel 1:13",
+      "label": "1 S 1:13"
+    },
+    {
+      "index": 956,
+      "ref": "I Kings 9:5",
+      "label": "1 K 9:5"
+    },
+    {
+      "index": 957,
+      "ref": "Hosea 12:11",
+      "label": "Ho 12:11"
+    },
+    {
+      "index": 958,
+      "ref": "Jeremiah 6:10",
+      "label": "Je 6:10"
+    },
+    {
+      "index": 959,
+      "ref": "Jeremiah 10:1",
+      "label": "10:1"
+    },
+    {
+      "index": 960,
+      "ref": "Jeremiah 11:2",
+      "label": "11:2"
+    },
+    {
+      "index": 961,
+      "ref": "Jeremiah 25:2",
+      "label": "25:2"
+    },
+    {
+      "index": 962,
+      "ref": "Jeremiah 26:2",
+      "label": "26:2"
+    },
+    {
+      "index": 963,
+      "ref": "Esther 1:17",
+      "label": "Est 1:17"
+    },
+    {
+      "index": 964,
+      "ref": "Jeremiah 25:1",
+      "label": "Je 25:1"
+    },
+    {
+      "index": 965,
+      "ref": "I Chronicles 22:8",
+      "label": "1 Ch 22:8"
+    },
+    {
+      "index": 966,
+      "ref": "I Chronicles 11:10",
+      "label": "11:10"
+    },
+    {
+      "index": 967,
+      "ref": "II Samuel 19:43",
+      "label": "2 S 19:43"
+    },
+    {
+      "index": 968,
+      "ref": "Isaiah 34:14",
+      "label": "Is 34:14"
+    },
+    {
+      "index": 969,
+      "ref": "II Chronicles 32:18",
+      "label": "2 Ch 32:18"
+    },
+    {
+      "index": 970,
+      "ref": "Psalms 18:42",
+      "label": "ψ 18:42"
+    },
+    {
+      "index": 971,
+      "ref": "I Kings 17:20",
+      "label": "1 K 17:20"
+    },
+    {
+      "index": 972,
+      "ref": "Proverbs 25:20",
+      "label": "Pr 25:20"
+    },
+    {
+      "index": 973,
+      "ref": "Job 33:27",
+      "label": "Jb 33:27"
+    },
+    {
+      "index": 974,
+      "ref": "Proverbs 29:5",
+      "label": "Pr 29:5"
+    },
+    {
+      "index": 975,
+      "ref": "Psalms 36:3",
+      "label": "ψ 36:3"
+    },
+    {
+      "index": 976,
+      "ref": "I Samuel 1:10",
+      "label": "1 S 1:10"
+    },
+    {
+      "index": 977,
+      "ref": "II Chronicles 30:1",
+      "label": "2 Ch 30:1"
+    },
+    {
+      "index": 978,
+      "ref": "Ezra 4:7",
+      "label": "Ezr 4:7"
+    },
+    {
+      "index": 979,
+      "ref": "Esther 8:8",
+      "label": "Est 8:8"
+    },
+    {
+      "index": 980,
+      "ref": "II Kings 20:13",
+      "label": "2 K 20:13"
+    },
+    {
+      "index": 981,
+      "ref": "Isaiah 39:2",
+      "label": "Is 39:2"
+    },
+    {
+      "index": 982,
+      "ref": "Isaiah 22:13",
+      "label": "22:13"
+    },
+    {
+      "index": 983,
+      "ref": "Jeremiah 23:16",
+      "label": "Je 23:16"
+    },
+    {
+      "index": 984,
+      "ref": "Jeremiah 26:5",
+      "label": "26:5"
+    },
+    {
+      "index": 985,
+      "ref": "Jeremiah 35:18",
+      "label": "35:18"
+    },
+    {
+      "index": 986,
+      "ref": "Haggai 1:12",
+      "label": "Hg 1:12"
+    },
+    {
+      "index": 987,
+      "ref": "II Samuel 14:1",
+      "label": "2 S 14:1"
+    },
+    {
+      "index": 988,
+      "ref": "Malachi 3:24",
+      "label": "Mal 3:24"
+    },
+    {
+      "index": 989,
+      "ref": "Ezra 6:22",
+      "label": "Ezr 6:22"
+    },
+    {
+      "index": 990,
+      "ref": "Song of Songs 7:11",
+      "label": "Ct 7:11"
+    },
+    {
+      "index": 992,
+      "ref": "Genesis 4:7",
+      "label": "4:7"
+    },
+    {
+      "index": 993,
+      "ref": "Job 1:8",
+      "label": "Jb 1:8"
+    },
+    {
+      "index": 994,
+      "ref": "Job 2:3",
+      "label": "2:3"
+    },
+    {
+      "index": 996,
+      "ref": "Jeremiah 22:17",
+      "label": "Je 22:17"
+    },
+    {
+      "index": 997,
+      "ref": "I Chronicles 12:17",
+      "label": "1 Ch 12:17"
+    },
+    {
+      "index": 998,
+      "ref": "I Kings 1:20",
+      "label": "1 K 1:20"
+    },
+    {
+      "index": 999,
+      "ref": "II Chronicles 20:12",
+      "label": "2 Ch 20:12"
+    },
+    {
+      "index": 1000,
+      "ref": "I Kings 2:15",
+      "label": "1 K 2:15"
+    },
+    {
+      "index": 1001,
+      "ref": "Psalms 146:5",
+      "label": "ψ 146:5"
+    },
+    {
+      "index": 1002,
+      "ref": "Isaiah 10:25",
+      "label": "Is 10:25"
+    },
+    {
+      "index": 1003,
+      "ref": "Jeremiah 32:31",
+      "label": "Je 32:31"
+    },
+    {
+      "index": 1004,
+      "ref": "Isaiah 17:7",
+      "label": "Is 17:7"
+    },
+    {
+      "index": 1005,
+      "ref": "Isaiah 31:1",
+      "label": "31:1"
+    },
+    {
+      "index": 1006,
+      "ref": "Psalms 65:5",
+      "label": "ψ 65:5"
+    },
+    {
+      "index": 1007,
+      "ref": "Psalms 31:17",
+      "label": "ψ 31:17"
+    },
+    {
+      "index": 1008,
+      "ref": "Numbers 6:25",
+      "label": "Nu 6:25"
+    },
+    {
+      "index": 1009,
+      "ref": "Exodus 5:21",
+      "label": "Ex 5:21"
+    },
+    {
+      "index": 1010,
+      "ref": "Job 10:3",
+      "label": "Jb 10:3"
+    },
+    {
+      "index": 1011,
+      "ref": "Amos 9:4",
+      "label": "Am 9:4"
+    },
+    {
+      "index": 1012,
+      "ref": "Job 14:3",
+      "label": "Jb 14:3"
+    },
+    {
+      "index": 1013,
+      "ref": "Job 24:3",
+      "label": "24:3"
+    },
+    {
+      "index": 1014,
+      "ref": "Job 34:21",
+      "label": "34:21"
+    },
+    {
+      "index": 1015,
+      "ref": "Psalms 14:3",
+      "label": "ψ 14:3"
+    },
+    {
+      "index": 1016,
+      "ref": "Genesis 34:25",
+      "label": "Gn 34:25"
+    },
+    {
+      "index": 1017,
+      "ref": "Genesis 34:27",
+      "label": "27"
+    },
+    {
+      "index": 1018,
+      "ref": "Genesis 34:30",
+      "label": "30"
+    },
+    {
+      "index": 1019,
+      "ref": "Genesis 40:2",
+      "label": "40:2"
+    },
+    {
+      "index": 1020,
+      "ref": "Exodus 15:24",
+      "label": "Ex 15:24"
+    },
+    {
+      "index": 1022,
+      "ref": "Deuteronomy 19:11",
+      "label": "Dt 19:11"
+    },
+    {
+      "index": 1024,
+      "ref": "Deuteronomy 20:10",
+      "label": "Dt 20:10"
+    },
+    {
+      "index": 1025,
+      "ref": "I Samuel 11:1",
+      "label": "1 S 11:1"
+    },
+    {
+      "index": 1026,
+      "ref": "Psalms 27:3",
+      "label": "ψ 27:3"
+    },
+    {
+      "index": 1027,
+      "ref": "II Kings 17:3",
+      "label": "2 K 17:3"
+    },
+    {
+      "index": 1028,
+      "ref": "Zechariah 10:3",
+      "label": "Zc 10:3"
+    },
+    {
+      "index": 1029,
+      "ref": "Isaiah 37:33",
+      "label": "Is 37:33"
+    },
+    {
+      "index": 1030,
+      "ref": "Deuteronomy 20:12",
+      "label": "Dt 20:12"
+    },
+    {
+      "index": 1031,
+      "ref": "Genesis 50:20",
+      "label": "Gn 50:20"
+    },
+    {
+      "index": 1032,
+      "ref": "Jeremiah 11:19",
+      "label": "Je 11:19"
+    },
+    {
+      "index": 1033,
+      "ref": "Deuteronomy 13:6",
+      "label": "Dt 13:6"
+    },
+    {
+      "index": 1034,
+      "ref": "Job 16:4",
+      "label": "Jb 16:4"
+    },
+    {
+      "index": 1035,
+      "ref": "Job 16:9",
+      "label": "9"
+    },
+    {
+      "index": 1036,
+      "ref": "Job 16:10",
+      "label": "10"
+    },
+    {
+      "index": 1037,
+      "ref": "Job 16:13",
+      "label": "13"
+    },
+    {
+      "index": 1038,
+      "ref": "Job 19:12",
+      "label": "19:12"
+    },
+    {
+      "index": 1039,
+      "ref": "Job 21:27",
+      "label": "21:27"
+    },
+    {
+      "index": 1040,
+      "ref": "Job 30:12",
+      "label": "30:12"
+    },
+    {
+      "index": 1041,
+      "ref": "II Samuel 11:23",
+      "label": "2 S 11:23"
+    },
+    {
+      "index": 1042,
+      "ref": "Numbers 31:3",
+      "label": "Nu 31:3"
+    },
+    {
+      "index": 1043,
+      "ref": "Judges 9:31",
+      "label": "Ju 9:31"
+    },
+    {
+      "index": 1044,
+      "ref": "Judges 20:5",
+      "label": "20:5"
+    },
+    {
+      "index": 1046,
+      "ref": "Judges 16:12",
+      "label": "Ju 16:12"
+    },
+    {
+      "index": 1047,
+      "ref": "Judges 20:9",
+      "label": "20:9"
+    },
+    {
+      "index": 1048,
+      "ref": "I Chronicles 13:2",
+      "label": "1 Ch 13:2"
+    },
+    {
+      "index": 1051,
+      "ref": "Esther 1:19",
+      "label": "Est 1:19"
+    },
+    {
+      "index": 1052,
+      "ref": "Esther 3:9",
+      "label": "3:9"
+    },
+    {
+      "index": 1053,
+      "ref": "Esther 5:4",
+      "label": "5:4"
+    },
+    {
+      "index": 1054,
+      "ref": "Esther 5:8",
+      "label": "8"
+    },
+    {
+      "index": 1055,
+      "ref": "Esther 7:3",
+      "label": "7:3"
+    },
+    {
+      "index": 1056,
+      "ref": "Esther 8:5",
+      "label": "8:5"
+    },
+    {
+      "index": 1057,
+      "ref": "Esther 9:13",
+      "label": "9:13"
+    },
+    {
+      "index": 1058,
+      "ref": "Ezra 5:17",
+      "label": "Ezr 5:17"
+    },
+    {
+      "index": 1061,
+      "ref": "Daniel 4:24",
+      "label": "Dn 4:24"
+    },
+    {
+      "index": 1062,
+      "ref": "Psalms 104:34",
+      "label": "ψ 104:34"
+    },
+    {
+      "index": 1063,
+      "ref": "Ecclesiastes 2:17",
+      "label": "Ec 2:17"
+    },
+    {
+      "index": 1065,
+      "ref": "Daniel 6:15",
+      "label": "Dn 6:15"
+    },
+    {
+      "index": 1066,
+      "ref": "Job 22:2",
+      "label": "Jb 22:2"
+    },
+    {
+      "index": 1067,
+      "ref": "Job 33:23",
+      "label": "33:23"
+    },
+    {
+      "index": 1069,
+      "ref": "Nehemiah 5:19",
+      "label": "Ne 5:19"
+    },
+    {
+      "index": 1070,
+      "ref": "Nehemiah 9:30",
+      "label": "9:30"
+    },
+    {
+      "index": 1072,
+      "ref": "Ezra 9:9",
+      "label": "9:9"
+    },
+    {
+      "index": 1073,
+      "ref": "Genesis 39:21",
+      "label": "Gn 39:21"
+    },
+    {
+      "index": 1074,
+      "ref": "I Samuel 20:8",
+      "label": "1 S 20:8"
+    },
+    {
+      "index": 1075,
+      "ref": "Ezekiel 41:15",
+      "label": "Ez 41:15"
+    },
+    {
+      "index": 1076,
+      "ref": "Ezekiel 19:11",
+      "label": "Ez 19:11"
+    },
+    {
+      "index": 1078,
+      "ref": "Ezekiel 31:10",
+      "label": "31:10"
+    },
+    {
+      "index": 1079,
+      "ref": "Ezekiel 31:14",
+      "label": "14"
+    },
+    {
+      "index": 1080,
+      "ref": "Ezekiel 40:15",
+      "label": "Ez 40:15"
+    },
+    {
+      "index": 1081,
+      "ref": "Ezekiel 41:17",
+      "label": "Ez 41:17"
+    },
+    {
+      "index": 1082,
+      "ref": "Ezekiel 41:20",
+      "label": "20"
+    },
+    {
+      "index": 1083,
+      "ref": "Exodus 25:37",
+      "label": "Ex 25:37"
+    },
+    {
+      "index": 1085,
+      "ref": "Ezekiel 1:9",
+      "label": "Ez 1:9"
+    },
+    {
+      "index": 1086,
+      "ref": "Ezekiel 1:12",
+      "label": "12"
+    },
+    {
+      "index": 1087,
+      "ref": "Esther 9:26",
+      "label": "Est 9:26"
+    },
+    {
+      "index": 1091,
+      "ref": "Exodus 32:35",
+      "label": "Ex 32:35"
+    },
+    {
+      "index": 1092,
+      "ref": "Numbers 20:24",
+      "label": "Nu 20:24"
+    },
+    {
+      "index": 1093,
+      "ref": "Deuteronomy 29:24",
+      "label": "Dt 29:24"
+    },
+    {
+      "index": 1094,
+      "ref": "I Kings 9:9",
+      "label": "1 K 9:9"
+    },
+    {
+      "index": 1095,
+      "ref": "Jeremiah 16:11",
+      "label": "Je 16:11"
+    },
+    {
+      "index": 1096,
+      "ref": "Jeremiah 22:9",
+      "label": "22:9"
+    },
+    {
+      "index": 1098,
+      "ref": "I Samuel 24:6",
+      "label": "1 S 24:6"
+    },
+    {
+      "index": 1099,
+      "ref": "II Samuel 3:30",
+      "label": "2 S 3:30"
+    },
+    {
+      "index": 1100,
+      "ref": "II Samuel 6:8",
+      "label": "6:8"
+    },
+    {
+      "index": 1102,
+      "ref": "II Samuel 12:6",
+      "label": "12:6"
+    },
+    {
+      "index": 1103,
+      "ref": "Psalms 119:49",
+      "label": "ψ 119:49"
+    },
+    {
+      "index": 1104,
+      "ref": "Deuteronomy 31:17",
+      "label": "Dt 31:17"
+    },
+    {
+      "index": 1105,
+      "ref": "Judges 3:12",
+      "label": "Ju 3:12"
+    },
+    {
+      "index": 1107,
+      "ref": "Malachi 2:14",
+      "label": "Mal 2:14"
+    },
+    {
+      "index": 1108,
+      "ref": "Psalms 139:14",
+      "label": "ψ 139:14"
+    },
+    {
+      "index": 1109,
+      "ref": "Genesis 31:20",
+      "label": "Gn 31:20"
+    },
+    {
+      "index": 1110,
+      "ref": "Psalms 119:136",
+      "label": "ψ 119:136"
+    },
+    {
+      "index": 1111,
+      "ref": "Isaiah 53:9",
+      "label": "Is 53:9"
+    },
+    {
+      "index": 1112,
+      "ref": "Job 16:17",
+      "label": "Jb 16:17"
+    },
+    {
+      "index": 1113,
+      "ref": "Psalms 119:14",
+      "label": "ψ 119:14"
+    },
+    {
+      "index": 1114,
+      "ref": "II Chronicles 32:19",
+      "label": "2 Ch 32:19"
+    },
+    {
+      "index": 1115,
+      "ref": "Isaiah 59:18",
+      "label": "Is 59:18"
+    },
+    {
+      "index": 1116,
+      "ref": "Numbers 15:15",
+      "label": "Nu 15:15"
+    },
+    {
+      "index": 1117,
+      "ref": "Hosea 4:9",
+      "label": "Ho 4:9"
+    },
+    {
+      "index": 1119,
+      "ref": "Isaiah 63:7",
+      "label": "Is 63:7"
+    },
+    {
+      "index": 1120,
+      "ref": "Genesis 4:14",
+      "label": "Gn 4:14"
+    },
+    {
+      "index": 1123,
+      "ref": "Exodus 32:12",
+      "label": "Ex 32:12"
+    },
+    {
+      "index": 1124,
+      "ref": "Deuteronomy 6:15",
+      "label": "Dt 6:15"
+    },
+    {
+      "index": 1125,
+      "ref": "Deuteronomy 28:21",
+      "label": "28:21"
+    },
+    {
+      "index": 1126,
+      "ref": "Deuteronomy 28:63",
+      "label": "63"
+    },
+    {
+      "index": 1128,
+      "ref": "Ezekiel 1:19",
+      "label": "Ez 1:19"
+    },
+    {
+      "index": 1129,
+      "ref": "Ezekiel 1:21",
+      "label": "21"
+    },
+    {
+      "index": 1134,
+      "ref": "Genesis 29:3",
+      "label": "29:3"
+    },
+    {
+      "index": 1135,
+      "ref": "Numbers 9:17",
+      "label": "Nu 9:17"
+    },
+    {
+      "index": 1137,
+      "ref": "Nehemiah 9:19",
+      "label": "Ne 9:19"
+    },
+    {
+      "index": 1138,
+      "ref": "Judges 3:20",
+      "label": "Ju 3:20"
+    },
+    {
+      "index": 1139,
+      "ref": "I Kings 2:4",
+      "label": "1 K 2:4"
+    },
+    {
+      "index": 1140,
+      "ref": "II Samuel 11:2",
+      "label": "2 S 11:2"
+    },
+    {
+      "index": 1142,
+      "ref": "Joshua 15:18",
+      "label": "Jos 15:18"
+    },
+    {
+      "index": 1144,
+      "ref": "Judges 4:15",
+      "label": "Ju 4:15"
+    },
+    {
+      "index": 1145,
+      "ref": "II Kings 5:21",
+      "label": "2 K 5:21"
+    },
+    {
+      "index": 1146,
+      "ref": "Genesis 40:19",
+      "label": "Gn 40:19"
+    },
+    {
+      "index": 1147,
+      "ref": "II Samuel 12:30",
+      "label": "2 S 12:30"
+    },
+    {
+      "index": 1149,
+      "ref": "Numbers 17:11",
+      "label": "Nu 17:11"
+    },
+    {
+      "index": 1150,
+      "ref": "Isaiah 6:6",
+      "label": "Is 6:6"
+    },
+    {
+      "index": 1151,
+      "ref": "II Samuel 11:2",
+      "label": "2 S 11:2"
+    },
+    {
+      "index": 1152,
+      "ref": "II Samuel 11:20",
+      "label": "20"
+    },
+    {
+      "index": 1153,
+      "ref": "II Samuel 11:24",
+      "label": "24"
+    },
+    {
+      "index": 1154,
+      "ref": "Exodus 25:22",
+      "label": "Ex 25:22"
+    },
+    {
+      "index": 1155,
+      "ref": "Numbers 7:89",
+      "label": "Nu 7:89"
+    },
+    {
+      "index": 1156,
+      "ref": "Deuteronomy 9:17",
+      "label": "Dt 9:17"
+    },
+    {
+      "index": 1157,
+      "ref": "Leviticus 8:28",
+      "label": "Lv 8:28"
+    },
+    {
+      "index": 1159,
+      "ref": "Isaiah 10:27",
+      "label": "Is 10:27"
+    },
+    {
+      "index": 1160,
+      "ref": "Jeremiah 28:10",
+      "label": "Je 28:10"
+    },
+    {
+      "index": 1161,
+      "ref": "Jeremiah 28:11",
+      "label": "11"
+    },
+    {
+      "index": 1162,
+      "ref": "Isaiah 25:8",
+      "label": "Is 25:8"
+    },
+    {
+      "index": 1168,
+      "ref": "Exodus 33:5",
+      "label": "Ex 33:5"
+    },
+    {
+      "index": 1169,
+      "ref": "Exodus 3:5",
+      "label": "Ex 3:5"
+    },
+    {
+      "index": 1170,
+      "ref": "Joshua 5:15",
+      "label": "Jos 5:15"
+    },
+    {
+      "index": 1172,
+      "ref": "Isaiah 34:16",
+      "label": "Is 34:16"
+    },
+    {
+      "index": 1173,
+      "ref": "Jeremiah 36:11",
+      "label": "Je 36:11"
+    },
+    {
+      "index": 1175,
+      "ref": "Deuteronomy 8:4",
+      "label": "Dt 8:4"
+    },
+    {
+      "index": 1176,
+      "ref": "Deuteronomy 29:4",
+      "label": "29:4"
+    },
+    {
+      "index": 1177,
+      "ref": "Job 30:17",
+      "label": "Jb 30:17"
+    },
+    {
+      "index": 1178,
+      "ref": "Job 30:30",
+      "label": "30"
+    },
+    {
+      "index": 1179,
+      "ref": "I Samuel 1:11",
+      "label": "1 S 1:11"
+    },
+    {
+      "index": 1180,
+      "ref": "Numbers 14:9",
+      "label": "Nu 14:9"
+    },
+    {
+      "index": 1181,
+      "ref": "Judges 16:19",
+      "label": "Ju 16:19"
+    },
+    {
+      "index": 1182,
+      "ref": "Judges 16:20",
+      "label": "20"
+    },
+    {
+      "index": 1183,
+      "ref": "I Samuel 16:23",
+      "label": "1 S 16:23"
+    },
+    {
+      "index": 1185,
+      "ref": "I Samuel 16:16",
+      "label": "16"
+    },
+    {
+      "index": 1186,
+      "ref": "Exodus 10:17",
+      "label": "Ex 10:17"
+    },
+    {
+      "index": 1187,
+      "ref": "Numbers 21:7",
+      "label": "Nu 21:7"
+    },
+    {
+      "index": 1188,
+      "ref": "Numbers 25:8",
+      "label": "25:8"
+    },
+    {
+      "index": 1189,
+      "ref": "II Samuel 24:21",
+      "label": "2 S 24:21"
+    },
+    {
+      "index": 1190,
+      "ref": "II Samuel 24:25",
+      "label": "25"
+    },
+    {
+      "index": 1191,
+      "ref": "Psalms 39:11",
+      "label": "ψ 39:11"
+    },
+    {
+      "index": 1192,
+      "ref": "Job 9:34",
+      "label": "Jb 9:34"
+    },
+    {
+      "index": 1193,
+      "ref": "Job 13:21",
+      "label": "13:21"
+    },
+    {
+      "index": 1194,
+      "ref": "Joel 2:20",
+      "label": "Jo 2:20"
+    },
+    {
+      "index": 1195,
+      "ref": "Joshua 5:9",
+      "label": "Jos 5:9"
+    },
+    {
+      "index": 1196,
+      "ref": "Isaiah 25:8",
+      "label": "Is 25:8"
+    },
+    {
+      "index": 1197,
+      "ref": "Psalms 119:22",
+      "label": "ψ 119:22"
+    },
+    {
+      "index": 1198,
+      "ref": "Ezekiel 18:31",
+      "label": "Ez 18:31"
+    },
+    {
+      "index": 1199,
+      "ref": "Zechariah 3:4",
+      "label": "Zc 3:4"
+    },
+    {
+      "index": 1200,
+      "ref": "I Kings 2:31",
+      "label": "1 K 2:31"
+    },
+    {
+      "index": 1201,
+      "ref": "Judges 8:3",
+      "label": "Ju 8:3"
+    },
+    {
+      "index": 1202,
+      "ref": "Numbers 25:11",
+      "label": "Nu 25:11"
+    },
+    {
+      "index": 1203,
+      "ref": "Proverbs 24:18",
+      "label": "Pr 24:18"
+    },
+    {
+      "index": 1204,
+      "ref": "Numbers 17:21",
+      "label": "Nu 17:21"
+    },
+    {
+      "index": 1205,
+      "ref": "Numbers 17:25",
+      "label": "25"
+    },
+    {
+      "index": 1206,
+      "ref": "Exodus 18:22",
+      "label": "Ex 18:22"
+    },
+    {
+      "index": 1207,
+      "ref": "Amos 5:23",
+      "label": "Am 5:23"
+    },
+    {
+      "index": 1208,
+      "ref": "Jonah 1:11",
+      "label": "Jon 1:11"
+    },
+    {
+      "index": 1209,
+      "ref": "Jonah 1:12",
+      "label": "12"
+    },
+    {
+      "index": 1210,
+      "ref": "Job 14:6",
+      "label": "Jb 14:6"
+    },
+    {
+      "index": 1212,
+      "ref": "I Samuel 6:20",
+      "label": "1 S 6:20"
+    },
+    {
+      "index": 1213,
+      "ref": "II Samuel 10:14",
+      "label": "2 S 10:14"
+    },
+    {
+      "index": 1216,
+      "ref": "II Kings 3:27",
+      "label": "2 K 3:27"
+    },
+    {
+      "index": 1217,
+      "ref": "II Kings 18:14",
+      "label": "18:14"
+    },
+    {
+      "index": 1218,
+      "ref": "I Kings 15:19",
+      "label": "1 K 15:19"
+    },
+    {
+      "index": 1219,
+      "ref": "Jeremiah 21:2",
+      "label": "Je 21:2"
+    },
+    {
+      "index": 1220,
+      "ref": "Jeremiah 37:5",
+      "label": "37:5"
+    },
+    {
+      "index": 1221,
+      "ref": "Jeremiah 37:11",
+      "label": "11"
+    },
+    {
+      "index": 1222,
+      "ref": "II Samuel 19:10",
+      "label": "2 S 19:10"
+    },
+    {
+      "index": 1223,
+      "ref": "Nehemiah 13:28",
+      "label": "Ne 13:28"
+    },
+    {
+      "index": 1224,
+      "ref": "Genesis 13:11",
+      "label": "Gn 13:11"
+    },
+    {
+      "index": 1225,
+      "ref": "Genesis 25:6",
+      "label": "25:6"
+    },
+    {
+      "index": 1226,
+      "ref": "Numbers 20:21",
+      "label": "Nu 20:21"
+    },
+    {
+      "index": 1227,
+      "ref": "II Chronicles 20:10",
+      "label": "2 Ch 20:10"
+    },
+    {
+      "index": 1228,
+      "ref": "Exodus 10:28",
+      "label": "Ex 10:28"
+    },
+    {
+      "index": 1230,
+      "ref": "Genesis 17:22",
+      "label": "Gn 17:22"
+    },
+    {
+      "index": 1231,
+      "ref": "Genesis 35:13",
+      "label": "35:13"
+    },
+    {
+      "index": 1232,
+      "ref": "Genesis 18:3",
+      "label": "18:3"
+    },
+    {
+      "index": 1234,
+      "ref": "Genesis 18:5",
+      "label": "5"
+    },
+    {
+      "index": 1235,
+      "ref": "Genesis 42:24",
+      "label": "42:24"
+    },
+    {
+      "index": 1236,
+      "ref": "Numbers 16:26",
+      "label": "Nu 16:26"
+    },
+    {
+      "index": 1237,
+      "ref": "Numbers 16:27",
+      "label": "27"
+    },
+    {
+      "index": 1238,
+      "ref": "I Kings 1:53",
+      "label": "1 K 1:53"
+    },
+    {
+      "index": 1239,
+      "ref": "I Kings 13:1",
+      "label": "13:1"
+    },
+    {
+      "index": 1242,
+      "ref": "Judges 3:19",
+      "label": "Ju 3:19"
+    },
+    {
+      "index": 1243,
+      "ref": "I Samuel 17:15",
+      "label": "1 S 17:15"
+    },
+    {
+      "index": 1245,
+      "ref": "I Samuel 13:8",
+      "label": "1 S 13:8"
+    },
+    {
+      "index": 1246,
+      "ref": "I Samuel 13:11",
+      "label": "11"
+    },
+    {
+      "index": 1247,
+      "ref": "II Kings 25:5",
+      "label": "2 K 25:5"
+    },
+    {
+      "index": 1248,
+      "ref": "Jeremiah 36:21",
+      "label": "Je 36:21"
+    },
+    {
+      "index": 1249,
+      "ref": "II Chronicles 35:15",
+      "label": "2 Ch 35:15"
+    },
+    {
+      "index": 1250,
+      "ref": "Jeremiah 2:5",
+      "label": "Je 2:5"
+    },
+    {
+      "index": 1251,
+      "ref": "Ezekiel 11:15",
+      "label": "Ez 11:15"
+    },
+    {
+      "index": 1253,
+      "ref": "Ezekiel 8:6",
+      "label": "8:6"
+    },
+    {
+      "index": 1254,
+      "ref": "Jeremiah 32:40",
+      "label": "Je 32:40"
+    },
+    {
+      "index": 1255,
+      "ref": "Ezekiel 6:9",
+      "label": "Ez 6:9"
+    },
+    {
+      "index": 1258,
+      "ref": "Ezekiel 14:5",
+      "label": "14:5"
+    },
+    {
+      "index": 1259,
+      "ref": "Deuteronomy 13:11",
+      "label": "Dt 13:11"
+    },
+    {
+      "index": 1260,
+      "ref": "II Kings 10:31",
+      "label": "2 K 10:31"
+    },
+    {
+      "index": 1261,
+      "ref": "II Kings 15:18",
+      "label": "15:18"
+    },
+    {
+      "index": 1262,
+      "ref": "Ezekiel 14:6",
+      "label": "Ez 14:6"
+    },
+    {
+      "index": 1264,
+      "ref": "Job 19:13",
+      "label": "Jb 19:13"
+    },
+    {
+      "index": 1265,
+      "ref": "I Samuel 28:15",
+      "label": "1 S 28:15"
+    },
+    {
+      "index": 1266,
+      "ref": "I Samuel 28:16",
+      "label": "16"
+    },
+    {
+      "index": 1269,
+      "ref": "II Kings 17:21",
+      "label": "2 K 17:21"
+    },
+    {
+      "index": 1270,
+      "ref": "Isaiah 7:17",
+      "label": "Is 7:17"
+    },
+    {
+      "index": 1271,
+      "ref": "Isaiah 56:3",
+      "label": "56:3"
+    },
+    {
+      "index": 1272,
+      "ref": "Hosea 9:1",
+      "label": "Hos 9:1"
+    },
+    {
+      "index": 1275,
+      "ref": "Esther 3:1",
+      "label": "Est 3:1"
+    },
+    {
+      "index": 1276,
+      "ref": "Psalms 108:5",
+      "label": "ψ 108:5"
+    },
+    {
+      "index": 1277,
+      "ref": "Psalms 57:11",
+      "label": "57:11"
+    },
+    {
+      "index": 1278,
+      "ref": "Psalms 148:4",
+      "label": "148:4"
+    },
+    {
+      "index": 1280,
+      "ref": "Nehemiah 3:28",
+      "label": "Ne 3:28"
+    },
+    {
+      "index": 1281,
+      "ref": "Nehemiah 8:5",
+      "label": "8:5"
+    },
+    {
+      "index": 1283,
+      "ref": "Ezekiel 41:17",
+      "label": "Ez 41:17"
+    },
+    {
+      "index": 1284,
+      "ref": "Ezekiel 41:20",
+      "label": "20"
+    },
+    {
+      "index": 1285,
+      "ref": "Proverbs 14:14",
+      "label": "Pr 14:14"
+    },
+    {
+      "index": 1288,
+      "ref": "Zechariah 11:13",
+      "label": "Zc 11:13"
+    },
+    {
+      "index": 1291,
+      "ref": "Ezekiel 1:25",
+      "label": "Ez 1:25"
+    },
+    {
+      "index": 1292,
+      "ref": "I Samuel 17:39",
+      "label": "1 S 17:39"
+    },
+    {
+      "index": 1293,
+      "ref": "Jonah 4:6",
+      "label": "Jon 4:6"
+    },
+    {
+      "index": 1294,
+      "ref": "Malachi 1:5",
+      "label": "Mal 1:5"
+    },
+    {
+      "index": 1295,
+      "ref": "II Chronicles 13:4",
+      "label": "2 Ch 13:4"
+    },
+    {
+      "index": 1296,
+      "ref": "II Chronicles 24:20",
+      "label": "24:20"
+    },
+    {
+      "index": 1297,
+      "ref": "II Chronicles 26:19",
+      "label": "2 Ch 26:19"
+    },
+    {
+      "index": 1298,
+      "ref": "Nehemiah 12:31",
+      "label": "Ne 12:31"
+    },
+    {
+      "index": 1300,
+      "ref": "Nehemiah 12:38",
+      "label": "38"
+    },
+    {
+      "index": 1301,
+      "ref": "Nehemiah 12:39",
+      "label": "39"
+    },
+    {
+      "index": 1302,
+      "ref": "Nehemiah 12:31",
+      "label": "31"
+    },
+    {
+      "index": 1303,
+      "ref": "Nehemiah 12:38",
+      "label": "38a"
+    },
+    {
+      "index": 1305,
+      "ref": "Nehemiah 12:38",
+      "label": "38b"
+    },
+    {
+      "index": 1306,
+      "ref": "Nehemiah 12:39",
+      "label": "39"
+    }
+  ],
+  "limits": "Censo de recuperação, não colação contextual completa; artigo retido por divergências anteriores; preservar rascunho integral."
+}

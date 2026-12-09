@@ -1,0 +1,97 @@
+{
+  "module": 74,
+  "ordinal": 7305,
+  "ref": "BDB, מַ֫עַל³",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
+  "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
+  "status": "RETIDO_DIVERGENCIA_DOCUMENTAL_CENSO_RECUPERACAO_COMPLETO",
+  "reason": "Âncora 73 (Ed 2.1) indevidamente vincula Aboth 2.1; âncora 88 (Gn 7.15) transforma numeral de 15 côvados em referência; âncora 108 Ez 37.3 não contém a forma esperada, exige investigação. Não alterar fonte ou tabela protegida.",
+  "expected": 107,
+  "read": 107,
+  "chapters": 79,
+  "missing": [],
+  "extra": [],
+  "duplicates": 0,
+  "empty": 0,
+  "parts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07305-censo-01.json",
+      "sha": "70c22325e3567fc5a4371ca3ba465f0887fe4210"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07305-censo-02.json",
+      "sha": "f416dacdfebfd74183da4da51f670ea0e32c6e17"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07305-censo-03.json",
+      "sha": "c0cf4beecde77c3437d7921288cdd8c27416b392"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07305-censo-04.json",
+      "sha": "3fbfccaeccc6caa1bc43223b51762b3c898c0d82"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07305-censo-05.json",
+      "sha": "4e2a54aa8be3dd567ee37abee111e9639f8537ef"
+    }
+  ],
+  "lexical_evidence": "60a47e18016e1f24a32d0dd33b0d7fc0f51244ed",
+  "anomalies": [
+    {
+      "source": {
+        "index": 73,
+        "ref": "Ezra 2:1",
+        "label": "2:1",
+        "context": "<span dir=\"rtl\">למ׳ רּאשׁ</span> <em>over</em> the head, sq. <span dir=\"rtl\">מֵעַל</span> (cf. <em>Aboth</em> <a data-ref=\"Ezra 2:1\" href=\"/Ezra.2.1\">2:1</a> <span dir=\"rtl\">לְמַעְלָה מִן</span>) = on high <em>above</em>, <a data-ref=\"II Chronicles 34:4\" href=\"/II_Ch"
+      },
+      "uxlc": {
+        "ordinal": 7305,
+        "index": 73,
+        "ref": "Ezra 2:1",
+        "label": "2:1",
+        "path": "scriptures/texts/uxlc-ezra-2.js",
+        "verse": "1",
+        "sha": "c13c63b9b3e9fc4414c4da0acfe25390e1d94a41",
+        "hebrew": "וְאֵ֣לֶּה ׀ בְּנֵ֣י הַמְּדִינָ֗ה הָֽעֹלִים֙ מִשְּׁבִ֣י הַגּוֹלָ֔ה אֲשֶׁ֥ר הֶגְלָ֛ה נְבוּכַדְנֶצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל לְבָבֶ֑ל וַיָּשׁ֛וּבוּ לִירוּשָׁלַ֥͏ִם וִֽיהוּדָ֖ה אִ֥ישׁ לְעִירֽוֹ׃"
+      }
+    },
+    {
+      "source": {
+        "index": 88,
+        "ref": "Genesis 7:15",
+        "label": "15",
+        "context": "> <span dir=\"rtl\">אֶל־אַמָּה תְּכַלֶּנָּה מ׳</span>, <a data-ref=\"Genesis 7:20\" href=\"/Genesis.7.20\">7:20</a> <a data-ref=\"Genesis 7:15\" href=\"/Genesis.7.15\">15</a> cubits <span dir=\"rtl\">מ׳</span> (i.e. above the mountain-tops), <a data-ref=\"Exodus 25:21\" href=\"/Exodus.25."
+      },
+      "uxlc": {
+        "ordinal": 7305,
+        "index": 88,
+        "ref": "Genesis 7:15",
+        "label": "15",
+        "path": "scriptures/texts/uxlc-genesis-7.js",
+        "verse": "15",
+        "sha": "a052e67153ff3460697ccfe255511f1c1340fb52",
+        "hebrew": "וַיָּבֹ֥אוּ אֶל־נֹ֖חַ אֶל־הַתֵּבָ֑ה שְׁנַ֤יִם שְׁנַ֙יִם֙ מִכָּל־הַבָּשָׂ֔ר אֲשֶׁר־בּ֖וֹ ר֥וּחַ חַיִּֽים׃"
+      }
+    },
+    {
+      "source": {
+        "index": 108,
+        "ref": "Ezekiel 37:3",
+        "label": "37:3",
+        "context": "\"Ezekiel 10:19\" href=\"/Ezekiel.10.19\">10:19</a>; <a data-ref=\"Ezekiel 11:22\" href=\"/Ezekiel.11.22\">11:22</a>; <a data-ref=\"Ezekiel 37:3\" href=\"/Ezekiel.37.3\">37:3</a>; <em>from above</em>, <a data-ref=\"Joshua 3:13\" href=\"/Joshua.3.13\">Jos 3:13</a>, <a data-ref=\"Joshua 3:16\" h"
+      },
+      "uxlc": {
+        "ordinal": 7305,
+        "index": 108,
+        "ref": "Ezekiel 37:3",
+        "label": "37:3",
+        "path": "scriptures/texts/uxlc-ezekiel-37.js",
+        "verse": "3",
+        "sha": "c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e",
+        "hebrew": "וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֕ם הֲתִחְיֶ֖ינָה הָעֲצָמ֣וֹת הָאֵ֑לֶּה וָאֹמַ֕ר אֲדֹנָ֥י יְהוִ֖ה אַתָּ֥ה יָדָֽעְתָּ׃"
+      }
+    }
+  ],
+  "limits": "Censo documental integral de destinos; não certifica todos os destinos como semanticamente corretos; não houve emenda da fonte."
+}
