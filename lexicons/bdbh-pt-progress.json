@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 338,
-  "fully_collated": 6916,
+  "registered_translation_drafts": 342,
+  "fully_collated": 6925,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -40,9 +40,9 @@
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "e857c4da203922cb39c15251f8a42bffb0d10ba0",
   "last_round_status": "MODULO_073_PUBLICADO_PRODUCAO_COM_RETENCOES",
-  "registered_translation_records": 6916,
-  "editorially_collated": 6916,
-  "validated_statically": 6916,
+  "registered_translation_records": 6925,
+  "editorially_collated": 6925,
+  "validated_statically": 6925,
   "last_round_source_sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
   "last_round_parent_head": "ed41bd05bd4c368c511c7dde8090806814a8aaaa",
   "last_round_evidence": "relatorios/bdbh-pt-2026-12-08-revisao-final-073.json",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7324,
+  "next_actionable_ordinal": 7333,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3215,6 +3215,42 @@
       "evidence": "relatorios/bdbh-pt-2026-12-09-07305-censo-consolidado-retencao.json",
       "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
       "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7326,
+      "ref": "BDB, מַעֲלָל",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Sl 78.1 não contém מַעַלְלֵי (78.7 contém); Os 5.5 não contém a forma (5.4 contém); Zc 1.4 Kt instalado ומעליליכם, BDB מעליליהם. Formatador conserva os destinos divergentes.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+      "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97"
+    },
+    {
+      "ordinal": 7327,
+      "ref": "BDB, מעליל",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Zc 1.4 Kt instalado ומעליליכם e Qr וּמַֽעֲלְלֵיכֶ֖ם, BDB מעליליהם. Remissão textual ao ordinal 7326.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+      "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97"
+    },
+    {
+      "ordinal": 7330,
+      "ref": "BDB, עוֹלֵל²",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "2Rs 8.2 não contém עֹלְלֵיהֶם, 8.12 contém; formatador conserva 8.2. Transcrições digitais registram by foe; 30 âncoras restantes sem colação contextual.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+      "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97"
+    },
+    {
+      "ordinal": 7339,
+      "ref": "BDB, עֲלָמוֹת",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Remissão a עַלְמָה correta (7344), II. עלם corresponde ao ordinal 7342, mas destino digital e formatador apontam יָאַל². Tabela protegida intacta.",
+      "evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+      "draft_blob": "f58512217506445438dad8365f71ceb87f6ccf97"
     }
   ],
   "last_confirmed_integration": {
@@ -3225,7 +3261,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6899
   },
-  "next_actionable_ref": "BDB, עֲלִילָה",
+  "next_actionable_ref": "BDB, עֹל²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -6658,13 +6694,13 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-073.md"
   },
   "partial_module_074": {
-    "status": "SUBLOTE_02_ADMISSAO_PARCIAL_ORIGEM",
+    "status": "SUBLOTE_02_ADMISSAO_PARCIAL_ORIGEM_COM_RETENCOES",
     "range": [
       7301,
       7400
     ],
     "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
-    "next_actionable_ordinal": 7324,
+    "next_actionable_ordinal": 7333,
     "first_sublot": {
       "range": [
         7301,
@@ -7064,7 +7100,7 @@
       }
     },
     "limits": "Continuidade editorial expressamente autorizada independentemente de auditoria atômica. Nenhum contador global ou last_confirmed_integration alterado.",
-    "admitted": 17,
+    "admitted": 26,
     "held": [
       7304,
       7305,
@@ -7072,15 +7108,19 @@
       7310,
       7313,
       7319,
-      7320
+      7320,
+      7326,
+      7327,
+      7330,
+      7339
     ],
-    "next_actionable_ref": "BDB, עֲלִילָה",
+    "next_actionable_ref": "BDB, עֹל²",
     "second_sublot": {
       "range": [
         7321,
         7340
       ],
-      "status": "ADMISSAO_PARCIAL_ORIGEM",
+      "status": "ADMISSAO_PARCIAL_ORIGEM_COM_RETENCOES",
       "draft": {
         "path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
         "sha": "f58512217506445438dad8365f71ceb87f6ccf97"
@@ -7092,48 +7132,50 @@
         "protected_sequences": "identical",
         "admitted": 0
       },
-      "pending": "Colação contextual dos 16 ordinais restantes; 7330, 7335, 7339 têm anomalias documentadas; não repetir as 24 âncoras colacionadas dos quatro admitidos.",
-      "next_actionable_ordinal": 7324,
-      "admitted": 4,
+      "pending": "7333, 7335, 7338 sem decisão editorial; 7330 retido, 30 âncoras ainda não contextualizadas; 7338 duas referências bíblicas compatíveis, falta remissão textual; 7335 a bribe corroborada digitalmente, falta censo e remissão.",
+      "next_actionable_ordinal": 7333,
+      "admitted": 13,
       "admitted_ordinals": [
         7321,
         7322,
         7323,
-        7325
-      ],
-      "held": [],
-      "pending_ordinals": [
         7324,
-        7326,
-        7327,
+        7325,
         7328,
         7329,
-        7330,
         7331,
         7332,
-        7333,
         7334,
-        7335,
         7336,
         7337,
-        7338,
-        7339,
         7340
       ],
-      "report": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-01.json",
+      "held": [
+        7326,
+        7327,
+        7330,
+        7339
+      ],
+      "pending_ordinals": [
+        7333,
+        7335,
+        7338
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-02.json",
       "regression": {
         "pairs": 100,
-        "changed": 17,
-        "unchanged": 83,
+        "changed": 26,
+        "unchanged": 74,
         "uniqueIds": 100,
         "sourceRecordsIdentical": true,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-        "method": "Execução em memória dos blobs JS canônicos via Function(window), comparação exata de pares linha/cartão, conservação dos sourceRecords e verificação dos 17 ordinais selecionados.",
-        "admittedAnchors": 131,
-        "admittedTags": 710
+        "admittedTags": 1015,
+        "admittedAnchors": 174
       },
-      "overlay_blob": "3f1658a20d59368e8496b0e233923c6e3a8fac08",
-      "report_blob": "a8424d6fe22616779d5cc07ad75640e83a584766"
+      "overlay_blob": "f648c57cac40efa0385186fba7d2a121d5435031",
+      "report_blob": "dbd8dd7537fe78b81535e881e0f00f704b546736",
+      "previous_report": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-01.json",
+      "previous_report_blob": "a8424d6fe22616779d5cc07ad75640e83a584766"
     }
   }
 }
