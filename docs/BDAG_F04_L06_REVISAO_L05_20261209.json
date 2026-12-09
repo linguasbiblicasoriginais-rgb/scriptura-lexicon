@@ -1,0 +1,451 @@
+{
+  "schema": "BDAG_F04_L05_FOLLOWUP_v1",
+  "cycle": "F04-L06",
+  "baseHead": "987338b593553c0dfcad87677ce281c2c31e7bc7",
+  "previousEvidence": [
+    "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+    "9a0bbd5be1a5f9975a85e22fb659958a9bca8a2a"
+  ],
+  "method": "Re-read actual cards at original SHAs, individual normalized search over visible Greek runs; candidate matches only, no inference of omission or clearance. No contextual equivalence or functional validation.",
+  "counts": {
+    "examined": 32,
+    "byClass": {
+      "PUNCTUATION_OR_TYPOGRAPHY_CANDIDATE": 3,
+      "DIACRITIC_OR_CASE_CANDIDATE": 6,
+      "UNRESOLVED": 22,
+      "SEGMENTATION_CANDIDATE": 1
+    }
+  },
+  "results": [
+    {
+      "ordinal": 1,
+      "line": 12155,
+      "id": "entry-alpha-bdag",
+      "path": "lexicons/bdag.js",
+      "sourceForm": "α´",
+      "index": 2,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "PUNCTUATION_OR_TYPOGRAPHY_CANDIDATE",
+      "candidate": ", αʹ",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 16,
+      "line": 12224,
+      "id": "entry-abyssos-bdag",
+      "path": "lexicons/bdag.js",
+      "sourceForm": "ἅδου",
+      "index": 1,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "DIACRITIC_OR_CASE_CANDIDATE",
+      "candidate": "ᾅδου",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 25,
+      "line": 12275,
+      "id": "entry-agathopoiia-bdag",
+      "path": "lexicons/bdag-part-0002.js",
+      "sourceForm": "κτίστῃ παρατίθεσθαι τὰς ψυχὰς ἐν ἀγαθοποιί̈ᾳ",
+      "index": 3,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "DIACRITIC_OR_CASE_CANDIDATE",
+      "candidate": ". κτίστῃ παρατίθεσθαι τὰς ψυχὰς ἐν ἀγαθοποιΐᾳ (",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 25,
+      "line": 12275,
+      "id": "entry-agathopoiia-bdag",
+      "path": "lexicons/bdag-part-0002.js",
+      "sourceForm": "ἀγαθοποιί̈αις",
+      "index": 4,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "DIACRITIC_OR_CASE_CANDIDATE",
+      "candidate": ". ἀγαθοποιίαις),",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 39,
+      "line": 12410,
+      "id": "entry-agape-bdag",
+      "path": "lexicons/bdag-part-0005.js",
+      "sourceForm": "ἀγαπαω",
+      "index": 3,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "DIACRITIC_OR_CASE_CANDIDATE",
+      "candidate": "ἀγαπάω [",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 52,
+      "line": 12535,
+      "id": "entry-agenes-bdag",
+      "path": "lexicons/bdag-part-0006.js",
+      "sourceForm": "Γ εὐγενής",
+      "index": 2,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 53,
+      "line": 12539,
+      "id": "entry-agennetos-bdag",
+      "path": "lexicons/bdag-part-0006.js",
+      "sourceForm": "ἀγ[εννή]τ̣ου π̄ρ̄σ̄",
+      "index": 6,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "DIACRITIC_OR_CASE_CANDIDATE",
+      "candidate": ": ἀγ[εννή]του π̄ρ̄ς̄,",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 61,
+      "line": 12586,
+      "id": "entry-hagios-bdag",
+      "path": "lexicons/bdag-part-0007.js",
+      "sourceForm": "ἁγιώταται τ",
+      "index": 5,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 61,
+      "line": 12586,
+      "id": "entry-hagios-bdag",
+      "path": "lexicons/bdag-part-0007.js",
+      "sourceForm": "τῶν ἁγιωτάτων, Ἐλευσῖνι μυστηρίων",
+      "index": 6,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "PUNCTUATION_OR_TYPOGRAPHY_CANDIDATE",
+      "candidate": "τῶν ἁγιωτάτων Ἐλευσῖνι μυστηρίων];",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 64,
+      "line": 12668,
+      "id": "entry-hagiosyne-bdag",
+      "path": "lexicons/bdag-part-0007.js",
+      "sourceForm": "ἁγιότηϚ",
+      "index": 9,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 80,
+      "line": 12815,
+      "id": "entry-hagnos-adv-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "ἅγνος",
+      "index": 2,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "DIACRITIC_OR_CASE_CANDIDATE",
+      "candidate": "ἁγνός:",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 82,
+      "line": 12823,
+      "id": "entry-agnostos-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "ἐπὶ τῇ Φαλερῷ",
+      "index": 4,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 82,
+      "line": 12823,
+      "id": "entry-agnostos-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "Ἀθηνᾶς ναός ἐστιν",
+      "index": 5,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 82,
+      "line": 12823,
+      "id": "entry-agnostos-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "ἔτι καὶ νῦν ἔστι εὑρεῖν κατὰ τοὺς δήμους τ. Ἀθηναίων βωμοὺς ἀνωνύμους",
+      "index": 7,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "ἀπ’ ἀγορᾶς (",
+      "index": 6,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "PUNCTUATION_OR_TYPOGRAPHY_CANDIDATE",
+      "candidate": "). ἀπ’ ἀγορᾶς … ἐὰν μὴ ῥαντίσωνται οὐκ ἐσθίουσιν (ὅταν ἔλθωσιν [",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "πιεῖν ἀπὸ τοῦ βαλανείου",
+      "index": 9,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "μετὰ τὴν κάμινον",
+      "index": 10,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "φαγεῖν ἐκ βαλανείου",
+      "index": 11,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "βαπτιζόμενος ἀπὸ νεκροῦ",
+      "index": 12,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 89,
+      "line": 12875,
+      "id": "entry-agreuo-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "οὕτως γὰρ ἂν",
+      "index": 3,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 89,
+      "line": 12875,
+      "id": "entry-agreuo-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "sourceForm": "ἥκιστα ὑπό τινων ἀγρευθεῖεν λάθρᾳ προσελθόντων",
+      "index": 4,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 103,
+      "line": 13008,
+      "id": "entry-agonia-bdag",
+      "path": "lexicons/bdag-part-0009.js",
+      "sourceForm": "ἐτετάρακτο καὶ ἐν ἀγωνίᾳ ἦν",
+      "index": 9,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 103,
+      "line": 13008,
+      "id": "entry-agonia-bdag",
+      "path": "lexicons/bdag-part-0009.js",
+      "sourceForm": "εἰς ἀ. γενέσθαι",
+      "index": 10,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 130,
+      "line": 13240,
+      "id": "entry-adikos-adv-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "sourceForm": "διαφέρει οὐδὲ γρῦ ἀδίκως παθεῖν ταῦτ’ ἢ δικαίως",
+      "index": 3,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 130,
+      "line": 13240,
+      "id": "entry-adikos-adv-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "sourceForm": "ἀ. πάσχειν",
+      "index": 5,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 130,
+      "line": 13240,
+      "id": "entry-adikos-adv-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "sourceForm": "δικαίως πάσχειν",
+      "index": 6,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 140,
+      "line": 13288,
+      "id": "entry-adunateo-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "sourceForm": "π. τῷ θεῷ) πᾶν ῥῆμα",
+      "index": 5,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 143,
+      "line": 13320,
+      "id": "entry-ado-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "sourceForm": "χορεύειν, ὀρχεῖσθαι",
+      "index": 5,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 143,
+      "line": 13320,
+      "id": "entry-ado-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "sourceForm": "λόγος ᾂδεται=",
+      "index": 23,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 143,
+      "line": 13320,
+      "id": "entry-ado-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "sourceForm": "τοιαῦτα",
+      "index": 25,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 146,
+      "line": 13348,
+      "id": "entry-aetos-bdag",
+      "path": "lexicons/bdag-part-0012.js",
+      "sourceForm": "ἐκεῖ (ἐπι)συναχθήσονται οἱ ἀ",
+      "index": 4,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "UNRESOLVED",
+      "candidate": null,
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    },
+    {
+      "ordinal": 155,
+      "line": 13406,
+      "id": "entry-atha-bdag",
+      "path": "lexicons/bdag-part-0012.js",
+      "sourceForm": "μαρὰν ἀθᾶ.",
+      "index": 1,
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "review": "SEGMENTATION_CANDIDATE",
+      "candidate": "μαράνα θά.",
+      "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified."
+    }
+  ],
+  "headerReviews": [
+    {
+      "ordinal": 1,
+      "sourceParts": [
+        "Α, α, τό"
+      ],
+      "cardLemma": "α",
+      "metadata": "α · τό · ⟦A⟧ · indeclinável",
+      "sourceNfc": "Α",
+      "cardNfc": "α",
+      "caseFoldEqual": true
+    },
+    {
+      "ordinal": 25,
+      "sourceParts": [
+        "ἀγαθοποιί̈α, ας, ἡ"
+      ],
+      "cardLemma": "ἀγαθοποιΐα",
+      "metadata": "ας, ἡ· ⟦agathopoiḯa⟧· substantivo",
+      "sourceNfc": "ἀγαθοποιί̈α",
+      "cardNfc": "ἀγαθοποιΐα",
+      "caseFoldEqual": false
+    }
+  ],
+  "remission155": {
+    "ordinal": 155,
+    "line": 13406,
+    "id": "entry-atha-bdag",
+    "path": "lexicons/bdag-part-0012.js",
+    "sourceForm": "μαρὰν ἀθᾶ.",
+    "index": 1,
+    "priorStatus": "NOT_LOCATED_LITERAL",
+    "review": "SEGMENTATION_CANDIDATE",
+    "candidate": "μαράνα θά.",
+    "conclusion": "Candidate only; original literal absence retained, context and multiplicity not certified.",
+    "visibleGreek": [
+      "ἀθᾶ",
+      "μαράνα θά."
+    ],
+    "priorTarget": "μαρὰν ἀθᾶ.",
+    "status": "REVIEW_RETAINED"
+  },
+  "limitations": [
+    "Normalization is lossy and may find accidental substrings, especially short forms; candidates are not certification.",
+    "No changes to prior records or lexical files."
+  ]
+}
