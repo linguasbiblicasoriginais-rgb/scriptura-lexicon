@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 994,
-  "pending": 273,
+  "read": 1023,
+  "pending": 244,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -115,6 +115,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-26.json",
       "sha": "2df70e2e9784e5cf3bd520aac3718c900ef922b2"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-27.json",
+      "sha": "4c41d33dd3758a6d8d36c417ccc553f13dc6d5f8"
     }
   ],
   "revision": {
@@ -137,7 +141,7 @@
       12
     ]
   },
-  "next_chapter_offset": 416,
+  "next_chapter_offset": 432,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -562,94 +566,25 @@
     "7b0a8c75becaf8d9e8f5756dc8bcb7151834966a",
     "f425be22563ee67a31928eba7bf004e7a1229b2c",
     "b7c87a166f7bc48e6ffaa14786def901384c410d",
-    "f1abe4104aef6bdf12403d32da082d8a38f97b81"
+    "f1abe4104aef6bdf12403d32da082d8a38f97b81",
+    "e8adf9cadfc9b864e53fbabe878cac1eba61f079",
+    "a237a41ca378a1d4bea3fd0527ff7e84ab6fd641",
+    "59172a4e81992e27174ecd65414563e69dc51af1",
+    "fc59ea39a4bb16b2980a266213aa011b0098209a",
+    "bd447ee6a065abd4e77d166c1de589f4d191abac",
+    "d4d6b0d8c16909b030c400763aad14fba606d926",
+    "ab3e9b325d362252e5ac34211c34e22710b39f9e",
+    "df2dfdbef5f8b17612f6788e825a3b9467323ed4",
+    "5c4b0cd74bb56a7f176d36d8e481cefc7cd48dda",
+    "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+    "e7c8c8f0bc98aee80e7f2ef77c4809e730a8ee91",
+    "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+    "aab651be461957415aaadb828c9e71ec7ad0d72d",
+    "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+    "fd16df89072013af1f61a4f863507f6a4c25ba57",
+    "61731e33310fc8bf836b5a260b29f8f62237b85f"
   ],
   "remaining_anchors": [
-    {
-      "index": 742,
-      "ref": "Psalms 145:9",
-      "label": "145:9"
-    },
-    {
-      "index": 743,
-      "ref": "Ezra 3:11",
-      "label": "Ezr 3:11"
-    },
-    {
-      "index": 744,
-      "ref": "Psalms 125:5",
-      "label": "ψ 125:5"
-    },
-    {
-      "index": 745,
-      "ref": "Psalms 128:6",
-      "label": "128:6"
-    },
-    {
-      "index": 746,
-      "ref": "I Chronicles 22:9",
-      "label": "1 Ch 22:9"
-    },
-    {
-      "index": 749,
-      "ref": "Judges 11:37",
-      "label": "Ju 11:37"
-    },
-    {
-      "index": 750,
-      "ref": "Ezekiel 11:4",
-      "label": "Ez 11:4"
-    },
-    {
-      "index": 752,
-      "ref": "I Kings 3:26",
-      "label": "1 K 3:26"
-    },
-    {
-      "index": 754,
-      "ref": "Song of Songs 5:4",
-      "label": "Ct 5:4"
-    },
-    {
-      "index": 755,
-      "ref": "Jeremiah 31:20",
-      "label": "Je 31:20"
-    },
-    {
-      "index": 756,
-      "ref": "Job 8:6",
-      "label": "Jb 8:6"
-    },
-    {
-      "index": 758,
-      "ref": "Jeremiah 29:11",
-      "label": "Je 29:11"
-    },
-    {
-      "index": 759,
-      "ref": "Jeremiah 11:17",
-      "label": "Je 11:17"
-    },
-    {
-      "index": 761,
-      "ref": "Jeremiah 32:42",
-      "label": "32:42"
-    },
-    {
-      "index": 762,
-      "ref": "Jeremiah 29:10",
-      "label": "Je 29:10"
-    },
-    {
-      "index": 766,
-      "ref": "Isaiah 5:30",
-      "label": "Is 5:30"
-    },
-    {
-      "index": 767,
-      "ref": "Isaiah 31:4",
-      "label": "31:4"
-    },
     {
       "index": 773,
       "ref": "Job 6:27",
@@ -871,11 +806,6 @@
       "label": "Is 36:12"
     },
     {
-      "index": 869,
-      "ref": "Jeremiah 29:31",
-      "label": "29:31"
-    },
-    {
       "index": 870,
       "ref": "I Chronicles 13:2",
       "label": "1 Ch 13:2"
@@ -946,11 +876,6 @@
       "label": "Mi 4:1"
     },
     {
-      "index": 898,
-      "ref": "Jeremiah 31:12",
-      "label": "Je 31:12"
-    },
-    {
       "index": 906,
       "ref": "Isaiah 66:20",
       "label": "Is 66:20"
@@ -996,11 +921,6 @@
       "label": "Nu 33:7"
     },
     {
-      "index": 918,
-      "ref": "Jeremiah 11:10",
-      "label": "Je 11:10"
-    },
-    {
       "index": 919,
       "ref": "Psalms 35:13",
       "label": "ψ 35:13"
@@ -1031,11 +951,6 @@
       "label": "7"
     },
     {
-      "index": 934,
-      "ref": "Jeremiah 32:18",
-      "label": "Je 32:18"
-    },
-    {
       "index": 935,
       "ref": "Psalms 79:12",
       "label": "ψ 79:12"
@@ -1054,11 +969,6 @@
       "index": 940,
       "ref": "Joshua 19:12",
       "label": "19:12"
-    },
-    {
-      "index": 941,
-      "ref": "Jeremiah 31:39",
-      "label": "Je 31:39"
     },
     {
       "index": 942,
@@ -1101,11 +1011,6 @@
       "label": "44:20"
     },
     {
-      "index": 960,
-      "ref": "Jeremiah 11:2",
-      "label": "11:2"
-    },
-    {
       "index": 961,
       "ref": "Jeremiah 25:2",
       "label": "25:2"
@@ -1114,11 +1019,6 @@
       "index": 964,
       "ref": "Jeremiah 25:1",
       "label": "Je 25:1"
-    },
-    {
-      "index": 965,
-      "ref": "I Chronicles 22:8",
-      "label": "1 Ch 22:8"
     },
     {
       "index": 966,
@@ -1236,19 +1136,9 @@
       "label": "Is 10:25"
     },
     {
-      "index": 1003,
-      "ref": "Jeremiah 32:31",
-      "label": "Je 32:31"
-    },
-    {
       "index": 1004,
       "ref": "Isaiah 17:7",
       "label": "Is 17:7"
-    },
-    {
-      "index": 1005,
-      "ref": "Isaiah 31:1",
-      "label": "31:1"
     },
     {
       "index": 1006,
@@ -1299,11 +1189,6 @@
       "index": 1031,
       "ref": "Genesis 50:20",
       "label": "Gn 50:20"
-    },
-    {
-      "index": 1032,
-      "ref": "Jeremiah 11:19",
-      "label": "Je 11:19"
     },
     {
       "index": 1033,
@@ -1806,19 +1691,9 @@
       "label": "Je 36:21"
     },
     {
-      "index": 1251,
-      "ref": "Ezekiel 11:15",
-      "label": "Ez 11:15"
-    },
-    {
       "index": 1253,
       "ref": "Ezekiel 8:6",
       "label": "8:6"
-    },
-    {
-      "index": 1254,
-      "ref": "Jeremiah 32:40",
-      "label": "Je 32:40"
     },
     {
       "index": 1255,
