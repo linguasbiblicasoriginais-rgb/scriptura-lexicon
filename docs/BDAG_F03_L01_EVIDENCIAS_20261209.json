@@ -1,0 +1,3708 @@
+{
+  "schema": "BDAG_F03_DOCUMENTARY_INVENTORY_v1",
+  "cycle": "F03-L01",
+  "baseHead": "9312f2e743558eeb7d47549916e2ea526db36dd1",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n",
+  "method": "Python bytes UTF-8 estrito, linhas LF 1-based; enumeração c71 e inspeção de blocos c22 e subdivisões c25, classificação documental. FNV-1a sobre pontos de código da representação compacta conferido na transferência.",
+  "compactSha256": "e859d5bb6e7cc4429b094bd9fb0c8024e8843c6a52bd0e8361c70b04de999443",
+  "compactFnv1a": "e9d86cb6",
+  "boundaryBefore": {
+    "sourceLineOrdinal": 7330,
+    "line": 72353,
+    "header": "τελώνης, ου, ὁ",
+    "module": 356,
+    "card": 5,
+    "markerOffset": 7500
+  },
+  "boundaryAfter": {
+    "sourceLineOrdinal": 7571,
+    "line": 74258,
+    "header": "ὑπερδοξάζω",
+    "markerOffsetBefore": 7741,
+    "admitted": false
+  },
+  "sectionBoundary": {
+    "line": 73749,
+    "marker": "c69",
+    "header": "Υ",
+    "countAsArticle": false,
+    "before": 7508,
+    "after": 7509
+  },
+  "counts": {
+    "A": 214,
+    "R": 22,
+    "G": 2,
+    "P": 1,
+    "V": 1,
+    "headings": 240,
+    "c71": 241,
+    "c72": 960,
+    "c69": 1,
+    "c10": 0,
+    "c22": 240,
+    "c25": 279,
+    "duplicateExactMarkerHeadersPrior": 0,
+    "duplicateExactMarkerHeadersWithin": 0
+  },
+  "records": [
+    {
+      "seriesId": "F03-0001",
+      "sourceLineOrdinal": 7331,
+      "line": 72357,
+      "parts": [
+        "τελώνιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7500,
+      "markerOffsetAfter": 7501,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0002",
+      "sourceLineOrdinal": 7332,
+      "line": 72361,
+      "parts": [
+        "τέξομαι"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7501,
+      "markerOffsetAfter": 7502,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "τίκτω",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0003",
+      "sourceLineOrdinal": 7333,
+      "line": 72365,
+      "parts": [
+        "τέρας, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7502,
+      "markerOffsetAfter": 7503,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0004",
+      "sourceLineOrdinal": 7334,
+      "line": 72369,
+      "parts": [
+        "τερατεία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7503,
+      "markerOffsetAfter": 7504,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0005",
+      "sourceLineOrdinal": 7335,
+      "line": 72373,
+      "parts": [
+        "Τερέντιος, ου"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7504,
+      "markerOffsetAfter": 7505,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0006",
+      "sourceLineOrdinal": 7336,
+      "line": 72377,
+      "parts": [
+        "τέρμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7505,
+      "markerOffsetAfter": 7506,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0007",
+      "sourceLineOrdinal": 7337,
+      "line": 72381,
+      "parts": [
+        "τερπνός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7506,
+      "markerOffsetAfter": 7507,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0008",
+      "sourceLineOrdinal": 7338,
+      "line": 72385,
+      "parts": [
+        "τερπνόω/τερπνέω"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7507,
+      "markerOffsetAfter": 7508,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0009",
+      "sourceLineOrdinal": 7339,
+      "line": 72389,
+      "parts": [
+        "Τέρτιος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7508,
+      "markerOffsetAfter": 7509,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0010",
+      "sourceLineOrdinal": 7340,
+      "line": 72393,
+      "parts": [
+        "Τέρτουλλος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7509,
+      "markerOffsetAfter": 7510,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0011",
+      "sourceLineOrdinal": 7341,
+      "line": 72397,
+      "parts": [
+        "Τέρτυλλος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7510,
+      "markerOffsetAfter": 7511,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0012",
+      "sourceLineOrdinal": 7342,
+      "line": 72401,
+      "parts": [
+        "τεσσαράκοντα, τεσσαρακονταετής"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7511,
+      "markerOffsetAfter": 7512,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_GROUPED_REMISSION",
+      "documentaryTarget": "τεσσερ-",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0013",
+      "sourceLineOrdinal": 7343,
+      "line": 72405,
+      "parts": [
+        "τέσσαρες"
+      ],
+      "c71": 1,
+      "c72Count": 13,
+      "c10": 0,
+      "markerOffsetBefore": 7512,
+      "markerOffsetAfter": 7513,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0014",
+      "sourceLineOrdinal": 7344,
+      "line": 72409,
+      "parts": [
+        "τεσσαρεσκαιδέκατος, η, ον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7513,
+      "markerOffsetAfter": 7514,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0015",
+      "sourceLineOrdinal": 7345,
+      "line": 72413,
+      "parts": [
+        "τεσσεράκοντα"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7514,
+      "markerOffsetAfter": 7515,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0016",
+      "sourceLineOrdinal": 7346,
+      "line": 72417,
+      "parts": [
+        "τεσσερακονταετής, ές"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7515,
+      "markerOffsetAfter": 7516,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0017",
+      "sourceLineOrdinal": 7347,
+      "line": 72421,
+      "parts": [
+        "τεταρταῖος, α, ον"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7516,
+      "markerOffsetAfter": 7517,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0018",
+      "sourceLineOrdinal": 7348,
+      "line": 72425,
+      "parts": [
+        "τέταρτος, η, ον"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7517,
+      "markerOffsetAfter": 7518,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0019",
+      "sourceLineOrdinal": 7349,
+      "line": 72429,
+      "parts": [
+        "τετρα-"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7518,
+      "markerOffsetAfter": 7519,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_PREFIX_HEADER"
+    },
+    {
+      "seriesId": "F03-0020",
+      "sourceLineOrdinal": 7350,
+      "line": 72433,
+      "parts": [
+        "τετρααρχέω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7519,
+      "markerOffsetAfter": 7520,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0021",
+      "sourceLineOrdinal": 7351,
+      "line": 72437,
+      "parts": [
+        "τετραάρχης, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7520,
+      "markerOffsetAfter": 7521,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0022",
+      "sourceLineOrdinal": 7352,
+      "line": 72441,
+      "parts": [
+        "τετράγωνος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7521,
+      "markerOffsetAfter": 7522,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0023",
+      "sourceLineOrdinal": 7353,
+      "line": 72445,
+      "parts": [
+        "τετράδιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7522,
+      "markerOffsetAfter": 7523,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0024",
+      "sourceLineOrdinal": 7354,
+      "line": 72449,
+      "parts": [
+        "τετρακισχίλιοι, αι, α"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7523,
+      "markerOffsetAfter": 7524,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0025",
+      "sourceLineOrdinal": 7355,
+      "line": 72453,
+      "parts": [
+        "τετρακόσιοι, αι, α"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7524,
+      "markerOffsetAfter": 7525,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0026",
+      "sourceLineOrdinal": 7356,
+      "line": 72457,
+      "parts": [
+        "τετράμηνος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7525,
+      "markerOffsetAfter": 7526,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0027",
+      "sourceLineOrdinal": 7357,
+      "line": 72461,
+      "parts": [
+        "τετραπλοῦς, ῆ, οῦν"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7526,
+      "markerOffsetAfter": 7527,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0028",
+      "sourceLineOrdinal": 7358,
+      "line": 72465,
+      "parts": [
+        "τετράποδος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7527,
+      "markerOffsetAfter": 7528,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0029",
+      "sourceLineOrdinal": 7359,
+      "line": 72469,
+      "parts": [
+        "τετράπους, ουν"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7528,
+      "markerOffsetAfter": 7529,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0030",
+      "sourceLineOrdinal": 7360,
+      "line": 72473,
+      "parts": [
+        "τετραρχ-"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7529,
+      "markerOffsetAfter": 7530,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "τετρααρχ-",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0031",
+      "sourceLineOrdinal": 7361,
+      "line": 72477,
+      "parts": [
+        "τετράς, άδος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7530,
+      "markerOffsetAfter": 7531,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0032",
+      "sourceLineOrdinal": 7362,
+      "line": 72481,
+      "parts": [
+        "τέτυχα"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7531,
+      "markerOffsetAfter": 7532,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "τυγχάνω",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0033",
+      "sourceLineOrdinal": 7363,
+      "line": 72485,
+      "parts": [
+        "τεφρόω"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": 0,
+      "markerOffsetBefore": 7532,
+      "markerOffsetAfter": 7533,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0034",
+      "sourceLineOrdinal": 7364,
+      "line": 72489,
+      "parts": [
+        "τέχνη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7533,
+      "markerOffsetAfter": 7534,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0035",
+      "sourceLineOrdinal": 7365,
+      "line": 72493,
+      "parts": [
+        "τεχνίτης, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7534,
+      "markerOffsetAfter": 7535,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0036",
+      "sourceLineOrdinal": 7366,
+      "line": 72497,
+      "parts": [
+        "τηγανίζω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7535,
+      "markerOffsetAfter": 7536,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0037",
+      "sourceLineOrdinal": 7367,
+      "line": 72501,
+      "parts": [
+        "τήκω"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": 0,
+      "markerOffsetBefore": 7536,
+      "markerOffsetAfter": 7537,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0038",
+      "sourceLineOrdinal": 7368,
+      "line": 72505,
+      "parts": [
+        "τηλαυγής, ές"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7537,
+      "markerOffsetAfter": 7538,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0039",
+      "sourceLineOrdinal": 7369,
+      "line": 72509,
+      "parts": [
+        "τηλαυγῶς"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7538,
+      "markerOffsetAfter": 7539,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0040",
+      "sourceLineOrdinal": 7370,
+      "line": 72514,
+      "parts": [
+        "τηλικοῦτος, αύτη, οῦτο"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7539,
+      "markerOffsetAfter": 7540,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0041",
+      "sourceLineOrdinal": 7371,
+      "line": 72525,
+      "parts": [
+        "τημελέω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7540,
+      "markerOffsetAfter": 7541,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0042",
+      "sourceLineOrdinal": 7372,
+      "line": 72529,
+      "parts": [
+        "τημελοῦχος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7541,
+      "markerOffsetAfter": 7542,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0043",
+      "sourceLineOrdinal": 7373,
+      "line": 72533,
+      "parts": [
+        "τηνικαῦτα"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7542,
+      "markerOffsetAfter": 7543,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0044",
+      "sourceLineOrdinal": 7374,
+      "line": 72538,
+      "parts": [
+        "τηρέω"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": 0,
+      "markerOffsetBefore": 7543,
+      "markerOffsetAfter": 7544,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0045",
+      "sourceLineOrdinal": 7375,
+      "line": 72565,
+      "parts": [
+        "τήρησις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7544,
+      "markerOffsetAfter": 7545,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0046",
+      "sourceLineOrdinal": 7376,
+      "line": 72582,
+      "parts": [
+        "τηρητής, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7545,
+      "markerOffsetAfter": 7546,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0047",
+      "sourceLineOrdinal": 7377,
+      "line": 72586,
+      "parts": [
+        "Τιβεριάς, άδος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7546,
+      "markerOffsetAfter": 7547,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0048",
+      "sourceLineOrdinal": 7378,
+      "line": 72590,
+      "parts": [
+        "Τιβέριος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7547,
+      "markerOffsetAfter": 7548,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0049",
+      "sourceLineOrdinal": 7379,
+      "line": 72594,
+      "parts": [
+        "Τίβερις"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7548,
+      "markerOffsetAfter": 7549,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0050",
+      "sourceLineOrdinal": 7380,
+      "line": 72599,
+      "parts": [
+        "τίθημι"
+      ],
+      "c71": 1,
+      "c72Count": 18,
+      "c10": 0,
+      "markerOffsetBefore": 7549,
+      "markerOffsetAfter": 7550,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0051",
+      "sourceLineOrdinal": 7381,
+      "line": 72680,
+      "parts": [
+        "τίκτω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7550,
+      "markerOffsetAfter": 7551,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0052",
+      "sourceLineOrdinal": 7382,
+      "line": 72691,
+      "parts": [
+        "τίλλω"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": 0,
+      "markerOffsetBefore": 7551,
+      "markerOffsetAfter": 7552,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0053",
+      "sourceLineOrdinal": 7383,
+      "line": 72695,
+      "parts": [
+        "Τιμαῖος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7552,
+      "markerOffsetAfter": 7553,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0054",
+      "sourceLineOrdinal": 7384,
+      "line": 72700,
+      "parts": [
+        "τιμάω"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": 0,
+      "markerOffsetBefore": 7553,
+      "markerOffsetAfter": 7554,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0055",
+      "sourceLineOrdinal": 7385,
+      "line": 72712,
+      "parts": [
+        "τιμή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7554,
+      "markerOffsetAfter": 7555,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0056",
+      "sourceLineOrdinal": 7386,
+      "line": 72742,
+      "parts": [
+        "τίμιος, α, ον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7555,
+      "markerOffsetAfter": 7556,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0057",
+      "sourceLineOrdinal": 7387,
+      "line": 72765,
+      "parts": [
+        "τιμιότης, ητος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7556,
+      "markerOffsetAfter": 7557,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0058",
+      "sourceLineOrdinal": 7388,
+      "line": 72769,
+      "parts": [
+        "Τιμόθεος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7557,
+      "markerOffsetAfter": 7558,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0059",
+      "sourceLineOrdinal": 7389,
+      "line": 72773,
+      "parts": [
+        "Τίμων, ωνος, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7558,
+      "markerOffsetAfter": 7559,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0060",
+      "sourceLineOrdinal": 7390,
+      "line": 72777,
+      "parts": [
+        "τιμωρέω"
+      ],
+      "c71": 1,
+      "c72Count": 13,
+      "c10": 0,
+      "markerOffsetBefore": 7559,
+      "markerOffsetAfter": 7560,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0061",
+      "sourceLineOrdinal": 7391,
+      "line": 72781,
+      "parts": [
+        "τιμωρητής, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7560,
+      "markerOffsetAfter": 7561,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0062",
+      "sourceLineOrdinal": 7392,
+      "line": 72785,
+      "parts": [
+        "τιμωρία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 17,
+      "c10": 0,
+      "markerOffsetBefore": 7561,
+      "markerOffsetAfter": 7562,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0063",
+      "sourceLineOrdinal": 7393,
+      "line": 72789,
+      "parts": [
+        "τίνω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7562,
+      "markerOffsetAfter": 7563,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0064",
+      "sourceLineOrdinal": 7394,
+      "line": 72794,
+      "parts": [
+        "τίς, τί"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7563,
+      "markerOffsetAfter": 7564,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE",
+      "note": "Contraste interrogativo/indefinido, diacríticos preservados; dois blocos."
+    },
+    {
+      "seriesId": "F03-0065",
+      "sourceLineOrdinal": 7395,
+      "line": 72854,
+      "parts": [
+        "τὶς, τὶ,"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7564,
+      "markerOffsetAfter": 7565,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE",
+      "note": "Contraste interrogativo/indefinido, diacríticos preservados; dois blocos."
+    },
+    {
+      "seriesId": "F03-0066",
+      "sourceLineOrdinal": 7396,
+      "line": 72937,
+      "parts": [
+        "Τίτιος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7565,
+      "markerOffsetAfter": 7566,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0067",
+      "sourceLineOrdinal": 7397,
+      "line": 72941,
+      "parts": [
+        "τίτλος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7566,
+      "markerOffsetAfter": 7567,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0068",
+      "sourceLineOrdinal": 7398,
+      "line": 72946,
+      "parts": [
+        "Τίτος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7567,
+      "markerOffsetAfter": 7568,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0069",
+      "sourceLineOrdinal": 7399,
+      "line": 72957,
+      "parts": [
+        "τιτρώσκω"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": 0,
+      "markerOffsetBefore": 7568,
+      "markerOffsetAfter": 7569,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0070",
+      "sourceLineOrdinal": 7400,
+      "line": 72961,
+      "parts": [
+        "τοί"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7569,
+      "markerOffsetAfter": 7570,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0071",
+      "sourceLineOrdinal": 7401,
+      "line": 72965,
+      "parts": [
+        "τοιγαροῦν"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7570,
+      "markerOffsetAfter": 7571,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0072",
+      "sourceLineOrdinal": 7402,
+      "line": 72969,
+      "parts": [
+        "τοίνυν"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7571,
+      "markerOffsetAfter": 7572,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0073",
+      "sourceLineOrdinal": 7403,
+      "line": 72973,
+      "parts": [
+        "τοιόσδε, άδε, όνδε"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7572,
+      "markerOffsetAfter": 7573,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0074",
+      "sourceLineOrdinal": 7404,
+      "line": 72978,
+      "parts": [
+        "τοιοῦτος, αύτη, οῦτον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7573,
+      "markerOffsetAfter": 7574,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0075",
+      "sourceLineOrdinal": 7405,
+      "line": 73019,
+      "parts": [
+        "τοῖχος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7574,
+      "markerOffsetAfter": 7575,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0076",
+      "sourceLineOrdinal": 7406,
+      "line": 73023,
+      "parts": [
+        "τοκετός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7575,
+      "markerOffsetAfter": 7576,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0077",
+      "sourceLineOrdinal": 7407,
+      "line": 73027,
+      "parts": [
+        "τόκος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7576,
+      "markerOffsetAfter": 7577,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0078",
+      "sourceLineOrdinal": 7408,
+      "line": 73031,
+      "parts": [
+        "τόλμα, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7577,
+      "markerOffsetAfter": 7578,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0079",
+      "sourceLineOrdinal": 7409,
+      "line": 73036,
+      "parts": [
+        "τολμάω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7578,
+      "markerOffsetAfter": 7579,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0080",
+      "sourceLineOrdinal": 7410,
+      "line": 73053,
+      "parts": [
+        "τολμηρός, ά, όν"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7579,
+      "markerOffsetAfter": 7580,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0081",
+      "sourceLineOrdinal": 7411,
+      "line": 73057,
+      "parts": [
+        "τολμηροτέρως"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7580,
+      "markerOffsetAfter": 7581,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "τολμηρός",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0082",
+      "sourceLineOrdinal": 7412,
+      "line": 73061,
+      "parts": [
+        "τολμητής, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7581,
+      "markerOffsetAfter": 7582,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0083",
+      "sourceLineOrdinal": 7413,
+      "line": 73065,
+      "parts": [
+        "τομός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7582,
+      "markerOffsetAfter": 7583,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0084",
+      "sourceLineOrdinal": 7414,
+      "line": 73069,
+      "parts": [
+        "τόνος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7583,
+      "markerOffsetAfter": 7584,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0085",
+      "sourceLineOrdinal": 7415,
+      "line": 73073,
+      "parts": [
+        "τόξον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7584,
+      "markerOffsetAfter": 7585,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0086",
+      "sourceLineOrdinal": 7416,
+      "line": 73077,
+      "parts": [
+        "τοξότης, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7585,
+      "markerOffsetAfter": 7586,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0087",
+      "sourceLineOrdinal": 7417,
+      "line": 73081,
+      "parts": [
+        "τοπάζιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7586,
+      "markerOffsetAfter": 7587,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0088",
+      "sourceLineOrdinal": 7418,
+      "line": 73085,
+      "parts": [
+        "τοποθεσία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7587,
+      "markerOffsetAfter": 7588,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0089",
+      "sourceLineOrdinal": 7419,
+      "line": 73090,
+      "parts": [
+        "τόπος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7588,
+      "markerOffsetAfter": 7589,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0090",
+      "sourceLineOrdinal": 7420,
+      "line": 73132,
+      "parts": [
+        "τοσοῦτος, αύτη, οῦτον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7589,
+      "markerOffsetAfter": 7590,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0091",
+      "sourceLineOrdinal": 7421,
+      "line": 73171,
+      "parts": [
+        "τότε"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7590,
+      "markerOffsetAfter": 7591,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0092",
+      "sourceLineOrdinal": 7422,
+      "line": 73191,
+      "parts": [
+        "τοὐναντίον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7591,
+      "markerOffsetAfter": 7592,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ἐναντίον 2",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0093",
+      "sourceLineOrdinal": 7423,
+      "line": 73195,
+      "parts": [
+        "τοὔνομα"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7592,
+      "markerOffsetAfter": 7593,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὄνομα 1a, end",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0094",
+      "sourceLineOrdinal": 7424,
+      "line": 73199,
+      "parts": [
+        "τοὐπίσω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7593,
+      "markerOffsetAfter": 7594,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὀπίσω 1aα",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0095",
+      "sourceLineOrdinal": 7425,
+      "line": 73203,
+      "parts": [
+        "τουτέστιν"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7594,
+      "markerOffsetAfter": 7595,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "εἰμί 2cα",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0096",
+      "sourceLineOrdinal": 7426,
+      "line": 73207,
+      "parts": [
+        "τοῦτο"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7595,
+      "markerOffsetAfter": 7596,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "οὗτος.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0097",
+      "sourceLineOrdinal": 7427,
+      "line": 73211,
+      "parts": [
+        "τράγος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7596,
+      "markerOffsetAfter": 7597,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0098",
+      "sourceLineOrdinal": 7428,
+      "line": 73215,
+      "parts": [
+        "Τράλλεις, εων, αἱ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7597,
+      "markerOffsetAfter": 7598,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0099",
+      "sourceLineOrdinal": 7429,
+      "line": 73219,
+      "parts": [
+        "Τραλλιανός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7598,
+      "markerOffsetAfter": 7599,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0100",
+      "sourceLineOrdinal": 7430,
+      "line": 73224,
+      "parts": [
+        "τράπεζα, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7599,
+      "markerOffsetAfter": 7600,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0101",
+      "sourceLineOrdinal": 7431,
+      "line": 73244,
+      "parts": [
+        "τραπεζίτης, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7600,
+      "markerOffsetAfter": 7601,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0102",
+      "sourceLineOrdinal": 7432,
+      "line": 73248,
+      "parts": [
+        "τραυλισμός",
+        ", οῦ, ὁ"
+      ],
+      "c71": 2,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7601,
+      "markerOffsetAfter": 7603,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE",
+      "note": "Dois c71 no mesmo cabeçalho; separador espaço; flexão não é artigo novo."
+    },
+    {
+      "seriesId": "F03-0103",
+      "sourceLineOrdinal": 7433,
+      "line": 73252,
+      "parts": [
+        "τραῦμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7603,
+      "markerOffsetAfter": 7604,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0104",
+      "sourceLineOrdinal": 7434,
+      "line": 73256,
+      "parts": [
+        "τραυματίζω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7604,
+      "markerOffsetAfter": 7605,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0105",
+      "sourceLineOrdinal": 7435,
+      "line": 73260,
+      "parts": [
+        "τραχηλίζω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7605,
+      "markerOffsetAfter": 7606,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0106",
+      "sourceLineOrdinal": 7436,
+      "line": 73264,
+      "parts": [
+        "τραχηλοκοπέω"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7606,
+      "markerOffsetAfter": 7607,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0107",
+      "sourceLineOrdinal": 7437,
+      "line": 73268,
+      "parts": [
+        "τράχηλος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 19,
+      "c10": 0,
+      "markerOffsetBefore": 7607,
+      "markerOffsetAfter": 7608,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0108",
+      "sourceLineOrdinal": 7438,
+      "line": 73272,
+      "parts": [
+        "τραχύς, εῖα, ύ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7608,
+      "markerOffsetAfter": 7609,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0109",
+      "sourceLineOrdinal": 7439,
+      "line": 73276,
+      "parts": [
+        "Τραχωνῖτις, ιδος"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7609,
+      "markerOffsetAfter": 7610,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0110",
+      "sourceLineOrdinal": 7440,
+      "line": 73280,
+      "parts": [
+        "τρεῖς, τρία"
+      ],
+      "c71": 1,
+      "c72Count": 18,
+      "c10": 0,
+      "markerOffsetBefore": 7610,
+      "markerOffsetAfter": 7611,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0111",
+      "sourceLineOrdinal": 7441,
+      "line": 73284,
+      "parts": [
+        "Τρεῖς Ταβέρναι"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7611,
+      "markerOffsetAfter": 7612,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ταβέρναι",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0112",
+      "sourceLineOrdinal": 7442,
+      "line": 73289,
+      "parts": [
+        "τρέμω"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7612,
+      "markerOffsetAfter": 7613,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0113",
+      "sourceLineOrdinal": 7443,
+      "line": 73301,
+      "parts": [
+        "τρέπω"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7613,
+      "markerOffsetAfter": 7614,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0114",
+      "sourceLineOrdinal": 7444,
+      "line": 73313,
+      "parts": [
+        "τρέφω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7614,
+      "markerOffsetAfter": 7615,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0115",
+      "sourceLineOrdinal": 7445,
+      "line": 73325,
+      "parts": [
+        "τρέχω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7615,
+      "markerOffsetAfter": 7616,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0116",
+      "sourceLineOrdinal": 7446,
+      "line": 73339,
+      "parts": [
+        "τρῆμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7616,
+      "markerOffsetAfter": 7617,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0117",
+      "sourceLineOrdinal": 7447,
+      "line": 73343,
+      "parts": [
+        "τριάκοντα"
+      ],
+      "c71": 1,
+      "c72Count": 14,
+      "c10": 0,
+      "markerOffsetBefore": 7617,
+      "markerOffsetAfter": 7618,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0118",
+      "sourceLineOrdinal": 7448,
+      "line": 73347,
+      "parts": [
+        "τριακόσιοι, αι, α"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7618,
+      "markerOffsetAfter": 7619,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0119",
+      "sourceLineOrdinal": 7449,
+      "line": 73351,
+      "parts": [
+        "τρίβολος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7619,
+      "markerOffsetAfter": 7620,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0120",
+      "sourceLineOrdinal": 7450,
+      "line": 73355,
+      "parts": [
+        "τριβολώδης, ες"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7620,
+      "markerOffsetAfter": 7621,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0121",
+      "sourceLineOrdinal": 7451,
+      "line": 73360,
+      "parts": [
+        "τρίβος, ου, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7621,
+      "markerOffsetAfter": 7622,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0122",
+      "sourceLineOrdinal": 7452,
+      "line": 73374,
+      "parts": [
+        "τριετής, ες"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7622,
+      "markerOffsetAfter": 7623,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0123",
+      "sourceLineOrdinal": 7453,
+      "line": 73378,
+      "parts": [
+        "τριετία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7623,
+      "markerOffsetAfter": 7624,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0124",
+      "sourceLineOrdinal": 7454,
+      "line": 73382,
+      "parts": [
+        "τρίζω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7624,
+      "markerOffsetAfter": 7625,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0125",
+      "sourceLineOrdinal": 7455,
+      "line": 73386,
+      "parts": [
+        "τρίμηνος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7625,
+      "markerOffsetAfter": 7626,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0126",
+      "sourceLineOrdinal": 7456,
+      "line": 73390,
+      "parts": [
+        "τρίς"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7626,
+      "markerOffsetAfter": 7627,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0127",
+      "sourceLineOrdinal": 7457,
+      "line": 73394,
+      "parts": [
+        "τρίστεγον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7627,
+      "markerOffsetAfter": 7628,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0128",
+      "sourceLineOrdinal": 7458,
+      "line": 73398,
+      "parts": [
+        "τρισχίλιοι, αι, α"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7628,
+      "markerOffsetAfter": 7629,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0129",
+      "sourceLineOrdinal": 7459,
+      "line": 73403,
+      "parts": [
+        "τρίτος, η, ον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7629,
+      "markerOffsetAfter": 7630,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0130",
+      "sourceLineOrdinal": 7460,
+      "line": 73420,
+      "parts": [
+        "τρίχινος, η, ον"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7630,
+      "markerOffsetAfter": 7631,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0131",
+      "sourceLineOrdinal": 7461,
+      "line": 73424,
+      "parts": [
+        "τρόμος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": 0,
+      "markerOffsetBefore": 7631,
+      "markerOffsetAfter": 7632,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0132",
+      "sourceLineOrdinal": 7462,
+      "line": 73428,
+      "parts": [
+        "τροπή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 16,
+      "c10": 0,
+      "markerOffsetBefore": 7632,
+      "markerOffsetAfter": 7633,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0133",
+      "sourceLineOrdinal": 7463,
+      "line": 73433,
+      "parts": [
+        "τρόπος, ου ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7633,
+      "markerOffsetAfter": 7634,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0134",
+      "sourceLineOrdinal": 7464,
+      "line": 73444,
+      "parts": [
+        "τροποφορέω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7634,
+      "markerOffsetAfter": 7635,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0135",
+      "sourceLineOrdinal": 7465,
+      "line": 73448,
+      "parts": [
+        "τροφεύς, έως, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7635,
+      "markerOffsetAfter": 7636,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0136",
+      "sourceLineOrdinal": 7466,
+      "line": 73453,
+      "parts": [
+        "τροφή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7636,
+      "markerOffsetAfter": 7637,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0137",
+      "sourceLineOrdinal": 7467,
+      "line": 73464,
+      "parts": [
+        "Τρόφιμος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7637,
+      "markerOffsetAfter": 7638,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0138",
+      "sourceLineOrdinal": 7468,
+      "line": 73468,
+      "parts": [
+        "τροφός, οῦ, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7638,
+      "markerOffsetAfter": 7639,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0139",
+      "sourceLineOrdinal": 7469,
+      "line": 73472,
+      "parts": [
+        "τροφοφορέω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7639,
+      "markerOffsetAfter": 7640,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0140",
+      "sourceLineOrdinal": 7470,
+      "line": 73476,
+      "parts": [
+        "τροχιά, ᾶς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7640,
+      "markerOffsetAfter": 7641,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0141",
+      "sourceLineOrdinal": 7471,
+      "line": 73480,
+      "parts": [
+        "τροχός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7641,
+      "markerOffsetAfter": 7642,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0142",
+      "sourceLineOrdinal": 7472,
+      "line": 73484,
+      "parts": [
+        "τρύβλιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7642,
+      "markerOffsetAfter": 7643,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0143",
+      "sourceLineOrdinal": 7473,
+      "line": 73488,
+      "parts": [
+        "τρυγάω"
+      ],
+      "c71": 1,
+      "c72Count": 12,
+      "c10": 0,
+      "markerOffsetBefore": 7643,
+      "markerOffsetAfter": 7644,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0144",
+      "sourceLineOrdinal": 7474,
+      "line": 73492,
+      "parts": [
+        "τρυγών, όνος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7644,
+      "markerOffsetAfter": 7645,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0145",
+      "sourceLineOrdinal": 7475,
+      "line": 73496,
+      "parts": [
+        "τρυμαλιά, ᾶς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7645,
+      "markerOffsetAfter": 7646,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0146",
+      "sourceLineOrdinal": 7476,
+      "line": 73500,
+      "parts": [
+        "τρῦπα"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7646,
+      "markerOffsetAfter": 7647,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0147",
+      "sourceLineOrdinal": 7477,
+      "line": 73504,
+      "parts": [
+        "τρυπάω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": 0,
+      "markerOffsetBefore": 7647,
+      "markerOffsetAfter": 7648,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0148",
+      "sourceLineOrdinal": 7478,
+      "line": 73508,
+      "parts": [
+        "τρύπη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7648,
+      "markerOffsetAfter": 7649,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "τρῦπα",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0149",
+      "sourceLineOrdinal": 7479,
+      "line": 73512,
+      "parts": [
+        "τρύπημα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7649,
+      "markerOffsetAfter": 7650,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0150",
+      "sourceLineOrdinal": 7480,
+      "line": 73516,
+      "parts": [
+        "Τρύφαινα, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7650,
+      "markerOffsetAfter": 7651,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0151",
+      "sourceLineOrdinal": 7481,
+      "line": 73520,
+      "parts": [
+        "τρυφάω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7651,
+      "markerOffsetAfter": 7652,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0152",
+      "sourceLineOrdinal": 7482,
+      "line": 73524,
+      "parts": [
+        "τρυφερός, ά, όν"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7652,
+      "markerOffsetAfter": 7653,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0153",
+      "sourceLineOrdinal": 7483,
+      "line": 73529,
+      "parts": [
+        "τρυφή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7653,
+      "markerOffsetAfter": 7654,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0154",
+      "sourceLineOrdinal": 7484,
+      "line": 73543,
+      "parts": [
+        "Τρυφῶσα, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7654,
+      "markerOffsetAfter": 7655,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0155",
+      "sourceLineOrdinal": 7485,
+      "line": 73547,
+      "parts": [
+        "Τρῳάς, ἀδος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 17,
+      "c10": 0,
+      "markerOffsetBefore": 7655,
+      "markerOffsetAfter": 7656,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0156",
+      "sourceLineOrdinal": 7486,
+      "line": 73551,
+      "parts": [
+        "Τρωγύλλιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7656,
+      "markerOffsetAfter": 7657,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0157",
+      "sourceLineOrdinal": 7487,
+      "line": 73555,
+      "parts": [
+        "τρώγω"
+      ],
+      "c71": 1,
+      "c72Count": 12,
+      "c10": 0,
+      "markerOffsetBefore": 7657,
+      "markerOffsetAfter": 7658,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0158",
+      "sourceLineOrdinal": 7488,
+      "line": 73560,
+      "parts": [
+        "τυγχάνω"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7658,
+      "markerOffsetAfter": 7659,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0159",
+      "sourceLineOrdinal": 7489,
+      "line": 73583,
+      "parts": [
+        "τυμπανίζω"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": 0,
+      "markerOffsetBefore": 7659,
+      "markerOffsetAfter": 7660,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0160",
+      "sourceLineOrdinal": 7490,
+      "line": 73587,
+      "parts": [
+        "τυπικῶς"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7660,
+      "markerOffsetAfter": 7661,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0161",
+      "sourceLineOrdinal": 7491,
+      "line": 73592,
+      "parts": [
+        "τύπος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7661,
+      "markerOffsetAfter": 7662,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0162",
+      "sourceLineOrdinal": 7492,
+      "line": 73625,
+      "parts": [
+        "τύπτω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7662,
+      "markerOffsetAfter": 7663,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0163",
+      "sourceLineOrdinal": 7493,
+      "line": 73642,
+      "parts": [
+        "τυραννίς, ίδος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7663,
+      "markerOffsetAfter": 7664,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0164",
+      "sourceLineOrdinal": 7494,
+      "line": 73646,
+      "parts": [
+        "τύραννος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7664,
+      "markerOffsetAfter": 7665,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE",
+      "note": "Distinção literal de caixa: substantivo comum e nome próprio; dois blocos autônomos."
+    },
+    {
+      "seriesId": "F03-0165",
+      "sourceLineOrdinal": 7495,
+      "line": 73650,
+      "parts": [
+        "Τύραννος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7665,
+      "markerOffsetAfter": 7666,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE",
+      "note": "Distinção literal de caixa: substantivo comum e nome próprio; dois blocos autônomos."
+    },
+    {
+      "seriesId": "F03-0166",
+      "sourceLineOrdinal": 7496,
+      "line": 73654,
+      "parts": [
+        "τυρβάζω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7666,
+      "markerOffsetAfter": 7667,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0167",
+      "sourceLineOrdinal": 7497,
+      "line": 73658,
+      "parts": [
+        "Τύριος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7667,
+      "markerOffsetAfter": 7668,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0168",
+      "sourceLineOrdinal": 7498,
+      "line": 73662,
+      "parts": [
+        "Τύρος, ου, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7668,
+      "markerOffsetAfter": 7669,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0169",
+      "sourceLineOrdinal": 7499,
+      "line": 73667,
+      "parts": [
+        "τυφλός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7669,
+      "markerOffsetAfter": 7670,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0170",
+      "sourceLineOrdinal": 7500,
+      "line": 73702,
+      "parts": [
+        "τυφλόω"
+      ],
+      "c71": 1,
+      "c72Count": 11,
+      "c10": 0,
+      "markerOffsetBefore": 7670,
+      "markerOffsetAfter": 7671,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0171",
+      "sourceLineOrdinal": 7501,
+      "line": 73706,
+      "parts": [
+        "τῦφος, ους, τό"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7671,
+      "markerOffsetAfter": 7672,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0172",
+      "sourceLineOrdinal": 7502,
+      "line": 73711,
+      "parts": [
+        "τυφόω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7672,
+      "markerOffsetAfter": 7673,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0173",
+      "sourceLineOrdinal": 7503,
+      "line": 73725,
+      "parts": [
+        "τύφω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7673,
+      "markerOffsetAfter": 7674,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0174",
+      "sourceLineOrdinal": 7504,
+      "line": 73729,
+      "parts": [
+        "τυφωνικός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7674,
+      "markerOffsetAfter": 7675,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0175",
+      "sourceLineOrdinal": 7505,
+      "line": 73733,
+      "parts": [
+        "τυχεῖν, τύχοι"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7675,
+      "markerOffsetAfter": 7676,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_GROUPED_REMISSION",
+      "documentaryTarget": "τυγχάνω",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0176",
+      "sourceLineOrdinal": 7506,
+      "line": 73737,
+      "parts": [
+        "τύχη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7676,
+      "markerOffsetAfter": 7677,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0177",
+      "sourceLineOrdinal": 7507,
+      "line": 73741,
+      "parts": [
+        "Τυχικός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7677,
+      "markerOffsetAfter": 7678,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0178",
+      "sourceLineOrdinal": 7508,
+      "line": 73745,
+      "parts": [
+        "τυχόν"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7678,
+      "markerOffsetAfter": 7679,
+      "section": "Τ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "τυγχάνω 2c",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0179",
+      "sourceLineOrdinal": 7509,
+      "line": 73753,
+      "parts": [
+        "ὕαινα, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7679,
+      "markerOffsetAfter": 7680,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0180",
+      "sourceLineOrdinal": 7510,
+      "line": 73757,
+      "parts": [
+        "ὑακίνθινος, ίνη, ινον"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7680,
+      "markerOffsetAfter": 7681,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0181",
+      "sourceLineOrdinal": 7511,
+      "line": 73761,
+      "parts": [
+        "ὑάκινθος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7681,
+      "markerOffsetAfter": 7682,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0182",
+      "sourceLineOrdinal": 7512,
+      "line": 73765,
+      "parts": [
+        "ὑάλινος, η, ον"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7682,
+      "markerOffsetAfter": 7683,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0183",
+      "sourceLineOrdinal": 7513,
+      "line": 73770,
+      "parts": [
+        "ὕαλος, ου, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7683,
+      "markerOffsetAfter": 7684,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0184",
+      "sourceLineOrdinal": 7514,
+      "line": 73781,
+      "parts": [
+        "ὑβρίζω"
+      ],
+      "c71": 1,
+      "c72Count": 19,
+      "c10": 0,
+      "markerOffsetBefore": 7684,
+      "markerOffsetAfter": 7685,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0185",
+      "sourceLineOrdinal": 7515,
+      "line": 73786,
+      "parts": [
+        "ὕβρις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7685,
+      "markerOffsetAfter": 7686,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0186",
+      "sourceLineOrdinal": 7516,
+      "line": 73800,
+      "parts": [
+        "ὑβριστής, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7686,
+      "markerOffsetAfter": 7687,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0187",
+      "sourceLineOrdinal": 7517,
+      "line": 73804,
+      "parts": [
+        "ὑγεία"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7687,
+      "markerOffsetAfter": 7688,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ORTHOGRAPHIC_NOTE_WITH_REMISSION",
+      "documentaryTarget": "ὑγίεια",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0188",
+      "sourceLineOrdinal": 7518,
+      "line": 73809,
+      "parts": [
+        "ὑγιαίνω"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7688,
+      "markerOffsetAfter": 7689,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0189",
+      "sourceLineOrdinal": 7519,
+      "line": 73820,
+      "parts": [
+        "ὑγίεια, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7689,
+      "markerOffsetAfter": 7690,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0190",
+      "sourceLineOrdinal": 7520,
+      "line": 73825,
+      "parts": [
+        "ὑγιής, ές"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7690,
+      "markerOffsetAfter": 7691,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0191",
+      "sourceLineOrdinal": 7521,
+      "line": 73842,
+      "parts": [
+        "ὑγρός, ά, όν"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7691,
+      "markerOffsetAfter": 7692,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0192",
+      "sourceLineOrdinal": 7522,
+      "line": 73846,
+      "parts": [
+        "ὑδρία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7692,
+      "markerOffsetAfter": 7693,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0193",
+      "sourceLineOrdinal": 7523,
+      "line": 73850,
+      "parts": [
+        "ὑδροποτέω"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": 0,
+      "markerOffsetBefore": 7693,
+      "markerOffsetAfter": 7694,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0194",
+      "sourceLineOrdinal": 7524,
+      "line": 73854,
+      "parts": [
+        "ὑδρωπικός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7694,
+      "markerOffsetAfter": 7695,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0195",
+      "sourceLineOrdinal": 7525,
+      "line": 73859,
+      "parts": [
+        "ὕδωρ, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7695,
+      "markerOffsetAfter": 7696,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0196",
+      "sourceLineOrdinal": 7526,
+      "line": 73870,
+      "parts": [
+        "ὑετός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7696,
+      "markerOffsetAfter": 7697,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0197",
+      "sourceLineOrdinal": 7527,
+      "line": 73875,
+      "parts": [
+        "υἱοθεσία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7697,
+      "markerOffsetAfter": 7698,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0198",
+      "sourceLineOrdinal": 7528,
+      "line": 73887,
+      "parts": [
+        "υἱός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7698,
+      "markerOffsetAfter": 7699,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0199",
+      "sourceLineOrdinal": 7529,
+      "line": 73938,
+      "parts": [
+        "ὕλη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": 0,
+      "markerOffsetBefore": 7699,
+      "markerOffsetAfter": 7700,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0200",
+      "sourceLineOrdinal": 7530,
+      "line": 73952,
+      "parts": [
+        "ὑμεῖς"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7700,
+      "markerOffsetAfter": 7701,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "σύ",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0201",
+      "sourceLineOrdinal": 7531,
+      "line": 73956,
+      "parts": [
+        "Ὑμέναιος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7701,
+      "markerOffsetAfter": 7702,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0202",
+      "sourceLineOrdinal": 7532,
+      "line": 73961,
+      "parts": [
+        "ὑμέτερος, α, ον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7702,
+      "markerOffsetAfter": 7703,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0203",
+      "sourceLineOrdinal": 7533,
+      "line": 73973,
+      "parts": [
+        "ὑμνέω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7703,
+      "markerOffsetAfter": 7704,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0204",
+      "sourceLineOrdinal": 7534,
+      "line": 73984,
+      "parts": [
+        "ὕμνος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 15,
+      "c10": 0,
+      "markerOffsetBefore": 7704,
+      "markerOffsetAfter": 7705,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0205",
+      "sourceLineOrdinal": 7535,
+      "line": 73989,
+      "parts": [
+        "ὑπάγω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7705,
+      "markerOffsetAfter": 7706,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0206",
+      "sourceLineOrdinal": 7536,
+      "line": 74010,
+      "parts": [
+        "ὑπακοή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7706,
+      "markerOffsetAfter": 7707,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0207",
+      "sourceLineOrdinal": 7537,
+      "line": 74028,
+      "parts": [
+        "ὑπακούω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7707,
+      "markerOffsetAfter": 7708,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0208",
+      "sourceLineOrdinal": 7538,
+      "line": 74042,
+      "parts": [
+        "ὑπαλείφω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7708,
+      "markerOffsetAfter": 7709,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0209",
+      "sourceLineOrdinal": 7539,
+      "line": 74046,
+      "parts": [
+        "ὕπανδρος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7709,
+      "markerOffsetAfter": 7710,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0210",
+      "sourceLineOrdinal": 7540,
+      "line": 74051,
+      "parts": [
+        "ὑπαντάω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7710,
+      "markerOffsetAfter": 7711,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0211",
+      "sourceLineOrdinal": 7541,
+      "line": 74062,
+      "parts": [
+        "ὑπάντησις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": 0,
+      "markerOffsetBefore": 7711,
+      "markerOffsetAfter": 7712,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0212",
+      "sourceLineOrdinal": 7542,
+      "line": 74067,
+      "parts": [
+        "ὕπαρξις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7712,
+      "markerOffsetAfter": 7713,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0213",
+      "sourceLineOrdinal": 7543,
+      "line": 74079,
+      "parts": [
+        "ὑπάρχω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7713,
+      "markerOffsetAfter": 7714,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0214",
+      "sourceLineOrdinal": 7544,
+      "line": 74090,
+      "parts": [
+        "ὑπέβαλον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7714,
+      "markerOffsetAfter": 7715,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑποβάλλω.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0215",
+      "sourceLineOrdinal": 7545,
+      "line": 74094,
+      "parts": [
+        "ὑπέδειξα"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7715,
+      "markerOffsetAfter": 7716,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑποδείκνυμι.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0216",
+      "sourceLineOrdinal": 7546,
+      "line": 74098,
+      "parts": [
+        "ὑπέθηκα"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7716,
+      "markerOffsetAfter": 7717,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑποτίθημι.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0217",
+      "sourceLineOrdinal": 7547,
+      "line": 74102,
+      "parts": [
+        "ὑπείκω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7717,
+      "markerOffsetAfter": 7718,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0218",
+      "sourceLineOrdinal": 7548,
+      "line": 74106,
+      "parts": [
+        "ὑπέλαβον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7718,
+      "markerOffsetAfter": 7719,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑπολαμβάνω.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0219",
+      "sourceLineOrdinal": 7549,
+      "line": 74110,
+      "parts": [
+        "ὑπελείφθην"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7719,
+      "markerOffsetAfter": 7720,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑπολείπω.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0220",
+      "sourceLineOrdinal": 7550,
+      "line": 74114,
+      "parts": [
+        "ὑπέμεινα"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7720,
+      "markerOffsetAfter": 7721,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑπομένω.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0221",
+      "sourceLineOrdinal": 7551,
+      "line": 74118,
+      "parts": [
+        "ὑπεμνήσθην"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7721,
+      "markerOffsetAfter": 7722,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑπομιμνῄσκω.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0222",
+      "sourceLineOrdinal": 7552,
+      "line": 74122,
+      "parts": [
+        "ὑπεναντίος, α, ον"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7722,
+      "markerOffsetAfter": 7723,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0223",
+      "sourceLineOrdinal": 7553,
+      "line": 74126,
+      "parts": [
+        "ὑπενεγκεῖν"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7723,
+      "markerOffsetAfter": 7724,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑποφέρω.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0224",
+      "sourceLineOrdinal": 7554,
+      "line": 74130,
+      "parts": [
+        "ὑπεξέρχομαι"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7724,
+      "markerOffsetAfter": 7725,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0225",
+      "sourceLineOrdinal": 7555,
+      "line": 74134,
+      "parts": [
+        "ὑπέπλευσα"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7725,
+      "markerOffsetAfter": 7726,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_REMISSION",
+      "documentaryTarget": "ὑποπλέω.",
+      "functionalValidation": false
+    },
+    {
+      "seriesId": "F03-0226",
+      "sourceLineOrdinal": 7556,
+      "line": 74139,
+      "parts": [
+        "ὑπέρ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": 0,
+      "markerOffsetBefore": 7726,
+      "markerOffsetAfter": 7727,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0227",
+      "sourceLineOrdinal": 7557,
+      "line": 74186,
+      "parts": [
+        "ὑπεραγάλλομαι"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7727,
+      "markerOffsetAfter": 7728,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0228",
+      "sourceLineOrdinal": 7558,
+      "line": 74190,
+      "parts": [
+        "ὑπεράγαν"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7728,
+      "markerOffsetAfter": 7729,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0229",
+      "sourceLineOrdinal": 7559,
+      "line": 74194,
+      "parts": [
+        "ὑπεραγαπάω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7729,
+      "markerOffsetAfter": 7730,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0230",
+      "sourceLineOrdinal": 7560,
+      "line": 74198,
+      "parts": [
+        "ὑπεραίρω"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": 0,
+      "markerOffsetBefore": 7730,
+      "markerOffsetAfter": 7731,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0231",
+      "sourceLineOrdinal": 7561,
+      "line": 74203,
+      "parts": [
+        "ὑπέρακμος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7731,
+      "markerOffsetAfter": 7732,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0232",
+      "sourceLineOrdinal": 7562,
+      "line": 74214,
+      "parts": [
+        "ὑπεράνω"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7732,
+      "markerOffsetAfter": 7733,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0233",
+      "sourceLineOrdinal": 7563,
+      "line": 74218,
+      "parts": [
+        "ὑπερασπίζω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": 0,
+      "markerOffsetBefore": 7733,
+      "markerOffsetAfter": 7734,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0234",
+      "sourceLineOrdinal": 7564,
+      "line": 74222,
+      "parts": [
+        "ὑπερασπισμός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": 0,
+      "markerOffsetBefore": 7734,
+      "markerOffsetAfter": 7735,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0235",
+      "sourceLineOrdinal": 7565,
+      "line": 74226,
+      "parts": [
+        "ὑπερασπιστής, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7735,
+      "markerOffsetAfter": 7736,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0236",
+      "sourceLineOrdinal": 7566,
+      "line": 74230,
+      "parts": [
+        "ὑπεραυξάνω"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7736,
+      "markerOffsetAfter": 7737,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0237",
+      "sourceLineOrdinal": 7567,
+      "line": 74235,
+      "parts": [
+        "ὑπερβαίνω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": 0,
+      "markerOffsetBefore": 7737,
+      "markerOffsetAfter": 7738,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0238",
+      "sourceLineOrdinal": 7568,
+      "line": 74246,
+      "parts": [
+        "ὑπερβαλλόντως"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": 0,
+      "markerOffsetBefore": 7738,
+      "markerOffsetAfter": 7739,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0239",
+      "sourceLineOrdinal": 7569,
+      "line": 74250,
+      "parts": [
+        "ὑπερβάλλω"
+      ],
+      "c71": 1,
+      "c72Count": 12,
+      "c10": 0,
+      "markerOffsetBefore": 7739,
+      "markerOffsetAfter": 7740,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    },
+    {
+      "seriesId": "F03-0240",
+      "sourceLineOrdinal": 7570,
+      "line": 74254,
+      "parts": [
+        "ὑπερβολή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 14,
+      "c10": 0,
+      "markerOffsetBefore": 7740,
+      "markerOffsetAfter": 7741,
+      "section": "Υ",
+      "classification": "AUTONOMOUS_ARTICLE"
+    }
+  ],
+  "limits": "Inventário documental apenas; c72 de cabeçalho não é nova unidade; subdivisões c25 não são artigos; sem validação funcional de remissões, mutação de corpus ou certificação A–J. Não equivale ao censo definitivo."
+}

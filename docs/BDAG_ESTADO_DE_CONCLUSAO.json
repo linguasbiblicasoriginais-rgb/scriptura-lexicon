@@ -997,7 +997,7 @@
     {
       "id": "F03",
       "title": "Inventário documental definitivo",
-      "status": "PARCIAL_BLOQUEADA",
+      "status": "EM_EXECUCAO_PARCIAL",
       "dependsOn": [
         "F01",
         "F02"
@@ -1018,7 +1018,30 @@
         "Inventariar até Ω e comprovar término documental; reconciliar c71/c72/c69, marcadores múltiplos, remissões e subdivisões, sem transformar seção em artigo",
         "Demonstrar cobertura integral da fonte, não presumir que 780 linhas equivalham a 780 artigos; contar unidades por classificação e registrar lacunas/ambiguidades"
       ],
-      "next": "Somente após F02 e revalidação do cursor; ordinal 7331 não autorizado nem presumido existente."
+      "next": "F03-L02 somente após autorização e revalidação do cursor 7741.",
+      "f03Series": {
+        "completed": 240,
+        "baseline": 7330,
+        "combinedDocumentaryHeadings": 7570,
+        "definitiveTarget": null,
+        "batches": [
+          {
+            "id": "F03-L01",
+            "firstOrdinal": 7331,
+            "lastOrdinal": 7570,
+            "firstLine": 72357,
+            "lastLine": 74254,
+            "completed": 240,
+            "status": "CONCLUIDA",
+            "offsetBefore": 7500,
+            "offsetAfter": 7741,
+            "evidence": "docs/BDAG_F03_L01_EVIDENCIAS_20261209.json",
+            "evidenceBlob": "68a53c809cc18eb190a54cde1ff4c74021ab63aa",
+            "checkpoint": "docs/BDAG_F03_CHECKPOINT_L01_20261209.json",
+            "checkpointBlob": "249d0df1439ebc5f5027e632067bb7b21a0e9c7e"
+          }
+        ]
+      }
     },
     {
       "id": "F04",
@@ -1127,9 +1150,15 @@
   "nextAuthorized": {
     "phase": "F03",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA_E_REVALIDACAO_CURSOR",
-    "action": "F02 encerrada. Revalidar cursor documental 7500 e dependências antes de qualquer inventário novo; somente mediante autorização expressa em nova execução. Não presumir ordinal 7331 nem completar módulo 0356 por inferência.",
-    "offset": 7500,
+    "action": "Continuar exclusivamente inventário documental F03-L02, até 240 cabeçalhos comprovados, após revalidação do novo HEAD, fonte e fronteira; não presumir ordinal ou denominador.",
+    "offset": 7741,
     "firstOrdinal": null,
+    "firstCandidate": {
+      "line": 74258,
+      "header": "ὑπερδοξάζω",
+      "sourceLineOrdinal": 7571,
+      "admitted": false
+    },
     "indirectLot032": false,
     "corpusMutation": false,
     "pr": false,
@@ -1159,7 +1188,9 @@
       "docs/BDAG_F02_CHECKPOINT_L04_20261209.json",
       "docs/BDAG_F02_L05_EVIDENCIAS_A_20261209.json",
       "docs/BDAG_F02_L05_EVIDENCIAS_B_20261209.json",
-      "docs/BDAG_F02_CHECKPOINT_L05_20261209.json"
+      "docs/BDAG_F02_CHECKPOINT_L05_20261209.json",
+      "docs/BDAG_F03_L01_EVIDENCIAS_20261209.json",
+      "docs/BDAG_F03_CHECKPOINT_L01_20261209.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1702,5 +1733,58 @@
     "priorL03Checkpoint": "dcc8dbc95589bcd9747ab585f1a6bf34bb335623",
     "nextCycle": "F02-L04",
     "offset": 7500
+  },
+  "f03DocumentarySeries": {
+    "completed": 240,
+    "baseline": 7330,
+    "combinedDocumentaryHeadings": 7570,
+    "definitiveTarget": null,
+    "batches": [
+      {
+        "id": "F03-L01",
+        "firstOrdinal": 7331,
+        "lastOrdinal": 7570,
+        "firstLine": 72357,
+        "lastLine": 74254,
+        "completed": 240,
+        "status": "CONCLUIDA",
+        "offsetBefore": 7500,
+        "offsetAfter": 7741,
+        "evidence": "docs/BDAG_F03_L01_EVIDENCIAS_20261209.json",
+        "evidenceBlob": "68a53c809cc18eb190a54cde1ff4c74021ab63aa",
+        "checkpoint": "docs/BDAG_F03_CHECKPOINT_L01_20261209.json",
+        "checkpointBlob": "249d0df1439ebc5f5027e632067bb7b21a0e9c7e"
+      }
+    ],
+    "counts": {
+      "headings": 240,
+      "c71": 241,
+      "c72": 960,
+      "c69": 1,
+      "c10": 0,
+      "c22": 240,
+      "c25": 279,
+      "articlesWithContent": 214,
+      "simpleRemissions": 22,
+      "groupedRemissions": 2,
+      "prefixHeaders": 1,
+      "orthographicNoteWithRemission": 1,
+      "numberedHomonyms": 0,
+      "multipleC71Lines": 1,
+      "duplicateExactMarkerHeadersPrior": 0,
+      "duplicateExactMarkerHeadersWithin": 0,
+      "articlesAdded": 0,
+      "atomicAuditsCompleted": 0,
+      "modulesCompleted": 0
+    },
+    "sourceIdentitySha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "latestCheckpoint": "docs/BDAG_F03_CHECKPOINT_L01_20261209.json",
+    "boundaryAfter": {
+      "sourceLineOrdinal": 7571,
+      "line": 74258,
+      "header": "ὑπερδοξάζω",
+      "markerOffsetBefore": 7741,
+      "admitted": false
+    }
   }
 }
