@@ -1093,14 +1093,14 @@
     {
       "id": "F04",
       "title": "Reconciliação estrutural integral",
-      "status": "PARCIAL_BLOQUEADA",
+      "status": "EM_EXECUCAO",
       "dependsOn": [
         "F02",
         "F03"
       ],
       "unit": "módulos completos confrontados",
       "target": 395,
-      "certified": null,
+      "certified": 12,
       "baselineHistorical": 300,
       "baselineIncludingIndirect": 355,
       "partial": [
@@ -1117,7 +1117,62 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "Cartão 06 do módulo 0356 apenas quando fonte correspondente for comprovada."
+      "next": "F04-L02 somente mediante autorização expressa, ordinal 7566, módulo 0368 cartão 01.",
+      "f04Series": {
+        "unit": "módulos integralmente confrontados nesta nova série",
+        "completed": 12,
+        "headingsConfronted": 240,
+        "newDocumentaryPositions": 235,
+        "baselineHistorical": 300,
+        "baselineIncludingIndirect": 355,
+        "batches": [
+          {
+            "cycle": "F04-L01",
+            "firstOrdinal": 7326,
+            "lastOrdinal": 7565,
+            "firstLine": 72291,
+            "lastLine": 74226,
+            "moduleStart": 356,
+            "moduleEnd": 367,
+            "completed": 12,
+            "headings": 240,
+            "offsetBefore": 7495,
+            "offsetAfter": 7736,
+            "evidence": "docs/BDAG_F04_L01_EVIDENCIAS_20261209.json",
+            "evidenceBlob": "b897e7f55b1e86502dc4bd9f2c0adf55f228a8bf",
+            "checkpoint": "docs/BDAG_F04_CHECKPOINT_L01_20261209.json",
+            "checkpointBlob": "2905e6103b140e42b273b32086cdeeea17b10bff",
+            "status": "CONCLUIDA"
+          }
+        ],
+        "deltaByUnit": {
+          "headingsConfronted": 240,
+          "boundaryRevalidated": 5,
+          "newDocumentaryPositions": 235,
+          "rows": 240,
+          "cards": 240,
+          "uniqueIds": 240,
+          "modulesFullyConfronted": 12,
+          "c71": 241,
+          "c72": 962,
+          "c10": 0,
+          "doubleC71Lines": 1,
+          "exactHeaders": 240,
+          "normalizedDifferences": 0,
+          "remissionTargetsTextPresent": 26,
+          "remissionTargetsTextReview": 0,
+          "articlesAdded": 0,
+          "atomicAuditsCompleted": 0,
+          "byClass": {
+            "AUTONOMOUS_ARTICLE": 213,
+            "AUTONOMOUS_REMISSION": 23,
+            "AUTONOMOUS_GROUPED_REMISSION": 2,
+            "AUTONOMOUS_PREFIX_HEADER": 1,
+            "AUTONOMOUS_ORTHOGRAPHIC_NOTE_WITH_REMISSION": 1
+          },
+          "remissionTranslatedLocatorEquivalent": 1
+        }
+      }
     },
     {
       "id": "F05",
@@ -1196,11 +1251,14 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
+    "cycle": "F04-L02",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "action": "Iniciar exclusivamente F04-L01 conforme plano mestre e escopo autorizado pelo mantenedor; reconciliar estrutura fonte→linha→cartão→ID, preservar histórico, resolver documentalmente fronteira módulo 0356 parcial; não executar automaticamente F05 ou alterações lexicais.",
-    "offset": 8287,
-    "firstOrdinal": null,
-    "firstCandidate": null,
+    "firstOrdinal": 7566,
+    "firstLine": 74230,
+    "firstCandidate": "ὑπεραυξάνω",
+    "module": 368,
+    "card": 1,
+    "offset": 7736,
     "indirectLot032": false,
     "corpusMutation": false,
     "pr": false,
@@ -1990,5 +2048,79 @@
         "corpusMappingCertified": false
       }
     }
+  },
+  "f04StructuralSeries": {
+    "unit": "módulos integralmente confrontados nesta nova série",
+    "completed": 12,
+    "headingsConfronted": 240,
+    "newDocumentaryPositions": 235,
+    "baselineHistorical": 300,
+    "baselineIncludingIndirect": 355,
+    "batches": [
+      {
+        "cycle": "F04-L01",
+        "firstOrdinal": 7326,
+        "lastOrdinal": 7565,
+        "firstLine": 72291,
+        "lastLine": 74226,
+        "moduleStart": 356,
+        "moduleEnd": 367,
+        "completed": 12,
+        "headings": 240,
+        "offsetBefore": 7495,
+        "offsetAfter": 7736,
+        "evidence": "docs/BDAG_F04_L01_EVIDENCIAS_20261209.json",
+        "evidenceBlob": "b897e7f55b1e86502dc4bd9f2c0adf55f228a8bf",
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L01_20261209.json",
+        "checkpointBlob": "2905e6103b140e42b273b32086cdeeea17b10bff",
+        "status": "CONCLUIDA"
+      }
+    ],
+    "deltaByUnit": {
+      "headingsConfronted": 240,
+      "boundaryRevalidated": 5,
+      "newDocumentaryPositions": 235,
+      "rows": 240,
+      "cards": 240,
+      "uniqueIds": 240,
+      "modulesFullyConfronted": 12,
+      "c71": 241,
+      "c72": 962,
+      "c10": 0,
+      "doubleC71Lines": 1,
+      "exactHeaders": 240,
+      "normalizedDifferences": 0,
+      "remissionTargetsTextPresent": 26,
+      "remissionTargetsTextReview": 0,
+      "articlesAdded": 0,
+      "atomicAuditsCompleted": 0,
+      "byClass": {
+        "AUTONOMOUS_ARTICLE": 213,
+        "AUTONOMOUS_REMISSION": 23,
+        "AUTONOMOUS_GROUPED_REMISSION": 2,
+        "AUTONOMOUS_PREFIX_HEADER": 1,
+        "AUTONOMOUS_ORTHOGRAPHIC_NOTE_WITH_REMISSION": 1
+      },
+      "remissionTranslatedLocatorEquivalent": 1
+    },
+    "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L01_20261209.json",
+    "latestEvidence": "docs/BDAG_F04_L01_EVIDENCIAS_20261209.json",
+    "nextAuthorized": {
+      "phase": "F04",
+      "cycle": "F04-L02",
+      "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
+      "firstOrdinal": 7566,
+      "firstLine": 74230,
+      "firstCandidate": "ὑπεραυξάνω",
+      "module": 368,
+      "card": 1,
+      "offset": 7736,
+      "indirectLot032": false,
+      "corpusMutation": false,
+      "pr": false,
+      "merge": false,
+      "deploy": false
+    },
+    "globalCertification": false
   }
 }
