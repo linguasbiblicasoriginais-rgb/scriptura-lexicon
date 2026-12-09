@@ -1,0 +1,202 @@
+{
+  "schema": "BDAG_F04_CHECKPOINT_v2",
+  "date": "2026-12-09",
+  "phase": "F04",
+  "cycle": "F04-L03",
+  "status": "LOTE_ESTRUTURAL_CONCLUIDO",
+  "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
+  "branch": "chat-gpt-bdag",
+  "baseHead": "a35bb636a7a593b81f84c5041eebeb78344889aa",
+  "baseTree": "dc6a758106f6530e033c4916ffa28460ed07dea1",
+  "sourceIdentity": {
+    "historicalId": "file_00000000429c820eb5aa2bcab96f1572",
+    "newId": "file_00000000eebc820e8427dc823f848912",
+    "name": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer(2).html",
+    "provenance": "Anexo direto do mantenedor nesta conversa, 2026-12-08; Caminho B expressamente autorizado",
+    "bibliographicEdition": "Third Edition; Frederick William Danker; University of Chicago Press; copyright 1957, 1979, 2000",
+    "providerVersionId": null,
+    "documentaryVersion": "Novo testemunho prospectivo C012",
+    "bytes": 30790409,
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "historicalCandidateSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "candidateMatches": true,
+    "historicalBytesAuthenticated": false,
+    "retrospectiveBinaryIdentityProven": false,
+    "identityVerifiedNow": true,
+    "encoding": "UTF-8 estrito",
+    "bom": false,
+    "crlf": 0,
+    "lineCount": 78663,
+    "unicodeCodePoints": 29331847,
+    "replacementCharacters": 0,
+    "sourceRedistributed": false
+  },
+  "sourceAccessStatus": {
+    "status": "AUTHORIZED_C012_RAW_BYTES_REVERIFIED_VIA_GOOGLE_DRIVE",
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "bytes": 30790409,
+    "lines": 78663,
+    "substituteUsed": false,
+    "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n",
+    "markers": {
+      "c71": 8287,
+      "c72": 33661,
+      "c69": 25,
+      "c10": 51
+    },
+    "bom": false,
+    "replacementCharacters": 0,
+    "encoding": "UTF-8 estrito",
+    "verifiedInPython": true
+  },
+  "scope": "Ordinals 7806–8045; 240 new positions, modules 0380–0391; individual c72 textual presence and c10 numbered homonyms.",
+  "firstOrdinal": 7806,
+  "lastOrdinal": 8045,
+  "firstLine": 76110,
+  "lastLine": 78027,
+  "moduleRange": "0380–0391",
+  "offsetBefore": 7978,
+  "offsetAfter": 8222,
+  "evidenceBlobs": {
+    "priorManifest": "d98b38b49b07233ec774e427fb4d30b23f008770",
+    "priorF04Checkpoint": "01f2e6780776e299dbc24ffae225b2a2329db15c",
+    "priorF04Evidence": [
+      "37e76432a534828fd35c8d43949507d329706098",
+      "4abfde4e804ef5b43f4e59b5c20a83dd5101e456"
+    ],
+    "priorF03Checkpoint": "1be8f5b4e8b2e9ee096632a5419bb37d88f31481",
+    "priorF03Evidence": [
+      "68a53c809cc18eb190a54cde1ff4c74021ab63aa",
+      "c6d7a095302bfde0b830729064bcd043f4f56c81",
+      "4ed82ae6ffe4b54880ee691a06b96115e6b1bf6b",
+      "2bc58304bf87cb3306b70c717c5c97ca9e0172f9"
+    ],
+    "moduleRegistry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+    "Rbdag": "a328226e0917042d01525d7ce260c07483a5d6ef",
+    "Rauditoria": "17c21241ccdcd51a6450d7db5bd8ed799b0f3e67",
+    "plan": "d02478f6a0a4b9d6e194a51997e11a7d27daa2c5",
+    "structural": [
+      "ea2c873e36b8a0e025f543a733b376732d04830a",
+      "2b7773eaf2222d55a17f0128e34e10a6775cd6b0"
+    ]
+  },
+  "deltaByUnit": {
+    "headingsConfronted": 240,
+    "boundaryRevalidated": 0,
+    "newDocumentaryPositions": 240,
+    "rows": 240,
+    "cards": 240,
+    "uniqueIds": 240,
+    "modulesFullyConfronted": 12,
+    "c71": 244,
+    "c72": 955,
+    "c10": 7,
+    "doubleC71Lines": 4,
+    "exactHeaders": 230,
+    "documentedHeaderExtensions": 9,
+    "normalizedDifferences": 1,
+    "c72TextChecks": 955,
+    "c72ExactTextPresent": 955,
+    "c72NotLocated": 0,
+    "remissionTargetsTextPresent": 13,
+    "remissionTargetsTextReview": 0,
+    "articlesAdded": 0,
+    "atomicAuditsCompleted": 0,
+    "byClass": {
+      "AUTONOMOUS_ARTICLE": 227,
+      "AUTONOMOUS_REMISSION": 13
+    }
+  },
+  "cumulativeBySeries": {
+    "historicalFrozen": true,
+    "includingIndirectFrozen": true,
+    "historicalModules": 300,
+    "includingIndirectModules": 355,
+    "f04NewSeriesModules": 36,
+    "f04HeadersConfronted": 720,
+    "f04NewPositions": 715,
+    "f04UniqueIds": 720,
+    "f04C71": 727,
+    "f04C72": 2920,
+    "f04C10": 8,
+    "f04DoubleC71Lines": 7,
+    "f04ExactHeaders": 706,
+    "f04DocumentedHeaderExtensions": 13,
+    "f04RemissionTargetsTextPresent": 51,
+    "f04C72IndividualTextChecks": 1958,
+    "f04C72IndividualTextChecksNotPerformedInL01": 962,
+    "combinedDocumentaryPositions": 8110,
+    "definitiveDenominator": null,
+    "f04NormalizedDifferences": 1
+  },
+  "unresolved": [
+    "Global historic coverage, collisions, ordinal 439, monolithic base and remaining modules require F04 continuation; no global bijection or F05 census certified.",
+    "Remissions functional validation and A–J pending. Historical blocked 025 remains preserved.",
+    "Individual c72 textual coverage for L01 remains untested; L02 checks establish substring presence but do not certify distinct repeated occurrences or context.",
+    "Ordinal 7747 φιλ- has bibliographic reference and metadata 'elemento de composição; remissão'; not internal documentary target; retained for later semantic review.",
+    "L03 nine header extensions documented and one graphic normalization; no lexical correction; 13 remission destinations textual only."
+  ],
+  "tests": {
+    "sourceBinary": "PASS Python",
+    "sourceMarkers": "PASS Python",
+    "baseRecursiveTree": "PASS 9303 not truncated",
+    "dependencies": "PASS F01/F02/F03",
+    "sourceFullFnv": "PASS 7e7f3365",
+    "sourcePartsFnv": [
+      "PASS 778ac488",
+      "PASS ab5d95bc"
+    ],
+    "sourceInventoryCrosscheck": "PASS 240 against F03 L02/L03",
+    "moduleRegistry": "PASS 12 paths",
+    "rowCardIds": "PASS 240 distinct aligned; 720 distinct across F04",
+    "rowCardMetadata": "PASS 240",
+    "moduleCompleteness": "PASS 12×20",
+    "c72": "PASS 955 literal substring matches",
+    "remissions": "PASS 13 textual; functional not tested",
+    "lexicalTests": "Not executed: no lexical mutation",
+    "functionalTests": "Not executed: structural only"
+  },
+  "sectionBoundary": [
+    {
+      "line": 76760,
+      "marker": "c69",
+      "header": "Χ",
+      "countAsArticle": false
+    },
+    {
+      "line": 77963,
+      "marker": "c69",
+      "header": "Ψ",
+      "countAsArticle": false
+    }
+  ],
+  "changedPaths": [
+    "docs/BDAG_F04_L03_EVIDENCIAS_A_20261209.json",
+    "docs/BDAG_F04_L03_EVIDENCIAS_B_20261209.json",
+    "docs/BDAG_F04_CHECKPOINT_L03_20261209.json",
+    "docs/BDAG_ESTADO_DE_CONCLUSAO.json"
+  ],
+  "nextAuthorized": {
+    "phase": "F04",
+    "cycle": "F04-L04",
+    "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
+    "firstOrdinal": 8046,
+    "firstLine": 78031,
+    "firstCandidate": "ψευδομαρτυρία, ας, ἡ",
+    "module": 392,
+    "card": 1,
+    "offset": 8222,
+    "indirectLot032": false,
+    "corpusMutation": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false
+  },
+  "publication": {
+    "expectedSha": "a35bb636a7a593b81f84c5041eebeb78344889aa",
+    "force": false,
+    "allowedBranch": "chat-gpt-bdag",
+    "requireFullRecursiveTreeDiff": true
+  },
+  "otherLexicons": "Não verificados nesta execução"
+}

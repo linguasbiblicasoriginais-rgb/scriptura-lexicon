@@ -1,0 +1,6441 @@
+{
+  "schema": "BDAG_F04_STRUCTURAL_SUBEVIDENCE_v2",
+  "cycle": "F04-L03",
+  "part": "B",
+  "baseHead": "a35bb636a7a593b81f84c5041eebeb78344889aa",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "sourceFnv": "ab5d95bc",
+  "method": "Files backing text of raw connector file, signature matched independent Python byte extraction; individual c72 substring search (not context or multiplicity), candidate matching including c10 roman prefix, row-card order and metadata.",
+  "counts": {
+    "headers": 120,
+    "exact": 113,
+    "forms": 456,
+    "present": 456,
+    "missing": 0,
+    "remissions": 8,
+    "remissionLiteral": 8,
+    "extensions": 6,
+    "normalized": 1
+  },
+  "modules": [
+    {
+      "module": 386,
+      "path": "lexicons/bdag-part-0386.js",
+      "sha": "6b306eae13420dc9f42d96433e22003d9acd34f1",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7926,
+      "lastOrdinal": 7945,
+      "completeStructuralConfront": true,
+      "sourceFnv": "f74480ee",
+      "c72": 100
+    },
+    {
+      "module": 387,
+      "path": "lexicons/bdag-part-0387.js",
+      "sha": "011f75cd110770c8da8fabdd7e0b0b5705677338",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7946,
+      "lastOrdinal": 7965,
+      "completeStructuralConfront": true,
+      "sourceFnv": "f34e16ed",
+      "c72": 73
+    },
+    {
+      "module": 388,
+      "path": "lexicons/bdag-part-0388.js",
+      "sha": "5c04406659a0f41dcb084d896383d4be49c1db8e",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7966,
+      "lastOrdinal": 7985,
+      "completeStructuralConfront": true,
+      "sourceFnv": "a5961e5e",
+      "c72": 83
+    },
+    {
+      "module": 389,
+      "path": "lexicons/bdag-part-0389.js",
+      "sha": "8bbdafc9a522a8c984a94ec1c0e85503913ae74f",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 7986,
+      "lastOrdinal": 8005,
+      "completeStructuralConfront": true,
+      "sourceFnv": "c6e4520e",
+      "c72": 71
+    },
+    {
+      "module": 390,
+      "path": "lexicons/bdag-part-0390.js",
+      "sha": "40d73d8f5c882f2f69c6ee30277f2a4f87fbd758",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 8006,
+      "lastOrdinal": 8025,
+      "completeStructuralConfront": true,
+      "sourceFnv": "744c2fbf",
+      "c72": 67
+    },
+    {
+      "module": 391,
+      "path": "lexicons/bdag-part-0391.js",
+      "sha": "bd16176ee9ffddb040dc981f2beb647d7e544d92",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 8026,
+      "lastOrdinal": 8045,
+      "completeStructuralConfront": true,
+      "sourceFnv": "005262ef",
+      "c72": 62
+    }
+  ],
+  "records": [
+    {
+      "seriesId": "F04-0601",
+      "ordinal": 7926,
+      "line": 77101,
+      "sourceParts": [
+        "χείρ, χειρός, ἡ"
+      ],
+      "sourceHeader": "χείρ, χειρός, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0596",
+      "module": 386,
+      "card": 1,
+      "id": "entry-bdag-0386-01",
+      "rowLemma": "χείρ, χειρός, ἡ",
+      "cardLemma": "χείρ, χειρός, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χείρ, χειρός, ἡ substantivo feminino mão; braço; agente; poder BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χεῖραν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὼ χεῖρε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χειροῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0602",
+      "ordinal": 7927,
+      "line": 77136,
+      "sourceParts": [
+        "χειραγωγέω"
+      ],
+      "sourceHeader": "χειραγωγέω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0597",
+      "module": 386,
+      "card": 2,
+      "id": "entry-bdag-0386-02",
+      "rowLemma": "χειραγωγέω",
+      "cardLemma": "χειραγωγέω",
+      "metadata": "verbo",
+      "search": "χειραγωγέω verbo conduzir pela mão BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χεῖρ, ἄγω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0603",
+      "ordinal": 7928,
+      "line": 77140,
+      "sourceParts": [
+        "χειραγωγός, οῦ, ὁ"
+      ],
+      "sourceHeader": "χειραγωγός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0598",
+      "module": 386,
+      "card": 3,
+      "id": "entry-bdag-0386-03",
+      "rowLemma": "χειραγωγός, οῦ, ὁ",
+      "cardLemma": "χειραγωγός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χειραγωγός, οῦ, ὁ substantivo masculino guia BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0604",
+      "ordinal": 7929,
+      "line": 77144,
+      "sourceParts": [
+        "χειρόγραφον, ου, τό"
+      ],
+      "sourceHeader": "χειρόγραφον, ου, τό",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0599",
+      "module": 386,
+      "card": 4,
+      "id": "entry-bdag-0386-04",
+      "rowLemma": "χειρόγραφον, ου, τό",
+      "cardLemma": "χειρόγραφον, ου, τό",
+      "metadata": "substantivo neutro",
+      "search": "χειρόγραφον, ου, τό substantivo neutro documento manuscrito; registro de dívidas BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὸ καθ’ ἡμῶν χειρόγραφον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χείρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0605",
+      "ordinal": 7930,
+      "line": 77148,
+      "sourceParts": [
+        "χειροποίητος, ον"
+      ],
+      "sourceHeader": "χειροποίητος, ον",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0600",
+      "module": 386,
+      "card": 5,
+      "id": "entry-bdag-0386-05",
+      "rowLemma": "χειροποίητος, ον",
+      "cardLemma": "χειροποίητος, ον",
+      "metadata": "adjetivo; substantivado",
+      "search": "χειροποίητος, ον adjetivo; substantivado feito por mãos humanas BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ναῶν χειροποιήτων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἱερόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χειροποίητα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τῆς λεγομένης περιτομῆς ἐν σαρκὶ χειροποιήτου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χείρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0606",
+      "ordinal": 7931,
+      "line": 77153,
+      "sourceParts": [
+        "χειροτονέω"
+      ],
+      "sourceHeader": "χειροτονέω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0601",
+      "module": 386,
+      "card": 6,
+      "id": "entry-bdag-0386-06",
+      "rowLemma": "χειροτονέω",
+      "cardLemma": "χειροτονέω",
+      "metadata": "verbo",
+      "search": "χειροτονέω verbo eleger; nomear BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τείνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐχειροτόνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐχειροτονήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0607",
+      "ordinal": 7932,
+      "line": 77164,
+      "sourceParts": [
+        "χειροτονία, ας, ἡ"
+      ],
+      "sourceHeader": "χειροτονία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0602",
+      "module": 386,
+      "card": 7,
+      "id": "entry-bdag-0386-07",
+      "rowLemma": "χειροτονία, ας, ἡ",
+      "cardLemma": "χειροτονία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χειροτονία, ας, ἡ substantivo feminino gesto de desprezo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χειροτονέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐὰν ἀφέλῃς ἀπὸ σοῦ χειροτονίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χείρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χειροτονέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0608",
+      "ordinal": 7933,
+      "line": 77168,
+      "sourceParts": [
+        "χείρων, ον,"
+      ],
+      "sourceHeader": "χείρων, ον,",
+      "c71": 1,
+      "c72Count": 18,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0603",
+      "module": 386,
+      "card": 8,
+      "id": "entry-bdag-0386-08",
+      "rowLemma": "χείρων, ον, gen. ονος",
+      "cardLemma": "χείρων, ον, gen. ονος",
+      "metadata": "adjetivo comparativo",
+      "search": "χείρων, ον, gen. ονος adjetivo comparativo pior; mais grave BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "HEADER_EXTENSION_DOCUMENTED",
+      "relation": "CONFIRMED_BY_SOURCE_HEADER_AND_CONTEXT",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ονος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χείρους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κακός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χείριστος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χεῖρον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "χείριστα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "σχίσμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τιμωρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἵνα μὴ χεῖρόν σοί τι γένηται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "γίνεται τὰ ἔσχατα χείρονα τῶν πρώτων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "εἰς τὸ χεῖρον ἐλθεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἀπίστου χείρων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "προκόπτειν ἐπὶ τὸ χεῖρον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἐπὶ τὸ χ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἀπὸ τῶν κρειττόνων ἐπὶ τὰ χείρω μετάνοια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "εἰ εἰς τὸ χεῖρον ἐκ τοῦ βελτίστου, πονερῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "μετέθετο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "οἳ χείρους γίνονται",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 11,
+      "functionalRemissionValidation": false,
+      "note": "O genitivo ονος é expresso por gen. imediatamente após o c71."
+    },
+    {
+      "seriesId": "F04-0609",
+      "ordinal": 7934,
+      "line": 77172,
+      "sourceParts": [
+        "Χερούβ, τό"
+      ],
+      "sourceHeader": "Χερούβ, τό",
+      "c71": 1,
+      "c72Count": 17,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0604",
+      "module": 386,
+      "card": 9,
+      "id": "entry-bdag-0386-09",
+      "rowLemma": "Χερούβ, τό / ὁ",
+      "cardLemma": "Χερούβ, τό / ὁ",
+      "metadata": "substantivo indeclinável",
+      "search": "Χερούβ, τό / ὁ Χερουβίν Χερουβείν Χερουβείμ Χερουβίμ Χερουβεῖς substantivo indeclinável querubim; criatura alada BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "HEADER_EXTENSION_DOCUMENTED",
+      "relation": "CONFIRMED_BY_SOURCE_HEADER_AND_CONTEXT",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Χερουβίν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "βείν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "βείμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "βίμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὰ Χερουβίμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Χερουβὶν πύρινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐπὶ τὰ Χερουβίν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐπὶ τῶν Χερουβί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἐπὶ τῶν Χερουβίν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "Χερουβείν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "τοῦ Χερουβίν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἐπὶ Χερουβίν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "τά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "οἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "Χερουβεῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "Χερουβὶν δόξης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "note": "O artigo masculino ὁ consta após a referência de Ezequiel, introduzido por and; barra editorial não é c10."
+    },
+    {
+      "seriesId": "F04-0610",
+      "ordinal": 7935,
+      "line": 77176,
+      "sourceParts": [
+        "χερσόω"
+      ],
+      "sourceHeader": "χερσόω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0605",
+      "module": 386,
+      "card": 10,
+      "id": "entry-bdag-0386-10",
+      "rowLemma": "χερσόω",
+      "cardLemma": "χερσόω",
+      "metadata": "verbo",
+      "search": "χερσόω χερσόομαι verbo tornar seco; tornar-se estéril BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χέρσος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χερσόομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐχερσώθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κεχερσωμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χέρσος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0611",
+      "ordinal": 7936,
+      "line": 77180,
+      "sourceParts": [
+        "χέω"
+      ],
+      "sourceHeader": "χέω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0606",
+      "module": 386,
+      "card": 11,
+      "id": "entry-bdag-0386-11",
+      "rowLemma": "χέω",
+      "cardLemma": "χέω",
+      "metadata": "verbo",
+      "search": "χέω χέομαι verbo derramar-se; jorrar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χεεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χυθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χυθέντος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κέχυται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κεχυμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "χέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ταῦτα τὰ χεόμενα ὕδατα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0612",
+      "ordinal": 7937,
+      "line": 77185,
+      "sourceParts": [
+        "χήρα, ας, ἡ"
+      ],
+      "sourceHeader": "χήρα, ας, ἡ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0607",
+      "module": 386,
+      "card": 12,
+      "id": "entry-bdag-0386-12",
+      "rowLemma": "χήρα, ας, ἡ",
+      "cardLemma": "χήρα, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χήρα, ας, ἡ substantivo feminino viúva BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0613",
+      "ordinal": 7938,
+      "line": 77196,
+      "sourceParts": [
+        "χηρεία, ας, ἡ"
+      ],
+      "sourceHeader": "χηρεία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0608",
+      "module": 386,
+      "card": 13,
+      "id": "entry-bdag-0386-13",
+      "rowLemma": "χηρεία, ας, ἡ",
+      "cardLemma": "χηρεία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χηρεία, ας, ἡ substantivo feminino viuvez BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χηροσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0614",
+      "ordinal": 7939,
+      "line": 77200,
+      "sourceParts": [
+        "χηρεύω"
+      ],
+      "sourceHeader": "χηρεύω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0609",
+      "module": 386,
+      "card": 14,
+      "id": "entry-bdag-0386-14",
+      "rowLemma": "χηρεύω",
+      "cardLemma": "χηρεύω",
+      "metadata": "verbo",
+      "search": "χηρεύω verbo enviuvar; estar viúvo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χηρεύσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐχήρευσε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τοὺς χηρεύοντας τοῦ λαοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0615",
+      "ordinal": 7940,
+      "line": 77204,
+      "sourceParts": [
+        "χηροσύνη"
+      ],
+      "sourceHeader": "χηροσύνη",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0610",
+      "module": 386,
+      "card": 15,
+      "id": "entry-bdag-0386-15",
+      "rowLemma": "χηροσύνη",
+      "cardLemma": "χηροσύνη",
+      "metadata": "substantivo feminino",
+      "search": "χηροσύνη substantivo feminino viuvez BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κόψομαι τὴν χηροσύνην μου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0616",
+      "ordinal": 7941,
+      "line": 77208,
+      "sourceParts": [
+        "χθές"
+      ],
+      "sourceHeader": "χθές",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0611",
+      "module": 386,
+      "card": 16,
+      "id": "entry-bdag-0386-16",
+      "rowLemma": "χθές",
+      "cardLemma": "χθές",
+      "metadata": "advérbio",
+      "search": "χθές advérbio ontem BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐχθές",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐχθές",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0617",
+      "ordinal": 7942,
+      "line": 77212,
+      "sourceParts": [
+        "χιϚ´"
+      ],
+      "sourceHeader": "χιϚ´",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0612",
+      "module": 386,
+      "card": 17,
+      "id": "entry-bdag-0386-17",
+      "rowLemma": "χιϚ´",
+      "cardLemma": "χιϚ´",
+      "metadata": "sinal numérico; remissão",
+      "search": "χιϚ´ sinal numérico; remissão ver χξϚ´ BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χξϚ´",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "χξϚ´",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0618",
+      "ordinal": 7943,
+      "line": 77216,
+      "sourceParts": [
+        "χιλίαρχος, ου, ὁ"
+      ],
+      "sourceHeader": "χιλίαρχος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0613",
+      "module": 386,
+      "card": 18,
+      "id": "entry-bdag-0386-18",
+      "rowLemma": "χιλίαρχος, ου, ὁ / χιλιάρχης, ου, ὁ",
+      "cardLemma": "χιλίαρχος, ου, ὁ / χιλιάρχης, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χιλίαρχος, ου, ὁ / χιλιάρχης, ου, ὁ substantivo masculino tribuno militar; comandante BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "HEADER_EXTENSION_DOCUMENTED",
+      "relation": "CONFIRMED_BY_SOURCE_HEADER_AND_CONTEXT",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χιλιάρχης, ου, ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χίλιοι, ἄρχω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χιλιάρχης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐκατόναρχος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐκατοντάρχης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "χίλιοι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "note": "A variante χιλιάρχης, ου, ὁ consta imediatamente após o c71, introduzida por and; barra editorial não é c10."
+    },
+    {
+      "seriesId": "F04-0619",
+      "ordinal": 7944,
+      "line": 77220,
+      "sourceParts": [
+        "χιλιάς, άδος, ἡ"
+      ],
+      "sourceHeader": "χιλιάς, άδος, ἡ",
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0614",
+      "module": 386,
+      "card": 19,
+      "id": "entry-bdag-0386-19",
+      "rowLemma": "χιλιάς, άδος, ἡ",
+      "cardLemma": "χιλιάς, άδος, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χιλιάς, άδος, ἡ substantivo feminino milhar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χίλιοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χίλιαι χιλιάδες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χιλιάδες χιλιάδων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χιλιάδων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χιλ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "λ´ χιλιάδες νομίσματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πολλὰς μυριάδας μάρτυρας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐπὶ σταδίων δώδεκα χιλιάδων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐπὶ σταδίους δώδεκα χιλιάδων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "χιλιάδα τινὰ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐτῶν ἔσεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "χίλιοι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0620",
+      "ordinal": 7945,
+      "line": 77224,
+      "sourceParts": [
+        "χίλιοι, αι, α"
+      ],
+      "sourceHeader": "χίλιοι, αι, α",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0615",
+      "module": 386,
+      "card": 20,
+      "id": "entry-bdag-0386-20",
+      "rowLemma": "χίλιοι, αι, α",
+      "cardLemma": "χίλιοι, αι, α",
+      "metadata": "numeral cardinal",
+      "search": "χίλιοι, αι, α numeral cardinal mil BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χιλιάς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0621",
+      "ordinal": 7946,
+      "line": 77228,
+      "sourceParts": [
+        "χιλιονταετηρίς, ίδος, ἡ"
+      ],
+      "sourceHeader": "χιλιονταετηρίς, ίδος, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0616",
+      "module": 387,
+      "card": 1,
+      "id": "entry-bdag-0387-01",
+      "rowLemma": "χιλιονταετηρίς, ίδος, ἡ",
+      "cardLemma": "χιλιονταετηρίς, ίδος, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χιλιονταετηρίς, ίδος, ἡ substantivo feminino período do milênio BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χίλιοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ηρίς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Παπίας δὲ περὶ τὴν χ. σφάλλεται",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0622",
+      "ordinal": 7947,
+      "line": 77232,
+      "sourceParts": [
+        "χίμαρος",
+        ", ου, ὁ"
+      ],
+      "sourceHeader": "χίμαρος , ου, ὁ",
+      "c71": 2,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0617",
+      "module": 387,
+      "card": 2,
+      "id": "entry-bdag-0387-02",
+      "rowLemma": "χίμαρος, ου, ὁ",
+      "cardLemma": "χίμαρος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χίμαρος, ου, ὁ substantivo masculino bode BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "GRAPHIC_NORMALIZATION",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "φέρετέ μοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ρ´ χιμάρους καὶ ἔσονται οἱ ρ´ χίμαροι παντὶ τῷ λαῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χίμαιρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "note": "Única divergência: espaço antes da vírgula em χίμαρος , ου, ὁ; os dois c71 continuam vinculados a um cartão.",
+      "markerRelationNote": "Two c71 for lemma and inflection; one position and one card."
+    },
+    {
+      "seriesId": "F04-0623",
+      "ordinal": 7948,
+      "line": 77236,
+      "sourceParts": [
+        "χιόνινος, η, ον"
+      ],
+      "sourceHeader": "χιόνινος, η, ον",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0618",
+      "module": 387,
+      "card": 3,
+      "id": "entry-bdag-0387-03",
+      "rowLemma": "χιόνινος, η, ον",
+      "cardLemma": "χιόνινος, η, ον",
+      "metadata": "adjetivo",
+      "search": "χιόνινος, η, ον adjetivo níveo; branco como a neve BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χεῖμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χιών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔρια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἔριον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χεῖμα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0624",
+      "ordinal": 7949,
+      "line": 77240,
+      "sourceParts": [
+        "Χίος, ου, ἡ"
+      ],
+      "sourceHeader": "Χίος, ου, ἡ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0619",
+      "module": 387,
+      "card": 4,
+      "id": "entry-bdag-0387-04",
+      "rowLemma": "Χίος, ου, ἡ",
+      "cardLemma": "Χίος, ου, ἡ",
+      "metadata": "nome próprio feminino",
+      "search": "Χίος, ου, ἡ nome próprio feminino Quios BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0625",
+      "ordinal": 7950,
+      "line": 77244,
+      "sourceParts": [
+        "χιτών, ῶνος, ὁ"
+      ],
+      "sourceHeader": "χιτών, ῶνος, ὁ",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0620",
+      "module": 387,
+      "card": 5,
+      "id": "entry-bdag-0387-05",
+      "rowLemma": "χιτών, ῶνος, ὁ",
+      "cardLemma": "χιτών, ῶνος, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χιτών, ῶνος, ὁ substantivo masculino túnica; camisa; vestes BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κιθών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χιτῶνες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τρίβωνα διπλοῦν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "βακτηρίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἱμάτιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἄραφος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 8,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0626",
+      "ordinal": 7951,
+      "line": 77248,
+      "sourceParts": [
+        "χιών, όνος, ἡ"
+      ],
+      "sourceHeader": "χιών, όνος, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0621",
+      "module": 387,
+      "card": 6,
+      "id": "entry-bdag-0387-06",
+      "rowLemma": "χιών, όνος, ἡ",
+      "cardLemma": "χιών, όνος, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χιών, όνος, ἡ substantivo feminino neve BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χεῖμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λευκὸς ὡς χιών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "λευκότερος πάσης χιόνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χεῖμα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0627",
+      "ordinal": 7952,
+      "line": 77252,
+      "sourceParts": [
+        "χλαμύς, ύδος, ἡ"
+      ],
+      "sourceHeader": "χλαμύς, ύδος, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0622",
+      "module": 387,
+      "card": 7,
+      "id": "entry-bdag-0387-07",
+      "rowLemma": "χλαμύς, ύδος, ἡ",
+      "cardLemma": "χλαμύς, ύδος, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χλαμύς, ύδος, ἡ substantivo feminino clâmide; manto militar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χλ. κοκκίνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χλ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἡ πορφύρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0628",
+      "ordinal": 7953,
+      "line": 77257,
+      "sourceParts": [
+        "χλευάζω"
+      ],
+      "sourceHeader": "χλευάζω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0623",
+      "module": 387,
+      "card": 8,
+      "id": "entry-bdag-0387-08",
+      "rowLemma": "χλευάζω",
+      "cardLemma": "χλευάζω",
+      "metadata": "verbo",
+      "search": "χλευάζω verbo escarnecer; zombar; ridicularizar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χλεύη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐχλεύαζον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χλευάσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐχλεύασε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χλευασθήτωσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0629",
+      "ordinal": 7954,
+      "line": 77268,
+      "sourceParts": [
+        "χλεύη, ης, ἡ"
+      ],
+      "sourceHeader": "χλεύη, ης, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0624",
+      "module": 387,
+      "card": 9,
+      "id": "entry-bdag-0387-09",
+      "rowLemma": "χλεύη, ης, ἡ",
+      "cardLemma": "χλεύη, ης, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χλεύη, ης, ἡ substantivo feminino escárnio; ridicularização BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χλευάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χλευάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0630",
+      "ordinal": 7955,
+      "line": 77272,
+      "sourceParts": [
+        "χλιαρός, ά, όν"
+      ],
+      "sourceHeader": "χλιαρός, ά, όν",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0625",
+      "module": 387,
+      "card": 10,
+      "id": "entry-bdag-0387-10",
+      "rowLemma": "χλιαρός, ά, όν",
+      "cardLemma": "χλιαρός, ά, όν",
+      "metadata": "adjetivo",
+      "search": "χλιαρός, ά, όν adjetivo morno; tépido BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χλιαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χλιερός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χ. ὕδωρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χ. ὕδ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0631",
+      "ordinal": 7956,
+      "line": 77276,
+      "sourceParts": [
+        "Χλόη, ης, ἡ"
+      ],
+      "sourceHeader": "Χλόη, ης, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0626",
+      "module": 387,
+      "card": 11,
+      "id": "entry-bdag-0387-11",
+      "rowLemma": "Χλόη, ης, ἡ",
+      "cardLemma": "Χλόη, ης, ἡ",
+      "metadata": "nome próprio feminino",
+      "search": "Χλόη, ης, ἡ nome próprio feminino Cloe BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Χλ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἱ Χλόης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0632",
+      "ordinal": 7957,
+      "line": 77281,
+      "sourceParts": [
+        "χλωρός, ά, ό"
+      ],
+      "sourceHeader": "χλωρός, ά, ό",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0627",
+      "module": 387,
+      "card": 12,
+      "id": "entry-bdag-0387-12",
+      "rowLemma": "χλωρός, ά, ό",
+      "cardLemma": "χλωρός, ά, ό",
+      "metadata": "adjetivo; substantivado",
+      "search": "χλωρός, ά, ό adjetivo; substantivado verde-amarelado; verde; pálido; cinzento-esverdeado BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χλόη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χλωρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χλόη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0633",
+      "ordinal": 7958,
+      "line": 77292,
+      "sourceParts": [
+        "χνοῦς, χνοῦ, ὁ"
+      ],
+      "sourceHeader": "χνοῦς, χνοῦ, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0628",
+      "module": 387,
+      "card": 13,
+      "id": "entry-bdag-0387-13",
+      "rowLemma": "χνοῦς, χνοῦ, ὁ",
+      "cardLemma": "χνοῦς, χνοῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χνοῦς, χνοῦ, ὁ substantivo masculino pó; palha BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χνόος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χνόος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0634",
+      "ordinal": 7959,
+      "line": 77296,
+      "sourceParts": [
+        "χξϚ´"
+      ],
+      "sourceHeader": "χξϚ´",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0629",
+      "module": 387,
+      "card": 14,
+      "id": "entry-bdag-0387-14",
+      "rowLemma": "χξϚ´",
+      "cardLemma": "χξϚ´",
+      "metadata": "notação numeral",
+      "search": "χξϚ´ notação numeral seiscentos e sessenta e seis BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἑξακόσιοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χ´",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἑξήκοντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ξ´",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἕξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Ϛ´",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀριθμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "Ευανθας, Λατεινος, Τειταν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "χιϚ´",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0635",
+      "ordinal": 7960,
+      "line": 77300,
+      "sourceParts": [
+        "χοϊκός, ή, όν"
+      ],
+      "sourceHeader": "χοϊκός, ή, όν",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0630",
+      "module": 387,
+      "card": 15,
+      "id": "entry-bdag-0387-15",
+      "rowLemma": "χοϊκός, ή, όν",
+      "cardLemma": "χοϊκός, ή, όν",
+      "metadata": "adjetivo",
+      "search": "χοϊκός, ή, όν adjetivo feito de terra ou pó; terreno BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "γυμνοῖ τούτους τοῦ χοϊ κοῦ βάρους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ πρῶτος ἄνθρωπος ἐκ γῆς χοϊκός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἔπλασεν ὁ θεὸς τὸν ἄνθρωπον χοῦν ἀπὸ τῆς γῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χοϊκῷ πλασθέντι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "οὐράνιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "γήϊνος ἄνθρωπος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "χέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0636",
+      "ordinal": 7961,
+      "line": 77304,
+      "sourceParts": [
+        "χοῖνιξ, ικος, ἡ"
+      ],
+      "sourceHeader": "χοῖνιξ, ικος, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0631",
+      "module": 387,
+      "card": 16,
+      "id": "entry-bdag-0387-16",
+      "rowLemma": "χοῖνιξ, ικος, ἡ",
+      "cardLemma": "χοῖνιξ, ικος, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χοῖνιξ, ικος, ἡ substantivo feminino quênice; medida de aproximadamente um litro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡ χοῖνιξ ἡμερήσιος τροφή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0637",
+      "ordinal": 7962,
+      "line": 77308,
+      "sourceParts": [
+        "χοιρίον, ου, τό"
+      ],
+      "sourceHeader": "χοιρίον, ου, τό",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0632",
+      "module": 387,
+      "card": 17,
+      "id": "entry-bdag-0387-17",
+      "rowLemma": "χοιρίον, ου, τό",
+      "cardLemma": "χοιρίον, ου, τό",
+      "metadata": "substantivo neutro",
+      "search": "χοιρίον, ου, τό substantivo neutro leitão; porco BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χοῖρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χοῖρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χοῖρος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0638",
+      "ordinal": 7963,
+      "line": 77312,
+      "sourceParts": [
+        "χοῖρος, ου, ὁ"
+      ],
+      "sourceHeader": "χοῖρος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0633",
+      "module": 387,
+      "card": 18,
+      "id": "entry-bdag-0387-18",
+      "rowLemma": "χοῖρος, ου, ὁ",
+      "cardLemma": "χοῖρος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χοῖρος, ου, ὁ substantivo masculino porco jovem; porco BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὰ δῶρα τοῖς χοίροις διένειμε",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0639",
+      "ordinal": 7964,
+      "line": 77316,
+      "sourceParts": [
+        "χολάω"
+      ],
+      "sourceHeader": "χολάω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0634",
+      "module": 387,
+      "card": 19,
+      "id": "entry-bdag-0387-19",
+      "rowLemma": "χολάω",
+      "cardLemma": "χολάω",
+      "metadata": "verbo",
+      "search": "χολάω verbo irar-se BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χόλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χολή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὅτι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χόλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0640",
+      "ordinal": 7965,
+      "line": 77321,
+      "sourceParts": [
+        "χολή, ῆς, ἡ"
+      ],
+      "sourceHeader": "χολή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0635",
+      "module": 387,
+      "card": 20,
+      "id": "entry-bdag-0387-20",
+      "rowLemma": "χολή, ῆς, ἡ",
+      "cardLemma": "χολή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χολή, ῆς, ἡ substantivo feminino fel; bile; substância amarga; veneno amargo; ira BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χόλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χόλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0641",
+      "ordinal": 7966,
+      "line": 77332,
+      "sourceParts": [
+        "χονδρίζω"
+      ],
+      "sourceHeader": "χονδρίζω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0636",
+      "module": 388,
+      "card": 1,
+      "id": "entry-bdag-0388-01",
+      "rowLemma": "χονδρίζω",
+      "cardLemma": "χονδρίζω",
+      "metadata": "verbo",
+      "search": "χονδρίζω verbo triturar grosseiramente cereais BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐγκονδρίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔγκονδρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χόνδρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χονδρεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "εἰς τὸν ἀγρὸν ὅπου χονδρίζεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "χόνδρος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0642",
+      "ordinal": 7967,
+      "line": 77336,
+      "sourceParts": [
+        "χόος"
+      ],
+      "sourceHeader": "χόος",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0637",
+      "module": 388,
+      "card": 2,
+      "id": "entry-bdag-0388-02",
+      "rowLemma": "χόος",
+      "cardLemma": "χόος",
+      "metadata": "remissão",
+      "search": "χόος remissão ver χοῦς BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χοῦς.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "χοῦς",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0643",
+      "ordinal": 7968,
+      "line": 77340,
+      "sourceParts": [
+        "Χοραζίν, ἡ"
+      ],
+      "sourceHeader": "Χοραζίν, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0638",
+      "module": 388,
+      "card": 3,
+      "id": "entry-bdag-0388-03",
+      "rowLemma": "Χοραζίν, ἡ",
+      "cardLemma": "Χοραζίν, ἡ",
+      "metadata": "nome próprio feminino indeclinável",
+      "search": "Χοραζίν, ἡ Χοραζείν nome próprio feminino indeclinável Corazim BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ειν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0644",
+      "ordinal": 7969,
+      "line": 77344,
+      "sourceParts": [
+        "χορδή, ῆς, ἡ"
+      ],
+      "sourceHeader": "χορδή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0639",
+      "module": 388,
+      "card": 4,
+      "id": "entry-bdag-0388-04",
+      "rowLemma": "χορδή, ῆς, ἡ",
+      "cardLemma": "χορδή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χορδή, ῆς, ἡ substantivo feminino corda de tripa BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κιθάρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῆς κιθάρας χορδάς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0645",
+      "ordinal": 7970,
+      "line": 77348,
+      "sourceParts": [
+        "χορεύω"
+      ],
+      "sourceHeader": "χορεύω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0640",
+      "module": 388,
+      "card": 5,
+      "id": "entry-bdag-0388-05",
+      "rowLemma": "χορεύω",
+      "cardLemma": "χορεύω",
+      "metadata": "verbo",
+      "search": "χορεύω verbo dançar em coro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χορός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐχόρευον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χορεύσασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χορός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0646",
+      "ordinal": 7971,
+      "line": 77352,
+      "sourceParts": [
+        "χορηγέω"
+      ],
+      "sourceHeader": "χορηγέω",
+      "c71": 1,
+      "c72Count": 16,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0641",
+      "module": 388,
+      "card": 6,
+      "id": "entry-bdag-0388-06",
+      "rowLemma": "χορηγέω",
+      "cardLemma": "χορηγέω",
+      "metadata": "verbo",
+      "search": "χορηγέω verbo custear; prover; fornecer BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χορηγός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χορηγήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐχορήγησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χορηγηθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κεχορηγημένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἅπαντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐπιχορηγεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἧς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἥν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "τί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἐκ τῶν κόπων αὐτῶν παντὶ ἀνθρώπῳ ἐχορήγησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "χορός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ηγός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἄγω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0647",
+      "ordinal": 7972,
+      "line": 77357,
+      "sourceParts": [
+        "χορός, οῦ, ὁ"
+      ],
+      "sourceHeader": "χορός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0642",
+      "module": 388,
+      "card": 7,
+      "id": "entry-bdag-0388-07",
+      "rowLemma": "χορός, οῦ, ὁ",
+      "cardLemma": "χορός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χορός, οῦ, ὁ substantivo masculino dança; grupo de dançarinos; coro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0648",
+      "ordinal": 7973,
+      "line": 77372,
+      "sourceParts": [
+        "χορτάζω"
+      ],
+      "sourceHeader": "χορτάζω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0643",
+      "module": 388,
+      "card": 8,
+      "id": "entry-bdag-0388-08",
+      "rowLemma": "χορτάζω",
+      "cardLemma": "χορτάζω",
+      "metadata": "verbo",
+      "search": "χορτάζω verbo alimentar; saciar; satisfazer BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χόρτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐχόρτασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χορτασθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐχορτάσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0649",
+      "ordinal": 7974,
+      "line": 77389,
+      "sourceParts": [
+        "χόρτασμα, ατος, τό"
+      ],
+      "sourceHeader": "χόρτασμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0644",
+      "module": 388,
+      "card": 9,
+      "id": "entry-bdag-0388-09",
+      "rowLemma": "χόρτασμα, ατος, τό",
+      "cardLemma": "χόρτασμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "search": "χόρτασμα, ατος, τό substantivo neutro alimento BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χορτάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χορτάσματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χόρτος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0650",
+      "ordinal": 7975,
+      "line": 77393,
+      "sourceParts": [
+        "χόρτος, ου, ὁ"
+      ],
+      "sourceHeader": "χόρτος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0645",
+      "module": 388,
+      "card": 10,
+      "id": "entry-bdag-0388-10",
+      "rowLemma": "χόρτος, ου, ὁ",
+      "cardLemma": "χόρτος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χόρτος, ου, ὁ substantivo masculino erva; relva; feno BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀκάνθας ἀντὶ χ̣[όρτου]",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὸν χόρτον τῆς γῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ χλωρὸς χόρτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χλωρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὁ χόρτος τοῦ ἀγροῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἄνθεα ποίης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "χόρτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κάλαμος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "χόρτος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 12,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0651",
+      "ordinal": 7976,
+      "line": 77397,
+      "sourceParts": [
+        "Χουζᾶς, ᾶ, ὁ"
+      ],
+      "sourceHeader": "Χουζᾶς, ᾶ, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0646",
+      "module": 388,
+      "card": 11,
+      "id": "entry-bdag-0388-11",
+      "rowLemma": "Χουζᾶς, ᾶ, ὁ",
+      "cardLemma": "Χουζᾶς, ᾶ, ὁ",
+      "metadata": "nome próprio masculino",
+      "search": "Χουζᾶς, ᾶ, ὁ nome próprio masculino Cuza BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐπίτροπος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0652",
+      "ordinal": 7977,
+      "line": 77401,
+      "sourceParts": [
+        "χοῦς, χοός,"
+      ],
+      "sourceHeader": "χοῦς, χοός,",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0647",
+      "module": 388,
+      "card": 12,
+      "id": "entry-bdag-0388-12",
+      "rowLemma": "χοῦς, χοός, ὁ",
+      "cardLemma": "χοῦς, χοός, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χοῦς, χοός, ὁ χοῦν substantivo masculino solo; pó BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "HEADER_EXTENSION_DOCUMENTED",
+      "relation": "CONFIRMED_BY_SOURCE_HEADER_AND_CONTEXT",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χοῦν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐκτινάξατε τὸν χοῦν τὸν ὑποκάτω τῶν ποδῶν ὑμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐκτινάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἔβαλον χοῦν ἐπὶ τὰς κεφαλὰς αὐτῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "χέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "note": "O artigo ὁ consta após a indicação explícita do acusativo χοῦν."
+    },
+    {
+      "seriesId": "F04-0653",
+      "ordinal": 7978,
+      "line": 77406,
+      "sourceParts": [
+        "χράομαι"
+      ],
+      "sourceHeader": "χράομαι",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0648",
+      "module": 388,
+      "card": 13,
+      "id": "entry-bdag-0388-13",
+      "rowLemma": "χράομαι",
+      "cardLemma": "χράομαι",
+      "metadata": "verbo depoente médio",
+      "search": "χράομαι verbo depoente médio usar; empregar; proceder; tratar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρᾶσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρῆται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐχρώμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χρήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐχρησάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κέχρημαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0654",
+      "ordinal": 7979,
+      "line": 77426,
+      "sourceParts": [
+        "χράω"
+      ],
+      "sourceHeader": "χράω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0649",
+      "module": 388,
+      "card": 14,
+      "id": "entry-bdag-0388-14",
+      "rowLemma": "χράω",
+      "cardLemma": "χράω",
+      "metadata": "remissão",
+      "search": "χράω remissão ver κίχρημι BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κίχρημι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "κίχρημι",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0655",
+      "ordinal": 7980,
+      "line": 77431,
+      "sourceParts": [
+        "χρεία, ας, ἡ"
+      ],
+      "sourceHeader": "χρεία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0650",
+      "module": 388,
+      "card": 15,
+      "id": "entry-bdag-0388-15",
+      "rowLemma": "χρεία, ας, ἡ",
+      "cardLemma": "χρεία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χρεία, ας, ἡ substantivo feminino necessidade; carência; coisa necessária; serviço BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χράομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0656",
+      "ordinal": 7981,
+      "line": 77454,
+      "sourceParts": [
+        "χρεοφειλέτης"
+      ],
+      "sourceHeader": "χρεοφειλέτης",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0651",
+      "module": 388,
+      "card": 16,
+      "id": "entry-bdag-0388-16",
+      "rowLemma": "χρεοφειλέτης, ου, ὁ",
+      "cardLemma": "χρεοφειλέτης, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρεοφειλέτης, ου, ὁ χρεωφφειλέτης χρεοφιλέτης substantivo masculino devedor BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "HEADER_EXTENSION_DOCUMENTED",
+      "relation": "CONFIRMED_BY_SOURCE_HEADER_AND_CONTEXT",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρεωφφειλέτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρεοφιλέτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ου, ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χρή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "note": "A flexão ου, ὁ consta após a nota sobre variantes χρεωφφειλέτης e χρεοφιλέτης; fonte direta linha 77454."
+    },
+    {
+      "seriesId": "F04-0657",
+      "ordinal": 7982,
+      "line": 77458,
+      "sourceParts": [
+        "χρεώστης, ου, ὁ"
+      ],
+      "sourceHeader": "χρεώστης, ου, ὁ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0652",
+      "module": 388,
+      "card": 17,
+      "id": "entry-bdag-0388-17",
+      "rowLemma": "χρεώστης, ου, ὁ",
+      "cardLemma": "χρεώστης, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρεώστης, ου, ὁ substantivo masculino devedor BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρέως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρεώστας θλίβειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0658",
+      "ordinal": 7983,
+      "line": 77462,
+      "sourceParts": [
+        "χρεωφειλέτης"
+      ],
+      "sourceHeader": "χρεωφειλέτης",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0653",
+      "module": 388,
+      "card": 18,
+      "id": "entry-bdag-0388-18",
+      "rowLemma": "χρεωφειλέτης",
+      "cardLemma": "χρεωφειλέτης",
+      "metadata": "remissão",
+      "search": "χρεωφειλέτης remissão ver χρεοφειλέτης BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρεοφειλέτης.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "χρεοφειλέτης",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0659",
+      "ordinal": 7984,
+      "line": 77466,
+      "sourceParts": [
+        "χρή"
+      ],
+      "sourceHeader": "χρή",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0654",
+      "module": 388,
+      "card": 19,
+      "id": "entry-bdag-0388-19",
+      "rowLemma": "χρή",
+      "cardLemma": "χρή",
+      "metadata": "verbo impessoal",
+      "search": "χρή verbo impessoal ser necessário; dever BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐχρῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0660",
+      "ordinal": 7985,
+      "line": 77470,
+      "sourceParts": [
+        "χρῄζω"
+      ],
+      "sourceHeader": "χρῄζω",
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0655",
+      "module": 388,
+      "card": 20,
+      "id": "entry-bdag-0388-20",
+      "rowLemma": "χρῄζω",
+      "cardLemma": "χρῄζω",
+      "metadata": "verbo",
+      "search": "χρῄζω verbo necessitar; ter necessidade BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διδόναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οὐδὲν οὐδενὸς χρῄζει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἡ μετάνοια αὐτῶν ταχινὴ χρῄζει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὀφείλει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "εἶναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὅσον χρῄζει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὅσων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "χράομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0661",
+      "ordinal": 7986,
+      "line": 77475,
+      "sourceParts": [
+        "χρῆμα, ατος, τό"
+      ],
+      "sourceHeader": "χρῆμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0656",
+      "module": 389,
+      "card": 1,
+      "id": "entry-bdag-0389-01",
+      "rowLemma": "χρῆμα, ατος, τό",
+      "cardLemma": "χρῆμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "search": "χρῆμα, ατος, τό substantivo neutro riqueza; bens; dinheiro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χράομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0662",
+      "ordinal": 7987,
+      "line": 77493,
+      "sourceParts": [
+        "χρηματίζω"
+      ],
+      "sourceHeader": "χρηματίζω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0657",
+      "module": 389,
+      "card": 2,
+      "id": "entry-bdag-0389-02",
+      "rowLemma": "χρηματίζω",
+      "cardLemma": "χρηματίζω",
+      "metadata": "verbo",
+      "search": "χρηματίζω verbo comunicar revelação divina; receber advertência; ter um nome BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρῆμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρηματίσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρηματιῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐχρημάτισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κεχρηματικέναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐχρηματίσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κεχρημάτισμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0663",
+      "ordinal": 7988,
+      "line": 77516,
+      "sourceParts": [
+        "χρηματισμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "χρηματισμός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0658",
+      "module": 389,
+      "card": 3,
+      "id": "entry-bdag-0389-03",
+      "rowLemma": "χρηματισμός, οῦ, ὁ",
+      "cardLemma": "χρηματισμός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρηματισμός, οῦ, ὁ substantivo masculino declaração divina; resposta BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρηματίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρῆμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0664",
+      "ordinal": 7989,
+      "line": 77520,
+      "sourceParts": [
+        "χρῆσαι"
+      ],
+      "sourceHeader": "χρῆσαι",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0659",
+      "module": 389,
+      "card": 4,
+      "id": "entry-bdag-0389-04",
+      "rowLemma": "χρῆσαι",
+      "cardLemma": "χρῆσαι",
+      "metadata": "remissão",
+      "search": "χρῆσαι remissão ver χράομαι BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χράομαι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "χράομαι",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0665",
+      "ordinal": 7990,
+      "line": 77524,
+      "sourceParts": [
+        "χρήσιμος, η, ον"
+      ],
+      "sourceHeader": "χρήσιμος, η, ον",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0660",
+      "module": 389,
+      "card": 5,
+      "id": "entry-bdag-0389-05",
+      "rowLemma": "χρήσιμος, η, ον",
+      "cardLemma": "χρήσιμος, η, ον",
+      "metadata": "adjetivo",
+      "search": "χρήσιμος, η, ον adjetivo útil; benéfico; vantajoso BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χράομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "σοὶ χρήσιμος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπί τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐπ’ οὐδέν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐπ’ οὐθὲν χρήσιμος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "χρης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "χρή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0666",
+      "ordinal": 7991,
+      "line": 77529,
+      "sourceParts": [
+        "χρῆσις, εως, ἡ"
+      ],
+      "sourceHeader": "χρῆσις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0661",
+      "module": 389,
+      "card": 6,
+      "id": "entry-bdag-0389-06",
+      "rowLemma": "χρῆσις, εως, ἡ",
+      "cardLemma": "χρῆσις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χρῆσις, εως, ἡ substantivo feminino uso; utilidade; relações BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χράομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0667",
+      "ordinal": 7992,
+      "line": 77543,
+      "sourceParts": [
+        "χρησμοδοτέω"
+      ],
+      "sourceHeader": "χρησμοδοτέω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0662",
+      "module": 389,
+      "card": 7,
+      "id": "entry-bdag-0389-07",
+      "rowLemma": "χρησμοδοτέω",
+      "cardLemma": "χρησμοδοτέω",
+      "metadata": "verbo",
+      "search": "χρησμοδοτέω verbo dar resposta oracular BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρησμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χρησμοδοτηθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χρησ-",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0668",
+      "ordinal": 7993,
+      "line": 77547,
+      "sourceParts": [
+        "χρῆσον"
+      ],
+      "sourceHeader": "χρῆσον",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0663",
+      "module": 389,
+      "card": 8,
+      "id": "entry-bdag-0389-08",
+      "rowLemma": "χρῆσον",
+      "cardLemma": "χρῆσον",
+      "metadata": "remissão",
+      "search": "χρῆσον remissão ver κίχρημι BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κίχρημι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "κίχρημι",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0669",
+      "ordinal": 7994,
+      "line": 77551,
+      "sourceParts": [
+        "χρηστεύομαι"
+      ],
+      "sourceHeader": "χρηστεύομαι",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0664",
+      "module": 389,
+      "card": 9,
+      "id": "entry-bdag-0389-09",
+      "rowLemma": "χρηστεύομαι",
+      "cardLemma": "χρηστεύομαι",
+      "metadata": "verbo depoente médio",
+      "search": "χρηστεύομαι verbo depoente médio ser bondoso; amoroso; misericordioso BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρηστεύσῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρηστευθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐχρηστευσάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὡς χρηστεύεσθε, οὕτως χρηστευθήσεται ὑμῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "χρηστός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "χρησ-",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0670",
+      "ordinal": 7995,
+      "line": 77555,
+      "sourceParts": [
+        "χρηστολογία, ας, ἡ"
+      ],
+      "sourceHeader": "χρηστολογία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0665",
+      "module": 389,
+      "card": 10,
+      "id": "entry-bdag-0389-10",
+      "rowLemma": "χρηστολογία, ας, ἡ",
+      "cardLemma": "χρηστολογία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χρηστολογία, ας, ἡ substantivo feminino discurso lisonjeiro e plausível BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρηστός, λέγω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρηστολόγον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρηστολόγος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0671",
+      "ordinal": 7996,
+      "line": 77560,
+      "sourceParts": [
+        "χρηστός, ή, όν"
+      ],
+      "sourceHeader": "χρηστός, ή, όν",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0666",
+      "module": 389,
+      "card": 11,
+      "id": "entry-bdag-0389-11",
+      "rowLemma": "χρηστός, ή, όν",
+      "cardLemma": "χρηστός, ή, όν",
+      "metadata": "adjetivo; substantivado",
+      "search": "χρηστός, ή, όν adjetivo; substantivado suave; bom; respeitável; bondoso BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χράομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0672",
+      "ordinal": 7997,
+      "line": 77590,
+      "sourceParts": [
+        "χρηστότης, ητος, ἡ"
+      ],
+      "sourceHeader": "χρηστότης, ητος, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0667",
+      "module": 389,
+      "card": 12,
+      "id": "entry-bdag-0389-12",
+      "rowLemma": "χρηστότης, ητος, ἡ",
+      "cardLemma": "χρηστότης, ητος, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χρηστότης, ητος, ἡ substantivo feminino retidão; bondade; generosidade BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρηστός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρηστότητα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0673",
+      "ordinal": 7998,
+      "line": 77607,
+      "sourceParts": [
+        "χρῖσις, εως, ἡ"
+      ],
+      "sourceHeader": "χρῖσις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0668",
+      "module": 389,
+      "card": 13,
+      "id": "entry-bdag-0389-13",
+      "rowLemma": "χρῖσις, εως, ἡ",
+      "cardLemma": "χρῖσις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χρῖσις, εως, ἡ substantivo feminino ato de untar; unção BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρῖσμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν [συν]έσει χρεῖσι̣ς καὶ πίστει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0674",
+      "ordinal": 7999,
+      "line": 77611,
+      "sourceParts": [
+        "χρῖσμα, ατος, τό"
+      ],
+      "sourceHeader": "χρῖσμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0669",
+      "module": 389,
+      "card": 14,
+      "id": "entry-bdag-0389-14",
+      "rowLemma": "χρῖσμα, ατος, τό",
+      "cardLemma": "χρῖσμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "search": "χρῖσμα, ατος, τό χρίσμα substantivo neutro unção BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρῖσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρίσμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χρῖσμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0675",
+      "ordinal": 8000,
+      "line": 77615,
+      "sourceParts": [
+        "χριστέμπορος, ου, ὁ"
+      ],
+      "sourceHeader": "χριστέμπορος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0670",
+      "module": 389,
+      "card": 15,
+      "id": "entry-bdag-0389-15",
+      "rowLemma": "χριστέμπορος, ου, ὁ",
+      "cardLemma": "χριστέμπορος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χριστέμπορος, ου, ὁ substantivo masculino mercador de Cristo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Χριστός, ἔμπορος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0676",
+      "ordinal": 8001,
+      "line": 77619,
+      "sourceParts": [
+        "Χριστιανισμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "Χριστιανισμός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0671",
+      "module": 389,
+      "card": 16,
+      "id": "entry-bdag-0389-16",
+      "rowLemma": "Χριστιανισμός, οῦ, ὁ",
+      "cardLemma": "Χριστιανισμός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "Χριστιανισμός, οῦ, ὁ substantivo masculino cristianismo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰουδαϊσμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατὰ Χριστιανισμὸν ζῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0677",
+      "ordinal": 8002,
+      "line": 77623,
+      "sourceParts": [
+        "Χριστιανός, οῦ, ὁ"
+      ],
+      "sourceHeader": "Χριστιανός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0672",
+      "module": 389,
+      "card": 17,
+      "id": "entry-bdag-0389-17",
+      "rowLemma": "Χριστιανός, οῦ, ὁ",
+      "cardLemma": "Χριστιανός, οῦ, ὁ",
+      "metadata": "substantivo masculino; adjetivo",
+      "search": "Χριστιανός, οῦ, ὁ Χρηστιανός χριστιανός substantivo masculino; adjetivo cristão; partidário de Cristo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἡρῳδιανοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Καισαριανοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Χρηστιανός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τῶν Χρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πολλοὺς Χρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "χριστιανός, ή, όν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἡ χριστιανὴ τροφή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ΧΡΙΣΤΙΑΝΟΙ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0678",
+      "ordinal": 8003,
+      "line": 77627,
+      "sourceParts": [
+        "χριστομαθία, ας, ἡ"
+      ],
+      "sourceHeader": "χριστομαθία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0673",
+      "module": 389,
+      "card": 18,
+      "id": "entry-bdag-0389-18",
+      "rowLemma": "χριστομαθία, ας, ἡ",
+      "cardLemma": "χριστομαθία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χριστομαθία, ας, ἡ substantivo feminino discipulado de Cristo; ensino de Cristo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατὰ χριστομαθίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "-μαθία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0679",
+      "ordinal": 8004,
+      "line": 77631,
+      "sourceParts": [
+        "χριστόνομος, ον"
+      ],
+      "sourceHeader": "χριστόνομος, ον",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0674",
+      "module": 389,
+      "card": 19,
+      "id": "entry-bdag-0389-19",
+      "rowLemma": "χριστόνομος, ον",
+      "cardLemma": "χριστόνομος, ον",
+      "metadata": "adjetivo",
+      "search": "χριστόνομος, ον adjetivo observante da lei de Cristo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0680",
+      "ordinal": 8005,
+      "line": 77636,
+      "sourceParts": [
+        "Χριστός, οῦ"
+      ],
+      "sourceHeader": "Χριστός, οῦ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0675",
+      "module": 389,
+      "card": 20,
+      "id": "entry-bdag-0389-20",
+      "rowLemma": "Χριστός, οῦ, ὁ",
+      "cardLemma": "Χριστός, οῦ, ὁ",
+      "metadata": "substantivo masculino; nome próprio",
+      "search": "Χριστός, οῦ, ὁ substantivo masculino; nome próprio Ungido; Messias; Cristo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "HEADER_EXTENSION_DOCUMENTED",
+      "relation": "CONFIRMED_BY_SOURCE_HEADER_AND_CONTEXT",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "νεόχριστος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Χριστός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "note": "O artigo ὁ consta após o parêntese introdutório do cabeçalho, na linha 77636; não é novo artigo."
+    },
+    {
+      "seriesId": "F04-0681",
+      "ordinal": 8006,
+      "line": 77647,
+      "sourceParts": [
+        "χριστοφόρος, ον"
+      ],
+      "sourceHeader": "χριστοφόρος, ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0676",
+      "module": 390,
+      "card": 1,
+      "id": "entry-bdag-0390-01",
+      "rowLemma": "χριστοφόρος, ον",
+      "cardLemma": "χριστοφόρος, ον",
+      "metadata": "adjetivo; substantivado",
+      "search": "χριστοφόρος, ον adjetivo; substantivado portador de Cristo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "φέρω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὁ χρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0682",
+      "ordinal": 8007,
+      "line": 77652,
+      "sourceParts": [
+        "χρίω"
+      ],
+      "sourceHeader": "χρίω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0677",
+      "module": 390,
+      "card": 2,
+      "id": "entry-bdag-0390-02",
+      "rowLemma": "χρίω",
+      "cardLemma": "χρίω",
+      "metadata": "verbo",
+      "search": "χρίω verbo ungir BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρίσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔχρισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κέκρικα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χρισθήσῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χρισθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐχρίσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κεχρισμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "χρίεσκ’ ἀμβροσίῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0683",
+      "ordinal": 8008,
+      "line": 77669,
+      "sourceParts": [
+        "χρόα, ας, ἡ"
+      ],
+      "sourceHeader": "χρόα, ας, ἡ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0678",
+      "module": 390,
+      "card": 3,
+      "id": "entry-bdag-0390-03",
+      "rowLemma": "χρόα, ας, ἡ",
+      "cardLemma": "χρόα, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χρόα, ας, ἡ substantivo feminino cor BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὴν χροίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὰς χρόας ἀλλάσσειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀλλάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χρόαι ποικίλαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χρώς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0684",
+      "ordinal": 8009,
+      "line": 77674,
+      "sourceParts": [
+        "χρονίζω"
+      ],
+      "sourceHeader": "χρονίζω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0679",
+      "module": 390,
+      "card": 4,
+      "id": "entry-bdag-0390-04",
+      "rowLemma": "χρονίζω",
+      "cardLemma": "χρονίζω",
+      "metadata": "verbo",
+      "search": "χρονίζω verbo permanecer; demorar; tardar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρόνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρονίσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρονιῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐχρόνισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κεχρόνικα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0685",
+      "ordinal": 8010,
+      "line": 77692,
+      "sourceParts": [
+        "χρόνος, ου, ὁ"
+      ],
+      "sourceHeader": "χρόνος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0680",
+      "module": 390,
+      "card": 5,
+      "id": "entry-bdag-0390-05",
+      "rowLemma": "χρόνος, ου, ὁ",
+      "cardLemma": "χρόνος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρόνος, ου, ὁ substantivo masculino tempo; período; ocasião; prazo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0686",
+      "ordinal": 8011,
+      "line": 77706,
+      "sourceParts": [
+        "χρονοτριβέω"
+      ],
+      "sourceHeader": "χρονοτριβέω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0681",
+      "module": 390,
+      "card": 6,
+      "id": "entry-bdag-0390-06",
+      "rowLemma": "χρονοτριβέω",
+      "cardLemma": "χρονοτριβέω",
+      "metadata": "verbo",
+      "search": "χρονοτριβέω verbo despender tempo; perder tempo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τρίβω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρ. ἐτρίβετο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν τῇ ’ Ασίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0687",
+      "ordinal": 8012,
+      "line": 77710,
+      "sourceParts": [
+        "χρύσεος"
+      ],
+      "sourceHeader": "χρύσεος",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0682",
+      "module": 390,
+      "card": 7,
+      "id": "entry-bdag-0390-07",
+      "rowLemma": "χρύσεος",
+      "cardLemma": "χρύσεος",
+      "metadata": "remissão",
+      "search": "χρύσεος remissão ver χρυσοῦς BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρυσοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "χρυσοῦς",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0688",
+      "ordinal": 8013,
+      "line": 77715,
+      "sourceParts": [
+        "χρυσίον, ου, τό"
+      ],
+      "sourceHeader": "χρυσίον, ου, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0683",
+      "module": 390,
+      "card": 8,
+      "id": "entry-bdag-0390-08",
+      "rowLemma": "χρυσίον, ου, τό",
+      "cardLemma": "χρυσίον, ου, τό",
+      "metadata": "substantivo neutro",
+      "search": "χρυσίον, ου, τό substantivo neutro ouro; joias de ouro; moeda de ouro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρυσός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0689",
+      "ordinal": 8014,
+      "line": 77732,
+      "sourceParts": [
+        "χρυσοδακτύλιος, ον"
+      ],
+      "sourceHeader": "χρυσοδακτύλιος, ον",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0684",
+      "module": 390,
+      "card": 9,
+      "id": "entry-bdag-0390-09",
+      "rowLemma": "χρυσοδακτύλιος, ον",
+      "cardLemma": "χρυσοδακτύλιος, ον",
+      "metadata": "adjetivo",
+      "search": "χρυσοδακτύλιος, ον adjetivo que tem anel de ouro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρυσοκόλλητος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0690",
+      "ordinal": 8015,
+      "line": 77736,
+      "sourceParts": [
+        "χρυσόλιθος, ου, ὁ"
+      ],
+      "sourceHeader": "χρυσόλιθος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0685",
+      "module": 390,
+      "card": 10,
+      "id": "entry-bdag-0390-10",
+      "rowLemma": "χρυσόλιθος, ου, ὁ",
+      "cardLemma": "χρυσόλιθος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρυσόλιθος, ου, ὁ substantivo masculino crisólito; topázio amarelo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀμέθυστος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0691",
+      "ordinal": 8016,
+      "line": 77740,
+      "sourceParts": [
+        "χρυσόπρασος, ου, ὁ"
+      ],
+      "sourceHeader": "χρυσόπρασος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0686",
+      "module": 390,
+      "card": 11,
+      "id": "entry-bdag-0390-11",
+      "rowLemma": "χρυσόπρασος, ου, ὁ",
+      "cardLemma": "χρυσόπρασος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρυσόπρασος, ου, ὁ substantivo masculino crisópraso BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χαλκηδών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀμέθυστος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0692",
+      "ordinal": 8017,
+      "line": 77745,
+      "sourceParts": [
+        "χρυσός, οῦ, ὁ"
+      ],
+      "sourceHeader": "χρυσός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0687",
+      "module": 390,
+      "card": 12,
+      "id": "entry-bdag-0390-12",
+      "rowLemma": "χρυσός, οῦ, ὁ",
+      "cardLemma": "χρυσός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρυσός, οῦ, ὁ substantivo masculino ouro; objeto de ouro; dinheiro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0693",
+      "ordinal": 8018,
+      "line": 77765,
+      "sourceParts": [
+        "χρυσοῦς, ῆ, οῦν"
+      ],
+      "sourceHeader": "χρυσοῦς, ῆ, οῦν",
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0688",
+      "module": 390,
+      "card": 13,
+      "id": "entry-bdag-0390-13",
+      "rowLemma": "χρυσοῦς, ῆ, οῦν",
+      "cardLemma": "χρυσοῦς, ῆ, οῦν",
+      "metadata": "adjetivo",
+      "search": "χρυσοῦς, ῆ, οῦν χρύσεος χρυσᾶν χρυσῆν adjetivo de ouro; dourado BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρυσός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρύσεος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρυσέων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χρυσέους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χρυσέας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "χρυσᾶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "χρυσῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἀργυρᾶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "χρυσᾶν ἢ ἀργυρᾶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "χρυσός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "εος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0694",
+      "ordinal": 8019,
+      "line": 77769,
+      "sourceParts": [
+        "χρυσοχόος, ου, ὁ"
+      ],
+      "sourceHeader": "χρυσοχόος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0689",
+      "module": 390,
+      "card": 14,
+      "id": "entry-bdag-0390-14",
+      "rowLemma": "χρυσοχόος, ου, ὁ",
+      "cardLemma": "χρυσοχόος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρυσοχόος, ου, ὁ substantivo masculino ourives BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρυσός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀργυροκόπος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0695",
+      "ordinal": 8020,
+      "line": 77773,
+      "sourceParts": [
+        "χρυσόω"
+      ],
+      "sourceHeader": "χρυσόω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0690",
+      "module": 390,
+      "card": 15,
+      "id": "entry-bdag-0390-15",
+      "rowLemma": "χρυσόω",
+      "cardLemma": "χρυσόω",
+      "metadata": "verbo",
+      "search": "χρυσόω verbo dourar; adornar com ouro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρυσός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χρυσώσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐχρύσωσεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κεχρυσωμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κεχρυσωμένη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "(ἐν) χρυσίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "χρυσός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0696",
+      "ordinal": 8021,
+      "line": 77778,
+      "sourceParts": [
+        "χρῶμα, ατος, τό"
+      ],
+      "sourceHeader": "χρῶμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0691",
+      "module": 390,
+      "card": 16,
+      "id": "entry-bdag-0390-16",
+      "rowLemma": "χρῶμα, ατος, τό",
+      "cardLemma": "χρῶμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "search": "χρῶμα, ατος, τό substantivo neutro cor; timbre; tonalidade; modo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρώννυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0697",
+      "ordinal": 8022,
+      "line": 77789,
+      "sourceParts": [
+        "χρώς, χρωτός, ὁ"
+      ],
+      "sourceHeader": "χρώς, χρωτός, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0692",
+      "module": 390,
+      "card": 17,
+      "id": "entry-bdag-0390-17",
+      "rowLemma": "χρώς, χρωτός, ὁ",
+      "cardLemma": "χρώς, χρωτός, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χρώς, χρωτός, ὁ substantivo masculino pele; superfície do corpo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0698",
+      "ordinal": 8023,
+      "line": 77793,
+      "sourceParts": [
+        "χωλός, ή, όν"
+      ],
+      "sourceHeader": "χωλός, ή, όν",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0693",
+      "module": 390,
+      "card": 18,
+      "id": "entry-bdag-0390-18",
+      "rowLemma": "χωλός, ή, όν",
+      "cardLemma": "χωλός, ή, όν",
+      "metadata": "adjetivo; substantivado",
+      "search": "χωλός, ή, όν adjetivo; substantivado coxo; aleijado BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνὴρ χωλὸς ἐκ κοιλίας μητρὸς αὐτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τυφλοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀνδρεία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κωφός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κωφός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "παραλελυμένοι καὶ χωλοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὸ χωλόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐκτρέπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 8,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0699",
+      "ordinal": 8024,
+      "line": 77797,
+      "sourceParts": [
+        "χώνευμα, ατος, τό"
+      ],
+      "sourceHeader": "χώνευμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0694",
+      "module": 390,
+      "card": 19,
+      "id": "entry-bdag-0390-19",
+      "rowLemma": "χώνευμα, ατος, τό",
+      "cardLemma": "χώνευμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "search": "χώνευμα, ατος, τό substantivo neutro imagem de metal fundido BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χωνεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0700",
+      "ordinal": 8025,
+      "line": 77801,
+      "sourceParts": [
+        "χωνευτός, ή, όν"
+      ],
+      "sourceHeader": "χωνευτός, ή, όν",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0695",
+      "module": 390,
+      "card": 20,
+      "id": "entry-bdag-0390-20",
+      "rowLemma": "χωνευτός, ή, όν",
+      "cardLemma": "χωνευτός, ή, όν",
+      "metadata": "adjetivo; substantivado",
+      "search": "χωνευτός, ή, όν adjetivo; substantivado fundido; moldado por fundição BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χωνεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χωνεύσω τὴν γῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὸ χωνευτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0701",
+      "ordinal": 8026,
+      "line": 77806,
+      "sourceParts": [
+        "χώρα, ας, ἡ"
+      ],
+      "sourceHeader": "χώρα, ας, ἡ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0696",
+      "module": 391,
+      "card": 1,
+      "id": "entry-bdag-0391-01",
+      "rowLemma": "χώρα, ας, ἡ",
+      "cardLemma": "χώρα, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "χώρα, ας, ἡ substantivo feminino terra; região; campo; lugar BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0702",
+      "ordinal": 8027,
+      "line": 77832,
+      "sourceParts": [
+        "Χωραζίν"
+      ],
+      "sourceHeader": "Χωραζίν",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_REMISSION",
+      "sourceSeries": "F03-0697",
+      "module": 391,
+      "card": 2,
+      "id": "entry-bdag-0391-02",
+      "rowLemma": "Χωραζίν",
+      "cardLemma": "Χωραζίν",
+      "metadata": "remissão",
+      "search": "Χωραζίν remissão ver Χοραζίν BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Χοραζίν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": "Χοραζίν",
+      "targetLiteralPresent": true,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0703",
+      "ordinal": 8028,
+      "line": 77837,
+      "sourceParts": [
+        "χωρέω"
+      ],
+      "sourceHeader": "χωρέω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0698",
+      "module": 391,
+      "card": 3,
+      "id": "entry-bdag-0391-03",
+      "rowLemma": "χωρέω",
+      "cardLemma": "χωρέω",
+      "metadata": "verbo",
+      "search": "χωρέω verbo ir; avançar; conter; acolher; compreender BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χωρήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐχώρησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κεχώρηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0704",
+      "ordinal": 8029,
+      "line": 77872,
+      "sourceParts": [
+        "Χωρήβ"
+      ],
+      "sourceHeader": "Χωρήβ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0699",
+      "module": 391,
+      "card": 4,
+      "id": "entry-bdag-0391-04",
+      "rowLemma": "Χωρήβ",
+      "cardLemma": "Χωρήβ",
+      "metadata": "nome próprio indeclinável",
+      "search": "Χωρήβ nome próprio indeclinável Horebe BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὄρος Χ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0705",
+      "ordinal": 8030,
+      "line": 77877,
+      "sourceParts": [
+        "χωρίζω"
+      ],
+      "sourceHeader": "χωρίζω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0700",
+      "module": 391,
+      "card": 5,
+      "id": "entry-bdag-0391-05",
+      "rowLemma": "χωρίζω",
+      "cardLemma": "χωρίζω",
+      "metadata": "verbo",
+      "search": "χωρίζω verbo separar; dividir; afastar-se BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χωρίς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χωρίσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐχώρισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐχωρίσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κεχωρισμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0706",
+      "ordinal": 8031,
+      "line": 77898,
+      "sourceParts": [
+        "χωρίον, ου, τό"
+      ],
+      "sourceHeader": "χωρίον, ου, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0701",
+      "module": 391,
+      "card": 6,
+      "id": "entry-bdag-0391-06",
+      "rowLemma": "χωρίον, ου, τό",
+      "cardLemma": "χωρίον, ου, τό",
+      "metadata": "substantivo neutro",
+      "search": "χωρίον, ου, τό substantivo neutro terreno; campo; arredores BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χώρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0707",
+      "ordinal": 8032,
+      "line": 77910,
+      "sourceParts": [
+        "χωρίς"
+      ],
+      "sourceHeader": "χωρίς",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0702",
+      "module": 391,
+      "card": 7,
+      "id": "entry-bdag-0391-07",
+      "rowLemma": "χωρίς",
+      "cardLemma": "χωρίς",
+      "metadata": "advérbio; preposição",
+      "search": "χωρίς advérbio; preposição separadamente; sem; à parte de; além de BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0708",
+      "ordinal": 8033,
+      "line": 77951,
+      "sourceParts": [
+        "χωρισμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "χωρισμός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0703",
+      "module": 391,
+      "card": 8,
+      "id": "entry-bdag-0391-08",
+      "rowLemma": "χωρισμός, οῦ, ὁ",
+      "cardLemma": "χωρισμός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "χωρισμός, οῦ, ὁ substantivo masculino divisão; separação BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χωρίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χ. ψυχῆς ἀπὸ τοῦ σώματος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ ἀπὸ θεοῦ χ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οὐκ ἦν χ. αὐτοῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χώρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0709",
+      "ordinal": 8034,
+      "line": 77955,
+      "sourceParts": [
+        "χῶρος, οῦ, ὁ"
+      ],
+      "sourceHeader": "I. χῶρος, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [
+        "I."
+      ],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0704",
+      "module": 391,
+      "card": 9,
+      "id": "entry-bdag-0391-09",
+      "rowLemma": "I. χῶρος, οῦ, ὁ",
+      "cardLemma": "I. χῶρος, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "I. χῶρος, οῦ, ὁ substantivo masculino lugar; espaço BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πατέρων χῶρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἰς τοὺς χώρους τῶν ἐπιθυμιῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μέγιστος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εὐσεβῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χ. ἀσεβῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "markerRelationNote": "Roman homonym prefix retained; distinct documentary positions and cards."
+    },
+    {
+      "seriesId": "F04-0710",
+      "ordinal": 8035,
+      "line": 77959,
+      "sourceParts": [
+        "χῶρος, οῦ, ὁ"
+      ],
+      "sourceHeader": "II. χῶρος, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [
+        "II."
+      ],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0705",
+      "module": 391,
+      "card": 10,
+      "id": "entry-bdag-0391-10",
+      "rowLemma": "II. χῶρος, οῦ, ὁ",
+      "cardLemma": "II. χῶρος, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "II. χῶρος, οῦ, ὁ substantivo masculino noroeste BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰάπυξ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "markerRelationNote": "Roman homonym prefix retained; distinct documentary positions and cards."
+    },
+    {
+      "seriesId": "F04-0711",
+      "ordinal": 8036,
+      "line": 77967,
+      "sourceParts": [
+        "ψάλλω"
+      ],
+      "sourceHeader": "ψάλλω",
+      "c71": 1,
+      "c72Count": 14,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0706",
+      "module": 391,
+      "card": 11,
+      "id": "entry-bdag-0391-11",
+      "rowLemma": "ψάλλω",
+      "cardLemma": "ψάλλω",
+      "metadata": "verbo",
+      "search": "ψάλλω verbo cantar; cantar louvores BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψαλῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῷ ὀνόματί σου ψαλῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ψαλλῶ σοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τῷ κυρίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τῇ καρδίᾳ ὑμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ψ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ᾂδω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ψ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ψ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ψ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ψάλτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ψάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ψ. τῷ πνεύματι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ψ. τῷ νοί̈",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0712",
+      "ordinal": 8037,
+      "line": 77972,
+      "sourceParts": [
+        "ψαλμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "ψαλμός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0707",
+      "module": 391,
+      "card": 12,
+      "id": "entry-bdag-0391-12",
+      "rowLemma": "ψαλμός, οῦ, ὁ",
+      "cardLemma": "ψαλμός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ψαλμός, οῦ, ὁ substantivo masculino cântico de louvor; salmo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0713",
+      "ordinal": 8038,
+      "line": 77983,
+      "sourceParts": [
+        "ψευδάδελφος, ου, ὁ"
+      ],
+      "sourceHeader": "ψευδάδελφος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0708",
+      "module": 391,
+      "card": 13,
+      "id": "entry-bdag-0391-13",
+      "rowLemma": "ψευδάδελφος, ου, ὁ",
+      "cardLemma": "ψευδάδελφος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ψευδάδελφος, ου, ὁ substantivo masculino falso irmão; falso membro BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0714",
+      "ordinal": 8039,
+      "line": 77987,
+      "sourceParts": [
+        "ψευδαπόστολος, ου, ὁ"
+      ],
+      "sourceHeader": "ψευδαπόστολος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0709",
+      "module": 391,
+      "card": 14,
+      "id": "entry-bdag-0391-14",
+      "rowLemma": "ψευδαπόστολος, ου, ὁ",
+      "cardLemma": "ψευδαπόστολος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ψευδαπόστολος, ου, ὁ substantivo masculino falso apóstolo BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψευδάγγελοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ψευδοαπόστολοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ψευδοπροφῆται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ψευδόμαρτυς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ψεύδομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0715",
+      "ordinal": 8040,
+      "line": 77992,
+      "sourceParts": [
+        "ψευδής, ές"
+      ],
+      "sourceHeader": "ψευδής, ές",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0710",
+      "module": 391,
+      "card": 15,
+      "id": "entry-bdag-0391-15",
+      "rowLemma": "ψευδής, ές",
+      "cardLemma": "ψευδής, ές",
+      "metadata": "adjetivo; substantivado",
+      "search": "ψευδής, ές adjetivo; substantivado falso; mentiroso BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψεύδομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0716",
+      "ordinal": 8041,
+      "line": 78003,
+      "sourceParts": [
+        "ψευδοδιδασκαλία, ας, ἡ"
+      ],
+      "sourceHeader": "ψευδοδιδασκαλία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0711",
+      "module": 391,
+      "card": 16,
+      "id": "entry-bdag-0391-16",
+      "rowLemma": "ψευδοδιδασκαλία, ας, ἡ",
+      "cardLemma": "ψευδοδιδασκαλία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "search": "ψευδοδιδασκαλία, ας, ἡ substantivo feminino ensino falso; ensino espúrio BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0717",
+      "ordinal": 8042,
+      "line": 78007,
+      "sourceParts": [
+        "ψευδοδιδάσκαλος, ου, ὁ"
+      ],
+      "sourceHeader": "ψευδοδιδάσκαλος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0712",
+      "module": 391,
+      "card": 17,
+      "id": "entry-bdag-0391-17",
+      "rowLemma": "ψευδοδιδάσκαλος, ου, ὁ",
+      "cardLemma": "ψευδοδιδάσκαλος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "search": "ψευδοδιδάσκαλος, ου, ὁ substantivo masculino falso mestre; mestre fraudulento BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψευδόμαρτυς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ψεύδομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0718",
+      "ordinal": 8043,
+      "line": 78011,
+      "sourceParts": [
+        "ψευδολόγος, ον"
+      ],
+      "sourceHeader": "ψευδολόγος, ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0713",
+      "module": 391,
+      "card": 18,
+      "id": "entry-bdag-0391-18",
+      "rowLemma": "ψευδολόγος, ον",
+      "cardLemma": "ψευδολόγος, ον",
+      "metadata": "adjetivo; substantivado",
+      "search": "ψευδολόγος, ον adjetivo; substantivado mentiroso; que fala falsamente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψευδολογία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐν ὑποκρίσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ψεύδομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0719",
+      "ordinal": 8044,
+      "line": 78016,
+      "sourceParts": [
+        "ψεύδομαι"
+      ],
+      "sourceHeader": "ψεύδομαι",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0714",
+      "module": 391,
+      "card": 19,
+      "id": "entry-bdag-0391-19",
+      "rowLemma": "ψεύδομαι",
+      "cardLemma": "ψεύδομαι",
+      "metadata": "verbo",
+      "search": "ψεύδομαι verbo mentir; enganar mediante mentira BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψεύσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐψευσάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔψευσμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ψευσθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ψευσθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐψευσμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-0720",
+      "ordinal": 8045,
+      "line": 78027,
+      "sourceParts": [
+        "ψευδομαρτυρέω"
+      ],
+      "sourceHeader": "ψευδομαρτυρέω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "classification": "AUTONOMOUS_ARTICLE",
+      "sourceSeries": "F03-0715",
+      "module": 391,
+      "card": 20,
+      "id": "entry-bdag-0391-20",
+      "rowLemma": "ψευδομαρτυρέω",
+      "cardLemma": "ψευδομαρτυρέω",
+      "metadata": "verbo",
+      "search": "ψευδομαρτυρέω verbo dar falso testemunho; testemunhar falsamente BDAG",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "comparison": "EXACT_HEADER",
+      "relation": "CONFIRMED_HEADER",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐψευδομαρτύρουν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ψευδομαρτυρήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐψευδομαρτύρησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ψεῦδος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μάρτυς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κατά τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ψεύδομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μάρτυς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "documentaryTarget": null,
+      "targetLiteralPresent": null,
+      "hrefCount": 5,
+      "functionalRemissionValidation": false
+    }
+  ],
+  "alerts": [],
+  "resolvedAlerts": [
+    {
+      "ordinal": 7933,
+      "id": "entry-bdag-0386-08",
+      "header": {
+        "source": "χείρων, ον,",
+        "card": "χείρων, ον, gen. ονος",
+        "relation": "HEADER_EXTENSION_REVIEW",
+        "candidates": []
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "O genitivo ονος é expresso por gen. imediatamente após o c71."
+    },
+    {
+      "ordinal": 7934,
+      "id": "entry-bdag-0386-09",
+      "header": {
+        "source": "Χερούβ, τό",
+        "card": "Χερούβ, τό / ὁ",
+        "relation": "UNRESOLVED_ALIGNMENT",
+        "candidates": []
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "O artigo masculino ὁ consta após a referência de Ezequiel, introduzido por and; barra editorial não é c10."
+    },
+    {
+      "ordinal": 7943,
+      "id": "entry-bdag-0386-18",
+      "header": {
+        "source": "χιλίαρχος, ου, ὁ",
+        "card": "χιλίαρχος, ου, ὁ / χιλιάρχης, ου, ὁ",
+        "relation": "UNRESOLVED_ALIGNMENT",
+        "candidates": []
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "A variante χιλιάρχης, ου, ὁ consta imediatamente após o c71, introduzida por and; barra editorial não é c10."
+    },
+    {
+      "ordinal": 7947,
+      "id": "entry-bdag-0387-02",
+      "header": {
+        "source": "χίμαρος , ου, ὁ",
+        "card": "χίμαρος, ου, ὁ",
+        "relation": "CONFIRMED_HEADER",
+        "candidates": [
+          7947
+        ]
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "Única divergência: espaço antes da vírgula em χίμαρος , ου, ὁ; os dois c71 continuam vinculados a um cartão."
+    },
+    {
+      "ordinal": 7977,
+      "id": "entry-bdag-0388-12",
+      "header": {
+        "source": "χοῦς, χοός,",
+        "card": "χοῦς, χοός, ὁ",
+        "relation": "HEADER_EXTENSION_REVIEW",
+        "candidates": []
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "O artigo ὁ consta após a indicação explícita do acusativo χοῦν."
+    },
+    {
+      "ordinal": 7981,
+      "id": "entry-bdag-0388-16",
+      "header": {
+        "source": "χρεοφειλέτης",
+        "card": "χρεοφειλέτης, ου, ὁ",
+        "relation": "UNRESOLVED_ALIGNMENT",
+        "candidates": []
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "A flexão ου, ὁ consta após a nota sobre variantes χρεωφφειλέτης e χρεοφιλέτης; fonte direta linha 77454."
+    },
+    {
+      "ordinal": 8005,
+      "id": "entry-bdag-0389-20",
+      "header": {
+        "source": "Χριστός, οῦ",
+        "card": "Χριστός, οῦ, ὁ",
+        "relation": "UNRESOLVED_ALIGNMENT",
+        "candidates": []
+      },
+      "missing": [],
+      "target": null,
+      "resolution": "O artigo ὁ consta após o parêntese introdutório do cabeçalho, na linha 77636; não é novo artigo."
+    }
+  ],
+  "limits": [
+    "Textual substring checks per source occurrence do not prove multiplicity, contextual placement or translation completeness.",
+    "Remission destination wording present, no functional navigation certified.",
+    "No global bijection or proof of absence of compensating gaps."
+  ]
+}
