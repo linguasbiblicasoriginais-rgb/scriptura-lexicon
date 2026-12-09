@@ -830,6 +830,21 @@ window.ScripturaBDBHpt.batch074={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07361-07380-admissao-PARCIAL-01.json"
     },
     {
+      "ordinal": 7377,
+      "headword": "עֲמָלֵקִי",
+      "ref": "BDB, עֲמָלֵקִי",
+      "html": "† <big><span dir=\"rtl\">עֲמָלֵקִי</span></big>  <strong>adj.gent.</strong> <a data-ref=\"I Samuel 30:13\" href=\"/I_Samuel.30.13\">1 S 30:13</a>; <a data-ref=\"II Samuel 1:13\" href=\"/II_Samuel.1.13\">2 S 1:13</a>, também (como predicativo) v <a data-ref=\"II Samuel 1:8\" href=\"/II_Samuel.1.8\">8</a>; coletivo = (<em>os</em>) <em>amalequitas</em> <a data-ref=\"I Samuel 15:6\" href=\"/I_Samuel.15.6\">1 S 15:6</a>, <a data-ref=\"I Samuel 15:15\" href=\"/I_Samuel.15.15\">15</a>; <a data-ref=\"I Samuel 30:1\" href=\"/I_Samuel.30.1\">30:1</a>, nos demais casos com artigo <span dir=\"rtl\">הָע׳</span> <a data-ref=\"Numbers 14:25\" href=\"/Numbers.14.25\">Nu 14:25</a>, <a data-ref=\"Numbers 14:43\" href=\"/Numbers.14.43\">43</a>, <a data-ref=\"Numbers 14:45\" href=\"/Numbers.14.45\">45</a> (J; todos + <span dir=\"rtl\">הַכְּנַעֲנִי</span>), <a data-ref=\"I Samuel 27:8\" href=\"/I_Samuel.27.8\">1 S 27:8</a>; <span dir=\"rtl\">שְׂדֵה הָע׳</span> <a data-ref=\"Genesis 14:7\" href=\"/Genesis.14.7\">Gn 14:7</a>; <span dir=\"rtl\">הַר הָע׳</span> <a data-ref=\"Judges 12:15\" href=\"/Judges.12.15\">Ju 12:15</a> (em Efraim); leia-se <span dir=\"rtl\">הָע׳</span> também <a data-ref=\"Judges 1:16\" href=\"/Judges.1.16\">Ju 1:16</a> (em vez de <span dir=\"rtl\">הָעָם</span>) Bu GFM, > <span dir=\"rtl\">עֲמָלֵק</span> Hollenb Mey Kit<sup> Kau</sup>; sobre <a data-ref=\"II Samuel 1:1\" href=\"/II_Samuel.1.1\">2 S 1:1</a> v. o precedente.",
+      "source_blob_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+      "preview": "† עֲמָלֵקִי adj.gent. 1 S 30:13 ; 2 S 1:13 , também (como predicativo) v 8 ; coletivo = ( os ) amalequitas 1 S 15:6 , 15 ; 30:1 , nos demais casos com artigo הָע׳ Nu 14:25 , 43 , 4",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07361-07380-admissao-PARCIAL-02.json"
+    },
+    {
       "ordinal": 7378,
       "headword": "עָמַם",
       "ref": "BDB, עָמַם",
