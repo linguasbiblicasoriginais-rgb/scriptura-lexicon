@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 817,
-  "pending": 450,
+  "read": 848,
+  "pending": 419,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -91,6 +91,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-20.json",
       "sha": "5ae5bda982b6fcf72c73c0c932ee740b8a659108"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-21.json",
+      "sha": "87df5d0bff93428274c4671ab90faf0db4432e17"
     }
   ],
   "revision": {
@@ -113,7 +117,7 @@
       12
     ]
   },
-  "next_chapter_offset": 320,
+  "next_chapter_offset": 336,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -445,104 +449,24 @@
     "88b146a0829f5074f451fe5fb112cc80ce15bc02",
     "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
     "e35eac2d21ceef0157e2981186f312e6623a2888",
-    "36e6f7d2c3c13dfed3b090a9f281d4973c73d3c2"
+    "36e6f7d2c3c13dfed3b090a9f281d4973c73d3c2",
+    "04c0d82125e7d997bc63554e4765f5932c104847",
+    "dd3e3c924d71edb52a62066136cea76ea7796424",
+    "90bd81985ae000432877160898890f047e3f3fc6",
+    "4cb50ad1388573a53e2124916c83d5c76502bbb2",
+    "77a5987eb3ec8d7e200645951d6ff12e20506bda",
+    "95d61c5c319631fef94ec7db9d994ffb508b20d6",
+    "14197b9772a79f8cf181800e966f77bf15937035",
+    "44e035b45a412e66c28553a307e5ecaf233a4def",
+    "b0fcc0058f3aa50aac2e3181202637247aa9688d",
+    "64e24da671d9590b86e2e7ccdd86a88295ac4817",
+    "e6496f6039f0fc3b61d29598d3598b77b9fc294b",
+    "af2c38a33224d46d74e85ba89d482e71132091ae",
+    "9dc4a3f9e528c37a5837b2bda5a3d5768ab14403",
+    "1f198474317acd4f7a30122a071c098b6a92dc3f",
+    "6161b739fa5ab16cc45da79e1dadafea8eb55fb8"
   ],
   "remaining_anchors": [
-    {
-      "index": 508,
-      "ref": "Exodus 35:22",
-      "label": "Ex 35:22"
-    },
-    {
-      "index": 510,
-      "ref": "I Kings 15:20",
-      "label": "1 K 15:20"
-    },
-    {
-      "index": 511,
-      "ref": "Jeremiah 3:18",
-      "label": "Je 3:18"
-    },
-    {
-      "index": 514,
-      "ref": "Hosea 10:14",
-      "label": "Ho 10:14"
-    },
-    {
-      "index": 518,
-      "ref": "Numbers 9:11",
-      "label": "Nu 9:11"
-    },
-    {
-      "index": 519,
-      "ref": "Deuteronomy 16:3",
-      "label": "Dt 16:3"
-    },
-    {
-      "index": 522,
-      "ref": "Deuteronomy 16:3",
-      "label": "3"
-    },
-    {
-      "index": 528,
-      "ref": "Leviticus 2:2",
-      "label": "Lv 2:2"
-    },
-    {
-      "index": 529,
-      "ref": "Leviticus 2:16",
-      "label": "16"
-    },
-    {
-      "index": 538,
-      "ref": "Leviticus 10:15",
-      "label": "10:15"
-    },
-    {
-      "index": 540,
-      "ref": "Leviticus 23:18",
-      "label": "23:18"
-    },
-    {
-      "index": 541,
-      "ref": "Leviticus 23:20",
-      "label": "20"
-    },
-    {
-      "index": 543,
-      "ref": "Numbers 19:5",
-      "label": "19:5"
-    },
-    {
-      "index": 544,
-      "ref": "I Chronicles 7:4",
-      "label": "1 Ch 7:4"
-    },
-    {
-      "index": 549,
-      "ref": "Micah 3:6",
-      "label": "Mi 3:6"
-    },
-    {
-      "index": 550,
-      "ref": "Job 25:3",
-      "label": "Jb 25:3"
-    },
-    {
-      "index": 552,
-      "ref": "Numbers 14:14",
-      "label": "14:14"
-    },
-    {
-      "index": 553,
-      "ref": "Deuteronomy 28:23",
-      "label": "Dt 28:23"
-    },
-    {
-      "index": 554,
-      "ref": "Isaiah 4:5",
-      "label": "Is 4:5"
-    },
     {
       "index": 557,
       "ref": "Zephaniah 2:11",
@@ -844,11 +768,6 @@
       "label": "28"
     },
     {
-      "index": 658,
-      "ref": "Deuteronomy 16:21",
-      "label": "Dt 16:21"
-    },
-    {
       "index": 659,
       "ref": "Jeremiah 17:2",
       "label": "Je 17:2"
@@ -904,11 +823,6 @@
       "label": "Jb 29:22"
     },
     {
-      "index": 679,
-      "ref": "Micah 3:5",
-      "label": "Mi 3:5"
-    },
-    {
       "index": 680,
       "ref": "Nahum 3:12",
       "label": "Na 3:12"
@@ -927,16 +841,6 @@
       "index": 684,
       "ref": "I Samuel 11:7",
       "label": "1 S 11:7"
-    },
-    {
-      "index": 689,
-      "ref": "Deuteronomy 28:2",
-      "label": "Dt 28:2"
-    },
-    {
-      "index": 690,
-      "ref": "Deuteronomy 28:15",
-      "label": "15"
     },
     {
       "index": 692,
@@ -1214,11 +1118,6 @@
       "label": "14"
     },
     {
-      "index": 803,
-      "ref": "Deuteronomy 28:61",
-      "label": "Dt 28:61"
-    },
-    {
       "index": 804,
       "ref": "Exodus 15:26",
       "label": "Ex 15:26b"
@@ -1247,11 +1146,6 @@
       "index": 814,
       "ref": "Ezekiel 32:9",
       "label": "Ez 32:9"
-    },
-    {
-      "index": 815,
-      "ref": "Jeremiah 3:18",
-      "label": "Je 3:18b"
     },
     {
       "index": 817,
@@ -1537,11 +1431,6 @@
       "index": 914,
       "ref": "Micah 1:14",
       "label": "Mi 1:14"
-    },
-    {
-      "index": 915,
-      "ref": "Micah 3:5",
-      "label": "3:5"
     },
     {
       "index": 917,
@@ -2179,16 +2068,6 @@
       "label": "Dt 6:15"
     },
     {
-      "index": 1125,
-      "ref": "Deuteronomy 28:21",
-      "label": "28:21"
-    },
-    {
-      "index": 1126,
-      "ref": "Deuteronomy 28:63",
-      "label": "63"
-    },
-    {
       "index": 1128,
       "ref": "Ezekiel 1:19",
       "label": "Ez 1:19"
@@ -2202,11 +2081,6 @@
       "index": 1134,
       "ref": "Genesis 29:3",
       "label": "29:3"
-    },
-    {
-      "index": 1135,
-      "ref": "Numbers 9:17",
-      "label": "Nu 9:17"
     },
     {
       "index": 1138,
@@ -2334,11 +2208,6 @@
       "label": "1 S 1:11"
     },
     {
-      "index": 1180,
-      "ref": "Numbers 14:9",
-      "label": "Nu 14:9"
-    },
-    {
       "index": 1181,
       "ref": "Judges 16:19",
       "label": "Ju 16:19"
@@ -2457,11 +2326,6 @@
       "index": 1216,
       "ref": "II Kings 3:27",
       "label": "2 K 3:27"
-    },
-    {
-      "index": 1218,
-      "ref": "I Kings 15:19",
-      "label": "1 K 15:19"
     },
     {
       "index": 1220,
