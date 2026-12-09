@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 488,
-  "pending": 779,
+  "read": 525,
+  "pending": 742,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -55,6 +55,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-11.json",
       "sha": "c416957aeb485828b90f2fea021bd8b792fbcb68"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-12.json",
+      "sha": "883c239ba6cd4ac858b47e71ab27ca29c4590666"
     }
   ],
   "revision": {
@@ -77,7 +81,7 @@
       12
     ]
   },
-  "next_chapter_offset": 176,
+  "next_chapter_offset": 192,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -269,94 +273,25 @@
     "785747f826f79b54b9fa1453f4403a27b3f7c809",
     "bacea82ce490a7c1546cb74de9a72ee473dd9eeb",
     "d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0",
-    "cae63630361302f8eb5f1079f72f777861dc12ad"
+    "cae63630361302f8eb5f1079f72f777861dc12ad",
+    "02d54778b0f026b823cdcbfcbe70aa04d83e79a9",
+    "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+    "8c759f84df5048b91a92e47180c518a689881999",
+    "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+    "f532f7825b2a202b5a096991bcf7c961a60fb99b",
+    "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+    "efa4fec079c827abf99ba29f38169103b24542b2",
+    "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+    "ac92d277f8d29a3af5bdab8c2905d5d78f758370",
+    "48f9c91097acca702c973a8eda04ffe2c4bade5c",
+    "209765d26667bff6434830413f66dcc663c196c0",
+    "ad2310ca2682244f563c85b269009c6a58d9ad13",
+    "c092720b73cf7c9ebe7a00341b57b852b07b23bc",
+    "f886e067453403ad95d8a114c19ace7ee97b42fd",
+    "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+    "dd63914662ae3d9e2da01b172e41c08f4b9f1692"
   ],
   "remaining_anchors": [
-    {
-      "index": 230,
-      "ref": "Isaiah 38:16",
-      "label": "Is 38:16"
-    },
-    {
-      "index": 236,
-      "ref": "Numbers 6:21",
-      "label": "Nu 6:21"
-    },
-    {
-      "index": 237,
-      "ref": "Ezekiel 16:15",
-      "label": "Ez 16:15"
-    },
-    {
-      "index": 238,
-      "ref": "Ezekiel 28:17",
-      "label": "28:17"
-    },
-    {
-      "index": 239,
-      "ref": "Daniel 8:25",
-      "label": "Dn 8:25"
-    },
-    {
-      "index": 240,
-      "ref": "Daniel 9:18",
-      "label": "9:18"
-    },
-    {
-      "index": 241,
-      "ref": "Exodus 24:8",
-      "label": "Ex 24:8"
-    },
-    {
-      "index": 243,
-      "ref": "Exodus 34:27",
-      "label": "34:27"
-    },
-    {
-      "index": 244,
-      "ref": "Numbers 35:24",
-      "label": "Nu 35:24"
-    },
-    {
-      "index": 246,
-      "ref": "Jeremiah 30:18",
-      "label": "Je 30:18"
-    },
-    {
-      "index": 248,
-      "ref": "Psalms 94:20",
-      "label": "ψ 94:20"
-    },
-    {
-      "index": 251,
-      "ref": "Deuteronomy 19:15",
-      "label": "19:15"
-    },
-    {
-      "index": 252,
-      "ref": "Deuteronomy 21:5",
-      "label": "21:5"
-    },
-    {
-      "index": 254,
-      "ref": "Exodus 28:21",
-      "label": "Ex 28:21"
-    },
-    {
-      "index": 257,
-      "ref": "Exodus 6:26",
-      "label": "Ex 6:26"
-    },
-    {
-      "index": 259,
-      "ref": "Numbers 1:18",
-      "label": "Nu 1:18"
-    },
-    {
-      "index": 260,
-      "ref": "Numbers 1:52",
-      "label": "52"
-    },
     {
       "index": 261,
       "ref": "Numbers 2:2",
@@ -888,11 +823,6 @@
       "label": "26"
     },
     {
-      "index": 402,
-      "ref": "Daniel 9:14",
-      "label": "Dn 9:14b"
-    },
-    {
       "index": 403,
       "ref": "Nehemiah 9:33",
       "label": "Ne 9:33"
@@ -916,11 +846,6 @@
       "index": 407,
       "ref": "Leviticus 5:5",
       "label": "5:5"
-    },
-    {
-      "index": 408,
-      "ref": "Numbers 6:11",
-      "label": "Nu 6:11"
     },
     {
       "index": 410,
@@ -1193,16 +1118,6 @@
       "label": "Dt 23:14"
     },
     {
-      "index": 489,
-      "ref": "Ezekiel 16:37",
-      "label": "Ez 16:37"
-    },
-    {
-      "index": 490,
-      "ref": "Ezekiel 16:43",
-      "label": "43"
-    },
-    {
       "index": 491,
       "ref": "Ezekiel 25:10",
       "label": "25:10"
@@ -1233,11 +1148,6 @@
       "label": "Jb 16:14"
     },
     {
-      "index": 498,
-      "ref": "Numbers 6:20",
-      "label": "Nu 6:20"
-    },
-    {
       "index": 499,
       "ref": "Numbers 15:9",
       "label": "15:9"
@@ -1261,16 +1171,6 @@
       "index": 504,
       "ref": "Numbers 29:6",
       "label": "29:6"
-    },
-    {
-      "index": 505,
-      "ref": "Numbers 35:6",
-      "label": "35:6"
-    },
-    {
-      "index": 506,
-      "ref": "Ezekiel 16:43",
-      "label": "Ez 16:43"
     },
     {
       "index": 508,
@@ -1301,11 +1201,6 @@
       "index": 519,
       "ref": "Deuteronomy 16:3",
       "label": "Dt 16:3"
-    },
-    {
-      "index": 521,
-      "ref": "Exodus 34:25",
-      "label": "34:25"
     },
     {
       "index": 522,
@@ -1346,11 +1241,6 @@
       "index": 541,
       "ref": "Leviticus 23:20",
       "label": "20"
-    },
-    {
-      "index": 542,
-      "ref": "Numbers 6:17",
-      "label": "Nu 6:17"
     },
     {
       "index": 543,
@@ -1563,11 +1453,6 @@
       "label": "Is 19:7"
     },
     {
-      "index": 597,
-      "ref": "Isaiah 38:20",
-      "label": "38:20"
-    },
-    {
       "index": 598,
       "ref": "Psalms 1:3",
       "label": "ψ 1:3"
@@ -1631,11 +1516,6 @@
       "index": 614,
       "ref": "Numbers 2:27",
       "label": "27"
-    },
-    {
-      "index": 615,
-      "ref": "Numbers 6:9",
-      "label": "6:9"
     },
     {
       "index": 616,
@@ -1938,11 +1818,6 @@
       "label": "Nu 18:5"
     },
     {
-      "index": 697,
-      "ref": "Deuteronomy 19:10",
-      "label": "Dt 19:10"
-    },
-    {
       "index": 698,
       "ref": "II Samuel 21:2",
       "label": "2 S 21:2"
@@ -2006,16 +1881,6 @@
       "index": 711,
       "ref": "Ezekiel 7:8",
       "label": "8"
-    },
-    {
-      "index": 715,
-      "ref": "Psalms 94:2",
-      "label": "94:2"
-    },
-    {
-      "index": 716,
-      "ref": "Psalms 94:23",
-      "label": "23"
     },
     {
       "index": 717,
@@ -2223,11 +2088,6 @@
       "label": "Ex 30:10a"
     },
     {
-      "index": 772,
-      "ref": "Deuteronomy 21:6",
-      "label": "Dt 21:6"
-    },
-    {
       "index": 773,
       "ref": "Job 6:27",
       "label": "Jb 6:27"
@@ -2358,11 +2218,6 @@
       "label": "17:16"
     },
     {
-      "index": 810,
-      "ref": "Exodus 34:12",
-      "label": "Ex 34:12"
-    },
-    {
       "index": 811,
       "ref": "Exodus 18:23",
       "label": "18:23"
@@ -2418,11 +2273,6 @@
       "label": "27:22"
     },
     {
-      "index": 823,
-      "ref": "Jeremiah 30:3",
-      "label": "30:3"
-    },
-    {
       "index": 824,
       "ref": "Ezekiel 29:14",
       "label": "Ez 29:14"
@@ -2436,11 +2286,6 @@
       "index": 828,
       "ref": "Leviticus 21:11",
       "label": "Lv 21:11"
-    },
-    {
-      "index": 829,
-      "ref": "Numbers 6:6",
-      "label": "Nu 6:6"
     },
     {
       "index": 830,
@@ -3143,11 +2988,6 @@
       "label": "ψ 31:17"
     },
     {
-      "index": 1008,
-      "ref": "Numbers 6:25",
-      "label": "Nu 6:25"
-    },
-    {
       "index": 1011,
       "ref": "Amos 9:4",
       "label": "Am 9:4"
@@ -3171,11 +3011,6 @@
       "index": 1020,
       "ref": "Exodus 15:24",
       "label": "Ex 15:24"
-    },
-    {
-      "index": 1022,
-      "ref": "Deuteronomy 19:11",
-      "label": "Dt 19:11"
     },
     {
       "index": 1024,
