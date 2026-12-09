@@ -7074,6 +7074,26 @@
       7319,
       7320
     ],
-    "next_actionable_ref": "BDB, עָלַל"
+    "next_actionable_ref": "BDB, עָלַל",
+    "second_sublot": {
+      "range": [
+        7321,
+        7340
+      ],
+      "status": "RASCUNHOS_PROVISORIOS_NAO_ADMITIDOS",
+      "draft": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07321-07340-rascunhos-PROVISORIOS.json",
+        "sha": "f58512217506445438dad8365f71ceb87f6ccf97"
+      },
+      "structural_recheck": {
+        "records": 20,
+        "tags": 1169,
+        "anchors": 216,
+        "protected_sequences": "identical",
+        "admitted": 0
+      },
+      "pending": "Cotejo filológico, censo e colação contextual das 216 âncoras, revisão de remissões, formatador e decisões editoriais; nenhuma admissão adicional.",
+      "next_actionable_ordinal": 7321
+    }
   }
 }
