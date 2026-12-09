@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 1258,
-  "pending": 9,
+  "read": 1267,
+  "pending": 0,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -155,6 +155,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-36.json",
       "sha": "08737e046bcfb533885c921fce8c74e73bbbf3ce"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-37.json",
+      "sha": "ad1bcad32d45a6001e3e6e8a48557bee3e62e11a"
     }
   ],
   "revision": {
@@ -177,7 +181,7 @@
       12
     ]
   },
-  "next_chapter_offset": 576,
+  "next_chapter_offset": 585,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -761,54 +765,17 @@
     "042af5d162c3025670b655e0da0d2d9c3aec77aa",
     "4e92fc0dfbf1326f4097fd2fcfa1301982694686",
     "1d375778dfe1c6a8a76525fcd3229c2f9e1c0580",
-    "75125d093dc4897c9dca7bb55ea11fb889b2d188"
+    "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+    "e7e6cd0f3a9136b56523859812107740242a5a59",
+    "ca7da3dcd1a2a23660a52f5ff40a079c813b3f6e",
+    "3fc401721ef571a162fee260ee5e98288c384255",
+    "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+    "40067b06c202ca8d6cbb1d011640452972001d39",
+    "1e9cbd52083c46db2ecf9e48d3822e58cc79daf8",
+    "8770f67fccb83e0d9ddf4f8d14b05e2a162384c1",
+    "9945ab23e01f63e8884470c3e4750d49d8cdf9be",
+    "18c88fbc328f3d848c86a19dd8d8387468e7ff44"
   ],
-  "remaining_anchors": [
-    {
-      "index": 1272,
-      "ref": "Hosea 9:1",
-      "label": "Hos 9:1"
-    },
-    {
-      "index": 1276,
-      "ref": "Psalms 108:5",
-      "label": "ψ 108:5"
-    },
-    {
-      "index": 1278,
-      "ref": "Psalms 148:4",
-      "label": "148:4"
-    },
-    {
-      "index": 1280,
-      "ref": "Nehemiah 3:28",
-      "label": "Ne 3:28"
-    },
-    {
-      "index": 1281,
-      "ref": "Nehemiah 8:5",
-      "label": "8:5"
-    },
-    {
-      "index": 1288,
-      "ref": "Zechariah 11:13",
-      "label": "Zc 11:13"
-    },
-    {
-      "index": 1293,
-      "ref": "Jonah 4:6",
-      "label": "Jon 4:6"
-    },
-    {
-      "index": 1294,
-      "ref": "Malachi 1:5",
-      "label": "Mal 1:5"
-    },
-    {
-      "index": 1297,
-      "ref": "II Chronicles 26:19",
-      "label": "2 Ch 26:19"
-    }
-  ],
+  "remaining_anchors": [],
   "limits": "Censo de recuperação, não colação contextual completa; artigo retido por divergências anteriores; preservar rascunho integral."
 }
