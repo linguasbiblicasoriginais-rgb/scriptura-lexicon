@@ -6639,15 +6639,21 @@
       "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
       "tags_compared": 1200,
       "anchors_identified": 272,
-      "census_biblical_anchors_retrieved": 50,
-      "census_lexical_anchors_examined": 0,
-      "limits": "20 rascunhos provisórios, incluindo 7310 em 12 segmentos contíguos (126380/126380 caracteres UTF-16, 1306 âncoras, 4956 marcadores, 682 spans), com cobertura integral estrutural comprovada. Revisão semântica integral de 7310 e censo pendentes; divergências documentais em Êx 20.26/20.23 e remissão לב/לָעַב devem ser examinadas. Censos contextuais e revisões provisórias de 7301–7303 preservados (42 capítulos/50 âncoras). Nenhuma admissão ou retenção formal; censo, revisão, formatador e regressão pendentes.",
+      "census_biblical_anchors_retrieved": 59,
+      "census_lexical_anchors_examined": 5,
+      "limits": "20 rascunhos provisórios, 7310 segmentar integral com 126380 caracteres, 1306 âncoras, 4956 marcadores, 682 spans. Censo bíblico completo de 9 ordinais (59 âncoras; 49 capítulos distintos); seis destinos lexicais confrontados, cinco âncoras e uma remissão textual. Investigação separada de Êx 20.23/26 confirmou divergência impeditiva; 7310, 7313, 7319 e 7320 apresentam divergências documentadas, sem retenção formal ainda. Restam censo, revisão semântica, formatador e regressão. Nenhuma admissão ou retenção formal.",
       "census_completed_ordinals": [
         7301,
         7302,
-        7303
+        7303,
+        7306,
+        7309,
+        7311,
+        7312,
+        7313,
+        7315
       ],
-      "census_chapter_blobs": 42,
+      "census_chapter_blobs": 49,
       "structural_recheck": {
         "records": 19,
         "tags": 1200,
@@ -6702,6 +6708,23 @@
         "groups": 30,
         "biblical_anchors": 30,
         "chapter_blobs": 23
+      },
+      "census_six_ordinals": {
+        "path": "relatorios/bdbh-pt-2026-12-09-censo-7306-7309-7311-7313-7315-remissoes-PARCIAL.json",
+        "sha": "bb993b0b7e172d045cbb63c1612eb68ef1f7dfe4",
+        "ordinals": [
+          7306,
+          7309,
+          7311,
+          7312,
+          7313,
+          7315
+        ],
+        "groups": 9,
+        "biblical_anchors": 9,
+        "chapter_blobs": 7,
+        "lexical_destinations": 6,
+        "lexical_anchors": 5
       }
     },
     "limits": "Continuidade editorial expressamente autorizada independentemente de auditoria atômica. Nenhum contador global ou last_confirmed_integration alterado."

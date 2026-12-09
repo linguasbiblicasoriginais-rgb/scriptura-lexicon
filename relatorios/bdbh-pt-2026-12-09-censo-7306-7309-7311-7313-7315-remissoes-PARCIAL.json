@@ -1,0 +1,270 @@
+{
+  "module": 74,
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
+  "status": "CENSO_BIBLICO_COMPLETO_SEIS_ORDINAIS_REVISAO_PROVISORIA",
+  "ordinals": [
+    7306,
+    7309,
+    7311,
+    7312,
+    7313,
+    7315
+  ],
+  "census": {
+    "chapter_blobs": [
+      "ab3e9b325d362252e5ac34211c34e22710b39f9e",
+      "48f9c91097acca702c973a8eda04ffe2c4bade5c",
+      "cb1af84a2e65a71c09049f653c2fce8fcea89d43",
+      "4cb50ad1388573a53e2124916c83d5c76502bbb2",
+      "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+      "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+      "fd16df89072013af1f61a4f863507f6a4c25ba57"
+    ],
+    "groups": 9,
+    "biblical_anchors": 9,
+    "missing": [],
+    "extra": [],
+    "duplicates": 0,
+    "empty": 0,
+    "rows": [
+      {
+        "ordinal": 7306,
+        "index": 1,
+        "ref": "Ezekiel 11:5",
+        "sha": "ab3e9b325d362252e5ac34211c34e22710b39f9e",
+        "hebrew": "וַתִּפֹּ֣ל עָלַי֮ ר֣וּחַ יְהוָה֒ וַיֹּ֣אמֶר אֵלַ֗י אֱמֹר֙ כֹּה־אָמַ֣ר יְהוָ֔ה כֵּ֥ן אֲמַרְתֶּ֖ם בֵּ֣ית יִשְׂרָאֵ֑ל וּמַעֲל֥וֹת רֽוּחֲכֶ֖ם אֲנִ֥י יְדַעְתִּֽיהָ׃",
+        "label": "Ez 11:5"
+      },
+      {
+        "ordinal": 7309,
+        "index": 1,
+        "ref": "Jeremiah 30:13",
+        "sha": "48f9c91097acca702c973a8eda04ffe2c4bade5c",
+        "hebrew": "אֵֽין־דָּ֥ן דִּינֵ֖ךְ לְמָז֑וֹר רְפֻא֥וֹת תְּעָלָ֖ה אֵ֥ין לָֽךְ׃",
+        "label": "Je 30:13"
+      },
+      {
+        "ordinal": 7309,
+        "index": 2,
+        "ref": "Jeremiah 46:11",
+        "sha": "cb1af84a2e65a71c09049f653c2fce8fcea89d43",
+        "hebrew": "עֲלִ֤י גִלְעָד֙ וּקְחִ֣י צֳרִ֔י בְּתוּלַ֖ת בַּת־מִצְרָ֑יִם לַשָּׁוְא֙ הִרְבֵּ֣ית רְפֻא֔וֹת תְּעָלָ֖ה אֵ֥ין לָֽךְ׃",
+        "label": "46:11"
+      },
+      {
+        "ordinal": 7311,
+        "index": 1,
+        "ref": "Hosea 10:9",
+        "sha": "4cb50ad1388573a53e2124916c83d5c76502bbb2",
+        "hebrew": "מִימֵי֙ הַגִּבְעָ֔ה חָטָ֖אתָ יִשְׂרָאֵ֑ל שָׁ֣ם עָמָ֔דוּ לֹֽא־תַשִּׂיגֵ֧ם בַּגִּבְעָ֛ה מִלְחָמָ֖ה עַל־בְּנֵ֥י עַֽלְוָֽה׃",
+        "label": "Ho 10:9"
+      },
+      {
+        "ordinal": 7312,
+        "index": 1,
+        "ref": "Genesis 36:40",
+        "sha": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+        "hebrew": "וְ֠אֵלֶּה שְׁמ֞וֹת אַלּוּפֵ֤י עֵשָׂו֙ לְמִשְׁפְּחֹתָ֔ם לִמְקֹמֹתָ֖ם בִּשְׁמֹתָ֑ם אַלּ֥וּף תִּמְנָ֛ע אַלּ֥וּף עַֽלְוָ֖ה אַלּ֥וּף יְתֵֽת׃",
+        "label": "Gn 36:40"
+      },
+      {
+        "ordinal": 7312,
+        "index": 2,
+        "ref": "I Chronicles 1:51",
+        "sha": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+        "hebrew": "וַיָּ֖מָת הֲדָ֑ד וַיִּהְיוּ֙ אַלּוּפֵ֣י אֱד֔וֹם אַלּ֥וּף תִּמְנָ֛ע אַלּ֥וּף עַֽלְוָ֖ה אַלּ֥וּף יְתֵֽת׃",
+        "label": "1 Ch 1:51"
+      },
+      {
+        "ordinal": 7313,
+        "index": 1,
+        "ref": "Genesis 36:23",
+        "sha": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+        "hebrew": "וְאֵ֙לֶּה֙ בְּנֵ֣י שׁוֹבָ֔ל עַלְוָ֥ן וּמָנַ֖חַת וְעֵיבָ֑ל שְׁפ֖וֹ וְאוֹנָֽם׃",
+        "label": "Gn 36:23"
+      },
+      {
+        "ordinal": 7313,
+        "index": 2,
+        "ref": "I Chronicles 1:40",
+        "sha": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+        "hebrew": "בְּנֵ֣י שׁוֹבָ֔ל עַלְיָ֧ן וּמָנַ֛חַת וְעֵיבָ֖ל שְׁפִ֣י וְאוֹנָ֑ם וּבְנֵ֥י צִבְע֖וֹן אַיָּ֥ה וַעֲנָֽה׃",
+        "label": "1 Ch 1:40"
+      },
+      {
+        "ordinal": 7315,
+        "index": 1,
+        "ref": "Isaiah 5:14",
+        "sha": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+        "hebrew": "לָכֵ֗ן הִרְחִ֤יבָה שְּׁאוֹל֙ נַפְשָׁ֔הּ וּפָעֲרָ֥ה פִ֖יהָ לִבְלִי־חֹ֑ק וְיָרַ֨ד הֲדָרָ֧הּ וַהֲמוֹנָ֛הּ וּשְׁאוֹנָ֖הּ וְעָלֵ֥ז בָּֽהּ׃",
+        "label": "Is 5:14"
+      }
+    ]
+  },
+  "notes": [
+    {
+      "ordinal": 7306,
+      "status": "CONTEXTO_COMPATIVEL",
+      "note": "מעלות רוחכם em Ez 11.5: aquilo que sobe ao espírito, pensamentos."
+    },
+    {
+      "ordinal": 7309,
+      "status": "CONTEXTO_COMPATIVEL",
+      "note": "Jr 30.13 e 46.11: רפאות תעלה, cura/cicatrização em contexto figurado."
+    },
+    {
+      "ordinal": 7311,
+      "status": "CONTEXTO_E_REMISSAO_COMPATIVEIS",
+      "note": "Os 10.9 contém עַלְוָה; remissão a עַוְלָה confirmada reciprocamente pelo ordinal 7083. Metátese é análise dos autores."
+    },
+    {
+      "ordinal": 7312,
+      "status": "CONTEXTO_COMPATIVEL",
+      "note": "Gn 36.40 e 1Cr 1.51: nome edomita. UXLC registra Kt עליה e Qr עַלְוָה.",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "עליה"
+        },
+        {
+          "kind": "q",
+          "text": "עַֽלְוָ֖ה"
+        }
+      ]
+    },
+    {
+      "ordinal": 7313,
+      "status": "DIVERGENCIA_DOCUMENTAL_A_INVESTIGAR",
+      "note": "Gn 36.23 contém עַלְוָן; 1Cr 1.40 apresenta עַלְיָן no UXLC e não há Kt/Qr registrado no módulo instalado, embora a fonte BDB indique Qr e Kt עלין. Não homologar sem investigação.",
+      "variants": null
+    },
+    {
+      "ordinal": 7315,
+      "status": "CONTEXTO_COMPATIVEL",
+      "note": "Is 5.14: adjetivo substantivado עָלֵז, aquele que exulta."
+    }
+  ],
+  "lexical_inventory": {
+    "index_sha": "337d87f1f730ae0588ad6298d5e2b9a1468244c7",
+    "targets": [
+      {
+        "ref": "BDB, עָלָה",
+        "ordinals": [
+          7293
+        ]
+      },
+      {
+        "ref": "BDB, עַל",
+        "ordinals": [
+          7287
+        ]
+      },
+      {
+        "ref": "BDB, לוה",
+        "ordinals": [
+          4856
+        ]
+      },
+      {
+        "ref": "BDB, לוּן",
+        "ordinals": [
+          4879
+        ]
+      },
+      {
+        "ref": "BDB, עַוְלָה",
+        "ordinals": [
+          7083
+        ]
+      },
+      {
+        "ref": "BDB, לָעַב",
+        "ordinals": [
+          4953
+        ]
+      }
+    ],
+    "limits": "Seis destinos confrontados documentalmente, incluindo remissão textual sem âncora do ordinal 7311. Teste em navegador e demais âncoras lexicais pendentes.",
+    "verified": [
+      {
+        "origin": 7311,
+        "destination": 7083,
+        "source": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+        "status": "COMPATIVEL",
+        "note": "Artigo עַוְלָה contém remissão recíproca explícita a עַלְוָה e Os 10.9, com leitura alternativa de Now.",
+        "evidence": "n dir=\"rtl\">בֶּן־ע׳</span> <a data-ref=\"Psalms 89:23\" href=\"/Psalms.89.23\">ψ 89:23</a>, cf. <a ,=\"\" data-ref=\"BDB, עַלְוָה\" dir=\"rtl\" href=\"/BDB,_עַלְוָה\">בְּנֵי עַלְוָה</a> <a data-ref=\"Hosea 10:9\" href=\"/Hosea.10.9\">Ho 10:9</a> (read <span dir=\"rtl\">עַוְלָה</span> Now); <span dir=\"rtl\">אישׁ מרמה וע׳</span> <a data-ref=\"Psalms 43:1\" href=\"/Psalms.43.1\">ψ 43:1</a>; <span dir=\"rtl\">בע׳</span> <a data-ref=\"Isaiah 61:8\" hr"
+      },
+      {
+        "origin": 7318,
+        "destination": 7293,
+        "source": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+        "status": "COMPATIVEL_RAIZ",
+        "note": "Raiz verbal de subir; artigos derivados no grupo documental, fonte original disponível mesmo retida editorialmente.",
+        "evidence": {
+          "ordinal": 7293,
+          "ref": "BDB, עָלָה",
+          "excerpt": "<big><big><span dir=\"rtl\">עָלָה</span></big></big><sub>890</sub><big></big>  <strong>vb.</strong> go up, ascend, climb <strong>(</strong>NH id.<em>;</em> MI <sup>33 (?)</sup>; Ph. <span dir=\"rtl\">עלה</span>; Assyrian <em>elû</em>; Arabic <span dir=\"rtl\">عَلَا</span>; 𝔗 and Syriac in der. species; cf. perhaps Ethiopic ለዐለ: (for ለዐዐለ: ዐልዐለ: Di <sup>"
+        }
+      },
+      {
+        "origin": 7319,
+        "destination": 7287,
+        "source": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+        "status": "DIVERGENCIA",
+        "note": "Remete à entrada עַל que encaminha à raiz עָלָה, não ao artigo prepositivo עַל² (7310), que documenta עֲלֵי. Investigar antes de admitir.",
+        "evidence": {
+          "ordinal": 7287,
+          "ref": "BDB, עַל",
+          "excerpt": "<big><span dir=\"rtl\">עַל</span></big>  v. <a data-ref=\"BDB, עָלָה\" href=\"/BDB,_עָלָה\", dir=\"rtl\">עלה</a>."
+        }
+      },
+      {
+        "origin": 7320,
+        "destination": 4856,
+        "source": "843d56e8cd1451429f37e6cf493d48739880c8cd",
+        "status": "DIVERGENCIA",
+        "note": "Rótulo עלוה, destino לוה (raiz de torcer/enrolar); não demonstra o nome edomita. Conferir fac-símile.",
+        "evidence": {
+          "ordinal": 4856,
+          "ref": "BDB, לוה",
+          "excerpt": "III. <big><big><span dir=\"rtl\">לוה</span></big></big>  <strong>(</strong>√ of foll.; cf. Arabic <span dir=\"rtl\">لَوَى</span> <em>turn, twist, wind;</em> Assyrian <em>lamû</em>, <em>surround, encircle;</em> Dl<sup>HWB 368</sup> Jen<sup>ZMG xliii (1889), 201</sup><strong>)</strong>."
+        }
+      },
+      {
+        "origin": 7320,
+        "destination": 4879,
+        "source": "843d56e8cd1451429f37e6cf493d48739880c8cd",
+        "status": "DIVERGENCIA",
+        "note": "Rótulo עלון, destino לוּן (pernoitar); não demonstra o nome edomita. Conferir fac-símile.",
+        "evidence": {
+          "ordinal": 4879,
+          "ref": "BDB, לוּן",
+          "excerpt": "I. <big><big><span dir=\"rtl\">לוּן</span>, <span dir=\"rtl\">לִין</span></big></big>  . <strong>vb.</strong> lodge, pass the night, fig. <strong>abide (</strong>NH <span dir=\"rtl\">לִינָה</span> n. <em>lodging, spending the night;</em> cf. Nö<sup>ZMG xxxvii (1883), 535 ff.</sup>; according to Thes kindred with <span dir=\"rtl\">לַיְלָה</span> (q.v. infra"
+        }
+      },
+      {
+        "origin": 7310,
+        "destination": 4953,
+        "source": "4b84207018b3a890cf96c3af0d568fedc85d843b",
+        "status": "DIVERGENCIA",
+        "note": "Rótulo לב, destino לָעַב (zombar), incompatível com a expressão עלה על לב.",
+        "evidence": {
+          "ordinal": 4953,
+          "ref": "BDB, לָעַב",
+          "excerpt": "† <big><big>[<span dir=\"rtl\">לָעַב</span>]</big></big>  <strong>vb. jest (</strong>NH Hiph. <em>id.;</em> 𝔗 <span dir=\"rtl\">לְעַב</span> Ethpa. <em>id.;</em> Syriac <span dir=\"rtl\">ܠܥܰܒ</span> Ethpa. <em>mock, delight oneself, be greedy;</em> Arabic <span dir=\"rtl\">لَعِبَ</span> <em>play, sport, jest</em><strong>)</strong>;—only<br><strong>Hiph.</"
+        }
+      }
+    ]
+  },
+  "limits": "Sem admissão; rascunhos preservados, formatador, regressão e revisão final pendentes.",
+  "investigation_7310": {
+    "ref": "Exodus 20:23",
+    "label": "Ex 20:26",
+    "sha": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+    "verse23": "לֹ֥א תַעֲשׂ֖וּן אִתִּ֑י אֱלֹ֤הֵי כֶ֙סֶף֙ וֵאלֹהֵ֣י זָהָ֔ב לֹ֥א תַעֲשׂ֖וּ לָכֶֽם׃",
+    "verse26": "וְלֹֽא־תַעֲלֶ֥ה בְמַעֲלֹ֖ת עַֽל־מִזְבְּחִ֑י אֲשֶׁ֛ר לֹֽא־תִגָּלֶ֥ה עֶרְוָתְךָ֖ עָלָֽיו׃",
+    "note": "O UXLC instalado confirma o rótulo 20.26: proibição de subir por degraus ao altar, com עַל־מִזְבְּחִי. O data-ref 20.23 aponta para a proibição de fazer deuses de prata e ouro, sem a construção citada. A tabela de correções protegida db77a69e071ac47e7703f5589b362827690589fb não contém Exodus 20:23 → Exodus 20:26. Divergência impeditiva de admissão, sem autorização de alteração da tabela.",
+    "status": "DIVERGENCIA_DESTINO_CONFIRMADA"
+  }
+}
