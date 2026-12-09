@@ -6642,7 +6642,7 @@
       "anchors_identified": 272,
       "census_biblical_anchors_retrieved": 50,
       "census_lexical_anchors_examined": 0,
-      "limits": "19 rascunhos integrais provisórios preservados; 7310 parcialmente traduzido em 2 segmentos contíguos (19928/126380 caracteres UTF-16, 195 âncoras, 792 marcadores; 106452 caracteres pendentes), censo e revisão semântica provisória completos para 7301, 7302 e 7303 (42 capítulos/50 âncoras). Restam revisão, censo, tradução integral de 7310, formatador e regressão. Nenhum artigo novo admitido ou retido.",
+      "limits": "19 rascunhos integrais provisórios preservados; 7310 parcialmente traduzido em 6 segmentos contíguos (65643/126380 caracteres UTF-16, 662 âncoras, 2576 marcadores; 60737 caracteres pendentes), até II.6; próxima seção II.7. Censos contextuais e revisões provisórias de 7301–7303 preservados (42 capítulos/50 âncoras). Nenhuma admissão ou retenção formal; censo, revisão semântica, formatador e regressão pendentes para os demais artigos.",
       "census_completed_ordinals": [
         7301,
         7302,
@@ -6664,15 +6664,26 @@
         "revisions_7301": 7
       },
       "translation_7310": {
-        "path": "relatorios/bdbh-pt-2026-12-09-07310-traducao-segmentar-PARCIAL.json",
-        "sha": "bbfb4918395f6d1feddf98274ddfc48e60f59ef9",
+        "path": "relatorios/bdbh-pt-2026-12-09-07310-traducao-segmentar-PARCIAL-2.json",
+        "sha": "467b06bc357f88a0f527eeaf9426044da5d668ce",
         "status": "TRADUCAO_SEGMENTAR_PROVISORIA_NAO_ADMITIDA",
         "source_total_utf16": 126380,
-        "next_start_utf16": 19928,
-        "remaining_utf16": 106452,
-        "segments": 2,
-        "anchors": 195,
-        "markers": 792
+        "next_start_utf16": 65643,
+        "remaining_utf16": 60737,
+        "segments": 6,
+        "anchors": 662,
+        "markers": 2576,
+        "previous_checkpoint": {
+          "path": "relatorios/bdbh-pt-2026-12-09-07310-traducao-segmentar-PARCIAL.json",
+          "sha": "bbfb4918395f6d1feddf98274ddfc48e60f59ef9",
+          "status": "TRADUCAO_SEGMENTAR_PROVISORIA_NAO_ADMITIDA",
+          "source_total_utf16": 126380,
+          "next_start_utf16": 19928,
+          "remaining_utf16": 106452,
+          "segments": 2,
+          "anchors": 195,
+          "markers": 792
+        }
       },
       "census_7302": {
         "path": "relatorios/bdbh-pt-2026-12-09-07302-censo-revisao-PARCIAL.json",
