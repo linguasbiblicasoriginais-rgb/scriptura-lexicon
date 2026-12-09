@@ -1,0 +1,245 @@
+{
+  "module": 74,
+  "range": [
+    7301,
+    7320
+  ],
+  "status": "ADMISSAO_PARCIAL_COM_RETENCOES",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "parent_head": "97c71304cc0d3081419ffe3f8ed22981ac89f053",
+  "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
+  "segment_blob": "63f2129653b87a8d1a858ef8f5e4a8b61f53af6e",
+  "overlay_blob": "c5bf75867e25593116a56f02eeb80d896767055f",
+  "admitted": [
+    7301,
+    7302,
+    7303,
+    7306,
+    7308,
+    7309,
+    7311,
+    7312,
+    7314,
+    7315,
+    7316,
+    7317,
+    7318
+  ],
+  "held": [
+    {
+      "ordinal": 7304,
+      "ref": "BDB, מַעֲלֶה",
+      "reason": "Remissões a גּוּר 1733 (verbo sojourn) e צִיץ² (remissão a צוּץ), incompatíveis com os topônimos גּוּר² (2Rs 9.27) e צִיץ⁴ (2Cr 20.16).",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7307,
+      "ref": "BDB, מַעֲלָה²",
+      "reason": "Êx 20.26 no rótulo, data-ref Êx 20.23 (proibição de imagens), não degraus do altar; tabela não autoriza emenda.",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7310,
+      "ref": "BDB, עַל²",
+      "reason": "Êx 20.26→20.23 e remissão לב→לָעַב; censo e revisão semântica dos 12 segmentos pendentes, rascunho integral preservado.",
+      "draft_blob": "63f2129653b87a8d1a858ef8f5e4a8b61f53af6e"
+    },
+    {
+      "ordinal": 7313,
+      "ref": "BDB, עַלְוָן",
+      "reason": "1Cr 1.40 UXLC עַלְיָן sem Kt/Qr instalado, BDB indica Qr e Kt עלין.",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7319,
+      "ref": "BDB, עֲלֵי",
+      "reason": "Destino 7287 encaminha a עָלָה, não ao artigo prepositivo 7310.",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    },
+    {
+      "ordinal": 7320,
+      "ref": "BDB, עַלְיָה",
+      "reason": "Rótulos עלוה/עלון apontam a raízes לוה (torcer) e לוּן (pernoitar), incompatíveis com nomes edomitas.",
+      "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2"
+    }
+  ],
+  "pending": [
+    7305
+  ],
+  "records": [
+    {
+      "ordinal": 7301,
+      "ref": "BDB, עֶלְיוֹן",
+      "note": "Três sentidos, elevação, superioridade espacial e rei davídico; sete emendas do relatório anterior; hipótese de leitura preservada.",
+      "revision": [
+        {
+          "before": "<em>superior</em> Bete-Horom",
+          "after": "Bete-Horom <em>superior</em>",
+          "reason": "Ordem atributiva natural em português."
+        },
+        {
+          "before": "<em>superior</em> (oposto a inferior)",
+          "after": "<em>o superior</em> (oposto a inferior)",
+          "reason": "Preservar o artigo definido de the upper."
+        },
+        {
+          "before": "(<em>mais alto</em> cesto)",
+          "after": "(cesto <em>mais alto</em>)",
+          "reason": "Ordem natural; superlativo preservado."
+        },
+        {
+          "before": "<em>superior</em> reservatório",
+          "after": "reservatório <em>superior</em>",
+          "reason": "Ordem natural."
+        },
+        {
+          "before": "<em>mais alta</em> câmara lateral",
+          "after": "câmara lateral <em>mais alta</em>",
+          "reason": "Ordem natural."
+        },
+        {
+          "before": "<em>superiores</em> câmaras",
+          "after": "câmaras <em>superiores</em>",
+          "reason": "Ordem natural."
+        },
+        {
+          "before": "supra.",
+          "after": "acima.",
+          "reason": "Traduzir remissão adverbial."
+        }
+      ],
+      "tags": 87,
+      "anchors": 19
+    },
+    {
+      "ordinal": 7302,
+      "ref": "BDB, עֶלְיוֹן²",
+      "note": "Altíssimo, nome divino, nomes compostos e alternativa monarcas/príncipes angélicos preservados.",
+      "revision": null,
+      "tags": 84,
+      "anchors": 30
+    },
+    {
+      "ordinal": 7303,
+      "ref": "BDB, מֹ֫עַל²",
+      "note": "Elevação das mãos Ne 8.6; gênero conjectural preservado.",
+      "revision": null,
+      "tags": 14,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7306,
+      "ref": "BDB, מַעֲלָה",
+      "note": "O que sobe ao espírito, pensamentos Ez 11.5.",
+      "revision": null,
+      "tags": 10,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7308,
+      "ref": "BDB, תְּעָלָה",
+      "note": "Curso de água, irrigação, chuva, aqueduto e vala; Jr 30.13 pertence à morfologia e ao uso de cura do homônimo.",
+      "revision": null,
+      "tags": 51,
+      "anchors": 12
+    },
+    {
+      "ordinal": 7309,
+      "ref": "BDB, תְּעָלָה²",
+      "note": "Cicatrização, nova carne e pele; Jr 30.13 e 46.11 figurados.",
+      "revision": null,
+      "tags": 12,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7311,
+      "ref": "BDB, עַלְוָה",
+      "note": "Metátese e remissão recíproca ao ordinal 7083, Os 10.9.",
+      "revision": {
+        "before": "† I. <big><span dir=\"rtl\">עַלְוָה</span></big>  metátese de <span dir=\"rtl\">עַוְלָה</span> (q.v.) <a data-ref=\"Hosea 10:9\" href=\"/Hosea.10.9\">Ho 10:9</a>.",
+        "after": "† I. <big><span dir=\"rtl\">עַלְוָה</span></big>  metátese de <span dir=\"rtl\">עַוְלָה</span> (v. esse verbete) <a data-ref=\"Hosea 10:9\" href=\"/Hosea.10.9\">Ho 10:9</a>."
+      },
+      "tags": 8,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7312,
+      "ref": "BDB, עַלְוָה²",
+      "note": "Nome edomita, Kt/Qr em 1Cr 1.51 e testemunhos gregos.",
+      "revision": {
+        "before": "† II. <big><span dir=\"rtl\">עַלְוָה</span></big>  <strong>n.pr.m.</strong> em Edom <a data-ref=\"Genesis 36:40\" href=\"/Genesis.36.40\">Gn 36:40</a> (P) = <a data-ref=\"I Chronicles 1:51\" href=\"/I_Chronicles.1.51\">1 Ch 1:51</a> Qr (Kt <span dir=\"rtl\">עליה</span>), 𝔊 Γωλα; 𝔊L<sup>Chr</sup> Αλουα.",
+        "after": "† II. <big><span dir=\"rtl\">עַלְוָה</span></big>  <strong>n. próp. m.</strong> em Edom <a data-ref=\"Genesis 36:40\" href=\"/Genesis.36.40\">Gn 36:40</a> (P) = <a data-ref=\"I Chronicles 1:51\" href=\"/I_Chronicles.1.51\">1 Ch 1:51</a> Qr (Kt <span dir=\"rtl\">עליה</span>), 𝔊 Γωλα; 𝔊L<sup>Chr</sup> Αλουα."
+      },
+      "tags": 14,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7314,
+      "ref": "BDB, עָלַז",
+      "note": "Qal, formas e usos de exultar; 25 destinos lidos, paralelos e variantes conservados; עלץ remete reciprocamente a עלז no ordinal 7355.",
+      "revision": {
+        "before": "† <big><big>[<span dir=\"rtl\">עָלַז</span>]</big></big>  <strong>v. exultar (</strong>‖ forma de <span dir=\"rtl\">עלץ</span> q.v.; cf. fenício n.pr.m. <span dir=\"rtl\">נבעלז</span><strong>)</strong>;—<br><strong>Qal</strong>  imperf. 3 m. sing. <span dir=\"rtl\">יַעֲלֹז</span> <a data-ref=\"Psalms 96:12\" href=\"/Psalms.96.12\">ψ 96:12</a>; 1 sing. <span dir=\"rtl\">וָאֶעְלֹז</span> <a data-ref=\"Jeremiah 15:17\" href=\"/Jeremiah.15.17\">Je 15:17</a>; <span dir=\"rtl\">אֶעֱלֹ֑זָה</span> <a data-ref=\"Psalms 60:8\" href=\"/Psalms.60.8\">ψ 60:8</a>; <a data-ref=\"Psalms 108:8\" href=\"/Psalms.108.8\">108:8</a>; 3 m. pl. <span dir=\"rtl\">יַעְלְזוּ</span> <a data-ref=\"Psalms 149:5\" href=\"/Psalms.149.5\">149:5</a>, <span dir=\"rtl\">יַעֲ֑לֹזוּ</span> <a data-ref=\"Jeremiah 51:39\" href=\"/Jeremiah.51.39\">Je 51:39</a> <a data-ref=\"Psalms 94:3\" href=\"/Psalms.94.3\">ψ 94:3</a>, etc.; imperat. f. sing. <span dir=\"rtl\">עָלְזִי</span> <a data-ref=\"Zephaniah 3:14\" href=\"/Zephaniah.3.14\">Zp 3:14</a>; m. pl. <span dir=\"rtl\">עִלְזוּ</span> <a data-ref=\"Psalms 68:5\" href=\"/Psalms.68.5\">ψ 68:5</a>; inf. constr. <span dir=\"rtl\">לַעֲלוֹז</span> <a data-ref=\"Isaiah 23:12\" href=\"/Isaiah.23.12\">Is 23:12</a>;—<em>exultar, triunfar</em> <a data-ref=\"Isaiah 23:12\" href=\"/Isaiah.23.12\">Is 23:12</a> <a data-ref=\"Jeremiah 15:17\" href=\"/Jeremiah.15.17\">Je 15:17</a>; dos inimigos de Israel <a data-ref=\"II Samuel 1:20\" href=\"/II_Samuel.1.20\">2 S 1:20</a>; <a data-ref=\"Jeremiah 50:11\" href=\"/Jeremiah.50.11\">Je 50:11</a> (‖ <span dir=\"rtl\">שׂמח</span>), dos ímpios <a data-ref=\"Psalms 94:3\" href=\"/Psalms.94.3\">ψ 94:3</a> <a data-ref=\"Jeremiah 11:15\" href=\"/Jeremiah.11.15\">Je 11:15</a>; de Israel <a data-ref=\"Zephaniah 3:14\" href=\"/Zephaniah.3.14\">Zp 3:14</a> (+ <span dir=\"rtl\">שִׂמְחִי</span>), <span dir=\"rtl\">בְּי׳ אֶע׳</span> <a data-ref=\"Habakkuk 3:18\" href=\"/Habakkuk.3.18\">Hb 3:18</a> <em>em</em> <span dir=\"rtl\">י׳</span> <em>exultarei</em> (‖ <span dir=\"rtl\">אָגִילָה</span>), <a data-ref=\"Psalms 149:5\" href=\"/Psalms.149.5\">ψ 149:5</a>; <span dir=\"rtl\">ע׳ לְכָּנָיו</span> <a data-ref=\"Psalms 68:5\" href=\"/Psalms.68.5\">68:5</a>; suj. <span dir=\"rtl\">לִבִּי</span> <a data-ref=\"Psalms 28:7\" href=\"/Psalms.28.7\">28:7</a>, <span dir=\"rtl\">כִּלְיוֹתָ֑י</span> <a data-ref=\"Proverbs 23:16\" href=\"/Proverbs.23.16\">Pr 23:16</a>; fig. do campo <a data-ref=\"Psalms 96:12\" href=\"/Psalms.96.12\">ψ 96:12</a> (‖ <span dir=\"rtl\">רָנַן</span>); de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 60:8\" href=\"/Psalms.60.8\">ψ 60:8</a> = <a data-ref=\"Psalms 108:8\" href=\"/Psalms.108.8\">108:8</a>.",
+        "after": "† <big><big>[<span dir=\"rtl\">עָלַז</span>]</big></big>  <strong>v. exultar (</strong>‖ forma de <span dir=\"rtl\">עלץ</span> (v. esse verbete); cf. fenício n. próp. m. <span dir=\"rtl\">נבעלז</span><strong>)</strong>;—<br><strong>Qal</strong>  imperf. 3 m. sing. <span dir=\"rtl\">יַעֲלֹז</span> <a data-ref=\"Psalms 96:12\" href=\"/Psalms.96.12\">ψ 96:12</a>; 1 sing. <span dir=\"rtl\">וָאֶעְלֹז</span> <a data-ref=\"Jeremiah 15:17\" href=\"/Jeremiah.15.17\">Je 15:17</a>; <span dir=\"rtl\">אֶעֱלֹ֑זָה</span> <a data-ref=\"Psalms 60:8\" href=\"/Psalms.60.8\">ψ 60:8</a>; <a data-ref=\"Psalms 108:8\" href=\"/Psalms.108.8\">108:8</a>; 3 m. pl. <span dir=\"rtl\">יַעְלְזוּ</span> <a data-ref=\"Psalms 149:5\" href=\"/Psalms.149.5\">149:5</a>, <span dir=\"rtl\">יַעֲ֑לֹזוּ</span> <a data-ref=\"Jeremiah 51:39\" href=\"/Jeremiah.51.39\">Je 51:39</a> <a data-ref=\"Psalms 94:3\" href=\"/Psalms.94.3\">ψ 94:3</a>, etc.; imperat. f. sing. <span dir=\"rtl\">עָלְזִי</span> <a data-ref=\"Zephaniah 3:14\" href=\"/Zephaniah.3.14\">Zp 3:14</a>; m. pl. <span dir=\"rtl\">עִלְזוּ</span> <a data-ref=\"Psalms 68:5\" href=\"/Psalms.68.5\">ψ 68:5</a>; inf. constr. <span dir=\"rtl\">לַעֲלוֹז</span> <a data-ref=\"Isaiah 23:12\" href=\"/Isaiah.23.12\">Is 23:12</a>;—<em>exultar, triunfar</em> <a data-ref=\"Isaiah 23:12\" href=\"/Isaiah.23.12\">Is 23:12</a> <a data-ref=\"Jeremiah 15:17\" href=\"/Jeremiah.15.17\">Je 15:17</a>; dos inimigos de Israel <a data-ref=\"II Samuel 1:20\" href=\"/II_Samuel.1.20\">2 S 1:20</a>; <a data-ref=\"Jeremiah 50:11\" href=\"/Jeremiah.50.11\">Je 50:11</a> (‖ <span dir=\"rtl\">שׂמח</span>), dos ímpios <a data-ref=\"Psalms 94:3\" href=\"/Psalms.94.3\">ψ 94:3</a> <a data-ref=\"Jeremiah 11:15\" href=\"/Jeremiah.11.15\">Je 11:15</a>; de Israel <a data-ref=\"Zephaniah 3:14\" href=\"/Zephaniah.3.14\">Zp 3:14</a> (+ <span dir=\"rtl\">שִׂמְחִי</span>), <span dir=\"rtl\">בְּי׳ אֶע׳</span> <a data-ref=\"Habakkuk 3:18\" href=\"/Habakkuk.3.18\">Hb 3:18</a> <em>em</em> <span dir=\"rtl\">י׳</span> <em>exultarei</em> (‖ <span dir=\"rtl\">אָגִילָה</span>), <a data-ref=\"Psalms 149:5\" href=\"/Psalms.149.5\">ψ 149:5</a>; <span dir=\"rtl\">ע׳ לְכָּנָיו</span> <a data-ref=\"Psalms 68:5\" href=\"/Psalms.68.5\">68:5</a>; suj. <span dir=\"rtl\">לִבִּי</span> <a data-ref=\"Psalms 28:7\" href=\"/Psalms.28.7\">28:7</a>, <span dir=\"rtl\">כִּלְיוֹתָ֑י</span> <a data-ref=\"Proverbs 23:16\" href=\"/Proverbs.23.16\">Pr 23:16</a>; fig. do campo <a data-ref=\"Psalms 96:12\" href=\"/Psalms.96.12\">ψ 96:12</a> (‖ <span dir=\"rtl\">רָנַן</span>); de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 60:8\" href=\"/Psalms.60.8\">ψ 60:8</a> = <a data-ref=\"Psalms 108:8\" href=\"/Psalms.108.8\">108:8</a>."
+      },
+      "tags": 109,
+      "anchors": 25
+    },
+    {
+      "ordinal": 7315,
+      "ref": "BDB, עָלֵז",
+      "note": "Adjetivo substantivado em Is 5.14.",
+      "revision": null,
+      "tags": 10,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7316,
+      "ref": "BDB, עַלִּיז",
+      "note": "Adjetivo de cidade e pessoas; גַּאֲוָה 1556 contém Is 13.3 e Sf 3.11.",
+      "revision": null,
+      "tags": 38,
+      "anchors": 8
+    },
+    {
+      "ordinal": 7317,
+      "ref": "BDB, עֲלָטָה",
+      "note": "Trevas densas; hipótese de metátese atribuída, formas árabes, verbo masculino e emenda em Gn 15.17, contexto de Ez 12.",
+      "revision": null,
+      "tags": 42,
+      "anchors": 4
+    },
+    {
+      "ordinal": 7318,
+      "ref": "BDB, עֵלִי²",
+      "note": "Cinco formas e remissão à raiz עָלָה 7293, disponível na fonte inglesa.",
+      "revision": null,
+      "tags": 14,
+      "anchors": 1
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "changed": 13,
+    "unchanged": 87,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedAnchors": 107,
+    "admittedTags": 493,
+    "manifest_before": 2253,
+    "manifest_after": 2254
+  },
+  "census_reports": [
+    "1a8d687983da6d24893c385a1676de5d8956db54",
+    "587e322c635668c3a8a74a9817f3b676401e2028",
+    "bb993b0b7e172d045cbb63c1612eb68ef1f7dfe4",
+    "ac235a075855a462609f2930a2699202160fbf16",
+    "9b0a301d39e7b34b1f395360b6284ff1baaff1d1",
+    "83bfd6db8180e9ddd4cd279b269abdce21162331",
+    "f930a1d2c302d95fdfa0b1fc3b46f5b420c2b500",
+    "4ee60bcba04c4b77a2e56c3378f402e2992d4af2",
+    "76862572c0352d0377c7395b61f8a7ab4f6e425b",
+    "60a47e18016e1f24a32d0dd33b0d7fc0f51244ed"
+  ],
+  "limits": "Censo 7305 e 7310 pendente; retenção 7310 por divergência comprovada, não indica conclusão de revisão semântica. DOM, fac-símile, auditoria atômica e build NÃO TESTADOS; integração/publicação pendentes."
+}
