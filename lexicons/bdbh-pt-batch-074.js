@@ -198,6 +198,66 @@ window.ScripturaBDBHpt.batch074={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07301-07320-admissao-PARCIAL.json"
+    },
+    {
+      "ordinal": 7321,
+      "headword": "עָלַל",
+      "ref": "BDB, עָלַל",
+      "html": "† I. <big><big>[<span dir=\"rtl\">עָלַל</span>]</big></big>  <strong>v. Poʿēl</strong>, <strong>agir arbitrariamente</strong> (para com) <strong>(</strong>hebr. pós-bíblico id., <em>tratar</em> (raro), e derivados; árabe <span dir=\"rtl\">عَلَّ</span> <em>fazer algo</em> (beber, bater, dar) <em>uma segunda vez</em>, ii. <em>distrair, ocupar</em>, v. <em>distrair-se, ocupar-se com</em> (alimento, uma mulher etc.); siríaco <span dir=\"rtl\">ܥܶܠܬܳܐ</span> <em>causa, ocasião, assunto</em><strong>)</strong>;—<em>tratar severamente</em>, sempre com ל de pessoa: perf. 2 m.s. <span dir=\"rtl\">עוֹלַלְתָּ לִי</span> <a data-ref=\"Lamentations 1:22\" href=\"/Lamentations.1.22\">La 1:22</a> <em>como me trataste severamente</em> (em castigo, suj. <span dir=\"rtl\">י׳</span>); <span dir=\"rtl\">לְמִי ע׳</span> <a data-ref=\"Lamentations 2:20\" href=\"/Lamentations.2.20\">2:20</a> <em>a quem trataste</em> assim <em>severamente?</em> 3 f.s. <span dir=\"rtl\">עֵינִי עוֹלְלָה לְנַפְשִׁי</span> <a data-ref=\"Lamentations 3:51\" href=\"/Lamentations.3.51\">3:51</a> <em>meu olho me trata severamente</em>, isto é, causa-me dor (?; texto duvidoso; cf. Perles<sup>Anal. 18</sup> Bu). imper. m.s. <span dir=\"rtl\">עוֹלֵל לָמוֹ</span> <a data-ref=\"Lamentations 1:22\" href=\"/Lamentations.1.22\">La 1:22</a> <em>trata-os severamente</em>.—V. também <span dir=\"rtl\">ע׳</span> <strong>denom.</strong> abaixo. <strong>Pōʿal</strong> perf. 3 m.s. <span dir=\"rtl\">מַכְאֹבִי אֲשֶׁר עוֹלַל לִי</span> <a data-ref=\"Lamentations 1:12\" href=\"/Lamentations.1.12\">La 1:12</a> <em>minha dor que me é severamente infligida</em>.<br><strong>Hithpa.</strong>  perf. <strong>1.</strong> <em>ocupar-se, distrair-se</em> com (cf. árabe V), sempre com ב de pessoa: 1 s. <span dir=\"rtl\">אֶת־אֲשֶׁר הִתְעַלַּלְתִּי בְּ׳</span> <a data-ref=\"Exodus 10:2\" href=\"/Exodus.10.2\">Ex 10:2</a> (J) <em>como eu</em> <span dir=\"rtl\">[י׳]</span> <em>fiz um brinquedo do</em> Egito; especialmente <em>tratar arbitrariamente, impiedosamente</em> (<span dir=\"rtl\">ב</span> de pessoa): 3 m.s. <span dir=\"rtl\">הִתְעַלֵּל</span> <a data-ref=\"I Samuel 6:6\" href=\"/I_Samuel.6.6\">1 S 6:6</a>; 2 f.s. <span dir=\"rtl\">הִתְעַלַּלְתְּ</span> <a data-ref=\"Numbers 22:29\" href=\"/Numbers.22.29\">Nu 22:29</a> (JE; a jumenta de Balaão); 3 pl. <span dir=\"rtl\">וְהִתְעַלְּלוּ</span> consec. <a data-ref=\"I Samuel 31:4\" href=\"/I_Samuel.31.4\">1 S 31:4</a> = <a data-ref=\"I Chronicles 10:4\" href=\"/I_Chronicles.10.4\">1 Ch 10:4</a>; <a data-ref=\"Jeremiah 38:19\" href=\"/Jeremiah.38.19\">Je 38:19</a>; imperf. 3 m.pl. <span dir=\"rtl\">וַיִּתְעַלְּלוּ־בָהּ</span> <a data-ref=\"Judges 19:25\" href=\"/Judges.19.25\">Ju 19:25</a> (de maltratar uma mulher; ‖ <span dir=\"rtl\">וַיֵּדְעוּ אֹתָהּ</span>). <strong>Hithpōʿ.</strong> inf. constr. <span dir=\"rtl\">לְהִתְעוֹלֵל עֲלִלוֹת</span> <a data-ref=\"Psalms 141:4\" href=\"/Psalms.141.4\">ψ 141:4</a> <em>praticar uma prática</em> na perversidade (talvez denom.).",
+      "source_blob_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+      "preview": "† I. [ עָלַל ] v. Poʿēl , agir arbitrariamente (para com) ( hebr. pós-bíblico id., tratar (raro), e derivados; árabe عَلَّ fazer algo (beber, bater, dar) uma segunda vez , ii. distrair, ocupar , v. distrair-se, ocupar-se",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-01.json"
+    },
+    {
+      "ordinal": 7322,
+      "headword": "עוֹלֵלוֹת",
+      "ref": "BDB, עוֹלֵלוֹת",
+      "html": "† <big><span dir=\"rtl\">עוֹלֵלוֹת</span></big>  <strong>s.f.pl. intens. respiga (</strong><em>passar uma segunda vez</em><strong>)</strong>;—<em>respiga</em> (de uvas e azeitonas; <span dir=\"rtl\">לֶקֶט</span> de cereais), sempre fig. de remanescente: abs. <span dir=\"rtl\">ע׳</span> <a data-ref=\"Isaiah 17:6\" href=\"/Isaiah.17.6\">Is 17:6</a> (‖ <span dir=\"rtl\">כְּנֹקֶף זַיִת</span>), <a data-ref=\"Isaiah 24:13\" href=\"/Isaiah.24.13\">24:13</a> (semelh.; ‖ <em>id.</em>, + <span dir=\"rtl\">בָּצִיר</span>), <a data-ref=\"Jeremiah 49:9\" href=\"/Jeremiah.49.9\">Je 49:9</a> (cf. <span dir=\"rtl\">בֹּצְרִים</span> v a) = <a data-ref=\"Obadiah 1:5\" href=\"/Obadiah.1.5\">Ob 5</a> (id.); constr. <span dir=\"rtl\">עֹלְלֹת בָּצִיר</span> <a data-ref=\"Micah 7:1\" href=\"/Micah.7.1\">Mi 7:1</a>; fig. de feito guerreiro <span dir=\"rtl\">עֹלְלוֹת אֶפְרַיִם</span> <a data-ref=\"Judges 8:2\" href=\"/Judges.8.2\">Ju 8:2</a> (oposto a <span dir=\"rtl\">בָּצִיר</span>).",
+      "source_blob_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+      "preview": "† עוֹלֵלוֹת s.f.pl. intens. respiga ( passar uma segunda vez ) ;— respiga (de uvas e azeitonas; לֶקֶט de cereais), sempre fig. de remanescente: abs. ע׳ Is 17:6 (‖ כְּנֹקֶף זַיִת ), 24:13 (semelh.; ‖ id. , + בָּצִיר ), Je",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-01.json"
+    },
+    {
+      "ordinal": 7323,
+      "headword": "עָלַל²",
+      "ref": "BDB, עָלַל²",
+      "html": "† <big>[<span dir=\"rtl\">עָלַל</span>]</big>  <strong>v. denom. Pōʿ. respigar</strong> (uvas ou azeitonas; <span dir=\"rtl\">לִקֵּט</span> de cereais);—imperf. 2 m.s. <span dir=\"rtl\">תְּעוֹלֵל</span> <a data-ref=\"Leviticus 19:10\" href=\"/Leviticus.19.10\">Lv 19:10</a> (obj. <span dir=\"rtl\">כֶּרֶם</span>; ‖ <span dir=\"rtl\">תְּלַקֵּט</span>), <a data-ref=\"Deuteronomy 24:21\" href=\"/Deuteronomy.24.21\">Dt 24:21</a> (abs., + <span dir=\"rtl\">אַחֲרֶיךָ</span>); 3 m.pl. fig. (+ inf. abs.) <span dir=\"rtl\">עוֹלֵל יְעוֹלְלוּ כַגֶּפֶן שְׁאֵרִית יִשְׂרָאֵל</span> <a data-ref=\"Jeremiah 6:9\" href=\"/Jeremiah.6.9\">Je 6:9</a>; <span dir=\"rtl\">וַיְעֹלְלֻהוּ</span> <a data-ref=\"Judges 20:45\" href=\"/Judges.20.45\">Ju 20:45</a> <em>fizeram deles uma respiga</em> (isto é, feriram os fugitivos).",
+      "source_blob_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+      "preview": "† [ עָלַל ] v. denom. Pōʿ. respigar (uvas ou azeitonas; לִקֵּט de cereais);—imperf. 2 m.s. תְּעוֹלֵל Lv 19:10 (obj. כֶּרֶם ; ‖ תְּלַקֵּט ), Dt 24:21 (abs., + אַחֲרֶיךָ ); 3 m.pl. fig. (+ inf. abs.) עוֹלֵל יְעוֹלְלוּ כַגֶ",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-01.json"
+    },
+    {
+      "ordinal": 7325,
+      "headword": "עֲלִילִיָּה",
+      "ref": "BDB, עֲלִילִיָּה",
+      "html": "† <big><span dir=\"rtl\">עֲלִילִיָּה</span></big>  <strong>s.f.</strong> (Kö<sup>ii. 1, 204</sup>) <strong>ato</strong>;—de <span dir=\"rtl\">י׳</span>, <span dir=\"rtl\">רַב הָע׳</span> <a data-ref=\"Jeremiah 32:19\" href=\"/Jeremiah.32.19\">Je 32:19</a> (‖ <span dir=\"rtl\">גְּדֹל הָעֵצָה</span>); mas leia-se provavelmente <span dir=\"rtl\">הָעֲלִילָה</span>.",
+      "source_blob_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+      "preview": "† עֲלִילִיָּה s.f. (Kö ii. 1, 204 ) ato ;—de י׳ , רַב הָע׳ Je 32:19 (‖ גְּדֹל הָעֵצָה ); mas leia-se provavelmente הָעֲלִילָה .",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-09-07321-07340-revisao-admissao-PARCIAL-01.json"
     }
   ]
 };
