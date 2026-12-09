@@ -1,0 +1,572 @@
+{
+  "module": 74,
+  "sublot": 3,
+  "range": [
+    7341,
+    7360
+  ],
+  "status": "ADMISSAO_PARCIAL_ORIGEM_COM_RETENCOES",
+  "parent_head": "72b375997d6d583bdd3831270a0322fcc91ed333",
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "draft_path": "relatorios/bdbh-pt-2026-12-09-07341-07360-rascunhos-PROVISORIOS.json",
+  "admitted": [
+    7341,
+    7342,
+    7343,
+    7344,
+    7345,
+    7346,
+    7348,
+    7351,
+    7352,
+    7354,
+    7356,
+    7357,
+    7358,
+    7359,
+    7360
+  ],
+  "held": [
+    7349,
+    7350,
+    7353,
+    7355
+  ],
+  "pending": [
+    7347
+  ],
+  "records": [
+    {
+      "ordinal": 7341,
+      "headword": "יַעְלָם²",
+      "ref": "BDB, יַעְלָם²",
+      "notes": "Nome masculino edomita, filho de Esaú, chefe; paralelo Crônicas e testemunho grego.",
+      "anchors": [
+        {
+          "ref": "Genesis 36:5",
+          "chapter_sha": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+          "context": "יַעְלָם filho de Esaú e Aolibama"
+        },
+        {
+          "ref": "Genesis 36:14",
+          "chapter_sha": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+          "context": "יַעְלָם mesma genealogia"
+        },
+        {
+          "ref": "Genesis 36:18",
+          "chapter_sha": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+          "context": "אַלּוּף יַעְלָם chefe edomita"
+        },
+        {
+          "ref": "I Chronicles 1:35",
+          "chapter_sha": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+          "context": "וְיַעְלָם filho de Esaú, paralelo"
+        }
+      ],
+      "tags": 14,
+      "corrections": []
+    },
+    {
+      "ordinal": 7342,
+      "headword": "עלם",
+      "ref": "BDB, עלם",
+      "notes": "Raiz II dos artigos 7343–7345; maturidade sexual conjectural, cognatos aramaicos, siríacos, árabes, sabeus, fenícios, nabateus e palmirenos; denominativos e incerteza preservados.",
+      "anchors": [],
+      "tags": 58,
+      "corrections": []
+    },
+    {
+      "ordinal": 7343,
+      "headword": "עֶ֫לֶם",
+      "ref": "BDB, עֶ֫לֶם",
+      "notes": "Jovem masculino; remissão não ancorada 1Sm 17.42 TM נער; 16.12 עִם; ambas propostas conjecturais preservadas.",
+      "anchors": [
+        {
+          "ref": "I Samuel 20:22",
+          "chapter_sha": "b673225d072021eee5ae4d851c8190300e2798bd",
+          "context": "לָעֶלֶם jovem auxiliar de Jônatas"
+        },
+        {
+          "ref": "I Samuel 17:56",
+          "chapter_sha": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+          "context": "הָעָלֶם jovem Davi"
+        },
+        {
+          "ref": "I Samuel 16:12",
+          "chapter_sha": "c2651a2adda92ca57b1bbc8fbfbad64cfef1587c",
+          "context": "עִם־יְפֵה עֵינַיִם; conjectura explicitamente indicada"
+        }
+      ],
+      "tags": 24,
+      "corrections": []
+    },
+    {
+      "ordinal": 7344,
+      "headword": "עַלְמָה",
+      "ref": "BDB, עַלְמָה",
+      "notes": "Jovem mulher sexualmente madura, donzela ou recém-casada segundo BDB; singular/plural e indicação musical; Sl 9.1 e 48.15 emendas explícitas, 49.1 transferência conjectural; citação latina preservada, sem interpretação teológica.",
+      "anchors": [
+        {
+          "ref": "Genesis 24:43",
+          "chapter_sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "context": "הָעַלְמָה moça que sai para tirar água"
+        },
+        {
+          "ref": "Exodus 2:8",
+          "chapter_sha": "14787fa1550ab01d0ff2db40b0d9075a413be85a",
+          "context": "הָעַלְמָה irmã do menino"
+        },
+        {
+          "ref": "Proverbs 30:19",
+          "chapter_sha": "1469c412915c3bd26f6aef363f93e3a9f520013d",
+          "context": "דֶרֶךְ גֶּבֶר בְּעַלְמָה"
+        },
+        {
+          "ref": "Isaiah 7:14",
+          "chapter_sha": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+          "context": "הָעַלְמָה הָרָה; sinal, preservada glosa original"
+        },
+        {
+          "ref": "Psalms 68:26",
+          "chapter_sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+          "context": "עֲלָמוֹת תּוֹפֵפוֹת jovens tocando tamborins"
+        },
+        {
+          "ref": "Song of Songs 1:3",
+          "chapter_sha": "715adf1b9bd312c1510504e3caf34d69c78e3763",
+          "context": "עֲלָמוֹת אֲהֵבוּךָ"
+        },
+        {
+          "ref": "Song of Songs 6:8",
+          "chapter_sha": "f9b1f88a29607766051236b024cb5ac00e05f24d",
+          "context": "עֲלָמוֹת אֵין מִסְפָּר"
+        },
+        {
+          "ref": "I Chronicles 15:20",
+          "chapter_sha": "2e06942503575d9e99ca912bddc197deecaa448f",
+          "context": "בִּנְבָלִים עַל־עֲלָמוֹת indicação musical"
+        },
+        {
+          "ref": "Psalms 9:1",
+          "chapter_sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+          "context": "עַלְמוּת לַבֵּן; emenda explicitada"
+        },
+        {
+          "ref": "Psalms 46:1",
+          "chapter_sha": "e3a776208b77cdf9a6311eaaf801c3bec59b5255",
+          "context": "עַל־עֲלָמוֹת שִׁיר cabeçalho musical"
+        },
+        {
+          "ref": "Psalms 48:15",
+          "chapter_sha": "4acebce88a2e44585a7a80093b0548ea2e87db8c",
+          "context": "עַל־מוּת no TM, emenda declarada"
+        },
+        {
+          "ref": "Psalms 49:1",
+          "chapter_sha": "95b8a845e6f77c5cacff41557cacba35c6f469d4",
+          "context": "cabeçalho לַמְנַצֵּחַ לִבְנֵי־קֹרַח מִזְמוֹר; destino de transferência conjectural, não ocorrência"
+        }
+      ],
+      "tags": 52,
+      "corrections": []
+    },
+    {
+      "ordinal": 7345,
+      "headword": "עֲלוּמִים",
+      "ref": "BDB, עֲלוּמִים",
+      "notes": "Plural abstrato, juventude e vigor juvenil, sufixos, Kt/Qr Jó 20.11.",
+      "anchors": [
+        {
+          "ref": "Job 20:11",
+          "chapter_sha": "dfc4c09d7bb949ba3319afa56a8afacc4423bb56",
+          "context": "עֲלוּמָיו Qr, Kt עלומו nas variantes instaladas"
+        },
+        {
+          "ref": "Psalms 89:46",
+          "chapter_sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+          "context": "יְמֵי עֲלוּמָיו dias da juventude"
+        },
+        {
+          "ref": "Job 33:25",
+          "chapter_sha": "cc6e260d82e037639cde4183033e61f61c30a3e8",
+          "context": "לִימֵי עֲלוּמָיו renovação da juventude"
+        },
+        {
+          "ref": "Isaiah 54:4",
+          "chapter_sha": "69926613e17766df1597e2614e1e0b4681525498",
+          "context": "בֹשֶׁת עֲלוּמַיִךְ vergonha da juventude, sufixo feminino"
+        }
+      ],
+      "tags": 22,
+      "corrections": []
+    },
+    {
+      "ordinal": 7346,
+      "headword": "עלם²",
+      "ref": "BDB, עלם²",
+      "notes": "Raiz III de sentido duvidoso, seguida de 7347, hipóteses e comparações linguísticas preservadas; glosa latina aevum, saeculum mantida.",
+      "anchors": [],
+      "tags": 62,
+      "corrections": [
+        [
+          "o quadrilítero",
+          "a forma quadriliteral",
+          "quadril. = quadriliteral, não figura geométrica"
+        ]
+      ]
+    },
+    {
+      "ordinal": 7348,
+      "headword": "עֵילוֹם²",
+      "ref": "BDB, עֵילוֹם²",
+      "notes": "Remissão documental 7089→raiz III 7346, seguida do artigo 7347; cadeia compatível, não remissão direta.",
+      "anchors": [
+        {
+          "ref": "BDB, עוֹלָם",
+          "ordinal": 7089,
+          "sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+          "context": "remete a raiz III עלם², 7346, sob a qual 7347; cadeia compatível, não remissão direta"
+        }
+      ],
+      "tags": 6,
+      "corrections": []
+    },
+    {
+      "ordinal": 7349,
+      "headword": "עֲלָמוֹת²",
+      "ref": "BDB, עֲלָמוֹת²",
+      "notes": "Remissão II. עלם aponta para יָאַל² (3751), incompatível; alvo documental 7342.",
+      "anchors": [
+        {
+          "ref": "BDB, עַלְמָה",
+          "ordinal": 7344,
+          "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+          "context": "jovem mulher e indicação musical"
+        },
+        {
+          "ref": "BDB, יָאַל²",
+          "ordinal": 3751,
+          "sha": "1d45f964b01eee8cde64b55cd287219d53e53a56",
+          "context": "destino incompatível; rótulo II. עלם é 7342"
+        }
+      ],
+      "tags": 8,
+      "corrections": []
+    },
+    {
+      "ordinal": 7350,
+      "headword": "עַל־מוּת",
+      "ref": "BDB, עַל־מוּת",
+      "notes": "Remissão II. עלם aponta para יָאַל² (3751), incompatível; alvo documental 7342.",
+      "anchors": [
+        {
+          "ref": "BDB, עַלְמָה",
+          "ordinal": 7344,
+          "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+          "context": "jovem mulher e indicação musical"
+        },
+        {
+          "ref": "BDB, יָאַל²",
+          "ordinal": 3751,
+          "sha": "1d45f964b01eee8cde64b55cd287219d53e53a56",
+          "context": "destino incompatível; rótulo II. עלם é 7342"
+        }
+      ],
+      "tags": 12,
+      "corrections": []
+    },
+    {
+      "ordinal": 7351,
+      "headword": "עָלַס",
+      "ref": "BDB, עָלַס",
+      "notes": "Qal alegrar-se; Niph. bater a asa jubilosamente; Hithp. coortativo deleitar-se em amor; remissões textuais 7314 e 7355, ambas exultar.",
+      "anchors": [
+        {
+          "ref": "Job 20:18",
+          "chapter_sha": "dfc4c09d7bb949ba3319afa56a8afacc4423bb56",
+          "context": "וְלֹא יַעֲלֹס não se alegrará"
+        },
+        {
+          "ref": "Job 39:13",
+          "chapter_sha": "2831b597a2d2b650d37b3659eba82bc9986a2323",
+          "context": "כְּנַף־רְנָנִים נֶעֱלָסָה asa de avestruz"
+        },
+        {
+          "ref": "Proverbs 7:18",
+          "chapter_sha": "5a51e4dde1a59990c4455e6751a116d5c8e3d9ec",
+          "context": "נִתְעַלְּסָה בָּאֳהָבִים coortativo"
+        }
+      ],
+      "tags": 53,
+      "corrections": [
+        [
+          "bater as asas jubilosamente",
+          "bater a asa jubilosamente",
+          "preservar singular da asa referida no original"
+        ]
+      ]
+    },
+    {
+      "ordinal": 7352,
+      "headword": "עָלַע",
+      "ref": "BDB, עָלַע",
+      "notes": "Raiz postulada Pi., beber sangue; conjectura raiz I לוע, artigo 4884 engolir, compatível; não converte conjectura em leitura atestada.",
+      "anchors": [
+        {
+          "ref": "Job 39:30",
+          "chapter_sha": "2831b597a2d2b650d37b3659eba82bc9986a2323",
+          "context": "יְעַלְעוּ־דָם; conjectura יְלַעְלְעוּ preservada"
+        }
+      ],
+      "tags": 23,
+      "corrections": []
+    },
+    {
+      "ordinal": 7353,
+      "headword": "עָלַף",
+      "ref": "BDB, עָלַף",
+      "notes": "Âncora sobre numeral gramatical 3 produz destino Jn 4.3 sem lema; Jn 4.8 contém וַיִּתְעַלָּף.",
+      "anchors": [
+        {
+          "ref": "Song of Songs 5:14",
+          "chapter_sha": "5c4b0cd74bb56a7f176d36d8e481cefc7cd48dda",
+          "context": "מְעֻלֶּפֶת סַפִּירִים incrustada de safiras"
+        },
+        {
+          "ref": "Isaiah 51:20",
+          "chapter_sha": "010d4f09ba3af9a42fc6258bdc1cb3c4de642a1a",
+          "context": "בָּנַיִךְ עֻלְּפוּ desmaio"
+        },
+        {
+          "ref": "Ezekiel 31:15",
+          "chapter_sha": "dcbf3b0c35e25ee905cae498414041444595affc",
+          "context": "עֻלְפֶּה substantivo no TM, emenda verbal indicada"
+        },
+        {
+          "ref": "Genesis 38:14",
+          "chapter_sha": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+          "context": "וַתִּתְעַלָּף envolver-se"
+        },
+        {
+          "ref": "Jonah 4:8",
+          "chapter_sha": "8770f67fccb83e0d9ddf4f8d14b05e2a162384c1",
+          "context": "וַיִּתְעַלָּף desmaiar"
+        },
+        {
+          "ref": "Jonah 4:3",
+          "chapter_sha": "8770f67fccb83e0d9ddf4f8d14b05e2a162384c1",
+          "context": "sem lema; âncora sobre numeral gramatical 3"
+        },
+        {
+          "ref": "Amos 8:13",
+          "chapter_sha": "b0d14786c956c1b3939a60958d66e2cddf330f5b",
+          "context": "תִּתְעַלַּפְנָה feminino plural"
+        }
+      ],
+      "tags": 80,
+      "corrections": []
+    },
+    {
+      "ordinal": 7354,
+      "headword": "עֻלְפֶּה",
+      "ref": "BDB, עֻלְפֶּה",
+      "notes": "Substantivo Ez 31.15, remissão textual ao precedente 7353 (retido, fonte intacta).",
+      "anchors": [
+        {
+          "ref": "Ezekiel 31:15",
+          "chapter_sha": "dcbf3b0c35e25ee905cae498414041444595affc",
+          "context": "עֻלְפֶּה substantivo no TM, emenda verbal indicada"
+        }
+      ],
+      "tags": 6,
+      "corrections": []
+    },
+    {
+      "ordinal": 7355,
+      "headword": "עָלַץ",
+      "ref": "BDB, עָלַץ",
+      "notes": "Rótulo עלז aponta para לָז (4890), demonstrativo; alvo 7314 עָלַז. Oito referências bíblicas examinadas; Ecclus 4.20 não colacionado.",
+      "anchors": [
+        {
+          "ref": "BDB, לָז",
+          "ordinal": 4890,
+          "sha": "843d56e8cd1451429f37e6cf493d48739880c8cd",
+          "context": "demonstrativo; rótulo עלז corresponde a 7314"
+        },
+        {
+          "ref": "BDB, עָלַס",
+          "ordinal": 7351,
+          "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+          "context": "alegrar-se, paralelo"
+        },
+        {
+          "ref": "I Samuel 2:1",
+          "chapter_sha": "27cd05827205b7097e0ada3caca73ca2072733b1",
+          "context": "עָלַץ לִבִּי בַּיהוָה"
+        },
+        {
+          "ref": "I Chronicles 16:32",
+          "chapter_sha": "e4f5f69d3373ab46327f3cd51e8b3149e5eb9a34",
+          "context": "יַעֲלֹץ הַשָּׂדֶה"
+        },
+        {
+          "ref": "Proverbs 11:10",
+          "chapter_sha": "e2da3e0b399ce9f9b0514f2fee464eccd20b1e6e",
+          "context": "תַּעֲלֹץ קִרְיָה"
+        },
+        {
+          "ref": "Psalms 9:3",
+          "chapter_sha": "a46b4587016f1387aafc19106c62aaa639cec32f",
+          "context": "אֶעֶלְצָה בָךְ"
+        },
+        {
+          "ref": "Psalms 5:12",
+          "chapter_sha": "831a8a0a39b62c2ec6e02f8e94055aaa62305fa4",
+          "context": "וְיַעְלְצוּ בְךָ"
+        },
+        {
+          "ref": "Psalms 68:4",
+          "chapter_sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+          "context": "יַעַלְצוּ לִפְנֵי אֱלֹהִים"
+        },
+        {
+          "ref": "Psalms 25:2",
+          "chapter_sha": "4d874d28f04750ed70b79427e94fe8bd087bcf1c",
+          "context": "אַל־יַעַלְצוּ אֹיְבַי לִי"
+        },
+        {
+          "ref": "Proverbs 28:12",
+          "chapter_sha": "2d7aeb447bbfd8b48c8134a8e9e838c0d78f2a91",
+          "context": "בַּעֲלֹץ צַדִּיקִים"
+        }
+      ],
+      "tags": 93,
+      "corrections": []
+    },
+    {
+      "ordinal": 7356,
+      "headword": "עֲלִיצוּת",
+      "ref": "BDB, עֲלִיצוּת",
+      "notes": "Substantivo feminino exultação, sufixo 3mpl e expressão de devorar o pobre.",
+      "anchors": [
+        {
+          "ref": "Habakkuk 3:14",
+          "chapter_sha": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+          "context": "עֲלִיצֻתָם כְּמוֹ־לֶאֱכֹל עָנִי exultação, sufixo"
+        }
+      ],
+      "tags": 12,
+      "corrections": []
+    },
+    {
+      "ordinal": 7357,
+      "headword": "עלק",
+      "ref": "BDB, עלק",
+      "notes": "Raiz de 7358, cognatos pender/aderir, sanguessuga; identificação do animal acádico cautelosa.",
+      "anchors": [],
+      "tags": 28,
+      "corrections": []
+    },
+    {
+      "ordinal": 7358,
+      "headword": "עֲלוּקָה",
+      "ref": "BDB, עֲלוּקָה",
+      "notes": "Sanguessuga; empréstimo aramaico hipotético, alternativas demônio ou nome de sábio; Pv 30.15.",
+      "anchors": [
+        {
+          "ref": "Proverbs 30:15",
+          "chapter_sha": "1469c412915c3bd26f6aef363f93e3a9f520013d",
+          "context": "לַעֲלוּקָה שְׁתֵּי בָנוֹת"
+        }
+      ],
+      "tags": 16,
+      "corrections": [
+        [
+          "= Arabic ",
+          "= árabe ",
+          "traduzir conectivo residual"
+        ]
+      ]
+    },
+    {
+      "ordinal": 7359,
+      "headword": "עֹלָ֫תָה",
+      "ref": "BDB, עֹלָ֫תָה",
+      "notes": "Forma Jó 5.16, remissões 7083 e 7082 concordantes.",
+      "anchors": [
+        {
+          "ref": "Job 5:16",
+          "chapter_sha": "32888daec32e896dfa45f533e7ffe075bc3ad311",
+          "context": "וְעֹלָתָה קָפְצָה פִּיהָ injustiça personificada"
+        },
+        {
+          "ref": "BDB, עַוְלָה",
+          "ordinal": 7083,
+          "sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+          "context": "injustiça, forma עֹלָתָה Jó 5.16"
+        },
+        {
+          "ref": "BDB, עָוַל",
+          "ordinal": 7082,
+          "sha": "8daa6bd8b8e98570bd153d290e1ea23f0b4f554b",
+          "context": "agir injustamente, seção precedente"
+        }
+      ],
+      "tags": 10,
+      "corrections": []
+    },
+    {
+      "ordinal": 7360,
+      "headword": "עַם",
+      "ref": "BDB, עַם",
+      "notes": "Remissão I, II עַם/עִם à raiz I עמם, ordinal 7378.",
+      "anchors": [
+        {
+          "ref": "BDB, עָמַם",
+          "ordinal": 7378,
+          "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+          "context": "raiz I עמם, dos artigos seguintes"
+        }
+      ],
+      "tags": 8,
+      "corrections": []
+    }
+  ],
+  "extra_evidence": {
+    "7343": {
+      "ref": "I Samuel 17:42",
+      "sha": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "context": "נַעַר, hipótese ע׳"
+    },
+    "7351": {
+      "refs": [
+        7314,
+        7355
+      ],
+      "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033"
+    },
+    "7352": {
+      "ref": 4884,
+      "sha": "843d56e8cd1451429f37e6cf493d48739880c8cd"
+    },
+    "7354": {
+      "ref": 7353,
+      "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033"
+    }
+  },
+  "regression": {
+    "pairs": 100,
+    "changed": 44,
+    "unchanged": 56,
+    "uniqueIds": 100,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedTags": 1791,
+    "admittedAnchors": 291
+  },
+  "limitations": [
+    "7347 tradução e censo contextual pendentes neste checkpoint; 7355 Ecclus 4.20 não colacionado. Auditoria atômica, DOM/navegador, CI, build e integração não testados. Retenções não contabilizadas como traduções validadas."
+  ],
+  "draft_blob": "b224703d92bf4f4c3fd466b9ddc69441401fe4d5"
+}
