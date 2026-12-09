@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L05 somente mediante autorização expressa: estabelecer mapeamento histórico/indireto e monolítico com manifesto e evidências, até 240 cabeçalhos; região terminal encerrada.",
+      "next": "F04-L06 mediante autorização expressa, ordinal histórico 169 comprovado; pendências L05 preservadas.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1376,6 +1376,11 @@
           "lastModuleActualCards": 5,
           "globalCertification": false
         }
+      },
+      "historicalReconciliationReference": {
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L05_20261209.json",
+        "checkpointBlob": "f70b2c88517c928684a355b67b00353a16a49393",
+        "series": "f04HistoricalReconciliationSeries"
       }
     },
     {
@@ -1455,14 +1460,17 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L05",
+    "cycle": "F04-L06",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Reconciliation of historical and indirect coverage, monolithic base and manifest. First establish canonical historical start and mappings from actual files and prior evidence, then confront up to 240 documentary headings without treating historic/indirect certifications as F04 certification; preserve blocked indirect lot 032.",
-    "firstOrdinal": null,
-    "firstLine": null,
-    "module": null,
-    "card": null,
+    "scope": "Continuar reconciliação histórica com até 240 cabeçalhos a partir do ordinal 169 comprovado no inventário 002. Preservar e revisar 32 c72 não localizados do L05, 18 registros afetados, e ressalvas de remissões/metadados; não presumir módulos de 20 cartões nem equivalência entre séries.",
+    "firstOrdinal": 169,
+    "firstLine": 13503,
+    "module": 13,
+    "card": 1,
+    "id": "entry-athletes-bdag",
+    "header": "ἀθλητής, οῦ, ὁ",
     "offset": null,
+    "sourcePrefixC71": 171,
     "terminalRegionClosed": true,
     "terminalOrdinal": 8110,
     "terminalLine": 78660,
@@ -1504,7 +1512,10 @@
       "docs/BDAG_F03_L03_EVIDENCIAS_20261209.json",
       "docs/BDAG_F03_CHECKPOINT_L03_20261209.json",
       "docs/BDAG_F03_L04_EVIDENCIAS_20261209.json",
-      "docs/BDAG_F03_CHECKPOINT_L04_20261209.json"
+      "docs/BDAG_F03_CHECKPOINT_L04_20261209.json",
+      "docs/BDAG_F04_L05_EVIDENCIAS_A_20261209.json",
+      "docs/BDAG_F04_L05_EVIDENCIAS_B_20261209.json",
+      "docs/BDAG_F04_CHECKPOINT_L05_20261209.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -2521,14 +2532,17 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L05",
+      "cycle": "F04-L06",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Reconciliation of historical and indirect coverage, monolithic base and manifest. First establish canonical historical start and mappings from actual files and prior evidence, then confront up to 240 documentary headings without treating historic/indirect certifications as F04 certification; preserve blocked indirect lot 032.",
-      "firstOrdinal": null,
-      "firstLine": null,
-      "module": null,
-      "card": null,
+      "scope": "Continuar reconciliação histórica com até 240 cabeçalhos a partir do ordinal 169 comprovado no inventário 002. Preservar e revisar 32 c72 não localizados do L05, 18 registros afetados, e ressalvas de remissões/metadados; não presumir módulos de 20 cartões nem equivalência entre séries.",
+      "firstOrdinal": 169,
+      "firstLine": 13503,
+      "module": 13,
+      "card": 1,
+      "id": "entry-athletes-bdag",
+      "header": "ἀθλητής, οῦ, ὁ",
       "offset": null,
+      "sourcePrefixC71": 171,
       "terminalRegionClosed": true,
       "terminalOrdinal": 8110,
       "terminalLine": 78660,
@@ -2539,6 +2553,104 @@
       "merge": false,
       "deploy": false
     },
-    "globalCertification": false
+    "globalCertification": false,
+    "historicalReconciliationReference": {
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L05_20261209.json",
+      "checkpointBlob": "f70b2c88517c928684a355b67b00353a16a49393",
+      "series": "f04HistoricalReconciliationSeries"
+    }
+  },
+  "f04HistoricalReconciliationSeries": {
+    "unit": "reconciliação retrospectiva histórica independente, sem adição automática às séries congeladas ou terminal",
+    "status": "EM_EXECUCAO_COM_PENDENCIAS",
+    "batches": [
+      {
+        "cycle": "F04-L05",
+        "status": "LOTE_HISTORICO_CONFRONTADO_COM_PENDENCIAS",
+        "firstOrdinal": 1,
+        "lastOrdinal": 168,
+        "firstLine": 12155,
+        "lastLine": 13499,
+        "registryRange": "monolithic + 0002–0012",
+        "headings": 168,
+        "modulesConfronted": 11,
+        "modulesWithoutOpenFindings": [
+          3,
+          4,
+          10
+        ],
+        "monolithicCards": 19,
+        "c72Checks": 690,
+        "c72NotLocated": 32,
+        "sourceFnv": "9e22d0a8",
+        "evidence": [
+          "docs/BDAG_F04_L05_EVIDENCIAS_A_20261209.json",
+          "docs/BDAG_F04_L05_EVIDENCIAS_B_20261209.json"
+        ],
+        "evidenceBlob": [
+          "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+          "9a0bbd5be1a5f9975a85e22fb659958a9bca8a2a"
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L05_20261209.json",
+        "checkpointBlob": "f70b2c88517c928684a355b67b00353a16a49393"
+      }
+    ],
+    "headingsConfronted": 168,
+    "modulesFullyConfronted": 11,
+    "modulesWithoutOpenFindings": 3,
+    "modulesWithOpenFindings": 8,
+    "monolithicCards": 19,
+    "globalCertification": false,
+    "counts": {
+      "headings": 168,
+      "uniqueIds": 168,
+      "c71": 171,
+      "c72": 690,
+      "c72Literal": 657,
+      "c72Nfc": 1,
+      "c72Miss": 32,
+      "rowCardAlerts": 0,
+      "metaAlerts": 0,
+      "remissionCandidates": 22,
+      "explicitInitialSourceRemissions": 4,
+      "modulesConfronted": 11,
+      "modulesNoOpenFindings": 3
+    },
+    "unresolved": [
+      "Global historic coverage, collisions, ordinal 439, monolithic base and remaining modules require F04 continuation; no global bijection or F05 census certified.",
+      "Remissions functional validation and A–J pending. Historical blocked 025 remains preserved.",
+      "Individual c72 textual coverage for L01 remains untested; L02 checks establish substring presence but do not certify distinct repeated occurrences or context.",
+      "Ordinal 7747 φιλ- has bibliographic reference and metadata 'elemento de composição; remissão'; not internal documentary target; retained for later semantic review.",
+      "L03 nine header extensions documented and one graphic normalization; no lexical correction; 13 remission destinations textual only.",
+      "Terminal documentary region complete; historic/indirect coverage, monolithic base, manifest, global uniqueness/gaps and F05 remain uncertified. L04 suffix -ώδης remains a separate documentary suffix heading; repeated c72 textual checks do not prove multiplicity.",
+      "L05: 32 segmentos c72 não localizados literalmente em 18 registros; uma correspondência NFC; não inferir omissão sem cotejo contextual.",
+      "L05: títulos históricos não contêm necessariamente flexões; metadados coincidem com inventário, não é prova de equivalência morfológica plena. Revisar casos Α/α e ἀγαθοποιί̈α/ἀγαθοποιΐα; homógrafos 91/92 mantidos.",
+      "L05: quatro remissões iniciais detectadas por heurística, três destinos textualmente presentes, μαρὰν ἀθᾶ. (155) não localizado literalmente; detecção não exaustiva, sem validação funcional.",
+      "L05: 11 módulos separados da base monolítica confrontados integralmente quanto ao protocolo executado; três sem alertas nos controles aplicados, oito com pendências; monolítica 19 cartões e dois c72 não localizados. Nenhuma certificação global, nenhuma soma com séries congeladas.",
+      "L05: apenas 168 de até 240 por fronteira comprovada integral do inventário 001; inventário 002 começa em 169. Não se encerra F04."
+    ],
+    "nextAuthorized": {
+      "phase": "F04",
+      "cycle": "F04-L06",
+      "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
+      "scope": "Continuar reconciliação histórica com até 240 cabeçalhos a partir do ordinal 169 comprovado no inventário 002. Preservar e revisar 32 c72 não localizados do L05, 18 registros afetados, e ressalvas de remissões/metadados; não presumir módulos de 20 cartões nem equivalência entre séries.",
+      "firstOrdinal": 169,
+      "firstLine": 13503,
+      "module": 13,
+      "card": 1,
+      "id": "entry-athletes-bdag",
+      "header": "ἀθλητής, οῦ, ὁ",
+      "offset": null,
+      "sourcePrefixC71": 171,
+      "terminalRegionClosed": true,
+      "terminalOrdinal": 8110,
+      "terminalLine": 78660,
+      "terminalOffset": 8287,
+      "indirectLot032": false,
+      "corpusMutation": false,
+      "pr": false,
+      "merge": false,
+      "deploy": false
+    }
   }
 }

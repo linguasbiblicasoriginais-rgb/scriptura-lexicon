@@ -1,0 +1,5631 @@
+{
+  "schema": "BDAG_F04_HISTORICAL_SUBEVIDENCE_v1",
+  "cycle": "F04-L05",
+  "status": "CONFRONTED_WITH_LIMITATIONS",
+  "baseHead": "90a07985380a9bb8c2494e1a502be6e7e6a34e7b",
+  "baseTree": "20141dc9b461ebbcbb0f60a64207fa9985e096dd",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV-1a over UTF16 code units of JSON [ordinal,line,c71 parts,c72 forms,c10 forms] arrays",
+    "python": "9e22d0a8",
+    "javascript": "9e22d0a8"
+  },
+  "historicalInventory": "2697483c3879535f8571845d5282077cf5cb0b54",
+  "registry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+  "method": "Raw backing file, independent Python extraction and JS signature; historical 001 alignment checked individually; actual row/card literals parsed without executing repo JS; c72 text presence or NFC only, no contextual/multiplicity check. Explicit initial source s./v./see test is heuristic, not exhaustive; no functional validation. Historical main title and metadata separate.",
+  "counts": {
+    "headings": 168,
+    "uniqueIds": 168,
+    "c71": 171,
+    "c72": 690,
+    "c72Literal": 657,
+    "c72Nfc": 1,
+    "c72Miss": 32,
+    "rowCardAlerts": 0,
+    "metaAlerts": 0,
+    "remissionCandidates": 22,
+    "explicitInitialSourceRemissions": 4,
+    "modulesConfronted": 11,
+    "modulesNoOpenFindings": 3
+  },
+  "modules": [
+    {
+      "registryPosition": 1,
+      "path": "lexicons/bdag.js",
+      "sha": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "rows": 19,
+      "cards": 19,
+      "firstOrdinal": 1,
+      "lastOrdinal": 19,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 2,
+      "headerReview": 0,
+      "monolithic": true,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "registryPosition": 2,
+      "path": "lexicons/bdag-part-0002.js",
+      "sha": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "rows": 8,
+      "cards": 8,
+      "firstOrdinal": 20,
+      "lastOrdinal": 27,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 2,
+      "headerReview": 1,
+      "monolithic": false,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "registryPosition": 3,
+      "path": "lexicons/bdag-part-0003.js",
+      "sha": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "rows": 5,
+      "cards": 5,
+      "firstOrdinal": 28,
+      "lastOrdinal": 32,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 0,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "STRUCTURAL_CONFRONT_COMPLETE"
+    },
+    {
+      "registryPosition": 4,
+      "path": "lexicons/bdag-part-0004.js",
+      "sha": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "rows": 6,
+      "cards": 6,
+      "firstOrdinal": 33,
+      "lastOrdinal": 38,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 0,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "STRUCTURAL_CONFRONT_COMPLETE"
+    },
+    {
+      "registryPosition": 5,
+      "path": "lexicons/bdag-part-0005.js",
+      "sha": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "rows": 8,
+      "cards": 8,
+      "firstOrdinal": 39,
+      "lastOrdinal": 46,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 1,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "registryPosition": 6,
+      "path": "lexicons/bdag-part-0006.js",
+      "sha": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "rows": 10,
+      "cards": 10,
+      "firstOrdinal": 47,
+      "lastOrdinal": 56,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 2,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "registryPosition": 7,
+      "path": "lexicons/bdag-part-0007.js",
+      "sha": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "rows": 16,
+      "cards": 16,
+      "firstOrdinal": 57,
+      "lastOrdinal": 72,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 3,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "registryPosition": 8,
+      "path": "lexicons/bdag-part-0008.js",
+      "sha": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "rows": 17,
+      "cards": 17,
+      "firstOrdinal": 73,
+      "lastOrdinal": 89,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 11,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "registryPosition": 9,
+      "path": "lexicons/bdag-part-0009.js",
+      "sha": "21cb47fff30412637adcd8a6669920fc7eec6af9",
+      "rows": 16,
+      "cards": 16,
+      "firstOrdinal": 90,
+      "lastOrdinal": 105,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 2,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "registryPosition": 10,
+      "path": "lexicons/bdag-part-0010.js",
+      "sha": "fc12330d88fc3c6bd3ab0fbf0e7f92fea6e34cec",
+      "rows": 19,
+      "cards": 19,
+      "firstOrdinal": 106,
+      "lastOrdinal": 124,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 0,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "STRUCTURAL_CONFRONT_COMPLETE"
+    },
+    {
+      "registryPosition": 11,
+      "path": "lexicons/bdag-part-0011.js",
+      "sha": "334ff4c77fde1d9d8e6d80e8b139367b30bf9864",
+      "rows": 19,
+      "cards": 19,
+      "firstOrdinal": 125,
+      "lastOrdinal": 143,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 7,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "registryPosition": 12,
+      "path": "lexicons/bdag-part-0012.js",
+      "sha": "f327d0b1c5fdd48ed0ccbe4ecb97aca1f6b13439",
+      "rows": 25,
+      "cards": 25,
+      "firstOrdinal": 144,
+      "lastOrdinal": 168,
+      "allRecordsConfronted": true,
+      "rowCardAlerts": 0,
+      "c72LiteralMisses": 2,
+      "headerReview": 0,
+      "monolithic": false,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "findings": {
+    "duplicateIds": [],
+    "rowsDifferentFromCards": [],
+    "nonExactLemmas": [
+      {
+        "ordinal": 1,
+        "line": 12155,
+        "sourceParts": [
+          "Α, α, τό"
+        ],
+        "sourceLemma": "Α",
+        "path": "lexicons/bdag.js",
+        "sha": "b7ed36d53096b903364632d4edcd67b503684c62",
+        "id": "entry-alpha-bdag",
+        "rowLemma": "α",
+        "cardLemma": "α",
+        "meta": "α\n·\nτό\n·\n⟦A⟧\n·\nindeclinável",
+        "status": "CASE_VARIANT"
+      },
+      {
+        "ordinal": 25,
+        "line": 12275,
+        "sourceParts": [
+          "ἀγαθοποιί̈α, ας, ἡ"
+        ],
+        "sourceLemma": "ἀγαθοποιί̈α",
+        "path": "lexicons/bdag-part-0002.js",
+        "sha": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+        "id": "entry-agathopoiia-bdag",
+        "rowLemma": "ἀγαθοποιΐα",
+        "cardLemma": "ἀγαθοποιΐα",
+        "meta": "ας, ἡ·\n⟦agathopoiḯa⟧·\nsubstantivo",
+        "status": "REVIEW"
+      }
+    ],
+    "repeatedSourceLemmas": [
+      {
+        "ordinal": 91,
+        "line": 12883,
+        "sourceParts": [
+          "ἀγριέλαιος, ον"
+        ],
+        "sourceLemma": "ἀγριέλαιος",
+        "path": "lexicons/bdag-part-0009.js",
+        "sha": "21cb47fff30412637adcd8a6669920fc7eec6af9",
+        "id": "entry-agrielaios-adj-bdag",
+        "rowLemma": "ἀγριέλαιος",
+        "cardLemma": "ἀγριέλαιος",
+        "meta": "ον·⟦agriélaios⟧·adjetivo",
+        "status": "EXACT_LEMMA"
+      },
+      {
+        "ordinal": 92,
+        "line": 12887,
+        "sourceParts": [
+          "ἀγριέλαιος, ου, ἡ"
+        ],
+        "sourceLemma": "ἀγριέλαιος",
+        "path": "lexicons/bdag-part-0009.js",
+        "sha": "21cb47fff30412637adcd8a6669920fc7eec6af9",
+        "id": "entry-agrielaios-n-bdag",
+        "rowLemma": "ἀγριέλαιος",
+        "cardLemma": "ἀγριέλαιος",
+        "meta": "ου, ἡ·⟦agriélaios⟧·substantivo",
+        "status": "EXACT_LEMMA"
+      }
+    ],
+    "grouped": [
+      {
+        "ordinal": 54,
+        "line": 12543,
+        "sourceParts": [
+          "ἅγια",
+          ", ων"
+        ],
+        "sourceLemma": "ἅγια",
+        "path": "lexicons/bdag-part-0006.js",
+        "sha": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+        "id": "entry-hagia-pl-bdag",
+        "rowLemma": "ἅγια",
+        "cardLemma": "ἅγια",
+        "meta": "ων·⟦hágia⟧",
+        "status": "EXACT_LEMMA"
+      },
+      {
+        "ordinal": 111,
+        "line": 13072,
+        "sourceParts": [
+          "ἀδελφός",
+          ", οῦ, ὁ"
+        ],
+        "sourceLemma": "ἀδελφός",
+        "path": "lexicons/bdag-part-0010.js",
+        "sha": "fc12330d88fc3c6bd3ab0fbf0e7f92fea6e34cec",
+        "id": "entry-adelphos-bdag",
+        "rowLemma": "ἀδελφός",
+        "cardLemma": "ἀδελφός",
+        "meta": "οῦ, ὁ·⟦adelphós⟧",
+        "status": "EXACT_LEMMA"
+      },
+      {
+        "ordinal": 164,
+        "line": 13483,
+        "sourceParts": [
+          "Ἀθῆναι",
+          ", ῶν, αἱ"
+        ],
+        "sourceLemma": "Ἀθῆναι",
+        "path": "lexicons/bdag-part-0012.js",
+        "sha": "f327d0b1c5fdd48ed0ccbe4ecb97aca1f6b13439",
+        "id": "entry-athenai-bdag",
+        "rowLemma": "Ἀθῆναι",
+        "cardLemma": "Ἀθῆναι",
+        "meta": "ῶν, αἱ·⟦Athē̂nai⟧",
+        "status": "EXACT_LEMMA"
+      }
+    ]
+  },
+  "nextHistorical": {
+    "ordinal": 169,
+    "line": 13503,
+    "path": "lexicons/bdag-part-0013.js",
+    "id": "entry-athletes-bdag",
+    "sourceParts": [
+      "ἀθλητής, οῦ, ὁ"
+    ]
+  },
+  "limitations": [
+    "Historical series frozen; monolithic separately counted.",
+    "Missing literal c72 not proof of omission; no correction.",
+    "Historical metadata equality not full morphological equivalence.",
+    "Preserve four collisions, shared ordinal 439, blocked 025, φιλ- 7747, 962 L01 unchecked c72, no F05/032.",
+    "C012 prospective only."
+  ],
+  "part": "A",
+  "records": [
+    {
+      "seriesId": "F04-HIST-0001",
+      "ordinal": 1,
+      "line": 12155,
+      "sourceParts": [
+        "Α, α, τό"
+      ],
+      "c71": 1,
+      "c72Count": 15,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 1,
+      "id": "entry-alpha-bdag",
+      "rowLemma": "α",
+      "cardLemma": "α",
+      "metadata": "α · τό · ⟦A⟧ · indeclinável",
+      "historicalMetadata": "α\n·\nτό\n·\n⟦A⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "CASE_VARIANT",
+      "headerComparison": "CASE_VARIANT",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄλφα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "α´",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 3,
+          "form": "εἷς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πρῶτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πρώτη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πρωτέρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πρότερον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐπιστολή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐντολή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "Α",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "Ω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐγώ εἰμι τὸ ἄλφα καὶ τὸ ὦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "πρῶτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἔσχατος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "Ω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 5,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0002",
+      "ordinal": 2,
+      "line": 12159,
+      "sourceParts": [
+        "Ἀαρών, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 2,
+      "id": "entry-aaron-bdag",
+      "rowLemma": "Ἀαρών",
+      "cardLemma": "Ἀαρών",
+      "metadata": "ὁ · ⟦Aarṓn⟧ · indeclinável",
+      "historicalMetadata": "ὁ\n·\n⟦Aarṓn⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἀαρών, ῶνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θυγατέρες Ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 13,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0003",
+      "ordinal": 3,
+      "line": 12163,
+      "sourceParts": [
+        "Ἀβαδδών, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 3,
+      "id": "entry-abaddon-bdag",
+      "rowLemma": "Ἀβαδδών",
+      "cardLemma": "Ἀβαδδών",
+      "metadata": "ὁ · ⟦Abaddṓn⟧ · indeclinável",
+      "historicalMetadata": "ὁ\n·\n⟦Abaddṓn⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀπώλεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἀπολλύων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄγγελος τῆς ἀβύσσου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀπώλεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ᾅδης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τάφος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "θάνατος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἀπόλλυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 5,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0004",
+      "ordinal": 4,
+      "line": 12167,
+      "sourceParts": [
+        "ἀβαναύσως"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 4,
+      "id": "entry-abanausos-bdag",
+      "rowLemma": "ἀβαναύσως",
+      "cardLemma": "ἀβαναύσως",
+      "metadata": "⟦abanaúsōs⟧ · advérbio",
+      "historicalMetadata": "⟦abanaúsōs⟧\n·\nadvérbio",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λειτουργεῖν ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀμέμπτως, μετὰ ταπεινοφροσύνης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἡσύχως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀβάναυσος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "εὔσπλαγχνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀγαπητικός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "φιλανθρώπως, οὐ βαναύσως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "βάναυσος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0005",
+      "ordinal": 5,
+      "line": 12171,
+      "sourceParts": [
+        "ἀβαρής, ές,"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 5,
+      "id": "entry-abares-bdag",
+      "rowLemma": "ἀβαρής",
+      "cardLemma": "ἀβαρής",
+      "metadata": "ές · ⟦abarḗs⟧ · gen. οῦς · adjetivo",
+      "historicalMetadata": "ές\n·\n⟦abarḗs⟧\n·\ngen. οῦς\n·\nadjetivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "οῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀ. ἑαυτὸν παρέσχηται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐάν σοι ἀβαρὲς ᾖ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀβαρῆ ἐμαυτὸν ὑμῖν ἐτήρησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "βαρύς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0006",
+      "ordinal": 6,
+      "line": 12175,
+      "sourceParts": [
+        "ἀββα"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 6,
+      "id": "entry-abba-bdag",
+      "rowLemma": "ἀββα",
+      "cardLemma": "ἀββα",
+      "metadata": "⟦abba⟧ · forma aramaica",
+      "historicalMetadata": "⟦abba⟧\n·\nforma aramaica",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀββά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀββᾶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ πατήρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πατήρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0007",
+      "ordinal": 7,
+      "line": 12179,
+      "sourceParts": [
+        "Ἀβ(ε)ιρών, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 7,
+      "id": "entry-abeiron-bdag",
+      "rowLemma": "Ἀβ(ε)ιρών",
+      "cardLemma": "Ἀβ(ε)ιρών",
+      "metadata": "ὁ · ⟦Ab(e)irṓn⟧ · indeclinável",
+      "historicalMetadata": "ὁ\n·\n⟦Ab(e)irṓn⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἀβίραμος, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0008",
+      "ordinal": 8,
+      "line": 12183,
+      "sourceParts": [
+        "Ἅβελ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 8,
+      "id": "entry-abel-bdag",
+      "rowLemma": "Ἅβελ",
+      "cardLemma": "Ἅβελ",
+      "metadata": "ὁ · ⟦Hábel⟧ · indeclinável",
+      "historicalMetadata": "ὁ\n·\n⟦Hábel⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἄβελ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἄβελος, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 6,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0009",
+      "ordinal": 9,
+      "line": 12188,
+      "sourceParts": [
+        "Ἀβιά, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 9,
+      "id": "entry-abia-bdag",
+      "rowLemma": "Ἀβιά",
+      "cardLemma": "Ἀβιά",
+      "metadata": "ὁ · ⟦Abiá⟧ · indeclinável",
+      "historicalMetadata": "ὁ\n·\n⟦Abiá⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 5,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0010",
+      "ordinal": 10,
+      "line": 12199,
+      "sourceParts": [
+        "Ἀβιαθάρ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 10,
+      "id": "entry-abiathar-bdag",
+      "rowLemma": "Ἀβιαθάρ",
+      "cardLemma": "Ἀβιαθάρ",
+      "metadata": "ὁ · ⟦Abiathár⟧ · indeclinável",
+      "historicalMetadata": "ὁ\n·\n⟦Abiathár⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἀβιάθαρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἀβιάθαρος, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 5,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0011",
+      "ordinal": 11,
+      "line": 12203,
+      "sourceParts": [
+        "Ἀβιληνή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 11,
+      "id": "entry-abilene-bdag",
+      "rowLemma": "Ἀβιληνή",
+      "cardLemma": "Ἀβιληνή",
+      "metadata": "ῆς · ἡ · ⟦Abilēnḗ⟧ · nome próprio geográfico",
+      "historicalMetadata": "ῆς\n·\nἡ\n·\n⟦Abilēnḗ⟧\n·\nnome próprio geográfico",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἄβειλ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὰ Ἄβιλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Λυσανίας",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0012",
+      "ordinal": 12,
+      "line": 12207,
+      "sourceParts": [
+        "Ἀβιούδ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 12,
+      "id": "entry-abiud-bdag",
+      "rowLemma": "Ἀβιούδ",
+      "cardLemma": "Ἀβιούδ",
+      "metadata": "ὁ · ⟦Abioúd⟧ · indeclinável",
+      "historicalMetadata": "ὁ\n·\n⟦Abioúd⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἀβιοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0013",
+      "ordinal": 13,
+      "line": 12211,
+      "sourceParts": [
+        "Ἀβραάμ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 15,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 13,
+      "id": "entry-abraham-bdag",
+      "rowLemma": "Ἀβραάμ",
+      "cardLemma": "Ἀβραάμ",
+      "metadata": "ὁ · ⟦Abraám⟧ · indeclinável",
+      "historicalMetadata": "ὁ\n·\n⟦Abraám⟧\n·\nindeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δύναμιν τοῦ Ἀβραάμ, Ἰσὰκ καὶ τοῦ Ἰακώβ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τοῦ θεοῦ τοῦ Ἀβρὰμ καὶ Ἰσακὰ καὶ Ἰακώβ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Κατ’ Ἄβραμον καὶ τοὺς Αἰγυπτίους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Ἄβραμος, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Ἀβράμης, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀπὸ Ἀβράμωνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Ἀβραμίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὁ πατὴρ ἡμῶν Ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Α",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "Α",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "φίλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἀγαπάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "φίλος μου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "κόλπος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "Ἰακώβ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 56,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0014",
+      "ordinal": 14,
+      "line": 12215,
+      "sourceParts": [
+        "ἀβροχία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 14,
+      "id": "entry-abrochia-bdag",
+      "rowLemma": "ἀβροχία",
+      "cardLemma": "ἀβροχία",
+      "metadata": "ας · ἡ · ⟦abrochía⟧ · substantivo",
+      "historicalMetadata": "ας\n·\nἡ\n·\n⟦abrochía⟧\n·\nsubstantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀ. γίνεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βρέχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0015",
+      "ordinal": 15,
+      "line": 12219,
+      "sourceParts": [
+        "ἄβρωτος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 15,
+      "id": "entry-abrotos-bdag",
+      "rowLemma": "ἄβρωτος",
+      "cardLemma": "ἄβρωτος",
+      "metadata": "ον · ⟦ábrōtos⟧ · adjetivo",
+      "historicalMetadata": "ον\n·\n⟦ábrōtos⟧\n·\nadjetivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ῥάβδοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βιβρώσκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0016",
+      "ordinal": 16,
+      "line": 12224,
+      "sourceParts": [
+        "ἄβυσσος, ου, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 16,
+      "id": "entry-abyssos-bdag",
+      "rowLemma": "ἄβυσσος",
+      "cardLemma": "ἄβυσσος",
+      "metadata": "ου · ἡ · ⟦ábussos⟧ · substantivo",
+      "historicalMetadata": "ου\n·\nἡ\n·\n⟦ábussos⟧\n·\nsubstantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἅδου",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "hrefCount": 25,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0017",
+      "ordinal": 17,
+      "line": 12235,
+      "sourceParts": [
+        "Ἅγαβος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 17,
+      "id": "entry-agabus-bdag",
+      "rowLemma": "Ἅγαβος",
+      "cardLemma": "Ἅγαβος",
+      "metadata": "ου · ὁ · ⟦Hágabos⟧ · nome próprio",
+      "historicalMetadata": "ου\n·\nὁ\n·\n⟦Hágabos⟧\n·\nnome próprio",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἄγ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0018",
+      "ordinal": 18,
+      "line": 12239,
+      "sourceParts": [
+        "ἀγαγεῖν"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 18,
+      "id": "entry-agagein-bdag",
+      "rowLemma": "ἀγαγεῖν",
+      "cardLemma": "ἀγαγεῖν",
+      "metadata": "⟦agageîn⟧ · forma verbal",
+      "historicalMetadata": "⟦agageîn⟧\n·\nforma verbal",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄγω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἄγω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0019",
+      "ordinal": 19,
+      "line": 12243,
+      "sourceParts": [
+        "ἀγαθά, ῶν, τά"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 19,
+      "id": "entry-agatha-bdag",
+      "rowLemma": "ἀγαθά",
+      "cardLemma": "ἀγαθά",
+      "metadata": "ῶν, τά · ⟦agathá⟧ · substantivo neutro plural",
+      "historicalMetadata": "ῶν, τά\n·\n⟦agathá⟧\n·\nsubstantivo neutro plural",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαθός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0020",
+      "ordinal": 20,
+      "line": 12247,
+      "sourceParts": [
+        "ἀγαθοεργέω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 1,
+      "id": "entry-agathoergeo-bdag",
+      "rowLemma": "ἀγαθοεργέω",
+      "cardLemma": "ἀγαθοεργέω",
+      "metadata": "⟦agathoergéō⟧ · verbo",
+      "historicalMetadata": "⟦agathoergéō⟧\n·\nverbo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαθουργέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγαθουργός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγαθουργίη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0021",
+      "ordinal": 21,
+      "line": 12251,
+      "sourceParts": [
+        "ἀγαθοεργός, όν"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 2,
+      "id": "entry-agathoergos-bdag",
+      "rowLemma": "ἀγαθοεργός",
+      "cardLemma": "ἀγαθοεργός",
+      "metadata": "όν · ⟦agathoergós⟧ · adjetivo",
+      "historicalMetadata": "όν\n·\n⟦agathoergós⟧\n·\nadjetivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ κακός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0022",
+      "ordinal": 22,
+      "line": 12255,
+      "sourceParts": [
+        "ἀγαθόν, οῦ, τό"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 3,
+      "id": "entry-agathon-bdag",
+      "rowLemma": "ἀγαθόν",
+      "cardLemma": "ἀγαθόν",
+      "metadata": "οῦ, τό· ⟦agathón⟧· substantivo neutro",
+      "historicalMetadata": "οῦ, τό·\n⟦agathón⟧·\nsubstantivo neutro",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαθός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0023",
+      "ordinal": 23,
+      "line": 12260,
+      "sourceParts": [
+        "ἀγαθοποιέω"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 4,
+      "id": "entry-agathopoieo-bdag",
+      "rowLemma": "ἀγαθοποιέω",
+      "cardLemma": "ἀγαθοποιέω",
+      "metadata": "⟦agathopoiéō⟧· verbo",
+      "historicalMetadata": "⟦agathopoiéō⟧·\nverbo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἠγαθοποίησεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγαθοποιῆσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἁμαρτάνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κακοποιέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πονηρεύεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πονηρία",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 18,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0024",
+      "ordinal": 24,
+      "line": 12271,
+      "sourceParts": [
+        "ἀγαθοποίησις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 5,
+      "id": "entry-agathopoiesis-bdag",
+      "rowLemma": "ἀγαθοποίησις",
+      "cardLemma": "ἀγαθοποίησις",
+      "metadata": "εως, ἡ· ⟦agathopoíēsis⟧· substantivo",
+      "historicalMetadata": "εως, ἡ·\n⟦agathopoíēsis⟧·\nsubstantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "προθυμίαν ἔχειν τῆς ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0025",
+      "ordinal": 25,
+      "line": 12275,
+      "sourceParts": [
+        "ἀγαθοποιί̈α, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 6,
+      "id": "entry-agathopoiia-bdag",
+      "rowLemma": "ἀγαθοποιΐα",
+      "cardLemma": "ἀγαθοποιΐα",
+      "metadata": "ας, ἡ· ⟦agathopoiḯa⟧· substantivo",
+      "historicalMetadata": "ας, ἡ·\n⟦agathopoiḯa⟧·\nsubstantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "REVIEW",
+      "headerComparison": "REVIEW",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαθ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κτίστῃ παρατίθεσθαι τὰς ψυχὰς ἐν ἀγαθοποιί̈ᾳ",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 4,
+          "form": "ἀγαθοποιί̈αις",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 5,
+          "form": "πόθος εἰς ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πρόθυμος εἰς ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0026",
+      "ordinal": 26,
+      "line": 12279,
+      "sourceParts": [
+        "ἀγαθοποιός, όν"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 7,
+      "id": "entry-agathopoios-bdag",
+      "rowLemma": "ἀγαθοποιός",
+      "cardLemma": "ἀγαθοποιός",
+      "metadata": "όν· ⟦agathopoiós⟧· adjetivo",
+      "historicalMetadata": "όν·\n⟦agathopoiós⟧·\nadjetivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κακοποιός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0027",
+      "ordinal": 27,
+      "line": 12283,
+      "sourceParts": [
+        "Ἀγαθόπους, ποδος, ὁ,"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 8,
+      "id": "entry-agathopous-bdag",
+      "rowLemma": "Ἀγαθόπους",
+      "cardLemma": "Ἀγαθόπους",
+      "metadata": "ποδος, ὁ· ⟦Agathópous⟧· nome próprio",
+      "historicalMetadata": "ποδος, ὁ·\n⟦Agathópous⟧·\nnome próprio",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἀγαθόπουν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ποδα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ῥέος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0028",
+      "ordinal": 28,
+      "line": 12288,
+      "sourceParts": [
+        "ἀγαθός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "card": 1,
+      "id": "entry-agathos-bdag",
+      "rowLemma": "ἀγαθός",
+      "cardLemma": "ἀγαθός",
+      "metadata": "ή, όν· ⟦agathós⟧· adjetivo",
+      "historicalMetadata": "ή, όν·\n⟦agathós⟧·\nadjetivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀμείνων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βελτίων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κρείσσων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀγαθώτερος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄριστος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀγαθώτατος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "α",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "α",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἀγαθώτερος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "τατος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 112,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0029",
+      "ordinal": 29,
+      "line": 12332,
+      "sourceParts": [
+        "ἀγαθότης, ητος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "card": 2,
+      "id": "entry-agathotes-bdag",
+      "rowLemma": "ἀγαθότης",
+      "cardLemma": "ἀγαθότης",
+      "metadata": "ητος, ἡ· ⟦agathótēs⟧· substantivo",
+      "historicalMetadata": "ητος, ἡ·\n⟦agathótēs⟧·\nsubstantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαθ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡ γενικωτάτη ἀρετή, ἥν τινες ἀγαθότητα καλοῦσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0030",
+      "ordinal": 30,
+      "line": 12336,
+      "sourceParts": [
+        "ἀγαθουργέω"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "card": 3,
+      "id": "entry-agathourgeo-bdag",
+      "rowLemma": "ἀγαθουργέω",
+      "cardLemma": "ἀγαθουργέω",
+      "metadata": "⟦agathourgéō⟧· verbo",
+      "historicalMetadata": "⟦agathourgéō⟧·\nverbo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαθοεργέω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0031",
+      "ordinal": 31,
+      "line": 12341,
+      "sourceParts": [
+        "ἀγαθωσύνη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "card": 4,
+      "id": "entry-agathosyne-bdag",
+      "rowLemma": "ἀγαθωσύνη",
+      "cardLemma": "ἀγαθωσύνη",
+      "metadata": "ης, ἡ· ⟦agathōsúnē⟧· substantivo",
+      "historicalMetadata": "ης, ἡ·\n⟦agathōsúnē⟧·\nsubstantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαθοσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 8,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0032",
+      "ordinal": 32,
+      "line": 12352,
+      "sourceParts": [
+        "ἀγαλλίασις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "card": 5,
+      "id": "entry-agalliasis-bdag",
+      "rowLemma": "ἀγαλλίασις",
+      "cardLemma": "ἀγαλλίασις",
+      "metadata": "εως, ἡ·⟦agallíasis⟧·substantivo",
+      "historicalMetadata": "εως, ἡ·⟦agallíasis⟧·substantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαλλιάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἦν πολλὴ ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χαρά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εὐφροσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐν ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἔλαιον ἀγαλλιάσεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀπόδος μοι τὴν ἀ. τοῦ σωτηρίου σου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 8,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0033",
+      "ordinal": 33,
+      "line": 12356,
+      "sourceParts": [
+        "ἀγαλλιάω"
+      ],
+      "c71": 1,
+      "c72Count": 40,
+      "c10": [],
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "card": 1,
+      "id": "entry-agalliao-bdag",
+      "rowLemma": "ἀγαλλιάω",
+      "cardLemma": "ἀγαλλιάω",
+      "metadata": "⟦agalliáō⟧·verbo",
+      "historicalMetadata": "⟦agalliáō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγαλλιᾶτε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγαλλιᾶσθε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀγαλλιῶμεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀγαλλιώμεθα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀγαλλιῶντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀγαλλιῶντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἠγαλλίασεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐπὶ τ. θεῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἀγαλλιάομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἀγαλλιάσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἠγαλλιασάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἠγαλλιάθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἠγαλλιάσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἀγαλλιάσαντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "εὐφραίνεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "χαίρειν καὶ ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "ἵνα χαρῆτε ἀγαλλιώμενοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "ἀγαλλιώμενοι προσηύχοντο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "ἀγαλλιώμενος ἐσκίρτησεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "ἀ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "καὶ κλαίειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "ἠγαλλιάσατο πεπιστευκώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "ἠγαλλιάσοντο μεγάλως μηνύ̣[οντες]",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 25,
+          "form": "ἠγαλλι[ᾶτο] μηνύων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 26,
+          "form": "ἵνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 27,
+          "form": "ἵνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 28,
+          "form": "α",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 29,
+          "form": "ἀ., ἵνα ἴδῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 30,
+          "form": "ἀ. τῷ πνεύματι τῷ ἁγίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 31,
+          "form": "ἐν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 32,
+          "form": "ἀ. χαρᾷ ἀνεκλαλήτῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 33,
+          "form": "οἷς ἀγαλλιῶμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 34,
+          "form": "παισὶν ἀγαλλόμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 35,
+          "form": "ἐπί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 36,
+          "form": "ἔν τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 37,
+          "form": "ἀ. ἐν τῷ πάθει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 38,
+          "form": "ἀ. τὴν δικαιοσύνην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 39,
+          "form": "[ἀγαλ]λ[ι]ῶσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 40,
+          "form": "ἀγάλλομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 25,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0034",
+      "ordinal": 34,
+      "line": 12360,
+      "sourceParts": [
+        "ἀγάλλομαι"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "card": 2,
+      "id": "entry-agallomai-bdag",
+      "rowLemma": "ἀγάλλομαι",
+      "cardLemma": "ἀγάλλομαι",
+      "metadata": "⟦agállomai⟧·verbo",
+      "historicalMetadata": "⟦agállomai⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγάλλου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐπί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγαλλιᾶται",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0035",
+      "ordinal": 35,
+      "line": 12364,
+      "sourceParts": [
+        "ἄγαμος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "card": 3,
+      "id": "entry-agamos-bdag",
+      "rowLemma": "ἄγαμος",
+      "cardLemma": "ἄγαμος",
+      "metadata": "ου, ὁ·ἡ·⟦ágamos⟧",
+      "historicalMetadata": "ου, ὁ·ἡ·⟦ágamos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἡ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "γεγαμηκότες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄ[γαμοι τὰ βρέφη τεκο]ῦσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀγάμως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "γαμέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 5,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0036",
+      "ordinal": 36,
+      "line": 12368,
+      "sourceParts": [
+        "ἀγανακτέω"
+      ],
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "card": 4,
+      "id": "entry-aganakteo-bdag",
+      "rowLemma": "ἀγανακτέω",
+      "cardLemma": "ἀγανακτέω",
+      "metadata": "⟦aganaktéō⟧·verbo",
+      "historicalMetadata": "⟦aganaktéō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγανακτήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἠγανάκτησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγανάκτησις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀ. περί τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀ. ἐπί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀγανακτοῦντα ἐφ’ οἷς διετελοῦντο ἐν τοιούτῳ ἱερῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐπὶ τῷ γεγονότι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἦσαν δέ τινες ἀγανακτοῦντες πρὸς ἑαυτούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "πρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ὁ ἄρχων ἠγανάκτησε πρός με",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "οἱ δὲ μαθηταὶ αὐτοῦ διεπονοῦντο καὶ ἔλεγον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὅτι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 14,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0037",
+      "ordinal": 37,
+      "line": 12372,
+      "sourceParts": [
+        "ἀγανάκτησις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "card": 5,
+      "id": "entry-aganaktesis-bdag",
+      "rowLemma": "ἀγανάκτησις",
+      "cardLemma": "ἀγανάκτησις",
+      "metadata": "εως, ἡ·⟦aganáktēsis⟧·substantivo",
+      "historicalMetadata": "εως, ἡ·⟦aganáktēsis⟧·substantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0038",
+      "ordinal": 38,
+      "line": 12377,
+      "sourceParts": [
+        "ἀγαπάω"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "card": 6,
+      "id": "entry-agapao-bdag",
+      "rowLemma": "ἀγαπάω",
+      "cardLemma": "ἀγαπάω",
+      "metadata": "⟦agapáō⟧·verbo",
+      "historicalMetadata": "⟦agapáō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἠγάπων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγαπήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἠγάπησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἠγάπηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἠγαπηκώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἠγαπήκει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀγαπηθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἠγαπήθης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἠγαπημένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἀγαπᾶν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 135,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0039",
+      "ordinal": 39,
+      "line": 12410,
+      "sourceParts": [
+        "ἀγάπη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 1,
+      "id": "entry-agape-bdag",
+      "rowLemma": "ἀγάπη",
+      "cardLemma": "ἀγάπη",
+      "metadata": "ης, ἡ·⟦agápē⟧·substantivo",
+      "historicalMetadata": "ης, ἡ·⟦agápē⟧·substantivo",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "παρρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Αγάπη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγαπαω",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "hrefCount": 127,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0040",
+      "ordinal": 40,
+      "line": 12449,
+      "sourceParts": [
+        "ἀγαπητός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 2,
+      "id": "entry-agapetos-bdag",
+      "rowLemma": "ἀγαπητός",
+      "cardLemma": "ἀγαπητός",
+      "metadata": "ή, όν·⟦agapētós⟧·adjetivo verbal",
+      "historicalMetadata": "ή, όν·⟦agapētós⟧·adjetivo verbal",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγαπάω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 68,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0041",
+      "ordinal": 41,
+      "line": 12460,
+      "sourceParts": [
+        "Ἁγάρ, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 3,
+      "id": "entry-hagar-bdag",
+      "rowLemma": "Ἁγάρ",
+      "cardLemma": "Ἁγάρ",
+      "metadata": "ἡ·⟦Hagár⟧·indeclinável",
+      "historicalMetadata": "ἡ·⟦Hagár⟧·indeclinável",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἀγάρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἄγαρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἅγαρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Ἁγάρη, ης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὸ δὲ Ἁγὰρ Σινᾶ ὄρος ἐστὶν ἐν τῇ Ἀραβίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Ἁγάρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Σινᾶ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0042",
+      "ordinal": 42,
+      "line": 12464,
+      "sourceParts": [
+        "ἀγγαρεύω"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 4,
+      "id": "entry-angareuo-bdag",
+      "rowLemma": "ἀγγαρεύω",
+      "cardLemma": "ἀγγαρεύω",
+      "metadata": "⟦angareúō⟧·fut. ἀγγαρεύσω; 1 aor. ἠγγάρευσα",
+      "historicalMetadata": "⟦angareúō⟧·fut. ἀγγαρεύσω; 1 aor. ἠγγάρευσα",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγγαρεύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἠγγάρευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄγγαρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀγγαρήιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐγγαρεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τοῦτον ἠγγάρευσαν, ἵνα ἄρῃ τὸν σταυρόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὅστις σε ἀγγαρεύσει μίλιον ἕν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὑπάγειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἄγγαρος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0043",
+      "ordinal": 43,
+      "line": 12468,
+      "sourceParts": [
+        "ἀγγεῖον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 5,
+      "id": "entry-angeion-bdag",
+      "rowLemma": "ἀγγεῖον",
+      "cardLemma": "ἀγγεῖον",
+      "metadata": "ου, τό·⟦angeîon⟧",
+      "historicalMetadata": "ου, τό·⟦angeîon⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄγγη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄγγος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄγγος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἄγγος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0044",
+      "ordinal": 44,
+      "line": 12473,
+      "sourceParts": [
+        "ἀγγελία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 6,
+      "id": "entry-angelia-bdag",
+      "rowLemma": "ἀγγελία",
+      "cardLemma": "ἀγγελία",
+      "metadata": "ας, ἡ·⟦angelía⟧",
+      "historicalMetadata": "ας, ἡ·⟦angelía⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0045",
+      "ordinal": 45,
+      "line": 12484,
+      "sourceParts": [
+        "ἀγγελικός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 7,
+      "id": "entry-angelikos-bdag",
+      "rowLemma": "ἀγγελικός",
+      "cardLemma": "ἀγγελικός",
+      "metadata": "ή, όν·⟦angelikós⟧",
+      "historicalMetadata": "ή, όν·⟦angelikós⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τῇ ἀ. διαλέκτῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῆς ἀ. στρατιᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀρεταὶ ἀγγελικαί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τοποθεσίαι ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "φοβοῦμαι μήπως ἀγγελικόν ‹ἐστιν τὸ› ἐν ἑαυτῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀγένητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀγέννητος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0046",
+      "ordinal": 46,
+      "line": 12488,
+      "sourceParts": [
+        "ἀγγέλλω"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 8,
+      "id": "entry-angello-bdag",
+      "rowLemma": "ἀγγέλλω",
+      "cardLemma": "ἀγγέλλω",
+      "metadata": "⟦angéllō⟧·1 aor. ἤγγειλα",
+      "historicalMetadata": "⟦angéllō⟧·1 aor. ἤγγειλα",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἤγγειλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "λέγοντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὅτι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀναγγέλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἀπαγγέλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "καὶ ἀπελθοῦ|[σα ἤγγει]λ̣εν τῷ Παύλῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἄγγελος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0047",
+      "ordinal": 47,
+      "line": 12493,
+      "sourceParts": [
+        "ἄγγελος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 1,
+      "id": "entry-angelos-bdag",
+      "rowLemma": "ἄγγελος",
+      "cardLemma": "ἄγγελος",
+      "metadata": "ου, ὁ·⟦ángelos⟧",
+      "historicalMetadata": "ου, ὁ·⟦ángelos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 151,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0048",
+      "ordinal": 48,
+      "line": 12519,
+      "sourceParts": [
+        "ἄγγος, ους, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 2,
+      "id": "entry-angos-bdag",
+      "rowLemma": "ἄγγος",
+      "cardLemma": "ἄγγος",
+      "metadata": "ους, τό·⟦ángos⟧",
+      "historicalMetadata": "ους, τό·⟦ángos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγγεῖα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγγεῖον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγγεῖον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0049",
+      "ordinal": 49,
+      "line": 12523,
+      "sourceParts": [
+        "ἄγε"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 3,
+      "id": "entry-age-bdag",
+      "rowLemma": "ἄγε",
+      "cardLemma": "ἄγε",
+      "metadata": "⟦áge⟧·interjeição",
+      "historicalMetadata": "⟦áge⟧·interjeição",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄγω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄγε μέν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄγε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "νῦν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄ. δή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0050",
+      "ordinal": 50,
+      "line": 12527,
+      "sourceParts": [
+        "ἀγέλη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 4,
+      "id": "entry-agele-bdag",
+      "rowLemma": "ἀγέλη",
+      "cardLemma": "ἀγέλη",
+      "metadata": "ης, ἡ·⟦agélē⟧",
+      "historicalMetadata": "ης, ἡ·⟦agélē⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0051",
+      "ordinal": 51,
+      "line": 12531,
+      "sourceParts": [
+        "ἀγενεαλόγητος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 5,
+      "id": "entry-agenealogetos-bdag",
+      "rowLemma": "ἀγενεαλόγητος",
+      "cardLemma": "ἀγενεαλόγητος",
+      "metadata": "ον·⟦agenealógētos⟧",
+      "historicalMetadata": "ον·⟦agenealógētos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀπάτωρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀμήτωρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0052",
+      "ordinal": 52,
+      "line": 12535,
+      "sourceParts": [
+        "ἀγενής, ές"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 6,
+      "id": "entry-agenes-bdag",
+      "rowLemma": "ἀγενής",
+      "cardLemma": "ἀγενής",
+      "metadata": "ές · gen. οῦς·⟦agenḗs⟧",
+      "historicalMetadata": "ές · gen. οῦς·⟦agenḗs⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "οῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Γ εὐγενής",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 3,
+          "form": "ἀγεννής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀγαθός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "γίγνομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0053",
+      "ordinal": 53,
+      "line": 12539,
+      "sourceParts": [
+        "ἀγέννητος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 7,
+      "id": "entry-agennetos-bdag",
+      "rowLemma": "ἀγέννητος",
+      "cardLemma": "ἀγέννητος",
+      "metadata": "ον·⟦agénnētos⟧",
+      "historicalMetadata": "ον·⟦agénnētos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγένητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγένητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγένν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "γεννητός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀγένητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀγ[εννή]τ̣ου π̄ρ̄σ̄",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 7,
+          "form": "ἀγένητο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "Ἀγέννητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "γίγνομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0054",
+      "ordinal": 54,
+      "line": 12543,
+      "sourceParts": [
+        "ἅγια",
+        ", ων"
+      ],
+      "c71": 2,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 8,
+      "id": "entry-hagia-pl-bdag",
+      "rowLemma": "ἅγια",
+      "cardLemma": "ἅγια",
+      "metadata": "ων·⟦hágia⟧",
+      "historicalMetadata": "ων·⟦hágia⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἅγιος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0055",
+      "ordinal": 55,
+      "line": 12548,
+      "sourceParts": [
+        "ἁγιάζω"
+      ],
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 9,
+      "id": "entry-hagiazo-bdag",
+      "rowLemma": "ἁγιάζω",
+      "cardLemma": "ἁγιάζω",
+      "metadata": "⟦hagiázō⟧·1 aor. ἡγίασα; impv. ἁγίασον; pf. ἡγίακα · pass. fut. ἁγιασθήσομαι; 1 aor. ἡγιάσθην; impv. ἁγιασθήτω; pf. ἡγίασμαι; ptc. ἡγιασμένος",
+      "historicalMetadata": "⟦hagiázō⟧·1 aor. ἡγίασα; impv. ἁγίασον; pf. ἡγίακα · pass. fut. ἁγιασθήσομαι; 1 aor. ἡγιάσθην; impv. ἁγιασθήτω; pf. ἡγίασμαι; ptc. ἡγιασμένος",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἡγίασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἁγίασον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἡγίακα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἁγιασθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἡγιάσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἁγιασθήτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἡγίασμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἡγιασμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἁγίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἁγιασθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "συναγιάζειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "καθαγιάζειν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 51,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0056",
+      "ordinal": 56,
+      "line": 12565,
+      "sourceParts": [
+        "ἁγίασμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 10,
+      "id": "entry-hagiasma-bdag",
+      "rowLemma": "ἁγίασμα",
+      "cardLemma": "ἁγίασμα",
+      "metadata": "ατος, τό·⟦hagíasma⟧",
+      "historicalMetadata": "ατος, τό·⟦hagíasma⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὰ δεξιὰ μέρη τοῦ ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐποίησεν ἁ. ἐν τῷ κοιτῶνι αὐτῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἅζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 6,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0057",
+      "ordinal": 57,
+      "line": 12569,
+      "sourceParts": [
+        "ἁγιασμός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 16,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 1,
+      "id": "entry-hagiasmos-bdag",
+      "rowLemma": "ἁγιασμός",
+      "cardLemma": "ἁγιασμός",
+      "metadata": "οῦ, ὁ·⟦hagiasmós⟧",
+      "historicalMetadata": "οῦ, ὁ·⟦hagiasmós⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἁγισμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἰς ἁγιασμόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "εἰς ἀνομίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀκαθαρσία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τιμή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πίστις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀγάπη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "εἰρήνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐν ἁ. πνεύματος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "πνεῦμα ἁγιασμοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "δικαιοσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἀπολύτρωσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ποιεῖν τὰ τοῦ ἁ. πάντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἐγκράτεια ἐν ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἅζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 11,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0058",
+      "ordinal": 58,
+      "line": 12573,
+      "sourceParts": [
+        "ἅγιοι, ων, οἱ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 2,
+      "id": "entry-hagioi-bdag",
+      "rowLemma": "ἅγιοι",
+      "cardLemma": "ἅγιοι",
+      "metadata": "ων, οἱ·⟦hágioi⟧",
+      "historicalMetadata": "ων, οἱ·⟦hágioi⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἅγιος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἅγιος",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0059",
+      "ordinal": 59,
+      "line": 12577,
+      "sourceParts": [
+        "ἅγιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 3,
+      "id": "entry-hagion-bdag",
+      "rowLemma": "ἅγιον",
+      "cardLemma": "ἅγιον",
+      "metadata": "ου, τό·⟦hágion⟧",
+      "historicalMetadata": "ου, τό·⟦hágion⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἅγιος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἅγιος",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0060",
+      "ordinal": 60,
+      "line": 12581,
+      "sourceParts": [
+        "ἁγιοπρεπής, ές"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 4,
+      "id": "entry-hagioprepes-bdag",
+      "rowLemma": "ἁγιοπρεπής",
+      "cardLemma": "ἁγιοπρεπής",
+      "metadata": "ές·⟦hagioprepḗs⟧",
+      "historicalMetadata": "ές·⟦hagioprepḗs⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λόγοι ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δεσμοὶ ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0061",
+      "ordinal": 61,
+      "line": 12586,
+      "sourceParts": [
+        "ἅγιος, ία, ον"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 5,
+      "id": "entry-hagios-bdag",
+      "rowLemma": "ἅγιος",
+      "cardLemma": "ἅγιος",
+      "metadata": "ία, ον·⟦hágios⟧",
+      "historicalMetadata": "ία, ον·⟦hágios⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "βωμῶν ἁγίων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἱρόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τόπος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τελεταί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἁγιώταται τ",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 6,
+          "form": "τῶν ἁγιωτάτων, Ἐλευσῖνι μυστηρίων",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "hrefCount": 148,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0062",
+      "ordinal": 62,
+      "line": 12660,
+      "sourceParts": [
+        "ἁγιότης, ητος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 6,
+      "id": "entry-hagiotes-bdag",
+      "rowLemma": "ἁγιότης",
+      "cardLemma": "ἁγιότης",
+      "metadata": "ητος, ἡ·⟦hagiótēs⟧",
+      "historicalMetadata": "ητος, ἡ·⟦hagiótēs⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπεράνω πάσης ἁγιότητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεταλαβεῖν τῆς ἅ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "εἰλικρίνεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἁπλότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἁγνότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἅζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0063",
+      "ordinal": 63,
+      "line": 12664,
+      "sourceParts": [
+        "ἁγιοφόρος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 7,
+      "id": "entry-hagiophoros-bdag",
+      "rowLemma": "ἁγιοφόρος",
+      "cardLemma": "ἁγιοφόρος",
+      "metadata": "ον·⟦hagiophóros⟧",
+      "historicalMetadata": "ον·⟦hagiophóros⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἁγιαφόρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἱεραφόροι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ναοφόροι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "φέρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0064",
+      "ordinal": 64,
+      "line": 12668,
+      "sourceParts": [
+        "ἁγιωσύνη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 8,
+      "id": "entry-hagiosyne-bdag",
+      "rowLemma": "ἁγιωσύνη",
+      "cardLemma": "ἁγιωσύνη",
+      "metadata": "ης, ἡ·⟦hagiōsúnē⟧",
+      "historicalMetadata": "ης, ἡ·⟦hagiōsúnē⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἁγιοσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατὰ πνεῦμα ἁγιωσύνης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πνεῦμα ἅγιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πνεῦμα ἅγιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατὰ σάρκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐπιτελεῖν ἁγιωσύνην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐν ἁγιωσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἅζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἁγιότηϚ",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0065",
+      "ordinal": 65,
+      "line": 12672,
+      "sourceParts": [
+        "ἀγκάλη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 9,
+      "id": "entry-ankale-bdag",
+      "rowLemma": "ἀγκάλη",
+      "cardLemma": "ἀγκάλη",
+      "metadata": "ης, ἡ·⟦ankálē⟧",
+      "historicalMetadata": "ης, ἡ·⟦ankálē⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέξασθαι εἰς τὰς ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὸ παιδίον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "εἰς τὰς ἀ. μου τίθησι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὶς τῶν ἱερέων οἴσει ἐν ταῖς ἀγκάλαις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐναγκαλίσασθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀγκ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0066",
+      "ordinal": 66,
+      "line": 12677,
+      "sourceParts": [
+        "ἄγκιστρον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 10,
+      "id": "entry-ankistron-bdag",
+      "rowLemma": "ἄγκιστρον",
+      "cardLemma": "ἄγκιστρον",
+      "metadata": "ου, τό·⟦ánkistron⟧",
+      "historicalMetadata": "ου, τό·⟦ánkistron⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0067",
+      "ordinal": 67,
+      "line": 12689,
+      "sourceParts": [
+        "ἄγκυρα, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 11,
+      "id": "entry-ankyra-bdag",
+      "rowLemma": "ἄγκυρα",
+      "cardLemma": "ἄγκυρα",
+      "metadata": "ας, ἡ·⟦ánkura⟧",
+      "historicalMetadata": "ας, ἡ·⟦ánkura⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 5,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0068",
+      "ordinal": 68,
+      "line": 12700,
+      "sourceParts": [
+        "ἀγκών, ῶνος, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 12,
+      "id": "entry-ankon-bdag",
+      "rowLemma": "ἀγκών",
+      "cardLemma": "ἀγκών",
+      "metadata": "ῶνος, ὁ·⟦ankṓn⟧",
+      "historicalMetadata": "ῶνος, ὁ·⟦ankṓn⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αἴρειν τινὰ τῶν ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγκ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0069",
+      "ordinal": 69,
+      "line": 12704,
+      "sourceParts": [
+        "ἄγναφος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 13,
+      "id": "entry-agnaphos-bdag",
+      "rowLemma": "ἄγναφος",
+      "cardLemma": "ἄγναφος",
+      "metadata": "ον·⟦ágnaphos⟧",
+      "historicalMetadata": "ον·⟦ágnaphos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄκναπτον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κιτῶνα [χιτῶνα] ἄγναφον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐπίβλημα ῥάκους ἀγνάφου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κνάπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0070",
+      "ordinal": 70,
+      "line": 12708,
+      "sourceParts": [
+        "ἁγνεία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 15,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 14,
+      "id": "entry-hagneia-bdag",
+      "rowLemma": "ἁγνεία",
+      "cardLemma": "ἁγνεία",
+      "metadata": "ας, ἡ·⟦hagneía⟧",
+      "historicalMetadata": "ας, ἡ·⟦hagneía⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἁ. λόγων ἔργων τε πάντων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἁγνὸν χρὴ ναοῖο θυώδεος ἐντὸς ἰόντα ἔμμεναι· ἁγνεία δ’ ἐστὶ φρονεῖν ὅσια",
+          "status": "NFC_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἁγνεία τ. σώματος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἁ. τῆς γυναικός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐν πάσῃ ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πίστις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀγάπη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δικαιοσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "σεμνότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "σωφροσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐν ἁ. μένειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐν ἁ. κατοικεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἁ. φυλάσσειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἁ. τηρεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἅζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0071",
+      "ordinal": 71,
+      "line": 12712,
+      "sourceParts": [
+        "ἁγνευτήριον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 15,
+      "id": "entry-hagneuterion-bdag",
+      "rowLemma": "ἁγνευτήριον",
+      "cardLemma": "ἁγνευτήριον",
+      "metadata": "ου, τό·⟦hagneutḗrion⟧",
+      "historicalMetadata": "ου, τό·⟦hagneutḗrion⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἁγνεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἅγια σκεύη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἅζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἁγνεία",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0072",
+      "ordinal": 72,
+      "line": 12716,
+      "sourceParts": [
+        "ἁγνεύω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 16,
+      "id": "entry-hagneuo-bdag",
+      "rowLemma": "ἁγνεύω",
+      "cardLemma": "ἁγνεύω",
+      "metadata": "⟦hagneúō⟧·fut. ἁγνεύσω",
+      "historicalMetadata": "⟦hagneúō⟧·fut. ἁγνεύσω",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἁγνεύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπὲρ τῆς ψυχῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τ. ψυχὴν ἁγνεύουσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0073",
+      "ordinal": 73,
+      "line": 12721,
+      "sourceParts": [
+        "ἁγνίζω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 1,
+      "id": "entry-hagnizo-bdag",
+      "rowLemma": "ἁγνίζω",
+      "cardLemma": "ἁγνίζω",
+      "metadata": "⟦hagnízō⟧·1 aor. ἥγνισα; pf. ptc. ἡγνικώς · pass. 1 aor. impv. ἁγνίσθητι, ptc. ἁγνισθείς; pf. ptc. ἡγνισμένος",
+      "historicalMetadata": "⟦hagnízō⟧·1 aor. ἥγνισα; pf. ptc. ἡγνικώς · pass. 1 aor. impv. ἁγνίσθητι, ptc. ἁγνισθείς; pf. ptc. ἡγνισμένος",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἥγνισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡγνικώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἁγνίσθητι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἁγνισθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἡγνισμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 11,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0074",
+      "ordinal": 74,
+      "line": 12742,
+      "sourceParts": [
+        "ἁγνισμός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 2,
+      "id": "entry-hagnismos-bdag",
+      "rowLemma": "ἁγνισμός",
+      "cardLemma": "ἁγνισμός",
+      "metadata": "οῦ, ὁ·⟦hagnismós⟧",
+      "historicalMetadata": "οῦ, ὁ·⟦hagnismós⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0075",
+      "ordinal": 75,
+      "line": 12754,
+      "sourceParts": [
+        "ἀγνοέω"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 3,
+      "id": "entry-agnoeo-bdag",
+      "rowLemma": "ἀγνοέω",
+      "cardLemma": "ἀγνοέω",
+      "metadata": "⟦agnoéō⟧·impf. ἠγνόουν; 1 aor. ἠγνόησα; pf. ἠγνόηκα · pass. fut. ἀγνοηθήσεται; plpf. ἠγνόητο",
+      "historicalMetadata": "⟦agnoéō⟧·impf. ἠγνόουν; 1 aor. ἠγνόησα; pf. ἠγνόηκα · pass. fut. ἀγνοηθήσεται; plpf. ἠγνόητο",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἠγνόουν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἠγνόησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἠγνόηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἠγνοηκώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀγνοηθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἠγνόητο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 26,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0076",
+      "ordinal": 76,
+      "line": 12777,
+      "sourceParts": [
+        "ἀγνόημα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 4,
+      "id": "entry-agnoema-bdag",
+      "rowLemma": "ἀγνόημα",
+      "cardLemma": "ἀγνόημα",
+      "metadata": "ατος, τό·⟦agnóēma⟧",
+      "historicalMetadata": "ατος, τό·⟦agnóēma⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγνοέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐλάχιστα ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγνοήματα, ἁμαρτήματα, ἐνκλήματα, καταγνώσματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἄ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄγνοια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "γιγνώσκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0077",
+      "ordinal": 77,
+      "line": 12782,
+      "sourceParts": [
+        "ἄγνοια, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 5,
+      "id": "entry-agnoia-bdag",
+      "rowLemma": "ἄγνοια",
+      "cardLemma": "ἄγνοια",
+      "metadata": "ας, ἡ·⟦ágnoia⟧",
+      "historicalMetadata": "ας, ἡ·⟦ágnoia⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀγνοιῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 11,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0078",
+      "ordinal": 78,
+      "line": 12800,
+      "sourceParts": [
+        "ἁγνός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 6,
+      "id": "entry-hagnos-bdag",
+      "rowLemma": "ἁγνός",
+      "cardLemma": "ἁγνός",
+      "metadata": "ή, όν·⟦hagnós⟧",
+      "historicalMetadata": "ή, όν·⟦hagnós⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἅζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἅζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἁ. θεαὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "῏Ισι, ἁγνή, ἁγία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τῇ Ἁγνῇ Θεᾷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πᾶς ἁ. ἐστιν ὁ μηδὲν ἑαυτῷ κακὸν συνειδώς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 11,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0079",
+      "ordinal": 79,
+      "line": 12811,
+      "sourceParts": [
+        "ἁγνότης, ητος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 7,
+      "id": "entry-hagnotes-bdag",
+      "rowLemma": "ἁγνότης",
+      "cardLemma": "ἁγνότης",
+      "metadata": "ητος, ἡ·⟦hagnótēs⟧",
+      "historicalMetadata": "ητος, ἡ·⟦hagnótēs⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἁγνός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δικαιοσύνης ἕνεκεν καὶ ἁγνότητος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν ἁγνότητι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἁπλότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἁ. τῆς ἀληθείας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πορεύεσθαι ἐν ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0080",
+      "ordinal": 80,
+      "line": 12815,
+      "sourceParts": [
+        "ἁγνῶς"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 8,
+      "id": "entry-hagnos-adv-bdag",
+      "rowLemma": "ἁγνῶς",
+      "cardLemma": "ἁγνῶς",
+      "metadata": "advérbio·⟦hagnō̂s⟧",
+      "historicalMetadata": "advérbio·⟦hagnō̂s⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἁ. καὶ καθαρῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἅγνος",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 3,
+          "form": "μένειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πολιτεύεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀναστρέφεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "διακονεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "διδάσκειν σεμνῶς καὶ ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τὸν Χριστὸν καταγγέλλουσιν οὐχ ἁ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0081",
+      "ordinal": 81,
+      "line": 12819,
+      "sourceParts": [
+        "ἀγνωσία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 9,
+      "id": "entry-agnosia-bdag",
+      "rowLemma": "ἀγνωσία",
+      "cardLemma": "ἀγνωσία",
+      "metadata": "ας, ἡ·⟦agnōsía⟧",
+      "historicalMetadata": "ας, ἡ·⟦agnōsía⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀ. τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγνωσίαν θεοῦ τινες ἔχουσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καλεῖν ἀπὸ ἀ. εἰς ἐπίγνωσιν δόξης ὀνόματος αὐτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "φιμοῦν τὴν τῶν ἀφρόνων ἀνθρώπων ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄγνοια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "γιγνώσκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0082",
+      "ordinal": 82,
+      "line": 12823,
+      "sourceParts": [
+        "ἄγνωστος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 10,
+      "id": "entry-agnostos-bdag",
+      "rowLemma": "ἄγνωστος",
+      "cardLemma": "ἄγνωστος",
+      "metadata": "ον·⟦ágnōstos⟧",
+      "historicalMetadata": "ον·⟦ágnōstos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἥκω σοι, ὦ δῆμε, οὐκ ἄγνωστος Φοῖβος θεός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οὐσία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγνώστῳ θεῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπὶ τῇ Φαλερῷ",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 5,
+          "form": "Ἀθηνᾶς ναός ἐστιν",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 6,
+          "form": "βωμοὶ θεῶν τε ὀνομαζομένων ἀγνώστων καὶ ἡρώων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἔτι καὶ νῦν ἔστι εὑρεῖν κατὰ τοὺς δήμους τ. Ἀθηναίων βωμοὺς ἀνωνύμους",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 8,
+          "form": "ἀγνώστων δαιμόνων βωμοὶ ἵδρυνται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Ἄρειος πάγος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "γιγνώσκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0083",
+      "ordinal": 83,
+      "line": 12827,
+      "sourceParts": [
+        "ἀγορά, ᾶς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 16,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 11,
+      "id": "entry-agora-bdag",
+      "rowLemma": "ἀγορά",
+      "cardLemma": "ἀγορά",
+      "metadata": "ᾶς, ἡ·⟦agorá⟧",
+      "historicalMetadata": "ᾶς, ἡ·⟦agorá⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τῶν ἐθνῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Κολωνέτας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μισθωτοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐν ταῖς ἀ. ἐτίθεσαν τοὺς ἀσθενοῦντας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τῶν ἀρχόντων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀπ’ ἀγορᾶς (",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 7,
+          "form": "ὅταν ἔλθωσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐὰν μὴ ῥαντίσωνται οὐκ ἐσθίουσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "πιεῖν ἀπὸ τοῦ βαλανείου",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 10,
+          "form": "μετὰ τὴν κάμινον",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 11,
+          "form": "φαγεῖν ἐκ βαλανείου",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 12,
+          "form": "βαπτιζόμενος ἀπὸ νεκροῦ",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 13,
+          "form": "ῥαντ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἀπ’ ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἀπ’ ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 12,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0084",
+      "ordinal": 84,
+      "line": 12832,
+      "sourceParts": [
+        "ἀγοράζω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 12,
+      "id": "entry-agorazo-bdag",
+      "rowLemma": "ἀγοράζω",
+      "cardLemma": "ἀγοράζω",
+      "metadata": "⟦agorázō⟧·impf. ἠγόραζον; fut. ἀγοράσομεν; 1 aor. ἠγόρασα; pass. ἠγοράσθην",
+      "historicalMetadata": "⟦agorázō⟧·impf. ἠγόραζον; fut. ἀγοράσομεν; 1 aor. ἠγόρασα; pass. ἠγοράσθην",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἠγόραζον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγοράσομεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἠγόρασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἠγοράσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 31,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0085",
+      "ordinal": 85,
+      "line": 12844,
+      "sourceParts": [
+        "ἀγοραῖος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 13,
+      "id": "entry-agoraios-bdag",
+      "rowLemma": "ἀγοραῖος",
+      "cardLemma": "ἀγοραῖος",
+      "metadata": "ον·⟦agoraîos⟧",
+      "historicalMetadata": "ον·⟦agoraîos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0086",
+      "ordinal": 86,
+      "line": 12856,
+      "sourceParts": [
+        "ἄγρα, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 14,
+      "id": "entry-agra-bdag",
+      "rowLemma": "ἄγρα",
+      "cardLemma": "ἄγρα",
+      "metadata": "ας, ἡ·⟦ágra⟧",
+      "historicalMetadata": "ας, ἡ·⟦ágra⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0087",
+      "ordinal": 87,
+      "line": 12867,
+      "sourceParts": [
+        "ἀγράμματος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 15,
+      "id": "entry-agrammatos-bdag",
+      "rowLemma": "ἀγράμματος",
+      "cardLemma": "ἀγράμματος",
+      "metadata": "ον·⟦agrámmatos⟧",
+      "historicalMetadata": "ον·⟦agrámmatos⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἀγράμματοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄνθρωποι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄνθρωποι ἀ. καὶ ἰδιῶται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀγράμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "γράφω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0088",
+      "ordinal": 88,
+      "line": 12871,
+      "sourceParts": [
+        "ἀγραυλέω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 16,
+      "id": "entry-agrauleo-bdag",
+      "rowLemma": "ἀγραυλέω",
+      "cardLemma": "ἀγραυλέω",
+      "metadata": "⟦agrauléō⟧",
+      "historicalMetadata": "⟦agrauléō⟧",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ποιμένες ἄγραυλοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀυλή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0089",
+      "ordinal": 89,
+      "line": 12875,
+      "sourceParts": [
+        "ἀγρεύω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 17,
+      "id": "entry-agreuo-bdag",
+      "rowLemma": "ἀγρεύω",
+      "cardLemma": "ἀγρεύω",
+      "metadata": "⟦agreúō⟧·1 aor. ἤγρευσα",
+      "historicalMetadata": "⟦agreúō⟧·1 aor. ἤγρευσα",
+      "metadataMatchesHistorical": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "headerComparison": "EXACT_TITLE",
+      "rowCardHistoricalAlignment": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἤγρευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἵνα αὐτὸν ἀγρεύσωσιν λόγῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οὕτως γὰρ ἂν",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 4,
+          "form": "ἥκιστα ὑπό τινων ἀγρευθεῖεν λάθρᾳ προσελθόντων",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 5,
+          "form": "ἄγρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    }
+  ]
+}
