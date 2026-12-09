@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 274,
-  "pending": 993,
+  "read": 316,
+  "pending": 951,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -31,6 +31,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-05.json",
       "sha": "f3bf4e37ff4991c91b256d0542457e397a1254a2"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-06.json",
+      "sha": "cb3cb99666f4a59946a5560b9d0d1579694b6594"
     }
   ],
   "revision": {
@@ -53,7 +57,7 @@
       12
     ]
   },
-  "next_chapter_offset": 80,
+  "next_chapter_offset": 96,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -150,89 +154,25 @@
     "8752da3f481f7812d12d688c07273cf8745c30eb",
     "49f56ab05ec815c0cc0be10cc59cf5c6331797a4",
     "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
-    "70faab550a45c10cbbb235443258bffc4247b9d0"
+    "70faab550a45c10cbbb235443258bffc4247b9d0",
+    "d3fd2115180fe97b9318f9c99ee7c86ae570c703",
+    "ff85a33d7ab39def06a0ece7c59ebfaba55b6402",
+    "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+    "33881a922c98f18f7f343e332a0dd4f62063823f",
+    "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+    "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+    "f42bd75c90c3dbc95d4392f04254436e4dc50d0d",
+    "d952fd9f127b3cc7d0078c4bf4ccb6eb498d1e31",
+    "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+    "70305dd3f2ebe81a26550f17a2fea96a95011e14",
+    "c7bb7e8ccdcd7ab8300e79d454d340af14004838",
+    "8f546d4720786fb7732686bbe2f13f11bc79927e",
+    "50372f66f7a014ec72dc88d89f9ed103479b1c44",
+    "3cfb876c276f0b3dd965914399a3ed45640dbd0e",
+    "b0cfbef75f26f4fee0e3b28ae6c6b56c10c6b8fc",
+    "f245b0d2154de8e910d46d6e93cfdf7170528976"
   ],
   "remaining_anchors": [
-    {
-      "index": 107,
-      "ref": "Job 13:27",
-      "label": "Jb 13:27"
-    },
-    {
-      "index": 108,
-      "ref": "Job 26:9",
-      "label": "26:9"
-    },
-    {
-      "index": 109,
-      "ref": "Job 36:30",
-      "label": "36:30"
-    },
-    {
-      "index": 110,
-      "ref": "Isaiah 1:14",
-      "label": "Is 1:14"
-    },
-    {
-      "index": 112,
-      "ref": "II Samuel 15:33",
-      "label": "2 S 15:33"
-    },
-    {
-      "index": 113,
-      "ref": "II Samuel 19:36",
-      "label": "19:36"
-    },
-    {
-      "index": 114,
-      "ref": "Exodus 5:9",
-      "label": "Ex 5:9"
-    },
-    {
-      "index": 116,
-      "ref": "Isaiah 53:5",
-      "label": "Is 53:5"
-    },
-    {
-      "index": 117,
-      "ref": "Ezekiel 33:10",
-      "label": "Ez 33:10"
-    },
-    {
-      "index": 118,
-      "ref": "Psalms 88:8",
-      "label": "ψ 88:8"
-    },
-    {
-      "index": 119,
-      "ref": "Job 21:9",
-      "label": "Jb 21:9"
-    },
-    {
-      "index": 120,
-      "ref": "II Chronicles 15:5",
-      "label": "2 Ch 15:5"
-    },
-    {
-      "index": 121,
-      "ref": "II Chronicles 28:13",
-      "label": "28:13"
-    },
-    {
-      "index": 122,
-      "ref": "Ecclesiastes 6:1",
-      "label": "Ec 6:1"
-    },
-    {
-      "index": 123,
-      "ref": "Ecclesiastes 8:6",
-      "label": "8:6"
-    },
-    {
-      "index": 124,
-      "ref": "Leviticus 7:20",
-      "label": "Lv 7:20"
-    },
     {
       "index": 125,
       "ref": "Leviticus 22:3",
@@ -277,11 +217,6 @@
       "index": 133,
       "ref": "Jeremiah 12:11",
       "label": "Je 12:11"
-    },
-    {
-      "index": 134,
-      "ref": "Exodus 5:8",
-      "label": "Ex 5:8"
     },
     {
       "index": 135,
@@ -437,11 +372,6 @@
       "index": 165,
       "ref": "Genesis 34:12",
       "label": "34:12"
-    },
-    {
-      "index": 166,
-      "ref": "II Samuel 19:39",
-      "label": "2 S 19:39"
     },
     {
       "index": 167,
@@ -739,21 +669,6 @@
       "label": "Is 38:16"
     },
     {
-      "index": 232,
-      "ref": "Ezekiel 33:19",
-      "label": "Ez 33:19"
-    },
-    {
-      "index": 233,
-      "ref": "Ezekiel 33:26",
-      "label": "26"
-    },
-    {
-      "index": 235,
-      "ref": "Leviticus 7:12",
-      "label": "Lv 7:12"
-    },
-    {
       "index": 236,
       "ref": "Numbers 6:21",
       "label": "Nu 6:21"
@@ -939,11 +854,6 @@
       "label": "84:1"
     },
     {
-      "index": 283,
-      "ref": "Psalms 88:1",
-      "label": "88:1"
-    },
-    {
       "index": 284,
       "ref": "Genesis 20:3",
       "label": "Gn 20:3"
@@ -1027,11 +937,6 @@
       "index": 303,
       "ref": "Ezekiel 18:26",
       "label": "Ez 18:26"
-    },
-    {
-      "index": 304,
-      "ref": "Ezekiel 33:18",
-      "label": "33:18"
     },
     {
       "index": 305,
@@ -1407,11 +1312,6 @@
       "index": 394,
       "ref": "I Kings 22:8",
       "label": "1 K 22:8"
-    },
-    {
-      "index": 395,
-      "ref": "Isaiah 1:1",
-      "label": "Is 1:1"
     },
     {
       "index": 396,
@@ -1824,11 +1724,6 @@
       "label": "Jb 16:14"
     },
     {
-      "index": 497,
-      "ref": "Leviticus 7:12",
-      "label": "Lv 7:12"
-    },
-    {
       "index": 498,
       "ref": "Numbers 6:20",
       "label": "Nu 6:20"
@@ -1914,11 +1809,6 @@
       "label": "3"
     },
     {
-      "index": 527,
-      "ref": "Ezekiel 33:25",
-      "label": "Ez 33:25"
-    },
-    {
       "index": 528,
       "ref": "Leviticus 2:2",
       "label": "Lv 2:2"
@@ -1934,24 +1824,9 @@
       "label": "4:9"
     },
     {
-      "index": 534,
-      "ref": "Leviticus 7:4",
-      "label": "7:4"
-    },
-    {
       "index": 535,
       "ref": "Leviticus 4:11",
       "label": "4:11"
-    },
-    {
-      "index": 536,
-      "ref": "Leviticus 7:13",
-      "label": "7:13a"
-    },
-    {
-      "index": 537,
-      "ref": "Leviticus 7:30",
-      "label": "30"
     },
     {
       "index": 538,
@@ -2639,11 +2514,6 @@
       "label": "2 S 3:29"
     },
     {
-      "index": 704,
-      "ref": "II Samuel 15:14",
-      "label": "15:14"
-    },
-    {
       "index": 705,
       "ref": "I Samuel 11:2",
       "label": "1 S 11:2"
@@ -3189,11 +3059,6 @@
       "label": "2 Ch 20:24"
     },
     {
-      "index": 838,
-      "ref": "Isaiah 53:1",
-      "label": "Is 53:1"
-    },
-    {
       "index": 839,
       "ref": "Isaiah 62:10",
       "label": "62:10"
@@ -3237,11 +3102,6 @@
       "index": 849,
       "ref": "Joshua 2:8",
       "label": "Jos 2:8"
-    },
-    {
-      "index": 855,
-      "ref": "II Samuel 15:4",
-      "label": "2 S 15:4"
     },
     {
       "index": 856,
@@ -3319,11 +3179,6 @@
       "label": "1 Ch 13:2"
     },
     {
-      "index": 871,
-      "ref": "II Chronicles 28:16",
-      "label": "2 Ch 28:16"
-    },
-    {
       "index": 872,
       "ref": "II Chronicles 30:1",
       "label": "30:1"
@@ -3364,11 +3219,6 @@
       "label": "Ml 3:24"
     },
     {
-      "index": 880,
-      "ref": "II Chronicles 15:4",
-      "label": "2 Ch 15:4"
-    },
-    {
       "index": 881,
       "ref": "II Chronicles 30:9",
       "label": "30:9"
@@ -3392,11 +3242,6 @@
       "index": 889,
       "ref": "I Kings 21:4",
       "label": "21:4"
-    },
-    {
-      "index": 890,
-      "ref": "II Samuel 15:20",
-      "label": "2 S 15:20"
     },
     {
       "index": 891,
@@ -3442,11 +3287,6 @@
       "index": 900,
       "ref": "I Samuel 24:23",
       "label": "1 S 24:23"
-    },
-    {
-      "index": 901,
-      "ref": "II Samuel 19:1",
-      "label": "2 S 19:1"
     },
     {
       "index": 904,
@@ -3744,11 +3584,6 @@
       "label": "11:10"
     },
     {
-      "index": 967,
-      "ref": "II Samuel 19:43",
-      "label": "2 S 19:43"
-    },
-    {
       "index": 968,
       "ref": "Isaiah 34:14",
       "label": "Is 34:14"
@@ -3944,11 +3779,6 @@
       "label": "Nu 6:25"
     },
     {
-      "index": 1009,
-      "ref": "Exodus 5:21",
-      "label": "Ex 5:21"
-    },
-    {
       "index": 1010,
       "ref": "Job 10:3",
       "label": "Jb 10:3"
@@ -4082,11 +3912,6 @@
       "index": 1038,
       "ref": "Job 19:12",
       "label": "19:12"
-    },
-    {
-      "index": 1039,
-      "ref": "Job 21:27",
-      "label": "21:27"
     },
     {
       "index": 1040,
@@ -4362,11 +4187,6 @@
       "index": 1110,
       "ref": "Psalms 119:136",
       "label": "ψ 119:136"
-    },
-    {
-      "index": 1111,
-      "ref": "Isaiah 53:9",
-      "label": "Is 53:9"
     },
     {
       "index": 1112,
@@ -4669,11 +4489,6 @@
       "label": "Jb 9:34"
     },
     {
-      "index": 1193,
-      "ref": "Job 13:21",
-      "label": "13:21"
-    },
-    {
       "index": 1194,
       "ref": "Joel 2:20",
       "label": "Jo 2:20"
@@ -4797,11 +4612,6 @@
       "index": 1221,
       "ref": "Jeremiah 37:11",
       "label": "11"
-    },
-    {
-      "index": 1222,
-      "ref": "II Samuel 19:10",
-      "label": "2 S 19:10"
     },
     {
       "index": 1223,
