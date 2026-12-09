@@ -1,0 +1,857 @@
+{
+  "schema": "BDAG_F02_CHECKPOINT_v1",
+  "date": "2026-12-09",
+  "cycle": "F02-L05",
+  "phase": "F02",
+  "status": "LOTE_E_FASE_CONCLUIDOS",
+  "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
+  "branch": "chat-gpt-bdag",
+  "baseHead": "0b16bc4f42869432c8e8fe3bfbdeba7c15c1ab04",
+  "baseTree": "fe4f6428e4108086117947c9042479c5a7a14ffc",
+  "sourceIdentity": {
+    "historicalId": "file_00000000429c820eb5aa2bcab96f1572",
+    "newId": "file_00000000eebc820e8427dc823f848912",
+    "name": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature - Frederick William Danker, Walter Bauer(2).html",
+    "provenance": "Anexo direto do mantenedor nesta conversa, 2026-12-08; Caminho B expressamente autorizado",
+    "bibliographicEdition": "Third Edition; Frederick William Danker; University of Chicago Press; copyright 1957, 1979, 2000",
+    "providerVersionId": null,
+    "documentaryVersion": "Novo testemunho prospectivo C012",
+    "bytes": 30790409,
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "historicalCandidateSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "candidateMatches": true,
+    "historicalBytesAuthenticated": false,
+    "retrospectiveBinaryIdentityProven": false,
+    "identityVerifiedNow": true,
+    "encoding": "UTF-8 estrito",
+    "bom": false,
+    "crlf": 0,
+    "lineCount": 78663,
+    "unicodeCodePoints": 29331847,
+    "replacementCharacters": 0,
+    "sourceRedistributed": false
+  },
+  "sourceAccessStatus": {
+    "status": "AUTHORIZED_C012_RAW_BYTES_REVERIFIED_VIA_GOOGLE_DRIVE",
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "bytes": 30790409,
+    "lines": 78663,
+    "substituteUsed": false,
+    "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n"
+  },
+  "scope": "145 cabeçalhos; 0349–0355 completos, 0356 parcial cinco pares; encerramento F02, sem F03 nem auditoria A–J.",
+  "firstOrdinal": 7186,
+  "lastOrdinal": 7330,
+  "firstLine": 71050,
+  "lastLine": 72353,
+  "moduleRange": "0349–0356 (parcial)",
+  "offsetBefore": 7500,
+  "offsetAfter": 7500,
+  "evidenceBlobs": {
+    "priorF02Checkpoint": "932ca8af702aa4381f8ccf397385fb9f34fe8ac6",
+    "priorManifest": "f07801b3d64a6def4aa27e685ad69b246f1d3c40",
+    "priorEvidence": [
+      "b984344666eedb695975e20443017a93754a78e1",
+      "f8a20fa825bc8dafbadc0fa497059fafecc54e8f",
+      "1f7700e01716ece7859d4c6ed01b07200eb89a17",
+      "95c0200b331424799ec1c6ca98065f7790d530b1",
+      "d40a7cebe8132645fefdebef056ba654edf21823",
+      "03d66b36a4c3f80ab9e5c12f432720fdb654fb14",
+      "0cdf303b73e4b02f24e3a48af961291d6c7ac8e3",
+      "e326c5e5a5fa4f9de8572dd53cada6c7222fc8b5"
+    ],
+    "priorF01Checkpoint": "011fd64e70994f07d4135e33e7da95e843d8d46a",
+    "plan": "d02478f6a0a4b9d6e194a51997e11a7d27daa2c5",
+    "Rbdag": "a328226e0917042d01525d7ce260c07483a5d6ef",
+    "Rauditoria": "17c21241ccdcd51a6450d7db5bd8ed799b0f3e67",
+    "historicalInventory030": "b012cceeba7468ad2b7a571fbb5cfea53f15c4c3",
+    "historicalInventory031": "4506b69ba92476c8211f5ac9e9f0b6cb15d99374",
+    "lexiconModules": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+    "sublotA": "00d857680eaba76e148b137ff58458227b542835",
+    "sublotB": "ec2b80b6601a10e3dd56e89640b10f9a939779ef"
+  },
+  "method": {
+    "source": "Python verificou bytes C012 recuperados do Drive e enumerou linhas c71; SHA-256 dos conjuntos [ordinal,line,parts,separators,prefix,c10,c72] JSON compacto UTF-16LE sem BOM, comparado independentemente com inventários 030–031: 8/8. Fronteira Τ verificada na linha 71623. Remissões candidatas verificadas diretamente nas linhas fonte.",
+    "remote": "JSON dos módulos parseado sem execução JS; confronto linha/cartão/ID e presença por substring c72 da linha de cabeçalho no corpo textual com espaços normalizados. Não certifica multiplicidade, contexto, tradução integral ou funcionalidade. Releitura dos dez blobs L01–L05, ordinais consecutivos 6226–7330, 1105 IDs distintos.",
+    "moduleEvidence": [
+      {
+        "module": 349,
+        "path": "lexicons/bdag-part-0349.js",
+        "blob": "732f81d302d8c15b9b23b73ac9afc4dbbe68ac03",
+        "sourceRecordsSha256": "4ed503843b37fcbfa07578beacc84a4f5caf07258f00c322dc5deee825a29e2d",
+        "complete": true,
+        "records": 20,
+        "firstOrdinal": 7186,
+        "lastOrdinal": 7205,
+        "exact": 20,
+        "c72": 77,
+        "c72Present": 77
+      },
+      {
+        "module": 350,
+        "path": "lexicons/bdag-part-0350.js",
+        "blob": "49bfa261db70edc224c00338390489f1db14fa65",
+        "sourceRecordsSha256": "2451e067ce88de3025a4f11fa9905c4cea580578045ac416976fd1b71f03718b",
+        "complete": true,
+        "records": 20,
+        "firstOrdinal": 7206,
+        "lastOrdinal": 7225,
+        "exact": 20,
+        "c72": 82,
+        "c72Present": 82
+      },
+      {
+        "module": 351,
+        "path": "lexicons/bdag-part-0351.js",
+        "blob": "8badd6881822ecec455a1b0ea4b50228f56e909e",
+        "sourceRecordsSha256": "b1cc1a5634c0f791b3669488cd33db9aee911aa611bd63cc0f6866293aac81aa",
+        "complete": true,
+        "records": 20,
+        "firstOrdinal": 7226,
+        "lastOrdinal": 7245,
+        "exact": 20,
+        "c72": 68,
+        "c72Present": 68
+      },
+      {
+        "module": 352,
+        "path": "lexicons/bdag-part-0352.js",
+        "blob": "31f3838754aec54b1311861adfa321a3bdde440f",
+        "sourceRecordsSha256": "8ea976e7bb94867362d8698ce2025c456ed761e82f72c2f10a4e7d3f3ee63f92",
+        "complete": true,
+        "records": 20,
+        "firstOrdinal": 7246,
+        "lastOrdinal": 7265,
+        "exact": 19,
+        "c72": 79,
+        "c72Present": 79
+      },
+      {
+        "module": 353,
+        "path": "lexicons/bdag-part-0353.js",
+        "blob": "d57de23fc290c0b8ae9efb904b569b992051a009",
+        "sourceRecordsSha256": "d860bb8531c2b5c9c96f86fbf669dfc3755260b0abb00b1b37ef78cdfaa4a28a",
+        "complete": true,
+        "records": 20,
+        "firstOrdinal": 7266,
+        "lastOrdinal": 7285,
+        "exact": 19,
+        "c72": 82,
+        "c72Present": 82
+      },
+      {
+        "module": 354,
+        "path": "lexicons/bdag-part-0354.js",
+        "blob": "1ee903840a5851b1033a472025a5eebc8954dc52",
+        "sourceRecordsSha256": "9474e8da37c211551484c368f46deab3a20110f16b3146b4154802f13712a9e7",
+        "complete": true,
+        "records": 20,
+        "firstOrdinal": 7286,
+        "lastOrdinal": 7305,
+        "exact": 20,
+        "c72": 40,
+        "c72Present": 40
+      },
+      {
+        "module": 355,
+        "path": "lexicons/bdag-part-0355.js",
+        "blob": "1c63ea51491691f710df1a2d7ee13f4bfa8e8b88",
+        "sourceRecordsSha256": "46a4d8e346f70887b731a65faa2fa29361f367b0494095642e553a2ab9a8004b",
+        "complete": true,
+        "records": 20,
+        "firstOrdinal": 7306,
+        "lastOrdinal": 7325,
+        "exact": 20,
+        "c72": 82,
+        "c72Present": 82
+      },
+      {
+        "module": 356,
+        "path": "lexicons/bdag-part-0356.js",
+        "blob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
+        "sourceRecordsSha256": "3bd9f373741f6cee03f510371e19c6d4c705db9a79bb31d12345928485a70fda",
+        "complete": false,
+        "records": 5,
+        "firstOrdinal": 7326,
+        "lastOrdinal": 7330,
+        "exact": 5,
+        "c72": 33,
+        "c72Present": 33
+      }
+    ]
+  },
+  "deltaByUnit": {
+    "directRechecks": 145,
+    "modulesConfronted": 7,
+    "exactHeaders": 143,
+    "headerScopeDifferences": 2,
+    "rowCardMatches": 145,
+    "distinctIds": 145,
+    "duplicateIdsWithinBatch": 0,
+    "c71Occurrences": 146,
+    "c71Lines": 145,
+    "c72HeaderLineOccurrences": 543,
+    "c72TextualPresences": 543,
+    "c10Occurrences": 0,
+    "numberedHomonyms": 0,
+    "groupedMarkerLines": 1,
+    "sourceInventoryAdded": 0,
+    "articlesAdded": 0,
+    "atomicAuditsCompleted": 0
+  },
+  "cumulativeBySeries": {
+    "historical": {
+      "historical": 8109,
+      "historicalDenominator": 8287,
+      "sourceMarkerOccurrences": 8287,
+      "sourceLinesWithMarker": 8110,
+      "sourceDoubleMarkerLines": 177,
+      "sections": 25,
+      "sourceInventory": 7330,
+      "modulesRead": 300,
+      "pairsAligned": 6224,
+      "exactLemma": 2019,
+      "caseVariant": 3,
+      "review": 2,
+      "sourceLinesReconciled": 6225,
+      "exactGroupedHeader": 4167,
+      "exactCorrespondence": 6186,
+      "rowCardHeaderScopeDifferences": 14,
+      "sharedSourceLines": 1,
+      "metadataMissing": 2,
+      "groupedRemissions": 87,
+      "additionalMorphologicalDiacriticDifferences": 2,
+      "spacingDiacriticVariation": 1,
+      "abbreviationPunctuationVariation": 1,
+      "groupedMarkerLinesConfronted": 163,
+      "headerPunctuationDifferences": 11,
+      "graphicalDifferences": 37,
+      "remissionTargetDiacriticDifferences": 1,
+      "numberedHeaderScopeDifferences": 4,
+      "distinctConfrontedIds": 6220,
+      "duplicateIdCollisions": 4,
+      "complementaryGroupedRemissions": 1
+    },
+    "includingIndirect": {
+      "modulesRead": 355,
+      "pairsAligned": 7329,
+      "sourceLinesReconciledIncludingInherited": 7330,
+      "exactCorrespondence": 7285,
+      "distinctConfrontedIds": 7325,
+      "duplicateIdCollisions": 4,
+      "graphicalDifferencesIncludingProvisional": 43,
+      "groupedMarkerLinesConfronted": 170,
+      "groupedRemissionsHistorical": 87,
+      "additionalGroupedRemissionCandidates": 8,
+      "partialModules": [
+        {
+          "module": 356,
+          "ordinals": "7326–7330",
+          "pairs": 5,
+          "complete": false
+        }
+      ]
+    },
+    "indicators": {
+      "historicalIncorporation": {
+        "numerator": 8109,
+        "denominator": 8287,
+        "unit": "artigos históricos / ocorrências c71",
+        "method": "razão provisória, unidades diferentes",
+        "provisional": true,
+        "percent": 97.85
+      },
+      "inventoryCoverageProxy": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "cabeçalhos / linhas c71",
+        "method": "proxy documental, não censo definitivo",
+        "provisional": true,
+        "percent": 90.38
+      },
+      "historicalReconciliation": {
+        "numerator": 6225,
+        "denominator": 8110,
+        "unit": "linhas reconciliadas / linhas c71",
+        "method": "série histórica congelada",
+        "provisional": false,
+        "percent": 76.76
+      },
+      "includingIndirectReconciliation": {
+        "numerator": 7330,
+        "denominator": 8110,
+        "unit": "linhas reconciliadas / linhas c71",
+        "method": "inclui evidência indireta",
+        "provisional": false,
+        "percent": 90.38
+      },
+      "historicalPairs": {
+        "numerator": 6224,
+        "denominator": 8109,
+        "unit": "pares / artigos históricos",
+        "method": "proxy de cobertura",
+        "provisional": true,
+        "percent": 76.75
+      },
+      "includingIndirectPairs": {
+        "numerator": 7329,
+        "denominator": 8109,
+        "unit": "pares / artigos históricos",
+        "method": "proxy de cobertura",
+        "provisional": true,
+        "percent": 90.38
+      },
+      "exactCorrespondences": {
+        "numerator": 7285,
+        "denominator": 7329,
+        "unit": "pares exatos / pares confrontados",
+        "method": "inclui indiretos",
+        "provisional": false,
+        "percent": 99.4
+      },
+      "availableIndirectCoverage": {
+        "numerator": 7330,
+        "denominator": 7330,
+        "unit": "ordinais cobertos / inventário herdado",
+        "method": "esgotamento, não completude do léxico",
+        "provisional": false,
+        "percent": 100
+      },
+      "historicalModules": {
+        "numerator": 300,
+        "denominator": 395,
+        "unit": "módulos completos",
+        "method": "série histórica",
+        "provisional": false,
+        "percent": 75.95
+      },
+      "includingIndirectModules": {
+        "numerator": 355,
+        "denominator": 395,
+        "unit": "módulos completos",
+        "method": "inclui indiretos, exclui 0356 parcial",
+        "provisional": false,
+        "percent": 89.87
+      },
+      "doubleLines": {
+        "numerator": 170,
+        "denominator": 177,
+        "unit": "linhas duplas",
+        "method": "inclui indiretos",
+        "provisional": false,
+        "percent": 96.05
+      },
+      "directRetrospective": {
+        "numerator": 0,
+        "denominator": 1105,
+        "unit": "cabeçalhos",
+        "method": "nova série F02; não implica inexistência de evidência direta anterior",
+        "provisional": false,
+        "percent": 0
+      },
+      "definitiveIncorporation": {
+        "numerator": null,
+        "denominator": null,
+        "unit": "artigos incorporados / artigos censitados",
+        "method": "a determinar em F05",
+        "provisional": false,
+        "percent": null
+      },
+      "atomicAudit": {
+        "numerator": null,
+        "denominator": null,
+        "unit": "AUDITORIA_CONCLUIDA / artigos censitados",
+        "method": "não certificado; não presumir zero histórico",
+        "provisional": false,
+        "percent": null
+      }
+    },
+    "auditCounters": {
+      "total_incorporado": 8109,
+      "total_triado": null,
+      "total_verificado_estaticamente": null,
+      "total_cotejado_parcialmente": null,
+      "total_correcoes_publicadas": null,
+      "total_aguardando_integracao": null,
+      "total_auditoria_concluida": null,
+      "method": "Não inferir contagens de auditoria a partir de pares, linhas ou títulos; apurar por ficha e integração confirmada."
+    },
+    "directF02": {
+      "directRechecks": 1105,
+      "modulesConfronted": 55,
+      "exactHeaders": 1099,
+      "headerScopeDifferences": 6,
+      "rowCardMatches": 1105,
+      "distinctIds": 1105,
+      "duplicateIdsWithinBatch": 0,
+      "c71Occurrences": 1112,
+      "c71Lines": 1105,
+      "c72HeaderLineOccurrences": 4252,
+      "c72TextualPresences": 4251,
+      "c10Occurrences": 7,
+      "numberedHomonyms": 4,
+      "groupedMarkerLines": 7,
+      "sourceInventoryAdded": 0,
+      "articlesAdded": 0,
+      "atomicAuditsCompleted": 0,
+      "partialModules": [
+        {
+          "module": 356,
+          "ordinals": "7326–7330",
+          "pairs": 5,
+          "complete": false
+        }
+      ],
+      "completedBatches": 5,
+      "remaining": 0,
+      "indicator": {
+        "numerator": 1105,
+        "denominator": 1105,
+        "unit": "cabeçalhos",
+        "method": "Série F02 direta independente; leitura dos bytes C012 e confrontos estruturais individuais.",
+        "provisional": false,
+        "percent": 100
+      }
+    }
+  },
+  "findings": [
+    {
+      "ordinal": 7251,
+      "line": 71619,
+      "id": "entry-bdag-0352-06",
+      "classification": "DIRECTLY_CONFIRMED_HEADER_SCOPE_C71_C72_GENITIVE",
+      "sourceHeader": "σώφρων, ον,",
+      "rowCardHeader": "σώφρων, ον, gen. ονος",
+      "evidence": "gen. seguido de ονος em c72 negrito na mesma linha; título e corpo publicados conservam a flexão; 14/14 c72 presentes. Diferença de escopo, sem perda ou invenção morfológica.",
+      "correction": null
+    },
+    {
+      "ordinal": 7285,
+      "line": 71887,
+      "id": "entry-bdag-0353-20",
+      "classification": "DIRECTLY_CONFIRMED_HEADER_SPACING_BEFORE_COMMA_IN_BODY",
+      "sourceHeader": "ταῦ , τό",
+      "rowCardHeader": "ταῦ, τό",
+      "evidence": "Dois c71 com separador espaço; corpo conserva a disposição original; remissão documental τ´ presente, sem teste funcional.",
+      "correction": null
+    },
+    {
+      "ordinal": 7329,
+      "line": 72349,
+      "id": "entry-bdag-0356-04",
+      "classification": "EXPLICIT_DOCUMENTARY_REMISSION_TARGET_OUTSIDE_F02_SERIES",
+      "sourceLemma": "τελωνεῖον",
+      "targetLemma": "τελώνιον",
+      "sourceMarkerCount": 1,
+      "cardTargetPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "targetOrdinal": null,
+      "targetId": null,
+      "disposition": "Destino textual confirmado; nenhum ordinal/ID atribuído fora do escopo F02; validação funcional pendente."
+    }
+  ],
+  "priorityRevalidation": [
+    {
+      "ordinal": 7251,
+      "id": "entry-bdag-0352-06",
+      "status": "DIRECTLY_CONFIRMED_HEADER_SCOPE_C71_C72_GENITIVE"
+    },
+    {
+      "ordinal": 7252,
+      "id": "entry-bdag-0352-07",
+      "status": "DIRECT_EXACT_NUMERICAL_SIGN_BOUNDARY"
+    },
+    {
+      "ordinal": 7285,
+      "id": "entry-bdag-0353-20",
+      "status": "DIRECTLY_CONFIRMED_HEADER_SPACING_BEFORE_COMMA_IN_BODY"
+    },
+    {
+      "ordinal": 7329,
+      "id": "entry-bdag-0356-04",
+      "status": "EXPLICIT_DOCUMENTARY_REMISSION_TARGET_OUTSIDE_F02_SERIES"
+    }
+  ],
+  "sourceSectionBoundaries": [
+    {
+      "section": "Ρ",
+      "line": 66058,
+      "previous": {
+        "ordinal": 6473,
+        "line": 66038,
+        "lemma": "πώς",
+        "id": "entry-bdag-0313-08"
+      },
+      "following": {
+        "ordinal": 6474,
+        "line": 66062,
+        "lemma": "ρ´",
+        "id": "entry-bdag-0313-09"
+      }
+    },
+    {
+      "section": "Σ",
+      "line": 66525,
+      "previous": {
+        "ordinal": 6556,
+        "line": 66521,
+        "lemma": "ῥώννυμι",
+        "id": "entry-bdag-0317-11"
+      },
+      "following": {
+        "ordinal": 6557,
+        "line": 66529,
+        "lemma": "σαβαχθάνι",
+        "id": "entry-bdag-0317-12"
+      }
+    },
+    {
+      "section": "Τ",
+      "line": 71623,
+      "previous": {
+        "ordinal": 7251,
+        "line": 71619,
+        "lemma": "σώφρων, ον,",
+        "id": "entry-bdag-0352-06"
+      },
+      "following": {
+        "ordinal": 7252,
+        "line": 71627,
+        "lemma": "τ´",
+        "id": "entry-bdag-0352-07"
+      }
+    }
+  ],
+  "unresolved": {
+    "directCheckpoint": {
+      "lastOrdinal": 7330,
+      "lastLine": 72353,
+      "module": 356,
+      "card": 5,
+      "offset": 7500,
+      "pendingInventoried": 0,
+      "status": "F02_CONCLUIDA_F03_NAO_AUTORIZADA"
+    },
+    "remainingPriority": [],
+    "historicalFindingsPreserved": true,
+    "additionalReviewFindings": [
+      {
+        "ordinal": 6941,
+        "line": 69348,
+        "id": "entry-bdag-0336-16",
+        "classification": "C72_LITERAL_SUBSTRING_ABSENT_PUNCTUATION_RELOCATED_IN_TRANSLATION",
+        "sourceSegment": "σύζυγος:",
+        "sourceContext": "each one of whom is his opponent’s σύζυγος:",
+        "publishedContext": "cada um dos quais é σύζυγος de seu adversário:",
+        "lexicalFormPresent": true,
+        "literalSegmentPresent": false,
+        "disposition": "Não contar como presença literal; forma grega preservada, pontuação deslocada pela sintaxe portuguesa. Registrar para eventual revisão F06/F07, sem mutação nesta fase."
+      }
+    ],
+    "functionalRemissionPending": [
+      {
+        "ordinal": 6887,
+        "line": 68988,
+        "id": "entry-bdag-0334-02",
+        "classification": "EXPLICIT_NEXT_ENTRY_REMISSION_WITHOUT_C72",
+        "sourceText": "s. the following entry.",
+        "publishedText": "v. o verbete seguinte.",
+        "targetOrdinal": 6888,
+        "targetLine": 68993,
+        "targetLemma": "συγγενής, ές",
+        "targetId": "entry-bdag-0334-03",
+        "targetAdjacent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "disposition": "Destino documental determinado por adjacência; não equivale a resolução funcional."
+      },
+      {
+        "ordinal": 7329,
+        "line": 72349,
+        "id": "entry-bdag-0356-04",
+        "classification": "EXPLICIT_DOCUMENTARY_REMISSION_TARGET_OUTSIDE_F02_SERIES",
+        "sourceLemma": "τελωνεῖον",
+        "targetLemma": "τελώνιον",
+        "sourceMarkerCount": 1,
+        "cardTargetPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "targetOrdinal": null,
+        "targetId": null,
+        "disposition": "Destino textual confirmado; nenhum ordinal/ID atribuído fora do escopo F02; validação funcional pendente."
+      }
+    ],
+    "atomicAudit": "NAO_CONCLUIDA",
+    "denominator": "PROVISORIO_INALTERADO",
+    "mandatoryF02Blockers": 0,
+    "partialModule": {
+      "module": 356,
+      "ordinals": "7326–7330",
+      "pairs": 5,
+      "complete": false
+    }
+  },
+  "tests": {
+    "remoteHeadTree": "OK",
+    "sourceSha256": "OK",
+    "sourceRecordsSha256": "8/8",
+    "moduleRegistration": "8/8",
+    "rowCardId": "145/145",
+    "crossBatchIds": "1105 distintos em L01–L05; ordinais consecutivos, sem colisões",
+    "DOM": "NAO_EXECUTADO",
+    "CI": "NAO_EXECUTADO_NESTA_FASE",
+    "treeComparison": "EXIGIDA_ANTES_E_DEPOIS_DA_PUBLICACAO",
+    "sourceSectionBoundary": "Τ CONFIRMADA",
+    "documentaryRemissions": "14 candidatos reconsultados; sem validação funcional"
+  },
+  "changedPaths": [
+    "docs/BDAG_F02_L05_EVIDENCIAS_A_20261209.json",
+    "docs/BDAG_F02_L05_EVIDENCIAS_B_20261209.json",
+    "docs/BDAG_F02_CHECKPOINT_L05_20261209.json",
+    "docs/BDAG_ESTADO_DE_CONCLUSAO.json"
+  ],
+  "nextAuthorized": {
+    "phase": "F03",
+    "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA_E_REVALIDACAO_CURSOR",
+    "action": "F02 encerrada. Revalidar cursor documental 7500 e dependências antes de qualquer inventário novo; somente mediante autorização expressa em nova execução. Não presumir ordinal 7331 nem completar módulo 0356 por inferência.",
+    "offset": 7500,
+    "firstOrdinal": null,
+    "indirectLot032": false,
+    "corpusMutation": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false
+  },
+  "publication": {
+    "expectedSha": "0b16bc4f42869432c8e8fe3bfbdeba7c15c1ab04",
+    "force": false,
+    "pr": false,
+    "merge": false,
+    "deploy": false,
+    "confirmationRequired": true
+  },
+  "otherLexicons": {
+    "BDAG": "8109 artigos históricos, manifesto remoto",
+    "DGP": "NAO_VERIFICADO",
+    "LEH": "NAO_VERIFICADO",
+    "PEREIRA": "NAO_VERIFICADO"
+  },
+  "documentaryRemissions": [
+    {
+      "ordinal": 7218,
+      "line": 71291,
+      "id": "entry-bdag-0350-13",
+      "sourceHeader": "σφυρίς, ίδος, ἡ",
+      "targets": [
+        "σπυρίς"
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7231,
+      "line": 71395,
+      "id": "entry-bdag-0351-06",
+      "sourceHeader": "σχῶ",
+      "targets": [
+        "ἔχω."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7255,
+      "line": 71639,
+      "id": "entry-bdag-0352-10",
+      "sourceHeader": "Ταβώρ",
+      "targets": [
+        "Θαβώρ."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7258,
+      "line": 71665,
+      "id": "entry-bdag-0352-13",
+      "sourceHeader": "τακήσομαι",
+      "targets": [
+        "τήκω"
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7268,
+      "line": 71713,
+      "id": "entry-bdag-0353-03",
+      "sourceHeader": "τανῦν",
+      "targets": [
+        "νῦν"
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7291,
+      "line": 71927,
+      "id": "entry-bdag-0354-06",
+      "sourceHeader": "τάχειον",
+      "targets": [
+        "τάχιον",
+        "ταχέως"
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_ITACISTIC_VARIANT_WITH_CROSS_REFERENCE",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7294,
+      "line": 71982,
+      "id": "entry-bdag-0354-09",
+      "sourceHeader": "τάχιον, τάχιστα",
+      "targets": [
+        "ταχέως."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": true
+    },
+    {
+      "ordinal": 7300,
+      "line": 72060,
+      "id": "entry-bdag-0354-15",
+      "sourceHeader": "τέθεικα, τεθεικώς, τέθειται, τεθῆναι",
+      "targets": [
+        "τίθημι."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": true
+    },
+    {
+      "ordinal": 7301,
+      "line": 72064,
+      "id": "entry-bdag-0354-16",
+      "sourceHeader": "τεθλιμμένος",
+      "targets": [
+        "θλίβω."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7302,
+      "line": 72068,
+      "id": "entry-bdag-0354-17",
+      "sourceHeader": "τεθνάναι, τέθνηκα",
+      "targets": [
+        "θνῄσκω."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": true
+    },
+    {
+      "ordinal": 7303,
+      "line": 72072,
+      "id": "entry-bdag-0354-18",
+      "sourceHeader": "τέθραμμαι, τεθραμμένος",
+      "targets": [
+        "τρέφω."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": true
+    },
+    {
+      "ordinal": 7304,
+      "line": 72076,
+      "id": "entry-bdag-0354-19",
+      "sourceHeader": "τεθῶ",
+      "targets": [
+        "τίθημι."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7306,
+      "line": 72084,
+      "id": "entry-bdag-0355-01",
+      "sourceHeader": "τεκεῖν",
+      "targets": [
+        "τίκτω."
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    },
+    {
+      "ordinal": 7329,
+      "line": 72349,
+      "id": "entry-bdag-0356-04",
+      "sourceHeader": "τελωνεῖον",
+      "targets": [
+        "τελώνιον"
+      ],
+      "allSegmentsPresent": true,
+      "hrefCount": 0,
+      "functionalTest": false,
+      "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+      "groupedForms": false
+    }
+  ],
+  "phaseCertification": {
+    "ordinalRange": "6226–7330",
+    "consecutiveOrdinals": 1105,
+    "distinctIds": 1105,
+    "duplicateIds": 0,
+    "completeModules": 55,
+    "partialModule": {
+      "module": 356,
+      "ordinals": "7326–7330",
+      "pairs": 5,
+      "complete": false
+    },
+    "mandatoryF02Blockers": 0,
+    "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "offset": 7500,
+    "certifiesAtomicAudit": false,
+    "certifiesCompleteLexicon": false
+  }
+}

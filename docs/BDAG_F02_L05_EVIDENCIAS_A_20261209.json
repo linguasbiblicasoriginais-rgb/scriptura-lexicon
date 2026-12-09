@@ -1,0 +1,3420 @@
+{
+  "schema": "BDAG_F02_L05_EVIDENCE_v1",
+  "head": "0b16bc4f42869432c8e8fe3bfbdeba7c15c1ab04",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "moduleRange": "0349–0352",
+  "results": [
+    {
+      "module": 349,
+      "path": "lexicons/bdag-part-0349.js",
+      "sha": "732f81d302d8c15b9b23b73ac9afc4dbbe68ac03",
+      "sourceRecordsSha256": "4ed503843b37fcbfa07578beacc84a4f5caf07258f00c322dc5deee825a29e2d",
+      "complete": true,
+      "records": [
+        {
+          "ordinal": 7186,
+          "line": 71050,
+          "parts": [
+            "συρρέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἐκ παντὸς τοῦ σώματος συρρέοντας ἰχῶράς τε καὶ σκώληκας",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συρρέω",
+          "rowLemma": "συρρέω",
+          "cardLemma": "συρρέω",
+          "id": "entry-bdag-0349-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συρρέω verbo fluir juntamente; confluir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7187,
+          "line": 71054,
+          "parts": [
+            "συρρήγνυμι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινί",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συρρήγνυμι",
+          "rowLemma": "συρρήγνυμι",
+          "cardLemma": "συρρήγνυμι",
+          "id": "entry-bdag-0349-02",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συρρήγνυμι verbo chocar-se contra; precipitar-se contra BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7188,
+          "line": 71058,
+          "parts": [
+            "Σύρτις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "Σύρτις, εως, ἡ",
+          "rowLemma": "Σύρτις, εως, ἡ",
+          "cardLemma": "Σύρτις, εως, ἡ",
+          "id": "entry-bdag-0349-03",
+          "meta": "topônimo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Σύρτις, εως, ἡ topônimo feminino Sirte BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7189,
+          "line": 71062,
+          "parts": [
+            "σύρω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἔσυρον",
+              "present": true
+            },
+            {
+              "form": "συροῦμεν",
+              "present": true
+            },
+            {
+              "form": "ἔσυραν",
+              "present": true
+            },
+            {
+              "form": "συρείς",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "τὸ ταυρικὸν σύρει τὰ ξύλα",
+              "present": true
+            },
+            {
+              "form": "σύροντες τὸ δίκτυον",
+              "present": true
+            },
+            {
+              "form": "ς",
+              "present": true
+            },
+            {
+              "form": "ἡ οὐρὰ αὐτοῦ σύρει τὸ τρίτον τῶν ἀστέρων",
+              "present": true
+            },
+            {
+              "form": "τινά",
+              "present": true
+            },
+            {
+              "form": "ἔσυρον αἰχμάλωτον",
+              "present": true
+            },
+            {
+              "form": "ἐπί τι",
+              "present": true
+            },
+            {
+              "form": "εἰς σφαγήν",
+              "present": true
+            },
+            {
+              "form": "σύρειν αἰσχρῶς κατὰ γῆς",
+              "present": true
+            },
+            {
+              "form": "ἀδελφοὺς ἐπὶ τοὺς πολιτάρχας",
+              "present": true
+            },
+            {
+              "form": "ὡς δὲ ἐσύρετο",
+              "present": true
+            },
+            {
+              "form": "ἔσυρον ἔξω τῆς πόλεως",
+              "present": true
+            },
+            {
+              "form": "κατασύρω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύρω",
+          "rowLemma": "σύρω",
+          "cardLemma": "σύρω",
+          "id": "entry-bdag-0349-04",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύρω verbo arrastar; puxar; levar à força BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 7190,
+          "line": 71066,
+          "parts": [
+            "συσκέπτομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεσκεπτόμην",
+              "present": true
+            },
+            {
+              "form": "σκέπτομαι",
+              "present": true
+            },
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "ἀλλήλοις",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συσκέπτομαι",
+          "rowLemma": "συσκέπτομαι",
+          "cardLemma": "συσκέπτομαι",
+          "id": "entry-bdag-0349-05",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συσκέπτομαι verbo deliberar juntamente; decidir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7191,
+          "line": 71070,
+          "parts": [
+            "συσπαράσσω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεσπάραξα",
+              "present": true
+            },
+            {
+              "form": "τινά",
+              "present": true
+            },
+            {
+              "form": "ῥήγνυμι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συσπαράσσω",
+          "rowLemma": "συσπαράσσω",
+          "cardLemma": "συσπαράσσω",
+          "id": "entry-bdag-0349-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συσπαράσσω verbo agitar violentamente; convulsionar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7192,
+          "line": 71074,
+          "parts": [
+            "συσπάω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τὰς χεῖρας πρὸς τὸ δοῦναι",
+              "present": true
+            },
+            {
+              "form": "ἐκτείνειν τὰς χεῖρας",
+              "present": true
+            },
+            {
+              "form": "ἐκτείνω",
+              "present": true
+            },
+            {
+              "form": "συσπ.",
+              "present": true
+            },
+            {
+              "form": "τοὺς δακτύλους",
+              "present": true
+            },
+            {
+              "form": "τ. γλῶτταν",
+              "present": true
+            },
+            {
+              "form": "τὴν κεφαλήν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συσπάω",
+          "rowLemma": "συσπάω",
+          "cardLemma": "συσπάω",
+          "id": "entry-bdag-0349-07",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συσπάω verbo contrair; recolher; retrair BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7193,
+          "line": 71079,
+          "parts": [
+            "σύσσημον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σῆμα",
+              "present": true
+            },
+            {
+              "form": "συν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύσσημον, ου, τό",
+          "rowLemma": "σύσσημον, ου, τό",
+          "cardLemma": "σύσσημον, ου, τό",
+          "id": "entry-bdag-0349-08",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύσσημον, ου, τό substantivo neutro sinal convencionado; distintivo; estandarte BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7194,
+          "line": 71090,
+          "parts": [
+            "σύσσωμος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σῶμα",
+              "present": true
+            },
+            {
+              "form": "συγκληρονόμος, συμμέτοχος τῆς ἐπαγγελίας",
+              "present": true
+            },
+            {
+              "form": "σῶμα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύσσωμος, ον",
+          "rowLemma": "σύσσωμος, ον",
+          "cardLemma": "σύσσωμος, ον",
+          "id": "entry-bdag-0349-09",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύσσωμος, ον adjetivo pertencente ao mesmo corpo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7195,
+          "line": 71094,
+          "parts": [
+            "συστασιαστής, οῦ, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σύστασις",
+              "present": true
+            },
+            {
+              "form": "συνίστημι",
+              "present": true
+            },
+            {
+              "form": "ἵστημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συστασιαστής, οῦ, ὁ",
+          "rowLemma": "συστασιαστής, οῦ, ὁ",
+          "cardLemma": "συστασιαστής, οῦ, ὁ",
+          "id": "entry-bdag-0349-10",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συστασιαστής, οῦ, ὁ substantivo masculino companheiro de insurreição BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7196,
+          "line": 71099,
+          "parts": [
+            "σύστασις, εως, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίσταμαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σύστασις, εως, ἡ",
+          "rowLemma": "σύστασις, εως, ἡ",
+          "cardLemma": "σύστασις, εως, ἡ",
+          "id": "entry-bdag-0349-11",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σύστασις, εως, ἡ substantivo feminino associação; confronto; constituição BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7197,
+          "line": 71113,
+          "parts": [
+            "συστατικός, ή, όν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνίστημι",
+              "present": true
+            },
+            {
+              "form": "συστατικὴ ἐπιστολή",
+              "present": true
+            },
+            {
+              "form": "συστατικαὶ ἐπ",
+              "present": true
+            },
+            {
+              "form": "γράμματα παρ’ αὐτοῦ λαβεῖν συστατικά",
+              "present": true
+            },
+            {
+              "form": "ἔχει συστατικάς",
+              "present": true
+            },
+            {
+              "form": "ἐπιστολάς",
+              "present": true
+            },
+            {
+              "form": "ἵστημι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συστατικός, ή, όν",
+          "rowLemma": "συστατικός, ή, όν",
+          "cardLemma": "συστατικός, ή, όν",
+          "id": "entry-bdag-0349-12",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συστατικός, ή, όν adjetivo de apresentação; de recomendação BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7198,
+          "line": 71118,
+          "parts": [
+            "συσταυρόω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνεσταυρώθην",
+              "present": true
+            },
+            {
+              "form": "συνεσταύρωμαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συσταυρόω",
+          "rowLemma": "συσταυρόω",
+          "cardLemma": "συσταυρόω",
+          "id": "entry-bdag-0349-13",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συσταυρόω verbo crucificar juntamente com BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 7199,
+          "line": 71130,
+          "parts": [
+            "συστέλλω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέστειλα",
+              "present": true
+            },
+            {
+              "form": "συνεστάλη",
+              "present": true
+            },
+            {
+              "form": "συσταλέντων",
+              "present": true
+            },
+            {
+              "form": "συνεσταλμένος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συστέλλω",
+          "rowLemma": "συστέλλω",
+          "cardLemma": "συστέλλω",
+          "id": "entry-bdag-0349-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συστέλλω verbo restringir; abreviar; retirar-se; envolver; recolher; remover BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        },
+        {
+          "ordinal": 7200,
+          "line": 71150,
+          "parts": [
+            "συστενάζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τινί",
+              "present": true
+            },
+            {
+              "form": "συνωδίνειν",
+              "present": true
+            },
+            {
+              "form": "στένω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συστενάζω",
+          "rowLemma": "συστενάζω",
+          "cardLemma": "συστενάζω",
+          "id": "entry-bdag-0349-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συστενάζω verbo gemer juntamente; lamentar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7201,
+          "line": 71154,
+          "parts": [
+            "συστοιχέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συστοιχοῦσι",
+              "present": true
+            },
+            {
+              "form": "ἀντιστοιχοῦσι",
+              "present": true
+            },
+            {
+              "form": "Ἁγάρ",
+              "present": true
+            },
+            {
+              "form": "Σινᾶ ὄρος",
+              "present": true
+            },
+            {
+              "form": "συστοιχεῖ τῇ νῦν Ἰερουσαλήμ",
+              "present": true
+            },
+            {
+              "form": "τεῖχος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συστοιχέω",
+          "rowLemma": "συστοιχέω",
+          "cardLemma": "συστοιχέω",
+          "id": "entry-bdag-0349-16",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συστοιχέω verbo corresponder BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7202,
+          "line": 71158,
+          "parts": [
+            "συστρατιώτης, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "στρατιώτης",
+              "present": true
+            },
+            {
+              "form": "πανοπλία",
+              "present": true
+            },
+            {
+              "form": "στρατός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συστρατιώτης, ου, ὁ",
+          "rowLemma": "συστρατιώτης, ου, ὁ",
+          "cardLemma": "συστρατιώτης, ου, ὁ",
+          "id": "entry-bdag-0349-17",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συστρατιώτης, ου, ὁ substantivo masculino companheiro de armas; companheiro de milícia BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7203,
+          "line": 71163,
+          "parts": [
+            "συστρέφω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συνέστρεψα",
+              "present": true
+            },
+            {
+              "form": "συστραφήσονται",
+              "present": true
+            },
+            {
+              "form": "συνεστράφη",
+              "present": true
+            },
+            {
+              "form": "συνεστραμμένοι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συστρέφω",
+          "rowLemma": "συστρέφω",
+          "cardLemma": "συστρέφω",
+          "id": "entry-bdag-0349-18",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συστρέφω verbo reunir; ajuntar; congregar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 7204,
+          "line": 71175,
+          "parts": [
+            "συστροφή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συστρέφω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συστροφή, ῆς, ἡ",
+          "rowLemma": "συστροφή, ῆς, ἡ",
+          "cardLemma": "συστροφή, ῆς, ἡ",
+          "id": "entry-bdag-0349-19",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συστροφή, ῆς, ἡ substantivo feminino ajuntamento tumultuoso; conspiração BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7205,
+          "line": 71186,
+          "parts": [
+            "συσχηματίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τὶ πρός τι",
+              "present": true
+            },
+            {
+              "form": "τῷ αἰῶνι τούτῳ",
+              "present": true
+            },
+            {
+              "form": "ταῖς ἐπιθυμίαις",
+              "present": true
+            },
+            {
+              "form": "ἔχω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "συσχηματίζω",
+          "rowLemma": "συσχηματίζω",
+          "cardLemma": "συσχηματίζω",
+          "id": "entry-bdag-0349-20",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "συσχηματίζω verbo moldar segundo um padrão; conformar-se BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        }
+      ]
+    },
+    {
+      "module": 350,
+      "path": "lexicons/bdag-part-0350.js",
+      "sha": "49bfa261db70edc224c00338390489f1db14fa65",
+      "sourceRecordsSha256": "2451e067ce88de3025a4f11fa9905c4cea580578045ac416976fd1b71f03718b",
+      "complete": true,
+      "records": [
+        {
+          "ordinal": 7206,
+          "line": 71190,
+          "parts": [
+            "Συχάρ, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Συχέμ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Συχάρ, ἡ",
+          "rowLemma": "Συχάρ, ἡ",
+          "cardLemma": "Συχάρ, ἡ",
+          "id": "entry-bdag-0350-01",
+          "meta": "topônimo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Συχάρ, ἡ topônimo feminino Sicar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7207,
+          "line": 71195,
+          "parts": [
+            "Συχέμ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "Συχέμ",
+          "rowLemma": "Συχέμ",
+          "cardLemma": "Συχέμ",
+          "id": "entry-bdag-0350-02",
+          "meta": "nome próprio indeclinável",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Συχέμ nome próprio indeclinável Siquém (cidade e pessoa) BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7208,
+          "line": 71206,
+          "parts": [
+            "σφαγή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σφάζω",
+              "present": true
+            },
+            {
+              "form": "πρόβατα σφαγῆς",
+              "present": true
+            },
+            {
+              "form": "προσφέρειν ἐπὶ τὴν σφαγήν",
+              "present": true
+            },
+            {
+              "form": "ἐπὶ σφ. ἄγεσθαι",
+              "present": true
+            },
+            {
+              "form": "βοῦν ἐπὶ σφαγὴν ἤγομεν;",
+              "present": true
+            },
+            {
+              "form": "ἡμέρα σφαγῆς",
+              "present": true
+            },
+            {
+              "form": "ἡμέρα",
+              "present": true
+            },
+            {
+              "form": "τ. σφαγῆς",
+              "present": true
+            },
+            {
+              "form": "σφ",
+              "present": true
+            },
+            {
+              "form": "σφ",
+              "present": true
+            },
+            {
+              "form": "σφάζω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφαγή, ῆς, ἡ",
+          "rowLemma": "σφαγή, ῆς, ἡ",
+          "cardLemma": "σφαγή, ῆς, ἡ",
+          "id": "entry-bdag-0350-03",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφαγή, ῆς, ἡ substantivo feminino matança; abate BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 7209,
+          "line": 71210,
+          "parts": [
+            "σφάγιον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σφαγή",
+              "present": true
+            },
+            {
+              "form": "θυσίαι",
+              "present": true
+            },
+            {
+              "form": "σφάζω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφάγιον, ου, τό",
+          "rowLemma": "σφάγιον, ου, τό",
+          "cardLemma": "σφάγιον, ου, τό",
+          "id": "entry-bdag-0350-04",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφάγιον, ου, τό substantivo neutro vítima a ser sacrificada; oferenda BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7210,
+          "line": 71214,
+          "parts": [
+            "σφάζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σφάξω",
+              "present": true
+            },
+            {
+              "form": "ἔσφαξα",
+              "present": true
+            },
+            {
+              "form": "σφαγήσονται",
+              "present": true
+            },
+            {
+              "form": "ἐσφάγης",
+              "present": true
+            },
+            {
+              "form": "ἐσφάγησαν",
+              "present": true
+            },
+            {
+              "form": "σφαγείς",
+              "present": true
+            },
+            {
+              "form": "σφαγῆναι",
+              "present": true
+            },
+            {
+              "form": "ἐσφαγμένος",
+              "present": true
+            },
+            {
+              "form": "σφάττω",
+              "present": true
+            },
+            {
+              "form": "ἀρνίον",
+              "present": true
+            },
+            {
+              "form": "ἀρνίον ἐσφαγμένον",
+              "present": true
+            },
+            {
+              "form": "σφάζειν τινά",
+              "present": true
+            },
+            {
+              "form": "κεφαλὴ ὡς ἐσφαγμένη εἰς θάνατον",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφάζω",
+          "rowLemma": "σφάζω",
+          "cardLemma": "σφάζω",
+          "id": "entry-bdag-0350-05",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφάζω verbo abater; trucidar; assassinar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 7211,
+          "line": 71219,
+          "parts": [
+            "σφάλλω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σφαλοῦσιν",
+              "present": true
+            },
+            {
+              "form": "ἔσφαλε",
+              "present": true
+            },
+            {
+              "form": "σφαλήσομαι",
+              "present": true
+            },
+            {
+              "form": "ἐσφάλησαν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφάλλω",
+          "rowLemma": "σφάλλω",
+          "cardLemma": "σφάλλω",
+          "id": "entry-bdag-0350-06",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφάλλω verbo escorregar; tropeçar; perder BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7212,
+          "line": 71230,
+          "parts": [
+            "σφόδρα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σφοδρός",
+              "present": true
+            },
+            {
+              "form": "ἐταράχθησαν σφόδρα",
+              "present": true
+            },
+            {
+              "form": "ἐταράχθην σφόδρα",
+              "present": true
+            },
+            {
+              "form": "φοβεῖσθαι σφ",
+              "present": true
+            },
+            {
+              "form": "λυπεῖσθαι",
+              "present": true
+            },
+            {
+              "form": "ἐκπλήττεσθαι",
+              "present": true
+            },
+            {
+              "form": "πληθύνεσθαι",
+              "present": true
+            },
+            {
+              "form": "ἐταπείνωσεν",
+              "present": true
+            },
+            {
+              "form": "σφ",
+              "present": true
+            },
+            {
+              "form": "εὐλόγησέν με σφ",
+              "present": true
+            },
+            {
+              "form": "ἠνόμησεν",
+              "present": true
+            },
+            {
+              "form": "σφ",
+              "present": true
+            },
+            {
+              "form": "σφεδανός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφόδρα",
+          "rowLemma": "σφόδρα",
+          "cardLemma": "σφόδρα",
+          "id": "entry-bdag-0350-07",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφόδρα advérbio muito; extremamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 7
+        },
+        {
+          "ordinal": 7213,
+          "line": 71234,
+          "parts": [
+            "σφοδρός, α, όν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "χάλαζα",
+              "present": true
+            },
+            {
+              "form": "λίαν μεγάλην",
+              "present": true
+            },
+            {
+              "form": "μεγάλη",
+              "present": true
+            },
+            {
+              "form": "σφοδρά",
+              "present": true
+            },
+            {
+              "form": "σφεδανός",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφοδρός, α, όν",
+          "rowLemma": "σφοδρός, α, όν",
+          "cardLemma": "σφοδρός, α, όν",
+          "id": "entry-bdag-0350-08",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφοδρός, α, όν adjetivo excessivo; veemente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7214,
+          "line": 71238,
+          "parts": [
+            "σφοδρῶς"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σφ. χειμάζεσθαι",
+              "present": true
+            },
+            {
+              "form": "χειμῶνι σφοδρῷ περιπεσών",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφοδρῶς",
+          "rowLemma": "σφοδρῶς",
+          "cardLemma": "σφοδρῶς",
+          "id": "entry-bdag-0350-09",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφοδρῶς advérbio muito; violentamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7215,
+          "line": 71243,
+          "parts": [
+            "σφραγίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἐσφράγισα",
+              "present": true
+            },
+            {
+              "form": "σφραγιῇ",
+              "present": true
+            },
+            {
+              "form": "ἐσφραγισάμην",
+              "present": true
+            },
+            {
+              "form": "ἐσφραγίσθην",
+              "present": true
+            },
+            {
+              "form": "ἐσφραγισμένος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφραγίζω",
+          "rowLemma": "σφραγίζω",
+          "cardLemma": "σφραγίζω",
+          "id": "entry-bdag-0350-10",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφραγίζω verbo selar; marcar; atestar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 10
+        },
+        {
+          "ordinal": 7216,
+          "line": 71264,
+          "parts": [
+            "σφραγίς, ῖδος, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "σφραγίς, ῖδος, ἡ",
+          "rowLemma": "σφραγίς, ῖδος, ἡ",
+          "cardLemma": "σφραγίς, ῖδος, ἡ",
+          "id": "entry-bdag-0350-11",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφραγίς, ῖδος, ἡ substantivo feminino sinete; selo; marca; confirmação BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 6
+        },
+        {
+          "ordinal": 7217,
+          "line": 71287,
+          "parts": [
+            "σφυδρόν, οῦ, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σφυρόν",
+              "present": true
+            },
+            {
+              "form": "σφυρόν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφυδρόν, οῦ, τό",
+          "rowLemma": "σφυδρόν, οῦ, τό",
+          "cardLemma": "σφυδρόν, οῦ, τό",
+          "id": "entry-bdag-0350-12",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφυδρόν, οῦ, τό substantivo neutro tornozelo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7218,
+          "line": 71291,
+          "parts": [
+            "σφυρίς, ίδος, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σπυρίς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφυρίς, ίδος, ἡ",
+          "rowLemma": "σφυρίς, ίδος, ἡ",
+          "cardLemma": "σφυρίς, ίδος, ἡ",
+          "id": "entry-bdag-0350-13",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφυρίς, ίδος, ἡ remissão ver σπυρίς BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7219,
+          "line": 71295,
+          "parts": [
+            "σφυροκοπέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σφῦρα",
+              "present": true
+            },
+            {
+              "form": "κόπτω",
+              "present": true
+            },
+            {
+              "form": "Περὶ σημείων",
+              "present": true
+            },
+            {
+              "form": "τὶ",
+              "present": true
+            },
+            {
+              "form": "τὸ ἔργον αὐτοῦ",
+              "present": true
+            },
+            {
+              "form": "σφῦρα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σφυροκοπέω",
+          "rowLemma": "σφυροκοπέω",
+          "cardLemma": "σφυροκοπέω",
+          "id": "entry-bdag-0350-14",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφυροκοπέω verbo bater com martelo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7220,
+          "line": 71300,
+          "parts": [
+            "σφυρόν, οῦ, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "σφυρόν, οῦ, τό",
+          "rowLemma": "σφυρόν, οῦ, τό",
+          "cardLemma": "σφυρόν, οῦ, τό",
+          "id": "entry-bdag-0350-15",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σφυρόν, οῦ, τό substantivo neutro tornozelo; calcanhar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7221,
+          "line": 71311,
+          "parts": [
+            "σχεδόν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "πᾶσαν σχεδόν",
+              "present": true
+            },
+            {
+              "form": "πάντα",
+              "present": true
+            },
+            {
+              "form": "σχ.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχεδόν",
+          "rowLemma": "σχεδόν",
+          "cardLemma": "σχεδόν",
+          "id": "entry-bdag-0350-16",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχεδόν advérbio aproximadamente; quase BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7222,
+          "line": 71316,
+          "parts": [
+            "σχῆμα, ατος, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἔχω",
+              "present": true
+            },
+            {
+              "form": "σχεῖν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχῆμα, ατος, τό",
+          "rowLemma": "σχῆμα, ατος, τό",
+          "cardLemma": "σχῆμα, ατος, τό",
+          "id": "entry-bdag-0350-17",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχῆμα, ατος, τό substantivo neutro aparência; forma; modo de vida BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7223,
+          "line": 71327,
+          "parts": [
+            "σχηματίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἐσχημάτισα",
+              "present": true
+            },
+            {
+              "form": "ς",
+              "present": true
+            },
+            {
+              "form": "ἐσχημάτισεν αὐτήν",
+              "present": true
+            },
+            {
+              "form": "σχημάτισον σαυτήν",
+              "present": true
+            },
+            {
+              "form": "ἐσχημάτισεν αὑτήν",
+              "present": true
+            },
+            {
+              "form": "ἔχω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχηματίζω",
+          "rowLemma": "σχηματίζω",
+          "cardLemma": "σχηματίζω",
+          "id": "entry-bdag-0350-18",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχηματίζω verbo posicionar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7224,
+          "line": 71332,
+          "parts": [
+            "σχίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σχίσω",
+              "present": true
+            },
+            {
+              "form": "ἔσχισα",
+              "present": true
+            },
+            {
+              "form": "ἐσχίσθην",
+              "present": true
+            },
+            {
+              "form": "ἐσχισμένοι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχίζω",
+          "rowLemma": "σχίζω",
+          "cardLemma": "σχίζω",
+          "id": "entry-bdag-0350-19",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχίζω verbo fender; rasgar; dividir BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 10
+        },
+        {
+          "ordinal": 7225,
+          "line": 71356,
+          "parts": [
+            "σχίσμα, ατος, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σχίζω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχίσμα, ατος, τό",
+          "rowLemma": "σχίσμα, ατος, τό",
+          "cardLemma": "σχίσμα, ατος, τό",
+          "id": "entry-bdag-0350-20",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχίσμα, ατος, τό substantivo neutro rasgão; divisão; cisma BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 4
+        }
+      ]
+    },
+    {
+      "module": 351,
+      "path": "lexicons/bdag-part-0351.js",
+      "sha": "8badd6881822ecec455a1b0ea4b50228f56e909e",
+      "sourceRecordsSha256": "b1cc1a5634c0f791b3669488cd33db9aee911aa611bd63cc0f6866293aac81aa",
+      "complete": true,
+      "records": [
+        {
+          "ordinal": 7226,
+          "line": 71367,
+          "parts": [
+            "σχισμή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σχίζω",
+              "present": true
+            },
+            {
+              "form": "σχίζω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχισμή, ῆς, ἡ",
+          "rowLemma": "σχισμή, ῆς, ἡ",
+          "cardLemma": "σχισμή, ῆς, ἡ",
+          "id": "entry-bdag-0351-01",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχισμή, ῆς, ἡ substantivo feminino rachadura; fissura BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7227,
+          "line": 71371,
+          "parts": [
+            "σχοινίον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σχοῖνος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχοινίον, ου, τό",
+          "rowLemma": "σχοινίον, ου, τό",
+          "cardLemma": "σχοινίον, ου, τό",
+          "id": "entry-bdag-0351-02",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχοινίον, ου, τό substantivo neutro corda; cordão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7228,
+          "line": 71375,
+          "parts": [
+            "σχοίνισμα, ατος, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σχοῖνος, σχοινίον",
+              "present": true
+            },
+            {
+              "form": "σχ.",
+              "present": true
+            },
+            {
+              "form": "κληρονομίας αὐτοῦ",
+              "present": true
+            },
+            {
+              "form": "σχοῖνος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχοίνισμα, ατος, τό",
+          "rowLemma": "σχοίνισμα, ατος, τό",
+          "cardLemma": "σχοίνισμα, ατος, τό",
+          "id": "entry-bdag-0351-03",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχοίνισμα, ατος, τό substantivo neutro quinhão BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7229,
+          "line": 71380,
+          "parts": [
+            "σχολάζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σχολή",
+              "present": true
+            },
+            {
+              "form": "ἐσχόλασα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχολάζω",
+          "rowLemma": "σχολάζω",
+          "cardLemma": "σχολάζω",
+          "id": "entry-bdag-0351-04",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχολάζω verbo dedicar-se; estar desocupado BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 3
+        },
+        {
+          "ordinal": 7230,
+          "line": 71391,
+          "parts": [
+            "σχολή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "σχολή, ῆς, ἡ",
+          "rowLemma": "σχολή, ῆς, ἡ",
+          "cardLemma": "σχολή, ῆς, ἡ",
+          "id": "entry-bdag-0351-05",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχολή, ῆς, ἡ substantivo feminino sala de preleções BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7231,
+          "line": 71395,
+          "parts": [
+            "σχῶ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἔχω.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σχῶ",
+          "rowLemma": "σχῶ",
+          "cardLemma": "σχῶ",
+          "id": "entry-bdag-0351-06",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σχῶ remissão ver ἔχω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7232,
+          "line": 71400,
+          "parts": [
+            "σῴζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σώσω",
+              "present": true
+            },
+            {
+              "form": "ἔσωσα",
+              "present": true
+            },
+            {
+              "form": "σέσωκα",
+              "present": true
+            },
+            {
+              "form": "ἐσῳζόμην",
+              "present": true
+            },
+            {
+              "form": "σωθήσομαι",
+              "present": true
+            },
+            {
+              "form": "ἐσώθην",
+              "present": true
+            },
+            {
+              "form": "σέσωται",
+              "present": true
+            },
+            {
+              "form": "σέσωμαι",
+              "present": true
+            },
+            {
+              "form": "σέσῳσται",
+              "present": true
+            },
+            {
+              "form": "σέσωσται",
+              "present": true
+            },
+            {
+              "form": "σεσῳσμένος",
+              "present": true
+            },
+            {
+              "form": "σῴζω",
+              "present": true
+            },
+            {
+              "form": "σωί̈ζω",
+              "present": true
+            },
+            {
+              "form": "ι",
+              "present": true
+            },
+            {
+              "form": "ι",
+              "present": true
+            },
+            {
+              "form": "σω-",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σῴζω",
+          "rowLemma": "σῴζω",
+          "cardLemma": "σῴζω",
+          "id": "entry-bdag-0351-07",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σῴζω verbo salvar; resgatar; preservar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 84
+        },
+        {
+          "ordinal": 7233,
+          "line": 71444,
+          "parts": [
+            "Σωκράτης, ους, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Ἰσοκράτης",
+              "present": true
+            },
+            {
+              "form": "σῶς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Σωκράτης, ους, ὁ",
+          "rowLemma": "Σωκράτης, ους, ὁ",
+          "cardLemma": "Σωκράτης, ους, ὁ",
+          "id": "entry-bdag-0351-08",
+          "meta": "nome próprio masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Σωκράτης, ους, ὁ nome próprio masculino Sócrates BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7234,
+          "line": 71449,
+          "parts": [
+            "σῶμα, ατος, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "σῶμα, ατος, τό",
+          "rowLemma": "σῶμα, ατος, τό",
+          "cardLemma": "σῶμα, ατος, τό",
+          "id": "entry-bdag-0351-09",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σῶμα, ατος, τό substantivo neutro corpo; realidade; comunidade BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 61
+        },
+        {
+          "ordinal": 7235,
+          "line": 71475,
+          "parts": [
+            "σωματεῖον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σῶμα",
+              "present": true
+            },
+            {
+              "form": "σωμάτιον",
+              "present": true
+            },
+            {
+              "form": "σωμάτιον",
+              "present": true
+            },
+            {
+              "form": "σῶμα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωματεῖον, ου, τό",
+          "rowLemma": "σωματεῖον, ου, τό",
+          "cardLemma": "σωματεῖον, ου, τό",
+          "id": "entry-bdag-0351-10",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωματεῖον, ου, τό substantivo neutro vida corporativa BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7236,
+          "line": 71480,
+          "parts": [
+            "σωματικός, ή, όν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σῶμα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωματικός, ή, όν",
+          "rowLemma": "σωματικός, ή, όν",
+          "cardLemma": "σωματικός, ή, όν",
+          "id": "entry-bdag-0351-11",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωματικός, ή, όν adjetivo corporal; corpóreo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7237,
+          "line": 71491,
+          "parts": [
+            "σωματικῶς"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σωματικός",
+              "present": true
+            },
+            {
+              "form": "ἐν αὐτῷ κατοικεῖ πᾶν τὸ πλήρωμα τῆς θεότητος σωματικῶς",
+              "present": true
+            },
+            {
+              "form": "σῶμα",
+              "present": true
+            },
+            {
+              "form": "σωματικῶς τῆς Χριστοῦ βασιλείας ἐπὶ ταυτησὶ τῆς γῆς ὑποστησομένης",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωματικῶς",
+          "rowLemma": "σωματικῶς",
+          "cardLemma": "σωματικῶς",
+          "id": "entry-bdag-0351-12",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωματικῶς advérbio corporalmente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7238,
+          "line": 71496,
+          "parts": [
+            "σωμάτιον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σῶμα",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωμάτιον, ου, τό",
+          "rowLemma": "σωμάτιον, ου, τό",
+          "cardLemma": "σωμάτιον, ου, τό",
+          "id": "entry-bdag-0351-13",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωμάτιον, ου, τό substantivo neutro pequeno corpo; corpo BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7239,
+          "line": 71507,
+          "parts": [
+            "Σώπατρος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Σωσίπατρος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Σώπατρος, ου, ὁ",
+          "rowLemma": "Σώπατρος, ου, ὁ",
+          "cardLemma": "Σώπατρος, ου, ὁ",
+          "id": "entry-bdag-0351-14",
+          "meta": "nome próprio masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Σώπατρος, ου, ὁ nome próprio masculino Sópatro BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7240,
+          "line": 71512,
+          "parts": [
+            "σωρεύω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σωρός",
+              "present": true
+            },
+            {
+              "form": "σωρεύσω",
+              "present": true
+            },
+            {
+              "form": "ἐσώρευσεν",
+              "present": true
+            },
+            {
+              "form": "σεσωρευμένος",
+              "present": true
+            },
+            {
+              "form": "ὁ ἀήρ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωρεύω",
+          "rowLemma": "σωρεύω",
+          "cardLemma": "σωρεύω",
+          "id": "entry-bdag-0351-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωρεύω verbo amontoar; sobrecarregar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7241,
+          "line": 71524,
+          "parts": [
+            "Σωσθένης, ους, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ης",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Σωσθένης, ους, ὁ",
+          "rowLemma": "Σωσθένης, ους, ὁ",
+          "cardLemma": "Σωσθένης, ους, ὁ",
+          "id": "entry-bdag-0351-16",
+          "meta": "nome próprio masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Σωσθένης, ους, ὁ nome próprio masculino Sóstenes BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7242,
+          "line": 71535,
+          "parts": [
+            "Σωσίπατρος, ου, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "συγγενής",
+              "present": true
+            },
+            {
+              "form": "Σώπατρος",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Σωσίπατρος, ου, ὁ",
+          "rowLemma": "Σωσίπατρος, ου, ὁ",
+          "cardLemma": "Σωσίπατρος, ου, ὁ",
+          "id": "entry-bdag-0351-17",
+          "meta": "nome próprio masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Σωσίπατρος, ου, ὁ nome próprio masculino Sosípatro BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7243,
+          "line": 71540,
+          "parts": [
+            "σωτήρ, ῆρος, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σῴζω",
+              "present": true
+            },
+            {
+              "form": "ς. τῶν ὅλων",
+              "present": true
+            },
+            {
+              "form": "Σαράπιδι Ἴσιδι Σωτῆρσι",
+              "present": true
+            },
+            {
+              "form": "τῆς γῆς κ. τῶν ἀνθρώπων ς",
+              "present": true
+            },
+            {
+              "form": "Ζεὺς ὁ ς",
+              "present": true
+            },
+            {
+              "form": "ὁ ς",
+              "present": true
+            },
+            {
+              "form": "ὁ παράκλητος",
+              "present": true
+            },
+            {
+              "form": "σωτήρ",
+              "present": true
+            },
+            {
+              "form": "ς",
+              "present": true
+            },
+            {
+              "form": "σωτήρ",
+              "present": true
+            },
+            {
+              "form": "θεός",
+              "present": true
+            },
+            {
+              "form": "εὐεργέτης καὶ σωτήρ",
+              "present": true
+            },
+            {
+              "form": "σωτήρ",
+              "present": true
+            },
+            {
+              "form": "ὑμνεῖν τὸν σωτῆρα τὸν ἡμέτερον",
+              "present": true
+            },
+            {
+              "form": "ς",
+              "present": true
+            },
+            {
+              "form": "Πτολεμαῖος καὶ Βερενίκη θεοὶ Σωτῆρες",
+              "present": true
+            },
+            {
+              "form": "Σωτήρ",
+              "present": true
+            },
+            {
+              "form": "Θεος Σωτηρ",
+              "present": true
+            },
+            {
+              "form": "Σωτήρ",
+              "present": true
+            },
+            {
+              "form": "εὐεργέτης",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωτήρ, ῆρος, ὁ",
+          "rowLemma": "σωτήρ, ῆρος, ὁ",
+          "cardLemma": "σωτήρ, ῆρος, ὁ",
+          "id": "entry-bdag-0351-18",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωτήρ, ῆρος, ὁ substantivo masculino salvador; libertador BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 20
+        },
+        {
+          "ordinal": 7244,
+          "line": 71552,
+          "parts": [
+            "σωτηρία, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "σωτηρία, ας, ἡ",
+          "rowLemma": "σωτηρία, ας, ἡ",
+          "cardLemma": "σωτηρία, ας, ἡ",
+          "id": "entry-bdag-0351-19",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωτηρία, ας, ἡ substantivo feminino libertação; salvação BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 38
+        },
+        {
+          "ordinal": 7245,
+          "line": 71564,
+          "parts": [
+            "σωτήριος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σωτήρ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωτήριος, ον",
+          "rowLemma": "σωτήριος, ον",
+          "cardLemma": "σωτήριος, ον",
+          "id": "entry-bdag-0351-20",
+          "meta": "adjetivo e substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωτήριος, ον adjetivo e substantivo neutro salvífico; meio de libertação BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 5
+        }
+      ]
+    },
+    {
+      "module": 352,
+      "path": "lexicons/bdag-part-0352.js",
+      "sha": "31f3838754aec54b1311861adfa321a3bdde440f",
+      "sourceRecordsSha256": "8ea976e7bb94867362d8698ce2025c456ed761e82f72c2f10a4e7d3f3ee63f92",
+      "complete": true,
+      "records": [
+        {
+          "ordinal": 7246,
+          "line": 71576,
+          "parts": [
+            "σωφρονέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σώφρων",
+              "present": true
+            },
+            {
+              "form": "σῶς",
+              "present": true
+            },
+            {
+              "form": "φρήν",
+              "present": true
+            },
+            {
+              "form": "ἐσωφρόνησα",
+              "present": true
+            },
+            {
+              "form": "μηδὲν ἄγαν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωφρονέω",
+          "rowLemma": "σωφρονέω",
+          "cardLemma": "σωφρονέω",
+          "id": "entry-bdag-0352-01",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωφρονέω verbo estar em pleno juízo; ser prudente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 6
+        },
+        {
+          "ordinal": 7247,
+          "line": 71587,
+          "parts": [
+            "σωφρονίζω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σώφρων",
+              "present": true
+            },
+            {
+              "form": "σωφρονίσεις",
+              "present": true
+            },
+            {
+              "form": "τινά",
+              "present": true
+            },
+            {
+              "form": "ἵνα σωφρονίζωσιν τὰς νέας φιλάνδρους εἶναι",
+              "present": true
+            },
+            {
+              "form": "σῶς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωφρονίζω",
+          "rowLemma": "σωφρονίζω",
+          "cardLemma": "σωφρονίζω",
+          "id": "entry-bdag-0352-02",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωφρονίζω verbo instruir na prudência; aconselhar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7248,
+          "line": 71592,
+          "parts": [
+            "σωφρονισμός, οῦ, ὁ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [],
+          "sourceHeader": "σωφρονισμός, οῦ, ὁ",
+          "rowLemma": "σωφρονισμός, οῦ, ὁ",
+          "cardLemma": "σωφρονισμός, οῦ, ὁ",
+          "id": "entry-bdag-0352-03",
+          "meta": "substantivo masculino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωφρονισμός, οῦ, ὁ substantivo masculino ensino da prudência; autodisciplina BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7249,
+          "line": 71603,
+          "parts": [
+            "σωφρόνως"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "σώφρων",
+              "present": true
+            },
+            {
+              "form": "ζῆν",
+              "present": true
+            },
+            {
+              "form": "ζήσαντα σωφρόνως",
+              "present": true
+            },
+            {
+              "form": "οὐ σωφρόνως",
+              "present": true
+            },
+            {
+              "form": "δικαίως, εὐσεβῶς",
+              "present": true
+            },
+            {
+              "form": "δικαίως",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωφρόνως",
+          "rowLemma": "σωφρόνως",
+          "cardLemma": "σωφρόνως",
+          "id": "entry-bdag-0352-04",
+          "meta": "advérbio",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωφρόνως advérbio sobriamente; moderadamente BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7250,
+          "line": 71608,
+          "parts": [
+            "σωφροσύνη, ης, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "κόσμος",
+              "present": true
+            },
+            {
+              "form": "φύσις",
+              "present": true
+            },
+            {
+              "form": "ΤΕΧΝΗ",
+              "present": true
+            },
+            {
+              "form": "ΑΡΕΤΗ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σωφροσύνη, ης, ἡ",
+          "rowLemma": "σωφροσύνη, ης, ἡ",
+          "cardLemma": "σωφροσύνη, ης, ἡ",
+          "id": "entry-bdag-0352-05",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σωφροσύνη, ης, ἡ substantivo feminino sanidade mental; prudência; domínio de si BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7251,
+          "line": 71619,
+          "parts": [
+            "σώφρων, ον,"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ονος",
+              "present": true
+            },
+            {
+              "form": "σώφρων, φρήν",
+              "present": true
+            },
+            {
+              "form": "ἐπιθυμεῖ ὁ σώφρων ὧν δεῖ καὶ ὡς δεῖ καὶ ὅτε",
+              "present": true
+            },
+            {
+              "form": "πιστός",
+              "present": true
+            },
+            {
+              "form": "ς",
+              "present": true
+            },
+            {
+              "form": "ἐπίσκοπος",
+              "present": true
+            },
+            {
+              "form": "κόσμιος",
+              "present": true
+            },
+            {
+              "form": "ζήσαντα κοσμίω καὶ σωφρόνως",
+              "present": true
+            },
+            {
+              "form": "δίκαιος",
+              "present": true
+            },
+            {
+              "form": "σωφρονέω",
+              "present": true
+            },
+            {
+              "form": "σωφροσύνη",
+              "present": true
+            },
+            {
+              "form": "ἀγαθή",
+              "present": true
+            },
+            {
+              "form": "ἡ σώφρων καὶ ἐπιεικὴς ἐν Χριστῷ εὐσέβεια",
+              "present": true
+            },
+            {
+              "form": "σῶς",
+              "present": true
+            }
+          ],
+          "sourceHeader": "σώφρων, ον,",
+          "rowLemma": "σώφρων, ον, gen. ονος",
+          "cardLemma": "σώφρων, ον, gen. ονος",
+          "id": "entry-bdag-0352-06",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "σώφρων, ον, gen. ονος adjetivo prudente; senhor de si BDAG",
+          "sourceTag": "BDAG",
+          "status": "HEADER_DIFFERENCE_REVIEW",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "REVIEW",
+          "hrefCount": 4
+        },
+        {
+          "ordinal": 7252,
+          "line": 71627,
+          "parts": [
+            "τ´"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τριακόσιοι",
+              "present": true
+            },
+            {
+              "form": "σταυρός",
+              "present": true
+            },
+            {
+              "form": "ταῦ",
+              "present": true
+            }
+          ],
+          "sourceHeader": "τ´",
+          "rowLemma": "τ´",
+          "cardLemma": "τ´",
+          "id": "entry-bdag-0352-07",
+          "meta": "sinal numérico",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "τ´ sinal numérico 300; símbolo da cruz BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7253,
+          "line": 71631,
+          "parts": [
+            "ταβέρναι, ῶν, αἱ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Τρεῖς ταβέρναι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "ταβέρναι, ῶν, αἱ",
+          "rowLemma": "ταβέρναι, ῶν, αἱ",
+          "cardLemma": "ταβέρναι, ῶν, αἱ",
+          "id": "entry-bdag-0352-08",
+          "meta": "substantivo feminino plural",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "ταβέρναι, ῶν, αἱ substantivo feminino plural tavernas; Três Tavernas BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7254,
+          "line": 71635,
+          "parts": [
+            "Ταβιθά, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Ταβειθά",
+              "present": true
+            },
+            {
+              "form": "Δορκάς",
+              "present": true
+            },
+            {
+              "form": "ταλιθά",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Ταβιθά, ἡ",
+          "rowLemma": "Ταβιθά, ἡ",
+          "cardLemma": "Ταβιθά, ἡ",
+          "id": "entry-bdag-0352-09",
+          "meta": "nome próprio feminino indeclinável",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Ταβιθά, ἡ nome próprio feminino indeclinável Tabita BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7255,
+          "line": 71639,
+          "parts": [
+            "Ταβώρ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "Θαβώρ.",
+              "present": true
+            }
+          ],
+          "sourceHeader": "Ταβώρ",
+          "rowLemma": "Ταβώρ",
+          "cardLemma": "Ταβώρ",
+          "id": "entry-bdag-0352-10",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "Ταβώρ remissão ver Θαβώρ BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7256,
+          "line": 71643,
+          "parts": [
+            "ταγή, ῆς, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τάσσω",
+              "present": true
+            },
+            {
+              "form": "τάσσω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "ταγή, ῆς, ἡ",
+          "rowLemma": "ταγή, ῆς, ἡ",
+          "cardLemma": "ταγή, ῆς, ἡ",
+          "id": "entry-bdag-0352-11",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "ταγή, ῆς, ἡ substantivo feminino ordem; decreto BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7257,
+          "line": 71648,
+          "parts": [
+            "τάγμα, ατος, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τάσσω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "τάγμα, ατος, τό",
+          "rowLemma": "τάγμα, ατος, τό",
+          "cardLemma": "τάγμα, ατος, τό",
+          "id": "entry-bdag-0352-12",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "τάγμα, ατος, τό substantivo neutro divisão; grupo; ordem BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7258,
+          "line": 71665,
+          "parts": [
+            "τακήσομαι"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τήκω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "τακήσομαι",
+          "rowLemma": "τακήσομαι",
+          "cardLemma": "τακήσομαι",
+          "id": "entry-bdag-0352-13",
+          "meta": "remissão",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "τακήσομαι remissão ver τήκω BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 0
+        },
+        {
+          "ordinal": 7259,
+          "line": 71669,
+          "parts": [
+            "τακτός, ή, όν"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τάσσω",
+              "present": true
+            },
+            {
+              "form": "τακτὴ ἡμέρα",
+              "present": true
+            },
+            {
+              "form": "τὰς τακτὰς ἡμέρας",
+              "present": true
+            },
+            {
+              "form": "τάσσω",
+              "present": true
+            }
+          ],
+          "sourceHeader": "τακτός, ή, όν",
+          "rowLemma": "τακτός, ή, όν",
+          "cardLemma": "τακτός, ή, όν",
+          "id": "entry-bdag-0352-14",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "τακτός, ή, όν adjetivo fixado; designado BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7260,
+          "line": 71673,
+          "parts": [
+            "ταλαιπωρέω"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ταλαίπωρος",
+              "present": true
+            },
+            {
+              "form": "ἐταλαιπώρουν",
+              "present": true
+            },
+            {
+              "form": "ταλαιπωρήσουσιν",
+              "present": true
+            },
+            {
+              "form": "ἐταλαιπώρησα",
+              "present": true
+            },
+            {
+              "form": "τεταλαιπώρηκεν",
+              "present": true
+            },
+            {
+              "form": "ταλαιπωρήσατε",
+              "present": true
+            },
+            {
+              "form": "πενθεῖν, κλαίειν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "ταλαιπωρέω",
+          "rowLemma": "ταλαιπωρέω",
+          "cardLemma": "ταλαιπωρέω",
+          "id": "entry-bdag-0352-15",
+          "meta": "verbo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "ταλαιπωρέω verbo sofrer aflição; lamentar BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7261,
+          "line": 71677,
+          "parts": [
+            "ταλαιπωρία, ας, ἡ"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ταλαίπωρος",
+              "present": true
+            },
+            {
+              "form": "ἀσέλγεια",
+              "present": true
+            },
+            {
+              "form": "ορία",
+              "present": true
+            },
+            {
+              "form": "ἡ ταλαιπωρία τῶν πτωχῶν",
+              "present": true
+            }
+          ],
+          "sourceHeader": "ταλαιπωρία, ας, ἡ",
+          "rowLemma": "ταλαιπωρία, ας, ἡ",
+          "cardLemma": "ταλαιπωρία, ας, ἡ",
+          "id": "entry-bdag-0352-16",
+          "meta": "substantivo feminino",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "ταλαιπωρία, ας, ἡ substantivo feminino aflição; miséria BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7262,
+          "line": 71681,
+          "parts": [
+            "ταλαίπωρος, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τ",
+              "present": true
+            },
+            {
+              "form": "δειλό",
+              "present": true
+            },
+            {
+              "form": "μακάριο",
+              "present": true
+            },
+            {
+              "form": "ἐλεεινός",
+              "present": true
+            },
+            {
+              "form": "ταλαίπωρος ἐγὼ ἄνθρωπος",
+              "present": true
+            },
+            {
+              "form": "τί γὰρ εἰμί; ταλαίπωρον ἀνθρωπάριον",
+              "present": true
+            },
+            {
+              "form": "ὦ ταλαίπωρε ἄνθρωπε",
+              "present": true
+            },
+            {
+              "form": "ὁ μισητὸς ἔφη ἐγώ",
+              "present": true
+            },
+            {
+              "form": "δίψυχος",
+              "present": true
+            },
+            {
+              "form": "ὦ ταλαίπωρε",
+              "present": true
+            },
+            {
+              "form": "οἱ ταλαίπωροι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "ταλαίπωρος, ον",
+          "rowLemma": "ταλαίπωρος, ον",
+          "cardLemma": "ταλαίπωρος, ον",
+          "id": "entry-bdag-0352-17",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "ταλαίπωρος, ον adjetivo miserável; aflito BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 2
+        },
+        {
+          "ordinal": 7263,
+          "line": 71685,
+          "parts": [
+            "ταλαντιαῖος, α, ον"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "τάλαντον",
+              "present": true
+            },
+            {
+              "form": "χάλαζα μεγάλη ὡς ταλαντιαία",
+              "present": true
+            },
+            {
+              "form": "ταλάσσαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "ταλαντιαῖος, α, ον",
+          "rowLemma": "ταλαντιαῖος, α, ον",
+          "cardLemma": "ταλαντιαῖος, α, ον",
+          "id": "entry-bdag-0352-18",
+          "meta": "adjetivo",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "ταλαντιαῖος, α, ον adjetivo que pesa um talento BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7264,
+          "line": 71689,
+          "parts": [
+            "τάλαντον, ου, τό"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ἀργύριον",
+              "present": true
+            },
+            {
+              "form": "ταλάσσαι",
+              "present": true
+            }
+          ],
+          "sourceHeader": "τάλαντον, ου, τό",
+          "rowLemma": "τάλαντον, ου, τό",
+          "cardLemma": "τάλαντον, ου, τό",
+          "id": "entry-bdag-0352-19",
+          "meta": "substantivo neutro",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "τάλαντον, ου, τό substantivo neutro talento; medida de peso; unidade monetária BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        },
+        {
+          "ordinal": 7265,
+          "line": 71693,
+          "parts": [
+            "ταλιθα"
+          ],
+          "separators": [],
+          "prefix": "",
+          "roman": null,
+          "c10": [],
+          "c72": [
+            {
+              "form": "ταλιθά, ταλειθά",
+              "present": true
+            },
+            {
+              "form": "ῥαβιθά",
+              "present": true
+            }
+          ],
+          "sourceHeader": "ταλιθα",
+          "rowLemma": "ταλιθα",
+          "cardLemma": "ταλιθα",
+          "id": "entry-bdag-0352-20",
+          "meta": "vocábulo aramaico",
+          "sections": [
+            "Tradução integral"
+          ],
+          "search": "ταλιθα vocábulo aramaico menina; menininha BDAG",
+          "sourceTag": "BDAG",
+          "status": "EXACT_DIRECT_HEADER",
+          "sourceVerification": "DIRECT_RAW_BYTES_PYTHON_MODULE_SHA256_MATCH",
+          "historicalStatus": "EXACT_INHERITED_HEADER",
+          "hrefCount": 1
+        }
+      ]
+    }
+  ]
+}

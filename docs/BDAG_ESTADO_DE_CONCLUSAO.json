@@ -801,12 +801,12 @@
       "percent": 96.05
     },
     "directRetrospective": {
-      "numerator": 960,
+      "numerator": 1105,
       "denominator": 1105,
       "unit": "cabeçalhos",
       "method": "Série F02 direta independente; leitura dos bytes C012 e confrontos estruturais individuais.",
       "provisional": false,
-      "percent": 86.88
+      "percent": 100
     },
     "definitiveIncorporation": {
       "numerator": null,
@@ -885,13 +885,13 @@
     },
     "indirectNext": null,
     "directCheckpoint": {
-      "ordinal": 6946,
-      "module": 337,
-      "line": 69368,
+      "lastOrdinal": 7330,
+      "lastLine": 72353,
+      "module": 356,
+      "card": 5,
       "offset": 7500,
-      "pendingInventoried": 385,
-      "lemma": "σῦκον, ου, τό",
-      "status": "READY_FOR_F02_L04"
+      "pendingInventoried": 0,
+      "status": "F02_CONCLUIDA_F03_NAO_AUTORIZADA"
     },
     "blockedComplementaryOrdinals": []
   },
@@ -916,13 +916,13 @@
     {
       "id": "F02",
       "title": "Reconciliação direta retrospectiva",
-      "status": "EM_EXECUCAO",
+      "status": "CONCLUIDA",
       "dependsOn": [
         "F01"
       ],
       "unit": "cabeçalhos reconfrontados diretamente nesta nova série",
       "target": 1105,
-      "certified": 960,
+      "certified": 1105,
       "batches": [
         {
           "id": "F02-L01",
@@ -973,10 +973,17 @@
           "start": 7186,
           "end": 7330,
           "target": 145,
-          "completed": 0,
-          "status": "PENDENTE",
+          "completed": 145,
+          "status": "CONCLUIDA",
           "moduleStart": 349,
-          "moduleEnd": 356
+          "moduleEnd": 356,
+          "checkpoint": "docs/BDAG_F02_CHECKPOINT_L05_20261209.json",
+          "partialModule": {
+            "module": 356,
+            "ordinals": "7326–7330",
+            "pairs": 5,
+            "complete": false
+          }
         }
       ],
       "criteria": [
@@ -984,7 +991,8 @@
         "Registrar divergências e classificação com evidência, sem apagar registros históricos nem corrigir corpus nesta fase",
         "Recontar cobertura sem duplicação, conservar módulo 0356 parcial após ordinal 7330; 1105/1105 verificados ou bloqueio explícito"
       ],
-      "next": "F02-L05: 7186–7330"
+      "next": "F03 somente mediante autorização expressa e revalidação do cursor; não executada.",
+      "checkpoint": "docs/BDAG_F02_CHECKPOINT_L05_20261209.json"
     },
     {
       "id": "F03",
@@ -1117,14 +1125,11 @@
     }
   ],
   "nextAuthorized": {
-    "phase": "F02",
-    "batch": "F02-L05",
-    "action": "Confrontar individualmente ordinais 7186–7330, módulos 0349–0356 (0356 parcial cinco pares), fonte C012 pelo Caminho C com SHA-256 revalidado, prioridades 7251, 7252, 7285, 7329 e fronteira Τ; preservar offset 7500. Não executar F03.",
-    "firstOrdinal": 7186,
-    "lastOrdinal": 7330,
-    "moduleStart": 349,
-    "moduleEnd": 356,
+    "phase": "F03",
+    "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA_E_REVALIDACAO_CURSOR",
+    "action": "F02 encerrada. Revalidar cursor documental 7500 e dependências antes de qualquer inventário novo; somente mediante autorização expressa em nova execução. Não presumir ordinal 7331 nem completar módulo 0356 por inferência.",
     "offset": 7500,
+    "firstOrdinal": null,
     "indirectLot032": false,
     "corpusMutation": false,
     "pr": false,
@@ -1151,7 +1156,10 @@
       "docs/BDAG_F02_CHECKPOINT_L03_20261209.json",
       "docs/BDAG_F02_L04_EVIDENCIAS_A_20261209.json",
       "docs/BDAG_F02_L04_EVIDENCIAS_B_20261209.json",
-      "docs/BDAG_F02_CHECKPOINT_L04_20261209.json"
+      "docs/BDAG_F02_CHECKPOINT_L04_20261209.json",
+      "docs/BDAG_F02_L05_EVIDENCIAS_A_20261209.json",
+      "docs/BDAG_F02_L05_EVIDENCIAS_B_20261209.json",
+      "docs/BDAG_F02_CHECKPOINT_L05_20261209.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -1229,25 +1237,25 @@
     "condition": "Válido com publicação confirmada; não equivale a auditoria atômica ou identidade histórica binária."
   },
   "f02DirectSeries": {
-    "completed": 960,
+    "completed": 1105,
     "target": 1105,
-    "remaining": 145,
-    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L04_20261209.json",
+    "remaining": 0,
+    "latestCheckpoint": "docs/BDAG_F02_CHECKPOINT_L05_20261209.json",
     "counts": {
-      "directRechecks": 960,
-      "modulesConfronted": 48,
-      "exactHeaders": 956,
-      "headerScopeDifferences": 4,
-      "rowCardMatches": 960,
-      "distinctIds": 960,
+      "directRechecks": 1105,
+      "modulesConfronted": 55,
+      "exactHeaders": 1099,
+      "headerScopeDifferences": 6,
+      "rowCardMatches": 1105,
+      "distinctIds": 1105,
       "duplicateIdsWithinBatch": 0,
-      "c71Occurrences": 966,
-      "c71Lines": 960,
-      "c72HeaderLineOccurrences": 3709,
-      "c72TextualPresences": 3708,
+      "c71Occurrences": 1112,
+      "c71Lines": 1105,
+      "c72HeaderLineOccurrences": 4252,
+      "c72TextualPresences": 4251,
       "c10Occurrences": 7,
       "numberedHomonyms": 4,
-      "groupedMarkerLines": 6,
+      "groupedMarkerLines": 7,
       "sourceInventoryAdded": 0,
       "articlesAdded": 0,
       "atomicAuditsCompleted": 0
@@ -1292,6 +1300,26 @@
         "rowCardHeader": "συμφύγιον, ου, τό",
         "evidence": "Dois c71 separados por espaço; linha/cartão omitem espaço antes da vírgula; corpo conserva literalmente o cabeçalho completo e os cinco c72. Diferença gráfica, não perda flexional. Não é cabeçalho exato.",
         "correction": null
+      },
+      {
+        "ordinal": 7251,
+        "line": 71619,
+        "id": "entry-bdag-0352-06",
+        "classification": "DIRECTLY_CONFIRMED_HEADER_SCOPE_C71_C72_GENITIVE",
+        "sourceHeader": "σώφρων, ον,",
+        "rowCardHeader": "σώφρων, ον, gen. ονος",
+        "evidence": "gen. seguido de ονος em c72 negrito na mesma linha; título e corpo publicados conservam a flexão; 14/14 c72 presentes. Diferença de escopo, sem perda ou invenção morfológica.",
+        "correction": null
+      },
+      {
+        "ordinal": 7285,
+        "line": 71887,
+        "id": "entry-bdag-0353-20",
+        "classification": "DIRECTLY_CONFIRMED_HEADER_SPACING_BEFORE_COMMA_IN_BODY",
+        "sourceHeader": "ταῦ , τό",
+        "rowCardHeader": "ταῦ, τό",
+        "evidence": "Dois c71 com separador espaço; corpo conserva a disposição original; remissão documental τ´ presente, sem teste funcional.",
+        "correction": null
       }
     ],
     "evidenceBlobs": {
@@ -1310,6 +1338,10 @@
       "L04": {
         "sublotA": "0cdf303b73e4b02f24e3a48af961291d6c7ac8e3",
         "sublotB": "e326c5e5a5fa4f9de8572dd53cada6c7222fc8b5"
+      },
+      "L05": {
+        "sublotA": "00d857680eaba76e148b137ff58458227b542835",
+        "sublotB": "ec2b80b6601a10e3dd56e89640b10f9a939779ef"
       }
     },
     "sectionBoundariesDirect": [
@@ -1344,6 +1376,22 @@
           "lemma": "σαβαχθάνι",
           "id": "entry-bdag-0317-12"
         }
+      },
+      {
+        "section": "Τ",
+        "line": 71623,
+        "previous": {
+          "ordinal": 7251,
+          "line": 71619,
+          "lemma": "σώφρων, ον,",
+          "id": "entry-bdag-0352-06"
+        },
+        "following": {
+          "ordinal": 7252,
+          "line": 71627,
+          "lemma": "τ´",
+          "id": "entry-bdag-0352-07"
+        }
       }
     ],
     "additionalReviewFindings": [
@@ -1376,6 +1424,247 @@
         "hrefCount": 0,
         "functionalTest": false,
         "disposition": "Destino documental determinado por adjacência; não equivale a resolução funcional."
+      },
+      {
+        "ordinal": 7329,
+        "line": 72349,
+        "id": "entry-bdag-0356-04",
+        "classification": "EXPLICIT_DOCUMENTARY_REMISSION_TARGET_OUTSIDE_F02_SERIES",
+        "sourceLemma": "τελωνεῖον",
+        "targetLemma": "τελώνιον",
+        "sourceMarkerCount": 1,
+        "cardTargetPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "targetOrdinal": null,
+        "targetId": null,
+        "disposition": "Destino textual confirmado; nenhum ordinal/ID atribuído fora do escopo F02; validação funcional pendente."
+      }
+    ],
+    "status": "CONCLUIDA",
+    "partialModules": [
+      {
+        "module": 356,
+        "ordinals": "7326–7330",
+        "pairs": 5,
+        "complete": false
+      }
+    ],
+    "certification": {
+      "ordinalRange": "6226–7330",
+      "consecutiveOrdinals": 1105,
+      "distinctIds": 1105,
+      "duplicateIds": 0,
+      "completeModules": 55,
+      "partialModule": {
+        "module": 356,
+        "ordinals": "7326–7330",
+        "pairs": 5,
+        "complete": false
+      },
+      "mandatoryF02Blockers": 0,
+      "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+      "offset": 7500,
+      "certifiesAtomicAudit": false,
+      "certifiesCompleteLexicon": false
+    },
+    "L05DocumentaryRemissions": [
+      {
+        "ordinal": 7218,
+        "line": 71291,
+        "id": "entry-bdag-0350-13",
+        "sourceHeader": "σφυρίς, ίδος, ἡ",
+        "targets": [
+          "σπυρίς"
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7231,
+        "line": 71395,
+        "id": "entry-bdag-0351-06",
+        "sourceHeader": "σχῶ",
+        "targets": [
+          "ἔχω."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7255,
+        "line": 71639,
+        "id": "entry-bdag-0352-10",
+        "sourceHeader": "Ταβώρ",
+        "targets": [
+          "Θαβώρ."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7258,
+        "line": 71665,
+        "id": "entry-bdag-0352-13",
+        "sourceHeader": "τακήσομαι",
+        "targets": [
+          "τήκω"
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7268,
+        "line": 71713,
+        "id": "entry-bdag-0353-03",
+        "sourceHeader": "τανῦν",
+        "targets": [
+          "νῦν"
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7291,
+        "line": 71927,
+        "id": "entry-bdag-0354-06",
+        "sourceHeader": "τάχειον",
+        "targets": [
+          "τάχιον",
+          "ταχέως"
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_ITACISTIC_VARIANT_WITH_CROSS_REFERENCE",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7294,
+        "line": 71982,
+        "id": "entry-bdag-0354-09",
+        "sourceHeader": "τάχιον, τάχιστα",
+        "targets": [
+          "ταχέως."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": true
+      },
+      {
+        "ordinal": 7300,
+        "line": 72060,
+        "id": "entry-bdag-0354-15",
+        "sourceHeader": "τέθεικα, τεθεικώς, τέθειται, τεθῆναι",
+        "targets": [
+          "τίθημι."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": true
+      },
+      {
+        "ordinal": 7301,
+        "line": 72064,
+        "id": "entry-bdag-0354-16",
+        "sourceHeader": "τεθλιμμένος",
+        "targets": [
+          "θλίβω."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7302,
+        "line": 72068,
+        "id": "entry-bdag-0354-17",
+        "sourceHeader": "τεθνάναι, τέθνηκα",
+        "targets": [
+          "θνῄσκω."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": true
+      },
+      {
+        "ordinal": 7303,
+        "line": 72072,
+        "id": "entry-bdag-0354-18",
+        "sourceHeader": "τέθραμμαι, τεθραμμένος",
+        "targets": [
+          "τρέφω."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": true
+      },
+      {
+        "ordinal": 7304,
+        "line": 72076,
+        "id": "entry-bdag-0354-19",
+        "sourceHeader": "τεθῶ",
+        "targets": [
+          "τίθημι."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7306,
+        "line": 72084,
+        "id": "entry-bdag-0355-01",
+        "sourceHeader": "τεκεῖν",
+        "targets": [
+          "τίκτω."
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
+      },
+      {
+        "ordinal": 7329,
+        "line": 72349,
+        "id": "entry-bdag-0356-04",
+        "sourceHeader": "τελωνεῖον",
+        "targets": [
+          "τελώνιον"
+        ],
+        "allSegmentsPresent": true,
+        "hrefCount": 0,
+        "functionalTest": false,
+        "classification": "DOCUMENTARY_EXPLICIT_REMISSION",
+        "groupedForms": false
       }
     ]
   },
