@@ -1,0 +1,338 @@
+{
+  "module": 74,
+  "ordinal": 7310,
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "head": "c50c7d582331ed1885c4e4cf37ec29614b7144ee",
+  "chunk": 22,
+  "chapter_range": [
+    336,
+    352
+  ],
+  "total_remaining_chapters_before": 585,
+  "reuse_blob": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f",
+  "intermediate_blobs": [
+    "67f800cfae814b1602588cb206c6a05d45d3d6ff",
+    "9d94216fe466e66f870447c28fa10d3cbaa9ddc4",
+    "a79311438144a253cf8d50a082de28684b79894b",
+    "514d3785b048f90fbc624d242dfc8915dc27bcb5"
+  ],
+  "census": {
+    "chapter_blobs": [
+      "c86fa2779123238aeee1c7e396e99fdd5122a5d1",
+      "73eef729f4b6e8538f2563f687895b030f67d0e1",
+      "9359081b4f55eccda8a69be4b520de5b3f955928",
+      "35beb6a1734c98cdae5358b1a90953514fc95681",
+      "f8463d6082e62900fa9b20ea63d56e5760b1809e",
+      "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+      "2b20624fffd313d01a2135dfc574183fbce13b49",
+      "f3287982516c4cbe6ca4958ff69772f7345b41cd",
+      "e468bbff3530efc68f6c2f90bab72c09746b762f",
+      "a0ba7aec0b97714b5c13b502bf3850a7381a320e",
+      "acfacc5e85ab3aac2356fa4672b902930182f433",
+      "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+      "42d68bbc6b219e986a6787f033846664f2e683fd",
+      "e8a7dbb97f865488d673c47abfd399bc15434ebf",
+      "577ff39f32db5f92373c2b673f589815280da406"
+    ],
+    "rows": [
+      {
+        "ordinal": 7310,
+        "index": 557,
+        "ref": "Zephaniah 2:11",
+        "label": "Zp 2:11",
+        "path": "scriptures/texts/uxlc-zephaniah-2.js",
+        "verse": "11",
+        "endVerse": "11",
+        "sha": "c86fa2779123238aeee1c7e396e99fdd5122a5d1",
+        "hebrew": "נוֹרָ֤א יְהוָה֙ עֲלֵיהֶ֔ם כִּ֣י רָזָ֔ה אֵ֖ת כָּל־אֱלֹהֵ֣י הָאָ֑רֶץ וְיִשְׁתַּֽחֲווּ־לוֹ֙ אִ֣ישׁ מִמְּקוֹמ֔וֹ כֹּ֖ל אִיֵּ֥י הַגּוֹיִֽם׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 558,
+        "ref": "Zechariah 9:14",
+        "label": "Zc 9:14",
+        "path": "scriptures/texts/uxlc-zechariah-9.js",
+        "verse": "14",
+        "endVerse": "14",
+        "sha": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+        "hebrew": "וַֽיהוָה֙ עֲלֵיהֶ֣ם יֵֽרָאֶ֔ה וְיָצָ֥א כַבָּרָ֖ק חִצּ֑וֹ וַֽאדֹנָ֤י יְהֹוִה֙ בַּשּׁוֹפָ֣ר יִתְקָ֔ע וְהָלַ֖ךְ בְּסַעֲר֥וֹת תֵּימָֽן׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 560,
+        "ref": "Job 29:3",
+        "label": "Jb 29:3",
+        "path": "scriptures/texts/uxlc-job-29.js",
+        "verse": "3",
+        "endVerse": "3",
+        "sha": "9359081b4f55eccda8a69be4b520de5b3f955928",
+        "hebrew": "בְּהִלּ֣וֹ נֵ֭רוֹ עֲלֵ֣י רֹאשִׁ֑י לְ֝אוֹרוֹ אֵ֣לֶךְ חֹֽשֶׁךְ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 561,
+        "ref": "Job 18:6",
+        "label": "18:6",
+        "path": "scriptures/texts/uxlc-job-18.js",
+        "verse": "6",
+        "endVerse": "6",
+        "sha": "35beb6a1734c98cdae5358b1a90953514fc95681",
+        "hebrew": "א֖וֹר חָשַׁ֣ךְ בְּאָהֳל֑וֹ וְ֝נֵר֗וֹ עָלָ֥יו יִדְעָֽךְ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 562,
+        "ref": "Song of Songs 2:4",
+        "label": "Ct 2:4",
+        "path": "scriptures/texts/uxlc-song-of-songs-2.js",
+        "verse": "4",
+        "endVerse": "4",
+        "sha": "f8463d6082e62900fa9b20ea63d56e5760b1809e",
+        "hebrew": "הֱבִיאַ֙נִי֙ אֶל־בֵּ֣ית הַיָּ֔יִן וְדִגְל֥וֹ עָלַ֖י אַהֲבָֽה׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 564,
+        "ref": "Psalms 68:35",
+        "label": "ψ 68:35",
+        "path": "scriptures/texts/uxlc-psalms-68.js",
+        "verse": "35",
+        "endVerse": "35",
+        "sha": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+        "hebrew": "תְּנ֥וּ עֹ֗ז לֵֽאלֹ֫הִ֥ים עַֽל־יִשְׂרָאֵ֥ל גַּאֲוָת֑וֹ וְ֝עֻזּ֗וֹ בַּשְּׁחָקִֽים׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 565,
+        "ref": "I Samuel 13:18",
+        "label": "1 S 13:18",
+        "path": "scriptures/texts/uxlc-1-samuel-13.js",
+        "verse": "18",
+        "endVerse": "18",
+        "sha": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+        "hebrew": "וְהָרֹ֤אשׁ אֶחָד֙ יִפְנֶ֔ה דֶּ֖רֶךְ בֵּ֣ית חֹר֑וֹן וְהָרֹ֨אשׁ אֶחָ֤ד יִפְנֶה֙ דֶּ֣רֶךְ הַגְּב֔וּל הַנִּשְׁקָ֛ף עַל־גֵּ֥י הַצְּבֹעִ֖ים הַמִּדְבָּֽרָה׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 567,
+        "ref": "Isaiah 23:11",
+        "label": "Is 23:11",
+        "path": "scriptures/texts/uxlc-isaiah-23.js",
+        "verse": "11",
+        "endVerse": "11",
+        "sha": "2b20624fffd313d01a2135dfc574183fbce13b49",
+        "hebrew": "יָדוֹ֙ נָטָ֣ה עַל־הַיָּ֔ם הִרְגִּ֖יז מַמְלָכ֑וֹת יְהוָה֙ צִוָּ֣ה אֶל־כְּנַ֔עַן לַשְׁמִ֖ד מָעֻזְנֶֽיהָ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 568,
+        "ref": "Psalms 21:12",
+        "label": "ψ 21:12",
+        "path": "scriptures/texts/uxlc-psalms-21.js",
+        "verse": "12",
+        "endVerse": "12",
+        "sha": "f3287982516c4cbe6ca4958ff69772f7345b41cd",
+        "hebrew": "כִּי־נָט֣וּ עָלֶ֣יךָ רָעָ֑ה חָֽשְׁב֥וּ מְ֝זִמָּ֗ה בַּל־יוּכָֽלוּ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 569,
+        "ref": "Isaiah 11:15",
+        "label": "Is 11:15",
+        "path": "scriptures/texts/uxlc-isaiah-11.js",
+        "verse": "15",
+        "endVerse": "15",
+        "sha": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+        "hebrew": "וְהֶחֱרִ֣ים יְהוָ֗ה אֵ֚ת לְשׁ֣וֹן יָם־מִצְרַ֔יִם וְהֵנִ֥יף יָד֛וֹ עַל־הַנָּהָ֖ר בַּעְיָ֣ם רוּח֑וֹ וְהִכָּ֙הוּ֙ לְשִׁבְעָ֣ה נְחָלִ֔ים וְהִדְרִ֖יךְ בַּנְּעָלִֽים׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 570,
+        "ref": "Isaiah 19:16",
+        "label": "19:16",
+        "path": "scriptures/texts/uxlc-isaiah-19.js",
+        "verse": "16",
+        "endVerse": "16",
+        "sha": "a0ba7aec0b97714b5c13b502bf3850a7381a320e",
+        "hebrew": "בַּיּ֣וֹם הַה֔וּא יִֽהְיֶ֥ה מִצְרַ֖יִם כַּנָּשִׁ֑ים וְחָרַ֣ד ׀ וּפָחַ֗ד מִפְּנֵי֙ תְּנוּפַת֙ יַד־יְהוָ֣ה צְבָא֔וֹת אֲשֶׁר־ה֖וּא מֵנִ֥יף עָלָֽיו׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 574,
+        "ref": "II Chronicles 13:12",
+        "label": "2 Ch 13:12",
+        "path": "scriptures/texts/uxlc-2-chronicles-13.js",
+        "verse": "12",
+        "endVerse": "12",
+        "sha": "acfacc5e85ab3aac2356fa4672b902930182f433",
+        "hebrew": "וְהִנֵּה֩ עִמָּ֨נוּ בָרֹ֜אשׁ הָאֱלֹהִ֧ים ׀ וְכֹהֲנָ֛יו וַחֲצֹצְר֥וֹת הַתְּרוּעָ֖ה לְהָרִ֣יעַ עֲלֵיכֶ֑ם בְּנֵ֣י יִשְׂרָאֵ֗ל אַל־תִּלָּֽחֲמ֛וּ עִם־יְהוָ֥ה אֱלֹהֵֽי־אֲבֹתֵיכֶ֖ם כִּי־לֹ֥א תַצְלִֽיחוּ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 575,
+        "ref": "II Samuel 12:28",
+        "label": "2 S 12:28",
+        "path": "scriptures/texts/uxlc-2-samuel-12.js",
+        "verse": "28",
+        "endVerse": "28",
+        "sha": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+        "hebrew": "וְעַתָּ֗ה אֱסֹף֙ אֶת־יֶ֣תֶר הָעָ֔ם וַחֲנֵ֥ה עַל־הָעִ֖יר וְלָכְדָ֑הּ פֶּן־אֶלְכֹּ֤ד אֲנִי֙ אֶת־הָעִ֔יר וְנִקְרָ֥א שְׁמִ֖י עָלֶֽיהָ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 577,
+        "ref": "Genesis 14:6",
+        "label": "Gn 14:6",
+        "path": "scriptures/texts/uxlc-genesis-14.js",
+        "verse": "6",
+        "endVerse": "6",
+        "sha": "42d68bbc6b219e986a6787f033846664f2e683fd",
+        "hebrew": "וְאֶת־הַחֹרִ֖י בְּהַרְרָ֣ם שֵׂעִ֑יר עַ֚ד אֵ֣יל פָּארָ֔ן אֲשֶׁ֖ר עַל־הַמִּדְבָּֽר׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 578,
+        "ref": "Genesis 16:7",
+        "label": "16:7",
+        "path": "scriptures/texts/uxlc-genesis-16.js",
+        "verse": "7",
+        "endVerse": "7",
+        "sha": "e8a7dbb97f865488d673c47abfd399bc15434ebf",
+        "hebrew": "וַֽיִּמְצָאָ֞הּ מַלְאַ֧ךְ יְהוָ֛ה עַל־עֵ֥ין הַמַּ֖יִם בַּמִּדְבָּ֑ר עַל־הָעַ֖יִן בְּדֶ֥רֶךְ שֽׁוּר׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 581,
+        "ref": "Genesis 29:2",
+        "label": "29:2",
+        "path": "scriptures/texts/uxlc-genesis-29.js",
+        "verse": "2",
+        "endVerse": "2",
+        "sha": "577ff39f32db5f92373c2b673f589815280da406",
+        "hebrew": "וַיַּ֞רְא וְהִנֵּ֧ה בְאֵ֣ר בַּשָּׂדֶ֗ה וְהִנֵּה־שָׁ֞ם שְׁלֹשָׁ֤ה עֶדְרֵי־צֹאן֙ רֹבְצִ֣ים עָלֶ֔יהָ כִּ֚י מִן־הַבְּאֵ֣ר הַהִ֔וא יַשְׁק֖וּ הָעֲדָרִ֑ים וְהָאֶ֥בֶן גְּדֹלָ֖ה עַל־פִּ֥י הַבְּאֵֽר׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 596,
+        "ref": "Isaiah 19:7",
+        "label": "Is 19:7",
+        "path": "scriptures/texts/uxlc-isaiah-19.js",
+        "verse": "7",
+        "endVerse": "7",
+        "sha": "a0ba7aec0b97714b5c13b502bf3850a7381a320e",
+        "hebrew": "עָר֥וֹת עַל־יְא֖וֹר עַל־פִּ֣י יְא֑וֹר וְכֹל֙ מִזְרַ֣ע יְא֔וֹר יִיבַ֥שׁ נִדַּ֖ף וְאֵינֶֽנּוּ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 660,
+        "ref": "II Samuel 12:17",
+        "label": "2 S 12:17",
+        "path": "scriptures/texts/uxlc-2-samuel-12.js",
+        "verse": "17",
+        "endVerse": "17",
+        "sha": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+        "hebrew": "וַיָּקֻ֜מוּ זִקְנֵ֤י בֵיתוֹ֙ עָלָ֔יו לַהֲקִימ֖וֹ מִן־הָאָ֑רֶץ וְלֹ֣א אָבָ֔ה וְלֹֽא־בָרָ֥א אִתָּ֖ם לָֽחֶם׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 678,
+        "ref": "Job 29:22",
+        "label": "Jb 29:22",
+        "path": "scriptures/texts/uxlc-job-29.js",
+        "verse": "22",
+        "endVerse": "22",
+        "sha": "9359081b4f55eccda8a69be4b520de5b3f955928",
+        "hebrew": "אַחֲרֵ֣י דְ֭בָרִי לֹ֣א יִשְׁנ֑וּ וְ֝עָלֵ֗ימוֹ תִּטֹּ֥ף מִלָּתִֽי׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 721,
+        "ref": "Genesis 16:5",
+        "label": "Gn 16:5",
+        "path": "scriptures/texts/uxlc-genesis-16.js",
+        "verse": "5",
+        "endVerse": "5",
+        "sha": "e8a7dbb97f865488d673c47abfd399bc15434ebf",
+        "hebrew": "וַתֹּ֨אמֶר שָׂרַ֣י אֶל־אַבְרָם֮ חֲמָסִ֣י עָלֶיךָ֒ אָנֹכִ֗י נָתַ֤תִּי שִׁפְחָתִי֙ בְּחֵיקֶ֔ךָ וַתֵּ֙רֶא֙ כִּ֣י הָרָ֔תָה וָאֵקַ֖ל בְּעֵינֶ֑יהָ יִשְׁפֹּ֥ט יְהוָ֖ה בֵּינִ֥י וּבֵינֶֽיׄךָ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 847,
+        "ref": "II Chronicles 13:7",
+        "label": "2 Ch 13:7",
+        "path": "scriptures/texts/uxlc-2-chronicles-13.js",
+        "verse": "7",
+        "endVerse": "7",
+        "sha": "acfacc5e85ab3aac2356fa4672b902930182f433",
+        "hebrew": "וַיִּקָּבְצ֣וּ עָלָ֗יו אֲנָשִׁ֤ים רֵקִים֙ בְּנֵ֣י בְלִיַּ֔עַל וַיִּֽתְאַמְּצ֖וּ עַל־רְחַבְעָ֣ם בֶּן־שְׁלֹמֹ֑ה וּרְחַבְעָ֗ם הָ֤יָה נַ֙עַר֙ וְרַךְ־לֵבָ֔ב וְלֹ֥א הִתְחַזַּ֖ק לִפְנֵיהֶֽם׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 1102,
+        "ref": "II Samuel 12:6",
+        "label": "12:6",
+        "path": "scriptures/texts/uxlc-2-samuel-12.js",
+        "verse": "6",
+        "endVerse": "6",
+        "sha": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+        "hebrew": "וְאֶת־הַכִּבְשָׂ֖ה יְשַׁלֵּ֣ם אַרְבַּעְתָּ֑יִם עֵ֗קֶב אֲשֶׁ֤ר עָשָׂה֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה וְעַ֖ל אֲשֶׁ֥ר לֹֽא־חָמָֽל׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 1134,
+        "ref": "Genesis 29:3",
+        "label": "29:3",
+        "path": "scriptures/texts/uxlc-genesis-29.js",
+        "verse": "3",
+        "endVerse": "3",
+        "sha": "577ff39f32db5f92373c2b673f589815280da406",
+        "hebrew": "וְנֶאֶסְפוּ־שָׁ֣מָּה כָל־הָעֲדָרִ֗ים וְגָלֲל֤וּ אֶת־הָאֶ֙בֶן֙ מֵעַל֙ פִּ֣י הַבְּאֵ֔ר וְהִשְׁק֖וּ אֶת־הַצֹּ֑אן וְהֵשִׁ֧יבוּ אֶת־הָאֶ֛בֶן עַל־פִּ֥י הַבְּאֵ֖ר לִמְקֹמָֽהּ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 1147,
+        "ref": "II Samuel 12:30",
+        "label": "2 S 12:30",
+        "path": "scriptures/texts/uxlc-2-samuel-12.js",
+        "verse": "30",
+        "endVerse": "30",
+        "sha": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+        "hebrew": "וַיִּקַּ֣ח אֶת־עֲטֶֽרֶת־מַלְכָּם֩ מֵעַ֨ל רֹאשׁ֜וֹ וּמִשְׁקָלָ֨הּ כִּכַּ֤ר זָהָב֙ וְאֶ֣בֶן יְקָרָ֔ה וַתְּהִ֖י עַל־רֹ֣אשׁ דָּוִ֑ד וּשְׁלַ֥ל הָעִ֛יר הוֹצִ֖יא הַרְבֵּ֥ה מְאֹֽד׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 1245,
+        "ref": "I Samuel 13:8",
+        "label": "1 S 13:8",
+        "path": "scriptures/texts/uxlc-1-samuel-13.js",
+        "verse": "8",
+        "endVerse": "8",
+        "sha": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+        "hebrew": "וַיּ֣וֹחֶל ׀ שִׁבְעַ֣ת יָמִ֗ים לַמּוֹעֵד֙ אֲשֶׁ֣ר שְׁמוּאֵ֔ל וְלֹא־בָ֥א שְׁמוּאֵ֖ל הַגִּלְגָּ֑ל וַיָּ֥פֶץ הָעָ֖ם מֵעָלָֽיו׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 1246,
+        "ref": "I Samuel 13:11",
+        "label": "11",
+        "path": "scriptures/texts/uxlc-1-samuel-13.js",
+        "verse": "11",
+        "endVerse": "11",
+        "sha": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+        "hebrew": "וַיֹּ֥אמֶר שְׁמוּאֵ֖ל מֶ֣ה עָשִׂ֑יתָ וַיֹּ֣אמֶר שָׁא֡וּל כִּֽי־רָאִיתִי֩ כִֽי־נָפַ֨ץ הָעָ֜ם מֵעָלַ֗י וְאַתָּה֙ לֹא־בָ֙אתָ֙ לְמוֹעֵ֣ד הַיָּמִ֔ים וּפְלִשְׁתִּ֖ים נֶאֱסָפִ֥ים מִכְמָֽשׂ׃"
+      },
+      {
+        "ordinal": 7310,
+        "index": 1295,
+        "ref": "II Chronicles 13:4",
+        "label": "2 Ch 13:4",
+        "path": "scriptures/texts/uxlc-2-chronicles-13.js",
+        "verse": "4",
+        "endVerse": "4",
+        "sha": "acfacc5e85ab3aac2356fa4672b902930182f433",
+        "hebrew": "וַיָּ֣קָם אֲבִיָּ֗ה מֵעַל֙ לְהַ֣ר צְמָרַ֔יִם אֲשֶׁ֖ר בְּהַ֣ר אֶפְרָ֑יִם וַיֹּ֕אמֶר שְׁמָע֖וּנִי יָרָבְעָ֥ם וְכָל־יִשְׂרָאֵֽל׃"
+      }
+    ]
+  }
+}
