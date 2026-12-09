@@ -6710,9 +6710,9 @@
       "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
       "tags_compared": 1200,
       "anchors_identified": 272,
-      "census_biblical_anchors_retrieved": 575,
+      "census_biblical_anchors_retrieved": 747,
       "census_lexical_anchors_examined": 5,
-      "limits": "20 rascunhos provisórios, 7310 segmentar integral com 126380 caracteres, 1306 âncoras, 4956 marcadores, 682 spans. Censo bíblico completo de 9 ordinais (59 âncoras; 49 capítulos distintos); seis destinos lexicais confrontados, cinco âncoras e uma remissão textual. Investigação separada de Êx 20.23/26 confirmou divergência impeditiva; 7310, 7313, 7319 e 7320 apresentam divergências documentadas, sem retenção formal ainda. Restam censo, revisão semântica, formatador e regressão. Nenhuma admissão ou retenção formal. Continuação: mais 93 âncoras/grupos bíblicos recuperados (92 simples, uma faixa de Sl 120–134), censo de 15 ordinais com âncoras bíblicas concluído; 7305 e 7310 pendentes, demais 7318–7320 apenas remissões lexicais. Revalidação dos 20 rascunhos e formatador preliminar em memória aprovados estruturalmente; sem admissão, retenção formal ou regressão de overlay. Cotejo semântico dos ordinais 7308, 7316 e 7317 registrado; remissão de 7316 ainda pendente. Admissão parcial de 13 registros; seis retenções; censo 7305/7310 e revisão segmentar pendentes. 7305 formalmente retido; censo 107/107. 7310: 274/1267 âncoras recuperadas, revisão provisória dos segmentos 1–3, faltam 993 âncoras e segmentos 4–12. Decisões editoriais 20/20, fechamento documental pendente. Continuação efetiva: grupo 6, slice(80,96), 42 âncoras recuperadas em 16 capítulos, nenhuma ausente; censo 7310 316/1267, 951 pendentes. Revisão semântica permanece nos segmentos 1–3. Nenhuma admissão adicional.",
+      "limits": "20 rascunhos provisórios, 7310 segmentar integral com 126380 caracteres, 1306 âncoras, 4956 marcadores, 682 spans. Censo bíblico completo de 9 ordinais (59 âncoras; 49 capítulos distintos); seis destinos lexicais confrontados, cinco âncoras e uma remissão textual. Investigação separada de Êx 20.23/26 confirmou divergência impeditiva; 7310, 7313, 7319 e 7320 apresentam divergências documentadas, sem retenção formal ainda. Restam censo, revisão semântica, formatador e regressão. Nenhuma admissão ou retenção formal. Continuação: mais 93 âncoras/grupos bíblicos recuperados (92 simples, uma faixa de Sl 120–134), censo de 15 ordinais com âncoras bíblicas concluído; 7305 e 7310 pendentes, demais 7318–7320 apenas remissões lexicais. Revalidação dos 20 rascunhos e formatador preliminar em memória aprovados estruturalmente; sem admissão, retenção formal ou regressão de overlay. Cotejo semântico dos ordinais 7308, 7316 e 7317 registrado; remissão de 7316 ainda pendente. Admissão parcial de 13 registros; seis retenções; censo 7305/7310 e revisão segmentar pendentes. 7305 formalmente retido; censo 107/107. 7310: 274/1267 âncoras recuperadas, revisão provisória dos segmentos 1–3, faltam 993 âncoras e segmentos 4–12. Decisões editoriais 20/20, fechamento documental pendente. Continuação efetiva: grupo 6, slice(80,96), 42 âncoras recuperadas em 16 capítulos, nenhuma ausente; censo 7310 316/1267, 951 pendentes. Revisão semântica permanece nos segmentos 1–3. Nenhuma admissão adicional. Grupos 7–11, slice(96,176), 172 âncoras recuperadas em 80 capítulos, nenhuma ausente; censo 7310 488/1267, 779 pendentes. Nenhuma admissão adicional.",
       "census_completed_ordinals": [
         7301,
         7302,
@@ -6912,10 +6912,10 @@
       },
       "census_7310": {
         "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-checkpoint-PARCIAL.json",
-        "sha": "ae2ccd45c800bd84b0c6a186b2dccfd7d040e2e7",
-        "read": 316,
+        "sha": "38763178ea0113b10a6af41d186629760e862bcc",
+        "read": 488,
         "expected": 1267,
-        "pending": 951,
+        "pending": 779,
         "parts": [
           {
             "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-01.json",
@@ -6940,13 +6940,33 @@
           {
             "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-06.json",
             "sha": "cb3cb99666f4a59946a5560b9d0d1579694b6594"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-07.json",
+            "sha": "006e7cd32e8ee7333879d8906bd39024b8bf46bb"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-08.json",
+            "sha": "8a928014e24b3bd26e7d6400936291d4652d5dc2"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-09.json",
+            "sha": "dbf9f7dc3a39510f1cb42e62baaa19ef3b515c58"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-10.json",
+            "sha": "bd351308803606d5bb0613c690a1496788c0f944"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-11.json",
+            "sha": "c416957aeb485828b90f2fea021bd8b792fbcb68"
           }
         ],
         "reuse": {
           "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
           "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
         },
-        "next_chapter_offset": 96,
+        "next_chapter_offset": 176,
         "remaining_chapter_list_total": 585,
         "revision": {
           "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-01.json",
