@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7310,
+  "next_actionable_ordinal": 7321,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3225,7 +3225,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6899
   },
-  "next_actionable_ref": "BDB, עַל²",
+  "next_actionable_ref": "BDB, עָלַל",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -6658,13 +6658,13 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-073.md"
   },
   "partial_module_074": {
-    "status": "DECISOES_EDITORIAIS_20_20_CENSO_7310_PENDENTE",
+    "status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
     "range": [
       7301,
       7400
     ],
     "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
-    "next_actionable_ordinal": 7310,
+    "next_actionable_ordinal": 7321,
     "first_sublot": {
       "range": [
         7301,
@@ -6705,7 +6705,7 @@
         7319,
         7320
       ],
-      "status": "DECISOES_EDITORIAIS_20_20_CENSO_7310_PENDENTE",
+      "status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
       "draft_path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-rascunhos-provisorios-PARCIAL.json",
       "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
       "tags_compared": 1200,
@@ -6988,6 +6988,79 @@
             12
           ]
         }
+      },
+      "closure": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07301-07320-fechamento.json",
+        "sha": "bd3981e24e9869140bd1132df579ef37a4f32487"
+      },
+      "census_7310_final": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-checkpoint-PARCIAL.json",
+        "sha": "8e062d236e4585cabdb35890bd46c1106daf8210",
+        "read": 1267,
+        "pending": 0,
+        "revision": {
+          "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-03.json",
+          "sha": "f314cdaf31550d28d71fd61531515e89658dd0d7",
+          "reviewed_segments": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "pending_segments": [],
+          "previous": {
+            "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-02.json",
+            "sha": "222927587b28905dc41c239a70062c6ea6f66e7d",
+            "reviewed_segments": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "pending_segments": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "previous": {
+              "path": "relatorios/bdbh-pt-2026-12-09-07310-revisao-semantica-PARCIAL-01.json",
+              "sha": "8cc5d503244636c8ef62e01b63c5d10cc73c6aad",
+              "reviewed_segments": [
+                1,
+                2,
+                3
+              ],
+              "pending_segments": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            }
+          }
+        },
+        "contextual_triage": {
+          "path": "relatorios/bdbh-pt-2026-12-09-07310-triagem-contextual-remissoes.json",
+          "sha": "2902b7c8d3b86501d937a2f6374599db6edd713f"
+        }
       }
     },
     "limits": "Continuidade editorial expressamente autorizada independentemente de auditoria atômica. Nenhum contador global ou last_confirmed_integration alterado.",
@@ -7000,6 +7073,7 @@
       7313,
       7319,
       7320
-    ]
+    ],
+    "next_actionable_ref": "BDB, עָלַל"
   }
 }

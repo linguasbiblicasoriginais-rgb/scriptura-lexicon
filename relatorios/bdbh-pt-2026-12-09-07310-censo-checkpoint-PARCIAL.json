@@ -3,7 +3,7 @@
   "ordinal": 7310,
   "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
-  "status": "CENSO_RECUPERACAO_COMPLETO_REVISAO_SEMANTICA_PROVISORIA_COMPLETA_RETIDO",
+  "status": "CENSO_COMPLETO_REVISAO_PROVISORIA_CONCLUIDA_RETENCAO_FORMAL",
   "expected": 1267,
   "read": 1267,
   "pending": 0,
@@ -818,6 +818,17 @@
   "remaining_anchors": [],
   "limits": [
     "Recuperação documental 1267/1267; não equivale a revisão contextual completa.",
-    "Revisão semântica segmentar provisória 12/12. Anomalia textual em II.6 c, remissões e conferência contextual ainda pendentes; artigo retido."
-  ]
+    "Revisão semântica segmentar provisória 12/12. Anomalia textual em II.6 c, remissões e conferência contextual ainda pendentes; artigo retido.",
+    "Retenção formal mantida: divergências documentais comprovadas e suspeitas; não admitir 7310 sem resolução autorizada e colação contextual integral. Continuidade pelos ordinais independentes."
+  ],
+  "contextual_triage": {
+    "path": "relatorios/bdbh-pt-2026-12-09-07310-triagem-contextual-remissoes.json",
+    "sha": "2902b7c8d3b86501d937a2f6374599db6edd713f",
+    "biblical": 1267,
+    "negative_context_reviewed": 60,
+    "positive_context_pending": 1207,
+    "lexical": 39,
+    "retained_biblical_flags": 13,
+    "retained_lexical_flags": 14
+  }
 }
