@@ -6640,9 +6640,28 @@
       "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
       "tags_compared": 1200,
       "anchors_identified": 272,
-      "census_biblical_anchors_retrieved": 0,
+      "census_biblical_anchors_retrieved": 20,
       "census_lexical_anchors_examined": 0,
-      "limits": "19 rascunhos provisórios; ordinal 7310 pendente de tradução, 126380 caracteres HTML e 1306 âncoras identificadas; censo, revisão, formatador e regressão pendentes. Nenhum novo artigo admitido nem retido."
+      "limits": "19 rascunhos provisórios preservados; 7310 pendente de tradução (126380 caracteres, 1306 âncoras). Censo contextual e revisão complementar provisória de 7301 e 7303 recuperados em 19 capítulos/20 âncoras, sem ausências, excessos, duplicidades ou vazios. Restam censo e revisão dos demais ordinais, formatador e regressão. Nenhum novo artigo admitido nem retido.",
+      "census_completed_ordinals": [
+        7301,
+        7303
+      ],
+      "census_chapter_blobs": 19,
+      "structural_recheck": {
+        "records": 19,
+        "tags": 1200,
+        "anchors": 272
+      },
+      "partial_census_revision": {
+        "path": "relatorios/bdbh-pt-2026-12-08-ordinais-07301-07320-censo-revisao-PARCIAL.json",
+        "sha": "1a8d687983da6d24893c385a1676de5d8956db54",
+        "reviewed_ordinals": [
+          7301,
+          7303
+        ],
+        "revisions_7301": 7
+      }
     },
     "limits": "Continuidade editorial expressamente autorizada independentemente de auditoria atômica. Nenhum contador global ou last_confirmed_integration alterado."
   }

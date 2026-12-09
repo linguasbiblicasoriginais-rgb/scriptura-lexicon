@@ -1,0 +1,570 @@
+{
+  "module": 74,
+  "range": [
+    7301,
+    7320
+  ],
+  "source_sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+  "parent_head": "41dbd88390950455c27e342de6242d8bd186a046",
+  "draft_blob": "8aa8163eb82b60acaa23cb96e4698855f692c3c2",
+  "status": "CENSO_E_REVISAO_PARCIAIS_NAO_ADMITIDOS",
+  "structural_checks": [
+    {
+      "ordinal": 7301,
+      "ref": "BDB, עֶלְיוֹן",
+      "identity": true,
+      "tags": 87,
+      "tags_exact": true,
+      "anchors": 19,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7302,
+      "ref": "BDB, עֶלְיוֹן²",
+      "identity": true,
+      "tags": 84,
+      "tags_exact": true,
+      "anchors": 30,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7303,
+      "ref": "BDB, מֹ֫עַל²",
+      "identity": true,
+      "tags": 14,
+      "tags_exact": true,
+      "anchors": 1,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7304,
+      "ref": "BDB, מַעֲלֶה",
+      "identity": true,
+      "tags": 96,
+      "tags_exact": true,
+      "anchors": 25,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7305,
+      "ref": "BDB, מַ֫עַל³",
+      "identity": true,
+      "tags": 476,
+      "tags_exact": true,
+      "anchors": 110,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7306,
+      "ref": "BDB, מַעֲלָה",
+      "identity": true,
+      "tags": 10,
+      "tags_exact": true,
+      "anchors": 1,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7307,
+      "ref": "BDB, מַעֲלָה²",
+      "identity": true,
+      "tags": 107,
+      "tags_exact": true,
+      "anchors": 25,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7308,
+      "ref": "BDB, תְּעָלָה",
+      "identity": true,
+      "tags": 51,
+      "tags_exact": true,
+      "anchors": 12,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7309,
+      "ref": "BDB, תְּעָלָה²",
+      "identity": true,
+      "tags": 12,
+      "tags_exact": true,
+      "anchors": 2,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7311,
+      "ref": "BDB, עַלְוָה",
+      "identity": true,
+      "tags": 8,
+      "tags_exact": true,
+      "anchors": 1,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7312,
+      "ref": "BDB, עַלְוָה²",
+      "identity": true,
+      "tags": 14,
+      "tags_exact": true,
+      "anchors": 2,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7313,
+      "ref": "BDB, עַלְוָן",
+      "identity": true,
+      "tags": 12,
+      "tags_exact": true,
+      "anchors": 2,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7314,
+      "ref": "BDB, עָלַז",
+      "identity": true,
+      "tags": 109,
+      "tags_exact": true,
+      "anchors": 25,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7315,
+      "ref": "BDB, עָלֵז",
+      "identity": true,
+      "tags": 10,
+      "tags_exact": true,
+      "anchors": 1,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7316,
+      "ref": "BDB, עַלִּיז",
+      "identity": true,
+      "tags": 38,
+      "tags_exact": true,
+      "anchors": 8,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7317,
+      "ref": "BDB, עֲלָטָה",
+      "identity": true,
+      "tags": 42,
+      "tags_exact": true,
+      "anchors": 4,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7318,
+      "ref": "BDB, עֵלִי²",
+      "identity": true,
+      "tags": 14,
+      "tags_exact": true,
+      "anchors": 1,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7319,
+      "ref": "BDB, עֲלֵי",
+      "identity": true,
+      "tags": 6,
+      "tags_exact": true,
+      "anchors": 1,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7320,
+      "ref": "BDB, עַלְיָה",
+      "identity": true,
+      "tags": 10,
+      "tags_exact": true,
+      "anchors": 2,
+      "anchors_exact": true,
+      "spans_exact": true
+    }
+  ],
+  "totals": {
+    "records": 19,
+    "tags": 1200,
+    "anchors": 272
+  },
+  "census": {
+    "scope": [
+      7301,
+      7303
+    ],
+    "chapter_blobs": [
+      "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+      "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "d72cee99cad81b73dac62bf803ba2cd3d7f7c8dc",
+      "3177d5db09215a2c1ac6f5e34a013bc2e7ec32b5",
+      "bd7fd42b9e84464fa939b52a8e521bd3e9d6d68a",
+      "961d7045e69ef0273e3323daafdeb3d135518b6b",
+      "e6496f6039f0fc3b61d29598d3598b77b9fc294b",
+      "241b0a544495fdc029fc6bffa74fb3bc60451e71",
+      "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+      "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+      "b14f5fcedd133b17a885106e7a8e0152eb7751c4",
+      "cd86c69b99cc6b081b7105c473cec001e7b0f2c1",
+      "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "195cfbf91b5a5837e17824e9e378de0e18fa2417",
+      "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+      "4ad64753146f293762c334420ef64f3dce68c124",
+      "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+      "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+      "40067b06c202ca8d6cbb1d011640452972001d39"
+    ],
+    "groups": 19,
+    "biblical_anchors": 20,
+    "lexical_anchors": 0,
+    "missing": [],
+    "extra": [],
+    "duplicates": 0,
+    "empty": 0,
+    "rows": [
+      {
+        "ordinal": 7301,
+        "index": 1,
+        "ref": "Deuteronomy 26:19",
+        "label": "Dt 26:19",
+        "sha": "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+        "hebrew": "וּֽלְתִתְּךָ֣ עֶלְי֗וֹן עַ֤ל כָּל־הַגּוֹיִם֙ אֲשֶׁ֣ר עָשָׂ֔ה לִתְהִלָּ֖ה וּלְשֵׁ֣ם וּלְתִפְאָ֑רֶת וְלִֽהְיֹתְךָ֧ עַם־קָדֹ֛שׁ לַיהוָ֥ה אֱלֹהֶ֖יךָ כַּאֲשֶׁ֥ר דִּבֵּֽר׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 2,
+        "ref": "Deuteronomy 28:1",
+        "label": "28:1",
+        "sha": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+        "hebrew": "וְהָיָ֗ה אִם־שָׁמ֤וֹעַ תִּשְׁמַּע֙ בְּקוֹל֙ יְהוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹ֤ר לַעֲשׂוֹת֙ אֶת־כָּל־מִצְוֺתָ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּ֑וֹם וּנְתָ֨נְךָ֜ יְהוָ֤ה אֱלֹהֶ֙יךָ֙ עֶלְי֔וֹן עַ֖ל כָּל־גּוֹיֵ֥י הָאָֽרֶץ׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 3,
+        "ref": "I Kings 9:8",
+        "label": "1 K 9:8",
+        "sha": "d72cee99cad81b73dac62bf803ba2cd3d7f7c8dc",
+        "hebrew": "וְהַבַּ֤יִת הַזֶּה֙ יִהְיֶ֣ה עֶלְי֔וֹן כָּל־עֹבֵ֥ר עָלָ֖יו יִשֹּׁ֣ם וְשָׁרָ֑ק וְאָמְר֗וּ עַל־מֶ֨ה עָשָׂ֤ה יְהוָה֙ כָּ֔כָה לָאָ֥רֶץ הַזֹּ֖את וְלַבַּ֥יִת הַזֶּֽה׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 4,
+        "ref": "II Chronicles 7:21",
+        "label": "2 Ch 7:21",
+        "sha": "3177d5db09215a2c1ac6f5e34a013bc2e7ec32b5",
+        "hebrew": "וְהַבַּ֤יִת הַזֶּה֙ אֲשֶׁ֣ר הָיָ֣ה עֶלְי֔וֹן לְכָל־עֹבֵ֥ר עָלָ֖יו יִשֹּׁ֑ם וְאָמַ֗ר בַּמֶּ֨ה עָשָׂ֤ה יְהוָה֙ כָּ֔כָה לָאָ֥רֶץ הַזֹּ֖את וְלַבַּ֥יִת הַזֶּֽה׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 5,
+        "ref": "Psalms 97:9",
+        "label": "ψ 97:9",
+        "sha": "bd7fd42b9e84464fa939b52a8e521bd3e9d6d68a",
+        "hebrew": "כִּֽי־אַתָּ֤ה יְהוָ֗ה עֶלְי֥וֹן עַל־כָּל־הָאָ֑רֶץ מְאֹ֥ד נַ֝עֲלֵ֗יתָ עַל־כָּל־אֱלֹהִֽים׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 6,
+        "ref": "Joshua 16:5",
+        "label": "Jos 16:5",
+        "sha": "961d7045e69ef0273e3323daafdeb3d135518b6b",
+        "hebrew": "וַיְהִ֛י גְּב֥וּל בְּנֵֽי־אֶפְרַ֖יִם לְמִשְׁפְּחֹתָ֑ם וַיְהִ֞י גְּב֤וּל נַחֲלָתָם֙ מִזְרָ֔חָה עַטְר֣וֹת אַדָּ֔ר עַד־בֵּ֥ית חוֹרֹ֖ן עֶלְיֽוֹן׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 7,
+        "ref": "I Chronicles 7:24",
+        "label": "1 Ch 7:24",
+        "sha": "e6496f6039f0fc3b61d29598d3598b77b9fc294b",
+        "hebrew": "וּבִתּ֣וֹ שֶׁאֱרָ֔ה וַתִּ֧בֶן אֶת־בֵּית־חוֹר֛וֹן הַתַּחְתּ֖וֹן וְאֶת־הָעֶלְי֑וֹן וְאֵ֖ת אֻזֵּ֥ן שֶׁאֱרָֽה׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 8,
+        "ref": "II Chronicles 8:5",
+        "label": "2 Ch 8:5",
+        "sha": "241b0a544495fdc029fc6bffa74fb3bc60451e71",
+        "hebrew": "וַיִּ֜בֶן אֶת־בֵּ֤ית חוֹרוֹן֙ הָֽעֶלְי֔וֹן וְאֶת־בֵּ֥ית חוֹר֖וֹן הַתַּחְתּ֑וֹן עָרֵ֣י מָצ֔וֹר חוֹמ֖וֹת דְּלָתַ֥יִם וּבְרִֽיחַ׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 9,
+        "ref": "Nehemiah 3:25",
+        "label": "Ne 3:25",
+        "sha": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+        "hebrew": "פָּלָ֣ל בֶּן־אוּזַי֮ מִנֶּ֣גֶד הַמִּקְצוֹעַ֒ וְהַמִּגְדָּ֗ל הַיּוֹצֵא֙ מִבֵּ֤ית הַמֶּ֙לֶךְ֙ הָֽעֶלְי֔וֹן אֲשֶׁ֖ר לַחֲצַ֣ר הַמַּטָּרָ֑ה אַחֲרָ֖יו פְּדָיָ֥ה בֶן־פַּרְעֹֽשׁ׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 10,
+        "ref": "II Kings 15:35",
+        "label": "2 K 15:35",
+        "sha": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+        "hebrew": "רַ֤ק הַבָּמוֹת֙ לֹ֣א סָ֔רוּ ע֗וֹד הָעָ֛ם מְזַבְּחִ֥ים וּֽמְקַטְּרִ֖ים בַּבָּמ֑וֹת ה֗וּא בָּנָ֛ה אֶת־שַׁ֥עַר בֵּית־יְהוָ֖ה הָעֶלְיֽוֹן׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 11,
+        "ref": "II Chronicles 23:20",
+        "label": "2 Ch 23:20",
+        "sha": "b14f5fcedd133b17a885106e7a8e0152eb7751c4",
+        "hebrew": "וַיִּקַּ֣ח אֶת־שָׂרֵ֣י הַמֵּא֡וֹת וְאֶת־הָֽאַדִּירִים֩ וְאֶת־הַמּֽוֹשְׁלִ֨ים בָּעָ֜ם וְאֵ֣ת ׀ כָּל־עַ֣ם הָאָ֗רֶץ וַיּ֤וֹרֶד אֶת־הַמֶּ֙לֶךְ֙ מִבֵּ֣ית יְהוָ֔ה וַיָּבֹ֛אוּ בְּתֽוֹךְ־שַׁ֥עַר הָֽעֶלְי֖וֹן בֵּ֣ית הַמֶּ֑לֶךְ וַיּוֹשִׁ֙יבוּ֙ אֶת־הַמֶּ֔לֶךְ עַ֖ל כִּסֵּ֥א הַמַּמְלָכָֽה׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 12,
+        "ref": "Genesis 40:17",
+        "label": "Gn 40:17",
+        "sha": "cd86c69b99cc6b081b7105c473cec001e7b0f2c1",
+        "hebrew": "וּבַסַּ֣ל הָֽעֶלְי֔וֹן מִכֹּ֛ל מַאֲכַ֥ל פַּרְעֹ֖ה מַעֲשֵׂ֣ה אֹפֶ֑ה וְהָע֗וֹף אֹכֵ֥ל אֹתָ֛ם מִן־הַסַּ֖ל מֵעַ֥ל רֹאשִֽׁי׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 13,
+        "ref": "II Kings 18:17",
+        "label": "2 K 18:17",
+        "sha": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+        "hebrew": "וַיִּשְׁלַ֣ח מֶֽלֶךְ־אַשּׁ֡וּר אֶת־תַּרְתָּ֥ן וְאֶת־רַב־סָרִ֣יס ׀ וְאֶת־רַב־שָׁקֵ֨ה מִן־לָכִ֜ישׁ אֶל־הַמֶּ֧לֶךְ חִזְקִיָּ֛הוּ בְּחֵ֥יל כָּבֵ֖ד יְרוּשָׁלָ֑͏ִם וַֽיַּעֲלוּ֙ וַיָּבֹ֣אוּ יְרוּשָׁלִַ֔ם וַיַּעֲל֣וּ וַיָּבֹ֗אוּ וַיַּֽעַמְדוּ֙ בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָֽעֶלְיוֹנָ֔ה אֲשֶׁ֕ר בִּמְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 14,
+        "ref": "Isaiah 36:2",
+        "label": "Is 36:2",
+        "sha": "195cfbf91b5a5837e17824e9e378de0e18fa2417",
+        "hebrew": "וַיִּשְׁלַ֣ח מֶֽלֶךְ־אַשּׁ֣וּר ׀ אֶת־רַב־שָׁקֵ֨ה מִלָּכִ֧ישׁ יְרוּשָׁלַ֛͏ְמָה אֶל־הַמֶּ֥לֶךְ חִזְקִיָּ֖הוּ בְּחֵ֣יל כָּבֵ֑ד וַֽיַּעֲמֹ֗ד בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה בִּמְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 15,
+        "ref": "Isaiah 7:3",
+        "label": "Is 7:3",
+        "sha": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+        "hebrew": "וַיֹּ֣אמֶר יְהוָה֮ אֶֽל־יְשַׁעְיָהוּ֒ צֵא־נָא֙ לִקְרַ֣את אָחָ֔ז אַתָּ֕ה וּשְׁאָ֖ר יָשׁ֣וּב בְּנֶ֑ךָ אֶל־קְצֵ֗ה תְּעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה אֶל־מְסִלַּ֖ת שְׂדֵ֥ה כוֹבֵֽס׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 16,
+        "ref": "Ezekiel 41:7",
+        "label": "Ez 41:7",
+        "sha": "4ad64753146f293762c334420ef64f3dce68c124",
+        "hebrew": "וְֽרָחֲבָ֡ה וְֽנָסְבָה֩ לְמַ֨עְלָה לְמַ֜עְלָה לַצְּלָע֗וֹת כִּ֣י מֽוּסַב־הַ֠בַּיִת לְמַ֨עְלָה לְמַ֜עְלָה סָבִ֤יב ׀ סָבִיב֙ לַבַּ֔יִת עַל־כֵּ֥ן רֹֽחַב־לַבַּ֖יִת לְמָ֑עְלָה וְכֵ֧ן הַתַּחְתּוֹנָ֛ה יַעֲלֶ֥ה עַל־הָעֶלְיוֹנָ֖ה לַתִּיכוֹנָֽה׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 17,
+        "ref": "Ezekiel 42:5",
+        "label": "42:5",
+        "sha": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+        "hebrew": "וְהַלְּשָׁכ֥וֹת הָעֶלְיוֹנֹ֖ת קְצֻר֑וֹת כִּֽי־יוֹכְל֨וּ אַתִּיקִ֜ים מֵהֵ֗נָה מֵֽהַתַּחְתֹּנ֛וֹת וּמֵהַתִּֽכֹנ֖וֹת בִּנְיָֽן׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 18,
+        "ref": "Psalms 89:28",
+        "label": "ψ 89:28",
+        "sha": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+        "hebrew": "אַף־אָ֭נִי בְּכ֣וֹר אֶתְּנֵ֑הוּ עֶ֝לְי֗וֹן לְמַלְכֵי־אָֽרֶץ׃"
+      },
+      {
+        "ordinal": 7301,
+        "index": 19,
+        "ref": "Deuteronomy 28:1",
+        "label": "Dt 28:1",
+        "sha": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+        "hebrew": "וְהָיָ֗ה אִם־שָׁמ֤וֹעַ תִּשְׁמַּע֙ בְּקוֹל֙ יְהוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹ֤ר לַעֲשׂוֹת֙ אֶת־כָּל־מִצְוֺתָ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּ֑וֹם וּנְתָ֨נְךָ֜ יְהוָ֤ה אֱלֹהֶ֙יךָ֙ עֶלְי֔וֹן עַ֖ל כָּל־גּוֹיֵ֥י הָאָֽרֶץ׃"
+      },
+      {
+        "ordinal": 7303,
+        "index": 1,
+        "ref": "Nehemiah 8:6",
+        "label": "Ne 8:6",
+        "sha": "40067b06c202ca8d6cbb1d011640452972001d39",
+        "hebrew": "וַיְבָ֣רֶךְ עֶזְרָ֔א אֶת־יְהוָ֥ה הָאֱלֹהִ֖ים הַגָּד֑וֹל וַיַּֽעֲנ֨וּ כָל־הָעָ֜ם אָמֵ֤ן ׀ אָמֵן֙ בְּמֹ֣עַל יְדֵיהֶ֔ם וַיִּקְּד֧וּ וַיִּֽשְׁתַּחֲוֻּ֛ לַיהוָ֖ה אַפַּ֥יִם אָֽרְצָה׃"
+      }
+    ],
+    "contextual_notes": [
+      {
+        "ordinal": 7301,
+        "indices": [
+          1,
+          2,
+          19
+        ],
+        "note": "Predicação de elevação de Israel sobre os povos."
+      },
+      {
+        "ordinal": 7301,
+        "indices": [
+          3,
+          4
+        ],
+        "note": "O UXLC tem predicação com היה, não a conjectura atributiva explicitamente interrogada pelo BDB; conservar dúvida da fonte."
+      },
+      {
+        "ordinal": 7301,
+        "indices": [
+          5
+        ],
+        "note": "Predicação de elevação de YHWH sobre a terra."
+      },
+      {
+        "ordinal": 7301,
+        "indices": [
+          6,
+          7,
+          8
+        ],
+        "note": "Bete-Horom superior, em contraste com inferior."
+      },
+      {
+        "ordinal": 7301,
+        "indices": [
+          9,
+          10,
+          11
+        ],
+        "note": "Uso espacial: casa real e portas superiores."
+      },
+      {
+        "ordinal": 7301,
+        "indices": [
+          12
+        ],
+        "note": "Cesto mais alto."
+      },
+      {
+        "ordinal": 7301,
+        "indices": [
+          13,
+          14,
+          15
+        ],
+        "note": "Reservatório superior; feminino singular."
+      },
+      {
+        "ordinal": 7301,
+        "indices": [
+          16,
+          17
+        ],
+        "note": "Câmara lateral superior e câmaras superiores; feminino singular e plural."
+      },
+      {
+        "ordinal": 7301,
+        "indices": [
+          18
+        ],
+        "note": "Rei elevado acima dos reis da terra."
+      },
+      {
+        "ordinal": 7303,
+        "indices": [
+          1
+        ],
+        "note": "בְּמֹעַל יְדֵיהֶם: elevação das mãos; o contexto confirma a acepção."
+      }
+    ]
+  },
+  "provisional_revisions": [
+    {
+      "ordinal": 7301,
+      "html": "I. <big><span dir=\"rtl\">עֶלְיוֹן</span></big><sub>22</sub>  <strong>adj. </strong><br><strong>1.</strong>  <strong> alto</strong>;—m. sing. <span dir=\"rtl\">ע׳</span> <a data-ref=\"Deuteronomy 26:19\" href=\"/Deuteronomy.26.19\">Dt 26:19</a>; <a data-ref=\"Deuteronomy 28:1\" href=\"/Deuteronomy.28.1\">28:1</a>; <a data-ref=\"I Kings 9:8\" href=\"/I_Kings.9.8\">1 K 9:8</a> (? leitura <span dir=\"rtl\">הַבַּיִת הַזֶּה הָע׳</span> como 𝔊L Benz) = <a data-ref=\"II Chronicles 7:21\" href=\"/II_Chronicles.7.21\">2 Ch 7:21</a>, de <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 97:9\" href=\"/Psalms.97.9\">ψ 97:9</a>.<br><strong>2.</strong>  Bete-Horom <em>superior</em>, <span dir=\"rtl\">ע׳</span> <a data-ref=\"Joshua 16:5\" href=\"/Joshua.16.5\">Jos 16:5</a> <span dir=\"rtl\">העליון</span> <a data-ref=\"I Chronicles 7:24\" href=\"/I_Chronicles.7.24\">1 Ch 7:24</a>; <a data-ref=\"II Chronicles 8:5\" href=\"/II_Chronicles.8.5\">2 Ch 8:5</a>, <em>o superior</em> (oposto a inferior), de casa <a data-ref=\"Nehemiah 3:25\" href=\"/Nehemiah.3.25\">Ne 3:25</a>; cf. <a data-ref=\"II Kings 15:35\" href=\"/II_Kings.15.35\">2 K 15:35</a>; <a data-ref=\"II Chronicles 23:20\" href=\"/II_Chronicles.23.20\">2 Ch 23:20</a> + 5 vezes, + <a data-ref=\"Genesis 40:17\" href=\"/Genesis.40.17\">Gn 40:17</a> (cesto <em>mais alto</em>); f. sing. <span dir=\"rtl\">הָעֶלְיוֹנָה</span> reservatório <em>superior</em> <a data-ref=\"II Kings 18:17\" href=\"/II_Kings.18.17\">2 K 18:17</a> = <a data-ref=\"Isaiah 36:2\" href=\"/Isaiah.36.2\">Is 36:2</a>; <a data-ref=\"Isaiah 7:3\" href=\"/Isaiah.7.3\">Is 7:3</a>; câmara lateral <em>mais alta</em> <span dir=\"rtl\">(צֵלָע)</span> <a data-ref=\"Ezekiel 41:7\" href=\"/Ezekiel.41.7\">Ez 41:7</a>; f. pl. <span dir=\"rtl\">הָעֶלְיוֹנֹת</span> <a data-ref=\"Ezekiel 42:5\" href=\"/Ezekiel.42.5\">42:5</a> câmaras <em>superiores</em> <span dir=\"rtl\">(לְשָׁכוֹת)</span>.<br><strong>3.</strong>  do rei davídico exaltado acima dos monarcas <a data-ref=\"Psalms 89:28\" href=\"/Psalms.89.28\">ψ 89:28</a> (cf. <a data-ref=\"Deuteronomy 28:1\" href=\"/Deuteronomy.28.1\">Dt 28:1</a>, acima.).",
+      "edits": [
+        {
+          "before": "<em>superior</em> Bete-Horom",
+          "after": "Bete-Horom <em>superior</em>",
+          "reason": "Ordem atributiva natural em português."
+        },
+        {
+          "before": "<em>superior</em> (oposto a inferior)",
+          "after": "<em>o superior</em> (oposto a inferior)",
+          "reason": "Preservar o artigo definido de the upper."
+        },
+        {
+          "before": "(<em>mais alto</em> cesto)",
+          "after": "(cesto <em>mais alto</em>)",
+          "reason": "Ordem natural; superlativo preservado."
+        },
+        {
+          "before": "<em>superior</em> reservatório",
+          "after": "reservatório <em>superior</em>",
+          "reason": "Ordem natural."
+        },
+        {
+          "before": "<em>mais alta</em> câmara lateral",
+          "after": "câmara lateral <em>mais alta</em>",
+          "reason": "Ordem natural."
+        },
+        {
+          "before": "<em>superiores</em> câmaras",
+          "after": "câmaras <em>superiores</em>",
+          "reason": "Ordem natural."
+        },
+        {
+          "before": "supra.",
+          "after": "acima.",
+          "reason": "Traduzir remissão adverbial."
+        }
+      ],
+      "tags_exact": true,
+      "anchors_exact": true,
+      "spans_exact": true
+    },
+    {
+      "ordinal": 7303,
+      "html": "† <big><span dir=\"rtl\">מֹ֫עַל</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>elevação</strong>;—<span dir=\"rtl\">בְּמֹעַל יְדֵיהֶם</span> <a data-ref=\"Nehemiah 8:6\" href=\"/Nehemiah.8.6\">Ne 8:6</a>.",
+      "note": "Redação provisória confirmada semanticamente no contexto; sem alteração."
+    }
+  ],
+  "pending": {
+    "translation": [
+      7310
+    ],
+    "census_ordinals": [
+      7302,
+      7304,
+      7305,
+      7306,
+      7307,
+      7308,
+      7309,
+      7310,
+      7311,
+      7312,
+      7313,
+      7314,
+      7315,
+      7316,
+      7317,
+      7318,
+      7319,
+      7320
+    ],
+    "formatting": "PENDENTE",
+    "regression": "PENDENTE",
+    "admitted": 0,
+    "held": 0,
+    "atomic_audit": "NAO_TESTADO",
+    "browser": "NAO_TESTADO",
+    "facsimile": "NAO_TESTADO"
+  },
+  "limits": "Nenhum overlay ou contador modificado. Preservados os rascunhos originais; revisões deste relatório são provisórias até validação do sublote."
+}
