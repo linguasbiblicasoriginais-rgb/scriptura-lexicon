@@ -7267,7 +7267,42 @@
       },
       "next_actionable_ordinal": 7347,
       "overlay_blob": "c19dfcda1cc6fd14d4440312789d62a94f5b9b92",
-      "report_blob": "37d7bdc11373d2ae90475da9f776a2c9506728d1"
+      "report_blob": "37d7bdc11373d2ae90475da9f776a2c9506728d1",
+      "translation_7347": {
+        "path": "relatorios/bdbh-pt-2026-12-09-07347-traducao-INTEGRAL-PROVISORIA.json",
+        "sha": "e2cc95b2199c1373396ecf81b739089108cae344",
+        "status": "RASCUNHO_INTEGRAL_PROVISORIO_NAO_ADMITIDO",
+        "source_length": 31480,
+        "translated_length": 31762,
+        "anchors": 385,
+        "markers": 1170,
+        "protected_blocks": 523
+      },
+      "census_7347": {
+        "inventory": {
+          "path": "relatorios/bdbh-pt-2026-12-09-07347-inventario-ancoras.json",
+          "sha": "4fdeddf635604b918441b7ef755411ba6f28ec2b"
+        },
+        "parts": [
+          {
+            "path": "relatorios/bdbh-pt-2026-12-09-07347-censo-01.json",
+            "sha": "6bbee9946df0c381b23bee58144346664533b948",
+            "group": 1,
+            "retrieved": 28,
+            "missing": 0
+          }
+        ],
+        "groups_completed": 1,
+        "groups_total": 19,
+        "chapters_retrieved": 12,
+        "chapters_total": 227,
+        "biblical_anchors_retrieved": 28,
+        "biblical_anchors_total": 384,
+        "biblical_anchors_pending": 356,
+        "lexical_anchors": 1,
+        "next_chapter_offset": 12,
+        "status": "CENSO_PARCIAL_NAO_COLACIONADO"
+      }
     }
   }
 }
