@@ -1,0 +1,5060 @@
+{
+  "schema": "BDAG_F04_HISTORICAL_SUBEVIDENCE_v1",
+  "cycle": "F04-L08",
+  "status": "CONFRONTED_WITH_LIMITATIONS",
+  "baseHead": "6eab13473f0576fece79ca46a2539e442e6495a4",
+  "baseTree": "6a137126f931c3a9aaf647806efcb547f5da4b57",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV-1a over UTF16 code units of JSON [ordinal,line,c71 parts,c72 forms,c10 forms] arrays",
+    "python": "aa92d90e",
+    "javascript": "aa92d90e"
+  },
+  "historicalInventories": [
+    "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+    "d9ad9a7170eee6d216160489cd490c4a94b29954"
+  ],
+  "registry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+  "method": "Independent raw backing extraction; compare source, ordered inventory, actual registered rows/cards parsed without execution. c72 whitespace-normalized substring then NFC, not full context or multiplicity. Suffix probe not exhaustive morphology. No functional validation.",
+  "counts": {
+    "headings": 227,
+    "uniqueIds": 227,
+    "rows": 227,
+    "cards": 227,
+    "c71": 238,
+    "c72": 927,
+    "c72Literal": 895,
+    "c72Nfc": 0,
+    "c72Miss": 32,
+    "affectedRecords": 27,
+    "rowCardAlerts": 0,
+    "rowCardHeaderScopeDifferences": 0,
+    "metaAlerts": 0,
+    "sourceTagAlerts": 0,
+    "remissionCandidates": 151,
+    "explicitInitialSourceRemissions": 31,
+    "explicitTargetsPresent": 31,
+    "modulesConfronted": 7,
+    "modulesNoOpenFindings": 0,
+    "sourceSuffixReview": 2,
+    "groupedLines": 11,
+    "c10": 0,
+    "sharedSourceLines": 0
+  },
+  "modules": [
+    {
+      "module": 33,
+      "path": "lexicons/bdag-part-0033.js",
+      "sha": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "rows": 36,
+      "cards": 36,
+      "sourceLines": 36,
+      "firstOrdinal": 609,
+      "lastOrdinal": 644,
+      "allRecordsConfronted": true,
+      "rowCardOrMetaAlerts": 0,
+      "headerReview": 0,
+      "suffixReview": 0,
+      "c72LiteralMisses": 3,
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 34,
+      "path": "lexicons/bdag-part-0034.js",
+      "sha": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "rows": 24,
+      "cards": 24,
+      "sourceLines": 24,
+      "firstOrdinal": 645,
+      "lastOrdinal": 668,
+      "allRecordsConfronted": true,
+      "rowCardOrMetaAlerts": 0,
+      "headerReview": 0,
+      "suffixReview": 0,
+      "c72LiteralMisses": 3,
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 35,
+      "path": "lexicons/bdag-part-0035.js",
+      "sha": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "rows": 31,
+      "cards": 31,
+      "sourceLines": 31,
+      "firstOrdinal": 669,
+      "lastOrdinal": 699,
+      "allRecordsConfronted": true,
+      "rowCardOrMetaAlerts": 0,
+      "headerReview": 0,
+      "suffixReview": 0,
+      "c72LiteralMisses": 7,
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 36,
+      "path": "lexicons/bdag-part-0036.js",
+      "sha": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "rows": 36,
+      "cards": 36,
+      "sourceLines": 36,
+      "firstOrdinal": 700,
+      "lastOrdinal": 735,
+      "allRecordsConfronted": true,
+      "rowCardOrMetaAlerts": 0,
+      "headerReview": 0,
+      "suffixReview": 0,
+      "c72LiteralMisses": 4,
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 37,
+      "path": "lexicons/bdag-part-0037.js",
+      "sha": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "rows": 41,
+      "cards": 41,
+      "sourceLines": 41,
+      "firstOrdinal": 736,
+      "lastOrdinal": 776,
+      "allRecordsConfronted": true,
+      "rowCardOrMetaAlerts": 0,
+      "headerReview": 0,
+      "suffixReview": 0,
+      "c72LiteralMisses": 9,
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 38,
+      "path": "lexicons/bdag-part-0038.js",
+      "sha": "66cf20e23baba80680b0b72ebc04efe3ffd21bb6",
+      "rows": 25,
+      "cards": 25,
+      "sourceLines": 25,
+      "firstOrdinal": 777,
+      "lastOrdinal": 801,
+      "allRecordsConfronted": true,
+      "rowCardOrMetaAlerts": 0,
+      "headerReview": 0,
+      "suffixReview": 0,
+      "c72LiteralMisses": 1,
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 39,
+      "path": "lexicons/bdag-part-0039.js",
+      "sha": "2bbe93f7fe69a5f69ac893a77b0428c36fd0c37f",
+      "rows": 34,
+      "cards": 34,
+      "sourceLines": 34,
+      "firstOrdinal": 802,
+      "lastOrdinal": 835,
+      "allRecordsConfronted": true,
+      "rowCardOrMetaAlerts": 0,
+      "headerReview": 0,
+      "suffixReview": 2,
+      "c72LiteralMisses": 5,
+      "historicalFindings": [
+        {
+          "ordinal": 819,
+          "kind": "PUNCTUATION",
+          "source": "ης ἡ",
+          "corpus": "ης, ἡ"
+        },
+        {
+          "ordinal": 821,
+          "kind": "MORPHOLOGICAL_DIACRITICS",
+          "source": "ὀν",
+          "corpus": "όν"
+        }
+      ],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "homographs": [],
+  "grouped": [
+    {
+      "ordinal": 616,
+      "parts": [
+        "ἀνεμπόδιστος",
+        ", ον"
+      ],
+      "id": "entry-anempodistos-bdag"
+    },
+    {
+      "ordinal": 643,
+      "parts": [
+        "ἀνήμερος",
+        ", ον"
+      ],
+      "id": "entry-anemeros-bdag"
+    },
+    {
+      "ordinal": 663,
+      "parts": [
+        "ἀνθρωποποίητος",
+        ", ον"
+      ],
+      "id": "entry-anthropopoietos-bdag"
+    },
+    {
+      "ordinal": 667,
+      "parts": [
+        "ἀνίατος",
+        ", ον"
+      ],
+      "id": "entry-aniatos-bdag"
+    },
+    {
+      "ordinal": 675,
+      "parts": [
+        "ἀνοδία",
+        ", ας, ἡ"
+      ],
+      "id": "entry-anodia-bdag"
+    },
+    {
+      "ordinal": 692,
+      "parts": [
+        "ἀνόσιος",
+        ", ον"
+      ],
+      "id": "entry-anosios-bdag"
+    },
+    {
+      "ordinal": 728,
+      "parts": [
+        "ἀντιλογία",
+        ", ας, ἡ"
+      ],
+      "id": "entry-antilogia-bdag"
+    },
+    {
+      "ordinal": 766,
+      "parts": [
+        "ἀξιαγάπητος",
+        ", ον"
+      ],
+      "id": "entry-axiagapetos-bdag"
+    },
+    {
+      "ordinal": 774,
+      "parts": [
+        "ἀξιόλογος",
+        ", ον"
+      ],
+      "id": "entry-axiologos-bdag"
+    },
+    {
+      "ordinal": 806,
+      "parts": [
+        "ἀπαράβατος",
+        ", ον"
+      ],
+      "id": "entry-aparabatos-bdag"
+    },
+    {
+      "ordinal": 819,
+      "parts": [
+        "ἀπάτη",
+        ", ης ἡ"
+      ],
+      "id": "entry-apate-bdag"
+    }
+  ],
+  "findings": [
+    {
+      "ordinal": 819,
+      "kind": "PUNCTUATION",
+      "source": "ης ἡ",
+      "corpus": "ης, ἡ"
+    },
+    {
+      "ordinal": 821,
+      "kind": "MORPHOLOGICAL_DIACRITICS",
+      "source": "ὀν",
+      "corpus": "όν"
+    }
+  ],
+  "nextHistorical": {
+    "ordinal": 836,
+    "line": 18293,
+    "sourceParts": [
+      "ἀπειθής, ές"
+    ],
+    "sourceHeader": "ἀπειθής, ές",
+    "roman": null,
+    "id": "entry-apeithes-bdag",
+    "path": "lexicons/bdag-part-0040.js",
+    "sha": "919b3bcb9c7404a50d142e43cf704b34e46db4f6",
+    "rowLemma": "ἀπειθής",
+    "cardLemma": "ἀπειθής",
+    "cardId": "entry-apeithes-bdag",
+    "meta": "ές·⟦apeithḗs⟧",
+    "sections": [
+      "Tradução literal"
+    ],
+    "status": "EXACT_LEMMA",
+    "rowCard": true,
+    "sourcePrefixC71": 864
+  },
+  "limitations": [
+    "No sum with frozen series. No lexical changes.",
+    "Historical block 025 remains; C012 prospectively authorized.",
+    "Unlocated c72 not proof of omission. Preserve all prior findings."
+  ],
+  "part": "B",
+  "records": [
+    {
+      "seriesId": "F04-HIST-0685",
+      "ordinal": 685,
+      "line": 17286,
+      "sourceParts": [
+        "ἀνομία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 17,
+      "id": "entry-anomia-bdag",
+      "rowLemma": "ἀνομία",
+      "cardLemma": "ἀνομία",
+      "metadata": "ας, ἡ·⟦anomía⟧",
+      "historicalMetadata": "ας, ἡ·⟦anomía⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 685,
+        "line": 17286,
+        "id": "entry-anomia-bdag",
+        "expected": "ας, ἡ",
+        "actual": "ας, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 18,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0686",
+      "ordinal": 686,
+      "line": 17297,
+      "sourceParts": [
+        "ἀνόμοιος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 18,
+      "id": "entry-anomoios-bdag",
+      "rowLemma": "ἀνόμοιος",
+      "cardLemma": "ἀνόμοιος",
+      "metadata": "ον·⟦anómoios⟧",
+      "historicalMetadata": "ον·⟦anómoios⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 686,
+        "line": 17297,
+        "id": "entry-anomoios-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὅμοιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πόθεν ἡ καινότης ἡ ἀ. αὐτοῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁμός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0687",
+      "ordinal": 687,
+      "line": 17302,
+      "sourceParts": [
+        "ἄνομος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 19,
+      "id": "entry-anomos-bdag",
+      "rowLemma": "ἄνομος",
+      "cardLemma": "ἄνομος",
+      "metadata": "ον·⟦ánomos⟧",
+      "historicalMetadata": "ον·⟦ánomos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 687,
+        "line": 17302,
+        "id": "entry-anomos-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 8,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0688",
+      "ordinal": 688,
+      "line": 17331,
+      "sourceParts": [
+        "ἀνόμως"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 20,
+      "id": "entry-anomos-adv-bdag",
+      "rowLemma": "ἀνόμως",
+      "cardLemma": "ἀνόμως",
+      "metadata": "⟦anómōs⟧·advérbio",
+      "historicalMetadata": "⟦anómōs⟧·advérbio",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄνομος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὅσοι ἀ. ἥμαρτον ἀ. καὶ ἀπολοῦνται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χωρὶς νόμου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀ. ζῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀτάκτως",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0689",
+      "ordinal": 689,
+      "line": 17335,
+      "sourceParts": [
+        "ἀνονειδίστως"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 21,
+      "id": "entry-anoneidistos-bdag",
+      "rowLemma": "ἀνονειδίστως",
+      "cardLemma": "ἀνονειδίστως",
+      "metadata": "⟦anoneidístōs⟧·advérbio",
+      "historicalMetadata": "⟦anoneidístōs⟧·advérbio",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνονείδιστος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀνονείδιστα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀδιστάκτως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χορηγεῖν τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὄνειδος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0690",
+      "ordinal": 690,
+      "line": 17339,
+      "sourceParts": [
+        "ἀνόνητος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 22,
+      "id": "entry-anonetos-bdag",
+      "rowLemma": "ἀνόνητος",
+      "cardLemma": "ἀνόνητος",
+      "metadata": "ον·⟦anónētos⟧",
+      "historicalMetadata": "ον·⟦anónētos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 690,
+        "line": 17339,
+        "id": "entry-anonetos-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὀνητός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὀνίναμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπιθυμίαι ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "βλαβεραί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀνοήτους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὀνίνημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0691",
+      "ordinal": 691,
+      "line": 17344,
+      "sourceParts": [
+        "ἀνορθόω"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 23,
+      "id": "entry-anorthoo-bdag",
+      "rowLemma": "ἀνορθόω",
+      "cardLemma": "ἀνορθόω",
+      "metadata": "⟦anorthóō⟧·verbo",
+      "historicalMetadata": "⟦anorthóō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνορθώσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀνώρθωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀνωρθώθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀνορθώθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀνωρθωμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὀρθόω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0692",
+      "ordinal": 692,
+      "line": 17356,
+      "sourceParts": [
+        "ἀνόσιος",
+        ", ον"
+      ],
+      "c71": 2,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 24,
+      "id": "entry-anosios-bdag",
+      "rowLemma": "ἀνόσιος",
+      "cardLemma": "ἀνόσιος",
+      "metadata": "ον·⟦anósios⟧",
+      "historicalMetadata": "ον·⟦anósios⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 692,
+        "line": 17356,
+        "id": "entry-anosios-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὅσιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἁγνεία",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0693",
+      "ordinal": 693,
+      "line": 17368,
+      "sourceParts": [
+        "ἀνοχή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 25,
+      "id": "entry-anoche-bdag",
+      "rowLemma": "ἀνοχή",
+      "cardLemma": "ἀνοχή",
+      "metadata": "ῆς, ἡ·⟦anochḗ⟧",
+      "historicalMetadata": "ῆς, ἡ·⟦anochḗ⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 693,
+        "line": 17368,
+        "id": "entry-anoche-bdag",
+        "expected": "ῆς, ἡ",
+        "actual": "ῆς, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ῆς, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνέχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0694",
+      "ordinal": 694,
+      "line": 17382,
+      "sourceParts": [
+        "ἀνταγωνίζομαι"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 26,
+      "id": "entry-antagonizomai-bdag",
+      "rowLemma": "ἀνταγωνίζομαι",
+      "cardLemma": "ἀνταγωνίζομαι",
+      "metadata": "⟦antagōnízomai⟧·verbo",
+      "historicalMetadata": "⟦antagōnízomai⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντί, ἀγωνίζομαι",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "πρός τινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀ. πρὸς τ. ἁμαρτίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἄγω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0695",
+      "ordinal": 695,
+      "line": 17386,
+      "sourceParts": [
+        "ἀντακούω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 27,
+      "id": "entry-antakouo-bdag",
+      "rowLemma": "ἀντακούω",
+      "cardLemma": "ἀντακούω",
+      "metadata": "⟦antakoúō⟧·verbo",
+      "historicalMetadata": "⟦antakoúō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντακούσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀκούω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ τὰ πολλὰ λέγων καὶ ἀντακούσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0696",
+      "ordinal": 696,
+      "line": 17390,
+      "sourceParts": [
+        "ἀνταλλαγή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 28,
+      "id": "entry-antallage-bdag",
+      "rowLemma": "ἀνταλλαγή",
+      "cardLemma": "ἀνταλλαγή",
+      "metadata": "ῆς, ἡ·⟦antallagḗ⟧",
+      "historicalMetadata": "ῆς, ἡ·⟦antallagḗ⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 696,
+        "line": 17390,
+        "id": "entry-antallage-bdag",
+        "expected": "ῆς, ἡ",
+        "actual": "ῆς, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ῆς, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντιπερίστασις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀνταλλαγή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὢ τῆς γλυκείας ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἄλλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0697",
+      "ordinal": 697,
+      "line": 17394,
+      "sourceParts": [
+        "ἀντάλλαγμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 29,
+      "id": "entry-antallagma-bdag",
+      "rowLemma": "ἀντάλλαγμα",
+      "cardLemma": "ἀντάλλαγμα",
+      "metadata": "ατος, τό·⟦antállagma⟧",
+      "historicalMetadata": "ατος, τό·⟦antállagma⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 697,
+        "line": 17394,
+        "id": "entry-antallagma-bdag",
+        "expected": "ατος, τό",
+        "actual": "ατος, τό",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ατος, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τί δώσει ἄνθρωπος ἀ. τ. ψυχῆς αὐτοῦ;",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄλλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0698",
+      "ordinal": 698,
+      "line": 17398,
+      "sourceParts": [
+        "ἀνταναιρέω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 30,
+      "id": "entry-antanairo-bdag",
+      "rowLemma": "ἀνταναιρέω",
+      "cardLemma": "ἀνταναιρέω",
+      "metadata": "⟦antanairéō⟧·verbo",
+      "historicalMetadata": "⟦antanairéō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντανελεῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντανεῖλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀνταναιρεθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀντανῃρέθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀναιρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὶ ἀπό τινος",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 7,
+          "form": "αἱρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0699",
+      "ordinal": 699,
+      "line": 17402,
+      "sourceParts": [
+        "ἀνταναπληρόω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "card": 31,
+      "id": "entry-antanapleroo-bdag",
+      "rowLemma": "ἀνταναπληρόω",
+      "cardLemma": "ἀνταναπληρόω",
+      "metadata": "⟦antanaplēróō⟧·verbo",
+      "historicalMetadata": "⟦antanaplēróō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐμπίπλημι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀντεμπίπλημι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὰ ὑστερήματα τῶν θλίψεων τοῦ Χριστοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πάθημα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "θλῖψις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πίμπλημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0700",
+      "ordinal": 700,
+      "line": 17407,
+      "sourceParts": [
+        "ἀνταποδίδωμι"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 1,
+      "id": "entry-antapodidomi-bdag",
+      "rowLemma": "ἀνταποδίδωμι",
+      "cardLemma": "ἀνταποδίδωμι",
+      "metadata": "⟦antapodídōmi⟧·verbo",
+      "historicalMetadata": "⟦antapodídōmi⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνταποδώσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀνταπέδωκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "εδώκατε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "έδωκαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀνταποδοῦναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀνταποδοθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀποδίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 6,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0701",
+      "ordinal": 701,
+      "line": 17419,
+      "sourceParts": [
+        "ἀνταπόδομα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 2,
+      "id": "entry-antapodoma-bdag",
+      "rowLemma": "ἀνταπόδομα",
+      "cardLemma": "ἀνταπόδομα",
+      "metadata": "ατος, τό·⟦antapódoma⟧",
+      "historicalMetadata": "ατος, τό·⟦antapódoma⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 701,
+        "line": 17419,
+        "id": "entry-antapodoma-bdag",
+        "expected": "ατος, τό",
+        "actual": "ατος, τό",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ατος, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 2,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0702",
+      "ordinal": 702,
+      "line": 17430,
+      "sourceParts": [
+        "ἀνταπόδοσις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 3,
+      "id": "entry-antapodosis-bdag",
+      "rowLemma": "ἀνταπόδοσις",
+      "cardLemma": "ἀνταπόδοσις",
+      "metadata": "εως, ἡ·⟦antapódosis⟧",
+      "historicalMetadata": "εως, ἡ·⟦antapódosis⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 702,
+        "line": 17430,
+        "id": "entry-antapodosis-bdag",
+        "expected": "εως, ἡ",
+        "actual": "εως, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνταποδίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τύπος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀπολαμβάνειν τὴν ἀ. τῆς κληρονομίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἡμέρα τῆς ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὁ καιρὸς τῆς ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0703",
+      "ordinal": 703,
+      "line": 17434,
+      "sourceParts": [
+        "ἀνταποδότης, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 4,
+      "id": "entry-antapodotes-bdag",
+      "rowLemma": "ἀνταποδότης",
+      "cardLemma": "ἀνταποδότης",
+      "metadata": "ου, ὁ·⟦antapodótēs⟧",
+      "historicalMetadata": "ου, ὁ·⟦antapodótēs⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 703,
+        "line": 17434,
+        "id": "entry-antapodotes-bdag",
+        "expected": "ου, ὁ",
+        "actual": "ου, ὁ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ου, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνταποδίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὁ τοῦ μισθοῦ καλὸς ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0704",
+      "ordinal": 704,
+      "line": 17438,
+      "sourceParts": [
+        "ἀνταποκρίνομαι"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 5,
+      "id": "entry-antapokrinomai-bdag",
+      "rowLemma": "ἀνταποκρίνομαι",
+      "cardLemma": "ἀνταποκρίνομαι",
+      "metadata": "⟦antapokrínomai⟧·verbo",
+      "historicalMetadata": "⟦antapokrínomai⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνταπεκρίνατο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀνταπεκρίθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀποκρίνομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "οὐκ ἴσχυσαν ἀ. πρὸς ταῦτα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὁ ἀνταποκρινόμενος τῷ θεῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "χρὴ δὲ πρὸς θεὸν οὐκ ἐρίζειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0705",
+      "ordinal": 705,
+      "line": 17442,
+      "sourceParts": [
+        "ἀντασπάζομαι"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 6,
+      "id": "entry-antaspazomai-bdag",
+      "rowLemma": "ἀντασπάζομαι",
+      "cardLemma": "ἀντασπάζομαι",
+      "metadata": "⟦antaspázomai⟧·verbo",
+      "historicalMetadata": "⟦antaspázomai⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντησπασάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀσπάζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0706",
+      "ordinal": 706,
+      "line": 17446,
+      "sourceParts": [
+        "ἀντεῖπον"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 7,
+      "id": "entry-anteipon-bdag",
+      "rowLemma": "ἀντεῖπον",
+      "cardLemma": "ἀντεῖπον",
+      "metadata": "⟦anteîpon⟧·verbo",
+      "historicalMetadata": "⟦anteîpon⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντιλέγω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντιείπατε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀντεῖπας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀντερῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀ. τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "οὐδὲν εἶχον ἀντειπεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "οὐδὲν ἀντειπεῖν ἔχω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐσιώπησεν οὐδὲν ἀντειπεῖν δυνάμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἀντιεῖπεν ὁ Ἰωσὴφ λέγων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἔπος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0707",
+      "ordinal": 707,
+      "line": 17451,
+      "sourceParts": [
+        "ἀντέχω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 8,
+      "id": "entry-antecho-bdag",
+      "rowLemma": "ἀντέχω",
+      "cardLemma": "ἀντέχω",
+      "metadata": "⟦antéchō⟧·verbo",
+      "historicalMetadata": "⟦antéchō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνθέξομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντέσχε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀντί, ἔχω",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0708",
+      "ordinal": 708,
+      "line": 17463,
+      "sourceParts": [
+        "ἀντί"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 9,
+      "id": "entry-anti-bdag",
+      "rowLemma": "ἀντί",
+      "cardLemma": "ἀντί",
+      "metadata": "⟦antí⟧·preposição com genitivo",
+      "historicalMetadata": "⟦antí⟧·preposição com genitivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 20,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0709",
+      "ordinal": 709,
+      "line": 17483,
+      "sourceParts": [
+        "ἀντιβάλλω"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 10,
+      "id": "entry-antiballo-bdag",
+      "rowLemma": "ἀντιβάλλω",
+      "cardLemma": "ἀντιβάλλω",
+      "metadata": "⟦antibállō⟧·verbo",
+      "historicalMetadata": "⟦antibállō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "βάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὶ πρός τινα",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 3,
+          "form": "ἀ. πρὸς ἑαυτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τίνες οἱ λόγοι οὓς ἀντιβάλλετε πρὸς ἀλλήλους;",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πρὸς ἀλλήλους κατ’ ἰδίαν ἀντέβαλλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀντιβάλλειν πρὸς ἀλλήλους",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0710",
+      "ordinal": 710,
+      "line": 17487,
+      "sourceParts": [
+        "ἀντιβλέπω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 11,
+      "id": "entry-antiblepo-bdag",
+      "rowLemma": "ἀντιβλέπω",
+      "cardLemma": "ἀντιβλέπω",
+      "metadata": "⟦antiblépō⟧·verbo",
+      "historicalMetadata": "⟦antiblépō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "βλέπω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πρός τινα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0711",
+      "ordinal": 711,
+      "line": 17491,
+      "sourceParts": [
+        "ἀντίγραφον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 12,
+      "id": "entry-antigraphon-bdag",
+      "rowLemma": "ἀντίγραφον",
+      "cardLemma": "ἀντίγραφον",
+      "metadata": "ου, τό·⟦antígraphon⟧",
+      "historicalMetadata": "ου, τό·⟦antígraphon⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 711,
+        "line": 17491,
+        "id": "entry-antigraphon-bdag",
+        "expected": "ου, τό",
+        "actual": "ου, τό",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ου, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0712",
+      "ordinal": 712,
+      "line": 17495,
+      "sourceParts": [
+        "ἀντιγράφω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 13,
+      "id": "entry-antigrapho-bdag",
+      "rowLemma": "ἀντιγράφω",
+      "cardLemma": "ἀντιγράφω",
+      "metadata": "⟦antigráphō⟧·verbo",
+      "historicalMetadata": "⟦antigráphō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντέγραψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "γράφω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀντίγραψον ἡμῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0713",
+      "ordinal": 713,
+      "line": 17499,
+      "sourceParts": [
+        "ἀντιδιατίθημι"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 14,
+      "id": "entry-antidiatithemi-bdag",
+      "rowLemma": "ἀντιδιατίθημι",
+      "cardLemma": "ἀντιδιατίθημι",
+      "metadata": "⟦antidiatíthēmi⟧·verbo",
+      "historicalMetadata": "⟦antidiatíthēmi⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διατίθημι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Περὶ ὕψους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πρὸς τὴν πειθὼ τ. λόγων πάντως ἀντιδιατίθεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "παιδεύειν τοὺς ἀντιδιατιθεμένους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τίθημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0714",
+      "ordinal": 714,
+      "line": 17504,
+      "sourceParts": [
+        "ἀντίδικος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 15,
+      "id": "entry-antidikos-bdag",
+      "rowLemma": "ἀντίδικος",
+      "cardLemma": "ἀντίδικος",
+      "metadata": "ου, ὁ·⟦antídikos⟧",
+      "historicalMetadata": "ου, ὁ·⟦antídikos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 714,
+        "line": 17504,
+        "id": "entry-antidikos-bdag",
+        "expected": "ου, ὁ",
+        "actual": "ου, ὁ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ου, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δίκη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 5,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0715",
+      "ordinal": 715,
+      "line": 17515,
+      "sourceParts": [
+        "ἀντίδοτος, ου, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 16,
+      "id": "entry-antidotos-bdag",
+      "rowLemma": "ἀντίδοτος",
+      "cardLemma": "ἀντίδοτος",
+      "metadata": "ου, ἡ·⟦antídotos⟧",
+      "historicalMetadata": "ου, ἡ·⟦antídotos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 715,
+        "line": 17515,
+        "id": "entry-antidotos-bdag",
+        "expected": "ου, ἡ",
+        "actual": "ου, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ου, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντιδίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "φάρμακον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀ. τοῦ μὴ ἀποθανεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0716",
+      "ordinal": 716,
+      "line": 17519,
+      "sourceParts": [
+        "ἀντίζηλος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 17,
+      "id": "entry-antizelos-bdag",
+      "rowLemma": "ἀντίζηλος",
+      "cardLemma": "ἀντίζηλος",
+      "metadata": "ου, ὁ·⟦antízēlos⟧",
+      "historicalMetadata": "ου, ὁ·⟦antízēlos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 716,
+        "line": 17519,
+        "id": "entry-antizelos-bdag",
+        "expected": "ου, ὁ",
+        "actual": "ου, ὁ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ου, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ζῆλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡ ἀντίζηλός σου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "βάσκανος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πονηρός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0717",
+      "ordinal": 717,
+      "line": 17523,
+      "sourceParts": [
+        "ἀντίθεσις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 18,
+      "id": "entry-antithesis-bdag",
+      "rowLemma": "ἀντίθεσις",
+      "cardLemma": "ἀντίθεσις",
+      "metadata": "εως, ἡ·⟦antíthesis⟧",
+      "historicalMetadata": "εως, ἡ·⟦antíthesis⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 717,
+        "line": 17523,
+        "id": "entry-antithesis-bdag",
+        "expected": "εως, ἡ",
+        "actual": "εως, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τίθημι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀ. τῆς ψευδωνύμου γνώσεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "γνῶσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τίθημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0718",
+      "ordinal": 718,
+      "line": 17527,
+      "sourceParts": [
+        "ἀντικαθίστημι"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 19,
+      "id": "entry-antikathistemi-bdag",
+      "rowLemma": "ἀντικαθίστημι",
+      "cardLemma": "ἀντικαθίστημι",
+      "metadata": "⟦antikathístēmi⟧·verbo",
+      "historicalMetadata": "⟦antikathístēmi⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καθίστημι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντικατέστην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀντικαταστήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μέχρις αἵματος ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἵστημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0719",
+      "ordinal": 719,
+      "line": 17531,
+      "sourceParts": [
+        "ἀντικαλέω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 20,
+      "id": "entry-antikaleo-bdag",
+      "rowLemma": "ἀντικαλέω",
+      "cardLemma": "ἀντικαλέω",
+      "metadata": "⟦antikaléō⟧·verbo",
+      "historicalMetadata": "⟦antikaléō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καλέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντεκάλεσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0720",
+      "ordinal": 720,
+      "line": 17535,
+      "sourceParts": [
+        "ἀντίκειμαι"
+      ],
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 21,
+      "id": "entry-antikeimai-bdag",
+      "rowLemma": "ἀντίκειμαι",
+      "cardLemma": "ἀντίκειμαι",
+      "metadata": "⟦antíkeimai⟧·verbo",
+      "historicalMetadata": "⟦antíkeimai⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντικείσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κεῖμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πρὸς τὴν ἀρετὴν τῆς κακίας ἀντικειμένης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινί",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 5,
+          "form": "ἀλλ’ ἐκείνῳ τε ὁ Μίλων ἀντέκειτο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ταῦτα ἀλλήλοις ἀντίκειται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀ. τῇ ὑγιαιούσῃ διδασκαλίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὡς ἀντικείμενος αὐτῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὁ ἀντικείμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "Μενέδημον ἀντικείμενον ἡμῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐπι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 8,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0721",
+      "ordinal": 721,
+      "line": 17539,
+      "sourceParts": [
+        "ἀντικνήμιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 22,
+      "id": "entry-antiknemion-bdag",
+      "rowLemma": "ἀντικνήμιον",
+      "cardLemma": "ἀντικνήμιον",
+      "metadata": "ου, τό·⟦antiknḗmion⟧",
+      "historicalMetadata": "ου, τό·⟦antiknḗmion⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 721,
+        "line": 17539,
+        "id": "entry-antiknemion-bdag",
+        "expected": "ου, τό",
+        "actual": "ου, τό",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ου, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντί, κνήμη",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "ιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κνήμη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0722",
+      "ordinal": 722,
+      "line": 17543,
+      "sourceParts": [
+        "ἄντικρυς"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 23,
+      "id": "entry-antikrus-bdag",
+      "rowLemma": "ἄντικρυς",
+      "cardLemma": "ἄντικρυς",
+      "metadata": "⟦ántikrus⟧·advérbio",
+      "historicalMetadata": "⟦ántikrus⟧·advérbio",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντικρύ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄ. τοῦ θρόνου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἄ. οἰκίας Ἐπιμάχου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄ. Χίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἄ. αὐτῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἄ. τοῦ δεῖνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἀντικρύ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0723",
+      "ordinal": 723,
+      "line": 17548,
+      "sourceParts": [
+        "ἀντιλαμβάνω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 24,
+      "id": "entry-antilambano-bdag",
+      "rowLemma": "ἀντιλαμβάνω",
+      "cardLemma": "ἀντιλαμβάνω",
+      "metadata": "⟦antilambánō⟧·verbo",
+      "historicalMetadata": "⟦antilambánō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λαμβάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντιλήψομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀντελαβόμην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0724",
+      "ordinal": 724,
+      "line": 17566,
+      "sourceParts": [
+        "ἀντιλέγω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 25,
+      "id": "entry-antilego-bdag",
+      "rowLemma": "ἀντιλέγω",
+      "cardLemma": "ἀντιλέγω",
+      "metadata": "⟦antilégō⟧·verbo",
+      "historicalMetadata": "⟦antilégō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντέλεξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντεῖπον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 11,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0725",
+      "ordinal": 725,
+      "line": 17577,
+      "sourceParts": [
+        "ἀντίλημψις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 26,
+      "id": "entry-antilempsis-bdag",
+      "rowLemma": "ἀντίλημψις",
+      "cardLemma": "ἀντίλημψις",
+      "metadata": "εως, ἡ·⟦antílēmpsis⟧",
+      "historicalMetadata": "εως, ἡ·⟦antílēmpsis⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 725,
+        "line": 17577,
+        "id": "entry-antilempsis-bdag",
+        "expected": "εως, ἡ",
+        "actual": "εως, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντιλαμβάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λῆμψις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν ἀντιλήψει τοῦ πάθους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀντιλήμψεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "λαμβάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0726",
+      "ordinal": 726,
+      "line": 17581,
+      "sourceParts": [
+        "ἀντιλήπτωρ, ορος, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 27,
+      "id": "entry-antileptor-bdag",
+      "rowLemma": "ἀντιλήπτωρ",
+      "cardLemma": "ἀντιλήπτωρ",
+      "metadata": "ορος, ὁ·⟦antilḗptōr⟧",
+      "historicalMetadata": "ορος, ὁ·⟦antilḗptōr⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 726,
+        "line": 17581,
+        "id": "entry-antileptor-bdag",
+        "expected": "ορος, ὁ",
+        "actual": "ορος, ὁ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ορος, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὸν πάντων σωτῆρα κ. ἀντιλ(ήμπτορα)",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑμᾶς τ. θεοὺς μεγίστους καὶ ἀντιλήμπτορας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ βοηθὸς καὶ ἀ. ἡμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "βοηθός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "λαμβάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0727",
+      "ordinal": 727,
+      "line": 17585,
+      "sourceParts": [
+        "ἀντίληψις"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 28,
+      "id": "entry-antilepsis-bdag",
+      "rowLemma": "ἀντίληψις",
+      "cardLemma": "ἀντίληψις",
+      "metadata": "⟦antílēpsis⟧·remissão",
+      "historicalMetadata": "⟦antílēpsis⟧·remissão",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντίλημψις.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἀντίλημψις.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0728",
+      "ordinal": 728,
+      "line": 17590,
+      "sourceParts": [
+        "ἀντιλογία",
+        ", ας, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 29,
+      "id": "entry-antilogia-bdag",
+      "rowLemma": "ἀντιλογία",
+      "cardLemma": "ἀντιλογία",
+      "metadata": "ας, ἡ·⟦antilogía⟧",
+      "historicalMetadata": "ας, ἡ·⟦antilogía⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 728,
+        "line": 17590,
+        "id": "entry-antilogia-bdag",
+        "expected": "ας, ἡ",
+        "actual": "ας, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 4,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0729",
+      "ordinal": 729,
+      "line": 17601,
+      "sourceParts": [
+        "ἀντιλοιδορέω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 30,
+      "id": "entry-antiloidoreo-bdag",
+      "rowLemma": "ἀντιλοιδορέω",
+      "cardLemma": "ἀντιλοιδορέω",
+      "metadata": "⟦antiloidoréō⟧·verbo",
+      "historicalMetadata": "⟦antiloidoréō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λοιδορία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐμοῦ δέ σε ἀντιλοιδοροῦντος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐλοιδόρησας φαμένη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λοιδορούμενος οὐκ ἀντελοιδόρει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "λοιδορέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0730",
+      "ordinal": 730,
+      "line": 17605,
+      "sourceParts": [
+        "ἀντίλυτρον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 31,
+      "id": "entry-antilutron-bdag",
+      "rowLemma": "ἀντίλυτρον",
+      "cardLemma": "ἀντίλυτρον",
+      "metadata": "ου, τό·⟦antílutron⟧",
+      "historicalMetadata": "ου, τό·⟦antílutron⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 730,
+        "line": 17605,
+        "id": "entry-antilutron-bdag",
+        "expected": "ου, τό",
+        "actual": "ου, τό",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ου, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πάντων ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπὲρ τῶν βοῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀ. ὑπὲρ πάντων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "λύτρον ἀντὶ πάντων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "λύω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0731",
+      "ordinal": 731,
+      "line": 17609,
+      "sourceParts": [
+        "ἀντιμετρέω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 32,
+      "id": "entry-antimetreo-bdag",
+      "rowLemma": "ἀντιμετρέω",
+      "cardLemma": "ἀντιμετρέω",
+      "metadata": "⟦antimetréō⟧·verbo",
+      "historicalMetadata": "⟦antimetréō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντιμετρηθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μέτρον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0732",
+      "ordinal": 732,
+      "line": 17613,
+      "sourceParts": [
+        "ἀντιμιμέομαι"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 33,
+      "id": "entry-antimimeomai-bdag",
+      "rowLemma": "ἀντιμιμέομαι",
+      "cardLemma": "ἀντιμιμέομαι",
+      "metadata": "⟦antimiméomai⟧·verbo",
+      "historicalMetadata": "⟦antimiméomai⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μιμέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μῖμος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0733",
+      "ordinal": 733,
+      "line": 17617,
+      "sourceParts": [
+        "ἀντιμισθία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 34,
+      "id": "entry-antimisthia-bdag",
+      "rowLemma": "ἀντιμισθία",
+      "cardLemma": "ἀντιμισθία",
+      "metadata": "ας, ἡ·⟦antimisthía⟧",
+      "historicalMetadata": "ας, ἡ·⟦antimisthía⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 733,
+        "line": 17617,
+        "id": "entry-antimisthia-bdag",
+        "expected": "ας, ἡ",
+        "actual": "ας, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὴν αὐτὴν ἀ. πλατύνθητε καὶ ὑμεῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀπολαμβάνειν τὴν ἀ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀ. διδόναι τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀντιμισθίας ἀποδιδόναι τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μισθὸν ἀντιμισθίας διδόναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μισθός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0734",
+      "ordinal": 734,
+      "line": 17622,
+      "sourceParts": [
+        "Ἀντιόχεια, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 35,
+      "id": "entry-antiocheia-bdag",
+      "rowLemma": "Ἀντιόχεια",
+      "cardLemma": "Ἀντιόχεια",
+      "metadata": "ας, ἡ·⟦Antiócheia⟧",
+      "historicalMetadata": "ας, ἡ·⟦Antiócheia⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 734,
+        "line": 17622,
+        "id": "entry-antiocheia-bdag",
+        "expected": "ας, ἡ",
+        "actual": "ας, ἡ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 10,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0735",
+      "ordinal": 735,
+      "line": 17633,
+      "sourceParts": [
+        "Ἀντιοχεύς, έως, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "63fb47687a5b6e673965af740d9a9b7c2dd3c919",
+      "path": "lexicons/bdag-part-0036.js",
+      "blob": "94ef1e32564cef3aaa8fd8904f3f3d25d16f23b0",
+      "card": 36,
+      "id": "entry-antiocheus-bdag",
+      "rowLemma": "Ἀντιοχεύς",
+      "cardLemma": "Ἀντιοχεύς",
+      "metadata": "έως, ὁ·⟦Antiocheús⟧",
+      "historicalMetadata": "έως, ὁ·⟦Antiocheús⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 735,
+        "line": 17633,
+        "id": "entry-antiocheus-bdag",
+        "expected": "έως, ὁ",
+        "actual": "έως, ὁ",
+        "match": true,
+        "basis": "entry-meta"
+      },
+      "sourceSuffix": "έως, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0736",
+      "ordinal": 736,
+      "line": 17637,
+      "sourceParts": [
+        "ἀντιπαλαίω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 1,
+      "id": "entry-antipalaio-bdag",
+      "rowLemma": "ἀντιπαλαίω",
+      "cardLemma": "ἀντιπαλαίω",
+      "metadata": "⟦antipalaíō⟧·verbo",
+      "historicalMetadata": "⟦antipalaíō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντεπάλαισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντιπαλαῖσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "παλαίω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταπαλαίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0737",
+      "ordinal": 737,
+      "line": 17641,
+      "sourceParts": [
+        "ἀντιπαρέλκω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 2,
+      "id": "entry-antiparelko-bdag",
+      "rowLemma": "ἀντιπαρέλκω",
+      "cardLemma": "ἀντιπαρέλκω",
+      "metadata": "⟦antiparélkō⟧·verbo",
+      "historicalMetadata": "⟦antiparélkō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "παρέλκω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἕλκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0738",
+      "ordinal": 738,
+      "line": 17645,
+      "sourceParts": [
+        "ἀντιπαρέρχομαι"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 3,
+      "id": "entry-antiparerchomai-bdag",
+      "rowLemma": "ἀντιπαρέρχομαι",
+      "cardLemma": "ἀντιπαρέρχομαι",
+      "metadata": "⟦antiparérchomai⟧·verbo",
+      "historicalMetadata": "⟦antiparérchomai⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντιπαρῆλθον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "παρέρχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀντιπαρῄει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἔρχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0739",
+      "ordinal": 739,
+      "line": 17649,
+      "sourceParts": [
+        "Ἀντιπᾶς, ᾶ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 13,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 4,
+      "id": "entry-antipas-bdag",
+      "rowLemma": "Ἀντιπᾶς",
+      "cardLemma": "Ἀντιπᾶς",
+      "metadata": "ᾶ, ὁ·⟦Antipâs⟧",
+      "historicalMetadata": "ᾶ, ὁ·⟦Antipâs⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 739,
+        "line": 17649,
+        "id": "entry-antipas-bdag",
+        "expected": "ᾶ, ὁ",
+        "actual": "ᾶ, ὁ",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ᾶ, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἀντεί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἀντί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Σατανᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "σατανᾶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Ἀντίπα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Κλέοπας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Κλεόπατρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "Ἀντίπατρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ᾶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἀντιλέγω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἀντεῖπον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "μάρτυς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "Ἀντιπᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 3,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0740",
+      "ordinal": 740,
+      "line": 17653,
+      "sourceParts": [
+        "Ἀντιπατρίς, ίδος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 5,
+      "id": "entry-antipatris-bdag",
+      "rowLemma": "Ἀντιπατρίς",
+      "cardLemma": "Ἀντιπατρίς",
+      "metadata": "ίδος, ἡ·⟦Antipatrís⟧",
+      "historicalMetadata": "ίδος, ἡ·⟦Antipatrís⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 740,
+        "line": 17653,
+        "id": "entry-antipatris-bdag",
+        "expected": "ίδος, ἡ",
+        "actual": "ίδος, ἡ",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ίδος, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 2,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0741",
+      "ordinal": 741,
+      "line": 17657,
+      "sourceParts": [
+        "ἀντιπέρα"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 6,
+      "id": "entry-antipera-bdag",
+      "rowLemma": "ἀντιπέρα",
+      "cardLemma": "ἀντιπέρα",
+      "metadata": "⟦antipéra⟧·advérbio",
+      "historicalMetadata": "⟦antipéra⟧·advérbio",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πέρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὴν ἀντιπέραν γῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀντιπέρας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀ. τῆς Γαλιλαίας",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0742",
+      "ordinal": 742,
+      "line": 17661,
+      "sourceParts": [
+        "ἀντιπίπτω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 7,
+      "id": "entry-antipipto-bdag",
+      "rowLemma": "ἀντιπίπτω",
+      "cardLemma": "ἀντιπίπτω",
+      "metadata": "⟦antipíptō⟧·verbo",
+      "historicalMetadata": "⟦antipíptō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πίπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῷ πνεύματι τ. ἁγίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0743",
+      "ordinal": 743,
+      "line": 17665,
+      "sourceParts": [
+        "ἀντιστῆναι"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 8,
+      "id": "entry-antistenai-bdag",
+      "rowLemma": "ἀντιστῆναι",
+      "cardLemma": "ἀντιστῆναι",
+      "metadata": "⟦antistē̂nai⟧·remissão",
+      "historicalMetadata": "⟦antistē̂nai⟧·remissão",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνθίστημι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἀνθίστημι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0744",
+      "ordinal": 744,
+      "line": 17669,
+      "sourceParts": [
+        "ἀντιστρατεύομαι"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 9,
+      "id": "entry-antistrateuomai-bdag",
+      "rowLemma": "ἀντιστρατεύομαι",
+      "cardLemma": "ἀντιστρατεύομαι",
+      "metadata": "⟦antistrateúomai⟧·verbo",
+      "historicalMetadata": "⟦antistrateúomai⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "στρατεύομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντιστράτηγος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Ἔρωτες ἀ. τοῖς ὑπερηφανοῦσι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀ. τῷ νόμῳ τοῦ νοός μου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "στρατός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0745",
+      "ordinal": 745,
+      "line": 17673,
+      "sourceParts": [
+        "ἀντιτάσσω"
+      ],
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 10,
+      "id": "entry-antitasso-bdag",
+      "rowLemma": "ἀντιτάσσω",
+      "cardLemma": "ἀντιτάσσω",
+      "metadata": "⟦antitássō⟧·verbo",
+      "historicalMetadata": "⟦antitássō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντιτάξομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερηφάνοις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οὐκ ἀ. ὑμῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τῇ ἐξουσίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μηδενί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἡσύχιον εἶναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τῷ θελήματι θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τῷ νόμῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ταῖς ἡδοναῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἀντιτάξει τ. ἡδοναῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 5,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0746",
+      "ordinal": 746,
+      "line": 17678,
+      "sourceParts": [
+        "ἀντίτυπος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 11,
+      "id": "entry-antitupos-bdag",
+      "rowLemma": "ἀντίτυπος",
+      "cardLemma": "ἀντίτυπος",
+      "metadata": "ον·⟦antítupos⟧",
+      "historicalMetadata": "ον·⟦antítupos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 746,
+        "line": 17678,
+        "id": "entry-antitupos-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [],
+      "hrefCount": 3,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0747",
+      "ordinal": 747,
+      "line": 17689,
+      "sourceParts": [
+        "ἀντίχριστος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 12,
+      "id": "entry-antichristos-bdag",
+      "rowLemma": "ἀντίχριστος",
+      "cardLemma": "ἀντίχριστος",
+      "metadata": "ου, ὁ·⟦antíchristos⟧",
+      "historicalMetadata": "ου, ὁ·⟦antíchristos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 747,
+        "line": 17689,
+        "id": "entry-antichristos-bdag",
+        "expected": "ου, ὁ",
+        "actual": "ου, ὁ",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ου, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χριστός",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "ἀντίθεος:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πέμψον μοι τὸν ἀληθινὸν Ἀσκληπιὸν δίχα τινὸς ἀντιθέου πλανοδαίμονος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀ. πολλοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "χρίω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 7,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0748",
+      "ordinal": 748,
+      "line": 17693,
+      "sourceParts": [
+        "ἀντίψυχον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 13,
+      "id": "entry-antipsuchon-bdag",
+      "rowLemma": "ἀντίψυχον",
+      "cardLemma": "ἀντίψυχον",
+      "metadata": "ου, τό·⟦antípsuchon⟧",
+      "historicalMetadata": "ου, τό·⟦antípsuchon⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 748,
+        "line": 17693,
+        "id": "entry-antipsuchon-bdag",
+        "expected": "ου, τό",
+        "actual": "ου, τό",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ου, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψυχή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντίψυχος, ον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χρήματα ἀντίψυχα διδόναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀντίψυχοι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0749",
+      "ordinal": 749,
+      "line": 17698,
+      "sourceParts": [
+        "ἀντλέω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 14,
+      "id": "entry-antleo-bdag",
+      "rowLemma": "ἀντλέω",
+      "cardLemma": "ἀντλέω",
+      "metadata": "⟦antléō⟧·verbo",
+      "historicalMetadata": "⟦antléō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄντλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀντλήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἤντλησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἄντλημα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0750",
+      "ordinal": 750,
+      "line": 17709,
+      "sourceParts": [
+        "ἄντλημα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 15,
+      "id": "entry-antlema-bdag",
+      "rowLemma": "ἄντλημα",
+      "cardLemma": "ἄντλημα",
+      "metadata": "ατος, τό·⟦ántlēma⟧",
+      "historicalMetadata": "ατος, τό·⟦ántlēma⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 750,
+        "line": 17709,
+        "id": "entry-antlema-bdag",
+        "expected": "ατος, τό",
+        "actual": "ατος, τό",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ατος, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄντλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 1,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0751",
+      "ordinal": 751,
+      "line": 17713,
+      "sourceParts": [
+        "ἀντοφθαλμέω"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 16,
+      "id": "entry-antophthalmeo-bdag",
+      "rowLemma": "ἀντοφθαλμέω",
+      "cardLemma": "ἀντοφθαλμέω",
+      "metadata": "⟦antophthalméō⟧·verbo",
+      "historicalMetadata": "⟦antophthalméō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀντοφθαλμῆσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὀφθαλμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "εἰς τὰς ἀκτῖνας αὐτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινί",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 5,
+          "form": "τῷ ἐργοπαρέκτῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀ. τῇ ἀληθείᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Περὶ ὕψους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "α. τοῖς ἐκείνου πάθεσιν",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 9,
+          "form": "τοῦ πλοίου μὴ δυναμένοι ἀ. τῷ ἀνέμῳ",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 10,
+          "form": "ὄπωπα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 2,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0752",
+      "ordinal": 752,
+      "line": 17718,
+      "sourceParts": [
+        "ἀνυβρίστως"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 17,
+      "id": "entry-anubristos-adv-bdag",
+      "rowLemma": "ἀνυβρίστως",
+      "cardLemma": "ἀνυβρίστως",
+      "metadata": "⟦anubrístōs⟧·advérbio",
+      "historicalMetadata": "⟦anubrístōs⟧·advérbio",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνύβριστος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὕβρις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0753",
+      "ordinal": 753,
+      "line": 17729,
+      "sourceParts": [
+        "ἄνυδρος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 18,
+      "id": "entry-anudros-bdag",
+      "rowLemma": "ἄνυδρος",
+      "cardLemma": "ἄνυδρος",
+      "metadata": "ον·⟦ánudros⟧",
+      "historicalMetadata": "ον·⟦ánudros⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 753,
+        "line": 17729,
+        "id": "entry-anudros-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὕδωρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τόποι ἄ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πηγαὶ ἄ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "νεφέλαι ἄ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐν τῇ ἐρήμῳ καὶ τῇ ἀνύδρῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 5,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0754",
+      "ordinal": 754,
+      "line": 17733,
+      "sourceParts": [
+        "ἀνυπέρβλητος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 19,
+      "id": "entry-anuperbletos-bdag",
+      "rowLemma": "ἀνυπέρβλητος",
+      "cardLemma": "ἀνυπέρβλητος",
+      "metadata": "ον·⟦anupérblētos⟧",
+      "historicalMetadata": "ον·⟦anupérblētos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 754,
+        "line": 17733,
+        "id": "entry-anuperbletos-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αν",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερβάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τελειότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εὔνοια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὡς ἀ. εἶναι τὸ τῆς χαρᾶ μέγεθος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "βάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0755",
+      "ordinal": 755,
+      "line": 17737,
+      "sourceParts": [
+        "ἀνυπόκριτος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 20,
+      "id": "entry-anupokritos-bdag",
+      "rowLemma": "ἀνυπόκριτος",
+      "cardLemma": "ἀνυπόκριτος",
+      "metadata": "ον·⟦anupókritos⟧",
+      "historicalMetadata": "ον·⟦anupókritos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 755,
+        "line": 17737,
+        "id": "entry-anupokritos-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποκρίτης",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "αἰδώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγάπη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "φιλαδελφία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πίστις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "σοφία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 6,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0756",
+      "ordinal": 756,
+      "line": 17741,
+      "sourceParts": [
+        "ἀνυποκρίτως"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 21,
+      "id": "entry-anupokritos-adv-bdag",
+      "rowLemma": "ἀνυποκρίτως",
+      "cardLemma": "ἀνυποκρίτως",
+      "metadata": "⟦anupokrítōs⟧·advérbio",
+      "historicalMetadata": "⟦anupokrítōs⟧·advérbio",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνυπόκριτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0757",
+      "ordinal": 757,
+      "line": 17746,
+      "sourceParts": [
+        "ἀνυπότακτος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 22,
+      "id": "entry-anupotaktos-bdag",
+      "rowLemma": "ἀνυπότακτος",
+      "cardLemma": "ἀνυπότακτος",
+      "metadata": "ον·⟦anupótaktos⟧",
+      "historicalMetadata": "ον·⟦anupótaktos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 757,
+        "line": 17746,
+        "id": "entry-anupotaktos-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποτάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 4,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0758",
+      "ordinal": 758,
+      "line": 17757,
+      "sourceParts": [
+        "ἀνυστέρητος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 23,
+      "id": "entry-anusteretos-bdag",
+      "rowLemma": "ἀνυστέρητος",
+      "cardLemma": "ἀνυστέρητος",
+      "metadata": "ον·⟦anustérētos⟧",
+      "historicalMetadata": "ον·⟦anustérētos⟧",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": {
+        "ordinal": 758,
+        "line": 17757,
+        "id": "entry-anusteretos-bdag",
+        "expected": "ον",
+        "actual": "ον",
+        "status": "EXACT_HEADER_OR_META"
+      },
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_LEMMA",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὐστερέω",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "ἐκκλησίᾳ ἀ. οὔσῃ παντὸς χαρίσματος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀπὸ πάντων τῶν αἰτημάτων σου ἀ. ἔσῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὕστερος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    },
+    {
+      "seriesId": "F04-HIST-0759",
+      "ordinal": 759,
+      "line": 17762,
+      "sourceParts": [
+        "ἄνω"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "d9ad9a7170eee6d216160489cd490c4a94b29954",
+      "path": "lexicons/bdag-part-0037.js",
+      "blob": "47776372e36d5d7bc5550e7845d1ec48b3f6db10",
+      "card": 24,
+      "id": "entry-ano-adv-bdag",
+      "rowLemma": "ἄνω",
+      "cardLemma": "ἄνω",
+      "metadata": "⟦ánō⟧·advérbio de lugar",
+      "historicalMetadata": "⟦ánō⟧·advérbio de lugar",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": null,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "checkScope": "WHOLE_CARD",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 9,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "functionalRemissionValidation": false
+    }
+  ]
+}
