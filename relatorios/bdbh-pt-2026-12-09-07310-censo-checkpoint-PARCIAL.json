@@ -5,8 +5,8 @@
   "parent_head": "94ed0b5cc532caf0176ed0b8f20559984f34c783",
   "status": "CENSO_PARCIAL_RETIDO",
   "expected": 1267,
-  "read": 969,
-  "pending": 298,
+  "read": 994,
+  "pending": 273,
   "reuse": {
     "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-reutilizacao.json",
     "sha": "1d761b1db131a8ffd5e1ce8ab91aa969b9803f3f"
@@ -111,6 +111,10 @@
     {
       "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-25.json",
       "sha": "f651e3e960dab76aac443eb7d5e1a32d88f7543c"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07310-censo-26.json",
+      "sha": "2df70e2e9784e5cf3bd520aac3718c900ef922b2"
     }
   ],
   "revision": {
@@ -133,7 +137,7 @@
       12
     ]
   },
-  "next_chapter_offset": 400,
+  "next_chapter_offset": 416,
   "remaining_chapter_list_total": 585,
   "chapter_blobs": [
     "29406266ec83e9af4272b5dd9ec014536302f753",
@@ -542,94 +546,25 @@
     "a7f75bc4427c01e6e188f2ce47a7303615a452d6",
     "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
     "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
-    "db3136ad84540b6b6e475892ac48b3ce34c8f876"
+    "db3136ad84540b6b6e475892ac48b3ce34c8f876",
+    "f75184c8c42b6a0c6016ab42fc9339ca5bcaebf9",
+    "7514d4034886701ed0ed2f2c926b05e4f5bd07dc",
+    "4fca64e01a907270ea8cb3e20429ceaca08441f6",
+    "6ee6fd4c96506f2a5fe83f81808274111c82cf95",
+    "cc8ab27faf54bc079ad84f5d2012390c1531d590",
+    "d1545dd7b7c5f21c67efe6686cd19460a7289eb0",
+    "99028183b8df6bc353ba50f8820589a6b08ff856",
+    "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+    "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+    "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+    "d096cd4bf0e5d8c796bcbb93b6d75b63c005699d",
+    "737f1d3041c9585f1f6ed18827cc70b69805c84d",
+    "7b0a8c75becaf8d9e8f5756dc8bcb7151834966a",
+    "f425be22563ee67a31928eba7bf004e7a1229b2c",
+    "b7c87a166f7bc48e6ffaa14786def901384c410d",
+    "f1abe4104aef6bdf12403d32da082d8a38f97b81"
   ],
   "remaining_anchors": [
-    {
-      "index": 706,
-      "ref": "Jeremiah 14:16",
-      "label": "Je 14:16"
-    },
-    {
-      "index": 707,
-      "ref": "Jeremiah 26:15",
-      "label": "26:15"
-    },
-    {
-      "index": 708,
-      "ref": "Jonah 1:14",
-      "label": "Jon 1:14"
-    },
-    {
-      "index": 717,
-      "ref": "Psalms 109:5",
-      "label": "109:5"
-    },
-    {
-      "index": 718,
-      "ref": "Proverbs 17:13",
-      "label": "Pr 17:13"
-    },
-    {
-      "index": 719,
-      "ref": "Psalms 140:11",
-      "label": "140:11"
-    },
-    {
-      "index": 722,
-      "ref": "Jeremiah 51:35",
-      "label": "Je 51:35"
-    },
-    {
-      "index": 727,
-      "ref": "Isaiah 24:17",
-      "label": "Is 24:17"
-    },
-    {
-      "index": 728,
-      "ref": "Jeremiah 48:43",
-      "label": "Je 48:43"
-    },
-    {
-      "index": 729,
-      "ref": "Jeremiah 50:27",
-      "label": "50:27"
-    },
-    {
-      "index": 733,
-      "ref": "Psalms 3:9",
-      "label": "ψ 3:9"
-    },
-    {
-      "index": 734,
-      "ref": "Deuteronomy 30:7",
-      "label": "Dt 30:7"
-    },
-    {
-      "index": 735,
-      "ref": "Psalms 33:22",
-      "label": "ψ 33:22"
-    },
-    {
-      "index": 736,
-      "ref": "Psalms 86:13",
-      "label": "86:13"
-    },
-    {
-      "index": 738,
-      "ref": "Psalms 103:17",
-      "label": "103:17"
-    },
-    {
-      "index": 739,
-      "ref": "Psalms 103:11",
-      "label": "11"
-    },
-    {
-      "index": 740,
-      "ref": "Psalms 117:2",
-      "label": "117:2"
-    },
     {
       "index": 742,
       "ref": "Psalms 145:9",
@@ -936,11 +871,6 @@
       "label": "Is 36:12"
     },
     {
-      "index": 868,
-      "ref": "Jeremiah 26:15",
-      "label": "Je 26:15"
-    },
-    {
       "index": 869,
       "ref": "Jeremiah 29:31",
       "label": "29:31"
@@ -1021,16 +951,6 @@
       "label": "Je 31:12"
     },
     {
-      "index": 904,
-      "ref": "Jeremiah 14:3",
-      "label": "Je 14:3"
-    },
-    {
-      "index": 905,
-      "ref": "Jeremiah 51:51",
-      "label": "51:51"
-    },
-    {
       "index": 906,
       "ref": "Isaiah 66:20",
       "label": "Is 66:20"
@@ -1099,11 +1019,6 @@
       "index": 925,
       "ref": "I Kings 17:22",
       "label": "22"
-    },
-    {
-      "index": 929,
-      "ref": "Isaiah 24:22",
-      "label": "Is 24:22"
     },
     {
       "index": 932,
@@ -1196,11 +1111,6 @@
       "label": "25:2"
     },
     {
-      "index": 962,
-      "ref": "Jeremiah 26:2",
-      "label": "26:2"
-    },
-    {
       "index": 964,
       "ref": "Jeremiah 25:1",
       "label": "Je 25:1"
@@ -1264,11 +1174,6 @@
       "index": 983,
       "ref": "Jeremiah 23:16",
       "label": "Je 23:16"
-    },
-    {
-      "index": 984,
-      "ref": "Jeremiah 26:5",
-      "label": "26:5"
     },
     {
       "index": 985,
@@ -1824,16 +1729,6 @@
       "index": 1207,
       "ref": "Amos 5:23",
       "label": "Am 5:23"
-    },
-    {
-      "index": 1208,
-      "ref": "Jonah 1:11",
-      "label": "Jon 1:11"
-    },
-    {
-      "index": 1209,
-      "ref": "Jonah 1:12",
-      "label": "12"
     },
     {
       "index": 1212,
