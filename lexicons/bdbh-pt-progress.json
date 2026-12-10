@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7015,
+  "fully_collated": 7016,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 075: 42 admitidos na origem, 15 retidos, 43 pendentes; produção 074 preservada.",
+  "publication_note": "Módulo 075: 43 admitidos, 17 retidos, 40 pendentes; produção 074 preservada.",
   "untouched_original": true,
   "last_source_blob_verified": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_working_commit_parent": "5e2421c459936baf013a42f454d6414f725af836",
-  "last_round_status": "SUBLOTE_03_PARCIAL_ADMISSAO_E_RETENCOES_DOCUMENTAIS",
-  "registered_translation_records": 7015,
-  "editorially_collated": 7015,
-  "validated_statically": 7015,
+  "last_working_commit_parent": "c0edf012472c6a0e6c32bec8e07717e99af5e88a",
+  "last_round_status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "registered_translation_records": 7016,
+  "editorially_collated": 7016,
+  "validated_statically": 7016,
   "last_round_source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_round_parent_head": "5e2421c459936baf013a42f454d6414f725af836",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL3.json",
-  "last_completed_ordinal": 7440,
-  "last_completed_ref": "BDB, עִתִּי",
-  "last_round_translated_count": 2,
-  "last_round_verified_scope": "42/100 admitidos no módulo; sublote 03: 12 admitidos, 5 retidos, 3 pendentes; 19/19 âncoras bíblicas e 3 âncoras lexicais novas admitidas; censo residual preservado; 100 pares, 42 alterados.",
+  "last_round_parent_head": "c0edf012472c6a0e6c32bec8e07717e99af5e88a",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao.json",
+  "last_completed_ordinal": 7460,
+  "last_completed_ref": "BDB, עֵז²",
+  "last_round_translated_count": 1,
+  "last_round_verified_scope": "43/100 admitidos no módulo; sublote 03 encerrado editorialmente: 13 admitidos e sete retidos; censos residuais de quatro retidos preservados; 100 pares, 43 modificados.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7449,
+  "next_actionable_ordinal": 7461,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3524,6 +3524,35 @@
       "census": "residual não concluído",
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL3.json"
+    },
+    {
+      "ordinal": 7450,
+      "ref": "BDB, עָנָו",
+      "reason": "Sl 22.26 não contém ענו; Sl 22.27 contém עֲנָוִים. BDB auxiliar 6035 cita 22.27; correção não autorizada. Remissão lexical עָנִי localizada no ordinal 7453.",
+      "draft_blob": "9498fa4f57581b8c3cbd767c4edce42f7c7e0857",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL2.json",
+      "census": {
+        "expected": 37,
+        "recovered": 37,
+        "unique": 37
+      },
+      "evidence_blob": "55111918a1311c8cabb13d003dc92b337f01b1fd",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao.json"
+    },
+    {
+      "ordinal": 7454,
+      "ref": "BDB, עֳנִי",
+      "reason": "Dt 16.3: fonte digital contém להם עני, enquanto UXLC e transcrição auxiliar BDB 6040 têm לחם עני. A acepção 2 também difere entre versões digitais (frustration versus poverty); não substituir fonte canônica nem corrigir grafia sem prova impressa.",
+      "draft_blob": "9498fa4f57581b8c3cbd767c4edce42f7c7e0857",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL2.json",
+      "census": {
+        "expected": 44,
+        "recovered": 44,
+        "unique": 44
+      },
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -3534,7 +3563,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6973
   },
-  "next_actionable_ref": "BDB, עָנָה³",
+  "next_actionable_ref": "BDB, עֻנִּי",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -8099,14 +8128,14 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-074.md"
   },
   "partial_module_075": {
-    "status": "SUBLOTE_03_PARCIAL",
+    "status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
     "range": [
       7401,
       7500
     ],
     "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-    "next_actionable_ordinal": 7449,
-    "next_actionable_ref": "BDB, עָנָה³",
+    "next_actionable_ordinal": 7461,
+    "next_actionable_ref": "BDB, עֻנִּי",
     "first_sublot": {
       "range": [
         7401,
@@ -8182,7 +8211,7 @@
         "manifest_unique": 2255
       }
     },
-    "admitted": 42,
+    "admitted": 43,
     "held": [
       7402,
       7403,
@@ -8196,11 +8225,13 @@
       7439,
       7441,
       7444,
+      7450,
       7453,
+      7454,
       7456,
       7460
     ],
-    "last_processed_ordinal": 7440,
+    "last_processed_ordinal": 7460,
     "second_sublot": {
       "range": [
         7421,
@@ -8314,9 +8345,9 @@
         7441,
         7460
       ],
-      "status": "SUBLOTE_03_PARCIAL_ADMISSAO_E_RETENCOES_DOCUMENTAIS",
+      "status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
       "prepared": 20,
-      "admitted": 12,
+      "admitted": 13,
       "admitted_ordinals": [
         7442,
         7443,
@@ -8324,6 +8355,7 @@
         7446,
         7447,
         7448,
+        7449,
         7451,
         7452,
         7455,
@@ -8331,15 +8363,13 @@
         7458,
         7459
       ],
-      "pending_ordinals": [
-        7449,
-        7450,
-        7454
-      ],
+      "pending_ordinals": [],
       "held": [
         7441,
         7444,
+        7450,
         7453,
+        7454,
         7456,
         7460
       ],
@@ -8381,6 +8411,52 @@
           "9498fa4f57581b8c3cbd767c4edce42f7c7e0857",
           "38d42f990513d4dac65a77c259df2ce0524deb7e"
         ]
+      },
+      "processed": 20,
+      "final_report": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao.json",
+      "final_report_blob": "9b4f5af532193017068b28799e29cf582b7f133a",
+      "census_groups": {
+        "7449": [
+          "d3c80f27888b9fd77c914b1693e0661f4d010ec0",
+          "228cb3c11ee1db11da986b49529741a211fee04d",
+          "243aacaadefc867648c78a4e10cd643df428371f",
+          "8f85301b9ca5ee03216bc307ec9baa2b1349a0e8",
+          "d89589401b5bec523df7aed220f05a9b211ca41f"
+        ],
+        "7450": [
+          "3e8f91fb0c727e519660640845dc56ec186233b2",
+          "d813cd0fcad606f14eb411cd04d07d0d599a533b"
+        ],
+        "7454": [
+          "fd3fdc2eee3c8f5ff51f53c444f56945967ecde6",
+          "9ad1e8509f2f64f9af5dcdfe3574b5dc1da2cdbe",
+          "970fc8ebc35f2b5e5a6e7578a39b7621bf1bfe70"
+        ]
+      },
+      "census_residual": [
+        7444,
+        7453,
+        7456,
+        7460
+      ],
+      "final_regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "paired": true,
+        "changed": 43,
+        "unchanged": 57,
+        "exactChanged": true,
+        "changedNow": [
+          7449
+        ],
+        "exactNewRows": true,
+        "sourceRecordsIdentical": true,
+        "newAnchors": 102,
+        "newTags": 408,
+        "englishDuplications": 0,
+        "brokenLinks": 0,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       }
     }
   }
