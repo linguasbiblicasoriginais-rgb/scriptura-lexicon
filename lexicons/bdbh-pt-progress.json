@@ -35,11 +35,11 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 075 encerrado editorialmente; integração seletiva pendente.",
+  "publication_note": "Módulo 075 integrado pelo PR 643; deployment dpl_L3rcCuATYUREaRqRHXQbUZTCeEh1 BUILDING; alias oficial ainda não confirma o SHA integrado. Última produção confirmada: 074, 6973 traduções.",
   "untouched_original": true,
   "last_source_blob_verified": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
   "last_working_commit_parent": "025027216149931805a7b2a8989e244656cfcdc1",
-  "last_round_status": "MODULO_075_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "last_round_status": "MODULO_075_INTEGRADO_PUBLICACAO_PENDENTE",
   "registered_translation_records": 7045,
   "editorially_collated": 7045,
   "validated_statically": 7045,
@@ -3662,7 +3662,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6973
   },
-  "next_actionable_ref": null,
+  "next_actionable_ref": "BDB, עפר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -8227,14 +8227,14 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-074.md"
   },
   "partial_module_075": {
-    "status": "MODULO_075_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+    "status": "MODULO_075_INTEGRADO_PUBLICACAO_PENDENTE",
     "range": [
       7401,
       7500
     ],
     "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
     "next_actionable_ordinal": 7501,
-    "next_actionable_ref": null,
+    "next_actionable_ref": "BDB, עפר",
     "first_sublot": {
       "range": [
         7401,
@@ -8888,6 +8888,21 @@
         "brokenLinks": 0,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       }
-    }
+    },
+    "pending_ordinals": [],
+    "integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-075-PENDENTE.md",
+    "integration": {
+      "editorial_sha": "6cdd6dde23ea68f9448f9b5b735463eb1a06fa56",
+      "integrated_sha": "7acd5b83e45f8f139c2deb118e1ecb85db1e648d",
+      "pr": 643,
+      "deployment": "dpl_L3rcCuATYUREaRqRHXQbUZTCeEh1",
+      "deployment_state": "BUILDING",
+      "registered_translation_records": 7045,
+      "alias_deployment": "dpl_9ZpZqSjSr56QtqGxjPjimUGnE4k5",
+      "manifest_sha": "b762bf637fb19f044a3fb68fd69bb3b8480786fd",
+      "manifest_references": 2404
+    },
+    "next_source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+    "limits": "100 decisões editoriais: 72 admissões e 28 retenções. Censos residuais 7444, 7453, 7456, 7460; rascunhos retidos não certificados integralmente preservados; fac-símile 3640/3826 pendente; navegador e auditoria atômica não certificados."
   }
 }
