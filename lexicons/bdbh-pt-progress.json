@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7078,
+  "fully_collated": 7090,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 076, dois sublotes encerrados editorialmente, 33 admitidos na origem; não integrado; produção 075 preservada.",
+  "publication_note": "Módulo 076: terceiro sublote parcial; 45 admitidos na origem, 7 retidos históricos do módulo; não integrado; produção 075 preservada.",
   "untouched_original": true,
   "last_source_blob_verified": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-  "last_working_commit_parent": "cf1a82a88f3227e82ea0dbd209a5a438f3fda0eb",
-  "last_round_status": "SUBLOTE_02_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
-  "registered_translation_records": 7078,
-  "editorially_collated": 7078,
-  "validated_statically": 7078,
+  "last_working_commit_parent": "2c07e1fce82e8a4e54f6dff897532e23099a94bb",
+  "last_round_status": "SUBLOTE_03_PARCIAL_ADMISSOES_CERTIFICADAS_ESTATICAMENTE",
+  "registered_translation_records": 7090,
+  "editorially_collated": 7090,
+  "validated_statically": 7090,
   "last_round_source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-  "last_round_parent_head": "cf1a82a88f3227e82ea0dbd209a5a438f3fda0eb",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07521-07540-admissao.json",
-  "last_completed_ordinal": 7540,
-  "last_completed_ref": "BDB, עֹ֫צֶם",
-  "last_round_translated_count": 18,
-  "last_round_verified_scope": "40 decisões editoriais, 33 admissões, 7 retenções no módulo 076; regressão 100 pares.",
+  "last_round_parent_head": "2c07e1fce82e8a4e54f6dff897532e23099a94bb",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07541-07560-admissao-PARCIAL1.json",
+  "last_completed_ordinal": 7541,
+  "last_completed_ref": "BDB, עָצְמָה",
+  "last_round_translated_count": 12,
+  "last_round_verified_scope": "52 decisões editoriais, 45 admissões, 7 retenções no módulo 076; 8 pendentes no terceiro sublote.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7541,
+  "next_actionable_ordinal": 7542,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3718,7 +3718,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7045
   },
-  "next_actionable_ref": "BDB, עָצְמָה",
+  "next_actionable_ref": "BDB, עֶ֫צֶם",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -8965,15 +8965,15 @@
     "limits": "100 decisões editoriais: 72 admissões e 28 retenções. Censos residuais 7444, 7453, 7456, 7460; rascunhos retidos não certificados integralmente preservados; fac-símile 3640/3826 pendente; navegador e auditoria atômica não certificados."
   },
   "partial_module_076": {
-    "status": "SUBLOTE_02_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+    "status": "SUBLOTE_03_PARCIAL_ADMISSOES_CERTIFICADAS_ESTATICAMENTE",
     "range": [
       7501,
       7600
     ],
     "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-    "next_actionable_ordinal": 7541,
-    "next_actionable_ref": "BDB, עָצְמָה",
-    "admitted": 33,
+    "next_actionable_ordinal": 7542,
+    "next_actionable_ref": "BDB, עֶ֫צֶם",
+    "admitted": 45,
     "held": [
       7502,
       7509,
@@ -9119,7 +9119,7 @@
       "final_report": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao.json",
       "final_report_blob": "0d8cc7b5fb8a54a5bb5bbaa17f28fb64ad1262fd"
     },
-    "last_processed_ordinal": 7540,
+    "last_processed_ordinal": 7541,
     "second_sublot": {
       "range": [
         7521,
@@ -9232,6 +9232,85 @@
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       },
       "limits": "20 rascunhos, 18 admitidos, 2 retidos, 0 pendentes. Censos residuais dos artigos impedidos preservados. Rascunhos longos retidos não certificados integralmente, não somados. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS."
+    },
+    "third_sublot": {
+      "range": [
+        7541,
+        7560
+      ],
+      "status": "SUBLOTE_03_PARCIAL_ADMISSOES_CERTIFICADAS_ESTATICAMENTE",
+      "identified": 20,
+      "prepared": 12,
+      "processed": 12,
+      "admitted": 12,
+      "admitted_ordinals": [
+        7541,
+        7543,
+        7545,
+        7546,
+        7547,
+        7549,
+        7550,
+        7553,
+        7554,
+        7556,
+        7557,
+        7558
+      ],
+      "held": [],
+      "pending_ordinals": [
+        7542,
+        7544,
+        7548,
+        7551,
+        7552,
+        7555,
+        7559,
+        7560
+      ],
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07541-07560-rascunhos-PARCIAL1.json",
+      "draft_blob": "341423f86d0923952164c64705209605b0eee29c",
+      "report": "relatorios/bdbh-pt-2026-12-10-07541-07560-admissao-PARCIAL1.json",
+      "report_blob": "3e9b46b7197c33bee17b6c3fa00a53ed4d2e2924",
+      "overlay_blob": "f2dd98807ba46d9115e13c1cb79d7aa23a095ca0",
+      "census": {
+        "biblical_recovered": 20,
+        "biblical_expected": 20,
+        "groups": [
+          "6d5d19ea63a7e790a9c93a290fd674d8e6ae13a0"
+        ],
+        "lexical": []
+      },
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "changed": 45,
+        "unchanged": 55,
+        "changedNow": [
+          7541,
+          7543,
+          7545,
+          7546,
+          7547,
+          7549,
+          7550,
+          7553,
+          7554,
+          7556,
+          7557,
+          7558
+        ],
+        "sourceRecordsIdentical": true,
+        "englishDuplications": 0,
+        "brokenLinks": 0,
+        "newAnchors": 20,
+        "newTags": 236,
+        "allAnchors": 127,
+        "allTags": 1260,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+      },
+      "limits": "12 admissões; 8 ordinais ainda sem decisão; nenhum novo retido. Censo das âncoras dos artigos admitidos completo, zero remissões lexicais. Censo dos oito restantes não concluído. Fac-símile, navegador, auditoria atômica, build integral, integração 076 NÃO TESTADOS. Teste de links distingue href navegável de data-bdbh-source-href documental, que deve ser preservado."
     }
   }
 }
