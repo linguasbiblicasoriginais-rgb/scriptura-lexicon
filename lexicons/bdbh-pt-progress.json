@@ -49,7 +49,7 @@
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
   "last_round_translated_count": 13,
-  "last_round_verified_scope": "40 novas colações (36 compatíveis e 4 divergências); 1681/1681 recuperados, 139 aguardam colação. Revisão final, integração e certificação do módulo 077 pendentes.",
+  "last_round_verified_scope": "40 novas colações (36 compatíveis e 4 divergências); 1681/1681 recuperados, 99 aguardam colação. Revisão final, integração e certificação do módulo 077 pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -10190,7 +10190,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
     "next_actionable_ordinal": 7684,
-    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 1681/1681 destinos bíblicos recuperados, 1468 compatíveis, 74 divergentes, 139 aguardam colação. Censo lexical encerrado: 32 compatíveis e 3 divergentes. Dois artigos extensos sem tradução integral. Integração não executada.",
+    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 1681/1681 destinos bíblicos recuperados, 1504 compatíveis, 78 divergentes, 99 aguardam colação. Censo lexical encerrado: 32 compatíveis e 3 divergentes. Dois artigos extensos sem tradução integral. Integração não executada.",
     "previous_preparation": {
       "range": [
         7601,
@@ -11339,6 +11339,25 @@
       "pending_by_ordinal": {
         "7685": 97,
         "7691": 42
+      }
+    },
+    "residual_collation_checkpoint_09": {
+      "path": "relatorios/bdbh-pt-2026-12-10-077-colacao-residual-09.json",
+      "sha": "2777e09500c4ddad7de2a0fba56cce61e6a84b61",
+      "new_collated": 40,
+      "biblical_total": 1681,
+      "biblical_recovered": 1681,
+      "biblical_compatible": 1504,
+      "biblical_divergent": 78,
+      "biblical_pending_collation": 99,
+      "biblical_pending_recovery": 0,
+      "lexical_located": 35,
+      "lexical_compatible": 32,
+      "lexical_divergent": 3,
+      "lexical_pending_collation": 0,
+      "pending_by_ordinal": {
+        "7685": 65,
+        "7691": 34
       }
     }
   }
