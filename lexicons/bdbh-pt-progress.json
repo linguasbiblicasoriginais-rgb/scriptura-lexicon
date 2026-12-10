@@ -8129,7 +8129,15 @@
       },
       "anchors_identified": 480,
       "tags_compared": 487,
-      "limits": "16 rascunhos integrais provisórios, 7428 possível truncamento; 7434, 7436, 7438 tradução segmentar pendente. 7425 destino Dt 32.12 aparentemente divergente de 32.32; 7426 âncora numérica geográfica indevida em Js 15.18; 7436 rótulo Gn 24:12 aponta para Gn 24:11. Censo, cotejo semântico, formatador e regressão pendentes; nenhum admitido."
+      "limits": "16 rascunhos integrais provisórios, 7428 possível truncamento; 7434, 7436, 7438 tradução segmentar pendente. 7425 destino Dt 32.12 aparentemente divergente de 32.32; 7426 âncora numérica geográfica indevida em Js 15.18; 7436 rótulo Gn 24:12 aponta para Gn 24:11. Censo, cotejo semântico, formatador e regressão pendentes; nenhum admitido. Censo bíblico dos 16 rascunhos: 67/67, 47 capítulos, zero ausências/excessos/duplicidades/vazios; 5 remissões lexicais e 408 âncoras dos quatro artigos restantes pendentes. 7439: 1Cr 12.11 não contém עַתַּי, 12.12 contém; 7422 variante sin/shin em 1Cr 6.20 a revisar. Nenhuma admissão adicional.",
+      "census_short": {
+        "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-curtos-consolidado.json",
+        "sha": "d5a8c4df859175fef2bc39e4b5dbaccf2f2a50a0",
+        "biblical_recovered": 67,
+        "chapters": 47,
+        "lexical_pending": 5,
+        "remaining_anchors": 408
+      }
     }
   }
 }

@@ -1,0 +1,48 @@
+{
+  "module": 75,
+  "range": [
+    7421,
+    7440
+  ],
+  "scope": "16 rascunhos curtos",
+  "expected": 67,
+  "recovered": 67,
+  "chapters": 47,
+  "missing": [],
+  "extra": [],
+  "empty": [],
+  "duplicates": 0,
+  "parts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-curtos-1.json",
+      "sha": "f265eceb5989771e0eb3c2319f84b7fc652d665c"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-curtos-2.json",
+      "sha": "e96c4e0877abd487e5fee657828573c8a878e7d6"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-curtos-3.json",
+      "sha": "39ab7dd411da3aed97a2a8c05940f56e9204db67"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-curtos-4.json",
+      "sha": "55ddb8417e937f79457ca9720d487817db7c6972"
+    }
+  ],
+  "findings": [
+    {
+      "ordinal": 7439,
+      "ref": "I Chronicles 12:11",
+      "actual": "מִשְׁמַנָּה֙ הָרְבִיעִ֔י יִרְמְיָ֖ה הַחֲמִשִֽׁי׃",
+      "adjacent_12": "עַתַּי֙ הַשִּׁשִּׁ֔י אֱלִיאֵ֖ל הַשְּׁבִעִֽי׃",
+      "source_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "reason": "A referência 12.11 aponta para Mismana e Jeremias, não עַתַּי. Conferir numeração e texto 12.12; não modificar tabela protegida."
+    },
+    {
+      "ordinal": 7422,
+      "reason": "A numeração alternativa 1Cr 12.18 é explicitamente atribuída a van d. H.; variante citada em 1Cr 6.20 exige revisão da distinção sin/shin."
+    }
+  ],
+  "limits": "Recuperação documental das 67 âncoras bíblicas dos 16 rascunhos; 5 remissões lexicais e referências textuais ainda a colacionar, 408 âncoras dos quatro artigos restantes ainda não censadas, nenhuma nova admissão."
+}
