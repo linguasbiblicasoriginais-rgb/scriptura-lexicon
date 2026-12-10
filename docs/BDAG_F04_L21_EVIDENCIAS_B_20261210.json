@@ -1,0 +1,5562 @@
+{
+  "schema": "BDAG_F04_HISTORICAL_SUBEVIDENCE_v1",
+  "cycle": "F04-L21",
+  "part": "B",
+  "status": "CONFRONTED_WITH_LIMITATIONS",
+  "baseHead": "48c86fb10a01c2a1ded311233d369fa628a711c2",
+  "baseTree": "b8e3218d538030a620a1d13428de5e3e0de868c2",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV1a UTF8 compact JSON [line,c71,c72,c10]; independent Python BS4 and Node regex on original Drive backing file; historical inventory reconstruction identical",
+    "full": "e0c87825",
+    "modules": [
+      {
+        "module": 171,
+        "signature": "5afa4c24"
+      },
+      {
+        "module": 172,
+        "signature": "ff599df8"
+      },
+      {
+        "module": 173,
+        "signature": "5e82f1d8"
+      },
+      {
+        "module": 174,
+        "signature": "8f5574cd"
+      }
+    ]
+  },
+  "historicalInventories": [
+    "4168cfe7773eba7823f5e9e6f58f38b703e2c1bc",
+    "bbfe1b3531b428c814bd277687aa84a2e50159a0"
+  ],
+  "registry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+  "method": "Decoded whole-card exact/NFC substring, header-line c72 only. L21 separate heuristic: Python Unicode nonword-prefix s./cp./see with boundary for see, card Unicode boundaries ver/veja/compare/cf.; initial s. optional parenthesis after final c71, immediately marked c72. Direct Python raw source text verified historical source targets individually. No functional or contextual or occurrence multiplicity proof.",
+  "counts": {
+    "headings": 80,
+    "uniqueIds": 80,
+    "c71": 80,
+    "c72": 252,
+    "c72Literal": 249,
+    "c72Nfc": 0,
+    "c72Miss": 3,
+    "affectedRecords": 3,
+    "structuralAlerts": 0,
+    "headerDifferences": 0,
+    "remissionCandidates": 66,
+    "sourceBroadCandidates": 57,
+    "explicitInitialSourceRemissions": 22,
+    "explicitMarkedTargets": 14,
+    "explicitTargetsPresent": 14,
+    "explicitMarkedTargetsNotLiteral": 0,
+    "historicalRemissionRecords": 3,
+    "historicalRemissionCardTargetCount": 3,
+    "historicalRemissionCardTargetsLiteral": 3,
+    "historicalRemissionSourceTargetCount": 3,
+    "historicalRemissionSourceTargetsLiteral": 3
+  },
+  "modules": [
+    {
+      "module": 171,
+      "path": "lexicons/bdag-part-0171.js",
+      "sha": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 3626,
+      "lastOrdinal": 3645,
+      "allRecordsConfronted": true,
+      "signature": "5afa4c24",
+      "c72": 52,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 172,
+      "path": "lexicons/bdag-part-0172.js",
+      "sha": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 3646,
+      "lastOrdinal": 3665,
+      "allRecordsConfronted": true,
+      "signature": "ff599df8",
+      "c72": 57,
+      "c72LiteralMisses": 1,
+      "affectedRecords": 1,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 173,
+      "path": "lexicons/bdag-part-0173.js",
+      "sha": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 3666,
+      "lastOrdinal": 3685,
+      "allRecordsConfronted": true,
+      "signature": "5e82f1d8",
+      "c72": 70,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 174,
+      "path": "lexicons/bdag-part-0174.js",
+      "sha": "953bb8166f916327f4d35442440f9834d12ff229",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 3686,
+      "lastOrdinal": 3705,
+      "allRecordsConfronted": true,
+      "signature": "8f5574cd",
+      "c72": 73,
+      "c72LiteralMisses": 2,
+      "affectedRecords": 2,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "records": [
+    {
+      "seriesId": "F04-HIST-3626",
+      "ordinal": 3626,
+      "line": 40682,
+      "sourceParts": [
+        "θυμίαμα, ατος, τό"
+      ],
+      "sourceHeader": "θυμίαμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 1,
+      "id": "entry-bdag-0171-01",
+      "rowId": "entry-bdag-0171-01",
+      "rowLemma": "θυμίαμα, ατος, τό",
+      "cardLemma": "θυμίαμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3626,
+          "line": 40682,
+          "id": "entry-bdag-0171-01",
+          "expected": "θυμίαμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3627",
+      "ordinal": 3627,
+      "line": 40699,
+      "sourceParts": [
+        "θυμιατήριον, ου, τό"
+      ],
+      "sourceHeader": "θυμιατήριον, ου, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 2,
+      "id": "entry-bdag-0171-02",
+      "rowId": "entry-bdag-0171-02",
+      "rowLemma": "θυμιατήριον, ου, τό",
+      "cardLemma": "θυμιατήριον, ου, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θύω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3627,
+          "line": 40699,
+          "id": "entry-bdag-0171-02",
+          "expected": "θυμιατήριον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3628",
+      "ordinal": 3628,
+      "line": 40703,
+      "sourceParts": [
+        "θυμιάω"
+      ],
+      "sourceHeader": "θυμιάω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 3,
+      "id": "entry-bdag-0171-03",
+      "rowId": "entry-bdag-0171-03",
+      "rowLemma": "θυμιάω",
+      "cardLemma": "θυμιάω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θυμιάσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐθυμίασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "θυμιᾶσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐθυμιάθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τεθυμιαμένη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἔλαχεν τοῦ θυμιᾶσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "θύω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3629",
+      "ordinal": 3629,
+      "line": 40707,
+      "sourceParts": [
+        "θυμικός, ή, όν"
+      ],
+      "sourceHeader": "θυμικός, ή, όν",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 4,
+      "id": "entry-bdag-0171-04",
+      "rowId": "entry-bdag-0171-04",
+      "rowLemma": "θυμικός, ή, όν",
+      "cardLemma": "θυμικός, ή, όν",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θυμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θυμός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3629,
+          "line": 40707,
+          "id": "entry-bdag-0171-04",
+          "expected": "θυμικός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "θυμός",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3630",
+      "ordinal": 3630,
+      "line": 40711,
+      "sourceParts": [
+        "θυμομαχέω"
+      ],
+      "sourceHeader": "θυμομαχέω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 5,
+      "id": "entry-bdag-0171-05",
+      "rowId": "entry-bdag-0171-05",
+      "rowLemma": "θυμομαχέω",
+      "cardLemma": "θυμομαχέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θυμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μάχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "θυμός",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3631",
+      "ordinal": 3631,
+      "line": 40716,
+      "sourceParts": [
+        "θυμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "θυμός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 6,
+      "id": "entry-bdag-0171-06",
+      "rowId": "entry-bdag-0171-06",
+      "rowLemma": "θυμός, οῦ, ὁ",
+      "cardLemma": "θυμός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3631,
+          "line": 40716,
+          "id": "entry-bdag-0171-06",
+          "expected": "θυμός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 12,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3632",
+      "ordinal": 3632,
+      "line": 40727,
+      "sourceParts": [
+        "θυμόω"
+      ],
+      "sourceHeader": "θυμόω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 7,
+      "id": "entry-bdag-0171-07",
+      "rowId": "entry-bdag-0171-07",
+      "rowLemma": "θυμόω",
+      "cardLemma": "θυμόω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐθύμωσεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐθυμώθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "θυμωθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "θυμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐθυμώθη λίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὀργισθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "θυμός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3633",
+      "ordinal": 3633,
+      "line": 40732,
+      "sourceParts": [
+        "θύρα, ας, ἡ"
+      ],
+      "sourceHeader": "θύρα, ας, ἡ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 8,
+      "id": "entry-bdag-0171-08",
+      "rowId": "entry-bdag-0171-08",
+      "rowLemma": "θύρα, ας, ἡ",
+      "cardLemma": "θύρα, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3633,
+          "line": 40732,
+          "id": "entry-bdag-0171-08",
+          "expected": "θύρα, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 30,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3634",
+      "ordinal": 3634,
+      "line": 40764,
+      "sourceParts": [
+        "θυρεός, οῦ, ὁ"
+      ],
+      "sourceHeader": "θυρεός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 9,
+      "id": "entry-bdag-0171-09",
+      "rowId": "entry-bdag-0171-09",
+      "rowLemma": "θυρεός, οῦ, ὁ",
+      "cardLemma": "θυρεός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θύρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θ. τῆς πίστεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "θύρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3634,
+          "line": 40764,
+          "id": "entry-bdag-0171-09",
+          "expected": "θυρεός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3635",
+      "ordinal": 3635,
+      "line": 40768,
+      "sourceParts": [
+        "θυρίς, ίδος, ἡ"
+      ],
+      "sourceHeader": "θυρίς, ίδος, ἡ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 10,
+      "id": "entry-bdag-0171-10",
+      "rowId": "entry-bdag-0171-10",
+      "rowLemma": "θυρίς, ίδος, ἡ",
+      "cardLemma": "θυρίς, ίδος, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θύρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καθέζεσθαι ἐπὶ τῆς θ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διὰ θυρίδος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀπὸ ταύτης τῆς θυρίδος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "θύρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3635,
+          "line": 40768,
+          "id": "entry-bdag-0171-10",
+          "expected": "θυρίς, ίδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "θύρα",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3636",
+      "ordinal": 3636,
+      "line": 40772,
+      "sourceParts": [
+        "θυρωρός, οῦ"
+      ],
+      "sourceHeader": "θυρωρός, οῦ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 11,
+      "id": "entry-bdag-0171-11",
+      "rowId": "entry-bdag-0171-11",
+      "rowLemma": "θυρωρός, οῦ",
+      "cardLemma": "θυρωρός, οῦ",
+      "metadata": "substantivo de dois gêneros",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θύρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἡ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "θύρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3636,
+          "line": 40772,
+          "id": "entry-bdag-0171-11",
+          "expected": "θυρωρός, οῦ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3637",
+      "ordinal": 3637,
+      "line": 40777,
+      "sourceParts": [
+        "θυσία, ας, ἡ"
+      ],
+      "sourceHeader": "θυσία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 12,
+      "id": "entry-bdag-0171-12",
+      "rowId": "entry-bdag-0171-12",
+      "rowLemma": "θυσία, ας, ἡ",
+      "cardLemma": "θυσία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θύω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3637,
+          "line": 40777,
+          "id": "entry-bdag-0171-12",
+          "expected": "θυσία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 23,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "θύω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3638",
+      "ordinal": 3638,
+      "line": 40804,
+      "sourceParts": [
+        "θυσιαστήριον, ου, τό"
+      ],
+      "sourceHeader": "θυσιαστήριον, ου, τό",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 13,
+      "id": "entry-bdag-0171-13",
+      "rowId": "entry-bdag-0171-13",
+      "rowLemma": "θυσιαστήριον, ου, τό",
+      "cardLemma": "θυσιαστήριον, ου, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3638,
+          "line": 40804,
+          "id": "entry-bdag-0171-13",
+          "expected": "θυσιαστήριον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 12,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3639",
+      "ordinal": 3639,
+      "line": 40843,
+      "sourceParts": [
+        "θύω"
+      ],
+      "sourceHeader": "θύω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 14,
+      "id": "entry-bdag-0171-14",
+      "rowId": "entry-bdag-0171-14",
+      "rowLemma": "θύω",
+      "cardLemma": "θύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔθυον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔθυσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τέθυκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐτύθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τυθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "θυθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τεθυμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 14,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3640",
+      "ordinal": 3640,
+      "line": 40866,
+      "sourceParts": [
+        "θῶ"
+      ],
+      "sourceHeader": "θῶ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 15,
+      "id": "entry-bdag-0171-15",
+      "rowId": "entry-bdag-0171-15",
+      "rowLemma": "θῶ",
+      "cardLemma": "θῶ",
+      "metadata": "forma verbal remissiva",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τίθημι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 3640,
+          "id": "entry-bdag-0171-15",
+          "header": "θῶ",
+          "class": "forma verbal remissiva",
+          "gloss": "ver τίθημι",
+          "sourceC72": [
+            "τίθημι."
+          ],
+          "cardBody": "Ver τίθημι. — DELG.",
+          "hrefCount": 0,
+          "kind": "AUTONOMOUS_REMISSION",
+          "sourceTarget": "τίθημι",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "τίθημι",
+              "literal": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "τίθημι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "τίθημι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3641",
+      "ordinal": 3641,
+      "line": 40870,
+      "sourceParts": [
+        "Θωμᾶς, ᾶ, ὁ"
+      ],
+      "sourceHeader": "Θωμᾶς, ᾶ, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 16,
+      "id": "entry-bdag-0171-16",
+      "rowId": "entry-bdag-0171-16",
+      "rowLemma": "Θωμᾶς, ᾶ, ὁ",
+      "cardLemma": "Θωμᾶς, ᾶ, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Θωμᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Δίδυμος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3641,
+          "line": 40870,
+          "id": "entry-bdag-0171-16",
+          "expected": "Θωμᾶς, ᾶ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3642",
+      "ordinal": 3642,
+      "line": 40875,
+      "sourceParts": [
+        "θώραξ, ακος, ὁ"
+      ],
+      "sourceHeader": "θώραξ, ακος, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 17,
+      "id": "entry-bdag-0171-17",
+      "rowId": "entry-bdag-0171-17",
+      "rowLemma": "θώραξ, ακος, ὁ",
+      "cardLemma": "θώραξ, ακος, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3642,
+          "line": 40875,
+          "id": "entry-bdag-0171-17",
+          "expected": "θώραξ, ακος, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3643",
+      "ordinal": 3643,
+      "line": 40890,
+      "sourceParts": [
+        "ι´"
+      ],
+      "sourceHeader": "ι´",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 18,
+      "id": "entry-bdag-0171-18",
+      "rowId": "entry-bdag-0171-18",
+      "rowLemma": "ι´",
+      "cardLemma": "ι´",
+      "metadata": "sinal numeral grego",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέκα:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἰῶτα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δεκάτη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3644",
+      "ordinal": 3644,
+      "line": 40894,
+      "sourceParts": [
+        "ια´"
+      ],
+      "sourceHeader": "ια´",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 19,
+      "id": "entry-bdag-0171-19",
+      "rowId": "entry-bdag-0171-19",
+      "rowLemma": "ια´",
+      "cardLemma": "ια´",
+      "metadata": "sinal numeral grego",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἑνδεκάτη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3645",
+      "ordinal": 3645,
+      "line": 40898,
+      "sourceParts": [
+        "Ἰάϊρος, ου, ὁ,"
+      ],
+      "sourceHeader": "Ἰάϊρος, ου, ὁ,",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0171.js",
+      "blob": "d78b4fe1575c04be582d7c26420ec54802f0b881",
+      "card": 20,
+      "id": "entry-bdag-0171-20",
+      "rowId": "entry-bdag-0171-20",
+      "rowLemma": "Ἰάϊρος, ου, ὁ,",
+      "cardLemma": "Ἰάϊρος, ου, ὁ,",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰάειρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰαί̈ρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἰάϊρος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3645,
+          "line": 40898,
+          "id": "entry-bdag-0171-20",
+          "expected": "Ἰάϊρος, ου, ὁ,",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3646",
+      "ordinal": 3646,
+      "line": 40903,
+      "sourceParts": [
+        "Ἰακώβ, ὁ"
+      ],
+      "sourceHeader": "Ἰακώβ, ὁ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 1,
+      "id": "entry-bdag-0172-01",
+      "rowId": "entry-bdag-0172-01",
+      "rowLemma": "Ἰακώβ, ὁ",
+      "cardLemma": "Ἰακώβ, ὁ",
+      "metadata": "nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰακούβ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰάκωβος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἰάκωβος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3646,
+          "line": 40903,
+          "id": "entry-bdag-0172-01",
+          "expected": "Ἰακώβ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 15,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3647",
+      "ordinal": 3647,
+      "line": 40915,
+      "sourceParts": [
+        "Ἰάκωβος, ου, ὁ"
+      ],
+      "sourceHeader": "Ἰάκωβος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 2,
+      "id": "entry-bdag-0172-02",
+      "rowId": "entry-bdag-0172-02",
+      "rowLemma": "Ἰάκωβος, ου, ὁ",
+      "cardLemma": "Ἰάκωβος, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰακώβ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰάκουβος:",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3647,
+          "line": 40915,
+          "id": "entry-bdag-0172-02",
+          "expected": "Ἰάκωβος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 20,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3648",
+      "ordinal": 3648,
+      "line": 40938,
+      "sourceParts": [
+        "ἴαμα, ατος, τό"
+      ],
+      "sourceHeader": "ἴαμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 3,
+      "id": "entry-bdag-0172-03",
+      "rowId": "entry-bdag-0172-03",
+      "rowLemma": "ἴαμα, ατος, τό",
+      "cardLemma": "ἴαμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἰάματα τ. Ἀπόλλωνος καὶ τ. Ἀσκλαπιοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χαρίσματα ἰαμάτων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἰάματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἱμάτια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἱμάτιον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3648,
+          "line": 40938,
+          "id": "entry-bdag-0172-03",
+          "expected": "ἴαμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3649",
+      "ordinal": 3649,
+      "line": 40942,
+      "sourceParts": [
+        "Ἰαμβρῆς, ὁ"
+      ],
+      "sourceHeader": "Ἰαμβρῆς, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 4,
+      "id": "entry-bdag-0172-04",
+      "rowId": "entry-bdag-0172-04",
+      "rowLemma": "Ἰαμβρῆς, ὁ",
+      "cardLemma": "Ἰαμβρῆς, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰάννης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3649,
+          "line": 40942,
+          "id": "entry-bdag-0172-04",
+          "expected": "Ἰαμβρῆς, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3650",
+      "ordinal": 3650,
+      "line": 40946,
+      "sourceParts": [
+        "Ἰανναί, ὁ"
+      ],
+      "sourceHeader": "Ἰανναί, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 5,
+      "id": "entry-bdag-0172-05",
+      "rowId": "entry-bdag-0172-05",
+      "rowLemma": "Ἰανναί, ὁ",
+      "cardLemma": "Ἰανναί, ὁ",
+      "metadata": "nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰαννά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3650,
+          "line": 40946,
+          "id": "entry-bdag-0172-05",
+          "expected": "Ἰανναί, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3651",
+      "ordinal": 3651,
+      "line": 40950,
+      "sourceParts": [
+        "Ἰάννης, ὁ"
+      ],
+      "sourceHeader": "Ἰάννης, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 6,
+      "id": "entry-bdag-0172-06",
+      "rowId": "entry-bdag-0172-06",
+      "rowLemma": "Ἰάννης, ὁ",
+      "cardLemma": "Ἰάννης, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Μαμβρῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰαμβρῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3651,
+          "line": 40950,
+          "id": "entry-bdag-0172-06",
+          "expected": "Ἰάννης, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3652",
+      "ordinal": 3652,
+      "line": 40955,
+      "sourceParts": [
+        "ἰάομαι"
+      ],
+      "sourceHeader": "ἰάομαι",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 7,
+      "id": "entry-bdag-0172-07",
+      "rowId": "entry-bdag-0172-07",
+      "rowLemma": "ἰάομαι",
+      "cardLemma": "ἰάομαι",
+      "metadata": "verbo médio depoente",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἰώμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἰάσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἰασάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἰαθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἰάθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἰαθήτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἴαμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 16,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3653",
+      "ordinal": 3653,
+      "line": 40972,
+      "sourceParts": [
+        "Ἰάρετ, ὁ"
+      ],
+      "sourceHeader": "Ἰάρετ, ὁ",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 8,
+      "id": "entry-bdag-0172-08",
+      "rowId": "entry-bdag-0172-08",
+      "rowLemma": "Ἰάρετ, ὁ",
+      "cardLemma": "Ἰάρετ, ὁ",
+      "metadata": "nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰαρέδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰάρεδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἰάρεθ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Ἰάρεδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Ἰάρετ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Ἰάρεδος, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3653,
+          "line": 40972,
+          "id": "entry-bdag-0172-08",
+          "expected": "Ἰάρετ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3654",
+      "ordinal": 3654,
+      "line": 40977,
+      "sourceParts": [
+        "ἴασις, εως, ἡ"
+      ],
+      "sourceHeader": "ἴασις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 9,
+      "id": "entry-bdag-0172-09",
+      "rowId": "entry-bdag-0172-09",
+      "rowLemma": "ἴασις, εως, ἡ",
+      "cardLemma": "ἴασις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἰάομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἰάθημεν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3654,
+          "line": 40977,
+          "id": "entry-bdag-0172-09",
+          "expected": "ἴασις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3655",
+      "ordinal": 3655,
+      "line": 40988,
+      "sourceParts": [
+        "ἴασπις, ιδος, ἡ"
+      ],
+      "sourceHeader": "ἴασπις, ιδος, ἡ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 10,
+      "id": "entry-bdag-0172-10",
+      "rowId": "entry-bdag-0172-10",
+      "rowLemma": "ἴασπις, ιδος, ἡ",
+      "cardLemma": "ἴασπις, ιδος, ἡ",
+      "metadata": "substantivo feminino (ocasionalmente masculino)",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἴασπιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λίθος χλωρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "λίθος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λίθος ἴασπις κρυσταλλίζων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀμέθυστος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3655,
+          "line": 40988,
+          "id": "entry-bdag-0172-10",
+          "expected": "ἴασπις, ιδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3656",
+      "ordinal": 3656,
+      "line": 40993,
+      "sourceParts": [
+        "Ἰάσων, ονος, ὁ"
+      ],
+      "sourceHeader": "Ἰάσων, ονος, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 11,
+      "id": "entry-bdag-0172-11",
+      "rowId": "entry-bdag-0172-11",
+      "rowLemma": "Ἰάσων, ονος, ὁ",
+      "cardLemma": "Ἰάσων, ονος, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰάσων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰησοῦς:",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3656,
+          "line": 40993,
+          "id": "entry-bdag-0172-11",
+          "expected": "Ἰάσων, ονος, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3657",
+      "ordinal": 3657,
+      "line": 41008,
+      "sourceParts": [
+        "ἰατρός, οῦ, ὁ"
+      ],
+      "sourceHeader": "ἰατρός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 12,
+      "id": "entry-bdag-0172-12",
+      "rowId": "entry-bdag-0172-12",
+      "rowLemma": "ἰατρός, οῦ, ὁ",
+      "cardLemma": "ἰατρός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἰάομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3657,
+          "line": 41008,
+          "id": "entry-bdag-0172-12",
+          "expected": "ἰατρός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 6,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἰάομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3658",
+      "ordinal": 3658,
+      "line": 41019,
+      "sourceParts": [
+        "Ἰαχίν, ὁ"
+      ],
+      "sourceHeader": "Ἰαχίν, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 13,
+      "id": "entry-bdag-0172-13",
+      "rowId": "entry-bdag-0172-13",
+      "rowLemma": "Ἰαχίν, ὁ",
+      "cardLemma": "Ἰαχίν, ὁ",
+      "metadata": "nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3658,
+          "line": 41019,
+          "id": "entry-bdag-0172-13",
+          "expected": "Ἰαχίν, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3659",
+      "ordinal": 3659,
+      "line": 41023,
+      "sourceParts": [
+        "ιβ´"
+      ],
+      "sourceHeader": "ιβ´",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 14,
+      "id": "entry-bdag-0172-14",
+      "rowId": "entry-bdag-0172-14",
+      "rowLemma": "ιβ´",
+      "cardLemma": "ιβ´",
+      "metadata": "sinal numeral grego",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δώδεκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ῥωμαϊστί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐγράφη ιβ´ ἔτη τῆς ἀναλήψεως τ. κυρίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δωδεκάτη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3660",
+      "ordinal": 3660,
+      "line": 41027,
+      "sourceParts": [
+        "Ἰγνάτιος, ου, ὁ"
+      ],
+      "sourceHeader": "Ἰγνάτιος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 15,
+      "id": "entry-bdag-0172-15",
+      "rowId": "entry-bdag-0172-15",
+      "rowLemma": "Ἰγνάτιος, ου, ὁ",
+      "cardLemma": "Ἰγνάτιος, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3660,
+          "line": 41027,
+          "id": "entry-bdag-0172-15",
+          "expected": "Ἰγνάτιος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3661",
+      "ordinal": 3661,
+      "line": 41032,
+      "sourceParts": [
+        "ἴδε"
+      ],
+      "sourceHeader": "ἴδε",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 16,
+      "id": "entry-bdag-0172-16",
+      "rowId": "entry-bdag-0172-16",
+      "rowLemma": "ἴδε",
+      "cardLemma": "ἴδε",
+      "metadata": "partícula; imperativo lexicalizado",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εἶδον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἶδον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἰδού",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 18,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3662",
+      "ordinal": 3662,
+      "line": 41056,
+      "sourceParts": [
+        "ἰδέα, ας, ἡ"
+      ],
+      "sourceHeader": "ἰδέα, ας, ἡ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 17,
+      "id": "entry-bdag-0172-17",
+      "rowId": "entry-bdag-0172-17",
+      "rowLemma": "ἰδέα, ας, ἡ",
+      "cardLemma": "ἰδέα, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εἰδέα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἰδέαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἡ εἰδέα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐν τῇ εἰδέᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "εἶδος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3662,
+          "line": 41056,
+          "id": "entry-bdag-0172-17",
+          "expected": "ἰδέα, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3663",
+      "ordinal": 3663,
+      "line": 41068,
+      "sourceParts": [
+        "ἴδιος, ία, ον"
+      ],
+      "sourceHeader": "ἴδιος, ία, ον",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 18,
+      "id": "entry-bdag-0172-18",
+      "rowId": "entry-bdag-0172-18",
+      "rowLemma": "ἴδιος, ία, ον",
+      "cardLemma": "ἴδιος, ία, ον",
+      "metadata": "adjetivo; substantivação e emprego adverbial",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἵδιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὀλίγος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3663,
+          "line": 41068,
+          "id": "entry-bdag-0172-18",
+          "expected": "ἴδιος, ία, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 68,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3664",
+      "ordinal": 3664,
+      "line": 41109,
+      "sourceParts": [
+        "ἰδίως"
+      ],
+      "sourceHeader": "ἰδίως",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 19,
+      "id": "entry-bdag-0172-19",
+      "rowId": "entry-bdag-0172-19",
+      "rowLemma": "ἰδίως",
+      "cardLemma": "ἰδίως",
+      "metadata": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἴδιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κοινῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀγαπᾶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἰ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πάντας",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3665",
+      "ordinal": 3665,
+      "line": 41114,
+      "sourceParts": [
+        "ἰδιώτης, ου, ὁ"
+      ],
+      "sourceHeader": "ἰδιώτης, ου, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0172.js",
+      "blob": "9acc8c7ae2aeeb266bcdeec302f8cf0333168d6d",
+      "card": 20,
+      "id": "entry-bdag-0172-20",
+      "rowId": "entry-bdag-0172-20",
+      "rowLemma": "ἰδιώτης, ου, ὁ",
+      "cardLemma": "ἰδιώτης, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἴδιος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3665,
+          "line": 41114,
+          "id": "entry-bdag-0172-20",
+          "expected": "ἰδιώτης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἴδιος",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3666",
+      "ordinal": 3666,
+      "line": 41125,
+      "sourceParts": [
+        "ἰδιωτικός, ή, όν"
+      ],
+      "sourceHeader": "ἰδιωτικός, ή, όν",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 1,
+      "id": "entry-bdag-0173-01",
+      "rowId": "entry-bdag-0173-01",
+      "rowLemma": "ἰδιωτικός, ή, όν",
+      "cardLemma": "ἰδιωτικός, ή, όν",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἴδιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πράγματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δημόσια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "θλίψεις ἰ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἴδιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἰδιώτης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3666,
+          "line": 41125,
+          "id": "entry-bdag-0173-01",
+          "expected": "ἰδιωτικός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἴδιος",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3667",
+      "ordinal": 3667,
+      "line": 41130,
+      "sourceParts": [
+        "ἰδού"
+      ],
+      "sourceHeader": "ἰδού",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 2,
+      "id": "entry-bdag-0173-02",
+      "rowId": "entry-bdag-0173-02",
+      "rowLemma": "ἰδού",
+      "cardLemma": "ἰδού",
+      "metadata": "partícula demonstrativa ou apresentativa",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εἶδον, ἰδοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 40,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3668",
+      "ordinal": 3668,
+      "line": 41165,
+      "sourceParts": [
+        "Ἰδουμαία, ας, ἡ"
+      ],
+      "sourceHeader": "Ἰδουμαία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 3,
+      "id": "entry-bdag-0173-03",
+      "rowId": "entry-bdag-0173-03",
+      "rowLemma": "Ἰδουμαία, ας, ἡ",
+      "cardLemma": "Ἰδουμαία, ας, ἡ",
+      "metadata": "nome geográfico feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3668,
+          "line": 41165,
+          "id": "entry-bdag-0173-03",
+          "expected": "Ἰδουμαία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3669",
+      "ordinal": 3669,
+      "line": 41169,
+      "sourceParts": [
+        "ἱδρόω"
+      ],
+      "sourceHeader": "ἱδρόω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 4,
+      "id": "entry-bdag-0173-04",
+      "rowId": "entry-bdag-0173-04",
+      "rowLemma": "ἱδρόω",
+      "cardLemma": "ἱδρόω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱδρωσάτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἱδρώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἱδρωσάτω ἡ ἐλεημοσύνη σου εἰς τὰς χεῖράς σου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐλεημοσύνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἱδρώω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3670",
+      "ordinal": 3670,
+      "line": 41173,
+      "sourceParts": [
+        "ἱδρύω"
+      ],
+      "sourceHeader": "ἱδρύω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 5,
+      "id": "entry-bdag-0173-05",
+      "rowId": "entry-bdag-0173-05",
+      "rowLemma": "ἱδρύω",
+      "cardLemma": "ἱδρύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱδρυμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἵδρυται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ ἱδρυμένος αὐτοῖς τόπος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3671",
+      "ordinal": 3671,
+      "line": 41177,
+      "sourceParts": [
+        "ἱδρώς, ῶτος, ὁ"
+      ],
+      "sourceHeader": "ἱδρώς, ῶτος, ὁ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 6,
+      "id": "entry-bdag-0173-06",
+      "rowId": "entry-bdag-0173-06",
+      "rowLemma": "ἱδρώς, ῶτος, ὁ",
+      "cardLemma": "ἱδρώς, ῶτος, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱδρόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἱ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐπὶ τ. γῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "διὰ κόπου καὶ ἱδρῶτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἱδρώω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3671,
+          "line": 41177,
+          "id": "entry-bdag-0173-06",
+          "expected": "ἱδρώς, ῶτος, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἱδρόω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3672",
+      "ordinal": 3672,
+      "line": 41181,
+      "sourceParts": [
+        "Ἰεζάβελ, ἡ"
+      ],
+      "sourceHeader": "Ἰεζάβελ, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 7,
+      "id": "entry-bdag-0173-07",
+      "rowId": "entry-bdag-0173-07",
+      "rowLemma": "Ἰεζάβελ, ἡ",
+      "cardLemma": "Ἰεζάβελ, ἡ",
+      "metadata": "nome próprio feminino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰεζαβήλ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰεζαβέλη, ης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "γυναῖκά σου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3672,
+          "line": 41181,
+          "id": "entry-bdag-0173-07",
+          "expected": "Ἰεζάβελ, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3673",
+      "ordinal": 3673,
+      "line": 41185,
+      "sourceParts": [
+        "Ἰεζεκιήλ, ὁ"
+      ],
+      "sourceHeader": "Ἰεζεκιήλ, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 8,
+      "id": "entry-bdag-0173-08",
+      "rowId": "entry-bdag-0173-08",
+      "rowLemma": "Ἰεζεκιήλ, ὁ",
+      "cardLemma": "Ἰεζεκιήλ, ὁ",
+      "metadata": "nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰεζεκίηλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λέγει ἡ γραφὴ ἐν τῷ Ἰεζεκιήλ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3673,
+          "line": 41185,
+          "id": "entry-bdag-0173-08",
+          "expected": "Ἰεζεκιήλ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3674",
+      "ordinal": 3674,
+      "line": 41189,
+      "sourceParts": [
+        "Ἱεράπολις, εως, ἡ"
+      ],
+      "sourceHeader": "Ἱεράπολις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 9,
+      "id": "entry-bdag-0173-09",
+      "rowId": "entry-bdag-0173-09",
+      "rowLemma": "Ἱεράπολις, εως, ἡ",
+      "cardLemma": "Ἱεράπολις, εως, ἡ",
+      "metadata": "topônimo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἱερὰ Πόλις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἱερᾷ πόλει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν Ἱεραπόλει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "νέος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Ἡλιούπολις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Παπίας Ἱεραπόλεως ἐπίσκοπος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3674,
+          "line": 41189,
+          "id": "entry-bdag-0173-09",
+          "expected": "Ἱεράπολις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3675",
+      "ordinal": 3675,
+      "line": 41193,
+      "sourceParts": [
+        "Ἱεραπολίτης, ου, ὁ"
+      ],
+      "sourceHeader": "Ἱεραπολίτης, ου, ὁ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 10,
+      "id": "entry-bdag-0173-10",
+      "rowId": "entry-bdag-0173-10",
+      "rowLemma": "Ἱεραπολίτης, ου, ὁ",
+      "cardLemma": "Ἱεραπολίτης, ου, ὁ",
+      "metadata": "substantivo masculino gentílico",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Παπίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὁ Ἱεραπολίτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἱεράπολις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3675,
+          "line": 41193,
+          "id": "entry-bdag-0173-10",
+          "expected": "Ἱεραπολίτης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3676",
+      "ordinal": 3676,
+      "line": 41197,
+      "sourceParts": [
+        "ἱερατεία, ας, ἡ"
+      ],
+      "sourceHeader": "ἱερατεία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 11,
+      "id": "entry-bdag-0173-11",
+      "rowId": "entry-bdag-0173-11",
+      "rowLemma": "ἱερατεία, ας, ἡ",
+      "cardLemma": "ἱερατεία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατὰ τὸ ἔθος τῆς ἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὴν ἱ. λαμβάνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "παραλαμβάνει τὴν ἱερατείαν ὁ δοκιμασθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3676,
+          "line": 41197,
+          "id": "entry-bdag-0173-11",
+          "expected": "ἱερατεία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3677",
+      "ordinal": 3677,
+      "line": 41201,
+      "sourceParts": [
+        "ἱεράτευμα, ατος, τό"
+      ],
+      "sourceHeader": "ἱεράτευμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 12,
+      "id": "entry-bdag-0173-12",
+      "rowId": "entry-bdag-0173-12",
+      "rowLemma": "ἱεράτευμα, ατος, τό",
+      "cardLemma": "ἱεράτευμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "οἰκοδομεῖσθαι εἰς ἱ. ἅγιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βασίλειον ἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀγαθοποιί̈α",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3677,
+          "line": 41201,
+          "id": "entry-bdag-0173-12",
+          "expected": "ἱεράτευμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3678",
+      "ordinal": 3678,
+      "line": 41205,
+      "sourceParts": [
+        "ἱερατεύω"
+      ],
+      "sourceHeader": "ἱερατεύω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 13,
+      "id": "entry-bdag-0173-13",
+      "rowId": "entry-bdag-0173-13",
+      "rowLemma": "ἱερατεύω",
+      "cardLemma": "ἱερατεύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱερατεύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἱεράτευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λειτουργεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3679",
+      "ordinal": 3679,
+      "line": 41209,
+      "sourceParts": [
+        "Ἰερεμίας, ου, ὁ"
+      ],
+      "sourceHeader": "Ἰερεμίας, ου, ὁ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 14,
+      "id": "entry-bdag-0173-14",
+      "rowId": "entry-bdag-0173-14",
+      "rowLemma": "Ἰερεμίας, ου, ὁ",
+      "cardLemma": "Ἰερεμίας, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἱερ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ῥηθὲν διὰ Ἰερεμίου τοῦ προφήτου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἰησαί̈ου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3679,
+          "line": 41209,
+          "id": "entry-bdag-0173-14",
+          "expected": "Ἰερεμίας, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3680",
+      "ordinal": 3680,
+      "line": 41214,
+      "sourceParts": [
+        "ἱερεύς, έως, ὁ"
+      ],
+      "sourceHeader": "ἱερεύς, έως, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 15,
+      "id": "entry-bdag-0173-15",
+      "rowId": "entry-bdag-0173-15",
+      "rowLemma": "ἱερεύς, έως, ὁ",
+      "cardLemma": "ἱερεύς, έως, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "έαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3680,
+          "line": 41214,
+          "id": "entry-bdag-0173-15",
+          "expected": "ἱερεύς, έως, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 15,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3681",
+      "ordinal": 3681,
+      "line": 41237,
+      "sourceParts": [
+        "Ἰεριχώ, ἡ"
+      ],
+      "sourceHeader": "Ἰεριχώ, ἡ",
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 16,
+      "id": "entry-bdag-0173-16",
+      "rowId": "entry-bdag-0173-16",
+      "rowLemma": "Ἰεριχώ, ἡ",
+      "cardLemma": "Ἰεριχώ, ἡ",
+      "metadata": "topônimo feminino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἱερ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰερειχώ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἱερειχώ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Ἱεριχώ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "οῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Ἱεριχοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "οῦντος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "Ἰεριχοῦς, -οῦντος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Ἰερικοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἔρημον κ. πετρῶδες",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3681,
+          "line": 41237,
+          "id": "entry-bdag-0173-16",
+          "expected": "Ἰεριχώ, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 6,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3682",
+      "ordinal": 3682,
+      "line": 41241,
+      "sourceParts": [
+        "ἱερόθυτος, ον"
+      ],
+      "sourceHeader": "ἱερόθυτος, ον",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 17,
+      "id": "entry-bdag-0173-17",
+      "rowId": "entry-bdag-0173-17",
+      "rowLemma": "ἱερόθυτος, ον",
+      "cardLemma": "ἱερόθυτος, ον",
+      "metadata": "adjetivo; substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἱερόθυτος θάνατος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὸ ἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐγεύοντο τῶν ἱεροθύτων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3682,
+          "line": 41241,
+          "id": "entry-bdag-0173-17",
+          "expected": "ἱερόθυτος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἱερός",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3683",
+      "ordinal": 3683,
+      "line": 41246,
+      "sourceParts": [
+        "ἱερόν, οῦ, τό"
+      ],
+      "sourceHeader": "ἱερόν, οῦ, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 18,
+      "id": "entry-bdag-0173-18",
+      "rowId": "entry-bdag-0173-18",
+      "rowLemma": "ἱερόν, οῦ, τό",
+      "cardLemma": "ἱερόν, οῦ, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3683,
+          "line": 41246,
+          "id": "entry-bdag-0173-18",
+          "expected": "ἱερόν, οῦ, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 36,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3684",
+      "ordinal": 3684,
+      "line": 41260,
+      "sourceParts": [
+        "ἱεροπρεπής, ές"
+      ],
+      "sourceHeader": "ἱεροπρεπής, ές",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 19,
+      "id": "entry-bdag-0173-19",
+      "rowId": "entry-bdag-0173-19",
+      "rowLemma": "ἱεροπρεπής, ές",
+      "cardLemma": "ἱεροπρεπής, ές",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱερός, πρέπω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πρέπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3684,
+          "line": 41260,
+          "id": "entry-bdag-0173-19",
+          "expected": "ἱεροπρεπής, ές",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3685",
+      "ordinal": 3685,
+      "line": 41265,
+      "sourceParts": [
+        "ἱερός, ά, όν"
+      ],
+      "sourceHeader": "ἱερός, ά, όν",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0173.js",
+      "blob": "f64c312b5c27588f96711c9db62b52bf213ec3f4",
+      "card": 20,
+      "id": "entry-bdag-0173-20",
+      "rowId": "entry-bdag-0173-20",
+      "rowLemma": "ἱερός, ά, όν",
+      "cardLemma": "ἱερός, ά, όν",
+      "metadata": "adjetivo; substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3685,
+          "line": 41265,
+          "id": "entry-bdag-0173-20",
+          "expected": "ἱερός, ά, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3686",
+      "ordinal": 3686,
+      "line": 41277,
+      "sourceParts": [
+        "Ἱεροσόλυμα"
+      ],
+      "sourceHeader": "Ἱεροσόλυμα",
+      "c71": 1,
+      "c72Count": 17,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 1,
+      "id": "entry-bdag-0174-01",
+      "rowId": "entry-bdag-0174-01",
+      "rowLemma": "Ἱεροσόλυμα",
+      "cardLemma": "Ἱεροσόλυμα",
+      "metadata": "topônimo neutro plural ou feminino; forma alternativa indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": ", τά",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "ἡ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἰερ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Ἱεροσάλημα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Ἰερουσαλήμ, ἡ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Ἱερ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὰ Ἱεροσόλυμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "πᾶσα Ἱεροσόλυμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἡ Ἱεροσόλυμα, ης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "πᾶσα [ἡ] Ἱεροσόλυμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐν τῇ καθαρᾷ Ἱεροσολύμῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐν Ἱερωσολύμῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἡ Ἰερουσαλήμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "Ἱερουσαλήμη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "Ἱερουσαλήμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "εἰς Ἱερουσαλήμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "Ἱεροσόλυμα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 29,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3687",
+      "ordinal": 3687,
+      "line": 41291,
+      "sourceParts": [
+        "Ἱεροσολυμίτης, ου, ὁ"
+      ],
+      "sourceHeader": "Ἱεροσολυμίτης, ου, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 2,
+      "id": "entry-bdag-0174-02",
+      "rowId": "entry-bdag-0174-02",
+      "rowLemma": "Ἱεροσολυμίτης, ου, ὁ",
+      "cardLemma": "Ἱεροσολυμίτης, ου, ὁ",
+      "metadata": "substantivo masculino gentílico",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "είτης, Ἰεροσολυμίτης, Ἰεροσολυμείτης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3687,
+          "line": 41291,
+          "id": "entry-bdag-0174-02",
+          "expected": "Ἱεροσολυμίτης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3688",
+      "ordinal": 3688,
+      "line": 41296,
+      "sourceParts": [
+        "ἱεροσυλέω"
+      ],
+      "sourceHeader": "ἱεροσυλέω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 3,
+      "id": "entry-bdag-0174-03",
+      "rowId": "entry-bdag-0174-03",
+      "rowLemma": "ἱεροσυλέω",
+      "cardLemma": "ἱεροσυλέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "συλάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "συλάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἱεροσυλία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἱεροσύλημα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἱερόσυλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἱερός",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3689",
+      "ordinal": 3689,
+      "line": 41308,
+      "sourceParts": [
+        "ἱερόσυλος, ον"
+      ],
+      "sourceHeader": "ἱερόσυλος, ον",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 4,
+      "id": "entry-bdag-0174-04",
+      "rowId": "entry-bdag-0174-04",
+      "rowLemma": "ἱερόσυλος, ον",
+      "cardLemma": "ἱερόσυλος, ον",
+      "metadata": "adjetivo; substantivado masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3689,
+          "line": 41308,
+          "id": "entry-bdag-0174-04",
+          "expected": "ἱερόσυλος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3690",
+      "ordinal": 3690,
+      "line": 41319,
+      "sourceParts": [
+        "ἱερουργέω"
+      ],
+      "sourceHeader": "ἱερουργέω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 5,
+      "id": "entry-bdag-0174-05",
+      "rowId": "entry-bdag-0174-05",
+      "rowLemma": "ἱερουργέω",
+      "cardLemma": "ἱερουργέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱερουργός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὸ εὐαγγέλιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3691",
+      "ordinal": 3691,
+      "line": 41323,
+      "sourceParts": [
+        "Ἰερουσαλήμ"
+      ],
+      "sourceHeader": "Ἰερουσαλήμ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 6,
+      "id": "entry-bdag-0174-06",
+      "rowId": "entry-bdag-0174-06",
+      "rowLemma": "Ἰερουσαλήμ",
+      "cardLemma": "Ἰερουσαλήμ",
+      "metadata": "topônimo feminino indeclinável; remissivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἱεροσόλυμα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 3691,
+          "id": "entry-bdag-0174-06",
+          "header": "Ἰερουσαλήμ",
+          "class": "topônimo feminino indeclinável; remissivo",
+          "gloss": "Jerusalém; ver Ἱεροσόλυμα",
+          "sourceC72": [
+            "Ἱεροσόλυμα"
+          ],
+          "cardBody": "Ver Ἱεροσόλυμα.",
+          "hrefCount": 0,
+          "kind": "AUTONOMOUS_REMISSION",
+          "sourceTarget": "Ἱεροσόλυμα",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "Ἱεροσόλυμα",
+              "literal": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "Ἱεροσόλυμα",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "Ἱεροσόλυμα",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3692",
+      "ordinal": 3692,
+      "line": 41327,
+      "sourceParts": [
+        "Ἱερώνυμος, ου, ὁ"
+      ],
+      "sourceHeader": "Ἱερώνυμος, ου, ὁ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 7,
+      "id": "entry-bdag-0174-07",
+      "rowId": "entry-bdag-0174-07",
+      "rowLemma": "Ἱερώνυμος, ου, ὁ",
+      "cardLemma": "Ἱερώνυμος, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3692,
+          "line": 41327,
+          "id": "entry-bdag-0174-07",
+          "expected": "Ἱερώνυμος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3693",
+      "ordinal": 3693,
+      "line": 41331,
+      "sourceParts": [
+        "ἱερωσύνη, ης, ἡ"
+      ],
+      "sourceHeader": "ἱερωσύνη, ης, ἡ",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 8,
+      "id": "entry-bdag-0174-08",
+      "rowId": "entry-bdag-0174-08",
+      "rowLemma": "ἱερωσύνη, ης, ἡ",
+      "cardLemma": "ἱερωσύνη, ης, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡ Λευιτικὴ ἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετατιθεμένης τῆς ἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀπαράβατον ἔχειν τὴν ἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τ. ἱερωσύνην ἔχειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἱερός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3693,
+          "line": 41331,
+          "id": "entry-bdag-0174-08",
+          "expected": "ἱερωσύνη, ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3694",
+      "ordinal": 3694,
+      "line": 41335,
+      "sourceParts": [
+        "Ἰεσσαί, ὁ"
+      ],
+      "sourceHeader": "Ἰεσσαί, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 9,
+      "id": "entry-bdag-0174-09",
+      "rowId": "entry-bdag-0174-09",
+      "rowLemma": "Ἰεσσαί, ὁ",
+      "cardLemma": "Ἰεσσαί, ὁ",
+      "metadata": "nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰεσσαῖος, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡ ῥίζα τοῦ Ἰ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3694,
+          "line": 41335,
+          "id": "entry-bdag-0174-09",
+          "expected": "Ἰεσσαί, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3695",
+      "ordinal": 3695,
+      "line": 41339,
+      "sourceParts": [
+        "Ἰεφθάε, ὁ"
+      ],
+      "sourceHeader": "Ἰεφθάε, ὁ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 10,
+      "id": "entry-bdag-0174-10",
+      "rowId": "entry-bdag-0174-10",
+      "rowLemma": "Ἰεφθάε, ὁ",
+      "cardLemma": "Ἰεφθάε, ὁ",
+      "metadata": "nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰαφθᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰεφθάς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "α",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3695,
+          "line": 41339,
+          "id": "entry-bdag-0174-10",
+          "expected": "Ἰεφθάε, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3696",
+      "ordinal": 3696,
+      "line": 41343,
+      "sourceParts": [
+        "Ἰεχονίας, ου, ὁ"
+      ],
+      "sourceHeader": "Ἰεχονίας, ου, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 11,
+      "id": "entry-bdag-0174-11",
+      "rowId": "entry-bdag-0174-11",
+      "rowLemma": "Ἰεχονίας, ου, ὁ",
+      "cardLemma": "Ἰεχονίας, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἰεχονία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἰωακίμ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3696,
+          "line": 41343,
+          "id": "entry-bdag-0174-11",
+          "expected": "Ἰεχονίας, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3697",
+      "ordinal": 3697,
+      "line": 41347,
+      "sourceParts": [
+        "ιϚ´"
+      ],
+      "sourceHeader": "ιϚ´",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 12,
+      "id": "entry-bdag-0174-12",
+      "rowId": "entry-bdag-0174-12",
+      "rowLemma": "ιϚ´",
+      "cardLemma": "ιϚ´",
+      "metadata": "sinal numeral grego",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3698",
+      "ordinal": 3698,
+      "line": 41351,
+      "sourceParts": [
+        "Ἰησαί̈ας"
+      ],
+      "sourceHeader": "Ἰησαί̈ας",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 13,
+      "id": "entry-bdag-0174-13",
+      "rowId": "entry-bdag-0174-13",
+      "rowLemma": "Ἰησαί̈ας",
+      "cardLemma": "Ἰησαί̈ας",
+      "metadata": "nome próprio masculino; remissivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἠσαί̈ας",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 3698,
+          "id": "entry-bdag-0174-13",
+          "header": "Ἰησαί̈ας",
+          "class": "nome próprio masculino; remissivo",
+          "gloss": "Isaías; ver Ἠσαί̈ας",
+          "sourceC72": [
+            "Ἠσαί̈ας"
+          ],
+          "cardBody": "Ver Ἠσαί̈ας.",
+          "hrefCount": 0,
+          "kind": "AUTONOMOUS_REMISSION",
+          "sourceTarget": "Ἠσαί̈ας",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "Ἠσαί̈ας",
+              "literal": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "Ἠσαί̈ας",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "Ἠσαί̈ας",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3699",
+      "ordinal": 3699,
+      "line": 41356,
+      "sourceParts": [
+        "Ἰησοῦς"
+      ],
+      "sourceHeader": "Ἰησοῦς",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 14,
+      "id": "entry-bdag-0174-14",
+      "rowId": "entry-bdag-0174-14",
+      "rowLemma": "Ἰησοῦς",
+      "cardLemma": "Ἰησοῦς",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "οῦ,",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οῦ,",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οῦν,",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οῦ, ὁ",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3700",
+      "ordinal": 3700,
+      "line": 41377,
+      "sourceParts": [
+        "ἱκανός, ή, όν"
+      ],
+      "sourceHeader": "ἱκανός, ή, όν",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 15,
+      "id": "entry-bdag-0174-15",
+      "rowId": "entry-bdag-0174-15",
+      "rowLemma": "ἱκανός, ή, όν",
+      "cardLemma": "ἱκανός, ή, όν",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱκανώτατος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3700,
+          "line": 41377,
+          "id": "entry-bdag-0174-15",
+          "expected": "ἱκανός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 41,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3701",
+      "ordinal": 3701,
+      "line": 41409,
+      "sourceParts": [
+        "ἱκανότης, ητος, ἡ"
+      ],
+      "sourceHeader": "ἱκανότης, ητος, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 16,
+      "id": "entry-bdag-0174-16",
+      "rowId": "entry-bdag-0174-16",
+      "rowLemma": "ἱκανότης, ητος, ἡ",
+      "cardLemma": "ἱκανότης, ητος, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱκανός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἵκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3701,
+          "line": 41409,
+          "id": "entry-bdag-0174-16",
+          "expected": "ἱκανότης, ητος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3702",
+      "ordinal": 3702,
+      "line": 41413,
+      "sourceParts": [
+        "ἱκανόω"
+      ],
+      "sourceHeader": "ἱκανόω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 17,
+      "id": "entry-bdag-0174-17",
+      "rowId": "entry-bdag-0174-17",
+      "rowLemma": "ἱκανόω",
+      "cardLemma": "ἱκανόω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱκανός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἱκάνωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἱκάνωσον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἱκανώθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἱκανούσθω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τινὰ εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "καλέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἵκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἱκανός",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3703",
+      "ordinal": 3703,
+      "line": 41418,
+      "sourceParts": [
+        "ἱκανῶς"
+      ],
+      "sourceHeader": "ἱκανῶς",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 18,
+      "id": "entry-bdag-0174-18",
+      "rowId": "entry-bdag-0174-18",
+      "rowLemma": "ἱκανῶς",
+      "cardLemma": "ἱκανῶς",
+      "metadata": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱκανός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3704",
+      "ordinal": 3704,
+      "line": 41429,
+      "sourceParts": [
+        "ἱκεσία, ας, ἡ"
+      ],
+      "sourceHeader": "ἱκεσία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 19,
+      "id": "entry-bdag-0174-19",
+      "rowId": "entry-bdag-0174-19",
+      "rowLemma": "ἱκεσία, ας, ἡ",
+      "cardLemma": "ἱκεσία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱ. ποιεῖσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐκτενῆ τὴν δέησιν καὶ ἱ. ποιεῖσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δέησις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἵκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3704,
+          "line": 41429,
+          "id": "entry-bdag-0174-19",
+          "expected": "ἱκεσία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3705",
+      "ordinal": 3705,
+      "line": 41433,
+      "sourceParts": [
+        "ἱκετεύω"
+      ],
+      "sourceHeader": "ἱκετεύω",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0174.js",
+      "blob": "953bb8166f916327f4d35442440f9834d12ff229",
+      "card": 20,
+      "id": "entry-bdag-0174-20",
+      "rowId": "entry-bdag-0174-20",
+      "rowLemma": "ἱκετεύω",
+      "cardLemma": "ἱκετεύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱκέτευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θεόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἱκετεύουσα τοὺς θεούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "θεοὺς πάντας ὁ Καῖσαρ ἱκέτευεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "σοὶ ὅπως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἱκέτευεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐκάθισεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐλιτάνευσεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἵκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    }
+  ],
+  "historicalRemissionsRechecked": [
+    {
+      "ordinal": 3640,
+      "id": "entry-bdag-0171-15",
+      "header": "θῶ",
+      "class": "forma verbal remissiva",
+      "gloss": "ver τίθημι",
+      "sourceC72": [
+        "τίθημι."
+      ],
+      "cardBody": "Ver τίθημι. — DELG.",
+      "hrefCount": 0,
+      "kind": "AUTONOMOUS_REMISSION",
+      "sourceTarget": "τίθημι",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "τίθημι",
+          "literal": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "τίθημι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 3691,
+      "id": "entry-bdag-0174-06",
+      "header": "Ἰερουσαλήμ",
+      "class": "topônimo feminino indeclinável; remissivo",
+      "gloss": "Jerusalém; ver Ἱεροσόλυμα",
+      "sourceC72": [
+        "Ἱεροσόλυμα"
+      ],
+      "cardBody": "Ver Ἱεροσόλυμα.",
+      "hrefCount": 0,
+      "kind": "AUTONOMOUS_REMISSION",
+      "sourceTarget": "Ἱεροσόλυμα",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "Ἱεροσόλυμα",
+          "literal": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "Ἱεροσόλυμα",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 3698,
+      "id": "entry-bdag-0174-13",
+      "header": "Ἰησαί̈ας",
+      "class": "nome próprio masculino; remissivo",
+      "gloss": "Isaías; ver Ἠσαί̈ας",
+      "sourceC72": [
+        "Ἠσαί̈ας"
+      ],
+      "cardBody": "Ver Ἠσαί̈ας.",
+      "hrefCount": 0,
+      "kind": "AUTONOMOUS_REMISSION",
+      "sourceTarget": "Ἠσαί̈ας",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "Ἠσαί̈ας",
+          "literal": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "Ἠσαί̈ας",
+          "literal": true
+        }
+      ]
+    }
+  ],
+  "sectionBoundaries": [
+    {
+      "line": 40886,
+      "parts": [
+        "Ι"
+      ],
+      "before": "θώραξ, ακος, ὁ",
+      "after": "ι´",
+      "beforeLine": 40875,
+      "afterLine": 40890
+    }
+  ],
+  "homographs": {
+    "repeatedExactCardTitles": [],
+    "c10Ordinal": [],
+    "numberedOrdinals": []
+  },
+  "sourceIdentity": {
+    "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n",
+    "rawFileId": "file_000000009704820e9ff6fb1dc6e3d1ee",
+    "prospectiveC012": true,
+    "historicalBytesAuthenticated": false
+  },
+  "groupedRemissionsSingleC71": [],
+  "historicalIdCollisions": []
+}
