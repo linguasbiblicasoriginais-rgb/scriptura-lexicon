@@ -7977,7 +7977,7 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-074.md"
   },
   "partial_module_075": {
-    "status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+    "status": "SUBLOTE_02_RASCUNHOS_PROVISORIOS_CENSO_INICIADO",
     "range": [
       7401,
       7500
@@ -8065,6 +8065,71 @@
       7402,
       7403
     ],
-    "last_processed_ordinal": 7420
+    "last_processed_ordinal": 7420,
+    "second_sublot": {
+      "range": [
+        7421,
+        7440
+      ],
+      "status": "RASCUNHOS_PROVISORIOS_NAO_ADMITIDOS",
+      "identified": 20,
+      "prepared": 16,
+      "prepared_ordinals": [
+        7421,
+        7422,
+        7423,
+        7424,
+        7425,
+        7426,
+        7427,
+        7429,
+        7430,
+        7431,
+        7432,
+        7433,
+        7435,
+        7437,
+        7439,
+        7440
+      ],
+      "pending_translation_ordinals": [
+        7428,
+        7434,
+        7436,
+        7438
+      ],
+      "pending_ordinals": [
+        7421,
+        7422,
+        7423,
+        7424,
+        7425,
+        7426,
+        7427,
+        7428,
+        7429,
+        7430,
+        7431,
+        7432,
+        7433,
+        7434,
+        7435,
+        7436,
+        7437,
+        7438,
+        7439,
+        7440
+      ],
+      "admitted": 0,
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
+      "draft_blob": "ab2d1d2853c66f8fcccffbdddc464dfc912cbcff",
+      "evidence": {
+        "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-divergencias-PARCIAL.json",
+        "sha": "bbf47804cd789f93324f229327694f2b6217fb83"
+      },
+      "anchors_identified": 480,
+      "tags_compared": 487,
+      "limits": "16 rascunhos integrais provisórios, 7428 possível truncamento; 7434, 7436, 7438 tradução segmentar pendente. 7425 destino Dt 32.12 aparentemente divergente de 32.32; 7426 âncora numérica geográfica indevida em Js 15.18; 7436 rótulo Gn 24:12 aponta para Gn 24:11. Censo, cotejo semântico, formatador e regressão pendentes; nenhum admitido."
+    }
   }
 }
