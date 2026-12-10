@@ -470,6 +470,21 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL1.json"
     },
     {
+      "ordinal": 7443,
+      "headword": "מַעֲנֶה²",
+      "ref": "BDB, מַעֲנֶה²",
+      "html": "† <big><span dir=\"rtl\">מַעֲנֶה</span></big>  <strong>s.m.</strong> <sup><a data-ref=\"Proverbs 15:1\" href=\"/Proverbs.15.1\">Pr 15:1</a></sup> <strong>resposta, réplica</strong>;—abs. <span dir=\"rtl\">מ׳־רַךְ</span> <a data-ref=\"Proverbs 15:1\" href=\"/Proverbs.15.1\">Pr 15:1</a> <em>uma resposta branda;</em> constr. <span dir=\"rtl\">מַעֲנֵה פִּיו</span> v. <a data-ref=\"Proverbs 15:23\" href=\"/Proverbs.15.23\">23</a>, cf. <a data-ref=\"BDB, לָשׁוֹן\" href=\"/BDB,_לָשׁוֹן\", dir=\"rtl\">מ׳ לָשׁוֹן</a> <a data-ref=\"Proverbs 16:1\" href=\"/Proverbs.16.1\">16:1</a> (isto é, capacidade de responder); <span dir=\"rtl\">מ׳ אֱלֹהִים</span> <a data-ref=\"Micah 3:7\" href=\"/Micah.3.7\">Mi 3:7</a> isto é, <em>resposta</em> para orientação; abs. também <a data-ref=\"Proverbs 29:19\" href=\"/Proverbs.29.19\">Pr 29:19</a> <em>resposta</em> = obediência; <a data-ref=\"Job 32:3\" href=\"/Job.32.3\">Jb 32:3</a>, <a data-ref=\"Job 32:5\" href=\"/Job.32.5\">5</a> <em>réplica</em>, refutação; suf. <span dir=\"rtl\">לַמַּעֲנֵהוּ</span> <a data-ref=\"Proverbs 16:4\" href=\"/Proverbs.16.4\">Pr 16:4</a> = para seu propósito, aquilo a que <em>responde</em> (v. Toy).",
+      "source_blob_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+      "preview": "† מַעֲנֶה s.m. Pr 15:1 resposta, réplica ;—abs. מ׳־רַךְ Pr 15:1 uma resposta branda; constr. מַעֲנֵה פִּיו v. 23 , cf. מ׳ לָשׁוֹן 16:1 (isto é, capacidade de responder); מ׳ אֱלֹהִים Mi 3:7 isto é, resposta para orientação; abs. também Pr 29:19 resposta = obediência; Jb 32:3 , 5 réplica , refutação; suf. לַמַּעֲנֵהוּ Pr 16:4 = para seu propósito, aquilo a que responde (v. Toy).",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL3.json"
+    },
+    {
       "ordinal": 7445,
       "headword": "עָנָה²",
       "ref": "BDB, עָנָה²",
@@ -528,6 +543,21 @@ window.ScripturaBDBHpt.batch075={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL1.json"
+    },
+    {
+      "ordinal": 7451,
+      "headword": "עֲנָוָה",
+      "ref": "BDB, עֲנָוָה",
+      "html": "† <big><span dir=\"rtl\">עֲנָוָה</span></big>  <strong>s.f. humildade</strong>;—<span dir=\"rtl\">ע׳</span> <a data-ref=\"Proverbs 15:33\" href=\"/Proverbs.15.33\">Pr 15:33</a> + 3 vezes; <span dir=\"rtl\">עַנְוָה־</span> (contraído por causa do Maqqeph, v. Br<sup>MP</sup>) <a data-ref=\"Psalms 45:5\" href=\"/Psalms.45.5\">ψ 45:5</a>; <span dir=\"rtl\">עַנְוָֽתְךָ</span> <a data-ref=\"Psalms 18:36\" href=\"/Psalms.18.36\">ψ 18:36</a> (= <span dir=\"rtl\">עֲנֹתְךָ</span> <a data-ref=\"II Samuel 22:36\" href=\"/II_Samuel.22.36\">2 S 22:36</a> v. <a data-ref=\"BDB, עָנָה\" href=\"/BDB,_עָנָה\", dir=\"rtl\">I</a>. <a data-ref=\"BDB, עָנָה\" href=\"/BDB,_עָנָה\", dir=\"rtl\">ענה</a>; leia-se <span dir=\"rtl\">עֶזְרָֽתְךְ</span> Ol We);—<br><strong>1.</strong>  <em>humildade, mansidão</em> <a data-ref=\"Psalms 45:5\" href=\"/Psalms.45.5\">ψ 45:5</a> (duvidoso), <a data-ref=\"Proverbs 15:33\" href=\"/Proverbs.15.33\">Pr 15:33</a>; <a data-ref=\"Proverbs 18:12\" href=\"/Proverbs.18.12\">18:12</a>; <a data-ref=\"Proverbs 22:4\" href=\"/Proverbs.22.4\">22:4</a> <a data-ref=\"Zephaniah 2:3\" href=\"/Zephaniah.2.3\">Zp 2:3</a> (prov. glosa, v. We Now).<br><strong>2.</strong>  <em>condescendência</em> <a data-ref=\"Psalms 18:36\" href=\"/Psalms.18.36\">ψ 18:36</a> (duvidoso, v. supra).",
+      "source_blob_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+      "preview": "† עֲנָוָה s.f. humildade ;— ע׳ Pr 15:33 + 3 vezes; עַנְוָה־ (contraído por causa do Maqqeph, v. Br MP ) ψ 45:5 ; עַנְוָֽתְךָ ψ 18:36 (= עֲנֹתְךָ 2 S 22:36 v. I . ענה ; leia-se עֶזְרָֽתְךְ Ol We);— 1. humildade, mansidão ψ 45:5 (duvidoso), Pr 15:33 ; 18:12 ; 22:4 Zp 2:3 (prov. glosa, v. We Now). 2. condescendência ψ 18:36 (duvidoso, v. supra).",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL3.json"
     },
     {
       "ordinal": 7452,
