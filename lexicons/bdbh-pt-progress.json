@@ -35,11 +35,11 @@
     "pending_ordinals": []
   },
   "unintegrated": false,
-  "publication_note": "Módulo 077 integrado pelo PR 645, certificação Vercel pendente; último confirmado 7126 (módulo 076).",
+  "publication_note": "Módulo 077 integrado pelo PR 645 e certificado Vercel READY production com SHA e alias confirmados; 7199 traduções em produção.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_077_INTEGRADO_CERTIFICACAO_VERCEL_PENDENTE",
+  "last_round_status": "MODULO_077_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
   "registered_translation_records": 7199,
   "editorially_collated": 7199,
   "validated_statically": 7199,
@@ -4060,12 +4060,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "cd602fa1a53d73b0fee2de59f76194d1817bc624",
-    "integrated_sha": "6d117d7af6c803f90e098fd54daf788d3dff9603",
-    "pr": 644,
-    "deployment": "dpl_ATZAQ5ij5zYAh9dbqkBQwiDSKHii",
+    "editorial_sha": "c8b48a970d44116af3e8de213fd1f311e39daefc",
+    "integrated_sha": "509a829a0a4c759f5806b65d6a22cb60490d40be",
+    "pr": 645,
+    "deployment": "dpl_4Jrwhkv1Bnw66CKy9L6M2mcL3FRq",
     "deployment_state": "READY",
-    "registered_translation_records": 7126
+    "registered_translation_records": 7199
   },
   "next_actionable_ref": "BDB, עָשׂוֹר",
   "resolved_deferred_ordinals": [
@@ -4179,7 +4179,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-077.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-077.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -10084,7 +10084,7 @@
     "certification_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-076.md"
   },
   "partial_module_077": {
-    "status": "MODULO_077_INTEGRADO_CERTIFICACAO_VERCEL_PENDENTE",
+    "status": "MODULO_077_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
     "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
     "range": [
       7601,
@@ -10190,7 +10190,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
     "next_actionable_ordinal": 7701,
-    "limits": "Revisão final e integração concluídas com 27 retenções; censo bíblico e lexical encerrados. Certificação Vercel pendente; fac-símile, testemunhos externos, navegador e auditoria atômica não certificados.",
+    "limits": "Revisão final, integração e certificação Vercel concluídas; 27 retenções preservadas, 7685 e 7691 sem tradução integral certificada; fac-símile, testemunhos externos, navegador/DOM e auditoria atômica não certificados.",
     "previous_preparation": {
       "range": [
         7601,
@@ -11437,7 +11437,8 @@
       "manifest": "56a01c5a3715037fe6bc678b87087c2eda3954cf",
       "manifest_references": 2406,
       "deployment": "dpl_4Jrwhkv1Bnw66CKy9L6M2mcL3FRq",
-      "deployment_state": "BUILDING"
+      "deployment_state": "READY",
+      "certification": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-077.md"
     }
   }
 }
