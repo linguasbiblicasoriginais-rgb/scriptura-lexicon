@@ -1,0 +1,6486 @@
+{
+  "schema": "BDAG_F04_HISTORICAL_SUBEVIDENCE_v1",
+  "cycle": "F04-L13",
+  "part": "B",
+  "status": "CONFRONTED_WITH_LIMITATIONS",
+  "baseHead": "a45676ae8bbc81e155bef9f81b1c7aaafb00b0c4",
+  "baseTree": "32a12cc70caeeb178f734f3ddf7170162b4048d6",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV-1a UTF16 JSON arrays [ordinal,line,c71,c72,c10]",
+    "modules": [
+      {
+        "module": 75,
+        "python": "671c7141",
+        "javascript": "671c7141"
+      },
+      {
+        "module": 76,
+        "python": "8e1cd1b3",
+        "javascript": "8e1cd1b3"
+      },
+      {
+        "module": 77,
+        "python": "9f8b9782",
+        "javascript": "9f8b9782"
+      },
+      {
+        "module": 78,
+        "python": "e174a7c7",
+        "javascript": "e174a7c7"
+      }
+    ]
+  },
+  "historicalInventories": [
+    "c7c49e8915093c7977762026a6d55e7e1f6b8642"
+  ],
+  "registry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+  "method": "Independent Python raw bytes and JS backing file windows; c72 header-line only, decoded/collapsed literal or NFC substring within card. Same broad heuristic as L12; separate totals. Historical remissions rechecked; no functional certification. Inventário 007 uses singular target field, rechecked by direct card reread; grouped remissions 1766/1826 separated from double-c71 counts; 1812 textual equivalence not certified as internal target.",
+  "counts": {
+    "headings": 80,
+    "uniqueIds": 80,
+    "c71": 96,
+    "c72": 336,
+    "c72Literal": 332,
+    "c72Nfc": 0,
+    "c72Miss": 4,
+    "affectedRecords": 4,
+    "remissionCandidates": 51,
+    "explicitInitialSourceRemissions": 6,
+    "explicitTargetsPresent": 6
+  },
+  "modules": [
+    {
+      "module": 75,
+      "path": "lexicons/bdag-part-0075.js",
+      "sha": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "rows": 20,
+      "cards": 20,
+      "sourceLines": 20,
+      "firstOrdinal": 1706,
+      "lastOrdinal": 1725,
+      "allRecordsConfronted": true,
+      "c72": 93,
+      "c72LiteralMisses": 1,
+      "affectedRecords": 1,
+      "structuralAlerts": [],
+      "historicalFindings": [
+        {
+          "ordinal": 1706,
+          "line": 25085,
+          "id": "entry-gog-bdag",
+          "kind": "HEADER_PUNCTUATION_OMITTED",
+          "expected": "Γώγ, ὁ,",
+          "actual": "Γώγ, ὁ",
+          "note": "vírgula final suprimida; indecl. consta nos metadados"
+        }
+      ],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 76,
+      "path": "lexicons/bdag-part-0076.js",
+      "sha": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "rows": 20,
+      "cards": 20,
+      "sourceLines": 20,
+      "firstOrdinal": 1726,
+      "lastOrdinal": 1745,
+      "allRecordsConfronted": true,
+      "c72": 76,
+      "c72LiteralMisses": 1,
+      "affectedRecords": 1,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 77,
+      "path": "lexicons/bdag-part-0077.js",
+      "sha": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "rows": 20,
+      "cards": 20,
+      "sourceLines": 20,
+      "firstOrdinal": 1746,
+      "lastOrdinal": 1765,
+      "allRecordsConfronted": true,
+      "c72": 114,
+      "c72LiteralMisses": 1,
+      "affectedRecords": 1,
+      "structuralAlerts": [],
+      "historicalFindings": [
+        {
+          "ordinal": 1764,
+          "line": 25466,
+          "id": "entry-deisidaimon-bdag",
+          "kind": "C72_MORPHOLOGY_IN_HEADER",
+          "expected": "δεισιδαίμων, ον,",
+          "actual": "δεισιδαίμων, ον, genitivo ονος",
+          "c72": "ονος",
+          "note": "gen. ονος está em c72 negrito imediatamente após c71; expansão editorial do título comprovada"
+        }
+      ],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 78,
+      "path": "lexicons/bdag-part-0078.js",
+      "sha": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "rows": 20,
+      "cards": 20,
+      "sourceLines": 20,
+      "firstOrdinal": 1766,
+      "lastOrdinal": 1785,
+      "allRecordsConfronted": true,
+      "c72": 53,
+      "c72LiteralMisses": 1,
+      "affectedRecords": 1,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "records": [
+    {
+      "seriesId": "F04-HIST-1706",
+      "ordinal": 1706,
+      "line": 25085,
+      "sourceParts": [
+        "Γώγ, ὁ,"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 1,
+      "id": "entry-gog-bdag",
+      "rowId": "entry-gog-bdag",
+      "rowLemma": "Γώγ, ὁ",
+      "cardLemma": "Γώγ, ὁ",
+      "sourceHeader": "Γώγ, ὁ,",
+      "metadata": "⟦Gṓg⟧·nome próprio masculino indeclinável",
+      "historicalMetadata": "⟦Gṓg⟧·nome próprio masculino indeclinável",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1706,
+          "line": 25085,
+          "id": "entry-gog-bdag",
+          "expected": "ὁ,",
+          "status": "HEADER_PUNCTUATION_OMITTED",
+          "detail": "vírgula final suprimida; indecl. consta nos metadados"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "HEADER_PUNCTUATION_OMITTED",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": false,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ωγ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ωγ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [
+        {
+          "ordinal": 1706,
+          "line": 25085,
+          "id": "entry-gog-bdag",
+          "kind": "HEADER_PUNCTUATION_OMITTED",
+          "expected": "Γώγ, ὁ,",
+          "actual": "Γώγ, ὁ",
+          "note": "vírgula final suprimida; indecl. consta nos metadados"
+        }
+      ],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1707",
+      "ordinal": 1707,
+      "line": 25089,
+      "sourceParts": [
+        "γωνία",
+        ", ας, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 10,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 2,
+      "id": "entry-gonia-bdag",
+      "rowId": "entry-gonia-bdag",
+      "rowLemma": "γωνία, ας, ἡ",
+      "cardLemma": "γωνία, ας, ἡ",
+      "sourceHeader": "γωνία, ας, ἡ",
+      "metadata": "⟦gōnía⟧·substantivo feminino",
+      "historicalMetadata": "⟦gōnía⟧·substantivo feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1707,
+          "line": 25089,
+          "id": "entry-gonia-bdag",
+          "expected": "ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "γόνυ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "γωνία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τῶν πλατειῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κεφαλὴ γωνίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κεφαλή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "αἱ τέσσαρες γωνίαι τῆς γῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐν ταῖς δ’ γωνίαις τ. οὐρανοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μέχρι γωνίας τῆς οἰκίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "βίον βιῶναι ἐν γωνίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "κατὰ γωνίαν προφητεύειν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "γωνία",
+            ", ας, ἡ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1708",
+      "ordinal": 1708,
+      "line": 25097,
+      "sourceParts": [
+        "δ´"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 3,
+      "id": "entry-delta-four-bdag",
+      "rowId": "entry-delta-four-bdag",
+      "rowLemma": "δ´",
+      "cardLemma": "δ´",
+      "sourceHeader": "δ´",
+      "metadata": "⟦d´⟧·sinal numeral",
+      "historicalMetadata": "⟦d´⟧·sinal numeral",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τέσσαρες:",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "τετάρτη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν τῷ δ´ τῆς ἐξηγήσεως τῶν κυριακῶν λόγων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1709",
+      "ordinal": 1709,
+      "line": 25101,
+      "sourceParts": [
+        "Δαβίδ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 4,
+      "id": "entry-dabid-bdag",
+      "rowId": "entry-dabid-bdag",
+      "rowLemma": "Δαβίδ",
+      "cardLemma": "Δαβίδ",
+      "sourceHeader": "Δαβίδ",
+      "metadata": "⟦Dabíd⟧·nome próprio; remissão",
+      "historicalMetadata": "⟦Dabíd⟧·nome próprio; remissão",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δαυίδ.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "Δαυίδ.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalRemissions": [
+        {
+          "target": "Δαυίδ",
+          "literalPresent": true,
+          "historicalStatus": "remissão",
+          "functionalTest": false
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1710",
+      "ordinal": 1710,
+      "line": 25105,
+      "sourceParts": [
+        "Δαθάν",
+        ", ὁ"
+      ],
+      "c71": 2,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 5,
+      "id": "entry-dathan-bdag",
+      "rowId": "entry-dathan-bdag",
+      "rowLemma": "Δαθάν, ὁ",
+      "cardLemma": "Δαθάν, ὁ",
+      "sourceHeader": "Δαθάν, ὁ",
+      "metadata": "⟦Dathán⟧·nome próprio masculino indeclinável",
+      "historicalMetadata": "⟦Dathán⟧·nome próprio masculino indeclinável",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1710,
+          "line": 25105,
+          "id": "entry-dathan-bdag",
+          "expected": "ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δαθάμης, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἀβ(ε)ιρών",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "Δαθάν",
+            ", ὁ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1711",
+      "ordinal": 1711,
+      "line": 25109,
+      "sourceParts": [
+        "δαιμονιάζομαι"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 6,
+      "id": "entry-daimoniazomai-bdag",
+      "rowId": "entry-daimoniazomai-bdag",
+      "rowLemma": "δαιμονιάζομαι",
+      "cardLemma": "δαιμονιάζομαι",
+      "sourceHeader": "δαιμονιάζομαι",
+      "metadata": "⟦daimoniázomai⟧·verbo; forma variante",
+      "historicalMetadata": "⟦daimoniázomai⟧·verbo; forma variante",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δαιμονίζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1712",
+      "ordinal": 1712,
+      "line": 25113,
+      "sourceParts": [
+        "δαιμονίζομαι"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 7,
+      "id": "entry-daimonizomai-bdag",
+      "rowId": "entry-daimonizomai-bdag",
+      "rowLemma": "δαιμονίζομαι",
+      "cardLemma": "δαιμονίζομαι",
+      "sourceHeader": "δαιμονίζομαι",
+      "metadata": "⟦daimonízomai⟧·verbo médio-passivo",
+      "historicalMetadata": "⟦daimonízomai⟧·verbo médio-passivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δαιμονισθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δαιμόνιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δαίμων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κακῶς δαιμονίζεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὁ δαιμονιζομένους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δαιμονιαζομένους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δαιμονιαζο̣μένους καθα[ρίζων]",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δαιμονισθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1713",
+      "ordinal": 1713,
+      "line": 25117,
+      "sourceParts": [
+        "δαιμονικός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 8,
+      "id": "entry-daimonikos-bdag",
+      "rowId": "entry-daimonikos-bdag",
+      "rowLemma": "δαιμονικός, ή, όν",
+      "cardLemma": "δαιμονικός, ή, όν",
+      "sourceHeader": "δαιμονικός, ή, όν",
+      "metadata": "⟦daimonikós⟧·adjetivo",
+      "historicalMetadata": "⟦daimonikós⟧·adjetivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1713,
+          "line": 25117,
+          "id": "entry-daimonikos-bdag",
+          "expected": "ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀσώματος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δαίμων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1714",
+      "ordinal": 1714,
+      "line": 25122,
+      "sourceParts": [
+        "δαιμόνιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 9,
+      "id": "entry-daimonion-bdag",
+      "rowId": "entry-daimonion-bdag",
+      "rowLemma": "δαιμόνιον, ου, τό",
+      "cardLemma": "δαιμόνιον, ου, τό",
+      "sourceHeader": "δαιμόνιον, ου, τό",
+      "metadata": "⟦daimónion⟧·substantivo neutro",
+      "historicalMetadata": "⟦daimónion⟧·substantivo neutro",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1714,
+          "line": 25122,
+          "id": "entry-daimonion-bdag",
+          "expected": "ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δαιμόνιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δαιμόνιον πνεῦμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δαιμον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δαιμόνιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὸ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1715",
+      "ordinal": 1715,
+      "line": 25133,
+      "sourceParts": [
+        "δαιμονιώδης, ες"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 10,
+      "id": "entry-daimoniodes-bdag",
+      "rowId": "entry-daimoniodes-bdag",
+      "rowLemma": "δαιμονιώδης, ες",
+      "cardLemma": "δαιμονιώδης, ες",
+      "sourceHeader": "δαιμονιώδης, ες",
+      "metadata": "⟦daimoniṓdēs⟧·adjetivo",
+      "historicalMetadata": "⟦daimoniṓdēs⟧·adjetivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1715,
+          "line": 25133,
+          "id": "entry-daimoniodes-bdag",
+          "expected": "ες",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "φάντασμα δαιμονιῶδες ὑπὸ τῆς Ἑκάτης πεμπόμενον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄνωθεν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1716",
+      "ordinal": 1716,
+      "line": 25137,
+      "sourceParts": [
+        "δαίμων",
+        ", ονος, ὁ"
+      ],
+      "c71": 2,
+      "c72Count": 11,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 11,
+      "id": "entry-daimon-bdag",
+      "rowId": "entry-daimon-bdag",
+      "rowLemma": "δαίμων, ονος, ὁ",
+      "cardLemma": "δαίμων, ονος, ὁ",
+      "sourceHeader": "δαίμων, ονος, ὁ",
+      "metadata": "⟦daímōn⟧·substantivo masculino",
+      "historicalMetadata": "⟦daímōn⟧·substantivo masculino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1716,
+          "line": 25137,
+          "id": "entry-daimon-bdag",
+          "expected": "ονος, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θεός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἥρως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ. κακός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πονηρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πονηρὸς δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "βρόχος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐκβάλλειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "πονηρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "δαιμόνιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "δύο δαιμονιζόμενοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "Δαίμων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δαίμων",
+            ", ονος, ὁ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1717",
+      "ordinal": 1717,
+      "line": 25141,
+      "sourceParts": [
+        "δαίρω"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 12,
+      "id": "entry-dairo-bdag",
+      "rowId": "entry-dairo-bdag",
+      "rowLemma": "δαίρω",
+      "cardLemma": "δαίρω",
+      "sourceHeader": "δαίρω",
+      "metadata": "⟦daírō⟧·verbo; forma textual discutida",
+      "historicalMetadata": "⟦daírō⟧·verbo; forma textual discutida",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέρω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δαιρόμενα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δερόμενα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δαιρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δερ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δηρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐδηρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δειρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐδειρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "δέρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1718",
+      "ordinal": 1718,
+      "line": 25146,
+      "sourceParts": [
+        "δάκνω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 13,
+      "id": "entry-dakno-bdag",
+      "rowId": "entry-dakno-bdag",
+      "rowLemma": "δάκνω",
+      "cardLemma": "δάκνω",
+      "sourceHeader": "δάκνω",
+      "metadata": "⟦dáknō⟧·verbo",
+      "historicalMetadata": "⟦dáknō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δήξομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔδακον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδήχθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δηχθῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δεδηγμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1719",
+      "ordinal": 1719,
+      "line": 25157,
+      "sourceParts": [
+        "δάκρυον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 14,
+      "id": "entry-dakryon-bdag",
+      "rowId": "entry-dakryon-bdag",
+      "rowLemma": "δάκρυον, ου, τό",
+      "cardLemma": "δάκρυον, ου, τό",
+      "sourceHeader": "δάκρυον, ου, τό",
+      "metadata": "⟦dákryon⟧·substantivo neutro",
+      "historicalMetadata": "⟦dákryon⟧·substantivo neutro",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1719,
+          "line": 25157,
+          "id": "entry-dakryon-bdag",
+          "expected": "ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δάκρυσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δάκρυ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δακρύοις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μετὰ δακρύων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "διὰ πολλῶν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "διά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τί ταῖς ἐπιστολαῖς τῶν δακρύων ἐγχεῖς;",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δάκρυ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1720",
+      "ordinal": 1720,
+      "line": 25161,
+      "sourceParts": [
+        "δακρύω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 15,
+      "id": "entry-dakryo-bdag",
+      "rowId": "entry-dakryo-bdag",
+      "rowLemma": "δακρύω",
+      "cardLemma": "δακρύω",
+      "sourceHeader": "δακρύω",
+      "metadata": "⟦dakrýō⟧·verbo",
+      "historicalMetadata": "⟦dakrýō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δακρύσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδάκρυσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδάκρυσεν ὁ Ἰησοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὁ πρεσβύτης ἐδάκρυσε",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1721",
+      "ordinal": 1721,
+      "line": 25165,
+      "sourceParts": [
+        "δακτύλιος",
+        ", ου, ὁ"
+      ],
+      "c71": 2,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 16,
+      "id": "entry-daktylios-bdag",
+      "rowId": "entry-daktylios-bdag",
+      "rowLemma": "δακτύλιος, ου, ὁ",
+      "cardLemma": "δακτύλιος, ου, ὁ",
+      "sourceHeader": "δακτύλιος, ου, ὁ",
+      "metadata": "⟦daktýlios⟧·substantivo masculino",
+      "historicalMetadata": "⟦daktýlios⟧·substantivo masculino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1721,
+          "line": 25165,
+          "id": "entry-daktylios-bdag",
+          "expected": "ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὸ δακτύλιον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δακτύλιος",
+            ", ου, ὁ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1722",
+      "ordinal": 1722,
+      "line": 25169,
+      "sourceParts": [
+        "δάκτυλος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 17,
+      "id": "entry-daktylos-bdag",
+      "rowId": "entry-daktylos-bdag",
+      "rowLemma": "δάκτυλος, ου, ὁ",
+      "cardLemma": "δάκτυλος, ου, ὁ",
+      "sourceHeader": "δάκτυλος, ου, ὁ",
+      "metadata": "⟦dáktylos⟧·substantivo masculino",
+      "historicalMetadata": "⟦dáktylos⟧·substantivo masculino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1722,
+          "line": 25169,
+          "id": "entry-daktylos-bdag",
+          "expected": "ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "βαλεῖν τὸν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τοὺς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "φέρε τὸν δ. σου ὧδε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄκρῳ δακτύλῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἄκρον τοῦ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἄκροις τ. δακτύλοις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κατὰ τοῦ δ. τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "γεγραμμένας τῷ δ. τῆς χειρὸς τοῦ κυρίου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1723",
+      "ordinal": 1723,
+      "line": 25173,
+      "sourceParts": [
+        "Δαλμανουθά, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 18,
+      "id": "entry-dalmanoutha-bdag",
+      "rowId": "entry-dalmanoutha-bdag",
+      "rowLemma": "Δαλμανουθά, ἡ",
+      "cardLemma": "Δαλμανουθά, ἡ",
+      "sourceHeader": "Δαλμανουθά, ἡ",
+      "metadata": "⟦Dalmanouthá⟧·nome próprio feminino indeclinável",
+      "historicalMetadata": "⟦Dalmanouthá⟧·nome próprio feminino indeclinável",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1723,
+          "line": 25173,
+          "id": "entry-dalmanoutha-bdag",
+          "expected": "ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1724",
+      "ordinal": 1724,
+      "line": 25177,
+      "sourceParts": [
+        "Δαλματία",
+        ", ας, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 19,
+      "id": "entry-dalmatia-bdag",
+      "rowId": "entry-dalmatia-bdag",
+      "rowLemma": "Δαλματία, ας, ἡ",
+      "cardLemma": "Δαλματία, ας, ἡ",
+      "sourceHeader": "Δαλματία, ας, ἡ",
+      "metadata": "⟦Dalmatía⟧·nome próprio feminino",
+      "historicalMetadata": "⟦Dalmatía⟧·nome próprio feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1724,
+          "line": 25177,
+          "id": "entry-dalmatia-bdag",
+          "expected": "ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ἴσσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατὰ Δαλματίαν καὶ Ἰλλυρίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Δελματίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "Δαλματία",
+            ", ας, ἡ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1725",
+      "ordinal": 1725,
+      "line": 25182,
+      "sourceParts": [
+        "δαμάζω"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0075.js",
+      "blob": "ff1c41573e0f14cc00dbeaff2e4d90eeb3639737",
+      "card": 20,
+      "id": "entry-damazo-bdag",
+      "rowId": "entry-damazo-bdag",
+      "rowLemma": "δαμάζω",
+      "cardLemma": "δαμάζω",
+      "sourceHeader": "δαμάζω",
+      "metadata": "⟦damázō⟧·verbo",
+      "historicalMetadata": "⟦damázō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δαμάσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ζει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδάμασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐδάμασσεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δεδάμασται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δαμῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1726",
+      "ordinal": 1726,
+      "line": 25193,
+      "sourceParts": [
+        "δάμαλις",
+        ", εως, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 1,
+      "id": "entry-damalis-bdag",
+      "rowId": "entry-damalis-bdag",
+      "rowLemma": "δάμαλις, εως, ἡ",
+      "cardLemma": "δάμαλις, εως, ἡ",
+      "sourceHeader": "δάμαλις, εως, ἡ",
+      "metadata": "⟦dámalis⟧·substantivo feminino",
+      "historicalMetadata": "⟦dámalis⟧·substantivo feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1726,
+          "line": 25193,
+          "id": "entry-damalis-bdag",
+          "expected": "εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δαμάλιδος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δάμνημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δάμαλις",
+            ", εως, ἡ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1727",
+      "ordinal": 1727,
+      "line": 25197,
+      "sourceParts": [
+        "Δάμαρις, ιδος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 2,
+      "id": "entry-damaris-bdag",
+      "rowId": "entry-damaris-bdag",
+      "rowLemma": "Δάμαρις, ιδος, ἡ",
+      "cardLemma": "Δάμαρις, ιδος, ἡ",
+      "sourceHeader": "Δάμαρις, ιδος, ἡ",
+      "metadata": "⟦Dámaris⟧·nome próprio feminino",
+      "historicalMetadata": "⟦Dámaris⟧·nome próprio feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1727,
+          "line": 25197,
+          "id": "entry-damaris-bdag",
+          "expected": "ιδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "[Δ]άμαλις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1728",
+      "ordinal": 1728,
+      "line": 25201,
+      "sourceParts": [
+        "Δαμᾶς",
+        ", ᾶ, ὁ"
+      ],
+      "c71": 2,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 3,
+      "id": "entry-damas-bdag",
+      "rowId": "entry-damas-bdag",
+      "rowLemma": "Δαμᾶς, ᾶ, ὁ",
+      "cardLemma": "Δαμᾶς, ᾶ, ὁ",
+      "sourceHeader": "Δαμᾶς, ᾶ, ὁ",
+      "metadata": "⟦Damâs⟧·nome próprio masculino",
+      "historicalMetadata": "⟦Damâs⟧·nome próprio masculino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1728,
+          "line": 25201,
+          "id": "entry-damas-bdag",
+          "expected": "ᾶ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δημᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "Δαμᾶς",
+            ", ᾶ, ὁ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1729",
+      "ordinal": 1729,
+      "line": 25205,
+      "sourceParts": [
+        "Δαμασκηνός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 4,
+      "id": "entry-damaskenos-bdag",
+      "rowId": "entry-damaskenos-bdag",
+      "rowLemma": "Δαμασκηνός, ή, όν",
+      "cardLemma": "Δαμασκηνός, ή, όν",
+      "sourceHeader": "Δαμασκηνός, ή, όν",
+      "metadata": "⟦Damaskēnós⟧·adjetivo gentílico",
+      "historicalMetadata": "⟦Damaskēnós⟧·adjetivo gentílico",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1729,
+          "line": 25205,
+          "id": "entry-damaskenos-bdag",
+          "expected": "ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Δ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1730",
+      "ordinal": 1730,
+      "line": 25209,
+      "sourceParts": [
+        "Δαμασκός, οῦ, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 5,
+      "id": "entry-damaskos-bdag",
+      "rowId": "entry-damaskos-bdag",
+      "rowLemma": "Δαμασκός, οῦ, ἡ",
+      "cardLemma": "Δαμασκός, οῦ, ἡ",
+      "sourceHeader": "Δαμασκός, οῦ, ἡ",
+      "metadata": "⟦Damaskós⟧·nome próprio feminino",
+      "historicalMetadata": "⟦Damaskós⟧·nome próprio feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1730,
+          "line": 25209,
+          "id": "entry-damaskos-bdag",
+          "expected": "οῦ, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": ". τῆς Συρίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Ἁρέτας",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1731",
+      "ordinal": 1731,
+      "line": 25213,
+      "sourceParts": [
+        "Δάν, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 6,
+      "id": "entry-dan-bdag",
+      "rowId": "entry-dan-bdag",
+      "rowLemma": "Δάν, ὁ",
+      "cardLemma": "Δάν, ὁ",
+      "sourceHeader": "Δάν, ὁ",
+      "metadata": "⟦Dán⟧·nome próprio masculino indeclinável",
+      "historicalMetadata": "⟦Dán⟧·nome próprio masculino indeclinável",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1731,
+          "line": 25213,
+          "id": "entry-dan-bdag",
+          "expected": "ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δάν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Δάνος, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Γάδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὴν φυλὴν Δὰν καὶ τοῦ Γάδ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1732",
+      "ordinal": 1732,
+      "line": 25217,
+      "sourceParts": [
+        "Δαναί̈δες, ων, αἱ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 7,
+      "id": "entry-danaides-bdag",
+      "rowId": "entry-danaides-bdag",
+      "rowLemma": "Δαναί̈δες, ων, αἱ",
+      "cardLemma": "Δαναί̈δες, ων, αἱ",
+      "sourceHeader": "Δαναί̈δες, ων, αἱ",
+      "metadata": "⟦Danaḯdes⟧·nome próprio feminino plural",
+      "historicalMetadata": "⟦Danaḯdes⟧·nome próprio feminino plural",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1732,
+          "line": 25217,
+          "id": "entry-danaides-bdag",
+          "expected": "ων, αἱ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δαναί̈δες κ. Δίρκαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1733",
+      "ordinal": 1733,
+      "line": 25222,
+      "sourceParts": [
+        "δαν(ε)ίζω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 8,
+      "id": "entry-daneizo-bdag",
+      "rowId": "entry-daneizo-bdag",
+      "rowLemma": "δαν(ε)ίζω",
+      "cardLemma": "δαν(ε)ίζω",
+      "sourceHeader": "δαν(ε)ίζω",
+      "metadata": "⟦dan(e)ízō⟧·verbo",
+      "historicalMetadata": "⟦dan(e)ízō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δανιῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδάνισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδανισάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1734",
+      "ordinal": 1734,
+      "line": 25233,
+      "sourceParts": [
+        "δάν(ε)ιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 9,
+      "id": "entry-daneion-bdag",
+      "rowId": "entry-daneion-bdag",
+      "rowLemma": "δάν(ε)ιον, ου, τό",
+      "cardLemma": "δάν(ε)ιον, ου, τό",
+      "sourceHeader": "δάν(ε)ιον, ου, τό",
+      "metadata": "⟦dán(e)ion⟧·substantivo neutro",
+      "historicalMetadata": "⟦dán(e)ion⟧·substantivo neutro",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1734,
+          "line": 25233,
+          "id": "entry-daneion-bdag",
+          "expected": "ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀφιέναι τὸ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δάνος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1735",
+      "ordinal": 1735,
+      "line": 25237,
+      "sourceParts": [
+        "δαν(ε)ιστής, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 10,
+      "id": "entry-daneistes-bdag",
+      "rowId": "entry-daneistes-bdag",
+      "rowLemma": "δαν(ε)ιστής, οῦ, ὁ",
+      "cardLemma": "δαν(ε)ιστής, οῦ, ὁ",
+      "sourceHeader": "δαν(ε)ιστής, οῦ, ὁ",
+      "metadata": "⟦dan(e)istḗs⟧·substantivo masculino",
+      "historicalMetadata": "⟦dan(e)istḗs⟧·substantivo masculino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1735,
+          "line": 25237,
+          "id": "entry-daneistes-bdag",
+          "expected": "οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χρεοφειλέτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δάνος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1736",
+      "ordinal": 1736,
+      "line": 25241,
+      "sourceParts": [
+        "Δανιήλ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 11,
+      "id": "entry-daniel-bdag",
+      "rowId": "entry-daniel-bdag",
+      "rowLemma": "Δανιήλ, ὁ",
+      "cardLemma": "Δανιήλ, ὁ",
+      "sourceHeader": "Δανιήλ, ὁ",
+      "metadata": "⟦Daniḗl⟧·nome próprio masculino indeclinável",
+      "historicalMetadata": "⟦Daniḗl⟧·nome próprio masculino indeclinável",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1736,
+          "line": 25241,
+          "id": "entry-daniel-bdag",
+          "expected": "ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δανίηλος, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1737",
+      "ordinal": 1737,
+      "line": 25246,
+      "sourceParts": [
+        "δαπανάω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 12,
+      "id": "entry-dapanao-bdag",
+      "rowId": "entry-dapanao-bdag",
+      "rowLemma": "δαπανάω",
+      "cardLemma": "δαπανάω",
+      "sourceHeader": "δαπανάω",
+      "metadata": "⟦dapanáō⟧·verbo",
+      "historicalMetadata": "⟦dapanáō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δάπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δαπάνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δαπανήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐδαπάνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δαπάνησον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐδαπανήθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δεδαπανηνένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1738",
+      "ordinal": 1738,
+      "line": 25257,
+      "sourceParts": [
+        "δαπάνη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 13,
+      "id": "entry-dapane-bdag",
+      "rowId": "entry-dapane-bdag",
+      "rowLemma": "δαπάνη, ης, ἡ",
+      "cardLemma": "δαπάνη, ης, ἡ",
+      "sourceHeader": "δαπάνη, ης, ἡ",
+      "metadata": "⟦dapánē⟧·substantivo feminino",
+      "historicalMetadata": "⟦dapánē⟧·substantivo feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1738,
+          "line": 25257,
+          "id": "entry-dapane-bdag",
+          "expected": "ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ψηφίζειν τὴν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "συνοψίζειν τὴν ποσότητα τῆς δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ[απ]ά̣νη̣ς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δάπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1739",
+      "ordinal": 1739,
+      "line": 25261,
+      "sourceParts": [
+        "δασύπους, οδος, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 14,
+      "id": "entry-dasypous-bdag",
+      "rowId": "entry-dasypous-bdag",
+      "rowLemma": "δασύπους, οδος, ὁ",
+      "cardLemma": "δασύπους, οδος, ὁ",
+      "sourceHeader": "δασύπους, οδος, ὁ",
+      "metadata": "⟦dasýpous⟧·substantivo masculino",
+      "historicalMetadata": "⟦dasýpous⟧·substantivo masculino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1739,
+          "line": 25261,
+          "id": "entry-dasypous-bdag",
+          "expected": "οδος, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δασύς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ποῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1740",
+      "ordinal": 1740,
+      "line": 25265,
+      "sourceParts": [
+        "Δαυίδ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 21,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 15,
+      "id": "entry-dauid-bdag",
+      "rowId": "entry-dauid-bdag",
+      "rowLemma": "Δαυίδ, ὁ",
+      "cardLemma": "Δαυίδ, ὁ",
+      "sourceHeader": "Δαυίδ, ὁ",
+      "metadata": "⟦Dauíd⟧·nome próprio masculino indeclinável",
+      "historicalMetadata": "⟦Dauíd⟧·nome próprio masculino indeclinável",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1740,
+          "line": 25265,
+          "id": "entry-dauid-bdag",
+          "expected": "ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δαυείδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Δαβίδ,",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 3,
+          "form": "Δᾱδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Δαβίδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Δαβίδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Δαυίδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Δαυείδ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "Δαυίδης, ου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Δαβίδης)",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "υἱὸς Δ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐκ σπέρματος Δ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐκ γένους Δ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἕως τῶν ἡμερῶν Δ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἡ ῥίζα Δ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ῥίζα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "λίμνη τοῦ Δ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "λίμνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "μεμαρτυρημένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "ἐκλεκτός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "ἄμπελος Δ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "ἄμπελος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1741",
+      "ordinal": 1741,
+      "line": 25269,
+      "sourceParts": [
+        "δαφνιδέα, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 16,
+      "id": "entry-daphnidea-bdag",
+      "rowId": "entry-daphnidea-bdag",
+      "rowLemma": "δαφνιδέα, ας, ἡ",
+      "cardLemma": "δαφνιδέα, ας, ἡ",
+      "sourceHeader": "δαφνιδέα, ας, ἡ",
+      "metadata": "⟦daphnidéa⟧·substantivo feminino",
+      "historicalMetadata": "⟦daphnidéa⟧·substantivo feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1741,
+          "line": 25269,
+          "id": "entry-daphnidea-bdag",
+          "expected": "ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δαφνηδαία",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1742",
+      "ordinal": 1742,
+      "line": 25273,
+      "sourceParts": [
+        "Δάφνος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 17,
+      "id": "entry-daphnos-bdag",
+      "rowId": "entry-daphnos-bdag",
+      "rowLemma": "Δάφνος, ου, ὁ",
+      "cardLemma": "Δάφνος, ου, ὁ",
+      "sourceHeader": "Δάφνος, ου, ὁ",
+      "metadata": "⟦Dáphnos⟧·nome próprio masculino",
+      "historicalMetadata": "⟦Dáphnos⟧·nome próprio masculino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1742,
+          "line": 25273,
+          "id": "entry-daphnos-bdag",
+          "expected": "ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1743",
+      "ordinal": 1743,
+      "line": 25278,
+      "sourceParts": [
+        "δέ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 18,
+      "id": "entry-de-particle-bdag",
+      "rowId": "entry-de-particle-bdag",
+      "rowLemma": "δέ",
+      "cardLemma": "δέ",
+      "sourceHeader": "δέ",
+      "metadata": "⟦dé⟧·partícula conjuntiva",
+      "historicalMetadata": "⟦dé⟧·partícula conjuntiva",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1744",
+      "ordinal": 1744,
+      "line": 25316,
+      "sourceParts": [
+        "δεδώκει"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 19,
+      "id": "entry-dedokei-bdag",
+      "rowId": "entry-dedokei-bdag",
+      "rowLemma": "δεδώκει",
+      "cardLemma": "δεδώκει",
+      "sourceHeader": "δεδώκει",
+      "metadata": "⟦dedṓkei⟧·forma verbal; remissão",
+      "historicalMetadata": "⟦dedṓkei⟧·forma verbal; remissão",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δίδωμι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δίδωμι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalRemissions": [
+        {
+          "target": "δίδωμι",
+          "literalPresent": true,
+          "historicalStatus": "remissão",
+          "functionalTest": false
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1745",
+      "ordinal": 1745,
+      "line": 25320,
+      "sourceParts": [
+        "δέησις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 17,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0076.js",
+      "blob": "72196392ec2e62ba1c2146f32cabb11fe3556b67",
+      "card": 20,
+      "id": "entry-deesis-bdag",
+      "rowId": "entry-deesis-bdag",
+      "rowLemma": "δέησις, εως, ἡ",
+      "cardLemma": "δέησις, εως, ἡ",
+      "sourceHeader": "δέησις, εως, ἡ",
+      "metadata": "⟦déēsis⟧·substantivo feminino",
+      "historicalMetadata": "⟦déēsis⟧·substantivo feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1745,
+          "line": 25320,
+          "id": "entry-deesis-bdag",
+          "expected": "εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱκεσία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετὰ δεήσεως καὶ ἱκετείας οὕνεκα τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "προσευχή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εὐχαὶ καὶ δεήσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πᾶσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δέησιν καὶ προσευχὴν καὶ ἔντευξιν καὶ εὐχαριστίαν ἀναπεμτέον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "προσκαρτέρησις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἱκετηρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐν δεήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "δ. ποιεῖσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἔνθα σπονδάς τε καὶ δεήσεις ποιησάμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἀναφέρειν δέησιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἐν δεήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ὑπέρ τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "περί τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "πολὺ ἰσχύει δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "δέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1746",
+      "ordinal": 1746,
+      "line": 25325,
+      "sourceParts": [
+        "δεῖ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 1,
+      "id": "entry-dei-bdag",
+      "rowId": "entry-dei-bdag",
+      "rowLemma": "δεῖ",
+      "cardLemma": "δεῖ",
+      "sourceHeader": "δεῖ",
+      "metadata": "⟦deî⟧·verbo impessoal",
+      "historicalMetadata": "⟦deî⟧·verbo impessoal",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὸ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δέῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἔδει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δεήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1747",
+      "ordinal": 1747,
+      "line": 25361,
+      "sourceParts": [
+        "δεῖγμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 2,
+      "id": "entry-deigma-bdag",
+      "rowId": "entry-deigma-bdag",
+      "rowLemma": "δεῖγμα, ατος, τό",
+      "cardLemma": "δεῖγμα, ατος, τό",
+      "sourceHeader": "δεῖγμα, ατος, τό",
+      "metadata": "⟦deîgma⟧·substantivo neutro",
+      "historicalMetadata": "⟦deîgma⟧·substantivo neutro",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1747,
+          "line": 25361,
+          "id": "entry-deigma-bdag",
+          "expected": "ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1748",
+      "ordinal": 1748,
+      "line": 25372,
+      "sourceParts": [
+        "δειγματίζω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 3,
+      "id": "entry-deigmatizo-bdag",
+      "rowId": "entry-deigmatizo-bdag",
+      "rowLemma": "δειγματίζω",
+      "cardLemma": "δειγματίζω",
+      "sourceHeader": "δειγματίζω",
+      "metadata": "⟦deigmatízō⟧·verbo",
+      "historicalMetadata": "⟦deigmatízō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδειγμάτισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δειγματισμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δείκνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1749",
+      "ordinal": 1749,
+      "line": 25377,
+      "sourceParts": [
+        "δείκνυμι"
+      ],
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 4,
+      "id": "entry-deiknymi-bdag",
+      "rowId": "entry-deiknymi-bdag",
+      "rowLemma": "δείκνυμι",
+      "cardLemma": "δείκνυμι",
+      "sourceHeader": "δείκνυμι",
+      "metadata": "⟦deíknymi⟧·verbo",
+      "historicalMetadata": "⟦deíknymi⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δείξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔδειξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δεῖξον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δέδειχα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δειχθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐδείχθητε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δειχθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δειχθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "δέδεικται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "δεδειγμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "δεικνύω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1750",
+      "ordinal": 1750,
+      "line": 25388,
+      "sourceParts": [
+        "δειλαίνω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 5,
+      "id": "entry-deilaino-bdag",
+      "rowId": "entry-deilaino-bdag",
+      "rowLemma": "δειλαίνω",
+      "cardLemma": "δειλαίνω",
+      "sourceHeader": "δειλαίνω",
+      "metadata": "⟦deilaínō⟧·verbo",
+      "historicalMetadata": "⟦deilaínō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δειλανθῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μηδὲν δειλαινόμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δείδω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1751",
+      "ordinal": 1751,
+      "line": 25392,
+      "sourceParts": [
+        "δειλία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 6,
+      "id": "entry-deilia-bdag",
+      "rowId": "entry-deilia-bdag",
+      "rowLemma": "δειλία, ας, ἡ",
+      "cardLemma": "δειλία, ας, ἡ",
+      "sourceHeader": "δειλία, ας, ἡ",
+      "metadata": "⟦deilía⟧·substantivo feminino",
+      "historicalMetadata": "⟦deilía⟧·substantivo feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1751,
+          "line": 25392,
+          "id": "entry-deilia-bdag",
+          "expected": "ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πνεῦμα δειλίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "διὰ τὴν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετὰ φόβου καὶ δειλίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δείδω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1752",
+      "ordinal": 1752,
+      "line": 25396,
+      "sourceParts": [
+        "δειλιάω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 7,
+      "id": "entry-deiliaō-bdag",
+      "rowId": "entry-deiliaō-bdag",
+      "rowLemma": "δειλιάω",
+      "cardLemma": "δειλιάω",
+      "sourceHeader": "δειλιάω",
+      "metadata": "⟦deiliáō⟧·verbo",
+      "historicalMetadata": "⟦deiliáō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δειλία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδειλίασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ταράσσεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δείδω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1753",
+      "ordinal": 1753,
+      "line": 25400,
+      "sourceParts": [
+        "δειλινός",
+        ", ή, όν"
+      ],
+      "c71": 2,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 8,
+      "id": "entry-deilinos-bdag",
+      "rowId": "entry-deilinos-bdag",
+      "rowLemma": "δειλινός, ή, όν",
+      "cardLemma": "δειλινός, ή, όν",
+      "sourceHeader": "δειλινός, ή, όν",
+      "metadata": "⟦deilinós⟧·adjetivo; substantivado adverbialmente",
+      "historicalMetadata": "⟦deilinós⟧·adjetivo; substantivado adverbialmente",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1753,
+          "line": 25400,
+          "id": "entry-deilinos-bdag",
+          "expected": "ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὸ δειλινόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δείελος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δειλινός",
+            ", ή, όν"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1754",
+      "ordinal": 1754,
+      "line": 25404,
+      "sourceParts": [
+        "δειλόομαι"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 9,
+      "id": "entry-deiloomai-bdag",
+      "rowId": "entry-deiloomai-bdag",
+      "rowLemma": "δειλόομαι",
+      "cardLemma": "δειλόομαι",
+      "sourceHeader": "δειλόομαι",
+      "metadata": "⟦deilóomai⟧·verbo médio-passivo",
+      "historicalMetadata": "⟦deilóomai⟧·verbo médio-passivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δειλωθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὥστε καὶ Παῦλο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ν̣ ἐκπεσεῖν της προσευχῆς διλωθέντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δείδω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1755",
+      "ordinal": 1755,
+      "line": 25408,
+      "sourceParts": [
+        "δειλός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 10,
+      "id": "entry-deilos-bdag",
+      "rowId": "entry-deilos-bdag",
+      "rowLemma": "δειλός, ή, όν",
+      "cardLemma": "δειλός, ή, όν",
+      "sourceHeader": "δειλός, ή, όν",
+      "metadata": "⟦deilós⟧·adjetivo",
+      "historicalMetadata": "⟦deilós⟧·adjetivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1755,
+          "line": 25408,
+          "id": "entry-deilos-bdag",
+          "expected": "ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄπιστος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τί δέδοικας, ὦ δειλέ;",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὀλιγόπιστος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πίστις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δείδω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1756",
+      "ordinal": 1756,
+      "line": 25412,
+      "sourceParts": [
+        "δεῖνα",
+        ", ὁ, ἡ, τό"
+      ],
+      "c71": 2,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 11,
+      "id": "entry-deina-bdag",
+      "rowId": "entry-deina-bdag",
+      "rowLemma": "δεῖνα, ὁ, ἡ, τό",
+      "cardLemma": "δεῖνα, ὁ, ἡ, τό",
+      "sourceHeader": "δεῖνα, ὁ, ἡ, τό",
+      "metadata": "⟦deîna⟧·pronome indefinido; substantivado",
+      "historicalMetadata": "⟦deîna⟧·pronome indefinido; substantivado",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1756,
+          "line": 25412,
+          "id": "entry-deina-bdag",
+          "expected": "ὁ, ἡ, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δεῖνα",
+            ", ὁ, ἡ, τό"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1757",
+      "ordinal": 1757,
+      "line": 25416,
+      "sourceParts": [
+        "δεινός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 12,
+      "id": "entry-deinos-bdag",
+      "rowId": "entry-deinos-bdag",
+      "rowLemma": "δεινός, ή, όν",
+      "cardLemma": "δεινός, ή, όν",
+      "sourceHeader": "δεινός, ή, όν",
+      "metadata": "⟦deinós⟧·adjetivo",
+      "historicalMetadata": "⟦deinós⟧·adjetivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1757,
+          "line": 25416,
+          "id": "entry-deinos-bdag",
+          "expected": "ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δ. ῥήματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δεινότατος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δεινοτάτη τοῖς δούλοις τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὸ δεινόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄλλα δεινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "[[τὰ]] μὲν ὧδε δυνά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δεινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τὰ δὲ ἐκεῖ θαυμάσια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Δεινότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "Δεινότης:",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 11,
+          "form": "δείδω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1758",
+      "ordinal": 1758,
+      "line": 25420,
+      "sourceParts": [
+        "δεινῶς"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 13,
+      "id": "entry-deinos-adv-bdag",
+      "rowId": "entry-deinos-adv-bdag",
+      "rowLemma": "δεινῶς",
+      "cardLemma": "δεινῶς",
+      "sourceHeader": "δεινῶς",
+      "metadata": "⟦deinôs⟧·advérbio",
+      "historicalMetadata": "⟦deinôs⟧·advérbio",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δεινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βασανιζόμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ υἱός μου ἀσθενεῖ δεινῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταφθαρῆναι δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δ. ἐνέχειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δαπανᾶσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1759",
+      "ordinal": 1759,
+      "line": 25424,
+      "sourceParts": [
+        "δειπνέω"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 14,
+      "id": "entry-deipneo-bdag",
+      "rowId": "entry-deipneo-bdag",
+      "rowLemma": "δειπνέω",
+      "cardLemma": "δειπνέω",
+      "sourceHeader": "δειπνέω",
+      "metadata": "⟦deipnéō⟧·verbo",
+      "historicalMetadata": "⟦deipnéō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δειπνήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδείπνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δεῖπνον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μετὰ τὸ δειπνῆσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δ. ῥήματα κυρίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δεῖπνον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1760",
+      "ordinal": 1760,
+      "line": 25428,
+      "sourceParts": [
+        "δειπνοκλήτωρ",
+        ", ορος, ὁ"
+      ],
+      "c71": 2,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 15,
+      "id": "entry-deipnokletor-bdag",
+      "rowId": "entry-deipnokletor-bdag",
+      "rowLemma": "δειπνοκλήτωρ, ορος, ὁ",
+      "cardLemma": "δειπνοκλήτωρ, ορος, ὁ",
+      "sourceHeader": "δειπνοκλήτωρ, ορος, ὁ",
+      "metadata": "⟦deipnoklḗtōr⟧·substantivo masculino",
+      "historicalMetadata": "⟦deipnoklḗtōr⟧·substantivo masculino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1760,
+          "line": 25428,
+          "id": "entry-deipnokletor-bdag",
+          "expected": "ορος, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδέατρος [ἐλέατρος]",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καλεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δεῖπνον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δειπνοκλήτωρ",
+            ", ορος, ὁ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1761",
+      "ordinal": 1761,
+      "line": 25433,
+      "sourceParts": [
+        "δεῖπνον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 16,
+      "id": "entry-deipnon-bdag",
+      "rowId": "entry-deipnon-bdag",
+      "rowLemma": "δεῖπνον, ου, τό",
+      "cardLemma": "δεῖπνον, ου, τό",
+      "sourceHeader": "δεῖπνον, ου, τό",
+      "metadata": "⟦deîpnon⟧·substantivo neutro",
+      "historicalMetadata": "⟦deîpnon⟧·substantivo neutro",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1761,
+          "line": 25433,
+          "id": "entry-deipnon-bdag",
+          "expected": "ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δειπνέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄριστον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1762",
+      "ordinal": 1762,
+      "line": 25450,
+      "sourceParts": [
+        "δεῖπνος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 17,
+      "id": "entry-deipnos-bdag",
+      "rowId": "entry-deipnos-bdag",
+      "rowLemma": "δεῖπνος, ου, ὁ",
+      "cardLemma": "δεῖπνος, ου, ὁ",
+      "sourceHeader": "δεῖπνος, ου, ὁ",
+      "metadata": "⟦deîpnos⟧·substantivo masculino; variante",
+      "historicalMetadata": "⟦deîpnos⟧·substantivo masculino; variante",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1762,
+          "line": 25450,
+          "id": "entry-deipnos-bdag",
+          "expected": "ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μέγαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δεῖπνον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1763",
+      "ordinal": 1763,
+      "line": 25455,
+      "sourceParts": [
+        "δεισιδαιμονία",
+        ", ας, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 18,
+      "id": "entry-deisidaimonia-bdag",
+      "rowId": "entry-deisidaimonia-bdag",
+      "rowLemma": "δεισιδαιμονία, ας, ἡ",
+      "cardLemma": "δεισιδαιμονία, ας, ἡ",
+      "sourceHeader": "δεισιδαιμονία, ας, ἡ",
+      "metadata": "⟦deisidaimonía⟧·substantivo feminino",
+      "historicalMetadata": "⟦deisidaimonía⟧·substantivo feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1763,
+          "line": 25455,
+          "id": "entry-deisidaimonia-bdag",
+          "expected": "ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δεισιδαιμονία",
+            ", ας, ἡ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1764",
+      "ordinal": 1764,
+      "line": 25466,
+      "sourceParts": [
+        "δεισιδαίμων, ον,"
+      ],
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 19,
+      "id": "entry-deisidaimon-bdag",
+      "rowId": "entry-deisidaimon-bdag",
+      "rowLemma": "δεισιδαίμων, ον, genitivo ονος",
+      "cardLemma": "δεισιδαίμων, ον, genitivo ονος",
+      "sourceHeader": "δεισιδαίμων, ον,",
+      "metadata": "⟦deisidaímōn⟧·adjetivo",
+      "historicalMetadata": "⟦deisidaímōn⟧·adjetivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1764,
+          "line": 25466,
+          "id": "entry-deisidaimon-bdag",
+          "expected": "ον,",
+          "status": "C72_MORPHOLOGY_IN_HEADER",
+          "detail": "gen. ονος está em c72 negrito imediatamente após c71; expansão editorial do título comprovada"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "C72_MORPHOLOGY_IN_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": false,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ονος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δεισιδαιμονία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κόλαξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μακάριος εὐσεβὴς φίλος θεοῦ, δυστηχὴς δὲ ὁ δεισιδαίμων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πᾶσι φίλος θνητοῖς εἴς τ’ ἀθανάτους δεισιδαίμων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δεισιδαιμονεστέρους ὑμᾶς θεωρῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "εὐσεβέστατοι τ. Ἑλλήνων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Ἀθηναίοις περισσότερόν τι ἢ τοῖς ἄλλοις ἐς τὰ θεῖά ἐστι σπουδῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "δαίμων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [
+        {
+          "ordinal": 1764,
+          "line": 25466,
+          "id": "entry-deisidaimon-bdag",
+          "kind": "C72_MORPHOLOGY_IN_HEADER",
+          "expected": "δεισιδαίμων, ον,",
+          "actual": "δεισιδαίμων, ον, genitivo ονος",
+          "c72": "ονος",
+          "note": "gen. ονος está em c72 negrito imediatamente após c71; expansão editorial do título comprovada"
+        }
+      ],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1765",
+      "ordinal": 1765,
+      "line": 25470,
+      "sourceParts": [
+        "δέκα"
+      ],
+      "c71": 1,
+      "c72Count": 27,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0077.js",
+      "blob": "922464301f0a19dc3b002e30b60102962aaa8d61",
+      "card": 20,
+      "id": "entry-deka-bdag",
+      "rowId": "entry-deka-bdag",
+      "rowLemma": "δέκα",
+      "cardLemma": "δέκα",
+      "sourceHeader": "δέκα",
+      "metadata": "⟦déka⟧·numeral cardinal indeclinável",
+      "historicalMetadata": "⟦déka⟧·numeral cardinal indeclinável",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέγιστος ἀριθμὸς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὁ δέκα πυθαγορικούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν δ. χιλιάσεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δ. ἀπόστολοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἡμέρας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὀκτὼ ἢ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "θλῖψιν ἡμερῶν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δ. λόγοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "δεκαδύο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἄνδρες δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "δεκαέξ,",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἦν ἐτῶν ιϚ´",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "δέκα ἓξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "δέκα ἑπτά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἑξακόσιαι δεκαέξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἑξακόσιαι δέκα ἕξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "δεκαέξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "δέκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "δεκαοκτώ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "δ. καὶ ὀκτώ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "δεκαπέντε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "πέντε καὶ δέκα ἐτῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "ἡμ. δεκ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "πεντεκαίδεκα ἡμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 25,
+          "form": "δεκατέσσαρες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 26,
+          "form": "δέκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 27,
+          "form": "δέκα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1766",
+      "ordinal": 1766,
+      "line": 25474,
+      "sourceParts": [
+        "δεκαδύο, δεκαέξ, δεκαοκτώ, δεκαπέντε"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 1,
+      "id": "entry-dekadyo-dekaex-dekaokto-dekapente-bdag",
+      "rowId": "entry-dekadyo-dekaex-dekaokto-dekapente-bdag",
+      "rowLemma": "δεκαδύο, δεκαέξ, δεκαοκτώ, δεκαπέντε",
+      "cardLemma": "δεκαδύο, δεκαέξ, δεκαοκτώ, δεκαπέντε",
+      "sourceHeader": "δεκαδύο, δεκαέξ, δεκαοκτώ, δεκαπέντε",
+      "metadata": "⟦dekadýo, dekaéx, dekaoktṓ, dekapénte⟧·numerais; remissão",
+      "historicalMetadata": "⟦dekadýo, dekaéx, dekaoktṓ, dekapénte⟧·numerais; remissão",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέκα.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δέκα.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalRemissions": [
+        {
+          "target": "δέκα",
+          "literalPresent": true,
+          "historicalStatus": "remissão agrupada de quatro numerais",
+          "functionalTest": false
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [],
+      "groupedRemission": {
+        "sourceForms": [
+          "δεκαδύο",
+          "δεκαέξ",
+          "δεκαοκτώ",
+          "δεκαπέντε"
+        ],
+        "target": "δέκα",
+        "oneCard": true
+      }
+    },
+    {
+      "seriesId": "F04-HIST-1767",
+      "ordinal": 1767,
+      "line": 25478,
+      "sourceParts": [
+        "Δεκάπολις",
+        ", εως, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 2,
+      "id": "entry-dekapolis-bdag",
+      "rowId": "entry-dekapolis-bdag",
+      "rowLemma": "Δεκάπολις, εως, ἡ",
+      "cardLemma": "Δεκάπολις, εως, ἡ",
+      "sourceHeader": "Δεκάπολις, εως, ἡ",
+      "metadata": "⟦Dekápolis⟧·nome próprio feminino",
+      "historicalMetadata": "⟦Dekápolis⟧·nome próprio feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1767,
+          "line": 25478,
+          "id": "entry-dekapolis-bdag",
+          "expected": "εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αἱ δέκα πόλεις:",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "Δεκάπολις",
+            ", εως, ἡ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1768",
+      "ordinal": 1768,
+      "line": 25482,
+      "sourceParts": [
+        "δεκατέσσαρες"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 3,
+      "id": "entry-dekatessares-bdag",
+      "rowId": "entry-dekatessares-bdag",
+      "rowLemma": "δεκατέσσαρες",
+      "cardLemma": "δεκατέσσαρες",
+      "sourceHeader": "δεκατέσσαρες",
+      "metadata": "⟦dekatéssares⟧·numeral; remissão",
+      "historicalMetadata": "⟦dekatéssares⟧·numeral; remissão",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέκα.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δέκα.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalRemissions": [
+        {
+          "target": "δέκα",
+          "literalPresent": true,
+          "historicalStatus": "remissão",
+          "functionalTest": false
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1769",
+      "ordinal": 1769,
+      "line": 25487,
+      "sourceParts": [
+        "δέκατος, η, ον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 4,
+      "id": "entry-dekatos-bdag",
+      "rowId": "entry-dekatos-bdag",
+      "rowLemma": "δέκατος, η, ον",
+      "cardLemma": "δέκατος, η, ον",
+      "sourceHeader": "δέκατος, η, ον",
+      "metadata": "⟦dékatos⟧·adjetivo ordinal; substantivado",
+      "historicalMetadata": "⟦dékatos⟧·adjetivo ordinal; substantivado",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1769,
+          "line": 25487,
+          "id": "entry-dekatos-bdag",
+          "expected": "η, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέκα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1770",
+      "ordinal": 1770,
+      "line": 25504,
+      "sourceParts": [
+        "δεκατόω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 5,
+      "id": "entry-dekatoo-bdag",
+      "rowId": "entry-dekatoo-bdag",
+      "rowLemma": "δεκατόω",
+      "cardLemma": "δεκατόω",
+      "sourceHeader": "δεκατόω",
+      "metadata": "⟦dekatóō⟧·verbo",
+      "historicalMetadata": "⟦dekatóō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δεδεκάτωκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δεδεκάτωμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δέκα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1771",
+      "ordinal": 1771,
+      "line": 25509,
+      "sourceParts": [
+        "δεκτός",
+        ", ή, όν"
+      ],
+      "c71": 2,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 6,
+      "id": "entry-dektos-bdag",
+      "rowId": "entry-dektos-bdag",
+      "rowLemma": "δεκτός, ή, όν",
+      "cardLemma": "δεκτός, ή, όν",
+      "sourceHeader": "δεκτός, ή, όν",
+      "metadata": "⟦dektós⟧·adjetivo",
+      "historicalMetadata": "⟦dektós⟧·adjetivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1771,
+          "line": 25509,
+          "id": "entry-dektos-bdag",
+          "expected": "ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δεκτός",
+            ", ή, όν"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1772",
+      "ordinal": 1772,
+      "line": 25523,
+      "sourceParts": [
+        "δελεάζω"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 7,
+      "id": "entry-deleazo-bdag",
+      "rowId": "entry-deleazo-bdag",
+      "rowLemma": "δελεάζω",
+      "cardLemma": "δελεάζω",
+      "sourceHeader": "δελεάζω",
+      "metadata": "⟦deleázō⟧·verbo",
+      "historicalMetadata": "⟦deleázō⟧·verbo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέλεαρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡδονὴν μέγιστον κακοῦ δέλεαρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξέλκεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὰ ἡδονῇ δελεάζοντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πρὸς ἐπιθυμίας ἐλαύνεται ἢ ὑφ’ ἡδονῆς δελεάζεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δελεάζοντες τοὺς ἰχθῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐξέλκω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δέλεαρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1773",
+      "ordinal": 1773,
+      "line": 25527,
+      "sourceParts": [
+        "Δελματία"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 8,
+      "id": "entry-delmatia-bdag",
+      "rowId": "entry-delmatia-bdag",
+      "rowLemma": "Δελματία",
+      "cardLemma": "Δελματία",
+      "sourceHeader": "Δελματία",
+      "metadata": "⟦Delmatía⟧·nome próprio; remissão",
+      "historicalMetadata": "⟦Delmatía⟧·nome próprio; remissão",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δαλματία.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "Δαλματία.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalRemissions": [
+        {
+          "target": "Δαλματία",
+          "literalPresent": true,
+          "historicalStatus": "remissão",
+          "functionalTest": false
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1774",
+      "ordinal": 1774,
+      "line": 25531,
+      "sourceParts": [
+        "δένδρον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 9,
+      "id": "entry-dendron-bdag",
+      "rowId": "entry-dendron-bdag",
+      "rowLemma": "δένδρον, ου, τό",
+      "cardLemma": "δένδρον, ου, τό",
+      "sourceHeader": "δένδρον, ου, τό",
+      "metadata": "⟦déndron⟧·substantivo neutro",
+      "historicalMetadata": "⟦déndron⟧·substantivo neutro",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1774,
+          "line": 25531,
+          "id": "entry-dendron-bdag",
+          "expected": "ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δένδρεον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐκ τ. καρποῦ τὸ δένδρον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ. φθινοπωρινὰ ἄκαρπα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δ. ὡραῖον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "(εἰς) δ. γίνεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὡς δένδρα ὁρῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δένδρεον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1775",
+      "ordinal": 1775,
+      "line": 25535,
+      "sourceParts": [
+        "δεξιοβόλος"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 10,
+      "id": "entry-dexiobolos-bdag",
+      "rowId": "entry-dexiobolos-bdag",
+      "rowLemma": "δεξιοβόλος",
+      "cardLemma": "δεξιοβόλος",
+      "sourceHeader": "δεξιοβόλος",
+      "metadata": "⟦dexiobólos⟧·termo militar; variante textual",
+      "historicalMetadata": "⟦dexiobólos⟧·termo militar; variante textual",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀδεξιοβόλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δεξιολάβος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1776",
+      "ordinal": 1776,
+      "line": 25539,
+      "sourceParts": [
+        "δεξιολάβος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 11,
+      "id": "entry-dexiolabos-bdag",
+      "rowId": "entry-dexiolabos-bdag",
+      "rowLemma": "δεξιολάβος, ου, ὁ",
+      "cardLemma": "δεξιολάβος, ου, ὁ",
+      "sourceHeader": "δεξιολάβος, ου, ὁ",
+      "metadata": "⟦dexiolábos⟧·substantivo masculino; termo militar",
+      "historicalMetadata": "⟦dexiolábos⟧·substantivo masculino; termo militar",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1776,
+          "line": 25539,
+          "id": "entry-dexiolabos-bdag",
+          "expected": "ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δεξιοβόλος)",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δεξιόλαβος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1777",
+      "ordinal": 1777,
+      "line": 25544,
+      "sourceParts": [
+        "δεξιός",
+        ", ά, όν"
+      ],
+      "c71": 2,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 12,
+      "id": "entry-dexios-bdag",
+      "rowId": "entry-dexios-bdag",
+      "rowLemma": "δεξιός, ά, όν",
+      "cardLemma": "δεξιός, ά, όν",
+      "sourceHeader": "δεξιός, ά, όν",
+      "metadata": "⟦dexiós⟧·adjetivo; substantivado",
+      "historicalMetadata": "⟦dexiós⟧·adjetivo; substantivado",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1777,
+          "line": 25544,
+          "id": "entry-dexios-bdag",
+          "expected": "ά, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατὰ τὴν τέχνην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δεξιός",
+            ", ά, όν"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1778",
+      "ordinal": 1778,
+      "line": 25562,
+      "sourceParts": [
+        "δέομαι"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 13,
+      "id": "entry-deomai-bdag",
+      "rowId": "entry-deomai-bdag",
+      "rowLemma": "δέομαι",
+      "cardLemma": "δέομαι",
+      "sourceHeader": "δέομαι",
+      "metadata": "⟦déomai⟧·verbo depoente médio-passivo",
+      "historicalMetadata": "⟦déomai⟧·verbo depoente médio-passivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέησις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδεῖτο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδέετο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δεηθησομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐδεήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δεήθητι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δεήθητε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δεδέημαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1779",
+      "ordinal": 1779,
+      "line": 25585,
+      "sourceParts": [
+        "δέον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 14,
+      "id": "entry-deon-bdag",
+      "rowId": "entry-deon-bdag",
+      "rowLemma": "δέον",
+      "cardLemma": "δέον",
+      "sourceHeader": "δέον",
+      "metadata": "⟦déon⟧·particípio substantivado; remissão",
+      "historicalMetadata": "⟦déon⟧·particípio substantivado; remissão",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δεῖ",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalRemissions": [
+        {
+          "target": "δεῖ",
+          "literalPresent": true,
+          "historicalStatus": "remissão com acepção 2a preservada",
+          "functionalTest": false
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [],
+      "subdivisionReview": {
+        "source": "2a",
+        "card": "2a",
+        "textualMatch": true,
+        "functionalValidation": false
+      }
+    },
+    {
+      "seriesId": "F04-HIST-1780",
+      "ordinal": 1780,
+      "line": 25589,
+      "sourceParts": [
+        "δέος, ους, τό"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 15,
+      "id": "entry-deos-bdag",
+      "rowId": "entry-deos-bdag",
+      "rowLemma": "δέος, ους, τό",
+      "cardLemma": "δέος, ους, τό",
+      "sourceHeader": "δέος, ους, τό",
+      "metadata": "⟦déos⟧·substantivo neutro",
+      "historicalMetadata": "⟦déos⟧·substantivo neutro",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1780,
+          "line": 25589,
+          "id": "entry-deos-bdag",
+          "expected": "ους, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εὐλάβεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔλεος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δείδω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1781",
+      "ordinal": 1781,
+      "line": 25593,
+      "sourceParts": [
+        "δεπόσιτα",
+        ", ων, τά"
+      ],
+      "c71": 2,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 16,
+      "id": "entry-deposita-bdag",
+      "rowId": "entry-deposita-bdag",
+      "rowLemma": "δεπόσιτα, ων, τά",
+      "cardLemma": "δεπόσιτα, ων, τά",
+      "sourceHeader": "δεπόσιτα, ων, τά",
+      "metadata": "⟦depósita⟧·substantivo neutro plural; termo militar; latinismo",
+      "historicalMetadata": "⟦depósita⟧·substantivo neutro plural; termo militar; latinismo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1781,
+          "line": 25593,
+          "id": "entry-deposita-bdag",
+          "expected": "ων, τά",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄκκεπτα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "δεπόσιτα",
+            ", ων, τά"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1782",
+      "ordinal": 1782,
+      "line": 25597,
+      "sourceParts": [
+        "Δερβαῖος, α, ον"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 17,
+      "id": "entry-derbaios-bdag",
+      "rowId": "entry-derbaios-bdag",
+      "rowLemma": "Δερβαῖος, α, ον",
+      "cardLemma": "Δερβαῖος, α, ον",
+      "sourceHeader": "Δερβαῖος, α, ον",
+      "metadata": "⟦Derbaîos⟧·adjetivo gentílico; substantivado",
+      "historicalMetadata": "⟦Derbaîos⟧·adjetivo gentílico; substantivado",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1782,
+          "line": 25597,
+          "id": "entry-derbaios-bdag",
+          "expected": "α, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ Δ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Ἄβαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Δουβ[ή]ριος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1783",
+      "ordinal": 1783,
+      "line": 25601,
+      "sourceParts": [
+        "Δέρβη",
+        ", ης, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 18,
+      "id": "entry-derbe-bdag",
+      "rowId": "entry-derbe-bdag",
+      "rowLemma": "Δέρβη, ης, ἡ",
+      "cardLemma": "Δέρβη, ης, ἡ",
+      "sourceHeader": "Δέρβη, ης, ἡ",
+      "metadata": "⟦Dérbē⟧·nome próprio feminino",
+      "historicalMetadata": "⟦Dérbē⟧·nome próprio feminino",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1783,
+          "line": 25601,
+          "id": "entry-derbe-bdag",
+          "expected": "ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalGroupedRemission": [
+        {
+          "sourceParts": [
+            "Δέρβη",
+            ", ης, ἡ"
+          ],
+          "separators": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "seriesId": "F04-HIST-1784",
+      "ordinal": 1784,
+      "line": 25605,
+      "sourceParts": [
+        "δέρμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 19,
+      "id": "entry-derma-bdag",
+      "rowId": "entry-derma-bdag",
+      "rowLemma": "δέρμα, ατος, τό",
+      "cardLemma": "δέρμα, ατος, τό",
+      "sourceHeader": "δέρμα, ατος, τό",
+      "metadata": "⟦dérma⟧·substantivo neutro",
+      "historicalMetadata": "⟦dérma⟧·substantivo neutro",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1784,
+          "line": 25605,
+          "id": "entry-derma-bdag",
+          "expected": "ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέρω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "αἴγειον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δέρματα αἴγεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δ. αἴ. λευκόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δέρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    },
+    {
+      "seriesId": "F04-HIST-1785",
+      "ordinal": 1785,
+      "line": 25609,
+      "sourceParts": [
+        "δερμάτινος, η, ον"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+      "path": "lexicons/bdag-part-0078.js",
+      "blob": "229efbd5d4850f58834c70b3efc1f5d720070d7a",
+      "card": 20,
+      "id": "entry-dermatinos-bdag",
+      "rowId": "entry-dermatinos-bdag",
+      "rowLemma": "δερμάτινος, η, ον",
+      "cardLemma": "δερμάτινος, η, ον",
+      "sourceHeader": "δερμάτινος, η, ον",
+      "metadata": "⟦dermátinos⟧·adjetivo",
+      "historicalMetadata": "⟦dermátinos⟧·adjetivo",
+      "metadataMatchesHistorical": true,
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1785,
+          "line": 25609,
+          "id": "entry-dermatinos-bdag",
+          "expected": "η, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sections": [
+        "Tradução literal"
+      ],
+      "sectionsMatchHistorical": true,
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "rowCardHistoricalAlignment": true,
+      "rowCardHeaderEqual": true,
+      "headerLiteralMatch": true,
+      "checkScope": "WHOLE_CARD; c72 from header line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ζώνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δέρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "roman": null,
+      "romanMetadataMatch": null,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalGroupedRemission": []
+    }
+  ],
+  "historicalRemissionsRechecked": 6
+}
