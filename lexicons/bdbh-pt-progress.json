@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Módulo 076 integrado via PR 644; deployment em BUILDING; produção 075 ainda confirmada.",
+  "unintegrated": false,
+  "publication_note": "Módulo 076 integrado via PR 644 e certificado em produção por API Vercel: READY, SHA e alias oficial correspondentes; 7126 traduções. Auditoria atômica permanece pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
   "last_working_commit_parent": "c095309cab07aa53a299a87b883b4cc82eef9e25",
-  "last_round_status": "MODULO_076_INTEGRADO_AGUARDANDO_VERCEL",
+  "last_round_status": "MODULO_076_INTEGRADO_PUBLICADO_COM_RETENCOES",
   "registered_translation_records": 7126,
   "editorially_collated": 7126,
   "validated_statically": 7126,
@@ -3819,12 +3819,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "6cdd6dde23ea68f9448f9b5b735463eb1a06fa56",
-    "integrated_sha": "7acd5b83e45f8f139c2deb118e1ecb85db1e648d",
-    "pr": 643,
-    "deployment": "dpl_L3rcCuATYUREaRqRHXQbUZTCeEh1",
+    "editorial_sha": "cd602fa1a53d73b0fee2de59f76194d1817bc624",
+    "integrated_sha": "6d117d7af6c803f90e098fd54daf788d3dff9603",
+    "pr": 644,
+    "deployment": "dpl_ATZAQ5ij5zYAh9dbqkBQwiDSKHii",
     "deployment_state": "READY",
-    "registered_translation_records": 7045
+    "registered_translation_records": 7126
   },
   "next_actionable_ref": "BDB, עָרַב",
   "resolved_deferred_ordinals": [
@@ -3938,7 +3938,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-076.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-076.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -9073,7 +9073,7 @@
     "limits": "100 decisões editoriais: 72 admissões e 28 retenções. Censos residuais 7444, 7453, 7456, 7460; rascunhos retidos não certificados integralmente preservados; fac-símile 3640/3826 pendente; navegador e auditoria atômica não certificados."
   },
   "partial_module_076": {
-    "status": "MODULO_076_INTEGRADO_AGUARDANDO_VERCEL",
+    "status": "MODULO_076_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "range": [
       7501,
       7600
@@ -9825,12 +9825,12 @@
       "integrated_sha": "6d117d7af6c803f90e098fd54daf788d3dff9603",
       "pr": 644,
       "deployment": "dpl_ATZAQ5ij5zYAh9dbqkBQwiDSKHii",
-      "deployment_state": "BUILDING",
+      "deployment_state": "READY",
       "registered_translation_records": 7126,
-      "alias_deployment": "dpl_L3rcCuATYUREaRqRHXQbUZTCeEh1",
+      "alias_deployment": "dpl_ATZAQ5ij5zYAh9dbqkBQwiDSKHii",
       "manifest_sha": "ef6591ebbb3d92a24a8816048bac26ba58908a44",
       "manifest_references": 2405,
-      "readyState": "BUILDING",
+      "readyState": "READY",
       "target": "production",
       "aliasError": null
     },
@@ -9839,6 +9839,7 @@
       "path": "relatorios/bdbh-pt-2026-12-10-076-reinvestigacao-03640-03826.json",
       "blob": "18f136ba31ddd41fe796e4e625ce59fcddddf1af"
     },
-    "pending_ordinals": []
+    "pending_ordinals": [],
+    "certification_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-076.md"
   }
 }
