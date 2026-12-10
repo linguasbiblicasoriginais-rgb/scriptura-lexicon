@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7126,
+  "fully_collated": 7140,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "Módulo 076 integrado via PR 644 e certificado em produção por API Vercel: READY, SHA e alias oficial correspondentes; 7126 traduções. Auditoria atômica permanece pendente.",
+  "unintegrated": true,
+  "publication_note": "Módulo 077 sublote 1 publicado na origem com 14 admissões e 6 retenções; produção permanece no módulo 076 (7126).",
   "untouched_original": true,
-  "last_source_blob_verified": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-  "last_working_commit_parent": "c095309cab07aa53a299a87b883b4cc82eef9e25",
-  "last_round_status": "MODULO_076_INTEGRADO_PUBLICADO_COM_RETENCOES",
-  "registered_translation_records": 7126,
-  "editorially_collated": 7126,
-  "validated_statically": 7126,
-  "last_round_source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-  "last_round_parent_head": "c095309cab07aa53a299a87b883b4cc82eef9e25",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-076-revisao-final.json",
-  "last_completed_ordinal": 7600,
-  "last_completed_ref": "BDB, עָרֹב",
-  "last_round_translated_count": 15,
-  "last_round_verified_scope": "100 decisões, 81 admissões, 19 retenções no módulo 076.",
+  "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
+  "last_working_commit_parent": "3ec0e8382f20dac9372e91961ac5ca6564c81b96",
+  "last_round_status": "MODULO_077_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "registered_translation_records": 7140,
+  "editorially_collated": 7140,
+  "validated_statically": 7140,
+  "last_round_source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
+  "last_round_parent_head": "3ec0e8382f20dac9372e91961ac5ca6564c81b96",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
+  "last_completed_ordinal": 7620,
+  "last_completed_ref": "BDB, עֹרֵב",
+  "last_round_translated_count": 14,
+  "last_round_verified_scope": "20 decisões, 14 admissões, 6 retenções; 214 ocorrências bíblicas recuperadas e 9 remissões localizadas.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7601,
+  "next_actionable_ordinal": 7621,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3816,6 +3816,60 @@
       "evidence": "relatorios/bdbh-pt-2026-12-10-07581-07600-retencoes.json",
       "census_blob": "58e20c79da04d7719858ae9e1e52fdee92c48b18",
       "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    },
+    {
+      "ordinal": 7601,
+      "ref": "BDB, עָרַב",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Duas âncoras de capítulo fragmentam Is 38.14; UXLC contém עָרְבֵנִי em 38.14. Não há emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7604,
+      "ref": "BDB, מַעֲרָב³",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo 33; em 27.33 consta וּמַעֲרָבַיִךְ, ausente em 27.23; par não autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7606,
+      "ref": "BDB, עָרַב²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "O destino contém a raiz, mas a fonte cita לֹא ע׳ לי׳ e o UXLC traz וְעָרְבָה לַיהוָה, sem negação. Divergência na citação, não na existência do versículo; requer testemunho impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7613,
+      "ref": "BDB, עֲרָבָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo 3:16; יָם הָעֲרָבָה consta em Js 3.16, não 3.6. Par não autorizado. Rótulo 4:49; יָם הָעֲרָבָה em Dt 4.49, não 4.29. Par não autorizado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7616,
+      "ref": "BDB, עֶ֫רֶב",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "2Rs 2.16 não contém ערב; destino alternativo não certificado. Exige confronto com fac-símile. Rótulo 1 seguido de R; Sl 59.1 não contém ערב, Sl 59.15 repete לָעֶרֶב de 59.7. Candidato, não reconstrução do impresso. Remissão a ב׳ 1 d,e dirige à letra ב, não à preposição בְּ.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7618,
+      "ref": "BDB, מַעֲרָב⁴",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "A fonte explicitamente cita a numeração de van der Hooght; no UXLC 12.15 não tem o termo e 12.16 contém לַמִּזְרָח וְלַמַּעֲרָב. A referência histórica não deve ser apagada; destino alternativo sem autorização.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
     }
   ],
   "last_confirmed_integration": {
@@ -3826,7 +3880,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7126
   },
-  "next_actionable_ref": "BDB, עָרַב",
+  "next_actionable_ref": "BDB, עֲרָבָה²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -9843,13 +9897,114 @@
     "certification_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-076.md"
   },
   "partial_module_077": {
-    "status": "PREPARACAO_PARCIAL_SEM_ADMISSAO",
+    "status": "MODULO_077_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
     "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
     "range": [
       7601,
       7700
     ],
     "first_sublot": {
+      "range": [
+        7601,
+        7620
+      ],
+      "status": "CONCLUIDO_COM_RETENCOES",
+      "identified": 20,
+      "prepared": 20,
+      "admitted": 14,
+      "admitted_ordinals": [
+        7602,
+        7603,
+        7605,
+        7607,
+        7608,
+        7609,
+        7610,
+        7611,
+        7612,
+        7614,
+        7615,
+        7617,
+        7619,
+        7620
+      ],
+      "held": [
+        7601,
+        7604,
+        7606,
+        7613,
+        7616,
+        7618
+      ],
+      "pending_ordinals": [],
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
+      "draft_blob": "d1698603897312e024ba8c02aa8d444743e074eb",
+      "census": "relatorios/bdbh-pt-2026-12-10-07601-07620-censo-consolidado.json",
+      "census_blob": "5b2f742b446646b0ff7c0da0c9c40cf0f2ee79b2",
+      "census_expected": 214,
+      "census_recovered": 214,
+      "census_pending": 0,
+      "lexical_expected": 9,
+      "lexical_located": 9,
+      "lexical_compatible": 8,
+      "report": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
+      "report_blob": "ee2bd19b2e6a2762ebf8349b3d1a706db26c0fdc",
+      "overlay_blob": "5f95696b08e01217831e23c2ed5d74f278adc2d8",
+      "format_preliminary": "relatorios/bdbh-pt-2026-12-10-07601-07620-formatador-preliminar.json",
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "changed": 14,
+        "unchanged": 86,
+        "changedOrdinals": [
+          7602,
+          7603,
+          7605,
+          7607,
+          7608,
+          7609,
+          7610,
+          7611,
+          7612,
+          7614,
+          7615,
+          7617,
+          7619,
+          7620
+        ],
+        "rowChanged": [
+          7602,
+          7603,
+          7605,
+          7607,
+          7608,
+          7609,
+          7610,
+          7611,
+          7612,
+          7614,
+          7615,
+          7617,
+          7619,
+          7620
+        ],
+        "sourceRecordsIdentical": true,
+        "englishDuplications": 0,
+        "brokenLinks": 0,
+        "admittedAnchors": 42,
+        "admittedTags": 426,
+        "manifestBefore": 2256,
+        "manifestAfter": 2257,
+        "manifestUnique": 2257,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+      },
+      "limits": "Seis rascunhos retidos sem certificação de integralidade; fac-símile e DOM não testados; auditoria atômica pendente. Regressão JS realizada executando fonte, formatador e overlay, não build integral."
+    },
+    "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
+    "next_actionable_ordinal": 7621,
+    "limits": "Sublote 1 encerrado editorialmente; 6 retidos sem certificação integral; 4 sublotes pendentes. Sem integração do módulo 077.",
+    "previous_preparation": {
       "range": [
         7601,
         7620
@@ -9877,8 +10032,16 @@
         7620
       ]
     },
-    "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
-    "next_actionable_ordinal": 7601,
-    "limits": "Nenhuma admissão, retenção definitiva ou contagem editorial nova. Traduções preliminares aguardam revisão filológica, colação contextual, formatação e regressão; inventário documental dos 100 artigos não equivale a censo certificado. Limite de chamadas na tentativa de censo integral."
+    "admitted": 14,
+    "held": [
+      7601,
+      7604,
+      7606,
+      7613,
+      7616,
+      7618
+    ],
+    "last_processed_ordinal": 7620,
+    "next_actionable_ref": "BDB, עֲרָבָה²"
   }
 }
