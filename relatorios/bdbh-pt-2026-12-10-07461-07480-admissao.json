@@ -1,0 +1,179 @@
+{
+  "module": 75,
+  "range": [
+    7461,
+    7480
+  ],
+  "status": "SUBLOTE_04_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "prepared": 20,
+  "admitted": [
+    7461,
+    7464,
+    7465,
+    7466,
+    7467,
+    7468,
+    7469,
+    7471,
+    7472,
+    7473,
+    7474,
+    7475,
+    7476,
+    7477,
+    7478,
+    7479,
+    7480
+  ],
+  "held": [
+    {
+      "ordinal": 7462,
+      "ref": "BDB, עֲכָיָה",
+      "reason": "Lema digital עֲכָיָה diverge de עֲנָיָה em ambos os destinos UXLC Ne 8.4 e 10.23. A forma grega também sugere a segunda; não emendar sem fac-símile.",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "draft_blob": "5d0d4bc8e4747882a5254d86efef02ad700a4ebf",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07461-07480-admissao.json"
+    },
+    {
+      "ordinal": 7463,
+      "ref": "BDB, עָנָיו",
+      "reason": "Rótulo עָנָו aponta para BDB, ענו (7458: remissão Kt a עֻנִּי), não ao verbete עָנָו (7450). A segunda remissão, 7449, existe; não alterar destino protegido.",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "draft_blob": "5d0d4bc8e4747882a5254d86efef02ad700a4ebf",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07461-07480-admissao.json"
+    },
+    {
+      "ordinal": 7470,
+      "ref": "BDB, עָנָן",
+      "reason": "Dt 5.17 (rótulo 5:19) não contém ענן; nem 5.19 nem a correção protegida para 5.23; 5.22 contém הֶעָנָן. Além disso, construto digital עֲנַזִ diverge de עֲנַן em Os 6.4. Reter sem conjectura.",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "draft_blob": "5d0d4bc8e4747882a5254d86efef02ad700a4ebf",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07461-07480-admissao.json"
+    }
+  ],
+  "census": {
+    "biblical_expected": 92,
+    "biblical_recovered": 92,
+    "lexical_expected": 12,
+    "lexical_located": 12,
+    "lexical_valid": 11,
+    "groups": [
+      "ccad01d10f63e45b748156884c6bde7ec51ff5e9",
+      "3c1f36b6dfa976c337f12b17f870ca4665ec7fb6",
+      "4d62485bd79f03f7979d1063130b12547736d9e1",
+      "e4b1b377be0bc043ab832ab649f5fc87de522e4d",
+      "c1b1f49117a6ec057e7b16dfa031326859c32ce0"
+    ],
+    "destinations": [
+      {
+        "ordinal": 7463,
+        "ref": "BDB, ענו",
+        "target": 7458,
+        "valid": false
+      },
+      {
+        "ordinal": 7463,
+        "ref": "BDB, עָנָה³",
+        "target": 7449,
+        "valid": true
+      },
+      {
+        "ordinal": 7465,
+        "ref": "BDB, עָנָה²",
+        "target": 7445,
+        "count": 2,
+        "valid": true
+      },
+      {
+        "ordinal": 7466,
+        "ref": "BDB, עֵין גַּנִּים",
+        "target": 7235,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+        "valid": true
+      },
+      {
+        "ordinal": 7468,
+        "ref": "BDB, עֲנָת",
+        "target": 7488,
+        "valid": true
+      },
+      {
+        "ordinal": 7470,
+        "ref": "BDB, עַמּוּד",
+        "target": 7364,
+        "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+        "valid": true
+      },
+      {
+        "ordinal": 7473,
+        "ref": "BDB, אֵלוֹן",
+        "target": 234,
+        "sha": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d",
+        "valid": true
+      },
+      {
+        "ordinal": 7473,
+        "ref": "BDB, כִּשֵּׁף",
+        "target": 4726,
+        "sha": "9d7e720a06e83577cfb791bd7d3b2e644fd33636",
+        "valid": true
+      },
+      {
+        "ordinal": 7473,
+        "ref": "BDB, נָחַשׁ",
+        "target": 6250,
+        "count": 2,
+        "sha": "8587ac724eee498fb8998d15784cf43a44307421",
+        "valid": true
+      },
+      {
+        "ordinal": 7473,
+        "ref": "BDB, קָסַם",
+        "target": 8874,
+        "sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+        "valid": true
+      }
+    ],
+    "notes": "7468: 2Rs 19.37 é proposta de inserção expressa do BDB. 7464: referência bibliográfica não ancorada p.745 preservada. 7469: < literal representado por &lt; sem modificar a fonte. 7470: 57/58 âncoras com lema; Dt 5.17 divergente."
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 60,
+    "unchanged": 40,
+    "exactChanged": true,
+    "changedNow": [
+      7461,
+      7464,
+      7465,
+      7466,
+      7467,
+      7468,
+      7469,
+      7471,
+      7472,
+      7473,
+      7474,
+      7475,
+      7476,
+      7477,
+      7478,
+      7479,
+      7480
+    ],
+    "exactNewRows": true,
+    "sourceRecordsIdentical": true,
+    "newAnchors": 41,
+    "newTags": 391,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Colação editorial e regressão JS; sem certificação de auditoria atômica, navegador ou fac-símile."
+}

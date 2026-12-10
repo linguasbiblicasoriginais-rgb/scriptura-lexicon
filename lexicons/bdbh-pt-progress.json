@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7016,
+  "fully_collated": 7033,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 075: 43 admitidos, 17 retidos, 40 pendentes; produção 074 preservada.",
+  "publication_note": "Módulo 075 em processamento; integração seletiva ao final.",
   "untouched_original": true,
   "last_source_blob_verified": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_working_commit_parent": "c0edf012472c6a0e6c32bec8e07717e99af5e88a",
-  "last_round_status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
-  "registered_translation_records": 7016,
-  "editorially_collated": 7016,
-  "validated_statically": 7016,
+  "last_working_commit_parent": "0a3e3ae548680486a5b4b35bbb962e8e4e434d0f",
+  "last_round_status": "SUBLOTE_04_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "registered_translation_records": 7033,
+  "editorially_collated": 7033,
+  "validated_statically": 7033,
   "last_round_source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_round_parent_head": "c0edf012472c6a0e6c32bec8e07717e99af5e88a",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao.json",
-  "last_completed_ordinal": 7460,
-  "last_completed_ref": "BDB, עֵז²",
-  "last_round_translated_count": 1,
-  "last_round_verified_scope": "43/100 admitidos no módulo; sublote 03 encerrado editorialmente: 13 admitidos e sete retidos; censos residuais de quatro retidos preservados; 100 pares, 43 modificados.",
+  "last_round_parent_head": "0a3e3ae548680486a5b4b35bbb962e8e4e434d0f",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07461-07480-admissao.json",
+  "last_completed_ordinal": 7480,
+  "last_completed_ref": "BDB, ענק",
+  "last_round_translated_count": 17,
+  "last_round_verified_scope": "17 admissões, três retenções; censo 92 bíblicas e 12 lexicais; regressão JS 100 pares.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7461,
+  "next_actionable_ordinal": 7481,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3553,6 +3553,33 @@
       },
       "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
       "evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao.json"
+    },
+    {
+      "ordinal": 7462,
+      "ref": "BDB, עֲכָיָה",
+      "reason": "Lema digital עֲכָיָה diverge de עֲנָיָה em ambos os destinos UXLC Ne 8.4 e 10.23. A forma grega também sugere a segunda; não emendar sem fac-símile.",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "draft_blob": "5d0d4bc8e4747882a5254d86efef02ad700a4ebf",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07461-07480-admissao.json"
+    },
+    {
+      "ordinal": 7463,
+      "ref": "BDB, עָנָיו",
+      "reason": "Rótulo עָנָו aponta para BDB, ענו (7458: remissão Kt a עֻנִּי), não ao verbete עָנָו (7450). A segunda remissão, 7449, existe; não alterar destino protegido.",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "draft_blob": "5d0d4bc8e4747882a5254d86efef02ad700a4ebf",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07461-07480-admissao.json"
+    },
+    {
+      "ordinal": 7470,
+      "ref": "BDB, עָנָן",
+      "reason": "Dt 5.17 (rótulo 5:19) não contém ענן; nem 5.19 nem a correção protegida para 5.23; 5.22 contém הֶעָנָן. Além disso, construto digital עֲנַזִ diverge de עֲנַן em Os 6.4. Reter sem conjectura.",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "draft_blob": "5d0d4bc8e4747882a5254d86efef02ad700a4ebf",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07461-07480-admissao.json"
     }
   ],
   "last_confirmed_integration": {
@@ -3563,7 +3590,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 6973
   },
-  "next_actionable_ref": "BDB, עֻנִּי",
+  "next_actionable_ref": "BDB, עֲנָק",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -8128,14 +8155,14 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-074.md"
   },
   "partial_module_075": {
-    "status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+    "status": "SUBLOTE_04_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
     "range": [
       7401,
       7500
     ],
     "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-    "next_actionable_ordinal": 7461,
-    "next_actionable_ref": "BDB, עֻנִּי",
+    "next_actionable_ordinal": 7481,
+    "next_actionable_ref": "BDB, עֲנָק",
     "first_sublot": {
       "range": [
         7401,
@@ -8211,7 +8238,7 @@
         "manifest_unique": 2255
       }
     },
-    "admitted": 43,
+    "admitted": 60,
     "held": [
       7402,
       7403,
@@ -8229,9 +8256,12 @@
       7453,
       7454,
       7456,
-      7460
+      7460,
+      7462,
+      7463,
+      7470
     ],
-    "last_processed_ordinal": 7460,
+    "last_processed_ordinal": 7480,
     "second_sublot": {
       "range": [
         7421,
@@ -8454,6 +8484,166 @@
         "sourceRecordsIdentical": true,
         "newAnchors": 102,
         "newTags": 408,
+        "englishDuplications": 0,
+        "brokenLinks": 0,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+      }
+    },
+    "fourth_sublot": {
+      "range": [
+        7461,
+        7480
+      ],
+      "status": "SUBLOTE_04_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+      "prepared": 20,
+      "processed": 20,
+      "admitted": 17,
+      "admitted_ordinals": [
+        7461,
+        7464,
+        7465,
+        7466,
+        7467,
+        7468,
+        7469,
+        7471,
+        7472,
+        7473,
+        7474,
+        7475,
+        7476,
+        7477,
+        7478,
+        7479,
+        7480
+      ],
+      "held": [
+        7462,
+        7463,
+        7470
+      ],
+      "pending_ordinals": [],
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07461-07480-rascunhos.json",
+      "draft_blob": "5d0d4bc8e4747882a5254d86efef02ad700a4ebf",
+      "report": "relatorios/bdbh-pt-2026-12-10-07461-07480-admissao.json",
+      "report_blob": "2d60daf513869cf3ac1d3f6ca50cc71efcd8d204",
+      "overlay_blob": "6dd3700d02df73506785547bc0bd06531ffe872e",
+      "census": {
+        "biblical_expected": 92,
+        "biblical_recovered": 92,
+        "lexical_expected": 12,
+        "lexical_located": 12,
+        "lexical_valid": 11,
+        "groups": [
+          "ccad01d10f63e45b748156884c6bde7ec51ff5e9",
+          "3c1f36b6dfa976c337f12b17f870ca4665ec7fb6",
+          "4d62485bd79f03f7979d1063130b12547736d9e1",
+          "e4b1b377be0bc043ab832ab649f5fc87de522e4d",
+          "c1b1f49117a6ec057e7b16dfa031326859c32ce0"
+        ],
+        "destinations": [
+          {
+            "ordinal": 7463,
+            "ref": "BDB, ענו",
+            "target": 7458,
+            "valid": false
+          },
+          {
+            "ordinal": 7463,
+            "ref": "BDB, עָנָה³",
+            "target": 7449,
+            "valid": true
+          },
+          {
+            "ordinal": 7465,
+            "ref": "BDB, עָנָה²",
+            "target": 7445,
+            "count": 2,
+            "valid": true
+          },
+          {
+            "ordinal": 7466,
+            "ref": "BDB, עֵין גַּנִּים",
+            "target": 7235,
+            "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+            "valid": true
+          },
+          {
+            "ordinal": 7468,
+            "ref": "BDB, עֲנָת",
+            "target": 7488,
+            "valid": true
+          },
+          {
+            "ordinal": 7470,
+            "ref": "BDB, עַמּוּד",
+            "target": 7364,
+            "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033",
+            "valid": true
+          },
+          {
+            "ordinal": 7473,
+            "ref": "BDB, אֵלוֹן",
+            "target": 234,
+            "sha": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d",
+            "valid": true
+          },
+          {
+            "ordinal": 7473,
+            "ref": "BDB, כִּשֵּׁף",
+            "target": 4726,
+            "sha": "9d7e720a06e83577cfb791bd7d3b2e644fd33636",
+            "valid": true
+          },
+          {
+            "ordinal": 7473,
+            "ref": "BDB, נָחַשׁ",
+            "target": 6250,
+            "count": 2,
+            "sha": "8587ac724eee498fb8998d15784cf43a44307421",
+            "valid": true
+          },
+          {
+            "ordinal": 7473,
+            "ref": "BDB, קָסַם",
+            "target": 8874,
+            "sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+            "valid": true
+          }
+        ],
+        "notes": "7468: 2Rs 19.37 é proposta de inserção expressa do BDB. 7464: referência bibliográfica não ancorada p.745 preservada. 7469: < literal representado por &lt; sem modificar a fonte. 7470: 57/58 âncoras com lema; Dt 5.17 divergente."
+      },
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "paired": true,
+        "changed": 60,
+        "unchanged": 40,
+        "exactChanged": true,
+        "changedNow": [
+          7461,
+          7464,
+          7465,
+          7466,
+          7467,
+          7468,
+          7469,
+          7471,
+          7472,
+          7473,
+          7474,
+          7475,
+          7476,
+          7477,
+          7478,
+          7479,
+          7480
+        ],
+        "exactNewRows": true,
+        "sourceRecordsIdentical": true,
+        "newAnchors": 41,
+        "newTags": 391,
         "englishDuplications": 0,
         "brokenLinks": 0,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
