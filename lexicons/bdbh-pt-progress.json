@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 077: 100 decisões, 73 admissões, 27 retenções na origem. Censo residual e integração pendentes. Produção permanece no módulo 076 (7126).",
+  "publication_note": "Módulo 077: 73 admissões, 27 retenções na origem; censo residual parcialmente recuperado. Produção permanece no módulo 076 (7126).",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
@@ -49,7 +49,7 @@
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
   "last_round_translated_count": 13,
-  "last_round_verified_scope": "20 decisões, 13 admissões, 7 retenções; 164 âncoras bíblicas recuperadas, 96 compatíveis, 8 divergentes, 60 sem colação; 754 ainda não recuperadas; 3 lexicais pendentes; regressão JS 100 pares.",
+  "last_round_verified_scope": "Checkpoint documental: 68 novos destinos UXLC recuperados em 8 capítulos, sem colação contextual; 995/1681 recuperados; 686 não recuperados, 128 aguardam colação, 3 remissões lexicais pendentes. Nenhuma nova admissão.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -10190,7 +10190,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
     "next_actionable_ordinal": 7684,
-    "limits": "100 decisões editoriais; 73 admissões e 27 retenções. Censo residual 754 destinos bíblicos, 60 recuperados sem colação, 3 remissões lexicais. Dois artigos extensos sem tradução integral. Integração ainda não executada.",
+    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 68 destinos adicionais recuperados sem colação (censo residual 686 não recuperados, 128 sem colação, 3 remissões lexicais pendentes). Dois artigos extensos sem tradução integral. Integração não executada.",
     "previous_preparation": {
       "range": [
         7601,
@@ -10859,6 +10859,20 @@
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       },
       "limits": "Encerramento das decisões editoriais com retenções fundamentadas; censo residual e traduções integrais dos retidos não certificados. Sem build integral, DOM, fac-símile, auditoria atômica ou integração."
+    },
+    "residual_census_checkpoint": {
+      "status": "RECUPERACAO_PARCIAL_SEM_COLACAO",
+      "path": "relatorios/bdbh-pt-2026-12-10-077-censo-residual-01.json",
+      "sha": "8276fb56f21eea30386cb67d70dabe62de7f0164",
+      "new_recovered": 68,
+      "biblical_total": 1681,
+      "biblical_recovered": 995,
+      "biblical_compatible": 823,
+      "biblical_divergent": 44,
+      "biblical_pending_collation": 128,
+      "biblical_pending_recovery": 686,
+      "lexical_located": 32,
+      "lexical_pending": 3
     }
   }
 }
