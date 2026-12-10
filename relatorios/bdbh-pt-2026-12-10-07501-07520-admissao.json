@@ -1,0 +1,71 @@
+{
+  "module": 76,
+  "range": [
+    7501,
+    7520
+  ],
+  "status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "parent": "355fb1ad94d492b5b3fbc504c258794a6db3c84f",
+  "previous_report": "223b93cb2e21b45851be27e43a84a85ed8f6ccca",
+  "admitted": [
+    7501,
+    7503,
+    7504,
+    7505,
+    7506,
+    7507,
+    7508,
+    7510,
+    7513,
+    7514,
+    7515,
+    7516,
+    7518,
+    7519,
+    7520
+  ],
+  "held": [
+    7502,
+    7509,
+    7511,
+    7512,
+    7517
+  ],
+  "pending": [],
+  "census_7502": {
+    "blob": "14fbc52edd8bbd4231c72c1fd356b4fc291d3883",
+    "biblical_expected": 114,
+    "biblical_recovered": 9,
+    "biblical_residual": 105,
+    "lexical_residual": 4,
+    "reason": "Sl 18.4 (rótulo 4) não contém עפר nem cinzas; Sl 18.43 contém עפר, já citado na âncora anterior. Sem destino alternativo documentalmente certificado; não corrigir nem ampliar tabela."
+  },
+  "census_residual": [
+    7502,
+    7509,
+    7511,
+    7512
+  ],
+  "reason": "Sl 18.4 (rótulo 4) não contém עפר nem cinzas; Sl 18.43 contém עפר, já citado na âncora anterior. Sem destino alternativo documentalmente certificado; não corrigir nem ampliar tabela.",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 15,
+    "unchanged": 85,
+    "exactChanged": true,
+    "exactNewRows": true,
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "anchors": 58,
+    "tags": 518,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "manifest_before": 2255,
+    "manifest_after": 2256,
+    "manifest_unique": 2256
+  },
+  "limits": "20 decisões, 15 admitidos, 5 retidos, 0 pendentes. Censo 7502 parcial e divergência documental comprovada; não certificada a integralidade dos rascunhos retidos. Navegador, fac-símile, auditoria atômica e integração não certificados."
+}

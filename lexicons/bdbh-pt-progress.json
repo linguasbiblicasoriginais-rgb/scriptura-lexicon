@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 076 parcial; 15 admissões na origem, não integrado; produção 075 preservada.",
+  "publication_note": "Módulo 076, primeiro sublote encerrado editorialmente com retenções; 15 admitidos, não integrado; produção 075 preservada.",
   "untouched_original": true,
   "last_source_blob_verified": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-  "last_working_commit_parent": "6d16411cfdffc5f9ca16379a249590bc4f508286",
-  "last_round_status": "SUBLOTE_01_MODULO_076_PARCIAL",
+  "last_working_commit_parent": "355fb1ad94d492b5b3fbc504c258794a6db3c84f",
+  "last_round_status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
   "registered_translation_records": 7060,
   "editorially_collated": 7060,
   "validated_statically": 7060,
   "last_round_source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-  "last_round_parent_head": "6d16411cfdffc5f9ca16379a249590bc4f508286",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
-  "last_completed_ordinal": 7500,
-  "last_completed_ref": "BDB, עפעף",
+  "last_round_parent_head": "355fb1ad94d492b5b3fbc504c258794a6db3c84f",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao.json",
+  "last_completed_ordinal": 7520,
+  "last_completed_ref": "BDB, מַעֲצֵבָה²",
   "last_round_translated_count": 15,
-  "last_round_verified_scope": "15 admitidos, 4 retidos, 1 pendente no sublote 01; regressão JS efetiva 100 pares.",
+  "last_round_verified_scope": "20 decisões no primeiro sublote, 15 admitidos, 5 retidos; 7502 censo residual documentado.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7502,
+  "next_actionable_ordinal": 7521,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3684,6 +3684,14 @@
       "reason": "Fonte digital termina no cabeçalho n.[m., sem definição nem fechamento; não reconstruído.",
       "evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
       "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc"
+    },
+    {
+      "ordinal": 7502,
+      "ref": "BDB, עָפָר",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Sl 18.4 (rótulo 4) não contém עפר nem cinzas; Sl 18.43 contém עפר, já citado na âncora anterior. Sem destino alternativo documentalmente certificado; não corrigir nem ampliar tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao.json",
+      "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc"
     }
   ],
   "last_confirmed_integration": {
@@ -3694,7 +3702,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7045
   },
-  "next_actionable_ref": "BDB, עָפָר",
+  "next_actionable_ref": "BDB, עָצַב²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -8941,16 +8949,17 @@
     "limits": "100 decisões editoriais: 72 admissões e 28 retenções. Censos residuais 7444, 7453, 7456, 7460; rascunhos retidos não certificados integralmente preservados; fac-símile 3640/3826 pendente; navegador e auditoria atômica não certificados."
   },
   "partial_module_076": {
-    "status": "SUBLOTE_01_PARCIAL",
+    "status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
     "range": [
       7501,
       7600
     ],
     "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-    "next_actionable_ordinal": 7502,
-    "next_actionable_ref": "BDB, עָפָר",
+    "next_actionable_ordinal": 7521,
+    "next_actionable_ref": "BDB, עָצַב²",
     "admitted": 15,
     "held": [
+      7502,
       7509,
       7511,
       7512,
@@ -8961,7 +8970,7 @@
         7501,
         7520
       ],
-      "status": "SUBLOTE_01_PARCIAL",
+      "status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
       "identified": 20,
       "prepared": 19,
       "admitted": 15,
@@ -8983,14 +8992,13 @@
         7520
       ],
       "held": [
+        7502,
         7509,
         7511,
         7512,
         7517
       ],
-      "pending_ordinals": [
-        7502
-      ],
+      "pending_ordinals": [],
       "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc",
       "draft_path": "relatorios/bdbh-pt-2026-12-10-07501-07520-rascunhos-PARCIAL1.json",
       "report": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
@@ -9074,7 +9082,25 @@
         "manifest_after": 2256,
         "manifest_unique": 2256
       },
-      "limits": "19 rascunhos preliminares; 15 admitidos, 4 retidos, 1 pendente. Rascunhos retidos não certificados integralmente não somados. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS. Nenhuma alteração do formatador."
-    }
+      "limits": "20 decisões, 15 admitidos, 5 retidos, 0 pendentes. Censo 7502 parcial e divergência documental comprovada; não certificada a integralidade dos rascunhos retidos. Navegador, fac-símile, auditoria atômica e integração não certificados.",
+      "processed": 20,
+      "census_7502": {
+        "blob": "14fbc52edd8bbd4231c72c1fd356b4fc291d3883",
+        "biblical_expected": 114,
+        "biblical_recovered": 9,
+        "biblical_residual": 105,
+        "lexical_residual": 4,
+        "reason": "Sl 18.4 (rótulo 4) não contém עפר nem cinzas; Sl 18.43 contém עפר, já citado na âncora anterior. Sem destino alternativo documentalmente certificado; não corrigir nem ampliar tabela."
+      },
+      "census_residual": [
+        7502,
+        7509,
+        7511,
+        7512
+      ],
+      "final_report": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao.json",
+      "final_report_blob": "0d8cc7b5fb8a54a5bb5bbaa17f28fb64ad1262fd"
+    },
+    "last_processed_ordinal": 7520
   }
 }
