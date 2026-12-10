@@ -49,7 +49,7 @@
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
   "last_round_translated_count": 13,
-  "last_round_verified_scope": "Checkpoint documental: 68 novos destinos UXLC recuperados em 8 capítulos, sem colação contextual; 995/1681 recuperados; 686 não recuperados, 128 aguardam colação, 3 remissões lexicais pendentes. Nenhuma nova admissão.",
+  "last_round_verified_scope": "Checkpoint documental: 134 novos destinos UXLC recuperados em 20 capítulos, sem colação contextual; 1061/1681 recuperados; 620 não recuperados, 194 aguardam colação, 3 remissões lexicais pendentes. Nenhuma nova admissão.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -10190,7 +10190,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
     "next_actionable_ordinal": 7684,
-    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 68 destinos adicionais recuperados sem colação (censo residual 686 não recuperados, 128 sem colação, 3 remissões lexicais pendentes). Dois artigos extensos sem tradução integral. Integração não executada.",
+    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 134 destinos adicionais recuperados sem colação (censo residual 620 não recuperados, 194 sem colação, 3 remissões lexicais pendentes). Dois artigos extensos sem tradução integral. Integração não executada.",
     "previous_preparation": {
       "range": [
         7601,
@@ -10871,6 +10871,21 @@
       "biblical_divergent": 44,
       "biblical_pending_collation": 128,
       "biblical_pending_recovery": 686,
+      "lexical_located": 32,
+      "lexical_pending": 3
+    },
+    "residual_census_checkpoint_02": {
+      "status": "RECUPERACAO_PARCIAL_SEM_COLACAO",
+      "path": "relatorios/bdbh-pt-2026-12-10-077-censo-residual-02.json",
+      "sha": "1ede6e03904c15da2853ba99ec4b23c6b474b6dc",
+      "new_recovered": 66,
+      "cumulative_new_recovered": 134,
+      "biblical_total": 1681,
+      "biblical_recovered": 1061,
+      "biblical_compatible": 823,
+      "biblical_divergent": 44,
+      "biblical_pending_collation": 194,
+      "biblical_pending_recovery": 620,
       "lexical_located": 32,
       "lexical_pending": 3
     }
