@@ -1,0 +1,49 @@
+{
+  "module": 75,
+  "range": [
+    7421,
+    7440
+  ],
+  "status": "CENSO_INICIAL_DIVERGENCIAS",
+  "evidence": [
+    {
+      "path": "uxlc-deuteronomy-32.js",
+      "sha": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "verses": {
+        "12": "יְהוָ֖ה בָּדָ֣ד יַנְחֶ֑נּוּ וְאֵ֥ין עִמּ֖וֹ אֵ֥ל נֵכָֽר׃",
+        "32": "כִּֽי־מִגֶּ֤פֶן סְדֹם֙ גַּפְנָ֔ם וּמִשַּׁדְמֹ֖ת עֲמֹרָ֑ה עֲנָבֵ֙מוֹ֙ עִנְּבֵי־ר֔וֹשׁ אַשְׁכְּלֹ֥ת מְרֹרֹ֖ת לָֽמוֹ׃"
+      }
+    },
+    {
+      "path": "uxlc-joshua-15.js",
+      "sha": "b97c892adfc9af363191f33c16ed6b2054634454",
+      "verses": {
+        "18": "וַיְהִ֣י בְּבוֹאָ֗הּ וַתְּסִיתֵ֙הוּ֙ לִשְׁא֤וֹל מֵֽאֵת־אָבִ֙יהָ֙ שָׂדֶ֔ה וַתִּצְנַ֖ח מֵעַ֣ל הַחֲמ֑וֹר וַיֹּֽאמֶר־לָ֥הּ כָּלֵ֖ב מַה־לָּֽךְ׃",
+        "50": "וַעֲנָ֥ב וְאֶשְׁתְּמֹ֖ה וְעָנִֽים׃"
+      }
+    },
+    {
+      "path": "uxlc-genesis-24.js",
+      "sha": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "verses": {
+        "11": "וַיַּבְרֵ֧ךְ הַגְּמַלִּ֛ים מִח֥וּץ לָעִ֖יר אֶל־בְּאֵ֣ר הַמָּ֑יִם לְעֵ֣ת עֶ֔רֶב לְעֵ֖ת צֵ֥את הַשֹּׁאֲבֹֽת׃",
+        "12": "וַיֹּאמַ֓ר ׀ יְהוָ֗ה אֱלֹהֵי֙ אֲדֹנִ֣י אַבְרָהָ֔ם הַקְרֵה־נָ֥א לְפָנַ֖י הַיּ֑וֹם וַעֲשֵׂה־חֶ֕סֶד עִ֖ם אֲדֹנִ֥י אַבְרָהָֽם׃"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "ordinal": 7425,
+      "reason": "Dt 32.12 não contém uvas; Dt 32.32 contém עִנְּבֵי־רוֹשׁ. Não corrigir tabela."
+    },
+    {
+      "ordinal": 7426,
+      "reason": "Js 15.18 indevidamente ancora o numeral 18 de uma distância em milhas; a âncora não representa referência bíblica no contexto."
+    },
+    {
+      "ordinal": 7436,
+      "reason": "Rótulo Gn 24:12, data-ref Gn 24:11; Gn 24.11 contém לְעֵת, Gn 24.12 não. Cotejo com fonte impressa pendente."
+    }
+  ],
+  "limits": "Censo completo e revisão semântica pendentes; nenhuma admissão."
+}

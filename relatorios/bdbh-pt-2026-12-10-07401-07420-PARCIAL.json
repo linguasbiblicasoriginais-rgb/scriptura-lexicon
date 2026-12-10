@@ -1,0 +1,60 @@
+{
+  "module": 75,
+  "range": [
+    7401,
+    7420
+  ],
+  "status": "PARCIAL_RASCUNHOS_E_CENSO_INICIADO",
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "source_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "parent_head": "609e3bddc8d32bec9aefce08ca005f2c12d11bb3",
+  "draft_blob": "9e8a8feaa0ffe3eff9f1ac3c33f6e3b2af484ecf",
+  "draft_path": "relatorios/bdbh-pt-2026-12-10-07401-07420-rascunhos-PARCIAL.json",
+  "identified": 20,
+  "provisional_drafts": 19,
+  "source_issue_ordinals": [
+    7402
+  ],
+  "admitted": 0,
+  "formally_held": 0,
+  "pending_decisions": 20,
+  "tags_compared": 731,
+  "biblical_anchors_identified": 127,
+  "lexical_anchors_identified": 15,
+  "documentary_samples": [
+    {
+      "ref": "Joshua 19:26",
+      "blob": "0cba74b34b0353957c36f834fc73cab94d27764b",
+      "verse": "וְאַֽלַמֶּ֥לֶךְ וְעַמְעָ֖ד וּמִשְׁאָ֑ל וּפָגַ֤ע בְּכַרְמֶל֙ הַיָּ֔מָּה וּבְשִׁיח֖וֹר לִבְנָֽת׃"
+    },
+    {
+      "ref": "Genesis 14:17",
+      "blob": "42d68bbc6b219e986a6787f033846664f2e683fd",
+      "verse": "וַיֵּצֵ֣א מֶֽלֶךְ־סְדֹם֮ לִקְרָאתוֹ֒ אַחַרֵ֣י שׁוּב֗וֹ מֽ͏ֵהַכּוֹת֙ אֶת־כְּדָר־לָעֹ֔מֶר וְאֶת־הַמְּלָכִ֖ים אֲשֶׁ֣ר אִתּ֑וֹ אֶל־עֵ֣מֶק שָׁוֵ֔ה ה֖וּא עֵ֥מֶק הַמֶּֽלֶךְ׃"
+    },
+    {
+      "ref": "Jeremiah 14:17",
+      "blob": "f75184c8c42b6a0c6016ab42fc9339ca5bcaebf9",
+      "verse": "וְאָמַרְתָּ֤ אֲלֵיהֶם֙ אֶת־הַדָּבָ֣ר הַזֶּ֔ה תֵּרַ֨דְנָה עֵינַ֥י דִּמְעָ֛ה לַ֥יְלָה וְיוֹמָ֖ם וְאַל־תִּדְמֶ֑ינָה כִּי֩ שֶׁ֨בֶר גָּד֜וֹל נִשְׁבְּרָ֗ה בְּתוּלַת֙ בַּת־עַמִּ֔י מַכָּ֖ה נַחְלָ֥ה מְאֹֽד׃"
+    }
+  ],
+  "findings": [
+    {
+      "ordinal": 7401,
+      "observation": "Js 19.26 consultado diretamente no UXLC."
+    },
+    {
+      "ordinal": 7402,
+      "observation": "Fonte termina em [emêḳu sem conclusão; não reconstruída."
+    },
+    {
+      "ordinal": 7403,
+      "observation": "O rótulo 17 após Gn 14:17 corresponde ao mesmo versículo com עֵמֶק הַמֶּלֶךְ; data-ref Jeremiah 14:17 não corresponde. Emenda não autorizada pela tabela protegida."
+    },
+    {
+      "ordinal": 7417,
+      "observation": "27:18 textual sem âncora; conferir 1Cr 27.18."
+    }
+  ],
+  "limits": "Apenas três versículos distintos recuperados nesta etapa; censo completo e cotejo semântico, formatador, overlay e regressão pendentes. Não homologado; nenhuma nova tradução contabilizada. Reinves­tigação histórica não realizada."
+}

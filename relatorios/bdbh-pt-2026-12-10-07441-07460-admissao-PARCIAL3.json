@@ -1,0 +1,122 @@
+{
+  "module": 75,
+  "range": [
+    7441,
+    7460
+  ],
+  "status": "SUBLOTE_03_PARCIAL_ADMISSAO_E_RETENCOES_DOCUMENTAIS",
+  "parent_head": "5e2421c459936baf013a42f454d6414f725af836",
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "census_blob": "041926dc2679d6921efc830a7b7919633e54fce2",
+  "draft_blobs": [
+    "70abe238cda13f50e899bff2807cc09922f342e1",
+    "9498fa4f57581b8c3cbd767c4edce42f7c7e0857",
+    "38d42f990513d4dac65a77c259df2ce0524deb7e"
+  ],
+  "documentary_blob": "de268fb431ac911e742b85b5837d4f0b6ee5d77d",
+  "admitted": [
+    7443,
+    7451
+  ],
+  "notes": [
+    {
+      "ordinal": 7443,
+      "detail": "Nove âncoras bíblicas, oito referências distintas, formas de מענה comprovadas em Pv 15.1,15.23,16.1,16.4,29.19, Mq 3.7, Jó 32.3,5; remissão 4995."
+    },
+    {
+      "ordinal": 7451,
+      "detail": "Dez âncoras bíblicas, sete referências distintas, formas de ענוה e paralelismo 2Sm 22.36; duas remissões a 7434; conjecturas Ol We e glosa preservadas."
+    }
+  ],
+  "lexical_destinations": [
+    {
+      "ordinal": 7443,
+      "ref": "BDB, לָשׁוֹן",
+      "destination": 4995,
+      "source_sha": "4b84207018b3a890cf96c3af0d568fedc85d843b"
+    },
+    {
+      "ordinal": 7451,
+      "ref": "BDB, עָנָה",
+      "destination": 7434,
+      "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+      "occurrences": 2
+    }
+  ],
+  "held": [
+    {
+      "ordinal": 7441,
+      "ref": "BDB, יַ֫עַן²",
+      "reason": "Ez 5.9: citação hebraica diferente do UXLC (sufixo e omissão de כל); transcrições digitais auxiliares BibleHub, BLB e EGW corroboram a expressão do BDB digital, mas não foi possível conferir o impresso. Ademais, cabeçalho digital 'proposes' diverge de 'properly' em BibleHub. Preservar sem conjectura.",
+      "draft_blob": "70abe238cda13f50e899bff2807cc09922f342e1",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL1.json",
+      "census": "57/57; quatro grupos já vinculados à árvore"
+    },
+    {
+      "ordinal": 7444,
+      "ref": "BDB, מַ֫עַן²",
+      "reason": "Remissão com rótulo מַ֫עַל e data-ref BDB, מלך: destino 5437 é raiz מלך, não o substantivo comparado. BibleHub BDB 4605 e 4616 confirmam a comparação etimológica com מַ֫עַל, derivado de מַעֲלֶה. Destino documental não autorizado para correção.",
+      "draft_blob": "38d42f990513d4dac65a77c259df2ce0524deb7e",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL3.json",
+      "census": "residual não concluído"
+    },
+    {
+      "ordinal": 7453,
+      "ref": "BDB, עָנִי",
+      "reason": "Sequência digital 'Sl 9; 13 (Kt)19 (Qr)' apresenta duas âncoras de capítulo Sl 9 e Sl 13, em vez de Sl 9.13 e 9.19, atestados em UXLC e transcrição auxiliar BDB 6041. Links não corrigíveis pela tabela protegida.",
+      "draft_blob": "38d42f990513d4dac65a77c259df2ce0524deb7e",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL3.json",
+      "census": "residual não concluído"
+    },
+    {
+      "ordinal": 7456,
+      "ref": "BDB, עָנָה⁴",
+      "reason": "Âncora espúria Êx 15.3 no marcador morfológico '3 fpl.' entre Êx 15.21 e 1Sm 18.7. Êx 15.3 não contém a forma; 15.21 contém וַתַּעַן. Não remover âncora nem corrigir por conjectura.",
+      "draft_blob": "9498fa4f57581b8c3cbd767c4edce42f7c7e0857",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL2.json",
+      "census": "residual não concluído"
+    },
+    {
+      "ordinal": 7460,
+      "ref": "BDB, עֵז²",
+      "reason": "Gn 30.22 não contém עֵז; Gn 30.32 contém בָּעִזִּים no contexto de propriedade, assim como 30.33 e 30.35. Par 22→32 não autorizado. Rascunho preservado.",
+      "draft_blob": "9498fa4f57581b8c3cbd767c4edce42f7c7e0857",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL2.json",
+      "census": "residual não concluído"
+    }
+  ],
+  "pending": [
+    7449,
+    7450,
+    7454
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 42,
+    "unchanged": 58,
+    "exactChanged": true,
+    "changedNow": [
+      7443,
+      7451
+    ],
+    "exactNewRows": true,
+    "sourceRecordsIdentical": true,
+    "newAnchors": 22,
+    "newTags": 100,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "auxiliary_sources": [
+    "https://biblehub.com/bdb/3282.htm",
+    "https://www.blueletterbible.org/lexicon/h3282/ls/wlc/7-1/",
+    "https://m.egwwritings.org/en/book/14722.507608",
+    "https://biblehub.com/bdb/4616.htm",
+    "https://biblehub.com/bdb/4605.htm",
+    "https://biblehub.com/bdb/6041.htm"
+  ],
+  "limits": "Fac-símile tentado em hbionline.org e archive.org, acesso não obtido. Rascunhos longos preservados sem certificação de integralidade; censos residuais permanecem pendentes inclusive nos retidos. Não executados navegador, auditoria atômica, build integral ou integração 075."
+}

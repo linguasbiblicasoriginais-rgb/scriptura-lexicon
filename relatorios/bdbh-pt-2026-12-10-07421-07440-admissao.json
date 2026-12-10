@@ -1,0 +1,302 @@
+{
+  "module": 75,
+  "range": [
+    7421,
+    7440
+  ],
+  "status": "SUBLOTE_02_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "parent_head": "a00042ce7d0ab54986f3143d429c369eb06f5fe8",
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "admitted": [
+    7421,
+    7423,
+    7424,
+    7427,
+    7429,
+    7430,
+    7431,
+    7432,
+    7433,
+    7435,
+    7437,
+    7440
+  ],
+  "pending": [],
+  "census_blob": "49ba1a6f8ccf852dd60f07f518ffa07c87908eb3",
+  "records": [
+    {
+      "ordinal": 7421,
+      "ref": "BDB, עֲמָשָׂא",
+      "note": "General de Absalão e efraimita; duas remissões localizadas; capítulo 2Sm 20 referenciado integralmente.",
+      "revision": [],
+      "tags": 48,
+      "anchors": 9
+    },
+    {
+      "ordinal": 7423,
+      "ref": "BDB, עֲמַשְׁסַי",
+      "note": "Hipótese de erro textual mantida; Ne 11.13 e 1Cr 9.12; diferença vocálica da forma comparada preservada.",
+      "revision": [
+        [
+          "erro textual pelo artigo precedente",
+          "erro textual em lugar do artigo precedente"
+        ]
+      ],
+      "tags": 18,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7424,
+      "ref": "BDB, ענב",
+      "note": "Raiz, testemunhos semíticos e bibliografia preservados; sem âncoras.",
+      "revision": [
+        [
+          "√ dos artigos seguintes",
+          "√ do artigo seguinte"
+        ]
+      ],
+      "tags": 32,
+      "anchors": 0
+    },
+    {
+      "ordinal": 7427,
+      "ref": "BDB, עָנוּב",
+      "note": "Nome próprio e testemunhos gregos; 1Cr 4.8.",
+      "revision": [],
+      "tags": 8,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7429,
+      "ref": "BDB, עֹ֫נֶג",
+      "note": "Delicadeza/deleite; Is 13.22 e 58.13.",
+      "revision": [],
+      "tags": 18,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7430,
+      "ref": "BDB, עָנֹג²",
+      "note": "Adjetivo, gênero e paralelismo רך; Dt 28.54,56 e Is 47.1.",
+      "revision": [],
+      "tags": 18,
+      "anchors": 3
+    },
+    {
+      "ordinal": 7431,
+      "ref": "BDB, תַּעֲנוּג",
+      "note": "Três acepções, formas e conjectura Perles preservadas; referências verificadas.",
+      "revision": [
+        [
+          "<em>sua</em> (deles) <em>casa delicada</em> (<em>casas</em>)",
+          "<em>dela</em> (deles) <em>casa delicada</em> (<em>casas</em>)"
+        ]
+      ],
+      "tags": 59,
+      "anchors": 6
+    },
+    {
+      "ordinal": 7432,
+      "ref": "BDB, עָנַד",
+      "note": "Qal, etimologia comparativa e referência עִמָּדִי localizada; Jó 31.36 e Pv 6.21.",
+      "revision": [
+        [
+          "(desfaleceu, faltou)",
+          "(faltou, esteve ausente)"
+        ]
+      ],
+      "tags": 37,
+      "anchors": 3
+    },
+    {
+      "ordinal": 7433,
+      "ref": "BDB, מַעֲדַנּוֹת²",
+      "note": "Metátese/erro hipotéticos; remissão ao ordinal 5599; Jó 38.31 e 1Sm 15.32.",
+      "revision": [
+        [
+          "p. 588, acima",
+          "p. 588, acima."
+        ]
+      ],
+      "tags": 16,
+      "anchors": 3
+    },
+    {
+      "ordinal": 7435,
+      "ref": "BDB, עֹנָה",
+      "note": "Coabitação, alternativas etimológicas e direitos conjugais; remissão עָוֹן localizada.",
+      "revision": [
+        [
+          "sf. ",
+          "suf. "
+        ]
+      ],
+      "tags": 34,
+      "anchors": 3
+    },
+    {
+      "ordinal": 7437,
+      "ref": "BDB, קָצִין",
+      "note": "Topônimo com he locativo e localização desconhecida; Js 19.13.",
+      "revision": [],
+      "tags": 12,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7440,
+      "ref": "BDB, עִתִּי",
+      "note": "Adjetivo, paralelo grego e expressão em Lv 16.21.",
+      "revision": [],
+      "tags": 16,
+      "anchors": 1
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 30,
+    "unchanged": 70,
+    "exactChanged": true,
+    "sourceRecordsIdentical": true,
+    "newAnchors": 34,
+    "newTags": 316,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "12 artigos curtos admitidos, oito retidos por impedimentos documentais; censo de existência completo, colação dos longos não certificada. Rascunhos longos não entram no contador de integrais retidos. Auditoria atômica, fac-símile, navegador e integração não concluídos.",
+  "held": [
+    {
+      "ordinal": 7422,
+      "ref": "BDB, עֲמָשַׂי",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Em 1Cr 6.20 a fonte dá עֲמָשָׁ֑י (shin) e UXLC dá עֲמָשָֽׂי (sin); 1Cr 12.18 é numeração alternativa atribuída expressamente a van d. H., não emenda automática. Confronto do impresso pendente.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
+      "draft_blob": "ab2d1d2853c66f8fcccffbdddc464dfc912cbcff"
+    },
+    {
+      "ordinal": 7425,
+      "ref": "BDB, עֵנָב",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Dt 32.12 não contém ע׳ רוֹשׁ; Dt 32.32 contém; tabela protegida não ampliada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
+      "draft_blob": "ab2d1d2853c66f8fcccffbdddc464dfc912cbcff"
+    },
+    {
+      "ordinal": 7426,
+      "ref": "BDB, עֲנָב",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Numeral geográfico 18 (18½ milhas) indevidamente ancorado a Js 15.18, não constitui citação bíblica.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
+      "draft_blob": "ab2d1d2853c66f8fcccffbdddc464dfc912cbcff"
+    },
+    {
+      "ordinal": 7428,
+      "ref": "BDB, עָנֹג",
+      "status": "BLOQUEADO_FONTE_TRUNCADA",
+      "reason": "Fonte termina abruptamente em (all c. [שַׁדַּי; fragmento traduzido, sem reconstrução.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7428-7434.json",
+      "draft_blob": "8d191ad4a9f5db37884d0eb67168994ee8bc9a60"
+    },
+    {
+      "ordinal": 7434,
+      "ref": "BDB, עָנָה",
+      "status": "BLOQUEADO_FONTE_DIGITAL_POSSIVEL_LACUNA",
+      "reason": "Final com parêntese sem fechamento; âncoras 45–47 em Jó após ψψ (Sl), e Ex 20:16 aponta para Ex 20:13 (não matarás). Rascunho longo preservado; colação integral não certificada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7428-7434.json",
+      "draft_blob": "8d191ad4a9f5db37884d0eb67168994ee8bc9a60"
+    },
+    {
+      "ordinal": 7436,
+      "ref": "BDB, עֵת",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Gn 24:12 aponta para 24:11, que contém לְעֵת; remissão visível ב 1 a aponta para כְּ (ordinal 4331). Rascunho longo não certificado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7436-7438.json",
+      "draft_blob": "f898594b57c9b9ee0ffa39e45bdab56e40a66a61"
+    },
+    {
+      "ordinal": 7438,
+      "ref": "BDB, עַתָּ֫ה",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Âncora 64 rótulo 10:2 após Os 8.13 (Jr 14.10) aponta para Jr 10.2, que não contém עתה; Os 10.2 contém עַתָּה (blob 4cb50ad1388573a53e2124916c83d5c76502bbb2). Rascunho longo não certificado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-7436-7438.json",
+      "draft_blob": "f898594b57c9b9ee0ffa39e45bdab56e40a66a61"
+    },
+    {
+      "ordinal": 7439,
+      "ref": "BDB, עַתַּי",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "1Cr 12.11 não contém עַתַּי; 12.12 contém. Tabela protegida não ampliada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07421-07440-rascunhos-PARCIAL.json",
+      "draft_blob": "ab2d1d2853c66f8fcccffbdddc464dfc912cbcff"
+    }
+  ],
+  "lexical_long": [
+    {
+      "ordinal": 7434,
+      "index": 14,
+      "ref": "BDB, עֲנָוָה",
+      "destination": 7451,
+      "sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56"
+    },
+    {
+      "ordinal": 7436,
+      "index": 28,
+      "ref": "BDB, לְ",
+      "destination": 4760,
+      "sha": "9d7e720a06e83577cfb791bd7d3b2e644fd33636"
+    },
+    {
+      "ordinal": 7436,
+      "index": 32,
+      "ref": "BDB, כְּ",
+      "destination": 4331,
+      "sha": "714af5c93088c6103bcb1a36899f23cc4c46855d",
+      "note": "Rótulo ב, destino divergente semanticamente"
+    },
+    {
+      "ordinal": 7436,
+      "index": 70,
+      "ref": "BDB, בַּצָּרָה",
+      "destination": 1410,
+      "sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6"
+    },
+    {
+      "ordinal": 7438,
+      "index": 142,
+      "ref": "BDB, כִּי²",
+      "destination": 4459,
+      "sha": "e6aff6b9f0fa9093eb68774a54203244a976402e"
+    }
+  ],
+  "lexical_found": 10,
+  "biblical_recovered": 470,
+  "biblical_expected": 470,
+  "source_tags_total": 2120,
+  "source_anchors_total": 480,
+  "historical": [
+    {
+      "ordinal": 3640,
+      "source_blob": "0c025059768d01718a0412555f46d4053d011942",
+      "finding": "Releitura confirmou Niph. antes de vb. dip, final Ni. isolado. Nenhuma restituição autorizada; fac-símile localizado em índice Wikisource, mas página específica não colacionada.",
+      "status": "RETENCAO_MANTIDA"
+    },
+    {
+      "ordinal": 3826,
+      "source_blob": "36a075a9bfd9afb24dbcdc4afddd9e15f67614f3",
+      "finding": "Releitura confirmou repetição Palm. ידתא e fragmento 4 (arrows) at Je 50:14, ausência de Qal. Fac-símile não colacionado, sem reconstrução.",
+      "status": "RETENCAO_MANTIDA"
+    }
+  ],
+  "historical_facsimile_index": "https://en.wikisource.org/wiki/Index:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu"
+}

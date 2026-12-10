@@ -1,0 +1,138 @@
+{
+  "module": 75,
+  "range": [
+    7421,
+    7440
+  ],
+  "status": "CENSO_BIBLICO_RECUPERADO_COLACAO_PENDENTE",
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "uxlc_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "parts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-01.json",
+      "sha": "91755c3a9841db76738b9fc3f48ad9be61b7aab6",
+      "expected": 30,
+      "recovered": 30
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-02.json",
+      "sha": "ada0a4a08d4bc6d88e7c586381409e98a7737fc3",
+      "expected": 20,
+      "recovered": 20
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-03.json",
+      "sha": "44ca338e7130e32b111c7bf8601237be4b991ebf",
+      "expected": 30,
+      "recovered": 30
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-04.json",
+      "sha": "b554a52e95b05446d56d577f60c020f458c96eb0",
+      "expected": 23,
+      "recovered": 23
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-05.json",
+      "sha": "fc24d8ef1a714a32e0a16a869d4b3957aa0f274c",
+      "expected": 22,
+      "recovered": 22
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-06.json",
+      "sha": "f2266e598d86d8d00a14f6fecadcb6d793dbb5ab",
+      "expected": 25,
+      "recovered": 25
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-07.json",
+      "sha": "a4d3678f37fd21cb8e639b2f48b7b630041f540c",
+      "expected": 30,
+      "recovered": 30
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-08.json",
+      "sha": "00dc14ef584c78abe21cffc98ccf9f522319aa82",
+      "expected": 21,
+      "recovered": 21
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-09.json",
+      "sha": "25ddb666c8bfd7c4a36ce3d198be8a2d1d258585",
+      "expected": 20,
+      "recovered": 20
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-10.json",
+      "sha": "68c6e479f7f3ef9145eff00ef03ed5267a1225a2",
+      "expected": 22,
+      "recovered": 22
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-11.json",
+      "sha": "8853d8438a6729ff6ec44e2e072dbe50d7438e4f",
+      "expected": 21,
+      "recovered": 21
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-12.json",
+      "sha": "b0e32fb33e673301bc93b1a609ee588b96c9876b",
+      "expected": 17,
+      "recovered": 17
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-13.json",
+      "sha": "5884d39dd48278f3ab5715c3bc391f3890975bb7",
+      "expected": 19,
+      "recovered": 19
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-14.json",
+      "sha": "b2bce722fd1a95c9dde5dd0b7f10363298c0a581",
+      "expected": 17,
+      "recovered": 17
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-15.json",
+      "sha": "289ce3c650cbbf0735578937b52746a6e383632b",
+      "expected": 20,
+      "recovered": 20
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-16.json",
+      "sha": "b3b2ead25a5ceac3d827b3e5fc330fb72971a319",
+      "expected": 17,
+      "recovered": 17
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-17.json",
+      "sha": "ed515f1ad7284d5b9be3298260972ca930442f20",
+      "expected": 17,
+      "recovered": 17
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07421-07440-censo-longos-grupo-18.json",
+      "sha": "d6e48ad7bd78e78795837f1449944d191f3f80a2",
+      "expected": 11,
+      "recovered": 11
+    }
+  ],
+  "total_groups": 382,
+  "additional": [
+    {
+      "sha": "fd54301e41ef5b28a7f91950e7eec1662f35db8b",
+      "biblical": 7
+    },
+    {
+      "sha": "24e138afbc54408900cf23d5d1ea1eea8424fc10",
+      "biblical": 14
+    },
+    {
+      "sha": "d5a8c4df859175fef2bc39e4b5dbaccf2f2a50a0",
+      "biblical": 67
+    }
+  ],
+  "biblical_total": 470,
+  "lexical_total": 10,
+  "limits": "Recuperação de existência; não equivale a colação semântica, admissão, auditoria ou produção. Cinco remissões longas exigem validação individual, das quais עֲנָוָה está localizada no ordinal 7451."
+}

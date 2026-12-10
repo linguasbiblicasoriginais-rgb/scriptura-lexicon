@@ -1,0 +1,66 @@
+{
+  "module": 75,
+  "range": [
+    7441,
+    7460
+  ],
+  "status": "SUBLOTE_03_PARCIAL_ADMISSAO_COMPLEMENTAR",
+  "parent_head": "90db1aca334ca41c1d25fb0b9860701b3c520487",
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "previous_report": "feddbe9c6f84dff8a8bc403b128f5aed294025b4",
+  "admitted": [
+    7458
+  ],
+  "record": {
+    "ordinal": 7458,
+    "ref": "BDB, ענו",
+    "collation": "Somente abreviaturas convencionais Kt, v., i. e remissões hebraicas; sem prosa inglesa a traduzir. Texto e 10 marcadores preservados integralmente.",
+    "destinations": [
+      {
+        "ref": "BDB, עֻנִּי",
+        "ordinals": [
+          7461
+        ]
+      },
+      {
+        "ref": "BDB, עֲנָק",
+        "ordinals": [
+          7481
+        ]
+      }
+    ]
+  },
+  "census_7441": {
+    "expected": 57,
+    "recovered": 57,
+    "lemma_present": 57,
+    "groups": [
+      "b0b18b9dc31917ced0f46d33fb0ad9456ef6dccc",
+      "d805c2e098903252504100ea575a955a5d9f48c4",
+      "48d27768016aefdd18062dbe115bf5cb4c3e33b2",
+      "35d7e9715d729ce0ff446490c2744b8c4908d45a"
+    ],
+    "documentary_issue": "Ez 5.9: a fonte digital apresenta יַעַן תּוֹעֲבוֹתֵיכֶם, enquanto UXLC apresenta יַעַן כָּל־תּוֹעֲבֹתָיִךְ. O destino existe e contém o lema, mas a diferença de sufixo e ausência de כל precisam de confronto com o fac-símile. Não corrigir por conjectura.",
+    "status": "PENDENTE_DE_DECISAO_DOCUMENTAL"
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 40,
+    "unchanged": 60,
+    "exactChanged": true,
+    "changedNow": [
+      7458
+    ],
+    "exactNewRows": true,
+    "sourceRecordsIdentical": true,
+    "newAnchors": 2,
+    "newTags": 10,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Sem auditoria atômica, navegador, fac-símile, build integral, integração ou deployment 075."
+}

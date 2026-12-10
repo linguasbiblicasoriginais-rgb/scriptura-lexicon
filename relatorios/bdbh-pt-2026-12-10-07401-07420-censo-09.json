@@ -1,0 +1,141 @@
+{
+  "module": 75,
+  "range": [
+    7401,
+    7420
+  ],
+  "type": "CENSO_LEXICAL_PARCIAL_02",
+  "requested": [
+    "BDB, גַּיְא",
+    "BDB, נַ֫חַל²",
+    "BDB, בָּכָא",
+    "BDB, חָרוּץ²",
+    "BDB, יְהוֹשָׁפָט",
+    "BDB, עָכוֹר",
+    "BDB, קְצִיץ",
+    "BDB, רְפָאִים",
+    "BDB, שִׂדִּים"
+  ],
+  "modules": [
+    {
+      "module": 12,
+      "sha": "d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
+      "first": "בָּזָה",
+      "last": "בֵּית־עַזְמָ֫וֶת",
+      "found": []
+    },
+    {
+      "module": 13,
+      "sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
+      "first": "בֵּית הָעֵ֫מֶק",
+      "last": "בֶּן־חוּר",
+      "found": [
+        {
+          "ordinal": 1219,
+          "ref": "BDB, בָּכָא",
+          "headword": "בָּכָא"
+        }
+      ]
+    },
+    {
+      "module": 17,
+      "sha": "16c33295c32e23102380801a2febeaf5f5a9123c",
+      "first": "גַּבְלֻת",
+      "last": "גֵּהָה",
+      "found": []
+    },
+    {
+      "module": 18,
+      "sha": "c1b0fa7ad2820f8115f17d6f5c0705580243c717",
+      "first": "גָּהַר",
+      "last": "גִּילָה",
+      "found": [
+        {
+          "ordinal": 1789,
+          "ref": "BDB, גַּיְא",
+          "headword": "גַּיְא"
+        }
+      ]
+    },
+    {
+      "module": 35,
+      "sha": "2474c913375764373d2e245b771b94daea04da26",
+      "first": "חָצִיר²",
+      "last": "חָרַץ",
+      "found": []
+    },
+    {
+      "module": 36,
+      "sha": "96178c6a8f5f6817092670357350a204b4a58ba8",
+      "first": "חָרוּץ",
+      "last": "חָתַל",
+      "found": [
+        {
+          "ordinal": 3502,
+          "ref": "BDB, חָרוּץ²",
+          "headword": "חָרוּץ²"
+        }
+      ]
+    },
+    {
+      "module": 38,
+      "sha": "1d45f964b01eee8cde64b55cd287219d53e53a56",
+      "first": "טָלַל",
+      "last": "גַּת⁴",
+      "found": []
+    },
+    {
+      "module": 63,
+      "sha": "8587ac724eee498fb8998d15784cf43a44307421",
+      "first": "יִזִּיָּה²",
+      "last": "ניס",
+      "found": [
+        {
+          "ordinal": 6222,
+          "ref": "BDB, נַ֫חַל²",
+          "headword": "נַ֫חַל²"
+        }
+      ]
+    },
+    {
+      "module": 64,
+      "sha": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
+      "first": "נִיסָן",
+      "last": "נעץ",
+      "found": []
+    },
+    {
+      "module": 73,
+      "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca",
+      "first": "עָטַף",
+      "last": "עֲלִיָּה",
+      "found": [
+        {
+          "ordinal": 7283,
+          "ref": "BDB, עָכוֹר",
+          "headword": "עָכוֹר"
+        }
+      ]
+    },
+    {
+      "module": 90,
+      "sha": "8a4b4c0f23fa24dbdec0606902811cfcf67a23da",
+      "first": "קצה",
+      "last": "קַר²",
+      "found": [
+        {
+          "ordinal": 8920,
+          "ref": "BDB, קְצִיץ",
+          "headword": "קְצִיץ"
+        }
+      ]
+    },
+    {
+      "module": 96,
+      "sha": "27dca47c16e26f6d4316b9901407ebc12c3da157",
+      "first": "רָפַק",
+      "last": "שָׂבֵעַ",
+      "found": []
+    }
+  ]
+}

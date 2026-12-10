@@ -1,0 +1,270 @@
+{
+  "module": 75,
+  "range": [
+    7401,
+    7420
+  ],
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "source_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "biblical_expected": 127,
+  "biblical_recovered": 127,
+  "groups": 84,
+  "missing": [],
+  "extra": [],
+  "duplicates": 0,
+  "empty": [],
+  "lexical_expected": 15,
+  "lexical_found": 14,
+  "lexical": [
+    {
+      "index": 2,
+      "ref": "BDB, בִּקְעָה",
+      "label": "בִּקְעָה",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 1421,
+        "ref": "BDB, בִּקְעָה",
+        "headword": "בִּקְעָה",
+        "module": 15,
+        "sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6"
+      }
+    },
+    {
+      "index": 3,
+      "ref": "BDB, גַּיְא",
+      "label": "גַּיְא",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 1789,
+        "ref": "BDB, גַּיְא",
+        "headword": "גַּיְא",
+        "module": 18,
+        "sha": "c1b0fa7ad2820f8115f17d6f5c0705580243c717"
+      }
+    },
+    {
+      "index": 4,
+      "ref": "BDB, נַ֫חַל²",
+      "label": "נַחַל",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 6222,
+        "ref": "BDB, נַ֫חַל²",
+        "headword": "נַ֫חַל²",
+        "module": 63,
+        "sha": "8587ac724eee498fb8998d15784cf43a44307421"
+      }
+    },
+    {
+      "index": 52,
+      "ref": "BDB, אַיָּלוֹן",
+      "label": "אַיָּלוֹן",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 242,
+        "ref": "BDB, אַיָּלוֹן",
+        "headword": "אַיָּלוֹן",
+        "module": 3,
+        "sha": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d"
+      }
+    },
+    {
+      "index": 53,
+      "ref": "BDB, בָּכָא",
+      "label": "בָּכָא",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 1219,
+        "ref": "BDB, בָּכָא",
+        "headword": "בָּכָא",
+        "module": 13,
+        "sha": "30a6ce07340552d3848f217036ca6cc29fcff90d"
+      }
+    },
+    {
+      "index": 54,
+      "ref": "BDB, בְּרָכָה",
+      "label": "בְּרָכָה",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 1479,
+        "ref": "BDB, בְּרָכָה",
+        "headword": "בְּרָכָה",
+        "module": 15,
+        "sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6"
+      }
+    },
+    {
+      "index": 55,
+      "ref": "BDB, חָרוּץ²",
+      "label": "חָרוּץ",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 3502,
+        "ref": "BDB, חָרוּץ²",
+        "headword": "חָרוּץ²",
+        "module": 36,
+        "sha": "96178c6a8f5f6817092670357350a204b4a58ba8"
+      }
+    },
+    {
+      "index": 56,
+      "ref": "BDB, יְהוֹשָׁפָט",
+      "label": "יְהוֹשָׁפָט",
+      "ordinal": 7403,
+      "target": null
+    },
+    {
+      "index": 57,
+      "ref": "BDB, סֻכּוֹת",
+      "label": "סֻכּוֹת",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 6743,
+        "ref": "BDB, סֻכּוֹת",
+        "headword": "סֻכּוֹת",
+        "module": 68,
+        "sha": "329f58ad2042c9c9464e0ddaaecddf23f426f67a"
+      }
+    },
+    {
+      "index": 58,
+      "ref": "BDB, עָכוֹר",
+      "label": "עָכוֹר",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 7283,
+        "ref": "BDB, עָכוֹר",
+        "headword": "עָכוֹר",
+        "module": 73,
+        "sha": "ff9e1e4039c9ba8b6bca8dff6819b2d7f746adca"
+      }
+    },
+    {
+      "index": 59,
+      "ref": "BDB, קְצִיץ",
+      "label": "קְצִיץ",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 8920,
+        "ref": "BDB, קְצִיץ",
+        "headword": "קְצִיץ",
+        "module": 90,
+        "sha": "8a4b4c0f23fa24dbdec0606902811cfcf67a23da"
+      }
+    },
+    {
+      "index": 60,
+      "ref": "BDB, רְפָאִים",
+      "label": "רְפָאִים",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 9476,
+        "ref": "BDB, רְפָאִים",
+        "headword": "רְפָאִים",
+        "module": 95,
+        "sha": "6091e8e3794681c68d21bb7d9d2c05c9b6bf0c80"
+      }
+    },
+    {
+      "index": 61,
+      "ref": "BDB, שִׂדִּים",
+      "label": "שִׂדִּים",
+      "ordinal": 7403,
+      "target": {
+        "ordinal": 9618,
+        "ref": "BDB, שִׂדִּים",
+        "headword": "שִׂדִּים",
+        "module": 97,
+        "sha": "bb60f03b8777f3d8bd1b5053a4be4b58cba1dc13"
+      }
+    },
+    {
+      "index": 5,
+      "ref": "BDB, עֹ֫מֶק",
+      "label": "עֹמֶק",
+      "ordinal": 7405,
+      "target": {
+        "ordinal": 7404,
+        "ref": "BDB, עֹ֫מֶק",
+        "headword": "עֹ֫מֶק",
+        "module": 75,
+        "sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56"
+      }
+    },
+    {
+      "index": 1,
+      "ref": "BDB, עָמַס",
+      "label": "עמס",
+      "ordinal": 7420,
+      "target": {
+        "ordinal": 7397,
+        "ref": "BDB, עָמַס",
+        "headword": "עָמַס",
+        "module": 74,
+        "sha": "e6d769d3230ddb89e8b62c7055c641cc1af0f033"
+      }
+    }
+  ],
+  "textual_sodom": {
+    "ordinal": 6658,
+    "ref": "BDB, סְדֹם",
+    "headword": "סְדֹם",
+    "module": 67,
+    "sha": "f1f09dfb6b83acb3ee07547678c4fd6e55093677"
+  },
+  "documents": [
+    {
+      "sha": "5dcacb7dde4ef14958f54b28faf9d1f7d9753186",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-01.json"
+    },
+    {
+      "sha": "de8f366e263bedd21c650f1d95c2a07fbc571d02",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-02.json"
+    },
+    {
+      "sha": "4eaff057151f373b159c06b35946dea0be6c3342",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-03.json"
+    },
+    {
+      "sha": "81f4f05a690b79b9aba03653fb96405b5e0f722a",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-04.json"
+    },
+    {
+      "sha": "0a04a5ae0372423097710e87d12259a8dd098a73",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-05.json"
+    },
+    {
+      "sha": "86dd2b025cf72f022bab2c81dab41154fdd1eaf4",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-06.json"
+    },
+    {
+      "sha": "f9597c2f0df9b7949da1618a34b394fade78b996",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-07.json"
+    },
+    {
+      "sha": "14e6024b3b0a829ac7c5f254bde69bcde03dd049",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-08.json"
+    },
+    {
+      "sha": "2516dfdec5be67848aa044369664d5686a2022a6",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-09.json"
+    },
+    {
+      "sha": "af41cc78c1e1a8071995e81e0f41d81044b72971",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-10.json"
+    },
+    {
+      "sha": "1fbff5f0b1ba0bc14a01c0fac7acae3740a2c0e3",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-11.json"
+    },
+    {
+      "sha": "9e88d0abb59f3b63c09d94b6cd5195834082a7fd",
+      "path": "relatorios/bdbh-pt-2026-12-10-07401-07420-censo-12.json"
+    }
+  ],
+  "notes": [
+    "Censo de âncoras bíblicas recuperado, não equivale à auditoria atômica. 7403 divergência comprovada; 1Cr 12:15 é numeração alternativa explicitamente atribuída a van d. H.; remissão lexical יְהוֹשָׁפָט ainda não localizada.",
+    "Conferências complementares de ocorrências agrupadas de 7415, 7417, 7418. 1Cr 6:3 consultado separadamente em b6973c0d812eecdaa32a89988924796cda5580ad; inclui עַמְרָם."
+  ]
+}
