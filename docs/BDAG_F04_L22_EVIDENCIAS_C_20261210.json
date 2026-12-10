@@ -1,0 +1,6639 @@
+{
+  "schema": "BDAG_F04_HISTORICAL_SUBEVIDENCE_v1",
+  "cycle": "F04-L22",
+  "part": "C",
+  "status": "CONFRONTED_WITH_LIMITATIONS",
+  "baseHead": "6ee137168df9776a9eaf2ffa1b4499262840d821",
+  "baseTree": "290e3411a4ecbed6595836d5a405938391285321",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV1a UTF8 compact JSON [line,c71,c72,c10]; Python BS4 and Node regex identical on Drive raw; inventory reconstruction identical",
+    "full": "740e1642",
+    "modules": [
+      {
+        "module": 187,
+        "signature": "ac30abac"
+      },
+      {
+        "module": 188,
+        "signature": "4c8d8bb1"
+      },
+      {
+        "module": 189,
+        "signature": "8641cb6b"
+      },
+      {
+        "module": 190,
+        "signature": "7b0b0a7b"
+      }
+    ]
+  },
+  "historicalInventories": [
+    "bbfe1b3531b428c814bd277687aa84a2e50159a0",
+    "18f466afdd1a0b30974e25780dd36cf127bb668a"
+  ],
+  "registry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+  "method": "Decoded whole-card exact/NFC substring, header-line c72 only. L22 independent heuristic: Python Unicode nonword-prefix s./cp./see with boundary for see; card Unicode boundaries ver/veja/compare and cf. initial boundary; initial s. accepts optional punctuation comma/dot and parenthesis after final c71, immediately marked c72. Raw source historical targets verified in Python. No functional/contextual/multiplicity proof.",
+  "counts": {
+    "headings": 80,
+    "uniqueIds": 80,
+    "c71": 80,
+    "c72": 515,
+    "c72Literal": 514,
+    "c72Nfc": 0,
+    "c72Miss": 1,
+    "affectedRecords": 1,
+    "structuralAlerts": 0,
+    "headerDifferences": 0,
+    "remissionCandidates": 78,
+    "sourceBroadCandidates": 74,
+    "explicitInitialSourceRemissions": 33,
+    "explicitMarkedTargets": 19,
+    "explicitTargetsPresent": 19,
+    "explicitMarkedTargetsNotLiteral": 0,
+    "historicalRemissionRecords": 3,
+    "historicalRemissionCardTargetCount": 3,
+    "historicalRemissionCardTargetsLiteral": 3,
+    "historicalRemissionSourceTargetCount": 3,
+    "historicalRemissionSourceTargetsLiteral": 3
+  },
+  "modules": [
+    {
+      "module": 187,
+      "path": "lexicons/bdag-part-0187.js",
+      "sha": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 3946,
+      "lastOrdinal": 3965,
+      "allRecordsConfronted": true,
+      "signature": "ac30abac",
+      "c72": 110,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 188,
+      "path": "lexicons/bdag-part-0188.js",
+      "sha": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 3966,
+      "lastOrdinal": 3985,
+      "allRecordsConfronted": true,
+      "signature": "4c8d8bb1",
+      "c72": 157,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 189,
+      "path": "lexicons/bdag-part-0189.js",
+      "sha": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 3986,
+      "lastOrdinal": 4005,
+      "allRecordsConfronted": true,
+      "signature": "8641cb6b",
+      "c72": 113,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 190,
+      "path": "lexicons/bdag-part-0190.js",
+      "sha": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 4006,
+      "lastOrdinal": 4025,
+      "allRecordsConfronted": true,
+      "signature": "7b0b0a7b",
+      "c72": 135,
+      "c72LiteralMisses": 1,
+      "affectedRecords": 1,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "records": [
+    {
+      "seriesId": "F04-HIST-3946",
+      "ordinal": 3946,
+      "line": 43663,
+      "sourceParts": [
+        "κάρφος, ους, τό"
+      ],
+      "sourceHeader": "κάρφος, ους, τό",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 1,
+      "id": "entry-bdag-0187-01",
+      "rowId": "entry-bdag-0187-01",
+      "rowLemma": "κάρφος, ους, τό",
+      "cardLemma": "κάρφος, ους, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κινεῖν μηδὲ κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "[ὁ εὐσεβὴς] οὐδὲ κάρφος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐβλάβη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δοκός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κάρφω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3946,
+          "line": 43663,
+          "id": "entry-bdag-0187-01",
+          "expected": "κάρφος, ους, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3947",
+      "ordinal": 3947,
+      "line": 43667,
+      "sourceParts": [
+        "καρχηδών"
+      ],
+      "sourceHeader": "καρχηδών",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 2,
+      "id": "entry-bdag-0187-02",
+      "rowId": "entry-bdag-0187-02",
+      "rowLemma": "καρχηδών",
+      "cardLemma": "καρχηδών",
+      "metadata": "remissão lexical",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χαλκηδών",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 3947,
+          "line": 43667,
+          "id": "entry-bdag-0187-02",
+          "header": "καρχηδών",
+          "class": "remissão lexical",
+          "gloss": "veja χαλκηδών",
+          "sourceC72": [
+            "χαλκηδών"
+          ],
+          "cardBody": "veja χαλκηδών.",
+          "hrefCount": 0,
+          "kind": "AUTONOMOUS_REMISSION",
+          "sourceTarget": "χαλκηδών",
+          "cardTarget": "χαλκηδών",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "functionalTest": false,
+          "evidence": null,
+          "sourceTargetsRechecked": [
+            {
+              "target": "χαλκηδών",
+              "literal": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "χαλκηδών",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "χαλκηδών",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3948",
+      "ordinal": 3948,
+      "line": 43672,
+      "sourceParts": [
+        "κατά"
+      ],
+      "sourceHeader": "κατά",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 3,
+      "id": "entry-bdag-0187-03",
+      "rowId": "entry-bdag-0187-03",
+      "rowLemma": "κατά",
+      "cardLemma": "κατά",
+      "metadata": "preposição",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 209,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3949",
+      "ordinal": 3949,
+      "line": 43795,
+      "sourceParts": [
+        "καταβαίνω"
+      ],
+      "sourceHeader": "καταβαίνω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 4,
+      "id": "entry-bdag-0187-04",
+      "rowId": "entry-bdag-0187-04",
+      "rowLemma": "καταβαίνω",
+      "cardLemma": "καταβαίνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέβαινον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταβήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατέβην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατάβηθι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατάβα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "καταβέβηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 54,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3950",
+      "ordinal": 3950,
+      "line": 43825,
+      "sourceParts": [
+        "καταβάλλω"
+      ],
+      "sourceHeader": "καταβάλλω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 5,
+      "id": "entry-bdag-0187-05",
+      "rowId": "entry-bdag-0187-05",
+      "rowLemma": "καταβάλλω",
+      "cardLemma": "καταβάλλω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταβαλῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατέβαλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταβέβληκε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταβληθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καταβεβλημένη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "βάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὸν σπόρον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐν τῇ γῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3951",
+      "ordinal": 3951,
+      "line": 43836,
+      "sourceParts": [
+        "καταβαρέω"
+      ],
+      "sourceHeader": "καταβαρέω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 6,
+      "id": "entry-bdag-0187-06",
+      "rowId": "entry-bdag-0187-06",
+      "rowLemma": "καταβαρέω",
+      "cardLemma": "καταβαρέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεβάρησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βαρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατενάρκησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "αἱ ἁμαρτίαι ὑμῶν κατεβάρησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑμᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3952",
+      "ordinal": 3952,
+      "line": 43840,
+      "sourceParts": [
+        "καταβαρύνω"
+      ],
+      "sourceHeader": "καταβαρύνω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 7,
+      "id": "entry-bdag-0187-07",
+      "rowId": "entry-bdag-0187-07",
+      "rowLemma": "καταβαρύνω",
+      "cardLemma": "καταβαρύνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταβαρυνθῶμεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὴν ζωήν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὸν βίον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἦσαν καταβαρυνόμενοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "βαρύς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3953",
+      "ordinal": 3953,
+      "line": 43844,
+      "sourceParts": [
+        "κατάβασις, εως, ἡ"
+      ],
+      "sourceHeader": "κατάβασις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 8,
+      "id": "entry-bdag-0187-08",
+      "rowId": "entry-bdag-0187-08",
+      "rowLemma": "κατάβασις, εως, ἡ",
+      "cardLemma": "κατάβασις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "βαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐγγίζειν πρὸς τῇ κ. τοῦ ὄρους τῶν ἐλαιῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "βαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3953,
+          "line": 43844,
+          "id": "entry-bdag-0187-08",
+          "expected": "κατάβασις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "βαίνω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3954",
+      "ordinal": 3954,
+      "line": 43848,
+      "sourceParts": [
+        "καταβῇ"
+      ],
+      "sourceHeader": "καταβῇ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 9,
+      "id": "entry-bdag-0187-09",
+      "rowId": "entry-bdag-0187-09",
+      "rowLemma": "καταβῇ",
+      "cardLemma": "καταβῇ",
+      "metadata": "remissão lexical",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταβαίνω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 3954,
+          "line": 43848,
+          "id": "entry-bdag-0187-09",
+          "header": "καταβῇ",
+          "class": "remissão lexical",
+          "gloss": "veja καταβαίνω",
+          "sourceC72": [
+            "καταβαίνω."
+          ],
+          "cardBody": "veja καταβαίνω.",
+          "hrefCount": 0,
+          "kind": "AUTONOMOUS_REMISSION",
+          "sourceTarget": "καταβαίνω",
+          "cardTarget": "καταβαίνω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "functionalTest": false,
+          "evidence": null,
+          "sourceTargetsRechecked": [
+            {
+              "target": "καταβαίνω",
+              "literal": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "καταβαίνω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "καταβαίνω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3955",
+      "ordinal": 3955,
+      "line": 43852,
+      "sourceParts": [
+        "καταβιβάζω"
+      ],
+      "sourceHeader": "καταβιβάζω",
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 10,
+      "id": "entry-bdag-0187-10",
+      "rowId": "entry-bdag-0187-10",
+      "rowLemma": "καταβιβάζω",
+      "cardLemma": "καταβιβάζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταβαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταβιβάσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατεβίβασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταβιβασθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καταβιβάσθητι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "βιβάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὴν σελήνην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἕως ᾅδου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "καταβήσῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "καταβαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "βαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3956",
+      "ordinal": 3956,
+      "line": 43856,
+      "sourceParts": [
+        "καταβοάω"
+      ],
+      "sourceHeader": "καταβοάω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 11,
+      "id": "entry-bdag-0187-11",
+      "rowId": "entry-bdag-0187-11",
+      "rowLemma": "καταβοάω",
+      "cardLemma": "καταβοάω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταβοήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεβόησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "βοή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3957",
+      "ordinal": 3957,
+      "line": 43861,
+      "sourceParts": [
+        "καταβολή, ῆς, ἡ"
+      ],
+      "sourceHeader": "καταβολή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 12,
+      "id": "entry-bdag-0187-12",
+      "rowId": "entry-bdag-0187-12",
+      "rowLemma": "καταβολή, ῆς, ἡ",
+      "cardLemma": "καταβολή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταβάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῇ ἐπὶ τοῦ πύργου καταβολῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταβάλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3957,
+          "line": 43861,
+          "id": "entry-bdag-0187-12",
+          "expected": "καταβολή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 10,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "καταβάλλω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3958",
+      "ordinal": 3958,
+      "line": 43872,
+      "sourceParts": [
+        "καταβραβεύω"
+      ],
+      "sourceHeader": "καταβραβεύω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 13,
+      "id": "entry-bdag-0187-13",
+      "rowId": "entry-bdag-0187-13",
+      "rowLemma": "καταβραβεύω",
+      "cardLemma": "καταβραβεύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "βραβεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "βραβεύς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "βραβεύω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3959",
+      "ordinal": 3959,
+      "line": 43876,
+      "sourceParts": [
+        "καταγγελεύς, έως, ὁ"
+      ],
+      "sourceHeader": "καταγγελεύς, έως, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 14,
+      "id": "entry-bdag-0187-14",
+      "rowId": "entry-bdag-0187-14",
+      "rowLemma": "καταγγελεύς, έως, ὁ",
+      "cardLemma": "καταγγελεύς, έως, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ξένων δαιμονίων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄγγελος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3959,
+          "line": 43876,
+          "id": "entry-bdag-0187-14",
+          "expected": "καταγγελεύς, έως, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3960",
+      "ordinal": 3960,
+      "line": 43881,
+      "sourceParts": [
+        "καταγγέλλω"
+      ],
+      "sourceHeader": "καταγγέλλω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 15,
+      "id": "entry-bdag-0187-15",
+      "rowId": "entry-bdag-0187-15",
+      "rowLemma": "καταγγέλλω",
+      "cardLemma": "καταγγέλλω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατήγγελλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατήγγειλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατήγγελκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατηγγέλην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατηγγελμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 12,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3961",
+      "ordinal": 3961,
+      "line": 43892,
+      "sourceParts": [
+        "καταγέλαστος, ον"
+      ],
+      "sourceHeader": "καταγέλαστος, ον",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 16,
+      "id": "entry-bdag-0187-16",
+      "rowId": "entry-bdag-0187-16",
+      "rowLemma": "καταγέλαστος, ον",
+      "cardLemma": "καταγέλαστος, ον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "γελάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "γελάω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3961,
+          "line": 43892,
+          "id": "entry-bdag-0187-16",
+          "expected": "καταγέλαστος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3962",
+      "ordinal": 3962,
+      "line": 43896,
+      "sourceParts": [
+        "καταγελάω"
+      ],
+      "sourceHeader": "καταγελάω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 17,
+      "id": "entry-bdag-0187-17",
+      "rowId": "entry-bdag-0187-17",
+      "rowLemma": "καταγελάω",
+      "cardLemma": "καταγελάω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεγέλων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεγέλασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταγελάσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταγελασθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἡμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "γελάω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3963",
+      "ordinal": 3963,
+      "line": 43900,
+      "sourceParts": [
+        "καταγίνομαι"
+      ],
+      "sourceHeader": "καταγίνομαι",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 18,
+      "id": "entry-bdag-0187-18",
+      "rowId": "entry-bdag-0187-18",
+      "rowLemma": "καταγίνομαι",
+      "cardLemma": "καταγίνομαι",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "γίνομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔν τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ νοῦς αὐτῶν περὶ τὴν πρᾶξιν καταγίνεται",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "γίνομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3964",
+      "ordinal": 3964,
+      "line": 43904,
+      "sourceParts": [
+        "καταγινώσκω"
+      ],
+      "sourceHeader": "καταγινώσκω",
+      "c71": 1,
+      "c72Count": 15,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 19,
+      "id": "entry-bdag-0187-19",
+      "rowId": "entry-bdag-0187-19",
+      "rowLemma": "καταγινώσκω",
+      "cardLemma": "καταγινώσκω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταγνώσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατέγνων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταγνωσθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταγνωσθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατεγνωσμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κατάγνωσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κ. ἡμῶν ἡ καρδία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "οὐχ ὑπ’ ἄλλου καταγινωσκόμενος ἀλλ’ ὑπὸ τ. ἰδίας καρδίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "μὴ καταγνωσθῆναι ὑπὸ τῶν ἀνθρώπων, ὁμοίως καὶ ὑπὸ τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "τ. ἀπάτης τοῦ κόσμου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "κατεγνωσμένος ἦν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "κατεγνώσθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "καταγινωσκομένους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "γιγνώσκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3965",
+      "ordinal": 3965,
+      "line": 43908,
+      "sourceParts": [
+        "κατάγνυμι"
+      ],
+      "sourceHeader": "κατάγνυμι",
+      "c71": 1,
+      "c72Count": 18,
+      "c10": [],
+      "path": "lexicons/bdag-part-0187.js",
+      "blob": "4dcc8cba036974468889c16e22bbfacbb50ff16d",
+      "card": 20,
+      "id": "entry-bdag-0187-20",
+      "rowId": "entry-bdag-0187-20",
+      "rowLemma": "κατάγνυμι",
+      "cardLemma": "κατάγνυμι",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεάξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατάξεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατέαξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατάξας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κάταξον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κατεάγην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἄγνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἄγνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἄγνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "κατεάχθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἄγνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "λόγος καλὸς ὀστοῦν κατεάξει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "τὰ σκέλη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "κατεάγνυται τὰ σκέλη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "Ἀέτιον ἀμφοῖν τοῖν σκέλοιν κατεαγῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "σκελοκοπέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "σκέλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "ἄγνυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3966",
+      "ordinal": 3966,
+      "line": 43912,
+      "sourceParts": [
+        "κατάγνωσις, εως, ἡ"
+      ],
+      "sourceHeader": "κατάγνωσις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 1,
+      "id": "entry-bdag-0188-01",
+      "rowId": "entry-bdag-0188-01",
+      "rowLemma": "κατάγνωσις, εως, ἡ",
+      "cardLemma": "κατάγνωσις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταγινώσκω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μᾶλλον ἑαυτῶν κ. φέρουσιν ἢ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τῆς ὁμοφωνίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "γιγνώσκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3966,
+          "line": 43912,
+          "id": "entry-bdag-0188-01",
+          "expected": "κατάγνωσις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "καταγινώσκω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3967",
+      "ordinal": 3967,
+      "line": 43916,
+      "sourceParts": [
+        "καταγράφω"
+      ],
+      "sourceHeader": "καταγράφω",
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 2,
+      "id": "entry-bdag-0188-02",
+      "rowId": "entry-bdag-0188-02",
+      "rowLemma": "καταγράφω",
+      "cardLemma": "καταγράφω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέγραφον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταγράψω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατέγραψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατεγράφην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καταγεγραμμένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "γράφω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "καταγρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κατὰ τούτων καταγέγραφέν σοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "εἰς τὴν γῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἔγραφεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "διέγραφεν εἰς τοὔδαφος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3968",
+      "ordinal": 3968,
+      "line": 43920,
+      "sourceParts": [
+        "κατάγω"
+      ],
+      "sourceHeader": "κατάγω",
+      "c71": 1,
+      "c72Count": 24,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 3,
+      "id": "entry-bdag-0188-03",
+      "rowId": "entry-bdag-0188-03",
+      "rowLemma": "κατάγω",
+      "cardLemma": "κατάγω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατάξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατήγαγον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατήχθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταχθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄγω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κατάγαγέ με ἀπὸ τοῦ ὄνου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "εἰς Καισάρειαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "εἰς Ἀλεξάνδρειαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "εἰς τὸ ἔδαφος τῆς ἀπωλείας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "εἰς τὸν τόπον τοῦτον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "εἰς τὸ συνέδριον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "συνέδριον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "πρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "εἰς ᾅδου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ᾅδης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "εἰς ᾅδην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "Χριστὸν κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "τὰ πλοῖα ἐπὶ τὴν γῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "εἰς Σιδῶνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "εἰς Συρακούσας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "εἰς Τύρον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "κατήλθομεν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3969",
+      "ordinal": 3969,
+      "line": 43924,
+      "sourceParts": [
+        "καταγωνίζομαι"
+      ],
+      "sourceHeader": "καταγωνίζομαι",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 4,
+      "id": "entry-bdag-0188-04",
+      "rowId": "entry-bdag-0188-04",
+      "rowLemma": "καταγωνίζομαι",
+      "cardLemma": "καταγωνίζομαι",
+      "metadata": "verbo depoente",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατηγωνισάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀγωνίζομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κ. τοὺς ὑπεναντίους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "βασιλείας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἄγω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3970",
+      "ordinal": 3970,
+      "line": 43928,
+      "sourceParts": [
+        "καταδέχομαι"
+      ],
+      "sourceHeader": "καταδέχομαι",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 5,
+      "id": "entry-bdag-0188-05",
+      "rowId": "entry-bdag-0188-05",
+      "rowLemma": "καταδέχομαι",
+      "cardLemma": "καταδέχομαι",
+      "metadata": "verbo depoente",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεδεξάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δέχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὶ εἰς τὴν ψυχήν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὰ λόγια θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3971",
+      "ordinal": 3971,
+      "line": 43932,
+      "sourceParts": [
+        "καταδέω"
+      ],
+      "sourceHeader": "καταδέω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 6,
+      "id": "entry-bdag-0188-06",
+      "rowId": "entry-bdag-0188-06",
+      "rowLemma": "καταδέω",
+      "cardLemma": "καταδέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέδησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τ. ὀφθαλμούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὰ τραύματα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3972",
+      "ordinal": 3972,
+      "line": 43936,
+      "sourceParts": [
+        "κατάδηλος, ον"
+      ],
+      "sourceHeader": "κατάδηλος, ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 7,
+      "id": "entry-bdag-0188-07",
+      "rowId": "entry-bdag-0188-07",
+      "rowLemma": "κατάδηλος, ον",
+      "cardLemma": "κατάδηλος, ον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δῆλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τοῦτο κατάδηλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περισσότερον ἔτι κ. ἐστιν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3972,
+          "line": 43936,
+          "id": "entry-bdag-0188-07",
+          "expected": "κατάδηλος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δῆλος",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3973",
+      "ordinal": 3973,
+      "line": 43940,
+      "sourceParts": [
+        "καταδιαιρέω"
+      ],
+      "sourceHeader": "καταδιαιρέω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 8,
+      "id": "entry-bdag-0188-08",
+      "rowId": "entry-bdag-0188-08",
+      "rowLemma": "καταδιαιρέω",
+      "cardLemma": "καταδιαιρέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταδιέλε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταδιείλαντο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διαιρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὰς τῶν καιρῶν ἀλλαγάς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "αἱρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3974",
+      "ordinal": 3974,
+      "line": 43944,
+      "sourceParts": [
+        "καταδικάζω"
+      ],
+      "sourceHeader": "καταδικάζω",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 9,
+      "id": "entry-bdag-0188-09",
+      "rowId": "entry-bdag-0188-09",
+      "rowLemma": "καταδικάζω",
+      "cardLemma": "καταδικάζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεδίκασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεδικάσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δικάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τ. πονηροτάτους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τοὺς ἀναιτίους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὸν δίκαιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐκ τῶν λόγων σου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "δίκη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3975",
+      "ordinal": 3975,
+      "line": 43948,
+      "sourceParts": [
+        "καταδίκη, ης, ἡ"
+      ],
+      "sourceHeader": "καταδίκη, ης, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 10,
+      "id": "entry-bdag-0188-10",
+      "rowId": "entry-bdag-0188-10",
+      "rowLemma": "καταδίκη, ης, ἡ",
+      "cardLemma": "καταδίκη, ης, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αἰτεῖσθαι κατά τινος κ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3975,
+          "line": 43948,
+          "id": "entry-bdag-0188-10",
+          "expected": "καταδίκη, ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3976",
+      "ordinal": 3976,
+      "line": 43952,
+      "sourceParts": [
+        "καταδιώκω"
+      ],
+      "sourceHeader": "καταδιώκω",
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 11,
+      "id": "entry-bdag-0188-11",
+      "rowId": "entry-bdag-0188-11",
+      "rowLemma": "καταδιώκω",
+      "cardLemma": "καταδιώκω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταδιώξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεδίωξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταδιώξομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατεδιώχθητε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "διώκω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κατα[διώκουσιν]",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Φαραώ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κ. Ἑβραίους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "κ. μετά τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ὀπίσω τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3977",
+      "ordinal": 3977,
+      "line": 43956,
+      "sourceParts": [
+        "καταδουλόω"
+      ],
+      "sourceHeader": "καταδουλόω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 12,
+      "id": "entry-bdag-0188-12",
+      "rowId": "entry-bdag-0188-12",
+      "rowLemma": "καταδουλόω",
+      "cardLemma": "καταδουλόω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταδουλώσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεδούλωσεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατεδουλώσατο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δουλόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καταδούλωσον πᾶν γένος ἀνθρώπων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δοῦλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3978",
+      "ordinal": 3978,
+      "line": 43960,
+      "sourceParts": [
+        "καταδυναστεύω"
+      ],
+      "sourceHeader": "καταδυναστεύω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 13,
+      "id": "entry-bdag-0188-13",
+      "rowId": "entry-bdag-0188-13",
+      "rowLemma": "καταδυναστεύω",
+      "cardLemma": "καταδυναστεύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταδυναστεύσουσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεδυνάστευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταδυναστευθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δυναστεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑπό τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δύναμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3979",
+      "ordinal": 3979,
+      "line": 43964,
+      "sourceParts": [
+        "κατάθεμα, ατος, τό"
+      ],
+      "sourceHeader": "κατάθεμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 14,
+      "id": "entry-bdag-0188-14",
+      "rowId": "entry-bdag-0188-14",
+      "rowLemma": "κατάθεμα, ατος, τό",
+      "cardLemma": "κατάθεμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνάθεμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατανάθεμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "σωθήσονται ὑπ’ αὐτοῦ τοῦ κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατάρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τίθημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3979,
+          "line": 43964,
+          "id": "entry-bdag-0188-14",
+          "expected": "κατάθεμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3980",
+      "ordinal": 3980,
+      "line": 43968,
+      "sourceParts": [
+        "καταθεματίζω"
+      ],
+      "sourceHeader": "καταθεματίζω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 15,
+      "id": "entry-bdag-0188-15",
+      "rowId": "entry-bdag-0188-15",
+      "rowLemma": "καταθεματίζω",
+      "cardLemma": "καταθεματίζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταθεματίσαντας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατανα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταθεματίσασαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταθεματίσαντας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καταναθεματίζειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τίθημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3981",
+      "ordinal": 3981,
+      "line": 43972,
+      "sourceParts": [
+        "καταιγίς, ίδος, ἡ"
+      ],
+      "sourceHeader": "καταιγίς, ίδος, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 16,
+      "id": "entry-bdag-0188-16",
+      "rowId": "entry-bdag-0188-16",
+      "rowLemma": "καταιγίς, ίδος, ἡ",
+      "cardLemma": "καταιγίς, ίδος, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αἰγίς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "αἰγίς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3981,
+          "line": 43972,
+          "id": "entry-bdag-0188-16",
+          "expected": "καταιγίς, ίδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3982",
+      "ordinal": 3982,
+      "line": 43977,
+      "sourceParts": [
+        "καταισχύνω"
+      ],
+      "sourceHeader": "καταισχύνω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 17,
+      "id": "entry-bdag-0188-17",
+      "rowId": "entry-bdag-0188-17",
+      "rowLemma": "καταισχύνω",
+      "cardLemma": "καταισχύνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αἰσχύνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταισχυνῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατῄσχυνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατῃσχυνόμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατῃσχύνθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κατῄσχυνται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κατῃσχυμμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 10,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "αἰσχύνω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3983",
+      "ordinal": 3983,
+      "line": 43997,
+      "sourceParts": [
+        "κατακαίω"
+      ],
+      "sourceHeader": "κατακαίω",
+      "c71": 1,
+      "c72Count": 31,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 18,
+      "id": "entry-bdag-0188-18",
+      "rowId": "entry-bdag-0188-18",
+      "rowLemma": "κατακαίω",
+      "cardLemma": "κατακαίω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καίω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατέκαιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατακαύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατέκαυσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατακέαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κῆαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κατακαήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κατακαυθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "κατεκάην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "κατεκαύθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "κατακέκαυμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "καίω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἠναγκάσθην ἐνέγκαι τὰς συνγραφὰς καὶ ταύτας κατακαῦσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἔργον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "εἴ τινος τὸ ἔργον κατακαύσει τὸ πῦρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "γῆ καὶ τὰ ἐν αὐτῇ ἔργα κατακαήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "εὑρεθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "ὡς ξύλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "κατεκαύθη ζῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "κατακέαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "κατάκαιε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "κατακῆαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "αὐτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 25,
+          "form": "πυρί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 26,
+          "form": "π. ἀσβέστῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 27,
+          "form": "καίεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 28,
+          "form": "ἐν πυρί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 29,
+          "form": "κ. τινὰ ἐν π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 30,
+          "form": "κατακαύσει ὑμᾶς πυρὶ ἀσβέστῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 31,
+          "form": "ὑπὸ πυρὸς κατακαίεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 13,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "καίω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3984",
+      "ordinal": 3984,
+      "line": 44002,
+      "sourceParts": [
+        "κατακαλύπτω"
+      ],
+      "sourceHeader": "κατακαλύπτω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 19,
+      "id": "entry-bdag-0188-19",
+      "rowId": "entry-bdag-0188-19",
+      "rowLemma": "κατακαλύπτω",
+      "cardLemma": "κατακαλύπτω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατακαλύψω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεκάλυψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατεκαλύφθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατακεκαλυμμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καλύπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "καλύπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "σκεπάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3985",
+      "ordinal": 3985,
+      "line": 44013,
+      "sourceParts": [
+        "κατακάλυψις, εως, ἡ"
+      ],
+      "sourceHeader": "κατακάλυψις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0188.js",
+      "blob": "680285fc630f3cf47875a0cd66db405ff876d731",
+      "card": 20,
+      "id": "entry-bdag-0188-20",
+      "rowId": "entry-bdag-0188-20",
+      "rowLemma": "κατακάλυψις, εως, ἡ",
+      "cardLemma": "κατακάλυψις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Περὶ ὕψους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐν μίτρᾳ ἦν ἡ κ. αὐτῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3985,
+          "line": 44013,
+          "id": "entry-bdag-0188-20",
+          "expected": "κατακάλυψις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3986",
+      "ordinal": 3986,
+      "line": 44017,
+      "sourceParts": [
+        "κατάκαρπος, ον"
+      ],
+      "sourceHeader": "κατάκαρπος, ον",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 1,
+      "id": "entry-bdag-0189-01",
+      "rowId": "entry-bdag-0189-01",
+      "rowLemma": "κατάκαρπος, ον",
+      "cardLemma": "κατάκαρπος, ον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καρπός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δένδρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3986,
+          "line": 44017,
+          "id": "entry-bdag-0189-01",
+          "expected": "κατάκαρπος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "καρπός",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3987",
+      "ordinal": 3987,
+      "line": 44022,
+      "sourceParts": [
+        "κατακαυχάομαι"
+      ],
+      "sourceHeader": "κατακαυχάομαι",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 2,
+      "id": "entry-bdag-0189-02",
+      "rowId": "entry-bdag-0189-02",
+      "rowLemma": "κατακαυχάομαι",
+      "cardLemma": "κατακαυχάομαι",
+      "metadata": "verbo depoente",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατακαυχᾶσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατακαυχήσονται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατακαυχᾶσθαι κατά τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3988",
+      "ordinal": 3988,
+      "line": 44034,
+      "sourceParts": [
+        "κατάκειμαι"
+      ],
+      "sourceHeader": "κατάκειμαι",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 3,
+      "id": "entry-bdag-0189-03",
+      "rowId": "entry-bdag-0189-03",
+      "rowLemma": "κατάκειμαι",
+      "cardLemma": "κατάκειμαι",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεκείμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατακείσῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κεῖμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 11,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3989",
+      "ordinal": 3989,
+      "line": 44051,
+      "sourceParts": [
+        "κατακεντέω"
+      ],
+      "sourceHeader": "κατακεντέω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 4,
+      "id": "entry-bdag-0189-04",
+      "rowId": "entry-bdag-0189-04",
+      "rowLemma": "κατακεντέω",
+      "cardLemma": "κατακεντέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεκέντησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατακεκεντημένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κεντέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τ. ἄνδρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3990",
+      "ordinal": 3990,
+      "line": 44055,
+      "sourceParts": [
+        "κατακλάω"
+      ],
+      "sourceHeader": "κατακλάω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 5,
+      "id": "entry-bdag-0189-05",
+      "rowId": "entry-bdag-0189-05",
+      "rowLemma": "κατακλάω",
+      "cardLemma": "κατακλάω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέκλασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεκλάσθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κλάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τοὺς ἄρτους",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3991",
+      "ordinal": 3991,
+      "line": 44059,
+      "sourceParts": [
+        "κατακλείω"
+      ],
+      "sourceHeader": "κατακλείω",
+      "c71": 1,
+      "c72Count": 13,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 6,
+      "id": "entry-bdag-0189-06",
+      "rowId": "entry-bdag-0189-06",
+      "rowLemma": "κατακλείω",
+      "cardLemma": "κατακλείω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέκλεισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεκλείσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατακεκλεισμένους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κλείω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κ. ἐν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κ. ἐν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "εἰς τὸν ᾅδην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "εἰς μονάδα τὸν θεόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐν φυλακῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἐν φυλακαῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐν αὐλῇ τ. φυλακῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": ", ἐν ᾗ κατέκλεισεν αὐτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "κλείς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3992",
+      "ordinal": 3992,
+      "line": 44063,
+      "sourceParts": [
+        "κατακληροδοτέω"
+      ],
+      "sourceHeader": "κατακληροδοτέω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 7,
+      "id": "entry-bdag-0189-07",
+      "rowId": "entry-bdag-0189-07",
+      "rowLemma": "κατακληροδοτέω",
+      "cardLemma": "κατακληροδοτέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κλῆρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατακληρονομέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κλῆρος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "κλῆρος",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3993",
+      "ordinal": 3993,
+      "line": 44068,
+      "sourceParts": [
+        "κατακληρονομέω"
+      ],
+      "sourceHeader": "κατακληρονομέω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 8,
+      "id": "entry-bdag-0189-08",
+      "rowId": "entry-bdag-0189-08",
+      "rowLemma": "κατακληρονομέω",
+      "cardLemma": "κατακληρονομέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κληρονομέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατακληρονομήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατεκληρονόμησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατεκληρονομήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κλῆρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κληρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κληρονομέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "κληρονομέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3994",
+      "ordinal": 3994,
+      "line": 44080,
+      "sourceParts": [
+        "κατακλίνω"
+      ],
+      "sourceHeader": "κατακλίνω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 9,
+      "id": "entry-bdag-0189-09",
+      "rowId": "entry-bdag-0189-09",
+      "rowLemma": "κατακλίνω",
+      "cardLemma": "κατακλίνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέκλινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεκλίθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατακεκλιμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κλίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3995",
+      "ordinal": 3995,
+      "line": 44097,
+      "sourceParts": [
+        "κατακλύζω"
+      ],
+      "sourceHeader": "κατακλύζω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 10,
+      "id": "entry-bdag-0189-10",
+      "rowId": "entry-bdag-0189-10",
+      "rowLemma": "κατακλύζω",
+      "cardLemma": "κατακλύζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεκλύσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κόσμος ὕδατι κατακλυσθεὶς ἀπώλετο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3996",
+      "ordinal": 3996,
+      "line": 44101,
+      "sourceParts": [
+        "κατακλυσμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "κατακλυσμός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 11,
+      "id": "entry-bdag-0189-11",
+      "rowId": "entry-bdag-0189-11",
+      "rowLemma": "κατακλυσμός, οῦ, ὁ",
+      "cardLemma": "κατακλυσμός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πρό κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀπὸ κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατακλυσμὸν ἐπάγειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κλύζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3996,
+          "line": 44101,
+          "id": "entry-bdag-0189-11",
+          "expected": "κατακλυσμός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3997",
+      "ordinal": 3997,
+      "line": 44105,
+      "sourceParts": [
+        "κατακολουθέω"
+      ],
+      "sourceHeader": "κατακολουθέω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 12,
+      "id": "entry-bdag-0189-12",
+      "rowId": "entry-bdag-0189-12",
+      "rowLemma": "κατακολουθέω",
+      "cardLemma": "κατακολουθέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατηκολούθησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀκολουθέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τῇ σοφίᾳ τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀκόλουθος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3998",
+      "ordinal": 3998,
+      "line": 44110,
+      "sourceParts": [
+        "κατακόπτω"
+      ],
+      "sourceHeader": "κατακόπτω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 13,
+      "id": "entry-bdag-0189-13",
+      "rowId": "entry-bdag-0189-13",
+      "rowLemma": "κατακόπτω",
+      "cardLemma": "κατακόπτω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέκοπτον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατακόψω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατέκοψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατεκόπην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατακεκομμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-3999",
+      "ordinal": 3999,
+      "line": 44121,
+      "sourceParts": [
+        "κατακρημνίζω"
+      ],
+      "sourceHeader": "κατακρημνίζω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 14,
+      "id": "entry-bdag-0189-14",
+      "rowId": "entry-bdag-0189-14",
+      "rowLemma": "κατακρημνίζω",
+      "cardLemma": "κατακρημνίζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατεκρήμνισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατακρημνισθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κρημνός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κρημνός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4000",
+      "ordinal": 4000,
+      "line": 44125,
+      "sourceParts": [
+        "κατάκριμα, ατος, τό"
+      ],
+      "sourceHeader": "κατάκριμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 15,
+      "id": "entry-bdag-0189-15",
+      "rowId": "entry-bdag-0189-15",
+      "rowLemma": "κατάκριμα, ατος, τό",
+      "cardLemma": "κατάκριμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατακριμάτων ἀφέσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οὐδὲν κ. τοῖς ἐν Χριστῷ Ἰησοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εἰς πάντας ἀνθρώπους εἰς κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐγένετο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κρίμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4000,
+          "line": 44125,
+          "id": "entry-bdag-0189-15",
+          "expected": "κατάκριμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4001",
+      "ordinal": 4001,
+      "line": 44129,
+      "sourceParts": [
+        "κατακρίνω"
+      ],
+      "sourceHeader": "κατακρίνω",
+      "c71": 1,
+      "c72Count": 24,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 16,
+      "id": "entry-bdag-0189-16",
+      "rowId": "entry-bdag-0189-16",
+      "rowLemma": "κατακρίνω",
+      "cardLemma": "κατακρίνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατακρινῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατέκρινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατακριθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατεκρίθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατακέκριμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "διακρίνομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τινὰ θανάτῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "θάνατος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "α",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "κ. εἰς θάνατον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "κ. εἰσ=",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "κατακριθεὶς πρὸς θηρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "εἰς τὰ θηρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "εἰς θηρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "εἰς πῦρ αἰώνιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "καταστροφῇ κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "τὸν μὴ ποιοῦντα κατακρινάτω εἴκοσι δραχμαῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "κατέκριναν αὐτὴν ἀποθανεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "κατέκριναν αὐτὸν ἔνοχον εἶναι θανάτου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "κρίνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "ὁ θεὸς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "κατέκρινεν τὴν ἁμαρτίαν ἐν τῇ σαρκί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 18,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4002",
+      "ordinal": 4002,
+      "line": 44133,
+      "sourceParts": [
+        "κατάκρισις, εως, ἡ"
+      ],
+      "sourceHeader": "κατάκρισις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 17,
+      "id": "entry-bdag-0189-17",
+      "rowId": "entry-bdag-0189-17",
+      "rowLemma": "κατάκρισις, εως, ἡ",
+      "cardLemma": "κατάκρισις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "θεόθεν κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τοῦ ὄφεως κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατάκρισιν ἔχειν τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πρὸς κ. οὐ λέγω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἡ διακονία τῆς κατακρίσεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "διακονία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κρίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4002,
+          "line": 44133,
+          "id": "entry-bdag-0189-17",
+          "expected": "κατάκρισις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4003",
+      "ordinal": 4003,
+      "line": 44137,
+      "sourceParts": [
+        "κατάκριτος, ον"
+      ],
+      "sourceHeader": "κατάκριτος, ον",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 18,
+      "id": "entry-bdag-0189-18",
+      "rowId": "entry-bdag-0189-18",
+      "rowLemma": "κατάκριτος, ον",
+      "cardLemma": "κατάκριτος, ον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4003,
+          "line": 44137,
+          "id": "entry-bdag-0189-18",
+          "expected": "κατάκριτος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4004",
+      "ordinal": 4004,
+      "line": 44141,
+      "sourceParts": [
+        "κατακροάομαι"
+      ],
+      "sourceHeader": "κατακροάομαι",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 19,
+      "id": "entry-bdag-0189-19",
+      "rowId": "entry-bdag-0189-19",
+      "rowLemma": "κατακροάομαι",
+      "cardLemma": "κατακροάομαι",
+      "metadata": "verbo depoente",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατηκροᾶτο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀκροάομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "προσευχομένου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀκούω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4005",
+      "ordinal": 4005,
+      "line": 44145,
+      "sourceParts": [
+        "κατακύπτω"
+      ],
+      "sourceHeader": "κατακύπτω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0189.js",
+      "blob": "c23692a75b77046f841c78d9d0f05150cb8e68c4",
+      "card": 20,
+      "id": "entry-bdag-0189-20",
+      "rowId": "entry-bdag-0189-20",
+      "rowLemma": "κατακύπτω",
+      "cardLemma": "κατακύπτω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέκυψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κύπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπ’ αἰδοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4006",
+      "ordinal": 4006,
+      "line": 44150,
+      "sourceParts": [
+        "κατακυριεύω"
+      ],
+      "sourceHeader": "κατακυριεύω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 1,
+      "id": "entry-bdag-0190-01",
+      "rowId": "entry-bdag-0190-01",
+      "rowLemma": "κατακυριεύω",
+      "cardLemma": "κατακυριεύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κυριεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατακυριεύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατεκυρίευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατακυρίευσον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατεκυριεύθην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4007",
+      "ordinal": 4007,
+      "line": 44161,
+      "sourceParts": [
+        "καταλαλέω"
+      ],
+      "sourceHeader": "καταλαλέω",
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 2,
+      "id": "entry-bdag-0190-02",
+      "rowId": "entry-bdag-0190-02",
+      "rowLemma": "καταλαλέω",
+      "cardLemma": "καταλαλέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταλαλήσουσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατελάλησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "λαλέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τοῦ πλησίον αὐτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τῆς τοῦ θεοῦ δόξης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἵνα ἐν ᾧ καταλαλοῦσιν ὑμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἵνα μηδ’ ἐν τούτοις ἔχωσιν ἡμᾶς καταλαλεῖν οἱ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "κατά τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "τοῦ λύχνου) νόμου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὁ καταλαλῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4008",
+      "ordinal": 4008,
+      "line": 44165,
+      "sourceParts": [
+        "καταλαλιά, ᾶς, ἡ"
+      ],
+      "sourceHeader": "καταλαλιά, ᾶς, ἡ",
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 3,
+      "id": "entry-bdag-0190-03",
+      "rowId": "entry-bdag-0190-03",
+      "rowLemma": "καταλαλιά, ᾶς, ἡ",
+      "cardLemma": "καταλαλιά, ᾶς, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατηγορία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταλαλιὰ οὐδεὶς εἶπε τῶν ἀρχαίων ἀλλ’ ἀντὶ τούτου κατηγορία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πλεονεξία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀποτίθεσθαι πάσας καταλαλιάς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "φεύγειν καταλαλιάς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πιστεύειν τῇ κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πονηρὰ ἡ κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "λαλέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4008,
+          "line": 44165,
+          "id": "entry-bdag-0190-03",
+          "expected": "καταλαλιά, ᾶς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4009",
+      "ordinal": 4009,
+      "line": 44169,
+      "sourceParts": [
+        "κατάλαλος, ον"
+      ],
+      "sourceHeader": "κατάλαλος, ον",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 4,
+      "id": "entry-bdag-0190-04",
+      "rowId": "entry-bdag-0190-04",
+      "rowLemma": "κατάλαλος, ον",
+      "cardLemma": "κατάλαλος, ον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δίψυχοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δόλιοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κακολάλους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "λαλέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4009,
+          "line": 44169,
+          "id": "entry-bdag-0190-04",
+          "expected": "κατάλαλος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4010",
+      "ordinal": 4010,
+      "line": 44174,
+      "sourceParts": [
+        "καταλαμβάνω"
+      ],
+      "sourceHeader": "καταλαμβάνω",
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 5,
+      "id": "entry-bdag-0190-05",
+      "rowId": "entry-bdag-0190-05",
+      "rowLemma": "καταλαμβάνω",
+      "cardLemma": "καταλαμβάνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λαμβάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατέλαβον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατείληφα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταλήψομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατελαβόμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "καταλη(μ)θήσονται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "κατελήμφθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "λαμβ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "λαμβ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "κατειλήφθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "κατείληπται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "κατειλημμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 16,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "λαμβάνω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4011",
+      "ordinal": 4011,
+      "line": 44212,
+      "sourceParts": [
+        "καταλάμπω"
+      ],
+      "sourceHeader": "καταλάμπω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 6,
+      "id": "entry-bdag-0190-06",
+      "rowId": "entry-bdag-0190-06",
+      "rowLemma": "καταλάμπω",
+      "cardLemma": "καταλάμπω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λάμπω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "φωτὶ καταλαμπόμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀκτῖσιν ἡλίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὸ καταλαμπόμενον Ἡλίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "λάμπω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4012",
+      "ordinal": 4012,
+      "line": 44216,
+      "sourceParts": [
+        "καταλέγω"
+      ],
+      "sourceHeader": "καταλέγω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 7,
+      "id": "entry-bdag-0190-07",
+      "rowId": "entry-bdag-0190-07",
+      "rowLemma": "καταλέγω",
+      "cardLemma": "καταλέγω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταλέξας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταλεχθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χήρα καταλεγέσθω μὴ ἔλαττον ἐτῶν ἑξήκοντα γεγονυῖα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κ. τινὰ πλούσιον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4013",
+      "ordinal": 4013,
+      "line": 44220,
+      "sourceParts": [
+        "κατάλειμμα, ατος, τό"
+      ],
+      "sourceHeader": "κατάλειμμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 8,
+      "id": "entry-bdag-0190-08",
+      "rowId": "entry-bdag-0190-08",
+      "rowLemma": "κατάλειμμα, ατος, τό",
+      "cardLemma": "κατάλειμμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπόλειμμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λείπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4013,
+          "line": 44220,
+          "id": "entry-bdag-0190-08",
+          "expected": "κατάλειμμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4014",
+      "ordinal": 4014,
+      "line": 44225,
+      "sourceParts": [
+        "καταλείπω"
+      ],
+      "sourceHeader": "καταλείπω",
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 9,
+      "id": "entry-bdag-0190-09",
+      "rowId": "entry-bdag-0190-09",
+      "rowLemma": "καταλείπω",
+      "cardLemma": "καταλείπω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λείπω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταλιμπάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατέλειπον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταλείψω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατέλειψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κατέλιπον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "καταλέλοιπα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "καταλειφθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "κατελείφθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "καταλέλειπται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "καταλελεῖφθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "καταλελειμμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 24,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "λείπω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4015",
+      "ordinal": 4015,
+      "line": 44278,
+      "sourceParts": [
+        "καταλιθάζω"
+      ],
+      "sourceHeader": "καταλιθάζω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 10,
+      "id": "entry-bdag-0190-10",
+      "rowId": "entry-bdag-0190-10",
+      "rowLemma": "καταλιθάζω",
+      "cardLemma": "καταλιθάζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λιθάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταλιθάσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταλιθοβολέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταλιθόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "λίθος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "λιθάζω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4016",
+      "ordinal": 4016,
+      "line": 44282,
+      "sourceParts": [
+        "καταλλαγή, ῆς, ἡ"
+      ],
+      "sourceHeader": "καταλλαγή, ῆς, ἡ",
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 11,
+      "id": "entry-bdag-0190-11",
+      "rowId": "entry-bdag-0190-11",
+      "rowLemma": "καταλλαγή, ῆς, ἡ",
+      "cardLemma": "καταλλαγή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αἱ πρὸς τὸν πατέρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταλλαγαί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καταλλάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κ. κόσμου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀποβολή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "λόγος τῆς κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "διαλλασσομαι, πρεσβεύω",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 8,
+          "form": "διακονία τῆς κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τ. καταλλαγὴν λαμβάνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "καταλλαγή:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἄλλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4016,
+          "line": 44282,
+          "id": "entry-bdag-0190-11",
+          "expected": "καταλλαγή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4017",
+      "ordinal": 4017,
+      "line": 44287,
+      "sourceParts": [
+        "καταλλάσσω"
+      ],
+      "sourceHeader": "καταλλάσσω",
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 12,
+      "id": "entry-bdag-0190-12",
+      "rowId": "entry-bdag-0190-12",
+      "rowLemma": "καταλλάσσω",
+      "cardLemma": "καταλλάσσω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διαλλάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατήλλαξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατηλλάξαντο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταλλαγήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κατηλλάγην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "καταλλαγείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τρίχα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἀντὶ ἄρτων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 6,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4018",
+      "ordinal": 4018,
+      "line": 44304,
+      "sourceParts": [
+        "κατάλοιπος, ον"
+      ],
+      "sourceHeader": "κατάλοιπος, ον",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 13,
+      "id": "entry-bdag-0190-13",
+      "rowId": "entry-bdag-0190-13",
+      "rowLemma": "κατάλοιπος, ον",
+      "cardLemma": "κατάλοιπος, ον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λοιπός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἱ κ. τῶν ἀνθρώπων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "λείπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4018,
+          "line": 44304,
+          "id": "entry-bdag-0190-13",
+          "expected": "κατάλοιπος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "λοιπός",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4019",
+      "ordinal": 4019,
+      "line": 44308,
+      "sourceParts": [
+        "κατάλυμα, ατος, τό"
+      ],
+      "sourceHeader": "κατάλυμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 14,
+      "id": "entry-bdag-0190-14",
+      "rowId": "entry-bdag-0190-14",
+      "rowLemma": "κατάλυμα, ατος, τό",
+      "cardLemma": "κατάλυμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πανδοχεῖον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "φάτνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατάλυμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καταλύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "λύω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4019,
+          "line": 44308,
+          "id": "entry-bdag-0190-14",
+          "expected": "κατάλυμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4020",
+      "ordinal": 4020,
+      "line": 44312,
+      "sourceParts": [
+        "κατάλυσις, εως, ἡ"
+      ],
+      "sourceHeader": "κατάλυσις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 15,
+      "id": "entry-bdag-0190-15",
+      "rowId": "entry-bdag-0190-15",
+      "rowLemma": "κατάλυσις, εως, ἡ",
+      "cardLemma": "κατάλυσις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταλύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κ. τοῦ βίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "θανάτου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4020,
+          "line": 44312,
+          "id": "entry-bdag-0190-15",
+          "expected": "κατάλυσις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "καταλύω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4021",
+      "ordinal": 4021,
+      "line": 44317,
+      "sourceParts": [
+        "καταλύω"
+      ],
+      "sourceHeader": "καταλύω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 16,
+      "id": "entry-bdag-0190-16",
+      "rowId": "entry-bdag-0190-16",
+      "rowLemma": "καταλύω",
+      "cardLemma": "καταλύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατάλυμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καταλύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατέλυσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "καταλελυκέναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καταλυθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κατελύθην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 16,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4022",
+      "ordinal": 4022,
+      "line": 44346,
+      "sourceParts": [
+        "καταμανθάνω"
+      ],
+      "sourceHeader": "καταμανθάνω",
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 17,
+      "id": "entry-bdag-0190-17",
+      "rowId": "entry-bdag-0190-17",
+      "rowLemma": "καταμανθάνω",
+      "cardLemma": "καταμανθάνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατέμαθον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μανθάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τοὺς καιρούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὅτι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὅτι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τὰ κρίνα τοῦ ἀγροῦ πῶς αὐξάνουσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τοὺς ἑτεροδοξοῦντας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "πῶς ἐναντίοι εἰσίν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4023",
+      "ordinal": 4023,
+      "line": 44350,
+      "sourceParts": [
+        "καταμαρτυρέω"
+      ],
+      "sourceHeader": "καταμαρτυρέω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 18,
+      "id": "entry-bdag-0190-18",
+      "rowId": "entry-bdag-0190-18",
+      "rowLemma": "καταμαρτυρέω",
+      "cardLemma": "καταμαρτυρέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταμαρτυρήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεμαρτύρησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μαρτυρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τί τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μάρτυς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4024",
+      "ordinal": 4024,
+      "line": 44354,
+      "sourceParts": [
+        "καταμένω"
+      ],
+      "sourceHeader": "καταμένω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 19,
+      "id": "entry-bdag-0190-19",
+      "rowId": "entry-bdag-0190-19",
+      "rowLemma": "καταμένω",
+      "cardLemma": "καταμένω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καταμενῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατέμεινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μένω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οὗ ἦσαν καταμένοντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "κ. πρός τινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "παραμενῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4025",
+      "ordinal": 4025,
+      "line": 44358,
+      "sourceParts": [
+        "καταμόνας"
+      ],
+      "sourceHeader": "καταμόνας",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 20,
+      "id": "entry-bdag-0190-20",
+      "rowId": "entry-bdag-0190-20",
+      "rowLemma": "καταμόνας",
+      "cardLemma": "καταμόνας",
+      "metadata": "advérbio / remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "18f466afdd1a0b30974e25780dd36cf127bb668a",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μόνος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 4025,
+          "line": 44358,
+          "id": "entry-bdag-0190-20",
+          "header": "καταμόνας",
+          "class": "advérbio / remissão",
+          "gloss": "veja μόνος 3",
+          "sourceC72": [
+            "μόνος"
+          ],
+          "cardBody": "leitura do texto recebido; veja μόνος 3.",
+          "hrefCount": 0,
+          "kind": "AUTONOMOUS_REMISSION",
+          "sourceTarget": "μόνος 3",
+          "cardTarget": "μόνος 3",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "functionalTest": false,
+          "evidence": "t.r. preservado como leitura do texto recebido",
+          "sourceTargetsRechecked": [
+            {
+              "target": "μόνος 3",
+              "literal": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "μόνος 3",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    }
+  ],
+  "historicalRemissionsRechecked": [
+    {
+      "ordinal": 3947,
+      "line": 43667,
+      "id": "entry-bdag-0187-02",
+      "header": "καρχηδών",
+      "class": "remissão lexical",
+      "gloss": "veja χαλκηδών",
+      "sourceC72": [
+        "χαλκηδών"
+      ],
+      "cardBody": "veja χαλκηδών.",
+      "hrefCount": 0,
+      "kind": "AUTONOMOUS_REMISSION",
+      "sourceTarget": "χαλκηδών",
+      "cardTarget": "χαλκηδών",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "functionalTest": false,
+      "evidence": null,
+      "sourceTargetsRechecked": [
+        {
+          "target": "χαλκηδών",
+          "literal": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "χαλκηδών",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 3954,
+      "line": 43848,
+      "id": "entry-bdag-0187-09",
+      "header": "καταβῇ",
+      "class": "remissão lexical",
+      "gloss": "veja καταβαίνω",
+      "sourceC72": [
+        "καταβαίνω."
+      ],
+      "cardBody": "veja καταβαίνω.",
+      "hrefCount": 0,
+      "kind": "AUTONOMOUS_REMISSION",
+      "sourceTarget": "καταβαίνω",
+      "cardTarget": "καταβαίνω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "functionalTest": false,
+      "evidence": null,
+      "sourceTargetsRechecked": [
+        {
+          "target": "καταβαίνω",
+          "literal": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "καταβαίνω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 4025,
+      "line": 44358,
+      "id": "entry-bdag-0190-20",
+      "header": "καταμόνας",
+      "class": "advérbio / remissão",
+      "gloss": "veja μόνος 3",
+      "sourceC72": [
+        "μόνος"
+      ],
+      "cardBody": "leitura do texto recebido; veja μόνος 3.",
+      "hrefCount": 0,
+      "kind": "AUTONOMOUS_REMISSION",
+      "sourceTarget": "μόνος 3",
+      "cardTarget": "μόνος 3",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "functionalTest": false,
+      "evidence": "t.r. preservado como leitura do texto recebido",
+      "sourceTargetsRechecked": [
+        {
+          "target": "μόνος 3",
+          "literal": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "μόνος 3",
+          "literal": true
+        }
+      ]
+    }
+  ],
+  "sectionBoundaries": [],
+  "homographs": {
+    "repeatedExactCardTitles": [],
+    "c10Ordinal": [],
+    "numberedOrdinals": []
+  },
+  "sourceIdentity": {
+    "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n",
+    "rawFileId": "file_00000000bcf4820e956e9ce496075c97",
+    "prospectiveC012": true,
+    "historicalBytesAuthenticated": false
+  },
+  "groupedRemissionsSingleC71": [],
+  "historicalIdCollisions": []
+}
