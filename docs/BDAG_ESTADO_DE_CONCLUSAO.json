@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L16 mediante autorização expressa, ordinal histórico 2346, inventário 009; preservar todas as pendências L05–L15.",
+      "next": "F04-L17 mediante autorização expressa, ordinal histórico 2586, inventário 010; preservar todas as pendências L05–L16.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1375,6 +1375,11 @@
           },
           "lastModuleActualCards": 5,
           "globalCertification": false
+        },
+        "historicalReconciliationReference": {
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L16_20261210.json",
+          "checkpointBlob": "4123043be67667ed186e059c12da31b0533741bb",
+          "series": "f04HistoricalReconciliationSeries"
         }
       },
       "historicalReconciliationReference": {
@@ -1460,17 +1465,17 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L16",
+    "cycle": "F04-L17",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Retomar inventário 009 pelo ordinal 2346, módulo 0107; fechar as 40 posições restantes do alinhamento 009 e avançar inventário 010 até 240 cabeçalhos, sem fracionar módulos; preservar séries e pendências.",
-    "firstOrdinal": 2346,
-    "firstLine": 30322,
-    "module": 107,
+    "scope": "Retomar inventário 010 pelo ordinal 2586, módulo 0119; fechar as 40 posições restantes do alinhamento 010 e avançar inventário 011 até 240 cabeçalhos sem fracionar módulos; preservar séries e pendências.",
+    "firstOrdinal": 2586,
+    "firstLine": 32148,
+    "module": 119,
     "card": 1,
-    "id": "entry-ekdidomi-bdag",
-    "header": "ἐκδίδωμι",
+    "id": "entry-emphytos-bdag",
+    "header": "ἔμφυτος, ον",
     "offset": null,
-    "sourcePrefixC71": 2485,
+    "sourcePrefixC71": 2725,
     "terminalRegionClosed": true,
     "terminalOrdinal": 8110,
     "terminalLine": 78660,
@@ -1480,7 +1485,7 @@
     "pr": false,
     "merge": false,
     "deploy": false,
-    "moduleBlob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae"
+    "moduleBlob": "cd0517719509cdb03e4f04a5bccdacf7e66405a2"
   },
   "publication": {
     "expectedShaRequired": true,
@@ -1555,7 +1560,11 @@
       "docs/BDAG_F04_L15_EVIDENCIAS_A_20261210.json",
       "docs/BDAG_F04_L15_EVIDENCIAS_B_20261210.json",
       "docs/BDAG_F04_L15_EVIDENCIAS_C_20261210.json",
-      "docs/BDAG_F04_CHECKPOINT_L15_20261210.json"
+      "docs/BDAG_F04_CHECKPOINT_L15_20261210.json",
+      "docs/BDAG_F04_L16_EVIDENCIAS_A_20261210.json",
+      "docs/BDAG_F04_L16_EVIDENCIAS_B_20261210.json",
+      "docs/BDAG_F04_L16_EVIDENCIAS_C_20261210.json",
+      "docs/BDAG_F04_CHECKPOINT_L16_20261210.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -2944,31 +2953,68 @@
         ],
         "checkpoint": "docs/BDAG_F04_CHECKPOINT_L15_20261210.json",
         "checkpointBlob": "8defe4cd46e1dacaa21cd0976dd436ed128e78fd"
+      },
+      {
+        "cycle": "F04-L16",
+        "status": "CONCLUIDA_COM_PENDENCIAS",
+        "firstOrdinal": 2346,
+        "lastOrdinal": 2585,
+        "firstLine": 30322,
+        "lastLine": 32144,
+        "registryRange": "0107–0118",
+        "headings": 240,
+        "uniqueIds": 240,
+        "sharedSourceLines": 0,
+        "modulesConfronted": 12,
+        "modulesWithoutOpenFindings": [
+          108,
+          109,
+          110,
+          112,
+          113,
+          117,
+          118
+        ],
+        "c72Checks": 999,
+        "c72NotLocated": 4,
+        "sourceFnv": "020e9eb4",
+        "evidence": [
+          "docs/BDAG_F04_L16_EVIDENCIAS_A_20261210.json",
+          "docs/BDAG_F04_L16_EVIDENCIAS_B_20261210.json",
+          "docs/BDAG_F04_L16_EVIDENCIAS_C_20261210.json"
+        ],
+        "evidenceBlob": [
+          "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+          "7904ae2237e7305f3f0c027dbee0bfb6d018eb92",
+          "911527ae4664bd12176aa69fc573a4375f8562ac"
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L16_20261210.json",
+        "checkpointBlob": "4123043be67667ed186e059c12da31b0533741bb"
       }
     ],
-    "headingsConfronted": 2345,
-    "modulesFullyConfronted": 105,
-    "modulesWithoutOpenFindings": 21,
-    "modulesWithOpenFindings": 84,
+    "headingsConfronted": 2585,
+    "modulesFullyConfronted": 117,
+    "modulesWithoutOpenFindings": 28,
+    "modulesWithOpenFindings": 89,
     "monolithicCards": 19,
     "globalCertification": false,
     "counts": {
-      "headings": 2345,
-      "uniqueIds": 2344,
-      "c71": 2485,
-      "c72": 9886,
-      "c72Literal": 9383,
+      "headings": 2585,
+      "uniqueIds": 2584,
+      "c71": 2725,
+      "c72": 10885,
+      "c72Literal": 10378,
       "c72Nfc": 3,
-      "c72Miss": 500,
-      "affectedRecords": 285,
+      "c72Miss": 504,
+      "affectedRecords": 289,
       "rowCardAlerts": 0,
       "metaAlerts": 0,
       "remissionCandidates": 331,
       "explicitInitialSourceRemissions": 57,
       "explicitTargetsPresent": 53,
-      "modulesConfronted": 105,
-      "modulesNoOpenFindings": 21,
-      "modulesWithOpenFindings": 84,
+      "modulesConfronted": 117,
+      "modulesNoOpenFindings": 28,
+      "modulesWithOpenFindings": 89,
       "monolithicCards": 19,
       "rowCardHeaderScopeDifferences": 1,
       "sharedSourceLines": 1,
@@ -3004,7 +3050,15 @@
       "historicalRemissionRecordsL15": 48,
       "historicalRemissionCardTargetsLiteralL15": 50,
       "historicalRemissionSourceTargetsLiteralL15": 49,
-      "remissionCandidatesL15Scope": "Heurística L14 reaplicada: fonte s./cp./see ou cartão ver/veja/compare/cf.; s. inicial aceita parêntese; 70 candidatos iniciais incluem notas etimológicas, não equivalem a remissões autônomas nem são aditivos às séries anteriores. Campos sourceTarget/cardTarget e target/targets, múltiplos separados por ponto e vírgula."
+      "remissionCandidatesL15Scope": "Heurística L14 reaplicada: fonte s./cp./see ou cartão ver/veja/compare/cf.; s. inicial aceita parêntese; 70 candidatos iniciais incluem notas etimológicas, não equivalem a remissões autônomas nem são aditivos às séries anteriores. Campos sourceTarget/cardTarget e target/targets, múltiplos separados por ponto e vírgula.",
+      "remissionCandidatesL16": 218,
+      "explicitInitialSourceRemissionsL16": 66,
+      "explicitMarkedTargetsL16": 52,
+      "explicitTargetsPresentL16": 52,
+      "historicalRemissionRecordsL16": 27,
+      "historicalRemissionCardTargetsLiteralL16": 27,
+      "historicalRemissionSourceTargetsLiteralL16": 27,
+      "remissionCandidatesL16Scope": "Regex source heading line s./cp./see (nonword prefix) or decoded whole card ver/veja/compare/cf. with word boundaries; initial s. with optional parenthesis; 66 includes 14 without immediately marked target; 52 marked targets all literally present. Not autonomous remission count, not additive with prior heuristic series."
     },
     "unresolved": [
       "Global historic coverage, collisions, ordinal 439, monolithic base and remaining modules require F04 continuation; no global bijection or F05 census certified.",
@@ -3071,21 +3125,26 @@
       "L15: fronteira Ε linha 28427 entre 2150 e 2151; 28 linhas duplas c71, três c10 (2135 etc.,; 2239 vírgula; 2323 vírgula); nenhum título idêntico repetido; não classificação exaustiva de homógrafos. 14 agrupamentos remissivos históricos em c71 único: 2135,2142,2162,2210,2229,2240,2243,2248,2263,2270,2275,2282,2286,2287. Não somar às linhas duplas. Prefixo ἐθελο- ordinal 2225 preservado como posição documental, sem censo.",
       "L15: 202 candidatos amplos, 70 candidatos iniciais s. (incluindo referências etimológicas), 68 formas marcadas localizadas literalmente; 2220 ἕδράζω (fonte) / ἑδράζω (cartão, nota inicial parentética), 2295 ῥυομαι / ῥύομαι (remissão, não lema). 48 registros remissivos históricos, 50 alvos do cartão localizados, 49/50 alvos da fonte literais; dois alvos distintos em 2246 e 2282. Sem navegação funcional nem emendas; não agregar séries.",
       "L15: inventário 008 alinhamento 240/240 concluído; 009 alinhamento 200/240 reconfrontado, 40 restantes nos módulos 0107–0108. Doze módulos completos 0095–0106, dois sem ressalvas nos controles (0103,0106), dez com ressalvas; teto 240 atingido.",
-      "L15: acumulado individual recalculado L05–L15 2345 cabeçalhos, 2344 IDs distintos, 2485 c71, 9886 c72, 9383 literais, 3 NFC, 500 não localizados em 285 registros, 105 módulos separados da base monolítica de 19 cartões, 21 sem ressalvas e 84 com ressalvas. Compartilhamento 438–439 preservado; nenhum novo ID coincide com evidências anteriores. Não certificar F04 global, F05, A–J ou bytes históricos."
+      "L15: acumulado individual recalculado L05–L15 2345 cabeçalhos, 2344 IDs distintos, 2485 c71, 9886 c72, 9383 literais, 3 NFC, 500 não localizados em 285 registros, 105 módulos separados da base monolítica de 19 cartões, 21 sem ressalvas e 84 com ressalvas. Compartilhamento 438–439 preservado; nenhum novo ID coincide com evidências anteriores. Não certificar F04 global, F05, A–J ou bytes históricos.",
+      "L16: 240 cabeçalhos e IDs distintos, 240 c71, 999 c72 (995 literais, 0 NFC, 4 não localizados em 4 registros). 2444 ἐκτίλλω τὶ (τί presente); 2491 ἐλεέω Ἥφαιστος (Hefesto presente); 2512 ἑλίσσω τὶ (τί presente); 2531 Ἐλύμας, α, ὁ, forma Ἐ. Ἐλυμαῖος (Ἐ. e Ἐλυμαῖος encontrados separadamente). Alertas de presença literal, não prova de omissão ou erro filológico. Preservar 500 pendências anteriores.",
+      "L16: 2362 ἐκέρδησα → κράζω, anomalia remissiva histórica preservada, nota editorial κερδαίνω sem emenda; 2543 ἐμβριμάομαι, versus ἐμβριμάομαι sem vírgula, variante ἐμβριμόομαι presente. 239 cabeçalhos literalmente iguais; zero divergências de ID, metadados ou fonte em relação ao inventário. Nenhuma alteração lexical.",
+      "L16: zero linhas duplas c71, c10, seções c69 no intervalo, agrupamentos remissivos históricos ou títulos exatos repetidos; não é classificação exaustiva de homógrafos. 218 candidatos amplos, 66 iniciais s., dos quais 52 com destino c72 imediatamente marcado e todos 52 literais; 14 sem destino imediatamente marcado não classificados como falta. 27 registros históricos, 27 alvos fonte e 27 cartão localizados. Sem teste funcional; heurísticas não aditivas.",
+      "L16: alinhamento 009 completo 240/240, 010 parcial 200/240 (40 restantes, módulos 0119–0120). 12 módulos completos 0107–0118; sete sem ressalvas nos controles (0108,0109,0110,0112,0113,0117,0118) e cinco com ressalvas. Assinatura FNV-1a independente Python e Node 020e9eb4, 12 assinaturas por módulo coincidentes.",
+      "L16: acumulado L05–L16 2585 cabeçalhos, 2584 IDs, 2725 c71, 10885 c72, 10378 literais, 3 NFC, 504 não localizados em 289 registros, 117 módulos separados da base monolítica de 19 cartões; 28 sem ressalvas e 89 com ressalvas. Releitura das 30 partes L05–L15 (835/834, 710/710, 800/800 registros/IDs), zero sobreposição com novos IDs. Preservar 438–439, quatro colisões, bloqueio 025, offset 7500, série terminal L01–L04, 962 c72 L01 não verificados e demais pendências. Não certificar F04 global, F05, A–J ou bytes históricos."
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L16",
+      "cycle": "F04-L17",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Retomar inventário 009 pelo ordinal 2346, módulo 0107; fechar as 40 posições restantes do alinhamento 009 e avançar inventário 010 até 240 cabeçalhos, sem fracionar módulos; preservar séries e pendências.",
-      "firstOrdinal": 2346,
-      "firstLine": 30322,
-      "module": 107,
+      "scope": "Retomar inventário 010 pelo ordinal 2586, módulo 0119; fechar as 40 posições restantes do alinhamento 010 e avançar inventário 011 até 240 cabeçalhos sem fracionar módulos; preservar séries e pendências.",
+      "firstOrdinal": 2586,
+      "firstLine": 32148,
+      "module": 119,
       "card": 1,
-      "id": "entry-ekdidomi-bdag",
-      "header": "ἐκδίδωμι",
+      "id": "entry-emphytos-bdag",
+      "header": "ἔμφυτος, ον",
       "offset": null,
-      "sourcePrefixC71": 2485,
+      "sourcePrefixC71": 2725,
       "terminalRegionClosed": true,
       "terminalOrdinal": 8110,
       "terminalLine": 78660,
@@ -3095,7 +3154,7 @@
       "pr": false,
       "merge": false,
       "deploy": false,
-      "moduleBlob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae"
+      "moduleBlob": "cd0517719509cdb03e4f04a5bccdacf7e66405a2"
     }
   }
 }
