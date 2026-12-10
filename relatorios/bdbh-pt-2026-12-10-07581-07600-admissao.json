@@ -1,0 +1,120 @@
+{
+  "module": 76,
+  "range": [
+    7581,
+    7600
+  ],
+  "parent_head": "c095309cab07aa53a299a87b883b4cc82eef9e25",
+  "status": "SUBLOTE_05_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "admitted": [
+    7581,
+    7582,
+    7583,
+    7584,
+    7585,
+    7586,
+    7588,
+    7589,
+    7590,
+    7591,
+    7593,
+    7594,
+    7595,
+    7596,
+    7597
+  ],
+  "held": [
+    7587,
+    7592,
+    7598,
+    7599,
+    7600
+  ],
+  "pending": [],
+  "draft_blob": "c9a00d78d4bf776f7fb679bd52d472c5b7247932",
+  "retentions_blob": "58e20c79da04d7719858ae9e1e52fdee92c48b18",
+  "census": {
+    "biblical_recovered": 58,
+    "biblical_expected": 58,
+    "lexical": [
+      {
+        "ordinal": 7596,
+        "ref": "BDB, עוּר",
+        "target": 7119,
+        "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+        "note": "I. עור, Qal particípio עֵר."
+      }
+    ],
+    "groups": [
+      "1a821496af07bf475e688295b392209e666f3af5",
+      "4dc063ee450480c0f36cfcd79359ff837511ed19",
+      "c27f5a30db3f8c12e47ba185379fff4bbd1fcad4"
+    ],
+    "residual": [
+      {
+        "ordinal": 7587,
+        "expected": 12,
+        "reviewed": 1,
+        "remaining": 11
+      },
+      {
+        "ordinal": 7592,
+        "expected": 4,
+        "reviewed": 4,
+        "remaining": 0
+      },
+      {
+        "ordinal": 7598,
+        "expected": 11,
+        "reviewed": 3,
+        "remaining": 8
+      },
+      {
+        "ordinal": 7599,
+        "expected": 2,
+        "reviewed": 2,
+        "remaining": 0
+      },
+      {
+        "ordinal": 7600,
+        "expected": 5,
+        "reviewed": 3,
+        "remaining": 2
+      }
+    ]
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "changed": 81,
+    "unchanged": 19,
+    "changedNow": [
+      7581,
+      7582,
+      7583,
+      7584,
+      7585,
+      7586,
+      7588,
+      7589,
+      7590,
+      7591,
+      7593,
+      7594,
+      7595,
+      7596,
+      7597
+    ],
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "newAnchors": 59,
+    "newTags": 416,
+    "allAnchors": 287,
+    "allTags": 2468,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "15 admitidos, 5 retidos; 58 âncoras bíblicas e 1 lexical dos admitidos recuperadas. 7590 citação דּוֹד preservada como fonte (UXLC דּוֹר); 7594 עָר מוֹאָך preservado (UXLC עָר מוֹאָב). Não corrigir fonte ou conjecturar; destinos bíblicos corretos quanto ao lema. Retidos sem rascunhos integrais certificados, censos residuais listados. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS."
+}
