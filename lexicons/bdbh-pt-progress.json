@@ -49,7 +49,7 @@
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
   "last_round_translated_count": 13,
-  "last_round_verified_scope": "Checkpoint documental: 505 recuperações, 98 colações (93 compatíveis e 5 divergências), decisão lexical final פרץ documentada. 1681/1681 recuperados, 646 aguardam colação. Nenhuma nova admissão.",
+  "last_round_verified_scope": "505 recuperações, 98 colações (93 compatíveis e 5 divergências), censo lexical encerrado. 1681/1681 recuperados, 646 aguardam colação. Regressão JS consolidada aprovada: 100 pares, 73 alterados, 27 preservados, 2613 tags e 300 âncoras, zero divergências estruturais.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -11210,6 +11210,22 @@
         "sha": "3a4a0ba3f9fe203f15e7b2eda7f421b4fae0f17c",
         "count": 236
       }
-    ]
+    ],
+    "consolidated_regression": {
+      "path": "relatorios/bdbh-pt-2026-12-10-077-regressao-consolidada.json",
+      "sha": "779b4501bb4738381e60a5d68cf72267ad20ccb1",
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "changed": 73,
+      "unchanged": 27,
+      "sourceRecordsIdentical": true,
+      "englishDuplications": 0,
+      "brokenLinks": 0,
+      "tagCount": 2613,
+      "anchorCount": 300,
+      "structuralDifferences": 0,
+      "limits": "Regressão JS isolada; sem build integral, navegador ou auditoria atômica. Revisão filológica complementar ainda pendente."
+    }
   }
 }
