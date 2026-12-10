@@ -1,0 +1,6106 @@
+{
+  "schema": "BDAG_F04_HISTORICAL_SUBEVIDENCE_v1",
+  "cycle": "F04-L14",
+  "part": "C",
+  "status": "CONFRONTED_WITH_LIMITATIONS",
+  "baseHead": "109bd9cbdd7699e7393fe4c3d98a0c0da5700ddb",
+  "baseTree": "f98fa06c3df69940a48cca6121c122ce0fa963d6",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV-1a UTF16 JSON arrays [ordinal,line,c71,c72,c10]",
+    "modules": [
+      {
+        "module": 91,
+        "python": "a6b30f5d",
+        "javascript": "a6b30f5d"
+      },
+      {
+        "module": 92,
+        "python": "e19abf3b",
+        "javascript": "e19abf3b"
+      },
+      {
+        "module": 93,
+        "python": "eb608d1c",
+        "javascript": "eb608d1c"
+      },
+      {
+        "module": 94,
+        "python": "7f78ddb5",
+        "javascript": "7f78ddb5"
+      }
+    ]
+  },
+  "historicalInventories": [
+    "c7c49e8915093c7977762026a6d55e7e1f6b8642",
+    "81d2bd36267d3326bf1c0e1a9d6266fc36f18494"
+  ],
+  "registry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+  "method": "Independent Python raw bytes and JS backing-file windows; c72 decoded exact/NFC substring whole card, header-line only; broad heuristic s./cp./see or ver/veja/compare/cf., separate series; no functional tests.",
+  "counts": {
+    "headings": 80,
+    "uniqueIds": 80,
+    "c71": 89,
+    "c72": 334,
+    "c72Literal": 331,
+    "c72Nfc": 0,
+    "c72Miss": 3,
+    "affectedRecords": 3,
+    "remissionCandidates": 65,
+    "explicitInitialSourceRemissions": 35,
+    "explicitTargetsPresent": 34,
+    "historicalRemissionRecords": 5,
+    "groupedLines": 9,
+    "c10": 0,
+    "headerDifferences": 0,
+    "structuralAlerts": 1
+  },
+  "modules": [
+    {
+      "module": 91,
+      "path": "lexicons/bdag-part-0091.js",
+      "sha": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 2026,
+      "lastOrdinal": 2045,
+      "allRecordsConfronted": true,
+      "c72": 95,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITHOUT_OPEN_FINDINGS_IN_APPLIED_CHECKS"
+    },
+    {
+      "module": 92,
+      "path": "lexicons/bdag-part-0092.js",
+      "sha": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 2046,
+      "lastOrdinal": 2065,
+      "allRecordsConfronted": true,
+      "c72": 97,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITHOUT_OPEN_FINDINGS_IN_APPLIED_CHECKS"
+    },
+    {
+      "module": 93,
+      "path": "lexicons/bdag-part-0093.js",
+      "sha": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 2066,
+      "lastOrdinal": 2085,
+      "allRecordsConfronted": true,
+      "c72": 75,
+      "c72LiteralMisses": 2,
+      "affectedRecords": 2,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 94,
+      "path": "lexicons/bdag-part-0094.js",
+      "sha": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 2086,
+      "lastOrdinal": 2105,
+      "allRecordsConfronted": true,
+      "c72": 67,
+      "c72LiteralMisses": 1,
+      "affectedRecords": 1,
+      "structuralAlerts": [
+        {
+          "ordinal": 2102,
+          "alerts": [
+            "INITIAL_TARGET"
+          ]
+        }
+      ],
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 2026,
+      "line": 27500,
+      "sourceParts": [
+        "διόρθωμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 1,
+      "id": "entry-diorthoma-bdag",
+      "rowId": "entry-diorthoma-bdag",
+      "rowLemma": "διόρθωμα, ατος, τό",
+      "cardLemma": "διόρθωμα, ατος, τό",
+      "sourceHeader": "διόρθωμα, ατος, τό",
+      "metadata": "⟦diórthōma⟧·substantivo neutro",
+      "historicalMetadata": "⟦diórthōma⟧·substantivo neutro",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κατόρθωμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὀρθό",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "κατόρθωμα",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2026,
+          "line": 27500,
+          "id": "entry-diorthoma-bdag",
+          "expected": "διόρθωμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2027,
+      "line": 27504,
+      "sourceParts": [
+        "διόρθωσις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 2,
+      "id": "entry-diorthosis-bdag",
+      "rowId": "entry-diorthosis-bdag",
+      "rowLemma": "διόρθωσις, εως, ἡ",
+      "cardLemma": "διόρθωσις, εως, ἡ",
+      "sourceHeader": "διόρθωσις, εως, ἡ",
+      "metadata": "⟦diórthōsis⟧·substantivo feminino",
+      "historicalMetadata": "⟦diórthōsis⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πρὸς διόρθωσιν βίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "καιρὸς δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὀρθό",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "πρὸς διόρθωσιν βίου",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2027,
+          "line": 27504,
+          "id": "entry-diorthosis-bdag",
+          "expected": "διόρθωσις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2028,
+      "line": 27508,
+      "sourceParts": [
+        "διορίζω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 3,
+      "id": "entry-diorizo-bdag",
+      "rowId": "entry-diorizo-bdag",
+      "rowLemma": "διορίζω",
+      "cardLemma": "διορίζω",
+      "sourceHeader": "διορίζω",
+      "metadata": "⟦diorízō⟧·verbo",
+      "historicalMetadata": "⟦diorízō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διοριεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "διορίσασθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διωρισμένου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὅρος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2029,
+      "line": 27512,
+      "sourceParts": [
+        "διορύσσω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 4,
+      "id": "entry-diorysso-bdag",
+      "rowId": "entry-diorysso-bdag",
+      "rowLemma": "διορύσσω",
+      "cardLemma": "διορύσσω",
+      "sourceHeader": "διορύσσω",
+      "metadata": "⟦diorýssō⟧·verbo",
+      "historicalMetadata": "⟦diorýssō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διώρυξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "διορυχθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ορυγῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κλέπτειν καὶ τοὺς τοίχους διορύττειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τοιχωρύχος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὅτι διώρυξεν οἰκίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὀρύσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2030,
+      "line": 27516,
+      "sourceParts": [
+        "Διός"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 5,
+      "id": "entry-dios-bdag",
+      "rowId": "entry-dios-bdag",
+      "rowLemma": "Διός",
+      "cardLemma": "Διός",
+      "sourceHeader": "Διός",
+      "metadata": "⟦Diós⟧·forma remissiva",
+      "historicalMetadata": "⟦Diós⟧·forma remissiva",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ζεύς.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "Ζεύς.",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [
+        {
+          "ordinal": 2030,
+          "line": 27516,
+          "id": "entry-dios-bdag",
+          "header": "Διός",
+          "target": "Ζεύς",
+          "grouped": false,
+          "targetTextPresent": true,
+          "functionalTest": false,
+          "targetsRechecked": [
+            {
+              "target": "Ζεύς",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2031,
+      "line": 27520,
+      "sourceParts": [
+        "Διόσκουροι, ων, οἱ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 6,
+      "id": "entry-dioskouroi-bdag",
+      "rowId": "entry-dioskouroi-bdag",
+      "rowLemma": "Διόσκουροι, ων, οἱ",
+      "cardLemma": "Διόσκουροι, ων, οἱ",
+      "sourceHeader": "Διόσκουροι, ων, οἱ",
+      "metadata": "⟦Dióskouroi⟧·substantivo masculino plural; nome próprio",
+      "historicalMetadata": "⟦Dióskouroi⟧·substantivo masculino plural; nome próprio",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δίος κοῦροι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Πολυδεύκη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οἱ σωτῆρες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": ". σῴζουσι τοὺς πλέοντας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Ζεύ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2031,
+          "line": 27520,
+          "id": "entry-dioskouroi-bdag",
+          "expected": "Διόσκουροι, ων, οἱ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2032,
+      "line": 27525,
+      "sourceParts": [
+        "διότι"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 7,
+      "id": "entry-dioti-bdag",
+      "rowId": "entry-dioti-bdag",
+      "rowLemma": "διότι",
+      "cardLemma": "διότι",
+      "sourceHeader": "διότι",
+      "metadata": "⟦dióti⟧·conjunção",
+      "historicalMetadata": "⟦dióti⟧·conjunção",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2033,
+      "line": 27542,
+      "sourceParts": [
+        "Διοτρέφης, ους, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 8,
+      "id": "entry-diotrephes-bdag",
+      "rowId": "entry-diotrephes-bdag",
+      "rowLemma": "Διοτρέφης, ους, ὁ",
+      "cardLemma": "Διοτρέφης, ους, ὁ",
+      "sourceHeader": "Διοτρέφης, ους, ὁ",
+      "metadata": "⟦Diotréphēs⟧·nome próprio masculino",
+      "historicalMetadata": "⟦Diotréphēs⟧·nome próprio masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διοτρεφή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τρέφω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2033,
+          "line": 27542,
+          "id": "entry-diotrephes-bdag",
+          "expected": "Διοτρέφης, ους, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2034,
+      "line": 27546,
+      "sourceParts": [
+        "Διόφαντος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 9,
+      "id": "entry-diophantos-bdag",
+      "rowId": "entry-diophantos-bdag",
+      "rowLemma": "Διόφαντος, ου, ὁ",
+      "cardLemma": "Διόφαντος, ου, ὁ",
+      "sourceHeader": "Διόφαντος, ου, ὁ",
+      "metadata": "⟦Dióphantos⟧·nome próprio masculino",
+      "historicalMetadata": "⟦Dióphantos⟧·nome próprio masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2034,
+          "line": 27546,
+          "id": "entry-diophantos-bdag",
+          "expected": "Διόφαντος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2035,
+      "line": 27550,
+      "sourceParts": [
+        "διπλοκαρδία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 10,
+      "id": "entry-diplokardia-bdag",
+      "rowId": "entry-diplokardia-bdag",
+      "rowLemma": "διπλοκαρδία, ας, ἡ",
+      "cardLemma": "διπλοκαρδία, ας, ἡ",
+      "sourceHeader": "διπλοκαρδία, ας, ἡ",
+      "metadata": "⟦diplokardía⟧·substantivo feminino",
+      "historicalMetadata": "⟦diplokardía⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2035,
+          "line": 27550,
+          "id": "entry-diplokardia-bdag",
+          "expected": "διπλοκαρδία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2036,
+      "line": 27554,
+      "sourceParts": [
+        "διπλοῦς",
+        ", ῆ, οῦν"
+      ],
+      "c71": 2,
+      "c72Count": 25,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 11,
+      "id": "entry-diplous-bdag",
+      "rowId": "entry-diplous-bdag",
+      "rowLemma": "διπλοῦς, ῆ, οῦν",
+      "cardLemma": "διπλοῦς, ῆ, οῦν",
+      "sourceHeader": "διπλοῦς, ῆ, οῦν",
+      "metadata": "⟦diploûs⟧·adjetivo",
+      "historicalMetadata": "⟦diploûs⟧·adjetivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διπλόος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τιμή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐκτείσω σοι τὴν τιμὴν διπλῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τιμή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "διπλᾶ ὀψώνια ἐκέλευσεν δίδοσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τ. ἱερεῦσι μόνοις δίδοται διπλάσιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "διπλοῦς ποιήσειν τοὺς μισθούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τὰ κτίσματα τοῦ θεοῦ δ. ἐστί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "δ. εἰσιν αἱ ἐνέργειαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἡ ἐγκράτεια δ. ἐστιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "διπλοῦν τὸν καρπὸν ἀποδιδόναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "δῶρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "διπλᾶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "τὰ διπλᾶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "διπλοῦν τὰ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "διπλοῦν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "κεράσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "διπλός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "διπλότερος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "διπλότερα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "τούτων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "υἱὸς γεέννης δ. ὑμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "διπλότερον υἱοὶ γεέννης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "διπλότερον ὑμῶν βλασφημοῦσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 25,
+          "form": "διπλόο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2036,
+          "line": 27554,
+          "id": "entry-diplous-bdag",
+          "expected": "διπλοῦς, ῆ, οῦν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2036,
+          "line": 27554,
+          "sourceParts": [
+            "διπλοῦς",
+            ", ῆ, οῦν"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "διπλοῦς, ῆ, οῦν",
+          "c72Count": 25,
+          "id": "entry-diplous-bdag",
+          "path": "lexicons/bdag-part-0091.js",
+          "sha": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+          "rowLemma": "διπλοῦς, ῆ, οῦν",
+          "cardLemma": "διπλοῦς, ῆ, οῦν",
+          "cardId": "entry-diplous-bdag",
+          "meta": "⟦diploûs⟧·adjetivo",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2037,
+      "line": 27558,
+      "sourceParts": [
+        "διπλόω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 12,
+      "id": "entry-diploo-bdag",
+      "rowId": "entry-diploo-bdag",
+      "rowLemma": "διπλόω",
+      "cardLemma": "διπλόω",
+      "sourceHeader": "διπλόω",
+      "metadata": "⟦diplóō⟧·verbo",
+      "historicalMetadata": "⟦diplóō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδίπλωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὰ διπλᾶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διπλοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "διπλόο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2038,
+      "line": 27562,
+      "sourceParts": [
+        "Δίρκη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 13,
+      "id": "entry-dirke-bdag",
+      "rowId": "entry-dirke-bdag",
+      "rowLemma": "Δίρκη, ης, ἡ",
+      "cardLemma": "Δίρκη, ης, ἡ",
+      "sourceHeader": "Δίρκη, ης, ἡ",
+      "metadata": "⟦Dírkē⟧·nome próprio feminino",
+      "historicalMetadata": "⟦Dírkē⟧·nome próprio feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δίρκαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Τιμάιους, Δικαιάρχους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Θησεῖς κ. Κόδροι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Δαναί̈δες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τραγικήν τινα τιμωρίαν λαμβάνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2038,
+          "line": 27562,
+          "id": "entry-dirke-bdag",
+          "expected": "Δίρκη, ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2039,
+      "line": 27566,
+      "sourceParts": [
+        "δίς"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 14,
+      "id": "entry-dis-bdag",
+      "rowId": "entry-dis-bdag",
+      "rowLemma": "δίς",
+      "cardLemma": "δίς",
+      "sourceHeader": "δίς",
+      "metadata": "⟦dís⟧·advérbio",
+      "historicalMetadata": "⟦dís⟧·advérbio",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὰ δὶς δύο πόσα ἐστί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δισμυρίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἅπαξ καὶ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἅπαξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δὶς τοῦ ἐνιαυτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δ. τοῦ σαββάτου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δ. άποθνῄσκειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δὶς ἀποθανουμένη ψυχή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2040,
+      "line": 27570,
+      "sourceParts": [
+        "δισμυριάς, άδος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 15,
+      "id": "entry-dismyrias-bdag",
+      "rowId": "entry-dismyrias-bdag",
+      "rowLemma": "δισμυριάς, άδος, ἡ",
+      "cardLemma": "δισμυριάς, άδος, ἡ",
+      "sourceHeader": "δισμυριάς, άδος, ἡ",
+      "metadata": "⟦dismyriás⟧·substantivo feminino",
+      "historicalMetadata": "⟦dismyriás⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δὶς μυριάς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δύο μυριάδες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δισμυριὰς μ.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀναρίθμητοι μυριάδες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Περὶ ὕψους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δισμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Δύο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2040,
+          "line": 27570,
+          "id": "entry-dismyrias-bdag",
+          "expected": "δισμυριάς, άδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2041,
+      "line": 27574,
+      "sourceParts": [
+        "δισσός, ή, όν"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 16,
+      "id": "entry-dissos-adj-bdag",
+      "rowId": "entry-dissos-adj-bdag",
+      "rowLemma": "δισσός, ή, όν",
+      "cardLemma": "δισσός, ή, όν",
+      "sourceHeader": "δισσός, ή, όν",
+      "metadata": "⟦dissós⟧·adjetivo",
+      "historicalMetadata": "⟦dissós⟧·adjetivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διττ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δ. ἕξουσιν τὴν κρίσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ. φόβοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "διττ",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2041,
+          "line": 27574,
+          "id": "entry-dissos-adj-bdag",
+          "expected": "δισσός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2042,
+      "line": 27578,
+      "sourceParts": [
+        "δισσῶς"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 17,
+      "id": "entry-dissos-adv-bdag",
+      "rowId": "entry-dissos-adv-bdag",
+      "rowLemma": "δισσῶς",
+      "cardLemma": "δισσῶς",
+      "sourceHeader": "δισσῶς",
+      "metadata": "⟦dissôs⟧·advérbio",
+      "historicalMetadata": "⟦dissôs⟧·advérbio",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κολάζεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2043,
+      "line": 27582,
+      "sourceParts": [
+        "δισταγμός, οῦ, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 18,
+      "id": "entry-distagmos-bdag",
+      "rowId": "entry-distagmos-bdag",
+      "rowLemma": "δισταγμός, οῦ, ὁ",
+      "cardLemma": "δισταγμός, οῦ, ὁ",
+      "sourceHeader": "δισταγμός, οῦ, ὁ",
+      "metadata": "⟦distagmós⟧·substantivo masculino",
+      "historicalMetadata": "⟦distagmós⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εἰς δ. βάλλειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐν δ. γενέσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2043,
+          "line": 27582,
+          "id": "entry-distagmos-bdag",
+          "expected": "δισταγμός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2044,
+      "line": 27587,
+      "sourceParts": [
+        "διστάζω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 19,
+      "id": "entry-distazo-bdag",
+      "rowId": "entry-distazo-bdag",
+      "rowLemma": "διστάζω",
+      "cardLemma": "διστάζω",
+      "sourceHeader": "διστάζω",
+      "metadata": "⟦distázō⟧·verbo",
+      "historicalMetadata": "⟦distázō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δίς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "διστάσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδίστασα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2045,
+      "line": 27598,
+      "sourceParts": [
+        "δίστομος",
+        ", ον"
+      ],
+      "c71": 2,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0091.js",
+      "blob": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+      "card": 20,
+      "id": "entry-distomos-bdag",
+      "rowId": "entry-distomos-bdag",
+      "rowLemma": "δίστομος, ον",
+      "cardLemma": "δίστομος, ον",
+      "sourceHeader": "δίστομος, ον",
+      "metadata": "⟦dístomos⟧·adjetivo",
+      "historicalMetadata": "⟦dístomos⟧·adjetivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μάχαιρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔχε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μαχαῖριν ὁλοσίδηρον δίστομον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὰ δίστομα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ῥομφαία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὀξεῖα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2045,
+          "line": 27598,
+          "id": "entry-distomos-bdag",
+          "expected": "δίστομος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2045,
+          "line": 27598,
+          "sourceParts": [
+            "δίστομος",
+            ", ον"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "δίστομος, ον",
+          "c72Count": 7,
+          "id": "entry-distomos-bdag",
+          "path": "lexicons/bdag-part-0091.js",
+          "sha": "9f08b9c27895d8ea62002c880a51609c3c5b2e29",
+          "rowLemma": "δίστομος, ον",
+          "cardLemma": "δίστομος, ον",
+          "cardId": "entry-distomos-bdag",
+          "meta": "⟦dístomos⟧·adjetivo",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2046,
+      "line": 27602,
+      "sourceParts": [
+        "δισχίλιοι, αι, α"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 1,
+      "id": "entry-dischilioi-bdag",
+      "rowId": "entry-dischilioi-bdag",
+      "rowLemma": "δισχίλιοι, αι, α",
+      "cardLemma": "δισχίλιοι, αι, α",
+      "sourceHeader": "δισχίλιοι, αι, α",
+      "metadata": "⟦dischílioi⟧·numeral cardinal",
+      "historicalMetadata": "⟦dischílioi⟧·numeral cardinal",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2046,
+          "line": 27602,
+          "id": "entry-dischilioi-bdag",
+          "expected": "δισχίλιοι, αι, α",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2047,
+      "line": 27606,
+      "sourceParts": [
+        "διϋλίζω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 2,
+      "id": "entry-diylizo-bdag",
+      "rowId": "entry-diylizo-bdag",
+      "rowLemma": "διϋλίζω",
+      "cardLemma": "διϋλίζω",
+      "sourceHeader": "διϋλίζω",
+      "metadata": "⟦diÿlízō⟧·verbo",
+      "historicalMetadata": "⟦diÿlízō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὸν κώνωπα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὕλη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2048,
+      "line": 27610,
+      "sourceParts": [
+        "δίχα"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 3,
+      "id": "entry-dicha-bdag",
+      "rowId": "entry-dicha-bdag",
+      "rowLemma": "δίχα",
+      "cardLemma": "δίχα",
+      "sourceHeader": "δίχα",
+      "metadata": "⟦dícha⟧·advérbio; preposição com genitivo",
+      "historicalMetadata": "⟦dícha⟧·advérbio; preposição com genitivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δ. πάσης παρεκβάσεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δ. ἐλλείψεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2049,
+      "line": 27614,
+      "sourceParts": [
+        "διχάζω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 4,
+      "id": "entry-dichazo-bdag",
+      "rowId": "entry-dichazo-bdag",
+      "rowLemma": "διχάζω",
+      "cardLemma": "διχάζω",
+      "sourceHeader": "διχάζω",
+      "metadata": "⟦dicházō⟧·verbo",
+      "historicalMetadata": "⟦dicházō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδίχασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδιχάσθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πῶς ἐδιχάσθη ἡ γῆ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐδιχάσθη τὸ ὄρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "φθόνος πονηρὸς ἐδίχασε ἡμᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τινὰ κατά τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2050,
+      "line": 27618,
+      "sourceParts": [
+        "διχηλέω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 5,
+      "id": "entry-dicheleo-bdag",
+      "rowId": "entry-dicheleo-bdag",
+      "rowLemma": "διχηλέω",
+      "cardLemma": "διχηλέω",
+      "sourceHeader": "διχηλέω",
+      "metadata": "⟦dichēléō⟧·verbo",
+      "historicalMetadata": "⟦dichēléō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πᾶν διχηλοῦν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χηλή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2051,
+      "line": 27622,
+      "sourceParts": [
+        "διχοστασία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 6,
+      "id": "entry-dichostasia-bdag",
+      "rowId": "entry-dichostasia-bdag",
+      "rowLemma": "διχοστασία, ας, ἡ",
+      "cardLemma": "διχοστασία, ας, ἡ",
+      "sourceHeader": "διχοστασία, ας, ἡ",
+      "metadata": "⟦dichostasía⟧·substantivo feminino",
+      "historicalMetadata": "⟦dichostasía⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐριθεῖαι, αἱρέσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "διχοστασίας ποιεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἵστημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐριθεῖαι, αἱρέσεις",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2051,
+          "line": 27622,
+          "id": "entry-dichostasia-bdag",
+          "expected": "διχοστασία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2052,
+      "line": 27627,
+      "sourceParts": [
+        "διχοστατέω"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 7,
+      "id": "entry-dichostateo-bdag",
+      "rowId": "entry-dichostateo-bdag",
+      "rowLemma": "διχοστατέω",
+      "cardLemma": "διχοστατέω",
+      "sourceHeader": "διχοστατέω",
+      "metadata": "⟦dichostatéō⟧·verbo",
+      "historicalMetadata": "⟦dichostatéō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδιχοστάτησα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2053,
+      "line": 27638,
+      "sourceParts": [
+        "διχοστάτης",
+        ", ου, ὁ"
+      ],
+      "c71": 2,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 8,
+      "id": "entry-dichostates-bdag",
+      "rowId": "entry-dichostates-bdag",
+      "rowLemma": "διχοστάτης, ου, ὁ",
+      "cardLemma": "διχοστάτης, ου, ὁ",
+      "sourceHeader": "διχοστάτης, ου, ὁ",
+      "metadata": "⟦dichostátēs⟧·substantivo masculino",
+      "historicalMetadata": "⟦dichostátēs⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "παράνομοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἵστημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "παράνομοι",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2053,
+          "line": 27638,
+          "id": "entry-dichostates-bdag",
+          "expected": "διχοστάτης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2053,
+          "line": 27638,
+          "sourceParts": [
+            "διχοστάτης",
+            ", ου, ὁ"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "διχοστάτης, ου, ὁ",
+          "c72Count": 3,
+          "id": "entry-dichostates-bdag",
+          "path": "lexicons/bdag-part-0092.js",
+          "sha": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+          "rowLemma": "διχοστάτης, ου, ὁ",
+          "cardLemma": "διχοστάτης, ου, ὁ",
+          "cardId": "entry-dichostates-bdag",
+          "meta": "⟦dichostátēs⟧·substantivo masculino",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2054,
+      "line": 27642,
+      "sourceParts": [
+        "διχοτομέω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 9,
+      "id": "entry-dichotomeo-bdag",
+      "rowId": "entry-dichotomeo-bdag",
+      "rowLemma": "διχοτομέω",
+      "cardLemma": "διχοτομέω",
+      "sourceHeader": "διχοτομέω",
+      "metadata": "⟦dichotoméō⟧·verbo",
+      "historicalMetadata": "⟦dichotoméō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διχοτομήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "διχοτομήσατε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διχοτομήσατε αὐτοὺς ἐν μαχαίρᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "σχίσει σε μέσον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὴν ῥομφαῖαν ἔχων πρίσαι σε μέσον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τέμνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2055,
+      "line": 27647,
+      "sourceParts": [
+        "διψάω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 10,
+      "id": "entry-dipsao-bdag",
+      "rowId": "entry-dipsao-bdag",
+      "rowLemma": "διψάω",
+      "cardLemma": "διψάω",
+      "sourceHeader": "διψάω",
+      "metadata": "⟦dipsáō⟧·verbo",
+      "historicalMetadata": "⟦dipsáō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διψᾷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "διψήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδίψησα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2056,
+      "line": 27658,
+      "sourceParts": [
+        "δίψος",
+        ", ους, τὸ"
+      ],
+      "c71": 2,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 11,
+      "id": "entry-dipsos-bdag",
+      "rowId": "entry-dipsos-bdag",
+      "rowLemma": "δίψος, ους, τὸ",
+      "cardLemma": "δίψος, ους, τὸ",
+      "sourceHeader": "δίψος, ους, τὸ",
+      "metadata": "⟦dípsos⟧·substantivo neutro",
+      "historicalMetadata": "⟦dípsos⟧·substantivo neutro",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διψάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λιμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δίψα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "διψάω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2056,
+          "line": 27658,
+          "id": "entry-dipsos-bdag",
+          "expected": "δίψος, ους, τὸ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2056,
+          "line": 27658,
+          "sourceParts": [
+            "δίψος",
+            ", ους, τὸ"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "δίψος, ους, τὸ",
+          "c72Count": 3,
+          "id": "entry-dipsos-bdag",
+          "path": "lexicons/bdag-part-0092.js",
+          "sha": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+          "rowLemma": "δίψος, ους, τὸ",
+          "cardLemma": "δίψος, ους, τὸ",
+          "cardId": "entry-dipsos-bdag",
+          "meta": "⟦dípsos⟧·substantivo neutro",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2057,
+      "line": 27662,
+      "sourceParts": [
+        "διψυχέω"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 12,
+      "id": "entry-dipsycheo-bdag",
+      "rowId": "entry-dipsycheo-bdag",
+      "rowLemma": "διψυχέω",
+      "cardLemma": "διψυχέω",
+      "sourceHeader": "διψυχέω",
+      "metadata": "⟦dipsychéō⟧·verbo",
+      "historicalMetadata": "⟦dipsychéō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδιψύχησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἱ διψυχοῦντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔχω τι διψυχῆσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "περί τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐπί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μηδὲν ὅλως δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὅτι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ψυχή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐδιψύχησα",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2058,
+      "line": 27666,
+      "sourceParts": [
+        "διψυχία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 13,
+      "id": "entry-dipsychia-bdag",
+      "rowId": "entry-dipsychia-bdag",
+      "rowLemma": "διψυχία, ας, ἡ",
+      "cardLemma": "διψυχία, ας, ἡ",
+      "sourceHeader": "διψυχία, ας, ἡ",
+      "metadata": "⟦dipsychía⟧·substantivo feminino",
+      "historicalMetadata": "⟦dipsychía⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διψυχία·",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀπορία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀπιστία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μαλακίαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὀξυχολία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "αἴρειν τὴν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "αἴρειν τὰς δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "διὰ τὴν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἀπὸ τῆς δ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "διψυχία·",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2058,
+          "line": 27666,
+          "id": "entry-dipsychia-bdag",
+          "expected": "διψυχία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2059,
+      "line": 27670,
+      "sourceParts": [
+        "δίψυχος",
+        ", ον"
+      ],
+      "c71": 2,
+      "c72Count": 12,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 14,
+      "id": "entry-dipsychos-bdag",
+      "rowId": "entry-dipsychos-bdag",
+      "rowLemma": "δίψυχος, ον",
+      "cardLemma": "δίψυχος, ον",
+      "sourceHeader": "δίψυχος, ον",
+      "metadata": "⟦dípsychos⟧·adjetivo",
+      "historicalMetadata": "⟦dípsychos⟧·adjetivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δίκρανοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οὐ γνώμᾳ διπλόαν θέτο βουλάν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀνὴρ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὁ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "οἱ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "διστάζοντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀπόκενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κενός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἀσύνετος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἄφρων, ταλαίπωρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "βλάσφημος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "κατάλαλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δίκρανοι",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2059,
+          "line": 27670,
+          "id": "entry-dipsychos-bdag",
+          "expected": "δίψυχος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2059,
+          "line": 27670,
+          "sourceParts": [
+            "δίψυχος",
+            ", ον"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "δίψυχος, ον",
+          "c72Count": 12,
+          "id": "entry-dipsychos-bdag",
+          "path": "lexicons/bdag-part-0092.js",
+          "sha": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+          "rowLemma": "δίψυχος, ον",
+          "cardLemma": "δίψυχος, ον",
+          "cardId": "entry-dipsychos-bdag",
+          "meta": "⟦dípsychos⟧·adjetivo",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2060,
+      "line": 27674,
+      "sourceParts": [
+        "διωγμίτης, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 15,
+      "id": "entry-diogmites-bdag",
+      "rowId": "entry-diogmites-bdag",
+      "rowLemma": "διωγμίτης, ου, ὁ",
+      "cardLemma": "διωγμίτης, ου, ὁ",
+      "sourceHeader": "διωγμίτης, ου, ὁ",
+      "metadata": "⟦diōgmítēs⟧·substantivo masculino",
+      "historicalMetadata": "⟦diōgmítēs⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "διώκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "διώκω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2060,
+          "line": 27674,
+          "id": "entry-diogmites-bdag",
+          "expected": "διωγμίτης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2061,
+      "line": 27678,
+      "sourceParts": [
+        "διωγμός",
+        ", οῦ, ὁ"
+      ],
+      "c71": 2,
+      "c72Count": 12,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 16,
+      "id": "entry-diogmos-bdag",
+      "rowId": "entry-diogmos-bdag",
+      "rowLemma": "διωγμός, οῦ, ὁ",
+      "cardLemma": "διωγμός, οῦ, ὁ",
+      "sourceHeader": "διωγμός, οῦ, ὁ",
+      "metadata": "⟦diōgmós⟧·substantivo masculino",
+      "historicalMetadata": "⟦diōgmós⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δ. μέγας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετὰ διωγμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "όν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐπεγείρειν δ. ἐπί τινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δ. ὑποφέρειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "καταπαύειν τ. διωγμόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "θλῖψις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "στενοχωρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "παθήματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἀκαταστασία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "διώκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δ. μέγας",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2061,
+          "line": 27678,
+          "id": "entry-diogmos-bdag",
+          "expected": "διωγμός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2061,
+          "line": 27678,
+          "sourceParts": [
+            "διωγμός",
+            ", οῦ, ὁ"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "διωγμός, οῦ, ὁ",
+          "c72Count": 12,
+          "id": "entry-diogmos-bdag",
+          "path": "lexicons/bdag-part-0092.js",
+          "sha": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+          "rowLemma": "διωγμός, οῦ, ὁ",
+          "cardLemma": "διωγμός, οῦ, ὁ",
+          "cardId": "entry-diogmos-bdag",
+          "meta": "⟦diōgmós⟧·substantivo masculino",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2062,
+      "line": 27682,
+      "sourceParts": [
+        "διώκτης, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 17,
+      "id": "entry-dioktes-bdag",
+      "rowId": "entry-dioktes-bdag",
+      "rowLemma": "διώκτης, ου, ὁ",
+      "cardLemma": "διώκτης, ου, ὁ",
+      "sourceHeader": "διώκτης, ου, ὁ",
+      "metadata": "⟦diṓktēs⟧·substantivo masculino",
+      "historicalMetadata": "⟦diṓktēs⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐργοδιώκτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βλάσφημος, ὑβριστής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ. ἀγαθῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "διώκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐργοδιώκτης",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2062,
+          "line": 27682,
+          "id": "entry-dioktes-bdag",
+          "expected": "διώκτης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2063,
+      "line": 27687,
+      "sourceParts": [
+        "διώκω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 18,
+      "id": "entry-dioko-bdag",
+      "rowId": "entry-dioko-bdag",
+      "rowLemma": "διώκω",
+      "cardLemma": "διώκω",
+      "sourceHeader": "διώκω",
+      "metadata": "⟦diṓkō⟧·verbo",
+      "historicalMetadata": "⟦diṓkō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδίωκον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "διώξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδίωξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐδιώχθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δεδιωγμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2064,
+      "line": 27711,
+      "sourceParts": [
+        "δόγμα, ατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 19,
+      "id": "entry-dogma-bdag",
+      "rowId": "entry-dogma-bdag",
+      "rowLemma": "δόγμα, ατος, τό",
+      "cardLemma": "δόγμα, ατος, τό",
+      "sourceHeader": "δόγμα, ατος, τό",
+      "metadata": "⟦dógma⟧·substantivo neutro",
+      "historicalMetadata": "⟦dógma⟧·substantivo neutro",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δογματίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δοκέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δογματίζω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2064,
+          "line": 27711,
+          "id": "entry-dogma-bdag",
+          "expected": "δόγμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2065,
+      "line": 27728,
+      "sourceParts": [
+        "δογματίζω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0092.js",
+      "blob": "eea2c3e993e49e74e7f0baccff07792b8b22f3d0",
+      "card": 20,
+      "id": "entry-dogmatizo-bdag",
+      "rowId": "entry-dogmatizo-bdag",
+      "rowLemma": "δογματίζω",
+      "cardLemma": "δογματίζω",
+      "sourceHeader": "δογματίζω",
+      "metadata": "⟦dogmatízō⟧·verbo",
+      "historicalMetadata": "⟦dogmatízō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δόγμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδογμάτισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δεδογμάτικα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δεδογματισμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐδογματίσθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὰ δεδογματισμένα ὑπό τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δοκάω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δόγμα",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2066,
+      "line": 27732,
+      "sourceParts": [
+        "δοθείς"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 1,
+      "id": "entry-dotheis-bdag",
+      "rowId": "entry-dotheis-bdag",
+      "rowLemma": "δοθείς",
+      "cardLemma": "δοθείς",
+      "sourceHeader": "δοθείς",
+      "metadata": "⟦dotheís⟧·forma remissiva",
+      "historicalMetadata": "⟦dotheís⟧·forma remissiva",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δίδωμι",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [
+        {
+          "ordinal": 2066,
+          "line": 27732,
+          "id": "entry-dotheis-bdag",
+          "header": "δοθείς",
+          "target": "δίδωμι",
+          "grouped": false,
+          "targetTextPresent": true,
+          "functionalTest": false,
+          "targetsRechecked": [
+            {
+              "target": "δίδωμι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2067,
+      "line": 27736,
+      "sourceParts": [
+        "δοῖ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 2,
+      "id": "entry-doi-bdag",
+      "rowId": "entry-doi-bdag",
+      "rowLemma": "δοῖ",
+      "cardLemma": "δοῖ",
+      "sourceHeader": "δοῖ",
+      "metadata": "⟦doî⟧·forma remissiva",
+      "historicalMetadata": "⟦doî⟧·forma remissiva",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δίδωμι",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [
+        {
+          "ordinal": 2067,
+          "line": 27736,
+          "id": "entry-doi-bdag",
+          "header": "δοῖ",
+          "target": "δίδωμι",
+          "grouped": false,
+          "targetTextPresent": true,
+          "functionalTest": false,
+          "targetsRechecked": [
+            {
+              "target": "δίδωμι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2068,
+      "line": 27741,
+      "sourceParts": [
+        "δοκέω"
+      ],
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 3,
+      "id": "entry-dokeo-bdag",
+      "rowId": "entry-dokeo-bdag",
+      "rowLemma": "δοκέω",
+      "cardLemma": "δοκέω",
+      "sourceHeader": "δοκέω",
+      "metadata": "⟦dokéō⟧·verbo",
+      "historicalMetadata": "⟦dokéō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδόκουν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδοκοῦσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δόξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἔδοξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δέδοκται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δεδογμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δόγμα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2069,
+      "line": 27789,
+      "sourceParts": [
+        "δοκιμάζω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 4,
+      "id": "entry-dokimazo-bdag",
+      "rowId": "entry-dokimazo-bdag",
+      "rowLemma": "δοκιμάζω",
+      "cardLemma": "δοκιμάζω",
+      "sourceHeader": "δοκιμάζω",
+      "metadata": "⟦dokimázō⟧·verbo",
+      "historicalMetadata": "⟦dokimázō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δοκιμάσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δοκιμῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδοκίμασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δεδοκίμακας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δεδοκίμασμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δοκιμάσω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2070,
+      "line": 27806,
+      "sourceParts": [
+        "δοκιμασία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 5,
+      "id": "entry-dokimasia-bdag",
+      "rowId": "entry-dokimasia-bdag",
+      "rowLemma": "δοκιμασία, ας, ἡ",
+      "cardLemma": "δοκιμασία, ας, ἡ",
+      "sourceHeader": "δοκιμασία, ας, ἡ",
+      "metadata": "⟦dokimasía⟧·substantivo feminino",
+      "historicalMetadata": "⟦dokimasía⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δοκιμάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δοκιμή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δοκίμιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δόκιμο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πειράζειν ἐν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πύρωσις τῆς δ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δοκιμάζω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2070,
+          "line": 27806,
+          "id": "entry-dokimasia-bdag",
+          "expected": "δοκιμασία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2071,
+      "line": 27811,
+      "sourceParts": [
+        "δοκιμή",
+        ", ῆς, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 6,
+      "id": "entry-dokime-bdag",
+      "rowId": "entry-dokime-bdag",
+      "rowLemma": "δοκιμή, ῆς, ἡ",
+      "cardLemma": "δοκιμή, ῆς, ἡ",
+      "sourceHeader": "δοκιμή, ῆς, ἡ",
+      "metadata": "⟦dokimḗ⟧·substantivo feminino",
+      "historicalMetadata": "⟦dokimḗ⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δοκιμάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δοκίμιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δόκιμο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δοκιμάζω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2071,
+          "line": 27811,
+          "id": "entry-dokime-bdag",
+          "expected": "δοκιμή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2071,
+          "line": 27811,
+          "sourceParts": [
+            "δοκιμή",
+            ", ῆς, ἡ"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "δοκιμή, ῆς, ἡ",
+          "c72Count": 3,
+          "id": "entry-dokime-bdag",
+          "path": "lexicons/bdag-part-0093.js",
+          "sha": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+          "rowLemma": "δοκιμή, ῆς, ἡ",
+          "cardLemma": "δοκιμή, ῆς, ἡ",
+          "cardId": "entry-dokime-bdag",
+          "meta": "⟦dokimḗ⟧·substantivo feminino",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2072,
+      "line": 27823,
+      "sourceParts": [
+        "δοκίμιον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 7,
+      "id": "entry-dokimion-bdag",
+      "rowId": "entry-dokimion-bdag",
+      "rowLemma": "δοκίμιον, ου, τό",
+      "cardLemma": "δοκίμιον, ου, τό",
+      "sourceHeader": "δοκίμιον, ου, τό",
+      "metadata": "⟦dokímion⟧·substantivo neutro",
+      "historicalMetadata": "⟦dokímion⟧·substantivo neutro",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δόκιμο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δοκιμεῖον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δόκιμο",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2072,
+          "line": 27823,
+          "id": "entry-dokimion-bdag",
+          "expected": "δοκίμιον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2073,
+      "line": 27835,
+      "sourceParts": [
+        "δόκιμος, ον"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 8,
+      "id": "entry-dokimos-bdag",
+      "rowId": "entry-dokimos-bdag",
+      "rowLemma": "δόκιμος, ον",
+      "cardLemma": "δόκιμος, ον",
+      "sourceHeader": "δόκιμος, ον",
+      "metadata": "⟦dókimos⟧·adjetivo",
+      "historicalMetadata": "⟦dókimos⟧·adjetivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ιμος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ιμος",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2073,
+          "line": 27835,
+          "id": "entry-dokimos-bdag",
+          "expected": "δόκιμος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2074,
+      "line": 27849,
+      "sourceParts": [
+        "δοκός, οῦ, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 9,
+      "id": "entry-dokos-bdag",
+      "rowId": "entry-dokos-bdag",
+      "rowLemma": "δοκός, οῦ, ἡ",
+      "cardLemma": "δοκός, οῦ, ἡ",
+      "sourceHeader": "δοκός, οῦ, ἡ",
+      "metadata": "⟦dokós⟧·substantivo feminino",
+      "historicalMetadata": "⟦dokós⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δέχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δέχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δέχομαι",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2074,
+          "line": 27849,
+          "id": "entry-dokos-bdag",
+          "expected": "δοκός, οῦ, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2075,
+      "line": 27853,
+      "sourceParts": [
+        "δόλιος, ία, ον"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 10,
+      "id": "entry-dolios-bdag",
+      "rowId": "entry-dolios-bdag",
+      "rowLemma": "δόλιος, ία, ον",
+      "cardLemma": "δόλιος, ία, ον",
+      "sourceHeader": "δόλιος, ία, ον",
+      "metadata": "⟦dólios⟧·adjetivo",
+      "historicalMetadata": "⟦dólios⟧·adjetivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐργάται δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χείλη δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κατάλαλος: οἱ δ",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 4,
+          "form": "δόλο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐργάται δ",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2075,
+          "line": 27853,
+          "id": "entry-dolios-bdag",
+          "expected": "δόλιος, ία, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2076,
+      "line": 27857,
+      "sourceParts": [
+        "δολιότης, ητος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 11,
+      "id": "entry-doliotes-bdag",
+      "rowId": "entry-doliotes-bdag",
+      "rowLemma": "δολιότης, ητος, ἡ",
+      "cardLemma": "δολιότης, ητος, ἡ",
+      "sourceHeader": "δολιότης, ητος, ἡ",
+      "metadata": "⟦doliótēs⟧·substantivo feminino",
+      "historicalMetadata": "⟦doliótēs⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιπλέκειν δολιότητα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πονηρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δόλο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2076,
+          "line": 27857,
+          "id": "entry-doliotes-bdag",
+          "expected": "δολιότης, ητος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2077,
+      "line": 27861,
+      "sourceParts": [
+        "δολιόω"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 12,
+      "id": "entry-dolioo-bdag",
+      "rowId": "entry-dolioo-bdag",
+      "rowLemma": "δολιόω",
+      "cardLemma": "δολιόω",
+      "sourceHeader": "δολιόω",
+      "metadata": "⟦dolióō⟧·verbo",
+      "historicalMetadata": "⟦dolióō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδολιοῦσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δόλο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2078,
+      "line": 27865,
+      "sourceParts": [
+        "δόλος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 13,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 13,
+      "id": "entry-dolos-bdag",
+      "rowId": "entry-dolos-bdag",
+      "rowLemma": "δόλος, ου, ὁ",
+      "cardLemma": "δόλος, ου, ὁ",
+      "sourceHeader": "δόλος, ου, ὁ",
+      "metadata": "⟦dólos⟧·substantivo masculino",
+      "historicalMetadata": "⟦dólos⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δολόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν ᾧ δ. οὐκ ἔστιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πιστὸν ἑταῖρον, ὅτῳ μή τις ἔνεστι δόλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πλήρης παντὸς δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μεμεστωμένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "δόλου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κακία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "λαλεῖν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "δόλῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "μετὰ δόλου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "δόλῳ πονηρῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἐν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δολόω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2078,
+          "line": 27865,
+          "id": "entry-dolos-bdag",
+          "expected": "δόλος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2079,
+      "line": 27869,
+      "sourceParts": [
+        "δολόω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 14,
+      "id": "entry-doloo-bdag",
+      "rowId": "entry-doloo-bdag",
+      "rowLemma": "δολόω",
+      "cardLemma": "δολόω",
+      "sourceHeader": "δολόω",
+      "metadata": "⟦dolóō⟧·verbo",
+      "historicalMetadata": "⟦dolóō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐδόλωσεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὸν οἶνον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ. τὸν λόγον τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δόλο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐδόλωσεν",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2080,
+      "line": 27873,
+      "sourceParts": [
+        "δόμα, δόματος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 15,
+      "id": "entry-doma-bdag",
+      "rowId": "entry-doma-bdag",
+      "rowLemma": "δόμα, δόματος, τό",
+      "cardLemma": "δόμα, δόματος, τό",
+      "sourceHeader": "δόμα, δόματος, τό",
+      "metadata": "⟦dóma⟧·substantivo neutro",
+      "historicalMetadata": "⟦dóma⟧·substantivo neutro",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δῶμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δ. ἀγαθά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "διδόναι δόματά τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οὐχ ὅτι ἐπιζητῶ τὸ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2080,
+          "line": 27873,
+          "id": "entry-doma-bdag",
+          "expected": "δόμα, δόματος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2081,
+      "line": 27878,
+      "sourceParts": [
+        "δόξα, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 16,
+      "id": "entry-doxa-bdag",
+      "rowId": "entry-doxa-bdag",
+      "rowLemma": "δόξα, ης, ἡ",
+      "cardLemma": "δόξα, ης, ἡ",
+      "sourceHeader": "δόξα, ης, ἡ",
+      "metadata": "⟦dóxa⟧·substantivo feminino",
+      "historicalMetadata": "⟦dóxa⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δοξάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δόξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δοξάζω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2081,
+          "line": 27878,
+          "id": "entry-doxa-bdag",
+          "expected": "δόξα, ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2082,
+      "line": 27914,
+      "sourceParts": [
+        "δοξάζω"
+      ],
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 17,
+      "id": "entry-doxazo-bdag",
+      "rowId": "entry-doxazo-bdag",
+      "rowLemma": "δοξάζω",
+      "cardLemma": "δοξάζω",
+      "sourceHeader": "δοξάζω",
+      "metadata": "⟦doxázō⟧·verbo",
+      "historicalMetadata": "⟦doxázō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δόξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδόξαζον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δοξάσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐδόξασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δόξασον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δεδοξάκαμεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐδοξάσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δεδόξασμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δόξα",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2083,
+      "line": 27925,
+      "sourceParts": [
+        "δοξολογία, ας, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 18,
+      "id": "entry-doxologia-bdag",
+      "rowId": "entry-doxologia-bdag",
+      "rowLemma": "δοξολογία, ας, ἡ",
+      "cardLemma": "δοξολογία, ας, ἡ",
+      "sourceHeader": "δοξολογία, ας, ἡ",
+      "metadata": "⟦doxología⟧·substantivo feminino",
+      "historicalMetadata": "⟦doxología⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δοξο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δοκάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν τῇ ὥρα τῆς δ. αὐτου",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2083,
+          "line": 27925,
+          "id": "entry-doxologia-bdag",
+          "expected": "δοξολογία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2084,
+      "line": 27929,
+      "sourceParts": [
+        "Δορκάς, άδος, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 19,
+      "id": "entry-dorkas-bdag",
+      "rowId": "entry-dorkas-bdag",
+      "rowLemma": "Δορκάς, άδος, ἡ",
+      "cardLemma": "Δορκάς, άδος, ἡ",
+      "sourceHeader": "Δορκάς, άδος, ἡ",
+      "metadata": "⟦Dorkás⟧·nome próprio feminino",
+      "historicalMetadata": "⟦Dorkás⟧·nome próprio feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Ταβιθά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Δορκάς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2084,
+          "line": 27929,
+          "id": "entry-dorkas-bdag",
+          "expected": "Δορκάς, άδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2085,
+      "line": 27933,
+      "sourceParts": [
+        "δόρυ, ρατος, τό"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0093.js",
+      "blob": "77d6cd4f95621c1c3f3bf49d94b66f9962e472ee",
+      "card": 20,
+      "id": "entry-dory-bdag",
+      "rowId": "entry-dory-bdag",
+      "rowLemma": "δόρυ, ρατος, τό",
+      "cardLemma": "δόρυ, ρατος, τό",
+      "sourceHeader": "δόρυ, ρατος, τό",
+      "metadata": "⟦dóry⟧·substantivo neutro",
+      "historicalMetadata": "⟦dóry⟧·substantivo neutro",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2085,
+          "line": 27933,
+          "id": "entry-dory-bdag",
+          "expected": "δόρυ, ρατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2086,
+      "line": 27938,
+      "sourceParts": [
+        "δόσις, εως, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 1,
+      "id": "entry-dosis-bdag",
+      "rowId": "entry-dosis-bdag",
+      "rowLemma": "δόσις, εως, ἡ",
+      "cardLemma": "δόσις, εως, ἡ",
+      "sourceHeader": "δόσις, εως, ἡ",
+      "metadata": "⟦dósis⟧·substantivo feminino",
+      "historicalMetadata": "⟦dósis⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δότη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δότη",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2086,
+          "line": 27938,
+          "id": "entry-dosis-bdag",
+          "expected": "δόσις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2087,
+      "line": 27949,
+      "sourceParts": [
+        "δότης, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 2,
+      "id": "entry-dotes-bdag",
+      "rowId": "entry-dotes-bdag",
+      "rowLemma": "δότης, ου, ὁ",
+      "cardLemma": "δότης, ου, ὁ",
+      "sourceHeader": "δότης, ου, ὁ",
+      "metadata": "⟦dótēs⟧·substantivo masculino",
+      "historicalMetadata": "⟦dótēs⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δόσι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἱλαρὸς δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δόσι",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2087,
+          "line": 27949,
+          "id": "entry-dotes-bdag",
+          "expected": "δότης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2088,
+      "line": 27953,
+      "sourceParts": [
+        "Δουβέριος"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 3,
+      "id": "entry-douberios-bdag",
+      "rowId": "entry-douberios-bdag",
+      "rowLemma": "Δουβέριος",
+      "cardLemma": "Δουβέριος",
+      "sourceHeader": "Δουβέριος",
+      "metadata": "⟦Doubérios⟧·nome próprio; variante textual",
+      "historicalMetadata": "⟦Doubérios⟧·nome próprio; variante textual",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Δερβαῖος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2089,
+      "line": 27957,
+      "sourceParts": [
+        "δουλαγωγέω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 4,
+      "id": "entry-doulagogeo-bdag",
+      "rowId": "entry-doulagogeo-bdag",
+      "rowLemma": "δουλαγωγέω",
+      "cardLemma": "δουλαγωγέω",
+      "sourceHeader": "δουλαγωγέω",
+      "metadata": "⟦doulagōgéō⟧·verbo",
+      "historicalMetadata": "⟦doulagōgéō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Περὶ ὕψους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπωπιάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄγω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δοῦλο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2090,
+      "line": 27962,
+      "sourceParts": [
+        "δουλεία",
+        ", ας, ἡ"
+      ],
+      "c71": 2,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 5,
+      "id": "entry-douleia-bdag",
+      "rowId": "entry-douleia-bdag",
+      "rowLemma": "δουλεία, ας, ἡ",
+      "cardLemma": "δουλεία, ας, ἡ",
+      "sourceHeader": "δουλεία, ας, ἡ",
+      "metadata": "⟦douleía⟧·substantivo feminino",
+      "historicalMetadata": "⟦douleía⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δουλία",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2090,
+          "line": 27962,
+          "id": "entry-douleia-bdag",
+          "expected": "δουλεία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2090,
+          "line": 27962,
+          "sourceParts": [
+            "δουλεία",
+            ", ας, ἡ"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "δουλεία, ας, ἡ",
+          "c72Count": 1,
+          "id": "entry-douleia-bdag",
+          "path": "lexicons/bdag-part-0094.js",
+          "sha": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+          "rowLemma": "δουλεία, ας, ἡ",
+          "cardLemma": "δουλεία, ας, ἡ",
+          "cardId": "entry-douleia-bdag",
+          "meta": "⟦douleía⟧·substantivo feminino",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2091,
+      "line": 27974,
+      "sourceParts": [
+        "δουλεύω"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 6,
+      "id": "entry-douleuo-bdag",
+      "rowId": "entry-douleuo-bdag",
+      "rowLemma": "δουλεύω",
+      "cardLemma": "δουλεύω",
+      "sourceHeader": "δουλεύω",
+      "metadata": "⟦douleúō⟧·verbo",
+      "historicalMetadata": "⟦douleúō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δουλεύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδούλευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δεδούλευκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δεδουλευκώς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2092,
+      "line": 28003,
+      "sourceParts": [
+        "δούλη, ης, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 7,
+      "id": "entry-doule-bdag",
+      "rowId": "entry-doule-bdag",
+      "rowLemma": "δούλη, ης, ἡ",
+      "cardLemma": "δούλη, ης, ἡ",
+      "sourceHeader": "δούλη, ης, ἡ",
+      "metadata": "⟦doúlē⟧·substantivo feminino",
+      "historicalMetadata": "⟦doúlē⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δοῦλοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δοῦλο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2092,
+          "line": 28003,
+          "id": "entry-doule-bdag",
+          "expected": "δούλη, ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2093,
+      "line": 28007,
+      "sourceParts": [
+        "δοῦλος",
+        ", η, ον"
+      ],
+      "c71": 2,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 8,
+      "id": "entry-doulos-adj-bdag",
+      "rowId": "entry-doulos-adj-bdag",
+      "rowLemma": "δοῦλος, η, ον",
+      "cardLemma": "δοῦλος, η, ον",
+      "sourceHeader": "δοῦλος, η, ον",
+      "metadata": "⟦doûlos⟧·adjetivo",
+      "historicalMetadata": "⟦doûlos⟧·adjetivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ᾧ πάντα δοῦλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὰ μέλη δ. τῇ ἀκαθαρσίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τῇ δικαιοσύνῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὰ δοῦλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὕπαρξις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ᾧ πάντα δοῦλα",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": true,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2093,
+          "line": 28007,
+          "id": "entry-doulos-adj-bdag",
+          "expected": "δοῦλος, η, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2093,
+          "line": 28007,
+          "sourceParts": [
+            "δοῦλος",
+            ", η, ον"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "δοῦλος, η, ον",
+          "c72Count": 5,
+          "id": "entry-doulos-adj-bdag",
+          "path": "lexicons/bdag-part-0094.js",
+          "sha": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+          "rowLemma": "δοῦλος, η, ον",
+          "cardLemma": "δοῦλος, η, ον",
+          "cardId": "entry-doulos-adj-bdag",
+          "meta": "⟦doûlos⟧·adjetivo",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2094,
+      "line": 28012,
+      "sourceParts": [
+        "δοῦλος, ου, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 9,
+      "id": "entry-doulos-noun-bdag",
+      "rowId": "entry-doulos-noun-bdag",
+      "rowLemma": "δοῦλος, ου, ὁ",
+      "cardLemma": "δοῦλος, ου, ὁ",
+      "sourceHeader": "δοῦλος, ου, ὁ",
+      "metadata": "⟦doûlos⟧·substantivo masculino",
+      "historicalMetadata": "⟦doûlos⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2094,
+          "line": 28012,
+          "id": "entry-doulos-noun-bdag",
+          "expected": "δοῦλος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2095,
+      "line": 28045,
+      "sourceParts": [
+        "δουλόω"
+      ],
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 10,
+      "id": "entry-douloo-bdag",
+      "rowId": "entry-douloo-bdag",
+      "rowLemma": "δουλόω",
+      "cardLemma": "δουλόω",
+      "sourceHeader": "δουλόω",
+      "metadata": "⟦doulóō⟧·verbo",
+      "historicalMetadata": "⟦doulóō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δουλώσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδούλωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐδουλώθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δεδούλωμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δεδουλωμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2096,
+      "line": 28056,
+      "sourceParts": [
+        "δοῦναι, δούς"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 11,
+      "id": "entry-dounaidous-bdag",
+      "rowId": "entry-dounaidous-bdag",
+      "rowLemma": "δοῦναι, δούς",
+      "cardLemma": "δοῦναι, δούς",
+      "sourceHeader": "δοῦναι, δούς",
+      "metadata": "⟦doûnai, doús⟧·formas remissivas",
+      "historicalMetadata": "⟦doûnai, doús⟧·formas remissivas",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δίδωμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δίδωμι",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [
+        {
+          "ordinal": 2096,
+          "line": 28056,
+          "id": "entry-dounaidous-bdag",
+          "header": "δοῦναι, δούς",
+          "target": "δίδωμι",
+          "grouped": true,
+          "targetTextPresent": true,
+          "functionalTest": false,
+          "targetsRechecked": [
+            {
+              "target": "δίδωμι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2097,
+      "line": 28060,
+      "sourceParts": [
+        "δοχή, ῆς, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 12,
+      "id": "entry-doche-bdag",
+      "rowId": "entry-doche-bdag",
+      "rowLemma": "δοχή, ῆς, ἡ",
+      "cardLemma": "δοχή, ῆς, ἡ",
+      "sourceHeader": "δοχή, ῆς, ἡ",
+      "metadata": "⟦dochḗ⟧·substantivo feminino",
+      "historicalMetadata": "⟦dochḗ⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ποιεῖν δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δέχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2097,
+          "line": 28060,
+          "id": "entry-doche-bdag",
+          "expected": "δοχή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2098,
+      "line": 28064,
+      "sourceParts": [
+        "δράκων, οντος, ὁ"
+      ],
+      "c71": 1,
+      "c72Count": 13,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 13,
+      "id": "entry-drakon-bdag",
+      "rowId": "entry-drakon-bdag",
+      "rowLemma": "δράκων, οντος, ὁ",
+      "cardLemma": "δράκων, οντος, ὁ",
+      "sourceHeader": "δράκων, οντος, ὁ",
+      "metadata": "⟦drákōn⟧·substantivo masculino",
+      "historicalMetadata": "⟦drákōn⟧·substantivo masculino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὄφις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δράκων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "θεὲ θεῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κατέχων δράκοντα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δράκοντας ἐξαισίους κατὰ μέγεθος ἑπτακεφάλους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δράκων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐννεακέφαλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "πεντηκοντακέφαλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὁ δ. ὁ μέγας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "δράκοντας δύο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "φωνὴν ἱέντας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὄφις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "δέρκομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2098,
+          "line": 28064,
+          "id": "entry-drakon-bdag",
+          "expected": "δράκων, οντος, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2099,
+      "line": 28068,
+      "sourceParts": [
+        "δραμεῖν,-ών"
+      ],
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 14,
+      "id": "entry-drameinon-bdag",
+      "rowId": "entry-drameinon-bdag",
+      "rowLemma": "δραμεῖν,-ών",
+      "cardLemma": "δραμεῖν,-ών",
+      "sourceHeader": "δραμεῖν,-ών",
+      "metadata": "⟦drameîn, -ṓn⟧·formas remissivas",
+      "historicalMetadata": "⟦drameîn, -ṓn⟧·formas remissivas",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τρέχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "τρέχω",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [
+        {
+          "ordinal": 2099,
+          "line": 28068,
+          "id": "entry-drameinon-bdag",
+          "header": "δραμεῖν,-ών",
+          "target": "τρέχω",
+          "grouped": true,
+          "targetTextPresent": true,
+          "functionalTest": false,
+          "targetsRechecked": [
+            {
+              "target": "τρέχω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2100,
+      "line": 28072,
+      "sourceParts": [
+        "δράξ, δρακός, ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 15,
+      "id": "entry-drax-bdag",
+      "rowId": "entry-drax-bdag",
+      "rowLemma": "δράξ, δρακός, ἡ",
+      "cardLemma": "δράξ, δρακός, ἡ",
+      "sourceHeader": "δράξ, δρακός, ἡ",
+      "metadata": "⟦dráx⟧·substantivo feminino",
+      "historicalMetadata": "⟦dráx⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δράσσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δρακήν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δρακί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δράσσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δράσσομαι",
+      "targetLiteralStatus": true,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2100,
+          "line": 28072,
+          "id": "entry-drax-bdag",
+          "expected": "δράξ, δρακός, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2101,
+      "line": 28076,
+      "sourceParts": [
+        "δράσσομαι"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 16,
+      "id": "entry-drassomai-bdag",
+      "rowId": "entry-drassomai-bdag",
+      "rowLemma": "δράσσομαι",
+      "cardLemma": "δράσσομαι",
+      "sourceHeader": "δράσσομαι",
+      "metadata": "⟦drássomai⟧·verbo",
+      "historicalMetadata": "⟦drássomai⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δράξομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐδραξάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δράξ, δραχμή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2102,
+      "line": 28080,
+      "sourceParts": [
+        "δραχμή, ῆς ἡ"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 17,
+      "id": "entry-drachme-bdag",
+      "rowId": "entry-drachme-bdag",
+      "rowLemma": "δραχμή, ῆς ἡ",
+      "cardLemma": "δραχμή, ῆς ἡ",
+      "sourceHeader": "δραχμή, ῆς ἡ",
+      "metadata": "⟦drachmḗ⟧·substantivo feminino",
+      "historicalMetadata": "⟦drachmḗ⟧·substantivo feminino",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δρασσομαι",
+          "status": "NOT_LOCATED_LITERAL"
+        },
+        {
+          "index": 2,
+          "form": "ἀργύριον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δράσσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "δρασσομαι",
+      "targetLiteralStatus": false,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2102,
+          "line": 28080,
+          "id": "entry-drachme-bdag",
+          "expected": "δραχμή, ῆς ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": [
+        "INITIAL_TARGET"
+      ]
+    },
+    {
+      "ordinal": 2103,
+      "line": 28084,
+      "sourceParts": [
+        "δράω"
+      ],
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 18,
+      "id": "entry-drao-bdag",
+      "rowId": "entry-drao-bdag",
+      "rowLemma": "δράω",
+      "cardLemma": "δράω",
+      "sourceHeader": "δράω",
+      "metadata": "⟦dráō⟧·verbo",
+      "historicalMetadata": "⟦dráō⟧·verbo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔδρασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἱ ταῦτα δράσαντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "δράω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2104,
+      "line": 28088,
+      "sourceParts": [
+        "δρέπανον, ου, τό"
+      ],
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 19,
+      "id": "entry-drepanon-bdag",
+      "rowId": "entry-drepanon-bdag",
+      "rowLemma": "δρέπανον, ου, τό",
+      "cardLemma": "δρέπανον, ου, τό",
+      "sourceHeader": "δρέπανον, ου, τό",
+      "metadata": "⟦drépanon⟧·substantivo neutro",
+      "historicalMetadata": "⟦drépanon⟧·substantivo neutro",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δρέπω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐὰν δέ τις αὐτῶν μὴ φοβηθῇ τούτων τ. καταρῶν τὸ ἀρᾶς δρέπανον εἰσέλθοιτο εἰς τὰς οἰκήσις αὐτῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀποστέλλειν τὸ δ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "θερίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀποστέλλω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "δρέπω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2104,
+          "line": 28088,
+          "id": "entry-drepanon-bdag",
+          "expected": "δρέπανον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    },
+    {
+      "ordinal": 2105,
+      "line": 28092,
+      "sourceParts": [
+        "δρομαῖος, α, ον"
+      ],
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "inventory": "81d2bd36267d3326bf1c0e1a9d6266fc36f18494",
+      "path": "lexicons/bdag-part-0094.js",
+      "blob": "a49b1e2be0b25dc826b690a039c1cbadda541a0c",
+      "card": 20,
+      "id": "entry-dromaios-bdag",
+      "rowId": "entry-dromaios-bdag",
+      "rowLemma": "δρομαῖος, α, ον",
+      "cardLemma": "δρομαῖος, α, ον",
+      "sourceHeader": "δρομαῖος, α, ον",
+      "metadata": "⟦dromaîos⟧·adjetivo",
+      "historicalMetadata": "⟦dromaîos⟧·adjetivo",
+      "sections": [
+        "Tradução literal"
+      ],
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "headerLiteralMatch": true,
+      "checkScope": "whole card; c72 header-line only",
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "δραμεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀπήει δρομαῖος πρὸς τὸν ἱερέαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δραμεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "hrefCount": 0,
+      "internalHrefCount": 0,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalRemissions": [],
+      "functionalRemissionValidation": false,
+      "grouped": false,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2105,
+          "line": 28092,
+          "id": "entry-dromaios-bdag",
+          "expected": "δρομαῖος, α, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "structuralAlerts": []
+    }
+  ],
+  "historicalRemissionsRechecked": [
+    {
+      "ordinal": 2030,
+      "line": 27516,
+      "id": "entry-dios-bdag",
+      "header": "Διός",
+      "target": "Ζεύς",
+      "grouped": false,
+      "targetTextPresent": true,
+      "functionalTest": false,
+      "targetsRechecked": [
+        {
+          "target": "Ζεύς",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2066,
+      "line": 27732,
+      "id": "entry-dotheis-bdag",
+      "header": "δοθείς",
+      "target": "δίδωμι",
+      "grouped": false,
+      "targetTextPresent": true,
+      "functionalTest": false,
+      "targetsRechecked": [
+        {
+          "target": "δίδωμι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2067,
+      "line": 27736,
+      "id": "entry-doi-bdag",
+      "header": "δοῖ",
+      "target": "δίδωμι",
+      "grouped": false,
+      "targetTextPresent": true,
+      "functionalTest": false,
+      "targetsRechecked": [
+        {
+          "target": "δίδωμι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2096,
+      "line": 28056,
+      "id": "entry-dounaidous-bdag",
+      "header": "δοῦναι, δούς",
+      "target": "δίδωμι",
+      "grouped": true,
+      "targetTextPresent": true,
+      "functionalTest": false,
+      "targetsRechecked": [
+        {
+          "target": "δίδωμι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2099,
+      "line": 28068,
+      "id": "entry-drameinon-bdag",
+      "header": "δραμεῖν,-ών",
+      "target": "τρέχω",
+      "grouped": true,
+      "targetTextPresent": true,
+      "functionalTest": false,
+      "targetsRechecked": [
+        {
+          "target": "τρέχω",
+          "literal": true
+        }
+      ]
+    }
+  ]
+}
