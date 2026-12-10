@@ -39,13 +39,13 @@
   "untouched_original": true,
   "last_source_blob_verified": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
   "last_working_commit_parent": "c095309cab07aa53a299a87b883b4cc82eef9e25",
-  "last_round_status": "SUBLOTE_05_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "last_round_status": "MODULO_076_EDITORIALMENTE_ENCERRADO_AGUARDANDO_INTEGRACAO",
   "registered_translation_records": 7126,
   "editorially_collated": 7126,
   "validated_statically": 7126,
   "last_round_source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
   "last_round_parent_head": "c095309cab07aa53a299a87b883b4cc82eef9e25",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07581-07600-admissao.json",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-076-revisao-final.json",
   "last_completed_ordinal": 7600,
   "last_completed_ref": "BDB, עָרֹב",
   "last_round_translated_count": 15,
@@ -9073,7 +9073,7 @@
     "limits": "100 decisões editoriais: 72 admissões e 28 retenções. Censos residuais 7444, 7453, 7456, 7460; rascunhos retidos não certificados integralmente preservados; fac-símile 3640/3826 pendente; navegador e auditoria atômica não certificados."
   },
   "partial_module_076": {
-    "status": "SUBLOTE_05_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+    "status": "MODULO_076_EDITORIALMENTE_ENCERRADO_AGUARDANDO_INTEGRACAO",
     "range": [
       7501,
       7600
@@ -9818,6 +9818,7 @@
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       },
       "limits": "15 admitidos, 5 retidos; 58 âncoras bíblicas e 1 lexical dos admitidos recuperadas. 7590 citação דּוֹד preservada como fonte (UXLC דּוֹר); 7594 עָר מוֹאָך preservado (UXLC עָר מוֹאָב). Não corrigir fonte ou conjecturar; destinos bíblicos corretos quanto ao lema. Retidos sem rascunhos integrais certificados, censos residuais listados. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS."
-    }
+    },
+    "final_review": "relatorios/bdbh-pt-2026-12-10-076-revisao-final.json"
   }
 }

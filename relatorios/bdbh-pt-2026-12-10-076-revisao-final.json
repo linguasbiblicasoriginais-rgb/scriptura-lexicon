@@ -1,0 +1,61 @@
+{
+  "module": "076",
+  "range": [
+    7501,
+    7600
+  ],
+  "editorial_sha": "2f2b7be20f18c6da978c0e2442c60552425c7476",
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "overlay_sha": "ad505613db8ade64474c72344230424eacb9a921",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "decisions": 100,
+  "admitted": 81,
+  "held": [
+    7502,
+    7509,
+    7511,
+    7512,
+    7517,
+    7529,
+    7539,
+    7542,
+    7544,
+    7551,
+    7559,
+    7565,
+    7566,
+    7567,
+    7587,
+    7592,
+    7598,
+    7599,
+    7600
+  ],
+  "pending": [],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "unique_ids": 100,
+    "changed": 81,
+    "unchanged": 19,
+    "exact_changes": true,
+    "source_records_identical": true,
+    "english_duplicates": 0,
+    "broken_relative_href": 0,
+    "anchors": 287,
+    "tags": 2468,
+    "source_comparison_issues": 0,
+    "manifest_unique": 2256,
+    "github_actions_runs": 0
+  },
+  "sublots": [
+    "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao.json",
+    "relatorios/bdbh-pt-2026-12-10-07521-07540-admissao.json",
+    "relatorios/bdbh-pt-2026-12-10-07541-07560-admissao.json",
+    "relatorios/bdbh-pt-2026-12-10-07561-07580-admissao.json",
+    "relatorios/bdbh-pt-2026-12-10-07581-07600-admissao.json"
+  ],
+  "limits": "Censos residuais preservados; integralidade dos retidos, fac-símile, navegador, auditoria atômica e build integral não certificados. Integração pendente.",
+  "next_ordinal": 7601,
+  "next_ref": "BDB, עָרַב"
+}
