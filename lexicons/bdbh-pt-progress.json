@@ -9841,5 +9841,44 @@
     },
     "pending_ordinals": [],
     "certification_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-076.md"
+  },
+  "partial_module_077": {
+    "status": "PREPARACAO_PARCIAL_SEM_ADMISSAO",
+    "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
+    "range": [
+      7601,
+      7700
+    ],
+    "first_sublot": {
+      "range": [
+        7601,
+        7620
+      ],
+      "prepared_range": [
+        7601,
+        7610
+      ],
+      "drafts": 10,
+      "admitted": 0,
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07601-07610-rascunhos-preliminares.json",
+      "census": "relatorios/bdbh-pt-2026-12-10-07601-07610-censo-preliminar.json",
+      "biblical_expected": 62,
+      "biblical_destinations_recovered": 15,
+      "lexical_expected": 1,
+      "lexical_located": 1,
+      "contextual_census_pending": true,
+      "structural_check": "Marcadores e data-ref de todos os dez rascunhos idênticos; formatador e regressão de overlay ainda não executados.",
+      "possible_retention_ordinals": [
+        7601,
+        7604
+      ],
+      "pending_draft_range": [
+        7611,
+        7620
+      ]
+    },
+    "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
+    "next_actionable_ordinal": 7601,
+    "limits": "Nenhuma admissão, retenção definitiva ou contagem editorial nova. Traduções preliminares aguardam revisão filológica, colação contextual, formatação e regressão; inventário documental dos 100 artigos não equivale a censo certificado. Limite de chamadas na tentativa de censo integral."
   }
 }
