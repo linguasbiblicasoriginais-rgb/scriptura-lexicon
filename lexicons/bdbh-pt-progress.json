@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 077: 73 admissões, 27 retenções na origem; censo residual parcialmente recuperado. Produção permanece no módulo 076 (7126).",
+  "publication_note": "Módulo 077: revisão final concluída, integração seletiva pendente. Produção ainda 7126 (módulo 076).",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_077_CENSO_RESIDUAL_CONCLUIDO_REVISAO_FINAL_PENDENTE",
+  "last_round_status": "MODULO_077_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
   "registered_translation_records": 7199,
   "editorially_collated": 7199,
   "validated_statically": 7199,
   "last_round_source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
-  "last_round_parent_head": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07681-07700-admissao.json",
+  "last_round_parent_head": "b9b526f76eae9d111c82e42245994082ad555048",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-077-revisao-final.json",
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
-  "last_round_translated_count": 13,
-  "last_round_verified_scope": "59 últimas colações (53 compatíveis e 6 divergências); censo bíblico 1681/1681 recuperados e colacionados, 1595 compatíveis, 86 divergentes. Revisão final, integração e certificação do módulo 077 pendentes.",
+  "last_round_translated_count": 73,
+  "last_round_verified_scope": "100 decisões, 73 admissões e 27 retenções; censo bíblico 1681/1681, 1595 compatíveis e 86 divergentes; censo lexical 35/35; revisão das 73 admissões e regressão JS isolada aprovadas; integração e Vercel pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7684,
+  "next_actionable_ordinal": 7701,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4067,7 +4067,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7126
   },
-  "next_actionable_ref": "BDB, עֵ֫שֶׂב",
+  "next_actionable_ref": "BDB, עָשׂוֹר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -10084,7 +10084,7 @@
     "certification_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-076.md"
   },
   "partial_module_077": {
-    "status": "MODULO_077_DECISOES_EDITORIAIS_CONCLUIDAS_CENSO_RESIDUAL_PENDENTE",
+    "status": "MODULO_077_REVISAO_FINAL_CONCLUIDA_INTEGRACAO_PENDENTE",
     "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
     "range": [
       7601,
@@ -10189,8 +10189,8 @@
       "limits": "Seis rascunhos retidos sem certificação de integralidade; fac-símile e DOM não testados; auditoria atômica pendente. Regressão JS realizada executando fonte, formatador e overlay, não build integral."
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
-    "next_actionable_ordinal": 7684,
-    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 1681/1681 destinos bíblicos recuperados e colacionados, 1595 compatíveis, 86 divergentes, zero pendentes. Censo lexical encerrado: 32 compatíveis e 3 divergentes. Dois artigos extensos sem tradução integral. Integração não executada.",
+    "next_actionable_ordinal": 7701,
+    "limits": "Revisão final das 73 admissões sobre transcrição digital. 27 retenções preservadas, especialmente 7685 e 7691 sem tradução integral. Não certificado: fac-símile, testemunhos externos, navegador, auditoria atômica e build integral. Integração e Vercel pendentes.",
     "previous_preparation": {
       "range": [
         7601,
@@ -10250,7 +10250,7 @@
       7699
     ],
     "last_processed_ordinal": 7700,
-    "next_actionable_ref": "BDB, עֵ֫שֶׂב",
+    "next_actionable_ref": "BDB, עָשׂוֹר",
     "second_sublot": {
       "range": [
         7621,
@@ -11394,6 +11394,40 @@
       "lexical_divergent": 3,
       "lexical_pending_collation": 0,
       "pending_by_ordinal": {}
+    },
+    "final_review": {
+      "path": "relatorios/bdbh-pt-2026-12-10-077-revisao-final.json",
+      "sha": "f013f93d193dd876c8e8a4a7e5197ad38d484c11",
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "unique_ids": 100,
+        "unique_targets": 100,
+        "matched_targets": true,
+        "changed": 73,
+        "unchanged": 27,
+        "exact_changes": true,
+        "source_records_identical": true,
+        "english_duplicates": 0,
+        "broken_relative_href": 0,
+        "anchors": 300,
+        "tags": 2613,
+        "source_comparison_issues": 0
+      },
+      "biblical": {
+        "total": 1681,
+        "recovered": 1681,
+        "compatible": 1595,
+        "divergent": 86,
+        "pending": 0
+      },
+      "lexical": {
+        "total": 35,
+        "located": 35,
+        "compatible": 32,
+        "divergent": 3,
+        "pending": 0
+      }
     }
   }
 }
