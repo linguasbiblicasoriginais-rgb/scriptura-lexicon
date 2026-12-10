@@ -7959,5 +7959,57 @@
     "final_review": "relatorios/bdbh-pt-2026-12-09-07381-07400-conclusao.json",
     "final_review_blob": "075b2773587217d4789f4aff28647f8662de11a7",
     "integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-074.md"
+  },
+  "partial_module_075": {
+    "status": "SUBLOTE_01_RASCUNHOS_PROVISORIOS_CENSO_INICIADO",
+    "range": [
+      7401,
+      7500
+    ],
+    "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+    "next_actionable_ordinal": 7401,
+    "next_actionable_ref": "BDB, עַמְעָד",
+    "first_sublot": {
+      "range": [
+        7401,
+        7420
+      ],
+      "identified": 20,
+      "prepared": 19,
+      "source_issue_ordinals": [
+        7402
+      ],
+      "admitted": 0,
+      "pending_ordinals": [
+        7401,
+        7402,
+        7403,
+        7404,
+        7405,
+        7406,
+        7407,
+        7408,
+        7409,
+        7410,
+        7411,
+        7412,
+        7413,
+        7414,
+        7415,
+        7416,
+        7417,
+        7418,
+        7419,
+        7420
+      ],
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07401-07420-rascunhos-PARCIAL.json",
+      "draft_blob": "9e8a8feaa0ffe3eff9f1ac3c33f6e3b2af484ecf",
+      "report": "relatorios/bdbh-pt-2026-12-10-07401-07420-PARCIAL.json",
+      "anchors_identified": 142,
+      "biblical_anchors_identified": 127,
+      "lexical_anchors_identified": 15,
+      "tags_compared": 731,
+      "limits": "Apenas três versículos distintos recuperados nesta etapa; censo completo e cotejo semântico, formatador, overlay e regressão pendentes. Não homologado; nenhuma nova tradução contabilizada. Reinves­tigação histórica não realizada."
+    }
   }
 }
