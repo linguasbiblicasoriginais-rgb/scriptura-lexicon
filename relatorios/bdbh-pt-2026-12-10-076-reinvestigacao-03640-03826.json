@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-10",
+  "scope": [
+    3640,
+    3826
+  ],
+  "previous_evidence": "relatorios/bdbh-pt-2026-12-07-reinvestigacao-03640-03826-modulo-070.json",
+  "findings": [
+    {
+      "ordinal": 3640,
+      "ref": "BDB, טָבַל",
+      "parallel": "https://biblehub.com/bdb/2881.htm",
+      "result": "Reconsultado: sequência Qal e Niph'al com Js 3.15 corroborada; retenção mantida."
+    },
+    {
+      "ordinal": 3826,
+      "ref": "BDB, יָדָה",
+      "parallel": "https://biblehub.com/bdb/3034.htm",
+      "result": "Reconsultado: Qal imperativo יְדוּ אֶל־, Jr 50.14, leitura alternativa יְרוּ, e ruído na etimologia palmirena corroborados; retenção mantida."
+    }
+  ],
+  "facsimile": {
+    "index": "https://en.wikisource.org/wiki/A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs)",
+    "scan": "https://commons.wikimedia.org/wiki/File:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu",
+    "attempts": [
+      "https://hbionline.org/research/images/brown-driver-briggs.pdf",
+      "https://keimarshman.com/general/bdb_hebrew-lexicon.pdf"
+    ],
+    "result": "PDFs inacessíveis à ferramenta; capítulos Teth e Yod da Wikisource sem transcrição acessível. Imagem pertinente não inspecionada; fac-símile não certificado."
+  },
+  "decision": "Sem regularização, sem alteração da fonte ou tabela protegida."
+}
