@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7045,
+  "fully_collated": 7060,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "Módulo 075 integrado pelo PR 643 e formalmente publicado em produção: deployment READY, readyState READY, target production, SHA integrado e alias oficial confirmados. 7045 traduções em produção; auditoria atômica pendente.",
+  "unintegrated": true,
+  "publication_note": "Módulo 076 parcial; 15 admissões na origem, não integrado; produção 075 preservada.",
   "untouched_original": true,
-  "last_source_blob_verified": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_working_commit_parent": "025027216149931805a7b2a8989e244656cfcdc1",
-  "last_round_status": "MODULO_075_PUBLICADO_PRODUCAO_COM_RETENCOES",
-  "registered_translation_records": 7045,
-  "editorially_collated": 7045,
-  "validated_statically": 7045,
-  "last_round_source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_round_parent_head": "025027216149931805a7b2a8989e244656cfcdc1",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07481-07500-admissao.json",
+  "last_source_blob_verified": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "last_working_commit_parent": "6d16411cfdffc5f9ca16379a249590bc4f508286",
+  "last_round_status": "SUBLOTE_01_MODULO_076_PARCIAL",
+  "registered_translation_records": 7060,
+  "editorially_collated": 7060,
+  "validated_statically": 7060,
+  "last_round_source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "last_round_parent_head": "6d16411cfdffc5f9ca16379a249590bc4f508286",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
   "last_completed_ordinal": 7500,
   "last_completed_ref": "BDB, עפעף",
-  "last_round_translated_count": 12,
-  "last_round_verified_scope": "Módulo 075: 100 decisões, 72 admissões e 28 retenções; regressão JS 100 pares; censo residual terceiro sublote preservado.",
+  "last_round_translated_count": 15,
+  "last_round_verified_scope": "15 admitidos, 4 retidos, 1 pendente no sublote 01; regressão JS efetiva 100 pares.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7501,
+  "next_actionable_ordinal": 7502,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3652,6 +3652,38 @@
       "draft_blob": "2f3cc374eb9613b3365458c6228a810007881549",
       "draft_path": "relatorios/bdbh-pt-2026-12-10-07481-07500-rascunhos.json",
       "evidence": "relatorios/bdbh-pt-2026-12-10-07481-07500-admissao.json"
+    },
+    {
+      "ordinal": 7509,
+      "ref": "BDB, עֶפְרוֹן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Gn 23.6 não contém o nome; Gn 23.16 contém a forma defectiva. Remissão BDB, עְפִרָה difere da forma visível עָפְרָה; candidato 7508. Não corrigido.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
+      "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc"
+    },
+    {
+      "ordinal": 7511,
+      "ref": "BDB, עֹפֶרֶת",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Zc 5.5 não contém אֶבֶן־הָעו׳ nem o lema; referência não certificada. Remissão בְּדִיל ainda não conferida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
+      "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc"
+    },
+    {
+      "ordinal": 7512,
+      "ref": "BDB, עֵפָ֫תָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Remissão עֵיפָה² aponta para 7104 (nome próprio), não para a acepção sob II עוף; destino não certificado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
+      "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc"
+    },
+    {
+      "ordinal": 7517,
+      "ref": "BDB, עָצֵב",
+      "status": "BLOQUEADO_FONTE_TRUNCADA",
+      "reason": "Fonte digital termina no cabeçalho n.[m., sem definição nem fechamento; não reconstruído.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
+      "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc"
     }
   ],
   "last_confirmed_integration": {
@@ -3662,7 +3694,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7045
   },
-  "next_actionable_ref": "BDB, עפר",
+  "next_actionable_ref": "BDB, עָפָר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -8907,5 +8939,142 @@
     },
     "next_source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
     "limits": "100 decisões editoriais: 72 admissões e 28 retenções. Censos residuais 7444, 7453, 7456, 7460; rascunhos retidos não certificados integralmente preservados; fac-símile 3640/3826 pendente; navegador e auditoria atômica não certificados."
+  },
+  "partial_module_076": {
+    "status": "SUBLOTE_01_PARCIAL",
+    "range": [
+      7501,
+      7600
+    ],
+    "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+    "next_actionable_ordinal": 7502,
+    "next_actionable_ref": "BDB, עָפָר",
+    "admitted": 15,
+    "held": [
+      7509,
+      7511,
+      7512,
+      7517
+    ],
+    "first_sublot": {
+      "range": [
+        7501,
+        7520
+      ],
+      "status": "SUBLOTE_01_PARCIAL",
+      "identified": 20,
+      "prepared": 19,
+      "admitted": 15,
+      "admitted_ordinals": [
+        7501,
+        7503,
+        7504,
+        7505,
+        7506,
+        7507,
+        7508,
+        7510,
+        7513,
+        7514,
+        7515,
+        7516,
+        7518,
+        7519,
+        7520
+      ],
+      "held": [
+        7509,
+        7511,
+        7512,
+        7517
+      ],
+      "pending_ordinals": [
+        7502
+      ],
+      "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc",
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07501-07520-rascunhos-PARCIAL1.json",
+      "report": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao-PARCIAL1.json",
+      "report_blob": "223b93cb2e21b45851be27e43a84a85ed8f6ccca",
+      "overlay_blob": "85963f9747845cbe28505b8cd207cae8bf530d52",
+      "census": {
+        "biblical_recovered": 77,
+        "biblical_expected": 77,
+        "groups": [
+          "a04c8cc051496647a4a81009317703c19f445b79",
+          "1945892803fefd842b5179ed7242bf9d70cffbac",
+          "06a8cfe935fc5b08c2956918c1b06ee1a8e42e3a",
+          "4ca684e6aeda91be640f9121c6cd4cd4df30b76d"
+        ],
+        "lexical": [
+          {
+            "ordinal": 7507,
+            "ref": "BDB, בֵּית לְעַפְרָה",
+            "target": 1192,
+            "sha": "d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
+            "valid": true
+          },
+          {
+            "ordinal": 7509,
+            "ref": "BDB, עְפִרָה",
+            "target": null,
+            "candidate": 7508,
+            "valid": false
+          },
+          {
+            "ordinal": 7510,
+            "ref": "BDB, עֶפְרוֹן",
+            "target": 7509,
+            "valid": true
+          },
+          {
+            "ordinal": 7511,
+            "ref": "BDB, בְּדִיל",
+            "valid": null
+          },
+          {
+            "ordinal": 7512,
+            "ref": "BDB, עֵיפָה²",
+            "target": 7104,
+            "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+            "valid": false,
+            "reason": "nome próprio de Midiã, não o substantivo sob II עוף"
+          },
+          {
+            "ordinal": 7512,
+            "ref": "BDB, עוּף²",
+            "target": 7102,
+            "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+            "valid": true
+          },
+          {
+            "ordinal": 7513,
+            "ref": "BDB, עצה",
+            "target": 7528,
+            "valid": true
+          }
+        ],
+        "notes": "7514 2Sm 13.21 is explicit insertion proposal, not an occurrence in MT; 7518 Jó 7.15 explicit conjecture; 7510 Qr confirmed in UXLC; all admissions compared with source; 7502 census pending (114 biblical + 4 lexical anchors)."
+      },
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "paired": true,
+        "changed": 15,
+        "unchanged": 85,
+        "exactChanged": true,
+        "exactNewRows": true,
+        "sourceRecordsIdentical": true,
+        "englishDuplications": 0,
+        "brokenLinks": 0,
+        "anchors": 58,
+        "tags": 518,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+        "manifest_before": 2255,
+        "manifest_after": 2256,
+        "manifest_unique": 2256
+      },
+      "limits": "19 rascunhos preliminares; 15 admitidos, 4 retidos, 1 pendente. Rascunhos retidos não certificados integralmente não somados. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS. Nenhuma alteração do formatador."
+    }
   }
 }

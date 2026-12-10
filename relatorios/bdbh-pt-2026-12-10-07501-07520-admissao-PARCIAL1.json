@@ -1,0 +1,147 @@
+{
+  "module": 76,
+  "range": [
+    7501,
+    7520
+  ],
+  "parent_head": "6d16411cfdffc5f9ca16379a249590bc4f508286",
+  "status": "SUBLOTE_01_PARCIAL",
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "admitted": [
+    7501,
+    7503,
+    7504,
+    7505,
+    7506,
+    7507,
+    7508,
+    7510,
+    7513,
+    7514,
+    7515,
+    7516,
+    7518,
+    7519,
+    7520
+  ],
+  "held": [
+    7509,
+    7511,
+    7512,
+    7517
+  ],
+  "pending": [
+    7502
+  ],
+  "prepared": 19,
+  "draft_blob": "16231740e9ac4875f19d652931632e104486d9cc",
+  "census": {
+    "biblical_recovered": 77,
+    "biblical_expected": 77,
+    "groups": [
+      "a04c8cc051496647a4a81009317703c19f445b79",
+      "1945892803fefd842b5179ed7242bf9d70cffbac",
+      "06a8cfe935fc5b08c2956918c1b06ee1a8e42e3a",
+      "4ca684e6aeda91be640f9121c6cd4cd4df30b76d"
+    ],
+    "lexical": [
+      {
+        "ordinal": 7507,
+        "ref": "BDB, בֵּית לְעַפְרָה",
+        "target": 1192,
+        "sha": "d26ed123e3d03c4ad3c32b8e3b9147f1a4b918e5",
+        "valid": true
+      },
+      {
+        "ordinal": 7509,
+        "ref": "BDB, עְפִרָה",
+        "target": null,
+        "candidate": 7508,
+        "valid": false
+      },
+      {
+        "ordinal": 7510,
+        "ref": "BDB, עֶפְרוֹן",
+        "target": 7509,
+        "valid": true
+      },
+      {
+        "ordinal": 7511,
+        "ref": "BDB, בְּדִיל",
+        "valid": null
+      },
+      {
+        "ordinal": 7512,
+        "ref": "BDB, עֵיפָה²",
+        "target": 7104,
+        "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+        "valid": false,
+        "reason": "nome próprio de Midiã, não o substantivo sob II עוף"
+      },
+      {
+        "ordinal": 7512,
+        "ref": "BDB, עוּף²",
+        "target": 7102,
+        "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+        "valid": true
+      },
+      {
+        "ordinal": 7513,
+        "ref": "BDB, עצה",
+        "target": 7528,
+        "valid": true
+      }
+    ],
+    "notes": "7514 2Sm 13.21 is explicit insertion proposal, not an occurrence in MT; 7518 Jó 7.15 explicit conjecture; 7510 Qr confirmed in UXLC; all admissions compared with source; 7502 census pending (114 biblical + 4 lexical anchors)."
+  },
+  "retentions": [
+    {
+      "ordinal": 7509,
+      "ref": "BDB, עֶפְרוֹן",
+      "reason": "Gn 23.6 não contém o nome; Gn 23.16 contém a forma defectiva. Remissão BDB, עְפִרָה difere da forma visível עָפְרָה; candidato 7508. Não corrigido."
+    },
+    {
+      "ordinal": 7511,
+      "ref": "BDB, עֹפֶרֶת",
+      "reason": "Zc 5.5 não contém אֶבֶן־הָעו׳ nem o lema; referência não certificada. Remissão בְּדִיל ainda não conferida."
+    },
+    {
+      "ordinal": 7512,
+      "ref": "BDB, עֵפָ֫תָה",
+      "reason": "Remissão עֵיפָה² aponta para 7104 (nome próprio), não para a acepção sob II עוף; destino não certificado."
+    },
+    {
+      "ordinal": 7517,
+      "ref": "BDB, עָצֵב",
+      "reason": "Fonte digital termina no cabeçalho n.[m., sem definição nem fechamento; não reconstruído."
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 15,
+    "unchanged": 85,
+    "exactChanged": true,
+    "exactNewRows": true,
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "anchors": 58,
+    "tags": 518,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "manifest_before": 2255,
+    "manifest_after": 2256,
+    "manifest_unique": 2256
+  },
+  "historical_reinvestigation": {
+    "3640": "Consulta digital BibleHub BDB 2881 confirma Nifal Js 3.15 após Qal; não é fac-símile.",
+    "3826": "Consulta digital BibleHub BDB 3034 confirma cabeçalho Qal e imperativo יְדוּ אֶלֿ com Jr 50.14; não é fac-símile.",
+    "sources": [
+      "https://biblehub.com/bdb/2881.htm",
+      "https://biblehub.com/bdb/3034.htm"
+    ]
+  },
+  "limits": "19 rascunhos preliminares; 15 admitidos, 4 retidos, 1 pendente. Rascunhos retidos não certificados integralmente não somados. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS. Nenhuma alteração do formatador."
+}
