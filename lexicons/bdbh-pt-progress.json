@@ -49,7 +49,7 @@
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
   "last_round_translated_count": 13,
-  "last_round_verified_scope": "Checkpoint documental: 115 novas recuperações, 70 colações contextuais (68 compatíveis e 2 divergências) e 3 remissões localizadas nesta retomada. Nenhuma nova admissão. 1176/1681 destinos bíblicos recuperados.",
+  "last_round_verified_scope": "Checkpoint documental: 76 ocorrências adicionais recuperadas de censos históricos com SHA do capítulo idêntico na árvore; sem nova leitura direta ou colação. 1252/1681 recuperados. Nenhuma nova admissão.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -10190,7 +10190,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
     "next_actionable_ordinal": 7684,
-    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 1176/1681 destinos bíblicos recuperados, 891 compatíveis, 46 divergentes, 239 aguardam colação e 505 recuperação. 35/35 destinos lexicais localizados; 32 compatíveis, 2 divergentes anteriores, 1 pendente de decisão contextual (פרץ). Dois artigos extensos sem tradução integral. Integração não executada.",
+    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 1252/1681 destinos bíblicos recuperados, 891 compatíveis, 46 divergentes, 315 aguardam colação e 429 recuperação. 35/35 destinos lexicais localizados; 32 compatíveis, 2 divergentes, 1 pendente (פרץ). Dois artigos extensos sem tradução integral. Integração não executada.",
     "previous_preparation": {
       "range": [
         7601,
@@ -10942,6 +10942,36 @@
       "lexical_located": 35,
       "lexical_compatible": 32,
       "lexical_divergent": 2,
+      "lexical_pending_collation": 1
+    },
+    "residual_census_checkpoint_05": {
+      "status": "RECUPERACAO_DOCUMENTAL_HISTORICA_SEM_COLACAO",
+      "path": "relatorios/bdbh-pt-2026-12-10-077-censo-residual-05.json",
+      "sha": "870bd6f63f32aff2b37bd248c943731347d73a7c",
+      "new_recovered": 9,
+      "cumulative_new_recovered": 258,
+      "biblical_total": 1681,
+      "biblical_recovered": 1185,
+      "biblical_compatible": 891,
+      "biblical_divergent": 46,
+      "biblical_pending_collation": 248,
+      "biblical_pending_recovery": 496,
+      "lexical_located": 35,
+      "lexical_pending_collation": 1
+    },
+    "residual_census_checkpoint_06": {
+      "status": "RECUPERACAO_DOCUMENTAL_HISTORICA_SEM_COLACAO",
+      "path": "relatorios/bdbh-pt-2026-12-10-077-censo-residual-06.json",
+      "sha": "1d0940211ec0eba4ea0ddf7790bb1ae6c8948f7e",
+      "new_recovered": 67,
+      "cumulative_new_recovered": 325,
+      "biblical_total": 1681,
+      "biblical_recovered": 1252,
+      "biblical_compatible": 891,
+      "biblical_divergent": 46,
+      "biblical_pending_collation": 315,
+      "biblical_pending_recovery": 429,
+      "lexical_located": 35,
       "lexical_pending_collation": 1
     }
   }
