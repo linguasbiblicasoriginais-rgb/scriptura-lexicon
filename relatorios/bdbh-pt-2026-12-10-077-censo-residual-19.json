@@ -1,0 +1,386 @@
+{
+  "module": 77,
+  "base_editorial": "60da7504b16955e4bf1f4f527436af6921f2b92d",
+  "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
+  "uxlc_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "prior_report": "54e17333336bd02151c5aef0850aada402158cdd",
+  "method": "Leitura direta do capítulo UXLC, confronto de SHA na árvore. Exclusão por ordinal/occurrence. Não é colação contextual.",
+  "chapters": [
+    {
+      "path": "scriptures/texts/uxlc-ezra-9.js",
+      "blob": "0247f125f3edf2c39efe569514e0b90ad11eafe9",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-25.js",
+      "blob": "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-jonah-3.js",
+      "blob": "e1b3e778da8541fff64b0357029b256897338c64",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-62.js",
+      "blob": "20cd83693489a4cab32839aea75e34e22e7d9ad0",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-ecclesiastes-12.js",
+      "blob": "bf2dd9c5afbd283b7be2524b9c814369791ede70",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-isaiah-65.js",
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-1-chronicles-23.js",
+      "blob": "78e37e103a44baa9e6af8a6d053be972a2b4fcc1",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-job-1.js",
+      "blob": "5f32b8493689ea90a5624782d5a12934e086ce6a",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-28.js",
+      "blob": "438ccb501e0e91a26ae1ee45080506955de46c48",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-ecclesiastes-11.js",
+      "blob": "c0a0b40b5474956dc9a39ff6d321d2b390b630ad",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-genesis-40.js",
+      "blob": "cd86c69b99cc6b081b7105c473cec001e7b0f2c1",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-2-chronicles-16.js",
+      "blob": "ca687f5a8aa911a452417fee9c570c5ecf5f38cc",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-2-chronicles-3.js",
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-2-chronicles-20.js",
+      "blob": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-115.js",
+      "blob": "7477e12d6840454a4668ea9e7b7e7a20d18ff025",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-hosea-14.js",
+      "blob": "f7bfb918b6fad7b2b327edab88b8ebff120f0a14",
+      "attempted": 1,
+      "recovered": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-isaiah-64.js",
+      "blob": "1f7b5006481e1afefb9db11f3b451ac5dd697ee4",
+      "attempted": 1,
+      "recovered": 1
+    }
+  ],
+  "records": [
+    {
+      "ref": "Ezra 9:13",
+      "label": "Ezr 9:13",
+      "ordinal": 7691,
+      "occurrence": 22,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezra-9.js",
+      "blob": "0247f125f3edf2c39efe569514e0b90ad11eafe9",
+      "verseText": "וְאַֽחֲרֵי֙ כָּל־הַבָּ֣א עָלֵ֔ינוּ בְּמַעֲשֵׂ֙ינוּ֙ הָרָעִ֔ים וּבְאַשְׁמָתֵ֖נוּ הַגְּדֹלָ֑ה כִּ֣י ׀ אַתָּ֣ה אֱלֹהֵ֗ינוּ חָשַׂ֤כְתָּֽ לְמַ֙טָּה֙ מֵֽעֲוֺנֵ֔נוּ וְנָתַ֥תָּה לָּ֛נוּ פְּלֵיטָ֖ה כָּזֹֽאת׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Jeremiah 25:7",
+      "label": "7",
+      "ordinal": 7691,
+      "occurrence": 29,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-jeremiah-25.js",
+      "blob": "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
+      "verseText": "וְלֹֽא־שְׁמַעְתֶּ֥ם אֵלַ֖י נְאֻם־יְהוָ֑ה לְמַ֧עַן הַכְעִיסֵ֛נִי בְּמַעֲשֵׂ֥ה יְדֵיכֶ֖ם לְרַ֥ע לָכֶֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Jonah 3:10",
+      "label": "Jon 3:10",
+      "ordinal": 7691,
+      "occurrence": 37,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-jonah-3.js",
+      "blob": "e1b3e778da8541fff64b0357029b256897338c64",
+      "verseText": "וַיַּ֤רְא הָֽאֱלֹהִים֙ אֶֽת־מַ֣עֲשֵׂיהֶ֔ם כִּי־שָׁ֖בוּ מִדַּרְכָּ֣ם הָרָעָ֑ה וַיִּנָּ֣חֶם הָאֱלֹהִ֗ים עַל־הָרָעָ֛ה אֲשֶׁר־דִּבֶּ֥ר לַעֲשׂוֹת־לָהֶ֖ם וְלֹ֥א עָשָֽׂה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Psalms 62:13",
+      "label": "62:13",
+      "ordinal": 7691,
+      "occurrence": 44,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-psalms-62.js",
+      "blob": "20cd83693489a4cab32839aea75e34e22e7d9ad0",
+      "verseText": "וּלְךָֽ־אֲדֹנָ֥י חָ֑סֶד כִּֽי־אַתָּ֨ה תְשַׁלֵּ֖ם לְאִ֣ישׁ כְּֽמַעֲשֵֽׂהוּ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ecclesiastes 12:14",
+      "label": "Ec 12:14",
+      "ordinal": 7691,
+      "occurrence": 45,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ecclesiastes-12.js",
+      "blob": "bf2dd9c5afbd283b7be2524b9c814369791ede70",
+      "verseText": "כִּ֚י אֶת־כָּל־מַֽעֲשֶׂ֔ה הָאֱלֹהִ֛ים יָבִ֥א בְמִשְׁפָּ֖ט עַ֣ל כָּל־נֶעְלָ֑ם אִם־ט֖וֹב וְאִם־רָֽע׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Isaiah 65:22",
+      "label": "Is 65:22",
+      "ordinal": 7691,
+      "occurrence": 55,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-isaiah-65.js",
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "verseText": "לֹ֤א יִבְנוּ֙ וְאַחֵ֣ר יֵשֵׁ֔ב לֹ֥א יִטְּע֖וּ וְאַחֵ֣ר יֹאכֵ֑ל כִּֽי־כִימֵ֤י הָעֵץ֙ יְמֵ֣י עַמִּ֔י וּמַעֲשֵׂ֥ה יְדֵיהֶ֖ם יְבַלּ֥וּ בְחִירָֽי׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Chronicles 23:28",
+      "label": "1 Ch 23:28",
+      "ordinal": 7691,
+      "occurrence": 58,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-chronicles-23.js",
+      "blob": "78e37e103a44baa9e6af8a6d053be972a2b4fcc1",
+      "verseText": "כִּ֣י מַעֲמָדָ֞ם לְיַד־בְּנֵ֣י אַהֲרֹ֗ן לַעֲבֹדַת֙ בֵּ֣ית יְהוָ֔ה עַל־הַחֲצֵרוֹת֙ וְעַל־הַלְּשָׁכ֔וֹת וְעַֽל־טָהֳרַ֖ת לְכָל־קֹ֑דֶשׁ וּמֽ͏ַעֲשֵׂ֔ה עֲבֹדַ֖ת בֵּ֥ית הָאֱלֹהִֽים׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Job 1:10",
+      "label": "Jb 1:10",
+      "ordinal": 7691,
+      "occurrence": 78,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-job-1.js",
+      "blob": "5f32b8493689ea90a5624782d5a12934e086ce6a",
+      "verseText": "הֲלֹֽא־אַ֠תָּה שַׂ֣כְתָּ בַעֲד֧וֹ וּבְעַד־בֵּית֛וֹ וּבְעַ֥ד כָּל־אֲשֶׁר־ל֖וֹ מִסָּבִ֑יב מַעֲשֵׂ֤ה יָדָיו֙ בֵּרַ֔כְתָּ וּמִקְנֵ֖הוּ פָּרַ֥ץ בָּאָֽרֶץ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Psalms 28:5",
+      "label": "ψ 28:5",
+      "ordinal": 7691,
+      "occurrence": 92,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-psalms-28.js",
+      "blob": "438ccb501e0e91a26ae1ee45080506955de46c48",
+      "verseText": "כִּ֤י לֹ֤א יָבִ֡ינוּ אֶל־פְּעֻלֹּ֣ת יְ֭הוָה וְאֶל־מַעֲשֵׂ֣ה יָדָ֑יו יֶ֝הֶרְסֵ֗ם וְלֹ֣א יִבְנֵֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ecclesiastes 11:5",
+      "label": "11:5",
+      "ordinal": 7691,
+      "occurrence": 96,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ecclesiastes-11.js",
+      "blob": "c0a0b40b5474956dc9a39ff6d321d2b390b630ad",
+      "verseText": "כַּאֲשֶׁ֨ר אֵֽינְךָ֤ יוֹדֵ֙עַ֙ מַה־דֶּ֣רֶךְ הָר֔וּחַ כַּעֲצָמִ֖ים בְּבֶ֣טֶן הַמְּלֵאָ֑ה כָּ֗כָה לֹ֤א תֵדַע֙ אֶת־מַעֲשֵׂ֣ה הָֽאֱלֹהִ֔ים אֲשֶׁ֥ר יַעֲשֶׂ֖ה אֶת־הַכֹּֽל׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Genesis 40:17",
+      "label": "Gn 40:17",
+      "ordinal": 7691,
+      "occurrence": 98,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-genesis-40.js",
+      "blob": "cd86c69b99cc6b081b7105c473cec001e7b0f2c1",
+      "verseText": "וּבַסַּ֣ל הָֽעֶלְי֔וֹן מִכֹּ֛ל מַאֲכַ֥ל פַּרְעֹ֖ה מַעֲשֵׂ֣ה אֹפֶ֑ה וְהָע֗וֹף אֹכֵ֥ל אֹתָ֛ם מִן־הַסַּ֖ל מֵעַ֥ל רֹאשִֽׁי׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "II Chronicles 16:14",
+      "label": "2 Ch 16:14",
+      "ordinal": 7691,
+      "occurrence": 107,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-2-chronicles-16.js",
+      "blob": "ca687f5a8aa911a452417fee9c570c5ecf5f38cc",
+      "verseText": "וַיִּקְבְּרֻ֣הוּ בְקִבְרֹתָ֗יו אֲשֶׁ֣ר כָּֽרָה־לוֹ֮ בְּעִ֣יר דָּוִיד֒ וַיַּשְׁכִּיבֻ֗הוּ בַּמִּשְׁכָּב֙ אֲשֶׁ֤ר מִלֵּא֙ בְּשָׂמִ֣ים וּזְנִ֔ים מְרֻקָּחִ֖ים בְּמִרְקַ֣חַת מַעֲשֶׂ֑ה וַיִּשְׂרְפוּ־ל֥וֹ שְׂרֵפָ֖ה גְּדוֹלָ֥ה עַד־לִמְאֹֽד׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "II Chronicles 3:10",
+      "label": "2 Ch 3:10",
+      "ordinal": 7691,
+      "occurrence": 116,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-2-chronicles-3.js",
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "verseText": "וַיַּ֜עַשׂ בְּבֵֽית־קֹ֤דֶשׁ הַקֳּדָשִׁים֙ כְּרוּבִ֣ים שְׁנַ֔יִם מַעֲשֵׂ֖ה צַעֲצֻעִ֑ים וַיְצַפּ֥וּ אֹתָ֖ם זָהָֽב׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "II Chronicles 20:37",
+      "label": "2 Ch 20:37",
+      "ordinal": 7691,
+      "occurrence": 120,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-2-chronicles-20.js",
+      "blob": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+      "verseText": "וַיִּתְנַבֵּ֞א אֱלִיעֶ֤זֶר בֶּן־דֹּדָוָ֙הוּ֙ מִמָּ֣רֵשָׁ֔ה עַל־יְהוֹשָׁפָ֖ט לֵאמֹ֑ר כְּהִֽתְחַבֶּרְךָ֣ עִם־אֲחַזְיָ֗הוּ פָּרַ֤ץ יְהוָה֙ אֶֽת־מַעֲשֶׂ֔יךָ וַיִּשָּׁבְר֣וּ אֳנִיּ֔וֹת וְלֹ֥א עָצְר֖וּ לָלֶ֥כֶת אֶל־תַּרְשִֽׁישׁ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Psalms 115:4",
+      "label": "ψ 115:4",
+      "ordinal": 7691,
+      "occurrence": 133,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-psalms-115.js",
+      "blob": "7477e12d6840454a4668ea9e7b7e7a20d18ff025",
+      "verseText": "עֲ‍ֽ֭צַבֵּיהֶם כֶּ֣סֶף וְזָהָ֑ב מַ֝עֲשֵׂ֗ה יְדֵ֣י אָדָֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Hosea 14:4",
+      "label": "Ho 14:4",
+      "ordinal": 7691,
+      "occurrence": 136,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-hosea-14.js",
+      "blob": "f7bfb918b6fad7b2b327edab88b8ebff120f0a14",
+      "verseText": "אַשּׁ֣וּר ׀ לֹ֣א יוֹשִׁיעֵ֗נוּ עַל־סוּס֙ לֹ֣א נִרְכָּ֔ב וְלֹא־נֹ֥אמַר ע֛וֹד אֱלֹהֵ֖ינוּ לְמַעֲשֵׂ֣ה יָדֵ֑ינוּ אֲשֶׁר־בְּךָ֖ יְרֻחַ֥ם יָתֽוֹם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Isaiah 64:7",
+      "label": "64:7",
+      "ordinal": 7691,
+      "occurrence": 162,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-isaiah-64.js",
+      "blob": "1f7b5006481e1afefb9db11f3b451ac5dd697ee4",
+      "verseText": "וְעַתָּ֥ה יְהוָ֖ה אָבִ֣ינוּ אָ֑תָּה אֲנַ֤חְנוּ הַחֹ֙מֶר֙ וְאַתָּ֣ה יֹצְרֵ֔נוּ וּמַעֲשֵׂ֥ה יָדְךָ֖ כֻּלָּֽנוּ׃",
+      "chapterRecovered": false
+    }
+  ],
+  "remaining": [
+    {
+      "ref": "II Kings 13:7",
+      "label": "2 K 13:7",
+      "ordinal": 7698,
+      "occurrence": 27,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 17:17",
+      "label": "1 S 17:17",
+      "ordinal": 7698,
+      "occurrence": 28,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Joshua 17:5",
+      "label": "Jos 17:5",
+      "ordinal": 7698,
+      "occurrence": 33,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 30:24",
+      "label": "2 Ch 30:24",
+      "ordinal": 7698,
+      "occurrence": 41,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Amos 5:3",
+      "label": "Am 5:3",
+      "ordinal": 7698,
+      "occurrence": 43,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezra 1:10",
+      "label": "1:10",
+      "ordinal": 7698,
+      "occurrence": 64,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 24:4",
+      "label": "Ex 24:4",
+      "ordinal": 7699,
+      "occurrence": 11,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Hosea 3:2",
+      "label": "Ho 3:2",
+      "ordinal": 7699,
+      "occurrence": 21,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 15:10",
+      "label": "2 Ch 15:10",
+      "ordinal": 7699,
+      "occurrence": 27,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 7:11",
+      "label": "1 Ch 7:11",
+      "ordinal": 7699,
+      "occurrence": 31,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 7:11",
+      "label": "Gn 7:11",
+      "ordinal": 7699,
+      "occurrence": 32,
+      "status": "RECUPERACAO_PENDENTE"
+    }
+  ],
+  "counts": {
+    "new_recovered": 17,
+    "remaining_recovery": 11,
+    "global_recovered": 1670,
+    "global_pending_collation": 733
+  }
+}
