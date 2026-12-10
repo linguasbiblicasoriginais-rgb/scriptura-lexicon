@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7012,
+  "fully_collated": 7013,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 075: 39 admitidos na origem, 10 retidos dos sublotes anteriores, sublote 03 parcial, produção 074 preservada.",
+  "publication_note": "Módulo 075: 40 admitidos na origem, 10 retidos históricos do módulo, sublote 03 parcial, produção 074 preservada.",
   "untouched_original": true,
   "last_source_blob_verified": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_working_commit_parent": "2c94e3d7e477bdb59f140070626dae6bcd9cf282",
-  "last_round_status": "SUBLOTE_03_PARCIAL_ADMISSAO_DE_ARTIGOS_INDEPENDENTES",
-  "registered_translation_records": 7012,
-  "editorially_collated": 7012,
-  "validated_statically": 7012,
+  "last_working_commit_parent": "90db1aca334ca41c1d25fb0b9860701b3c520487",
+  "last_round_status": "SUBLOTE_03_PARCIAL_ADMISSAO_COMPLEMENTAR",
+  "registered_translation_records": 7013,
+  "editorially_collated": 7013,
+  "validated_statically": 7013,
   "last_round_source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_round_parent_head": "2c94e3d7e477bdb59f140070626dae6bcd9cf282",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL1.json",
+  "last_round_parent_head": "90db1aca334ca41c1d25fb0b9860701b3c520487",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL2.json",
   "last_completed_ordinal": 7440,
   "last_completed_ref": "BDB, עִתִּי",
-  "last_round_translated_count": 9,
-  "last_round_verified_scope": "9 admitidos, 11 pendentes no sublote 03; 39/100 admitidos no módulo; 27/27 âncoras bíblicas do conjunto admitido, 100 pares, 39 alterados, 61 intactos; auditoria pendente.",
+  "last_round_translated_count": 1,
+  "last_round_verified_scope": "40/100 admitidos no módulo; 10/20 admitidos no sublote 03, 10 pendentes. 7441: 57/57 âncoras, divergência documental pendente; 7458: dois destinos lexicais confirmados; regressão JS efetiva: 100 pares, 40 modificados, 60 intactos.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -8132,7 +8132,7 @@
         "manifest_unique": 2255
       }
     },
-    "admitted": 39,
+    "admitted": 40,
     "held": [
       7402,
       7403,
@@ -8261,7 +8261,7 @@
       ],
       "status": "SUBLOTE_03_PARCIAL_ADMISSAO_DE_ARTIGOS_INDEPENDENTES",
       "prepared": 13,
-      "admitted": 9,
+      "admitted": 10,
       "admitted_ordinals": [
         7442,
         7445,
@@ -8271,6 +8271,7 @@
         7452,
         7455,
         7457,
+        7458,
         7459
       ],
       "pending_ordinals": [
@@ -8283,7 +8284,6 @@
         7453,
         7454,
         7456,
-        7458,
         7460
       ],
       "held": [],
@@ -8292,7 +8292,28 @@
       "census_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-censo-PARCIAL1.json",
       "census_blob": "1ef94f9114a0e6e08915d174593e0693fa0b2402",
       "report": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL1.json",
-      "report_blob": "feddbe9c6f84dff8a8bc403b128f5aed294025b4"
+      "report_blob": "feddbe9c6f84dff8a8bc403b128f5aed294025b4",
+      "complement": {
+        "report": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL2.json",
+        "report_blob": "9e60228deee6e6aaa0a7c0814533e4da0e9a9701",
+        "overlay_blob": "0876a15efc65410388b174e8cc1eafe3d420ba86",
+        "admitted": [
+          7458
+        ],
+        "census_7441": {
+          "expected": 57,
+          "recovered": 57,
+          "lemma_present": 57,
+          "groups": [
+            "b0b18b9dc31917ced0f46d33fb0ad9456ef6dccc",
+            "d805c2e098903252504100ea575a955a5d9f48c4",
+            "48d27768016aefdd18062dbe115bf5cb4c3e33b2",
+            "35d7e9715d729ce0ff446490c2744b8c4908d45a"
+          ],
+          "documentary_issue": "Ez 5.9: a fonte digital apresenta יַעַן תּוֹעֲבוֹתֵיכֶם, enquanto UXLC apresenta יַעַן כָּל־תּוֹעֲבֹתָיִךְ. O destino existe e contém o lema, mas a diferença de sufixo e ausência de כל precisam de confronto com o fac-símile. Não corrigir por conjectura.",
+          "status": "PENDENTE_DE_DECISAO_DOCUMENTAL"
+        }
+      }
     }
   }
 }

@@ -575,6 +575,21 @@ window.ScripturaBDBHpt.batch075={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL1.json"
     },
     {
+      "ordinal": 7458,
+      "ref": "BDB, ענו",
+      "headword": "ענו",
+      "html": "<big><span dir=\"rtl\">ענו</span></big>  Kt v. <a data-ref=\"BDB, עֻנִּי\" href=\"/BDB,_עֻנִּי\", dir=\"rtl\">עֻנִּי</a>. <span dir=\"rtl\">עֲנוֹק</span> v. i. <a data-ref=\"BDB, עֲנָק\" href=\"/BDB,_עֲנָק\", dir=\"rtl\">עֲנָק</a>.",
+      "source_blob_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+      "preview": "ענו Kt v. עֻנִּי . עֲנוֹק v. i. עֲנָק .",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL2.json"
+    },
+    {
       "ordinal": 7459,
       "headword": "ענז",
       "ref": "BDB, ענז",
