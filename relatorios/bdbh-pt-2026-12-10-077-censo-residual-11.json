@@ -1,0 +1,1948 @@
+{
+  "module": 77,
+  "base_editorial": "368a46ef26b67c72c27e2796166d60f7a4b03c76",
+  "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
+  "uxlc_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "prior_report": "94b3eb16da4c6eacdac69aba82b48c10119a4900",
+  "method": "Leitura direta do capítulo UXLC, confronto de SHA na árvore. Exclusão por ordinal/occurrence. Não é colação contextual.",
+  "chapters": [
+    {
+      "path": "scriptures/texts/uxlc-psalms-104.js",
+      "blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-genesis-50.js",
+      "blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-proverbs-31.js",
+      "blob": "14909a89bda6e215851b0d63363d91ce67de5b7d",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-deuteronomy-20.js",
+      "blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-judges-21.js",
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-25.js",
+      "blob": "88f977eabce66903f338fb4f45925126a4c81a8b",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-exodus-31.js",
+      "blob": "daf534b29750a22ea51568e90a1cd0f03e1ef03b",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-12.js",
+      "blob": "25e24cd9a0002447fdb8e105d7993e34cdfc4a14",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-2-samuel-19.js",
+      "blob": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-1-kings-12.js",
+      "blob": "6571fa69e70f747025dc08dddd2805fa0626813e",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-leviticus-2.js",
+      "blob": "14197b9772a79f8cf181800e966f77bf15937035",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-1.js",
+      "blob": "1ed8c9b5ee479f1f8ecf2e6d38e97c8a7568506d",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-1-chronicles-24.js",
+      "blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+      "attempted": 3,
+      "recovered": 3
+    },
+    {
+      "path": "scriptures/texts/uxlc-exodus-9.js",
+      "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+      "attempted": 2,
+      "recovered": 2
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-92.js",
+      "blob": "ef10096564e5c00d0bc9519791f2d4f95e35c61d",
+      "attempted": 2,
+      "recovered": 2
+    },
+    {
+      "path": "scriptures/texts/uxlc-hosea-8.js",
+      "blob": "bdf18403fdf6a1797cf12764ca9a2c6fb5047708",
+      "attempted": 2,
+      "recovered": 2
+    }
+  ],
+  "records": [
+    {
+      "ref": "Psalms 104:14",
+      "label": "ψ 104:14",
+      "ordinal": 7684,
+      "occurrence": 34,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-psalms-104.js",
+      "blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "verseText": "מַצְמִ֤יחַ חָצִ֨יר ׀ לַבְּהֵמָ֗ה וְ֭עֵשֶׂב לַעֲבֹדַ֣ת הָאָדָ֑ם לְה֥וֹצִיא לֶ֝֗חֶם מִן־הָאָֽרֶץ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Psalms 104:4",
+      "label": "ψ 104:4",
+      "ordinal": 7685,
+      "occurrence": 268,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-psalms-104.js",
+      "blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "verseText": "עֹשֶׂ֣ה מַלְאָכָ֣יו רוּח֑וֹת מְ֝שָׁרְתָ֗יו אֵ֣שׁ לֹהֵֽט׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Psalms 104:24",
+      "label": "104:24",
+      "ordinal": 7691,
+      "occurrence": 152,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-psalms-104.js",
+      "blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "verseText": "מָֽה־רַבּ֬וּ מַעֲשֶׂ֨יךָ ׀ יְֽהוָ֗ה כֻּ֭לָּם בְּחָכְמָ֣ה עָשִׂ֑יתָ מָלְאָ֥ה הָ֝אָ֗רֶץ קִנְיָנֶֽךָ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Genesis 50:20",
+      "label": "50:20",
+      "ordinal": 7685,
+      "occurrence": 26,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-genesis-50.js",
+      "blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "verseText": "וְאַתֶּ֕ם חֲשַׁבְתֶּ֥ם עָלַ֖י רָעָ֑ה אֱלֹהִים֙ חֲשָׁבָ֣הּ לְטֹבָ֔ה לְמַ֗עַן עֲשֹׂ֛ה כַּיּ֥וֹם הַזֶּ֖ה לְהַחֲיֹ֥ת עַם־רָֽב׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Genesis 50:22",
+      "label": "Gn 50:22",
+      "ordinal": 7698,
+      "occurrence": 58,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-genesis-50.js",
+      "blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "verseText": "וַיֵּ֤שֶׁב יוֹסֵף֙ בְּמִצְרַ֔יִם ה֖וּא וּבֵ֣ית אָבִ֑יו וַיְחִ֣י יוֹסֵ֔ף מֵאָ֥ה וָעֶ֖שֶׂר שָׁנִֽים׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Genesis 50:26",
+      "label": "26",
+      "ordinal": 7698,
+      "occurrence": 59,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-genesis-50.js",
+      "blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "verseText": "וַיָּ֣מָת יוֹסֵ֔ף בֶּן־מֵאָ֥ה וָעֶ֖שֶׂר שָׁנִ֑ים וַיַּחַנְט֣וּ אֹת֔וֹ וַיִּ֥ישֶׂם בָּאָר֖וֹן בְּמִצְרָֽיִם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Proverbs 31:29",
+      "label": "Pr 31:29",
+      "ordinal": 7685,
+      "occurrence": 47,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-proverbs-31.js",
+      "blob": "14909a89bda6e215851b0d63363d91ce67de5b7d",
+      "verseText": "רַבּ֣וֹת בָּ֭נוֹת עָ֣שׂוּ חָ֑יִל וְ֝אַ֗תְּ עָלִ֥ית עַל־כֻּלָּֽנָה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Proverbs 31:13",
+      "label": "Pr 31:13",
+      "ordinal": 7685,
+      "occurrence": 132,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-proverbs-31.js",
+      "blob": "14909a89bda6e215851b0d63363d91ce67de5b7d",
+      "verseText": "דָּ֭רְשָׁה צֶ֣מֶר וּפִשְׁתִּ֑ים וַ֝תַּ֗עַשׂ בְּחֵ֣פֶץ כַּפֶּֽיהָ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Proverbs 31:31",
+      "label": "Pr 31:31",
+      "ordinal": 7691,
+      "occurrence": 38,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-proverbs-31.js",
+      "blob": "14909a89bda6e215851b0d63363d91ce67de5b7d",
+      "verseText": "תְּנוּ־לָ֭הּ מִפְּרִ֣י יָדֶ֑יהָ וִֽיהַלְל֖וּהָ בַשְּׁעָרִ֣ים מַעֲשֶֽׂיהָ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Deuteronomy 20:18",
+      "label": "Dt 20:18",
+      "ordinal": 7685,
+      "occurrence": 49,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-deuteronomy-20.js",
+      "blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+      "verseText": "לְמַ֗עַן אֲשֶׁ֨ר לֹֽא־יְלַמְּד֤וּ אֶתְכֶם֙ לַעֲשׂ֔וֹת כְּכֹל֙ תּֽוֹעֲבֹתָ֔ם אֲשֶׁ֥ר עָשׂ֖וּ לֵֽאלֹהֵיהֶ֑ם וַחֲטָאתֶ֖ם לַיהוָ֥ה אֱלֹהֵיכֶֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Deuteronomy 20:12",
+      "label": "Dt 20:12",
+      "ordinal": 7685,
+      "occurrence": 244,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-deuteronomy-20.js",
+      "blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+      "verseText": "וְאִם־לֹ֤א תַשְׁלִים֙ עִמָּ֔ךְ וְעָשְׂתָ֥ה עִמְּךָ֖ מִלְחָמָ֑ה וְצַרְתָּ֖ עָלֶֽיהָ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Deuteronomy 20:20",
+      "label": "20",
+      "ordinal": 7685,
+      "occurrence": 245,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-deuteronomy-20.js",
+      "blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+      "verseText": "רַ֞ק עֵ֣ץ אֲשֶׁר־תֵּדַ֗ע כִּֽי־לֹא־עֵ֤ץ מַאֲכָל֙ ה֔וּא אֹת֥וֹ תַשְׁחִ֖ית וְכָרָ֑תָּ וּבָנִ֣יתָ מָצ֗וֹר עַל־הָעִיר֙ אֲשֶׁר־הִ֨וא עֹשָׂ֧ה עִמְּךָ֛ מִלְחָמָ֖ה עַ֥ד רִדְתָּֽהּ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Judges 21:7",
+      "label": "Ju 21:7",
+      "ordinal": 7685,
+      "occurrence": 83,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-judges-21.js",
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "verseText": "מַה־נַּעֲשֶׂ֥ה לָהֶ֛ם לַנּוֹתָרִ֖ים לְנָשִׁ֑ים וַאֲנַ֙חְנוּ֙ נִשְׁבַּ֣עְנוּ בַֽיהוָ֔ה לְבִלְתִּ֛י תֵּת־לָהֶ֥ם מִבְּנוֹתֵ֖ינוּ לְנָשִֽׁים׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Judges 21:16",
+      "label": "16",
+      "ordinal": 7685,
+      "occurrence": 84,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-judges-21.js",
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "verseText": "וַיֹּֽאמְרוּ֙ זִקְנֵ֣י הָעֵדָ֔ה מַה־נַּעֲשֶׂ֥ה לַנּוֹתָרִ֖ים לְנָשִׁ֑ים כִּֽי־נִשְׁמְדָ֥ה מִבִּנְיָמִ֖ן אִשָּֽׁה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Judges 21:15",
+      "label": "Ju 21:15",
+      "ordinal": 7685,
+      "occurrence": 255,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-judges-21.js",
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "verseText": "וְהָעָ֥ם נִחָ֖ם לְבִנְיָמִ֑ן כִּֽי־עָשָׂ֧ה יְהוָ֛ה פֶּ֖רֶץ בְּשִׁבְטֵ֥י יִשְׂרָאֵֽל׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ezekiel 25:11",
+      "label": "Ez 25:11",
+      "ordinal": 7685,
+      "occurrence": 100,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezekiel-25.js",
+      "blob": "88f977eabce66903f338fb4f45925126a4c81a8b",
+      "verseText": "וּבְמוֹאָ֖ב אֶעֱשֶׂ֣ה שְׁפָטִ֑ים וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ezekiel 25:15",
+      "label": "25:15",
+      "ordinal": 7685,
+      "occurrence": 117,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezekiel-25.js",
+      "blob": "88f977eabce66903f338fb4f45925126a4c81a8b",
+      "verseText": "כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֛עַן עֲשׂ֥וֹת פְּלִשְׁתִּ֖ים בִּנְקָמָ֑ה וַיִּנָּקְמ֤וּ נָקָם֙ בִּשְׁאָ֣ט בְּנֶ֔פֶשׁ לְמַשְׁחִ֖ית אֵיבַ֥ת עוֹלָֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ezekiel 25:12",
+      "label": "25:12",
+      "ordinal": 7685,
+      "occurrence": 146,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezekiel-25.js",
+      "blob": "88f977eabce66903f338fb4f45925126a4c81a8b",
+      "verseText": "כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֣עַן עֲשׂ֥וֹת אֱד֛וֹם בִּנְקֹ֥ם נָקָ֖ם לְבֵ֣ית יְהוּדָ֑ה וַיֶּאְשְׁמ֥וּ אָשׁ֖וֹם וְנִקְּמ֥וּ בָהֶֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Exodus 31:4",
+      "label": "Ex 31:4",
+      "ordinal": 7685,
+      "occurrence": 124,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-exodus-31.js",
+      "blob": "daf534b29750a22ea51568e90a1cd0f03e1ef03b",
+      "verseText": "לַחְשֹׁ֖ב מַחֲשָׁבֹ֑ת לַעֲשׂ֛וֹת בַּזָּהָ֥ב וּבַכֶּ֖סֶף וּבַנְּחֹֽשֶׁת׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Exodus 31:5",
+      "label": "5",
+      "ordinal": 7685,
+      "occurrence": 125,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-exodus-31.js",
+      "blob": "daf534b29750a22ea51568e90a1cd0f03e1ef03b",
+      "verseText": "וּבַחֲרֹ֥שֶׁת אֶ֛בֶן לְמַלֹּ֖את וּבַחֲרֹ֣שֶׁת עֵ֑ץ לַעֲשׂ֖וֹת בְּכָל־מְלָאכָֽה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Exodus 31:16",
+      "label": "Ex 31:16",
+      "ordinal": 7685,
+      "occurrence": 360,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-exodus-31.js",
+      "blob": "daf534b29750a22ea51568e90a1cd0f03e1ef03b",
+      "verseText": "וְשָׁמְר֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶת־הַשַּׁבָּ֑ת לַעֲשׂ֧וֹת אֶת־הַשַּׁבָּ֛ת לְדֹרֹתָ֖ם בְּרִ֥ית עוֹלָֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ezekiel 12:3",
+      "label": "Ez 12:3",
+      "ordinal": 7685,
+      "occurrence": 322,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezekiel-12.js",
+      "blob": "25e24cd9a0002447fdb8e105d7993e34cdfc4a14",
+      "verseText": "וְאַתָּ֣ה בֶן־אָדָ֗ם עֲשֵׂ֤ה לְךָ֙ כְּלֵ֣י גוֹלָ֔ה וּגְלֵ֥ה יוֹמָ֖ם לְעֵֽינֵיהֶ֑ם וְגָלִ֨יתָ מִמְּקוֹמְךָ֜ אֶל־מָק֤וֹם אַחֵר֙ לְעֵ֣ינֵיהֶ֔ם אוּלַ֣י יִרְא֔וּ כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ezekiel 12:25",
+      "label": "Ez 12:25",
+      "ordinal": 7685,
+      "occurrence": 421,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezekiel-12.js",
+      "blob": "25e24cd9a0002447fdb8e105d7993e34cdfc4a14",
+      "verseText": "כִּ֣י ׀ אֲנִ֣י יְהוָ֗ה אֲדַבֵּר֙ אֵת֩ אֲשֶׁ֨ר אֲדַבֵּ֤ר דָּבָר֙ וְיֵ֣עָשֶׂ֔ה לֹ֥א תִמָּשֵׁ֖ךְ ע֑וֹד כִּ֣י בִֽימֵיכֶ֞ם בֵּ֣ית הַמֶּ֗רִי אֲדַבֵּ֤ר דָּבָר֙ וַעֲשִׂיתִ֔יו נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ezekiel 12:28",
+      "label": "28",
+      "ordinal": 7685,
+      "occurrence": 422,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezekiel-12.js",
+      "blob": "25e24cd9a0002447fdb8e105d7993e34cdfc4a14",
+      "verseText": "לָכֵ֞ן אֱמֹ֣ר אֲלֵיהֶ֗ם כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה לֹא־תִמָּשֵׁ֥ךְ ע֖וֹד כָּל־דְּבָרָ֑י אֲשֶׁ֨ר אֲדַבֵּ֤ר דָּבָר֙ וְיֵ֣עָשֶׂ֔ה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "II Samuel 19:25",
+      "label": "2 S 19:25",
+      "ordinal": 7685,
+      "occurrence": 348,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-2-samuel-19.js",
+      "blob": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "verseText": "וּמְפִבֹ֙שֶׁת֙ בֶּן־שָׁא֔וּל יָרַ֖ד לִקְרַ֣את הַמֶּ֑לֶךְ וְלֹא־עָשָׂ֨ה רַגְלָ֜יו וְלֹא־עָשָׂ֣ה שְׂפָמ֗וֹ וְאֶת־בְּגָדָיו֙ לֹ֣א כִבֵּ֔ס לְמִן־הַיּוֹם֙ לֶ֣כֶת הַמֶּ֔לֶךְ עַד־הַיּ֖וֹם אֲשֶׁר־בָּ֥א בְשָׁלֽוֹם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "II Samuel 19:25",
+      "label": "25",
+      "ordinal": 7685,
+      "occurrence": 349,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-2-samuel-19.js",
+      "blob": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "verseText": "וּמְפִבֹ֙שֶׁת֙ בֶּן־שָׁא֔וּל יָרַ֖ד לִקְרַ֣את הַמֶּ֑לֶךְ וְלֹא־עָשָׂ֨ה רַגְלָ֜יו וְלֹא־עָשָׂ֣ה שְׂפָמ֗וֹ וְאֶת־בְּגָדָיו֙ לֹ֣א כִבֵּ֔ס לְמִן־הַיּוֹם֙ לֶ֣כֶת הַמֶּ֔לֶךְ עַד־הַיּ֖וֹם אֲשֶׁר־בָּ֥א בְשָׁלֽוֹם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "II Samuel 19:18",
+      "label": "2 S 19:18",
+      "ordinal": 7699,
+      "occurrence": 24,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-2-samuel-19.js",
+      "blob": "daf1b8d8bc453bfdbf135ab9ee65434dfebb8c31",
+      "verseText": "וְאֶ֨לֶף אִ֣ישׁ עִמּוֹ֮ מִבִּנְיָמִן֒ וְצִיבָ֗א נַ֚עַר בֵּ֣ית שָׁא֔וּל וַחֲמֵ֨שֶׁת עָשָׂ֥ר בָּנָ֛יו וְעֶשְׂרִ֥ים עֲבָדָ֖יו אִתּ֑וֹ וְצָלְח֥וּ הַיַּרְדֵּ֖ן לִפְנֵ֥י הַמֶּֽלֶךְ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Kings 12:31",
+      "label": "1 K 12:31",
+      "ordinal": 7685,
+      "occurrence": 381,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-kings-12.js",
+      "blob": "6571fa69e70f747025dc08dddd2805fa0626813e",
+      "verseText": "וַיַּ֖עַשׂ אֶת־בֵּ֣ית בָּמ֑וֹת וַיַּ֤עַשׂ כֹּֽהֲנִים֙ מִקְצ֣וֹת הָעָ֔ם אֲשֶׁ֥ר לֹֽא־הָי֖וּ מִבְּנֵ֥י לֵוִֽי׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Kings 12:32",
+      "label": "1 K 12:32",
+      "ordinal": 7685,
+      "occurrence": 384,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-kings-12.js",
+      "blob": "6571fa69e70f747025dc08dddd2805fa0626813e",
+      "verseText": "וַיַּ֣עַשׂ יָרָבְעָ֣ם ׀ חָ֡ג בַּחֹ֣דֶשׁ הַשְּׁמִינִ֣י בַּחֲמִשָּֽׁה־עָשָׂר֩ י֨וֹם ׀ לַחֹ֜דֶשׁ כֶּחָ֣ג ׀ אֲשֶׁ֣ר בִּיהוּדָ֗ה וַיַּ֙עַל֙ עַל־הַמִּזְבֵּ֔חַ כֵּ֤ן עָשָׂה֙ בְּבֵֽית־אֵ֔ל לְזַבֵּ֖חַ לָעֲגָלִ֣ים אֲשֶׁר־עָשָׂ֑ה וְהֶעֱמִיד֙ בְּבֵ֣ית אֵ֔ל אֶת־כֹּהֲנֵ֥י הַבָּמ֖וֹת אֲשֶׁ֥ר עָשָֽׂה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Kings 12:33",
+      "label": "33",
+      "ordinal": 7685,
+      "occurrence": 385,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-kings-12.js",
+      "blob": "6571fa69e70f747025dc08dddd2805fa0626813e",
+      "verseText": "וַיַּ֜עַל עַֽל־הַמִּזְבֵּ֣חַ ׀ אֲשֶׁר־עָשָׂ֣ה בְּבֵֽית־אֵ֗ל בַּחֲמִשָּׁ֨ה עָשָׂ֥ר יוֹם֙ בַּחֹ֣דֶשׁ הַשְּׁמִינִ֔י בַּחֹ֖דֶשׁ אֲשֶׁר־בָּדָ֣א מִלִּבּ֑וֹ וַיַּ֤עַשׂ חָג֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל וַיַּ֥עַל עַל־הַמִּזְבֵּ֖חַ לְהַקְטִֽיר׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Leviticus 2:7",
+      "label": "Lv 2:7",
+      "ordinal": 7685,
+      "occurrence": 469,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-leviticus-2.js",
+      "blob": "14197b9772a79f8cf181800e966f77bf15937035",
+      "verseText": "וְאִם־מִנְחַ֥ת מַרְחֶ֖שֶׁת קָרְבָּנֶ֑ךָ סֹ֥לֶת בַּשֶּׁ֖מֶן תֵּעָשֶֽׂה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Leviticus 2:8",
+      "label": "Lv 2:8",
+      "ordinal": 7685,
+      "occurrence": 475,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-leviticus-2.js",
+      "blob": "14197b9772a79f8cf181800e966f77bf15937035",
+      "verseText": "וְהֵבֵאתָ֣ אֶת־הַמִּנְחָ֗ה אֲשֶׁ֧ר יֵעָשֶׂ֛ה מֵאֵ֖לֶּה לַיהוָ֑ה וְהִקְרִיבָהּ֙ אֶל־הַכֹּהֵ֔ן וְהִגִּישָׁ֖הּ אֶל־הַמִּזְבֵּֽחַ׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Leviticus 2:11",
+      "label": "11",
+      "ordinal": 7685,
+      "occurrence": 476,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-leviticus-2.js",
+      "blob": "14197b9772a79f8cf181800e966f77bf15937035",
+      "verseText": "כָּל־הַמִּנְחָ֗ה אֲשֶׁ֤ר תַּקְרִ֙יבוּ֙ לַיהוָ֔ה לֹ֥א תֵעָשֶׂ֖ה חָמֵ֑ץ כִּ֤י כָל־שְׂאֹר֙ וְכָל־דְּבַ֔שׁ לֹֽא־תַקְטִ֧ירוּ מִמֶּ֛נּוּ אִשֶּׁ֖ה לַֽיהוָֽה׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Jeremiah 1:16",
+      "label": "Je 1:16",
+      "ordinal": 7691,
+      "occurrence": 6,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-jeremiah-1.js",
+      "blob": "1ed8c9b5ee479f1f8ecf2e6d38e97c8a7568506d",
+      "verseText": "וְדִבַּרְתִּ֤י מִשְׁפָּטַי֙ אוֹתָ֔ם עַ֖ל כָּל־רָעָתָ֑ם אֲשֶׁ֣ר עֲזָב֗וּנִי וַֽיְקַטְּרוּ֙ לֵאלֹהִ֣ים אֲחֵרִ֔ים וַיִּֽשְׁתַּחֲו֖וּ לְמַעֲשֵׂ֥י יְדֵיהֶֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Jeremiah 1:16",
+      "label": "Je 1:16",
+      "ordinal": 7691,
+      "occurrence": 138,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-jeremiah-1.js",
+      "blob": "1ed8c9b5ee479f1f8ecf2e6d38e97c8a7568506d",
+      "verseText": "וְדִבַּרְתִּ֤י מִשְׁפָּטַי֙ אוֹתָ֔ם עַ֖ל כָּל־רָעָתָ֑ם אֲשֶׁ֣ר עֲזָב֗וּנִי וַֽיְקַטְּרוּ֙ לֵאלֹהִ֣ים אֲחֵרִ֔ים וַיִּֽשְׁתַּחֲו֖וּ לְמַעֲשֵׂ֥י יְדֵיהֶֽם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Jeremiah 1:3",
+      "label": "Je 1:3",
+      "ordinal": 7699,
+      "occurrence": 8,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-jeremiah-1.js",
+      "blob": "1ed8c9b5ee479f1f8ecf2e6d38e97c8a7568506d",
+      "verseText": "וַיְהִ֗י בִּימֵ֨י יְהוֹיָקִ֤ים בֶּן־יֹאשִׁיָּ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה עַד־תֹּם֙ עַשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה לְצִדְקִיָּ֥הוּ בֶן־יֹאשִׁיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה עַד־גְּל֥וֹת יְרוּשָׁלַ֖͏ִם בַּחֹ֥דֶשׁ הַחֲמִישִֽׁי׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Chronicles 24:14",
+      "label": "1 Ch 24:14",
+      "ordinal": 7699,
+      "occurrence": 29,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-chronicles-24.js",
+      "blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+      "verseText": "לְבִלְגָּה֙ חֲמִשָּׁ֣ה עָשָׂ֔ר לְאִמֵּ֖ר שִׁשָּׁ֥ה עָשָֽׂר׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Chronicles 24:15",
+      "label": "1 Ch 24:15",
+      "ordinal": 7699,
+      "occurrence": 37,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-chronicles-24.js",
+      "blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+      "verseText": "לְחֵזִיר֙ שִׁבְעָ֣ה עָשָׂ֔ר לְהַפִּצֵּ֖ץ שְׁמוֹנָ֥ה עָשָֽׂר׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Chronicles 24:16",
+      "label": "1 Ch 24:16",
+      "ordinal": 7699,
+      "occurrence": 42,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-chronicles-24.js",
+      "blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+      "verseText": "לִֽפְתַחְיָה֙ תִּשְׁעָ֣ה עָשָׂ֔ר לִֽיחֶזְקֵ֖אל הָעֶשְׂרִֽים׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Exodus 9:22",
+      "label": "Ex 9:22",
+      "ordinal": 7684,
+      "occurrence": 6,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-exodus-9.js",
+      "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+      "verseText": "וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁה נְטֵ֤ה אֶת־יָֽדְךָ֙ עַל־הַשָּׁמַ֔יִם וִיהִ֥י בָרָ֖ד בְּכָל־אֶ֣רֶץ מִצְרָ֑יִם עַל־הָאָדָ֣ם וְעַל־הַבְּהֵמָ֗ה וְעַ֛ל כָּל־עֵ֥שֶׂב הַשָּׂדֶ֖ה בְּאֶ֥רֶץ מִצְרָֽיִם׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Exodus 9:25",
+      "label": "Ex 9:25",
+      "ordinal": 7684,
+      "occurrence": 8,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-exodus-9.js",
+      "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+      "verseText": "וַיַּ֨ךְ הַבָּרָ֜ד בְּכָל־אֶ֣רֶץ מִצְרַ֗יִם אֵ֚ת כָּל־אֲשֶׁ֣ר בַּשָּׂדֶ֔ה מֵאָדָ֖ם וְעַד־בְּהֵמָ֑ה וְאֵ֨ת כָּל־עֵ֤שֶׂב הַשָּׂדֶה֙ הִכָּ֣ה הַבָּרָ֔ד וְאֶת־כָּל־עֵ֥ץ הַשָּׂדֶ֖ה שִׁבֵּֽר׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Psalms 92:8",
+      "label": "92:8",
+      "ordinal": 7684,
+      "occurrence": 16,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-psalms-92.js",
+      "blob": "ef10096564e5c00d0bc9519791f2d4f95e35c61d",
+      "verseText": "בִּפְרֹ֤חַ רְשָׁעִ֨ים ׀ כְּמ֥וֹ עֵ֗שֶׂב וַ֭יָּצִיצוּ כָּל־פֹּ֣עֲלֵי אָ֑וֶן לְהִשָּֽׁמְדָ֥ם עֲדֵי־עַֽד׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Psalms 92:5",
+      "label": "92:5",
+      "ordinal": 7691,
+      "occurrence": 93,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-psalms-92.js",
+      "blob": "ef10096564e5c00d0bc9519791f2d4f95e35c61d",
+      "verseText": "כִּ֤י שִׂמַּחְתַּ֣נִי יְהוָ֣ה בְּפָעֳלֶ֑ךָ בְּֽמַעֲשֵׂ֖י יָדֶ֣יךָ אֲרַנֵּֽן׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Hosea 8:6",
+      "label": "Ho 8:6",
+      "ordinal": 7685,
+      "occurrence": 2,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-hosea-8.js",
+      "blob": "bdf18403fdf6a1797cf12764ca9a2c6fb5047708",
+      "verseText": "כִּ֤י מִיִּשְׂרָאֵל֙ וְה֔וּא חָרָ֣שׁ עָשָׂ֔הוּ וְלֹ֥א אֱלֹהִ֖ים ה֑וּא כִּֽי־שְׁבָבִ֣ים יִֽהְיֶ֔ה עֵ֖גֶל שֹׁמְרֽוֹן׃",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Hosea 8:4",
+      "label": "Ho 8:4",
+      "ordinal": 7685,
+      "occurrence": 263,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-hosea-8.js",
+      "blob": "bdf18403fdf6a1797cf12764ca9a2c6fb5047708",
+      "verseText": "הֵ֤ם הִמְלִיכוּ֙ וְלֹ֣א מִמֶּ֔נִּי הֵשִׂ֖ירוּ וְלֹ֣א יָדָ֑עְתִּי כַּסְפָּ֣ם וּזְהָבָ֗ם עָשׂ֤וּ לָהֶם֙ עֲצַבִּ֔ים לְמַ֖עַן יִכָּרֵֽת׃",
+      "chapterRecovered": false
+    }
+  ],
+  "remaining": [
+    {
+      "ref": "Job 5:25",
+      "label": "Jb 5:25",
+      "ordinal": 7684,
+      "occurrence": 14,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 72:16",
+      "label": "ψ 72:16",
+      "ordinal": 7684,
+      "occurrence": 15,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Proverbs 19:12",
+      "label": "Pr 19:12",
+      "ordinal": 7684,
+      "occurrence": 24,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 9:3",
+      "label": "9:3",
+      "ordinal": 7684,
+      "occurrence": 33,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 25:21",
+      "label": "Lv 25:21",
+      "ordinal": 7685,
+      "occurrence": 4,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Kings 16:25",
+      "label": "1 K 16:25",
+      "ordinal": 7685,
+      "occurrence": 7,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 10:8",
+      "label": "1 S 10:8",
+      "ordinal": 7685,
+      "occurrence": 10,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jeremiah 40:16",
+      "label": "Je 40:16",
+      "ordinal": 7685,
+      "occurrence": 15,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Daniel 8:27",
+      "label": "Dn 8:27",
+      "ordinal": 7685,
+      "occurrence": 18,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 41:32",
+      "label": "41:32",
+      "ordinal": 7685,
+      "occurrence": 28,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Job 40:19",
+      "label": "Jb 40:19",
+      "ordinal": 7685,
+      "occurrence": 31,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Job 35:10",
+      "label": "Jb 35:10",
+      "ordinal": 7685,
+      "occurrence": 33,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Job 41:25",
+      "label": "Jb 41:25",
+      "ordinal": 7685,
+      "occurrence": 35,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 21:20",
+      "label": "Ez 21:20",
+      "ordinal": 7685,
+      "occurrence": 36,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Deuteronomy 30:8",
+      "label": "30:8",
+      "ordinal": 7685,
+      "occurrence": 44,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 20:13",
+      "label": "Lv 20:13",
+      "ordinal": 7685,
+      "occurrence": 48,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Daniel 9:14",
+      "label": "Dn 9:14",
+      "ordinal": 7685,
+      "occurrence": 57,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Isaiah 58:13",
+      "label": "Is 58:13",
+      "ordinal": 7685,
+      "occurrence": 64,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 4:17",
+      "label": "Ex 4:17",
+      "ordinal": 7685,
+      "occurrence": 70,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 4:21",
+      "label": "21",
+      "ordinal": 7685,
+      "occurrence": 71,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jeremiah 26:19",
+      "label": "Je 26:19",
+      "ordinal": 7685,
+      "occurrence": 74,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 3:17",
+      "label": "1 S 3:17",
+      "ordinal": 7685,
+      "occurrence": 78,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 20:4",
+      "label": "1 S 20:4",
+      "ordinal": 7685,
+      "occurrence": 82,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 10:7",
+      "label": "1 S 10:7",
+      "ordinal": 7685,
+      "occurrence": 86,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 22:3",
+      "label": "1 S 22:3",
+      "ordinal": 7685,
+      "occurrence": 87,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 86:17",
+      "label": "ψ 86:17",
+      "ordinal": 7685,
+      "occurrence": 90,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 86:17",
+      "label": "ψ 86:17",
+      "ordinal": 7685,
+      "occurrence": 94,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 24:24",
+      "label": "2 Ch 24:24",
+      "ordinal": 7685,
+      "occurrence": 95,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 28:18",
+      "label": "1 S 28:18",
+      "ordinal": 7685,
+      "occurrence": 97,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Esther 1:15",
+      "label": "Est 1:15",
+      "ordinal": 7685,
+      "occurrence": 99,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 149:7",
+      "label": "ψ 149:7",
+      "ordinal": 7685,
+      "occurrence": 102,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 149:9",
+      "label": "9",
+      "ordinal": 7685,
+      "occurrence": 103,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 9:5",
+      "label": "ψ 9:5",
+      "ordinal": 7685,
+      "occurrence": 108,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 6:22",
+      "label": "Gn 6:22",
+      "ordinal": 7685,
+      "occurrence": 110,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 1:17",
+      "label": "Ex 1:17",
+      "ordinal": 7685,
+      "occurrence": 114,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 8:18",
+      "label": "Ez 8:18",
+      "ordinal": 7685,
+      "occurrence": 116,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 35:32",
+      "label": "35:32",
+      "ordinal": 7685,
+      "occurrence": 126,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 5:9",
+      "label": "Ex 5:9",
+      "ordinal": 7685,
+      "occurrence": 127,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Nehemiah 4:10",
+      "label": "Ne 4:10",
+      "ordinal": 7685,
+      "occurrence": 128,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 12:6",
+      "label": "1 S 12:6",
+      "ordinal": 7685,
+      "occurrence": 130,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 109:21",
+      "label": "ψ 109:21",
+      "ordinal": 7685,
+      "occurrence": 140,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 22:14",
+      "label": "Ez 22:14",
+      "ordinal": 7685,
+      "occurrence": 141,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Zephaniah 3:19",
+      "label": "Zp 3:19",
+      "ordinal": 7685,
+      "occurrence": 142,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jeremiah 18:23",
+      "label": "Je 18:23",
+      "ordinal": 7685,
+      "occurrence": 147,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Judges 1:24",
+      "label": "Ju 1:24",
+      "ordinal": 7685,
+      "occurrence": 154,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 19:2",
+      "label": "1 Ch 19:2",
+      "ordinal": 7685,
+      "occurrence": 159,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 109:16",
+      "label": "ψ 109:16",
+      "ordinal": 7685,
+      "occurrence": 161,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Joshua 2:14",
+      "label": "Jos 2:14",
+      "ordinal": 7685,
+      "occurrence": 162,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 47:29",
+      "label": "47:29",
+      "ordinal": 7685,
+      "occurrence": 167,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Deuteronomy 5:10",
+      "label": "Dt 5:10",
+      "ordinal": 7685,
+      "occurrence": 169,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 22:32",
+      "label": "ψ 22:32",
+      "ordinal": 7685,
+      "occurrence": 183,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Daniel 8:24",
+      "label": "24",
+      "ordinal": 7685,
+      "occurrence": 189,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 31:11",
+      "label": "Ez 31:11",
+      "ordinal": 7685,
+      "occurrence": 193,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 8:6",
+      "label": "Gn 8:6",
+      "ordinal": 7685,
+      "occurrence": 194,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 100:3",
+      "label": "ψ 100:3",
+      "ordinal": 7685,
+      "occurrence": 207,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 119:73",
+      "label": "119:73",
+      "ordinal": 7685,
+      "occurrence": 208,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Proverbs 14:31",
+      "label": "Pr 14:31",
+      "ordinal": 7685,
+      "occurrence": 214,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Proverbs 17:5",
+      "label": "17:5",
+      "ordinal": 7685,
+      "occurrence": 215,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Job 40:19",
+      "label": "Jb 40:19",
+      "ordinal": 7685,
+      "occurrence": 216,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Isaiah 51:13",
+      "label": "Is 51:13",
+      "ordinal": 7685,
+      "occurrence": 217,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Job 35:10",
+      "label": "Jb 35:10",
+      "ordinal": 7685,
+      "occurrence": 221,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Isaiah 54:5",
+      "label": "Is 54:5",
+      "ordinal": 7685,
+      "occurrence": 222,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 2:19",
+      "label": "1 S 2:19",
+      "ordinal": 7685,
+      "occurrence": 226,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Samuel 7:11",
+      "label": "2 S 7:11",
+      "ordinal": 7685,
+      "occurrence": 227,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 29:22",
+      "label": "Gn 29:22",
+      "ordinal": 7685,
+      "occurrence": 231,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Judges 14:10",
+      "label": "Ju 14:10",
+      "ordinal": 7685,
+      "occurrence": 232,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Deuteronomy 22:8",
+      "label": "Dt 22:8",
+      "ordinal": 7685,
+      "occurrence": 236,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Samuel 7:9",
+      "label": "2 S 7:9",
+      "ordinal": 7685,
+      "occurrence": 238,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 17:8",
+      "label": "1 Ch 17:8",
+      "ordinal": 7685,
+      "occurrence": 239,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 18:31",
+      "label": "Ez 18:31",
+      "ordinal": 7685,
+      "occurrence": 241,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Joshua 11:18",
+      "label": "Jos 11:18",
+      "ordinal": 7685,
+      "occurrence": 243,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 5:10",
+      "label": "1 Ch 5:10",
+      "ordinal": 7685,
+      "occurrence": 246,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 5:19",
+      "label": "19",
+      "ordinal": 7685,
+      "occurrence": 247,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 22:8",
+      "label": "1 Ch 22:8",
+      "ordinal": 7685,
+      "occurrence": 248,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 11:1",
+      "label": "2 Ch 11:1",
+      "ordinal": 7685,
+      "occurrence": 250,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Kings 18:31",
+      "label": "2 K 18:31",
+      "ordinal": 7685,
+      "occurrence": 254,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Song of Songs 3:10",
+      "label": "Ct 3:10",
+      "ordinal": 7685,
+      "occurrence": 261,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Numbers 11:8",
+      "label": "Nu 11:8",
+      "ordinal": 7685,
+      "occurrence": 266,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Numbers 17:3",
+      "label": "17:3",
+      "ordinal": 7685,
+      "occurrence": 267,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 39:9",
+      "label": "39:9",
+      "ordinal": 7685,
+      "occurrence": 274,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Hosea 2:10",
+      "label": "Ho 2:10",
+      "ordinal": 7685,
+      "occurrence": 275,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Song of Songs 3:9",
+      "label": "Ct 3:9",
+      "ordinal": 7685,
+      "occurrence": 283,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Job 14:9",
+      "label": "Jb 14:9",
+      "ordinal": 7685,
+      "occurrence": 296,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 25:21",
+      "label": "Lv 25:21",
+      "ordinal": 7685,
+      "occurrence": 298,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Habakkuk 3:17",
+      "label": "Hb 3:17",
+      "ordinal": 7685,
+      "occurrence": 299,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 41:47",
+      "label": "Gn 41:47",
+      "ordinal": 7685,
+      "occurrence": 300,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Samuel 12:4",
+      "label": "2 S 12:4",
+      "ordinal": 7685,
+      "occurrence": 310,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Kings 17:12",
+      "label": "1 K 17:12",
+      "ordinal": 7685,
+      "occurrence": 316,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 35:6",
+      "label": "Ez 35:6",
+      "ordinal": 7685,
+      "occurrence": 318,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jeremiah 33:18",
+      "label": "Je 33:18",
+      "ordinal": 7685,
+      "occurrence": 325,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 16:24",
+      "label": "Lv 16:24",
+      "ordinal": 7685,
+      "occurrence": 326,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 14:19",
+      "label": "Lv 14:19",
+      "ordinal": 7685,
+      "occurrence": 328,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 17:9",
+      "label": "Lv 17:9",
+      "ordinal": 7685,
+      "occurrence": 335,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 43:25",
+      "label": "Ez 43:25",
+      "ordinal": 7685,
+      "occurrence": 336,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 14:30",
+      "label": "Lv 14:30",
+      "ordinal": 7685,
+      "occurrence": 338,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 15:15",
+      "label": "15:15",
+      "ordinal": 7685,
+      "occurrence": 339,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 15:30",
+      "label": "30",
+      "ordinal": 7685,
+      "occurrence": 340,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 16:9",
+      "label": "16:9",
+      "ordinal": 7685,
+      "occurrence": 341,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 22:13",
+      "label": "Ez 22:13",
+      "ordinal": 7685,
+      "occurrence": 372,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 28:4",
+      "label": "28:4",
+      "ordinal": 7685,
+      "occurrence": 373,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 38:12",
+      "label": "38:12",
+      "ordinal": 7685,
+      "occurrence": 374,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 107:37",
+      "label": "ψ 107:37",
+      "ordinal": 7685,
+      "occurrence": 380,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Kings 13:33",
+      "label": "13:33",
+      "ordinal": 7685,
+      "occurrence": 382,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 118:24",
+      "label": "ψ 118:24",
+      "ordinal": 7685,
+      "occurrence": 387,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Kings 21:6",
+      "label": "2 K 21:6",
+      "ordinal": 7685,
+      "occurrence": 388,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Deuteronomy 18:11",
+      "label": "Dt 18:11",
+      "ordinal": 7685,
+      "occurrence": 390,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 11:13",
+      "label": "1 S 11:13",
+      "ordinal": 7685,
+      "occurrence": 392,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Samuel 17:23",
+      "label": "2 S 17:23",
+      "ordinal": 7685,
+      "occurrence": 401,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Esther 4:1",
+      "label": "Est 4:1",
+      "ordinal": 7685,
+      "occurrence": 414,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Isaiah 46:10",
+      "label": "Is 46:10",
+      "ordinal": 7685,
+      "occurrence": 420,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Samuel 17:23",
+      "label": "2 S 17:23",
+      "ordinal": 7685,
+      "occurrence": 429,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 34:7",
+      "label": "34:7",
+      "ordinal": 7685,
+      "occurrence": 443,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Esther 6:3",
+      "label": "Est 6:3",
+      "ordinal": 7685,
+      "occurrence": 458,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Esther 6:3",
+      "label": "3",
+      "ordinal": 7685,
+      "occurrence": 459,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Daniel 9:12",
+      "label": "Dn 9:12",
+      "ordinal": 7685,
+      "occurrence": 461,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jeremiah 3:16",
+      "label": "Je 3:16",
+      "ordinal": 7685,
+      "occurrence": 464,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 43:18",
+      "label": "Ez 43:18",
+      "ordinal": 7685,
+      "occurrence": 466,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 6:14",
+      "label": "Lv 6:14",
+      "ordinal": 7685,
+      "occurrence": 472,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 7:9",
+      "label": "7:9",
+      "ordinal": 7685,
+      "occurrence": 473,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 7:24",
+      "label": "Lv 7:24",
+      "ordinal": 7685,
+      "occurrence": 484,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 13:51",
+      "label": "13:51",
+      "ordinal": 7685,
+      "occurrence": 485,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 15:5",
+      "label": "Ez 15:5",
+      "ordinal": 7685,
+      "occurrence": 486,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 44:15",
+      "label": "Gn 44:15",
+      "ordinal": 7691,
+      "occurrence": 2,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Numbers 16:28",
+      "label": "Nu 16:28",
+      "ordinal": 7691,
+      "occurrence": 8,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Kings 13:11",
+      "label": "1 K 13:11",
+      "ordinal": 7691,
+      "occurrence": 9,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 44:15",
+      "label": "Gn 44:15",
+      "ordinal": 7691,
+      "occurrence": 12,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Micah 6:16",
+      "label": "Mi 6:16",
+      "ordinal": 7691,
+      "occurrence": 15,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Leviticus 18:3",
+      "label": "Lv 18:3",
+      "ordinal": 7691,
+      "occurrence": 16,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Lamentations 3:64",
+      "label": "La 3:64",
+      "ordinal": 7691,
+      "occurrence": 18,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Haggai 2:14",
+      "label": "Hg 2:14",
+      "ordinal": 7691,
+      "occurrence": 19,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezra 9:13",
+      "label": "Ezr 9:13",
+      "ordinal": 7691,
+      "occurrence": 22,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jeremiah 25:7",
+      "label": "7",
+      "ordinal": 7691,
+      "occurrence": 29,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Kings 16:7",
+      "label": "1 K 16:7",
+      "ordinal": 7691,
+      "occurrence": 32,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jonah 3:10",
+      "label": "Jon 3:10",
+      "ordinal": 7691,
+      "occurrence": 37,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 33:15",
+      "label": "ψ 33:15",
+      "ordinal": 7691,
+      "occurrence": 43,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 62:13",
+      "label": "62:13",
+      "ordinal": 7691,
+      "occurrence": 44,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ecclesiastes 12:14",
+      "label": "Ec 12:14",
+      "ordinal": 7691,
+      "occurrence": 45,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 5:29",
+      "label": "Gn 5:29",
+      "ordinal": 7691,
+      "occurrence": 48,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Haggai 2:17",
+      "label": "Hg 2:17",
+      "ordinal": 7691,
+      "occurrence": 50,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 5:13",
+      "label": "13",
+      "ordinal": 7691,
+      "occurrence": 52,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Isaiah 65:22",
+      "label": "Is 65:22",
+      "ordinal": 7691,
+      "occurrence": 55,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 23:28",
+      "label": "1 Ch 23:28",
+      "ordinal": 7691,
+      "occurrence": 58,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 47:3",
+      "label": "47:3",
+      "ordinal": 7691,
+      "occurrence": 61,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 25:2",
+      "label": "1 S 25:2",
+      "ordinal": 7691,
+      "occurrence": 63,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Isaiah 54:16",
+      "label": "Is 54:16",
+      "ordinal": 7691,
+      "occurrence": 64,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Job 1:10",
+      "label": "Jb 1:10",
+      "ordinal": 7691,
+      "occurrence": 78,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 33:4",
+      "label": "ψ 33:4",
+      "ordinal": 7691,
+      "occurrence": 90,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 28:5",
+      "label": "ψ 28:5",
+      "ordinal": 7691,
+      "occurrence": 92,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ecclesiastes 11:5",
+      "label": "11:5",
+      "ordinal": 7691,
+      "occurrence": 96,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 40:17",
+      "label": "Gn 40:17",
+      "ordinal": 7691,
+      "occurrence": 98,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 16:14",
+      "label": "2 Ch 16:14",
+      "ordinal": 7691,
+      "occurrence": 107,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Numbers 31:51",
+      "label": "Nu 31:51",
+      "ordinal": 7691,
+      "occurrence": 110,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Numbers 31:20",
+      "label": "20",
+      "ordinal": 7691,
+      "occurrence": 111,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 27:4",
+      "label": "Ex 27:4",
+      "ordinal": 7691,
+      "occurrence": 112,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 3:10",
+      "label": "2 Ch 3:10",
+      "ordinal": 7691,
+      "occurrence": 116,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 20:37",
+      "label": "2 Ch 20:37",
+      "ordinal": 7691,
+      "occurrence": 120,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 1:16",
+      "label": "Ez 1:16",
+      "ordinal": 7691,
+      "occurrence": 125,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezekiel 1:16",
+      "label": "16a",
+      "ordinal": 7691,
+      "occurrence": 126,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 115:4",
+      "label": "ψ 115:4",
+      "ordinal": 7691,
+      "occurrence": 133,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Hosea 14:4",
+      "label": "Ho 14:4",
+      "ordinal": 7691,
+      "occurrence": 136,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 8:4",
+      "label": "8:4",
+      "ordinal": 7691,
+      "occurrence": 153,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Psalms 8:7",
+      "label": "8:7",
+      "ordinal": 7691,
+      "occurrence": 156,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Job 14:15",
+      "label": "Jb 14:15",
+      "ordinal": 7691,
+      "occurrence": 157,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Isaiah 64:7",
+      "label": "64:7",
+      "ordinal": 7691,
+      "occurrence": 162,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Habakkuk 3:17",
+      "label": "Hb 3:17",
+      "ordinal": 7691,
+      "occurrence": 164,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Joshua 21:5",
+      "label": "21:5",
+      "ordinal": 7698,
+      "occurrence": 14,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Joshua 21:26",
+      "label": "26",
+      "ordinal": 7698,
+      "occurrence": 15,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Samuel 18:3",
+      "label": "2 S 18:3",
+      "ordinal": 7698,
+      "occurrence": 24,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Kings 13:7",
+      "label": "2 K 13:7",
+      "ordinal": 7698,
+      "occurrence": 27,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 17:17",
+      "label": "1 S 17:17",
+      "ordinal": 7698,
+      "occurrence": 28,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Joshua 17:5",
+      "label": "Jos 17:5",
+      "ordinal": 7698,
+      "occurrence": 33,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 30:24",
+      "label": "2 Ch 30:24",
+      "ordinal": 7698,
+      "occurrence": 41,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Amos 5:3",
+      "label": "Am 5:3",
+      "ordinal": 7698,
+      "occurrence": 43,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Samuel 18:11",
+      "label": "2 S 18:11",
+      "ordinal": 7698,
+      "occurrence": 48,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 27:12",
+      "label": "Ex 27:12",
+      "ordinal": 7698,
+      "occurrence": 52,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Samuel 25:38",
+      "label": "1 S 25:38",
+      "ordinal": 7698,
+      "occurrence": 55,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Judges 1:4",
+      "label": "Ju 1:4",
+      "ordinal": 7698,
+      "occurrence": 56,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 5:14",
+      "label": "Gn 5:14",
+      "ordinal": 7698,
+      "occurrence": 62,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Ezra 1:10",
+      "label": "1:10",
+      "ordinal": 7698,
+      "occurrence": 64,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Exodus 24:4",
+      "label": "Ex 24:4",
+      "ordinal": 7699,
+      "occurrence": 11,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Kings 18:13",
+      "label": "2 K 18:13",
+      "ordinal": 7699,
+      "occurrence": 20,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Hosea 3:2",
+      "label": "Ho 3:2",
+      "ordinal": 7699,
+      "occurrence": 21,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "II Chronicles 15:10",
+      "label": "2 Ch 15:10",
+      "ordinal": 7699,
+      "occurrence": 27,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 7:11",
+      "label": "1 Ch 7:11",
+      "ordinal": 7699,
+      "occurrence": 31,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Genesis 7:11",
+      "label": "Gn 7:11",
+      "ordinal": 7699,
+      "occurrence": 32,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 25:25",
+      "label": "25:25",
+      "ordinal": 7699,
+      "occurrence": 38,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Kings 15:1",
+      "label": "1 K 15:1",
+      "ordinal": 7699,
+      "occurrence": 40,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Chronicles 25:26",
+      "label": "25:26",
+      "ordinal": 7699,
+      "occurrence": 43,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jeremiah 52:12",
+      "label": "Je 52:12",
+      "ordinal": 7699,
+      "occurrence": 47,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "I Kings 15:1",
+      "label": "15:1",
+      "ordinal": 7699,
+      "occurrence": 55,
+      "status": "RECUPERACAO_PENDENTE"
+    },
+    {
+      "ref": "Jeremiah 52:12",
+      "label": "Je 52:12",
+      "ordinal": 7699,
+      "occurrence": 66,
+      "status": "RECUPERACAO_PENDENTE"
+    }
+  ],
+  "counts": {
+    "new_recovered": 45,
+    "remaining_recovery": 191,
+    "global_recovered": 1490,
+    "global_pending_collation": 553
+  }
+}

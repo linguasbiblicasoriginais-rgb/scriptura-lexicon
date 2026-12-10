@@ -1,0 +1,194 @@
+{
+  "module": 77,
+  "base_editorial": "217e0a37bb0b58f637f48b3a061581a8e6e0f72f",
+  "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
+  "uxlc_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "method": "Reutilização documental de texto integral do versículo em censos históricos existentes: referência literal idêntica, caminho canônico, SHA do capítulo idêntico na árvore protegida e SHA do relatório confirmado. Não é nova leitura direta do capítulo nem colação contextual. Exclusão das ocorrências recuperadas anteriormente.",
+  "sources": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07601-07620-censo-consolidado.json",
+      "sha": "5b2f742b446646b0ff7c0da0c9c40cf0f2ee79b2",
+      "usable": 198
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07621-07640-censo-consolidado.json",
+      "sha": "ebfbcd50913cbda13198f557a549e9010adbd4b4",
+      "usable": 246
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07641-07660-censo-consolidado.json",
+      "sha": "7996fb82cb10c3989a39bcf2415236b53b906226",
+      "usable": 144
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-10-07661-07680-censo-consolidado.json",
+      "sha": "9dbd46d672437a144d3abce0d1ff23e6f9f32e9a",
+      "usable": 152
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-03-censo-06581-06600.json",
+      "sha": "fe3a5adc599b5cd593344df02aeaf145b3230603",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-09-07361-07380-inventario-censo.json",
+      "sha": "93d7f9b200ba2347afb7a4a0a2e39243be719561",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-03-censo-06521-06540.json",
+      "sha": "412e39721c417d521398aaba92f3f97058059083",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-03-censo-06681-06700-consolidado.json",
+      "sha": "4e1f9ef6c51045ebea3576786f2fa35d72551fef",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-03-censo-06621-06640-consolidado.json",
+      "sha": "b97aabd8fa2b0e1b9f112ca29d45ce200081047a",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-03-censo-06641-06660-consolidado.json",
+      "sha": "d0846283acd4519732ac3c5e85d33fd5ab3435f6",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-05-censo-06881-06900.json",
+      "sha": "95980e42a6399364b334bcc6ec38ad56b46e5620",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-04-censo-06861-06880.json",
+      "sha": "e3478faef248d81f1fb7b67452a4178c2c10bb62",
+      "usable": 0
+    }
+  ],
+  "records": [
+    {
+      "ref": "Deuteronomy 9:13",
+      "label": "Dt 9:13",
+      "ordinal": 7685,
+      "occurrence": 63,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-deuteronomy-9.js",
+      "blob": "105e375b70d57e1965702dde1df17ef16e9e1226",
+      "verseText": "וַיֹּ֥אמֶר יְהוָ֖ה אֵלַ֣י לֵאמֹ֑ר רָאִ֙יתִי֙ אֶת־הָעָ֣ם הַזֶּ֔ה וְהִנֵּ֥ה עַם־קְשֵׁה־עֹ֖רֶף הֽוּא׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07641-07660-censo-consolidado.json",
+      "evidenceBlob": "7996fb82cb10c3989a39bcf2415236b53b906226",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Samuel 14:6",
+      "label": "1 S 14:6",
+      "ordinal": 7685,
+      "occurrence": 119,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-samuel-14.js",
+      "blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "verseText": "וַיֹּ֨אמֶר יְהוֹנָתָ֜ן אֶל־הַנַּ֣עַר ׀ נֹשֵׂ֣א כֵלָ֗יו לְכָה֙ וְנַעְבְּרָ֗ה אֶל־מַצַּב֙ הָעֲרֵלִ֣ים הָאֵ֔לֶּה אוּלַ֛י יַעֲשֶׂ֥ה יְהוָ֖ה לָ֑נוּ כִּ֣י אֵ֤ין לַֽיהוָה֙ מַעְצ֔וֹר לְהוֹשִׁ֥יעַ בְּרַ֖ב א֥וֹ בִמְעָֽט׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07641-07660-censo-consolidado.json",
+      "evidenceBlob": "7996fb82cb10c3989a39bcf2415236b53b906226",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Ezekiel 4:9",
+      "label": "Ez 4:9",
+      "ordinal": 7685,
+      "occurrence": 280,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezekiel-4.js",
+      "blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+      "verseText": "וְאַתָּ֣ה קַח־לְךָ֡ חִטִּ֡ין וּ֠שְׂעֹרִים וּפ֨וֹל וַעֲדָשִׁ֜ים וְדֹ֣חַן וְכֻסְּמִ֗ים וְנָתַתָּ֤ה אוֹתָם֙ בִּכְלִ֣י אֶחָ֔ד וְעָשִׂ֧יתָ אוֹתָ֛ם לְךָ֖ לְלָ֑חֶם מִסְפַּ֨ר הַיָּמִ֜ים אֲשֶׁר־אַתָּ֣ה ׀ שׁוֹכֵ֣ב עַֽל־צִדְּךָ֗ שְׁלֹשׁ־מֵא֧וֹת וְתִשְׁעִ֛ים י֖וֹם תֹּאכֲלֶֽנּוּ׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07641-07660-censo-consolidado.json",
+      "evidenceBlob": "7996fb82cb10c3989a39bcf2415236b53b906226",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Joshua 5:10",
+      "label": "Jos 5:10",
+      "ordinal": 7685,
+      "occurrence": 355,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-joshua-5.js",
+      "blob": "3a0b80e6c15cab43911c289584ae21be87caf0fd",
+      "verseText": "וַיַּחֲנ֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל בַּגִּלְגָּ֑ל וַיַּעֲשׂ֣וּ אֶת־הַפֶּ֡סַח בְּאַרְבָּעָה֩ עָשָׂ֨ר י֥וֹם לַחֹ֛דֶשׁ בָּעֶ֖רֶב בְּעַֽרְב֥וֹת יְרִיחֽוֹ׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07601-07620-censo-consolidado.json",
+      "evidenceBlob": "5b2f742b446646b0ff7c0da0c9c40cf0f2ee79b2",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Isaiah 15:7",
+      "label": "Is 15:7",
+      "ordinal": 7685,
+      "occurrence": 368,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-isaiah-15.js",
+      "blob": "70651b865b004250aaa1728b94bfc1a8666b1dfe",
+      "verseText": "עַל־כֵּ֖ן יִתְרָ֣ה עָשָׂ֑ה וּפְקֻדָּתָ֔ם עַ֛ל נַ֥חַל הָעֲרָבִ֖ים יִשָּׂאֽוּם׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07621-07640-censo-consolidado.json",
+      "evidenceBlob": "ebfbcd50913cbda13198f557a549e9010adbd4b4",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "II Chronicles 32:30",
+      "label": "2 Ch 32:30",
+      "ordinal": 7691,
+      "occurrence": 77,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-2-chronicles-32.js",
+      "blob": "00445897b1e99f263a0623b0544fcfd474aa3f58",
+      "verseText": "וְה֣וּא יְחִזְקִיָּ֗הוּ סָתַם֙ אֶת־מוֹצָ֞א מֵימֵ֤י גִיחוֹן֙ הָֽעֶלְי֔וֹן וַֽיַּישְּׁרֵ֥ם לְמַֽטָּה־מַּעְרָ֖בָה לְעִ֣יר דָּוִ֑יד וַיַּצְלַ֥ח יְחִזְקִיָּ֖הוּ בְּכָֽל־מַעֲשֵֽׂהוּ׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07601-07620-censo-consolidado.json",
+      "evidenceBlob": "5b2f742b446646b0ff7c0da0c9c40cf0f2ee79b2",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Samuel 17:18",
+      "label": "1 S 17:18",
+      "ordinal": 7698,
+      "occurrence": 5,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-samuel-17.js",
+      "blob": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "verseText": "וְ֠אֵת עֲשֶׂ֜רֶת חֲרִצֵ֤י הֶֽחָלָב֙ הָאֵ֔לֶּה תָּבִ֖יא לְשַׂר־הָאָ֑לֶף וְאֶת־אַחֶ֙יךָ֙ תִּפְקֹ֣ד לְשָׁל֔וֹם וְאֶת־עֲרֻבָּתָ֖ם תִּקָּֽח׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07601-07620-censo-consolidado.json",
+      "evidenceBlob": "5b2f742b446646b0ff7c0da0c9c40cf0f2ee79b2",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Haggai 2:16",
+      "label": "Hg 2:16",
+      "ordinal": 7698,
+      "occurrence": 49,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-haggai-2.js",
+      "blob": "49f56ab05ec815c0cc0be10cc59cf5c6331797a4",
+      "verseText": "מִֽהְיוֹתָ֥ם בָּא֙ אֶל־עֲרֵמַ֣ת עֶשְׂרִ֔ים וְהָיְתָ֖ה עֲשָׂרָ֑ה בָּ֣א אֶל־הַיֶּ֗קֶב לַחְשֹׂף֙ חֲמִשִּׁ֣ים פּוּרָ֔ה וְהָיְתָ֖ה עֶשְׂרִֽים׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07641-07660-censo-consolidado.json",
+      "evidenceBlob": "7996fb82cb10c3989a39bcf2415236b53b906226",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Judges 17:10",
+      "label": "Ju 17:10",
+      "ordinal": 7698,
+      "occurrence": 57,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-judges-17.js",
+      "blob": "6a593bc13e968140f6bf6a21d40671afebc514a1",
+      "verseText": "וַיֹּאמֶר֩ ל֨וֹ מִיכָ֜ה שְׁבָ֣ה עִמָּדִ֗י וֶֽהְיֵה־לִי֮ לְאָ֣ב וּלְכֹהֵן֒ וְאָנֹכִ֨י אֶֽתֶּן־לְךָ֜ עֲשֶׂ֤רֶת כֶּ֙סֶף֙ לַיָּמִ֔ים וְעֵ֥רֶךְ בְּגָדִ֖ים וּמִחְיָתֶ֑ךָ וַיֵּ֖לֶךְ הַלֵּוִֽי׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-10-07621-07640-censo-consolidado.json",
+      "evidenceBlob": "ebfbcd50913cbda13198f557a549e9010adbd4b4",
+      "chapterRecovered": false
+    }
+  ],
+  "counts": {
+    "new_recovered": 9,
+    "remaining_recovery": 496,
+    "global_recovered": 1185,
+    "global_pending_collation": 248
+  }
+}

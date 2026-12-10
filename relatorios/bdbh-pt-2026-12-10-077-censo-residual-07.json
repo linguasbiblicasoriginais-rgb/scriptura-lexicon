@@ -1,0 +1,189 @@
+{
+  "module": 77,
+  "base_editorial": "b0abc01d194d9821ca3dae8c75d08121a2b631c6",
+  "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
+  "uxlc_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "method": "Recuperação por reutilização documental de censos históricos: referência e caminho idênticos, SHA do capítulo e relatório confrontados na árvore, texto hebraico recuperado do campo textual da referência ou chave do versículo. Não é colação contextual nem nova leitura direta. Excluídas ocorrências dos censos 01–06.",
+  "sources": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-04-censo-06721-06740.json",
+      "sha": "9ef8b43d742d343400e0640ff1059b7830617d6b",
+      "usable": 174
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360-uxlc-4.json",
+      "sha": "793ffa6c7c0ea47fb4658818fd4c98a480c2951b",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340-uxlc-1.json",
+      "sha": "8ed789d9b3e2aa85e0b8b8e41172e3530d17f6ac",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-03-censo-06601-06620.json",
+      "sha": "b9f885d7fad60a4a55e1b9863407f76887563ae9",
+      "usable": 234
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-07-censo-06908.json",
+      "sha": "f2e2b6eabfbdda5cb629bed36db0792f5943beae",
+      "usable": 241
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-02-ordinais-06461-06480-uxlc-censo.json",
+      "sha": "d92c48e76aa6daf00d4a470ecf088417d0e03d1a",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-01-ordinais-06341-06360-uxlc-2.json",
+      "sha": "e05c96be914b0c6ff7e1591429fe8500953b2ca1",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340-uxlc-7.json",
+      "sha": "0db8980d2b4130bf632d33af7a6031204d34b081",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340-uxlc-4.json",
+      "sha": "3f53310ec9381c8d6e48e34d045a40d051f9367d",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-01-ordinais-06321-06340-uxlc-6.json",
+      "sha": "8470744bf866bb00ce29ded3d16ebe292b2f15da",
+      "usable": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-01-ordinais-06361-06380-uxlc-3.json",
+      "sha": "f9c488e85bd936599b68530ef65a6e4ba1763cfe",
+      "usable": 0
+    }
+  ],
+  "records": [
+    {
+      "ref": "Ezekiel 29:20",
+      "label": "Ez 29:20",
+      "ordinal": 7685,
+      "occurrence": 120,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-ezekiel-29.js",
+      "blob": "7e7f33badaae873d74e22cc3d6a5770283d2c40d",
+      "verseText": "פְּעֻלָּתוֹ֙ אֲשֶׁר־עָ֣בַד בָּ֔הּ נָתַ֥תִּי ל֖וֹ אֶת־אֶ֣רֶץ מִצְרָ֑יִם אֲשֶׁר֙ עָ֣שׂוּ לִ֔י נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-07-censo-06908.json",
+      "evidenceBlob": "f2e2b6eabfbdda5cb629bed36db0792f5943beae",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Exodus 27:3",
+      "label": "Ex 27:3",
+      "ordinal": 7685,
+      "occurrence": 277,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-exodus-27.js",
+      "blob": "efe589d9e7464376aa4f2e0106beacd28d9b9d17",
+      "verseText": "וְעָשִׂ֤יתָ סִּֽירֹתָיו֙ לְדַשְּׁנ֔וֹ וְיָעָיו֙ וּמִזְרְקֹתָ֔יו וּמִזְלְגֹתָ֖יו וּמַחְתֹּתָ֑יו לְכָל־כֵּלָ֖יו תַּעֲשֶׂ֥ה נְחֹֽשֶׁת׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-04-censo-06721-06740.json",
+      "evidenceBlob": "9ef8b43d742d343400e0640ff1059b7830617d6b",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "I Samuel 25:18",
+      "label": "1 S 25:18",
+      "ordinal": 7685,
+      "occurrence": 309,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-1-samuel-25.js",
+      "blob": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "verseText": "וַתְּמַהֵ֣ר אֲבִיגַ֡יִל וַתִּקַּח֩ מָאתַ֨יִם לֶ֜חֶם וּשְׁנַ֣יִם נִבְלֵי־יַ֗יִן וְחָמֵ֨שׁ צֹ֤אן עֲשׂוּיֹת֙ וְחָמֵ֤שׁ סְאִים֙ קָלִ֔י וּמֵאָ֥ה צִמֻּקִ֖ים וּמָאתַ֣יִם דְּבֵלִ֑ים וַתָּ֖שֶׂם עַל־הַחֲמֹרִֽים׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-03-censo-06601-06620.json",
+      "evidenceBlob": "b9f885d7fad60a4a55e1b9863407f76887563ae9",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Numbers 28:6",
+      "label": "Nu 28:6",
+      "ordinal": 7685,
+      "occurrence": 386,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-numbers-28.js",
+      "blob": "e35eac2d21ceef0157e2981186f312e6623a2888",
+      "verseText": "עֹלַ֖ת תָּמִ֑יד הָעֲשֻׂיָה֙ בְּהַ֣ר סִינַ֔י לְרֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֖ה לַֽיהוָֽה׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-04-censo-06721-06740.json",
+      "evidenceBlob": "9ef8b43d742d343400e0640ff1059b7830617d6b",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Numbers 4:26",
+      "label": "Nu 4:26",
+      "ordinal": 7685,
+      "occurrence": 468,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-numbers-4.js",
+      "blob": "53c0d3feac0850a364f34bca25620f22f2ff2a55",
+      "verseText": "וְאֵת֩ קַלְעֵ֨י הֶֽחָצֵ֜ר וְאֶת־מָסַ֣ךְ ׀ פֶּ֣תַח ׀ שַׁ֣עַר הֶחָצֵ֗ר אֲשֶׁ֨ר עַל־הַמִּשְׁכָּ֤ן וְעַל־הַמִּזְבֵּ֙חַ֙ סָבִ֔יב וְאֵת֙ מֵֽיתְרֵיהֶ֔ם וְאֶֽת־כָּל־כְּלֵ֖י עֲבֹדָתָ֑ם וְאֵ֨ת כָּל־אֲשֶׁ֧ר יֵעָשֶׂ֛ה לָהֶ֖ם וְעָבָֽדוּ׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-07-censo-06908.json",
+      "evidenceBlob": "f2e2b6eabfbdda5cb629bed36db0792f5943beae",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Jeremiah 25:6",
+      "label": "Je 25:6",
+      "ordinal": 7691,
+      "occurrence": 28,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-jeremiah-25.js",
+      "blob": "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
+      "verseText": "וְאַל־תֵּלְכ֗וּ אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים לְעָבְדָ֖ם וּלְהִשְׁתַּחֲוֺ֣ת לָהֶ֑ם וְלֹֽא־תַכְעִ֤יסוּ אוֹתִי֙ בְּמַעֲשֵׂ֣ה יְדֵיכֶ֔ם וְלֹ֥א אָרַ֖ע לָכֶֽם׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-07-censo-06908.json",
+      "evidenceBlob": "f2e2b6eabfbdda5cb629bed36db0792f5943beae",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Jeremiah 25:14",
+      "label": "Je 25:14",
+      "ordinal": 7691,
+      "occurrence": 46,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-jeremiah-25.js",
+      "blob": "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
+      "verseText": "כִּ֣י עָֽבְדוּ־בָ֤ם גַּם־הֵ֙מָּה֙ גּוֹיִ֣ם רַבִּ֔ים וּמְלָכִ֖ים גְּדוֹלִ֑ים וְשִׁלַּמְתִּ֥י לָהֶ֛ם כְּפָעֳלָ֖ם וּכְמַעֲשֵׂ֥ה יְדֵיהֶֽם׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-07-censo-06908.json",
+      "evidenceBlob": "f2e2b6eabfbdda5cb629bed36db0792f5943beae",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Genesis 31:41",
+      "label": "Gn 31:41",
+      "ordinal": 7699,
+      "occurrence": 19,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-genesis-31.js",
+      "blob": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+      "verseText": "זֶה־לִּ֞י עֶשְׂרִ֣ים שָׁנָה֮ בְּבֵיתֶךָ֒ עֲבַדְתִּ֜יךָ אַרְבַּֽע־עֶשְׂרֵ֤ה שָׁנָה֙ בִּשְׁתֵּ֣י בְנֹתֶ֔יךָ וְשֵׁ֥שׁ שָׁנִ֖ים בְּצֹאנֶ֑ךָ וַתַּחֲלֵ֥ף אֶת־מַשְׂכֻּרְתִּ֖י עֲשֶׂ֥רֶת מֹנִֽים׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-07-censo-06908.json",
+      "evidenceBlob": "f2e2b6eabfbdda5cb629bed36db0792f5943beae",
+      "chapterRecovered": false
+    },
+    {
+      "ref": "Exodus 16:1",
+      "label": "Ex 16:1",
+      "ordinal": 7699,
+      "occurrence": 22,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "path": "scriptures/texts/uxlc-exodus-16.js",
+      "blob": "6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0",
+      "verseText": "וַיִּסְעוּ֙ מֵֽאֵילִ֔ם וַיָּבֹ֜אוּ כָּל־עֲדַ֤ת בְּנֵֽי־יִשְׂרָאֵל֙ אֶל־מִדְבַּר־סִ֔ין אֲשֶׁ֥ר בֵּין־אֵילִ֖ם וּבֵ֣ין סִינָ֑י בַּחֲמִשָּׁ֨ה עָשָׂ֥ר יוֹם֙ לַחֹ֣דֶשׁ הַשֵּׁנִ֔י לְצֵאתָ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃",
+      "evidenceReport": "relatorios/bdbh-pt-2026-12-04-censo-06721-06740.json",
+      "evidenceBlob": "9ef8b43d742d343400e0640ff1059b7830617d6b",
+      "chapterRecovered": false
+    }
+  ],
+  "counts": {
+    "new_recovered": 9,
+    "remaining_recovery": 420,
+    "global_recovered": 1261,
+    "global_pending_collation": 324
+  }
+}
