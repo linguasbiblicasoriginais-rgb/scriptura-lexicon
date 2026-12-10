@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7140,
+  "fully_collated": 7154,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 077 sublote 1 publicado na origem com 14 admissões e 6 retenções; produção permanece no módulo 076 (7126).",
+  "publication_note": "Módulo 077 sublotes 1–2 publicados na origem com 28 admissões e 12 retenções; produção permanece no módulo 076 (7126).",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
-  "last_working_commit_parent": "3ec0e8382f20dac9372e91961ac5ca6564c81b96",
-  "last_round_status": "MODULO_077_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
-  "registered_translation_records": 7140,
-  "editorially_collated": 7140,
-  "validated_statically": 7140,
+  "last_working_commit_parent": "6f47bd2bc5ac93b5b97bb15b4c81f0fdd6b7fd5b",
+  "last_round_status": "MODULO_077_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
+  "registered_translation_records": 7154,
+  "editorially_collated": 7154,
+  "validated_statically": 7154,
   "last_round_source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
-  "last_round_parent_head": "3ec0e8382f20dac9372e91961ac5ca6564c81b96",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
-  "last_completed_ordinal": 7620,
-  "last_completed_ref": "BDB, עֹרֵב",
+  "last_round_parent_head": "6f47bd2bc5ac93b5b97bb15b4c81f0fdd6b7fd5b",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07621-07640-admissao.json",
+  "last_completed_ordinal": 7640,
+  "last_completed_ref": "BDB, ערל",
   "last_round_translated_count": 14,
-  "last_round_verified_scope": "20 decisões, 14 admissões, 6 retenções; 214 ocorrências bíblicas recuperadas e 9 remissões localizadas.",
+  "last_round_verified_scope": "20 decisões, 14 admissões, 6 retenções; 250 ocorrências bíblicas recuperadas e 10 remissões localizadas.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7621,
+  "next_actionable_ordinal": 7641,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3870,6 +3870,60 @@
       "evidence": "relatorios/bdbh-pt-2026-12-10-07601-07620-admissao.json",
       "draft": "relatorios/bdbh-pt-2026-12-10-07601-07620-rascunhos-revisados.json",
       "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7621,
+      "ref": "BDB, עֲרָבָה²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Marcador bibliográfico de edição (4), não referência bíblica. Marcador bibliográfico de edição (4), não referência bíblica.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07621-07640-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7624,
+      "ref": "BDB, עֲרָד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "16 1/2 expressa distância em milhas, não versículo.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07621-07640-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7628,
+      "ref": "BDB, עֶרְוָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Ex 20:23 aponta para UXLC 20:20; forma em 20:26. Rótulo Ex 20:23 aponta para UXLC 20:20; forma em 20:26. Numeração alternativa 26 aponta para UXLC 20:23; forma em 20:26.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07621-07640-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7634,
+      "ref": "BDB, עָרַךְ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Numeração alternativa de 1Cr 12:37 aponta para ocorrência distinta em 12:36. Numeração alternativa de 1Cr 12:34 aponta para 12:33 sem forma. Numeração alternativa de 1Cr 12:36 aponta para 12:35 sem forma. Numeração alternativa de 1Cr 12:9 aponta para 12:8 sem forma.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07621-07640-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7635,
+      "ref": "BDB, עֵ֫רֶךְ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo 23 aponta para Lv 27:3; expressão מכסת הערכך em 27:23.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07621-07640-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
+    },
+    {
+      "ordinal": 7638,
+      "ref": "BDB, מַעֲרָכָה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Sm 17:28 não contém o lema citado; requer fac-símile. Numeração alternativa de 1Cr 12:39 aponta para 12:38 sem lema.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07621-07640-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
+      "draft_status": "RASCUNHO_RETIDO_SEM_CERTIFICACAO_INTEGRAL"
     }
   ],
   "last_confirmed_integration": {
@@ -3880,7 +3934,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7126
   },
-  "next_actionable_ref": "BDB, עֲרָבָה²",
+  "next_actionable_ref": "BDB, עָרְלָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -9897,7 +9951,7 @@
     "certification_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-076.md"
   },
   "partial_module_077": {
-    "status": "MODULO_077_SUBLOTE_1_PUBLICADO_ORIGEM_COM_RETENCOES",
+    "status": "MODULO_077_SUBLOTE_2_PUBLICADO_ORIGEM_COM_RETENCOES",
     "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
     "range": [
       7601,
@@ -10002,8 +10056,8 @@
       "limits": "Seis rascunhos retidos sem certificação de integralidade; fac-símile e DOM não testados; auditoria atômica pendente. Regressão JS realizada executando fonte, formatador e overlay, não build integral."
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
-    "next_actionable_ordinal": 7621,
-    "limits": "Sublote 1 encerrado editorialmente; 6 retidos sem certificação integral; 4 sublotes pendentes. Sem integração do módulo 077.",
+    "next_actionable_ordinal": 7641,
+    "limits": "Sublotes 1–2 encerrados editorialmente; 12 retidos sem certificação integral; 3 sublotes pendentes. Sem integração do módulo 077.",
     "previous_preparation": {
       "range": [
         7601,
@@ -10032,16 +10086,142 @@
         7620
       ]
     },
-    "admitted": 14,
+    "admitted": 28,
     "held": [
       7601,
       7604,
       7606,
       7613,
       7616,
-      7618
+      7618,
+      7621,
+      7624,
+      7628,
+      7634,
+      7635,
+      7638
     ],
-    "last_processed_ordinal": 7620,
-    "next_actionable_ref": "BDB, עֲרָבָה²"
+    "last_processed_ordinal": 7640,
+    "next_actionable_ref": "BDB, עָרְלָה",
+    "second_sublot": {
+      "range": [
+        7621,
+        7640
+      ],
+      "status": "CONCLUIDO_COM_RETENCOES",
+      "identified": 20,
+      "prepared": 20,
+      "admitted": 14,
+      "admitted_ordinals": [
+        7622,
+        7623,
+        7625,
+        7626,
+        7627,
+        7629,
+        7630,
+        7631,
+        7632,
+        7633,
+        7636,
+        7637,
+        7639,
+        7640
+      ],
+      "held": [
+        7621,
+        7624,
+        7628,
+        7634,
+        7635,
+        7638
+      ],
+      "pending_ordinals": [],
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07621-07640-rascunhos-revisados.json",
+      "draft_blob": "c085149295474d29e5efad5b3f04db5b24f8ae2b",
+      "census": "relatorios/bdbh-pt-2026-12-10-07621-07640-censo-consolidado.json",
+      "census_blob": "ebfbcd50913cbda13198f557a549e9010adbd4b4",
+      "census_expected": 250,
+      "census_recovered": 250,
+      "census_pending": 0,
+      "lexical_expected": 10,
+      "lexical_located": 10,
+      "lexical_compatible": 10,
+      "report": "relatorios/bdbh-pt-2026-12-10-07621-07640-admissao.json",
+      "report_blob": "d432e2fd01849546a8d591f5942082307ffd22e3",
+      "overlay_blob": "dac52e8fdcf439725f301101f3fa66faf4ffb8d0",
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "changed": 28,
+        "unchanged": 72,
+        "changedOrdinals": [
+          7602,
+          7603,
+          7605,
+          7607,
+          7608,
+          7609,
+          7610,
+          7611,
+          7612,
+          7614,
+          7615,
+          7617,
+          7619,
+          7620,
+          7622,
+          7623,
+          7625,
+          7626,
+          7627,
+          7629,
+          7630,
+          7631,
+          7632,
+          7633,
+          7636,
+          7637,
+          7639,
+          7640
+        ],
+        "rowChanged": [
+          7602,
+          7603,
+          7605,
+          7607,
+          7608,
+          7609,
+          7610,
+          7611,
+          7612,
+          7614,
+          7615,
+          7617,
+          7619,
+          7620,
+          7622,
+          7623,
+          7625,
+          7626,
+          7627,
+          7629,
+          7630,
+          7631,
+          7632,
+          7633,
+          7636,
+          7637,
+          7639,
+          7640
+        ],
+        "sourceRecordsIdentical": true,
+        "englishDuplications": 0,
+        "brokenLinks": 0,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+      },
+      "limits": "Seis rascunhos retidos sem certificação integral. Teste JS fonte/formatador/overlay, sem build integral, DOM ou auditoria atômica. Manifesto inalterado. Detector inicial de href relativo também capturava data-bdbh-source-href; seletor corrigido para atributo href efetivo, sem alteração do formatador."
+    }
   }
 }
