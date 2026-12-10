@@ -1,0 +1,313 @@
+{
+  "module": 75,
+  "range": [
+    7401,
+    7420
+  ],
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "parent_head": "663f3ecadc9a096b82afae713c939a016a035d2b",
+  "status": "SUBLOTE_01_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "admitted": [
+    7401,
+    7404,
+    7405,
+    7406,
+    7407,
+    7408,
+    7409,
+    7410,
+    7411,
+    7412,
+    7413,
+    7414,
+    7415,
+    7416,
+    7417,
+    7418,
+    7419,
+    7420
+  ],
+  "held": [
+    {
+      "ordinal": 7402,
+      "ref": "BDB, עָמֹק",
+      "reason": "Fonte digital truncada, termina em [emêḳu; sem tradução integral."
+    },
+    {
+      "ordinal": 7403,
+      "ref": "BDB, עֵ֫מֶק",
+      "reason": "Divergência documental Jr 14.17 por Gn 14.17; remissão residual יְהוֹשָׁפָט; tabela protegida intacta.",
+      "draft_blob": "9e8a8feaa0ffe3eff9f1ac3c33f6e3b2af484ecf"
+    }
+  ],
+  "pending": [],
+  "census_blob": "9e766f203e21f2e18a80303b9504e362cc74365e",
+  "records": [
+    {
+      "ordinal": 7401,
+      "ref": "BDB, עַמְעָד",
+      "note": "Topônimo em Aser; três testemunhos gregos preservados.",
+      "revision": [
+        {
+          "before": "n. pr. de lugar",
+          "after": "n. próp. loc."
+        }
+      ],
+      "tags": 8,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7404,
+      "ref": "BDB, עֹ֫מֶק",
+      "note": "Gênero masculino conjectural; profundidade e construto plural do Sheol.",
+      "revision": [
+        {
+          "before": "cstr.",
+          "after": "constr."
+        }
+      ],
+      "tags": 18,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7405,
+      "ref": "BDB, עָמֵק",
+      "note": "Adjetivo; fala ininteligível; remissão a 7404.",
+      "revision": [
+        {
+          "before": "cstr.",
+          "after": "constr."
+        }
+      ],
+      "tags": 22,
+      "anchors": 5
+    },
+    {
+      "ordinal": 7406,
+      "ref": "BDB, עָמֹק²",
+      "note": "Dois sentidos, flexões, sete ocorrências em Lv 13; variantes Baer e van d. H.",
+      "revision": [],
+      "tags": 62,
+      "anchors": 11
+    },
+    {
+      "ordinal": 7407,
+      "ref": "BDB, עָמוֹק",
+      "note": "Nome masculino de sacerdote; duas referências.",
+      "revision": [
+        {
+          "before": "n. pr. m.",
+          "after": "n. próp. m."
+        }
+      ],
+      "tags": 10,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7408,
+      "ref": "BDB, מַעֲמַקִּים²",
+      "note": "Plural, absoluto e construto; usos literal e figurado.",
+      "revision": [
+        {
+          "before": "cstr.",
+          "after": "constr."
+        }
+      ],
+      "tags": 22,
+      "anchors": 5
+    },
+    {
+      "ordinal": 7409,
+      "ref": "BDB, עמר",
+      "note": "Raiz I; hipótese árabe e paralelos hebraicos/targúmicos.",
+      "revision": [
+        {
+          "before": "√ dos seguintes; sentido duvidoso, talvez relacionada ao árabe",
+          "after": "√ dos artigos seguintes; sentido duvidoso; talvez relacionada ao árabe"
+        },
+        {
+          "before": "hebraico tardio",
+          "after": "hebraico pós-bíblico"
+        }
+      ],
+      "tags": 26,
+      "anchors": 0
+    },
+    {
+      "ordinal": 7410,
+      "ref": "BDB, עֹ֫מֶר",
+      "note": "Feixe, leira; controvérsia Wetzstein/Vogelstein; acepções e referências.",
+      "revision": [
+        {
+          "before": "cstr. v ",
+          "after": "constr. v. "
+        },
+        {
+          "before": "<strong>contra</strong> ele Vogelstein",
+          "after": "<strong>em oposição a</strong> ele, Vogelstein"
+        }
+      ],
+      "tags": 44,
+      "anchors": 9
+    },
+    {
+      "ordinal": 7411,
+      "ref": "BDB, עֹ֫מֶר²",
+      "note": "Medida e quantidade; relação obscura com I; testemunhos árabe e grego.",
+      "revision": [
+        {
+          "before": "relação com i.",
+          "after": "relação com I."
+        },
+        {
+          "before": " v <a",
+          "after": " v. <a"
+        }
+      ],
+      "tags": 36,
+      "anchors": 8
+    },
+    {
+      "ordinal": 7412,
+      "ref": "BDB, עָמִיר",
+      "note": "Leira, leitura conjectural de Vogelstein e paralelo siríaco.",
+      "revision": [
+        {
+          "before": "(sobre carro)",
+          "after": "(sobre um carro)"
+        }
+      ],
+      "tags": 34,
+      "anchors": 5
+    },
+    {
+      "ordinal": 7413,
+      "ref": "BDB, עִמֵּר",
+      "note": "Piel denominativo, particípio e comparação.",
+      "revision": [
+        {
+          "before": "hebraico tardio id., assim",
+          "after": "hebraico pós-bíblico, id.; assim também"
+        }
+      ],
+      "tags": 18,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7414,
+      "ref": "BDB, עָמַר",
+      "note": "Hitpael, regência ב, comparação árabe, perfeito consecutivo e imperfeito.",
+      "revision": [
+        {
+          "before": "tratar tiranicamente</strong> <span",
+          "after": "tratar tiranicamente</strong> com <span"
+        }
+      ],
+      "tags": 37,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7415,
+      "ref": "BDB, עֲמֹרָה",
+      "note": "Topônimo, hipótese de Lagarde; nove ocorrências em Gn e remissão textual a Sodoma.",
+      "revision": [
+        {
+          "before": "n. pr. de lugar,",
+          "after": "n. próp. loc."
+        }
+      ],
+      "tags": 40,
+      "anchors": 11
+    },
+    {
+      "ordinal": 7416,
+      "ref": "BDB, עמר²",
+      "note": "Raiz III, hipóteses de RS e Nö.",
+      "revision": [
+        {
+          "before": "√ dos seguintes",
+          "after": "√ dos artigos seguintes"
+        },
+        {
+          "before": "n. pr.",
+          "after": "n. próp."
+        },
+        {
+          "before": "contra ele Nö",
+          "after": "em oposição a ele, Nö"
+        }
+      ],
+      "tags": 42,
+      "anchors": 0
+    },
+    {
+      "ordinal": 7417,
+      "ref": "BDB, עָמְרִי",
+      "note": "Nome próprio e três outros portadores; 1Cr 27.18 confirmado, explicitado como referência textual sem alterar âncoras.",
+      "revision": [
+        {
+          "before": "n. pr. m.",
+          "after": "n. próp. m."
+        },
+        {
+          "before": "em Issacar 27:18",
+          "after": "em Issacar 1Cr 27.18"
+        }
+      ],
+      "tags": 46,
+      "anchors": 7
+    },
+    {
+      "ordinal": 7418,
+      "ref": "BDB, עַמְרָם",
+      "note": "Nome próprio, poss. = possivelmente, referências e contagens.",
+      "revision": [
+        {
+          "before": "n. pr. m.",
+          "after": "n. próp. m."
+        },
+        {
+          "before": "possiv.",
+          "after": "possivelmente"
+        }
+      ],
+      "tags": 38,
+      "anchors": 5
+    },
+    {
+      "ordinal": 7419,
+      "ref": "BDB, עַמְרָמִי",
+      "note": "Gentílico substantivado coletivo; remissão interna ao sentido 1.",
+      "revision": [],
+      "tags": 12,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7420,
+      "ref": "BDB, עמשׂ",
+      "note": "Remissão pura ao ordinal 7397.",
+      "revision": [],
+      "tags": 6,
+      "anchors": 1
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 18,
+    "unchanged": 82,
+    "exactChanged": true,
+    "sourceRecordsIdentical": true,
+    "admittedAnchors": 78,
+    "admittedTags": 521,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "manifest_before": 2254,
+    "manifest_after": 2255,
+    "manifest_unique": 2255
+  },
+  "limits": "Censo 127/127 bíblicas, 14/15 lexicais. Teste JS isolado efetivo, navegador e fac-símile não testados; auditoria atômica pendente. Reinvestigação histórica não realizada."
+}

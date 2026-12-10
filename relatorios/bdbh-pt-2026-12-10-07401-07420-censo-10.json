@@ -1,0 +1,90 @@
+{
+  "module": 75,
+  "range": [
+    7401,
+    7420
+  ],
+  "type": "CENSO_LEXICAL_PARCIAL_03",
+  "requested": [
+    "BDB, יְהוֹשָׁפָט",
+    "BDB, רְפָאִים",
+    "BDB, שִׂדִּים"
+  ],
+  "modules": [
+    {
+      "module": 39,
+      "sha": "36a075a9bfd9afb24dbcdc4afddd9e15f67614f3",
+      "first": "גַּת הַחֵ֫פֶר",
+      "last": "יזן",
+      "found": []
+    },
+    {
+      "module": 40,
+      "sha": "0df2d314c6246d8ffeef10378e6f41171cfa14c3",
+      "first": "יָזִיז²",
+      "last": "יָנוֹהַ",
+      "found": []
+    },
+    {
+      "module": 41,
+      "sha": "618635d0de041842d1683ab0eba6bd6ca6dc980a",
+      "first": "יָנַק",
+      "last": "צֶאֱצָא",
+      "found": []
+    },
+    {
+      "module": 95,
+      "sha": "6091e8e3794681c68d21bb7d9d2c05c9b6bf0c80",
+      "first": "רָנַן",
+      "last": "רָפַף",
+      "found": [
+        {
+          "ordinal": 9476,
+          "ref": "BDB, רְפָאִים",
+          "headword": "רְפָאִים"
+        }
+      ]
+    },
+    {
+      "module": 97,
+      "sha": "bb60f03b8777f3d8bd1b5053a4be4b58cba1dc13",
+      "first": "שֹׂ֫בַע",
+      "last": "שֵׂךְ²",
+      "found": [
+        {
+          "ordinal": 9618,
+          "ref": "BDB, שִׂדִּים",
+          "headword": "שִׂדִּים"
+        }
+      ]
+    },
+    {
+      "module": 98,
+      "sha": "9b336047c2b009cc17b4b358a33a2f55e7561a06",
+      "first": "שֻׂכָּה",
+      "last": "שָׂרַי",
+      "found": []
+    },
+    {
+      "module": 104,
+      "sha": "76751f2a03bb32608b567bdb57ff160e58e00694",
+      "first": "שִׁלְשֹׁם",
+      "last": "שָׁמְרָה",
+      "found": []
+    },
+    {
+      "module": 105,
+      "sha": "e6f714c1a87ce03b98acd96cb5d30f242a87afe9",
+      "first": "שֹׁמֵר",
+      "last": "שֹׁעָר",
+      "found": []
+    },
+    {
+      "module": 106,
+      "sha": "6b3a96e502e7d0fd48779787644c4a66a8320747",
+      "first": "שַׁעֲרוּרָה",
+      "last": "שָׁקַק",
+      "found": []
+    }
+  ]
+}
