@@ -10222,6 +10222,30 @@
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       },
       "limits": "Seis rascunhos retidos sem certificação integral. Teste JS fonte/formatador/overlay, sem build integral, DOM ou auditoria atômica. Manifesto inalterado. Detector inicial de href relativo também capturava data-bdbh-source-href; seletor corrigido para atributo href efetivo, sem alteração do formatador."
+    },
+    "third_sublot_preparation": {
+      "range": [
+        7641,
+        7660
+      ],
+      "prepared_range": [
+        7641,
+        7660
+      ],
+      "drafts": 20,
+      "admitted": 0,
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07641-07660-rascunhos-preliminares.json",
+      "draft_blob": "9e0327fb9c360675f756e387393df287336388db",
+      "biblical_expected": 144,
+      "lexical_expected": 9,
+      "contextual_census_pending": true,
+      "structural_check": "20 rascunhos preliminares, 873 tags, 153 âncoras; tags, âncoras e spans RTL idênticos. Revisão semântica complementar, censo, formatador e regressão pendentes.",
+      "possible_retention_ordinals": [
+        7643,
+        7659
+      ],
+      "status": "PREPARACAO_PARCIAL_SEM_ADMISSAO",
+      "next_actionable_ordinal": 7641
     }
   }
 }
