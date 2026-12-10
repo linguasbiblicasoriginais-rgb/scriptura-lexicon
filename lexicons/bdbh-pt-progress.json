@@ -49,7 +49,7 @@
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
   "last_round_translated_count": 13,
-  "last_round_verified_scope": "Checkpoint documental: 249 novos destinos UXLC em 48 capítulos; 1176/1681 recuperados, 505 não recuperados, 309 aguardam colação. Nenhuma nova admissão.",
+  "last_round_verified_scope": "Checkpoint documental: 1176/1681 destinos bíblicos recuperados, 505 não recuperados, 309 aguardam colação; 35/35 destinos lexicais localizados, 32 compatíveis, 2 divergentes e 1 aguardando decisão contextual. Nenhuma nova admissão.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -10190,7 +10190,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
     "next_actionable_ordinal": 7684,
-    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 249 destinos adicionais recuperados sem colação (505 não recuperados, 309 aguardam colação, 3 remissões lexicais pendentes). Dois artigos extensos sem tradução integral. Integração não executada.",
+    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 249 destinos bíblicos adicionais recuperados sem colação (505 não recuperados, 309 aguardam colação). 35/35 destinos lexicais localizados; 32 compatíveis, 2 divergentes anteriores, 1 pendente de decisão contextual (פרץ). Dois artigos extensos sem tradução integral. Integração não executada.",
     "previous_preparation": {
       "range": [
         7601,
@@ -10918,6 +10918,16 @@
       "biblical_pending_recovery": 505,
       "lexical_located": 32,
       "lexical_pending": 3
+    },
+    "residual_lexical_checkpoint": {
+      "path": "relatorios/bdbh-pt-2026-12-10-077-remissoes-residuais.json",
+      "sha": "565743f095f0201fecac260ffbf4deed2ac1a823",
+      "lexical_total": 35,
+      "lexical_located": 35,
+      "lexical_compatible": 32,
+      "lexical_divergent": 2,
+      "lexical_pending_collation": 1,
+      "lexical_pending_recovery": 0
     }
   }
 }
