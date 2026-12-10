@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7003,
+  "fully_collated": 7012,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 075: 30 admitidos na origem, 10 retidos, sublotes 1–2 encerrados editorialmente; produção 074 preservada.",
+  "publication_note": "Módulo 075: 39 admitidos na origem, 10 retidos dos sublotes anteriores, sublote 03 parcial, produção 074 preservada.",
   "untouched_original": true,
   "last_source_blob_verified": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_working_commit_parent": "e857c4da203922cb39c15251f8a42bffb0d10ba0",
-  "last_round_status": "SUBLOTE_02_MODULO_075_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
-  "registered_translation_records": 7003,
-  "editorially_collated": 7003,
-  "validated_statically": 7003,
+  "last_working_commit_parent": "2c94e3d7e477bdb59f140070626dae6bcd9cf282",
+  "last_round_status": "SUBLOTE_03_PARCIAL_ADMISSAO_DE_ARTIGOS_INDEPENDENTES",
+  "registered_translation_records": 7012,
+  "editorially_collated": 7012,
+  "validated_statically": 7012,
   "last_round_source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
-  "last_round_parent_head": "a00042ce7d0ab54986f3143d429c369eb06f5fe8",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07421-07440-admissao.json",
+  "last_round_parent_head": "2c94e3d7e477bdb59f140070626dae6bcd9cf282",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL1.json",
   "last_completed_ordinal": 7440,
   "last_completed_ref": "BDB, עִתִּי",
-  "last_round_translated_count": 12,
-  "last_round_verified_scope": "12 admitidos e 8 retidos, zero decisões pendentes; censo 470/470 bíblicas, 10/10 destinos lexicais existentes (uma divergência rótulo/destino); 100 pares, 30 modificados acumulados, 70 intactos; auditoria pendente.",
+  "last_round_translated_count": 9,
+  "last_round_verified_scope": "9 admitidos, 11 pendentes no sublote 03; 39/100 admitidos no módulo; 27/27 âncoras bíblicas do conjunto admitido, 100 pares, 39 alterados, 61 intactos; auditoria pendente.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -8049,7 +8049,7 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-074.md"
   },
   "partial_module_075": {
-    "status": "SUBLOTE_02_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+    "status": "SUBLOTE_03_PARCIAL",
     "range": [
       7401,
       7500
@@ -8132,7 +8132,7 @@
         "manifest_unique": 2255
       }
     },
-    "admitted": 30,
+    "admitted": 39,
     "held": [
       7402,
       7403,
@@ -8253,6 +8253,46 @@
         7436,
         7438
       ]
+    },
+    "third_sublot": {
+      "range": [
+        7441,
+        7460
+      ],
+      "status": "SUBLOTE_03_PARCIAL_ADMISSAO_DE_ARTIGOS_INDEPENDENTES",
+      "prepared": 13,
+      "admitted": 9,
+      "admitted_ordinals": [
+        7442,
+        7445,
+        7446,
+        7447,
+        7448,
+        7452,
+        7455,
+        7457,
+        7459
+      ],
+      "pending_ordinals": [
+        7441,
+        7443,
+        7444,
+        7449,
+        7450,
+        7451,
+        7453,
+        7454,
+        7456,
+        7458,
+        7460
+      ],
+      "held": [],
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-rascunhos-PARCIAL1.json",
+      "draft_blob": "70abe238cda13f50e899bff2807cc09922f342e1",
+      "census_path": "relatorios/bdbh-pt-2026-12-10-07441-07460-censo-PARCIAL1.json",
+      "census_blob": "1ef94f9114a0e6e08915d174593e0693fa0b2402",
+      "report": "relatorios/bdbh-pt-2026-12-10-07441-07460-admissao-PARCIAL1.json",
+      "report_blob": "feddbe9c6f84dff8a8bc403b128f5aed294025b4"
     }
   }
 }

@@ -1,0 +1,159 @@
+{
+  "module": 75,
+  "range": [
+    7441,
+    7460
+  ],
+  "status": "SUBLOTE_03_PARCIAL_ADMISSAO_DE_ARTIGOS_INDEPENDENTES",
+  "parent_head": "2c94e3d7e477bdb59f140070626dae6bcd9cf282",
+  "source_sha": "c8c8bc1f16149d7bb19630146cff24c84a492c56",
+  "draft_blob": "70abe238cda13f50e899bff2807cc09922f342e1",
+  "census_blob": "1ef94f9114a0e6e08915d174593e0693fa0b2402",
+  "admitted": [
+    7442,
+    7445,
+    7446,
+    7447,
+    7448,
+    7452,
+    7455,
+    7457,
+    7459
+  ],
+  "pending": [
+    7441,
+    7443,
+    7444,
+    7449,
+    7450,
+    7451,
+    7453,
+    7454,
+    7456,
+    7458,
+    7460
+  ],
+  "held": [],
+  "records": [
+    {
+      "ordinal": 7442,
+      "ref": "BDB, יַעְנַי²",
+      "note": "1Cr 5.12: nome confirmado na enumeração dos gaditas.",
+      "revision": [],
+      "tags": 8,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7445,
+      "ref": "BDB, עָנָה²",
+      "note": "Ec 1.13 e 3.10 contêm לַעֲנוֹת בּוֹ; comparação aramaica e siríaca preservada; citação não ancorada de Eclo 42:8 à margem mantida como na fonte.",
+      "revision": [
+        [
+          "<em>estar ocupado</em> por",
+          "<em>estar ocupado</em> com"
+        ]
+      ],
+      "tags": 41,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7446,
+      "ref": "BDB, עִנְיָן",
+      "note": "Nove ocorrências ancoradas recuperadas (oito referências distintas); formas de עִנְיָן e עִנְיָנוֹ presentes; hipótese massorética preservada.",
+      "revision": [
+        [
+          "(pura) <em>aflição;</em>",
+          "(pura) <em>contrariedade;</em>"
+        ],
+        [
+          "<em>uma tarefa</em> (inútil) <em>má</em>",
+          "<em>uma má</em> (inútil) <em>tarefa</em>"
+        ]
+      ],
+      "tags": 56,
+      "anchors": 9
+    },
+    {
+      "ordinal": 7447,
+      "ref": "BDB, מַעֲנָה²",
+      "note": "Sl 129.3 UXLC apresenta Qr לְמַעֲנִיתָם, explicitamente distinguido do Kt no BDB; 1Sm 14.14 contém מַעֲנָה, com ressalva textual preservada.",
+      "revision": [],
+      "tags": 20,
+      "anchors": 2
+    },
+    {
+      "ordinal": 7448,
+      "ref": "BDB, מַעֲנִית",
+      "note": "Sl 129.3 contém a forma sufixada Qr; remissão textual ao verbete imediatamente anterior preservada.",
+      "revision": [],
+      "tags": 6,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7452,
+      "ref": "BDB, עֱנוּת",
+      "note": "Sl 22.25 contém עֱנוּת עָנִי; proposta de Che e testemunhos preservados como conjectura.",
+      "revision": [],
+      "tags": 18,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7455,
+      "ref": "BDB, תַּעֲנִית",
+      "note": "Ed 9.5 contém מִתַּעֲנִיתִי; humilhação pelo jejum e comparação com NH mantidas.",
+      "revision": [],
+      "tags": 20,
+      "anchors": 1
+    },
+    {
+      "ordinal": 7457,
+      "ref": "BDB, עֲנָה",
+      "note": "Dez âncoras recuperadas; os dois indivíduos são distinguidos; Gn 36.2 mantém leitura do MT e emenda atribuída a Di; testemunhos gregos e bibliografia preservados.",
+      "revision": [],
+      "tags": 52,
+      "anchors": 10
+    },
+    {
+      "ordinal": 7459,
+      "ref": "BDB, ענז",
+      "note": "Raiz dos artigos seguintes; cognatos e testemunhos semíticos, raridade de NH e bibliografia preservados; sem âncoras.",
+      "revision": [
+        [
+          "<em>pastor de cabras;</em>",
+          "<em>cabreiro;</em>"
+        ]
+      ],
+      "tags": 36,
+      "anchors": 0
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 39,
+    "unchanged": 61,
+    "changedNow": [
+      7442,
+      7445,
+      7446,
+      7447,
+      7448,
+      7452,
+      7455,
+      7457,
+      7459
+    ],
+    "exactChanged": true,
+    "exactNewRows": true,
+    "exactNewCards": true,
+    "sourceRecordsIdentical": true,
+    "newAnchors": 27,
+    "newTags": 257,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Admissão parcial de 9 artigos independentes, 27 âncoras bíblicas examinadas. Outros 11 ordinais pendentes, não classificados como retidos. Fonte, tabela protegida, manifesto e produção 074 preservados. Testes DOM, fac-símile, CI/build integral e auditoria atômica não executados; nenhuma integração 075."
+}
