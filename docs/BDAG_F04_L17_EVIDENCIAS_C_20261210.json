@@ -1,0 +1,6687 @@
+{
+  "schema": "BDAG_F04_HISTORICAL_SUBEVIDENCE_v1",
+  "cycle": "F04-L17",
+  "part": "C",
+  "status": "CONFRONTED_WITH_LIMITATIONS",
+  "baseHead": "d55e6fd86c05c1ec540a3f637ff3d7a30cf8c605",
+  "baseTree": "583612d74bf817417317692f64263bbc74f7794e",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV1a UTF8 compact JSON [line,c71,c72,c10]; independent Python BS4 and JavaScript regex on backing file",
+    "full": "df0716c2",
+    "modules": [
+      {
+        "module": 127,
+        "signature": "1596641d"
+      },
+      {
+        "module": 128,
+        "signature": "dceebdc6"
+      },
+      {
+        "module": 129,
+        "signature": "3c64bc0c"
+      },
+      {
+        "module": 130,
+        "signature": "a0c233e4"
+      }
+    ]
+  },
+  "historicalInventories": [
+    "f002f044ff32b140fc8a88705ec804e4503ec675",
+    "8ec7e480909295338df1a5d8e4b0496b661c31c0"
+  ],
+  "registry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+  "method": "Whole-card decoded exact/NFC substring; header-line c72 only; broad source s./cp./see or card ver/veja/compare/cf.; initial s. optional parenthesis immediately after final c71, marked target immediately after; separate heuristic L17, not additive. Historical target fields split on semicolon. No functional tests.",
+  "counts": {
+    "headings": 80,
+    "uniqueIds": 80,
+    "c71": 82,
+    "c72": 331,
+    "c72Literal": 328,
+    "c72Nfc": 0,
+    "c72Miss": 3,
+    "affectedRecords": 3,
+    "structuralAlerts": 0,
+    "headerDifferences": 2,
+    "remissionCandidates": 78,
+    "explicitInitialSourceRemissions": 38,
+    "explicitMarkedTargets": 33,
+    "explicitTargetsPresent": 33,
+    "explicitMarkedTargetsNotLiteral": 0,
+    "historicalRemissionRecords": 22,
+    "historicalRemissionCardTargetCount": 22,
+    "historicalRemissionCardTargetsLiteral": 22,
+    "historicalRemissionSourceTargetCount": 22,
+    "historicalRemissionSourceTargetsLiteral": 22
+  },
+  "modules": [
+    {
+      "module": 127,
+      "path": "lexicons/bdag-part-0127.js",
+      "sha": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 2746,
+      "lastOrdinal": 2765,
+      "allRecordsConfronted": true,
+      "signature": "1596641d",
+      "c72": 86,
+      "c72LiteralMisses": 1,
+      "affectedRecords": 1,
+      "structuralAlerts": [],
+      "historicalFindings": [
+        2757
+      ],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 128,
+      "path": "lexicons/bdag-part-0128.js",
+      "sha": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 2766,
+      "lastOrdinal": 2785,
+      "allRecordsConfronted": true,
+      "signature": "dceebdc6",
+      "c72": 56,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [
+        2770,
+        2771
+      ],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 129,
+      "path": "lexicons/bdag-part-0129.js",
+      "sha": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 2786,
+      "lastOrdinal": 2805,
+      "allRecordsConfronted": true,
+      "signature": "3c64bc0c",
+      "c72": 63,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "certification": "CONFRONTED_WITHOUT_OPEN_FINDINGS_IN_APPLIED_CHECKS"
+    },
+    {
+      "module": 130,
+      "path": "lexicons/bdag-part-0130.js",
+      "sha": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 2806,
+      "lastOrdinal": 2825,
+      "allRecordsConfronted": true,
+      "signature": "a0c233e4",
+      "c72": 126,
+      "c72LiteralMisses": 2,
+      "affectedRecords": 2,
+      "structuralAlerts": [],
+      "historicalFindings": [
+        2813,
+        2822
+      ],
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "records": [
+    {
+      "seriesId": "F04-HIST-2746",
+      "ordinal": 2746,
+      "line": 33378,
+      "sourceParts": [
+        "ἐξανάστασις, εως, ἡ"
+      ],
+      "sourceHeader": "ἐξανάστασις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 1,
+      "id": "entry-exanastasis-bdag",
+      "rowId": "entry-exanastasis-bdag",
+      "rowLemma": "ἐξανάστασις, εως, ἡ",
+      "cardLemma": "ἐξανάστασις, εως, ἡ",
+      "metadata": "⟦exanástasis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἡ ἐ. ἡ ἐκ νεκρῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀνάστασις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2746,
+          "line": 33378,
+          "id": "entry-exanastasis-bdag",
+          "expected": "ἐξανάστασις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2747",
+      "ordinal": 2747,
+      "line": 33382,
+      "sourceParts": [
+        "ἐξανατέλλω"
+      ],
+      "sourceHeader": "ἐξανατέλλω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 2,
+      "id": "entry-exanatello-bdag",
+      "rowId": "entry-exanatello-bdag",
+      "rowLemma": "ἐξανατέλλω",
+      "cardLemma": "ἐξανατέλλω",
+      "metadata": "⟦exanatéllō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξανατελῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξανέτειλα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2748",
+      "ordinal": 2748,
+      "line": 33387,
+      "sourceParts": [
+        "ἐξανίστημι"
+      ],
+      "sourceHeader": "ἐξανίστημι",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 3,
+      "id": "entry-exanistemi-bdag",
+      "rowId": "entry-exanistemi-bdag",
+      "rowLemma": "ἐξανίστημι",
+      "cardLemma": "ἐξανίστημι",
+      "metadata": "⟦exanístēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνίστημι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξαναστήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξανέστησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξανέστην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξανέστηκεν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἀνίστημι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2749",
+      "ordinal": 2749,
+      "line": 33407,
+      "sourceParts": [
+        "ἐξανοίγω"
+      ],
+      "sourceHeader": "ἐξανοίγω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 4,
+      "id": "entry-exanoigo-bdag",
+      "rowId": "entry-exanoigo-bdag",
+      "rowLemma": "ἐξανοίγω",
+      "cardLemma": "ἐξανοίγω",
+      "metadata": "⟦exanoígō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξανοίξαντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀνοίγω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἵστημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2750",
+      "ordinal": 2750,
+      "line": 33411,
+      "sourceParts": [
+        "ἐξαπατάω"
+      ],
+      "sourceHeader": "ἐξαπατάω",
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 5,
+      "id": "entry-exapatao-bdag",
+      "rowId": "entry-exapatao-bdag",
+      "rowLemma": "ἐξαπατάω",
+      "cardLemma": "ἐξαπατάω",
+      "metadata": "⟦exapatáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξηπάτησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξηπατήκασιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξαπατηθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀπατάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὰς καρδίας τῶν ἀκάκων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τ. αἴσθησιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἑαυτὸν ἐ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "μὴ ἐξαπατᾶσθε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "τινά τινι ἐ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "τῇ ὕλῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 6,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2751",
+      "ordinal": 2751,
+      "line": 33416,
+      "sourceParts": [
+        "ἐξάπινα"
+      ],
+      "sourceHeader": "ἐξάπινα",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 6,
+      "id": "entry-exapina-bdag",
+      "rowId": "entry-exapina-bdag",
+      "rowLemma": "ἐξάπινα",
+      "cardLemma": "ἐξάπινα",
+      "metadata": "⟦exápina⟧·advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2752",
+      "ordinal": 2752,
+      "line": 33427,
+      "sourceParts": [
+        "ἐξαπλόω"
+      ],
+      "sourceHeader": "ἐξαπλόω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 7,
+      "id": "entry-exaploo-bdag",
+      "rowId": "entry-exaploo-bdag",
+      "rowLemma": "ἐξαπλόω",
+      "cardLemma": "ἐξαπλόω",
+      "metadata": "⟦exaplóō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξηπλωμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἁπλόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἁπλοῦς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἁπλόος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2753",
+      "ordinal": 2753,
+      "line": 33431,
+      "sourceParts": [
+        "ἐξαπορέω"
+      ],
+      "sourceHeader": "ἐξαπορέω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 8,
+      "id": "entry-exaporeo-bdag",
+      "rowId": "entry-exaporeo-bdag",
+      "rowLemma": "ἐξαπορέω",
+      "cardLemma": "ἐξαπορέω",
+      "metadata": "⟦exaporéō⟧·verbo; deponente passivo na literatura considerada",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀπορέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξηπορήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξαπορέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τοῦ ἀργυρίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τοῦ ζῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀπορούμενοι ἀλλ’ οὐκ ἐξαπορούμενοι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἀπορέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2754",
+      "ordinal": 2754,
+      "line": 33436,
+      "sourceParts": [
+        "ἐξαποστέλλω"
+      ],
+      "sourceHeader": "ἐξαποστέλλω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 9,
+      "id": "entry-exapostello-bdag",
+      "rowId": "entry-exapostello-bdag",
+      "rowLemma": "ἐξαποστέλλω",
+      "cardLemma": "ἐξαποστέλλω",
+      "metadata": "⟦exapostéllō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξαποστελῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξαπέστειλα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξαπέσταλκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξαποσταλήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξαποσταλέν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐξαπέσταλμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐξαπεσταλμένα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "προφήτας",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 12,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2755",
+      "ordinal": 2755,
+      "line": 33462,
+      "sourceParts": [
+        "ἐξάπτω"
+      ],
+      "sourceHeader": "ἐξάπτω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 10,
+      "id": "entry-exapto-bdag",
+      "rowId": "entry-exapto-bdag",
+      "rowLemma": "ἐξάπτω",
+      "cardLemma": "ἐξάπτω",
+      "metadata": "⟦exáptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἅπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξῆψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξήφθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξῆπται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξῆφθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὴν πυράν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὸ πῦρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἅπτω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2756",
+      "ordinal": 2756,
+      "line": 33466,
+      "sourceParts": [
+        "ἐξάρατε, ἐξαρθῇ"
+      ],
+      "sourceHeader": "ἐξάρατε, ἐξαρθῇ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 11,
+      "id": "entry-exarate-exarthe-bdag",
+      "rowId": "entry-exarate-exarthe-bdag",
+      "rowLemma": "ἐξάρατε, ἐξαρθῇ",
+      "cardLemma": "ἐξάρατε, ἐξαρθῇ",
+      "metadata": "⟦exárate, exarthêi⟧·formas flexionadas; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξαίρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2756,
+          "line": 33466,
+          "id": "entry-exarate-exarthe-bdag",
+          "header": "ἐξάρατε, ἐξαρθῇ",
+          "sourceTarget": "ἐξαίρω",
+          "cardTarget": "ἐξαίρω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": true,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐξαίρω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐξαίρω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2756,
+          "line": 33466,
+          "id": "entry-exarate-exarthe-bdag",
+          "expected": "ἐξάρατε, ἐξαρθῇ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐξαίρω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2757",
+      "ordinal": 2757,
+      "line": 33470,
+      "sourceParts": [
+        "ἐξαριθμέω"
+      ],
+      "sourceHeader": "ἐξαριθμέω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 12,
+      "id": "entry-exarithmeo-bdag",
+      "rowId": "entry-exarithmeo-bdag",
+      "rowLemma": "ἐξαριθμέω",
+      "cardLemma": "ἐξαριθμέω",
+      "metadata": "⟦exarithméō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀριθμέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξαριθμήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξηρίθμησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξαριθμηθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὶ",
+          "status": "NOT_LOCATED"
+        },
+        {
+          "index": 6,
+          "form": "τὴν ἄμμον τῆς γῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τοὺς ἀστέρας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐξαρ. τοὺς χόας τ. θαλάττης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἀριθμέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2758",
+      "ordinal": 2758,
+      "line": 33474,
+      "sourceParts": [
+        "ἐξαρπάζω"
+      ],
+      "sourceHeader": "ἐξαρπάζω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 13,
+      "id": "entry-exarpazo-bdag",
+      "rowId": "entry-exarpazo-bdag",
+      "rowLemma": "ἐξαρπάζω",
+      "cardLemma": "ἐξαρπάζω",
+      "metadata": "⟦exarpázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξαρπάσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξαρπάσαντες αὐτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2759",
+      "ordinal": 2759,
+      "line": 33479,
+      "sourceParts": [
+        "ἐξαρτάω"
+      ],
+      "sourceHeader": "ἐξαρτάω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 14,
+      "id": "entry-exartao-bdag",
+      "rowId": "entry-exartao-bdag",
+      "rowLemma": "ἐξαρτάω",
+      "cardLemma": "ἐξαρτάω",
+      "metadata": "⟦exartáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξηρτημένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀρτάω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2760",
+      "ordinal": 2760,
+      "line": 33491,
+      "sourceParts": [
+        "ἐξαρτίζω"
+      ],
+      "sourceHeader": "ἐξαρτίζω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 15,
+      "id": "entry-exartizo-bdag",
+      "rowId": "entry-exartizo-bdag",
+      "rowLemma": "ἐξαρτίζω",
+      "cardLemma": "ἐξαρτίζω",
+      "metadata": "⟦exartízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄρτιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξήρτισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξηρτισμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἄρτιος",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2761",
+      "ordinal": 2761,
+      "line": 33502,
+      "sourceParts": [
+        "ἐξασθενέω"
+      ],
+      "sourceHeader": "ἐξασθενέω",
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 16,
+      "id": "entry-exastheneo-bdag",
+      "rowId": "entry-exastheneo-bdag",
+      "rowLemma": "ἐξασθενέω",
+      "cardLemma": "ἐξασθενέω",
+      "metadata": "⟦exasthenéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξασθενήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξησθένησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξησθενηκότας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀσθενέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τοῖς λογισμοῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐν τῇ ἀγάπῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "σθένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2762",
+      "ordinal": 2762,
+      "line": 33506,
+      "sourceParts": [
+        "ἐξαστράπτω"
+      ],
+      "sourceHeader": "ἐξαστράπτω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 17,
+      "id": "entry-exastrapto-bdag",
+      "rowId": "entry-exastrapto-bdag",
+      "rowLemma": "ἐξαστράπτω",
+      "cardLemma": "ἐξαστράπτω",
+      "metadata": "⟦exastráptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀστράπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀστεροπή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀστήρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὀπή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἀστράπτω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2763",
+      "ordinal": 2763,
+      "line": 33510,
+      "sourceParts": [
+        "ἐξαυτῆς"
+      ],
+      "sourceHeader": "ἐξαυτῆς",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 18,
+      "id": "entry-exautes-bdag",
+      "rowId": "entry-exautes-bdag",
+      "rowLemma": "ἐξαυτῆς",
+      "cardLemma": "ἐξαυτῆς",
+      "metadata": "⟦exautês⟧·advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξ αὐτῆς τ. ὁδοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "αὐτός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξαυτῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξ αὐτῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξ αὐτῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 7,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2764",
+      "ordinal": 2764,
+      "line": 33514,
+      "sourceParts": [
+        "ἐξαφίημι"
+      ],
+      "sourceHeader": "ἐξαφίημι",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 19,
+      "id": "entry-exaphiemi-bdag",
+      "rowId": "entry-exaphiemi-bdag",
+      "rowLemma": "ἐξαφίημι",
+      "cardLemma": "ἐξαφίημι",
+      "metadata": "⟦exaphíēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξαφεῖναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξαφεθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀφίημι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐκέλευσεν ἀυτῷ ἐξαφεθῆναι λέοντα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2765",
+      "ordinal": 2765,
+      "line": 33518,
+      "sourceParts": [
+        "ἐξέβαλον"
+      ],
+      "sourceHeader": "ἐξέβαλον",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0127.js",
+      "blob": "46bcd7f875237380f3791a14d7742cbc9d0f1b31",
+      "card": 20,
+      "id": "entry-exebalon-bdag",
+      "rowId": "entry-exebalon-bdag",
+      "rowLemma": "ἐξέβαλον",
+      "cardLemma": "ἐξέβαλον",
+      "metadata": "⟦exébalon⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκβάλλω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2765,
+          "line": 33518,
+          "id": "entry-exebalon-bdag",
+          "header": "ἐξέβαλον",
+          "sourceTarget": "ἐκβάλλω",
+          "cardTarget": "ἐκβάλλω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκβάλλω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκβάλλω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκβάλλω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2766",
+      "ordinal": 2766,
+      "line": 33522,
+      "sourceParts": [
+        "ἐξέβην"
+      ],
+      "sourceHeader": "ἐξέβην",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 1,
+      "id": "entry-exeben-bdag",
+      "rowId": "entry-exeben-bdag",
+      "rowLemma": "ἐξέβην",
+      "cardLemma": "ἐξέβην",
+      "metadata": "⟦exébēn⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκβαίνω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2766,
+          "line": 33522,
+          "id": "entry-exeben-bdag",
+          "header": "ἐξέβην",
+          "sourceTarget": "ἐκβαίνω",
+          "cardTarget": "ἐκβαίνω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκβαίνω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκβαίνω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκβαίνω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2767",
+      "ordinal": 2767,
+      "line": 33527,
+      "sourceParts": [
+        "ἐξεγείρω"
+      ],
+      "sourceHeader": "ἐξεγείρω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 2,
+      "id": "entry-exegeiro-bdag",
+      "rowId": "entry-exegeiro-bdag",
+      "rowLemma": "ἐξεγείρω",
+      "cardLemma": "ἐξεγείρω",
+      "metadata": "⟦exegeírō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξεγερῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξήγειρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξεγερθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξηγέρθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξεγήγερται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐγείρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2768",
+      "ordinal": 2768,
+      "line": 33547,
+      "sourceParts": [
+        "ἐξέδετο, ἐξεδόμην"
+      ],
+      "sourceHeader": "ἐξέδετο, ἐξεδόμην",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 3,
+      "id": "entry-exedeto-exedomen-bdag",
+      "rowId": "entry-exedeto-exedomen-bdag",
+      "rowLemma": "ἐξέδετο, ἐξεδόμην",
+      "cardLemma": "ἐξέδετο, ἐξεδόμην",
+      "metadata": "⟦exédeto, exedómēn⟧·formas flexionadas; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκδίδωμι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2768,
+          "line": 33547,
+          "id": "entry-exedeto-exedomen-bdag",
+          "header": "ἐξέδετο, ἐξεδόμην",
+          "sourceTarget": "ἐκδίδωμι",
+          "cardTarget": "ἐκδίδωμι",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": true,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκδίδωμι",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκδίδωμι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2768,
+          "line": 33547,
+          "id": "entry-exedeto-exedomen-bdag",
+          "expected": "ἐξέδετο, ἐξεδόμην",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκδίδωμι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2769",
+      "ordinal": 2769,
+      "line": 33551,
+      "sourceParts": [
+        "ἐξειλάμην, ἐξείλατο, ἐξεῖλον"
+      ],
+      "sourceHeader": "ἐξειλάμην, ἐξείλατο, ἐξεῖλον",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 4,
+      "id": "entry-exeilamen-exeilato-exeilon-bdag",
+      "rowId": "entry-exeilamen-exeilato-exeilon-bdag",
+      "rowLemma": "ἐξειλάμην, ἐξείλατο, ἐξεῖλον",
+      "cardLemma": "ἐξειλάμην, ἐξείλατο, ἐξεῖλον",
+      "metadata": "⟦exeilámēn, exeílato, exeîlon⟧·formas flexionadas; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξαιρέω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2769,
+          "line": 33551,
+          "id": "entry-exeilamen-exeilato-exeilon-bdag",
+          "header": "ἐξειλάμην, ἐξείλατο, ἐξεῖλον",
+          "sourceTarget": "ἐξαιρέω",
+          "cardTarget": "ἐξαιρέω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": true,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐξαιρέω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐξαιρέω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2769,
+          "line": 33551,
+          "id": "entry-exeilamen-exeilato-exeilon-bdag",
+          "expected": "ἐξειλάμην, ἐξείλατο, ἐξεῖλον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐξαιρέω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2770",
+      "ordinal": 2770,
+      "line": 33555,
+      "sourceParts": [
+        "ἔξειμι"
+      ],
+      "sourceHeader": "I. ἔξειμι",
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [
+        "I."
+      ],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 5,
+      "id": "entry-exeimi-1-bdag",
+      "rowId": "entry-exeimi-1-bdag",
+      "rowLemma": "ἔξειμι",
+      "cardLemma": "ἔξειμι",
+      "metadata": "⟦éxeimi (I)⟧·verbo; de εἶμι",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "NUMBERED_HEADER_SCOPE_DIFFERENCE",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": false,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εἶμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξιέναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξιών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξῄειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξήεσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐξῄει τοῦ στεινοῦ καὶ σκοτεινοῦ τόπου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἔκ τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐπὶ τὴν γῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἐ. ἐπὶ τὴν Καπαδοκίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [
+        {
+          "ordinal": 2770,
+          "line": 33555,
+          "sourceParts": [
+            "ἔξειμι"
+          ],
+          "separators": [],
+          "roman": "I.",
+          "sourceHeader": "I. ἔξειμι",
+          "c72Count": 10,
+          "id": "entry-exeimi-1-bdag",
+          "path": "lexicons/bdag-part-0128.js",
+          "sha": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+          "rowLemma": "ἔξειμι",
+          "cardLemma": "ἔξειμι",
+          "cardId": "entry-exeimi-1-bdag",
+          "meta": "⟦éxeimi (I)⟧·verbo; de εἶμι",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "NUMBERED_HEADER_SCOPE_DIFFERENCE",
+          "rowCard": true,
+          "note": "Numeração c10 ausente do título de linha/cartão, conservada em metadados e ID; homógrafos independentes."
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 6,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2771",
+      "ordinal": 2771,
+      "line": 33559,
+      "sourceParts": [
+        "ἔξειμι"
+      ],
+      "sourceHeader": "II. ἔξειμι",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [
+        "II."
+      ],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 6,
+      "id": "entry-exeimi-2-bdag",
+      "rowId": "entry-exeimi-2-bdag",
+      "rowLemma": "ἔξειμι",
+      "cardLemma": "ἔξειμι",
+      "metadata": "⟦éxeimi (II)⟧·verbo; de εἰμί; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "NUMBERED_HEADER_SCOPE_DIFFERENCE",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": false,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εἰμί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔξεστιν.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2771,
+          "line": 33559,
+          "id": "entry-exeimi-2-bdag",
+          "header": "ἔξειμι",
+          "sourceTarget": "ἔξεστιν",
+          "cardTarget": "ἔξεστιν",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἔξεστιν",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἔξεστιν",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [
+        {
+          "ordinal": 2771,
+          "line": 33559,
+          "sourceParts": [
+            "ἔξειμι"
+          ],
+          "separators": [],
+          "roman": "II.",
+          "sourceHeader": "II. ἔξειμι",
+          "c72Count": 2,
+          "id": "entry-exeimi-2-bdag",
+          "path": "lexicons/bdag-part-0128.js",
+          "sha": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+          "rowLemma": "ἔξειμι",
+          "cardLemma": "ἔξειμι",
+          "cardId": "entry-exeimi-2-bdag",
+          "meta": "⟦éxeimi (II)⟧·verbo; de εἰμί; remissão",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "NUMBERED_HEADER_SCOPE_DIFFERENCE",
+          "rowCard": true,
+          "note": "Numeração c10 ausente do título de linha/cartão, conservada em metadados e ID; homógrafos independentes."
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2772",
+      "ordinal": 2772,
+      "line": 33563,
+      "sourceParts": [
+        "ἐξεῖπον"
+      ],
+      "sourceHeader": "ἐξεῖπον",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 7,
+      "id": "entry-exeipon-bdag",
+      "rowId": "entry-exeipon-bdag",
+      "rowLemma": "ἐξεῖπον",
+      "cardLemma": "ἐξεῖπον",
+      "metadata": "⟦exeîpon⟧·forma verbal; aoristo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξαγορεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἶπον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "γνῶσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὅσα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2773",
+      "ordinal": 2773,
+      "line": 33567,
+      "sourceParts": [
+        "ἔξελε, ἐξελέσθαι"
+      ],
+      "sourceHeader": "ἔξελε, ἐξελέσθαι",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 8,
+      "id": "entry-exele-exelesthai-bdag",
+      "rowId": "entry-exele-exelesthai-bdag",
+      "rowLemma": "ἔξελε, ἐξελέσθαι",
+      "cardLemma": "ἔξελε, ἐξελέσθαι",
+      "metadata": "⟦éxele, exelésthai⟧·formas flexionadas; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξαιρέω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2773,
+          "line": 33567,
+          "id": "entry-exele-exelesthai-bdag",
+          "header": "ἔξελε, ἐξελέσθαι",
+          "sourceTarget": "ἐξαιρέω",
+          "cardTarget": "ἐξαιρέω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": true,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐξαιρέω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐξαιρέω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2773,
+          "line": 33567,
+          "id": "entry-exele-exelesthai-bdag",
+          "expected": "ἔξελε, ἐξελέσθαι",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐξαιρέω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2774",
+      "ordinal": 2774,
+      "line": 33571,
+      "sourceParts": [
+        "ἐξελέγχω"
+      ],
+      "sourceHeader": "ἐξελέγχω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 9,
+      "id": "entry-exelegcho-bdag",
+      "rowId": "entry-exelegcho-bdag",
+      "rowLemma": "ἐξελέγχω",
+      "cardLemma": "ἐξελέγχω",
+      "metadata": "⟦exelégchō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξελέγξει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξελέγξῃ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξελέγξαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐλέγχω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐλέγξαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2775",
+      "ordinal": 2775,
+      "line": 33575,
+      "sourceParts": [
+        "ἐξελήλυθα"
+      ],
+      "sourceHeader": "ἐξελήλυθα",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 10,
+      "id": "entry-exelelytha-bdag",
+      "rowId": "entry-exelelytha-bdag",
+      "rowLemma": "ἐξελήλυθα",
+      "cardLemma": "ἐξελήλυθα",
+      "metadata": "⟦exelḗlytha⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξέρχομαι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2775,
+          "line": 33575,
+          "id": "entry-exelelytha-bdag",
+          "header": "ἐξελήλυθα",
+          "sourceTarget": "ἐξέρχομαι",
+          "cardTarget": "ἐξέρχομαι",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐξέρχομαι",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐξέρχομαι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐξέρχομαι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2776",
+      "ordinal": 2776,
+      "line": 33579,
+      "sourceParts": [
+        "ἐξελίσσω"
+      ],
+      "sourceHeader": "ἐξελίσσω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 11,
+      "id": "entry-exelisso-bdag",
+      "rowId": "entry-exelisso-bdag",
+      "rowLemma": "ἐξελίσσω",
+      "cardLemma": "ἐξελίσσω",
+      "metadata": "⟦exelíssō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἑλίσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τοὺς ἐπιτεταγμένους αὐτοῖς ὁρισμούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "σελήνη: τὸν αὑτῆς κύκλον ἐξελίσσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἕλιξ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἑλίσσω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2777",
+      "ordinal": 2777,
+      "line": 33583,
+      "sourceParts": [
+        "ἐξέλκω"
+      ],
+      "sourceHeader": "ἐξέλκω",
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 12,
+      "id": "entry-exelko-bdag",
+      "rowId": "entry-exelko-bdag",
+      "rowLemma": "ἐξέλκω",
+      "cardLemma": "ἐξέλκω",
+      "metadata": "⟦exélkō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξελκύσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξείλκυσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξελκύσῃς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξειλκύσθησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπὸ τῆς ἰδίας ἐπιθυμίας ἐξελκόμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "εἷλκεν δέ με ἡ ἐπιθυμία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μὴ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἑλκόμενος ὑπὸ τῶν ἡδονῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὑπὸ τ. ἡδονῆς ἑλκόμενοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἕλκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2778",
+      "ordinal": 2778,
+      "line": 33587,
+      "sourceParts": [
+        "ἐξέμασα"
+      ],
+      "sourceHeader": "ἐξέμασα",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 13,
+      "id": "entry-exemasa-bdag",
+      "rowId": "entry-exemasa-bdag",
+      "rowLemma": "ἐξέμασα",
+      "cardLemma": "ἐξέμασα",
+      "metadata": "⟦exémasa⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκμάσσω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2778,
+          "line": 33587,
+          "id": "entry-exemasa-bdag",
+          "header": "ἐξέμασα",
+          "sourceTarget": "ἐκμάσσω",
+          "cardTarget": "ἐκμάσσω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκμάσσω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκμάσσω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκμάσσω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2779",
+      "ordinal": 2779,
+      "line": 33591,
+      "sourceParts": [
+        "ἐξεμπλάριον, ίου, τό"
+      ],
+      "sourceHeader": "ἐξεμπλάριον, ίου, τό",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 14,
+      "id": "entry-exemplarion-bdag",
+      "rowId": "entry-exemplarion-bdag",
+      "rowLemma": "ἐξεμπλάριον, ίου, τό",
+      "cardLemma": "ἐξεμπλάριον, ίου, τό",
+      "metadata": "⟦exemplárion⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τῆς ἀγάπης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θεοῦ διακονίας",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2779,
+          "line": 33591,
+          "id": "entry-exemplarion-bdag",
+          "expected": "ἐξεμπλάριον, ίου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2780",
+      "ordinal": 2780,
+      "line": 33595,
+      "sourceParts": [
+        "ἐξενεγκ-"
+      ],
+      "sourceHeader": "ἐξενεγκ-",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 15,
+      "id": "entry-exenegk-bdag",
+      "rowId": "entry-exenegk-bdag",
+      "rowLemma": "ἐξενεγκ-",
+      "cardLemma": "ἐξενεγκ-",
+      "metadata": "⟦exenegk-⟧·radical verbal; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκφέρω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2780,
+          "line": 33595,
+          "id": "entry-exenegk-bdag",
+          "header": "ἐξενεγκ-",
+          "sourceTarget": "ἐκφέρω",
+          "cardTarget": "ἐκφέρω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκφέρω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκφέρω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκφέρω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2781",
+      "ordinal": 2781,
+      "line": 33599,
+      "sourceParts": [
+        "ἐξέπεσα"
+      ],
+      "sourceHeader": "ἐξέπεσα",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 16,
+      "id": "entry-exepesa-bdag",
+      "rowId": "entry-exepesa-bdag",
+      "rowLemma": "ἐξέπεσα",
+      "cardLemma": "ἐξέπεσα",
+      "metadata": "⟦exépesa⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκπίπτω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2781,
+          "line": 33599,
+          "id": "entry-exepesa-bdag",
+          "header": "ἐξέπεσα",
+          "sourceTarget": "ἐκπίπτω",
+          "cardTarget": "ἐκπίπτω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκπίπτω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκπίπτω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκπίπτω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2782",
+      "ordinal": 2782,
+      "line": 33603,
+      "sourceParts": [
+        "ἐξεπέτασα"
+      ],
+      "sourceHeader": "ἐξεπέτασα",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 17,
+      "id": "entry-exepetasa-bdag",
+      "rowId": "entry-exepetasa-bdag",
+      "rowLemma": "ἐξεπέτασα",
+      "cardLemma": "ἐξεπέτασα",
+      "metadata": "⟦exepétasa⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκπετάννυμι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2782,
+          "line": 33603,
+          "id": "entry-exepetasa-bdag",
+          "header": "ἐξεπέτασα",
+          "sourceTarget": "ἐκπετάννυμι",
+          "cardTarget": "ἐκπετάννυμι",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκπετάννυμι",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκπετάννυμι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκπετάννυμι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2783",
+      "ordinal": 2783,
+      "line": 33607,
+      "sourceParts": [
+        "ἐξεπλάγην"
+      ],
+      "sourceHeader": "ἐξεπλάγην",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 18,
+      "id": "entry-exeplagen-bdag",
+      "rowId": "entry-exeplagen-bdag",
+      "rowLemma": "ἐξεπλάγην",
+      "cardLemma": "ἐξεπλάγην",
+      "metadata": "⟦exeplágēn⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκπλήσσω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2783,
+          "line": 33607,
+          "id": "entry-exeplagen-bdag",
+          "header": "ἐξεπλάγην",
+          "sourceTarget": "ἐκπλήσσω",
+          "cardTarget": "ἐκπλήσσω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκπλήσσω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκπλήσσω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκπλήσσω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2784",
+      "ordinal": 2784,
+      "line": 33611,
+      "sourceParts": [
+        "ἐξέπλευσα"
+      ],
+      "sourceHeader": "ἐξέπλευσα",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 19,
+      "id": "entry-exepleusa-bdag",
+      "rowId": "entry-exepleusa-bdag",
+      "rowLemma": "ἐξέπλευσα",
+      "cardLemma": "ἐξέπλευσα",
+      "metadata": "⟦exépleusa⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκπλέω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2784,
+          "line": 33611,
+          "id": "entry-exepleusa-bdag",
+          "header": "ἐξέπλευσα",
+          "sourceTarget": "ἐκπλέω",
+          "cardTarget": "ἐκπλέω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκπλέω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκπλέω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκπλέω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2785",
+      "ordinal": 2785,
+      "line": 33615,
+      "sourceParts": [
+        "ἐξέπνευσα"
+      ],
+      "sourceHeader": "ἐξέπνευσα",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0128.js",
+      "blob": "b164f9a312116942c0be69ce22dfdcf7d59f9b3d",
+      "card": 20,
+      "id": "entry-exepneusa-bdag",
+      "rowId": "entry-exepneusa-bdag",
+      "rowLemma": "ἐξέπνευσα",
+      "cardLemma": "ἐξέπνευσα",
+      "metadata": "⟦exépneusa⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκπνέω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2785,
+          "line": 33615,
+          "id": "entry-exepneusa-bdag",
+          "header": "ἐξέπνευσα",
+          "sourceTarget": "ἐκπνέω",
+          "cardTarget": "ἐκπνέω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκπνέω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκπνέω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκπνέω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2786",
+      "ordinal": 2786,
+      "line": 33619,
+      "sourceParts": [
+        "ἐξέραμα, ατος, τό"
+      ],
+      "sourceHeader": "ἐξέραμα, ατος, τό",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 1,
+      "id": "entry-exerama-bdag",
+      "rowId": "entry-exerama-bdag",
+      "rowLemma": "ἐξέραμα, ατος, τό",
+      "cardLemma": "ἐξέραμα, ατος, τό",
+      "metadata": "⟦exérama⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔραμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξεράω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀπεράω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἔρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2786,
+          "line": 33619,
+          "id": "entry-exerama-bdag",
+          "expected": "ἐξέραμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2787",
+      "ordinal": 2787,
+      "line": 33623,
+      "sourceParts": [
+        "ἐξεραυνάω"
+      ],
+      "sourceHeader": "ἐξεραυνάω",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 2,
+      "id": "entry-exeraunao-bdag",
+      "rowId": "entry-exeraunao-bdag",
+      "rowLemma": "ἐξεραυνάω",
+      "cardLemma": "ἐξεραυνάω",
+      "metadata": "⟦exeraunáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξερευνήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξηραύνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξηρευνήθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξερευνάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐραυνάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "περί τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2788",
+      "ordinal": 2788,
+      "line": 33627,
+      "sourceParts": [
+        "ἐξερευνάω"
+      ],
+      "sourceHeader": "ἐξερευνάω",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 3,
+      "id": "entry-exereunao-bdag",
+      "rowId": "entry-exereunao-bdag",
+      "rowLemma": "ἐξερευνάω",
+      "cardLemma": "ἐξερευνάω",
+      "metadata": "⟦exereunáō⟧·verbo; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξεραυνάω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2788,
+          "line": 33627,
+          "id": "entry-exereunao-bdag",
+          "header": "ἐξερευνάω",
+          "sourceTarget": "ἐξεραυνάω",
+          "cardTarget": "ἐξεραυνάω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐξεραυνάω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐξεραυνάω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐξεραυνάω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2789",
+      "ordinal": 2789,
+      "line": 33631,
+      "sourceParts": [
+        "ἐξερίζω"
+      ],
+      "sourceHeader": "ἐξερίζω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 4,
+      "id": "entry-exerizo-bdag",
+      "rowId": "entry-exerizo-bdag",
+      "rowLemma": "ἐξερίζω",
+      "cardLemma": "ἐξερίζω",
+      "metadata": "⟦exerízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξήρισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐρίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔρις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξήρισαν εἰς τοσοῦτο θυμοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἔρις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2790",
+      "ordinal": 2790,
+      "line": 33636,
+      "sourceParts": [
+        "ἐξέρχομαι"
+      ],
+      "sourceHeader": "ἐξέρχομαι",
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 5,
+      "id": "entry-exerchomai-bdag",
+      "rowId": "entry-exerchomai-bdag",
+      "rowLemma": "ἐξέρχομαι",
+      "cardLemma": "ἐξέρχομαι",
+      "metadata": "⟦exérchomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξελεύσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξῆλθον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξῆλθα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξήλθοσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἤλθοσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐξελήλυθα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἔρχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 111,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2791",
+      "ordinal": 2791,
+      "line": 33701,
+      "sourceParts": [
+        "ἐξεστακέναι"
+      ],
+      "sourceHeader": "ἐξεστακέναι",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 6,
+      "id": "entry-exestakenai-bdag",
+      "rowId": "entry-exestakenai-bdag",
+      "rowLemma": "ἐξεστακέναι",
+      "cardLemma": "ἐξεστακέναι",
+      "metadata": "⟦exestakénai⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξίστημι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2791,
+          "line": 33701,
+          "id": "entry-exestakenai-bdag",
+          "header": "ἐξεστακέναι",
+          "sourceTarget": "ἐξίστημι",
+          "cardTarget": "ἐξίστημι",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐξίστημι",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐξίστημι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐξίστημι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2792",
+      "ordinal": 2792,
+      "line": 33706,
+      "sourceParts": [
+        "ἔξεστιν"
+      ],
+      "sourceHeader": "ἔξεστιν",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 7,
+      "id": "entry-exestin-bdag",
+      "rowId": "entry-exestin-bdag",
+      "rowLemma": "ἔξεστιν",
+      "cardLemma": "ἔξεστιν",
+      "metadata": "⟦éxestin⟧·verbo impessoal",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔξειμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξέσται",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 20,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2793",
+      "ordinal": 2793,
+      "line": 33730,
+      "sourceParts": [
+        "ἐξετάζω"
+      ],
+      "sourceHeader": "ἐξετάζω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 8,
+      "id": "entry-exetazo-bdag",
+      "rowId": "entry-exetazo-bdag",
+      "rowLemma": "ἐξετάζω",
+      "cardLemma": "ἐξετάζω",
+      "metadata": "⟦exetázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξετάσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξήτασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξητάκαμεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξητάσθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξητασμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐτάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2794",
+      "ordinal": 2794,
+      "line": 33747,
+      "sourceParts": [
+        "ἐξετασμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "ἐξετασμός, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 9,
+      "id": "entry-exetasmos-bdag",
+      "rowId": "entry-exetasmos-bdag",
+      "rowLemma": "ἐξετασμός, οῦ, ὁ",
+      "cardLemma": "ἐξετασμός, οῦ, ὁ",
+      "metadata": "⟦exetasmós⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐ. ἀσεβεῖς ὀλεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2794,
+          "line": 33747,
+          "id": "entry-exetasmos-bdag",
+          "expected": "ἐξετασμός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2795",
+      "ordinal": 2795,
+      "line": 33751,
+      "sourceParts": [
+        "ἐξεταστικῶς"
+      ],
+      "sourceHeader": "ἐξεταστικῶς",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 10,
+      "id": "entry-exetastikos-bdag",
+      "rowId": "entry-exetastikos-bdag",
+      "rowLemma": "ἐξεταστικῶς",
+      "cardLemma": "ἐξεταστικῶς",
+      "metadata": "⟦exetastikôs⟧·advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξετάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξ̣[ετας]τικῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2796",
+      "ordinal": 2796,
+      "line": 33755,
+      "sourceParts": [
+        "ἐξέφνης"
+      ],
+      "sourceHeader": "ἐξέφνης",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 11,
+      "id": "entry-exephnes-bdag",
+      "rowId": "entry-exephnes-bdag",
+      "rowLemma": "ἐξέφνης",
+      "cardLemma": "ἐξέφνης",
+      "metadata": "⟦exéphnēs⟧·advérbio; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξαίφνης.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2796,
+          "line": 33755,
+          "id": "entry-exephnes-bdag",
+          "header": "ἐξέφνης",
+          "sourceTarget": "ἐξαίφνης",
+          "cardTarget": "ἐξαίφνης",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐξαίφνης",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐξαίφνης",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐξαίφνης.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2797",
+      "ordinal": 2797,
+      "line": 33759,
+      "sourceParts": [
+        "ἐξεχύθην"
+      ],
+      "sourceHeader": "ἐξεχύθην",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 12,
+      "id": "entry-exechythen-bdag",
+      "rowId": "entry-exechythen-bdag",
+      "rowLemma": "ἐξεχύθην",
+      "cardLemma": "ἐξεχύθην",
+      "metadata": "⟦exechýthēn⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκχέω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2797,
+          "line": 33759,
+          "id": "entry-exechythen-bdag",
+          "header": "ἐξεχύθην",
+          "sourceTarget": "ἐκχέω",
+          "cardTarget": "ἐκχέω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκχέω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκχέω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκχέω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2798",
+      "ordinal": 2798,
+      "line": 33763,
+      "sourceParts": [
+        "ἐξέχω"
+      ],
+      "sourceHeader": "ἐξέχω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 13,
+      "id": "entry-execho-bdag",
+      "rowId": "entry-execho-bdag",
+      "rowLemma": "ἐξέχω",
+      "cardLemma": "ἐξέχω",
+      "metadata": "⟦exéchō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔχω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὁ πύργος ὁ ἐξέχων ἐκ τοῦ οἴκου τ. βασιλέως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οἱ ἐξέχοντες τόποι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἔχω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2799",
+      "ordinal": 2799,
+      "line": 33768,
+      "sourceParts": [
+        "ἐξηγέομαι"
+      ],
+      "sourceHeader": "ἐξηγέομαι",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 14,
+      "id": "entry-exegeomai-bdag",
+      "rowId": "entry-exegeomai-bdag",
+      "rowLemma": "ἐξηγέομαι",
+      "cardLemma": "ἐξηγέομαι",
+      "metadata": "⟦exēgéomai⟧·verbo médio depoente",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξηγήσονται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξηγησάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξηγήθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξήγηθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξηγημένα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἡγέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 6,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2800",
+      "ordinal": 2800,
+      "line": 33780,
+      "sourceParts": [
+        "ἐξήγησις, εως, ἡ"
+      ],
+      "sourceHeader": "ἐξήγησις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 15,
+      "id": "entry-exegesis-bdag",
+      "rowId": "entry-exegesis-bdag",
+      "rowLemma": "ἐξήγησις, εως, ἡ",
+      "cardLemma": "ἐξήγησις, εως, ἡ",
+      "metadata": "⟦exḗgēsis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2800,
+          "line": 33780,
+          "id": "entry-exegesis-bdag",
+          "expected": "ἐξήγησις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2801",
+      "ordinal": 2801,
+      "line": 33791,
+      "sourceParts": [
+        "ἐξῄειν, ἐξήεσαν"
+      ],
+      "sourceHeader": "ἐξῄειν, ἐξήεσαν",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 16,
+      "id": "entry-exiein-exeesan-bdag",
+      "rowId": "entry-exiein-exeesan-bdag",
+      "rowLemma": "ἐξῄειν, ἐξήεσαν",
+      "cardLemma": "ἐξῄειν, ἐξήεσαν",
+      "metadata": "⟦exḗiein, exḗesan⟧·formas verbais; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔξειμι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2801,
+          "line": 33791,
+          "id": "entry-exiein-exeesan-bdag",
+          "header": "ἐξῄειν, ἐξήεσαν",
+          "sourceTarget": "ἔξειμι",
+          "cardTarget": "ἔξειμι",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": true,
+          "kind": "INFLECTION_REFERENCE",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἔξειμι",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἔξειμι",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2801,
+          "line": 33791,
+          "id": "entry-exiein-exeesan-bdag",
+          "expected": "ἐξῄειν, ἐξήεσαν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2802",
+      "ordinal": 2802,
+      "line": 33795,
+      "sourceParts": [
+        "ἑξήκοντα"
+      ],
+      "sourceHeader": "ἑξήκοντα",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 17,
+      "id": "entry-hexekonta-bdag",
+      "rowId": "entry-hexekonta-bdag",
+      "rowLemma": "ἑξήκοντα",
+      "cardLemma": "ἑξήκοντα",
+      "metadata": "⟦hexḗkonta⟧·numeral indeclinável",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀπέχειν ἑ. σταδίους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἕξ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2803",
+      "ordinal": 2803,
+      "line": 33799,
+      "sourceParts": [
+        "ἑξῆς"
+      ],
+      "sourceHeader": "ἑξῆς",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 18,
+      "id": "entry-hexes-bdag",
+      "rowId": "entry-hexes-bdag",
+      "rowLemma": "ἑξῆς",
+      "cardLemma": "ἑξῆς",
+      "metadata": "⟦hexês⟧·advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τῇ ἑ. ἡμέρᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῇ ἑξῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν τῷ ἑξῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χρόνῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2804",
+      "ordinal": 2804,
+      "line": 33803,
+      "sourceParts": [
+        "ἐξηχέω"
+      ],
+      "sourceHeader": "ἐξηχέω",
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 19,
+      "id": "entry-execheo-bdag",
+      "rowId": "entry-execheo-bdag",
+      "rowLemma": "ἐξηχέω",
+      "cardLemma": "ἐξηχέω",
+      "metadata": "⟦exēchéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἠχέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξηχήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξήχησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξήχημαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀφ’ ὑμῶν ἐξήχηται ὁ λόγος τοῦ κυρίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἠχή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἠχέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2805",
+      "ordinal": 2805,
+      "line": 33807,
+      "sourceParts": [
+        "ἐξίημι"
+      ],
+      "sourceHeader": "ἐξίημι",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0129.js",
+      "blob": "0bbc97af9ac7f8a24aaae0642320981551a1651c",
+      "card": 20,
+      "id": "entry-exiemi-bdag",
+      "rowId": "entry-exiemi-bdag",
+      "rowLemma": "ἐξίημι",
+      "cardLemma": "ἐξίημι",
+      "metadata": "⟦exíēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἵημι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξείναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξεῖναι Παῦλον εἰς τὴν Ῥώμην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἵημι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2806",
+      "ordinal": 2806,
+      "line": 33811,
+      "sourceParts": [
+        "ἐξιλάσκομαι"
+      ],
+      "sourceHeader": "ἐξιλάσκομαι",
+      "c71": 1,
+      "c72Count": 17,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 1,
+      "id": "entry-exilaskomai-bdag",
+      "rowId": "entry-exilaskomai-bdag",
+      "rowLemma": "ἐξιλάσκομαι",
+      "cardLemma": "ἐξιλάσκομαι",
+      "metadata": "⟦exiláskomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἱλάσκομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξιλάσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξιλασάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξιλασθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "θεραπεύειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τινὰ χρημάτων δόσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "Δία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Ἀπόλλωνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "τὸν θεόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "θυσίαις τὸ θεῖον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "τ. θεούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "πρὸς κύριον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἱλάσκομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἵλεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἁμαρτίαν ὀφειλέτω Μηνὶ Τυράννῳ, ἣν οὐ μὴ δύνηται ἐξειλάσασθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "τοῖς ἀνόμοις ἐξιλάσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἱλάσκομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2807",
+      "ordinal": 2807,
+      "line": 33815,
+      "sourceParts": [
+        "ἕξις, εως, ἡ"
+      ],
+      "sourceHeader": "ἕξις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 2,
+      "id": "entry-hexis-bdag",
+      "rowId": "entry-hexis-bdag",
+      "rowLemma": "ἕξις, εως, ἡ",
+      "cardLemma": "ἕξις, εως, ἡ",
+      "metadata": "⟦héxis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "αἰσθητήρια διὰ τὴν ἕ. γεγυμνασμένα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἕξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2807,
+          "line": 33815,
+          "id": "entry-hexis-bdag",
+          "expected": "ἕξις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2808",
+      "ordinal": 2808,
+      "line": 33820,
+      "sourceParts": [
+        "ἐξίστημι"
+      ],
+      "sourceHeader": "ἐξίστημι",
+      "c71": 1,
+      "c72Count": 13,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 3,
+      "id": "entry-existemi-bdag",
+      "rowId": "entry-existemi-bdag",
+      "rowLemma": "ἐξίστημι",
+      "cardLemma": "ἐξίστημι",
+      "metadata": "⟦exístēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξιστάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξιστῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξιστάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐκστησώ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξέστησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐξέστην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐξέστακα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐξεστώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐξεστηκυῖα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἐξεστηκεῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐξιστάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐξίσταμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἐξεστάθη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 12,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2809",
+      "ordinal": 2809,
+      "line": 33837,
+      "sourceParts": [
+        "ἐξισχύω"
+      ],
+      "sourceHeader": "ἐξισχύω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 4,
+      "id": "entry-exischyo-bdag",
+      "rowId": "entry-exischyo-bdag",
+      "rowLemma": "ἐξισχύω",
+      "cardLemma": "ἐξισχύω",
+      "metadata": "⟦exischýō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἰσχύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξισχύσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξίσχυσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἰσχύς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἰσχύω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2810",
+      "ordinal": 2810,
+      "line": 33842,
+      "sourceParts": [
+        "ἔξοδος, ου, ἡ"
+      ],
+      "sourceHeader": "ἔξοδος, ου, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 5,
+      "id": "entry-exodos-bdag",
+      "rowId": "entry-exodos-bdag",
+      "rowLemma": "ἔξοδος, ου, ἡ",
+      "cardLemma": "ἔξοδος, ου, ἡ",
+      "metadata": "⟦éxodos⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁδός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2810,
+          "line": 33842,
+          "id": "entry-exodos-bdag",
+          "expected": "ἔξοδος, ου, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ὁδός",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2811",
+      "ordinal": 2811,
+      "line": 33859,
+      "sourceParts": [
+        "ἐξοιδέω"
+      ],
+      "sourceHeader": "ἐξοιδέω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 6,
+      "id": "entry-exoideo-bdag",
+      "rowId": "entry-exoideo-bdag",
+      "rowLemma": "ἐξοιδέω",
+      "cardLemma": "ἐξοιδέω",
+      "metadata": "⟦exoidéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξοιδῆσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἰδέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὰ βλέφαρα τῶν ὀφθαλμῶν αὐτου φασί τοσοῦτον ἐξοιδῆσαι, ὡς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οἰδέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2812",
+      "ordinal": 2812,
+      "line": 33863,
+      "sourceParts": [
+        "ἐξοίσουσι"
+      ],
+      "sourceHeader": "ἐξοίσουσι",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 7,
+      "id": "entry-exoisousi-bdag",
+      "rowId": "entry-exoisousi-bdag",
+      "rowLemma": "ἐξοίσουσι",
+      "cardLemma": "ἐξοίσουσι",
+      "metadata": "⟦exoísousi⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐκφέρω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2812,
+          "line": 33863,
+          "id": "entry-exoisousi-bdag",
+          "header": "ἐξοίσουσι",
+          "sourceTarget": "ἐκφέρω",
+          "cardTarget": "ἐκφέρω",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἐκφέρω",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἐκφέρω",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἐκφέρω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2813",
+      "ordinal": 2813,
+      "line": 33867,
+      "sourceParts": [
+        "ἐξολεθρεύω"
+      ],
+      "sourceHeader": "ἐξολεθρεύω",
+      "c71": 1,
+      "c72Count": 17,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 8,
+      "id": "entry-exolethreuo-bdag",
+      "rowId": "entry-exolethreuo-bdag",
+      "rowLemma": "ἐξολεθρεύω",
+      "cardLemma": "ἐξολεθρεύω",
+      "metadata": "⟦exolethreúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξολεθρεύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξωλέθρευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξολεθρευθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξωλεθρεύθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξολόθρευσον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐξολοθρευθῆναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐξολοθρευθήσεσθαι τὰ δαιμόνια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐξολο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "τὶ: πάντα τὰ χείλη τὰ δόλια",
+          "status": "NOT_LOCATED"
+        },
+        {
+          "index": 11,
+          "form": "τὶ ἔκ τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐκ τοῦ λαοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἀπό τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἀπό τ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἐ. ἀπὸ τ. γῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἐκ γῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "ὄλλυμι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2814",
+      "ordinal": 2814,
+      "line": 33871,
+      "sourceParts": [
+        "ἐξομοιόω"
+      ],
+      "sourceHeader": "ἐξομοιόω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 9,
+      "id": "entry-exomoioo-bdag",
+      "rowId": "entry-exomoioo-bdag",
+      "rowLemma": "ἐξομοιόω",
+      "cardLemma": "ἐξομοιόω",
+      "metadata": "⟦exomoióō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξομοιωθέντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τέλεον αὐτοῖς ἐξομοιοῦσθε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὁμός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2815",
+      "ordinal": 2815,
+      "line": 33876,
+      "sourceParts": [
+        "ἐξομολογέω"
+      ],
+      "sourceHeader": "ἐξομολογέω",
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 10,
+      "id": "entry-exomologeo-bdag",
+      "rowId": "entry-exomologeo-bdag",
+      "rowLemma": "ἐξομολογέω",
+      "cardLemma": "ἐξομολογέω",
+      "metadata": "⟦exomologéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁμολογέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξωμολόγησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξομολογήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξωμολογησάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 11,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2816",
+      "ordinal": 2816,
+      "line": 33893,
+      "sourceParts": [
+        "ἐξομολόγησις, εως, ἡ"
+      ],
+      "sourceHeader": "ἐξομολόγησις, εως, ἡ",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 11,
+      "id": "entry-exomologesis-bdag",
+      "rowId": "entry-exomologesis-bdag",
+      "rowLemma": "ἐξομολόγησις, εως, ἡ",
+      "cardLemma": "ἐξομολόγησις, εως, ἡ",
+      "metadata": "⟦exomológēsis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετάνοια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λίαν μικρὰν ἔχει τὴν ἐ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔντευξις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξομολογούμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2816,
+          "line": 33893,
+          "id": "entry-exomologesis-bdag",
+          "expected": "ἐξομολόγησις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2817",
+      "ordinal": 2817,
+      "line": 33897,
+      "sourceParts": [
+        "ἐξόν"
+      ],
+      "sourceHeader": "ἐξόν",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 12,
+      "id": "entry-exon-bdag",
+      "rowId": "entry-exon-bdag",
+      "rowLemma": "ἐξόν",
+      "cardLemma": "ἐξόν",
+      "metadata": "⟦exón⟧·forma flexionada; remissão",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔξεστιν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [
+        {
+          "ordinal": 2817,
+          "line": 33897,
+          "id": "entry-exon-bdag",
+          "header": "ἐξόν",
+          "sourceTarget": "ἔξεστιν 4",
+          "cardTarget": "ἔξεστιν 4",
+          "sourceTargetPresent": true,
+          "cardTargetPresent": true,
+          "grouped": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "href": false,
+          "functionalTest": false,
+          "sourceTargetsRechecked": [
+            {
+              "target": "ἔξεστιν 4",
+              "literal": true,
+              "nfc": true
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "ἔξεστιν 4",
+              "literal": true
+            }
+          ]
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "ἔξεστιν",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2818",
+      "ordinal": 2818,
+      "line": 33901,
+      "sourceParts": [
+        "ἐξορίζω"
+      ],
+      "sourceHeader": "ἐξορίζω",
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 13,
+      "id": "entry-exorizo-bdag",
+      "rowId": "entry-exorizo-bdag",
+      "rowLemma": "ἐξορίζω",
+      "cardLemma": "ἐξορίζω",
+      "metadata": "⟦exorízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐζώρισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐζωρίσθημεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐ. με ἐκ ναοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2819",
+      "ordinal": 2819,
+      "line": 33906,
+      "sourceParts": [
+        "ἐξορκίζω"
+      ],
+      "sourceHeader": "ἐξορκίζω",
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 14,
+      "id": "entry-exorkizo-bdag",
+      "rowId": "entry-exorkizo-bdag",
+      "rowLemma": "ἐξορκίζω",
+      "cardLemma": "ἐξορκίζω",
+      "metadata": "⟦exorkízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξορκιῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐξορκίσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξώρκισας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὁρκίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξορκόω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2820",
+      "ordinal": 2820,
+      "line": 33917,
+      "sourceParts": [
+        "ἐξορκιστής, οῦ, ὁ"
+      ],
+      "sourceHeader": "ἐξορκιστής, οῦ, ὁ",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 15,
+      "id": "entry-exorkistes-bdag",
+      "rowId": "entry-exorkistes-bdag",
+      "rowLemma": "ἐξορκιστής, οῦ, ὁ",
+      "cardLemma": "ἐξορκιστής, οῦ, ὁ",
+      "metadata": "⟦exorkistḗs⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τρόποι ἐξορκώσεων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὅρκος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2820,
+          "line": 33917,
+          "id": "entry-exorkistes-bdag",
+          "expected": "ἐξορκιστής, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2821",
+      "ordinal": 2821,
+      "line": 33922,
+      "sourceParts": [
+        "ἐξορύσσω"
+      ],
+      "sourceHeader": "ἐξορύσσω",
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 16,
+      "id": "entry-exorysso-bdag",
+      "rowId": "entry-exorysso-bdag",
+      "rowLemma": "ἐξορύσσω",
+      "cardLemma": "ἐξορύσσω",
+      "metadata": "⟦exorýssō⟧·verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξώρυξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὀρύσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2822",
+      "ordinal": 2822,
+      "line": 33933,
+      "sourceParts": [
+        "ἐξουδενέω",
+        "ἐξουδενόω"
+      ],
+      "sourceHeader": "ἐξουδενέω/ἐξουδενόω",
+      "c71": 2,
+      "c72Count": 18,
+      "c10": [
+        "/"
+      ],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 17,
+      "id": "entry-exoudeneo-exoudenoo-bdag",
+      "rowId": "entry-exoudeneo-exoudenoo-bdag",
+      "rowLemma": "ἐξουδενέω/ἐξουδενόω",
+      "cardLemma": "ἐξουδενέω/ἐξουδενόω",
+      "metadata": "⟦exoudenéō / exoudenóō⟧·verbos; variantes gráficas",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξουδενήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ώσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξουδένησα, ἐξουδένωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐξουδένηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ωκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐξουδενωθήσονται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐξουδενήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐξουδενώθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐξουδένωμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἐξουδενέω:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐξουδενόω:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐξουδενωμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "θένω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "οὐδείσ/οὐδέν",
+          "status": "NOT_LOCATED"
+        },
+        {
+          "index": 15,
+          "form": "ἐξουδενέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἐξουδενόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "ἐξουθενέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "ὀρύσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2822,
+          "line": 33933,
+          "sourceParts": [
+            "ἐξουδενέω",
+            "ἐξουδενόω"
+          ],
+          "separators": [
+            "/"
+          ],
+          "roman": null,
+          "sourceHeader": "ἐξουδενέω/ἐξουδενόω",
+          "c72Count": 18,
+          "id": "entry-exoudeneo-exoudenoo-bdag",
+          "path": "lexicons/bdag-part-0130.js",
+          "sha": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+          "rowLemma": "ἐξουδενέω/ἐξουδενόω",
+          "cardLemma": "ἐξουδενέω/ἐξουδενόω",
+          "cardId": "entry-exoudeneo-exoudenoo-bdag",
+          "meta": "⟦exoudenéō / exoudenóō⟧·verbos; variantes gráficas",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": true
+    },
+    {
+      "seriesId": "F04-HIST-2823",
+      "ordinal": 2823,
+      "line": 33938,
+      "sourceParts": [
+        "ἐξουθενέω",
+        "ἐξουθενόω"
+      ],
+      "sourceHeader": "ἐξουθενέω/ἐξουθενόω",
+      "c71": 2,
+      "c72Count": 20,
+      "c10": [
+        "/"
+      ],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 18,
+      "id": "entry-exoutheneo-exouthenoo-bdag",
+      "rowId": "entry-exoutheneo-exouthenoo-bdag",
+      "rowLemma": "ἐξουθενέω/ἐξουθενόω",
+      "cardLemma": "ἐξουθενέω/ἐξουθενόω",
+      "metadata": "⟦exouthenéō / exouthenóō⟧·verbos; variantes gráficas",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐξουθενήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ωσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐξουθένησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐξουθένηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ωκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐξουθενήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ώθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἐξουθένημαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἐξουθηνημένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἐξουθενωμένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐξουδενωμένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ἐξουθενέω:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἐξουθενηθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ἐξουθένησας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "ἐξουδενῆσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "ἐξουθενημένην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "ἐξουθένηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "ἐξουθενόω:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "ἐξουδενέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2823,
+          "line": 33938,
+          "sourceParts": [
+            "ἐξουθενέω",
+            "ἐξουθενόω"
+          ],
+          "separators": [
+            "/"
+          ],
+          "roman": null,
+          "sourceHeader": "ἐξουθενέω/ἐξουθενόω",
+          "c72Count": 20,
+          "id": "entry-exoutheneo-exouthenoo-bdag",
+          "path": "lexicons/bdag-part-0130.js",
+          "sha": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+          "rowLemma": "ἐξουθενέω/ἐξουθενόω",
+          "cardLemma": "ἐξουθενέω/ἐξουθενόω",
+          "cardId": "entry-exoutheneo-exouthenoo-bdag",
+          "meta": "⟦exouthenéō / exouthenóō⟧·verbos; variantes gráficas",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "historicalMetadataEvidence": [],
+      "structuralAlerts": [],
+      "hrefCount": 13,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": true
+    },
+    {
+      "seriesId": "F04-HIST-2824",
+      "ordinal": 2824,
+      "line": 33952,
+      "sourceParts": [
+        "ἐξουθένημα, ατος, τό"
+      ],
+      "sourceHeader": "ἐξουθένημα, ατος, τό",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 19,
+      "id": "entry-exouthenema-bdag",
+      "rowId": "entry-exouthenema-bdag",
+      "rowLemma": "ἐξουθένημα, ατος, τό",
+      "cardLemma": "ἐξουθένημα, ατος, τό",
+      "metadata": "⟦exouthénēma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐγώ εἰμι ἐ. λαοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2824,
+          "line": 33952,
+          "id": "entry-exouthenema-bdag",
+          "expected": "ἐξουθένημα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-2825",
+      "ordinal": 2825,
+      "line": 33957,
+      "sourceParts": [
+        "ἐξουσία, ας, ἡ"
+      ],
+      "sourceHeader": "ἐξουσία, ας, ἡ",
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0130.js",
+      "blob": "2d6296910d7f1f41f286cc64d5a0b4fb05ab07b9",
+      "card": 20,
+      "id": "entry-exousia-bdag",
+      "rowId": "entry-exousia-bdag",
+      "rowLemma": "ἐξουσία, ας, ἡ",
+      "cardLemma": "ἐξουσία, ας, ἡ",
+      "metadata": "⟦exousía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução literal"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "8ec7e480909295338df1a5d8e4b0496b661c31c0",
+      "headerLiteralMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔξεστιν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2825,
+          "line": 33957,
+          "id": "entry-exousia-bdag",
+          "expected": "ἐξουσία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "structuralAlerts": [],
+      "hrefCount": 67,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    }
+  ],
+  "historicalRemissionsRechecked": [
+    {
+      "ordinal": 2756,
+      "line": 33466,
+      "id": "entry-exarate-exarthe-bdag",
+      "header": "ἐξάρατε, ἐξαρθῇ",
+      "sourceTarget": "ἐξαίρω",
+      "cardTarget": "ἐξαίρω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": true,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐξαίρω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐξαίρω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2765,
+      "line": 33518,
+      "id": "entry-exebalon-bdag",
+      "header": "ἐξέβαλον",
+      "sourceTarget": "ἐκβάλλω",
+      "cardTarget": "ἐκβάλλω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκβάλλω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκβάλλω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2766,
+      "line": 33522,
+      "id": "entry-exeben-bdag",
+      "header": "ἐξέβην",
+      "sourceTarget": "ἐκβαίνω",
+      "cardTarget": "ἐκβαίνω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκβαίνω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκβαίνω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2768,
+      "line": 33547,
+      "id": "entry-exedeto-exedomen-bdag",
+      "header": "ἐξέδετο, ἐξεδόμην",
+      "sourceTarget": "ἐκδίδωμι",
+      "cardTarget": "ἐκδίδωμι",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": true,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκδίδωμι",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκδίδωμι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2769,
+      "line": 33551,
+      "id": "entry-exeilamen-exeilato-exeilon-bdag",
+      "header": "ἐξειλάμην, ἐξείλατο, ἐξεῖλον",
+      "sourceTarget": "ἐξαιρέω",
+      "cardTarget": "ἐξαιρέω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": true,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐξαιρέω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐξαιρέω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2771,
+      "line": 33559,
+      "id": "entry-exeimi-2-bdag",
+      "header": "ἔξειμι",
+      "sourceTarget": "ἔξεστιν",
+      "cardTarget": "ἔξεστιν",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἔξεστιν",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἔξεστιν",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2773,
+      "line": 33567,
+      "id": "entry-exele-exelesthai-bdag",
+      "header": "ἔξελε, ἐξελέσθαι",
+      "sourceTarget": "ἐξαιρέω",
+      "cardTarget": "ἐξαιρέω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": true,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐξαιρέω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐξαιρέω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2775,
+      "line": 33575,
+      "id": "entry-exelelytha-bdag",
+      "header": "ἐξελήλυθα",
+      "sourceTarget": "ἐξέρχομαι",
+      "cardTarget": "ἐξέρχομαι",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐξέρχομαι",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐξέρχομαι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2778,
+      "line": 33587,
+      "id": "entry-exemasa-bdag",
+      "header": "ἐξέμασα",
+      "sourceTarget": "ἐκμάσσω",
+      "cardTarget": "ἐκμάσσω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκμάσσω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκμάσσω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2780,
+      "line": 33595,
+      "id": "entry-exenegk-bdag",
+      "header": "ἐξενεγκ-",
+      "sourceTarget": "ἐκφέρω",
+      "cardTarget": "ἐκφέρω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκφέρω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκφέρω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2781,
+      "line": 33599,
+      "id": "entry-exepesa-bdag",
+      "header": "ἐξέπεσα",
+      "sourceTarget": "ἐκπίπτω",
+      "cardTarget": "ἐκπίπτω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκπίπτω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκπίπτω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2782,
+      "line": 33603,
+      "id": "entry-exepetasa-bdag",
+      "header": "ἐξεπέτασα",
+      "sourceTarget": "ἐκπετάννυμι",
+      "cardTarget": "ἐκπετάννυμι",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκπετάννυμι",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκπετάννυμι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2783,
+      "line": 33607,
+      "id": "entry-exeplagen-bdag",
+      "header": "ἐξεπλάγην",
+      "sourceTarget": "ἐκπλήσσω",
+      "cardTarget": "ἐκπλήσσω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκπλήσσω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκπλήσσω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2784,
+      "line": 33611,
+      "id": "entry-exepleusa-bdag",
+      "header": "ἐξέπλευσα",
+      "sourceTarget": "ἐκπλέω",
+      "cardTarget": "ἐκπλέω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκπλέω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκπλέω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2785,
+      "line": 33615,
+      "id": "entry-exepneusa-bdag",
+      "header": "ἐξέπνευσα",
+      "sourceTarget": "ἐκπνέω",
+      "cardTarget": "ἐκπνέω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκπνέω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκπνέω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2788,
+      "line": 33627,
+      "id": "entry-exereunao-bdag",
+      "header": "ἐξερευνάω",
+      "sourceTarget": "ἐξεραυνάω",
+      "cardTarget": "ἐξεραυνάω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐξεραυνάω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐξεραυνάω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2791,
+      "line": 33701,
+      "id": "entry-exestakenai-bdag",
+      "header": "ἐξεστακέναι",
+      "sourceTarget": "ἐξίστημι",
+      "cardTarget": "ἐξίστημι",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐξίστημι",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐξίστημι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2796,
+      "line": 33755,
+      "id": "entry-exephnes-bdag",
+      "header": "ἐξέφνης",
+      "sourceTarget": "ἐξαίφνης",
+      "cardTarget": "ἐξαίφνης",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐξαίφνης",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐξαίφνης",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2797,
+      "line": 33759,
+      "id": "entry-exechythen-bdag",
+      "header": "ἐξεχύθην",
+      "sourceTarget": "ἐκχέω",
+      "cardTarget": "ἐκχέω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκχέω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκχέω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2801,
+      "line": 33791,
+      "id": "entry-exiein-exeesan-bdag",
+      "header": "ἐξῄειν, ἐξήεσαν",
+      "sourceTarget": "ἔξειμι",
+      "cardTarget": "ἔξειμι",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": true,
+      "kind": "INFLECTION_REFERENCE",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἔξειμι",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἔξειμι",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2812,
+      "line": 33863,
+      "id": "entry-exoisousi-bdag",
+      "header": "ἐξοίσουσι",
+      "sourceTarget": "ἐκφέρω",
+      "cardTarget": "ἐκφέρω",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἐκφέρω",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἐκφέρω",
+          "literal": true
+        }
+      ]
+    },
+    {
+      "ordinal": 2817,
+      "line": 33897,
+      "id": "entry-exon-bdag",
+      "header": "ἐξόν",
+      "sourceTarget": "ἔξεστιν 4",
+      "cardTarget": "ἔξεστιν 4",
+      "sourceTargetPresent": true,
+      "cardTargetPresent": true,
+      "grouped": false,
+      "kind": "AUTONOMOUS_REMISSION",
+      "href": false,
+      "functionalTest": false,
+      "sourceTargetsRechecked": [
+        {
+          "target": "ἔξεστιν 4",
+          "literal": true,
+          "nfc": true
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "ἔξεστιν 4",
+          "literal": true
+        }
+      ]
+    }
+  ],
+  "sectionBoundaries": []
+}
