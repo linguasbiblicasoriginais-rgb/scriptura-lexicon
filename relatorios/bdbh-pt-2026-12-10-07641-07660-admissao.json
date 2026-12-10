@@ -1,0 +1,206 @@
+{
+  "source_sha": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
+  "range": [
+    7641,
+    7660
+  ],
+  "previous_head": "7c6295d8ce89ec3744edd555d7456b18e5cdf215",
+  "decisions": [
+    {
+      "ordinal": 7641,
+      "headword": "עָרְלָה",
+      "decision": "RETIDO",
+      "reason": "Remissão גִּבְעַת הָעֲרָלוֹת aponta a 1616 (cidade de Benjamim), não à acepção 4 de 1614."
+    },
+    {
+      "ordinal": 7642,
+      "headword": "עָרַל",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7643,
+      "headword": "עָרֵל",
+      "decision": "RETIDO",
+      "reason": "Duas âncoras de Ez 44:7,9 apontam para Ez 4:7,9."
+    },
+    {
+      "ordinal": 7644,
+      "headword": "עֵרֹם",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7645,
+      "headword": "עָרַם",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7646,
+      "headword": "עֲרֵמָה",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7647,
+      "headword": "ערם",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7648,
+      "headword": "עַרְמוֹן",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7649,
+      "headword": "מַעֲרֻמֵּיהֶם",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7650,
+      "headword": "עָרֹם",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7651,
+      "headword": "עֹ֫רֶם",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7652,
+      "headword": "עָרְמָה",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7653,
+      "headword": "עָרוּם",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7654,
+      "headword": "עֵרָן²",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7655,
+      "headword": "ערס",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7656,
+      "headword": "עֲרִיסָה",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7657,
+      "headword": "עַרְעָר",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7658,
+      "headword": "ערף",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    },
+    {
+      "ordinal": 7659,
+      "headword": "עֹ֫רֶף",
+      "decision": "RETIDO",
+      "reason": "Ex 32:8 não contém קשה־ערף; Ex 32:9 contém a expressão. Emenda não autorizada."
+    },
+    {
+      "ordinal": 7660,
+      "headword": "עָרַף",
+      "decision": "ADMITIDO",
+      "reason": "Colação fonte/tradução, preservação estrutural, censo contextual e regressão JS."
+    }
+  ],
+  "admitted": 17,
+  "retained": 3,
+  "retainedOrdinals": [
+    7641,
+    7643,
+    7659
+  ],
+  "census_blob": "7996fb82cb10c3989a39bcf2415236b53b906226",
+  "census": {
+    "biblicalRecovered": 144,
+    "biblicalCompatible": 141,
+    "lexicalLocated": 9,
+    "lexicalCompatible": 8
+  },
+  "overlay_blob": "c918ff48ee53f76faf28746b4452a90647797ebe",
+  "drafts_blob": "b372fc7a8cec062127e84128dcba5d1c98d98410",
+  "regression": {
+    "pairs": 100,
+    "uniqueIds": 100,
+    "rows": 100,
+    "changed": 45,
+    "unchanged": 55,
+    "changedOrdinals": [
+      7602,
+      7603,
+      7605,
+      7607,
+      7608,
+      7609,
+      7610,
+      7611,
+      7612,
+      7614,
+      7615,
+      7617,
+      7619,
+      7620,
+      7622,
+      7623,
+      7625,
+      7626,
+      7627,
+      7629,
+      7630,
+      7631,
+      7632,
+      7633,
+      7636,
+      7637,
+      7639,
+      7640,
+      7642,
+      7644,
+      7645,
+      7646,
+      7647,
+      7648,
+      7649,
+      7650,
+      7651,
+      7652,
+      7653,
+      7654,
+      7655,
+      7656,
+      7657,
+      7658,
+      7660
+    ],
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "residualRelativeLinks": 0,
+    "matchedTargets": true,
+    "rowChanged": 45
+  },
+  "limits": "Não testado: build integral, DOM e auditoria atômica. Sem integração ou implantação; módulo incompleto."
+}
