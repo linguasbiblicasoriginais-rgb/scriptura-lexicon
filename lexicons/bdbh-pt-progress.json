@@ -34,8 +34,8 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Módulo 074 encerrado editorialmente na origem; última produção confirmada módulo 073. Integração pendente.",
+  "unintegrated": false,
+  "publication_note": "Módulo 074 integrado e publicado em produção com 26 retenções; auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
   "last_working_commit_parent": "e857c4da203922cb39c15251f8a42bffb0d10ba0",
@@ -3389,12 +3389,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "52b2dad67299fb3a3a42d72e6ba728c5fe45db1d",
-    "integrated_sha": "0898521330e4bce123bc2ec15e499d0d780b0182",
-    "pr": 641,
-    "deployment": "dpl_DtqGh1j7XNs2JRHdEFWcVQknBXpF",
+    "editorial_sha": "e4eddfb1dec642d75edd450fa207a262ae615d80",
+    "integrated_sha": "c2c840c1d8d4a109ab53b5c2cd5923208bd870c3",
+    "pr": 642,
+    "deployment": "dpl_9ZpZqSjSr56QtqGxjPjimUGnE4k5",
     "deployment_state": "READY",
-    "registered_translation_records": 6899
+    "registered_translation_records": 6973
   },
   "next_actionable_ref": "BDB, עַמְעָד",
   "resolved_deferred_ordinals": [
@@ -3508,7 +3508,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-073.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-074.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -6829,7 +6829,7 @@
     "integration_evidence": "relatorios/bdbh-pt-2026-12-08-integracao-073.md"
   },
   "partial_module_074": {
-    "status": "MODULO_074_CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+    "status": "MODULO_074_PUBLICADO_PRODUCAO_COM_RETENCOES",
     "range": [
       7301,
       7400
@@ -7234,7 +7234,7 @@
         }
       }
     },
-    "limits": "Censo quinto sublote integral e destinos colacionados; quatro retenções. Censos residuais de artigos já retidos no quarto sublote e históricos 7310/7347 permanecem pendentes. Navegador, auditoria atômica, integração e produção não certificados neste commit.",
+    "limits": "Censo quinto sublote integral e destinos colacionados; quatro retenções. Censos residuais de artigos já retidos no quarto sublote e históricos 7310/7347 permanecem pendentes. Navegador, auditoria atômica, integração e produção não certificados neste commit. Confirmação posterior: integração PR 642 e produção READY com alias oficial verificadas em 2026-12-10; os censos residuais e limites de auditoria permanecem.",
     "admitted": 74,
     "held": [
       7304,
@@ -7957,6 +7957,7 @@
     },
     "pending_ordinals": [],
     "final_review": "relatorios/bdbh-pt-2026-12-09-07381-07400-conclusao.json",
-    "final_review_blob": "075b2773587217d4789f4aff28647f8662de11a7"
+    "final_review_blob": "075b2773587217d4789f4aff28647f8662de11a7",
+    "integration_evidence": "relatorios/bdbh-pt-2026-12-10-integracao-074.md"
   }
 }
