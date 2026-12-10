@@ -39,7 +39,7 @@
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_077_DECISOES_EDITORIAIS_CONCLUIDAS_CENSO_RESIDUAL_PENDENTE",
+  "last_round_status": "MODULO_077_CENSO_RESIDUAL_CONCLUIDO_REVISAO_FINAL_PENDENTE",
   "registered_translation_records": 7199,
   "editorially_collated": 7199,
   "validated_statically": 7199,
@@ -49,7 +49,7 @@
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
   "last_round_translated_count": 13,
-  "last_round_verified_scope": "40 novas colações (38 compatíveis e 2 divergências); 1681/1681 recuperados, 59 aguardam colação. Revisão final, integração e certificação do módulo 077 pendentes.",
+  "last_round_verified_scope": "59 últimas colações (53 compatíveis e 6 divergências); censo bíblico 1681/1681 recuperados e colacionados, 1595 compatíveis, 86 divergentes. Revisão final, integração e certificação do módulo 077 pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -10190,7 +10190,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
     "next_actionable_ordinal": 7684,
-    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 1681/1681 destinos bíblicos recuperados, 1542 compatíveis, 80 divergentes, 59 aguardam colação. Censo lexical encerrado: 32 compatíveis e 3 divergentes. Dois artigos extensos sem tradução integral. Integração não executada.",
+    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 1681/1681 destinos bíblicos recuperados e colacionados, 1595 compatíveis, 86 divergentes, zero pendentes. Censo lexical encerrado: 32 compatíveis e 3 divergentes. Dois artigos extensos sem tradução integral. Integração não executada.",
     "previous_preparation": {
       "range": [
         7601,
@@ -11378,6 +11378,22 @@
         "7685": 38,
         "7691": 21
       }
+    },
+    "residual_collation_checkpoint_11": {
+      "path": "relatorios/bdbh-pt-2026-12-10-077-colacao-residual-11.json",
+      "sha": "ddf4fc9007b23bc7d4348b88719285d395bbeaf0",
+      "new_collated": 59,
+      "biblical_total": 1681,
+      "biblical_recovered": 1681,
+      "biblical_compatible": 1595,
+      "biblical_divergent": 86,
+      "biblical_pending_collation": 0,
+      "biblical_pending_recovery": 0,
+      "lexical_located": 35,
+      "lexical_compatible": 32,
+      "lexical_divergent": 3,
+      "lexical_pending_collation": 0,
+      "pending_by_ordinal": {}
     }
   }
 }
