@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7094,
+  "fully_collated": 7111,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 076: três sublotes encerrados editorialmente, 49 admitidos, 11 retidos; não integrado; produção 075 preservada.",
+  "publication_note": "Módulo 076: quatro sublotes encerrados editorialmente, 66 admitidos, 14 retidos; não integrado; produção 075 preservada.",
   "untouched_original": true,
   "last_source_blob_verified": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-  "last_working_commit_parent": "3208464087999904e590f16b9a2213c043eb7163",
-  "last_round_status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
-  "registered_translation_records": 7094,
-  "editorially_collated": 7094,
-  "validated_statically": 7094,
+  "last_working_commit_parent": "1c9ec352ec74726b719b0b19c48f8e3c171ec305",
+  "last_round_status": "SUBLOTE_04_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "registered_translation_records": 7111,
+  "editorially_collated": 7111,
+  "validated_statically": 7111,
   "last_round_source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-  "last_round_parent_head": "3208464087999904e590f16b9a2213c043eb7163",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07541-07560-admissao.json",
-  "last_completed_ordinal": 7560,
-  "last_completed_ref": "BDB, עָקַב",
-  "last_round_translated_count": 4,
-  "last_round_verified_scope": "60 decisões, 49 admissões, 11 retenções no módulo 076.",
+  "last_round_parent_head": "1c9ec352ec74726b719b0b19c48f8e3c171ec305",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-10-07561-07580-admissao.json",
+  "last_completed_ordinal": 7580,
+  "last_completed_ref": "BDB, עקר",
+  "last_round_translated_count": 17,
+  "last_round_verified_scope": "80 decisões, 66 admissões, 14 retenções no módulo 076.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7561,
+  "next_actionable_ordinal": 7581,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -3744,6 +3744,33 @@
       "evidence": "relatorios/bdbh-pt-2026-12-10-07541-07560-retencoes-censo-residual.json",
       "census_blob": "ab921252ebe09cca2a3fbb4ba8d7d7db7a03c45c",
       "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    },
+    {
+      "ordinal": 7565,
+      "ref": "BDB, עֵ֫קֶב",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo Ecclus 16:3 vinculado a Psalms 16:3; destino bíblico incompatível com a obra citada. A remissão BDB, עקב tem rótulo עָקַב e aponta para raiz 7558, não o artigo verbal 7560; não certificar.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07561-07580-retencoes.json",
+      "census_blob": "5662c381c74bf5b7eb613b02e45c705641b4943a",
+      "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    },
+    {
+      "ordinal": 7566,
+      "ref": "BDB, עַקּוּב",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ed 2.42 (nome עַקּוּב confirmado) tem data-ref Ezra 2:43, onde não ocorre o nome. Ne 7.45 confirmado, mas âncora Nehemiah 7:44. Não ampliar tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07561-07580-retencoes.json",
+      "census_blob": "5662c381c74bf5b7eb613b02e45c705641b4943a",
+      "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    },
+    {
+      "ordinal": 7567,
+      "ref": "BDB, יַעֲקֹב²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "2Sm 23.2 não contém אֱלֹהֵי יִשְׂרָאֵל nem צוּר יִשְׂרָאֵל, ambas presentes em 23.3; a proposta expressa de emenda do BDB está ligada ao versículo incorreto.",
+      "evidence": "relatorios/bdbh-pt-2026-12-10-07561-07580-retencoes.json",
+      "census_blob": "5662c381c74bf5b7eb613b02e45c705641b4943a",
+      "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
     }
   ],
   "last_confirmed_integration": {
@@ -3754,7 +3781,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7045
   },
-  "next_actionable_ref": "BDB, עָקֵב²",
+  "next_actionable_ref": "BDB, עֵ֫קֶר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -9001,15 +9028,15 @@
     "limits": "100 decisões editoriais: 72 admissões e 28 retenções. Censos residuais 7444, 7453, 7456, 7460; rascunhos retidos não certificados integralmente preservados; fac-símile 3640/3826 pendente; navegador e auditoria atômica não certificados."
   },
   "partial_module_076": {
-    "status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+    "status": "SUBLOTE_04_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
     "range": [
       7501,
       7600
     ],
     "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
-    "next_actionable_ordinal": 7561,
-    "next_actionable_ref": "BDB, עָקֵב²",
-    "admitted": 49,
+    "next_actionable_ordinal": 7581,
+    "next_actionable_ref": "BDB, עֵ֫קֶר",
+    "admitted": 66,
     "held": [
       7502,
       7509,
@@ -9021,7 +9048,10 @@
       7542,
       7544,
       7551,
-      7559
+      7559,
+      7565,
+      7566,
+      7567
     ],
     "first_sublot": {
       "range": [
@@ -9159,7 +9189,7 @@
       "final_report": "relatorios/bdbh-pt-2026-12-10-07501-07520-admissao.json",
       "final_report_blob": "0d8cc7b5fb8a54a5bb5bbaa17f28fb64ad1262fd"
     },
-    "last_processed_ordinal": 7560,
+    "last_processed_ordinal": 7580,
     "second_sublot": {
       "range": [
         7521,
@@ -9495,6 +9525,122 @@
           "014270d1ec8573f53d1977f507226a1e53929eee"
         ]
       }
+    },
+    "fourth_sublot": {
+      "range": [
+        7561,
+        7580
+      ],
+      "status": "SUBLOTE_04_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+      "identified": 20,
+      "prepared": 17,
+      "processed": 20,
+      "admitted": 17,
+      "admitted_ordinals": [
+        7561,
+        7562,
+        7563,
+        7564,
+        7568,
+        7569,
+        7570,
+        7571,
+        7572,
+        7573,
+        7574,
+        7575,
+        7576,
+        7577,
+        7578,
+        7579,
+        7580
+      ],
+      "held": [
+        7565,
+        7566,
+        7567
+      ],
+      "pending_ordinals": [],
+      "draft_path": "relatorios/bdbh-pt-2026-12-10-07561-07580-rascunhos.json",
+      "draft_blob": "424dfc1e99671d7e0b736e229420e7b1a3a118c9",
+      "retentions_path": "relatorios/bdbh-pt-2026-12-10-07561-07580-retencoes.json",
+      "retentions_blob": "5662c381c74bf5b7eb613b02e45c705641b4943a",
+      "report": "relatorios/bdbh-pt-2026-12-10-07561-07580-admissao.json",
+      "report_blob": "a400b02dd1446d8eda5db2c53d7011c39471c510",
+      "overlay_blob": "70c4304f6193e3efd5cd0586b30813f18aa38a4d",
+      "census": {
+        "biblical_recovered": 21,
+        "biblical_expected": 21,
+        "lexical": [
+          {
+            "ordinal": 7573,
+            "ref": "BDB, עוּק",
+            "target": 7112,
+            "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+            "note": "Raiz remissiva 7112; substantivo עָקָה em 7113 imediatamente seguinte, com Sl 55.4."
+          }
+        ],
+        "groups": [
+          "7376bfd11de151d9885aa843663b9f2d465eca21",
+          "7ac6dbbd017b9ee105623b391cb361d2fe9e1527",
+          "6fafa88840256b58ed35448abd1c21a9a7275d4c"
+        ],
+        "residual": [
+          {
+            "ordinal": 7565,
+            "expected": 17,
+            "reviewed": 2,
+            "remaining": 15
+          },
+          {
+            "ordinal": 7566,
+            "expected": 8,
+            "reviewed": 3,
+            "remaining": 5
+          },
+          {
+            "ordinal": 7567,
+            "expected": 43,
+            "reviewed": 1,
+            "remaining": 42
+          }
+        ]
+      },
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "changed": 66,
+        "unchanged": 34,
+        "changedNow": [
+          7561,
+          7562,
+          7563,
+          7564,
+          7568,
+          7569,
+          7570,
+          7571,
+          7572,
+          7573,
+          7574,
+          7575,
+          7576,
+          7577,
+          7578,
+          7579,
+          7580
+        ],
+        "sourceRecordsIdentical": true,
+        "englishDuplications": 0,
+        "brokenLinks": 0,
+        "newAnchors": 22,
+        "newTags": 310,
+        "allAnchors": 228,
+        "allTags": 2052,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+      },
+      "limits": "17 admitidos, 3 retidos; 21 âncoras bíblicas e 1 lexical dos admitidos recuperadas. Retidos sem rascunhos integrais certificados, censos residuais listados. Remissão de página 7570 preservada sem validação do impresso. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS."
     }
   }
 }

@@ -1,0 +1,110 @@
+{
+  "module": 76,
+  "range": [
+    7561,
+    7580
+  ],
+  "parent_head": "1c9ec352ec74726b719b0b19c48f8e3c171ec305",
+  "status": "SUBLOTE_04_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "admitted": [
+    7561,
+    7562,
+    7563,
+    7564,
+    7568,
+    7569,
+    7570,
+    7571,
+    7572,
+    7573,
+    7574,
+    7575,
+    7576,
+    7577,
+    7578,
+    7579,
+    7580
+  ],
+  "held": [
+    7565,
+    7566,
+    7567
+  ],
+  "pending": [],
+  "draft_blob": "424dfc1e99671d7e0b736e229420e7b1a3a118c9",
+  "retentions_blob": "5662c381c74bf5b7eb613b02e45c705641b4943a",
+  "census": {
+    "biblical_recovered": 21,
+    "biblical_expected": 21,
+    "lexical": [
+      {
+        "ordinal": 7573,
+        "ref": "BDB, עוּק",
+        "target": 7112,
+        "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+        "note": "Raiz remissiva 7112; substantivo עָקָה em 7113 imediatamente seguinte, com Sl 55.4."
+      }
+    ],
+    "groups": [
+      "7376bfd11de151d9885aa843663b9f2d465eca21",
+      "7ac6dbbd017b9ee105623b391cb361d2fe9e1527",
+      "6fafa88840256b58ed35448abd1c21a9a7275d4c"
+    ],
+    "residual": [
+      {
+        "ordinal": 7565,
+        "expected": 17,
+        "reviewed": 2,
+        "remaining": 15
+      },
+      {
+        "ordinal": 7566,
+        "expected": 8,
+        "reviewed": 3,
+        "remaining": 5
+      },
+      {
+        "ordinal": 7567,
+        "expected": 43,
+        "reviewed": 1,
+        "remaining": 42
+      }
+    ]
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "changed": 66,
+    "unchanged": 34,
+    "changedNow": [
+      7561,
+      7562,
+      7563,
+      7564,
+      7568,
+      7569,
+      7570,
+      7571,
+      7572,
+      7573,
+      7574,
+      7575,
+      7576,
+      7577,
+      7578,
+      7579,
+      7580
+    ],
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "newAnchors": 22,
+    "newTags": 310,
+    "allAnchors": 228,
+    "allTags": 2052,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "17 admitidos, 3 retidos; 21 âncoras bíblicas e 1 lexical dos admitidos recuperadas. Retidos sem rascunhos integrais certificados, censos residuais listados. Remissão de página 7570 preservada sem validação do impresso. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS."
+}
