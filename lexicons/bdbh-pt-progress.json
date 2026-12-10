@@ -49,7 +49,7 @@
   "last_completed_ordinal": 7700,
   "last_completed_ref": "BDB, עָשַׂר",
   "last_round_translated_count": 13,
-  "last_round_verified_scope": "Checkpoint documental: 1176/1681 destinos bíblicos recuperados, 505 não recuperados, 309 aguardam colação; 35/35 destinos lexicais localizados, 32 compatíveis, 2 divergentes e 1 aguardando decisão contextual. Nenhuma nova admissão.",
+  "last_round_verified_scope": "Checkpoint documental: 115 novas recuperações, 70 colações contextuais (68 compatíveis e 2 divergências) e 3 remissões localizadas nesta retomada. Nenhuma nova admissão. 1176/1681 destinos bíblicos recuperados.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -10190,7 +10190,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-10-077-inventario-documental.json",
     "next_actionable_ordinal": 7684,
-    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 249 destinos bíblicos adicionais recuperados sem colação (505 não recuperados, 309 aguardam colação). 35/35 destinos lexicais localizados; 32 compatíveis, 2 divergentes anteriores, 1 pendente de decisão contextual (פרץ). Dois artigos extensos sem tradução integral. Integração não executada.",
+    "limits": "100 decisões editoriais, 73 admissões e 27 retenções. 1176/1681 destinos bíblicos recuperados, 891 compatíveis, 46 divergentes, 239 aguardam colação e 505 recuperação. 35/35 destinos lexicais localizados; 32 compatíveis, 2 divergentes anteriores, 1 pendente de decisão contextual (פרץ). Dois artigos extensos sem tradução integral. Integração não executada.",
     "previous_preparation": {
       "range": [
         7601,
@@ -10928,6 +10928,21 @@
       "lexical_divergent": 2,
       "lexical_pending_collation": 1,
       "lexical_pending_recovery": 0
+    },
+    "residual_collation_checkpoint": {
+      "path": "relatorios/bdbh-pt-2026-12-10-077-colacao-residual-01.json",
+      "sha": "47c38342e78a36e0cea7a03c58eb955230dac199",
+      "new_collated": 70,
+      "biblical_total": 1681,
+      "biblical_recovered": 1176,
+      "biblical_compatible": 891,
+      "biblical_divergent": 46,
+      "biblical_pending_collation": 239,
+      "biblical_pending_recovery": 505,
+      "lexical_located": 35,
+      "lexical_compatible": 32,
+      "lexical_divergent": 2,
+      "lexical_pending_collation": 1
     }
   }
 }
