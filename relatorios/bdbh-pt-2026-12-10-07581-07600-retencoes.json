@@ -1,0 +1,351 @@
+{
+  "module": 76,
+  "range": [
+    7581,
+    7600
+  ],
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "uxlc_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "records": [
+    {
+      "ordinal": 7587,
+      "ref": "BDB, עֶקְרוֹן",
+      "status": "RETIDO",
+      "reason": "Rótulo 1Sm 5.10 vinculado a I Samuel 10; destino efetivo 1Sm 10.1 sem Ecr om. 1Sm 5.10 contém עֶקְרוֹן duas vezes.",
+      "source_html": "<big><span dir=\"rtl\">עֶקְרוֹן</span></big><sub>22</sub>  <strong>n.pr.loc. Eḳrȏn</strong>, Ακκαρων <strong>(</strong>in Assyrian <em>Amḳarruna</em> COT<sup>Gloss.</sup>, Dl<sup>Pa 289</sup> who proposes <span dir=\"rtl\">עַקָּרוֹן</span><strong>)</strong>;—Philistine city, one of the famous five, <a data-ref=\"Amos 1:8\" href=\"/Amos.1.8\">Am 1:8</a>; <a data-ref=\"Joshua 13:3\" href=\"/Joshua.13.3\">Jos 13:3</a> (D) + 4 times Jos (P), <a data-ref=\"Judges 1:8\" href=\"/Judges.1.8\">Ju 1:8</a> <a data-ref=\"I Samuel 10\" href=\"/I_Samuel.10\">1 S 5:10</a><sup>(×2)</sup> + 5 times 1 S; <a data-ref=\"II Kings 1:2\" href=\"/II_Kings.1.2\">2 K 1:2</a>, <a data-ref=\"II Kings 1:3\" href=\"/II_Kings.1.3\">3</a>, <a data-ref=\"II Kings 1:6\" href=\"/II_Kings.1.6\">6</a>, <a data-ref=\"II Kings 1:16\" href=\"/II_Kings.1.16\">16</a>; <a data-ref=\"Jeremiah 25:20\" href=\"/Jeremiah.25.20\">Je 25:20</a>; <a data-ref=\"Zephaniah 2:4\" href=\"/Zephaniah.2.4\">Zp 2:4</a>; <a data-ref=\"Zechariah 9:5\" href=\"/Zechariah.9.5\">Zc 9:5</a>, <a data-ref=\"Zechariah 9:7\" href=\"/Zechariah.9.7\">7</a>; mod. <em>ʿÁkir</em> Rob<sup>BR i. 227 ff.</sup> GASm<sup>Geogr. 193</sup> Buhl<sup>Geogr. 187 f.</sup>",
+      "anchors_expected": 12,
+      "anchors_examined": [
+        {
+          "index": 3,
+          "ref": "I Samuel 10",
+          "label": "1 S 5:10"
+        }
+      ],
+      "anchors_residual": [
+        {
+          "index": 0,
+          "ref": "Amos 1:8",
+          "label": "Am 1:8"
+        },
+        {
+          "index": 1,
+          "ref": "Joshua 13:3",
+          "label": "Jos 13:3"
+        },
+        {
+          "index": 2,
+          "ref": "Judges 1:8",
+          "label": "Ju 1:8"
+        },
+        {
+          "index": 4,
+          "ref": "II Kings 1:2",
+          "label": "2 K 1:2"
+        },
+        {
+          "index": 5,
+          "ref": "II Kings 1:3",
+          "label": "3"
+        },
+        {
+          "index": 6,
+          "ref": "II Kings 1:6",
+          "label": "6"
+        },
+        {
+          "index": 7,
+          "ref": "II Kings 1:16",
+          "label": "16"
+        },
+        {
+          "index": 8,
+          "ref": "Jeremiah 25:20",
+          "label": "Je 25:20"
+        },
+        {
+          "index": 9,
+          "ref": "Zephaniah 2:4",
+          "label": "Zp 2:4"
+        },
+        {
+          "index": 10,
+          "ref": "Zechariah 9:5",
+          "label": "Zc 9:5"
+        },
+        {
+          "index": 11,
+          "ref": "Zechariah 9:7",
+          "label": "7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "scriptures/texts/uxlc-1-samuel-10.js",
+          "sha": "c1bb357b6ada689e6f0061f6c5769e684187ce20",
+          "verse": "1",
+          "text": "וַיִּקַּ֨ח שְׁמוּאֵ֜ל אֶת־פַּ֥ךְ הַשֶּׁ֛מֶן וַיִּצֹ֥ק עַל־רֹאשׁ֖וֹ וַיִּשָּׁקֵ֑הוּ וַיֹּ֕אמֶר הֲל֗וֹא כִּֽי־מְשָׁחֲךָ֧ יְהוָ֛ה עַל־נַחֲלָת֖וֹ לְנָגִֽיד׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-1-samuel-5.js",
+          "sha": "a477e41e153fe42fb5fe73ac72797c0d2824f4de",
+          "verse": "10",
+          "text": "וַֽיְשַׁלְּח֛וּ אֶת־אֲר֥וֹן הָאֱלֹהִ֖ים עֶקְר֑וֹן וַיְהִ֗י כְּב֨וֹא אֲר֤וֹן הָאֱלֹהִים֙ עֶקְר֔וֹן וַיִּזְעֲק֨וּ הָֽעֶקְרֹנִ֜ים לֵאמֹ֗ר הֵסַ֤בּוּ אֵלַי֙ אֶת־אֲרוֹן֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל לַהֲמִיתֵ֖נִי וְאֶת־עַמִּֽי׃"
+        }
+      ],
+      "lex": [],
+      "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    },
+    {
+      "ordinal": 7592,
+      "ref": "BDB, עִקְּשׁוּת",
+      "status": "RETIDO",
+      "reason": "Remissão BDB, עִקֵּשׁ² aponta ao nome próprio 7591, não ao adjetivo 7590 citado em Pv 19.1.",
+      "source_html": "† <big><span dir=\"rtl\">עִקְּשׁוּת</span></big>  <strong>n.f. crookedness</strong>:—cstr. <span dir=\"rtl\">ע׳ פֶּה</span> <em>crookedness of mouth</em> <a data-ref=\"Proverbs 4:24\" href=\"/Proverbs.4.24\">Pr 4:24</a>; <a data-ref=\"Proverbs 6:12\" href=\"/Proverbs.6.12\">6:12</a> (cf. <a data-ref=\"BDB, עִקֵּשׁ²\" href=\"/BDB,_עִקֵּשׁ²\", dir=\"rtl\">עִקֵּשׁ</a> <a data-ref=\"Proverbs 19:1\" href=\"/Proverbs.19.1\">19:1</a>).",
+      "anchors_expected": 4,
+      "anchors_examined": [
+        {
+          "index": 0,
+          "ref": "Proverbs 4:24",
+          "label": "Pr 4:24"
+        },
+        {
+          "index": 1,
+          "ref": "Proverbs 6:12",
+          "label": "6:12"
+        },
+        {
+          "index": 2,
+          "ref": "BDB, עִקֵּשׁ²",
+          "label": "עִקֵּשׁ"
+        },
+        {
+          "index": 3,
+          "ref": "Proverbs 19:1",
+          "label": "19:1"
+        }
+      ],
+      "anchors_residual": [],
+      "evidence": [
+        {
+          "path": "scriptures/texts/uxlc-proverbs-4.js",
+          "sha": "281614bc4043f3fd9d5d63f4912857edaf0eccbe",
+          "verse": "24",
+          "text": "הָסֵ֣ר מִ֭מְּךָ עִקְּשׁ֣וּת פֶּ֑ה וּלְז֥וּת שְׂ֝פָתַ֗יִם הַרְחֵ֥ק מִמֶּֽךָּ׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-6.js",
+          "sha": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+          "verse": "12",
+          "text": "אָדָ֣ם בְּ֭לִיַּעַל אִ֣ישׁ אָ֑וֶן ה֝וֹלֵ֗ךְ עִקְּשׁ֥וּת פֶּֽה׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-proverbs-19.js",
+          "sha": "5601ed62583b9fe650b294607583f2a83a459ff9",
+          "verse": "1",
+          "text": "טֽוֹב־רָ֭שׁ הוֹלֵ֣ךְ בְּתֻמּ֑וֹ מֵעִקֵּ֥שׁ שְׂ֝פָתָ֗יו וְה֣וּא כְסִֽיל׃"
+        }
+      ],
+      "lex": [
+        {
+          "ref": "BDB, עִקֵּשׁ²",
+          "target": 7591,
+          "candidate": 7590,
+          "sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+          "valid": false
+        }
+      ],
+      "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    },
+    {
+      "ordinal": 7598,
+      "ref": "BDB, עֵ֫רֶב",
+      "status": "RETIDO",
+      "reason": "Rótulos Êx 12, 38 correspondem a Êx 12.38, porém data-ref Exodus 12 e Exodus 38 abrem capítulos distintos. A referência correta aparece mais adiante.",
+      "source_html": "† I. <big><span dir=\"rtl\">עֵ֫רֶב</span></big>  <strong>n.m.</strong> <a data-ref=\"Exodus 12\" href=\"/Exodus.12\">Ex 12</a>, <a data-ref=\"Exodus 38\" href=\"/Exodus.38\">38</a> <strong>mixture, mixed company</strong>;—heterogeneous body attached to a people; to Israel <a data-ref=\"Exodus 12:38\" href=\"/Exodus.12.38\">Ex 12:38</a> (E), <a data-ref=\"Nehemiah 13:3\" href=\"/Nehemiah.13.3\">Ne 13:3</a>; to Egyptians <a data-ref=\"Jeremiah 25:20\" href=\"/Jeremiah.25.20\">Je 25:20</a> (𝔙 joins to v <a data-ref=\"Jeremiah 25:19\" href=\"/Jeremiah.25.19\">19</a>, so Gie); to Chaldeans <a data-ref=\"Jeremiah 50:37\" href=\"/Jeremiah.50.37\">50:37</a>; in <a data-ref=\"Jeremiah 25:24\" href=\"/Jeremiah.25.24\">Je 25:24</a> del. <span dir=\"rtl\">וְאֵת</span> … <span dir=\"rtl\">הָעֶרֶב</span> as doublet (so Gie, cf. 𝔊); in <a data-ref=\"I Kings 10:15\" href=\"/I_Kings.10.15\">1 K 10:15</a> read <span dir=\"rtl\">עֲרָב</span> (as ‖ <a data-ref=\"II Chronicles 9:14\" href=\"/II_Chronicles.9.14\">2 Ch 9:14</a>, so Benz Kit al.); <a data-ref=\"Ezekiel 30:5\" href=\"/Ezekiel.30.5\">Ez 30:5</a> read prob. id. (Co).",
+      "anchors_expected": 11,
+      "anchors_examined": [
+        {
+          "index": 0,
+          "ref": "Exodus 12",
+          "label": "Ex 12"
+        },
+        {
+          "index": 1,
+          "ref": "Exodus 38",
+          "label": "38"
+        },
+        {
+          "index": 2,
+          "ref": "Exodus 12:38",
+          "label": "Ex 12:38"
+        }
+      ],
+      "anchors_residual": [
+        {
+          "index": 3,
+          "ref": "Nehemiah 13:3",
+          "label": "Ne 13:3"
+        },
+        {
+          "index": 4,
+          "ref": "Jeremiah 25:20",
+          "label": "Je 25:20"
+        },
+        {
+          "index": 5,
+          "ref": "Jeremiah 25:19",
+          "label": "19"
+        },
+        {
+          "index": 6,
+          "ref": "Jeremiah 50:37",
+          "label": "50:37"
+        },
+        {
+          "index": 7,
+          "ref": "Jeremiah 25:24",
+          "label": "Je 25:24"
+        },
+        {
+          "index": 8,
+          "ref": "I Kings 10:15",
+          "label": "1 K 10:15"
+        },
+        {
+          "index": 9,
+          "ref": "II Chronicles 9:14",
+          "label": "2 Ch 9:14"
+        },
+        {
+          "index": 10,
+          "ref": "Ezekiel 30:5",
+          "label": "Ez 30:5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "scriptures/texts/uxlc-exodus-12.js",
+          "sha": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+          "verse": "1",
+          "text": "וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֣ה וְאֶֽל־אַהֲרֹ֔ן בְּאֶ֥רֶץ מִצְרַ֖יִם לֵאמֹֽר׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-12.js",
+          "sha": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+          "verse": "38",
+          "text": "וְגַם־עֵ֥רֶב רַ֖ב עָלָ֣ה אִתָּ֑ם וְצֹ֣אן וּבָקָ֔ר מִקְנֶ֖ה כָּבֵ֥ד מְאֹֽד׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-38.js",
+          "sha": "3dffe457ec8cab4187eedca6038d9076f8b1de72",
+          "verse": "1",
+          "text": "וַיַּ֛עַשׂ אֶת־מִזְבַּ֥ח הָעֹלָ֖ה עֲצֵ֣י שִׁטִּ֑ים חָמֵשׁ֩ אַמּ֨וֹת אָרְכּ֜וֹ וְחָֽמֵשׁ־אַמּ֤וֹת רָחְבּוֹ֙ רָב֔וּעַ וְשָׁלֹ֥שׁ אַמּ֖וֹת קֹמָתֽוֹ׃"
+        }
+      ],
+      "lex": [],
+      "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    },
+    {
+      "ordinal": 7599,
+      "ref": "BDB, עֵ֫רֶב²",
+      "status": "RETIDO",
+      "reason": "Menção de mais oito ocorrências no capítulo 13 foi ligada a Lv 13.13, que não contém a palavra; Lv 13.48 contém עֵרֶב. O rótulo 13 designa capítulo, não versículo.",
+      "source_html": "II. <big><span dir=\"rtl\">עֵ֫רֶב</span></big><sub>9</sub>  <strong>n.</strong>[<strong>m.</strong>] <strong>woof (</strong>as <em>mixed</em>, interwoven, with warp<strong>)</strong>;—<a data-ref=\"Leviticus 13:48\" href=\"/Leviticus.13.48\">Lv 13:48</a> + 8 times <a data-ref=\"Leviticus 13:13\" href=\"/Leviticus.13.13\">13</a> (all opp. <span dir=\"rtl\">שְׁתִי</span> <em>warp</em>), cf. GFM<sup>PAOS 1889, clxxviii</sup>.",
+      "anchors_expected": 2,
+      "anchors_examined": [
+        {
+          "index": 0,
+          "ref": "Leviticus 13:48",
+          "label": "Lv 13:48"
+        },
+        {
+          "index": 1,
+          "ref": "Leviticus 13:13",
+          "label": "13"
+        }
+      ],
+      "anchors_residual": [],
+      "evidence": [
+        {
+          "path": "scriptures/texts/uxlc-leviticus-13.js",
+          "sha": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+          "verse": "13",
+          "text": "וְרָאָ֣ה הַכֹּהֵ֗ן וְהִנֵּ֨ה כִסְּתָ֤ה הַצָּרַ֙עַת֙ אֶת־כָּל־בְּשָׂר֔וֹ וְטִהַ֖ר אֶת־הַנָּ֑גַע כֻּלּ֛וֹ הָפַ֥ךְ לָבָ֖ן טָה֥וֹר הֽוּא׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-leviticus-13.js",
+          "sha": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+          "verse": "48",
+          "text": "א֤וֹ בִֽשְׁתִי֙ א֣וֹ בְעֵ֔רֶב לַפִּשְׁתִּ֖ים וְלַצָּ֑מֶר א֣וֹ בְע֔וֹר א֖וֹ בְּכָל־מְלֶ֥אכֶת עֽוֹר׃"
+        }
+      ],
+      "lex": [],
+      "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    },
+    {
+      "ordinal": 7600,
+      "ref": "BDB, עָרֹב",
+      "status": "RETIDO",
+      "reason": "Rótulos Êx 8 e 20 fragmentam Êx 8.20 em dois destinos de capítulo; Êx 8.20 contém עָרֹב; Êx 20.1 não.",
+      "source_html": "<big><span dir=\"rtl\">עָרֹב</span></big><sub>9</sub>  <strong>n.m.</strong> <a data-ref=\"Exodus 8\" href=\"/Exodus.8\">Ex 8</a>, <a data-ref=\"Exodus 20\" href=\"/Exodus.20\">20</a>; prob. <strong>swarm (</strong><em>mixture</em>, from incessant, involved motion; Lag<sup>BN 112</sup> doubts<strong>)</strong>;—of plague of stinging flies, coming in a <em>swarm</em> (v. Di <sup>Ex</sup>) <a data-ref=\"Exodus 8:17\" href=\"/Exodus.8.17\">Ex 8:17</a><sup>(×2)</sup> + 5 times 8 (J), <a data-ref=\"Psalms 78:45\" href=\"/Psalms.78.45\">ψ 78:45</a>; <a data-ref=\"Psalms 105:31\" href=\"/Psalms.105.31\">105:31</a>.",
+      "anchors_expected": 5,
+      "anchors_examined": [
+        {
+          "index": 0,
+          "ref": "Exodus 8",
+          "label": "Ex 8"
+        },
+        {
+          "index": 1,
+          "ref": "Exodus 20",
+          "label": "20"
+        },
+        {
+          "index": 2,
+          "ref": "Exodus 8:17",
+          "label": "Ex 8:17"
+        }
+      ],
+      "anchors_residual": [
+        {
+          "index": 3,
+          "ref": "Psalms 78:45",
+          "label": "ψ 78:45"
+        },
+        {
+          "index": 4,
+          "ref": "Psalms 105:31",
+          "label": "105:31"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "scriptures/texts/uxlc-exodus-8.js",
+          "sha": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+          "verse": "1",
+          "text": "וַיֹּ֣אמֶר יְהוָה֮ אֶל־מֹשֶׁה֒ אֱמֹ֣ר אֶֽל־אַהֲרֹ֗ן נְטֵ֤ה אֶת־יָדְךָ֙ בְּמַטֶּ֔ךָ עַל־הַ֨נְּהָרֹ֔ת עַל־הַיְאֹרִ֖ים וְעַל־הָאֲגַמִּ֑ים וְהַ֥עַל אֶת־הַֽצְפַרְדְּעִ֖ים עַל־אֶ֥רֶץ מִצְרָֽיִם׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-8.js",
+          "sha": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+          "verse": "17",
+          "text": "כִּ֣י אִם־אֵינְךָ֮ מְשַׁלֵּ֣חַ אֶת־עַמִּי֒ הִנְנִי֩ מַשְׁלִ֨יחַ בְּךָ֜ וּבַעֲבָדֶ֧יךָ וּֽבְעַמְּךָ֛ וּבְבָתֶּ֖יךָ אֶת־הֶעָרֹ֑ב וּמָ֨לְא֜וּ בָּתֵּ֤י מִצְרַ֙יִם֙ אֶת־הֶ֣עָרֹ֔ב וְגַ֥ם הָאֲדָמָ֖ה אֲשֶׁר־הֵ֥ם עָלֶֽיהָ׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-8.js",
+          "sha": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+          "verse": "20",
+          "text": "וַיַּ֤עַשׂ יְהוָה֙ כֵּ֔ן וַיָּבֹא֙ עָרֹ֣ב כָּבֵ֔ד בֵּ֥יתָה פַרְעֹ֖ה וּבֵ֣ית עֲבָדָ֑יו וּבְכָל־אֶ֧רֶץ מִצְרַ֛יִם תִּשָּׁחֵ֥ת הָאָ֖רֶץ מִפְּנֵ֥י הֶעָרֹֽב׃"
+        },
+        {
+          "path": "scriptures/texts/uxlc-exodus-20.js",
+          "sha": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+          "verse": "1",
+          "text": "וַיְדַבֵּ֣ר אֱלֹהִ֔ים אֵ֛ת כָּל־הַדְּבָרִ֥ים הָאֵ֖לֶּה לֵאמֹֽר׃"
+        }
+      ],
+      "lex": [],
+      "draft_status": "NAO_CERTIFICADO_INTEGRALMENTE"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "module": 76,
+  "range": [
+    7521,
+    7540
+  ],
+  "parent_head": "cf1a82a88f3227e82ea0dbd209a5a438f3fda0eb",
+  "status": "SUBLOTE_02_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "admitted": [
+    7521,
+    7522,
+    7523,
+    7524,
+    7525,
+    7526,
+    7527,
+    7528,
+    7530,
+    7531,
+    7532,
+    7533,
+    7534,
+    7535,
+    7536,
+    7537,
+    7538,
+    7540
+  ],
+  "held": [
+    7529,
+    7539
+  ],
+  "pending": [],
+  "prepared": 20,
+  "draft_blob": "04f070fd9a4d0d6b2ed08f1d3148627d34c8e5ae",
+  "census": {
+    "biblical_recovered": 51,
+    "biblical_expected": 51,
+    "groups": [
+      "302baf081b46ae167660929a1534d7fdbfae14ff",
+      "687ad15d2d95da0035b154cc52fff81cce9abf8e",
+      "90e132085962df1741657b3b4ea5bcda776f2447",
+      "f3fdde6439a2550f8cb1bbf4afd550081755ac9a",
+      "3c0ffb31a75b83a6297fddbe0a5473f50cfb51be"
+    ],
+    "lexical": [
+      {
+        "ordinal": 7530,
+        "ref": "BDB, יָעַץ",
+        "target": 4066,
+        "sha": "618635d0de041842d1683ab0eba6bd6ca6dc980a",
+        "valid": true
+      }
+    ],
+    "residual": [
+      {
+        "ordinal": 7529,
+        "total": 171,
+        "recovered": 1,
+        "remaining": 170
+      },
+      {
+        "ordinal": 7539,
+        "total": 27,
+        "recovered": 2,
+        "remaining": 25
+      }
+    ],
+    "notes": "7524 1Cr 14.12 é paralelo de emenda explicitamente indicado; 7540 Is 11.15 é emenda explícita; 7527 Is 29.10 comparação com raiz עצם; 7526 Is 44.12 supressão proposta. Não contar como divergências."
+  },
+  "retentions": [
+    {
+      "ordinal": 7529,
+      "ref": "BDB, עֵץ²",
+      "reason": "Jr 17.18 não contém עץ; Jr 17.8 contém a comparação com árvore plantada. Remissão BDB, עֵץ aponta ao ordinal 7513 (remissivo), não ao artigo lexical 7529. Censo residual de 170 âncoras (uma recuperada), sem correção conjectural."
+    },
+    {
+      "ordinal": 7539,
+      "ref": "BDB, עָצֹם",
+      "reason": "Is 1.20 não contém עצם; Êx 1.20 contém וַיַּעַצְמוּ, já citado antes. Censo residual de 25 âncoras (duas recuperadas), sem ampliar tabela."
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "paired": true,
+    "changed": 33,
+    "unchanged": 67,
+    "exactChanged": true,
+    "changedNow": [
+      7521,
+      7522,
+      7523,
+      7524,
+      7525,
+      7526,
+      7527,
+      7528,
+      7530,
+      7531,
+      7532,
+      7533,
+      7534,
+      7535,
+      7536,
+      7537,
+      7538,
+      7540
+    ],
+    "exactNewRows": true,
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "newAnchors": 49,
+    "newTags": 506,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "20 rascunhos, 18 admitidos, 2 retidos, 0 pendentes. Censos residuais dos artigos impedidos preservados. Rascunhos longos retidos não certificados integralmente, não somados. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS."
+}

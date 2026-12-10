@@ -1,0 +1,75 @@
+{
+  "module": 76,
+  "range": [
+    7541,
+    7560
+  ],
+  "parent_head": "2c07e1fce82e8a4e54f6dff897532e23099a94bb",
+  "status": "SUBLOTE_03_PARCIAL_ADMISSOES_CERTIFICADAS_ESTATICAMENTE",
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "admitted": [
+    7541,
+    7543,
+    7545,
+    7546,
+    7547,
+    7549,
+    7550,
+    7553,
+    7554,
+    7556,
+    7557,
+    7558
+  ],
+  "held": [],
+  "pending": [
+    7542,
+    7544,
+    7548,
+    7551,
+    7552,
+    7555,
+    7559,
+    7560
+  ],
+  "prepared": 12,
+  "draft_blob": "341423f86d0923952164c64705209605b0eee29c",
+  "census": {
+    "biblical_recovered": 20,
+    "biblical_expected": 20,
+    "groups": [
+      "6d5d19ea63a7e790a9c93a290fd674d8e6ae13a0"
+    ],
+    "lexical": []
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "changed": 45,
+    "unchanged": 55,
+    "changedNow": [
+      7541,
+      7543,
+      7545,
+      7546,
+      7547,
+      7549,
+      7550,
+      7553,
+      7554,
+      7556,
+      7557,
+      7558
+    ],
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "newAnchors": 20,
+    "newTags": 236,
+    "allAnchors": 127,
+    "allTags": 1260,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "12 admissões; 8 ordinais ainda sem decisão; nenhum novo retido. Censo das âncoras dos artigos admitidos completo, zero remissões lexicais. Censo dos oito restantes não concluído. Fac-símile, navegador, auditoria atômica, build integral, integração 076 NÃO TESTADOS. Teste de links distingue href navegável de data-bdbh-source-href documental, que deve ser preservado."
+}

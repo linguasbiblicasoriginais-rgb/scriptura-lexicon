@@ -1,0 +1,136 @@
+{
+  "module": 76,
+  "range": [
+    7541,
+    7560
+  ],
+  "parent_head": "3208464087999904e590f16b9a2213c043eb7163",
+  "status": "SUBLOTE_03_EDITORIALMENTE_ENCERRADO_COM_RETENCOES",
+  "source_sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+  "admitted": [
+    7541,
+    7543,
+    7545,
+    7546,
+    7547,
+    7548,
+    7549,
+    7550,
+    7552,
+    7553,
+    7554,
+    7555,
+    7556,
+    7557,
+    7558,
+    7560
+  ],
+  "admitted_now": [
+    7548,
+    7552,
+    7555,
+    7560
+  ],
+  "held": [
+    7542,
+    7544,
+    7551,
+    7559
+  ],
+  "pending": [],
+  "partial1": "relatorios/bdbh-pt-2026-12-10-07541-07560-admissao-PARCIAL1.json",
+  "partial1_blob": "3e9b46b7197c33bee17b6c3fa00a53ed4d2e2924",
+  "draft_blob": "5720239a929a525b6aafe1ab36fab8a8436ffb4c",
+  "retentions_blob": "ab921252ebe09cca2a3fbb4ba8d7d7db7a03c45c",
+  "census": {
+    "biblical_recovered": 76,
+    "biblical_expected": 76,
+    "lexical": [
+      {
+        "ordinal": 7548,
+        "ref": "BDB, עָצָה",
+        "target": 7527,
+        "sha": "936a7eb64a641edbb428b81c1d3ba4e532a2cd29",
+        "valid": true
+      },
+      {
+        "ordinal": 7560,
+        "ref": "BDB, זִנֵּב",
+        "target": 2689,
+        "sha": "2e765967f72bd322e5271b17b9d6888f014ce192",
+        "valid": true
+      },
+      {
+        "ordinal": 7552,
+        "index": 24,
+        "ref": "BDB, עָזַב",
+        "label": "I. עזב",
+        "target": 7144,
+        "sha": "ba7ee02a80a96fe04c2b6972b25ef89c76bd114f",
+        "valid": true
+      }
+    ],
+    "groups": [
+      "478d0b798dff3449522e4e4d9b5b06e22fd4a3a5",
+      "b7abaaf27be3908c41727e60f3c079299351a867",
+      "9773adeb574c15e823a912d906f33c3c59eefb38",
+      "014270d1ec8573f53d1977f507226a1e53929eee"
+    ],
+    "prior": {
+      "biblical_recovered": 20,
+      "biblical_expected": 20,
+      "groups": [
+        "6d5d19ea63a7e790a9c93a290fd674d8e6ae13a0"
+      ],
+      "lexical": []
+    },
+    "residual": [
+      {
+        "ordinal": 7542,
+        "expected": 91,
+        "reviewed": 2,
+        "remaining": 89
+      },
+      {
+        "ordinal": 7544,
+        "expected": 29,
+        "reviewed": 3,
+        "remaining": 26
+      },
+      {
+        "ordinal": 7551,
+        "expected": 3,
+        "reviewed": 3,
+        "remaining": 0
+      },
+      {
+        "ordinal": 7559,
+        "expected": 21,
+        "reviewed": 2,
+        "remaining": 19
+      }
+    ]
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "changed": 49,
+    "unchanged": 51,
+    "changedNow": [
+      7548,
+      7552,
+      7555,
+      7560
+    ],
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "newAnchors": 79,
+    "newTags": 482,
+    "allAnchors": 206,
+    "allTags": 1742,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "16 admissões e 4 retenções no sublote; 4 novos admitidos nesta rodada. Retidos sem tradução integral certificada; 134 âncoras residuais listadas. 7560 preserva forma truncada עָקֵ exatamente como na fonte, sem emenda conjectural; referência comparativa sub עָקֵב identificada em 7559. 1Sm 10.1 em 7552 é inserção expressamente proposta pelo BDB. Fac-símile, navegador, auditoria atômica, build integral e integração 076 NÃO TESTADOS."
+}
