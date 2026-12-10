@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L15 mediante autorização expressa, ordinal histórico 2106, inventário 008; preservar todas as pendências L05–L14.",
+      "next": "F04-L16 mediante autorização expressa, ordinal histórico 2346, inventário 009; preservar todas as pendências L05–L15.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1378,8 +1378,8 @@
         }
       },
       "historicalReconciliationReference": {
-        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L14_20261210.json",
-        "checkpointBlob": "abf38353cec389b632cdc9744f72c926522f8e0e",
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L15_20261210.json",
+        "checkpointBlob": "8defe4cd46e1dacaa21cd0976dd436ed128e78fd",
         "series": "f04HistoricalReconciliationSeries"
       }
     },
@@ -1460,17 +1460,17 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L15",
+    "cycle": "F04-L16",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Retomar inventário 008 pelo ordinal 2106, módulo 0095; fechar as 40 posições restantes do alinhamento 008 e avançar inventário 009 até 240 cabeçalhos, sem fracionar módulos; preservar séries e pendências.",
-    "firstOrdinal": 2106,
-    "firstLine": 28097,
-    "module": 95,
+    "scope": "Retomar inventário 009 pelo ordinal 2346, módulo 0107; fechar as 40 posições restantes do alinhamento 009 e avançar inventário 010 até 240 cabeçalhos, sem fracionar módulos; preservar séries e pendências.",
+    "firstOrdinal": 2346,
+    "firstLine": 30322,
+    "module": 107,
     "card": 1,
-    "id": "entry-dromos-bdag",
-    "header": "δρόμος, ου, ὁ",
+    "id": "entry-ekdidomi-bdag",
+    "header": "ἐκδίδωμι",
     "offset": null,
-    "sourcePrefixC71": 2217,
+    "sourcePrefixC71": 2485,
     "terminalRegionClosed": true,
     "terminalOrdinal": 8110,
     "terminalLine": 78660,
@@ -1480,7 +1480,7 @@
     "pr": false,
     "merge": false,
     "deploy": false,
-    "moduleBlob": "6f65da74a1b92834cdef24592238c2b573d3effa"
+    "moduleBlob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae"
   },
   "publication": {
     "expectedShaRequired": true,
@@ -1551,7 +1551,11 @@
       "docs/BDAG_F04_L14_EVIDENCIAS_A_20261210.json",
       "docs/BDAG_F04_L14_EVIDENCIAS_B_20261210.json",
       "docs/BDAG_F04_L14_EVIDENCIAS_C_20261210.json",
-      "docs/BDAG_F04_CHECKPOINT_L14_20261210.json"
+      "docs/BDAG_F04_CHECKPOINT_L14_20261210.json",
+      "docs/BDAG_F04_L15_EVIDENCIAS_A_20261210.json",
+      "docs/BDAG_F04_L15_EVIDENCIAS_B_20261210.json",
+      "docs/BDAG_F04_L15_EVIDENCIAS_C_20261210.json",
+      "docs/BDAG_F04_CHECKPOINT_L15_20261210.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -2908,31 +2912,63 @@
         ],
         "checkpoint": "docs/BDAG_F04_CHECKPOINT_L14_20261210.json",
         "checkpointBlob": "abf38353cec389b632cdc9744f72c926522f8e0e"
+      },
+      {
+        "cycle": "F04-L15",
+        "status": "CONCLUIDA_COM_PENDENCIAS",
+        "firstOrdinal": 2106,
+        "lastOrdinal": 2345,
+        "firstLine": 28097,
+        "lastLine": 30311,
+        "registryRange": "0095–0106",
+        "headings": 240,
+        "uniqueIds": 240,
+        "sharedSourceLines": 0,
+        "modulesConfronted": 12,
+        "modulesWithoutOpenFindings": [
+          103,
+          106
+        ],
+        "c72Checks": 1037,
+        "c72NotLocated": 12,
+        "sourceFnv": "48c9e34e",
+        "evidence": [
+          "docs/BDAG_F04_L15_EVIDENCIAS_A_20261210.json",
+          "docs/BDAG_F04_L15_EVIDENCIAS_B_20261210.json",
+          "docs/BDAG_F04_L15_EVIDENCIAS_C_20261210.json"
+        ],
+        "evidenceBlob": [
+          "019ded693d09760c66c3c9bc00e5b84f73bf64cd",
+          "924330722eb5fccaa4e9b450ef3b6530f468e148",
+          "44d0529e683e3ceea4a4c3a51154f36e6c3e9db3"
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L15_20261210.json",
+        "checkpointBlob": "8defe4cd46e1dacaa21cd0976dd436ed128e78fd"
       }
     ],
-    "headingsConfronted": 2105,
-    "modulesFullyConfronted": 93,
-    "modulesWithoutOpenFindings": 19,
-    "modulesWithOpenFindings": 74,
+    "headingsConfronted": 2345,
+    "modulesFullyConfronted": 105,
+    "modulesWithoutOpenFindings": 21,
+    "modulesWithOpenFindings": 84,
     "monolithicCards": 19,
     "globalCertification": false,
     "counts": {
-      "headings": 2105,
-      "uniqueIds": 2104,
-      "c71": 2217,
-      "c72": 8849,
-      "c72Literal": 8358,
+      "headings": 2345,
+      "uniqueIds": 2344,
+      "c71": 2485,
+      "c72": 9886,
+      "c72Literal": 9383,
       "c72Nfc": 3,
-      "c72Miss": 488,
-      "affectedRecords": 273,
+      "c72Miss": 500,
+      "affectedRecords": 285,
       "rowCardAlerts": 0,
       "metaAlerts": 0,
       "remissionCandidates": 331,
       "explicitInitialSourceRemissions": 57,
       "explicitTargetsPresent": 53,
-      "modulesConfronted": 93,
-      "modulesNoOpenFindings": 19,
-      "modulesWithOpenFindings": 74,
+      "modulesConfronted": 105,
+      "modulesNoOpenFindings": 21,
+      "modulesWithOpenFindings": 84,
       "monolithicCards": 19,
       "rowCardHeaderScopeDifferences": 1,
       "sharedSourceLines": 1,
@@ -2961,7 +2997,14 @@
       "explicitInitialSourceRemissionsL14": 80,
       "explicitTargetsPresentL14": 79,
       "historicalRemissionRecordsL14": 17,
-      "remissionCandidatesL14Scope": "Heurística L14: fonte s./cp./see ou cartão ver/veja/compare/cf.; s. inicial aceita parêntese; 80 candidatos iniciais incluem notas etimológicas, não equivalem a remissões autônomas nem são aditivos às séries anteriores."
+      "remissionCandidatesL14Scope": "Heurística L14: fonte s./cp./see ou cartão ver/veja/compare/cf.; s. inicial aceita parêntese; 80 candidatos iniciais incluem notas etimológicas, não equivalem a remissões autônomas nem são aditivos às séries anteriores.",
+      "remissionCandidatesL15": 202,
+      "explicitInitialSourceRemissionsL15": 70,
+      "explicitTargetsPresentL15": 68,
+      "historicalRemissionRecordsL15": 48,
+      "historicalRemissionCardTargetsLiteralL15": 50,
+      "historicalRemissionSourceTargetsLiteralL15": 49,
+      "remissionCandidatesL15Scope": "Heurística L14 reaplicada: fonte s./cp./see ou cartão ver/veja/compare/cf.; s. inicial aceita parêntese; 70 candidatos iniciais incluem notas etimológicas, não equivalem a remissões autônomas nem são aditivos às séries anteriores. Campos sourceTarget/cardTarget e target/targets, múltiplos separados por ponto e vírgula."
     },
     "unresolved": [
       "Global historic coverage, collisions, ordinal 439, monolithic base and remaining modules require F04 continuation; no global bijection or F05 census certified.",
@@ -3022,21 +3065,27 @@
       "L14: 23 linhas duplas c71, um c10 (1911 /), nenhuma seção c69 ou título idêntico repetido no intervalo; nenhuma classificação exaustiva de homógrafos. 5 agrupamentos remissivos históricos em c71 único, 1985, 1987, 1992, 2096 e 2099; não somar às linhas duplas.",
       "L14: 196 candidatos amplos por regex fonte s./cp./see ou cartão ver/veja/compare/cf.; 80 candidatos iniciais s. incluindo parêntese e referências etimológicas, 79 destinos/formas marcadas literalmente encontrados; não representam remissões autônomas. 17 registros remissivos históricos, 17 alvos literais. 2102 δρασσομαι versus δράσσομαι (forma acentuada também atestada no c72 seguinte): alerta de presença textual, não defeito funcional comprovado. Não agregar heurísticas distintas.",
       "L14: inventário 007 alinhamento 240/240 concluído; 008 alinhamento 200/240 reconfrontado, 40 restantes nos módulos 0095–0096. Doze módulos completos 0083–0094, três sem ressalvas nos controles (0084, 0091, 0092), nove com ressalvas; teto 240 atingido.",
-      "L14: acumulado L05–L14 2105 cabeçalhos, 2104 IDs distintos, 2217 c71, 8849 c72, 8358 literais, 3 NFC, 488 não localizados em 273 registros, 93 módulos separados da base monolítica de 19 cartões, 19 sem ressalvas e 74 com ressalvas. Único compartilhamento 438–439 preservado; nenhum ID novo coincide com os 1864 IDs anteriores. Não certificar F04 global, F05, A–J ou bytes históricos."
+      "L14: acumulado L05–L14 2105 cabeçalhos, 2104 IDs distintos, 2217 c71, 8849 c72, 8358 literais, 3 NFC, 488 não localizados em 273 registros, 93 módulos separados da base monolítica de 19 cartões, 19 sem ressalvas e 74 com ressalvas. Único compartilhamento 438–439 preservado; nenhum ID novo coincide com os 1864 IDs anteriores. Não certificar F04 global, F05, A–J ou bytes históricos.",
+      "L15: 240 cabeçalhos e IDs, 268 c71, 1037 c72 (1025 literais, 0 NFC, 12 não localizados em 12 registros); preservar 488 pendências anteriores. Substring não certifica contexto, multiplicidade ou omissão.",
+      "L15: diferenças históricas reconfirmadas: 2135 δῷ, δώσῃ, / δῷ, δώσῃ, etc. (c10 etc.,; abreviação presente no cartão, sem vírgula final); 2156 ἑαυτοῦ, ῆς, οῦ, / ἑαυτοῦ, ῆς, οῦ, pl. ἑαυτῶν (plural c72); 2298 εἷς, μία, ἕν, / εἷς, μία, ἕν (genitivos ἑνός, μιᾶς, ἑνός no início do corpo). Sem emendas.",
+      "L15: fronteira Ε linha 28427 entre 2150 e 2151; 28 linhas duplas c71, três c10 (2135 etc.,; 2239 vírgula; 2323 vírgula); nenhum título idêntico repetido; não classificação exaustiva de homógrafos. 14 agrupamentos remissivos históricos em c71 único: 2135,2142,2162,2210,2229,2240,2243,2248,2263,2270,2275,2282,2286,2287. Não somar às linhas duplas. Prefixo ἐθελο- ordinal 2225 preservado como posição documental, sem censo.",
+      "L15: 202 candidatos amplos, 70 candidatos iniciais s. (incluindo referências etimológicas), 68 formas marcadas localizadas literalmente; 2220 ἕδράζω (fonte) / ἑδράζω (cartão, nota inicial parentética), 2295 ῥυομαι / ῥύομαι (remissão, não lema). 48 registros remissivos históricos, 50 alvos do cartão localizados, 49/50 alvos da fonte literais; dois alvos distintos em 2246 e 2282. Sem navegação funcional nem emendas; não agregar séries.",
+      "L15: inventário 008 alinhamento 240/240 concluído; 009 alinhamento 200/240 reconfrontado, 40 restantes nos módulos 0107–0108. Doze módulos completos 0095–0106, dois sem ressalvas nos controles (0103,0106), dez com ressalvas; teto 240 atingido.",
+      "L15: acumulado individual recalculado L05–L15 2345 cabeçalhos, 2344 IDs distintos, 2485 c71, 9886 c72, 9383 literais, 3 NFC, 500 não localizados em 285 registros, 105 módulos separados da base monolítica de 19 cartões, 21 sem ressalvas e 84 com ressalvas. Compartilhamento 438–439 preservado; nenhum novo ID coincide com evidências anteriores. Não certificar F04 global, F05, A–J ou bytes históricos."
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L15",
+      "cycle": "F04-L16",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Retomar inventário 008 pelo ordinal 2106, módulo 0095; fechar as 40 posições restantes do alinhamento 008 e avançar inventário 009 até 240 cabeçalhos, sem fracionar módulos; preservar séries e pendências.",
-      "firstOrdinal": 2106,
-      "firstLine": 28097,
-      "module": 95,
+      "scope": "Retomar inventário 009 pelo ordinal 2346, módulo 0107; fechar as 40 posições restantes do alinhamento 009 e avançar inventário 010 até 240 cabeçalhos, sem fracionar módulos; preservar séries e pendências.",
+      "firstOrdinal": 2346,
+      "firstLine": 30322,
+      "module": 107,
       "card": 1,
-      "id": "entry-dromos-bdag",
-      "header": "δρόμος, ου, ὁ",
+      "id": "entry-ekdidomi-bdag",
+      "header": "ἐκδίδωμι",
       "offset": null,
-      "sourcePrefixC71": 2217,
+      "sourcePrefixC71": 2485,
       "terminalRegionClosed": true,
       "terminalOrdinal": 8110,
       "terminalLine": 78660,
@@ -3046,7 +3095,7 @@
       "pr": false,
       "merge": false,
       "deploy": false,
-      "moduleBlob": "6f65da74a1b92834cdef24592238c2b573d3effa"
+      "moduleBlob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae"
     }
   }
 }
