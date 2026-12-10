@@ -1,0 +1,6502 @@
+{
+  "schema": "BDAG_F04_STRUCTURAL_EVIDENCE_v2",
+  "cycle": "F04-L26",
+  "part": "B",
+  "status": "CONFRONTED_WITH_OPEN_FINDINGS",
+  "baseHead": "c0a1f34e864db362f6c57cccb565bcd9cbd1edb1",
+  "baseTree": "0ea94d800a2d9bd6c5b14cd10ef820862d0629d8",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV1a 32-bit UTF-16 code units compact JSON [ordinal,line,c71,c72,c10]; Python BS4 and independent Node raw regex matrices compared elementwise; inventory reconstruction signature match",
+    "full": "4db74952",
+    "modules": [
+      {
+        "module": 231,
+        "signature": "8deb3a48"
+      },
+      {
+        "module": 232,
+        "signature": "b61af884"
+      },
+      {
+        "module": 233,
+        "signature": "bfa9a502"
+      },
+      {
+        "module": 234,
+        "signature": "46673cb0"
+      }
+    ]
+  },
+  "historicalInventories": [
+    "24a5fbe01cc5c1aa17fe6c5cb77ab27c24966e37",
+    "3cb230f015c01094fdd2217d062f67d1eac6a8a0"
+  ],
+  "registry": "0cbb76685d9f8fce0cad39d7dda88fa3ac7288b2",
+  "method": "L26 separate heuristic: Python BS4 decoded source own line Unicode nonword-prefix s./cp./see, case-insensitive, final word boundary for see; lowercase initial s. after last c71, optional punctuation comma/dot/colon and opening parenthesis; immediately marked c72 if intervening decoded text only initial construction. JS whole decoded card ver/veja/compare Unicode letter/number/underscore boundaries, cf. initial boundary, insensitive to case. Exact/NFC whole-card substring, no context or multiplicity proof. Source targets individually tested Python (4782 relative not literal); missing historical cardTarget fields use source target explicitly labelled. Python and independent Node raw source matrices equal elementwise, historical inventory matched FNV full and 12 modules. 60 prior evidence blobs fetched and checked against sequential IDs. No functional validation; no retrospective binary authentication.",
+  "counts": {
+    "headings": 80,
+    "uniqueIds": 80,
+    "c71": 80,
+    "c72": 379,
+    "c72Literal": 379,
+    "c72Nfc": 0,
+    "c72Miss": 0,
+    "affectedRecords": 0,
+    "structuralAlerts": 0,
+    "headerDifferences": 0,
+    "remissionCandidates": 67,
+    "sourceBroadCandidates": 53,
+    "explicitInitialSourceRemissions": 10,
+    "explicitMarkedTargets": 10,
+    "explicitTargetsPresent": 10,
+    "explicitTargetsWithoutTerminalPunctuation": 0,
+    "explicitMarkedTargetsNotLiteral": 0,
+    "historicalRemissionRecords": 3,
+    "historicalRemissionCardTargetCount": 3,
+    "historicalRemissionCardTargetsLiteral": 3,
+    "historicalRemissionSourceTargetCount": 3,
+    "historicalRemissionSourceTargetsLiteral": 3
+  },
+  "modules": [
+    {
+      "module": 231,
+      "path": "lexicons/bdag-part-0231.js",
+      "sha": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 4826,
+      "lastOrdinal": 4845,
+      "allRecordsConfronted": true,
+      "signature": "8deb3a48",
+      "c72": 90,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 232,
+      "path": "lexicons/bdag-part-0232.js",
+      "sha": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 4846,
+      "lastOrdinal": 4865,
+      "allRecordsConfronted": true,
+      "signature": "b61af884",
+      "c72": 96,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 233,
+      "path": "lexicons/bdag-part-0233.js",
+      "sha": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 4866,
+      "lastOrdinal": 4885,
+      "allRecordsConfronted": true,
+      "signature": "bfa9a502",
+      "c72": 137,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 234,
+      "path": "lexicons/bdag-part-0234.js",
+      "sha": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "rows": 20,
+      "cards": 20,
+      "firstOrdinal": 4886,
+      "lastOrdinal": 4905,
+      "allRecordsConfronted": true,
+      "signature": "46673cb0",
+      "c72": 56,
+      "c72LiteralMisses": 0,
+      "affectedRecords": 0,
+      "structuralAlerts": [],
+      "historicalFindings": [],
+      "historicalCollisionIds": [],
+      "historicalRemissionCardTargetMisses": 0,
+      "markedTargetMisses": 0,
+      "certification": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "records": [
+    {
+      "seriesId": "F04-HIST-4826",
+      "ordinal": 4826,
+      "line": 50784,
+      "sourceParts": [
+        "Μεννά, ὁ"
+      ],
+      "sourceHeader": "Μεννά, ὁ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 1,
+      "id": "entry-bdag-0231-01",
+      "rowId": "entry-bdag-0231-01",
+      "rowLemma": "Μεννά, ὁ",
+      "cardLemma": "Μεννά, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Μεννᾶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Μεννᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Μαινάν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4826,
+          "line": 50784,
+          "id": "entry-bdag-0231-01",
+          "expected": "Μεννά, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4827",
+      "ordinal": 4827,
+      "line": 50788,
+      "sourceParts": [
+        "μενοῦν"
+      ],
+      "sourceHeader": "μενοῦν",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 2,
+      "id": "entry-bdag-0231-02",
+      "rowId": "entry-bdag-0231-02",
+      "rowLemma": "μενοῦν",
+      "cardLemma": "μενοῦν",
+      "metadata": "partícula",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μὲν οὖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οὐ μὲν οὖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μενοῦνγε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μενοῦν γε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀλλὰ μενοῦνγε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μενοῦνγε σὺ τίς εἶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": ";",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4828",
+      "ordinal": 4828,
+      "line": 50793,
+      "sourceParts": [
+        "μέντοι"
+      ],
+      "sourceHeader": "μέντοι",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 3,
+      "id": "entry-bdag-0231-03",
+      "rowId": "entry-bdag-0231-03",
+      "rowLemma": "μέντοι",
+      "cardLemma": "μέντοι",
+      "metadata": "partícula",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4829",
+      "ordinal": 4829,
+      "line": 50805,
+      "sourceParts": [
+        "μένω"
+      ],
+      "sourceHeader": "μένω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 4,
+      "id": "entry-bdag-0231-04",
+      "rowId": "entry-bdag-0231-04",
+      "rowLemma": "μένω",
+      "cardLemma": "μένω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔμενον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μενῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔμεινα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεῖνον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μεμενηκότας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μεμενήκειν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 73,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4830",
+      "ordinal": 4830,
+      "line": 50844,
+      "sourceParts": [
+        "μερίζω"
+      ],
+      "sourceHeader": "μερίζω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 5,
+      "id": "entry-bdag-0231-05",
+      "rowId": "entry-bdag-0231-05",
+      "rowLemma": "μερίζω",
+      "cardLemma": "μερίζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεριῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐμέρισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεμέρικα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μερίσασθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μερισθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐμερίσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μεμέρισμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 12,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4831",
+      "ordinal": 4831,
+      "line": 50873,
+      "sourceParts": [
+        "μέριμνα, ης, ἡ"
+      ],
+      "sourceHeader": "μέριμνα, ης, ἡ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 6,
+      "id": "entry-bdag-0231-06",
+      "rowId": "entry-bdag-0231-06",
+      "rowLemma": "μέριμνα, ης, ἡ",
+      "cardLemma": "μέριμνα, ης, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πᾶσα ἡ μ. ὑμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μ. πασῶν τῶν ἐκκλησιῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μ. τοῦ βίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τοῦ β",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὴν τ. βίου μέριμναν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μ. βιωτικαί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἡ μ. τοῦ αἰῶνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "αἰών",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4831,
+          "line": 50873,
+          "id": "entry-bdag-0231-06",
+          "expected": "μέριμνα, ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4832",
+      "ordinal": 4832,
+      "line": 50878,
+      "sourceParts": [
+        "μεριμνάω"
+      ],
+      "sourceHeader": "μεριμνάω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 7,
+      "id": "entry-bdag-0231-07",
+      "rowId": "entry-bdag-0231-07",
+      "rowLemma": "μεριμνάω",
+      "cardLemma": "μεριμνάω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεριμνήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐμερίμνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μέριμνα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 16,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4833",
+      "ordinal": 4833,
+      "line": 50890,
+      "sourceParts": [
+        "μερίς, ίδος, ἡ"
+      ],
+      "sourceHeader": "μερίς, ίδος, ἡ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 8,
+      "id": "entry-bdag-0231-08",
+      "rowId": "entry-bdag-0231-08",
+      "rowLemma": "μερίς, ίδος, ἡ",
+      "cardLemma": "μερίς, ίδος, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μερίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4833,
+          "line": 50890,
+          "id": "entry-bdag-0231-08",
+          "expected": "μερίς, ίδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μερίζω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4834",
+      "ordinal": 4834,
+      "line": 50902,
+      "sourceParts": [
+        "μερισμός, οῦ, ὁ"
+      ],
+      "sourceHeader": "μερισμός, οῦ, ὁ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 9,
+      "id": "entry-bdag-0231-09",
+      "rowId": "entry-bdag-0231-09",
+      "rowLemma": "μερισμός, οῦ, ὁ",
+      "cardLemma": "μερισμός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μερίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4834,
+          "line": 50902,
+          "id": "entry-bdag-0231-09",
+          "expected": "μερισμός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4835",
+      "ordinal": 4835,
+      "line": 50919,
+      "sourceParts": [
+        "μεριστής, οῦ, ὁ"
+      ],
+      "sourceHeader": "μεριστής, οῦ, ὁ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 10,
+      "id": "entry-bdag-0231-10",
+      "rowId": "entry-bdag-0231-10",
+      "rowLemma": "μεριστής, οῦ, ὁ",
+      "cardLemma": "μεριστής, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μερίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μείρομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4835,
+          "line": 50919,
+          "id": "entry-bdag-0231-10",
+          "expected": "μεριστής, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4836",
+      "ordinal": 4836,
+      "line": 50924,
+      "sourceParts": [
+        "μέρος, ους, τό"
+      ],
+      "sourceHeader": "μέρος, ους, τό",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 11,
+      "id": "entry-bdag-0231-11",
+      "rowId": "entry-bdag-0231-11",
+      "rowLemma": "μέρος, ους, τό",
+      "cardLemma": "μέρος, ους, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4836,
+          "line": 50924,
+          "id": "entry-bdag-0231-11",
+          "expected": "μέρος, ους, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 34,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4837",
+      "ordinal": 4837,
+      "line": 50971,
+      "sourceParts": [
+        "μεσάζω"
+      ],
+      "sourceHeader": "μεσάζω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 12,
+      "id": "entry-bdag-0231-12",
+      "rowId": "entry-bdag-0231-12",
+      "rowLemma": "μεσάζω",
+      "cardLemma": "μεσάζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεσόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θέρους μεσάζοντος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μεσόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μέσος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μεσόω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4838",
+      "ordinal": 4838,
+      "line": 50976,
+      "sourceParts": [
+        "μεσημβρία, ας, ἡ"
+      ],
+      "sourceHeader": "μεσημβρία, ας, ἡ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 13,
+      "id": "entry-bdag-0231-13",
+      "rowId": "entry-bdag-0231-13",
+      "rowLemma": "μεσημβρία, ας, ἡ",
+      "cardLemma": "μεσημβρία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέσος, ἡμέρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μβρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4838,
+          "line": 50976,
+          "id": "entry-bdag-0231-13",
+          "expected": "μεσημβρία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4839",
+      "ordinal": 4839,
+      "line": 50987,
+      "sourceParts": [
+        "μεσιτεύω"
+      ],
+      "sourceHeader": "μεσιτεύω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 14,
+      "id": "entry-bdag-0231-14",
+      "rowId": "entry-bdag-0231-14",
+      "rowLemma": "μεσιτεύω",
+      "cardLemma": "μεσιτεύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεσίτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐμεσίτευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὅρκῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μέσος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4840",
+      "ordinal": 4840,
+      "line": 50991,
+      "sourceParts": [
+        "μεσίτης, ου, ὁ"
+      ],
+      "sourceHeader": "μεσίτης, ου, ὁ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 15,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 15,
+      "id": "entry-bdag-0231-15",
+      "rowId": "entry-bdag-0231-15",
+      "rowLemma": "μεσίτης, ου, ὁ",
+      "cardLemma": "μεσίτης, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεσιτεύω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θεὸν μεσίτην λαβόντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Διαθήκη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεσίτης:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μ. θεοῦ καὶ ἀνθρώπων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κρείττονος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "καινῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "νέας διαθήκης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "διαθήκη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "τῆς διαθήκης μεσίτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "διαταγεὶς δι’ ἀγγέλων ἐν χειρὶ μεσίτου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "μεσίτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ὁ δὲ μ. ἑνὸς οὐκ ἔστιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "εἷς θεός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "μέσος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4840,
+          "line": 50991,
+          "id": "entry-bdag-0231-15",
+          "expected": "μεσίτης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μεσιτεύω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4841",
+      "ordinal": 4841,
+      "line": 50995,
+      "sourceParts": [
+        "μεσονύκτιον, ου, τό"
+      ],
+      "sourceHeader": "μεσονύκτιον, ου, τό",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 16,
+      "id": "entry-bdag-0231-16",
+      "rowId": "entry-bdag-0231-16",
+      "rowLemma": "μεσονύκτιον, ου, τό",
+      "cardLemma": "μεσονύκτιον, ου, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέσος, νύξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεσονύκτιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν τῷ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεσανύκτιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μεσονύκτιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὸ μεσονύκτιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μεσονυκτίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "κατὰ τὸ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "μέχρι μεσονυκτίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "μέσος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4841,
+          "line": 50995,
+          "id": "entry-bdag-0231-16",
+          "expected": "μεσονύκτιον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4842",
+      "ordinal": 4842,
+      "line": 50999,
+      "sourceParts": [
+        "Μεσοποταμία, ας, ἡ"
+      ],
+      "sourceHeader": "Μεσοποταμία, ας, ἡ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 17,
+      "id": "entry-bdag-0231-17",
+      "rowId": "entry-bdag-0231-17",
+      "rowLemma": "Μεσοποταμία, ας, ἡ",
+      "cardLemma": "Μεσοποταμία, ας, ἡ",
+      "metadata": "nome geográfico feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεσοποτάμιος, α, ον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡ μεσοποταμία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "χώρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4842,
+          "line": 50999,
+          "id": "entry-bdag-0231-17",
+          "expected": "Μεσοποταμία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4843",
+      "ordinal": 4843,
+      "line": 51004,
+      "sourceParts": [
+        "μέσος, η, ον"
+      ],
+      "sourceHeader": "μέσος, η, ον",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 18,
+      "id": "entry-bdag-0231-18",
+      "rowId": "entry-bdag-0231-18",
+      "rowLemma": "μέσος, η, ον",
+      "cardLemma": "μέσος, η, ον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4843,
+          "line": 51004,
+          "id": "entry-bdag-0231-18",
+          "expected": "μέσος, η, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 50,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4844",
+      "ordinal": 4844,
+      "line": 51030,
+      "sourceParts": [
+        "μεσότοιχον, ου, τό"
+      ],
+      "sourceHeader": "μεσότοιχον, ου, τό",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 19,
+      "id": "entry-bdag-0231-19",
+      "rowId": "entry-bdag-0231-19",
+      "rowLemma": "μεσότοιχον, ου, τό",
+      "cardLemma": "μεσότοιχον, ου, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ μεσότοιχος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μέσος, τοῖχος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐπὶ τοῦ μεσοτοίχου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὸ μεσότοιχον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὁ μέσος τοῖχος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μέρος μεσοτύχ(ων) οἰκιῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μεσοτοίχων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τὸ μ. τοῦ φραγμοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4844,
+          "line": 51030,
+          "id": "entry-bdag-0231-19",
+          "expected": "μεσότοιχον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4845",
+      "ordinal": 4845,
+      "line": 51034,
+      "sourceParts": [
+        "μεσουράνημα, ατος, τό"
+      ],
+      "sourceHeader": "μεσουράνημα, ατος, τό",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0231.js",
+      "blob": "b4272570f36831eddc1ba404ed5d1b45defd83de",
+      "card": 20,
+      "id": "entry-bdag-0231-20",
+      "rowId": "entry-bdag-0231-20",
+      "rowLemma": "μεσουράνημα, ατος, τό",
+      "cardLemma": "μεσουράνημα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεσουρανεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐν μεσουρανήματι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4845,
+          "line": 51034,
+          "id": "entry-bdag-0231-20",
+          "expected": "μεσουράνημα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4846",
+      "ordinal": 4846,
+      "line": 51038,
+      "sourceParts": [
+        "μεσόω"
+      ],
+      "sourceHeader": "μεσόω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 8,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 1,
+      "id": "entry-bdag-0232-01",
+      "rowId": "entry-bdag-0232-01",
+      "rowLemma": "μεσόω",
+      "cardLemma": "μεσόω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέσος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θέρους μεσοῦντος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πολέμου μεσοῦντος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεσοῦντος ἔαρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τῆς ἑορτῆς μεσούσης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μεσαζούσης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μεσάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μέσος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4847",
+      "ordinal": 4847,
+      "line": 51042,
+      "sourceParts": [
+        "Μεσσίας, ου, ὁ"
+      ],
+      "sourceHeader": "Μεσσίας, ου, ὁ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 2,
+      "id": "entry-bdag-0232-02",
+      "rowId": "entry-bdag-0232-02",
+      "rowLemma": "Μεσσίας, ου, ὁ",
+      "cardLemma": "Μεσσίας, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Χριστός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4847,
+          "line": 51042,
+          "id": "entry-bdag-0232-02",
+          "expected": "Μεσσίας, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4848",
+      "ordinal": 4848,
+      "line": 51047,
+      "sourceParts": [
+        "μεστός, ή, όν"
+      ],
+      "sourceHeader": "μεστός, ή, όν",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 3,
+      "id": "entry-bdag-0232-03",
+      "rowId": "entry-bdag-0232-03",
+      "rowLemma": "μεστός, ή, όν",
+      "cardLemma": "μεστός, ή, όν",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεστόω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4848,
+          "line": 51047,
+          "id": "entry-bdag-0232-03",
+          "expected": "μεστός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 7,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μεστόω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4849",
+      "ordinal": 4849,
+      "line": 51064,
+      "sourceParts": [
+        "μεστόω"
+      ],
+      "sourceHeader": "μεστόω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 4,
+      "id": "entry-bdag-0232-04",
+      "rowId": "entry-bdag-0232-04",
+      "rowLemma": "μεστόω",
+      "cardLemma": "μεστόω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεμεστωμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεστός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "γλεύκους μεμεστωμένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λόγος μεμεστωμένος πράξει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μεστός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4850",
+      "ordinal": 4850,
+      "line": 51069,
+      "sourceParts": [
+        "μετά"
+      ],
+      "sourceHeader": "μετά",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 5,
+      "id": "entry-bdag-0232-05",
+      "rowId": "entry-bdag-0232-05",
+      "rowLemma": "μετά",
+      "cardLemma": "μετά",
+      "metadata": "preposição",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "σύν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 197,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4851",
+      "ordinal": 4851,
+      "line": 51168,
+      "sourceParts": [
+        "μεταβαίνω"
+      ],
+      "sourceHeader": "μεταβαίνω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 6,
+      "id": "entry-bdag-0232-06",
+      "rowId": "entry-bdag-0232-06",
+      "rowLemma": "μεταβαίνω",
+      "cardLemma": "μεταβαίνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετά, βαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεταβήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετέβην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μετάβηθι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μετάβα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μεταβέβηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 11,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4852",
+      "ordinal": 4852,
+      "line": 51197,
+      "sourceParts": [
+        "μεταβάλλω"
+      ],
+      "sourceHeader": "μεταβάλλω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 11,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 7,
+      "id": "entry-bdag-0232-07",
+      "rowId": "entry-bdag-0232-07",
+      "rowLemma": "μεταβάλλω",
+      "cardLemma": "μεταβάλλω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεταβαλεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οῦσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετέβαλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεταβεβληκυῖαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μετεβαλόμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μεταβληθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μεταβληθέντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μεταβαλόμενος λέγεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἀπὸ σκότους εἰς τὸ φῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "εἰς νέαν ζύμην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4853",
+      "ordinal": 4853,
+      "line": 51201,
+      "sourceParts": [
+        "μεταγράφω"
+      ],
+      "sourceHeader": "μεταγράφω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 8,
+      "id": "entry-bdag-0232-08",
+      "rowId": "entry-bdag-0232-08",
+      "rowLemma": "μεταγράφω",
+      "cardLemma": "μεταγράφω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετεγραψάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὶ ἔκ τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "βιβλίδιον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4854",
+      "ordinal": 4854,
+      "line": 51206,
+      "sourceParts": [
+        "μετάγω"
+      ],
+      "sourceHeader": "μετάγω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 9,
+      "id": "entry-bdag-0232-09",
+      "rowId": "entry-bdag-0232-09",
+      "rowLemma": "μετάγω",
+      "cardLemma": "μετάγω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετήγαγον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετάξαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετήχθησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4855",
+      "ordinal": 4855,
+      "line": 51217,
+      "sourceParts": [
+        "μεταδίδωμι"
+      ],
+      "sourceHeader": "μεταδίδωμι",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 10,
+      "id": "entry-bdag-0232-10",
+      "rowId": "entry-bdag-0232-10",
+      "rowLemma": "μεταδίδωμι",
+      "cardLemma": "μεταδίδωμι",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετέδωκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεταδῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μεταδότω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεταδοῦναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινί τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἵνα τι μεταδῶ χάρισμα ὑμῖν πνευματικόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑμῖν τὸ εὐαγγέλιον τοῦ θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὁ μεταδιδοὺς ἐν ἁπλότητι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "εὐεργετέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4856",
+      "ordinal": 4856,
+      "line": 51222,
+      "sourceParts": [
+        "μετάθεσις, εως, ἡ"
+      ],
+      "sourceHeader": "μετάθεσις, εως, ἡ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 11,
+      "id": "entry-bdag-0232-11",
+      "rowId": "entry-bdag-0232-11",
+      "rowLemma": "μετάθεσις, εως, ἡ",
+      "cardLemma": "μετάθεσις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετατίθημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4856,
+          "line": 51222,
+          "id": "entry-bdag-0232-11",
+          "expected": "μετάθεσις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4857",
+      "ordinal": 4857,
+      "line": 51233,
+      "sourceParts": [
+        "μεταίρω"
+      ],
+      "sourceHeader": "μεταίρω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 12,
+      "id": "entry-bdag-0232-12",
+      "rowId": "entry-bdag-0232-12",
+      "rowLemma": "μεταίρω",
+      "cardLemma": "μεταίρω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετῆρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀπὸ τῆς Γαλιλαίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐκεῖθεν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4858",
+      "ordinal": 4858,
+      "line": 51237,
+      "sourceParts": [
+        "μετακαλέω"
+      ],
+      "sourceHeader": "μετακαλέω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 13,
+      "id": "entry-bdag-0232-13",
+      "rowId": "entry-bdag-0232-13",
+      "rowLemma": "μετακαλέω",
+      "cardLemma": "μετακαλέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετεκαλεσάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετακαλέσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετεκαλέσατο αὐτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "Ἰακώβ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τ. πρεσβυτέρους τῆς ἐκκλησίας",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4859",
+      "ordinal": 4859,
+      "line": 51241,
+      "sourceParts": [
+        "μετακινέω"
+      ],
+      "sourceHeader": "μετακινέω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 14,
+      "id": "entry-bdag-0232-14",
+      "rowId": "entry-bdag-0232-14",
+      "rowLemma": "μετακινέω",
+      "cardLemma": "μετακινέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετεκίνησεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετακινηθήσονται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μὴ μετακινούμενοι ἀπὸ τῆς ἐλπίδος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4860",
+      "ordinal": 4860,
+      "line": 51245,
+      "sourceParts": [
+        "μετακόσμιος, ον"
+      ],
+      "sourceHeader": "μετακόσμιος, ον",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 15,
+      "id": "entry-bdag-0232-15",
+      "rowId": "entry-bdag-0232-15",
+      "rowLemma": "μετακόσμιος, ον",
+      "cardLemma": "μετακόσμιος, ον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κόσμος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἁρμόζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κόσμος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4860,
+          "line": 51245,
+          "id": "entry-bdag-0232-15",
+          "expected": "μετακόσμιος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4861",
+      "ordinal": 4861,
+      "line": 51250,
+      "sourceParts": [
+        "μεταλαμβάνω"
+      ],
+      "sourceHeader": "μεταλαμβάνω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 16,
+      "id": "entry-bdag-0232-16",
+      "rowId": "entry-bdag-0232-16",
+      "rowLemma": "μεταλαμβάνω",
+      "cardLemma": "μεταλαμβάνω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετελάμβανον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεταλήμψεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετέλαβον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεταλαβεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μεταλαβών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μετείληφα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4862",
+      "ordinal": 4862,
+      "line": 51261,
+      "sourceParts": [
+        "μετάλημψις"
+      ],
+      "sourceHeader": "μετάλημψις",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 17,
+      "id": "entry-bdag-0232-17",
+      "rowId": "entry-bdag-0232-17",
+      "rowLemma": "μετάλημψις",
+      "cardLemma": "μετάλημψις",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετάληψις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "λαμβάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εως, ἡ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἃ ὁ θεὸς ἔκτισεν εἰς μ. τοῖς πιστοῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μεταλαμβάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "λαμβάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4863",
+      "ordinal": 4863,
+      "line": 51265,
+      "sourceParts": [
+        "μεταλλάσσω"
+      ],
+      "sourceHeader": "μεταλλάσσω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 10,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 18,
+      "id": "entry-bdag-0232-18",
+      "rowId": "entry-bdag-0232-18",
+      "rowLemma": "μεταλλάσσω",
+      "cardLemma": "μεταλλάσσω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετήλλαξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετηλλαχότος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὶ ἔν τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὴν ἀλήθειαν τοῦ θεοῦ ἐν τῷ ψεύδει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ψεῦδος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὶ εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὴν φυσικὴν χρῆσιν εἰς τὴν παρὰ φύσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐνήλλαξε τάξιν φύσεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἄλλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἀλλάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4864",
+      "ordinal": 4864,
+      "line": 51270,
+      "sourceParts": [
+        "μεταμέλομαι"
+      ],
+      "sourceHeader": "μεταμέλομαι",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 19,
+      "id": "entry-bdag-0232-19",
+      "rowId": "entry-bdag-0232-19",
+      "rowLemma": "μεταμέλομαι",
+      "cardLemma": "μεταμέλομαι",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετεμελόμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεταμεληθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετεμελήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεταμεμέλημαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4865",
+      "ordinal": 4865,
+      "line": 51282,
+      "sourceParts": [
+        "μεταμορφόω"
+      ],
+      "sourceHeader": "μεταμορφόω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0232.js",
+      "blob": "d76de8735039c93f0286079645b7ab193a3e37bd",
+      "card": 20,
+      "id": "entry-bdag-0232-20",
+      "rowId": "entry-bdag-0232-20",
+      "rowLemma": "μεταμορφόω",
+      "cardLemma": "μεταμορφόω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετεμορφώθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεταμεμορφωμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "εἰς ἕτερα μεταμορφοῦσθαι σώματα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4866",
+      "ordinal": 4866,
+      "line": 51294,
+      "sourceParts": [
+        "μετανοέω"
+      ],
+      "sourceHeader": "μετανοέω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 1,
+      "id": "entry-bdag-0233-01",
+      "rowId": "entry-bdag-0233-01",
+      "rowLemma": "μετανοέω",
+      "cardLemma": "μετανοέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετανοήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετενόησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐμετενόησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 18,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4867",
+      "ordinal": 4867,
+      "line": 51305,
+      "sourceParts": [
+        "μετάνοια, ας, ἡ"
+      ],
+      "sourceHeader": "μετάνοια, ας, ἡ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 56,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 2,
+      "id": "entry-bdag-0233-02",
+      "rowId": "entry-bdag-0233-02",
+      "rowLemma": "μετάνοια, ας, ἡ",
+      "cardLemma": "μετάνοια, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετανοέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περὶ μετανοίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περὶ ἀγάπης καὶ περὶ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐν μετανοίαις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μετάνοια ἀπὸ νεκρῶν ἔργων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἡ εἰς θεὸυ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἄξια τῆς μετανοίας ἔργα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "καρπὸν ἄξιον τῆς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "βαπτίζειν εἰς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "βαπτίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "εἰς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "βάπτισμα μετανοίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "λουτροῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "τῆς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "χρείαν ἔχειν μετανοίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "κηρύσσειν μ. εἰς ἄφεσιν ἁμαρτιῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "μετάνοιαν καὶ ἄφεσιν ἁμαρτιῶν διὰ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "λουτροῦ παλλιγγενεσίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "ἔχειν καιρὸν μετανοίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "τόπον μετανοίας διδόναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "ἵνα μετάνοια δοθῇ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "ἀφορμὴν μετανοίας καὶ ἐξομολογήσεως παράσχειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "μετανοίας τόπον εὑρίσκειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "μετανοίας τόπον ἔχειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 25,
+          "form": "διδόναι τινὶ (τὴν) μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 26,
+          "form": "τιθέναι τινὶ μετάνοιαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 27,
+          "form": "καλεῖν τινα εἰς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 28,
+          "form": "καλοῦνται αὐτοὺς ἐπὶ μ. καὶ διόρθωσιν τῆς ψυχῆς αὐτῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 29,
+          "form": "περὶ μετανοίας λαλεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 30,
+          "form": "ἀκούσαντες ταύτην τὴν μετάνοιαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 31,
+          "form": "παιδεύεσθαι εἰς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 32,
+          "form": "εἰς μ. ἄγειν τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 33,
+          "form": "θεοῦ σφᾶς ἐπὶ μετάνοιαν ἄγοντος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 34,
+          "form": "ἀνακαινίζειν εἰς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 35,
+          "form": "χωρῆσαι εἰς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 36,
+          "form": "μετάνοιαν λαμβάνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 37,
+          "form": "μετανοίας μετασχεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 38,
+          "form": "μετάνοιαν ἔχειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 39,
+          "form": "ἐστί τινι μετάνοιαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 40,
+          "form": "τινὶ μετάνοιά ἐστι μία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 41,
+          "form": "μ. κεῖταί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 42,
+          "form": "ἐπίκειταί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 43,
+          "form": "γίνεταί τινι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 44,
+          "form": "εἰς μάτην ἐστὶν ἡ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 45,
+          "form": "ταχινὴ ὀφείλει εἶναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 46,
+          "form": "ἡ μ. σύνεσίς ἐστιν μεγάλη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 47,
+          "form": "μ. καθαρά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 48,
+          "form": "μ. ἁμαρτίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 49,
+          "form": "μ. ζωῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 50,
+          "form": "ἐλπὶς μετανοίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 51,
+          "form": "πίστις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 52,
+          "form": "ἄγγελος τῆς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 53,
+          "form": "λυπεῖσθαι εἰς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 54,
+          "form": "λύπη μετάνοιαν ἐργάζεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 55,
+          "form": "ἀμετάθετος ἡμῖν ἡ ἀπὸ τῶν κρειττόνων ἐπὶ τὰ χείρω μετάνοια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 56,
+          "form": "νόος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4867,
+          "line": 51305,
+          "id": "entry-bdag-0233-02",
+          "expected": "μετάνοια, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 19,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4868",
+      "ordinal": 4868,
+      "line": 51310,
+      "sourceParts": [
+        "μεταξύ"
+      ],
+      "sourceHeader": "μεταξύ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 3,
+      "id": "entry-bdag-0233-03",
+      "rowId": "entry-bdag-0233-03",
+      "rowLemma": "μεταξύ",
+      "cardLemma": "μεταξύ",
+      "metadata": "advérbio e preposição",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετά, ξύν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "σύν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 8,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4869",
+      "ordinal": 4869,
+      "line": 51339,
+      "sourceParts": [
+        "μεταπαραδίδωμι"
+      ],
+      "sourceHeader": "μεταπαραδίδωμι",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 4,
+      "id": "entry-bdag-0233-04",
+      "rowId": "entry-bdag-0233-04",
+      "rowLemma": "μεταπαραδίδωμι",
+      "cardLemma": "μεταπαραδίδωμι",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀλλήλοις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4870",
+      "ordinal": 4870,
+      "line": 51343,
+      "sourceParts": [
+        "μεταπέμπω"
+      ],
+      "sourceHeader": "μεταπέμπω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 12,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 5,
+      "id": "entry-bdag-0233-05",
+      "rowId": "entry-bdag-0233-05",
+      "rowLemma": "μεταπέμπω",
+      "cardLemma": "μεταπέμπω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετεπεμψάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετάπεμψαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μεταπεμφθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "προσκαλεσάμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μεταπέμψασθαί σε εἰς τὸν οἶκον αὐτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "αὐτὸν εἰς Ἰερουσαλήμ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "τ. ἀδελφοὺς εἰς τὴν Αἴγυπτον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἀπὸ ἀνατολῆς μεταπεμψάμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "μεταπεμφθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἧκεν μεταπεμφθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "μεταπέμπομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4871",
+      "ordinal": 4871,
+      "line": 51347,
+      "sourceParts": [
+        "μεταστρέφω"
+      ],
+      "sourceHeader": "μεταστρέφω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 6,
+      "id": "entry-bdag-0233-06",
+      "rowId": "entry-bdag-0233-06",
+      "rowLemma": "μεταστρέφω",
+      "cardLemma": "μεταστρέφω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεταστρέψω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετέστρεψα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μεταστραφήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μετεστράφην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μεταστραφήτω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τὶ εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὰ ἀγαθὰ εἰς κακά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μ. τὸ εὐαγγέλιον τοῦ Χριστοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "μετέστρεψεν τὸν νοῦν αὐτῶν ἐ̣[π’ ἀγαθόν]",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 3,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4872",
+      "ordinal": 4872,
+      "line": 51352,
+      "sourceParts": [
+        "μετασχηματίζω"
+      ],
+      "sourceHeader": "μετασχηματίζω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 7,
+      "id": "entry-bdag-0233-07",
+      "rowId": "entry-bdag-0233-07",
+      "rowLemma": "μετασχηματίζω",
+      "cardLemma": "μετασχηματίζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετασχηματίσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετεσχημάτισα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4873",
+      "ordinal": 4873,
+      "line": 51367,
+      "sourceParts": [
+        "μετατίθημι"
+      ],
+      "sourceHeader": "μετατίθημι",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 6,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 8,
+      "id": "entry-bdag-0233-08",
+      "rowId": "entry-bdag-0233-08",
+      "rowLemma": "μετατίθημι",
+      "cardLemma": "μετατίθημι",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετατίθονται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μεταθήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετέθηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεταθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μετατεθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μετετέθην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 5,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4874",
+      "ordinal": 4874,
+      "line": 51381,
+      "sourceParts": [
+        "μετατρέπω"
+      ],
+      "sourceHeader": "μετατρέπω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 9,
+      "id": "entry-bdag-0233-09",
+      "rowId": "entry-bdag-0233-09",
+      "rowLemma": "μετατρέπω",
+      "cardLemma": "μετατρέπω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετέτρεψε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετατρέψαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετετράπην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μετατραπήτω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4875",
+      "ordinal": 4875,
+      "line": 51385,
+      "sourceParts": [
+        "μεταυτίκα"
+      ],
+      "sourceHeader": "μεταυτίκα",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 10,
+      "id": "entry-bdag-0233-10",
+      "rowId": "entry-bdag-0233-10",
+      "rowLemma": "μεταυτίκα",
+      "cardLemma": "μεταυτίκα",
+      "metadata": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεταυ̣[τίκα δὲ οὕτ]ως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "αὐτός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4876",
+      "ordinal": 4876,
+      "line": 51389,
+      "sourceParts": [
+        "μεταφέρω"
+      ],
+      "sourceHeader": "μεταφέρω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 11,
+      "id": "entry-bdag-0233-11",
+      "rowId": "entry-bdag-0233-11",
+      "rowLemma": "μεταφέρω",
+      "cardLemma": "μεταφέρω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετενέγκωμεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετηνέχθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐκ τοῦ πύργου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4877",
+      "ordinal": 4877,
+      "line": 51393,
+      "sourceParts": [
+        "μεταφυτεύω"
+      ],
+      "sourceHeader": "μεταφυτεύω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 3,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 12,
+      "id": "entry-bdag-0233-12",
+      "rowId": "entry-bdag-0233-12",
+      "rowLemma": "μεταφυτεύω",
+      "cardLemma": "μεταφυτεύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεταφυτεύθητι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "φυτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "φύομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4878",
+      "ordinal": 4878,
+      "line": 51397,
+      "sourceParts": [
+        "μετέβη"
+      ],
+      "sourceHeader": "μετέβη",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 13,
+      "id": "entry-bdag-0233-13",
+      "rowId": "entry-bdag-0233-13",
+      "rowLemma": "μετέβη",
+      "cardLemma": "μετέβη",
+      "metadata": "forma verbal remissiva",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεταβαίνω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [
+        {
+          "ordinal": 4878,
+          "id": "entry-bdag-0233-13",
+          "line": 51397,
+          "header": "μετέβη",
+          "class": "forma verbal remissiva",
+          "sourceC72": [
+            "μεταβαίνω."
+          ],
+          "gloss": "ver μεταβαίνω",
+          "cardStart": "μετέβη, ver μεταβαίνω.",
+          "hrefCount": 0,
+          "relativeReference": false,
+          "grouped": false,
+          "functionalTest": false,
+          "classification": "autonomous textual reference confirmed",
+          "sourceLead": "s. μεταβαίνω.",
+          "sourceTargets": [
+            "μεταβαίνω"
+          ],
+          "cardTargetPresent": true,
+          "kind": "AUTONOMOUS_REMISSION",
+          "cardTargetBasis": "historical source target tested against card; no explicit card target field",
+          "sourceTargetsRechecked": [
+            {
+              "target": "μεταβαίνω",
+              "literal": true,
+              "method": "Python BS4 decoded original own line; individual target checks"
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "μεταβαίνω",
+              "literal": true
+            }
+          ],
+          "relativeEvidence": null
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μεταβαίνω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4879",
+      "ordinal": 4879,
+      "line": 51401,
+      "sourceParts": [
+        "μετενδύω"
+      ],
+      "sourceHeader": "μετενδύω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 14,
+      "id": "entry-bdag-0233-14",
+      "rowId": "entry-bdag-0233-14",
+      "rowLemma": "μετενδύω",
+      "cardLemma": "μετενδύω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετενδυσαμένη σκυθρωπότερα ἱμάτια ἀπῆλθεν πρὸς αὐτόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "δύω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4880",
+      "ordinal": 4880,
+      "line": 51405,
+      "sourceParts": [
+        "μετέπειτα"
+      ],
+      "sourceHeader": "μετέπειτα",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 15,
+      "id": "entry-bdag-0233-15",
+      "rowId": "entry-bdag-0233-15",
+      "rowLemma": "μετέπειτα",
+      "cardLemma": "μετέπειτα",
+      "metadata": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εἶτα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4881",
+      "ordinal": 4881,
+      "line": 51410,
+      "sourceParts": [
+        "μετέχω"
+      ],
+      "sourceHeader": "μετέχω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 16,
+      "id": "entry-bdag-0233-16",
+      "rowId": "entry-bdag-0233-16",
+      "rowLemma": "μετέχω",
+      "cardLemma": "μετέχω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεθέξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετέσχον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετασχεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μετέσχηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 9,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4882",
+      "ordinal": 4882,
+      "line": 51421,
+      "sourceParts": [
+        "μετεωρίζομαι"
+      ],
+      "sourceHeader": "μετεωρίζομαι",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 17,
+      "id": "entry-bdag-0233-17",
+      "rowId": "entry-bdag-0233-17",
+      "rowLemma": "μετεωρίζομαι",
+      "cardLemma": "μετεωρίζομαι",
+      "metadata": "verbo depoente",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετέωρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετεωρισθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετεωρίσθησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μὴ μετεωρίζεσθε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μὴ μετεωρίζου, καλῶς διάγομεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μετέωρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀμέριμνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μετεωρισμός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἀείρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4883",
+      "ordinal": 4883,
+      "line": 51425,
+      "sourceParts": [
+        "μετῆρα"
+      ],
+      "sourceHeader": "μετῆρα",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 18,
+      "id": "entry-bdag-0233-18",
+      "rowId": "entry-bdag-0233-18",
+      "rowLemma": "μετῆρα",
+      "cardLemma": "μετῆρα",
+      "metadata": "forma verbal remissiva",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μεταίρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [
+        {
+          "ordinal": 4883,
+          "id": "entry-bdag-0233-18",
+          "line": 51425,
+          "header": "μετῆρα",
+          "class": "forma verbal remissiva",
+          "sourceC72": [
+            "μεταίρω"
+          ],
+          "gloss": "ver μεταίρω",
+          "cardStart": "μετῆρα, ver μεταίρω.",
+          "hrefCount": 0,
+          "relativeReference": false,
+          "grouped": false,
+          "functionalTest": false,
+          "classification": "autonomous textual reference confirmed",
+          "sourceLead": "s. μεταίρω.",
+          "sourceTargets": [
+            "μεταίρω"
+          ],
+          "cardTargetPresent": true,
+          "kind": "AUTONOMOUS_REMISSION",
+          "cardTargetBasis": "historical source target tested against card; no explicit card target field",
+          "sourceTargetsRechecked": [
+            {
+              "target": "μεταίρω",
+              "literal": true,
+              "method": "Python BS4 decoded original own line; individual target checks"
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "μεταίρω",
+              "literal": true
+            }
+          ],
+          "relativeEvidence": null
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μεταίρω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4884",
+      "ordinal": 4884,
+      "line": 51429,
+      "sourceParts": [
+        "μετοικεσία, ας, ἡ"
+      ],
+      "sourceHeader": "μετοικεσία, ας, ἡ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 19,
+      "id": "entry-bdag-0233-19",
+      "rowId": "entry-bdag-0233-19",
+      "rowLemma": "μετοικεσία, ας, ἡ",
+      "cardLemma": "μετοικεσία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετοικία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετοικέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν δὲ τῇ μ. Βαβυλῶνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπὶ τῆς μ. Βαβυλῶνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μετὰ τὴν μ. Βαβυλῶνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἕως τῆς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἀπὸ τῆς μ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4884,
+          "line": 51429,
+          "id": "entry-bdag-0233-19",
+          "expected": "μετοικεσία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4885",
+      "ordinal": 4885,
+      "line": 51433,
+      "sourceParts": [
+        "μετοικίζω"
+      ],
+      "sourceHeader": "μετοικίζω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 9,
+      "c10": [],
+      "path": "lexicons/bdag-part-0233.js",
+      "blob": "3c932ff5f169b744ac09c4bd2fec04e5f7b5bc3f",
+      "card": 20,
+      "id": "entry-bdag-0233-20",
+      "rowId": "entry-bdag-0233-20",
+      "rowLemma": "μετοικίζω",
+      "cardLemma": "μετοικίζω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέτοικος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετοικιῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετῴκισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μετῳκίσθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινὰ εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μετῴκισεν αὐτοὺς εἰς τὴν παλαιὰν πόλιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "αὐτὸν εἰς τὴν γῆν ταύτην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μετοικιῶ ὑμᾶς ἐπέκεινα Βαβυλῶνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "οἶκος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4886",
+      "ordinal": 4886,
+      "line": 51437,
+      "sourceParts": [
+        "μετοπωρινός, όν"
+      ],
+      "sourceHeader": "μετοπωρινός, όν",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 1,
+      "id": "entry-bdag-0234-01",
+      "rowId": "entry-bdag-0234-01",
+      "rowLemma": "μετοπωρινός, όν",
+      "cardLemma": "μετοπωρινός, όν",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὀπώρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καιροὶ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὀπώρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4886,
+          "line": 51437,
+          "id": "entry-bdag-0234-01",
+          "expected": "μετοπωρινός, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4887",
+      "ordinal": 4887,
+      "line": 51441,
+      "sourceParts": [
+        "μετοχή, ῆς, ἡ"
+      ],
+      "sourceHeader": "μετοχή, ῆς, ἡ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 2,
+      "id": "entry-bdag-0234-02",
+      "rowId": "entry-bdag-0234-02",
+      "rowLemma": "μετοχή, ῆς, ἡ",
+      "cardLemma": "μετοχή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετέχω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τίς μ. δικαιοσύνῃ καὶ ἀνομίᾳ;",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ποῦ δὲ συμβαίνει κ. μίγνυται ἡδονὴ πόνοις, καρτηρία τρυφῇ, ἀκαδημία καὶ πόρναι, φιλοσοφία καὶ πότος, σωφρονούντων βίος καὶ ἀκόλαστα μειράκια;",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἔχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4887,
+          "line": 51441,
+          "id": "entry-bdag-0234-02",
+          "expected": "μετοχή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μετέχω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4888",
+      "ordinal": 4888,
+      "line": 51446,
+      "sourceParts": [
+        "μέτοχος, ον"
+      ],
+      "sourceHeader": "μέτοχος, ον",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 3,
+      "id": "entry-bdag-0234-03",
+      "rowId": "entry-bdag-0234-03",
+      "rowLemma": "μέτοχος, ον",
+      "cardLemma": "μέτοχος, ον",
+      "metadata": "adjetivo e substantivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετέχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4888,
+          "line": 51446,
+          "id": "entry-bdag-0234-03",
+          "expected": "μέτοχος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 4,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μετέχω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4889",
+      "ordinal": 4889,
+      "line": 51458,
+      "sourceParts": [
+        "μετρέω"
+      ],
+      "sourceHeader": "μετρέω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 4,
+      "id": "entry-bdag-0234-04",
+      "rowId": "entry-bdag-0234-04",
+      "rowLemma": "μετρέω",
+      "cardLemma": "μετρέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μετρήσεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐμέτρησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετρηθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μεμέτρηται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μέτρον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 8,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4890",
+      "ordinal": 4890,
+      "line": 51475,
+      "sourceParts": [
+        "μετρητής, οῦ, ὁ"
+      ],
+      "sourceHeader": "μετρητής, οῦ, ὁ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 5,
+      "id": "entry-bdag-0234-05",
+      "rowId": "entry-bdag-0234-05",
+      "rowLemma": "μετρητής, οῦ, ὁ",
+      "cardLemma": "μετρητής, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέτρον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4890,
+          "line": 51475,
+          "id": "entry-bdag-0234-05",
+          "expected": "μετρητής, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4891",
+      "ordinal": 4891,
+      "line": 51479,
+      "sourceParts": [
+        "μετριοπαθέω"
+      ],
+      "sourceHeader": "μετριοπαθέω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 6,
+      "id": "entry-bdag-0234-06",
+      "rowId": "entry-bdag-0234-06",
+      "rowLemma": "μετριοπαθέω",
+      "cardLemma": "μετριοπαθέω",
+      "metadata": "verbo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέτριος, πάσχω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "παθής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μετριοπαθής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μετριοπάθεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τοῖς ἀγνοοῦσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀγνοέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πάσχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4892",
+      "ordinal": 4892,
+      "line": 51483,
+      "sourceParts": [
+        "μέτριος, ία, ιον"
+      ],
+      "sourceHeader": "μέτριος, ία, ιον",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 7,
+      "id": "entry-bdag-0234-07",
+      "rowId": "entry-bdag-0234-07",
+      "rowLemma": "μέτριος, ία, ιον",
+      "cardLemma": "μέτριος, ία, ιον",
+      "metadata": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέτρον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μετριώτατος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μέτρια νοεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μέτρια φρονεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μέτρον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4892,
+          "line": 51483,
+          "id": "entry-bdag-0234-07",
+          "expected": "μέτριος, ία, ιον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μέτρον",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4893",
+      "ordinal": 4893,
+      "line": 51487,
+      "sourceParts": [
+        "μετρίως"
+      ],
+      "sourceHeader": "μετρίως",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 7,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 8,
+      "id": "entry-bdag-0234-08",
+      "rowId": "entry-bdag-0234-08",
+      "rowLemma": "μετρίως",
+      "cardLemma": "μετρίως",
+      "metadata": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέτριος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οὐ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὕβρισεν οὐ μετρίως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οὐ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "οὐ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "οὐ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μέτριος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4894",
+      "ordinal": 4894,
+      "line": 51492,
+      "sourceParts": [
+        "μέτρον, ου, τό"
+      ],
+      "sourceHeader": "μέτρον, ου, τό",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 9,
+      "id": "entry-bdag-0234-09",
+      "rowId": "entry-bdag-0234-09",
+      "rowLemma": "μέτρον, ου, τό",
+      "cardLemma": "μέτρον, ου, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4894,
+          "line": 51492,
+          "id": "entry-bdag-0234-09",
+          "expected": "μέτρον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 11,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4895",
+      "ordinal": 4895,
+      "line": 51515,
+      "sourceParts": [
+        "μέτωπον, ου, τό"
+      ],
+      "sourceHeader": "μέτωπον, ου, τό",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 10,
+      "id": "entry-bdag-0234-10",
+      "rowId": "entry-bdag-0234-10",
+      "rowLemma": "μέτωπον, ου, τό",
+      "cardLemma": "μέτωπον, ου, τό",
+      "metadata": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἕως τοῦ μ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4895,
+          "line": 51515,
+          "id": "entry-bdag-0234-10",
+          "expected": "μέτωπον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 2,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4896",
+      "ordinal": 4896,
+      "line": 51520,
+      "sourceParts": [
+        "μέχρι"
+      ],
+      "sourceHeader": "μέχρι",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 11,
+      "id": "entry-bdag-0234-11",
+      "rowId": "entry-bdag-0234-11",
+      "rowLemma": "μέχρι",
+      "cardLemma": "μέχρι",
+      "metadata": "preposição e conjunção",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μέχρις οὗ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μέχρις αἵματος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μέχρις ὅτε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μέχρις ὀψέ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μέχρις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 21,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4897",
+      "ordinal": 4897,
+      "line": 51541,
+      "sourceParts": [
+        "μή"
+      ],
+      "sourceHeader": "μή",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 5,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 12,
+      "id": "entry-bdag-0234-12",
+      "rowId": "entry-bdag-0234-12",
+      "rowLemma": "μή",
+      "cardLemma": "μή",
+      "metadata": "partícula negativa",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οὐ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "οὐ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 214,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4898",
+      "ordinal": 4898,
+      "line": 51687,
+      "sourceParts": [
+        "μήγε"
+      ],
+      "sourceHeader": "μήγε",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 4,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 13,
+      "id": "entry-bdag-0234-13",
+      "rowId": "entry-bdag-0234-13",
+      "rowLemma": "μήγε",
+      "cardLemma": "μήγε",
+      "metadata": "partícula composta",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "εἰ δὲ μήγε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "γέ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "β",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εἰ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4899",
+      "ordinal": 4899,
+      "line": 51691,
+      "sourceParts": [
+        "μηδαμῶς"
+      ],
+      "sourceHeader": "μηδαμῶς",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 14,
+      "id": "entry-bdag-0234-14",
+      "rowId": "entry-bdag-0234-14",
+      "rowLemma": "μηδαμῶς",
+      "cardLemma": "μηδαμῶς",
+      "metadata": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μηθαμῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4900",
+      "ordinal": 4900,
+      "line": 51696,
+      "sourceParts": [
+        "μηδέ"
+      ],
+      "sourceHeader": "μηδέ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 15,
+      "id": "entry-bdag-0234-15",
+      "rowId": "entry-bdag-0234-15",
+      "rowLemma": "μηδέ",
+      "cardLemma": "μηδέ",
+      "metadata": "partícula disjuntiva negativa",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 33,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4901",
+      "ordinal": 4901,
+      "line": 51717,
+      "sourceParts": [
+        "μηδείς, μηδεμία, μηδέν"
+      ],
+      "sourceHeader": "μηδείς, μηδεμία, μηδέν",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 16,
+      "id": "entry-bdag-0234-16",
+      "rowId": "entry-bdag-0234-16",
+      "rowLemma": "μηδείς, μηδεμία, μηδέν",
+      "cardLemma": "μηδείς, μηδεμία, μηδέν",
+      "metadata": "adjetivo e pronome indefinido negativo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μηθέν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4901,
+          "line": 51717,
+          "id": "entry-bdag-0234-16",
+          "expected": "μηδείς, μηδεμία, μηδέν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 44,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4902",
+      "ordinal": 4902,
+      "line": 51746,
+      "sourceParts": [
+        "μηδέποτε"
+      ],
+      "sourceHeader": "μηδέποτε",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 17,
+      "id": "entry-bdag-0234-17",
+      "rowId": "entry-bdag-0234-17",
+      "rowLemma": "μηδέποτε",
+      "cardLemma": "μηδέποτε",
+      "metadata": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μηδέ, ποτέ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4903",
+      "ordinal": 4903,
+      "line": 51750,
+      "sourceParts": [
+        "μηδέπω"
+      ],
+      "sourceHeader": "μηδέπω",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 2,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 18,
+      "id": "entry-bdag-0234-18",
+      "rowId": "entry-bdag-0234-18",
+      "rowLemma": "μηδέπω",
+      "cardLemma": "μηδέπω",
+      "metadata": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μηδέ, πω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "μ. βλεπόμενα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4904",
+      "ordinal": 4904,
+      "line": 51754,
+      "sourceParts": [
+        "Μῆδος, ου, ὁ"
+      ],
+      "sourceHeader": "Μῆδος, ου, ὁ",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 0,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 19,
+      "id": "entry-bdag-0234-19",
+      "rowId": "entry-bdag-0234-19",
+      "rowLemma": "Μῆδος, ου, ὁ",
+      "cardLemma": "Μῆδος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4904,
+          "line": 51754,
+          "id": "entry-bdag-0234-19",
+          "expected": "Μῆδος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 1,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "grouped": false
+    },
+    {
+      "seriesId": "F04-HIST-4905",
+      "ordinal": 4905,
+      "line": 51758,
+      "sourceParts": [
+        "μηθαμῶς"
+      ],
+      "sourceHeader": "μηθαμῶς",
+      "sourceSeparators": [],
+      "roman": null,
+      "romanDisplayed": null,
+      "romanAtBodyStart": null,
+      "c71": 1,
+      "c72Count": 1,
+      "c10": [],
+      "path": "lexicons/bdag-part-0234.js",
+      "blob": "53c5aa72a926afa017f8bb4475a1800386786a6b",
+      "card": 20,
+      "id": "entry-bdag-0234-20",
+      "rowId": "entry-bdag-0234-20",
+      "rowLemma": "μηθαμῶς",
+      "cardLemma": "μηθαμῶς",
+      "metadata": "advérbio remissivo",
+      "sourceTag": "BDAG",
+      "sourceTagOK": true,
+      "sections": [
+        "Tradução integral"
+      ],
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "inventory": "3cb230f015c01094fdd2217d062f67d1eac6a8a0",
+      "headerLiteralMatch": true,
+      "groupedHeaderBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "μηδαμῶς.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [
+        {
+          "ordinal": 4905,
+          "id": "entry-bdag-0234-20",
+          "line": 51758,
+          "header": "μηθαμῶς",
+          "class": "advérbio remissivo",
+          "sourceC72": [
+            "μηδαμῶς."
+          ],
+          "gloss": "ver μηδαμῶς",
+          "cardStart": "μηθαμῶς, ver μηδαμῶς.",
+          "hrefCount": 0,
+          "relativeReference": false,
+          "grouped": false,
+          "functionalTest": false,
+          "classification": "autonomous textual reference confirmed",
+          "sourceLead": "s. μηδαμῶς.",
+          "sourceTargets": [
+            "μηδαμῶς"
+          ],
+          "cardTargetPresent": true,
+          "kind": "AUTONOMOUS_REMISSION",
+          "cardTargetBasis": "historical source target tested against card; no explicit card target field",
+          "sourceTargetsRechecked": [
+            {
+              "target": "μηδαμῶς",
+              "literal": true,
+              "method": "Python BS4 decoded original own line; individual target checks"
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "μηδαμῶς",
+              "literal": true
+            }
+          ],
+          "relativeEvidence": null
+        }
+      ],
+      "historicalFinding": [],
+      "historicalGroupedEvidence": [],
+      "historicalMetadataEvidence": [],
+      "historicalIdCollisions": [],
+      "structuralAlerts": [],
+      "hrefCount": 0,
+      "functionalRemissionValidation": false,
+      "sourceBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "μηδαμῶς.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "grouped": false
+    }
+  ],
+  "historicalRemissionsRechecked": [
+    {
+      "ordinal": 4878,
+      "id": "entry-bdag-0233-13",
+      "line": 51397,
+      "header": "μετέβη",
+      "class": "forma verbal remissiva",
+      "sourceC72": [
+        "μεταβαίνω."
+      ],
+      "gloss": "ver μεταβαίνω",
+      "cardStart": "μετέβη, ver μεταβαίνω.",
+      "hrefCount": 0,
+      "relativeReference": false,
+      "grouped": false,
+      "functionalTest": false,
+      "classification": "autonomous textual reference confirmed",
+      "sourceLead": "s. μεταβαίνω.",
+      "sourceTargets": [
+        "μεταβαίνω"
+      ],
+      "cardTargetPresent": true,
+      "kind": "AUTONOMOUS_REMISSION",
+      "cardTargetBasis": "historical source target tested against card; no explicit card target field",
+      "sourceTargetsRechecked": [
+        {
+          "target": "μεταβαίνω",
+          "literal": true,
+          "method": "Python BS4 decoded original own line; individual target checks"
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "μεταβαίνω",
+          "literal": true
+        }
+      ],
+      "relativeEvidence": null
+    },
+    {
+      "ordinal": 4883,
+      "id": "entry-bdag-0233-18",
+      "line": 51425,
+      "header": "μετῆρα",
+      "class": "forma verbal remissiva",
+      "sourceC72": [
+        "μεταίρω"
+      ],
+      "gloss": "ver μεταίρω",
+      "cardStart": "μετῆρα, ver μεταίρω.",
+      "hrefCount": 0,
+      "relativeReference": false,
+      "grouped": false,
+      "functionalTest": false,
+      "classification": "autonomous textual reference confirmed",
+      "sourceLead": "s. μεταίρω.",
+      "sourceTargets": [
+        "μεταίρω"
+      ],
+      "cardTargetPresent": true,
+      "kind": "AUTONOMOUS_REMISSION",
+      "cardTargetBasis": "historical source target tested against card; no explicit card target field",
+      "sourceTargetsRechecked": [
+        {
+          "target": "μεταίρω",
+          "literal": true,
+          "method": "Python BS4 decoded original own line; individual target checks"
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "μεταίρω",
+          "literal": true
+        }
+      ],
+      "relativeEvidence": null
+    },
+    {
+      "ordinal": 4905,
+      "id": "entry-bdag-0234-20",
+      "line": 51758,
+      "header": "μηθαμῶς",
+      "class": "advérbio remissivo",
+      "sourceC72": [
+        "μηδαμῶς."
+      ],
+      "gloss": "ver μηδαμῶς",
+      "cardStart": "μηθαμῶς, ver μηδαμῶς.",
+      "hrefCount": 0,
+      "relativeReference": false,
+      "grouped": false,
+      "functionalTest": false,
+      "classification": "autonomous textual reference confirmed",
+      "sourceLead": "s. μηδαμῶς.",
+      "sourceTargets": [
+        "μηδαμῶς"
+      ],
+      "cardTargetPresent": true,
+      "kind": "AUTONOMOUS_REMISSION",
+      "cardTargetBasis": "historical source target tested against card; no explicit card target field",
+      "sourceTargetsRechecked": [
+        {
+          "target": "μηδαμῶς",
+          "literal": true,
+          "method": "Python BS4 decoded original own line; individual target checks"
+        }
+      ],
+      "targetsRechecked": [
+        {
+          "target": "μηδαμῶς",
+          "literal": true
+        }
+      ],
+      "relativeEvidence": null
+    }
+  ],
+  "sectionBoundaries": [],
+  "homographs": [],
+  "sourceIdentity": {
+    "witness": "C012 prospective",
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n",
+    "historicalBytesAuthenticated": false
+  },
+  "groupedRemissionsSingleC71": [],
+  "historicalIdCollisions": []
+}
