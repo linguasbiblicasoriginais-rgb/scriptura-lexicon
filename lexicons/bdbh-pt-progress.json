@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 380,
-  "fully_collated": 7353,
+  "fully_collated": 7356,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "7353 traduções editoriais integradas e confirmadas em produção; módulo 079 certificado na Vercel.",
+  "unintegrated": true,
+  "publication_note": "7356 traduções editoriais; 7353 integradas e confirmadas em produção. Módulo 080 parcial, 3 admissões.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_080_SUBLOTE_01_RECUPERACAO_PARCIAL",
-  "registered_translation_records": 7353,
-  "editorially_collated": 7353,
-  "validated_statically": 7353,
-  "last_round_source_sha": "aba1924df20ed2adb08a366707836f14869bdb06",
-  "last_round_parent_head": "2cf93f9d09bd6f5212917ea6dcadf0ec5e5bef08",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-11-07881-07900-admissao.json",
-  "last_completed_ordinal": 7900,
-  "last_completed_ref": "BDB, פֶּ֫לֶג",
-  "last_round_translated_count": 17,
-  "last_round_verified_scope": "17 novas admissões, 3 retenções, 129 ocorrências recuperadas e colacionadas (126 compatíveis, 3 divergentes), 3 remissões compatíveis; regressão JS real.",
+  "last_round_status": "MODULO_080_SUBLOTE_01_ADMISSAO_PARCIAL",
+  "registered_translation_records": 7356,
+  "editorially_collated": 7356,
+  "validated_statically": 7356,
+  "last_round_source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "last_round_parent_head": "735b15d21dfddd167fac4b8c74f43922eead7e46",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-11-07901-07903-admissao-parcial.json",
+  "last_completed_ordinal": 7903,
+  "last_completed_ref": "BDB, מִפְלַגָּה²",
+  "last_round_translated_count": 3,
+  "last_round_verified_scope": "3 admissões, 5 ocorrências UXLC colacionadas, regressão JS real; restante pendente.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7901,
+  "next_actionable_ordinal": 7904,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4412,7 +4412,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7353
   },
-  "next_actionable_ref": "BDB, פְּלַגָּה",
+  "next_actionable_ref": "BDB, פִּלֶ֫גֶשׁ",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -13657,20 +13657,20 @@
     ],
     "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
     "parent_head": "3bbb6b1fd13ddc508ebd417d122ce8c2961ca91f",
-    "status": "MODULO_080_SUBLOTE_01_RECUPERACAO_PARCIAL",
+    "status": "MODULO_080_SUBLOTE_01_ADMISSAO_PARCIAL",
     "identified": 100,
     "drafts_preliminary": 20,
-    "admitted": 0,
+    "admitted": 3,
     "held": 0,
-    "pending_decisions": 100,
-    "next_actionable_ordinal": 7901,
+    "pending_decisions": 97,
+    "next_actionable_ordinal": 7904,
     "biblical": {
       "total": 1708,
       "recovered": 17,
       "awaiting_recovery": 1691,
-      "compatible": 0,
+      "compatible": 5,
       "divergent": 0,
-      "awaiting_collation": 17
+      "awaiting_collation": 12
     },
     "lexical": {
       "total": 89,
@@ -13680,22 +13680,82 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "100 artigos inventariados, 20 rascunhos preliminares, recuperação bíblica parcial; nenhuma decisão, colação final, regressão, integração ou deployment 080.",
+    "limits": "3 admissões editoriais; 17 destinos bíblicos recuperados, 5 colacionados; restante pendente. Sem integração, DOM, fac-símile e auditoria atômica do módulo 080.",
     "first_sublot": {
       "range": [
         7901,
         7920
       ],
-      "status": "RECUPERACAO_BIBLICA_PARCIAL",
+      "status": "ADMISSAO_PARCIAL",
       "prepared": 20,
       "draft_path": "relatorios/bdbh-pt-2026-12-11-07901-07920-rascunhos-preliminares.json",
       "draft_blob": "52789faedde2f9fd291e71c6f125f14d1f0042d0",
-      "census": "relatorios/bdbh-pt-2026-12-11-080-censo-colacao-sublote-01-parcial-01.json",
-      "census_blob": "34812aa3f1946f0b4c883095b26a043935f9e1ec",
+      "census": "relatorios/bdbh-pt-2026-12-11-080-censo-colacao-sublote-01-parcial-02.json",
+      "census_blob": "4e71cd67a21827ebce54d0944c8dc69d4c5072ad",
       "biblical_expected": 165,
       "biblical_recovered": 17,
       "biblical_pending": 148,
-      "lexical_pending": 4
-    }
+      "lexical_pending": 4,
+      "admitted": 3,
+      "admitted_ordinals": [
+        7901,
+        7902,
+        7903
+      ],
+      "held": [],
+      "pending_ordinals": [
+        7904,
+        7905,
+        7906,
+        7907,
+        7908,
+        7909,
+        7910,
+        7911,
+        7912,
+        7913,
+        7914,
+        7915,
+        7916,
+        7917,
+        7918,
+        7919,
+        7920
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-11-07901-07903-admissao-parcial.json",
+      "report_blob": "05edbecaeb0ba1f5c526e5bb27f1ac95ec4a9a15",
+      "overlay_blob": "bb683569cec82c9b526bbe4e2cb8b79f7d4c3767",
+      "regression": {
+        "method": "Execução JavaScript real: fonte + formatador protegido + overlay candidato, janelas isoladas",
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "uniqueTargets": 100,
+        "changedOrdinals": [
+          7901,
+          7902,
+          7903
+        ],
+        "rowChanged": [
+          7901,
+          7902,
+          7903
+        ],
+        "unchanged": 97,
+        "sourceRecordsIdentical": true,
+        "englishDuplications": 0,
+        "brokenLinks": 0,
+        "anchors": 5,
+        "tags": 54,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+        "matchedTargets": true
+      }
+    },
+    "admitted_ordinals": [
+      7901,
+      7902,
+      7903
+    ],
+    "held_ordinals": []
   }
 }
