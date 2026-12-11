@@ -110,6 +110,21 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-01.json"
     },
     {
+      "ordinal": 7710,
+      "headword": "עָשָׁן",
+      "ref": "BDB, עָשָׁן",
+      "html": "† I. <big><span dir=\"rtl\">עָשָׁן</span></big>  <strong>n.m.</strong> <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">Ex 19:18</a> <strong>fumaça</strong>;—abs. <span dir=\"rtl\">ע׳</span> <a data-ref=\"Judges 20:38\" href=\"/Judges.20.38\">Ju 20:38</a> +, cstr. <span dir=\"rtl\">עֲשַׁן</span> <a data-ref=\"Joshua 8:20\" href=\"/Joshua.8.20\">Jos 8:20</a>, <a data-ref=\"Joshua 8:21\" href=\"/Joshua.8.21\">21</a>; <span dir=\"rtl\">עֶ֫שֶׁן</span> <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">Ex 19:18</a>; sf. <span dir=\"rtl\">עֲשָׁנוֹ</span> <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">Ex 19:18</a>, <span dir=\"rtl\">עֲשָׁנָהּ</span> <a data-ref=\"Isaiah 34:10\" href=\"/Isaiah.34.10\">Is 34:10</a>;—<br><strong>1.</strong> <strong>a.</strong>  de cidade em chamas <a data-ref=\"Joshua 8:20\" href=\"/Joshua.8.20\">Jos 8:20</a>, <a data-ref=\"Joshua 8:21\" href=\"/Joshua.8.21\">21</a>; <a data-ref=\"Judges 20:38\" href=\"/Judges.20.38\">Ju 20:38</a>, <a data-ref=\"Judges 20:40\" href=\"/Judges.20.40\">40</a>, cf. <a data-ref=\"Nahum 2:14\" href=\"/Nahum.2.14\">Na 2:14</a>; anunciando um inimigo <a data-ref=\"Isaiah 14:31\" href=\"/Isaiah.14.31\">Is 14:31</a>. <strong>b.</strong>  em figura da destruição de Israel <a data-ref=\"Isaiah 9:17\" href=\"/Isaiah.9.17\">Is 9:17</a>, Edom <a data-ref=\"Isaiah 34:10\" href=\"/Isaiah.34.10\">34:10</a>. <strong>c.</strong>  símile de nuvem de poeira <a data-ref=\"Song of Songs 3:6\" href=\"/Song_of_Songs.3.6\">Ct 3:6</a>; de transitoriedade <a data-ref=\"Hosea 13:3\" href=\"/Hosea.13.3\">Ho 13:3</a> <a data-ref=\"Isaiah 51:6\" href=\"/Isaiah.51.6\">Is 51:6</a> <a data-ref=\"Psalms 37:20\" href=\"/Psalms.37.20\">ψ 37:20</a> (lendo <span dir=\"rtl\">בֶּע׳</span>, como 𝔊 𝔖 𝔙), <a data-ref=\"Psalms 68:3\" href=\"/Psalms.68.3\">68:3</a>; <a data-ref=\"Psalms 102:4\" href=\"/Psalms.102.4\">102:4</a>; símile do desagradável, <a data-ref=\"Proverbs 10:26\" href=\"/Proverbs.10.26\">Pr 10:26</a>. <strong>d.</strong>  respiração do crocodilo <a data-ref=\"Job 41:12\" href=\"/Job.41.12\">Jb 41:12</a>.<br><strong>2.</strong> <strong>a.</strong>  acompanhando uma teofania, <span dir=\"rtl\">תַּנּוּר ע׳</span> <a data-ref=\"Genesis 15:17\" href=\"/Genesis.15.17\">Gn 15:17</a>; de monte <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">Ex 19:18</a>, cf. símile <span dir=\"rtl\">כְּע׳ הַכִּבְשָׁן</span> v <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">18</a>; <a data-ref=\"Isaiah 6:4\" href=\"/Isaiah.6.4\">Is 6:4</a>, também <a data-ref=\"Isaiah 4:5\" href=\"/Isaiah.4.5\">4:5</a> <a data-ref=\"Joel 3:3\" href=\"/Joel.3.3\">Jo 3:3</a>. <strong>b.</strong>  da ira de Deus, <span dir=\"rtl\">ע׳ בְּאַפּוֹ</span> <a data-ref=\"II Samuel 22:9\" href=\"/II_Samuel.22.9\">2 S 22:9</a> = <a data-ref=\"Psalms 18:9\" href=\"/Psalms.18.9\">ψ 18:9</a>; assim provavelmente também <a data-ref=\"Isaiah 65:5\" href=\"/Isaiah.65.5\">Is 65:5</a>.",
+      "source_blob_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+      "preview": "† I. עָשָׁן n.m. Ex 19:18 fumaça ;—abs. ע׳ Ju 20:38 +, cstr. עֲשַׁן Jos 8:20 , 21 ; עֶ֫שֶׁן Ex 19:18 ; sf. עֲשָׁנוֹ Ex 19:18 , עֲשָׁנָהּ Is 34:10 ;— 1. a. de cidade em chamas Jos 8:20 , 21 ; Ju 20:38 , 40 , cf. Na 2:14 ; anunciando um inimigo Is 14:31 . b. em figura da destruição de Israel Is 9:17 , Edom 34:10 . c. símile de nuvem de poeira Ct 3:6 ; de transitoriedade Ho 13:3 Is 51:6 ψ 37:20 (lendo בֶּע׳ , como 𝔊 𝔖 𝔙), 68:3 ; 102:4 ; símile do desagradável, Pr 10:26 . d. respiração do crocodilo Jb 41:12 . 2. a. acompanhando uma teofania, תַּנּוּר ע׳ Gn 15:17 ; de monte Ex 19:18 , cf. símile כְּע׳ הַכִּבְשָׁן v 18 ; Is 6:4 , também 4:5 Jo 3:3 . b. da ira de Deus, ע׳ בְּאַפּוֹ 2 S 22:9 = ψ 18:9 ; assim provavelmente também Is 65:5 .",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-final.json"
+    },
+    {
       "ordinal": 7711,
       "headword": "עָשַׁן",
       "ref": "BDB, עָשַׁן",
@@ -138,6 +153,21 @@ window.ScripturaBDBHpt.batch078={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-01.json"
+    },
+    {
+      "ordinal": 7715,
+      "headword": "עֹ֫שֶׁק",
+      "ref": "BDB, עֹ֫שֶׁק",
+      "html": "† <big><span dir=\"rtl\">עֹ֫שֶׁק</span></big>  <strong>n.m.</strong> <a data-ref=\"Ecclesiastes 7:7\" href=\"/Ecclesiastes.7.7\">Ec 7:7</a> <strong>opressão, extorsão</strong>;—<span dir=\"rtl\">ע׳</span> abs. <a data-ref=\"Jeremiah 6:6\" href=\"/Jeremiah.6.6\">Je 6:6</a> +, cstr. <a data-ref=\"Psalms 119:134\" href=\"/Psalms.119.134\">ψ 119:134</a> <a data-ref=\"Ecclesiastes 5:7\" href=\"/Ecclesiastes.5.7\">Ec 5:7</a>;—<br><strong>1.</strong>  <a data-ref=\"Jeremiah 6:6\" href=\"/Jeremiah.6.6\">Je 6:6</a>; <a data-ref=\"Jeremiah 22:17\" href=\"/Jeremiah.22.17\">22:17</a>; <a data-ref=\"Ezekiel 22:7\" href=\"/Ezekiel.22.7\">Ez 22:7</a>, <a data-ref=\"Ezekiel 22:12\" href=\"/Ezekiel.22.12\">12</a> <a data-ref=\"Psalms 73:8\" href=\"/Psalms.73.8\">ψ 73:8</a>; com genitivo subjetivo <a data-ref=\"Psalms 119:134\" href=\"/Psalms.119.134\">119:134</a>, objetivo <a data-ref=\"Ecclesiastes 5:7\" href=\"/Ecclesiastes.5.7\">Ec 5:7</a>; como acusativo cognato com <span dir=\"rtl\">עָשַׁק</span> (v. esse verbete) <a data-ref=\"Ezekiel 18:18\" href=\"/Ezekiel.18.18\">Ez 18:18</a>; <a data-ref=\"Ezekiel 22:29\" href=\"/Ezekiel.22.29\">22:29</a>.<br><strong>2.</strong>  <em>opressão</em> nacional, <a data-ref=\"Isaiah 54:14\" href=\"/Isaiah.54.14\">Is 54:14</a>.<br><strong>3.</strong>  concreto, <em>ganho de extorsão</em> <a data-ref=\"Psalms 62:11\" href=\"/Psalms.62.11\">ψ 62:11</a>, assim talvez <a data-ref=\"Ecclesiastes 7:7\" href=\"/Ecclesiastes.7.7\">Ec 7:7</a>; como acusativo cognato <a data-ref=\"Leviticus 5:23\" href=\"/Leviticus.5.23\">Lv 5:23</a> (‖ <span dir=\"rtl\">גָּזֵל</span>).—<a data-ref=\"Isaiah 30:12\" href=\"/Isaiah.30.12\">Is 30:12</a>; <a data-ref=\"Isaiah 59:13\" href=\"/Isaiah.59.13\">59:13</a> ler <span dir=\"rtl\">עִקֵּשׁ</span> Lag Gr al.",
+      "source_blob_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+      "preview": "† עֹ֫שֶׁק n.m. Ec 7:7 opressão, extorsão ;— ע׳ abs. Je 6:6 +, cstr. ψ 119:134 Ec 5:7 ;— 1. Je 6:6 ; 22:17 ; Ez 22:7 , 12 ψ 73:8 ; com genitivo subjetivo 119:134 , objetivo Ec 5:7 ; como acusativo cognato com עָשַׁק (v. esse verbete) Ez 18:18 ; 22:29 . 2. opressão nacional, Is 54:14 . 3. concreto, ganho de extorsão ψ 62:11 , assim talvez Ec 7:7 ; como acusativo cognato Lv 5:23 (‖ גָּזֵל ).— Is 30:12 ; 59:13 ler עִקֵּשׁ Lag Gr al.",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-final.json"
     },
     {
       "ordinal": 7716,

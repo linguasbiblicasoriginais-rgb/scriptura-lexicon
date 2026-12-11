@@ -1,0 +1,179 @@
+{
+  "module": "078",
+  "base_census": "41b6fb24d93ba8942e40994cf5acd5d1292a0a18",
+  "chapters": 10,
+  "selected": [
+    {
+      "path": "scriptures/texts/uxlc-1-chronicles-2.js",
+      "blob": "5fde1b6176d4c5470675fe6b290a6c28de3e4fa2",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-1-kings-9.js",
+      "blob": "d72cee99cad81b73dac62bf803ba2cd3d7f7c8dc",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-genesis-6.js",
+      "blob": "fc243bc1fee2dae72541304f33b260d048c63063",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-deuteronomy-31.js",
+      "blob": "3cb090316feed488130b12409edbf08379baa397",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-1-kings-15.js",
+      "blob": "dd3e3c924d71edb52a62066136cea76ea7796424",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-haggai-1.js",
+      "blob": "4fec9c2e0f3d68fe5681be6eefa9d09b9466c9e3",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-1-kings-16.js",
+      "blob": "4f749a6e44c893483fe9f873f02fc477eb9a2e35",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-33.js",
+      "blob": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-leviticus-6.js",
+      "blob": "0e988f5ba04412b73fde2b3dfa0d9a8eeeaebc8d",
+      "n": 1,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-numbers-5.js",
+      "blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "n": 1,
+      "priority": 1
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 7702,
+      "occurrence": 30,
+      "ref": "I Chronicles 2:22",
+      "label": "1 Ch 2:22",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-chronicles-2.js",
+      "blob": "5fde1b6176d4c5470675fe6b290a6c28de3e4fa2",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּשְׂג֖וּב הוֹלִ֣יד אֶת־יָאִ֑יר וַֽיְהִי־ל֗וֹ עֶשְׂרִ֤ים וְשָׁלוֹשׁ֙ עָרִ֔ים בְּאֶ֖רֶץ הַגִּלְעָֽד׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 34,
+      "ref": "I Kings 9:14",
+      "label": "1 K 9:14",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-kings-9.js",
+      "blob": "d72cee99cad81b73dac62bf803ba2cd3d7f7c8dc",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיִּשְׁלַ֥ח חִירָ֖ם לַמֶּ֑לֶךְ מֵאָ֥ה וְעֶשְׂרִ֖ים כִּכַּ֥ר זָהָֽב׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 35,
+      "ref": "Genesis 6:3",
+      "label": "Gn 6:3",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-genesis-6.js",
+      "blob": "fc243bc1fee2dae72541304f33b260d048c63063",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיֹּ֣אמֶר יְהוָ֗ה לֹֽא־יָד֨וֹן רוּחִ֤י בָֽאָדָם֙ לְעֹלָ֔ם בְּשַׁגַּ֖ם ה֣וּא בָשָׂ֑ר וְהָי֣וּ יָמָ֔יו מֵאָ֥ה וְעֶשְׂרִ֖ים שָׁנָֽה׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 36,
+      "ref": "Deuteronomy 31:2",
+      "label": "Dt 31:2",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-deuteronomy-31.js",
+      "blob": "3cb090316feed488130b12409edbf08379baa397",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיֹּ֣אמֶר אֲלֵהֶ֗ם בֶּן־מֵאָה֩ וְעֶשְׂרִ֨ים שָׁנָ֤ה אָנֹכִי֙ הַיּ֔וֹם לֹא־אוּכַ֥ל ע֖וֹד לָצֵ֣את וְלָב֑וֹא וַֽיהוָה֙ אָמַ֣ר אֵלַ֔י לֹ֥א תַעֲבֹ֖ר אֶת־הַיַּרְדֵּ֥ן הַזֶּֽה׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 44,
+      "ref": "I Kings 15:9",
+      "label": "1 K 15:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-kings-15.js",
+      "blob": "dd3e3c924d71edb52a62066136cea76ea7796424",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּבִשְׁנַ֣ת עֶשְׂרִ֔ים לְיָרָבְעָ֖ם מֶ֣לֶךְ יִשְׂרָאֵ֑ל מָלַ֥ךְ אָסָ֖א מֶ֥לֶךְ יְהוּדָֽה׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 48,
+      "ref": "Haggai 1:15",
+      "label": "Hg 1:15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-haggai-1.js",
+      "blob": "4fec9c2e0f3d68fe5681be6eefa9d09b9466c9e3",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "בְּי֨וֹם עֶשְׂרִ֧ים וְאַרְבָּעָ֛ה לַחֹ֖דֶשׁ בַּשִּׁשִּׁ֑י בִּשְׁנַ֥ת שְׁתַּ֖יִם לְדָרְיָ֥וֶשׁ הַמֶּֽלֶךְ׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 51,
+      "ref": "I Kings 16:10",
+      "label": "1 K 16:10",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-kings-16.js",
+      "blob": "4f749a6e44c893483fe9f873f02fc477eb9a2e35",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיָּבֹ֤א זִמְרִי֙ וַיַּכֵּ֣הוּ וַיְמִיתֵ֔הוּ בִּשְׁנַת֙ עֶשְׂרִ֣ים וָשֶׁ֔בַע לְאָסָ֖א מֶ֣לֶךְ יְהוּדָ֑ה וַיִּמְלֹ֖ךְ תַּחְתָּֽיו׃"
+    },
+    {
+      "ordinal": 7703,
+      "occurrence": 9,
+      "ref": "Ezekiel 33:21",
+      "label": "33:21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-33.js",
+      "blob": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיְהִ֞י בִּשְׁתֵּ֧י עֶשְׂרֵ֣ה שָׁנָ֗ה בָּעֲשִׂרִ֛י בַּחֲמִשָּׁ֥ה לַחֹ֖דֶשׁ לְגָלוּתֵ֑נוּ בָּא־אֵלַ֨י הַפָּלִ֧יט מִירוּשָׁלַ֛͏ִם לֵאמֹ֖ר הֻכְּתָ֥ה הָעִֽיר׃"
+    },
+    {
+      "ordinal": 7703,
+      "occurrence": 20,
+      "ref": "Leviticus 6:13",
+      "label": "6:13",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-6.js",
+      "blob": "0e988f5ba04412b73fde2b3dfa0d9a8eeeaebc8d",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "זֶ֡ה קָרְבַּן֩ אַהֲרֹ֨ן וּבָנָ֜יו אֲשֶׁר־יַקְרִ֣יבוּ לַֽיהוָ֗ה בְּיוֹם֙ הִמָּשַׁ֣ח אֹת֔וֹ עֲשִׂירִ֨ת הָאֵפָ֥ה סֹ֛לֶת מִנְחָ֖ה תָּמִ֑יד מַחֲצִיתָ֣הּ בַּבֹּ֔קֶר וּמַחֲצִיתָ֖הּ בָּעָֽרֶב׃"
+    },
+    {
+      "ordinal": 7703,
+      "occurrence": 21,
+      "ref": "Numbers 5:15",
+      "label": "Nu 5:15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-5.js",
+      "blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהֵבִ֨יא הָאִ֣ישׁ אֶת־אִשְׁתּוֹ֮ אֶל־הַכֹּהֵן֒ וְהֵבִ֤יא אֶת־קָרְבָּנָהּ֙ עָלֶ֔יהָ עֲשִׂירִ֥ת הָאֵיפָ֖ה קֶ֣מַח שְׂעֹרִ֑ים לֹֽא־יִצֹ֨ק עָלָ֜יו שֶׁ֗מֶן וְלֹֽא־יִתֵּ֤ן עָלָיו֙ לְבֹנָ֔ה כִּֽי־מִנְחַ֤ת קְנָאֹת֙ ה֔וּא מִנְחַ֥ת זִכָּר֖וֹן מַזְכֶּ֥רֶת עָוֺֽן׃"
+    }
+  ]
+}

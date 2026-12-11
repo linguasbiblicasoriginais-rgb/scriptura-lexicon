@@ -1,0 +1,345 @@
+{
+  "module": "078",
+  "base_census": "41b6fb24d93ba8942e40994cf5acd5d1292a0a18",
+  "chapters": 12,
+  "selected": [
+    {
+      "path": "scriptures/texts/uxlc-psalms-18.js",
+      "blob": "c982f44c520c91cfa8446d960c8c84413627c4da",
+      "n": 2,
+      "priority": 10
+    },
+    {
+      "path": "scriptures/texts/uxlc-isaiah-65.js",
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "n": 2,
+      "priority": 10
+    },
+    {
+      "path": "scriptures/texts/uxlc-song-of-songs-3.js",
+      "blob": "57a0da7fa3ebb2d79249fef172668c2eef0007d0",
+      "n": 1,
+      "priority": 10
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-68.js",
+      "blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "n": 1,
+      "priority": 10
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-102.js",
+      "blob": "86af379f258a715a9694cf1b8238043ce4b7c8b2",
+      "n": 1,
+      "priority": 10
+    },
+    {
+      "path": "scriptures/texts/uxlc-joel-3.js",
+      "blob": "85fefce8f2f59eec9fca3d97a4da05712d83f136",
+      "n": 1,
+      "priority": 10
+    },
+    {
+      "path": "scriptures/texts/uxlc-1-chronicles-16.js",
+      "blob": "e4f5f69d3373ab46327f3cd51e8b3149e5eb9a34",
+      "n": 2,
+      "priority": 2
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-105.js",
+      "blob": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+      "n": 2,
+      "priority": 2
+    },
+    {
+      "path": "scriptures/texts/uxlc-deuteronomy-24.js",
+      "blob": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+      "n": 3,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-7.js",
+      "blob": "74ef6f33981fbf7533eb0361d2d7c25a90a4fc07",
+      "n": 3,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-proverbs-22.js",
+      "blob": "6648e761b6c589e68a77416cd86a7f04278ff23e",
+      "n": 3,
+      "priority": 1
+    },
+    {
+      "path": "scriptures/texts/uxlc-isaiah-52.js",
+      "blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+      "n": 3,
+      "priority": 1
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 7710,
+      "occurrence": 16,
+      "ref": "Song of Songs 3:6",
+      "label": "Ct 3:6",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-song-of-songs-3.js",
+      "blob": "57a0da7fa3ebb2d79249fef172668c2eef0007d0",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "מִ֣י זֹ֗את עֹלָה֙ מִן־הַמִּדְבָּ֔ר כְּתִֽימֲר֖וֹת עָשָׁ֑ן מְקֻטֶּ֤רֶת מוֹר֙ וּלְבוֹנָ֔ה מִכֹּ֖ל אַבְקַ֥ת רוֹכֵֽל׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 20,
+      "ref": "Psalms 68:3",
+      "label": "68:3",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-68.js",
+      "blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כְּהִנְדֹּ֥ף עָשָׁ֗ן תִּ֫נְדֹּ֥ף כְּהִמֵּ֣ס דּ֭וֹנַג מִפְּנֵי־אֵ֑שׁ יֹאבְד֥וּ רְ֝שָׁעִ֗ים מִפְּנֵ֥י אֱלֹהִֽים׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 21,
+      "ref": "Psalms 102:4",
+      "label": "102:4",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-102.js",
+      "blob": "86af379f258a715a9694cf1b8238043ce4b7c8b2",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כִּֽי־כָל֣וּ בְעָשָׁ֣ן יָמָ֑י וְ֝עַצְמוֹתַ֗י כְּמוֹ־קֵ֥ד נִחָֽרוּ׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 29,
+      "ref": "Joel 3:3",
+      "label": "Jo 3:3",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-joel-3.js",
+      "blob": "85fefce8f2f59eec9fca3d97a4da05712d83f136",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְנָֽתַתִּי֙ מֽוֹפְתִ֔ים בַּשָּׁמַ֖יִם וּבָאָ֑רֶץ דָּ֣ם וָאֵ֔שׁ וְתִֽימֲר֖וֹת עָשָֽׁן׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 31,
+      "ref": "Psalms 18:9",
+      "label": "ψ 18:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-18.js",
+      "blob": "c982f44c520c91cfa8446d960c8c84413627c4da",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עָ֘לָ֤ה עָשָׁ֨ן ׀ בְּאַפּ֗וֹ וְאֵשׁ־מִפִּ֥יו תֹּאכֵ֑ל גֶּ֝חָלִ֗ים בָּעֲר֥וּ מִמֶּֽנּוּ׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 32,
+      "ref": "Isaiah 65:5",
+      "label": "Is 65:5",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-65.js",
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "הָאֹֽמְרִים֙ קְרַ֣ב אֵלֶ֔יךָ אַל־תִּגַּשׁ־בִּ֖י כִּ֣י קְדַשְׁתִּ֑יךָ אֵ֚לֶּה עָשָׁ֣ן בְּאַפִּ֔י אֵ֥שׁ יֹקֶ֖דֶת כָּל־הַיּֽוֹם׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 7,
+      "ref": "I Chronicles 16:21",
+      "label": "1 Ch 16:21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-chronicles-16.js",
+      "blob": "e4f5f69d3373ab46327f3cd51e8b3149e5eb9a34",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לֹא־הִנִּ֤יחַ לְאִישׁ֙ לְעָשְׁקָ֔ם וַיּ֥וֹכַח עֲלֵיהֶ֖ם מְלָכִֽים׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 8,
+      "ref": "Psalms 105:14",
+      "label": "ψ 105:14",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-105.js",
+      "blob": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לֹֽא־הִנִּ֣יחַ אָדָ֣ם לְעָשְׁקָ֑ם וַיּ֖וֹכַח עֲלֵיהֶ֣ם מְלָכִֽים׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 18,
+      "ref": "Deuteronomy 24:14",
+      "label": "Dt 24:14",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-deuteronomy-24.js",
+      "blob": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לֹא־תַעֲשֹׁ֥ק שָׂכִ֖יר עָנִ֣י וְאֶבְי֑וֹן מֵאַחֶ֕יךָ א֧וֹ מִגֵּרְךָ֛ אֲשֶׁ֥ר בְּאַרְצְךָ֖ בִּשְׁעָרֶֽיךָ׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 19,
+      "ref": "Jeremiah 7:6",
+      "label": "Je 7:6",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-7.js",
+      "blob": "74ef6f33981fbf7533eb0361d2d7c25a90a4fc07",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "גֵּ֣ר יָת֤וֹם וְאַלְמָנָה֙ לֹ֣א תַֽעֲשֹׁ֔קוּ וְדָ֣ם נָקִ֔י אַֽל־תִּשְׁפְּכ֖וּ בַּמָּק֣וֹם הַזֶּ֑ה וְאַחֲרֵ֨י אֱלֹהִ֧ים אֲחֵרִ֛ים לֹ֥א תֵלְכ֖וּ לְרַ֥ע לָכֶֽם׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 23,
+      "ref": "Proverbs 22:16",
+      "label": "22:16",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-22.js",
+      "blob": "6648e761b6c589e68a77416cd86a7f04278ff23e",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עֹ֣שֵֽׁק דָּ֭ל לְהַרְבּ֣וֹת ל֑וֹ נֹתֵ֥ן לְ֝עָשִׁ֗יר אַךְ־לְמַחְסֽוֹר׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 37,
+      "ref": "Isaiah 52:4",
+      "label": "Is 52:4",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-52.js",
+      "blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כִּ֣י כֹ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה מִצְרַ֛יִם יָֽרַד־עַמִּ֥י בָרִֽאשֹׁנָ֖ה לָג֣וּר שָׁ֑ם וְאַשּׁ֖וּר בְּאֶ֥פֶס עֲשָׁקֽוֹ׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 38,
+      "ref": "Psalms 105:14",
+      "label": "ψ 105:14",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-105.js",
+      "blob": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לֹֽא־הִנִּ֣יחַ אָדָ֣ם לְעָשְׁקָ֑ם וַיּ֖וֹכַח עֲלֵיהֶ֣ם מְלָכִֽים׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 39,
+      "ref": "I Chronicles 16:21",
+      "label": "1 Ch 16:21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-chronicles-16.js",
+      "blob": "e4f5f69d3373ab46327f3cd51e8b3149e5eb9a34",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לֹא־הִנִּ֤יחַ לְאִישׁ֙ לְעָשְׁקָ֔ם וַיּ֥וֹכַח עֲלֵיהֶ֖ם מְלָכִֽים׃"
+    },
+    {
+      "ordinal": 7769,
+      "occurrence": 7,
+      "ref": "Isaiah 52:1",
+      "label": "52:1",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-52.js",
+      "blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עוּרִ֥י עוּרִ֛י לִבְשִׁ֥י עֻזֵּ֖ךְ צִיּ֑וֹן לִבְשִׁ֣י ׀ בִּגְדֵ֣י תִפְאַרְתֵּ֗ךְ יְרוּשָׁלִַ֙ם֙ עִ֣יר הַקֹּ֔דֶשׁ כִּ֣י לֹ֥א יוֹסִ֛יף יָבֹא־בָ֥ךְ ע֖וֹד עָרֵ֥ל וְטָמֵֽא׃"
+    },
+    {
+      "ordinal": 7773,
+      "occurrence": 1,
+      "ref": "Deuteronomy 24:20",
+      "label": "Dt 24:20",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-deuteronomy-24.js",
+      "blob": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כִּ֤י תַחְבֹּט֙ זֵֽיתְךָ֔ לֹ֥א תְפַאֵ֖ר אַחֲרֶ֑יךָ לַגֵּ֛ר לַיָּת֥וֹם וְלָאַלְמָנָ֖ה יִהְיֶֽה׃"
+    },
+    {
+      "ordinal": 7779,
+      "occurrence": 5,
+      "ref": "Isaiah 65:4",
+      "label": "Is 65:4",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-65.js",
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "הַיֹּֽשְׁבִים֙ בַּקְּבָרִ֔ים וּבַנְּצוּרִ֖ים יָלִ֑ינוּ הָאֹֽכְלִים֙ בְּשַׂ֣ר הַחֲזִ֔יר וּמְרַ֥ק פִּגֻּלִ֖ים כְּלֵיהֶֽם׃"
+    },
+    {
+      "ordinal": 7780,
+      "occurrence": 35,
+      "ref": "Jeremiah 7:16",
+      "label": "Je 7:16",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-7.js",
+      "blob": "74ef6f33981fbf7533eb0361d2d7c25a90a4fc07",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאַתָּ֞ה אַל־תִּתְפַּלֵּ֣ל ׀ בְּעַד־הָעָ֣ם הַזֶּ֗ה וְאַל־תִּשָּׂ֧א בַעֲדָ֛ם רִנָּ֥ה וּתְפִלָּ֖ה וְאַל־תִּפְגַּע־בִּ֑י כִּי־אֵינֶ֥נִּי שֹׁמֵ֖עַ אֹתָֽךְ׃"
+    },
+    {
+      "ordinal": 7786,
+      "occurrence": 19,
+      "ref": "Proverbs 22:2",
+      "label": "Pr 22:2",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-22.js",
+      "blob": "6648e761b6c589e68a77416cd86a7f04278ff23e",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עָשִׁ֣יר וָרָ֣שׁ נִפְגָּ֑שׁוּ עֹשֵׂ֖ה כֻלָּ֣ם יְהוָֽה׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 41,
+      "ref": "Deuteronomy 24:18",
+      "label": "Dt 24:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-deuteronomy-24.js",
+      "blob": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְזָכַרְתָּ֗ כִּ֣י עֶ֤בֶד הָיִ֙יתָ֙ בְּמִצְרַ֔יִם וַֽיִּפְדְּךָ֛ יְהוָ֥ה אֱלֹהֶ֖יךָ מִשָּׁ֑ם עַל־כֵּ֞ן אָנֹכִ֤י מְצַוְּךָ֙ לַעֲשׂ֔וֹת אֶת־הַדָּבָ֖ר הַזֶּֽה׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 47,
+      "ref": "Psalms 18:9",
+      "label": "ψ 18:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-18.js",
+      "blob": "c982f44c520c91cfa8446d960c8c84413627c4da",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עָ֘לָ֤ה עָשָׁ֨ן ׀ בְּאַפּ֗וֹ וְאֵשׁ־מִפִּ֥יו תֹּאכֵ֑ל גֶּ֝חָלִ֗ים בָּעֲר֥וּ מִמֶּֽנּוּ׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 60,
+      "ref": "Isaiah 52:15",
+      "label": "Is 52:15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-52.js",
+      "blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כֵּ֤ן יַזֶּה֙ גּוֹיִ֣ם רַבִּ֔ים עָלָ֛יו יִקְפְּצ֥וּ מְלָכִ֖ים פִּיהֶ֑ם כִּ֠י אֲשֶׁ֨ר לֹֽא־סֻפַּ֤ר לָהֶם֙ רָא֔וּ וַאֲשֶׁ֥ר לֹֽא־שָׁמְע֖וּ הִתְבּוֹנָֽנוּ׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 85,
+      "ref": "Jeremiah 7:28",
+      "label": "Je 7:28",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-7.js",
+      "blob": "74ef6f33981fbf7533eb0361d2d7c25a90a4fc07",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם זֶ֤ה הַגּוֹי֙ אֲשֶׁ֣ר לֽוֹא־שָׁמְע֗וּ בְּקוֹל֙ יְהוָ֣ה אֱלֹהָ֔יו וְלֹ֥א לָקְח֖וּ מוּסָ֑ר אָֽבְדָה֙ הָֽאֱמוּנָ֔ה וְנִכְרְתָ֖ה מִפִּיהֶֽם׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 244,
+      "ref": "Proverbs 22:6",
+      "label": "Pr 22:6",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-22.js",
+      "blob": "6648e761b6c589e68a77416cd86a7f04278ff23e",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "חֲנֹ֣ךְ לַ֭נַּעַר עַל־פִּ֣י דַרְכּ֑וֹ גַּ֥ם כִּֽי־יַ֝זְקִ֗ין לֹֽא־יָס֥וּר מִמֶּֽנָּה׃"
+    }
+  ]
+}

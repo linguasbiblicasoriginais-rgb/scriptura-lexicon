@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 362,
-  "fully_collated": 7213,
+  "fully_collated": 7215,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7213 traduções editoriais; 7199 em produção, último deployment confirmado módulo 077.",
+  "publication_note": "7215 traduções editoriais; 7199 em produção, último deployment confirmado módulo 077.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_078_ADMISSAO_PARCIAL_SUBLOTE_1",
-  "registered_translation_records": 7213,
-  "editorially_collated": 7213,
-  "validated_statically": 7213,
+  "last_round_status": "MODULO_078_SUBLOTE_1_CONCLUIDO_COM_RETENCOES",
+  "registered_translation_records": 7215,
+  "editorially_collated": 7215,
+  "validated_statically": 7215,
   "last_round_source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
-  "last_round_parent_head": "98fee71e1201cacc971bc82874b3514a48b59b61",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-02.json",
-  "last_completed_ordinal": 7700,
-  "last_completed_ref": "BDB, עָשַׂר",
-  "last_round_translated_count": 14,
-  "last_round_verified_scope": "14 admissões cumulativas no módulo 078, 3 retenções, 3 decisões pendentes no primeiro sublote; regressão JS isolada aprovada.",
+  "last_round_parent_head": "e93ade2a5cab8c0cab349efd98bb8c6dde69346e",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-final.json",
+  "last_completed_ordinal": 7720,
+  "last_completed_ref": "BDB, מַעֲשַׁקָּה",
+  "last_round_translated_count": 16,
+  "last_round_verified_scope": "16 admissões, 4 retenções, censo do primeiro sublote 264/264, 256 compatíveis, 8 divergências; 3/3 remissões; regressão JS isolada aprovada.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7710,
+  "next_actionable_ordinal": 7721,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4060,7 +4060,8 @@
     },
     7702,
     7703,
-    7712
+    7712,
+    7714
   ],
   "last_confirmed_integration": {
     "editorial_sha": "c8b48a970d44116af3e8de213fd1f311e39daefc",
@@ -4070,7 +4071,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7199
   },
-  "next_actionable_ref": "BDB, עָשָׁן",
+  "next_actionable_ref": "BDB, עָשַׁר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -11452,23 +11453,23 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "ADMISSAO_PARCIAL_SUBLOTE_1",
+    "status": "SUBLOTE_1_CONCLUIDO_COM_RETENCOES",
     "identified": 100,
     "drafts_preliminary": 20,
     "draft_range": [
       7701,
       7720
     ],
-    "admitted": 14,
-    "held": 3,
-    "pending_decisions": 83,
+    "admitted": 16,
+    "held": 4,
+    "pending_decisions": 80,
     "biblical": {
       "total": 1090,
-      "recovered": 237,
-      "awaiting_recovery": 853,
-      "compatible": 152,
-      "divergent": 6,
-      "awaiting_collation": 79
+      "recovered": 439,
+      "awaiting_recovery": 651,
+      "compatible": 256,
+      "divergent": 8,
+      "awaiting_collation": 175
     },
     "lexical": {
       "total": 24,
@@ -11523,18 +11524,56 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-02.json",
         "sha": "05c946288d6d97ede95202a740556bcc48911c5a"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-07.json",
+        "sha": "45f42b2d69f156eb25225fc0bfaab3a9954f4c00"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-08.json",
+        "sha": "73f00941704f523fc5d1bf2826d7b8930a9f5de4"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-09.json",
+        "sha": "e45f2c8b35a9001d206d190f91ea119028db47b5"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-10.json",
+        "sha": "9ddfa5b313df4a14d84214cb86fe181d833fc6e1"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-11.json",
+        "sha": "64c94d5740e6d3abb531a3b70c85365eda7af9e3"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-12.json",
+        "sha": "c07980953af758941df4b37d13349973b8f0617d"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-13.json",
+        "sha": "4525cd88407dbdbb69c92d34e068621e0fc7a0f1"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-14.json",
+        "sha": "1c4010f17b2b397707021ce3784ecb5ac7c7f8ed"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-03.json",
+        "sha": "9307d8d79ba2b69af013cf4b40b7dae1264186ec"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-final.json",
+        "sha": "6c33a2bbd99b0b747502316bb568192ac7c111b0"
       }
     ],
-    "next_actionable_ordinal": 7710,
-    "notes": "14 admissões editoriais, 3 retenções, 3 decisões pendentes no primeiro sublote; sem integração.",
+    "next_actionable_ordinal": 7721,
+    "notes": "Sublote 1 encerrado com 16 admissões, 4 retenções, censo completo; 80 decisões pendentes no módulo; sem integração.",
     "first_sublot_counts": {
-      "COMPATIVEL_CONTEXTUAL": 152,
-      "RECUPERACAO_PENDENTE": 105,
-      "DIVERGENCIA_DOCUMENTADA": 6,
-      "REMISSAO_LEXICAL_COMPATIVEL": 3,
-      "DESTINO_RECUPERADO_COLACAO_PENDENTE": 1
+      "COMPATIVEL_CONTEXTUAL": 256,
+      "DIVERGENCIA_DOCUMENTADA": 8,
+      "REMISSAO_LEXICAL_COMPATIVEL": 3
     },
-    "drafts_reviewed": 15,
+    "drafts_reviewed": 20,
     "admitted_ordinals": [
       7701,
       7704,
@@ -11543,8 +11582,10 @@
       7707,
       7708,
       7709,
+      7710,
       7711,
       7713,
+      7715,
       7716,
       7717,
       7718,
@@ -11554,15 +11595,16 @@
     "held_ordinals": [
       7702,
       7703,
-      7712
+      7712,
+      7714
     ],
     "first_sublot": {
       "range": [
         7701,
         7720
       ],
-      "status": "ADMISSAO_PARCIAL",
-      "admitted": 14,
+      "status": "CONCLUIDO_COM_RETENCOES",
+      "admitted": 16,
       "admitted_ordinals": [
         7701,
         7704,
@@ -11571,8 +11613,10 @@
         7707,
         7708,
         7709,
+        7710,
         7711,
         7713,
+        7715,
         7716,
         7717,
         7718,
@@ -11582,16 +11626,13 @@
       "held": [
         7702,
         7703,
-        7712
+        7712,
+        7714
       ],
-      "pending_ordinals": [
-        7710,
-        7714,
-        7715
-      ],
-      "report": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-02.json",
-      "report_blob": "05c946288d6d97ede95202a740556bcc48911c5a",
-      "overlay_blob": "91c11a1f317a168169c7fb015be9af6c8578a333",
+      "pending_ordinals": [],
+      "report": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-final.json",
+      "report_blob": "6c33a2bbd99b0b747502316bb568192ac7c111b0",
+      "overlay_blob": "181e9e3aed2e690b764fbefc59c52ca14049bdac",
       "regression": {
         "pairs": 100,
         "rows": 100,
@@ -11606,8 +11647,10 @@
           7707,
           7708,
           7709,
+          7710,
           7711,
           7713,
+          7715,
           7716,
           7717,
           7718,
@@ -11622,8 +11665,10 @@
           7707,
           7708,
           7709,
+          7710,
           7711,
           7713,
+          7715,
           7716,
           7717,
           7718,
@@ -11633,10 +11678,18 @@
         "sourceRecordsIdentical": true,
         "englishDuplications": 0,
         "brokenLinks": 0,
-        "admittedAnchors": 90,
-        "admittedTags": 443,
+        "admittedAnchors": 141,
+        "admittedTags": 618,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
-      }
+      },
+      "census": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-03.json",
+      "census_blob": "9307d8d79ba2b69af013cf4b40b7dae1264186ec",
+      "census_expected": 264,
+      "census_recovered": 264,
+      "census_pending": 0,
+      "lexical_expected": 3,
+      "lexical_located": 3,
+      "lexical_compatible": 3
     }
   }
 }
