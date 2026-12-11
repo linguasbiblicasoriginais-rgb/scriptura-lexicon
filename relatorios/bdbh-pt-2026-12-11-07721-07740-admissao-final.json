@@ -1,0 +1,454 @@
+{
+  "module": "078",
+  "range": [
+    7721,
+    7740
+  ],
+  "parent": "917b0c66f5a072c735036eab82fde75be8b9bb96",
+  "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+  "preliminary_draft_blob": "d5b5fa28638de401dc51fa36bbe82264fcccedb7",
+  "colacao_blob": "dd267a61d2ee5d9076acff653f98839337086a35",
+  "census_blob": "c3cb9621397c7cf8b471b6ae971354cae976b420",
+  "admitted": [
+    7721,
+    7723,
+    7725,
+    7726,
+    7727,
+    7728,
+    7729,
+    7730,
+    7731,
+    7734,
+    7735,
+    7736,
+    7737,
+    7738,
+    7740
+  ],
+  "held": [
+    7722,
+    7724,
+    7732,
+    7733,
+    7739
+  ],
+  "pending": [],
+  "retentions": [
+    {
+      "ordinal": 7722,
+      "headword": "עֹ֫שֶׁר",
+      "ref": "BDB, עֹ֫שֶׁר",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Sm 18:17 e 18:25 não contêm עֹשֶׁר; destino alternativo não certificado. Preservar as duas referências documentais.",
+      "references": [
+        {
+          "ref": "I Samuel 18:17",
+          "note": "1Sm 18:17: oferta de Merabe, sem עֹשֶׁר; destino alternativo não certificado.",
+          "blob": "849527710e1c568e0bf4211455575e7d95dded51"
+        },
+        {
+          "ref": "I Samuel 18:25",
+          "note": "1Sm 18:25: preço matrimonial, sem עֹשֶׁר; destino alternativo não certificado.",
+          "blob": "849527710e1c568e0bf4211455575e7d95dded51"
+        }
+      ]
+    },
+    {
+      "ordinal": 7724,
+      "headword": "עָשֵׁשׁ",
+      "ref": "BDB, עָשֵׁשׁ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Sl 6:8: fonte cita מִּכַּעַם, UXLC contém מִכַּעַס; Sl 31:10: fonte cita בְּכַעַם, UXLC contém בְכַעַס. Destinos contextuais corretos, mas formas discrepantes exigem confronto com fac-símile, sem emenda.",
+      "references": [
+        {
+          "ref": "Psalms 6:8",
+          "note": "Destino contextual correto; BDB cita מִּכַּעַם, UXLC מִכַּעַס; não emendado.",
+          "blob": "707bf1bb8e0eb27d4b36da04fca4ed6917e1a64a"
+        },
+        {
+          "ref": "Psalms 6:8",
+          "note": "Destino contextual correto; BDB cita מִּכַּעַם, UXLC מִכַּעַס; não emendado.",
+          "blob": "707bf1bb8e0eb27d4b36da04fca4ed6917e1a64a"
+        }
+      ]
+    },
+    {
+      "ordinal": 7732,
+      "headword": "עַשְׁתֵּי",
+      "ref": "BDB, עַשְׁתֵּי",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ez 40:9 contém oito côvados, 40:49 contém onze; 1Cr 12:13 contém oitavo e nono, 12:14 contém onze. Destinos alternativos constatados no censo, não autorizados.",
+      "references": [
+        {
+          "ref": "Ezekiel 40:9",
+          "note": "Ez 40:9 contém oito côvados; Ez 40:49 contém עַשְׁתֵּ֣י עֶשְׂרֵ֣ה, verificado no mesmo blob bf431de7b4b2944a66824ae595972e4fec652691. Sem emenda.",
+          "blob": "bf431de7b4b2944a66824ae595972e4fec652691"
+        },
+        {
+          "ref": "I Chronicles 12:13",
+          "note": "1Cr 12:13 contém oitavo e nono; 12:14 contém עַשְׁתֵּ֥י עָשָֽׂר, verificado no mesmo blob 2c24d2935d15298614cc83532604dd91ee7b0de4. Sem emenda.",
+          "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4"
+        }
+      ]
+    },
+    {
+      "ordinal": 7733,
+      "headword": "עַשְׁתֹּ֫רֶת",
+      "ref": "BDB, עַשְׁתֹּ֫רֶת",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Sinal literal '<' entre ʿAštōreth e ʿAštart na fonte, não esclarecido documentalmente; não remover por conjectura. Rascunho revisado preservado.",
+      "references": []
+    },
+    {
+      "ordinal": 7739,
+      "headword": "עָתֹד",
+      "ref": "BDB, עָתֹד",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Pv 24:27: fonte cita וְעַתְּדָתּ, UXLC וְעַתְּדָהּ. Destino correto, forma discrepante requer fac-símile; não emendar.",
+      "references": [
+        {
+          "ref": "Proverbs 24:27",
+          "note": "Destino contextual correto; forma citada BDB וְעַתְּדָתּ diverge da forma UXLC וְעַתְּדָהּ; sem emenda.",
+          "blob": "678f14585665f96831caab7c1204098a62443f57"
+        }
+      ]
+    }
+  ],
+  "adjustments": [
+    {
+      "ordinal": 7729,
+      "from": "talvez <em>Deus pensará em nós</em>",
+      "to": "talvez <em>Deus pense em nós</em>",
+      "reason": "Construção idiomática com subjuntivo, preservada a incerteza de perhaps e a orientação prospectiva."
+    },
+    {
+      "ordinal": 7733,
+      "from": "especially 237 ff.",
+      "to": "especialmente 237 ff.",
+      "reason": "Traduzir qualificador textual residual; conservar numeração e título."
+    },
+    {
+      "ordinal": 7733,
+      "from": "especially 202 f.",
+      "to": "especialmente 202 f.",
+      "reason": "Traduzir qualificador textual residual; conservar numeração e título."
+    },
+    {
+      "ordinal": 7740,
+      "from": "<em>e seus estoques</em> saqueei",
+      "to": "<em>e suas reservas</em> saqueei",
+      "reason": "Preservada a ênfase e a redação de and their stores have I plundered."
+    }
+  ],
+  "checks": [
+    {
+      "ordinal": 7721,
+      "tags": 137,
+      "anchors": 18,
+      "protected_blocks": 46,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7722,
+      "tags": 40,
+      "anchors": 10,
+      "protected_blocks": 17,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7723,
+      "tags": 82,
+      "anchors": 15,
+      "protected_blocks": 35,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7724,
+      "tags": 57,
+      "anchors": 4,
+      "protected_blocks": 16,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7725,
+      "tags": 38,
+      "anchors": 8,
+      "protected_blocks": 13,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7726,
+      "tags": 35,
+      "anchors": 3,
+      "protected_blocks": 7,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7727,
+      "tags": 26,
+      "anchors": 1,
+      "protected_blocks": 4,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7728,
+      "tags": 20,
+      "anchors": 1,
+      "protected_blocks": 5,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7729,
+      "tags": 27,
+      "anchors": 3,
+      "protected_blocks": 7,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7730,
+      "tags": 16,
+      "anchors": 1,
+      "protected_blocks": 6,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7731,
+      "tags": 16,
+      "anchors": 1,
+      "protected_blocks": 5,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7732,
+      "tags": 68,
+      "anchors": 18,
+      "protected_blocks": 26,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7733,
+      "tags": 128,
+      "anchors": 15,
+      "protected_blocks": 49,
+      "protected_identical": false,
+      "balanced": true,
+      "stray_less_than": 1
+    },
+    {
+      "ordinal": 7734,
+      "tags": 4,
+      "anchors": 0,
+      "protected_blocks": 1,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7735,
+      "tags": 42,
+      "anchors": 4,
+      "protected_blocks": 11,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7736,
+      "tags": 64,
+      "anchors": 9,
+      "protected_blocks": 23,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7737,
+      "tags": 10,
+      "anchors": 1,
+      "protected_blocks": 3,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7738,
+      "tags": 6,
+      "anchors": 1,
+      "protected_blocks": 2,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7739,
+      "tags": 46,
+      "anchors": 2,
+      "protected_blocks": 9,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    },
+    {
+      "ordinal": 7740,
+      "tags": 66,
+      "anchors": 6,
+      "protected_blocks": 16,
+      "protected_identical": true,
+      "balanced": true,
+      "stray_less_than": 0
+    }
+  ],
+  "regression": {
+    "mechanism": "Execução JavaScript real em objetos window isolados: fonte, formatador protegido, overlay anterior e candidato.",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "changed": [
+      7721,
+      7723,
+      7725,
+      7726,
+      7727,
+      7728,
+      7729,
+      7730,
+      7731,
+      7734,
+      7735,
+      7736,
+      7737,
+      7738,
+      7740
+    ],
+    "rowChanged": [
+      7721,
+      7723,
+      7725,
+      7726,
+      7727,
+      7728,
+      7729,
+      7730,
+      7731,
+      7734,
+      7735,
+      7736,
+      7737,
+      7738,
+      7740
+    ],
+    "allChanged": [
+      7701,
+      7704,
+      7705,
+      7706,
+      7707,
+      7708,
+      7709,
+      7710,
+      7711,
+      7713,
+      7715,
+      7716,
+      7717,
+      7718,
+      7719,
+      7720,
+      7721,
+      7723,
+      7725,
+      7726,
+      7727,
+      7728,
+      7729,
+      7730,
+      7731,
+      7734,
+      7735,
+      7736,
+      7737,
+      7738,
+      7740
+    ],
+    "allRowsChanged": [
+      7701,
+      7704,
+      7705,
+      7706,
+      7707,
+      7708,
+      7709,
+      7710,
+      7711,
+      7713,
+      7715,
+      7716,
+      7717,
+      7718,
+      7719,
+      7720,
+      7721,
+      7723,
+      7725,
+      7726,
+      7727,
+      7728,
+      7729,
+      7730,
+      7731,
+      7734,
+      7735,
+      7736,
+      7737,
+      7738,
+      7740
+    ],
+    "preservedFromPrevious": 85,
+    "preservedFromEnglish": 69,
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "formattedAnchors": 213,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "admittedTags": 589,
+    "admittedAnchors": 72
+  },
+  "census": {
+    "COMPATIVEL_CONTEXTUAL": 114,
+    "DIVERGENCIA_DOCUMENTADA": 4,
+    "REMISSAO_LEXICAL_COMPATIVEL": 3
+  },
+  "unanchored_notes": [
+    "7731: Eclo 3:24, testemunho hebraico externo, referência textual sem âncora na fonte, preservada; não certificado independentemente.",
+    "7734 e 7737: remissões textuais ao verbete precedente, preservadas sem criação de âncora.",
+    "7735: Dt 7:13 em sup textual também ocorre como âncora no mesmo artigo."
+  ],
+  "limits": "Colação contextual recuperada e revisão semântica da tradução contra a fonte digital efetuada. Fac-símile e testemunhos externos não certificados. DOM, build integral, integração e auditoria atômica NÃO TESTADOS/pendentes. Sem alteração do formatador ou da tabela protegida."
+}
