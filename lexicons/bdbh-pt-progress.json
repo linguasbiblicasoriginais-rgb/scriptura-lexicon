@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "7272 traduções editoriais integradas; 7199 confirmadas em produção; deployment 078 BUILDING.",
+  "unintegrated": false,
+  "publication_note": "7272 traduções editoriais integradas e confirmadas em produção; módulo 078 READY, production, SHA correto, alias oficial confirmado por API, aliasError null. Auditoria atômica pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_078_INTEGRADO_VERCEL_PENDENTE",
+  "last_round_status": "MODULO_078_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
   "registered_translation_records": 7272,
   "editorially_collated": 7272,
   "validated_statically": 7272,
@@ -4253,12 +4253,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "c8b48a970d44116af3e8de213fd1f311e39daefc",
-    "integrated_sha": "509a829a0a4c759f5806b65d6a22cb60490d40be",
-    "pr": 645,
-    "deployment": "dpl_4Jrwhkv1Bnw66CKy9L6M2mcL3FRq",
+    "editorial_sha": "81305bf6a153562d78467a97470899c431969b61",
+    "integrated_sha": "0432d2547216f9b8974cd9eecc749c963ecfe867",
+    "pr": 646,
+    "deployment": "dpl_7jjrAke6E4pgpcYwtk1yeEacjhrM",
     "deployment_state": "READY",
-    "registered_translation_records": 7199
+    "registered_translation_records": 7272
   },
   "next_actionable_ref": "BDB, פֹּה",
   "resolved_deferred_ordinals": [
@@ -11642,7 +11642,7 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "MODULO_078_INTEGRADO_VERCEL_PENDENTE",
+    "status": "MODULO_078_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
     "identified": 100,
     "drafts_preliminary": 100,
     "draft_range": [
@@ -12013,7 +12013,7 @@
       }
     ],
     "next_actionable_ordinal": 7801,
-    "notes": "Integração seletiva confirmada pelo PR 646; certificação do deployment pendente.",
+    "notes": "Integração seletiva confirmada pelo PR 646; deployment certificado por API e alias consultado independentemente.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -13133,9 +13133,13 @@
       "manifest_refs": 2407,
       "selected_files": 90,
       "deployment": "dpl_7jjrAke6E4pgpcYwtk1yeEacjhrM",
-      "deployment_state": "BUILDING",
+      "deployment_state": "READY",
       "report": "relatorios/bdbh-pt-2026-12-11-integracao-078.md",
-      "report_blob": "f8d5a11a32bfaec1112346d75db385cbbf7f3c23"
+      "report_blob": "f8d5a11a32bfaec1112346d75db385cbbf7f3c23",
+      "target": "production",
+      "alias": "scriptura-lexicon.vercel.app",
+      "aliasError": null,
+      "certification_report": "relatorios/bdbh-pt-2026-12-11-certificacao-vercel-078.md"
     }
   }
 }
