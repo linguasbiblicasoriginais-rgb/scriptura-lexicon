@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L32 histórico mediante autorização expressa, ordinal 6186, inventário 025; preservar pendências L05–L31; não é lote indireto 032.",
+      "next": "F04-L33 histórico somente mediante autorização expressa; ordinal 6426, inventário 026, 40 posições restantes; preservar pendências L05–L32; não é lote indireto 032.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1377,14 +1377,14 @@
           "globalCertification": false
         },
         "historicalReconciliationReference": {
-          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L31_20261211.json",
-          "checkpointBlob": "3b968e1fb19d54ff17edd60fb50e49978911b6ac",
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L32_20261211.json",
+          "checkpointBlob": "8965fca1cd2db38fbd92e4335daaa27655cb3714",
           "series": "f04HistoricalReconciliationSeries"
         }
       },
       "historicalReconciliationReference": {
-        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L31_20261211.json",
-        "checkpointBlob": "3b968e1fb19d54ff17edd60fb50e49978911b6ac",
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L32_20261211.json",
+        "checkpointBlob": "8965fca1cd2db38fbd92e4335daaa27655cb3714",
         "series": "f04HistoricalReconciliationSeries"
       }
     },
@@ -1465,17 +1465,17 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L32",
+    "cycle": "F04-L33",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Concluir 40 posições restantes do alinhamento 025 (6186–6225, módulos 0299–0300), avançar inventário 026 até o teto de 240 cabeçalhos sem fracionar módulos; manter reconsulta F02 independente, bloqueio 025 histórico, offset 7500, C012 prospectivo e pendências L05–L31. F04-L32 histórico não é lote indireto 032.",
-    "firstOrdinal": 6186,
-    "firstLine": 63856,
-    "module": 299,
+    "scope": "Somente mediante nova autorização expressa: concluir 40 posições restantes do alinhamento 026 (6426–6465, módulos 0311–0312) e avançar inventário subsequente até teto de 240 cabeçalhos, sem fracionar módulos; manter F02 independente, bloqueio histórico 025, offset 7500, C012 prospectivo e pendências L05–L32. Não é lote indireto 032.",
+    "firstOrdinal": 6426,
+    "firstLine": 65711,
+    "module": 311,
     "card": 1,
-    "id": "entry-bdag-0299-01",
-    "header": "προγινώσκω",
+    "id": "entry-bdag-0311-01",
+    "header": "πτοέω",
     "offset": null,
-    "sourcePrefixC71": 6348,
+    "sourcePrefixC71": 6590,
     "terminalRegionClosed": true,
     "terminalOrdinal": 8110,
     "terminalLine": 78660,
@@ -1485,7 +1485,7 @@
     "pr": false,
     "merge": false,
     "deploy": false,
-    "moduleBlob": "a1d113ca586eee78a7214a82714cc0ed3af566b8"
+    "moduleBlob": "c0f117c0f30c44ddaf3a168a313448ca72fcbfb7"
   },
   "publication": {
     "expectedShaRequired": true,
@@ -1624,7 +1624,11 @@
       "docs/BDAG_F04_L31_EVIDENCIAS_A_20261211.json",
       "docs/BDAG_F04_L31_EVIDENCIAS_B_20261211.json",
       "docs/BDAG_F04_L31_EVIDENCIAS_C_20261211.json",
-      "docs/BDAG_F04_CHECKPOINT_L31_20261211.json"
+      "docs/BDAG_F04_CHECKPOINT_L31_20261211.json",
+      "docs/BDAG_F04_L32_EVIDENCIAS_A_20261211.json",
+      "docs/BDAG_F04_L32_EVIDENCIAS_B_20261211.json",
+      "docs/BDAG_F04_L32_EVIDENCIAS_C_20261211.json",
+      "docs/BDAG_F04_CHECKPOINT_L32_20261211.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -3527,20 +3531,51 @@
         ],
         "checkpoint": "docs/BDAG_F04_CHECKPOINT_L31_20261211.json",
         "checkpointBlob": "3b968e1fb19d54ff17edd60fb50e49978911b6ac"
+      },
+      {
+        "cycle": "F04-L32",
+        "status": "CONCLUIDA_COM_PENDENCIAS",
+        "firstOrdinal": 6186,
+        "lastOrdinal": 6425,
+        "firstLine": 63856,
+        "lastLine": 65707,
+        "registryRange": "0299–0310",
+        "headings": 240,
+        "uniqueIds": 240,
+        "uniqueIdsNewToSeries": 240,
+        "historicalCollisionIdsReconfirmed": 0,
+        "sharedSourceLines": 0,
+        "modulesConfronted": 12,
+        "modulesWithoutOpenFindings": [],
+        "c72Checks": 1002,
+        "c72NotLocated": 0,
+        "sourceFnv": "6aab16b9",
+        "evidence": [
+          "docs/BDAG_F04_L32_EVIDENCIAS_A_20261211.json",
+          "docs/BDAG_F04_L32_EVIDENCIAS_B_20261211.json",
+          "docs/BDAG_F04_L32_EVIDENCIAS_C_20261211.json"
+        ],
+        "evidenceBlob": [
+          "1025f32ab79bd0afaf832409702eec827660ed74",
+          "30e5ffb11c2a637bdd3477602386eb51c8749f6b",
+          "7cb5e60b95a11de255dc4c9b4b16ef8948541468"
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L32_20261211.json",
+        "checkpointBlob": "8965fca1cd2db38fbd92e4335daaa27655cb3714"
       }
     ],
-    "headingsConfronted": 6185,
-    "modulesFullyConfronted": 297,
+    "headingsConfronted": 6425,
+    "modulesFullyConfronted": 309,
     "modulesWithoutOpenFindings": 43,
-    "modulesWithOpenFindings": 254,
+    "modulesWithOpenFindings": 266,
     "monolithicCards": 19,
     "globalCertification": false,
     "counts": {
-      "headings": 6185,
-      "uniqueIds": 6180,
-      "c71": 6348,
-      "c72": 26120,
-      "c72Literal": 25557,
+      "headings": 6425,
+      "uniqueIds": 6420,
+      "c71": 6590,
+      "c72": 27122,
+      "c72Literal": 26559,
       "c72Nfc": 3,
       "c72Miss": 560,
       "affectedRecords": 340,
@@ -3549,9 +3584,9 @@
       "remissionCandidates": 331,
       "explicitInitialSourceRemissions": 57,
       "explicitTargetsPresent": 53,
-      "modulesConfronted": 297,
+      "modulesConfronted": 309,
       "modulesNoOpenFindings": 43,
-      "modulesWithOpenFindings": 254,
+      "modulesWithOpenFindings": 266,
       "monolithicCards": 19,
       "rowCardHeaderScopeDifferences": 1,
       "sharedSourceLines": 1,
@@ -3764,7 +3799,22 @@
       "relativeInitialReferencesL31": 5,
       "relativeInitialTargetsL31": 12,
       "namedInitialReferencesWithoutC72L31": 0,
-      "remissionCandidatesL31Scope": "L31 separado: Python BS4 linha fonte decodificada, s./cp./see com limite Unicode inicial e limite final para see, insensível à caixa; s. inicial minúsculo após último c71, pontuação inicial opcional e parêntese; c72 imediatamente marcado bruto e comparação adicional sem ponto terminal. JS cartão decodificado ver/veja/compare/cf. com limites Unicode; busca literal/NFC no cartão inteiro não prova contexto nem multiplicidade. Primeiro c72 marcado por candidato inicial; 6088 tem também πόνος e 5979 qualificador πλείων preservados em c72. Campos sourceTargets e cardTarget quando presente, sem confundir segmentos de nota/qualificador com destinos autônomos. Referências relativas separadas, sem validação funcional, não aditivo."
+      "remissionCandidatesL31Scope": "L31 separado: Python BS4 linha fonte decodificada, s./cp./see com limite Unicode inicial e limite final para see, insensível à caixa; s. inicial minúsculo após último c71, pontuação inicial opcional e parêntese; c72 imediatamente marcado bruto e comparação adicional sem ponto terminal. JS cartão decodificado ver/veja/compare/cf. com limites Unicode; busca literal/NFC no cartão inteiro não prova contexto nem multiplicidade. Primeiro c72 marcado por candidato inicial; 6088 tem também πόνος e 5979 qualificador πλείων preservados em c72. Campos sourceTargets e cardTarget quando presente, sem confundir segmentos de nota/qualificador com destinos autônomos. Referências relativas separadas, sem validação funcional, não aditivo.",
+      "remissionCandidatesL32": 192,
+      "sourceBroadCandidatesL32": 161,
+      "cardBroadCandidatesL32": 94,
+      "explicitInitialSourceRemissionsL32": 26,
+      "explicitMarkedTargetsL32": 25,
+      "explicitTargetsPresentL32": 25,
+      "historicalRemissionRecordsL32": 11,
+      "historicalRemissionCardTargetsLiteralL32": 11,
+      "historicalRemissionSourceTargetsLiteralL32": 11,
+      "historicalRemissionCardTargetsNotLiteralL32": 0,
+      "relativeInitialReferencesL32": 1,
+      "relativeInitialTargetsL32": 1,
+      "namedInitialReferencesWithoutC72L32": 0,
+      "documentedHeaderExtensionsL32": 1,
+      "remissionCandidatesL32Scope": "L32 separado: linha fonte decodificada BS4 s./cp./see com limites Unicode e cartão JS ver/veja/compare/cf. com limites Unicode; inicial s. minúsculo após último c71, admite pontuação e parêntese; primeiro c72 imediato, bruto e sem ponto terminal. Presença literal no cartão integral, não prova contexto/multiplicidade. Destinos históricos comparados na própria linha fonte e cartão, fallback sourceTargets rotulado. Uma referência relativa separada. Sem validação funcional, não aditivo."
     },
     "unresolved": [
       "Global historic coverage, collisions, ordinal 439, monolithic base and remaining modules require F04 continuation; no global bijection or F05 census certified.",
@@ -3912,21 +3962,25 @@
       "L31: 5946–6185, módulos 0287–0298 completos, 240 pares/IDs novos à série, 241 c71, 1124 c72 literais, zero NFC/novas pendências ou alertas estruturais. Matriz Python BS4 e Node.js regex iguais elemento a elemento; reconstrução histórica FNV 2735fff6; inventário 024 encerrado 240/240, 025 parcial 200/240. 6110 πορρώτερον/πορρωτέρω, linha 63255, entry-bdag-0295-05, dois c71, c10 barra, título completo idêntico, um artigo/ID e destino πόρρω, literal. Remissões agrupadas de um c71: 5977 πλείων, πλειόνως, πλεῖστος; 5998 πλήσας, πλησθείς, πλησθῆναι; 6137 πραθείς, πραθῆναι.",
       "L31: 214 candidatos amplos (165 fonte, 141 cartão), 22 iniciais, 17 com primeiro c72 imediato e literal inclusive pontuação terminal, cinco relativos (12 relações), sem referência nominal inicial sem c72 imediato. 14 registros históricos, 16 segmentos sourceTargets literais na fonte e cartão, incluindo 6053 β e 6142 ι (nota ortográfica, não destino independente); 5979 qualificador πλείων e 6088 segundo termo πόνος preservados via c72. 6142 πρᾶος nota ortográfica anterior à remissão πραΰς.; 6143 πραότης → πραΰτης. conserva ponto terminal; sem validação funcional e sem soma com outras heurísticas.",
       "L31: cinco referências relativas 5974→5971/5972/5973/5975, 6011→6007/6008/6009/6010, 6038→6036/6037, 6043→6042, 6074→6075. Construções preservadas no início do corpo; zero cabeçalhos completos de destino literais na própria linha fonte ou cartão de origem. Nenhum homógrafo romano numerado ou título exato repetido no lote. Sem teste funcional.",
-      "L31: acumulado L05–L31 6185 cabeçalhos, 6180 IDs, 6348 c71, 26120 c72, 25557 literais, 3 NFC, 560 pendências em 340 registros, 297 módulos completos, 43 sem ressalvas e 254 com ressalvas, base monolítica 19 cartões separada. Preservadas 142 anotações anteriores (146 totais), revisão L05, ordinal 5672 πάρδαλις e descontinuidade c72 de L29, quatro colisões sem nova soma, compartilhamento 438–439, bloqueio histórico 025, offset 7500, φιλ- 7747, βάτος I/II 1442–1443, séries 300/395 e 355/395 congeladas, série terminal L01–L04 40 módulos/785 cabeçalhos/780 posições/962 c72 L01 não verificados individualmente. C012 prospectivo, nenhuma autenticação retrospectiva; sem F04 global, F05, 032 indireto, A–J ou integração."
+      "L31: acumulado L05–L31 6185 cabeçalhos, 6180 IDs, 6348 c71, 26120 c72, 25557 literais, 3 NFC, 560 pendências em 340 registros, 297 módulos completos, 43 sem ressalvas e 254 com ressalvas, base monolítica 19 cartões separada. Preservadas 142 anotações anteriores (146 totais), revisão L05, ordinal 5672 πάρδαλις e descontinuidade c72 de L29, quatro colisões sem nova soma, compartilhamento 438–439, bloqueio histórico 025, offset 7500, φιλ- 7747, βάτος I/II 1442–1443, séries 300/395 e 355/395 congeladas, série terminal L01–L04 40 módulos/785 cabeçalhos/780 posições/962 c72 L01 não verificados individualmente. C012 prospectivo, nenhuma autenticação retrospectiva; sem F04 global, F05, 032 indireto, A–J ou integração.",
+      "L32 ordinal 6339: πρόσλημψις/πρόσληψις versus título ampliado πρόσλημψις/πρόσληψις, εως, ἡ; extensão εως, ἡ consta em c72 fonte e no cartão. Diferença de escopo documentada, sem correção lexical.",
+      "L32: 6271 e 6339 duas marcas c71; 6295–6296 homógrafos I./II. πρόσειμι preservados nos títulos; 6303 remissão agrupada de seis formas em um único c71, alvo προσφέρω. presente. Não criar IDs nem alterar cartões.",
+      "L32: 192 candidatos heurísticos (161 fonte, 94 cartões), 26 iniciais, 25 primeiros alvos marcados literais; 6409 s. prec. entry/v. verbete anterior refere-se a 6408, não é ausência de alvo literal autônomo. Onze alvos históricos literais em fonte e cartão; sem validação funcional nem comprovação de multiplicidade/contexto; série independente.",
+      "L32: 025 revalidado retrospectivamente 240/240; 026 200/240, faltam 6426–6465; preservar bloqueio 025 histórico, offset 7500, C012 prospectivo, séries congeladas e todas as ressalvas anteriores. 12 módulos com pendências abertas; não certificar F04 global, F05 ou auditoria atômica."
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L32",
+      "cycle": "F04-L33",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Concluir 40 posições restantes do alinhamento 025 (6186–6225, módulos 0299–0300), avançar inventário 026 até o teto de 240 cabeçalhos sem fracionar módulos; manter reconsulta F02 independente, bloqueio 025 histórico, offset 7500, C012 prospectivo e pendências L05–L31. F04-L32 histórico não é lote indireto 032.",
-      "firstOrdinal": 6186,
-      "firstLine": 63856,
-      "module": 299,
+      "scope": "Somente mediante nova autorização expressa: concluir 40 posições restantes do alinhamento 026 (6426–6465, módulos 0311–0312) e avançar inventário subsequente até teto de 240 cabeçalhos, sem fracionar módulos; manter F02 independente, bloqueio histórico 025, offset 7500, C012 prospectivo e pendências L05–L32. Não é lote indireto 032.",
+      "firstOrdinal": 6426,
+      "firstLine": 65711,
+      "module": 311,
       "card": 1,
-      "id": "entry-bdag-0299-01",
-      "header": "προγινώσκω",
+      "id": "entry-bdag-0311-01",
+      "header": "πτοέω",
       "offset": null,
-      "sourcePrefixC71": 6348,
+      "sourcePrefixC71": 6590,
       "terminalRegionClosed": true,
       "terminalOrdinal": 8110,
       "terminalLine": 78660,
@@ -3936,7 +3990,7 @@
       "pr": false,
       "merge": false,
       "deploy": false,
-      "moduleBlob": "a1d113ca586eee78a7214a82714cc0ed3af566b8"
+      "moduleBlob": "c0f117c0f30c44ddaf3a168a313448ca72fcbfb7"
     }
   }
 }
