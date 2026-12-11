@@ -11467,14 +11467,14 @@
       "total": 1090,
       "recovered": 574,
       "awaiting_recovery": 516,
-      "compatible": 256,
-      "divergent": 8,
-      "awaiting_collation": 310
+      "compatible": 370,
+      "divergent": 12,
+      "awaiting_collation": 192
     },
     "lexical": {
       "total": 24,
-      "compatible": 3,
-      "pending": 21
+      "compatible": 6,
+      "pending": 18
     },
     "reports": [
       {
@@ -11632,10 +11632,18 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-11.json",
         "sha": "137fb91c02e14589c44519e02c2e1871cf1043c3"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07721-07740-colacao-contextual.json",
+        "sha": "dd267a61d2ee5d9076acff653f98839337086a35"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-12.json",
+        "sha": "c3cb9621397c7cf8b471b6ae971354cae976b420"
       }
     ],
     "next_actionable_ordinal": 7721,
-    "notes": "Sublote 1 encerrado com 16 admissões, 4 retenções, censo completo; 80 decisões pendentes no módulo; sem integração.",
+    "notes": "Segundo sublote: 118/118 referências bíblicas recuperadas e colacionadas contextualmente; 114 compatíveis, 4 divergências, 3 remissões verificadas. Admissão e regressão pendentes.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -11764,17 +11772,20 @@
         7721,
         7740
       ],
-      "status": "RASCUNHOS_PRELIMINARES_PRESERVADOS",
+      "status": "COLACAO_CONTEXTUAL_CONCLUIDA_ADMISSAO_PENDENTE",
       "prepared": 20,
       "draft_path": "relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-preliminares.json",
       "draft_blob": "d5b5fa28638de401dc51fa36bbe82264fcccedb7",
       "markers": 928,
       "protected_blocks": 266,
       "census_counts": {
-        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 118,
-        "REMISSAO_LEXICAL_PENDENTE": 3
+        "COMPATIVEL_CONTEXTUAL": 114,
+        "DIVERGENCIA_DOCUMENTADA": 4,
+        "REMISSAO_LEXICAL_COMPATIVEL": 3
       },
-      "admitted": 0
+      "admitted": 0,
+      "colacao_report": "relatorios/bdbh-pt-2026-12-11-07721-07740-colacao-contextual.json",
+      "colacao_blob": "dd267a61d2ee5d9076acff653f98839337086a35"
     }
   }
 }
