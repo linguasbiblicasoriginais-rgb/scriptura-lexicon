@@ -1,0 +1,6455 @@
+{
+  "schema": "BDAG_F04_STRUCTURAL_EVIDENCE_v2",
+  "cycle": "F04-L30",
+  "part": "C",
+  "baseHead": "a16b60597f857bb7b4871e23bde08a19849386f5",
+  "baseTree": "bcf227fb6e607282dcd21d8fa76d034e0df4426d",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "algorithm": "FNV-1a UTF-16 compact JSON [ordinal,line,c71,c72,c10]",
+    "full": "b3fbb2aa",
+    "modules": [
+      "efa4cd61",
+      "95e985e3",
+      "a1f4e836",
+      "6dfbb2d3",
+      "c2010b23",
+      "1d5b6864",
+      "4ac12aff",
+      "f8e880bd",
+      "259096ec",
+      "5d0f1ffc",
+      "4ef0c53f",
+      "efbe2070"
+    ]
+  },
+  "historicalInventories": [
+    "4983b2f8546574adf0962ec6e912052cf817ec32",
+    "ce04e219e9ce218d63a046ee46216a94acfefb0f"
+  ],
+  "method": "Python original line BS4 and Node independently equal matrices; historical parts reconstructed by matching FNV. L30 separate source regex Unicode nonword prefix s./cp./see with final boundary see, case insensitive; initial lowercase s. after last c71, optional comma/dot/colon/open paren; immediately marked c72 raw and terminal-dot-stripped target separately. Whole decoded card literal/NFC and Unicode word boundaries for ver/veja/compare, initial cf. No context/multiplicity or functional proof.",
+  "modules": [
+    {
+      "module": 283,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "firstOrdinal": 5866,
+      "lastOrdinal": 5885,
+      "rows": 20,
+      "cards": 20,
+      "sourceFnv": "259096ec",
+      "status": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 284,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "firstOrdinal": 5886,
+      "lastOrdinal": 5905,
+      "rows": 20,
+      "cards": 20,
+      "sourceFnv": "5d0f1ffc",
+      "status": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 285,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "firstOrdinal": 5906,
+      "lastOrdinal": 5925,
+      "rows": 20,
+      "cards": 20,
+      "sourceFnv": "4ef0c53f",
+      "status": "CONFRONTED_WITH_OPEN_FINDINGS"
+    },
+    {
+      "module": 286,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "firstOrdinal": 5926,
+      "lastOrdinal": 5945,
+      "rows": 20,
+      "cards": 20,
+      "sourceFnv": "efbe2070",
+      "status": "CONFRONTED_WITH_OPEN_FINDINGS"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 5866,
+      "line": 60570,
+      "sourceParts": [
+        "περιοικέω"
+      ],
+      "sourceHeader": "περιοικέω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 1,
+      "id": "entry-bdag-0283-01",
+      "rowId": "entry-bdag-0283-01",
+      "rowLemma": "περιοικέω",
+      "cardLemma": "περιοικέω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "οἱ περιοικοῦντες αὐτούς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5867,
+      "line": 60574,
+      "sourceParts": [
+        "περίοικος, ον"
+      ],
+      "sourceHeader": "περίοικος, ον",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 2,
+      "id": "entry-bdag-0283-02",
+      "rowId": "entry-bdag-0283-02",
+      "rowLemma": "περίοικος, ον",
+      "cardLemma": "περίοικος, ον",
+      "metadata": "adjetivo; substantivo",
+      "rowMeta": "adjetivo; substantivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5867,
+          "id": "entry-bdag-0283-02",
+          "expected": "περίοικος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "οἱ περίοικοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "συγγενεῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οἶκος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5868,
+      "line": 60578,
+      "sourceParts": [
+        "περιούσιος, ον"
+      ],
+      "sourceHeader": "περιούσιος, ον",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 7,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 3,
+      "id": "entry-bdag-0283-03",
+      "rowId": "entry-bdag-0283-03",
+      "rowLemma": "περιούσιος, ον",
+      "cardLemma": "περιούσιος, ον",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5868,
+          "id": "entry-bdag-0283-03",
+          "expected": "περιούσιος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἰμί, περίειμι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὁ περιούσιος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λαὸς π.",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "λ. π. ἀπὸ πάντων τῶν ἐθνῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "παρὰ πάντα τὰ ἔθνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "εἰμί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5869,
+      "line": 60583,
+      "sourceParts": [
+        "περιοχή, ῆς, ἡ"
+      ],
+      "sourceHeader": "περιοχή, ῆς, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 4,
+      "id": "entry-bdag-0283-04",
+      "rowId": "entry-bdag-0283-04",
+      "rowLemma": "περιοχή, ῆς, ἡ",
+      "cardLemma": "περιοχή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5869,
+          "id": "entry-bdag-0283-04",
+          "expected": "περιοχή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἡ π. τῆς γραφῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5870,
+      "line": 60595,
+      "sourceParts": [
+        "περιπατέω"
+      ],
+      "sourceHeader": "περιπατέω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 5,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 5,
+      "id": "entry-bdag-0283-05",
+      "rowId": "entry-bdag-0283-05",
+      "rowLemma": "περιπατέω",
+      "cardLemma": "περιπατέω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιεπάτουν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιπατήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περιεπάτησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπεριπάτησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "περι(ε)πεπατήκει",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 65,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5871,
+      "line": 60636,
+      "sourceParts": [
+        "περιπείρω"
+      ],
+      "sourceHeader": "περιπείρω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 5,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 6,
+      "id": "entry-bdag-0283-06",
+      "rowId": "entry-bdag-0283-06",
+      "rowLemma": "περιπείρω",
+      "cardLemma": "περιπείρω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιέπειρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κεφαλὴ περιπεπαρμένη δόρατι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐαυτὸν π. ὀδύναις πολλαῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀθρόους ἀνηκέστοις περιέπειρε κακοῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐνέπαξαν ἕλκος ὀδυναρὸν ἑᾷ πρόσθε καρδίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5872,
+      "line": 60640,
+      "sourceParts": [
+        "περίπικρος, ον"
+      ],
+      "sourceHeader": "περίπικρος, ον",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 7,
+      "id": "entry-bdag-0283-07",
+      "rowId": "entry-bdag-0283-07",
+      "rowLemma": "περίπικρος, ον",
+      "cardLemma": "περίπικρος, ον",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5872,
+          "id": "entry-bdag-0283-07",
+          "expected": "περίπικρος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Περὶ ὀργῆ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βλέμμα π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πικρός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5873,
+      "line": 60645,
+      "sourceParts": [
+        "περιπίπτω"
+      ],
+      "sourceHeader": "περιπίπτω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 2,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 8,
+      "id": "entry-bdag-0283-08",
+      "rowId": "entry-bdag-0283-08",
+      "rowLemma": "περιπίπτω",
+      "cardLemma": "περιπίπτω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιπεσεῖσθε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιέπεσον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5874,
+      "line": 60662,
+      "sourceParts": [
+        "περιπλέκω"
+      ],
+      "sourceHeader": "περιπλέκω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 13,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 9,
+      "id": "entry-bdag-0283-09",
+      "rowId": "entry-bdag-0283-09",
+      "rowLemma": "περιπλέκω",
+      "cardLemma": "περιπλέκω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιέπλεκον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὸν λόγον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περιέπλεκεν δολιότητα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δολιότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "περιπλακομένους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "περιεπλάκην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "περιπλακείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "περιπεπλεγμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "περιπλακὶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "εὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "τῷ Παύλῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "περιεπλάκη ἐπὶ τὸν τράχηλον αὐτοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5875,
+      "line": 60667,
+      "sourceParts": [
+        "περιποιέω"
+      ],
+      "sourceHeader": "περιποιέω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 6,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 10,
+      "id": "entry-bdag-0283-10",
+      "rowId": "entry-bdag-0283-10",
+      "rowLemma": "περιποιέω",
+      "cardLemma": "περιποιέω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιποιήσετε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιποιῆσαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περιποιήσαντι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "περιποιήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "περιεποιησάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "περιπεποίημαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5876,
+      "line": 60682,
+      "sourceParts": [
+        "περιποίησις, εως, ἡ"
+      ],
+      "sourceHeader": "περιποίησις, εως, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 11,
+      "id": "entry-bdag-0283-11",
+      "rowId": "entry-bdag-0283-11",
+      "rowLemma": "περιποίησις, εως, ἡ",
+      "cardLemma": "περιποίησις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5876,
+          "id": "entry-bdag-0283-11",
+          "expected": "περιποίησις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιποιέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 5,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5877,
+      "line": 60696,
+      "sourceParts": [
+        "περίπτωσις, εως, ἡ"
+      ],
+      "sourceHeader": "περίπτωσις, εως, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 4,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 12,
+      "id": "entry-bdag-0283-12",
+      "rowId": "entry-bdag-0283-12",
+      "rowLemma": "περίπτωσις, εως, ἡ",
+      "cardLemma": "περίπτωσις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5877,
+          "id": "entry-bdag-0283-12",
+          "expected": "περίπτωσις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πτῶσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "π. τοῦ κακοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "συμφορά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πίπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5878,
+      "line": 60700,
+      "sourceParts": [
+        "περι(ρ)ραίνω"
+      ],
+      "sourceHeader": "περι(ρ)ραίνω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 9,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 13,
+      "id": "entry-bdag-0283-13",
+      "rowId": "entry-bdag-0283-13",
+      "rowLemma": "περι(ρ)ραίνω",
+      "cardLemma": "περι(ρ)ραίνω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιρρανεῖ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιρεραμμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περιρεραμμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "περι(ρ)ραίνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἁμαρτήματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἱμάτιον περιρεραμμένον αἵματι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "βεβαμμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ῥεραντισμένον, ἐρραμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ῥαίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5879,
+      "line": 60704,
+      "sourceParts": [
+        "περι(ρ)ρήγνυμι"
+      ],
+      "sourceHeader": "περι(ρ)ρήγνυμι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 7,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 14,
+      "id": "entry-bdag-0283-14",
+      "rowId": "entry-bdag-0283-14",
+      "rowLemma": "περι(ρ)ρήγνυμι",
+      "cardLemma": "περι(ρ)ρήγνυμι",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιρήξας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιρρήξας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περιρῆξαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὸν χιτωνίσκον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τοὺς χιτῶνας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "περιρήξαντες αὐτῶν τὰ ἱμάτια",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5880,
+      "line": 60709,
+      "sourceParts": [
+        "περισπάω"
+      ],
+      "sourceHeader": "περισπάω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 15,
+      "id": "entry-bdag-0283-15",
+      "rowId": "entry-bdag-0283-15",
+      "rowLemma": "περισπάω",
+      "cardLemma": "περισπάω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περισπάσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιέσπασε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περιεσπᾶτο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5881,
+      "line": 60720,
+      "sourceParts": [
+        "περισσεία, ας, ἡ"
+      ],
+      "sourceHeader": "περισσεία, ας, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 9,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 16,
+      "id": "entry-bdag-0283-16",
+      "rowId": "entry-bdag-0283-16",
+      "rowLemma": "περισσεία, ας, ἡ",
+      "cardLemma": "περισσεία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5881,
+          "id": "entry-bdag-0283-16",
+          "expected": "περισσεία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "π. χρημάτων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "[ἐκ τῆς] περισσήας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἡ π. τῆς χάριτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἡ π. τῆς χαρᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μεγαλυνθῆναι εἰς π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "π. κακίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὸ τῆς π. μου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "περιουσίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "περί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": {
+        "kind": "RELATIVE_INITIAL_REFERENCE_WITHIN_ARTICLE",
+        "sourceConstruction": "s. next entry",
+        "cardBodyStart": "περισσεία, ας, ἡ (veja o verbete seguinte; Herodian, Gr. I 291, 9 e outros; escólio a Nicander, Ther. 266), aquilo que excede a quantidade regular ou esperada, excesso, abundância ",
+        "targets": [
+          {
+            "ordinal": 5882,
+            "line": 60725,
+            "id": "entry-bdag-0283-17",
+            "header": "περίσσευμα, ατος, τό",
+            "sourceFullHeaderLiteral": false,
+            "cardFullHeaderLiteral": false
+          }
+        ],
+        "functionalTest": false
+      },
+      "namedReference": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5882,
+      "line": 60725,
+      "sourceParts": [
+        "περίσσευμα, ατος, τό"
+      ],
+      "sourceHeader": "περίσσευμα, ατος, τό",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 0,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 17,
+      "id": "entry-bdag-0283-17",
+      "rowId": "entry-bdag-0283-17",
+      "rowLemma": "περίσσευμα, ατος, τό",
+      "cardLemma": "περίσσευμα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "rowMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5882,
+          "id": "entry-bdag-0283-17",
+          "expected": "περίσσευμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": {
+        "kind": "RELATIVE_INITIAL_REFERENCE_WITHIN_ARTICLE",
+        "sourceConstruction": "s. prec. entry",
+        "cardBodyStart": "περίσσευμα, ατος, τό (veja o verbete anterior).① Estado de grande fartura, abundância, plenitude (Eratosth. [III a.C.], Cat. 44 Olivieri; Plut., Mor. 310c; 962f.—A LXX de Eccl 2:15",
+        "targets": [
+          {
+            "ordinal": 5881,
+            "line": 60720,
+            "id": "entry-bdag-0283-16",
+            "header": "περισσεία, ας, ἡ",
+            "sourceFullHeaderLiteral": false,
+            "cardFullHeaderLiteral": false
+          }
+        ],
+        "functionalTest": false
+      },
+      "namedReference": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5883,
+      "line": 60737,
+      "sourceParts": [
+        "περισσεύω"
+      ],
+      "sourceHeader": "περισσεύω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 4,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 18,
+      "id": "entry-bdag-0283-18",
+      "rowId": "entry-bdag-0283-18",
+      "rowLemma": "περισσεύω",
+      "cardLemma": "περισσεύω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐπερίσσευον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περισσεύσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐπερίσσευσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "περισσευθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 30,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5884,
+      "line": 60779,
+      "sourceParts": [
+        "περισσός, ή, όν"
+      ],
+      "sourceHeader": "περισσός, ή, όν",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 19,
+      "id": "entry-bdag-0283-19",
+      "rowId": "entry-bdag-0283-19",
+      "rowLemma": "περισσός, ή, όν",
+      "cardLemma": "περισσός, ή, όν",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5884,
+          "id": "entry-bdag-0283-19",
+          "expected": "περισσός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πέριξ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 8,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5885,
+      "line": 60800,
+      "sourceParts": [
+        "περισσότερος, τέρα, ον"
+      ],
+      "sourceHeader": "περισσότερος, τέρα, ον",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0283.js",
+      "blob": "e3c9c81e1240b70b14519dca923b45380fd6de5e",
+      "card": 20,
+      "id": "entry-bdag-0283-20",
+      "rowId": "entry-bdag-0283-20",
+      "rowLemma": "περισσότερος, τέρα, ον",
+      "cardLemma": "περισσότερος, τέρα, ον",
+      "metadata": "adjetivo comparativo",
+      "rowMeta": "adjetivo comparativo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5885,
+          "id": "entry-bdag-0283-20",
+          "expected": "περισσότερος, τέρα, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περισσός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οὐδὲν τῶν ἄλλων περιττότερον πραγματεύεσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "μεγαλωσύνη περισσοτέρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 16,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5886,
+      "line": 60815,
+      "sourceParts": [
+        "περισσοτέρως"
+      ],
+      "sourceHeader": "περισσοτέρως",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 1,
+      "id": "entry-bdag-0284-01",
+      "rowId": "entry-bdag-0284-01",
+      "rowLemma": "περισσοτέρως",
+      "cardLemma": "περισσοτέρως",
+      "metadata": "advérbio",
+      "rowMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περισσότερος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 9,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5887,
+      "line": 60826,
+      "sourceParts": [
+        "περισσῶς"
+      ],
+      "sourceHeader": "περισσῶς",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 2,
+      "id": "entry-bdag-0284-02",
+      "rowId": "entry-bdag-0284-02",
+      "rowLemma": "περισσῶς",
+      "cardLemma": "περισσῶς",
+      "metadata": "advérbio",
+      "rowMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περισσός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περισσῶς ἔκραζον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "π. ἐξεπλήσσοντο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5888,
+      "line": 60830,
+      "sourceParts": [
+        "περιστέλλω"
+      ],
+      "sourceHeader": "περιστέλλω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 7,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 3,
+      "id": "entry-bdag-0284-03",
+      "rowId": "entry-bdag-0284-03",
+      "rowLemma": "περιστέλλω",
+      "cardLemma": "περιστέλλω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιστελῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιέστειλες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περίστειλον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "περισταλῇς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "περισταλέν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τὸν ἄνδρα περιέστειλεν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5889,
+      "line": 60834,
+      "sourceParts": [
+        "περιστερά, ᾶς, ἡ"
+      ],
+      "sourceHeader": "περιστερά, ᾶς, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 11,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 4,
+      "id": "entry-bdag-0284-04",
+      "rowId": "entry-bdag-0284-04",
+      "rowLemma": "περιστερά, ᾶς, ἡ",
+      "cardLemma": "περιστερά, ᾶς, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5889,
+          "id": "entry-bdag-0284-04",
+          "expected": "περιστερά, ᾶς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τρυγών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "φάττα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οἰκία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δύο νοσσοὶ περιστερῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "νοσσός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀκέραιοι ὡς αἱ περιστεραί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὡσεὶ π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "π. ἐξῆλθεν απὸ τῆς ῥάβδου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "περὶ στύρακα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "περιστερὰ καί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ψυχὴ δι’ ἕλκεος ἐξεποτήθη ἐκ μελέων",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 9,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5890,
+      "line": 60838,
+      "sourceParts": [
+        "περισχίζω"
+      ],
+      "sourceHeader": "περισχίζω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 2,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 5,
+      "id": "entry-bdag-0284-05",
+      "rowId": "entry-bdag-0284-05",
+      "rowLemma": "περισχίζω",
+      "cardLemma": "περισχίζω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιεσχισάμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιεσχίσαντο ἐπάνωθεν ἕω κάτω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5891,
+      "line": 60842,
+      "sourceParts": [
+        "περισῴζω"
+      ],
+      "sourceHeader": "περισῴζω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 6,
+      "id": "entry-bdag-0284-06",
+      "rowId": "entry-bdag-0284-06",
+      "rowLemma": "περισῴζω",
+      "cardLemma": "περισῴζω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "σῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5892,
+      "line": 60847,
+      "sourceParts": [
+        "περιτειχίζω"
+      ],
+      "sourceHeader": "περιτειχίζω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 2,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 7,
+      "id": "entry-bdag-0284-07",
+      "rowId": "entry-bdag-0284-07",
+      "rowLemma": "περιτειχίζω",
+      "cardLemma": "περιτειχίζω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιετείχισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιτετείχισμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5893,
+      "line": 60859,
+      "sourceParts": [
+        "περιτέμνω"
+      ],
+      "sourceHeader": "περιτέμνω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 9,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 8,
+      "id": "entry-bdag-0284-08",
+      "rowId": "entry-bdag-0284-08",
+      "rowLemma": "περιτέμνω",
+      "cardLemma": "περιτέμνω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιέτεμον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιτέτμηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περιτμηθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "περιετμήθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "περιτέτμηται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "περιτετμημένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "περιετέτμητο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "Ἰουδαῖοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Περὶ Ἡρώδου τ. βασιλέως",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 9,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5894,
+      "line": 60877,
+      "sourceParts": [
+        "περιτίθημι"
+      ],
+      "sourceHeader": "περιτίθημι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 9,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 9,
+      "id": "entry-bdag-0284-09",
+      "rowId": "entry-bdag-0284-09",
+      "rowLemma": "περιτίθημι",
+      "cardLemma": "περιτίθημι",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιθήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιέθηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περίθετε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "περιθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "περιθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "περιεθέμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "περιετιθέμην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "περιετέθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "περιτεθειμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 9,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5895,
+      "line": 60889,
+      "sourceParts": [
+        "περιτομή, ῆς, ἡ"
+      ],
+      "sourceHeader": "περιτομή, ῆς, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 10,
+      "id": "entry-bdag-0284-10",
+      "rowId": "entry-bdag-0284-10",
+      "rowLemma": "περιτομή, ῆς, ἡ",
+      "cardLemma": "περιτομή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5895,
+          "id": "entry-bdag-0284-10",
+          "expected": "περιτομή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιτέμνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": {
+        "kind": "NAMED_INITIAL_REFERENCE_WITHOUT_C72",
+        "sourceConstruction": "s. s.v. περιτέμνω",
+        "target": "περιτέμνω",
+        "targetOrdinal": 5893,
+        "targetId": "entry-bdag-0284-08",
+        "sourceLiteral": true,
+        "cardLiteral": true,
+        "cardBodyStart": "περιτομή, ῆς, ἡ (veja o verbete περιτέμνω), «circuncisão» do prepúcio (Agatharchides [II a.C.] FHG 61; Timagenes [I a.C.]: 88 Fgm. 5 Jac.; Strabo 16, 2, 37 [no plural]; PTebt 314, ",
+        "functionalTest": false
+      },
+      "hrefCount": 23,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5896,
+      "line": 60915,
+      "sourceParts": [
+        "περιτρέπω"
+      ],
+      "sourceHeader": "περιτρέπω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 7,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 11,
+      "id": "entry-bdag-0284-11",
+      "rowId": "entry-bdag-0284-11",
+      "rowLemma": "περιτρέπω",
+      "cardLemma": "περιτρέπω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τινὰ εἴς τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἰς ἄπορον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τοὺς παρόντας εἰς χαρὰν περιέτρεψε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εἰς ἀδοξίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὰ πολλά σε γράμματα εἰς μανίαν περιτρέπει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "μανία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "εἰς μανίαν περιτρέπειν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5897,
+      "line": 60920,
+      "sourceParts": [
+        "περιτρέχω"
+      ],
+      "sourceHeader": "περιτρέχω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 12,
+      "id": "entry-bdag-0284-12",
+      "rowId": "entry-bdag-0284-12",
+      "rowLemma": "περιτρέχω",
+      "cardLemma": "περιτρέχω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιέτρεχον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περιέδραμον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περιδραμών",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5898,
+      "line": 60932,
+      "sourceParts": [
+        "περιφέρω"
+      ],
+      "sourceHeader": "περιφέρω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 13,
+      "id": "entry-bdag-0284-13",
+      "rowId": "entry-bdag-0284-13",
+      "rowLemma": "περιφέρω",
+      "cardLemma": "περιφέρω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιενέγκασαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5899,
+      "line": 60943,
+      "sourceParts": [
+        "περιφρονέω"
+      ],
+      "sourceHeader": "περιφρονέω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 14,
+      "id": "entry-bdag-0284-14",
+      "rowId": "entry-bdag-0284-14",
+      "rowLemma": "περιφρονέω",
+      "cardLemma": "περιφρονέω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιεφρόνησε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τοῦ ζῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "φρήν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5900,
+      "line": 60947,
+      "sourceParts": [
+        "περιχαρής, ές"
+      ],
+      "sourceHeader": "περιχαρής, ές",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 4,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 15,
+      "id": "entry-bdag-0284-15",
+      "rowId": "entry-bdag-0284-15",
+      "rowLemma": "περιχαρής, ές",
+      "cardLemma": "περιχαρής, ές",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5900,
+          "id": "entry-bdag-0284-15",
+          "expected": "περιχαρής, ές",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "χαίρω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "π. γενέσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "π. γενόμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "χαίρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5901,
+      "line": 60951,
+      "sourceParts": [
+        "περίχωρος, ον"
+      ],
+      "sourceHeader": "περίχωρος, ον",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 12,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 16,
+      "id": "entry-bdag-0284-16",
+      "rowId": "entry-bdag-0284-16",
+      "rowLemma": "περίχωρος, ον",
+      "cardLemma": "περίχωρος, ον",
+      "metadata": "adjetivo; substantivo",
+      "rowMeta": "adjetivo; substantivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5901,
+          "id": "entry-bdag-0284-16",
+          "expected": "περίχωρος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "οἱ περίχωροι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡ π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "γῆ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὸ περίχωρον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὰ περίχωρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἡ π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἡ π. τοῦ Ἰορδάνου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἡ περίχωρος τῶν Γερασηνῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὅλη ἡ π. τῆς Γαλιλαίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ὅλη ἡ Συρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "καθόλου τῆς π. τῆς Ἰουδαίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "χώρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 9,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5902,
+      "line": 60955,
+      "sourceParts": [
+        "περίψημα, ατος, τό"
+      ],
+      "sourceHeader": "περίψημα, ατος, τό",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 14,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 17,
+      "id": "entry-bdag-0284-17",
+      "rowId": "entry-bdag-0284-17",
+      "rowLemma": "περίψημα, ατος, τό",
+      "cardLemma": "περίψημα, ατος, τό",
+      "metadata": "substantivo neutro",
+      "rowMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5902,
+          "id": "entry-bdag-0284-17",
+          "expected": "περίψημα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "περιψάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πάντων περίψημα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περίψ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "περικατάμαγμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "καταμάσσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀντίλυτρα, ἀντίψυχα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "περίψ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἀπολύτρωσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "οὕτως ἐπέλεγον τῷ κατ’ ἐνιαυτὸν ἐμβαλλομένῳ τῇ θαλάσσῃ νεανίᾳ ἐπ’ ἀπαλλαγῇ τῶν συνεχόντων κακῶν· περίψημα ἡμῶν γενοῦ· ἤτοι σωτηρία καὶ ἀπολύτρωσις. καὶ οὕτως ἐνέβαλον τῇ θαλάσσῃ ὡσανεὶ τῷ Ποσειδῶνι θυσίαν ἀποτιννύντες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "περίψ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "τὸ δημῶδες ῥῆμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἐγώ σου περίψημα τῆς καλῆς ψυχῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "περίψ. τοῦ σταυροῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ψῆν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5903,
+      "line": 60959,
+      "sourceParts": [
+        "περπερεύομαι"
+      ],
+      "sourceHeader": "περπερεύομαι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 5,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 18,
+      "id": "entry-bdag-0284-18",
+      "rowId": "entry-bdag-0284-18",
+      "rowLemma": "περπερεύομαι",
+      "cardLemma": "περπερεύομαι",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πέρπερος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κατεπαίρομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐμπερπερεύομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πέρπερος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πέρπερος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5904,
+      "line": 60963,
+      "sourceParts": [
+        "Περσίς, ίδος, ἡ"
+      ],
+      "sourceHeader": "Περσίς, ίδος, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 0,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 19,
+      "id": "entry-bdag-0284-19",
+      "rowId": "entry-bdag-0284-19",
+      "rowLemma": "Περσίς, ίδος, ἡ",
+      "cardLemma": "Περσίς, ίδος, ἡ",
+      "metadata": "nome próprio feminino",
+      "rowMeta": "nome próprio feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5904,
+          "id": "entry-bdag-0284-19",
+          "expected": "Περσίς, ίδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5905,
+      "line": 60967,
+      "sourceParts": [
+        "πέρυσι"
+      ],
+      "sourceHeader": "πέρυσι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0284.js",
+      "blob": "a914dcd70bef101c910881c044b5ed5b421918df",
+      "card": 20,
+      "id": "entry-bdag-0284-20",
+      "rowId": "entry-bdag-0284-20",
+      "rowLemma": "πέρυσι",
+      "cardLemma": "πέρυσι",
+      "metadata": "advérbio",
+      "rowMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πέρυσιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀπὸ π",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5906,
+      "line": 60971,
+      "sourceParts": [
+        "περυσινός, ή, όν"
+      ],
+      "sourceHeader": "περυσινός, ή, όν",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 1,
+      "id": "entry-bdag-0285-01",
+      "rowId": "entry-bdag-0285-01",
+      "rowLemma": "περυσινός, ή, όν",
+      "cardLemma": "περυσινός, ή, όν",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5906,
+          "id": "entry-bdag-0285-01",
+          "expected": "περυσινός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πέρυσι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἡ περυσινὴ ὅρασις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πέρυσι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5907,
+      "line": 60975,
+      "sourceParts": [
+        "πεσεῖν, -ών, πεσοῦμαι"
+      ],
+      "sourceHeader": "πεσεῖν, -ών, πεσοῦμαι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 2,
+      "id": "entry-bdag-0285-02",
+      "rowId": "entry-bdag-0285-02",
+      "rowLemma": "πεσεῖν, -ών, πεσοῦμαι",
+      "cardLemma": "πεσεῖν, -ών, πεσοῦμαι",
+      "metadata": "remissão verbal",
+      "rowMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5907,
+          "id": "entry-bdag-0285-02",
+          "expected": "πεσεῖν, -ών, πεσοῦμαι",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πίπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [
+        {
+          "ordinal": 5907,
+          "id": "entry-bdag-0285-02",
+          "header": "πεσεῖν, -ών, πεσοῦμαι",
+          "meta": "remissão verbal",
+          "sourceTargets": [
+            "πίπτω"
+          ],
+          "cardTargetPresence": [
+            true
+          ],
+          "hrefCount": 0,
+          "functionalTest": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "grouped": true,
+          "sourceMarkerCount": 1,
+          "sourceForms": [
+            "πεσεῖν",
+            "-ών",
+            "πεσοῦμαι"
+          ],
+          "sourceTargetsRechecked": [
+            {
+              "target": "πίπτω",
+              "literal": true,
+              "method": "Python direct original own line"
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "πίπτω",
+              "literal": true
+            }
+          ],
+          "cardTargetBasis": "sourceTargets (no separate cardTarget)"
+        }
+      ],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "πίπτω",
+      "targetLiteral": true,
+      "targetWithoutTerminalDot": "πίπτω",
+      "targetWithoutTerminalDotLiteral": true,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5908,
+      "line": 60979,
+      "sourceParts": [
+        "πέταλον, ου, τό"
+      ],
+      "sourceHeader": "πέταλον, ου, τό",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 3,
+      "id": "entry-bdag-0285-03",
+      "rowId": "entry-bdag-0285-03",
+      "rowLemma": "πέταλον, ου, τό",
+      "cardLemma": "πέταλον, ου, τό",
+      "metadata": "substantivo neutro",
+      "rowMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5908,
+          "id": "entry-bdag-0285-03",
+          "expected": "πέταλον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τὸ π. τοῦ ἱερέως",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5909,
+      "line": 60983,
+      "sourceParts": [
+        "πετάομαι"
+      ],
+      "sourceHeader": "πετάομαι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 5,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 4,
+      "id": "entry-bdag-0285-04",
+      "rowId": "entry-bdag-0285-04",
+      "rowLemma": "πετάομαι",
+      "cardLemma": "πετάομαι",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ποτάομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πέτομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πετάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πετάομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πετώμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5910,
+      "line": 60987,
+      "sourceParts": [
+        "πετεινόν, οῦ, τό"
+      ],
+      "sourceHeader": "πετεινόν, οῦ, τό",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 12,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 5,
+      "id": "entry-bdag-0285-05",
+      "rowId": "entry-bdag-0285-05",
+      "rowLemma": "πετεινόν, οῦ, τό",
+      "cardLemma": "πετεινόν, οῦ, τό",
+      "metadata": "substantivo neutro",
+      "rowMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5910,
+          "id": "entry-bdag-0285-05",
+          "expected": "πετεινόν, οῦ, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πέτομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πετεινός, ή, όν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "κτήνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τετράποδα, ἑρπετά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τετράποδα, θηρία, ἑρπετά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "θηρία, ἑρπετά, ἐνάλια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "θηρία, ἰχθύες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἑρπετόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τὰ π. τοῦ οὐρανοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "οὐρανός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "πέτομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "πετεινός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 11,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5911,
+      "line": 60991,
+      "sourceParts": [
+        "πέτομαι"
+      ],
+      "sourceHeader": "πέτομαι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 5,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 6,
+      "id": "entry-bdag-0285-06",
+      "rowId": "entry-bdag-0285-06",
+      "rowLemma": "πέτομαι",
+      "cardLemma": "πέτομαι",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πετάομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐπετάσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πεταζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εἰς πετάσθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐπεστάθη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5912,
+      "line": 60996,
+      "sourceParts": [
+        "πέτρα, ας, ἡ"
+      ],
+      "sourceHeader": "πέτρα, ας, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 7,
+      "id": "entry-bdag-0285-07",
+      "rowId": "entry-bdag-0285-07",
+      "rowLemma": "πέτρα, ας, ἡ",
+      "cardLemma": "πέτρα, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5912,
+          "id": "entry-bdag-0285-07",
+          "expected": "πέτρα, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πέτρη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 12,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5913,
+      "line": 61013,
+      "sourceParts": [
+        "Πέτρος, ου, ὁ"
+      ],
+      "sourceHeader": "Πέτρος, ου, ὁ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 32,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 8,
+      "id": "entry-bdag-0285-08",
+      "rowId": "entry-bdag-0285-08",
+      "rowLemma": "Πέτρος, ου, ὁ",
+      "cardLemma": "Πέτρος, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "rowMeta": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5913,
+          "id": "entry-bdag-0285-08",
+          "expected": "Πέτρος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ πέτρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Πέτρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Πρῶτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πέτρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Κηφᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Πέτρων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "Πέτρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "Ἰωάννης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "Ἰωνᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "Σίμων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὀνομάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "Θεόφραστος, Τύρταμος καλούμενος πάλαι, διὰ τὸ θεῖον τῆς φράσεως",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "Θ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": ". μετεκλήθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "πέτρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "Κηφᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "Κηφᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "Ἀρτέμων ὁ κυβερνήτης τοῦ πλοίου ἦν λελουμένος ὑπὸ Πέτρου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "Σίμων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "Συμεών",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "Κηφᾶς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "Σίμων Π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "Σίμων ὁ λεγόμενος Π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 25,
+          "form": "Σίμων ὁ ἐπικαλούμενος Π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 26,
+          "form": "Σίμων ὸ̔ς ἐπικαλεῖται Π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 27,
+          "form": "Σίμων Πέτρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 28,
+          "form": "Πέτρος καὶ Παῦλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 29,
+          "form": "ἑρμηνευτής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 30,
+          "form": "κλείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 31,
+          "form": "πέτρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 32,
+          "form": "Πέτρος καὶ Ἰωάννης ἐν τῷ τετάρτῳ Εὐαγγελίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 42,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5914,
+      "line": 61017,
+      "sourceParts": [
+        "πετρώδης, ες"
+      ],
+      "sourceHeader": "πετρώδης, ες",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 6,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 9,
+      "id": "entry-bdag-0285-09",
+      "rowId": "entry-bdag-0285-09",
+      "rowLemma": "πετρώδης, ες",
+      "cardLemma": "πετρώδης, ες",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5914,
+          "id": "entry-bdag-0285-09",
+          "expected": "πετρώδης, ες",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πέτρος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ώδης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὸ πετρῶδες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τὰ πετρώδη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὅπου οὐκ εἶχεν γῆν πολλήν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πέτρα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 3,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5915,
+      "line": 61021,
+      "sourceParts": [
+        "Πετρώνιος, ου, ὁ"
+      ],
+      "sourceHeader": "Πετρώνιος, ου, ὁ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 10,
+      "id": "entry-bdag-0285-10",
+      "rowId": "entry-bdag-0285-10",
+      "rowLemma": "Πετρώνιος, ου, ὁ",
+      "cardLemma": "Πετρώνιος, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "rowMeta": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5915,
+          "id": "entry-bdag-0285-10",
+          "expected": "Πετρώνιος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Πειρώνιον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5916,
+      "line": 61025,
+      "sourceParts": [
+        "πεφίμωσο"
+      ],
+      "sourceHeader": "πεφίμωσο",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 11,
+      "id": "entry-bdag-0285-11",
+      "rowId": "entry-bdag-0285-11",
+      "rowLemma": "πεφίμωσο",
+      "cardLemma": "πεφίμωσο",
+      "metadata": "remissão verbal",
+      "rowMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "φιμόω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [
+        {
+          "ordinal": 5916,
+          "id": "entry-bdag-0285-11",
+          "header": "πεφίμωσο",
+          "meta": "remissão verbal",
+          "sourceTargets": [
+            "φιμόω"
+          ],
+          "cardTargetPresence": [
+            true
+          ],
+          "hrefCount": 0,
+          "functionalTest": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "grouped": false,
+          "sourceMarkerCount": 1,
+          "sourceTargetsRechecked": [
+            {
+              "target": "φιμόω",
+              "literal": true,
+              "method": "Python direct original own line"
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "φιμόω",
+              "literal": true
+            }
+          ],
+          "cardTargetBasis": "sourceTargets (no separate cardTarget)"
+        }
+      ],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "φιμόω",
+      "targetLiteral": true,
+      "targetWithoutTerminalDot": "φιμόω",
+      "targetWithoutTerminalDotLiteral": true,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5917,
+      "line": 61029,
+      "sourceParts": [
+        "πήγανον, ου, τό"
+      ],
+      "sourceHeader": "πήγανον, ου, τό",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 2,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 12,
+      "id": "entry-bdag-0285-12",
+      "rowId": "entry-bdag-0285-12",
+      "rowLemma": "πήγανον, ου, τό",
+      "cardLemma": "πήγανον, ου, τό",
+      "metadata": "substantivo neutro",
+      "rowMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5917,
+          "id": "entry-bdag-0285-12",
+          "expected": "πήγανον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄνηθον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ΧΑΡΙΣ ΚΑΙ ΣΟΦΙΑ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5918,
+      "line": 61034,
+      "sourceParts": [
+        "πηγή, ῆς, ἡ"
+      ],
+      "sourceHeader": "πηγή, ῆς, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 0,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 13,
+      "id": "entry-bdag-0285-13",
+      "rowId": "entry-bdag-0285-13",
+      "rowLemma": "πηγή, ῆς, ἡ",
+      "cardLemma": "πηγή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5918,
+          "id": "entry-bdag-0285-13",
+          "expected": "πηγή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 9,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5919,
+      "line": 61055,
+      "sourceParts": [
+        "πήγνυμι"
+      ],
+      "sourceHeader": "πήγνυμι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 9,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 14,
+      "id": "entry-bdag-0285-14",
+      "rowId": "entry-bdag-0285-14",
+      "rowLemma": "πήγνυμι",
+      "cardLemma": "πήγνυμι",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πήξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔπηξα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πήξας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πέπηγεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πεπήγασιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πεπηγώς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "παγήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἐπάγην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "πεπηγμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5920,
+      "line": 61069,
+      "sourceParts": [
+        "πηδάλιον, ου, τό"
+      ],
+      "sourceHeader": "πηδάλιον, ου, τό",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 4,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 15,
+      "id": "entry-bdag-0285-15",
+      "rowId": "entry-bdag-0285-15",
+      "rowLemma": "πηδάλιον, ου, τό",
+      "cardLemma": "πηδάλιον, ου, τό",
+      "metadata": "substantivo neutro",
+      "rowMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5920,
+          "id": "entry-bdag-0285-15",
+          "expected": "πηδάλιον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πηδόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "χαλινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "καθάπερ ἱππεὺς διὰ χαλινοῦ καὶ [διὰ] πηδαλίου κυβερνήτης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πηδόν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5921,
+      "line": 61073,
+      "sourceParts": [
+        "πηδάω"
+      ],
+      "sourceHeader": "πηδάω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 6,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 16,
+      "id": "entry-bdag-0285-16",
+      "rowId": "entry-bdag-0285-16",
+      "rowLemma": "πηδάω",
+      "cardLemma": "πηδάω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀπό τινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "[ἐκ]πεπηδημένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "[καθήμ]ε̣ν̣ο̣ι̣",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πεπηδημένοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐκπηδάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πεδάω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5922,
+      "line": 61078,
+      "sourceParts": [
+        "πηλίκος, η, ον"
+      ],
+      "sourceHeader": "πηλίκος, η, ον",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 17,
+      "id": "entry-bdag-0285-17",
+      "rowId": "entry-bdag-0285-17",
+      "rowLemma": "πηλίκος, η, ον",
+      "cardLemma": "πηλίκος, η, ον",
+      "metadata": "pronome correlativo; adjetivo",
+      "rowMeta": "pronome correlativo; adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5922,
+          "id": "entry-bdag-0285-17",
+          "expected": "πηλίκος, η, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἡλίκος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5923,
+      "line": 61089,
+      "sourceParts": [
+        "πήλινος, η, ον"
+      ],
+      "sourceHeader": "πήλινος, η, ον",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 18,
+      "id": "entry-bdag-0285-18",
+      "rowId": "entry-bdag-0285-18",
+      "rowLemma": "πήλινος, η, ον",
+      "cardLemma": "πήλινος, η, ον",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5923,
+          "id": "entry-bdag-0285-18",
+          "expected": "πήλινος, η, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πηλός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἰκίας π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πηλός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": false,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5924,
+      "line": 61094,
+      "sourceParts": [
+        "πηλός, οῦ, ὁ"
+      ],
+      "sourceHeader": "πηλός, οῦ, ὁ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 0,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 19,
+      "id": "entry-bdag-0285-19",
+      "rowId": "entry-bdag-0285-19",
+      "rowLemma": "πηλός, οῦ, ὁ",
+      "cardLemma": "πηλός, οῦ, ὁ",
+      "metadata": "substantivo masculino",
+      "rowMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5924,
+          "id": "entry-bdag-0285-19",
+          "expected": "πηλός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5925,
+      "line": 61111,
+      "sourceParts": [
+        "πήρα, ας, ἡ"
+      ],
+      "sourceHeader": "πήρα, ας, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 9,
+      "path": "lexicons/bdag-part-0285.js",
+      "blob": "37fb91736be7b672275cc3c36037fe84ef0a3e30",
+      "card": 20,
+      "id": "entry-bdag-0285-20",
+      "rowId": "entry-bdag-0285-20",
+      "rowLemma": "πήρα, ας, ἡ",
+      "cardLemma": "πήρα, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5925,
+          "id": "entry-bdag-0285-20",
+          "expected": "πήρα, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπόδημα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Πήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "Αγγελος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "οἱ μάγοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἐξέβαλον ἀπὸ τῆς πήρας αὐτῶν δῶρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πήρα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "φέρουσιν οἱ ποιμένες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "π. ποιμενική",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5926,
+      "line": 61115,
+      "sourceParts": [
+        "πηρός, ά, όν"
+      ],
+      "sourceHeader": "πηρός, ά, όν",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 3,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 1,
+      "id": "entry-bdag-0286-01",
+      "rowId": "entry-bdag-0286-01",
+      "rowLemma": "πηρός, ά, όν",
+      "cardLemma": "πηρός, ά, όν",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5926,
+          "id": "entry-bdag-0286-01",
+          "expected": "πηρός, ά, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πρὸς αἴσθησιν πηροί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πηροὶ οἱ τῆς διανοίας λογισμοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πηροὶ τῇ διανοίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": {
+        "kind": "RELATIVE_INITIAL_REFERENCE_WITHIN_ARTICLE",
+        "sourceConstruction": "s. two next entries",
+        "cardBodyStart": "πηρός, ά, όν (veja as duas entradas seguintes; Hom. e outros; papiros; ApcrEzk [Epiph 70, 15]; SibOr 3, 793; Philo; Just.; Mel., P. 78, 564), relativo à deficiência em qualquer par",
+        "targets": [
+          {
+            "ordinal": 5927,
+            "line": 61119,
+            "id": "entry-bdag-0286-02",
+            "header": "πηρόω",
+            "sourceFullHeaderLiteral": false,
+            "cardFullHeaderLiteral": false
+          },
+          {
+            "ordinal": 5928,
+            "line": 61123,
+            "id": "entry-bdag-0286-03",
+            "header": "πήρωσις, εως, ἡ",
+            "sourceFullHeaderLiteral": false,
+            "cardFullHeaderLiteral": false
+          }
+        ],
+        "functionalTest": false
+      },
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5927,
+      "line": 61119,
+      "sourceParts": [
+        "πηρόω"
+      ],
+      "sourceHeader": "πηρόω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 9,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 2,
+      "id": "entry-bdag-0286-02",
+      "rowId": "entry-bdag-0286-02",
+      "rowLemma": "πηρόω",
+      "cardLemma": "πηρόω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πηρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐπήρωσεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πεπήρωνται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πωρόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐπήρωσεν αὐτῶν τὴν καρδίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "οἱ λοιποὶ ἐπηρώθησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πηρόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "πληρόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "πηρός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5928,
+      "line": 61123,
+      "sourceParts": [
+        "πήρωσις, εως, ἡ"
+      ],
+      "sourceHeader": "πήρωσις, εως, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 7,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 3,
+      "id": "entry-bdag-0286-03",
+      "rowId": "entry-bdag-0286-03",
+      "rowLemma": "πήρωσις, εως, ἡ",
+      "cardLemma": "πήρωσις, εως, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5928,
+          "id": "entry-bdag-0286-03",
+          "expected": "πήρωσις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πηρόω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὀφθαλμῶν π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "π. ψυχῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "λογισμοῦ π",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "π. τῆς καρδίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πώρωσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πηρός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5929,
+      "line": 61127,
+      "sourceParts": [
+        "πηχυαῖος, α, ον"
+      ],
+      "sourceHeader": "πηχυαῖος, α, ον",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 4,
+      "id": "entry-bdag-0286-04",
+      "rowId": "entry-bdag-0286-04",
+      "rowLemma": "πηχυαῖος, α, ον",
+      "cardLemma": "πηχυαῖος, α, ον",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5929,
+          "id": "entry-bdag-0286-04",
+          "expected": "πηχυαῖος, α, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πῆχυς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5930,
+      "line": 61131,
+      "sourceParts": [
+        "πῆχυς, εως, ὁ"
+      ],
+      "sourceHeader": "πῆχυς, εως, ὁ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 14,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 5,
+      "id": "entry-bdag-0286-05",
+      "rowId": "entry-bdag-0286-05",
+      "rowLemma": "πῆχυς, εως, ὁ",
+      "cardLemma": "πῆχυς, εως, ὁ",
+      "metadata": "substantivo masculino",
+      "rowMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5930,
+          "id": "entry-bdag-0286-05",
+          "expected": "πῆχυς, εως, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πηχῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀπὸ δὲ τοῦ ὠλεκράνου πρὸς τὸ τοῦ μέσου δακτύλου ἄκρον, τὸ διάστημα πῆχυς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πῆχυς βασιλικός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὡς ἀπὸ πηχῶν διακοσίων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀπό",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "προσθεῖναι πῆχυν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "μέτρον παχυαῖον ποτθέμειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "προσθεῖναι ἐπὶ τὴν ἡλικίαν αὐτοῦ π. (ἔνα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "αὔξεσθαι κατὰ πῆχυν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "γέγονέ σου τὸ ψυχάριον ἀντὶ δακτυλιαίου δίπηχυ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ἡλικία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "πήχυιον ἐπὶ χρόνον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "πῆχυς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ἐλάχιστον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 5,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5931,
+      "line": 61136,
+      "sourceParts": [
+        "πιάζω"
+      ],
+      "sourceHeader": "πιάζω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 4,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 6,
+      "id": "entry-bdag-0286-06",
+      "rowId": "entry-bdag-0286-06",
+      "rowLemma": "πιάζω",
+      "cardLemma": "πιάζω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐπίασα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πιασθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐπιάσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πιέζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 6,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5932,
+      "line": 61153,
+      "sourceParts": [
+        "πίε, πιεῖν, πίεσαι"
+      ],
+      "sourceHeader": "πίε, πιεῖν, πίεσαι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 7,
+      "id": "entry-bdag-0286-07",
+      "rowId": "entry-bdag-0286-07",
+      "rowLemma": "πίε, πιεῖν, πίεσαι",
+      "cardLemma": "πίε, πιεῖν, πίεσαι",
+      "metadata": "remissão verbal",
+      "rowMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5932,
+          "id": "entry-bdag-0286-07",
+          "expected": "πίε, πιεῖν, πίεσαι",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [
+        {
+          "ordinal": 5932,
+          "id": "entry-bdag-0286-07",
+          "header": "πίε, πιεῖν, πίεσαι",
+          "meta": "remissão verbal",
+          "sourceTargets": [
+            "πίνω"
+          ],
+          "cardTargetPresence": [
+            true
+          ],
+          "hrefCount": 0,
+          "functionalTest": false,
+          "kind": "AUTONOMOUS_REMISSION",
+          "grouped": true,
+          "sourceMarkerCount": 1,
+          "sourceForms": [
+            "πίε",
+            "πιεῖν",
+            "πίεσαι"
+          ],
+          "sourceTargetsRechecked": [
+            {
+              "target": "πίνω",
+              "literal": true,
+              "method": "Python direct original own line"
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "πίνω",
+              "literal": true
+            }
+          ],
+          "cardTargetBasis": "sourceTargets (no separate cardTarget)"
+        }
+      ],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": "πίνω",
+      "targetLiteral": true,
+      "targetWithoutTerminalDot": "πίνω",
+      "targetWithoutTerminalDotLiteral": true,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5933,
+      "line": 61157,
+      "sourceParts": [
+        "πιέζω"
+      ],
+      "sourceHeader": "πιέζω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 8,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 8,
+      "id": "entry-bdag-0286-08",
+      "rowId": "entry-bdag-0286-08",
+      "rowLemma": "πιέζω",
+      "cardLemma": "πιέζω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πεπιεσμένος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐπιέσθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πιέσεις ἐλαίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πιάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μέτρον πεπιεσμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑπὸ τῆς ἁμάξης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐπιέσθη ὥστε τὰ ἔγκατα αὐτοῦ ἐκκενωθήναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "πιάζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5934,
+      "line": 61161,
+      "sourceParts": [
+        "πιθανολογία, ας, ἡ"
+      ],
+      "sourceHeader": "πιθανολογία, ας, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 5,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 9,
+      "id": "entry-bdag-0286-09",
+      "rowId": "entry-bdag-0286-09",
+      "rowLemma": "πιθανολογία, ας, ἡ",
+      "cardLemma": "πιθανολογία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5934,
+          "id": "entry-bdag-0286-09",
+          "expected": "πιθανολογία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πιθανός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πείθω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν πιθανολογίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "διὰ πιθανολογίας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "πείθομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5935,
+      "line": 61165,
+      "sourceParts": [
+        "πίθηκος, ου, ὁ"
+      ],
+      "sourceHeader": "πίθηκος, ου, ὁ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 0,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 10,
+      "id": "entry-bdag-0286-10",
+      "rowId": "entry-bdag-0286-10",
+      "rowLemma": "πίθηκος, ου, ὁ",
+      "cardLemma": "πίθηκος, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "rowMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5935,
+          "id": "entry-bdag-0286-10",
+          "expected": "πίθηκος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5936,
+      "line": 61169,
+      "sourceParts": [
+        "πιθός"
+      ],
+      "sourceHeader": "πιθός",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 11,
+      "id": "entry-bdag-0286-11",
+      "rowId": "entry-bdag-0286-11",
+      "rowLemma": "πιθός",
+      "cardLemma": "πιθός",
+      "metadata": "remissão ortográfica",
+      "rowMeta": "remissão ortográfica",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πειθός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [
+        {
+          "ordinal": 5936,
+          "id": "entry-bdag-0286-11",
+          "header": "πιθός",
+          "meta": "remissão ortográfica",
+          "sourceTargets": [
+            "πειθός"
+          ],
+          "cardTargetPresence": [
+            true
+          ],
+          "hrefCount": 0,
+          "functionalTest": false,
+          "kind": "AUTONOMOUS_REMISSION_ORTHOGRAPHIC_VARIANT",
+          "grouped": false,
+          "sourceMarkerCount": 1,
+          "sourceTargetsRechecked": [
+            {
+              "target": "πειθός",
+              "literal": true,
+              "method": "Python direct original own line"
+            }
+          ],
+          "targetsRechecked": [
+            {
+              "target": "πειθός",
+              "literal": true
+            }
+          ],
+          "cardTargetBasis": "sourceTargets (no separate cardTarget)"
+        }
+      ],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 0,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5937,
+      "line": 61174,
+      "sourceParts": [
+        "πικραίνω"
+      ],
+      "sourceHeader": "πικραίνω",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 4,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 12,
+      "id": "entry-bdag-0286-12",
+      "rowId": "entry-bdag-0286-12",
+      "rowLemma": "πικραίνω",
+      "cardLemma": "πικραίνω",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πικρανῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐπίκρανα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πικρανθήσονται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐπικράνθην",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5938,
+      "line": 61186,
+      "sourceParts": [
+        "πικρία, ας, ἡ"
+      ],
+      "sourceHeader": "πικρία, ας, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 13,
+      "id": "entry-bdag-0286-13",
+      "rowId": "entry-bdag-0286-13",
+      "rowLemma": "πικρία, ας, ἡ",
+      "cardLemma": "πικρία, ας, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5938,
+          "id": "entry-bdag-0286-13",
+          "expected": "πικρία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πικρός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 4,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5939,
+      "line": 61198,
+      "sourceParts": [
+        "πικρός, ά, όν"
+      ],
+      "sourceHeader": "πικρός, ά, όν",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 0,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 14,
+      "id": "entry-bdag-0286-14",
+      "rowId": "entry-bdag-0286-14",
+      "rowLemma": "πικρός, ά, όν",
+      "cardLemma": "πικρός, ά, όν",
+      "metadata": "adjetivo",
+      "rowMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5939,
+          "id": "entry-bdag-0286-14",
+          "expected": "πικρός, ά, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5940,
+      "line": 61209,
+      "sourceParts": [
+        "πικρῶς"
+      ],
+      "sourceHeader": "πικρῶς",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 6,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 15,
+      "id": "entry-bdag-0286-15",
+      "rowId": "entry-bdag-0286-15",
+      "rowLemma": "πικρῶς",
+      "cardLemma": "πικρῶς",
+      "metadata": "advérbio",
+      "rowMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πικρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "π. κολάζειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "βλασφημεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "κλαίειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὁ λέων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὠρύετο πικρῶς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": false,
+      "remissionCandidate": false,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 2,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5941,
+      "line": 61213,
+      "sourceParts": [
+        "Πιλᾶτος, ου, ὁ"
+      ],
+      "sourceHeader": "Πιλᾶτος, ου, ὁ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 7,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 16,
+      "id": "entry-bdag-0286-16",
+      "rowId": "entry-bdag-0286-16",
+      "rowLemma": "Πιλᾶτος, ου, ὁ",
+      "cardLemma": "Πιλᾶτος, ου, ὁ",
+      "metadata": "nome próprio masculino",
+      "rowMeta": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5941,
+          "id": "entry-bdag-0286-16",
+          "expected": "Πιλᾶτος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "άτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Πειλᾶτος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "Φῆλιξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μαρτυρέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἀποκτείνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "Ἰούδας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Πειλ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 6,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5942,
+      "line": 61218,
+      "sourceParts": [
+        "πίμπλημι"
+      ],
+      "sourceHeader": "πίμπλημι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 7,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 17,
+      "id": "entry-bdag-0286-17",
+      "rowId": "entry-bdag-0286-17",
+      "rowLemma": "πίμπλημι",
+      "cardLemma": "πίμπλημι",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πλήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔπλησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πεπλησμένα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "πλησθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐπλήσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "πλησθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πλήθω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": false,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 15,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5943,
+      "line": 61251,
+      "sourceParts": [
+        "πίμπρημι"
+      ],
+      "sourceHeader": "πίμπρημι",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 4,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 18,
+      "id": "entry-bdag-0286-18",
+      "rowId": "entry-bdag-0286-18",
+      "rowLemma": "πίμπρημι",
+      "cardLemma": "πίμπρημι",
+      "metadata": "verbo",
+      "rowMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πίμπραμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πίμπρασθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πρησθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐμπίμπρημι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5944,
+      "line": 61262,
+      "sourceParts": [
+        "πινακίδιον, ου, τό"
+      ],
+      "sourceHeader": "πινακίδιον, ου, τό",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 2,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 19,
+      "id": "entry-bdag-0286-19",
+      "rowId": "entry-bdag-0286-19",
+      "rowLemma": "πινακίδιον, ου, τό",
+      "cardLemma": "πινακίδιον, ου, τό",
+      "metadata": "substantivo neutro",
+      "rowMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5944,
+          "id": "entry-bdag-0286-19",
+          "expected": "πινακίδιον, ου, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πίναξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πίναξ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": true,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": {
+        "kind": "RELATIVE_INITIAL_REFERENCE_WITHIN_ARTICLE",
+        "sourceConstruction": "s. next entry",
+        "cardBodyStart": "πινακίδιον, ου, τό (veja a entrada seguinte; Hippocr., Aristot. e outros), diminutivo de πίναξ, pequena tabuinha (de madeira), especialmente tabuinha de escrita para anotações (Epi",
+        "targets": [
+          {
+            "ordinal": 5945,
+            "line": 61266,
+            "id": "entry-bdag-0286-20",
+            "header": "πινακίς, ίδος, ἡ",
+            "sourceFullHeaderLiteral": false,
+            "cardFullHeaderLiteral": false
+          }
+        ],
+        "functionalTest": false
+      },
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    },
+    {
+      "ordinal": 5945,
+      "line": 61266,
+      "sourceParts": [
+        "πινακίς, ίδος, ἡ"
+      ],
+      "sourceHeader": "πινακίς, ίδος, ἡ",
+      "separators": [],
+      "prefix": "",
+      "roman": null,
+      "c71": 1,
+      "c10": [],
+      "c72Count": 2,
+      "path": "lexicons/bdag-part-0286.js",
+      "blob": "76be658a97ff964838a2987c44cf7dfdb253b84d",
+      "card": 20,
+      "id": "entry-bdag-0286-20",
+      "rowId": "entry-bdag-0286-20",
+      "rowLemma": "πινακίς, ίδος, ἡ",
+      "cardLemma": "πινακίς, ίδος, ἡ",
+      "metadata": "substantivo feminino",
+      "rowMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sections": [
+        "Tradução integral"
+      ],
+      "structuralAlerts": [],
+      "headerLiteralMatch": true,
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "historicalFindings": [],
+      "historicalGrouped": [],
+      "historicalMetadata": [
+        {
+          "ordinal": 5945,
+          "id": "entry-bdag-0286-20",
+          "expected": "πινακίς, ίδος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "headerBodyStart": null,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "πίναξ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "πινακίδιον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "sourceBroadCandidate": true,
+      "cardBroadCandidate": true,
+      "remissionCandidate": true,
+      "explicitInitialSourceRemission": false,
+      "documentaryTarget": null,
+      "targetLiteral": null,
+      "targetWithoutTerminalDot": null,
+      "targetWithoutTerminalDotLiteral": null,
+      "relativeEvidence": null,
+      "namedReference": null,
+      "hrefCount": 1,
+      "functionalRemissionValidation": false
+    }
+  ]
+}
