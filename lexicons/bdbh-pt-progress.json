@@ -11465,11 +11465,11 @@
     "pending_decisions": 80,
     "biblical": {
       "total": 1090,
-      "recovered": 439,
-      "awaiting_recovery": 651,
+      "recovered": 467,
+      "awaiting_recovery": 623,
       "compatible": 256,
       "divergent": 8,
-      "awaiting_collation": 175
+      "awaiting_collation": 203
     },
     "lexical": {
       "total": 24,
@@ -11568,6 +11568,14 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-preliminares.json",
         "sha": "d5b5fa28638de401dc51fa36bbe82264fcccedb7"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-15.json",
+        "sha": "1625e01606e3103a6ed80ebd95883db36c918b0f"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-04.json",
+        "sha": "cb411cfb8bffee96ad9e7b7e633bc6421dbe900d"
       }
     ],
     "next_actionable_ordinal": 7721,
@@ -11707,8 +11715,8 @@
       "markers": 928,
       "protected_blocks": 266,
       "census_counts": {
-        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 34,
-        "RECUPERACAO_PENDENTE": 84,
+        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 47,
+        "RECUPERACAO_PENDENTE": 71,
         "REMISSAO_LEXICAL_PENDENTE": 3
       },
       "admitted": 0
