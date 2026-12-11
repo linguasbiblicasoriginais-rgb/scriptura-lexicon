@@ -1,0 +1,51 @@
+{
+  "module": "080",
+  "range": [
+    7904,
+    7907
+  ],
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "census_blob": "579cf0809a23c6c40eb238c43cab6eb70cca9e2e",
+  "admitted_ordinals": [
+    7905,
+    7906
+  ],
+  "held": [
+    7904,
+    7907
+  ],
+  "hold_reasons": {
+    "7904": "Gn 22.24: פִּילַנְשׁוֹ versus וּפִילַגְשׁוֹ; 1Rs 11.13 sem lema, candidato 11.3 não autorizado. Retenção sem emenda.",
+    "7907": "Êx 33.16: וְנִפְלִינוּ versus וְנִפְלֵינוּ, diferença vocálica sem indicação de conjectura; preservar até testemunho independente."
+  },
+  "overlay_blob": "bd70463d894841b3db95a8cf488773b294ba9709",
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas: fonte, overlay anterior, overlay ampliado",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "changedOrdinals": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906
+    ],
+    "rowChanged": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906
+    ],
+    "unchanged": 95,
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "anchors": 7,
+    "tags": 98,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "notes": "52 âncoras anteriormente recuperadas colacionadas. Sem fac-símile, DOM ou auditoria atômica; não alterar tabela protegida."
+}

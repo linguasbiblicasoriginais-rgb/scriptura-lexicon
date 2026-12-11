@@ -48,6 +48,36 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07901-07903-admissao-parcial.json"
+    },
+    {
+      "ordinal": 7905,
+      "headword": "פְּלָדָה",
+      "ref": "BDB, פְּלָדָה",
+      "html": "† <big>[<span dir=\"rtl\">פְּלָדָה</span>]</big>  <strong>n.f.</strong> geralmente <strong>ferro, aço (</strong>origem duv.; <em>aço</em> em árabe é <span dir=\"rtl\">فوُلَاذٌ</span>, <span dir=\"rtl\">فالَوُذ</span>, mas ár. vulg. <span dir=\"rtl\">بُولَاد</span>; siríaco <span dir=\"rtl\">ܦܘܠܕ</span> (nos léxicos); empréstimo do persa <span dir=\"rtl\">پُولَاد</span> segundo Lag<sup>Ges. Abh. 75</sup>, cf. Nö<sup>ZMG xxx (1876), 769</sup>, mas incerto, cf. Now e reff.<strong>)</strong>;—pl. [abs.!] <span dir=\"rtl\">בְּאֵשׁ־פְּלָדֹת הָרֶכֶב</span> <a data-ref=\"Nahum 2:4\" href=\"/Nahum.2.4\">Na 2:4</a> < <span dir=\"rtl\">כָּאֵשׁ פִּלְדֹת וגו׳</span> We Now, <em>como fogo o aço</em> (guarnições) <em>dos carros</em>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פְּלָדָה ] n.f. geralmente ferro, aço ( origem duv.; aço em árabe é فوُلَاذٌ , فالَوُذ , mas ár. vulg. بُولَاد ; siríaco ܦܘܠܕ (nos léxicos); empréstimo do persa پُولَاد segundo Lag Ges. Abh. 75 , cf. Nö ZMG xxx (1876), 769 , mas incerto, cf. Now e reff. ) ;—pl. [abs.!] בְּאֵשׁ־פְּלָדֹת הָרֶכֶב Na 2:4 כָּאֵשׁ פִּלְדֹת וגו׳ We Now, como fogo o aço (guarnições) dos carros .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07904-07907-admissao-retencao.json"
+    },
+    {
+      "ordinal": 7906,
+      "headword": "פִּלְדָּשׁ",
+      "ref": "BDB, פִּלְדָּשׁ",
+      "html": "† <big><span dir=\"rtl\">פִּלְדָּשׁ</span></big>  <strong>n.pr.m.</strong> naorita <a data-ref=\"Genesis 22:22\" href=\"/Genesis.22.22\">Gn 22:22</a>, Φαλδας.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פִּלְדָּשׁ n.pr.m. naorita Gn 22:22 , Φαλδας.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07904-07907-admissao-retencao.json"
     }
   ]
 };
