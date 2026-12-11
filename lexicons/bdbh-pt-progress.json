@@ -11455,10 +11455,10 @@
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
     "status": "SUBLOTE_1_CONCLUIDO_COM_RETENCOES",
     "identified": 100,
-    "drafts_preliminary": 20,
+    "drafts_preliminary": 40,
     "draft_range": [
       7701,
-      7720
+      7740
     ],
     "admitted": 16,
     "held": 4,
@@ -11564,6 +11564,10 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-final.json",
         "sha": "6c33a2bbd99b0b747502316bb568192ac7c111b0"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-preliminares.json",
+        "sha": "d5b5fa28638de401dc51fa36bbe82264fcccedb7"
       }
     ],
     "next_actionable_ordinal": 7721,
@@ -11690,6 +11694,24 @@
       "lexical_expected": 3,
       "lexical_located": 3,
       "lexical_compatible": 3
+    },
+    "second_sublot_preparation": {
+      "range": [
+        7721,
+        7740
+      ],
+      "status": "RASCUNHOS_PRELIMINARES_PRESERVADOS",
+      "prepared": 20,
+      "draft_path": "relatorios/bdbh-pt-2026-12-11-07721-07740-rascunhos-preliminares.json",
+      "draft_blob": "d5b5fa28638de401dc51fa36bbe82264fcccedb7",
+      "markers": 928,
+      "protected_blocks": 266,
+      "census_counts": {
+        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 34,
+        "RECUPERACAO_PENDENTE": 84,
+        "REMISSAO_LEXICAL_PENDENTE": 3
+      },
+      "admitted": 0
     }
   }
 }
