@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 380,
-  "fully_collated": 7336,
+  "fully_collated": 7353,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7336 traduções editoriais; 7272 integradas e confirmadas em produção. Módulo 079, sublotes 1–4 concluídos, sem integração.",
+  "publication_note": "7353 traduções editoriais; 7272 integradas e confirmadas em produção. Módulo 079 editorialmente concluído, integração pendente.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_079_SUBLOTE_04_CONCLUIDO",
-  "registered_translation_records": 7336,
-  "editorially_collated": 7336,
-  "validated_statically": 7336,
+  "last_round_status": "MODULO_079_EDITORIAL_CONCLUIDO",
+  "registered_translation_records": 7353,
+  "editorially_collated": 7353,
+  "validated_statically": 7353,
   "last_round_source_sha": "aba1924df20ed2adb08a366707836f14869bdb06",
-  "last_round_parent_head": "24ddb6b533dcab8368b19b1e89cb666814f4d979",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-11-07861-07880-admissao.json",
-  "last_completed_ordinal": 7800,
-  "last_completed_ref": "BDB, פֶּה",
-  "last_round_translated_count": 16,
-  "last_round_verified_scope": "16 novas admissões, 4 retenções, 64 ocorrências recuperadas e colacionadas (61 compatíveis, 3 divergentes), 6 remissões compatíveis e 1 divergente; regressão JS real.",
+  "last_round_parent_head": "2cf93f9d09bd6f5212917ea6dcadf0ec5e5bef08",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-11-07881-07900-admissao.json",
+  "last_completed_ordinal": 7900,
+  "last_completed_ref": "BDB, פֶּ֫לֶג",
+  "last_round_translated_count": 17,
+  "last_round_verified_scope": "17 novas admissões, 3 retenções, 129 ocorrências recuperadas e colacionadas (126 compatíveis, 3 divergentes), 3 remissões compatíveis; regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7881,
+  "next_actionable_ordinal": 7901,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4378,6 +4378,30 @@
       "reason": "1Sm 1.3: פִּנְחָם na fonte, וּפִנְחָס no UXLC; divergência consonantal.",
       "evidence": "relatorios/bdbh-pt-2026-12-11-079-censo-colacao-sublote-04.json",
       "draft": "relatorios/bdbh-pt-2026-12-11-07861-07880-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 7883,
+      "ref": "BDB, פִּיתוֹן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Cr 9.41: variante פִּיתֹן na fonte contra פִּיתוֹן no UXLC; diferença ortográfica não explicitada como conjectura.",
+      "evidence": "relatorios/bdbh-pt-2026-12-11-079-censo-colacao-sublote-05.json",
+      "draft": "relatorios/bdbh-pt-2026-12-11-07881-07900-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 7887,
+      "ref": "BDB, פֹּכֶ֫רֶת הַצְּבָיִם",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7.58 no destino, 7.59 no rótulo e na ocorrência; par não autorizado; grafia הצביים na fonte também difere do UXLC.",
+      "evidence": "relatorios/bdbh-pt-2026-12-11-079-censo-colacao-sublote-05.json",
+      "draft": "relatorios/bdbh-pt-2026-12-11-07881-07900-rascunhos-revisados.json"
+    },
+    {
+      "ordinal": 7890,
+      "ref": "BDB, פָּלָא",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Referências Ges § 7500 repetidas na fonte, provável corrupção bibliográfica; Is 28.29 הִפְלִא diverge da forma plena הִפְלִיא no UXLC. Preservado sem conjectura.",
+      "evidence": "relatorios/bdbh-pt-2026-12-11-079-censo-colacao-sublote-05.json",
+      "draft": "relatorios/bdbh-pt-2026-12-11-07881-07900-rascunhos-revisados.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4388,7 +4412,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7272
   },
-  "next_actionable_ref": "BDB, פִּיק²",
+  "next_actionable_ref": "BDB, פְּלַגָּה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -13278,16 +13302,16 @@
     ],
     "source_sha": "aba1924df20ed2adb08a366707836f14869bdb06",
     "parent_head": "ab228a7e0a2f49f072b9d3705ae32ef1182062f8",
-    "status": "MODULO_079_SUBLOTE_04_CONCLUIDO",
+    "status": "MODULO_079_EDITORIAL_CONCLUIDO",
     "identified": 100,
-    "drafts_preliminary": 80,
+    "drafts_preliminary": 100,
     "draft_range": [
       7801,
-      7880
+      7900
     ],
-    "admitted": 64,
-    "held": 16,
-    "pending_decisions": 20,
+    "admitted": 81,
+    "held": 19,
+    "pending_decisions": 0,
     "admitted_ordinals": [
       7803,
       7804,
@@ -13352,7 +13376,24 @@
       7876,
       7877,
       7879,
-      7880
+      7880,
+      7881,
+      7882,
+      7884,
+      7885,
+      7886,
+      7888,
+      7889,
+      7891,
+      7892,
+      7893,
+      7894,
+      7895,
+      7896,
+      7897,
+      7898,
+      7899,
+      7900
     ],
     "held_ordinals": [
       7801,
@@ -13370,22 +13411,25 @@
       7863,
       7865,
       7873,
-      7878
+      7878,
+      7883,
+      7887,
+      7890
     ],
-    "next_actionable_ordinal": 7881,
+    "next_actionable_ordinal": 7901,
     "biblical": {
       "total": 597,
-      "recovered": 468,
-      "awaiting_recovery": 129,
-      "compatible": 453,
-      "divergent": 15,
+      "recovered": 597,
+      "awaiting_recovery": 0,
+      "compatible": 579,
+      "divergent": 18,
       "awaiting_collation": 0
     },
     "lexical": {
       "total": 25,
-      "compatible": 20,
+      "compatible": 23,
       "divergent": 2,
-      "pending": 3
+      "pending": 0
     },
     "first_sublot": {
       "range": [
@@ -13418,7 +13462,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-079-inventario.json",
     "inventory_blob": "3f07fe12a7371591d1cdfa9814a1f4abdec5a3c0",
-    "limits": "Sublote 5, revisão complementar, integração e produção pendentes; fac-símile, DOM e auditoria atômica não certificados. Histórico 3640/3826 preservado.",
+    "limits": "Integração seletiva e produção pendentes; fac-símile, DOM e auditoria atômica não certificados. Histórico 3640/3826 preservado.",
     "second_sublot": {
       "range": [
         7821,
@@ -13544,6 +13588,48 @@
       "overlay_blob": "66bcef68569b8eedcf2f2e812801d3a512cbc7da",
       "draft_path": "relatorios/bdbh-pt-2026-12-11-07861-07880-rascunhos-revisados.json",
       "draft_blob": "b848cdea2e8e01abdaa2b010e87c21a4b4e3b773"
+    },
+    "fifth_sublot": {
+      "range": [
+        7881,
+        7900
+      ],
+      "status": "CONCLUIDO_COM_RETENCOES",
+      "identified": 20,
+      "prepared": 20,
+      "admitted": 17,
+      "admitted_ordinals": [
+        7881,
+        7882,
+        7884,
+        7885,
+        7886,
+        7888,
+        7889,
+        7891,
+        7892,
+        7893,
+        7894,
+        7895,
+        7896,
+        7897,
+        7898,
+        7899,
+        7900
+      ],
+      "held": [
+        7883,
+        7887,
+        7890
+      ],
+      "pending_ordinals": [],
+      "census": "relatorios/bdbh-pt-2026-12-11-079-censo-colacao-sublote-05.json",
+      "census_blob": "d82d735d88f7f48b7d64a4894c85e1c68bcfdadf",
+      "report": "relatorios/bdbh-pt-2026-12-11-07881-07900-admissao.json",
+      "report_blob": "33e4135019e2b1af225883957d4f44af1c24387b",
+      "overlay_blob": "1daab6615f6e940a8c87724ce00188b15e37a355",
+      "draft_path": "relatorios/bdbh-pt-2026-12-11-07881-07900-rascunhos-revisados.json",
+      "draft_blob": "8d2849831a638220efa25331b73703e9bf5c2211"
     }
   }
 }
