@@ -1,0 +1,304 @@
+{
+  "module": "078",
+  "range": [
+    7761,
+    7780
+  ],
+  "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+  "editorial_base": "2914e3122b1cfd0b28927d9fa451b12d4feac8ce",
+  "prior_census": "fdf0b9e003b3c9bca1801abcd742a7552a660f1d",
+  "method": "Recuperação dos capítulos UXLC do HEAD editorial fixado, por fetch_file e SHA retornado. Não constitui colação.",
+  "chapters": [
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-8.js",
+      "blob": "03c6c8787aecce9a4d79ec097f745a3c42f8fea5"
+    },
+    {
+      "path": "scriptures/texts/uxlc-exodus-25.js",
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3"
+    },
+    {
+      "path": "scriptures/texts/uxlc-exodus-37.js",
+      "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405"
+    },
+    {
+      "path": "scriptures/texts/uxlc-numbers-24.js",
+      "blob": "eb7a05c09d91d1ef66e174692bd5075c83af9036"
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-48.js",
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb"
+    },
+    {
+      "path": "scriptures/texts/uxlc-leviticus-21.js",
+      "blob": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0"
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-25.js",
+      "blob": "b88b95b3124845ffb4b10f21f90353f7a15b3b17"
+    },
+    {
+      "path": "scriptures/texts/uxlc-nehemiah-9.js",
+      "blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-47.js",
+      "blob": "b6e80641d91dd0cc27ca928b53e177de8c1f0902"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-41.js",
+      "blob": "4ad64753146f293762c334420ef64f3dce68c124"
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-49.js",
+      "blob": "e49930aee967db6074704f10e51163517d7bf2c8"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-48.js",
+      "blob": "86ae0521ea23607cf43e4c2064ccc73954d04106"
+    },
+    {
+      "path": "scriptures/texts/uxlc-leviticus-13.js",
+      "blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 7761,
+      "occurrence": 1,
+      "ref": "Ezekiel 8:11",
+      "label": "Ez 8:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-8.js",
+      "blob": "03c6c8787aecce9a4d79ec097f745a3c42f8fea5",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְשִׁבְעִ֣ים אִ֣ישׁ מִזִּקְנֵ֣י בֵֽית־יִ֠שְׂרָאֵל וְיַאֲזַנְיָ֨הוּ בֶן־שָׁפָ֜ן עֹמֵ֤ד בְּתוֹכָם֙ עֹמְדִ֣ים לִפְנֵיהֶ֔ם וְאִ֥ישׁ מִקְטַרְתּ֖וֹ בְּיָד֑וֹ וַעֲתַ֥ר עֲנַֽן־הַקְּטֹ֖רֶת עֹלֶֽה׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 3,
+      "ref": "Exodus 25:26",
+      "label": "Ex 25:26",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-25.js",
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְעָשִׂ֣יתָ לּ֔וֹ אַרְבַּ֖ע טַבְּעֹ֣ת זָהָ֑ב וְנָתַתָּ֙ אֶת־הַטַּבָּעֹ֔ת עַ֚ל אַרְבַּ֣ע הַפֵּאֹ֔ת אֲשֶׁ֖ר לְאַרְבַּ֥ע רַגְלָֽיו׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 4,
+      "ref": "Exodus 37:23",
+      "label": "37:23",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-37.js",
+      "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיַּ֥עַשׂ אֶת־נֵרֹתֶ֖יהָ שִׁבְעָ֑ה וּמַלְקָחֶ֥יהָ וּמַחְתֹּתֶ֖יהָ זָהָ֥ב טָהֽוֹר׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 5,
+      "ref": "Numbers 24:17",
+      "label": "Nu 24:17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-24.js",
+      "blob": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "אֶרְאֶ֙נּוּ֙ וְלֹ֣א עַתָּ֔ה אֲשׁוּרֶ֖נּוּ וְלֹ֣א קָר֑וֹב דָּרַ֨ךְ כּוֹכָ֜ב מִֽיַּעֲקֹ֗ב וְקָ֥ם שֵׁ֙בֶט֙ מִיִּשְׂרָאֵ֔ל וּמָחַץ֙ פַּאֲתֵ֣י מוֹאָ֔ב וְקַרְקַ֖ר כָּל־בְּנֵי־שֵֽׁת׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 6,
+      "ref": "Jeremiah 48:45",
+      "label": "Je 48:45",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-48.js",
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "בְּצֵ֥ל חֶשְׁבּ֛וֹן עָמְד֖וּ מִכֹּ֣חַ נָסִ֑ים כִּֽי־אֵ֞שׁ יָצָ֣א מֵחֶשְׁבּ֗וֹן וְלֶֽהָבָה֙ מִבֵּ֣ין סִיח֔וֹן וַתֹּ֙אכַל֙ פְּאַ֣ת מוֹאָ֔ב וְקָדְקֹ֖ד בְּנֵ֥י שָׁאֽוֹן׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 8,
+      "ref": "Exodus 25:26",
+      "label": "Ex 25:26",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-25.js",
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְעָשִׂ֣יתָ לּ֔וֹ אַרְבַּ֖ע טַבְּעֹ֣ת זָהָ֑ב וְנָתַתָּ֙ אֶת־הַטַּבָּעֹ֔ת עַ֚ל אַרְבַּ֣ע הַפֵּאֹ֔ת אֲשֶׁ֖ר לְאַרְבַּ֥ע רַגְלָֽיו׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 9,
+      "ref": "Exodus 37:13",
+      "label": "37:13",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-37.js",
+      "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיִּצֹ֣ק ל֔וֹ אַרְבַּ֖ע טַבְּעֹ֣ת זָהָ֑ב וַיִּתֵּן֙ אֶת־הַטַּבָּעֹ֔ת עַ֚ל אַרְבַּ֣ע הַפֵּאֹ֔ת אֲשֶׁ֖ר לְאַרְבַּ֥ע רַגְלָֽיו׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 12,
+      "ref": "Nehemiah 9:22",
+      "label": "Ne 9:22",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-nehemiah-9.js",
+      "blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַתִּתֵּ֨ן לָהֶ֤ם מַמְלָכוֹת֙ וַעֲמָמִ֔ים וַֽתַּחְלְקֵ֖ם לְפֵאָ֑ה וַיִּֽירְשׁ֞וּ אֶת־אֶ֣רֶץ סִיח֗וֹן וְאֶת־אֶ֙רֶץ֙ מֶ֣לֶךְ חֶשְׁבּ֔וֹן וְאֶת־אֶ֖רֶץ ע֥וֹג מֶֽלֶךְ־הַבָּשָֽׁן׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 15,
+      "ref": "Leviticus 21:5",
+      "label": "21:5",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-21.js",
+      "blob": "d5b40ac9762f6ea62ed2d5582048b4d1e75962c0",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לֹֽא־יִקְרְח֤וּ קָרְחָה֙ בְּרֹאשָׁ֔ם וּפְאַ֥ת זְקָנָ֖ם לֹ֣א יְגַלֵּ֑חוּ וּבִ֨בְשָׂרָ֔ם לֹ֥א יִשְׂרְט֖וּ שָׂרָֽטֶת׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 17,
+      "ref": "Jeremiah 25:23",
+      "label": "25:23",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-25.js",
+      "blob": "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאֶת־דְּדָ֤ן וְאֶת־תֵּימָא֙ וְאֶת־בּ֔וּז וְאֵ֖ת כָּל־קְצוּצֵ֥י פֵאָֽה׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 18,
+      "ref": "Jeremiah 49:32",
+      "label": "49:32",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-49.js",
+      "blob": "e49930aee967db6074704f10e51163517d7bf2c8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהָי֨וּ גְמַלֵּיהֶ֜ם לָבַ֗ז וַהֲמ֤וֹן מִקְנֵיהֶם֙ לְשָׁלָ֔ל וְזֵרִתִ֥ים לְכָל־ר֖וּחַ קְצוּצֵ֣י פֵאָ֑ה וּמִכָּל־עֲבָרָ֛יו אָבִ֥יא אֶת־אֵידָ֖ם נְאֻם־יְהוָֽה׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 19,
+      "ref": "Numbers 24:17",
+      "label": "Nu 24:17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-24.js",
+      "blob": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "אֶרְאֶ֙נּוּ֙ וְלֹ֣א עַתָּ֔ה אֲשׁוּרֶ֖נּוּ וְלֹ֣א קָר֑וֹב דָּרַ֨ךְ כּוֹכָ֜ב מִֽיַּעֲקֹ֗ב וְקָ֥ם שֵׁ֙בֶט֙ מִיִּשְׂרָאֵ֔ל וּמָחַץ֙ פַּאֲתֵ֣י מוֹאָ֔ב וְקַרְקַ֖ר כָּל־בְּנֵי־שֵֽׁת׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 20,
+      "ref": "Jeremiah 48:45",
+      "label": "Je 48:45",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-48.js",
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "בְּצֵ֥ל חֶשְׁבּ֛וֹן עָמְד֖וּ מִכֹּ֣חַ נָסִ֑ים כִּֽי־אֵ֞שׁ יָצָ֣א מֵחֶשְׁבּ֗וֹן וְלֶֽהָבָה֙ מִבֵּ֣ין סִיח֔וֹן וַתֹּ֙אכַל֙ פְּאַ֣ת מוֹאָ֔ב וְקָדְקֹ֖ד בְּנֵ֥י שָׁאֽוֹן׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 22,
+      "ref": "Ezekiel 47:18",
+      "label": "Ez 47:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-47.js",
+      "blob": "b6e80641d91dd0cc27ca928b53e177de8c1f0902",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּפְאַ֣ת קָדִ֡ים מִבֵּ֣ין חַוְרָ֣ן וּמִבֵּין־דַּמֶּשֶׂק֩ וּמִבֵּ֨ין הַגִּלְעָ֜ד וּמִבֵּ֨ין אֶ֤רֶץ יִשְׂרָאֵל֙ הַיַּרְדֵּ֔ן מִגְּב֛וּל עַל־הַיָּ֥ם הַקַּדְמוֹנִ֖י תָּמֹ֑דּוּ וְאֵ֖ת פְּאַ֥ת קָדִֽימָה׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 25,
+      "ref": "Ezekiel 47:15",
+      "label": "Ez 47:15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-47.js",
+      "blob": "b6e80641d91dd0cc27ca928b53e177de8c1f0902",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְזֶ֖ה גְּב֣וּל הָאָ֑רֶץ לִפְאַ֨ת צָפ֜וֹנָה מִן־הַיָּ֧ם הַגָּד֛וֹל הַדֶּ֥רֶךְ חֶתְלֹ֖ן לְב֥וֹא צְדָֽדָה׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 27,
+      "ref": "Ezekiel 47:19",
+      "label": "Ez 47:19",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-47.js",
+      "blob": "b6e80641d91dd0cc27ca928b53e177de8c1f0902",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּפְאַת֙ נֶ֣גֶב תֵּימָ֔נָה מִתָּמָ֗ר עַד־מֵי֙ מְרִיב֣וֹת קָדֵ֔שׁ נַחֲלָ֖ה אֶל־הַיָּ֣ם הַגָּד֑וֹל וְאֵ֥ת פְּאַת־תֵּימָ֖נָה נֶֽגְבָּה׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 31,
+      "ref": "Ezekiel 41:12",
+      "label": "Ez 41:12",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-41.js",
+      "blob": "4ad64753146f293762c334420ef64f3dce68c124",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהַבִּנְיָ֡ן אֲשֶׁר֩ אֶל־פְּנֵ֨י הַגִּזְרָ֜ה פְּאַ֣ת דֶּֽרֶךְ־הַיָּ֗ם רֹ֚חַב שִׁבְעִ֣ים אַמָּ֔ה וְקִ֧יר הַבִּנְיָ֛ן חָֽמֵשׁ־אַמּ֥וֹת רֹ֖חַב סָבִ֣יב ׀ סָבִ֑יב וְאָרְכּ֖וֹ תִּשְׁעִ֥ים אַמָּֽה׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 32,
+      "ref": "Ezekiel 48:1",
+      "label": "48:1",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-48.js",
+      "blob": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאֵ֖לֶּה שְׁמ֣וֹת הַשְּׁבָטִ֑ים מִקְצֵ֣ה צָפ֡וֹנָה אֶל־יַ֣ד דֶּֽרֶךְ־חֶתְלֹ֣ן ׀ לְֽבוֹא־חֲמָ֡ת חֲצַ֣ר עֵינָן֩ גְּב֨וּל דַּמֶּ֤שֶׂק צָפ֙וֹנָה֙ אֶל־יַ֣ד חֲמָ֔ת וְהָיוּ־ל֧וֹ פְאַת־קָדִ֛ים הַיָּ֖ם דָּ֥ן אֶחָֽד׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 34,
+      "ref": "Leviticus 13:41",
+      "label": "Lv 13:41",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-13.js",
+      "blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִם֙ מִפְּאַ֣ת פָּנָ֔יו יִמָּרֵ֖ט רֹאשׁ֑וֹ גִּבֵּ֥חַ ה֖וּא טָה֥וֹר הֽוּא׃"
+    },
+    {
+      "ordinal": 7769,
+      "occurrence": 2,
+      "ref": "Jeremiah 48:17",
+      "label": "Je 48:17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-48.js",
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "נֻ֤דוּ לוֹ֙ כָּל־סְבִיבָ֔יו וְכֹ֖ל יֹדְעֵ֣י שְׁמ֑וֹ אִמְר֗וּ אֵיכָ֤ה נִשְׁבַּר֙ מַטֵּה־עֹ֔ז מַקֵּ֖ל תִּפְאָרָֽה׃"
+    },
+    {
+      "ordinal": 7769,
+      "occurrence": 56,
+      "ref": "Jeremiah 48:17",
+      "label": "Je 48:17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-48.js",
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "נֻ֤דוּ לוֹ֙ כָּל־סְבִיבָ֔יו וְכֹ֖ל יֹדְעֵ֣י שְׁמ֑וֹ אִמְר֗וּ אֵיכָ֤ה נִשְׁבַּר֙ מַטֵּה־עֹ֔ז מַקֵּ֖ל תִּפְאָרָֽה׃"
+    }
+  ],
+  "errors": [
+    {
+      "path": null,
+      "error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['path']:\n    {'description': 'Repository path for the file to fetch.',\n     'title': 'Path',\n     'type': 'string'}\n\nOn instance['path']:\n    None"
+    }
+  ]
+}

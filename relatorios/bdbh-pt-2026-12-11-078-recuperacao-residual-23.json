@@ -1,0 +1,170 @@
+{
+  "module": "078",
+  "range": [
+    7741,
+    7760
+  ],
+  "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+  "editorial_base": "4c96e91d203d76d9a68caa803ffa39820e6ea465",
+  "prior_census": "c3cb9621397c7cf8b471b6ae971354cae976b420",
+  "method": "Recuperação dos capítulos UXLC do HEAD editorial fixado, por fetch_file e SHA retornado. Não constitui colação.",
+  "chapters": [
+    {
+      "path": "scriptures/texts/uxlc-proverbs-27.js",
+      "blob": "74f7ad61c860a870e8e6d5e45c6194131e2a5916"
+    },
+    {
+      "path": "scriptures/texts/uxlc-numbers-7.js",
+      "blob": "365aeef7f022208fdf4c23424435a6a6a6b67a4c"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-34.js",
+      "blob": "0b0864ce67e5865d9de9725945291c1fb27bcbb7"
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-66.js",
+      "blob": "4e2da7d1cd953e46e2b58d1dd41c728e0615e5aa"
+    },
+    {
+      "path": "scriptures/texts/uxlc-isaiah-1.js",
+      "blob": "33881a922c98f18f7f343e332a0dd4f62063823f"
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-50.js",
+      "blob": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c"
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-51.js",
+      "blob": "99028183b8df6bc353ba50f8820589a6b08ff856"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-39.js",
+      "blob": "07c4e3527810fcd0272bcb86df4aae3a7b49027f"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 7741,
+      "occurrence": 1,
+      "ref": "Isaiah 1:11",
+      "label": "Is 1:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-1.js",
+      "blob": "33881a922c98f18f7f343e332a0dd4f62063823f",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לָמָּה־לִּ֤י רֹב־זִבְחֵיכֶם֙ יֹאמַ֣ר יְהוָ֔ה שָׂבַ֛עְתִּי עֹל֥וֹת אֵילִ֖ים וְחֵ֣לֶב מְרִיאִ֑ים וְדַ֨ם פָּרִ֧ים וּכְבָשִׂ֛ים וְעַתּוּדִ֖ים לֹ֥א חָפָֽצְתִּי׃"
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 7,
+      "ref": "Proverbs 27:26",
+      "label": "Pr 27:26",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-27.js",
+      "blob": "74f7ad61c860a870e8e6d5e45c6194131e2a5916",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כְּבָשִׂ֥ים לִלְבוּשֶׁ֑ךָ וּמְחִ֥יר שָׂ֝דֶ֗ה עַתּוּדִֽים׃"
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 11,
+      "ref": "Ezekiel 34:17",
+      "label": "Ez 34:17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-34.js",
+      "blob": "0b0864ce67e5865d9de9725945291c1fb27bcbb7",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאַתֵּ֣נָה צֹאנִ֔י כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה הִנְנִ֤י שֹׁפֵט֙ בֵּֽין־שֶׂ֣ה לָשֶׂ֔ה לָאֵילִ֖ים וְלָעַתּוּדִֽים׃"
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 12,
+      "ref": "Isaiah 1:11",
+      "label": "Is 1:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-1.js",
+      "blob": "33881a922c98f18f7f343e332a0dd4f62063823f",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לָמָּה־לִּ֤י רֹב־זִבְחֵיכֶם֙ יֹאמַ֣ר יְהוָ֔ה שָׂבַ֛עְתִּי עֹל֥וֹת אֵילִ֖ים וְחֵ֣לֶב מְרִיאִ֑ים וְדַ֨ם פָּרִ֧ים וּכְבָשִׂ֛ים וְעַתּוּדִ֖ים לֹ֥א חָפָֽצְתִּי׃"
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 14,
+      "ref": "Numbers 7",
+      "label": "Nu 7",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-7.js",
+      "blob": "365aeef7f022208fdf4c23424435a6a6a6b67a4c",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "chapterVerseCount": 89,
+      "note": "Referência de capítulo; capítulo UXLC recuperado, colação pendente."
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 15,
+      "ref": "Psalms 66:15",
+      "label": "ψ 66:15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-66.js",
+      "blob": "4e2da7d1cd953e46e2b58d1dd41c728e0615e5aa",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עֹ֘ל֤וֹת מֵחִ֣ים אַעֲלֶה־לָּ֭ךְ עִם־קְטֹ֣רֶת אֵילִ֑ים אֶ֥עֱשֶֽׂה בָקָ֖ר עִם־עַתּוּדִ֣ים סֶֽלָה׃"
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 16,
+      "ref": "Psalms 50:9",
+      "label": "50:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-50.js",
+      "blob": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "לֹא־אֶקַּ֣ח מִבֵּיתְךָ֣ פָ֑ר מִ֝מִּכְלְאֹתֶ֗יךָ עַתּוּדִֽים׃"
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 17,
+      "ref": "Psalms 50:13",
+      "label": "13",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-50.js",
+      "blob": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "הַֽ֭אוֹכַל בְּשַׂ֣ר אַבִּירִ֑ים וְדַ֖ם עַתּוּדִ֣ים אֶשְׁתֶּֽה׃"
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 19,
+      "ref": "Jeremiah 51:40",
+      "label": "Je 51:40",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-51.js",
+      "blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "אֽוֹרִידֵ֖ם כְּכָרִ֣ים לִטְב֑וֹחַ כְּאֵילִ֖ים עִם־עַתּוּדִֽים׃"
+    },
+    {
+      "ordinal": 7741,
+      "occurrence": 20,
+      "ref": "Ezekiel 39:18",
+      "label": "Ez 39:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-39.js",
+      "blob": "07c4e3527810fcd0272bcb86df4aae3a7b49027f",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "בְּשַׂ֤ר גִּבּוֹרִים֙ תֹּאכֵ֔לוּ וְדַם־נְשִׂיאֵ֥י הָאָ֖רֶץ תִּשְׁתּ֑וּ אֵילִ֨ים כָּרִ֤ים וְעַתּוּדִים֙ פָּרִ֔ים מְרִיאֵ֥י בָשָׁ֖ן כֻּלָּֽם׃"
+    },
+    {
+      "ordinal": 7757,
+      "occurrence": 1,
+      "ref": "Proverbs 27:6",
+      "label": "Pr 27:6",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-27.js",
+      "blob": "74f7ad61c860a870e8e6d5e45c6194131e2a5916",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "נֶ֭אֱמָנִים פִּצְעֵ֣י אוֹהֵ֑ב וְ֝נַעְתָּר֗וֹת נְשִׁיק֥וֹת שׂוֹנֵֽא׃"
+    }
+  ],
+  "errors": []
+}

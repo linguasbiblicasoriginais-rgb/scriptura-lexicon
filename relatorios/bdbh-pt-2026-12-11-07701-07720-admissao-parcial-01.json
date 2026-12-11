@@ -1,0 +1,203 @@
+{
+  "module": "078",
+  "range": [
+    7701,
+    7720
+  ],
+  "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+  "parent": "7444c14123b274adead1e835b778e2ce36e1d499",
+  "census": "30aa21da3d425f0e890648de2ce879aefefe4e7a",
+  "admitted": [
+    7701,
+    7706,
+    7707,
+    7708,
+    7709,
+    7713,
+    7716,
+    7717,
+    7718,
+    7719,
+    7720
+  ],
+  "held": [
+    7702,
+    7703,
+    7712
+  ],
+  "pending": [
+    7704,
+    7705,
+    7710,
+    7711,
+    7714,
+    7715
+  ],
+  "decisions": [
+    {
+      "ordinal": 7701,
+      "status": "ADMITIDO",
+      "biblical": 18,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7706,
+      "status": "ADMITIDO",
+      "biblical": 1,
+      "lexical": 1,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7707,
+      "status": "ADMITIDO",
+      "biblical": 0,
+      "lexical": 1,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7708,
+      "status": "ADMITIDO",
+      "biblical": 1,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7709,
+      "status": "ADMITIDO",
+      "biblical": 0,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7713,
+      "status": "ADMITIDO",
+      "biblical": 4,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7716,
+      "status": "ADMITIDO",
+      "biblical": 1,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7717,
+      "status": "ADMITIDO",
+      "biblical": 1,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7718,
+      "status": "ADMITIDO",
+      "biblical": 2,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7719,
+      "status": "ADMITIDO",
+      "biblical": 3,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7720,
+      "status": "ADMITIDO",
+      "biblical": 2,
+      "lexical": 0,
+      "review": "Confronto integral do rascunho com fonte digital; censo contextual sem divergências; estrutura e formatador aprovados."
+    },
+    {
+      "ordinal": 7702,
+      "status": "RETIDO",
+      "reason": "Divergências de destino documentadas no censo; não emendar a tabela protegida.",
+      "divergences": [
+        {
+          "ref": "Numbers 7:8",
+          "note": "Nm 7:8 contém quatro carros e oito bois; não contém vinte seguido de unidade e substantivo plural. Destino alternativo não comprovado."
+        },
+        {
+          "ref": "I Chronicles 12:28",
+          "note": "1Cr 12:28 UXLC contém Jeoiada e 3700; 12:29 contém שרים עשרים ושנים. BDB indica v. 28 de van d. H.; numeração alternativa documentada, mas o href para UXLC 12:28 não corresponde ao contexto."
+        },
+        {
+          "ref": "Exodus 12:8",
+          "note": "Êx 12:8 trata de comer a carne assada, pães ázimos e ervas amargas; não contém ordinal composto de vinte. Destino alternativo ainda não comprovado."
+        }
+      ]
+    },
+    {
+      "ordinal": 7703,
+      "status": "RETIDO",
+      "reason": "Divergências de destino documentadas no censo; não emendar a tabela protegida.",
+      "divergences": [
+        {
+          "ref": "I Chronicles 12:13",
+          "note": "1Cr 12:13 contém oitavo e nono; 12:14 contém הָעֲשִׂירִי. Emenda não autorizada."
+        }
+      ]
+    },
+    {
+      "ordinal": 7712,
+      "status": "RETIDO",
+      "reason": "Divergências de destino documentadas no censo; não emendar a tabela protegida.",
+      "divergences": [
+        {
+          "ref": "Exodus 20:15",
+          "note": "Êx 20:15 UXLC contém proibição de furtar; Êx 20:18 contém הָהָר עָשֵׁן, conforme rótulo do BDB. Não há correção autorizada."
+        },
+        {
+          "ref": "Exodus 20:13",
+          "note": "Êx 20:13 UXLC contém proibição de matar; BDB cita v. 15 de Gi como numeração alternativa do monte fumegante; UXLC 20:18 contém a expressão. Não há correção autorizada."
+        }
+      ]
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "changed": [
+      7701,
+      7706,
+      7707,
+      7708,
+      7709,
+      7713,
+      7716,
+      7717,
+      7718,
+      7719,
+      7720
+    ],
+    "rowChanged": [
+      7701,
+      7706,
+      7707,
+      7708,
+      7709,
+      7713,
+      7716,
+      7717,
+      7718,
+      7719,
+      7720
+    ],
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "admittedAnchors": 35,
+    "admittedTags": 218,
+    "manifestBefore": 2257,
+    "manifestAfter": 2258,
+    "manifestUnique": 2258,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Validação JS isolada real; fac-símile e testemunhos externos não colacionados, build integral e navegador/DOM não testados, auditoria atômica pendente. Sem integração."
+}

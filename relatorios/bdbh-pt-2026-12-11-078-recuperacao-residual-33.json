@@ -1,0 +1,161 @@
+{
+  "module": "078",
+  "range": [
+    7761,
+    7780
+  ],
+  "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+  "editorial_base": "2914e3122b1cfd0b28927d9fa451b12d4feac8ce",
+  "prior_census": "fdf0b9e003b3c9bca1801abcd742a7552a660f1d",
+  "method": "Recuperação dos capítulos UXLC do HEAD editorial fixado, incluindo intervalo de oito capítulos. Não constitui colação.",
+  "chapters": [
+    {
+      "path": "scriptures/texts/uxlc-joshua-17.js",
+      "blob": "cbbdb600f5d41f0d04e693aa00860dcbcef88fc7"
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-15.js",
+      "blob": "bd4d65ff523ef6c79bbfbd28d0011e7be2355123"
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-36.js",
+      "blob": "ad1b2a42011edbf092ef052bdd01d4c7a01a48ee"
+    },
+    {
+      "path": "scriptures/texts/uxlc-job-36.js",
+      "blob": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-41.js",
+      "blob": "4ad64753146f293762c334420ef64f3dce68c124"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-42.js",
+      "blob": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-43.js",
+      "blob": "8a9742f5d28be53047cfef6292fbf28e703431d7"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-46.js",
+      "blob": "63d3597af43bb444526dc663532448476e53b0db"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-44.js",
+      "blob": "ccd01799108f13cb406d0ad76d942095ce6a8a6d"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-45.js",
+      "blob": "4354cf561a8316ab26e91fddc3f5207078e461de"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-47.js",
+      "blob": "b6e80641d91dd0cc27ca928b53e177de8c1f0902"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-48.js",
+      "blob": "86ae0521ea23607cf43e4c2064ccc73954d04106"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 7765,
+      "occurrence": 21,
+      "ref": "Ezekiel 41-48",
+      "label": "Ez 41–48",
+      "kind": "biblical",
+      "path": null,
+      "blob": null,
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "chapterEvidence": [
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-41.js",
+          "blob": "4ad64753146f293762c334420ef64f3dce68c124",
+          "chapterVerseCount": 26
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-42.js",
+          "blob": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+          "chapterVerseCount": 20
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-43.js",
+          "blob": "8a9742f5d28be53047cfef6292fbf28e703431d7",
+          "chapterVerseCount": 27
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-44.js",
+          "blob": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+          "chapterVerseCount": 31
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-45.js",
+          "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+          "chapterVerseCount": 25
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-46.js",
+          "blob": "63d3597af43bb444526dc663532448476e53b0db",
+          "chapterVerseCount": 24
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-47.js",
+          "blob": "b6e80641d91dd0cc27ca928b53e177de8c1f0902",
+          "chapterVerseCount": 23
+        },
+        {
+          "path": "scriptures/texts/uxlc-ezekiel-48.js",
+          "blob": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+          "chapterVerseCount": 35
+        }
+      ],
+      "note": "Oito capítulos recuperados; intervalo documental ainda requer colação e validação do destino."
+    },
+    {
+      "ordinal": 7780,
+      "occurrence": 46,
+      "ref": "Joshua 17:10",
+      "label": "17:10",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-joshua-17.js",
+      "blob": "cbbdb600f5d41f0d04e693aa00860dcbcef88fc7",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "נֶ֣גְבָּה לְאֶפְרַ֗יִם וְצָפ֙וֹנָה֙ לִמְנַשֶּׁ֔ה וַיְהִ֥י הַיָּ֖ם גְּבוּל֑וֹ וּבְאָשֵׁר֙ יִפְגְּע֣וּן מִצָּפ֔וֹן וּבְיִשָּׂשכָ֖ר מִמִּזְרָֽח׃"
+    },
+    {
+      "ordinal": 7780,
+      "occurrence": 49,
+      "ref": "Jeremiah 15:11",
+      "label": "Je 15:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-15.js",
+      "blob": "bd4d65ff523ef6c79bbfbd28d0011e7be2355123",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "אָמַ֣ר יְהוָ֔ה אִם־לֹ֥א שֵֽׁרִיתִ֖יךָ לְט֑וֹב אִם־ל֣וֹא ׀ הִפְגַּ֣עְתִּֽי בְךָ֗ בְּעֵ֥ת רָעָ֛ה וּבְעֵ֥ת צָרָ֖ה אֶת־הָאֹיֵֽב׃"
+    },
+    {
+      "ordinal": 7780,
+      "occurrence": 50,
+      "ref": "Jeremiah 36:25",
+      "label": "Je 36:25",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-36.js",
+      "blob": "ad1b2a42011edbf092ef052bdd01d4c7a01a48ee",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְגַם֩ אֶלְנָתָ֨ן וּדְלָיָ֤הוּ וּגְמַרְיָ֙הוּ֙ הִפְגִּ֣עוּ בַמֶּ֔לֶךְ לְבִלְתִּ֥י שְׂרֹ֖ף אֶת־הַמְּגִלָּ֑ה וְלֹ֥א שָׁמַ֖ע אֲלֵיהֶֽם׃"
+    },
+    {
+      "ordinal": 7780,
+      "occurrence": 53,
+      "ref": "Job 36:32",
+      "label": "Jb 36:32",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-job-36.js",
+      "blob": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עַל־כַּפַּ֥יִם כִּסָּה־א֑וֹר וַיְצַ֖ו עָלֶ֣יהָ בְמַפְגִּֽיעַ׃"
+    }
+  ],
+  "errors": []
+}
