@@ -11498,7 +11498,7 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "SUBLOTE_3_RASCUNHOS_PRELIMINARES",
+    "status": "SUBLOTE_3_RECUPERACAO_BIBLICA_CONCLUIDA_COLACAO_PENDENTE",
     "identified": 100,
     "drafts_preliminary": 60,
     "draft_range": [
@@ -11510,11 +11510,11 @@
     "pending_decisions": 60,
     "biblical": {
       "total": 1090,
-      "recovered": 574,
-      "awaiting_recovery": 516,
+      "recovered": 652,
+      "awaiting_recovery": 438,
       "compatible": 370,
       "divergent": 12,
-      "awaiting_collation": 192
+      "awaiting_collation": 270
     },
     "lexical": {
       "total": 24,
@@ -11697,10 +11697,30 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-preliminares.json",
         "sha": "54eeaf55ad7421f75421f59111dc7d307c0a7f28"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-23.json",
+        "sha": "61a0fc91aba7d9f54c6b3e6e066bb86f4ac3516e"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-24.json",
+        "sha": "64169f179d5f31ead00d5e8f96275e3762fe140b"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-25.json",
+        "sha": "40183bec80566d67a4a2e18e0610d109bbe953fb"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-26.json",
+        "sha": "9f2ebe759e158065f0f071c0e4be10bf59c921f7"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-13.json",
+        "sha": "790d6ba2fc1a19a4ac129b9699847c62834d2b5e"
       }
     ],
     "next_actionable_ordinal": 7741,
-    "notes": "Dois sublotes concluídos editorialmente, 31 admissões e 9 retenções. Terceiro sublote: 20 rascunhos preliminares; censo e colação pendentes. Restam 60 decisões.",
+    "notes": "Dois sublotes concluídos: 31 admissões e 9 retenções. Terceiro sublote: 20 rascunhos preliminares, 103/103 ocorrências recuperadas aguardando colação e 5 remissões pendentes; restam 60 decisões.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -12032,18 +12052,19 @@
         7741,
         7760
       ],
-      "status": "RASCUNHOS_PRELIMINARES_SEM_ADMISSAO",
+      "status": "RASCUNHOS_PRELIMINARES_RECUPERACAO_BIBLICA_CONCLUIDA",
       "prepared": 20,
       "draft_path": "relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-preliminares.json",
       "draft_blob": "54eeaf55ad7421f75421f59111dc7d307c0a7f28",
       "markers": 752,
       "protected_blocks": 222,
       "census_counts": {
-        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 25,
-        "RECUPERACAO_PENDENTE": 78,
+        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 103,
         "REMISSAO_LEXICAL_PENDENTE": 5
       },
-      "admitted": 0
+      "admitted": 0,
+      "census": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-13.json",
+      "census_blob": "790d6ba2fc1a19a4ac129b9699847c62834d2b5e"
     }
   }
 }

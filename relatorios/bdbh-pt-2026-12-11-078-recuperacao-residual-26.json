@@ -1,0 +1,207 @@
+{
+  "module": "078",
+  "range": [
+    7741,
+    7760
+  ],
+  "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+  "editorial_base": "4c96e91d203d76d9a68caa803ffa39820e6ea465",
+  "prior_census": "c3cb9621397c7cf8b471b6ae971354cae976b420",
+  "method": "Recuperação dos capítulos UXLC do HEAD editorial fixado, por fetch_file e SHA retornado. Não constitui colação.",
+  "chapters": [
+    {
+      "path": "scriptures/texts/uxlc-judges-13.js",
+      "blob": "2c86826675dfe962bd60a52463b20d0c7d498a7e"
+    },
+    {
+      "path": "scriptures/texts/uxlc-job-33.js",
+      "blob": "cc6e260d82e037639cde4183033e61f61c30a3e8"
+    },
+    {
+      "path": "scriptures/texts/uxlc-2-samuel-21.js",
+      "blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1"
+    },
+    {
+      "path": "scriptures/texts/uxlc-isaiah-19.js",
+      "blob": "a0ba7aec0b97714b5c13b502bf3850a7381a320e"
+    },
+    {
+      "path": "scriptures/texts/uxlc-2-chronicles-33.js",
+      "blob": "5ee1ef1b99c4c42aca8868ef02fb65d8486c79a2"
+    },
+    {
+      "path": "scriptures/texts/uxlc-1-chronicles-5.js",
+      "blob": "19a23b190e1d1371db577ed4cf12dff161714af7"
+    },
+    {
+      "path": "scriptures/texts/uxlc-2-samuel-24.js",
+      "blob": "e31c8cada383c8e56b1194a2cd91ea246dc07ed2"
+    },
+    {
+      "path": "scriptures/texts/uxlc-job-22.js",
+      "blob": "6834d32fb16d4d95a4ae179f13b9463a8290a00e"
+    },
+    {
+      "path": "scriptures/texts/uxlc-exodus-9.js",
+      "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2"
+    },
+    {
+      "path": "scriptures/texts/uxlc-zephaniah-3.js",
+      "blob": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03"
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-35.js",
+      "blob": "459099332b9af2bd5c76f44d8ce047ceff67f09b"
+    },
+    {
+      "path": "scriptures/texts/uxlc-jeremiah-33.js",
+      "blob": "d56eec768163b5865ae705434abf5bc135cc645a"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 7755,
+      "occurrence": 4,
+      "ref": "Judges 13:8",
+      "label": "Ju 13:8",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-judges-13.js",
+      "blob": "2c86826675dfe962bd60a52463b20d0c7d498a7e",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיֶּעְתַּ֥ר מָנ֛וֹחַ אֶל־יְהוָ֖ה וַיֹּאמַ֑ר בִּ֣י אֲדוֹנָ֔י אִ֣ישׁ הָאֱלֹהִ֞ים אֲשֶׁ֣ר שָׁלַ֗חְתָּ יָבוֹא־נָ֥א עוֹד֙ אֵלֵ֔ינוּ וְיוֹרֵ֕נוּ מַֽה־נַּעֲשֶׂ֖ה לַנַּ֥עַר הַיּוּלָּֽד׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 5,
+      "ref": "Job 33:26",
+      "label": "Jb 33:26",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-job-33.js",
+      "blob": "cc6e260d82e037639cde4183033e61f61c30a3e8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "יֶעְתַּ֤ר אֶל־אֱל֨וֹהַּ ׀ וַיִּרְצֵ֗הוּ וַיַּ֣רְא פָּ֭נָיו בִּתְרוּעָ֑ה וַיָּ֥שֶׁב לֶ֝אֱנ֗וֹשׁ צִדְקָתֽוֹ׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 6,
+      "ref": "Isaiah 19:22",
+      "label": "Is 19:22",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-19.js",
+      "blob": "a0ba7aec0b97714b5c13b502bf3850a7381a320e",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְנָגַ֧ף יְהוָ֛ה אֶת־מִצְרַ֖יִם נָגֹ֣ף וְרָפ֑וֹא וְשָׁ֙בוּ֙ עַד־יְהוָ֔ה וְנֶעְתַּ֥ר לָהֶ֖ם וּרְפָאָֽם׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 8,
+      "ref": "II Chronicles 33:13",
+      "label": "2 Ch 33:13",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-chronicles-33.js",
+      "blob": "5ee1ef1b99c4c42aca8868ef02fb65d8486c79a2",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיִּתְפַּלֵּ֣ל אֵלָ֗יו וַיֵּעָ֤תֶר לוֹ֙ וַיִּשְׁמַ֣ע תְּחִנָּת֔וֹ וַיְשִׁיבֵ֥הוּ יְרוּשָׁלַ֖͏ִם לְמַלְכוּת֑וֹ וַיֵּ֣דַע מְנַשֶּׁ֔ה כִּ֥י יְהוָ֖ה ה֥וּא הָֽאֱלֹהִֽים׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 10,
+      "ref": "II Samuel 21:14",
+      "label": "2 S 21:14",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-samuel-21.js",
+      "blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיִּקְבְּר֣וּ אֶת־עַצְמוֹת־שָׁא֣וּל וִיהוֹנָֽתָן־בְּ֠נוֹ בְּאֶ֨רֶץ בִּנְיָמִ֜ן בְּצֵלָ֗ע בְּקֶ֙בֶר֙ קִ֣ישׁ אָבִ֔יו וַֽיַּעֲשׂ֔וּ כֹּ֥ל אֲשֶׁר־צִוָּ֖ה הַמֶּ֑לֶךְ וַיֵּעָתֵ֧ר אֱלֹהִ֛ים לָאָ֖רֶץ אַֽחֲרֵי־כֵֽן׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 11,
+      "ref": "II Samuel 24:25",
+      "label": "24:25",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-samuel-24.js",
+      "blob": "e31c8cada383c8e56b1194a2cd91ea246dc07ed2",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיִּבֶן֩ שָׁ֨ם דָּוִ֤ד מִזְבֵּ֙חַ֙ לַֽיהוָ֔ה וַיַּ֥עַל עֹל֖וֹת וּשְׁלָמִ֑ים וַיֵּעָתֵ֤ר יְהוָה֙ לָאָ֔רֶץ וַתֵּעָצַ֥ר הַמַּגֵּפָ֖ה מֵעַ֥ל יִשְׂרָאֵֽל׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 12,
+      "ref": "I Chronicles 5:20",
+      "label": "1 Ch 5:20",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-chronicles-5.js",
+      "blob": "19a23b190e1d1371db577ed4cf12dff161714af7",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיֵּעָזְר֣וּ עֲלֵיהֶ֔ם וַיִּנָּתְנ֤וּ בְיָדָם֙ הַֽהַגְרִיאִ֔ים וְכֹ֖ל שֶׁ֣עִמָּהֶ֑ם כִּ֠י לֵאלֹהִ֤ים זָעֲקוּ֙ בַּמִּלְחָמָ֔ה וְנַעְתּ֥וֹר לָהֶ֖ם כִּי־בָ֥טְחוּ בֽוֹ׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 13,
+      "ref": "II Chronicles 33:19",
+      "label": "2 Ch 33:19",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-chronicles-33.js",
+      "blob": "5ee1ef1b99c4c42aca8868ef02fb65d8486c79a2",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּתְפִלָּת֣וֹ וְהֵֽעָתֶר־לוֹ֮ וְכָל־חַטָּאת֣וֹ וּמַעְלוֹ֒ וְהַמְּקֹמ֗וֹת אֲשֶׁר֩ בָּנָ֨ה בָהֶ֤ם בָּמוֹת֙ וְהֶעֱמִיד֙ הָאֲשֵׁרִ֣ים וְהַפְּסִלִ֔ים לִפְנֵ֖י הִכָּנְע֑וֹ הִנָּ֣ם כְּתוּבִ֔ים עַ֖ל דִּבְרֵ֥י חוֹזָֽי׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 15,
+      "ref": "Job 22:27",
+      "label": "Jb 22:27",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-job-22.js",
+      "blob": "6834d32fb16d4d95a4ae179f13b9463a8290a00e",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "תַּעְתִּ֣יר אֵ֭לָיו וְיִשְׁמָעֶ֑ךָּ וּנְדָרֶ֥יךָ תְשַׁלֵּֽם׃"
+    },
+    {
+      "ordinal": 7755,
+      "occurrence": 17,
+      "ref": "Exodus 9:28",
+      "label": "9:28",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-9.js",
+      "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "הַעְתִּ֙ירוּ֙ אֶל־יְהוָ֔ה וְרַ֕ב מִֽהְיֹ֛ת קֹלֹ֥ת אֱלֹהִ֖ים וּבָרָ֑ד וַאֲשַׁלְּחָ֣ה אֶתְכֶ֔ם וְלֹ֥א תֹסִפ֖וּן לַעֲמֹֽד׃"
+    },
+    {
+      "ordinal": 7756,
+      "occurrence": 1,
+      "ref": "Zephaniah 3:10",
+      "label": "Zp 3:10",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-zephaniah-3.js",
+      "blob": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "מֵעֵ֖בֶר לְנַֽהֲרֵי־כ֑וּשׁ עֲתָרַי֙ בַּת־פוּצַ֔י יוֹבִל֖וּן מִנְחָתִֽי׃"
+    },
+    {
+      "ordinal": 7757,
+      "occurrence": 2,
+      "ref": "Ezekiel 35:13",
+      "label": "Ez 35:13",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-35.js",
+      "blob": "459099332b9af2bd5c76f44d8ce047ceff67f09b",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַתַּגְדִּ֤ילוּ עָלַי֙ בְּפִיכֶ֔ם וְהַעְתַּרְתֶּ֥ם עָלַ֖י דִּבְרֵיכֶ֑ם אֲנִ֖י שָׁמָֽעְתִּי׃"
+    },
+    {
+      "ordinal": 7758,
+      "occurrence": 1,
+      "ref": "Jeremiah 33:6",
+      "label": "Je 33:6",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-jeremiah-33.js",
+      "blob": "d56eec768163b5865ae705434abf5bc135cc645a",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "הִנְנִ֧י מַעֲלֶה־לָּ֛הּ אֲרֻכָ֥ה וּמַרְפֵּ֖א וּרְפָאתִ֑ים וְגִלֵּיתִ֣י לָהֶ֔ם עֲתֶ֥רֶת שָׁל֖וֹם וֶאֱמֶֽת׃"
+    }
+  ],
+  "errors": []
+}
