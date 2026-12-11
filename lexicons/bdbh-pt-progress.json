@@ -39,7 +39,7 @@
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_079_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
+  "last_round_status": "MODULO_080_INVENTARIADO",
   "registered_translation_records": 7353,
   "editorially_collated": 7353,
   "validated_statically": 7353,
@@ -13648,5 +13648,38 @@
       "aliasError": null,
       "certification_report": "relatorios/bdbh-pt-2026-12-11-certificacao-vercel-079.md"
     }
+  },
+  "partial_module_080": {
+    "module": "080",
+    "range": [
+      7901,
+      8000
+    ],
+    "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+    "parent_head": "3bbb6b1fd13ddc508ebd417d122ce8c2961ca91f",
+    "status": "INVENTARIO_CONCLUIDO_TRADUCAO_PENDENTE",
+    "identified": 100,
+    "drafts_preliminary": 0,
+    "admitted": 0,
+    "held": 0,
+    "pending_decisions": 100,
+    "next_actionable_ordinal": 7901,
+    "biblical": {
+      "total": 1708,
+      "recovered": 0,
+      "awaiting_recovery": 1708,
+      "compatible": 0,
+      "divergent": 0,
+      "awaiting_collation": 0
+    },
+    "lexical": {
+      "total": 89,
+      "compatible": 0,
+      "divergent": 0,
+      "pending": 89
+    },
+    "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
+    "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
+    "limits": "Inventário documental de âncoras; tradução, recuperação, colação, decisão, regressão, integração e deployment 080 pendentes."
   }
 }
