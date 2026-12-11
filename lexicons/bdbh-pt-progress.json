@@ -11498,12 +11498,12 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "SUBLOTE_2_CONCLUIDO_COM_RETENCOES",
+    "status": "SUBLOTE_3_RASCUNHOS_PRELIMINARES",
     "identified": 100,
-    "drafts_preliminary": 40,
+    "drafts_preliminary": 60,
     "draft_range": [
       7701,
-      7740
+      7760
     ],
     "admitted": 31,
     "held": 9,
@@ -11693,10 +11693,14 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07721-07740-admissao-final.json",
         "sha": "a597a69e5968c9df2bbbb640af75b7ffc7368242"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-preliminares.json",
+        "sha": "54eeaf55ad7421f75421f59111dc7d307c0a7f28"
       }
     ],
     "next_actionable_ordinal": 7741,
-    "notes": "Dois sublotes concluídos editorialmente, 31 admissões e 9 retenções. Restam 60 ordinais; censo global não concluído.",
+    "notes": "Dois sublotes concluídos editorialmente, 31 admissões e 9 retenções. Terceiro sublote: 20 rascunhos preliminares; censo e colação pendentes. Restam 60 decisões.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -12022,6 +12026,24 @@
       "lexical_expected": 3,
       "lexical_located": 3,
       "lexical_compatible": 3
+    },
+    "third_sublot_preparation": {
+      "range": [
+        7741,
+        7760
+      ],
+      "status": "RASCUNHOS_PRELIMINARES_SEM_ADMISSAO",
+      "prepared": 20,
+      "draft_path": "relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-preliminares.json",
+      "draft_blob": "54eeaf55ad7421f75421f59111dc7d307c0a7f28",
+      "markers": 752,
+      "protected_blocks": 222,
+      "census_counts": {
+        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 25,
+        "RECUPERACAO_PENDENTE": 78,
+        "REMISSAO_LEXICAL_PENDENTE": 5
+      },
+      "admitted": 0
     }
   }
 }
