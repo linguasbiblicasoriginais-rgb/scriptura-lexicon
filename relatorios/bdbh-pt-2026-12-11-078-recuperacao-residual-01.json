@@ -1,0 +1,928 @@
+{
+  "module": "078",
+  "base_inventory": "8eac21497222241d60f4ccd4cf52899a07555607",
+  "selected": [
+    {
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "n": 12,
+      "first": 7
+    },
+    {
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "n": 12,
+      "first": 6
+    },
+    {
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "n": 6,
+      "first": 6
+    },
+    {
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "n": 8,
+      "first": 5
+    },
+    {
+      "path": "scriptures/texts/uxlc-numbers-28.js",
+      "blob": "e35eac2d21ceef0157e2981186f312e6623a2888",
+      "n": 5,
+      "first": 5
+    },
+    {
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "n": 5,
+      "first": 5
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-22.js",
+      "blob": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "n": 5,
+      "first": 5
+    },
+    {
+      "path": "scriptures/texts/uxlc-ezekiel-45.js",
+      "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+      "n": 6,
+      "first": 4
+    },
+    {
+      "path": "scriptures/texts/uxlc-exodus-36.js",
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "n": 6,
+      "first": 4
+    },
+    {
+      "path": "scriptures/texts/uxlc-nehemiah-10.js",
+      "blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+      "n": 4,
+      "first": 4
+    },
+    {
+      "path": "scriptures/texts/uxlc-amos-4.js",
+      "blob": "a5cba399a3447e54cb70a30167060a2b869fd822",
+      "n": 4,
+      "first": 4
+    },
+    {
+      "path": "scriptures/texts/uxlc-joshua-8.js",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "n": 4,
+      "first": 4
+    }
+  ],
+  "recovered_chapters": 12,
+  "records": [
+    {
+      "ordinal": 7702,
+      "occurrence": 5,
+      "ref": "Ezekiel 45:1",
+      "label": "Ez 45:1",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-45.js",
+      "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּבְהַפִּֽילְכֶ֨ם אֶת־הָאָ֜רֶץ בְּנַחֲלָ֗ה תָּרִימוּ֩ תְרוּמָ֨ה לַיהוָ֥ה ׀ קֹדֶשׁ֮ מִן־הָאָרֶץ֒ אֹ֗רֶךְ חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ אֹ֔רֶךְ וְרֹ֖חַב עֲשָׂ֣רָה אָ֑לֶף קֹדֶשׁ־ה֥וּא בְכָל־גְּבוּלָ֖הּ סָבִֽיב׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 7,
+      "ref": "Exodus 36:23",
+      "label": "Ex 36:23",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-36.js",
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיַּ֥עַשׂ אֶת־הַקְּרָשִׁ֖ים לַמִּשְׁכָּ֑ן עֶשְׂרִ֣ים קְרָשִׁ֔ים לִפְאַ֖ת נֶ֥גֶב תֵּימָֽנָה׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 8,
+      "ref": "Exodus 36:24",
+      "label": "24",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-36.js",
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאַרְבָּעִים֙ אַדְנֵי־כֶ֔סֶף עָשָׂ֕ה תַּ֖חַת עֶשְׂרִ֣ים הַקְּרָשִׁ֑ים שְׁנֵ֨י אֲדָנִ֜ים תַּֽחַת־הַקֶּ֤רֶשׁ הָאֶחָד֙ לִשְׁתֵּ֣י יְדֹתָ֔יו וּשְׁנֵ֧י אֲדָנִ֛ים תַּֽחַת־הַקֶּ֥רֶשׁ הָאֶחָ֖ד לִשְׁתֵּ֥י יְדֹתָֽיו׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 9,
+      "ref": "Exodus 36:25",
+      "label": "25",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-36.js",
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּלְצֶ֧לַע הַמִּשְׁכָּ֛ן הַשֵּׁנִ֖ית לִפְאַ֣ת צָפ֑וֹן עָשָׂ֖ה עֶשְׂרִ֥ים קְרָשִֽׁים׃"
+    },
+    {
+      "ordinal": 7702,
+      "occurrence": 28,
+      "ref": "Exodus 36:9",
+      "label": "36:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-36.js",
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "אֹ֜רֶךְ הַיְרִיעָ֣ה הָֽאַחַ֗ת שְׁמֹנֶ֤ה וְעֶשְׂרִים֙ בָּֽאַמָּ֔ה וְרֹ֙חַב֙ אַרְבַּ֣ע בָּֽאַמָּ֔ה הַיְרִיעָ֖ה הָאֶחָ֑ת מִדָּ֥ה אַחַ֖ת לְכָל־הַיְרִיעֹֽת׃"
+    },
+    {
+      "ordinal": 7703,
+      "occurrence": 17,
+      "ref": "Numbers 28:5",
+      "label": "Nu 28:5",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-28.js",
+      "blob": "e35eac2d21ceef0157e2981186f312e6623a2888",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַעֲשִׂירִ֧ית הָאֵיפָ֛ה סֹ֖לֶת לְמִנְחָ֑ה בְּלוּלָ֛ה בְּשֶׁ֥מֶן כָּתִ֖ית רְבִיעִ֥ת הַהִֽין׃"
+    },
+    {
+      "ordinal": 7703,
+      "occurrence": 19,
+      "ref": "Leviticus 5:11",
+      "label": "Lv 5:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִם־לֹא֩ תַשִּׂ֨יג יָד֜וֹ לִשְׁתֵּ֣י תֹרִ֗ים אוֹ֮ לִשְׁנֵ֣י בְנֵי־יוֹנָה֒ וְהֵבִ֨יא אֶת־קָרְבָּנ֜וֹ אֲשֶׁ֣ר חָטָ֗א עֲשִׂירִ֧ת הָאֵפָ֛ה סֹ֖לֶת לְחַטָּ֑את לֹא־יָשִׂ֨ים עָלֶ֜יהָ שֶׁ֗מֶן וְלֹא־יִתֵּ֤ן עָלֶ֙יהָ֙ לְבֹנָ֔ה כִּ֥י חַטָּ֖את הִֽיא׃"
+    },
+    {
+      "ordinal": 7703,
+      "occurrence": 22,
+      "ref": "Ezekiel 45:11",
+      "label": "Ez 45:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-45.js",
+      "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "הָאֵיפָ֣ה וְהַבַּ֗ת תֹּ֤כֶן אֶחָד֙ יִֽהְיֶ֔ה לָשֵׂ֕את מַעְשַׂ֥ר הַחֹ֖מֶר הַבָּ֑ת וַעֲשִׂירִ֤ת הַחֹ֙מֶר֙ הָֽאֵיפָ֔ה אֶל־הַחֹ֖מֶר יִהְיֶ֥ה מַתְכֻּנְתּֽוֹ׃"
+    },
+    {
+      "ordinal": 7703,
+      "occurrence": 23,
+      "ref": "Leviticus 27:32",
+      "label": "Lv 27:32",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְכָל־מַעְשַׂ֤ר בָּקָר֙ וָצֹ֔אן כֹּ֥ל אֲשֶׁר־יַעֲבֹ֖ר תַּ֣חַת הַשָּׁ֑בֶט הֽ͏ָעֲשִׂירִ֕י יִֽהְיֶה־קֹּ֖דֶשׁ לַֽיהוָֽה׃"
+    },
+    {
+      "ordinal": 7704,
+      "occurrence": 3,
+      "ref": "Numbers 28:5",
+      "label": "28:5",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-28.js",
+      "blob": "e35eac2d21ceef0157e2981186f312e6623a2888",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַעֲשִׂירִ֧ית הָאֵיפָ֛ה סֹ֖לֶת לְמִנְחָ֑ה בְּלוּלָ֛ה בְּשֶׁ֥מֶן כָּתִ֖ית רְבִיעִ֥ת הַהִֽין׃"
+    },
+    {
+      "ordinal": 7704,
+      "occurrence": 6,
+      "ref": "Numbers 28:13",
+      "label": "Nu 28:13",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-28.js",
+      "blob": "e35eac2d21ceef0157e2981186f312e6623a2888",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְעִשָּׂרֹ֣ן עִשָּׂר֗וֹן סֹ֤לֶת מִנְחָה֙ בְּלוּלָ֣ה בַשֶּׁ֔מֶן לַכֶּ֖בֶשׂ הָאֶחָ֑ד עֹלָה֙ רֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֖ה לַיהוָֽה׃"
+    },
+    {
+      "ordinal": 7704,
+      "occurrence": 7,
+      "ref": "Numbers 28:9",
+      "label": "Nu 28:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-28.js",
+      "blob": "e35eac2d21ceef0157e2981186f312e6623a2888",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּבְיוֹם֙ הַשַּׁבָּ֔ת שְׁנֵֽי־כְבָשִׂ֥ים בְּנֵֽי־שָׁנָ֖ה תְּמִימִ֑ם וּשְׁנֵ֣י עֶשְׂרֹנִ֗ים סֹ֧לֶת מִנְחָ֛ה בְּלוּלָ֥ה בַשֶּׁ֖מֶן וְנִסְכּֽוֹ׃"
+    },
+    {
+      "ordinal": 7704,
+      "occurrence": 12,
+      "ref": "Numbers 28:13",
+      "label": "28:13",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-28.js",
+      "blob": "e35eac2d21ceef0157e2981186f312e6623a2888",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְעִשָּׂרֹ֣ן עִשָּׂר֗וֹן סֹ֤לֶת מִנְחָה֙ בְּלוּלָ֣ה בַשֶּׁ֔מֶן לַכֶּ֖בֶשׂ הָאֶחָ֑ד עֹלָה֙ רֵ֣יחַ נִיחֹ֔חַ אִשֶּׁ֖ה לַיהוָֽה׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 1,
+      "ref": "Numbers 18:28",
+      "label": "Nu 18:28",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כֵּ֣ן תָּרִ֤ימוּ גַם־אַתֶּם֙ תְּרוּמַ֣ת יְהוָ֔ה מִכֹּל֙ מַעְשְׂרֹ֣תֵיכֶ֔ם אֲשֶׁ֣ר תִּקְח֔וּ מֵאֵ֖ת בְּנֵ֣י יִשְׂרָאֵ֑ל וּנְתַתֶּ֤ם מִמֶּ֙נּוּ֙ אֶת־תְּרוּמַ֣ת יְהוָ֔ה לְאַהֲרֹ֖ן הַכֹּהֵֽן׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 2,
+      "ref": "Numbers 18:26",
+      "label": "Nu 18:26",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאֶל־הַלְוִיִּ֣ם תְּדַבֵּר֮ וְאָמַרְתָּ֣ אֲלֵהֶם֒ כִּֽי־תִ֠קְחוּ מֵאֵ֨ת בְּנֵֽי־יִשְׂרָאֵ֜ל אֶת־הַֽמַּעֲשֵׂ֗ר אֲשֶׁ֨ר נָתַ֧תִּי לָכֶ֛ם מֵאִתָּ֖ם בְּנַחֲלַתְכֶ֑ם וַהֲרֵמֹתֶ֤ם מִמֶּ֙נּוּ֙ תְּרוּמַ֣ת יְהוָ֔ה מַעֲשֵׂ֖ר מִן־הַֽמַּעֲשֵֽׂר׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 3,
+      "ref": "Leviticus 27:30",
+      "label": "Lv 27:30",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְכָל־מַעְשַׂ֨ר הָאָ֜רֶץ מִזֶּ֤רַע הָאָ֙רֶץ֙ מִפְּרִ֣י הָעֵ֔ץ לַיהוָ֖ה ה֑וּא קֹ֖דֶשׁ לַֽיהוָֽה׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 4,
+      "ref": "Nehemiah 10:39",
+      "label": "Ne 10:39",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-nehemiah-10.js",
+      "blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהָיָ֨ה הַכֹּהֵ֧ן בֶּֽן־אַהֲרֹ֛ן עִם־הַלְוִיִּ֖ם בַּעְשֵׂ֣ר הַלְוִיִּ֑ם וְהַלְוִיִּ֞ם יַעֲל֨וּ אֶת־מַעֲשַׂ֤ר הַֽמַּעֲשֵׂר֙ לְבֵ֣ית אֱלֹהֵ֔ינוּ אֶל־הַלְּשָׁכ֖וֹת לְבֵ֥ית הָאוֹצָֽר׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 5,
+      "ref": "Leviticus 27:31",
+      "label": "Lv 27:31",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִם־גָּאֹ֥ל יִגְאַ֛ל אִ֖ישׁ מִמַּֽעַשְׂר֑וֹ חֲמִשִׁית֖וֹ יֹסֵ֥ף עָלָֽיו׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 7,
+      "ref": "Amos 4:4",
+      "label": "Am 4:4",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-amos-4.js",
+      "blob": "a5cba399a3447e54cb70a30167060a2b869fd822",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "בֹּ֤אוּ בֵֽית־אֵל֙ וּפִשְׁע֔וּ הַגִּלְגָּ֖ל הַרְבּ֣וּ לִפְשֹׁ֑עַ וְהָבִ֤יאוּ לַבֹּ֙קֶר֙ זִבְחֵיכֶ֔ם לִשְׁלֹ֥שֶׁת יָמִ֖ים מַעְשְׂרֹֽתֵיכֶֽם׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 8,
+      "ref": "Ezekiel 45:11",
+      "label": "Ez 45:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-45.js",
+      "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "הָאֵיפָ֣ה וְהַבַּ֗ת תֹּ֤כֶן אֶחָד֙ יִֽהְיֶ֔ה לָשֵׂ֕את מַעְשַׂ֥ר הַחֹ֖מֶר הַבָּ֑ת וַעֲשִׂירִ֤ת הַחֹ֙מֶר֙ הָֽאֵיפָ֔ה אֶל־הַחֹ֖מֶר יִהְיֶ֥ה מַתְכֻּנְתּֽוֹ׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 9,
+      "ref": "Ezekiel 45:14",
+      "label": "14",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-45.js",
+      "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְחֹ֨ק הַשֶּׁ֜מֶן הַבַּ֣ת הַשֶּׁ֗מֶן מַעְשַׂ֤ר הַבַּת֙ מִן־הַכֹּ֔ר עֲשֶׂ֥רֶת הַבַּתִּ֖ים חֹ֑מֶר כִּֽי־עֲשֶׂ֥רֶת הַבַּתִּ֖ים חֹֽמֶר׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 11,
+      "ref": "Numbers 18:26",
+      "label": "Nu 18:26",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאֶל־הַלְוִיִּ֣ם תְּדַבֵּר֮ וְאָמַרְתָּ֣ אֲלֵהֶם֒ כִּֽי־תִ֠קְחוּ מֵאֵ֨ת בְּנֵֽי־יִשְׂרָאֵ֜ל אֶת־הַֽמַּעֲשֵׂ֗ר אֲשֶׁ֨ר נָתַ֧תִּי לָכֶ֛ם מֵאִתָּ֖ם בְּנַחֲלַתְכֶ֑ם וַהֲרֵמֹתֶ֤ם מִמֶּ֙נּוּ֙ תְּרוּמַ֣ת יְהוָ֔ה מַעֲשֵׂ֖ר מִן־הַֽמַּעֲשֵֽׂר׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 16,
+      "ref": "Leviticus 27:30",
+      "label": "Lv 27:30",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְכָל־מַעְשַׂ֨ר הָאָ֜רֶץ מִזֶּ֤רַע הָאָ֙רֶץ֙ מִפְּרִ֣י הָעֵ֔ץ לַיהוָ֖ה ה֑וּא קֹ֖דֶשׁ לַֽיהוָֽה׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 17,
+      "ref": "Leviticus 27:32",
+      "label": "32",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְכָל־מַעְשַׂ֤ר בָּקָר֙ וָצֹ֔אן כֹּ֥ל אֲשֶׁר־יַעֲבֹ֖ר תַּ֣חַת הַשָּׁ֑בֶט הֽ͏ָעֲשִׂירִ֕י יִֽהְיֶה־קֹּ֖דֶשׁ לַֽיהוָֽה׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 20,
+      "ref": "Nehemiah 10:38",
+      "label": "Ne 10:38",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-nehemiah-10.js",
+      "blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאֶת־רֵאשִׁ֣ית עֲרִיסֹתֵ֣ינוּ וּ֠תְרוּמֹתֵינוּ וּפְרִ֨י כָל־עֵ֜ץ תִּיר֣וֹשׁ וְיִצְהָ֗ר נָבִ֤יא לַכֹּהֲנִים֙ אֶל־לִשְׁכ֣וֹת בֵּית־אֱלֹהֵ֔ינוּ וּמַעְשַׂ֥ר אַדְמָתֵ֖נוּ לַלְוִיִּ֑ם וְהֵם֙ הַלְוִיִּ֔ם הַֽמְעַשְּׂרִ֔ים בְּכֹ֖ל עָרֵ֥י עֲבֹדָתֵֽנוּ׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 21,
+      "ref": "Nehemiah 10:39",
+      "label": "39",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-nehemiah-10.js",
+      "blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהָיָ֨ה הַכֹּהֵ֧ן בֶּֽן־אַהֲרֹ֛ן עִם־הַלְוִיִּ֖ם בַּעְשֵׂ֣ר הַלְוִיִּ֑ם וְהַלְוִיִּ֞ם יַעֲל֨וּ אֶת־מַעֲשַׂ֤ר הַֽמַּעֲשֵׂר֙ לְבֵ֣ית אֱלֹהֵ֔ינוּ אֶל־הַלְּשָׁכ֖וֹת לְבֵ֥ית הָאוֹצָֽר׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 24,
+      "ref": "Numbers 18:21",
+      "label": "Nu 18:21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְלִבְנֵ֣י לֵוִ֔י הִנֵּ֥ה נָתַ֛תִּי כָּל־מֽ͏ַעֲשֵׂ֥ר בְּיִשְׂרָאֵ֖ל לְנַחֲלָ֑ה חֵ֤לֶף עֲבֹֽדָתָם֙ אֲשֶׁר־הֵ֣ם עֹֽבְדִ֔ים אֶת־עֲבֹדַ֖ת אֹ֥הֶל מוֹעֵֽד׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 25,
+      "ref": "Numbers 18:26",
+      "label": "26",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאֶל־הַלְוִיִּ֣ם תְּדַבֵּר֮ וְאָמַרְתָּ֣ אֲלֵהֶם֒ כִּֽי־תִ֠קְחוּ מֵאֵ֨ת בְּנֵֽי־יִשְׂרָאֵ֜ל אֶת־הַֽמַּעֲשֵׂ֗ר אֲשֶׁ֨ר נָתַ֧תִּי לָכֶ֛ם מֵאִתָּ֖ם בְּנַחֲלַתְכֶ֑ם וַהֲרֵמֹתֶ֤ם מִמֶּ֙נּוּ֙ תְּרוּמַ֣ת יְהוָ֔ה מַעֲשֵׂ֖ר מִן־הַֽמַּעֲשֵֽׂר׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 29,
+      "ref": "Nehemiah 10:39",
+      "label": "Ne 10:39",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-nehemiah-10.js",
+      "blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהָיָ֨ה הַכֹּהֵ֧ן בֶּֽן־אַהֲרֹ֛ן עִם־הַלְוִיִּ֖ם בַּעְשֵׂ֣ר הַלְוִיִּ֑ם וְהַלְוִיִּ֞ם יַעֲל֨וּ אֶת־מַעֲשַׂ֤ר הַֽמַּעֲשֵׂר֙ לְבֵ֣ית אֱלֹהֵ֔ינוּ אֶל־הַלְּשָׁכ֖וֹת לְבֵ֥ית הָאוֹצָֽר׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 32,
+      "ref": "Amos 4:4",
+      "label": "Am 4:4",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-amos-4.js",
+      "blob": "a5cba399a3447e54cb70a30167060a2b869fd822",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "בֹּ֤אוּ בֵֽית־אֵל֙ וּפִשְׁע֔וּ הַגִּלְגָּ֖ל הַרְבּ֣וּ לִפְשֹׁ֑עַ וְהָבִ֤יאוּ לַבֹּ֙קֶר֙ זִבְחֵיכֶ֔ם לִשְׁלֹ֥שֶׁת יָמִ֖ים מַעְשְׂרֹֽתֵיכֶֽם׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 35,
+      "ref": "Leviticus 27:31",
+      "label": "Lv 27:31",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִם־גָּאֹ֥ל יִגְאַ֛ל אִ֖ישׁ מִמַּֽעַשְׂר֑וֹ חֲמִשִׁית֖וֹ יֹסֵ֥ף עָלָֽיו׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 36,
+      "ref": "Numbers 18:24",
+      "label": "Nu 18:24",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כִּ֞י אֶת־מַעְשַׂ֣ר בְּנֵֽי־יִשְׂרָאֵ֗ל אֲשֶׁ֨ר יָרִ֤ימוּ לֽ͏ַיהוָה֙ תְּרוּמָ֔ה נָתַ֥תִּי לַלְוִיִּ֖ם לְנַחֲלָ֑ה עַל־כֵּן֙ אָמַ֣רְתִּי לָהֶ֔ם בְּתוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לֹ֥א יִנְחֲל֖וּ נַחֲלָֽה׃"
+    },
+    {
+      "ordinal": 7705,
+      "occurrence": 37,
+      "ref": "Numbers 18:28",
+      "label": "28",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כֵּ֣ן תָּרִ֤ימוּ גַם־אַתֶּם֙ תְּרוּמַ֣ת יְהוָ֔ה מִכֹּל֙ מַעְשְׂרֹ֣תֵיכֶ֔ם אֲשֶׁ֣ר תִּקְח֔וּ מֵאֵ֖ת בְּנֵ֣י יִשְׂרָאֵ֑ל וּנְתַתֶּ֤ם מִמֶּ֙נּוּ֙ אֶת־תְּרוּמַ֣ת יְהוָ֔ה לְאַהֲרֹ֖ן הַכֹּהֵֽן׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 1,
+      "ref": "Exodus 19:18",
+      "label": "Ex 19:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהַ֤ר סִינַי֙ עָשַׁ֣ן כֻּלּ֔וֹ מִ֠פְּנֵי אֲשֶׁ֨ר יָרַ֥ד עָלָ֛יו יְהוָ֖ה בָּאֵ֑שׁ וַיַּ֤עַל עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן הַכִּבְשָׁ֔ן וַיֶּחֱרַ֥ד כָּל־הָהָ֖ר מְאֹֽד׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 3,
+      "ref": "Joshua 8:20",
+      "label": "Jos 8:20",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-joshua-8.js",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיִּפְנ֣וּ אַנְשֵׁי֩ הָעַ֨י אַחֲרֵיהֶ֜ם וַיִּרְא֗וּ וְהִנֵּ֨ה עָלָ֜ה עֲשַׁ֤ן הָעִיר֙ הַשָּׁמַ֔יְמָה וְלֹא־הָיָ֨ה בָהֶ֥ם יָדַ֛יִם לָנ֖וּס הֵ֣נָּה וָהֵ֑נָּה וְהָעָם֙ הַנָּ֣ס הַמִּדְבָּ֔ר נֶהְפַּ֖ךְ אֶל־הָרוֹדֵֽף׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 4,
+      "ref": "Joshua 8:21",
+      "label": "21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-joshua-8.js",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וִיהוֹשֻׁ֨עַ וְכָֽל־יִשְׂרָאֵ֜ל רָא֗וּ כִּֽי־לָכַ֤ד הָֽאֹרֵב֙ אֶת־הָעִ֔יר וְכִ֥י עָלָ֖ה עֲשַׁ֣ן הָעִ֑יר וַיָּשֻׁ֕בוּ וַיַּכּ֖וּ אֶת־אַנְשֵׁ֥י הָעָֽי׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 5,
+      "ref": "Exodus 19:18",
+      "label": "Ex 19:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהַ֤ר סִינַי֙ עָשַׁ֣ן כֻּלּ֔וֹ מִ֠פְּנֵי אֲשֶׁ֨ר יָרַ֥ד עָלָ֛יו יְהוָ֖ה בָּאֵ֑שׁ וַיַּ֤עַל עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן הַכִּבְשָׁ֔ן וַיֶּחֱרַ֥ד כָּל־הָהָ֖ר מְאֹֽד׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 6,
+      "ref": "Exodus 19:18",
+      "label": "Ex 19:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהַ֤ר סִינַי֙ עָשַׁ֣ן כֻּלּ֔וֹ מִ֠פְּנֵי אֲשֶׁ֨ר יָרַ֥ד עָלָ֛יו יְהוָ֖ה בָּאֵ֑שׁ וַיַּ֤עַל עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן הַכִּבְשָׁ֔ן וַיֶּחֱרַ֥ד כָּל־הָהָ֖ר מְאֹֽד׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 8,
+      "ref": "Joshua 8:20",
+      "label": "Jos 8:20",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-joshua-8.js",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיִּפְנ֣וּ אַנְשֵׁי֩ הָעַ֨י אַחֲרֵיהֶ֜ם וַיִּרְא֗וּ וְהִנֵּ֨ה עָלָ֜ה עֲשַׁ֤ן הָעִיר֙ הַשָּׁמַ֔יְמָה וְלֹא־הָיָ֨ה בָהֶ֥ם יָדַ֛יִם לָנ֖וּס הֵ֣נָּה וָהֵ֑נָּה וְהָעָם֙ הַנָּ֣ס הַמִּדְבָּ֔ר נֶהְפַּ֖ךְ אֶל־הָרוֹדֵֽף׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 9,
+      "ref": "Joshua 8:21",
+      "label": "21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-joshua-8.js",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וִיהוֹשֻׁ֨עַ וְכָֽל־יִשְׂרָאֵ֜ל רָא֗וּ כִּֽי־לָכַ֤ד הָֽאֹרֵב֙ אֶת־הָעִ֔יר וְכִ֥י עָלָ֖ה עֲשַׁ֣ן הָעִ֑יר וַיָּשֻׁ֕בוּ וַיַּכּ֖וּ אֶת־אַנְשֵׁ֥י הָעָֽי׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 25,
+      "ref": "Exodus 19:18",
+      "label": "Ex 19:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהַ֤ר סִינַי֙ עָשַׁ֣ן כֻּלּ֔וֹ מִ֠פְּנֵי אֲשֶׁ֨ר יָרַ֥ד עָלָ֛יו יְהוָ֖ה בָּאֵ֑שׁ וַיַּ֤עַל עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן הַכִּבְשָׁ֔ן וַיֶּחֱרַ֥ד כָּל־הָהָ֖ר מְאֹֽד׃"
+    },
+    {
+      "ordinal": 7710,
+      "occurrence": 26,
+      "ref": "Exodus 19:18",
+      "label": "18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהַ֤ר סִינַי֙ עָשַׁ֣ן כֻּלּ֔וֹ מִ֠פְּנֵי אֲשֶׁ֨ר יָרַ֥ד עָלָ֛יו יְהוָ֖ה בָּאֵ֑שׁ וַיַּ֤עַל עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן הַכִּבְשָׁ֔ן וַיֶּחֱרַ֥ד כָּל־הָהָ֖ר מְאֹֽד׃"
+    },
+    {
+      "ordinal": 7711,
+      "occurrence": 1,
+      "ref": "Exodus 19:18",
+      "label": "Ex 19:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהַ֤ר סִינַי֙ עָשַׁ֣ן כֻּלּ֔וֹ מִ֠פְּנֵי אֲשֶׁ֨ר יָרַ֥ד עָלָ֛יו יְהוָ֖ה בָּאֵ֑שׁ וַיַּ֤עַל עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן הַכִּבְשָׁ֔ן וַיֶּחֱרַ֥ד כָּל־הָהָ֖ר מְאֹֽד׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 1,
+      "ref": "Leviticus 5:21",
+      "label": "Lv 5:21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "נֶ֚פֶשׁ כִּ֣י תֶחֱטָ֔א וּמָעֲלָ֥ה מַ֖עַל בַּיהוָ֑ה וְכִחֵ֨שׁ בַּעֲמִית֜וֹ בְּפִקָּד֗וֹן אֽוֹ־בִתְשׂ֤וּמֶת יָד֙ א֣וֹ בְגָזֵ֔ל א֖וֹ עָשַׁ֥ק אֶת־עֲמִיתֽוֹ׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 4,
+      "ref": "Psalms 119:122",
+      "label": "ψ 119:122",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עֲרֹ֣ב עַבְדְּךָ֣ לְט֑וֹב אַֽל־יַעַשְׁקֻ֥נִי זֵדִֽים׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 10,
+      "ref": "Amos 4:1",
+      "label": "Am 4:1",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-amos-4.js",
+      "blob": "a5cba399a3447e54cb70a30167060a2b869fd822",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "שִׁמְע֞וּ הַדָּבָ֣ר הַזֶּ֗ה פָּר֤וֹת הַבָּשָׁן֙ אֲשֶׁר֙ בְּהַ֣ר שֹֽׁמְר֔וֹן הָעֹשְׁק֣וֹת דַּלִּ֔ים הָרֹצְצ֖וֹת אֶבְיוֹנִ֑ים הָאֹמְרֹ֥ת לַאֲדֹֽנֵיהֶ֖ם הָבִ֥יאָה וְנִשְׁתֶּֽה׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 15,
+      "ref": "Leviticus 5:21",
+      "label": "Lv 5:21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "נֶ֚פֶשׁ כִּ֣י תֶחֱטָ֔א וּמָעֲלָ֥ה מַ֖עַל בַּיהוָ֑ה וְכִחֵ֨שׁ בַּעֲמִית֜וֹ בְּפִקָּד֗וֹן אֽוֹ־בִתְשׂ֤וּמֶת יָד֙ א֣וֹ בְגָזֵ֔ל א֖וֹ עָשַׁ֥ק אֶת־עֲמִיתֽוֹ׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 17,
+      "ref": "Amos 4:1",
+      "label": "Am 4:1",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-amos-4.js",
+      "blob": "a5cba399a3447e54cb70a30167060a2b869fd822",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "שִׁמְע֞וּ הַדָּבָ֣ר הַזֶּ֗ה פָּר֤וֹת הַבָּשָׁן֙ אֲשֶׁר֙ בְּהַ֣ר שֹֽׁמְר֔וֹן הָעֹשְׁק֣וֹת דַּלִּ֔ים הָרֹצְצ֖וֹת אֶבְיוֹנִ֑ים הָאֹמְרֹ֥ת לַאֲדֹֽנֵיהֶ֖ם הָבִ֥יאָה וְנִשְׁתֶּֽה׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 20,
+      "ref": "Ezekiel 22:29",
+      "label": "Ez 22:29",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-22.js",
+      "blob": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עַ֤ם הָאָ֙רֶץ֙ עָ֣שְׁקוּ עֹ֔שֶׁק וְגָזְל֖וּ גָּזֵ֑ל וְעָנִ֤י וְאֶבְיוֹן֙ הוֹנ֔וּ וְאֶת־הַגֵּ֥ר עָשְׁק֖וּ בְּלֹ֥א מִשְׁפָּֽט׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 27,
+      "ref": "Ezekiel 22:29",
+      "label": "22:29",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-22.js",
+      "blob": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עַ֤ם הָאָ֙רֶץ֙ עָ֣שְׁקוּ עֹ֔שֶׁק וְגָזְל֖וּ גָּזֵ֑ל וְעָנִ֤י וְאֶבְיוֹן֙ הוֹנ֔וּ וְאֶת־הַגֵּ֥ר עָשְׁק֖וּ בְּלֹ֥א מִשְׁפָּֽט׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 28,
+      "ref": "Leviticus 5:23",
+      "label": "Lv 5:23",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהָיָה֮ כִּֽי־יֶחֱטָ֣א וְאָשֵׁם֒ וְהֵשִׁ֨יב אֶת־הַגְּזֵלָ֜ה אֲשֶׁ֣ר גָּזָ֗ל א֤וֹ אֶת־הָעֹ֙שֶׁק֙ אֲשֶׁ֣ר עָשָׁ֔ק א֚וֹ אֶת־הַפִּקָּד֔וֹן אֲשֶׁ֥ר הָפְקַ֖ד אִתּ֑וֹ א֥וֹ אֶת־הָאֲבֵדָ֖ה אֲשֶׁ֥ר מָצָֽא׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 40,
+      "ref": "Psalms 119:122",
+      "label": "ψ 119:122",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עֲרֹ֣ב עַבְדְּךָ֣ לְט֑וֹב אַֽל־יַעַשְׁקֻ֥נִי זֵדִֽים׃"
+    },
+    {
+      "ordinal": 7714,
+      "occurrence": 41,
+      "ref": "Psalms 119:121",
+      "label": "121",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עָ֭שִׂיתִי מִשְׁפָּ֣ט וָצֶ֑דֶק בַּל־תַּ֝נִּיחֵ֗נִי לְעֹֽשְׁקָֽי׃"
+    },
+    {
+      "ordinal": 7715,
+      "occurrence": 3,
+      "ref": "Psalms 119:134",
+      "label": "ψ 119:134",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "פְּ֭דֵנִי מֵעֹ֣שֶׁק אָדָ֑ם וְ֝אֶשְׁמְרָ֗ה פִּקּוּדֶֽיךָ׃"
+    },
+    {
+      "ordinal": 7715,
+      "occurrence": 7,
+      "ref": "Ezekiel 22:7",
+      "label": "Ez 22:7",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-22.js",
+      "blob": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "אָ֤ב וָאֵם֙ הֵקַ֣לּוּ בָ֔ךְ לַגֵּ֛ר עָשׂ֥וּ בַעֹ֖שֶׁק בְּתוֹכֵ֑ךְ יָת֥וֹם וְאַלְמָנָ֖ה ה֥וֹנוּ בָֽךְ׃"
+    },
+    {
+      "ordinal": 7715,
+      "occurrence": 8,
+      "ref": "Ezekiel 22:12",
+      "label": "12",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-22.js",
+      "blob": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "שֹׁ֥חַד לָֽקְחוּ־בָ֖ךְ לְמַ֣עַן שְׁפָךְ־דָּ֑ם נֶ֧שֶׁךְ וְתַרְבִּ֣ית לָקַ֗חַתְּ וַתְּבַצְּעִ֤י רֵעַ֙יִךְ֙ בַּעֹ֔שֶׁק וְאֹתִ֣י שָׁכַ֔חַתְּ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃"
+    },
+    {
+      "ordinal": 7715,
+      "occurrence": 10,
+      "ref": "Psalms 119:134",
+      "label": "119:134",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "פְּ֭דֵנִי מֵעֹ֣שֶׁק אָדָ֑ם וְ֝אֶשְׁמְרָ֗ה פִּקּוּדֶֽיךָ׃"
+    },
+    {
+      "ordinal": 7715,
+      "occurrence": 13,
+      "ref": "Ezekiel 22:29",
+      "label": "22:29",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-22.js",
+      "blob": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "עַ֤ם הָאָ֙רֶץ֙ עָ֣שְׁקוּ עֹ֔שֶׁק וְגָזְל֖וּ גָּזֵ֑ל וְעָנִ֤י וְאֶבְיוֹן֙ הוֹנ֔וּ וְאֶת־הַגֵּ֥ר עָשְׁק֖וּ בְּלֹ֥א מִשְׁפָּֽט׃"
+    },
+    {
+      "ordinal": 7715,
+      "occurrence": 17,
+      "ref": "Leviticus 5:23",
+      "label": "Lv 5:23",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְהָיָה֮ כִּֽי־יֶחֱטָ֣א וְאָשֵׁם֒ וְהֵשִׁ֨יב אֶת־הַגְּזֵלָ֜ה אֲשֶׁ֣ר גָּזָ֗ל א֤וֹ אֶת־הָעֹ֙שֶׁק֙ אֲשֶׁ֣ר עָשָׁ֔ק א֚וֹ אֶת־הַפִּקָּד֔וֹן אֲשֶׁ֥ר הָפְקַ֖ד אִתּ֑וֹ א֥וֹ אֶת־הָאֲבֵדָ֖ה אֲשֶׁ֥ר מָצָֽא׃"
+    },
+    {
+      "ordinal": 7732,
+      "occurrence": 10,
+      "ref": "Exodus 36:14",
+      "label": "36:14",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-36.js",
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וַיַּ֙עַשׂ֙ יְרִיעֹ֣ת עִזִּ֔ים לְאֹ֖הֶל עַל־הַמִּשְׁכָּ֑ן עַשְׁתֵּֽי־עֶשְׂרֵ֥ה יְרִיעֹ֖ת עָשָׂ֥ה אֹתָֽם׃"
+    },
+    {
+      "ordinal": 7732,
+      "occurrence": 11,
+      "ref": "Exodus 36:15",
+      "label": "15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-exodus-36.js",
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "אֹ֜רֶךְ הַיְרִיעָ֣ה הָאַחַ֗ת שְׁלֹשִׁים֙ בָּֽאַמָּ֔ה וְאַרְבַּ֣ע אַמּ֔וֹת רֹ֖חַב הַיְרִיעָ֣ה הָאֶחָ֑ת מִדָּ֣ה אַחַ֔ת לְעַשְׁתֵּ֥י עֶשְׂרֵ֖ה יְרִיעֹֽת׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 24,
+      "ref": "Ezekiel 45:7",
+      "label": "Ez 45:7",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-45.js",
+      "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְלַנָּשִׂ֡יא מִזֶּ֣ה וּמִזֶּה֩ לִתְרוּמַ֨ת הַקֹּ֜דֶשׁ וְלַאֲחֻזַּ֣ת הָעִ֗יר אֶל־פְּנֵ֤י תְרֽוּמַת־הַקֹּ֙דֶשׁ֙ וְאֶל־פְּנֵי֙ אֲחֻזַּ֣ת הָעִ֔יר מִפְּאַת־יָ֣ם יָ֔מָּה וּמִפְּאַת־קֵ֖דְמָה קָדִ֑ימָה וְאֹ֗רֶךְ לְעֻמּוֹת֙ אַחַ֣ד הַחֲלָקִ֔ים מִגְּב֥וּל יָ֖ם אֶל־גְּב֥וּל קָדִֽימָה׃"
+    },
+    {
+      "ordinal": 7765,
+      "occurrence": 29,
+      "ref": "Ezekiel 45:7",
+      "label": "Ez 45:7",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezekiel-45.js",
+      "blob": "4354cf561a8316ab26e91fddc3f5207078e461de",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְלַנָּשִׂ֡יא מִזֶּ֣ה וּמִזֶּה֩ לִתְרוּמַ֨ת הַקֹּ֜דֶשׁ וְלַאֲחֻזַּ֣ת הָעִ֗יר אֶל־פְּנֵ֤י תְרֽוּמַת־הַקֹּ֙דֶשׁ֙ וְאֶל־פְּנֵי֙ אֲחֻזַּ֣ת הָעִ֔יר מִפְּאַת־יָ֣ם יָ֔מָּה וּמִפְּאַת־קֵ֖דְמָה קָדִ֑ימָה וְאֹ֗רֶךְ לְעֻמּוֹת֙ אַחַ֣ד הַחֲלָקִ֔ים מִגְּב֥וּל יָ֖ם אֶל־גְּב֥וּל קָדִֽימָה׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 1,
+      "ref": "Leviticus 27:27",
+      "label": "Lv 27:27",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִ֨ם בַּבְּהֵמָ֤ה הַטְּמֵאָה֙ וּפָדָ֣ה בְעֶרְכֶּ֔ךָ וְיָסַ֥ף חֲמִשִׁת֖וֹ עָלָ֑יו וְאִם־לֹ֥א יִגָּאֵ֖ל וְנִמְכַּ֥ר בְּעֶרְכֶּֽךָ׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 7,
+      "ref": "Numbers 18:15",
+      "label": "Nu 18:15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כָּל־פֶּ֣טֶר רֶ֠חֶם לְֽכָל־בָּשָׂ֞ר אֲשֶׁר־יַקְרִ֧יבוּ לַֽיהוָ֛ה בָּאָדָ֥ם וּבַבְּהֵמָ֖ה יִֽהְיֶה־לָּ֑ךְ אַ֣ךְ ׀ פָּדֹ֣ה תִפְדֶּ֗ה אֵ֚ת בְּכ֣וֹר הָֽאָדָ֔ם וְאֵ֛ת בְּכֽוֹר־הַבְּהֵמָ֥ה הַטְּמֵאָ֖ה תִּפְדֶּֽה׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 18,
+      "ref": "Numbers 18:16",
+      "label": "Nu 18:16",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּפְדוּיָו֙ מִבֶּן־חֹ֣דֶשׁ תִּפְדֶּ֔ה בְּעֶ֨רְכְּךָ֔ כֶּ֛סֶף חֲמֵ֥שֶׁת שְׁקָלִ֖ים בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ עֶשְׂרִ֥ים גֵּרָ֖ה הֽוּא׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 24,
+      "ref": "Leviticus 27:27",
+      "label": "Lv 27:27",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִ֨ם בַּבְּהֵמָ֤ה הַטְּמֵאָה֙ וּפָדָ֣ה בְעֶרְכֶּ֔ךָ וְיָסַ֥ף חֲמִשִׁת֖וֹ עָלָ֑יו וְאִם־לֹ֥א יִגָּאֵ֖ל וְנִמְכַּ֥ר בְּעֶרְכֶּֽךָ׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 29,
+      "ref": "Numbers 18:15",
+      "label": "18:15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כָּל־פֶּ֣טֶר רֶ֠חֶם לְֽכָל־בָּשָׂ֞ר אֲשֶׁר־יַקְרִ֧יבוּ לַֽיהוָ֛ה בָּאָדָ֥ם וּבַבְּהֵמָ֖ה יִֽהְיֶה־לָּ֑ךְ אַ֣ךְ ׀ פָּדֹ֣ה תִפְדֶּ֗ה אֵ֚ת בְּכ֣וֹר הָֽאָדָ֔ם וְאֵ֛ת בְּכֽוֹר־הַבְּהֵמָ֥ה הַטְּמֵאָ֖ה תִּפְדֶּֽה׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 30,
+      "ref": "Numbers 18:16",
+      "label": "16",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וּפְדוּיָו֙ מִבֶּן־חֹ֣דֶשׁ תִּפְדֶּ֔ה בְּעֶ֨רְכְּךָ֔ כֶּ֛סֶף חֲמֵ֥שֶׁת שְׁקָלִ֖ים בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ עֶשְׂרִ֥ים גֵּרָ֖ה הֽוּא׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 31,
+      "ref": "Numbers 18:17",
+      "label": "17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-numbers-18.js",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "אַ֣ךְ בְּֽכוֹר־שׁ֡וֹר אֽוֹ־בְכ֨וֹר כֶּ֜שֶׂב אֽוֹ־בְכ֥וֹר עֵ֛ז לֹ֥א תִפְדֶּ֖ה קֹ֣דֶשׁ הֵ֑ם אֶת־דָּמָ֞ם תִּזְרֹ֤ק עַל־הַמִּזְבֵּ֙חַ֙ וְאֶת־חֶלְבָּ֣ם תַּקְטִ֔יר אִשֶּׁ֛ה לְרֵ֥יחַ נִיחֹ֖חַ לַֽיהוָֽה׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 67,
+      "ref": "Psalms 119:134",
+      "label": "ψ 119:134",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "פְּ֭דֵנִי מֵעֹ֣שֶׁק אָדָ֑ם וְ֝אֶשְׁמְרָ֗ה פִּקּוּדֶֽיךָ׃"
+    },
+    {
+      "ordinal": 7787,
+      "occurrence": 70,
+      "ref": "Leviticus 27:29",
+      "label": "Lv 27:29",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "כָּל־חֵ֗רֶם אֲשֶׁ֧ר יָחֳרַ֛ם מִן־הָאָדָ֖ם לֹ֣א יִפָּדֶ֑ה מ֖וֹת יוּמָֽת׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 23,
+      "ref": "Psalms 119:103",
+      "label": "ψ 119:103",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "מַה־נִּמְלְצ֣וּ לְ֭חִכִּי אִמְרָתֶ֗ךָ מִדְּבַ֥שׁ לְפִֽי׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 118,
+      "ref": "Psalms 119:131",
+      "label": "119:131",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "פִּֽי־פָ֭עַרְתִּי וָאֶשְׁאָ֑פָה כִּ֖י לְמִצְוֺתֶ֣יךָ יָאָֽבְתִּי׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 211,
+      "ref": "Leviticus 27:16",
+      "label": "27:16",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִ֣ם ׀ מִשְּׂדֵ֣ה אֲחֻזָּת֗וֹ יַקְדִּ֥ישׁ אִישׁ֙ לַֽיהוָ֔ה וְהָיָ֥ה עֶרְכְּךָ֖ לְפִ֣י זַרְע֑וֹ זֶ֚רַע חֹ֣מֶר שְׂעֹרִ֔ים בַּחֲמִשִּׁ֖ים שֶׁ֥קֶל כָּֽסֶף׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 236,
+      "ref": "Leviticus 27:8",
+      "label": "Lv 27:8",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִם־מָ֥ךְ הוּא֙ מֵֽעֶרְכֶּ֔ךָ וְהֶֽעֱמִידוֹ֙ לִפְנֵ֣י הַכֹּהֵ֔ן וְהֶעֱרִ֥יךְ אֹת֖וֹ הַכֹּהֵ֑ן עַל־פִּ֗י אֲשֶׁ֤ר תַּשִּׂיג֙ יַ֣ד הַנֹּדֵ֔ר יַעֲרִיכֶ֖נּוּ הַכֹּהֵֽן׃"
+    },
+    {
+      "ordinal": 7800,
+      "occurrence": 237,
+      "ref": "Leviticus 27:18",
+      "label": "18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "status": "DESTINO_RECUPERADO_COLACAO_PENDENTE",
+      "verseText": "וְאִם־אַחַ֣ר הַיֹּבֵל֮ יַקְדִּ֣ישׁ שָׂדֵהוּ֒ וְחִשַּׁב־ל֨וֹ הַכֹּהֵ֜ן אֶת־הַכֶּ֗סֶף עַל־פִּ֤י הַשָּׁנִים֙ הַנּ֣וֹתָרֹ֔ת עַ֖ד שְׁנַ֣ת הַיֹּבֵ֑ל וְנִגְרַ֖ע מֵֽעֶרְכֶּֽךָ׃"
+    }
+  ]
+}

@@ -11449,7 +11449,7 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "INVENTARIO_CENSO_RECUPERACAO_PARCIAL_RASCUNHOS_SUBLOTE_1",
+    "status": "CENSO_COLACAO_PARCIAL_SUBLOTE_1_RASCUNHOS_PRESERVADOS",
     "identified": 100,
     "drafts_preliminary": 20,
     "draft_range": [
@@ -11461,13 +11461,16 @@
     "pending_decisions": 100,
     "biblical": {
       "total": 1090,
-      "recovered": 22,
-      "awaiting_recovery": 1068,
-      "awaiting_collation": 22
+      "recovered": 216,
+      "awaiting_recovery": 874,
+      "compatible": 135,
+      "divergent": 6,
+      "awaiting_collation": 75
     },
     "lexical": {
       "total": 24,
-      "pending": 24
+      "compatible": 3,
+      "pending": 21
     },
     "reports": [
       {
@@ -11477,9 +11480,41 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07701-07720-rascunhos-preliminares.json",
         "sha": "33cb1ac29c6736090812815734e9bdf6c602c9c9"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-01.json",
+        "sha": "05a63acf0944153eff4140f45d7e2513667a960c"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-02.json",
+        "sha": "9213979b4f275c1c79558acad571e4c3b7fb6106"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-03.json",
+        "sha": "f9fda5d302efa08f93a358880019290130c18353"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-04.json",
+        "sha": "6db48daf402e67c0bdd957bf551ee70090f3280a"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-05.json",
+        "sha": "7b990851e500ffaeda7aa0e99ee23bcf1ebd0310"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-01.json",
+        "sha": "30aa21da3d425f0e890648de2ce879aefefe4e7a"
       }
     ],
     "next_actionable_ordinal": 7701,
-    "notes": "Rascunhos preliminares sem admissão; colação contextual, revisão e validação canônica pendentes. Contadores consolidados e last_confirmed_integration anteriores intactos."
+    "notes": "Rascunhos preservados; colação contextual parcial e divergências documentadas sem mudança do formatador. Nenhuma admissão; completar recuperação, colação residual e validação canônica.",
+    "first_sublot_counts": {
+      "COMPATIVEL_CONTEXTUAL": 135,
+      "RECUPERACAO_PENDENTE": 122,
+      "DIVERGENCIA_DOCUMENTADA": 6,
+      "REMISSAO_LEXICAL_COMPATIVEL": 3,
+      "DESTINO_RECUPERADO_COLACAO_PENDENTE": 1
+    },
+    "drafts_reviewed": 12
   }
 }
