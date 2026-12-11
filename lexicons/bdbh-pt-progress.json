@@ -35,11 +35,11 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7272 traduções editoriais; 7199 em produção; integração 078 pendente.",
+  "publication_note": "7272 traduções editoriais integradas; 7199 confirmadas em produção; deployment 078 BUILDING.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_078_CONCLUIDO_COM_RETENCOES",
+  "last_round_status": "MODULO_078_INTEGRADO_VERCEL_PENDENTE",
   "registered_translation_records": 7272,
   "editorially_collated": 7272,
   "validated_statically": 7272,
@@ -4372,7 +4372,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-077.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-11-integracao-078.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -11642,7 +11642,7 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "MODULO_078_CONCLUIDO_COM_RETENCOES",
+    "status": "MODULO_078_INTEGRADO_VERCEL_PENDENTE",
     "identified": 100,
     "drafts_preliminary": 100,
     "draft_range": [
@@ -12006,10 +12006,14 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07781-07800-admissao-final.json",
         "sha": "56a518e2731fee93af931da0793ba52194a95874"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-integracao-078.md",
+        "sha": "f8d5a11a32bfaec1112346d75db385cbbf7f3c23"
       }
     ],
     "next_actionable_ordinal": 7801,
-    "notes": "Cinco sublotes concluídos com retenções documentadas; colação completa; integração seletiva pendente.",
+    "notes": "Integração seletiva confirmada pelo PR 646; certificação do deployment pendente.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -13119,6 +13123,19 @@
       "lexical_located": 9,
       "lexical_compatible": 8,
       "lexical_divergent": 1
+    },
+    "integration": {
+      "pr": 646,
+      "editorial_sha": "81305bf6a153562d78467a97470899c431969b61",
+      "integrated_sha": "0432d2547216f9b8974cd9eecc749c963ecfe867",
+      "integrated_tree": "14b5c3b8c7cca041039c25a086f19a7b6c0d3a4a",
+      "manifest_blob": "35b41c1a61960181b0137a7a6625e2a94f24a0cb",
+      "manifest_refs": 2407,
+      "selected_files": 90,
+      "deployment": "dpl_7jjrAke6E4pgpcYwtk1yeEacjhrM",
+      "deployment_state": "BUILDING",
+      "report": "relatorios/bdbh-pt-2026-12-11-integracao-078.md",
+      "report_blob": "f8d5a11a32bfaec1112346d75db385cbbf7f3c23"
     }
   }
 }
