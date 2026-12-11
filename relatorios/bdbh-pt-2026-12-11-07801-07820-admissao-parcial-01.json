@@ -1,0 +1,65 @@
+{
+  "module": "079",
+  "range": [
+    7801,
+    7820
+  ],
+  "source_sha": "aba1924df20ed2adb08a366707836f14869bdb06",
+  "editorial_base": "ab228a7e0a2f49f072b9d3705ae32ef1182062f8",
+  "admitted_ordinals": [
+    7803,
+    7805,
+    7808,
+    7810,
+    7819
+  ],
+  "held_ordinals": [
+    7802
+  ],
+  "pending_ordinals": [
+    7801,
+    7804,
+    7806,
+    7807,
+    7809,
+    7811,
+    7812,
+    7813,
+    7814,
+    7815,
+    7816,
+    7817,
+    7818,
+    7820
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "changedOrdinals": [
+      7803,
+      7805,
+      7808,
+      7810,
+      7819
+    ],
+    "rowChanged": [
+      7803,
+      7805,
+      7808,
+      7810,
+      7819
+    ],
+    "unchanged": 95,
+    "sourceRecordsIdentical": true,
+    "anchors": 6,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "manifestBefore": 2258,
+    "manifestAfter": 2259,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "tags": 72,
+    "method": "Execução JS efetiva da fonte, formatador e overlay via Function; teste de href real exclui data-bdbh-source-href."
+  },
+  "notes": "Cinco traduções curtas comparadas integralmente com a fonte e contexto UXLC; 7802 retido por Nm 26.3; 7806 tem vírgula final, exige investigação, ainda pendente. Rascunhos restantes não certificados. Sem DOM ou auditoria atômica."
+}
