@@ -11538,7 +11538,7 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "SUBLOTE_3_CONCLUIDO_COM_RETENCOES",
+    "status": "SUBLOTE_4_RECUPERACAO_BIBLICA_CONCLUIDA_COLACAO_PENDENTE",
     "identified": 100,
     "drafts_preliminary": 60,
     "draft_range": [
@@ -11550,11 +11550,11 @@
     "pending_decisions": 40,
     "biblical": {
       "total": 1090,
-      "recovered": 652,
-      "awaiting_recovery": 438,
+      "recovered": 797,
+      "awaiting_recovery": 293,
       "compatible": 470,
       "divergent": 15,
-      "awaiting_collation": 167
+      "awaiting_collation": 312
     },
     "lexical": {
       "total": 24,
@@ -11777,10 +11777,42 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07741-07760-admissao-final.json",
         "sha": "a7fadae49862099a6cdf2d3440c9cb8b41f1ddef"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-27.json",
+        "sha": "cf363561beace2968ba3f0ba16a32d8994726ff2"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-28.json",
+        "sha": "4fdd5608a98bec7a556e6bac21f1f693e7222047"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-29.json",
+        "sha": "e2c1df7aa2f1b17f7ec4ba3d31c150cecab76ae4"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-30.json",
+        "sha": "7f9bf2b3d99f3d8145b875d0a8b79a63e1d93aa8"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-31.json",
+        "sha": "4759df9a205a24fe1c9ea1bbabe54c57deb18605"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-32.json",
+        "sha": "09e743d5909e2514bf4e40e109e798434a57c57a"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-33.json",
+        "sha": "10e9b0ca7509cf17e43d0c08fc3d7cc697773116"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-16.json",
+        "sha": "aee11c15f211d6b1a05349d154873186ec756c66"
       }
     ],
     "next_actionable_ordinal": 7761,
-    "notes": "Três sublotes concluídos editorialmente; quarto e quinto pendentes.",
+    "notes": "Três sublotes concluídos editorialmente; recuperação bíblica do quarto concluída; tradução, colação e quatro remissões pendentes; quinto pendente. Intervalo Ez 41–48 recuperado nos oito capítulos, não certificado como destino de link.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -12344,6 +12376,22 @@
       "lexical_expected": 5,
       "lexical_located": 5,
       "lexical_compatible": 5
+    },
+    "fourth_sublot_preparation": {
+      "range": [
+        7761,
+        7780
+      ],
+      "status": "SUBLOTE_4_RECUPERACAO_BIBLICA_CONCLUIDA_COLACAO_PENDENTE",
+      "prepared": 0,
+      "census_counts": {
+        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 192,
+        "REMISSAO_LEXICAL_PENDENTE": 4
+      },
+      "census": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-16.json",
+      "census_blob": "aee11c15f211d6b1a05349d154873186ec756c66",
+      "recovered_this_step": 145,
+      "chapters_verified": 91
     }
   }
 }
