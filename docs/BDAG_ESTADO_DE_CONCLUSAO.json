@@ -1,7 +1,7 @@
 {
   "schema": "BDAG_ESTADO_DE_CONCLUSAO_v1",
   "version": "1.0.0",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
   "branch": "chat-gpt-bdag",
   "baseline": {
@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L27 mediante autorização expressa, ordinal histórico 4986, inventário 020; preservar todas as pendências L05–L26.",
+      "next": "F04-L28 mediante autorização expressa, ordinal histórico 5226, inventário 021; preservar todas as pendências L05–L27.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1377,14 +1377,14 @@
           "globalCertification": false
         },
         "historicalReconciliationReference": {
-          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L26_20261210.json",
-          "checkpointBlob": "8549cf87eae95602e800632ab9d6f2a91cf65697",
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L27_20261211.json",
+          "checkpointBlob": "3cd60c3733772cbf538847838b7c2d7d3cdf92c5",
           "series": "f04HistoricalReconciliationSeries"
         }
       },
       "historicalReconciliationReference": {
-        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L26_20261210.json",
-        "checkpointBlob": "8549cf87eae95602e800632ab9d6f2a91cf65697",
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L27_20261211.json",
+        "checkpointBlob": "3cd60c3733772cbf538847838b7c2d7d3cdf92c5",
         "series": "f04HistoricalReconciliationSeries"
       }
     },
@@ -1465,17 +1465,17 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L27",
+    "cycle": "F04-L28",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Concluir 40 posições restantes do alinhamento 020 (4986–5025, módulos 0239–0240) e avançar inventário 021 até 240 cabeçalhos, sem fracionar módulos; preservar integralmente todas as pendências e séries anteriores.",
-    "firstOrdinal": 4986,
-    "firstLine": 52477,
-    "module": 239,
+    "scope": "Concluir 40 posições restantes do alinhamento 021 (5226–5265, módulos 0251–0252) e avançar inventário 022 (5266–5465) até 240 cabeçalhos, sem fracionar módulos; preservar integralmente todas as pendências e séries anteriores.",
+    "firstOrdinal": 5226,
+    "firstLine": 54519,
+    "module": 251,
     "card": 1,
-    "id": "entry-bdag-0239-01",
-    "header": "μολύνω",
+    "id": "entry-bdag-0251-01",
+    "header": "οἰκητήριον, ου, τό",
     "offset": null,
-    "sourcePrefixC71": 5139,
+    "sourcePrefixC71": 5380,
     "terminalRegionClosed": true,
     "terminalOrdinal": 8110,
     "terminalLine": 78660,
@@ -1485,7 +1485,7 @@
     "pr": false,
     "merge": false,
     "deploy": false,
-    "moduleBlob": "8e366c0c4314e28ce5766e16999c9d135a392e1b"
+    "moduleBlob": "1897d92ead011ccddc7d4e535e620ce63a6806ed"
   },
   "publication": {
     "expectedShaRequired": true,
@@ -1604,7 +1604,11 @@
       "docs/BDAG_F04_L26_EVIDENCIAS_A_20261210.json",
       "docs/BDAG_F04_L26_EVIDENCIAS_B_20261210.json",
       "docs/BDAG_F04_L26_EVIDENCIAS_C_20261210.json",
-      "docs/BDAG_F04_CHECKPOINT_L26_20261210.json"
+      "docs/BDAG_F04_CHECKPOINT_L26_20261210.json",
+      "docs/BDAG_F04_L27_EVIDENCIAS_A_20261211.json",
+      "docs/BDAG_F04_L27_EVIDENCIAS_B_20261211.json",
+      "docs/BDAG_F04_L27_EVIDENCIAS_C_20261211.json",
+      "docs/BDAG_F04_CHECKPOINT_L27_20261211.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -2644,8 +2648,8 @@
     },
     "globalCertification": false,
     "historicalReconciliationReference": {
-      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L26_20261210.json",
-      "checkpointBlob": "8549cf87eae95602e800632ab9d6f2a91cf65697",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L27_20261211.json",
+      "checkpointBlob": "3cd60c3733772cbf538847838b7c2d7d3cdf92c5",
       "series": "f04HistoricalReconciliationSeries"
     }
   },
@@ -3352,20 +3356,51 @@
         ],
         "checkpoint": "docs/BDAG_F04_CHECKPOINT_L26_20261210.json",
         "checkpointBlob": "8549cf87eae95602e800632ab9d6f2a91cf65697"
+      },
+      {
+        "cycle": "F04-L27",
+        "status": "CONCLUIDA_COM_PENDENCIAS",
+        "firstOrdinal": 4986,
+        "lastOrdinal": 5225,
+        "firstLine": 52477,
+        "lastLine": 54515,
+        "registryRange": "0239–0250",
+        "headings": 240,
+        "uniqueIds": 240,
+        "uniqueIdsNewToSeries": 240,
+        "historicalCollisionIdsReconfirmed": 0,
+        "sharedSourceLines": 0,
+        "modulesConfronted": 12,
+        "modulesWithoutOpenFindings": [],
+        "c72Checks": 971,
+        "c72NotLocated": 0,
+        "sourceFnv": "c6bcd5ec",
+        "evidence": [
+          "docs/BDAG_F04_L27_EVIDENCIAS_A_20261211.json",
+          "docs/BDAG_F04_L27_EVIDENCIAS_B_20261211.json",
+          "docs/BDAG_F04_L27_EVIDENCIAS_C_20261211.json"
+        ],
+        "evidenceBlob": [
+          "79167a201ca7cd5d312e8a62ec394601c12ac9c9",
+          "74a8e96c55184e3e29d8d2712e1f48e3f5305229",
+          "e7fd961cfc5e440d28b938a0c879e8471d845f36"
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L27_20261211.json",
+        "checkpointBlob": "3cd60c3733772cbf538847838b7c2d7d3cdf92c5"
       }
     ],
-    "headingsConfronted": 4985,
-    "modulesFullyConfronted": 237,
+    "headingsConfronted": 5225,
+    "modulesFullyConfronted": 249,
     "modulesWithoutOpenFindings": 43,
-    "modulesWithOpenFindings": 194,
+    "modulesWithOpenFindings": 206,
     "monolithicCards": 19,
     "globalCertification": false,
     "counts": {
-      "headings": 4985,
-      "uniqueIds": 4980,
-      "c71": 5139,
-      "c72": 20721,
-      "c72Literal": 20159,
+      "headings": 5225,
+      "uniqueIds": 5220,
+      "c71": 5380,
+      "c72": 21692,
+      "c72Literal": 21130,
       "c72Nfc": 3,
       "c72Miss": 559,
       "affectedRecords": 339,
@@ -3374,9 +3409,9 @@
       "remissionCandidates": 331,
       "explicitInitialSourceRemissions": 57,
       "explicitTargetsPresent": 53,
-      "modulesConfronted": 237,
+      "modulesConfronted": 249,
       "modulesNoOpenFindings": 43,
-      "modulesWithOpenFindings": 194,
+      "modulesWithOpenFindings": 206,
       "monolithicCards": 19,
       "rowCardHeaderScopeDifferences": 1,
       "sharedSourceLines": 1,
@@ -3525,7 +3560,18 @@
       "historicalRemissionSourceTargetsLiteralL26": 23,
       "historicalRemissionCardTargetsNotLiteralL26": 1,
       "historicalRelativeRemissionDocumentedL26": 1,
-      "remissionCandidatesL26Scope": "L26 separate heuristic: Python BS4 decoded source own line Unicode nonword-prefix s./cp./see, case-insensitive, final word boundary for see; lowercase initial s. after last c71, optional punctuation comma/dot/colon and opening parenthesis; immediately marked c72 if intervening decoded text only initial construction. JS whole decoded card ver/veja/compare Unicode letter/number/underscore boundaries, cf. initial boundary, insensitive to case. Exact/NFC whole-card substring, no context or multiplicity proof. Source targets individually tested Python (4782 relative not literal); missing historical cardTarget fields use source target explicitly labelled. Python and independent Node raw source matrices equal elementwise, historical inventory matched FNV full and 12 modules. 60 prior evidence blobs fetched and checked against sequential IDs. No functional validation; no retrospective binary authentication."
+      "remissionCandidatesL26Scope": "L26 separate heuristic: Python BS4 decoded source own line Unicode nonword-prefix s./cp./see, case-insensitive, final word boundary for see; lowercase initial s. after last c71, optional punctuation comma/dot/colon and opening parenthesis; immediately marked c72 if intervening decoded text only initial construction. JS whole decoded card ver/veja/compare Unicode letter/number/underscore boundaries, cf. initial boundary, insensitive to case. Exact/NFC whole-card substring, no context or multiplicity proof. Source targets individually tested Python (4782 relative not literal); missing historical cardTarget fields use source target explicitly labelled. Python and independent Node raw source matrices equal elementwise, historical inventory matched FNV full and 12 modules. 60 prior evidence blobs fetched and checked against sequential IDs. No functional validation; no retrospective binary authentication.",
+      "remissionCandidatesL27": 200,
+      "sourceBroadCandidatesL27": 162,
+      "explicitInitialSourceRemissionsL27": 20,
+      "explicitMarkedTargetsL27": 12,
+      "explicitTargetsPresentL27": 12,
+      "historicalRemissionRecordsL27": 13,
+      "historicalRemissionCardTargetsLiteralL27": 12,
+      "historicalRemissionSourceTargetsLiteralL27": 12,
+      "historicalRemissionCardTargetsNotLiteralL27": 1,
+      "historicalRelativeRemissionDocumentedL27": 1,
+      "remissionCandidatesL27Scope": "L27 independent source matrix Python BS4 and Node raw regex elementwise equal; historic reconstruction FNV UTF-16 full and 12 module signatures only, not cryptographic. Python BS4 decoded own line: case-insensitive nonword-prefix s./cp./see, final boundary for see; lowercase initial s. after last c71 with optional comma, dot or colon and opening parenthesis; marked c72 immediately following only initial construction. Card regex Unicode letter/number/underscore boundaries ver/veja/compare and initial boundary cf., case-insensitive. Literal or NFC whole-card substring, not context or multiplicity proof. Historical source targets checked individually against original own line in Python; no explicit card target field uses source target labelled. No functional validation, no retrospective authentication; independent heuristic L27, not additive."
     },
     "unresolved": [
       "Global historic coverage, collisions, ordinal 439, monolithic base and remaining modules require F04 continuation; no global bijection or F05 census certified.",
@@ -3651,21 +3697,25 @@
       "L26: 4766 μεγαλεῖος , α, ον, linha 50328, dois c71 separados por espaço antes da vírgula; linha/cartão sem o espaço. 4936 μίγνυμι/μιγνύω, linha 52023, dois c71 e c10 /; títulos somente μίγνυμι, variante preservada no início do corpo; um único ID entry-bdag-0236-11. 238 cabeçalhos c71 literais, duas diferenças históricas reconfirmadas; zero numerais romanos c10 e zero novas seções c69.",
       "L26: 1096 c72 presentes literalmente, zero NFC, ausência ou nova pendência c72; zero alertas estruturais locais. Presença não comprova contexto, multiplicidade, tradução nem funcionamento; 12 módulos completos com ressalvas.",
       "L26: 213 candidatos amplos, 183 fonte, 60 iniciais, 47 imediatamente marcados/literais, 13 sem alvo imediatamente marcado. 24 registros históricos, 24 destinos, 23 literais em fonte e cartão. 4782 μεθιστάνω, linha 50451: s. next entry; cartão ver verbete seguinte, alvo μεθίστημι ausente literalmente em ambos; ordinal 4783 linha 50456 comprovado como artigo seguinte. Remissão relativa documental, não falha funcional comprovada. Campos históricos sem cardTarget explícito: destino de fonte testado no cartão e identificado como tal. Heurística L26 separada, pontuação inicial admite dois-pontos além de vírgula/ponto; sem validação funcional.",
-      "L26: acumulado L05–L26 4985 cabeçalhos, 4980 IDs, 5139 c71, 20721 c72, 20159 literais, 3 NFC, 559 pendências em 339 registros; 237 módulos completos, 43 sem ressalvas e 194 com ressalvas; base monolítica 19 cartões separada. Preservadas pendências L05–L25, revisão L05 fa97bc75b167e1e50956ad8c3f9df9ce270593f9, quatro colisões históricas sem nova soma, 438–439, bloqueio 025, offset 7500, φιλ- 7747, βάτος I/II 1442–1443, séries congeladas 300/395 e 355/395, terminal L01–L04 40 módulos/785 cabeçalhos/780 novas posições/962 c72 L01 não verificados individualmente. C012 prospectivo; sem F04 global, F05, lote indireto 032, A–J ou integração."
+      "L26: acumulado L05–L26 4985 cabeçalhos, 4980 IDs, 5139 c71, 20721 c72, 20159 literais, 3 NFC, 559 pendências em 339 registros; 237 módulos completos, 43 sem ressalvas e 194 com ressalvas; base monolítica 19 cartões separada. Preservadas pendências L05–L25, revisão L05 fa97bc75b167e1e50956ad8c3f9df9ce270593f9, quatro colisões históricas sem nova soma, 438–439, bloqueio 025, offset 7500, φιλ- 7747, βάτος I/II 1442–1443, séries congeladas 300/395 e 355/395, terminal L01–L04 40 módulos/785 cabeçalhos/780 novas posições/962 c72 L01 não verificados individualmente. C012 prospectivo; sem F04 global, F05, lote indireto 032, A–J ou integração.",
+      "L27: 5068 νεᾶνις , ιδος, ἡ, linha 53018, dois c71, espaço pré-vírgula na fonte, título e início do corpo do cartão sem esse espaço, ID entry-bdag-0243-03. Diferença histórica HEADER_SPACING_BEFORE_COMMA reconfirmada, sem correção ou perda de letra demonstrada. 239 cabeçalhos literais. Seções c69 Ν 52862, Ξ 53901 e Ο 54065 não contadas como artigos. Nenhum c10 ou título exato repetido local.",
+      "L27: 971 c72 presentes literalmente, zero NFC, ausência, nova pendência c72 ou alertas estruturais locais. Substring não prova contexto, multiplicidade, tradução nem funcionamento; 12 módulos completos com ressalvas.",
+      "L27: 200 candidatos amplos, 162 fonte, 20 iniciais, 12 imediatamente marcados/literais, 8 sem alvo marcado imediato. 13 registros remissivos históricos, 13 destinos, 12 literais na fonte e no cartão. 5110 νηφαλέος, linha 53312, s. next entry; cartão «νηφαλέος: ver o verbete seguinte.»; alvo νηφάλιος, ία, ον ausente literalmente em ambos, ordinal seguinte 5111 linha 53317 comprovado. Remissão relativa documental, sem validação funcional. Campos históricos sem cardTarget explícito usam alvo da fonte testado no cartão e identificado como tal. Heurística L27 separada, não aditiva.",
+      "L27: acumulado L05–L27 5225 cabeçalhos, 5220 IDs, 5380 c71, 21692 c72, 21130 literais, 3 NFC, 559 pendências em 339 registros, 249 módulos completos, 43 sem ressalvas e 206 com ressalvas; base monolítica 19 cartões separada. Preservadas integralmente pendências L05–L26, revisão L05 fa97bc75b167e1e50956ad8c3f9df9ce270593f9, quatro colisões históricas sem nova soma, compartilhamento 438–439, bloqueio 025, offset 7500, φιλ- 7747, βάτος I/II 1442–1443, séries congeladas 300/395 e 355/395, terminal L01–L04 40 módulos/785 cabeçalhos/780 novas posições/962 c72 L01 não verificados individualmente. C012 prospectivo; sem F04 global, F05, lote indireto 032, A–J ou integração."
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L27",
+      "cycle": "F04-L28",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Concluir 40 posições restantes do alinhamento 020 (4986–5025, módulos 0239–0240) e avançar inventário 021 até 240 cabeçalhos, sem fracionar módulos; preservar integralmente todas as pendências e séries anteriores.",
-      "firstOrdinal": 4986,
-      "firstLine": 52477,
-      "module": 239,
+      "scope": "Concluir 40 posições restantes do alinhamento 021 (5226–5265, módulos 0251–0252) e avançar inventário 022 (5266–5465) até 240 cabeçalhos, sem fracionar módulos; preservar integralmente todas as pendências e séries anteriores.",
+      "firstOrdinal": 5226,
+      "firstLine": 54519,
+      "module": 251,
       "card": 1,
-      "id": "entry-bdag-0239-01",
-      "header": "μολύνω",
+      "id": "entry-bdag-0251-01",
+      "header": "οἰκητήριον, ου, τό",
       "offset": null,
-      "sourcePrefixC71": 5139,
+      "sourcePrefixC71": 5380,
       "terminalRegionClosed": true,
       "terminalOrdinal": 8110,
       "terminalLine": 78660,
@@ -3675,7 +3725,7 @@
       "pr": false,
       "merge": false,
       "deploy": false,
-      "moduleBlob": "8e366c0c4314e28ce5766e16999c9d135a392e1b"
+      "moduleBlob": "1897d92ead011ccddc7d4e535e620ce63a6806ed"
     }
   }
 }
