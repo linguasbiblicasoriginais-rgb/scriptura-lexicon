@@ -11538,12 +11538,12 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "SUBLOTE_4_RECUPERACAO_BIBLICA_CONCLUIDA_COLACAO_PENDENTE",
+    "status": "SUBLOTE_4_RASCUNHOS_PRELIMINARES_RECUPERACAO_CONCLUIDA",
     "identified": 100,
-    "drafts_preliminary": 60,
+    "drafts_preliminary": 80,
     "draft_range": [
       7701,
-      7760
+      7780
     ],
     "admitted": 46,
     "held": 14,
@@ -11809,10 +11809,14 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-16.json",
         "sha": "aee11c15f211d6b1a05349d154873186ec756c66"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07761-07780-rascunhos-preliminares.json",
+        "sha": "8454dbf0534279d4789eefc89ac602994cfb7c38"
       }
     ],
     "next_actionable_ordinal": 7761,
-    "notes": "Três sublotes concluídos editorialmente; recuperação bíblica do quarto concluída; tradução, colação e quatro remissões pendentes; quinto pendente. Intervalo Ez 41–48 recuperado nos oito capítulos, não certificado como destino de link.",
+    "notes": "Três sublotes concluídos; quarto sublote com 20 rascunhos preliminares e recuperação bíblica integral; colação e quatro remissões pendentes; quinto pendente.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -12382,8 +12386,8 @@
         7761,
         7780
       ],
-      "status": "SUBLOTE_4_RECUPERACAO_BIBLICA_CONCLUIDA_COLACAO_PENDENTE",
-      "prepared": 0,
+      "status": "SUBLOTE_4_RASCUNHOS_PRELIMINARES_RECUPERACAO_CONCLUIDA",
+      "prepared": 20,
       "census_counts": {
         "DESTINO_RECUPERADO_COLACAO_PENDENTE": 192,
         "REMISSAO_LEXICAL_PENDENTE": 4
@@ -12391,7 +12395,11 @@
       "census": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-16.json",
       "census_blob": "aee11c15f211d6b1a05349d154873186ec756c66",
       "recovered_this_step": 145,
-      "chapters_verified": 91
+      "chapters_verified": 91,
+      "draft_path": "relatorios/bdbh-pt-2026-12-11-07761-07780-rascunhos-preliminares.json",
+      "draft_blob": "8454dbf0534279d4789eefc89ac602994cfb7c38",
+      "markers": 1071,
+      "protected_blocks": 369
     }
   }
 }
