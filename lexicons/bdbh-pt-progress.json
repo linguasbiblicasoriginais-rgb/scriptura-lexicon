@@ -11578,7 +11578,7 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "SUBLOTE_5_RASCUNHOS_PRELIMINARES",
+    "status": "MODULO_078_RECUPERACAO_BIBLICA_INTEGRAL_CONCLUIDA",
     "identified": 100,
     "drafts_preliminary": 100,
     "draft_range": [
@@ -11590,11 +11590,11 @@
     "pending_decisions": 20,
     "biblical": {
       "total": 1090,
-      "recovered": 797,
-      "awaiting_recovery": 293,
+      "recovered": 1090,
+      "awaiting_recovery": 0,
       "compatible": 652,
       "divergent": 25,
-      "awaiting_collation": 120
+      "awaiting_collation": 413
     },
     "lexical": {
       "total": 24,
@@ -11873,10 +11873,62 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-preliminares.json",
         "sha": "c9bacde7408eaee072f3d1783353da51c018b9ce"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-34.json",
+        "sha": "3d895593fbbafce46b0492cad6ec53abb25759bd"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-35.json",
+        "sha": "c2a73cc3981d3dacbccc7ba7e6d6c2a6d6b7fe72"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-36.json",
+        "sha": "06dbd5e497736a68526fa7dae2e6da3eafe38eac"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-37.json",
+        "sha": "a5bdc453e1e95eaf642830ddf14a668bc4c2eb33"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-38.json",
+        "sha": "61e0be932018c70daf0d7e60842b08c2df09c104"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-39.json",
+        "sha": "62afab1b08efe9d9464e6e7ac25a69a7fab3f15f"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-40.json",
+        "sha": "53e34f84abdd6c52b4cde35fd99ad559521c5854"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-41.json",
+        "sha": "da1e115b91dbcf2af44354c205255bb98e3ca87e"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-42.json",
+        "sha": "5bd3062d3648c4186750f0b34646edbf4d81f8cd"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-43.json",
+        "sha": "85c5e8f48e62b88e52d536de1aca324a14f4a15e"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-44.json",
+        "sha": "b19d22bf3947d73e544a29c73adef7080c6931db"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-recuperacao-residual-45.json",
+        "sha": "a822527dbc6c61c4515d3e78b46e616f393ddee3"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-18.json",
+        "sha": "ce04994e53f40fa9f772e4962d8eaf70d5d528c2"
       }
     ],
     "next_actionable_ordinal": 7781,
-    "notes": "Quatro sublotes concluídos; quinto sublote com 20 rascunhos preliminares, recuperação residual, colação e nove remissões pendentes.",
+    "notes": "Quatro sublotes concluídos editorialmente; quinto com 20 rascunhos integrais preliminares e recuperação bíblica integral. Colação contextual 413 âncoras, nove remissões, revisão final e admissão pendentes.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -12711,12 +12763,20 @@
         7781,
         7800
       ],
-      "status": "SUBLOTE_5_RASCUNHOS_PRELIMINARES",
+      "status": "MODULO_078_RECUPERACAO_BIBLICA_INTEGRAL_CONCLUIDA",
       "prepared": 20,
       "draft_path": "relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-preliminares.json",
       "draft_blob": "c9bacde7408eaee072f3d1783353da51c018b9ce",
       "markers": 1801,
-      "protected_blocks": 682
+      "protected_blocks": 682,
+      "census_counts": {
+        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 413,
+        "REMISSAO_LEXICAL_PENDENTE": 9
+      },
+      "census": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-18.json",
+      "census_blob": "ce04994e53f40fa9f772e4962d8eaf70d5d528c2",
+      "recovered_this_step": 293,
+      "chapters_verified": 180
     }
   }
 }
