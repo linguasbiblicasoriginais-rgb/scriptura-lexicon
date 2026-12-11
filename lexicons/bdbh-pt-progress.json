@@ -11498,7 +11498,7 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "SUBLOTE_3_RECUPERACAO_BIBLICA_CONCLUIDA_COLACAO_PENDENTE",
+    "status": "SUBLOTE_3_COLACAO_BIBLICA_CONCLUIDA_REMISSOES_PENDENTES",
     "identified": 100,
     "drafts_preliminary": 60,
     "draft_range": [
@@ -11512,14 +11512,14 @@
       "total": 1090,
       "recovered": 652,
       "awaiting_recovery": 438,
-      "compatible": 370,
-      "divergent": 12,
-      "awaiting_collation": 270
+      "compatible": 470,
+      "divergent": 15,
+      "awaiting_collation": 167
     },
     "lexical": {
       "total": 24,
-      "compatible": 6,
-      "pending": 18
+      "compatible": 8,
+      "pending": 16
     },
     "reports": [
       {
@@ -11717,16 +11717,28 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-13.json",
         "sha": "790d6ba2fc1a19a4ac129b9699847c62834d2b5e"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07741-07760-colacao-contextual.json",
+        "sha": "85f356c4566e924e947f6ea95f9b8decd4befd1f"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-revisados.json",
+        "sha": "120c95b63534ec72630bba449c00b7e9d38705a8"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-14.json",
+        "sha": "85563f4f26bd1200ab6dbb04bb5766e3f00ae6ed"
       }
     ],
     "next_actionable_ordinal": 7741,
-    "notes": "Dois sublotes concluídos: 31 admissões e 9 retenções. Terceiro sublote: 20 rascunhos preliminares, 103/103 ocorrências recuperadas aguardando colação e 5 remissões pendentes; restam 60 decisões.",
+    "notes": "31 admissões e 9 retenções; 20 rascunhos terceiro sublote revistos, 103/103 ocorrências bíblicas colacionadas, 3 divergentes; 2/5 remissões verificadas; 3 remissões e validação/admissão pendentes.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
       "REMISSAO_LEXICAL_COMPATIVEL": 3
     },
-    "drafts_reviewed": 40,
+    "drafts_reviewed": 60,
     "admitted_ordinals": [
       7701,
       7704,
@@ -12052,19 +12064,25 @@
         7741,
         7760
       ],
-      "status": "RASCUNHOS_PRELIMINARES_RECUPERACAO_BIBLICA_CONCLUIDA",
+      "status": "SUBLOTE_3_COLACAO_BIBLICA_CONCLUIDA_REMISSOES_PENDENTES",
       "prepared": 20,
       "draft_path": "relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-preliminares.json",
       "draft_blob": "54eeaf55ad7421f75421f59111dc7d307c0a7f28",
       "markers": 752,
       "protected_blocks": 222,
       "census_counts": {
-        "DESTINO_RECUPERADO_COLACAO_PENDENTE": 103,
-        "REMISSAO_LEXICAL_PENDENTE": 5
+        "COMPATIVEL_CONTEXTUAL": 100,
+        "DIVERGENCIA_DOCUMENTADA": 3,
+        "REMISSAO_LEXICAL_PENDENTE": 3,
+        "REMISSAO_LEXICAL_COMPATIVEL": 2
       },
       "admitted": 0,
-      "census": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-13.json",
-      "census_blob": "790d6ba2fc1a19a4ac129b9699847c62834d2b5e"
+      "census": "relatorios/bdbh-pt-2026-12-11-078-censo-colacao-parcial-14.json",
+      "census_blob": "85563f4f26bd1200ab6dbb04bb5766e3f00ae6ed",
+      "colacao_report": "relatorios/bdbh-pt-2026-12-11-07741-07760-colacao-contextual.json",
+      "colacao_blob": "85f356c4566e924e947f6ea95f9b8decd4befd1f",
+      "revised_draft_path": "relatorios/bdbh-pt-2026-12-11-07741-07760-rascunhos-revisados.json",
+      "revised_draft_blob": "120c95b63534ec72630bba449c00b7e9d38705a8"
     }
   }
 }
