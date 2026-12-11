@@ -11578,12 +11578,12 @@
     ],
     "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
     "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
-    "status": "SUBLOTE_4_CONCLUIDO_COM_RETENCOES",
+    "status": "SUBLOTE_5_RASCUNHOS_PRELIMINARES",
     "identified": 100,
-    "drafts_preliminary": 80,
+    "drafts_preliminary": 100,
     "draft_range": [
       7701,
-      7780
+      7800
     ],
     "admitted": 61,
     "held": 19,
@@ -11869,10 +11869,14 @@
       {
         "path": "relatorios/bdbh-pt-2026-12-11-07761-07780-admissao-final.json",
         "sha": "b9db7986677966eb99f42e78f976939b4a0dc28a"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-preliminares.json",
+        "sha": "c9bacde7408eaee072f3d1783353da51c018b9ce"
       }
     ],
     "next_actionable_ordinal": 7781,
-    "notes": "Quatro sublotes concluídos editorialmente; quinto pendente.",
+    "notes": "Quatro sublotes concluídos; quinto sublote com 20 rascunhos preliminares, recuperação residual, colação e nove remissões pendentes.",
     "first_sublot_counts": {
       "COMPATIVEL_CONTEXTUAL": 256,
       "DIVERGENCIA_DOCUMENTADA": 8,
@@ -12701,6 +12705,18 @@
       "lexical_expected": 4,
       "lexical_located": 4,
       "lexical_compatible": 4
+    },
+    "fifth_sublot_preparation": {
+      "range": [
+        7781,
+        7800
+      ],
+      "status": "SUBLOTE_5_RASCUNHOS_PRELIMINARES",
+      "prepared": 20,
+      "draft_path": "relatorios/bdbh-pt-2026-12-11-07781-07800-rascunhos-preliminares.json",
+      "draft_blob": "c9bacde7408eaee072f3d1783353da51c018b9ce",
+      "markers": 1801,
+      "protected_blocks": 682
     }
   }
 }
