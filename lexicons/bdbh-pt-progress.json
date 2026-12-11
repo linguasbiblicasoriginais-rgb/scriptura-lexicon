@@ -11440,5 +11440,46 @@
       "deployment_state": "READY",
       "certification": "relatorios/bdbh-pt-2026-12-10-certificacao-vercel-077.md"
     }
+  },
+  "partial_module_078": {
+    "module": "078",
+    "range": [
+      7701,
+      7800
+    ],
+    "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+    "parent_head": "e7137e03eef777e8b90f4bd89862b80e8a5aa74d",
+    "status": "INVENTARIO_CENSO_RECUPERACAO_PARCIAL_RASCUNHOS_SUBLOTE_1",
+    "identified": 100,
+    "drafts_preliminary": 20,
+    "draft_range": [
+      7701,
+      7720
+    ],
+    "admitted": 0,
+    "held": 0,
+    "pending_decisions": 100,
+    "biblical": {
+      "total": 1090,
+      "recovered": 22,
+      "awaiting_recovery": 1068,
+      "awaiting_collation": 22
+    },
+    "lexical": {
+      "total": 24,
+      "pending": 24
+    },
+    "reports": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-078-inventario-censo-parcial.json",
+        "sha": "8eac21497222241d60f4ccd4cf52899a07555607"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-11-07701-07720-rascunhos-preliminares.json",
+        "sha": "33cb1ac29c6736090812815734e9bdf6c602c9c9"
+      }
+    ],
+    "next_actionable_ordinal": 7701,
+    "notes": "Rascunhos preliminares sem admissão; colação contextual, revisão e validação canônica pendentes. Contadores consolidados e last_confirmed_integration anteriores intactos."
   }
 }
