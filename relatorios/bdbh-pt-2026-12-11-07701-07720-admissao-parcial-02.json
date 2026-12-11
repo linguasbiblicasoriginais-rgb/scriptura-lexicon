@@ -1,0 +1,87 @@
+{
+  "module": "078",
+  "range": [
+    7701,
+    7720
+  ],
+  "parent": "98fee71e1201cacc971bc82874b3514a48b59b61",
+  "source_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+  "previous_overlay": "aad9015534ce8e0229a9eb01cbaaf7e4ffa8ca34",
+  "new_admitted": [
+    7704,
+    7705,
+    7711
+  ],
+  "admitted": [
+    7701,
+    7704,
+    7705,
+    7706,
+    7707,
+    7708,
+    7709,
+    7711,
+    7713,
+    7716,
+    7717,
+    7718,
+    7719,
+    7720
+  ],
+  "held": [
+    7702,
+    7703,
+    7712
+  ],
+  "pending": [
+    7710,
+    7714,
+    7715
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "changed": [
+      7701,
+      7704,
+      7705,
+      7706,
+      7707,
+      7708,
+      7709,
+      7711,
+      7713,
+      7716,
+      7717,
+      7718,
+      7719,
+      7720
+    ],
+    "rowChanged": [
+      7701,
+      7704,
+      7705,
+      7706,
+      7707,
+      7708,
+      7709,
+      7711,
+      7713,
+      7716,
+      7717,
+      7718,
+      7719,
+      7720
+    ],
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "admittedAnchors": 90,
+    "admittedTags": 443,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Fonte digital e UXLC colacionados; LXX citada não colacionada externamente; sem fac-símile, build integral, navegador ou auditoria atômica."
+}

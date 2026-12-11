@@ -20,6 +20,36 @@ window.ScripturaBDBHpt.batch078={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-01.json"
     },
     {
+      "ordinal": 7704,
+      "headword": "עִשָּׂרוֹן",
+      "ref": "BDB, עִשָּׂרוֹן",
+      "html": "<big><span dir=\"rtl\">עִשָּׂרוֹן</span></big><sub>33</sub>  <strong>n.m.</strong> <a data-ref=\"Leviticus 14:10\" href=\"/Leviticus.14.10\">Lv 14:10</a> <strong>décima parte</strong> (de um efa; cf. 𝔊 δέκατον τοῦ οἰφί <a data-ref=\"Numbers 15:4\" href=\"/Numbers.15.4\">Nu 15:4</a>, e <span dir=\"rtl\">עֲשִׂירִית הָאֵיפָה</span> <a data-ref=\"Numbers 28:5\" href=\"/Numbers.28.5\">28:5</a>; isto é, = <span dir=\"rtl\">עֹמֶר</span>, v. ainda Benz<sup>Arch. 182</sup> Now<sup>Arch. i. 203</sup>);—abs. <span dir=\"rtl\">ע׳</span> <a data-ref=\"Leviticus 14:21\" href=\"/Leviticus.14.21\">Lv 14:21</a> +, <span dir=\"rtl\">עִשָּׂרֹן</span> <a data-ref=\"Exodus 29:40\" href=\"/Exodus.29.40\">Ex 29:40</a>; <a data-ref=\"Numbers 28:13\" href=\"/Numbers.28.13\">Nu 28:13</a>; pl. <span dir=\"rtl\">עֶשְׂרֹנִים</span> <a data-ref=\"Numbers 28:9\" href=\"/Numbers.28.9\">Nu 28:9</a> +;—somente P (H), como medida de <span dir=\"rtl\">סֹלֶת</span> usada na oferta de cereais <a data-ref=\"Exodus 29:40\" href=\"/Exodus.29.40\">Ex 29:40</a> <a data-ref=\"Leviticus 14:10\" href=\"/Leviticus.14.10\">Lv 14:10</a> + 3 vezes em Lv (H somente <a data-ref=\"Leviticus 23:17\" href=\"/Leviticus.23.17\">23:17</a>); <a data-ref=\"Numbers 15:4\" href=\"/Numbers.15.4\">Nu 15:4</a> + 26 vezes em Nm, incluindo o distributivo <span dir=\"rtl\">עִשָּׂר(וֹ)ן עִשָּׂרוֹן</span> <a data-ref=\"Numbers 28:13\" href=\"/Numbers.28.13\">28:13</a> + 4 vezes.",
+      "source_blob_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+      "preview": "עִשָּׂרוֹן 33 n.m. Lv 14:10 décima parte (de um efa; cf. 𝔊 δέκατον τοῦ οἰφί Nu 15:4 , e עֲשִׂירִית הָאֵיפָה 28:5 ; isto é, = עֹמֶר , v. ainda Benz Arch. 182 Now Arch. i. 203 );—abs. ע׳ Lv 14:21 +, עִשָּׂרֹן Ex 29:40 ; Nu 28:13 ; pl. עֶשְׂרֹנִים Nu 28:9 +;—somente P (H), como medida de סֹלֶת usada na oferta de cereais Ex 29:40 Lv 14:10 + 3 vezes em Lv (H somente 23:17 ); Nu 15:4 + 26 vezes em Nm, incluindo o distributivo עִשָּׂר(וֹ)ן עִשָּׂרוֹן 28:13 + 4 vezes.",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-02.json"
+    },
+    {
+      "ordinal": 7705,
+      "headword": "מַעֲשֵׂר²",
+      "ref": "BDB, מַעֲשֵׂר²",
+      "html": "† <big><span dir=\"rtl\">מַעֲשֵׂר</span></big>  <strong>n.m.</strong> <sup><a data-ref=\"Numbers 18:28\" href=\"/Numbers.18.28\">Nu 18:28</a></sup> <strong>décima parte, dízimo</strong>;—abs. <span dir=\"rtl\">מ׳</span> <a data-ref=\"Numbers 18:26\" href=\"/Numbers.18.26\">Nu 18:26</a> +; cstr. <span dir=\"rtl\">מַעְשַׂר</span> <a data-ref=\"Leviticus 27:30\" href=\"/Leviticus.27.30\">Lv 27:30</a> +, <span dir=\"rtl\">מַעֲשַׂר</span> <a data-ref=\"Nehemiah 10:39\" href=\"/Nehemiah.10.39\">Ne 10:39</a> (antes de <span dir=\"rtl\">הַמַּעֲשֵׂר</span>); sf. <span dir=\"rtl\">מַעַשְׂרוֹ</span> <a data-ref=\"Leviticus 27:31\" href=\"/Leviticus.27.31\">Lv 27:31</a>; pl. abs. <span dir=\"rtl\">מַעַשְׂרוֹת</span> <a data-ref=\"Nehemiah 12:44\" href=\"/Nehemiah.12.44\">Ne 12:44</a>; sf. <span dir=\"rtl\">מַעְשְׂרֹתֵיכֶם</span> <a data-ref=\"Amos 4:4\" href=\"/Amos.4.4\">Am 4:4</a> + 3 vezes;—<br><strong>1.</strong>  <em>décima parte</em> de um ḥomer <a data-ref=\"Ezekiel 45:11\" href=\"/Ezekiel.45.11\">Ez 45:11</a>, de um bath, v. <a data-ref=\"Ezekiel 45:14\" href=\"/Ezekiel.45.14\">14</a>.<br><strong>2.</strong>  <em>dízimo, pagamento da décima parte:</em> com <span dir=\"rtl\">מִן</span> da coisa <a data-ref=\"Genesis 14:20\" href=\"/Genesis.14.20\">Gn 14:20</a> <a data-ref=\"Numbers 18:26\" href=\"/Numbers.18.26\">Nu 18:26</a>; geralmente cstr. antes do n. da coisa <a data-ref=\"Deuteronomy 12:17\" href=\"/Deuteronomy.12.17\">Dt 12:17</a>; <a data-ref=\"Deuteronomy 14:23\" href=\"/Deuteronomy.14.23\">14:23</a>, <a data-ref=\"Deuteronomy 14:28\" href=\"/Deuteronomy.14.28\">28</a>; <a data-ref=\"Deuteronomy 26:12\" href=\"/Deuteronomy.26.12\">26:12</a>; <a data-ref=\"Leviticus 27:30\" href=\"/Leviticus.27.30\">Lv 27:30</a>, <a data-ref=\"Leviticus 27:32\" href=\"/Leviticus.27.32\">32</a>; <a data-ref=\"II Chronicles 31:5\" href=\"/II_Chronicles.31.5\">2 Ch 31:5</a>, <a data-ref=\"II Chronicles 31:6\" href=\"/II_Chronicles.31.6\">6</a><sup>(×2;)</sup> <a data-ref=\"Nehemiah 10:38\" href=\"/Nehemiah.10.38\">Ne 10:38</a>, <a data-ref=\"Nehemiah 10:39\" href=\"/Nehemiah.10.39\">39</a>; <a data-ref=\"Nehemiah 13:5\" href=\"/Nehemiah.13.5\">13:5</a>, <a data-ref=\"Nehemiah 13:12\" href=\"/Nehemiah.13.12\">12</a>; abs. <a data-ref=\"Numbers 18:21\" href=\"/Numbers.18.21\">Nu 18:21</a>, <a data-ref=\"Numbers 18:26\" href=\"/Numbers.18.26\">26</a><sup>(×2;)</sup> <a data-ref=\"Malachi 3:8\" href=\"/Malachi.3.8\">Mal 3:8</a>, <a data-ref=\"Malachi 3:10\" href=\"/Malachi.3.10\">10</a>; <a data-ref=\"II Chronicles 31:12\" href=\"/II_Chronicles.31.12\">2 Ch 31:12</a>; <a data-ref=\"Nehemiah 10:39\" href=\"/Nehemiah.10.39\">Ne 10:39</a>; <a data-ref=\"Nehemiah 12:44\" href=\"/Nehemiah.12.44\">12:44</a>; <span dir=\"rtl\">שְׁנַת הַמּ׳</span> <a data-ref=\"Deuteronomy 26:12\" href=\"/Deuteronomy.26.12\">Dt 26:12</a> <em>o ano do dízimo</em> (isto é, do pagamento do dízimo); com genitivo da pessoa que paga o dízimo <a data-ref=\"Amos 4:4\" href=\"/Amos.4.4\">Am 4:4</a> <a data-ref=\"Deuteronomy 12:6\" href=\"/Deuteronomy.12.6\">Dt 12:6</a>, <a data-ref=\"Deuteronomy 12:11\" href=\"/Deuteronomy.12.11\">11</a>; <a data-ref=\"Leviticus 27:31\" href=\"/Leviticus.27.31\">Lv 27:31</a>; <a data-ref=\"Numbers 18:24\" href=\"/Numbers.18.24\">Nu 18:24</a>, <a data-ref=\"Numbers 18:28\" href=\"/Numbers.18.28\">28</a>.—Cf. RS<sup>Sem. i. 228 ff.; 2nd ed. 245 ff.; Proph. Lect. ii. N.</sup> Now<sup>Arch. i. 313; ii. 257 f.</sup> Benz<sup>Arch. 309, 460 f.</sup> Dr<sup>Dt.168 ff.</sup>",
+      "source_blob_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+      "preview": "† מַעֲשֵׂר n.m. Nu 18:28 décima parte, dízimo ;—abs. מ׳ Nu 18:26 +; cstr. מַעְשַׂר Lv 27:30 +, מַעֲשַׂר Ne 10:39 (antes de הַמַּעֲשֵׂר ); sf. מַעַשְׂרוֹ Lv 27:31 ; pl. abs. מַעַשְׂרוֹת Ne 12:44 ; sf. מַעְשְׂרֹתֵיכֶם Am 4:4 + 3 vezes;— 1. décima parte de um ḥomer Ez 45:11 , de um bath, v. 14 . 2. dízimo, pagamento da décima parte: com מִן da coisa Gn 14:20 Nu 18:26 ; geralmente cstr. antes do n. da coisa Dt 12:17 ; 14:23 , 28 ; 26:12 ; Lv 27:30 , 32 ; 2 Ch 31:5 , 6 (×2;) Ne 10:38 , 39 ; 13:5 , 12 ; abs. Nu 18:21 , 26 (×2;) Mal 3:8 , 10 ; 2 Ch 31:12 ; Ne 10:39 ; 12:44 ; שְׁנַת הַמּ׳ Dt 26:12 o ano do dízimo (isto é, do pagamento do dízimo); com genitivo da pessoa que paga o dízimo Am 4:4 Dt 12:6 , 11 ; Lv 27:31 ; Nu 18:24 , 28 .—Cf. RS Sem. i. 228 ff.; 2nd ed. 245 ff.; Proph. Lect. ii. N. Now Arch. i. 313; ii. 257 f. Benz Arch. 309, 460 f. Dr Dt.168 ff.",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-02.json"
+    },
+    {
       "ordinal": 7706,
       "headword": "עָשׁ",
       "ref": "BDB, עָשׁ",
@@ -78,6 +108,21 @@ window.ScripturaBDBHpt.batch078={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-01.json"
+    },
+    {
+      "ordinal": 7711,
+      "headword": "עָשַׁן",
+      "ref": "BDB, עָשַׁן",
+      "html": "† <big><span dir=\"rtl\">עָשַׁן</span></big>  <strong>vb. denominativo, fumegar, irar-se</strong>;—<br><strong>Qal</strong> <strong>1.</strong> <strong>a.</strong>  <em>fumegar,</em> Pf. 3 ms. <span dir=\"rtl\">ע׳</span> referente a monte <a data-ref=\"Exodus 19:18\" href=\"/Exodus.19.18\">Ex 19:18</a>, assim Impf. 3 mpl. <span dir=\"rtl\">יֶעֱשָׁ֑נוּ</span> (ao toque de <span dir=\"rtl\">י׳</span>) <a data-ref=\"Psalms 104:32\" href=\"/Psalms.104.32\">ψ 104:32</a>; <a data-ref=\"Psalms 144:5\" href=\"/Psalms.144.5\">144:5</a>. <strong>b.</strong>  fig., 3 ms. <span dir=\"rtl\">יֶעְשַׁן אַף־י׳</span>, com ב <em>contra</em>, <a data-ref=\"Deuteronomy 29:19\" href=\"/Deuteronomy.29.19\">Dt 29:19</a> <a data-ref=\"Psalms 74:1\" href=\"/Psalms.74.1\">ψ 74:1</a>. Daí <strong>2.</strong>  sujeito pessoal, <em>fumegar</em>, isto é, <em>irar-se,</em> Pf. 2 ms. <span dir=\"rtl\">עָשַׁנְתָּ בּ׳</span> <a data-ref=\"Psalms 80:5\" href=\"/Psalms.80.5\">ψ 80:5</a>.",
+      "source_blob_sha": "af7c7e1bf6b05020136e389032743416c674216a",
+      "preview": "† עָשַׁן vb. denominativo, fumegar, irar-se ;— Qal 1. a. fumegar, Pf. 3 ms. ע׳ referente a monte Ex 19:18 , assim Impf. 3 mpl. יֶעֱשָׁ֑נוּ (ao toque de י׳ ) ψ 104:32 ; 144:5 . b. fig., 3 ms. יֶעְשַׁן אַף־י׳ , com ב contra , Dt 29:19 ψ 74:1 . Daí 2. sujeito pessoal, fumegar , isto é, irar-se, Pf. 2 ms. עָשַׁנְתָּ בּ׳ ψ 80:5 .",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07701-07720-admissao-parcial-02.json"
     },
     {
       "ordinal": 7713,
