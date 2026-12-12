@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7401 traduções editoriais; 7353 integradas e confirmadas em produção. Módulo 080 parcial, 48 admissões e 9 retenções.",
+  "publication_note": "7401 traduções editoriais; 7353 integradas e confirmadas em produção. Módulo 080 parcial, 48 admissões e 10 retenções.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_080_SUBLOTE_03_PARCIAL_GRUPO_03",
+  "last_round_status": "MODULO_080_SUBLOTE_03_PARCIAL_07954_RETIDO",
   "registered_translation_records": 7401,
   "editorially_collated": 7401,
   "validated_statically": 7401,
   "last_round_source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
-  "last_round_parent_head": "5133724f4e58afc122f55c8e7806a163423368dd",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-12-07955-07960-admissao-parcial.json",
-  "last_completed_ordinal": 7953,
-  "last_completed_ref": "BDB, פְּלֵתִי",
-  "last_round_translated_count": 4,
-  "last_round_verified_scope": "4 admissões independentes, 27 colações bíblicas, regressão JS real; fronteira contígua 7953 preservada.",
+  "last_round_parent_head": "8820aceca37e5173ddb540ba0f14fbb417a182b9",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-12-07954-retencao.json",
+  "last_completed_ordinal": 7955,
+  "last_completed_ref": "BDB, פַּנַּג",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "7954: retenção documentada, 55 colações bíblicas; overlay inalterado.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7954,
+  "next_actionable_ordinal": 7956,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4474,6 +4474,14 @@
       "reason": "Âncora 1Sm 17.17 não contém o gentílico; provável referência ao capítulo 17 convertida em versículo. Sem emenda autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-12-12-07948-07953-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-12-07948-07953-rascunhos.json"
+    },
+    {
+      "ordinal": 7954,
+      "ref": "BDB, פֶּן־",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Quatro data-ref Gn 4.9,4.23,6.12,8.11 divergem do contexto explícito de Dt e do UXLC; destinos de Dt comprovados sem autorização de emenda. Fórmula הִששָּׁמֶר־לְךָ com shin duplicado e cabeçalho פֶּזִ־ anômalos, preservados.",
+      "evidence": "relatorios/bdbh-pt-2026-12-12-07954-retencao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-12-07954-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4484,7 +4492,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7353
   },
-  "next_actionable_ref": "BDB, פֶּן־",
+  "next_actionable_ref": "BDB, פָּנָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -13729,19 +13737,19 @@
     ],
     "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
     "parent_head": "3bbb6b1fd13ddc508ebd417d122ce8c2961ca91f",
-    "status": "MODULO_080_SUBLOTE_03_PARCIAL_GRUPO_03",
+    "status": "MODULO_080_SUBLOTE_03_PARCIAL_07954_RETIDO",
     "identified": 100,
-    "drafts_preliminary": 57,
+    "drafts_preliminary": 58,
     "admitted": 48,
-    "held": 9,
-    "pending_decisions": 43,
-    "next_actionable_ordinal": 7954,
+    "held": 10,
+    "pending_decisions": 42,
+    "next_actionable_ordinal": 7956,
     "biblical": {
       "total": 1708,
-      "recovered": 443,
-      "awaiting_recovery": 1265,
-      "compatible": 433,
-      "divergent": 10,
+      "recovered": 498,
+      "awaiting_recovery": 1210,
+      "compatible": 482,
+      "divergent": 16,
       "awaiting_collation": 0
     },
     "lexical": {
@@ -13752,7 +13760,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "48 admissões, 9 retenções, 43 decisões pendentes; 443 destinos bíblicos recuperados e colacionados. Sublote 03 parcial; 7954,7956,7957 pendentes. Sem integração, DOM, fac-símile e auditoria atômica do módulo 080.",
+    "limits": "48 admissões, 10 retenções, 42 decisões pendentes; 498 destinos bíblicos recuperados e colacionados. Sublote 03 parcial; 7956,7957 pendentes.",
     "first_sublot": {
       "range": [
         7901,
@@ -13907,7 +13915,8 @@
       7939,
       7942,
       7949,
-      7951
+      7951,
+      7954
     ],
     "second_sublot": {
       "range": [
@@ -14184,7 +14193,7 @@
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
       },
-      "next_actionable_ordinal": 7954,
+      "next_actionable_ordinal": 7956,
       "group_02": {
         "range": [
           7948,
@@ -14473,6 +14482,21 @@
           "anchors": 261,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
+      },
+      "group_04": {
+        "ordinals": [
+          7954
+        ],
+        "admitted_ordinals": [],
+        "held": [
+          7954
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-censo-07954.json",
+        "census_blob": "9186e10f58ce0259bb693a7fbd5220e186dbd7cb",
+        "draft_path": "relatorios/bdbh-pt-2026-12-12-07954-rascunho-retido.json",
+        "draft_blob": "fd0d5cad7cc64e9ae2b43b043e58ec3984a98427",
+        "report": "relatorios/bdbh-pt-2026-12-12-07954-retencao.json",
+        "report_blob": "6fbe972e432ad6b54ba3d4f09653710cd0a06005"
       }
     }
   }
