@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L35 histórico somente mediante autorização expressa; ordinal 6906, inventário 028, 40 posições restantes; preservar pendências L05–L34; não é lote indireto 032.",
+      "next": "F04-L36 histórico somente mediante autorização expressa; ordinal 7146, inventário 029, 40 posições restantes; preservar pendências L05–L35; não é lote indireto 032.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1377,14 +1377,14 @@
           "globalCertification": false
         },
         "historicalReconciliationReference": {
-          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L34_20261211.json",
-          "checkpointBlob": "a0daec6bcb3be179ee59061fddf1a77d7dc229f2",
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L35_20261211.json",
+          "checkpointBlob": "6e0310e7864c9eb26036c85d6e56fc6a486f7b4f",
           "series": "f04HistoricalReconciliationSeries"
         }
       },
       "historicalReconciliationReference": {
-        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L34_20261211.json",
-        "checkpointBlob": "a0daec6bcb3be179ee59061fddf1a77d7dc229f2",
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L35_20261211.json",
+        "checkpointBlob": "6e0310e7864c9eb26036c85d6e56fc6a486f7b4f",
         "series": "f04HistoricalReconciliationSeries"
       }
     },
@@ -1465,17 +1465,17 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L35",
+    "cycle": "F04-L36",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Somente mediante nova autorização expressa: concluir 40 posições restantes do alinhamento 028 (6906–6945, módulos 0335–0336) e avançar inventário subsequente até teto de 240 cabeçalhos, sem fracionar módulos; manter F02 independente, bloqueio histórico 025, offset 7500, C012 prospectivo e pendências L05–L34. Não é lote indireto 032.",
-    "firstOrdinal": 6906,
-    "firstLine": 69088,
-    "module": 335,
+    "scope": "Somente mediante nova autorização expressa: concluir 40 posições restantes do alinhamento 029 (7146–7185, módulos 0347–0348) e avançar inventário subsequente até teto de 240 cabeçalhos, sem fracionar módulos; manter F02 independente, bloqueio histórico 025, offset 7500, C012 prospectivo e pendências L05–L35. Não é lote indireto 032.",
+    "firstOrdinal": 7146,
+    "firstLine": 70795,
+    "module": 347,
     "card": 1,
-    "id": "entry-bdag-0335-01",
-    "header": "συγκατανεύω",
+    "id": "entry-bdag-0347-01",
+    "header": "συνοχή, ῆς, ἡ",
     "offset": null,
-    "sourcePrefixC71": 7072,
+    "sourcePrefixC71": 7314,
     "terminalRegionClosed": true,
     "terminalOrdinal": 8110,
     "terminalLine": 78660,
@@ -1485,7 +1485,7 @@
     "pr": false,
     "merge": false,
     "deploy": false,
-    "moduleBlob": "f65d808d4f169918653b2f514e39c4465093261a"
+    "moduleBlob": "0de01e1a844c8e8dfabd8e39cddcfa2374f396b6"
   },
   "publication": {
     "expectedShaRequired": true,
@@ -1636,7 +1636,11 @@
       "docs/BDAG_F04_L34_EVIDENCIAS_A_20261211.json",
       "docs/BDAG_F04_L34_EVIDENCIAS_B_20261211.json",
       "docs/BDAG_F04_L34_EVIDENCIAS_C_20261211.json",
-      "docs/BDAG_F04_CHECKPOINT_L34_20261211.json"
+      "docs/BDAG_F04_CHECKPOINT_L34_20261211.json",
+      "docs/BDAG_F04_L35_EVIDENCIAS_A_20261211.json",
+      "docs/BDAG_F04_L35_EVIDENCIAS_B_20261211.json",
+      "docs/BDAG_F04_L35_EVIDENCIAS_C_20261211.json",
+      "docs/BDAG_F04_CHECKPOINT_L35_20261211.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -2676,8 +2680,8 @@
     },
     "globalCertification": false,
     "historicalReconciliationReference": {
-      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L34_20261211.json",
-      "checkpointBlob": "a0daec6bcb3be179ee59061fddf1a77d7dc229f2",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L35_20261211.json",
+      "checkpointBlob": "6e0310e7864c9eb26036c85d6e56fc6a486f7b4f",
       "series": "f04HistoricalReconciliationSeries"
     }
   },
@@ -3632,31 +3636,62 @@
         ],
         "checkpoint": "docs/BDAG_F04_CHECKPOINT_L34_20261211.json",
         "checkpointBlob": "a0daec6bcb3be179ee59061fddf1a77d7dc229f2"
+      },
+      {
+        "cycle": "F04-L35",
+        "status": "CONCLUIDA_COM_PENDENCIAS",
+        "firstOrdinal": 6906,
+        "lastOrdinal": 7145,
+        "firstLine": 69088,
+        "lastLine": 70790,
+        "registryRange": "0335–0346",
+        "headings": 240,
+        "uniqueIds": 240,
+        "uniqueIdsNewToSeries": 240,
+        "historicalCollisionIdsReconfirmed": 0,
+        "sharedSourceLines": 0,
+        "modulesConfronted": 12,
+        "modulesWithoutOpenFindings": [],
+        "c72Checks": 957,
+        "c72NotLocated": 1,
+        "sourceFnv": "551a84d0",
+        "evidence": [
+          "docs/BDAG_F04_L35_EVIDENCIAS_A_20261211.json",
+          "docs/BDAG_F04_L35_EVIDENCIAS_B_20261211.json",
+          "docs/BDAG_F04_L35_EVIDENCIAS_C_20261211.json"
+        ],
+        "evidenceBlob": [
+          "eefb505e832bfb39b9a35e0a9f5eeaca75ca8e38",
+          "7c5177f5ff24f15d180e320ad55e756f6d0f42f8",
+          "3919de695d28174069ffe2ef333aaf7ea2338781"
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L35_20261211.json",
+        "checkpointBlob": "6e0310e7864c9eb26036c85d6e56fc6a486f7b4f"
       }
     ],
-    "headingsConfronted": 6905,
-    "modulesFullyConfronted": 333,
+    "headingsConfronted": 7145,
+    "modulesFullyConfronted": 345,
     "modulesWithoutOpenFindings": 43,
-    "modulesWithOpenFindings": 290,
+    "modulesWithOpenFindings": 302,
     "monolithicCards": 19,
     "globalCertification": false,
     "counts": {
-      "headings": 6905,
-      "uniqueIds": 6900,
-      "c71": 7072,
-      "c72": 28901,
-      "c72Literal": 28338,
+      "headings": 7145,
+      "uniqueIds": 7140,
+      "c71": 7314,
+      "c72": 29858,
+      "c72Literal": 29294,
       "c72Nfc": 3,
-      "c72Miss": 560,
-      "affectedRecords": 340,
+      "c72Miss": 561,
+      "affectedRecords": 341,
       "rowCardAlerts": 0,
       "metaAlerts": 0,
       "remissionCandidates": 331,
       "explicitInitialSourceRemissions": 57,
       "explicitTargetsPresent": 53,
-      "modulesConfronted": 333,
+      "modulesConfronted": 345,
       "modulesNoOpenFindings": 43,
-      "modulesWithOpenFindings": 290,
+      "modulesWithOpenFindings": 302,
       "monolithicCards": 19,
       "rowCardHeaderScopeDifferences": 1,
       "sharedSourceLines": 1,
@@ -3916,7 +3951,25 @@
       "namedInitialReferencesWithoutC72L34": 0,
       "documentedHeaderExtensionsL34": 0,
       "documentedHeaderScopeReductionsL34": 1,
-      "remissionCandidatesL34Scope": "L34 separado: fonte BS4 linha decodificada s./cp./see com limites Unicode; cartão JS ver/veja/compare/cf. com limites Unicode; união inclui metadado remissão. Inicial s. minúsculo após último c71, pontuação/parêntese opcional; primeiro c72 imediato, bruto e sem ponto terminal. Presença literal no cartão integral e marcas da própria linha fonte, sem prova de contexto/multiplicidade. Quatro candidatos históricos: três com c72 literal, um relativo sem c72. Treze referências relativas separadas; construções correspondentes verificadas textualmente no cartão. Sem validação funcional; não aditivo."
+      "remissionCandidatesL34Scope": "L34 separado: fonte BS4 linha decodificada s./cp./see com limites Unicode; cartão JS ver/veja/compare/cf. com limites Unicode; união inclui metadado remissão. Inicial s. minúsculo após último c71, pontuação/parêntese opcional; primeiro c72 imediato, bruto e sem ponto terminal. Presença literal no cartão integral e marcas da própria linha fonte, sem prova de contexto/multiplicidade. Quatro candidatos históricos: três com c72 literal, um relativo sem c72. Treze referências relativas separadas; construções correspondentes verificadas textualmente no cartão. Sem validação funcional; não aditivo.",
+      "remissionCandidatesL35": 192,
+      "sourceBroadCandidatesL35": 168,
+      "cardBroadCandidatesL35": 79,
+      "explicitInitialSourceRemissionsL35": 38,
+      "explicitMarkedTargetsL35": 31,
+      "explicitTargetsPresentL35": 31,
+      "historicalRemissionRecordsL35": 27,
+      "historicalRemissionCardTargetsLiteralL35": 30,
+      "historicalRemissionSourceTargetsLiteralL35": 30,
+      "historicalRemissionCardTargetNotLiteralL35": 0,
+      "relativeInitialReferencesL35": 7,
+      "relativeInitialTargetsL35": 15,
+      "namedInitialReferencesWithoutC72L35": 0,
+      "documentedHeaderExtensionsL35": 0,
+      "documentedHeaderScopeReductionsL35": 0,
+      "homographRomanNotDisplayedL35": 0,
+      "homographRomanPreservedInBodyL35": 2,
+      "remissionCandidatesL35Scope": "L35 separado: fonte BS4 linha decodificada s./cp./see com limites Unicode; cartão JS ver/veja/compare/cf. com limites Unicode; união inclui metadado remissão. Inicial s. minúsculo após último c71, pontuação/parêntese opcional; primeiro c72 imediato, bruto e sem ponto terminal. Presença literal no cartão integral e marcas da própria linha fonte, sem prova de contexto ou multiplicidade. 27 candidatos históricos, 30 segmentos marcados; 7 construções relativas correspondentes textualmente verificadas. Sem validação funcional, não aditivo."
     },
     "unresolved": [
       "Global historic coverage, collisions, ordinal 439, monolithic base and remaining modules require F04 continuation; no global bijection or F05 census certified.",
@@ -4076,21 +4129,25 @@
       "L34 ordinal 6744, linha 67872: dois c71, σκυθρωπός , (ή), όν, separador espaço; título e linha publicados σκυθρωπός, cabeçalho completo presente literalmente no cartão. Quatro marcas c72 presentes. Diferença de escopo morfológico histórico reconfirmada, não omissão no corpo; sem correção lexical.",
       "L34 ordinal 6878, linha 68888: dois c71, στρωννύω/στρώννυμι, c10 /, um cabeçalho e um ID; oito c72 presentes. Não fracionar. Sem nova fronteira c69 ou linhas compartilhadas.",
       "L34: 201 candidatos heurísticos (163 fonte, 111 cartão), 28 iniciais, 15 primeiros c72 literais, 13 referências relativas / 18 alvos posicionais. 6887 συγγενεῦσιν, remissão relativa ao verbete seguinte 6888 συγγενής, ές, presente como construção, não ausência lexical; quatro candidatos históricos, três segmentos c72 literais e um relativo. Sem prova funcional, contexto ou multiplicidade.",
-      "L34: inventário 027 retrospectivo 240/240, 028 200/240; faltam 6906–6945. Acumulado histórico 6905 cabeçalhos, 6900 IDs, 7072 c71, 28901 c72, 28338 literais, 3 NFC, 560 pendências em 340 registros; 333 módulos completos, 43 sem ressalvas e 290 com ressalvas. Preservadas 154 anotações anteriores, séries independentes, bloqueio 025 histórico, offset 7500, C012 prospectivo, quatro colisões, compartilhamento 438–439, 19 cartões monolíticos e ressalvas L05–L33. Sem F04 global, F05, 032 indireto, A–J, PR, merge ou deploy."
+      "L34: inventário 027 retrospectivo 240/240, 028 200/240; faltam 6906–6945. Acumulado histórico 6905 cabeçalhos, 6900 IDs, 7072 c71, 28901 c72, 28338 literais, 3 NFC, 560 pendências em 340 registros; 333 módulos completos, 43 sem ressalvas e 290 com ressalvas. Preservadas 154 anotações anteriores, séries independentes, bloqueio 025 histórico, offset 7500, C012 prospectivo, quatro colisões, compartilhamento 438–439, 19 cartões monolíticos e ressalvas L05–L33. Sem F04 global, F05, 032 indireto, A–J, PR, merge ou deploy.",
+      "L35 ordinal 6941 σύζυγος, ον, módulo 0336 cartão 16: terceiro segmento c72 σύζυγος: não localizado literalmente/NFC; σύζυγος sem dois-pontos presente no cartão. Fonte contém a pontuação no contexto de gladiadores. Pendência de colação contextual/pontuação, não concluir omissão lexical nem corrigir agora.",
+      "L35 ordinal 7010 συμφύγιον: dois c71 separados por espaço antes da vírgula, forma integral presente no corpo, linha/cartão sem espaço; reconfirmada diferença histórica 029. Ordinal 7141 σύνολος: dois c71 agrupados, cabeçalho literalmente coincidente. I. e II. σύνειμι (7074–7075) preservados em linha, título e corpo.",
+      "L35 192 candidatos heurísticos, 38 iniciais (31 marcados, todos presentes), 7 relativos (6939, 6966, 6967, 6977, 6999, 7034, 7044) com 15 alvos por posição: nenhum cabeçalho completo literal na própria linha ou cartão, construções relativas traduzidas verificadas. 27 candidatos históricos, 30 segmentos c72 todos presentes; dois candidatos agrupados com c71 único. Sem multiplicidade/contexto comprovado nem validação funcional.",
+      "L35: inventário 028 retrospectivo 240/240, 029 200/240; faltam 7146–7185. Acumulado histórico 7145 cabeçalhos, 7140 IDs, 7314 c71, 29858 c72, 29294 literais, 3 NFC, 561 pendências em 341 registros; 345 módulos completos, 43 sem ressalvas e 302 com ressalvas. Preservadas 158 anotações anteriores, séries independentes, bloqueio 025, offset 7500, C012 prospectivo, quatro colisões, compartilhamento 438–439, 19 cartões monolíticos e ressalvas L05–L34. Sem F04 global, F05, 032 indireto, A–J, PR, merge ou deploy."
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L35",
+      "cycle": "F04-L36",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Somente mediante nova autorização expressa: concluir 40 posições restantes do alinhamento 028 (6906–6945, módulos 0335–0336) e avançar inventário subsequente até teto de 240 cabeçalhos, sem fracionar módulos; manter F02 independente, bloqueio histórico 025, offset 7500, C012 prospectivo e pendências L05–L34. Não é lote indireto 032.",
-      "firstOrdinal": 6906,
-      "firstLine": 69088,
-      "module": 335,
+      "scope": "Somente mediante nova autorização expressa: concluir 40 posições restantes do alinhamento 029 (7146–7185, módulos 0347–0348) e avançar inventário subsequente até teto de 240 cabeçalhos, sem fracionar módulos; manter F02 independente, bloqueio histórico 025, offset 7500, C012 prospectivo e pendências L05–L35. Não é lote indireto 032.",
+      "firstOrdinal": 7146,
+      "firstLine": 70795,
+      "module": 347,
       "card": 1,
-      "id": "entry-bdag-0335-01",
-      "header": "συγκατανεύω",
+      "id": "entry-bdag-0347-01",
+      "header": "συνοχή, ῆς, ἡ",
       "offset": null,
-      "sourcePrefixC71": 7072,
+      "sourcePrefixC71": 7314,
       "terminalRegionClosed": true,
       "terminalOrdinal": 8110,
       "terminalLine": 78660,
@@ -4100,7 +4157,7 @@
       "pr": false,
       "merge": false,
       "deploy": false,
-      "moduleBlob": "f65d808d4f169918653b2f514e39c4465093261a"
+      "moduleBlob": "0de01e1a844c8e8dfabd8e39cddcfa2374f396b6"
     }
   }
 }
