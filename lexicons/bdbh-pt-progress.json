@@ -13690,11 +13690,11 @@
     "next_actionable_ordinal": 7912,
     "biblical": {
       "total": 1708,
-      "recovered": 89,
-      "awaiting_recovery": 1619,
+      "recovered": 103,
+      "awaiting_recovery": 1605,
       "compatible": 83,
       "divergent": 5,
-      "awaiting_collation": 1
+      "awaiting_collation": 15
     },
     "lexical": {
       "total": 89,
@@ -13704,7 +13704,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "8 admissões, 3 retenções; 89/1708 recuperadas, 88 colacionadas. Integração, DOM, fac-símile e auditoria atômica pendentes.",
+    "limits": "8 admissões e 3 retenções; 103 destinos bíblicos recuperados, 88 colacionados; restante pendente. Sem integração, DOM, fac-símile e auditoria atômica do módulo 080.",
     "first_sublot": {
       "range": [
         7901,
@@ -13714,11 +13714,11 @@
       "prepared": 20,
       "draft_path": "relatorios/bdbh-pt-2026-12-11-07901-07920-rascunhos-preliminares.json",
       "draft_blob": "52789faedde2f9fd291e71c6f125f14d1f0042d0",
-      "census": "relatorios/bdbh-pt-2026-12-11-080-censo-colacao-sublote-01-parcial-08.json",
-      "census_blob": "972a12735b731e1f8d774a7d378119dd3c6a0b99",
+      "census": "relatorios/bdbh-pt-2026-12-11-080-censo-colacao-sublote-01-parcial-09.json",
+      "census_blob": "cf73907aafbad8ad5da6105527e4d97e8951a53c",
       "biblical_expected": 165,
-      "biblical_recovered": 89,
-      "biblical_pending": 76,
+      "biblical_recovered": 103,
+      "biblical_pending": 62,
       "lexical_pending": 3,
       "admitted": 8,
       "admitted_ordinals": [
