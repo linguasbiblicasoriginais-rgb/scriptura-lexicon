@@ -44,12 +44,12 @@
   "editorially_collated": 7401,
   "validated_statically": 7401,
   "last_round_source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
-  "last_round_parent_head": "64c5992ad08a4438bcc2e16b6d8ae78c3943ceab",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-15.json",
+  "last_round_parent_head": "9c348b3e21e0ca24993a7d50f7e7b7ae6718466a",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-12-080-adendo-grupo-11-reinvestigacao-03640-03826.json",
   "last_completed_ordinal": 7955,
   "last_completed_ref": "BDB, פַּנַּג",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "7957: âncoras 272–280, 8 bíblicas compatíveis e 1 divergente (277: Js 21.42 → Js 21.44); próxima âncora 281; sem admissão.",
+  "last_round_verified_scope": "7957: grupo 11 revalidado por igualdade textual, três transcrições de evidência retificadas em adendo (234,240,241); reinvestigação 3640/3826 por testemunho textual auxiliar, retenções mantidas; próxima âncora 281; contadores inalterados.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -14640,7 +14640,17 @@
         "biblical_divergent": 0,
         "lexical": 0,
         "status": "COLACAO_PARCIAL",
-        "addendum_218": true
+        "addendum_218": true,
+        "transcription_addendum": {
+          "path": "relatorios/bdbh-pt-2026-12-12-080-adendo-grupo-11-reinvestigacao-03640-03826.json",
+          "blob": "c07a4dd1efe19aefceb7f145d39130a81670b79a",
+          "corrected_occurrences": [
+            234,
+            240,
+            241
+          ],
+          "classification_unchanged": true
+        }
       },
       "census_7957_group_12": {
         "occurrences": [
@@ -14696,6 +14706,13 @@
         "lexical": 0,
         "status": "COLACAO_PARCIAL"
       }
+    },
+    "priority_reinvestigation_3640_3826": {
+      "report": "relatorios/bdbh-pt-2026-12-12-080-adendo-grupo-11-reinvestigacao-03640-03826.json",
+      "blob": "c07a4dd1efe19aefceb7f145d39130a81670b79a",
+      "status": "RETENCOES_MANTIDAS",
+      "visual_facsimile": false,
+      "regularized": 0
     }
   }
 }

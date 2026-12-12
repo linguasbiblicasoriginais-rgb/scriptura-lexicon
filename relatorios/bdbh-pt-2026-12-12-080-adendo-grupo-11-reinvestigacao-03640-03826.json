@@ -1,0 +1,89 @@
+{
+  "module": "080",
+  "date": "2026-12-12",
+  "ordinal": 7957,
+  "editorial_base": "9c348b3e21e0ca24993a7d50f7e7b7ae6718466a",
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "group_11": {
+    "original_blob": "b8df7014f3e95ed67d53a78caa522c01b67beec2",
+    "verification": "Comparação estrita das 21 cadeias verseText com os objetos de capítulos UXLC por SHA; 18 idênticas, três discrepâncias de transcrição. Este adendo fornece o texto exato e mantém o registro original.",
+    "exact_before": 18,
+    "corrections": [
+      {
+        "occurrence": 234,
+        "ref": "Ezekiel 42:2",
+        "blob": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+        "path": "scriptures/texts/uxlc-ezekiel-42.js",
+        "previous_verseText": "אֶל־פְּנֵי־אֹ֙רֶךְ֙ אַמּ֣וֹת הַמֵּאָ֔ה פֶּ֖תַח הַצָּפ֑וֹן וְהָרֹ֖חַב חֲמִשִּׁ֥ים אַמָּֽה׃",
+        "correct_verseText": "אֶל־פְּנֵי־אֹ֙רֶךְ֙ אַמּ֣וֹת הַמֵּאָ֔ה פֶּ֖תַח הַצָּפ֑וֹן וְהָרֹ֖חַב חֲמִשִּׁ֥ים אַמּֽוֹת׃",
+        "status": "COMPATIVEL_CONTEXTUAL",
+        "note": "Retificação da transcrição de evidência recuperada, sem mudança da classificação contextual."
+      },
+      {
+        "occurrence": 240,
+        "ref": "Ezekiel 48:21",
+        "blob": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+        "path": "scriptures/texts/uxlc-ezekiel-48.js",
+        "previous_verseText": "וְהַנּוֹתָ֣ר לַנָּשִׂ֡יא מִזֶּ֣ה ׀ וּמִזֶּ֣ה ׀ לִתְרֽוּמַת־הַקֹּ֣דֶשׁ וְלַאֲחֻזַּ֪ת הָעִ֟יר אֶל־פְּנֵ֣י חֲמִשָּׁה֩ וְעֶשְׂרִ֨ים אֶ֥לֶף ׀ תְּרוּמָה֮ עַד־גְּב֣וּל קָדִימָה֒ וְיָ֗מָּה עַל־פְּ֠נֵי חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ עַל־גְּב֣וּל יָ֔מָּה לְעֻמַּ֥ת חֲלָקִ֖ים לַנָּשִׂ֑יא וְהָֽיְתָה֙ תְּרוּמַ֣ת הַקֹּ֔דֶשׁ וּמִקְדַּ֥שׁ הַבַּ֖יִת בְּתוֹכֽוֹ׃",
+        "correct_verseText": "וְהַנּוֹתָ֣ר לַנָּשִׂ֣יא מִזֶּ֣ה ׀ וּמִזֶּ֣ה ׀ לִתְרֽוּמַת־הַקֹּ֣דֶשׁ וְלַאֲחֻזַּ֪ת הָעִ֟יר אֶל־פְּנֵ֣י חֲמִשָּׁה֩ וְעֶשְׂרִ֨ים אֶ֥לֶף ׀ תְּרוּמָה֮ עַד־גְּב֣וּל קָדִימָה֒ וְיָ֗מָּה עַל־פְּ֠נֵי חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ עַל־גְּב֣וּל יָ֔מָּה לְעֻמַּ֥ת חֲלָקִ֖ים לַנָּשִׂ֑יא וְהָֽיְתָה֙ תְּרוּמַ֣ת הַקֹּ֔דֶשׁ וּמִקְדַּ֥שׁ הַבַּ֖יִת בְּתוֹכֽוֹ׃",
+        "status": "COMPATIVEL_CONTEXTUAL",
+        "note": "Retificação da transcrição de evidência recuperada, sem mudança da classificação contextual."
+      },
+      {
+        "occurrence": 241,
+        "ref": "Leviticus 14:53",
+        "blob": "9168eea02defd161f8fbf2bbe47c1195ecc04009",
+        "path": "scriptures/texts/uxlc-leviticus-14.js",
+        "previous_verseText": "וְשִׁלַּ֞ח אֶת־הַצִּפֹּ֧ר הַֽחַיָּ֛ה אֶל־מִח֥וּץ לָעִ֖יר אֶל־פְּנֵ֣י הַשָּׂדֶ֑ה וְכִפֶּ֥ר עַל־הַבַּ֖יִת וְטָהֵֽר׃",
+        "correct_verseText": "וְשִׁלַּ֞ח אֶת־הַצִפֹּ֧ר הַֽחַיָּ֛ה אֶל־מִח֥וּץ לָעִ֖יר אֶל־פְּנֵ֣י הַשָּׂדֶ֑ה וְכִפֶּ֥ר עַל־הַבַּ֖יִת וְטָהֵֽר׃",
+        "status": "COMPATIVEL_CONTEXTUAL",
+        "note": "Retificação da transcrição de evidência recuperada, sem mudança da classificação contextual."
+      }
+    ],
+    "classification_unchanged": true
+  },
+  "priority_reinvestigation": {
+    "previous_blob": "18f136ba31ddd41fe796e4e625ce59fcddddf1af",
+    "source": "Enhanced BDB, edição digital de 2006 baseada na reimpressão corrigida de 1951; testemunho textual auxiliar, não fac-símile",
+    "source_url": "https://hebrewcollege.edu/wp-content/uploads/2018/10/BDB.pdf",
+    "findings": [
+      {
+        "ordinal": 3640,
+        "lemma": "טָבַל",
+        "pages_pdf": [
+          920
+        ],
+        "result": "Texto recuperado: Niph. Pf. 3 mpl. נִטְבְּלוּ Js 3.15 aparece junto ao cabeçalho, antes da definição verbal e do Qal; ao fim do Qal há Ni. isolado. Este testemunho digital também apresenta disposição anômala; não permite certificar a ordem impressa."
+      },
+      {
+        "ordinal": 3826,
+        "lemma": "יָדָה",
+        "pages_pdf": [
+          970,
+          971
+        ],
+        "result": "Texto recuperado: etimologia e passagem de Jr 50.14 apresentam corrupção/lacuna; a forma Qal não é recuperada de maneira confiável neste testemunho. Não utilizar como reconstrução do impresso."
+      }
+    ],
+    "facsimile_attempts": [
+      {
+        "url": "https://bdb.semitics-archive.org/",
+        "result": "Inacessível"
+      },
+      {
+        "url": "https://archive.org/download/hebrewenglishlex00browuoft/hebrewenglishlex00browuoft.pdf",
+        "result": "Inacessível; página de catálogo do exemplar acessível"
+      },
+      {
+        "url": "https://tmcdaniel.palmerseminary.edu/BDB.pdf",
+        "result": "Inacessível; índice de páginas PDF acessível"
+      },
+      {
+        "url": "https://hebrewcollege.edu/wp-content/uploads/2018/10/BDB.pdf",
+        "result": "Extração textual acessível; screenshots das páginas PDF 920,970,971 falharam."
+      }
+    ],
+    "decision": "Retenções mantidas; nenhum fac-símile visualmente certificado, nenhuma regularização ou emenda na fonte."
+  },
+  "limits": "Adendo documental, sem alteração de overlay, formatador, fonte, manifesto, histórico ou contadores."
+}
