@@ -78,6 +78,51 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07904-07907-admissao-retencao.json"
+    },
+    {
+      "ordinal": 7908,
+      "headword": "פְּלֹנִי",
+      "ref": "BDB, פְּלֹנִי",
+      "html": "† I. <big><span dir=\"rtl\">פְּלֹנִי</span></big>  <strong>pron. certo indivíduo</strong>; gr. ὁ, ἡ δεῖνα <strong>(</strong>segundo Thes da √ acima, por intermédio de um substantivo não atestado <span dir=\"rtl\">פָּלֹן</span>, propõe <em>um indivíduo definido, um determinado indivíduo:</em> NH id.<em>;</em> aramaico <span dir=\"rtl\">ܦܠܳܢ</span>, f. <span dir=\"rtl\">ܦܠܳܢܻܝܬܳܐ</span>; árabe <span dir=\"rtl\">فُلَانُ</span> W<sup>AG i. § 353 R. c</sup>, voc. <span dir=\"rtl\">فُلُ</span> Siegf<sup>ZWTh xxvii. 355</sup>; assírio <em>pulpul</em> Hpt<sup>BAS i. 114</sup><strong>)</strong>, sempre unido a <span dir=\"rtl\">אַלְמֹנִי</span> (propõe <em>um indivíduo não mencionado</em>) no sentido de ‘<em>ein gewisser verschwiegener</em>’ (Ew<sup>§ 106 c, 2</sup> Sta<sup>§ 150 b</sup>), ‘<em>um certo</em> não nomeado <em>indivíduo</em>,’ i.e. <em>fulano;</em> <a data-ref=\"Ruth 4:1\" href=\"/Ruth.4.1\">Ru 4:1</a> <span dir=\"rtl\">שְׁבָה־פֹּה פְּלֹנִי אַלְמֹנִי</span> senta-te aqui, <em>fulano</em> (gr. ὦ οὗτος; árabe <span dir=\"rtl\">يَا فُلُ</span>); na loc. <span dir=\"rtl\">מְקוֹם פ׳ א׳</span> o lugar de <em>fulano</em> = <em>tal e tal</em> lugar, <a data-ref=\"I Samuel 21:3\" href=\"/I_Samuel.21.3\">1 S 21:3</a> <a data-ref=\"II Kings 6:8\" href=\"/II_Kings.6.8\">2 K 6:8</a>. De <span dir=\"rtl\">פ׳ א׳</span> surgiu por contração (ou fusão, Perles<sup>Anal. 82</sup>) <span dir=\"rtl\">פַּלְמֹנִי</span> †<a data-ref=\"Daniel 8:13\" href=\"/Daniel.8.13\">Dn 8:13</a> <span dir=\"rtl\">ויאמר</span> … <span dir=\"rtl\">לַפּ׳ הַמְדַבֵּר</span> <em>àquele certo indivíduo</em> que falava.—ii. <span dir=\"rtl\">פְּלֹנִי</span> v. p. 813.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† I. פְּלֹנִי pron. certo indivíduo ; gr. ὁ, ἡ δεῖνα ( segundo Thes da √ acima, por intermédio de um substantivo não atestado פָּלֹן , propõe um indivíduo definido, um determinado indivíduo: NH id. ; aramaico ܦܠܳܢ , f. ܦܠܳܢܻܝܬܳܐ ; árabe فُلَانُ W AG i. § 353 R. c , voc. فُلُ Siegf ZWTh xxvii. 355 ; assírio pulpul Hpt BAS i. 114 ) , sempre unido a אַלְמֹנִי (propõe um indivíduo não mencionado ) no sentido de ‘ ein gewisser verschwiegener ’ (Ew § 106 c, 2 Sta § 150 b ), ‘ um certo não nomeado indivíduo ,’ i.e. fulano; Ru 4:1 שְׁבָה־פֹּה פְּלֹנִי אַלְמֹנִי senta-te aqui, fulano (gr. ὦ οὗτος; árabe يَا فُلُ ); na loc. מְקוֹם פ׳ א׳ o lugar de fulano = tal e tal lugar, 1 S 21:3 2 K 6:8 . De פ׳ א׳ surgiu por contração (ou fusão, Perles Anal. 82 ) פַּלְמֹנִי † Dn 8:13 ויאמר … לַפּ׳ הַמְדַבֵּר àquele certo indivíduo que falava.—ii. פְּלֹנִי v. p. 813.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07908-07911-admissao-retencao.json"
+    },
+    {
+      "ordinal": 7910,
+      "headword": "פֶּ֫לַח",
+      "ref": "BDB, פֶּ֫לַח",
+      "html": "† <big><span dir=\"rtl\">פֶּ֫לַח</span></big>  <strong>n.f.</strong> <a data-ref=\"Job 41:16\" href=\"/Job.41.16\">Jb 41:16</a> <strong>fenda, mó (</strong>moinho <em>fendido</em> entre as pedras? cf. GFM<sup>Ju</sup>; 𝔗 <span dir=\"rtl\">פִּלְחָא</span><strong>)</strong>;—<span dir=\"rtl\">פ׳</span> abs. <a data-ref=\"Job 41:16\" href=\"/Job.41.16\">Jb 41:16</a>, nos demais casos cstr.;—<br><strong>1.</strong>  <em>mó</em>, <span dir=\"rtl\">פ׳ רֶכֶב</span> <em>mó que cavalga</em>, isto é, pedra superior, que gira (cf. <a data-ref=\"BDB, רֶ֫כֶב\" href=\"/BDB,_רֶ֫כֶב\", dir=\"rtl\">רֶכֶב</a>), <a data-ref=\"Judges 9:53\" href=\"/Judges.9.53\">Ju 9:53</a>; <a data-ref=\"II Samuel 11:21\" href=\"/II_Samuel.11.21\">2 S 11:21</a>; <span dir=\"rtl\">פ׳ תַּחְתִּית</span> <a data-ref=\"Job 41:16\" href=\"/Job.41.16\">Jb 41:16</a> <em>mó inferior</em> (símile de dureza).<br><strong>2.</strong>  <em>fenda, cisão</em> daí <em>fatia</em> <span dir=\"rtl\">פֶּלַח הָרִמּוֹן</span> <a data-ref=\"Song of Songs 4:3\" href=\"/Song_of_Songs.4.3\">Ct 4:3</a> = <a data-ref=\"Song of Songs 6:7\" href=\"/Song_of_Songs.6.7\">6:7</a> símile da têmpora humana (pela cor; cf. Wetzstein em Del<sup>Comm. Excurs. A</sup>); também <span dir=\"rtl\">פֶּלַח דְּבֵלָה</span> <em>fatia de bolo de figos</em> <a data-ref=\"I Samuel 30:12\" href=\"/I_Samuel.30.12\">1 S 30:12</a>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פֶּ֫לַח n.f. Jb 41:16 fenda, mó ( moinho fendido entre as pedras? cf. GFM Ju ; 𝔗 פִּלְחָא ) ;— פ׳ abs. Jb 41:16 , nos demais casos cstr.;— 1. mó , פ׳ רֶכֶב mó que cavalga , isto é, pedra superior, que gira (cf. רֶכֶב ), Ju 9:53 ; 2 S 11:21 ; פ׳ תַּחְתִּית Jb 41:16 mó inferior (símile de dureza). 2. fenda, cisão daí fatia פֶּלַח הָרִמּוֹן Ct 4:3 = 6:7 símile da têmpora humana (pela cor; cf. Wetzstein em Del Comm. Excurs. A ); também פֶּלַח דְּבֵלָה fatia de bolo de figos 1 S 30:12 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07908-07911-admissao-retencao.json"
+    },
+    {
+      "ordinal": 7911,
+      "headword": "פִּלְחָא",
+      "ref": "BDB, פִּלְחָא",
+      "html": "† <big><span dir=\"rtl\">פִּלְחָא</span></big>  (Baer <span dir=\"rtl\">פִּלְחָה</span>) <strong>n.pr.m.</strong> nome pós-exílico <a data-ref=\"Nehemiah 10:25\" href=\"/Nehemiah.10.25\">Ne 10:25</a>; Φαδαεις, 𝔊L Φαλλαει.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פִּלְחָא (Baer פִּלְחָה ) n.pr.m. nome pós-exílico Ne 10:25 ; Φαδαεις, 𝔊L Φαλλαει.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07908-07911-admissao-retencao.json"
     }
   ]
 };

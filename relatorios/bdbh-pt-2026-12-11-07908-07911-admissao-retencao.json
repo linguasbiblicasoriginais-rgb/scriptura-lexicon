@@ -1,0 +1,100 @@
+{
+  "module": "080",
+  "range": [
+    7908,
+    7911
+  ],
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "census_blob": "972a12735b731e1f8d774a7d378119dd3c6a0b99",
+  "admitted_ordinals": [
+    7908,
+    7910,
+    7911
+  ],
+  "held": [
+    7909
+  ],
+  "hold_reasons": {
+    "7909": "Sl 141.7: פֹּלֵהַ versus פֹלֵחַ, diferença consonantal; 2Rs 4.39: וַיְּפַלַּח versus וַיְפַלַּח, dageš adicional no י. Fonte preservada; sem testemunho independente de emenda."
+  },
+  "revisions": {
+    "7908": [
+      [
+        "substantivo não usado",
+        "substantivo não atestado"
+      ],
+      [
+        "um definido, um determinado:",
+        "um indivíduo definido, um determinado indivíduo:"
+      ],
+      [
+        "um não mencionado",
+        "um indivíduo não mencionado"
+      ],
+      [
+        "‘<em>um certo</em> não nomeado <em>indivíduo</em>,’",
+        "‘<em>um certo</em> não nomeado <em>indivíduo</em>,’"
+      ],
+      [
+        " a <em>aquele certo indivíduo</em> que falava",
+        " <em>àquele certo indivíduo</em> que falava"
+      ]
+    ],
+    "7910": [
+      [
+        "mó de montar",
+        "mó que cavalga"
+      ],
+      [
+        "fenda, divisão",
+        "fenda, cisão"
+      ],
+      [
+        "daí <em>fatia</em>",
+        "daí <em>fatia</em>"
+      ]
+    ],
+    "7911": [
+      [
+        "nome pós-exílico",
+        "nome pós-exílico"
+      ]
+    ]
+  },
+  "overlay_blob": "0c8075ec7685fbf4be8f28cfff9c670c30a9dd0c",
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "changedOrdinals": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906,
+      7908,
+      7910,
+      7911
+    ],
+    "rowChanged": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906,
+      7908,
+      7910,
+      7911
+    ],
+    "unchanged": 92,
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "anchors": 21,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "notes": "Colação contextual e revisão integral dos três admitidos; remissão 9336 verificada na fonte. Sem fac-símile, DOM ou auditoria atômica."
+}
