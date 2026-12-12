@@ -603,6 +603,66 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-12-07941-07947-admissao-parcial.json"
+    },
+    {
+      "ordinal": 7948,
+      "headword": "פלשׂ",
+      "ref": "BDB, פלשׂ",
+      "html": "<big><span dir=\"rtl\">פלשׂ</span></big>  v. <a data-ref=\"BDB, פלס\" href=\"/BDB,_פלס\", dir=\"rtl\">פלס</a>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "פלשׂ v. פלס .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-12-07948-07953-admissao-parcial.json"
+    },
+    {
+      "ordinal": 7950,
+      "headword": "פְּלֶ֫שֶׁת",
+      "ref": "BDB, פְּלֶ֫שֶׁת",
+      "html": "† <big><span dir=\"rtl\">פְּלֶ֫שֶׁת</span></big>  <strong>n.pr.terr. Filístia</strong>, poét. e tardio;—<span dir=\"rtl\">פְּלָ֑שֶׁת (ישְׁבֵי)</span> <a data-ref=\"Exodus 15:14\" href=\"/Exodus.15.14\">Ex 15:14</a> (Φυλιστιειμ; alhures (οἱ) ἀλλόφυλοι), <a data-ref=\"Joel 4:4\" href=\"/Joel.4.4\">Jo 4:4</a>, alhures <span dir=\"rtl\">פְּלֶשֶׁת</span> <a data-ref=\"Isaiah 14:29\" href=\"/Isaiah.14.29\">Is 14:29</a>, <a data-ref=\"Isaiah 14:31\" href=\"/Isaiah.14.31\">31</a> <a data-ref=\"Psalms 60:10\" href=\"/Psalms.60.10\">ψ 60:10</a> = <a data-ref=\"Psalms 108:10\" href=\"/Psalms.108.10\">108:10</a>; <a data-ref=\"Psalms 83:8\" href=\"/Psalms.83.8\">83:8</a>; <a data-ref=\"Psalms 87:4\" href=\"/Psalms.87.4\">87:4</a>; assírio <em>Palastu, Pilistu</em>, COT <a data-ref=\"Genesis 10:14\" href=\"/Genesis.10.14\">Gn 10:14</a> Dl<sup>Pa 288 f.</sup> gr. Παλαιστίνη Herod. <sup>ii. 104, 106, vii. 89</sup> Jos<sup>Ant. i, 6, 2</sup> (também Φυλιστίνου); v. Rel<sup> Pal. 73 f.</sup>",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פְּלֶ֫שֶׁת n.pr.terr. Filístia , poét. e tardio;— פְּלָ֑שֶׁת (ישְׁבֵי) Ex 15:14 (Φυλιστιειμ; alhures (οἱ) ἀλλόφυλοι), Jo 4:4 , alhures פְּלֶשֶׁת Is 14:29 , 31 ψ 60:10 = 108:10 ; 83:8 ; 87:4 ; assírio Palastu, Pilistu , COT Gn 10:14 Dl Pa 288 f. gr. Παλαιστίνη Herod. ii. 104, 106, vii. 89 Jos Ant. i, 6, 2 (também Φυλιστίνου); v. Rel Pal. 73 f.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-12-07948-07953-admissao-parcial.json"
+    },
+    {
+      "ordinal": 7952,
+      "headword": "פֶּ֫לֶת",
+      "ref": "BDB, פֶּ֫לֶת",
+      "html": "† <big><span dir=\"rtl\">פֶּ֫לֶת</span></big>  <strong>n.pr.m. </strong><br><strong>1.</strong>  rubenita <a data-ref=\"Numbers 16:1\" href=\"/Numbers.16.1\">Nu 16:1</a>, Φαλεθ[κ]; ler prov. <span dir=\"rtl\">פַּלּוּא</span> (q.v.) assim Gf Dr al.<br><strong>2.</strong>  judaíta <a data-ref=\"I Chronicles 2:33\" href=\"/I_Chronicles.2.33\">1 Ch 2:33</a>, Θαλεθ, Φαλεθ[ατ].",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פֶּ֫לֶת n.pr.m. 1. rubenita Nu 16:1 , Φαλεθ[κ]; ler prov. פַּלּוּא (q.v.) assim Gf Dr al. 2. judaíta 1 Ch 2:33 , Θαλεθ, Φαλεθ[ατ].",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-12-07948-07953-admissao-parcial.json"
+    },
+    {
+      "ordinal": 7953,
+      "headword": "פְּלֵתִי",
+      "ref": "BDB, פְּלֵתִי",
+      "html": "† <big><span dir=\"rtl\">פְּלֵתִי</span></big>  <strong>adj.gent.</strong> de n.pr. desconhecido; somente c. art. como subst. coletivo com <span dir=\"rtl\">הַכְּרֵתִי</span> (q.v.) da guarda de Davi <a data-ref=\"II Samuel 8:18\" href=\"/II_Samuel.8.18\">2 S 8:18</a>; <a data-ref=\"II Samuel 15:18\" href=\"/II_Samuel.15.18\">15:18</a>; <a data-ref=\"II Samuel 20:7\" href=\"/II_Samuel.20.7\">20:7</a>, <a data-ref=\"II Samuel 20:23\" href=\"/II_Samuel.20.23\">23</a>; <a data-ref=\"I Kings 1:38\" href=\"/I_Kings.1.38\">1 K 1:38</a>, <a data-ref=\"I Kings 1:44\" href=\"/I_Kings.1.44\">44</a>; <a data-ref=\"I Chronicles 18:17\" href=\"/I_Chronicles.18.17\">1 Ch 18:17</a>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פְּלֵתִי adj.gent. de n.pr. desconhecido; somente c. art. como subst. coletivo com הַכְּרֵתִי (q.v.) da guarda de Davi 2 S 8:18 ; 15:18 ; 20:7 , 23 ; 1 K 1:38 , 44 ; 1 Ch 18:17 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-12-07948-07953-admissao-parcial.json"
     }
   ]
 };
