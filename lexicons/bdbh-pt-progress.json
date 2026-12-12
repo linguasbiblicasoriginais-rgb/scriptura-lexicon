@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 380,
-  "fully_collated": 7377,
+  "fully_collated": 7387,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7377 traduções editoriais; 7353 integradas e confirmadas em produção. Módulo 080 parcial, 24 admissões e 4 retenções.",
+  "publication_note": "7387 traduções editoriais; 7353 integradas e confirmadas em produção. Módulo 080 parcial, 34 admissões e 6 retenções.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_080_SUBLOTE_01_ADMISSAO_PARCIAL",
-  "registered_translation_records": 7377,
-  "editorially_collated": 7377,
-  "validated_statically": 7377,
+  "last_round_status": "MODULO_080_SUBLOTE_02_CONCLUIDO_EDITORIALMENTE",
+  "registered_translation_records": 7387,
+  "editorially_collated": 7387,
+  "validated_statically": 7387,
   "last_round_source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
-  "last_round_parent_head": "f2ee1f120e1ddcdae8d92d9d0bdfcf2d67117771",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-11-07921-07928-admissao.json",
-  "last_completed_ordinal": 7928,
-  "last_completed_ref": "BDB, פֶּ֫לֶךְ",
-  "last_round_translated_count": 8,
-  "last_round_verified_scope": "8 admissões, 27 colações contextuais e 1 remissão lexical; regressão JS real.",
+  "last_round_parent_head": "a78276afc0dff9cf35ec02e66906b10dfea0faa5",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-11-07921-07940-revisao-final.json",
+  "last_completed_ordinal": 7940,
+  "last_completed_ref": "BDB, פלס",
+  "last_round_translated_count": 10,
+  "last_round_verified_scope": "10 admissões, 2 retenções, 148 colações adicionais, 5 remissões classificadas e regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 7929,
+  "next_actionable_ordinal": 7941,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4434,6 +4434,22 @@
       "reason": "Ob 1.14: פְּלְיטָיו na fonte contra פְּלִיטָיו no UXLC, divergência vocálica explícita, sem conjectura indicada. Rascunho preservado.",
       "evidence": "relatorios/bdbh-pt-2026-12-11-07901-07920-revisao-final.json",
       "draft": "relatorios/bdbh-pt-2026-12-11-07901-07920-rascunhos-preliminares.json"
+    },
+    {
+      "ordinal": 7929,
+      "ref": "BDB, פָּלַל",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Ez 10.1 não contém פלל; Ed 10.1 contém וּכְהִתְפַּלֵּל e é candidato, não emenda autorizada. Abreviatura ei. e sequência ;s também permanecem sob investigação.",
+      "evidence": "relatorios/bdbh-pt-2026-12-11-07921-07940-revisao-final.json",
+      "draft": "relatorios/bdbh-pt-2026-12-11-07921-07940-rascunhos-preliminares.json"
+    },
+    {
+      "ordinal": 7939,
+      "ref": "BDB, פְּלֹנִי²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Remissão final apresenta rótulo פלה e destino פְּלֹנִי; discordância documental preservada sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-11-07921-07940-revisao-final.json",
+      "draft": "relatorios/bdbh-pt-2026-12-11-07921-07940-rascunhos-preliminares.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4444,7 +4460,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7353
   },
-  "next_actionable_ref": "BDB, פָּלַל",
+  "next_actionable_ref": "BDB, פֶּ֫לֶס",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -13689,30 +13705,30 @@
     ],
     "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
     "parent_head": "3bbb6b1fd13ddc508ebd417d122ce8c2961ca91f",
-    "status": "MODULO_080_SUBLOTE_02_ADMISSAO_PARCIAL",
+    "status": "MODULO_080_SUBLOTE_02_CONCLUIDO_EDITORIALMENTE",
     "identified": 100,
     "drafts_preliminary": 40,
-    "admitted": 24,
-    "held": 4,
-    "pending_decisions": 72,
-    "next_actionable_ordinal": 7929,
+    "admitted": 34,
+    "held": 6,
+    "pending_decisions": 60,
+    "next_actionable_ordinal": 7941,
     "biblical": {
       "total": 1708,
       "recovered": 340,
       "awaiting_recovery": 1368,
-      "compatible": 186,
-      "divergent": 6,
-      "awaiting_collation": 148
+      "compatible": 333,
+      "divergent": 7,
+      "awaiting_collation": 0
     },
     "lexical": {
       "total": 89,
-      "compatible": 5,
-      "divergent": 0,
-      "pending": 84
+      "compatible": 9,
+      "divergent": 1,
+      "pending": 79
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "24 admissões e 4 retenções; 340 destinos bíblicos recuperados, 192 colacionados; segundo sublote em recuperação. Sem integração, DOM, fac-símile e auditoria atômica do módulo 080.",
+    "limits": "34 admissões e 6 retenções; 340 destinos bíblicos recuperados e colacionados; dois sublotes concluídos editorialmente. Sem integração, DOM, fac-símile e auditoria atômica do módulo 080.",
     "first_sublot": {
       "range": [
         7901,
@@ -13832,33 +13848,56 @@
       7925,
       7926,
       7927,
-      7928
+      7928,
+      7930,
+      7931,
+      7932,
+      7933,
+      7934,
+      7935,
+      7936,
+      7937,
+      7938,
+      7940
     ],
     "held_ordinals": [
       7904,
       7907,
       7909,
-      7916
+      7916,
+      7929,
+      7939
     ],
     "second_sublot": {
       "range": [
         7921,
         7940
       ],
-      "status": "ADMISSAO_PARCIAL",
+      "status": "CONCLUIDO_EDITORIALMENTE",
       "prepared": 20,
       "draft_path": "relatorios/bdbh-pt-2026-12-11-07921-07940-rascunhos-preliminares.json",
       "draft_blob": "7b30db6b3cc838f4aeea12983b631e283bae707a",
-      "census": "relatorios/bdbh-pt-2026-12-11-080-censo-colacao-sublote-02-parcial-09.json",
-      "census_blob": "1f3166c313a3a70358d36bce45c9a4f3f74eb7f5",
+      "census": "relatorios/bdbh-pt-2026-12-11-080-censo-colacao-sublote-02-final.json",
+      "census_blob": "cd0a6e2c7ad86440789924bd53b8a3a6263ec09f",
       "biblical_expected": 175,
       "biblical_recovered": 175,
       "biblical_pending": 0,
-      "lexical_pending": 5,
-      "admitted": 8,
-      "held": [],
-      "pending_ordinals": [
+      "lexical_pending": 0,
+      "admitted": 18,
+      "held": [
         7929,
+        7939
+      ],
+      "pending_ordinals": [],
+      "admitted_ordinals": [
+        7921,
+        7922,
+        7923,
+        7924,
+        7925,
+        7926,
+        7927,
+        7928,
         7930,
         7931,
         7932,
@@ -13868,22 +13907,11 @@
         7936,
         7937,
         7938,
-        7939,
         7940
       ],
-      "admitted_ordinals": [
-        7921,
-        7922,
-        7923,
-        7924,
-        7925,
-        7926,
-        7927,
-        7928
-      ],
-      "report": "relatorios/bdbh-pt-2026-12-11-07921-07928-admissao.json",
-      "report_blob": "7ced0fa41b5a660fc01128acf376041f8e97c8df",
-      "overlay_blob": "54575a006b9eeb0e0d09b3b3f12c6d38aae608da",
+      "report": "relatorios/bdbh-pt-2026-12-11-07921-07940-revisao-final.json",
+      "report_blob": "2a6c79018a4d11b01f17ad63db41376f6ad16370",
+      "overlay_blob": "29f91fb4b2c3f8192528d925198cfad8f5996954",
       "regression": {
         "method": "Execução JS real em três janelas isoladas",
         "pairs": 100,
@@ -13914,7 +13942,17 @@
           7925,
           7926,
           7927,
-          7928
+          7928,
+          7930,
+          7931,
+          7932,
+          7933,
+          7934,
+          7935,
+          7936,
+          7937,
+          7938,
+          7940
         ],
         "rowChanged": [
           7901,
@@ -13940,14 +13978,24 @@
           7925,
           7926,
           7927,
-          7928
+          7928,
+          7930,
+          7931,
+          7932,
+          7933,
+          7934,
+          7935,
+          7936,
+          7937,
+          7938,
+          7940
         ],
-        "unchanged": 76,
+        "unchanged": 66,
         "sourceRecordsIdentical": true,
         "prior_records_preserved": true,
         "englishDuplications": 0,
         "brokenLinks": 0,
-        "anchors": 123,
+        "anchors": 202,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       }
     }
