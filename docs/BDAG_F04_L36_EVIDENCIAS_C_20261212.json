@@ -1,0 +1,380 @@
+{
+  "schema": "BDAG_F04_HISTORICAL_BRIDGE_v1",
+  "cycle": "F04-L36",
+  "part": "C",
+  "baseHead": "fd3fe105c703819b1b759ba2152bb7311254525c",
+  "baseTree": "e926738246e2d8fb3a95360fd9fcb24ea7ff9197",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "signature": {
+    "full": "a3313bde",
+    "bridge": "7c1ed6f5",
+    "newHistorical": "bda39a48"
+  },
+  "inventory031": "4506b69ba92476c8211f5ac9e9f0b6cb15d99374",
+  "L01Evidence": "b897e7f55b1e86502dc4bd9f2c0adf55f228a8bf",
+  "module": {
+    "path": "lexicons/bdag-part-0356.js",
+    "blob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
+    "rows": 20,
+    "cards": 20,
+    "all20RecheckedAgainstL01": true,
+    "alreadyCountedCompleteInL01": true,
+    "newCompleteModules": 0
+  },
+  "records": [
+    {
+      "ordinal": 7326,
+      "line": 72291,
+      "sourceParts": [
+        "τελευτή, ῆς, ἡ"
+      ],
+      "sourceHeader": "τελευτή, ῆς, ἡ",
+      "c71": 1,
+      "c10": [],
+      "c72Count": 2,
+      "id": "entry-bdag-0356-01",
+      "rowId": "entry-bdag-0356-01",
+      "rowLemma": "τελευτή, ῆς, ἡ",
+      "cardLemma": "τελευτή, ῆς, ἡ",
+      "metadata": "substantivo feminino",
+      "path": "lexicons/bdag-part-0356.js",
+      "blob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
+      "card": 1,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "βιότοιο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τέλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "L01Record": {
+        "seriesId": "F04-0001",
+        "classification": "AUTONOMOUS_ARTICLE",
+        "comparison": "EXACT_HEADER",
+        "documentaryTarget": null,
+        "targetTextPresent": null
+      },
+      "functionalRemissionValidation": false,
+      "coverageRole": "BRIDGE_ALREADY_COUNTED_IN_L01"
+    },
+    {
+      "ordinal": 7327,
+      "line": 72296,
+      "sourceParts": [
+        "τελέω"
+      ],
+      "sourceHeader": "τελέω",
+      "c71": 1,
+      "c10": [],
+      "c72Count": 6,
+      "id": "entry-bdag-0356-02",
+      "rowId": "entry-bdag-0356-02",
+      "rowLemma": "τελέω",
+      "cardLemma": "τελέω",
+      "metadata": "verbo",
+      "path": "lexicons/bdag-part-0356.js",
+      "blob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
+      "card": 2,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τελέσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐτέλεσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τετέλεκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τελεσθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ἐτελέσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τετέλεσμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "L01Record": {
+        "seriesId": "F04-0002",
+        "classification": "AUTONOMOUS_ARTICLE",
+        "comparison": "EXACT_HEADER",
+        "documentaryTarget": null,
+        "targetTextPresent": null
+      },
+      "functionalRemissionValidation": false,
+      "coverageRole": "BRIDGE_ALREADY_COUNTED_IN_L01"
+    },
+    {
+      "ordinal": 7328,
+      "line": 72311,
+      "sourceParts": [
+        "τέλος, ους, τό"
+      ],
+      "sourceHeader": "τέλος, ους, τό",
+      "c71": 1,
+      "c10": [],
+      "c72Count": 0,
+      "id": "entry-bdag-0356-03",
+      "rowId": "entry-bdag-0356-03",
+      "rowLemma": "τέλος, ους, τό",
+      "cardLemma": "τέλος, ους, τό",
+      "metadata": "substantivo neutro",
+      "path": "lexicons/bdag-part-0356.js",
+      "blob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
+      "card": 3,
+      "c72Checks": [],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "L01Record": {
+        "seriesId": "F04-0003",
+        "classification": "AUTONOMOUS_ARTICLE",
+        "comparison": "EXACT_HEADER",
+        "documentaryTarget": null,
+        "targetTextPresent": null
+      },
+      "functionalRemissionValidation": false,
+      "coverageRole": "BRIDGE_ALREADY_COUNTED_IN_L01"
+    },
+    {
+      "ordinal": 7329,
+      "line": 72349,
+      "sourceParts": [
+        "τελωνεῖον"
+      ],
+      "sourceHeader": "τελωνεῖον",
+      "c71": 1,
+      "c10": [],
+      "c72Count": 1,
+      "id": "entry-bdag-0356-04",
+      "rowId": "entry-bdag-0356-04",
+      "rowLemma": "τελωνεῖον",
+      "cardLemma": "τελωνεῖον",
+      "metadata": "remissão",
+      "path": "lexicons/bdag-part-0356.js",
+      "blob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
+      "card": 4,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τελώνιον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [
+        {
+          "ordinal": 7329,
+          "targets": [
+            "τελώνιον"
+          ],
+          "checks": [
+            {
+              "target": "τελώνιον",
+              "sourceLiteral": true,
+              "cardLiteral": true
+            }
+          ]
+        }
+      ],
+      "L01Record": {
+        "seriesId": "F04-0004",
+        "classification": "AUTONOMOUS_REMISSION",
+        "comparison": "EXACT_HEADER",
+        "documentaryTarget": "τελώνιον",
+        "targetTextPresent": true
+      },
+      "functionalRemissionValidation": false,
+      "coverageRole": "BRIDGE_ALREADY_COUNTED_IN_L01"
+    },
+    {
+      "ordinal": 7330,
+      "line": 72353,
+      "sourceParts": [
+        "τελώνης, ου, ὁ"
+      ],
+      "sourceHeader": "τελώνης, ου, ὁ",
+      "c71": 1,
+      "c10": [],
+      "c72Count": 24,
+      "id": "entry-bdag-0356-05",
+      "rowId": "entry-bdag-0356-05",
+      "rowLemma": "τελώνης, ου, ὁ",
+      "cardLemma": "τελώνης, ου, ὁ",
+      "metadata": "substantivo masculino",
+      "path": "lexicons/bdag-part-0356.js",
+      "blob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
+      "card": 5,
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τέλος, ὠνέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὠνή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τέλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τελώνη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τελ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τελῶναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τελ. βάναυσος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "πάντες τελῶναι ἅρπαγες",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τελῶναι καὶ ἁμαρτωλοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἁμαρτωλός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "β",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ὁ ἐθνικὸς καὶ ὁ τελώνης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "οἱ τελῶναι καὶ αἱ πόρναι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "τελ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "τὰ μὴ ὀφιλόμενα αὐτοῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "Μαθθαῖος ὁ τελώνης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "Ἰωάννης ὁ τελώνης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "τελ. ὀνόματι Λευί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "Λευί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "form": "κῆνσος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "form": "τέλο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "form": "ὀνέομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "form": "τέλο",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "form": "ὦνο",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "c72Exceptions": [],
+      "historicalRemissions": [],
+      "L01Record": {
+        "seriesId": "F04-0005",
+        "classification": "AUTONOMOUS_ARTICLE",
+        "comparison": "EXACT_HEADER",
+        "documentaryTarget": null,
+        "targetTextPresent": null
+      },
+      "functionalRemissionValidation": false,
+      "coverageRole": "BRIDGE_ALREADY_COUNTED_IN_L01"
+    }
+  ],
+  "method": "Five boundary records checked against authenticated source matrix and historical inventory 031, full module 0356 read and all 20 row/card records compared to already certified L01; no new module or duplicate global positions counted. c72 checks separate from L01 (which did not perform individual c72 checks).",
+  "sectionBoundary": {
+    "line": 71623,
+    "marker": "Τ",
+    "before": 7251,
+    "after": 7252
+  },
+  "nextDocumentaryBoundary": {
+    "ordinal": 7331,
+    "line": 72357,
+    "header": "τελώνιον, ου, τό",
+    "alreadyCoveredInL01": true
+  },
+  "limits": [
+    "No F05, no corpus mutation, no autonomous article census, no functional remission validation."
+  ]
+}
