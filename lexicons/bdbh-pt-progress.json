@@ -13736,7 +13736,7 @@
       8000
     ],
     "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
-    "parent_head": "edf7a45bfea6d1f8768328f68d47061a03fed5da",
+    "parent_head": "489ca79f009ac01330e7c948edfd0cf95e8d2cc0",
     "status": "MODULO_080_SUBLOTE_03_CENSO_PARCIAL_07957",
     "identified": 100,
     "drafts_preliminary": 58,
@@ -13754,13 +13754,13 @@
     },
     "lexical": {
       "total": 89,
-      "compatible": 33,
-      "divergent": 9,
-      "pending": 47
+      "compatible": 39,
+      "divergent": 11,
+      "pending": 39
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "48 admissões, 10 retenções, 42 decisões pendentes; 666 destinos bíblicos recuperados e colacionados, 42 remissões classificadas. 7956 e 7957 pendentes; 7957 âncoras 1–197 colacionadas, duas divergências bíblicas (114 e 116) e oito lexicais (77, 82, 165, 176, 177, 179, 188, 194), sem decisão final.",
+    "limits": "48 admissões, 10 retenções, 42 decisões pendentes; 666 destinos bíblicos recuperados e colacionados, 50 remissões classificadas. 7956 e 7957 pendentes; 7957 âncoras 1–205 colacionadas, duas divergências bíblicas (114 e 116) e dez lexicais (77, 82, 165, 176, 177, 179, 188, 194, 199, 202), sem decisão final.",
     "first_sublot": {
       "range": [
         7901,
@@ -14600,6 +14600,19 @@
         "lexical": 7,
         "lexical_compatible": 6,
         "lexical_divergent": 1,
+        "status": "COLACAO_PARCIAL"
+      },
+      "census_7957_group_09": {
+        "occurrences": [
+          198,
+          205
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-09.json",
+        "census_blob": "bb7132124f2bc7dc1c8c5d3f65576f0cf4cb3420",
+        "biblical": 0,
+        "lexical": 8,
+        "lexical_compatible": 6,
+        "lexical_divergent": 2,
         "status": "COLACAO_PARCIAL"
       }
     }
