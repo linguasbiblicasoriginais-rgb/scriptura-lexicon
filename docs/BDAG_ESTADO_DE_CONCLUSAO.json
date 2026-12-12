@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L37 complementar somente mediante autorização expressa: 929 c72 individuais residuais em L01, 7331–7565, mais verificação estrutural global e ressalvas, sem recontar módulos/posições nem iniciar F05.",
+      "next": "F04-L38 somente mediante autorização expressa; reconciliação global de pendências, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1380,6 +1380,101 @@
           "checkpoint": "docs/BDAG_F04_CHECKPOINT_L36_20261212.json",
           "checkpointBlob": "de220aa40482735c18f8562a92aba8fc56ad7f73",
           "series": "f04HistoricalReconciliationSeries"
+        },
+        "nextAuthorized": {
+          "phase": "F04",
+          "cycle": "F04-L38",
+          "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
+          "scope": "Proposta: reconciliação global das evidências F04, triagem documental dos 561 segmentos históricos não localizados literal/NFC em 341 registros, delimitar primeiro sublote por evidência efetiva e teto de 240 posições, preservar bloqueios, colisões, diferenças, independência das séries e denominador indeterminado; não iniciar F05, corrigir corpus ou recontar módulos/posições.",
+          "remainingHistoricalPositions": 0,
+          "remainingIndividualC72ChecksL01": 0,
+          "historicalC72Exceptions": 561,
+          "historicalAffectedRecords": 341,
+          "sourcePrefixC71": 7500,
+          "terminalRegionClosed": true,
+          "terminalOrdinal": 8110,
+          "terminalLine": 78660,
+          "terminalOffset": 8287,
+          "indirectLot032": false,
+          "corpusMutation": false,
+          "pr": false,
+          "merge": false,
+          "deploy": false
+        },
+        "terminalComplementaryL37": {
+          "cycle": "F04-L37",
+          "status": "CONCLUIDA_COM_PENDENCIAS",
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L37_20261212.json",
+          "checkpointBlob": "87769a00c648ac59f6ea5a1b0d3034097295b91a",
+          "evidence": [
+            "docs/BDAG_F04_L37_EVIDENCIAS_A_20261212.json",
+            "docs/BDAG_F04_L37_EVIDENCIAS_B_20261212.json",
+            "docs/BDAG_F04_L37_EVIDENCIAS_C_20261212.json"
+          ],
+          "evidenceBlobs": [
+            "e70fd883cbf880e95566981844c2666e70633095",
+            "84f826b6d311e7a65c226ab5b1b2e9bcd51c4113",
+            "23f0367bdef601bdb51b472b7583bb3da8e09bb6"
+          ],
+          "sourceFnv": "f2176514",
+          "deltaByUnit": {
+            "positionsRevalidated": 235,
+            "uniqueIdsWithinLot": 235,
+            "modulesRevisited": 12,
+            "newHistoricalPositions": 0,
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "c72IndividualChecks": 929,
+            "c72ExactTextPresent": 929,
+            "c72Nfc": 0,
+            "c72NotLocated": 0,
+            "remainingIndividualC72ChecksL01": 0
+          },
+          "coverageUnion": {
+            "status": "COBERTURA_POR_POSICAO_E_C72_INDIVIDUAL_CONFRONTADA_COM_PENDENCIAS",
+            "historicalRange": [
+              1,
+              7330
+            ],
+            "historicalPositions": 7330,
+            "terminalRange": [
+              7326,
+              8110
+            ],
+            "terminalPositions": 785,
+            "overlap": [
+              7326,
+              7330
+            ],
+            "overlapCount": 5,
+            "unionPositions": 8110,
+            "sourceC71Historical": 7500,
+            "sourceC71Terminal": 792,
+            "sourceC71Overlap": 5,
+            "sourceC71Union": 8287,
+            "sourceC72Historical": 30541,
+            "sourceC72Terminal": 3153,
+            "sourceC72Overlap": 33,
+            "sourceC72Union": 33661,
+            "historicalNumberedModules": 354,
+            "monolithicComponents": 1,
+            "monolithicCards": 19,
+            "terminalNumberedModules": 40,
+            "componentCoverage": 395,
+            "registryTotal": 395,
+            "unperformedIndividualC72ChecksL01AfterBridge": 929,
+            "globalCertification": false,
+            "definitiveArticleDenominator": null,
+            "unperformedIndividualC72ChecksL01AfterL37": 0,
+            "terminalIndividualC72Checks": 3153,
+            "terminalC72Literal": 3153,
+            "combinedIndividualC72Checks": 33661,
+            "combinedC72Literal": 33097,
+            "combinedC72Nfc": 3,
+            "combinedC72NotLocated": 561
+          }
         }
       },
       "historicalReconciliationReference": {
@@ -1465,16 +1560,13 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L37",
+    "cycle": "F04-L38",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta de continuidade sujeita a autorização expressa: revalidação complementar da série terminal F04-L01 quanto aos 929 segmentos c72 ainda não verificados individualmente após a ponte L36, ordinais 7331–7565, sem contabilizar novamente módulos ou posições; reconciliação estrutural global de evidências e pendências obrigatórias conforme plano, sem F05 nem novo censo. Não é lote indireto 032; preservar offset 7500, bloqueio 025 e séries.",
-    "firstOrdinal": 7331,
-    "firstLine": 72357,
-    "module": 356,
-    "card": 6,
-    "id": "entry-bdag-0356-06",
-    "header": "τελώνιον, ου, τό",
-    "offset": null,
+    "scope": "Proposta: reconciliação global das evidências F04, triagem documental dos 561 segmentos históricos não localizados literal/NFC em 341 registros, delimitar primeiro sublote por evidência efetiva e teto de 240 posições, preservar bloqueios, colisões, diferenças, independência das séries e denominador indeterminado; não iniciar F05, corrigir corpus ou recontar módulos/posições.",
+    "remainingHistoricalPositions": 0,
+    "remainingIndividualC72ChecksL01": 0,
+    "historicalC72Exceptions": 561,
+    "historicalAffectedRecords": 341,
     "sourcePrefixC71": 7500,
     "terminalRegionClosed": true,
     "terminalOrdinal": 8110,
@@ -1484,11 +1576,7 @@
     "corpusMutation": false,
     "pr": false,
     "merge": false,
-    "deploy": false,
-    "moduleBlob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
-    "coverageRole": "COMPLEMENTARY_REVALIDATION_EXISTING_L01_ONLY",
-    "remainingHistoricalPositions": 0,
-    "remainingIndividualC72ChecksL01": 929
+    "deploy": false
   },
   "publication": {
     "expectedShaRequired": true,
@@ -1647,7 +1735,11 @@
       "docs/BDAG_F04_L36_EVIDENCIAS_A_20261212.json",
       "docs/BDAG_F04_L36_EVIDENCIAS_B_20261212.json",
       "docs/BDAG_F04_L36_EVIDENCIAS_C_20261212.json",
-      "docs/BDAG_F04_CHECKPOINT_L36_20261212.json"
+      "docs/BDAG_F04_CHECKPOINT_L36_20261212.json",
+      "docs/BDAG_F04_L37_EVIDENCIAS_A_20261212.json",
+      "docs/BDAG_F04_L37_EVIDENCIAS_B_20261212.json",
+      "docs/BDAG_F04_L37_EVIDENCIAS_C_20261212.json",
+      "docs/BDAG_F04_CHECKPOINT_L37_20261212.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -2664,17 +2756,14 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L14",
+      "cycle": "F04-L38",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Retomar inventário 007 pelo ordinal 1866, módulo 0083, fechar 40 posições restantes do alinhamento 007 e avançar inventário 008 respeitando módulos completos e teto 240; preservar séries e pendências.",
-      "firstOrdinal": 1866,
-      "firstLine": 26278,
-      "module": 83,
-      "card": 1,
-      "id": "entry-diakouo-bdag",
-      "header": "διακούω",
-      "offset": null,
-      "sourcePrefixC71": 1954,
+      "scope": "Proposta: reconciliação global das evidências F04, triagem documental dos 561 segmentos históricos não localizados literal/NFC em 341 registros, delimitar primeiro sublote por evidência efetiva e teto de 240 posições, preservar bloqueios, colisões, diferenças, independência das séries e denominador indeterminado; não iniciar F05, corrigir corpus ou recontar módulos/posições.",
+      "remainingHistoricalPositions": 0,
+      "remainingIndividualC72ChecksL01": 0,
+      "historicalC72Exceptions": 561,
+      "historicalAffectedRecords": 341,
+      "sourcePrefixC71": 7500,
       "terminalRegionClosed": true,
       "terminalOrdinal": 8110,
       "terminalLine": 78660,
@@ -2692,7 +2781,7 @@
       "series": "f04HistoricalReconciliationSeries"
     },
     "combinedCoverageReference": {
-      "status": "COBERTURA_ESTRUTURAL_POR_POSICAO_RECONCILIADA_COM_PENDENCIAS",
+      "status": "COBERTURA_POR_POSICAO_E_C72_INDIVIDUAL_CONFRONTADA_COM_PENDENCIAS",
       "historicalRange": [
         1,
         7330
@@ -2725,7 +2814,89 @@
       "registryTotal": 395,
       "unperformedIndividualC72ChecksL01AfterBridge": 929,
       "globalCertification": false,
-      "definitiveArticleDenominator": null
+      "definitiveArticleDenominator": null,
+      "unperformedIndividualC72ChecksL01AfterL37": 0,
+      "terminalIndividualC72Checks": 3153,
+      "terminalC72Literal": 3153,
+      "combinedIndividualC72Checks": 33661,
+      "combinedC72Literal": 33097,
+      "combinedC72Nfc": 3,
+      "combinedC72NotLocated": 561
+    },
+    "terminalComplementaryL37": {
+      "cycle": "F04-L37",
+      "status": "CONCLUIDA_COM_PENDENCIAS",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L37_20261212.json",
+      "checkpointBlob": "87769a00c648ac59f6ea5a1b0d3034097295b91a",
+      "evidence": [
+        "docs/BDAG_F04_L37_EVIDENCIAS_A_20261212.json",
+        "docs/BDAG_F04_L37_EVIDENCIAS_B_20261212.json",
+        "docs/BDAG_F04_L37_EVIDENCIAS_C_20261212.json"
+      ],
+      "evidenceBlobs": [
+        "e70fd883cbf880e95566981844c2666e70633095",
+        "84f826b6d311e7a65c226ab5b1b2e9bcd51c4113",
+        "23f0367bdef601bdb51b472b7583bb3da8e09bb6"
+      ],
+      "sourceFnv": "f2176514",
+      "deltaByUnit": {
+        "positionsRevalidated": 235,
+        "uniqueIdsWithinLot": 235,
+        "modulesRevisited": 12,
+        "newHistoricalPositions": 0,
+        "newDocumentaryPositions": 0,
+        "newCompleteModules": 0,
+        "articlesAdded": 0,
+        "atomicAuditsCompleted": 0,
+        "c72IndividualChecks": 929,
+        "c72ExactTextPresent": 929,
+        "c72Nfc": 0,
+        "c72NotLocated": 0,
+        "remainingIndividualC72ChecksL01": 0
+      },
+      "coverageUnion": {
+        "status": "COBERTURA_POR_POSICAO_E_C72_INDIVIDUAL_CONFRONTADA_COM_PENDENCIAS",
+        "historicalRange": [
+          1,
+          7330
+        ],
+        "historicalPositions": 7330,
+        "terminalRange": [
+          7326,
+          8110
+        ],
+        "terminalPositions": 785,
+        "overlap": [
+          7326,
+          7330
+        ],
+        "overlapCount": 5,
+        "unionPositions": 8110,
+        "sourceC71Historical": 7500,
+        "sourceC71Terminal": 792,
+        "sourceC71Overlap": 5,
+        "sourceC71Union": 8287,
+        "sourceC72Historical": 30541,
+        "sourceC72Terminal": 3153,
+        "sourceC72Overlap": 33,
+        "sourceC72Union": 33661,
+        "historicalNumberedModules": 354,
+        "monolithicComponents": 1,
+        "monolithicCards": 19,
+        "terminalNumberedModules": 40,
+        "componentCoverage": 395,
+        "registryTotal": 395,
+        "unperformedIndividualC72ChecksL01AfterBridge": 929,
+        "globalCertification": false,
+        "definitiveArticleDenominator": null,
+        "unperformedIndividualC72ChecksL01AfterL37": 0,
+        "terminalIndividualC72Checks": 3153,
+        "terminalC72Literal": 3153,
+        "combinedIndividualC72Checks": 33661,
+        "combinedC72Literal": 33097,
+        "combinedC72Nfc": 3,
+        "combinedC72NotLocated": 561
+      }
     }
   },
   "f04HistoricalReconciliationSeries": {
@@ -4237,20 +4408,18 @@
       "L36 ordinal 7251 σώφρων, ον,: c71 termina em vírgula, genitivo ονος é primeiro c72 e consta do título publicado; extensão documental confirmada, 14/14 c72 presentes. 7252 τ´ preservado; fronteira Τ na linha 71623 reconsultada diretamente. 7285 ταῦ , τό: dois c71, espaço anterior à vírgula no corpo e fonte, não na apresentação de linha/título; τ´ literal. Sem alteração.",
       "L36 180 posições novas da série histórica, 9 módulos 0347–0355 completos; 650/650 c72 literais, 178 cabeçalhos coincidentes, duas variações documentadas. 149 candidatos heurísticos, 28 iniciais, 23 imediatos todos literais; cinco referências relativas (7216, 7262, 7274, 7310, 7311) preservadas por construção; 22 candidatos históricos com 23 segmentos c72 presentes, quatro candidatos agrupados de c71 único. Sem teste funcional, contexto ou multiplicidade.",
       "L36 ligação 7326–7330, inventário 031: cinco registros já na série terminal L01; módulo 0356 relido integralmente e 20/20 pares cotejados com L01. 33/33 c72 dos cinco registros literais; 7329 τελωνεῖον → τελώνιον presente, navegação não testada. Não contar novamente módulo nem posições no total combinado; 929 c72 de L01 ainda sem teste individual após ponte.",
-      "L36: inventário 029 240/240, 030 140/140, 031 5/5 por ligação; zero posições históricas pendentes. Série histórica 7330 ordinais, 7325 IDs, 7500 c71, 30541 c72, 29977 literais, 3 NFC, 561 não localizados literalmente/NFC em 341 registros, 354 módulos numerados + base monolítica; série terminal 785 ordinais, sobreposição 5. União por posição 8110, c71 8287, c72 33661, 395 componentes (354 + 1 + 40), não prova bijeção, autonomia ou censo definitivo. Preservadas 162 anotações, bloqueio 025, offset 7500, C012 prospectivo, colisões/438–439 e todas as ressalvas. Certificação global F04 continua aberta; nenhum F05, L37, indireto 032, A–J, PR, merge ou deploy."
+      "L36: inventário 029 240/240, 030 140/140, 031 5/5 por ligação; zero posições históricas pendentes. Série histórica 7330 ordinais, 7325 IDs, 7500 c71, 30541 c72, 29977 literais, 3 NFC, 561 não localizados literalmente/NFC em 341 registros, 354 módulos numerados + base monolítica; série terminal 785 ordinais, sobreposição 5. União por posição 8110, c71 8287, c72 33661, 395 componentes (354 + 1 + 40), não prova bijeção, autonomia ou censo definitivo. Preservadas 162 anotações, bloqueio 025, offset 7500, C012 prospectivo, colisões/438–439 e todas as ressalvas. Certificação global F04 continua aberta; nenhum F05, L37, indireto 032, A–J, PR, merge ou deploy.",
+      "L37: 235 posições existentes 7331–7565, 12 módulos 0356–0367 relidos (0356 cartões 06–20 no escopo); 929/929 c72 literais; assinaturas FNV A a15f5743, B 9ca93fe4, C de20374d, total f2176514; ponte L36 33 e L02–L04 2191, total terminal 3153/3153 individualmente confrontados, zero testes individuais residuais L01. Nenhuma nova posição, módulo ou artigo. União c72 33661, 33097 literais, 3 NFC, 561 não localizados em 341 registros históricos; não prova multiplicidade, contexto, integralidade ou bijeção. 166 anotações anteriores preservadas; bloqueio 025, C012 prospectivo, colisões e 438–439 mantidos; F04 global não certificada."
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L37",
+      "cycle": "F04-L38",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta de continuidade sujeita a autorização expressa: revalidação complementar da série terminal F04-L01 quanto aos 929 segmentos c72 ainda não verificados individualmente após a ponte L36, ordinais 7331–7565, sem contabilizar novamente módulos ou posições; reconciliação estrutural global de evidências e pendências obrigatórias conforme plano, sem F05 nem novo censo. Não é lote indireto 032; preservar offset 7500, bloqueio 025 e séries.",
-      "firstOrdinal": 7331,
-      "firstLine": 72357,
-      "module": 356,
-      "card": 6,
-      "id": "entry-bdag-0356-06",
-      "header": "τελώνιον, ου, τό",
-      "offset": null,
+      "scope": "Proposta: reconciliação global das evidências F04, triagem documental dos 561 segmentos históricos não localizados literal/NFC em 341 registros, delimitar primeiro sublote por evidência efetiva e teto de 240 posições, preservar bloqueios, colisões, diferenças, independência das séries e denominador indeterminado; não iniciar F05, corrigir corpus ou recontar módulos/posições.",
+      "remainingHistoricalPositions": 0,
+      "remainingIndividualC72ChecksL01": 0,
+      "historicalC72Exceptions": 561,
+      "historicalAffectedRecords": 341,
       "sourcePrefixC71": 7500,
       "terminalRegionClosed": true,
       "terminalOrdinal": 8110,
@@ -4260,14 +4429,10 @@
       "corpusMutation": false,
       "pr": false,
       "merge": false,
-      "deploy": false,
-      "moduleBlob": "1fee02b2945ec4e8e64a1df7cb650c0df20bc9d3",
-      "coverageRole": "COMPLEMENTARY_REVALIDATION_EXISTING_L01_ONLY",
-      "remainingHistoricalPositions": 0,
-      "remainingIndividualC72ChecksL01": 929
+      "deploy": false
     },
     "coverageUnion": {
-      "status": "COBERTURA_ESTRUTURAL_POR_POSICAO_RECONCILIADA_COM_PENDENCIAS",
+      "status": "COBERTURA_POR_POSICAO_E_C72_INDIVIDUAL_CONFRONTADA_COM_PENDENCIAS",
       "historicalRange": [
         1,
         7330
@@ -4300,7 +4465,14 @@
       "registryTotal": 395,
       "unperformedIndividualC72ChecksL01AfterBridge": 929,
       "globalCertification": false,
-      "definitiveArticleDenominator": null
+      "definitiveArticleDenominator": null,
+      "unperformedIndividualC72ChecksL01AfterL37": 0,
+      "terminalIndividualC72Checks": 3153,
+      "terminalC72Literal": 3153,
+      "combinedIndividualC72Checks": 33661,
+      "combinedC72Literal": 33097,
+      "combinedC72Nfc": 3,
+      "combinedC72NotLocated": 561
     }
   }
 }

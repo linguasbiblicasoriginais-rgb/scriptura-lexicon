@@ -1,0 +1,2639 @@
+{
+  "schema": "BDAG_F04_L37_COMPLEMENTARY_v1",
+  "cycle": "F04-L37",
+  "part": "C",
+  "baseHead": "9ac9e2f05dd184f29dda881c31e310677dc68aea",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "sourceFnv": "de20374d",
+  "method": "Python BS4 and indexed raw HTML regex matrix match by FNV; whole-card literal/NFC presence only, not multiplicity or context.",
+  "modules": [
+    {
+      "module": 364,
+      "path": "lexicons/bdag-part-0364.js",
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "rows": 20,
+      "cards": 20,
+      "positions": 20
+    },
+    {
+      "module": 365,
+      "path": "lexicons/bdag-part-0365.js",
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "rows": 20,
+      "cards": 20,
+      "positions": 20
+    },
+    {
+      "module": 366,
+      "path": "lexicons/bdag-part-0366.js",
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "rows": 20,
+      "cards": 20,
+      "positions": 20
+    },
+    {
+      "module": 367,
+      "path": "lexicons/bdag-part-0367.js",
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "rows": 20,
+      "cards": 20,
+      "positions": 20
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 7486,
+      "line": 73551,
+      "id": "entry-bdag-0364-01",
+      "module": 364,
+      "card": 1,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "Τρωγύλλιον, ου, τό"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐν Τρωγυλλίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐν Τρωγυλίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν Τρωγυλίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7487,
+      "line": 73555,
+      "id": "entry-bdag-0364-02",
+      "module": 364,
+      "card": 2,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τρώγω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐσθίειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "σῦκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὁ τρώγων μου τὸν ἄρτον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "δύο τρώγομεν ἀδελφοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὁ ἐσθίων ἄρτους μου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τῶν σύκων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "πίνειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὁ τρώγων τοῦτον τὸν ἄρτον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ὁ τρώγων με",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "ὁ τρώγων μου τὴν σάρκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "πίνων μου τὸ αἷμα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7488,
+      "line": 73560,
+      "id": "entry-bdag-0364-03",
+      "module": 364,
+      "card": 3,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυγχάνω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐτύγχανον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τεύξομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἔτυχον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τεύξασθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τετύχηκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τέτευχα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τέτυχα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "συντέτυχε",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7489,
+      "line": 73583,
+      "id": "entry-bdag-0364-04",
+      "module": 364,
+      "card": 4,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυμπανίζω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τύμπανον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τυμπανίσας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐτυμπανίσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τύμπανον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τύμπανον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἀποτυμπανίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "Ο Αποτυμπανισμος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἀποτυμπ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τύμπανον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7490,
+      "line": 73587,
+      "id": "entry-bdag-0364-05",
+      "module": 364,
+      "card": 5,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυπικῶς"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τύπος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τυπικός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ταῦτα τυπικῶς συνέβαινεν ἐκείνοις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τύπτω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7491,
+      "line": 73592,
+      "id": "entry-bdag-0364-06",
+      "module": 364,
+      "card": 6,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τύπος, ου, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7492,
+      "line": 73625,
+      "id": "entry-bdag-0364-07",
+      "module": 364,
+      "card": 7,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τύπτω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἔτυπτον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἔτυψεν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7493,
+      "line": 73642,
+      "id": "entry-bdag-0364-08",
+      "module": 364,
+      "card": 8,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυραννίς, ίδος, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἐπὶ τυραννίδι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τύραννος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7494,
+      "line": 73646,
+      "id": "entry-bdag-0364-09",
+      "module": 364,
+      "card": 9,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τύραννος, ου, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τύραννος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "βασιλεύς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "λῃστής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "δυνάστης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "βασιλεύς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7495,
+      "line": 73650,
+      "id": "entry-bdag-0364-10",
+      "module": 364,
+      "card": 10,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "Τύραννος, ου, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "σχολή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐν τῇ Εὐριπίδου οἰκίᾳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐν τῇ Μεγακλείδου",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7496,
+      "line": 73654,
+      "id": "entry-bdag-0364-11",
+      "module": 364,
+      "card": 11,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυρβάζω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τύρβη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "περί τι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "περὶ πολλά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μὴ ἄγαν τυρβάζου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τύρβη",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7497,
+      "line": 73658,
+      "id": "entry-bdag-0364-12",
+      "module": 364,
+      "card": 12,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "Τύριος, ου, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Τύρος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7498,
+      "line": 73662,
+      "id": "entry-bdag-0364-13",
+      "module": 364,
+      "card": 13,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "Τύρος, ου, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "καί Σ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7499,
+      "line": 73667,
+      "id": "entry-bdag-0364-14",
+      "module": 364,
+      "card": 14,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυφλός, ή, όν"
+      ],
+      "c10": [],
+      "c72Checks": [],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7500,
+      "line": 73702,
+      "id": "entry-bdag-0364-15",
+      "module": 364,
+      "card": 15,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυφλόω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τυφλός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐτύφλωσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τετύφλωκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἐτυφλώθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "θησαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "τετύφλωκεν αὐτῶν τοὺς ὀφθαλμούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "τυφ. τὰ νοήματα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "μὴ τὴν ψυχὴν τυφλωθείην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "διάνοιαν τυφλωθείς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ὁ ἄρχων τῆς πλάνης ἐτύφλωσέ μου τὸν νοῦν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "τύφομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7501,
+      "line": 73706,
+      "id": "entry-bdag-0364-16",
+      "module": 364,
+      "card": 16,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τῦφος, ους, τό"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τύφω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ζῆλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τῦφος, ου, ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τύφομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7502,
+      "line": 73711,
+      "id": "entry-bdag-0364-17",
+      "module": 364,
+      "card": 17,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυφόω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τῦφος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐτυφώθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τετύφωμαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τυφόομαὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7503,
+      "line": 73725,
+      "id": "entry-bdag-0364-18",
+      "module": 364,
+      "card": 18,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τύφω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "κάλαμος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τύφομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7504,
+      "line": 73729,
+      "id": "entry-bdag-0364-19",
+      "module": 364,
+      "card": 19,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυφωνικός, ή, όν"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄνεμος τυφωνικός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "τῶν τυφωνικῶν καλουμένων πνευμάτων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τὸν τυφώνιον ἄνεμον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τύφομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7505,
+      "line": 73733,
+      "id": "entry-bdag-0364-20",
+      "module": 364,
+      "card": 20,
+      "blob": "d9014ef1afeb26b5b81e126c3cc26d1ddd8f60d1",
+      "sourceParts": [
+        "τυχεῖν, τύχοι"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τυγχάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7506,
+      "line": 73737,
+      "id": "entry-bdag-0365-01",
+      "module": 365,
+      "card": 1,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "τύχη, ης, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὀμνύναι τὴν Καίσαρος τύχην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "Τύχη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τυγχάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7507,
+      "line": 73741,
+      "id": "entry-bdag-0365-02",
+      "module": 365,
+      "card": 2,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "Τυχικός, οῦ, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὁ ἀγαπητὸς ἀδελφὸς καὶ πιστὸς διάκονος ἐν κυρίῳ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "σύνδουλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τυγχάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7508,
+      "line": 73745,
+      "id": "entry-bdag-0365-03",
+      "module": 365,
+      "card": 3,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "τυχόν"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τυγχάνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7509,
+      "line": 73753,
+      "id": "entry-bdag-0365-04",
+      "module": 365,
+      "card": 4,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὕαινα, ης, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἄρρενας ἅμα καὶ θηλείας ὑπάρχειν καὶ παρ’ ἐνιαυτὸν ἀλλήλους ὀχεύειν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὗς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7510,
+      "line": 73757,
+      "id": "entry-bdag-0365-05",
+      "module": 365,
+      "card": 5,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑακίνθινος, ίνη, ινον"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑάκινθος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "λίθος ὁ μέγας",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "πύρινος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τίς νήσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τὸ ὑακίνθιον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "κόκκινον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "πορφύραν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ὑάκινθος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7511,
+      "line": 73761,
+      "id": "entry-bdag-0365-06",
+      "module": 365,
+      "card": 6,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑάκινθος, ου, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "λίθος ἡλίου",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "θαλαττόχρω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀμέθυστος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7512,
+      "line": 73765,
+      "id": "entry-bdag-0365-07",
+      "module": 365,
+      "card": 7,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑάλινος, η, ον"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὕαλος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὕαλος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7513,
+      "line": 73770,
+      "id": "entry-bdag-0365-08",
+      "module": 365,
+      "card": 8,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὕαλος, ου, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὕελος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὁ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὕελ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7514,
+      "line": 73781,
+      "id": "entry-bdag-0365-09",
+      "module": 365,
+      "card": 9,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑβρίζω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑβρίσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὕβρισα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑβρισθήσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑβρίσθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὕβρισται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὕβρις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὑβριστής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ἔστιν ὕβρις τὸ πράττειν καὶ λέγειν ἐφ’ οἷς αἰσχύνη ἐστὶ τῷ πάσχοντι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "ἀποκτείνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "λοιδορεῖσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἡμᾶς ὑβρίζεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "τὴν σάρκα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "τὴν ἐκκλησίαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "θεοῦ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "form": "τὸ δῶρον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "form": "τὸν θεόν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "form": "αὐτοὺς (χλευάζετε καὶ) ὑβρίζετε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "form": "ὕβρις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7515,
+      "line": 73786,
+      "id": "entry-bdag-0365-10",
+      "module": 365,
+      "card": 10,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὕβρις, εως, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7516,
+      "line": 73800,
+      "id": "entry-bdag-0365-11",
+      "module": 365,
+      "card": 11,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑβριστής, οῦ, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑβρίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερήφανος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπερήφανος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑβριστής",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὕβρις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7517,
+      "line": 73804,
+      "id": "entry-bdag-0365-12",
+      "module": 365,
+      "card": 12,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑγεία"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑγίεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑγεῖα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑγίεια",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑγιής",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7518,
+      "line": 73809,
+      "id": "entry-bdag-0365-13",
+      "module": 365,
+      "card": 13,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑγιαίνω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑγιής",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7519,
+      "line": 73820,
+      "id": "entry-bdag-0365-14",
+      "module": 365,
+      "card": 14,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑγίεια, ας, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑγιείη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑγεία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑγεία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀπόλαυσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑγείαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑγιής",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7520,
+      "line": 73825,
+      "id": "entry-bdag-0365-15",
+      "module": 365,
+      "card": 15,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑγιής, ές"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑγιῆ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7521,
+      "line": 73842,
+      "id": "entry-bdag-0365-16",
+      "module": 365,
+      "card": 16,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑγρός, ά, όν"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑγρότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑγρός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ξηρός",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7522,
+      "line": 73846,
+      "id": "entry-bdag-0365-17",
+      "module": 365,
+      "card": 17,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑδρία, ας, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑδρία",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κείσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὕδωρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7523,
+      "line": 73850,
+      "id": "entry-bdag-0365-18",
+      "module": 365,
+      "card": 18,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑδροποτέω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὕδωρ, πίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "οἰνοποτέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οἴνῳ διαχρῆσθαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "μὴ ὁμιλεῖν οἴνῳ ἀλλὰ ὑδροποτεῖν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "μηκέτι ὑδροπότει, ἀλλὰ οἴνῳ ὀλίγῳ χρῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑδροπότης",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ὕδωρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "πίνω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7524,
+      "line": 73854,
+      "id": "entry-bdag-0365-19",
+      "module": 365,
+      "card": 19,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὑδρωπικός, ή, όν"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "Περὶ ὕψους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄνθρωπός τις ἦν ὑδρωπικός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὕδωρ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7525,
+      "line": 73859,
+      "id": "entry-bdag-0365-20",
+      "module": 365,
+      "card": 20,
+      "blob": "07612c341c6d4c1f8daac9fb8f7484b2a1c69e77",
+      "sourceParts": [
+        "ὕδωρ, ατος, τό"
+      ],
+      "c10": [],
+      "c72Checks": [],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7526,
+      "line": 73870,
+      "id": "entry-bdag-0366-01",
+      "module": 366,
+      "card": 1,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑετός, οῦ, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὕω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7527,
+      "line": 73875,
+      "id": "entry-bdag-0366-02",
+      "module": 366,
+      "card": 2,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "υἱοθεσία, ας, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "υἱός, θέσις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ποιεῖν θετὸν υἱον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7528,
+      "line": 73887,
+      "id": "entry-bdag-0366-03",
+      "module": 366,
+      "card": 3,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "υἱός, οῦ, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7529,
+      "line": 73938,
+      "id": "entry-bdag-0366-04",
+      "module": 366,
+      "card": 4,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὕλη, ης, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7530,
+      "line": 73952,
+      "id": "entry-bdag-0366-05",
+      "module": 366,
+      "card": 5,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑμεῖς"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "σύ",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7531,
+      "line": 73956,
+      "id": "entry-bdag-0366-06",
+      "module": 366,
+      "card": 6,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "Ὑμέναιος, ου, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑμήν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7532,
+      "line": 73961,
+      "id": "entry-bdag-0366-07",
+      "module": 366,
+      "card": 7,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑμέτερος, α, ον"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑμῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7533,
+      "line": 73973,
+      "id": "entry-bdag-0366-08",
+      "module": 366,
+      "card": 8,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑμνέω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὕμνος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὕμνουν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑμνήσω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὕμνησα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7534,
+      "line": 73984,
+      "id": "entry-bdag-0366-09",
+      "module": 366,
+      "card": 9,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὕμνος, ου, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑμνέω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὕμνος θεῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τοὺς ὕμνους τοῖς θεοῖς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "θεῷ ὕμνον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ᾠδαί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὕμνους ἀναπέμπειν τῷ θεῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ψαλμοί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "ᾠδαὶ πνευματικαί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ὕμνοι μετ’ ᾠδῆς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "form": "πράξεις",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "form": "εὐεργεσίαι εἰς ἀνθρώπους",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "form": "ἀκούσασα τῶν ὕμνων αὐτῶν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "form": "ὕμνον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "form": "ᾂδω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "form": "ᾠδή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7535,
+      "line": 73989,
+      "id": "entry-bdag-0366-10",
+      "module": 366,
+      "card": 10,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπάγω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπῆγον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀπέρχομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἄγειν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7536,
+      "line": 74010,
+      "id": "entry-bdag-0366-11",
+      "module": 366,
+      "card": 11,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπακοή, ῆς, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπακούω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7537,
+      "line": 74028,
+      "id": "entry-bdag-0366-12",
+      "module": 366,
+      "card": 12,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπακούω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπήκουον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπακούσομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπήκουσα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπακοή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7538,
+      "line": 74042,
+      "id": "entry-bdag-0366-13",
+      "module": 366,
+      "card": 13,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπαλείφω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπηλείφθην",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἰρήνῃ τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἐμὲ ἔδει ὑφ’ ὑμῶν ὑπαλειφθῆναι πίστει",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7539,
+      "line": 74046,
+      "id": "entry-bdag-0366-14",
+      "module": 366,
+      "card": 14,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὕπανδρος, ον"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπό",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀνήρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἡ ὕπανδρος γυνή",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7540,
+      "line": 74051,
+      "id": "entry-bdag-0366-15",
+      "module": 366,
+      "card": 15,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπαντάω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπήντων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπαντήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπήντησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7541,
+      "line": 74062,
+      "id": "entry-bdag-0366-16",
+      "module": 366,
+      "card": 16,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπάντησις, εως, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπαντάω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "εἰς ὑπάντησιν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "εἰς ὑπάντησιν Οὐλπιανῷ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "τινός",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ἄντα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7542,
+      "line": 74067,
+      "id": "entry-bdag-0366-17",
+      "module": 366,
+      "card": 17,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὕπαρξις, εως, ἡ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπάρχω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7543,
+      "line": 74079,
+      "id": "entry-bdag-0366-18",
+      "module": 366,
+      "card": 18,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπάρχω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπῆρχον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπάρξω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπῆρξεν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7544,
+      "line": 74090,
+      "id": "entry-bdag-0366-19",
+      "module": 366,
+      "card": 19,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπέβαλον"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποβάλλω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7545,
+      "line": 74094,
+      "id": "entry-bdag-0366-20",
+      "module": 366,
+      "card": 20,
+      "blob": "c10f695ffd1e821ce5091011b91f14c05519b8e1",
+      "sourceParts": [
+        "ὑπέδειξα"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποδείκνυμι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7546,
+      "line": 74098,
+      "id": "entry-bdag-0367-01",
+      "module": 367,
+      "card": 1,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπέθηκα"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποτίθημι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7547,
+      "line": 74102,
+      "id": "entry-bdag-0367-02",
+      "module": 367,
+      "card": 2,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπείκω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "σῶμα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ταῖς τῆ· ψυχῆς ἡνίαις ὑπεῖκον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "εἴκω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7548,
+      "line": 74106,
+      "id": "entry-bdag-0367-03",
+      "module": 367,
+      "card": 3,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπέλαβον"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπολαμβάνω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7549,
+      "line": 74110,
+      "id": "entry-bdag-0367-04",
+      "module": 367,
+      "card": 4,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπελείφθην"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπολείπω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7550,
+      "line": 74114,
+      "id": "entry-bdag-0367-05",
+      "module": 367,
+      "card": 5,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπέμεινα"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπομένω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7551,
+      "line": 74118,
+      "id": "entry-bdag-0367-06",
+      "module": 367,
+      "card": 6,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπεμνήσθην"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπομιμνῄσκω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7552,
+      "line": 74122,
+      "id": "entry-bdag-0367-07",
+      "module": 367,
+      "card": 7,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπεναντίος, α, ον"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "τινί",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὁ ὑπεναντίος",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "οἱ ὑπεναντίοι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἄντα",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7553,
+      "line": 74126,
+      "id": "entry-bdag-0367-08",
+      "module": 367,
+      "card": 8,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπενεγκεῖν"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποφέρω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7554,
+      "line": 74130,
+      "id": "entry-bdag-0367-09",
+      "module": 367,
+      "card": 9,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπεξέρχομαι"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπεξῆλθον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἐς Ἄμφισσαν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "εἰς ἀγρίδιον",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7555,
+      "line": 74134,
+      "id": "entry-bdag-0367-10",
+      "module": 367,
+      "card": 10,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπέπλευσα"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑποπλέω.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7556,
+      "line": 74139,
+      "id": "entry-bdag-0367-11",
+      "module": 367,
+      "card": 11,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπέρ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀνά",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπέρ:",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπέρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπέρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "περί",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7557,
+      "line": 74186,
+      "id": "entry-bdag-0367-12",
+      "module": 367,
+      "card": 12,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπεραγάλλομαι"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπεραγαλλόμενος",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7558,
+      "line": 74190,
+      "id": "entry-bdag-0367-13",
+      "module": 367,
+      "card": 13,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπεράγαν"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπέρ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἄγαν",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7559,
+      "line": 74194,
+      "id": "entry-bdag-0367-14",
+      "module": 367,
+      "card": 14,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπεραγαπάω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερηγάπησα",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "σε",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "τινά",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7560,
+      "line": 74198,
+      "id": "entry-bdag-0367-15",
+      "module": 367,
+      "card": 15,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπεραίρω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερῆρεν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερῇραν",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ὑπεραρθήσεται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ὑπερῄρθη",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "form": "ὑπερῃρμένον",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "form": "ὑπεραίρομαι",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "form": "ἐπὶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "form": "δὸς αὐτοῦ κατὰ κρανίου, ἵνα μὴ ὑπεραίρηται",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "form": "ἀείρω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7561,
+      "line": 74203,
+      "id": "entry-bdag-0367-16",
+      "module": 367,
+      "card": 16,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπέρακμος, ον"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ἀκμή",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ἀκ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "γαμίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7562,
+      "line": 74214,
+      "id": "entry-bdag-0367-17",
+      "module": 367,
+      "card": 17,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπεράνω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπ. σελήνης",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7563,
+      "line": 74218,
+      "id": "entry-bdag-0367-18",
+      "module": 367,
+      "card": 18,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπερασπίζω"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερασπιῶ",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "ὑπερασπίσει",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "αὐτούς",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "form": "ἀσπίς",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7564,
+      "line": 74222,
+      "id": "entry-bdag-0367-19",
+      "module": 367,
+      "card": 19,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπερασπισμός, οῦ, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερασπίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "σις",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    },
+    {
+      "ordinal": 7565,
+      "line": 74226,
+      "id": "entry-bdag-0367-20",
+      "module": 367,
+      "card": 20,
+      "blob": "96d5df81a229304b60b66c74a854c703d2ec53a3",
+      "sourceParts": [
+        "ὑπερασπιστής, οῦ, ὁ"
+      ],
+      "c10": [],
+      "c72Checks": [
+        {
+          "index": 1,
+          "form": "ὑπερασπίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "form": "κύριος ὑπ’ τῶν διωκομένων",
+          "status": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "form": "ἀσπίζω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "comparison": "EXACT_HEADER",
+      "coverageRole": "EXISTING_L01_ONLY"
+    }
+  ]
+}
