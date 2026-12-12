@@ -1,0 +1,130 @@
+{
+  "module": "080",
+  "range": [
+    7921,
+    7928
+  ],
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "census_blob": "d8e8580fc3c0b1235d80df7a5f9915f29ca42519",
+  "admitted_ordinals": [
+    7921,
+    7922,
+    7923,
+    7924,
+    7925,
+    7926,
+    7927,
+    7928
+  ],
+  "revisions": {
+    "7921": [],
+    "7922": [],
+    "7923": [
+      [
+        "aserita",
+        "aserita"
+      ]
+    ],
+    "7924": [
+      [
+        "fronteira sudoeste de Efraim",
+        "limite sudoeste de Efraim"
+      ]
+    ],
+    "7925": [
+      [
+        "lugar de refúgio",
+        "lugar de fuga"
+      ]
+    ],
+    "7926": [],
+    "7927": [
+      [
+        "√ dos seguintes",
+        "√ dos vocábulos seguintes"
+      ],
+      [
+        "<em>volante</em> de fuso",
+        "<em>volante</em> do fuso"
+      ]
+    ],
+    "7928": [
+      [
+        "volante de fuso",
+        "volante do fuso"
+      ],
+      [
+        "volante de fuso",
+        "volante do fuso"
+      ]
+    ]
+  },
+  "overlay_blob": "54575a006b9eeb0e0d09b3b3f12c6d38aae608da",
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "changedOrdinals": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906,
+      7908,
+      7910,
+      7911,
+      7912,
+      7913,
+      7914,
+      7915,
+      7917,
+      7918,
+      7919,
+      7920,
+      7921,
+      7922,
+      7923,
+      7924,
+      7925,
+      7926,
+      7927,
+      7928
+    ],
+    "rowChanged": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906,
+      7908,
+      7910,
+      7911,
+      7912,
+      7913,
+      7914,
+      7915,
+      7917,
+      7918,
+      7919,
+      7920,
+      7921,
+      7922,
+      7923,
+      7924,
+      7925,
+      7926,
+      7927,
+      7928
+    ],
+    "unchanged": 76,
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "anchors": 123,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "notes": "27 colações bíblicas contextuais, 1 remissão lexical; 8 admissões. Sem fac-símile, DOM ou auditoria atômica."
+}
