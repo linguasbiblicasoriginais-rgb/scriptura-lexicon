@@ -1,0 +1,99 @@
+{
+  "module": "080",
+  "ordinal": 7957,
+  "occurrences": [
+    191,
+    197
+  ],
+  "editorial_base": "edf7a45bfea6d1f8768328f68d47061a03fed5da",
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "records": [
+    {
+      "occurrence": 191,
+      "ref": "BDB, טָחַן",
+      "label": "טָחַן",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 3682,
+      "target_blob": "0c025059768d01718a0412555f46d4053d011942",
+      "note": "טָחַן Qal: פְּנֵי עֲנִיִּים ט׳, Is 3.15, triturar o rosto dos pobres, figura de opressão extrema."
+    },
+    {
+      "occurrence": 192,
+      "ref": "BDB, יָעַד",
+      "label": "יָעַד",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 4025,
+      "target_blob": "618635d0de041842d1683ab0eba6bd6ca6dc980a",
+      "note": "יָעַד Hoph.: מוּעָדִים לִפְנֵי, Jr 24.1; אָנָה פָנַיִךְ מֻעָדוֹת, Ez 21.21."
+    },
+    {
+      "occurrence": 193,
+      "ref": "BDB, יְשׁוּעָה",
+      "label": "יְשׁוּעָה",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 4266,
+      "target_blob": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3",
+      "note": "יְשׁוּעָה 3: יְשׁוּעוֹת פָּנַי, Sl 42.6,12; 43.5, salvação do rosto (pessoa); preserva proposta crítica BDB."
+    },
+    {
+      "occurrence": 194,
+      "ref": "BDB, כּוּן²",
+      "label": "כּוּן",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_DIVERGENTE",
+      "target_ordinal": 4409,
+      "target_blob": "e6aff6b9f0fa9093eb68774a54203244a976402e",
+      "expected_ordinal": 4407,
+      "expected_blob": "e6aff6b9f0fa9093eb68774a54203244a976402e",
+      "note": "כּוּן² (4409) é topônimo de 1Cr 18.8; Hiph. 3 pertence a I. כּוּן (4407), dirigir o rosto para אֶל־, Ez 4.3,7."
+    },
+    {
+      "occurrence": 195,
+      "ref": "BDB, כִּפֶּר",
+      "label": "כִּפֶּר",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 4645,
+      "target_blob": "b6643f5c8c4bf41f38e5349e174c65c17f23ba1d",
+      "note": "כִּפֶּר Pi. 1: אֲכַפְּרָה פָנָיו בַּמִּנְחָה, Gn 32.21, apaziguar mediante presente."
+    },
+    {
+      "occurrence": 196,
+      "ref": "BDB, כָּסָה",
+      "label": "כָּסָה",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 4591,
+      "target_blob": "06881b5ae79122e2f7e097608fef2c32cf009675",
+      "note": "כָּסָה Pi. 1 e 2: cobrir rosto (Gn 38.15, Is 6.2, Ez 12.6,12); encobrir rosto do juiz (Jó 9.24) ou com gordura (Jó 15.27)."
+    },
+    {
+      "occurrence": 197,
+      "ref": "BDB, מָאוֹר",
+      "label": "מָאוֹר",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 275,
+      "target_blob": "3f19a297eb438f1d0152f5b517ccefa3ce9a120d",
+      "note": "מָאוֹר: מְאוֹר פָּנֶיךָ, Sl 90.8, luz do rosto divino; identidade do artigo confirmada."
+    }
+  ],
+  "counts": {
+    "biblical_recovered": 0,
+    "biblical_compatible": 0,
+    "biblical_divergent": 0,
+    "lexical_compatible": 6,
+    "lexical_divergent": 1
+  },
+  "limits": "Colação parcial das remissões lexicais da acepção I.7. Sem tradução integral, decisão final ou teste funcional; tabela de correções preservada."
+}
