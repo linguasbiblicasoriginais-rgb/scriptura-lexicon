@@ -13689,9 +13689,9 @@
     ],
     "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
     "parent_head": "3bbb6b1fd13ddc508ebd417d122ce8c2961ca91f",
-    "status": "MODULO_080_SUBLOTE_01_CONCLUIDO",
+    "status": "MODULO_080_SUBLOTE_02_RASCUNHOS_PRELIMINARES",
     "identified": 100,
-    "drafts_preliminary": 20,
+    "drafts_preliminary": 40,
     "admitted": 16,
     "held": 4,
     "pending_decisions": 80,
@@ -13712,7 +13712,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "Sublote 01: 16 admissões, 4 retenções; 165/165 bíblicas colacionadas, 4/4 remissões lexicais. Integração, DOM, fac-símile e auditoria atômica pendentes.",
+    "limits": "Sublote 01 encerrado; 20 rascunhos preliminares do sublote 02; recuperação e colação pendentes.",
     "first_sublot": {
       "range": [
         7901,
@@ -13831,6 +13831,46 @@
       7907,
       7909,
       7916
-    ]
+    ],
+    "second_sublot": {
+      "range": [
+        7921,
+        7940
+      ],
+      "status": "RASCUNHOS_PRELIMINARES",
+      "prepared": 20,
+      "draft_path": "relatorios/bdbh-pt-2026-12-11-07921-07940-rascunhos-preliminares.json",
+      "draft_blob": "7b30db6b3cc838f4aeea12983b631e283bae707a",
+      "census": "relatorios/bdbh-pt-2026-12-11-080-censo-colacao-sublote-02-parcial-01.json",
+      "census_blob": "ff67c95e860b1faf611e5af65ba9097a6ad873d5",
+      "biblical_expected": 175,
+      "biblical_recovered": 0,
+      "biblical_pending": 175,
+      "lexical_pending": 6,
+      "admitted": 0,
+      "held": [],
+      "pending_ordinals": [
+        7921,
+        7922,
+        7923,
+        7924,
+        7925,
+        7926,
+        7927,
+        7928,
+        7929,
+        7930,
+        7931,
+        7932,
+        7933,
+        7934,
+        7935,
+        7936,
+        7937,
+        7938,
+        7939,
+        7940
+      ]
+    }
   }
 }
