@@ -44,12 +44,12 @@
   "editorially_collated": 7401,
   "validated_statically": 7401,
   "last_round_source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
-  "last_round_parent_head": "1dd0b5a7ec138274452e94eed49d266d1d0c877f",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-33.json",
+  "last_round_parent_head": "26103181b0d298cc8f85ec113614b8544753c1f5",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-34.json",
   "last_completed_ordinal": 7955,
   "last_completed_ref": "BDB, פַּנַּג",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "7957: âncoras 528–543; 16 bíblicas compatíveis, incluindo dois paralelos aramaicos explícitos; próxima âncora 544; sem novas traduções.",
+  "last_round_verified_scope": "7957: âncoras 544–562; 17 bíblicas compatíveis, duas divergentes (559 e 560; 2Cr 32.12/23, candidatos 33.12/23); próxima âncora 563; sem novas traduções.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -13746,10 +13746,10 @@
     "next_actionable_ordinal": 7956,
     "biblical": {
       "total": 1708,
-      "recovered": 982,
-      "awaiting_recovery": 726,
-      "compatible": 953,
-      "divergent": 29,
+      "recovered": 1001,
+      "awaiting_recovery": 707,
+      "compatible": 970,
+      "divergent": 31,
       "awaiting_collation": 0
     },
     "lexical": {
@@ -13760,7 +13760,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "48 admissões, 10 retenções, 42 decisões pendentes; 982 destinos bíblicos recuperados e colacionados, 72 remissões classificadas. 7956 e 7957 pendentes; 7957 âncoras 1–543 colacionadas, treze divergências bíblicas (114,116,251,277,286,315,332,356,357,452,462,508,523; 286,452 e 523 textuais) e 14 lexicais (77,82,165,176,177,179,188,194,199,202,213,218,219,220); próximo ponto do censo 544.",
+    "limits": "48 admissões, 10 retenções, 42 decisões pendentes; 1001 destinos bíblicos recuperados e colacionados, 72 remissões classificadas. 7956 e 7957 pendentes; 7957 âncoras 1–562 colacionadas, quinze divergências bíblicas (114,116,251,277,286,315,332,356,357,452,462,508,523,559,560; 286,452 e 523 textuais) e 14 lexicais (77,82,165,176,177,179,188,194,199,202,213,218,219,220); próximo ponto do censo 563.",
     "first_sublot": {
       "range": [
         7901,
@@ -14943,6 +14943,19 @@
         "biblical": 16,
         "biblical_compatible": 16,
         "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      "census_7957_group_34": {
+        "occurrences": [
+          544,
+          562
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-34.json",
+        "census_blob": "d5c979fac03daef1e3745d1ab35b2eb0ac5a7800",
+        "biblical": 19,
+        "biblical_compatible": 17,
+        "biblical_divergent": 2,
         "lexical": 0,
         "status": "COLACAO_PARCIAL"
       }
