@@ -1,0 +1,1665 @@
+{
+  "schema": "BDAG_F04_L38_CONTEXTUAL_TRIAGE_v1",
+  "cycle": "F04-L38",
+  "baseHead": "39f13c2b5bf96d29cad9c8598cffb1e3524689f4",
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "scope": "All L05 historical exceptions, 18 affected ordinal positions, 32 markers; not whole historical series",
+  "priorEvidence": [
+    "5803de62675f2c407d50571279a5b2ef614208ce",
+    "72e1df81595478bb190ab92a178c2c309d00b0ba",
+    "3ef0dbf1ec9006c7c80b950c248c8adefadb3682"
+  ],
+  "global": {
+    "historicalBatches": 32,
+    "ordinalRangesContinuous": true,
+    "firstOrdinal": 1,
+    "lastOrdinal": 7330,
+    "manifestExceptionSum": 561,
+    "historicalAffectedRecordsInherited": 341,
+    "affectedRecordsIndividuallyReconstructedThisCycle": 18,
+    "globalFullRecordReconstruction": false,
+    "evidenceAndCheckpointPathsVerified": 126,
+    "batches": [
+      {
+        "cycle": "F04-L05",
+        "firstOrdinal": 1,
+        "lastOrdinal": 168,
+        "headings": 168,
+        "c72NotLocated": 32,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L05_EVIDENCIAS_A_20261209.json",
+            "sha": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L05_EVIDENCIAS_B_20261209.json",
+            "sha": "9a0bbd5be1a5f9975a85e22fb659958a9bca8a2a",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L05_20261209.json",
+        "checkpointBlob": "f70b2c88517c928684a355b67b00353a16a49393",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L06",
+        "firstOrdinal": 169,
+        "lastOrdinal": 382,
+        "headings": 214,
+        "c72NotLocated": 87,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L06_EVIDENCIAS_A_20261209.json",
+            "sha": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L06_EVIDENCIAS_B_20261209.json",
+            "sha": "0685a76805c29efbeea8651110dfefcfe48442eb",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L06_REVISAO_L05_20261209.json",
+            "sha": "fa97bc75b167e1e50956ad8c3f9df9ce270593f9",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L06_20261209.json",
+        "checkpointBlob": "62fad4b53cd72b946821bc7938cec5be04a4f505",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L07",
+        "firstOrdinal": 383,
+        "lastOrdinal": 608,
+        "headings": 226,
+        "c72NotLocated": 23,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L07_EVIDENCIAS_A_20261209.json",
+            "sha": "dea576e0b4e13611db4c4ebd0a939f4d1b86bcb4",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L07_EVIDENCIAS_B_20261209.json",
+            "sha": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L07_EVIDENCIAS_C_20261209.json",
+            "sha": "6a853fd616826a4c103851df7349253458380bb9",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L07_20261209.json",
+        "checkpointBlob": "650c7c924016f064f605f58f5d6d8cd8af316981",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L08",
+        "firstOrdinal": 609,
+        "lastOrdinal": 835,
+        "headings": 227,
+        "c72NotLocated": 32,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L08_EVIDENCIAS_A_20261209.json",
+            "sha": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L08_EVIDENCIAS_B_20261209.json",
+            "sha": "7b08c3972796efcfe3534d1d3895bd8b10d80e52",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L08_EVIDENCIAS_C_20261209.json",
+            "sha": "1207d5df7a68baaafbc6ed99a555c9d7f666a722",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L08_20261209.json",
+        "checkpointBlob": "2d01285b1bbb00d114b3162cc09657045cb95b3d",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L09",
+        "firstOrdinal": 836,
+        "lastOrdinal": 1066,
+        "headings": 231,
+        "c72NotLocated": 126,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L09_EVIDENCIAS_A_20261209.json",
+            "sha": "4450a3e3b3fc91301bb934ca03277f7c1f28f88a",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L09_EVIDENCIAS_B_20261209.json",
+            "sha": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L09_EVIDENCIAS_C_20261209.json",
+            "sha": "569c509b81dc4b256dc30b8c13e93f041a3d2212",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L09_20261209.json",
+        "checkpointBlob": "9727d1d68c327f7c9056aeef98cad322e7ed3018",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L10",
+        "firstOrdinal": 1067,
+        "lastOrdinal": 1148,
+        "headings": 82,
+        "c72NotLocated": 44,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L10_EVIDENCIAS_A_20261209.json",
+            "sha": "9ad56c80a134cd817e0115d42283665f95ad4784",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L10_EVIDENCIAS_B_20261209.json",
+            "sha": "4609442d394001be701d74cbbfdc09b7e31e5ad4",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L10_20261209.json",
+        "checkpointBlob": "a7521a4591aefcd151b1786172ca11dc63206e00",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L11",
+        "firstOrdinal": 1149,
+        "lastOrdinal": 1385,
+        "headings": 237,
+        "c72NotLocated": 104,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L11_EVIDENCIAS_A_20261209.json",
+            "sha": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L11_EVIDENCIAS_B_20261209.json",
+            "sha": "ad151261e481698243cca024d37b89e0e32a82fd",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L11_EVIDENCIAS_C_20261209.json",
+            "sha": "7ff390cb15cc3e3b5f52727548811a9782899bc0",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L11_20261209.json",
+        "checkpointBlob": "175b78005bcd3f103b99a76ee08d7a55353d8e9f",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L12",
+        "firstOrdinal": 1386,
+        "lastOrdinal": 1625,
+        "headings": 240,
+        "c72NotLocated": 13,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L12_EVIDENCIAS_A_20261210.json",
+            "sha": "35a8305aa931bace92526bd0097579c39bc68df6",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L12_EVIDENCIAS_B_20261210.json",
+            "sha": "65e3881dd8941fc856a3337a7c73812941d8e020",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L12_EVIDENCIAS_C_20261210.json",
+            "sha": "85adc32bc5865abeab1d29e838cde2468afd02a1",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L12_20261210.json",
+        "checkpointBlob": "fdd208b23eab36e97120bd739cfdecd09fe0781d",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L13",
+        "firstOrdinal": 1626,
+        "lastOrdinal": 1865,
+        "headings": 240,
+        "c72NotLocated": 18,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L13_EVIDENCIAS_A_20261210.json",
+            "sha": "f95a49ba2546b49565035abc3056bc783882cc32",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L13_EVIDENCIAS_B_20261210.json",
+            "sha": "99cf4c0cd5f4f9960a9dbd0382153f626186c2e4",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L13_EVIDENCIAS_C_20261210.json",
+            "sha": "098ca1781e903d42e4622c52a03bbae314a483f3",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L13_20261210.json",
+        "checkpointBlob": "995d9e917cdcf4ac474296b0d61aba5771282099",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L14",
+        "firstOrdinal": 1866,
+        "lastOrdinal": 2105,
+        "headings": 240,
+        "c72NotLocated": 9,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L14_EVIDENCIAS_A_20261210.json",
+            "sha": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L14_EVIDENCIAS_B_20261210.json",
+            "sha": "b1aafb16ad6b147b04b35e1f1726447e8aec82a6",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L14_EVIDENCIAS_C_20261210.json",
+            "sha": "31080190fc37e5080116785c650965bef3cf2fca",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L14_20261210.json",
+        "checkpointBlob": "abf38353cec389b632cdc9744f72c926522f8e0e",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L15",
+        "firstOrdinal": 2106,
+        "lastOrdinal": 2345,
+        "headings": 240,
+        "c72NotLocated": 12,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L15_EVIDENCIAS_A_20261210.json",
+            "sha": "019ded693d09760c66c3c9bc00e5b84f73bf64cd",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L15_EVIDENCIAS_B_20261210.json",
+            "sha": "924330722eb5fccaa4e9b450ef3b6530f468e148",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L15_EVIDENCIAS_C_20261210.json",
+            "sha": "44d0529e683e3ceea4a4c3a51154f36e6c3e9db3",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L15_20261210.json",
+        "checkpointBlob": "8defe4cd46e1dacaa21cd0976dd436ed128e78fd",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L16",
+        "firstOrdinal": 2346,
+        "lastOrdinal": 2585,
+        "headings": 240,
+        "c72NotLocated": 4,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L16_EVIDENCIAS_A_20261210.json",
+            "sha": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L16_EVIDENCIAS_B_20261210.json",
+            "sha": "7904ae2237e7305f3f0c027dbee0bfb6d018eb92",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L16_EVIDENCIAS_C_20261210.json",
+            "sha": "911527ae4664bd12176aa69fc573a4375f8562ac",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L16_20261210.json",
+        "checkpointBlob": "4123043be67667ed186e059c12da31b0533741bb",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L17",
+        "firstOrdinal": 2586,
+        "lastOrdinal": 2825,
+        "headings": 240,
+        "c72NotLocated": 13,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L17_EVIDENCIAS_A_20261210.json",
+            "sha": "70e0ad255821791ec0532254d28ee8be5d89ce08",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L17_EVIDENCIAS_B_20261210.json",
+            "sha": "ef919758db807b3dddf5b2a9b6c511dc4bf4d038",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L17_EVIDENCIAS_C_20261210.json",
+            "sha": "80401e82e77deb2caf55996dd98739998e15621c",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L17_20261210.json",
+        "checkpointBlob": "47f85ae63b8c277ca9a96342f35a09f9a8b15c88",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L18",
+        "firstOrdinal": 2826,
+        "lastOrdinal": 3065,
+        "headings": 240,
+        "c72NotLocated": 15,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L18_EVIDENCIAS_A_20261210.json",
+            "sha": "518c55b268db51cced9b970a17ced1d15f854884",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L18_EVIDENCIAS_B_20261210.json",
+            "sha": "17bd55e7618683d0dab942fb19fc8c83095471a4",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L18_EVIDENCIAS_C_20261210.json",
+            "sha": "2c0c3c22ba60a11875047e1a6bebd1a34de0386d",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L18_20261210.json",
+        "checkpointBlob": "72396edb0e95d89655e5f18d9d2e7eb5358c6564",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L19",
+        "firstOrdinal": 3066,
+        "lastOrdinal": 3305,
+        "headings": 240,
+        "c72NotLocated": 6,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L19_EVIDENCIAS_A_20261210.json",
+            "sha": "f30b821d799e3b769c5c6943a0d1927285b91c17",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L19_EVIDENCIAS_B_20261210.json",
+            "sha": "0c31d9e4196a4517777da9d114fa7ce081bb9140",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L19_EVIDENCIAS_C_20261210.json",
+            "sha": "450aa669627e3f559aef822bc054e1a9821c1e33",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L19_20261210.json",
+        "checkpointBlob": "59712fb4ccfb64e9e2352624ffa97fc296945c0a",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L20",
+        "firstOrdinal": 3306,
+        "lastOrdinal": 3545,
+        "headings": 240,
+        "c72NotLocated": 12,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L20_EVIDENCIAS_A_20261210.json",
+            "sha": "1056f6335e3bb41767009d0f13eac6d2d020e251",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L20_EVIDENCIAS_B_20261210.json",
+            "sha": "0f9d2e9d99f8445e3f46e92b843d7f60834a00b7",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L20_EVIDENCIAS_C_20261210.json",
+            "sha": "4dc61936f481274093a7f603251b480be170e03b",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L20_20261210.json",
+        "checkpointBlob": "71f49d61ab524862a0ad8ea59d61584c00a2b8d3",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L21",
+        "firstOrdinal": 3546,
+        "lastOrdinal": 3785,
+        "headings": 240,
+        "c72NotLocated": 4,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L21_EVIDENCIAS_A_20261210.json",
+            "sha": "66554e3064dd04a3dd423f32a9b2426381c231d6",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L21_EVIDENCIAS_B_20261210.json",
+            "sha": "9b1bb567d800f4b5cb255fa33f8555420526e174",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L21_EVIDENCIAS_C_20261210.json",
+            "sha": "5dfb7eb1011ec863b0188625a432d71cfa7e7189",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L21_20261210.json",
+        "checkpointBlob": "25862a1408a56f09f4fe4fab6e5eee8fafad2d9c",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L22",
+        "firstOrdinal": 3786,
+        "lastOrdinal": 4025,
+        "headings": 240,
+        "c72NotLocated": 2,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L22_EVIDENCIAS_A_20261210.json",
+            "sha": "da155b75d3a3ad9bbf77c15964c13bb7e7829b0d",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L22_EVIDENCIAS_B_20261210.json",
+            "sha": "97dd1e07ccec6908e7e9687e7d4b43558d15c8ba",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L22_EVIDENCIAS_C_20261210.json",
+            "sha": "8fd1b6dce53a978ca6be504aa2931e73c34047f6",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L22_20261210.json",
+        "checkpointBlob": "d279c7c7cc0b05e67251b665904896ccce44aee8",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L23",
+        "firstOrdinal": 4026,
+        "lastOrdinal": 4265,
+        "headings": 240,
+        "c72NotLocated": 2,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L23_EVIDENCIAS_A_20261210.json",
+            "sha": "8c371eb1ee3f5298131f3da3f7d374dd39b8c430",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L23_EVIDENCIAS_B_20261210.json",
+            "sha": "36ee902379d44598d4206578492a6cd748ddfe01",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L23_EVIDENCIAS_C_20261210.json",
+            "sha": "33055fbcc0481cb0a54e011058fff5f5724d2631",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L23_20261210.json",
+        "checkpointBlob": "281c026a4ce2c4ff392d52635207ef26617090ac",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L24",
+        "firstOrdinal": 4266,
+        "lastOrdinal": 4505,
+        "headings": 240,
+        "c72NotLocated": 1,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L24_EVIDENCIAS_A_20261210.json",
+            "sha": "bb6db7515c97faeb2b03d551b0c43c0ec98cd23a",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L24_EVIDENCIAS_B_20261210.json",
+            "sha": "99fa6261cd673aa392ccc22ad8fcc0abe0fd323a",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L24_EVIDENCIAS_C_20261210.json",
+            "sha": "bae07adce9cbb4eb6fb16a26e242573eefb14aba",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L24_20261210.json",
+        "checkpointBlob": "46254670c90a616ce0b13e2cd7bf74e83a8732c1",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L25",
+        "firstOrdinal": 4506,
+        "lastOrdinal": 4745,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L25_EVIDENCIAS_A_20261210.json",
+            "sha": "6b6098f500a3c0d2f518d743a42d3175dadb5c39",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L25_EVIDENCIAS_B_20261210.json",
+            "sha": "37e71b49aa9f2d4b5e4f786d861235f0d2f32c74",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L25_EVIDENCIAS_C_20261210.json",
+            "sha": "1f57aa74f1fbf1b025aed5f96c6e1ba2a3cdc1b6",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L25_20261210.json",
+        "checkpointBlob": "a8cdeeb67270d46ffd9cc37f75222b86f646cd3d",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L26",
+        "firstOrdinal": 4746,
+        "lastOrdinal": 4985,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L26_EVIDENCIAS_A_20261210.json",
+            "sha": "b7e1819c4f6ca917f6f8d151c25978a76bd8e178",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L26_EVIDENCIAS_B_20261210.json",
+            "sha": "86f138feff5c2d75e9291bc398329ef4ffb4a21e",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L26_EVIDENCIAS_C_20261210.json",
+            "sha": "4c544cb480389f0dae94d0b1f1a09d51feea4ffc",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L26_20261210.json",
+        "checkpointBlob": "8549cf87eae95602e800632ab9d6f2a91cf65697",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L27",
+        "firstOrdinal": 4986,
+        "lastOrdinal": 5225,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L27_EVIDENCIAS_A_20261211.json",
+            "sha": "79167a201ca7cd5d312e8a62ec394601c12ac9c9",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L27_EVIDENCIAS_B_20261211.json",
+            "sha": "74a8e96c55184e3e29d8d2712e1f48e3f5305229",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L27_EVIDENCIAS_C_20261211.json",
+            "sha": "e7fd961cfc5e440d28b938a0c879e8471d845f36",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L27_20261211.json",
+        "checkpointBlob": "3cd60c3733772cbf538847838b7c2d7d3cdf92c5",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L28",
+        "firstOrdinal": 5226,
+        "lastOrdinal": 5465,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L28_EVIDENCIAS_A_20261211.json",
+            "sha": "8bfb868ddd03161c684d76e3c31337f4e6a35954",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L28_EVIDENCIAS_B_20261211.json",
+            "sha": "2396f861679168d7584b1498eb9ae0a2ee7efe66",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L28_EVIDENCIAS_C_20261211.json",
+            "sha": "c44d08eef3406438830f6bc6d1b0095be7a6b1ac",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L28_20261211.json",
+        "checkpointBlob": "3f3f9e363195bba39dfec31166a6f9c6177104a0",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L29",
+        "firstOrdinal": 5466,
+        "lastOrdinal": 5705,
+        "headings": 240,
+        "c72NotLocated": 1,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L29_EVIDENCIAS_A_20261211.json",
+            "sha": "62cd3ef217326dd6ff60ba3b5041ad3d06a5babb",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L29_EVIDENCIAS_B_20261211.json",
+            "sha": "539403f5d0d45924148bc1ec7c14476a392001b4",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L29_EVIDENCIAS_C_20261211.json",
+            "sha": "743032cfd184dceeb84dd39603805ee53aeecea7",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L29_20261211.json",
+        "checkpointBlob": "f8c3159c76f624269d293d4a9d8b6c93e07ff53f",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L30",
+        "firstOrdinal": 5706,
+        "lastOrdinal": 5945,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L30_EVIDENCIAS_A_20261211.json",
+            "sha": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L30_EVIDENCIAS_B_20261211.json",
+            "sha": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L30_EVIDENCIAS_C_20261211.json",
+            "sha": "127eab54a63294234c63499a2106de547818946b",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L30_20261211.json",
+        "checkpointBlob": "909421e45c890c5ee9e5ae2edb40e646a343348c",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L31",
+        "firstOrdinal": 5946,
+        "lastOrdinal": 6185,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L31_EVIDENCIAS_A_20261211.json",
+            "sha": "f889622b47d056a3db4853ebbe23ec0fd6a28fd0",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L31_EVIDENCIAS_B_20261211.json",
+            "sha": "d04d5b4fb65bfebae64b1e1967801703fcdb3def",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L31_EVIDENCIAS_C_20261211.json",
+            "sha": "d51d25bdf145946adaa1457aa9a1f02e7757761d",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L31_20261211.json",
+        "checkpointBlob": "3b968e1fb19d54ff17edd60fb50e49978911b6ac",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L32",
+        "firstOrdinal": 6186,
+        "lastOrdinal": 6425,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L32_EVIDENCIAS_A_20261211.json",
+            "sha": "1025f32ab79bd0afaf832409702eec827660ed74",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L32_EVIDENCIAS_B_20261211.json",
+            "sha": "30e5ffb11c2a637bdd3477602386eb51c8749f6b",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L32_EVIDENCIAS_C_20261211.json",
+            "sha": "7cb5e60b95a11de255dc4c9b4b16ef8948541468",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L32_20261211.json",
+        "checkpointBlob": "8965fca1cd2db38fbd92e4335daaa27655cb3714",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L33",
+        "firstOrdinal": 6426,
+        "lastOrdinal": 6665,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L33_EVIDENCIAS_A_20261211.json",
+            "sha": "be6ed686a923655e445ee20d69e2222ce5cb6e57",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L33_EVIDENCIAS_B_20261211.json",
+            "sha": "bf8cc20efa2b11f243e33a008e3dd855d4186b3d",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L33_EVIDENCIAS_C_20261211.json",
+            "sha": "4897b52f69b44fc9ffa4c9f97f6833ad01632931",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L33_20261211.json",
+        "checkpointBlob": "c5f1de9e6f35e54fd9345f40989c5e9c9f301b03",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L34",
+        "firstOrdinal": 6666,
+        "lastOrdinal": 6905,
+        "headings": 240,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L34_EVIDENCIAS_A_20261211.json",
+            "sha": "4a649bc497c06ef35901ba85c12e421801da4272",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L34_EVIDENCIAS_B_20261211.json",
+            "sha": "3f2f403645e589e62904149f4539da56c1a89f6a",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L34_EVIDENCIAS_C_20261211.json",
+            "sha": "c9512877e9f3cccbbae3d58299ce41937ce61a28",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L34_20261211.json",
+        "checkpointBlob": "a0daec6bcb3be179ee59061fddf1a77d7dc229f2",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L35",
+        "firstOrdinal": 6906,
+        "lastOrdinal": 7145,
+        "headings": 240,
+        "c72NotLocated": 1,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L35_EVIDENCIAS_A_20261211.json",
+            "sha": "eefb505e832bfb39b9a35e0a9f5eeaca75ca8e38",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L35_EVIDENCIAS_B_20261211.json",
+            "sha": "7c5177f5ff24f15d180e320ad55e756f6d0f42f8",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L35_EVIDENCIAS_C_20261211.json",
+            "sha": "3919de695d28174069ffe2ef333aaf7ea2338781",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L35_20261211.json",
+        "checkpointBlob": "6e0310e7864c9eb26036c85d6e56fc6a486f7b4f",
+        "checkpointMatchesTree": true
+      },
+      {
+        "cycle": "F04-L36",
+        "firstOrdinal": 7146,
+        "lastOrdinal": 7330,
+        "headings": 185,
+        "c72NotLocated": 0,
+        "evidence": [
+          {
+            "path": "docs/BDAG_F04_L36_EVIDENCIAS_A_20261212.json",
+            "sha": "7ebe6f0835a2b3a19c4a11a1ed745e71413f1847",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L36_EVIDENCIAS_B_20261212.json",
+            "sha": "327b576f93f3acd04066f5329c7adf28f3aab2f0",
+            "matchesTree": true
+          },
+          {
+            "path": "docs/BDAG_F04_L36_EVIDENCIAS_C_20261212.json",
+            "sha": "90768a6142aa40f87edcfd1e56b1225e5b7092d5",
+            "matchesTree": true
+          }
+        ],
+        "checkpoint": "docs/BDAG_F04_CHECKPOINT_L36_20261212.json",
+        "checkpointBlob": "de220aa40482735c18f8562a92aba8fc56ad7f73",
+        "checkpointMatchesTree": true
+      }
+    ]
+  },
+  "counts": {
+    "TYPOGRAPHIC_NOTATION": 3,
+    "DIACRITIC_VARIANT": 5,
+    "PARTIAL_MARKER_OR_QUALIFIER_LOSS": 4,
+    "DIPLOMATIC_TRANSCRIPTION_VARIANT": 1,
+    "TRANSLATED_QUOTATION": 5,
+    "SEGMENTATION_REORDERING": 3,
+    "QUOTATION_TEXT_NOT_REPRODUCED": 7,
+    "QUOTATION_AND_REFERENCE_NOT_REPRODUCED": 3,
+    "ORTHOGRAPHY_SEGMENTATION_REMISSION": 1
+  },
+  "records": [
+    {
+      "ordinal": 1,
+      "line": 12155,
+      "id": "entry-alpha-bdag",
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 1,
+      "index": 2,
+      "form": "α´",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "PUNCTUATION_OR_TYPOGRAPHY_CANDIDATE",
+      "priorCandidate": ", αʹ",
+      "candidateFound": true,
+      "cardContext": "veja ἄλφα), primeira letra do alfabeto grego, alfa (compare SibOr 5.15); daí, como numeral, αʹ = 1 (um εἷς ou primeiro πρῶτος, por exemplo, TestSol, PVindobBosw em 18.34; frequentement",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "TYPOGRAPHIC_NOTATION",
+      "contextAssessment": "αʹ no mesmo contexto de numeral = 1; sinal de numeral em lugar de acento agudo espaçado.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 16,
+      "line": 12224,
+      "id": "entry-abyssos-bdag",
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "card": 16,
+      "index": 1,
+      "form": "ἅδου",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "DIACRITIC_OR_CASE_CANDIDATE",
+      "priorCandidate": "ᾅδου",
+      "candidateFound": true,
+      "cardContext": " JosAs 12:3, 10; 4 Esdr 8:23 Fgm. c; ApcEsdr 4:21 p. 28, 24 Tdf.; Justino, A I 60, 9 [por ᾅδου em Dt 32.22]; sem artigo ou adjetivo na LXX; Melito, P. 28, 614. O plural feminino, com a",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "DIACRITIC_VARIANT",
+      "contextAssessment": "Justino A I 60,9 e Dt 32.22: ᾅδου por ἅδου; iota subscrito adicional. Não presumir identidade paleográfica.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 25,
+      "line": 12275,
+      "id": "entry-agathopoiia-bdag",
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 6,
+      "index": 3,
+      "form": "κτίστῃ παρατίθεσθαι τὰς ψυχὰς ἐν ἀγαθοποιί̈ᾳ",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "DIACRITIC_OR_CASE_CANDIDATE",
+      "priorCandidate": ". κτίστῃ παρατίθεσθαι τὰς ψυχὰς ἐν ἀγαθοποιΐᾳ (",
+      "candidateFound": true,
+      "cardContext": " semântico relativo à estima em que pessoas greco-romanas de mérito excepcional eram tidas. κτίστῃ παρατίθεσθαι τὰς ψυχὰς ἐν ἀγαθοποιΐᾳ (v.l. ἀγαθοποιίαις), confiar suas almas ao Criador enquanto (ou por meio de) fazem o bem, o",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "DIACRITIC_VARIANT",
+      "contextAssessment": "Mesma construção e tradução: ἀγαθοποιΐᾳ por ἀγαθοποιί̈ᾳ; combinação de marcas diverge.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 25,
+      "line": 12275,
+      "id": "entry-agathopoiia-bdag",
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "card": 6,
+      "index": 4,
+      "form": "ἀγαθοποιί̈αις",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "DIACRITIC_OR_CASE_CANDIDATE",
+      "priorCandidate": ". ἀγαθοποιίαις),",
+      "candidateFound": true,
+      "cardContext": "romanas de mérito excepcional eram tidas. κτίστῃ παρατίθεσθαι τὰς ψυχὰς ἐν ἀγαθοποιΐᾳ (v.l. ἀγαθοποιίαις), confiar suas almas ao Criador enquanto (ou por meio de) fazem o bem, o que pode ser enten",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "DIACRITIC_VARIANT",
+      "contextAssessment": "Mesma variante v.l. ἀγαθοποιίαις; diérese ausente.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 39,
+      "line": 12410,
+      "id": "entry-agape-bdag",
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "card": 1,
+      "index": 3,
+      "form": "ἀγαπαω",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "DIACRITIC_OR_CASE_CANDIDATE",
+      "priorCandidate": "ἀγαπάω [",
+      "candidateFound": true,
+      "cardContext": ", 6 como paralelo a 2 Co 8.8 abaixo). Nenhum estigma semelhante se ligava ao uso do verbo ἀγαπάω [q.v.].) 1. A qualidade de consideração calorosa e interesse por outro, estima, afeição, co",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "DIACRITIC_VARIANT",
+      "contextAssessment": "Mesmo comentário sobre estigma no uso verbal: ἀγαπάω, acento acrescentado.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 52,
+      "line": 12535,
+      "id": "entry-agenes-bdag",
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 6,
+      "index": 2,
+      "form": "Γ εὐγενής",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "PARTIAL_MARKER_OR_QUALIFIER_LOSS",
+      "contextAssessment": "Oposição a εὐγενής preservada; Γ não reproduzido. Função do sinal não demonstrada.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 53,
+      "line": 12539,
+      "id": "entry-agennetos-bdag",
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "card": 7,
+      "index": 6,
+      "form": "ἀγ[εννή]τ̣ου π̄ρ̄σ̄",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "DIACRITIC_OR_CASE_CANDIDATE",
+      "priorCandidate": ": ἀγ[εννή]του π̄ρ̄ς̄,",
+      "candidateFound": true,
+      "cardContext": "Lghtf., Apost. Fath. II/2², 1889, pp. 90–94. Este termo deve ser restaurado em Ox 1081, 34: ἀγ[εννή]του π̄ρ̄ς̄, “Pai não gerado”; semelhantemente na linha 48 (ambos com base no texto copta ἀγένητο SJCh",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "DIPLOMATIC_TRANSCRIPTION_VARIANT",
+      "contextAssessment": "Ox 1081,34: ἀγ[εννή]του π̄ρ̄ς̄; ponto subscrito ausente e sigma final diferente. Mesmo referente, sem validar reconstrução.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 61,
+      "line": 12586,
+      "id": "entry-hagios-bdag",
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 5,
+      "index": 5,
+      "form": "ἁγιώταται τ",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "PARTIAL_MARKER_OR_QUALIFIER_LOSS",
+      "contextAssessment": "Demosth. 25,11: ἁγιώταται preservado; τ abreviativo de τελεταί não reproduzido.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 61,
+      "line": 12586,
+      "id": "entry-hagios-bdag",
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 5,
+      "index": 6,
+      "form": "τῶν ἁγιωτάτων, Ἐλευσῖνι μυστηρίων",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "PUNCTUATION_OR_TYPOGRAPHY_CANDIDATE",
+      "priorCandidate": "τῶν ἁγιωτάτων Ἐλευσῖνι μυστηρίων];",
+      "candidateFound": true,
+      "cardContext": "bretudo nos mistérios [G. Wobbermin, Rel. gesch. Studien 1896, 59 ss.; compare OGI 721, 1 τῶν ἁγιωτάτων Ἐλευσῖνι μυστηρίων]; LXX [H. Gehman, VetusT 4, 1954, 337–348]; LXX, pseudoepígrafos, Fílon, Josefo, apologista",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "TYPOGRAPHIC_NOTATION",
+      "contextAssessment": "OGI 721,1: mesma sequência grega, vírgula entre ἁγιωτάτων e Ἐλευσῖνι ausente.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 64,
+      "line": 12668,
+      "id": "entry-hagiosyne-bdag",
+      "path": "lexicons/bdag-part-0007.js",
+      "blob": "5afe2f860b949882eb46b075884a3b35796b51b7",
+      "card": 8,
+      "index": 9,
+      "form": "ἁγιότηϚ",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "TYPOGRAPHIC_NOTATION",
+      "contextAssessment": "Mesmo ponto bibliográfico M-M.: ἁγιότης em lugar de ἁγιότηϚ; s. convertido a s.v.; verificar remissão funcional futuramente.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 80,
+      "line": 12815,
+      "id": "entry-hagnos-adv-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 8,
+      "index": 2,
+      "form": "ἅγνος",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "DIACRITIC_OR_CASE_CANDIDATE",
+      "priorCandidate": "ἁγνός:",
+      "candidateFound": true,
+      "cardContext": "13; 524, 6; SIG 986, 8; 16; EpArist 317; PGM 4, 2639; 12, 38 ἁ. καὶ καθαρῶς). Advérbio de ἁγνός: puramente, sinceramente. μένειν, “permanecer em pureza”, B 2:3; πολιτεύεσθαι, “levar vida",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "DIACRITIC_VARIANT",
+      "contextAssessment": "Mesmo comentário advérbio de ἁγνός: deslocamento do acento de ἅγνος.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 82,
+      "line": 12823,
+      "id": "entry-agnostos-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 10,
+      "index": 4,
+      "form": "ἐπὶ τῇ Φαλερῷ",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "TRANSLATED_QUOTATION",
+      "contextAssessment": "Paus. 1,1,4: no Falero. Original grego não reproduzido, conteúdo traduzido.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 82,
+      "line": 12823,
+      "id": "entry-agnostos-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 10,
+      "index": 5,
+      "form": "Ἀθηνᾶς ναός ἐστιν",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "TRANSLATED_QUOTATION",
+      "contextAssessment": "Paus. 1,1,4: há templo de Atena. Original grego não reproduzido, conteúdo traduzido.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 82,
+      "line": 12823,
+      "id": "entry-agnostos-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 10,
+      "index": 7,
+      "form": "ἔτι καὶ νῦν ἔστι εὑρεῖν κατὰ τοὺς δήμους τ. Ἀθηναίων βωμοὺς ἀνωνύμους",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "TRANSLATED_QUOTATION",
+      "contextAssessment": "Diog. L. 1,110: ainda se encontram entre os demos atenienses βωμοὺς ἀνωνύμους; trecho parcialmente vertido, final grego preservado.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 11,
+      "index": 6,
+      "form": "ἀπ’ ἀγορᾶς (",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "PUNCTUATION_OR_TYPOGRAPHY_CANDIDATE",
+      "priorCandidate": "). ἀπ’ ἀγορᾶς … ἐὰν μὴ ῥαντίσωνται οὐκ ἐσθίουσιν (ὅταν ἔλθωσιν [",
+      "candidateFound": true,
+      "cardContext": "cumque [Festschr. K. Lake], 1937, 139–143; R. Martin, Recherches sur l’Agora grecque, 1951). ἀπ’ ἀγορᾶς … ἐὰν μὴ ῥαντίσωνται οὐκ ἐσθίουσιν (ὅταν ἔλθωσιν [D it] é a interpretação correta) = “quando voltam do mercado, não comem sem se lavarem”, M",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "SEGMENTATION_REORDERING",
+      "contextAssessment": "Mc 7.4: ἀπ’ ἀγορᾶς preservado; parêntese interpretativo deslocado após oração e reticências acrescentadas.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 11,
+      "index": 9,
+      "form": "πιεῖν ἀπὸ τοῦ βαλανείου",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_TEXT_NOT_REPRODUCED",
+      "contextAssessment": "Vi. Aesopi G 40 P. permanece como referência, mas expressão grega e glosa correspondente não aparecem no trecho.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 11,
+      "index": 10,
+      "form": "μετὰ τὴν κάμινον",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_TEXT_NOT_REPRODUCED",
+      "contextAssessment": "PHolm 20,26 permanece como referência, mas expressão grega e glosa correspondente não aparecem no trecho.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 11,
+      "index": 11,
+      "form": "φαγεῖν ἐκ βαλανείου",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_TEXT_NOT_REPRODUCED",
+      "contextAssessment": "Epict. 3,19,5 permanece como referência, sem expressão grega nem tradução no trecho.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 83,
+      "line": 12827,
+      "id": "entry-agora-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 11,
+      "index": 12,
+      "form": "βαπτιζόμενος ἀπὸ νεκροῦ",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_TEXT_NOT_REPRODUCED",
+      "contextAssessment": "Eclo 34.25 permanece como referência, sem expressão grega nem tradução no trecho.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 89,
+      "line": 12875,
+      "id": "entry-agreuo-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 17,
+      "index": 3,
+      "form": "οὕτως γὰρ ἂν",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "TRANSLATED_QUOTATION",
+      "contextAssessment": "Aen. Tact. 22,11: para que fossem o menos possível surpreendidos; construção grega inicial vertida junto ao segmento seguinte.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 89,
+      "line": 12875,
+      "id": "entry-agreuo-bdag",
+      "path": "lexicons/bdag-part-0008.js",
+      "blob": "44d337bddc211c785fb8dd306a255a163c06a130",
+      "card": 17,
+      "index": 4,
+      "form": "ἥκιστα ὑπό τινων ἀγρευθεῖεν λάθρᾳ προσελθόντων",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "TRANSLATED_QUOTATION",
+      "contextAssessment": "Aen. Tact. 22,11: forças hostis que se aproximassem furtivamente; tradução da citação contínua, original não reproduzido.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 103,
+      "line": 13008,
+      "id": "entry-agonia-bdag",
+      "path": "lexicons/bdag-part-0009.js",
+      "blob": "21cb47fff30412637adcd8a6669920fc7eec6af9",
+      "card": 14,
+      "index": 9,
+      "form": "ἐτετάρακτο καὶ ἐν ἀγωνίᾳ ἦν",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_TEXT_NOT_REPRODUCED",
+      "contextAssessment": "Escólio a Apollon. Rhod. 3,471 permanece; exemplo grego não aparece no trecho correspondente.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 103,
+      "line": 13008,
+      "id": "entry-agonia-bdag",
+      "path": "lexicons/bdag-part-0009.js",
+      "blob": "21cb47fff30412637adcd8a6669920fc7eec6af9",
+      "card": 14,
+      "index": 10,
+      "form": "εἰς ἀ. γενέσθαι",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_TEXT_NOT_REPRODUCED",
+      "contextAssessment": "PTebt 423,13 s. permanece; exemplo grego não aparece no trecho correspondente.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 130,
+      "line": 13240,
+      "id": "entry-adikos-adv-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "blob": "334ff4c77fde1d9d8e6d80e8b139367b30bf9864",
+      "card": 6,
+      "index": 3,
+      "form": "διαφέρει οὐδὲ γρῦ ἀδίκως παθεῖν ταῦτ’ ἢ δικαίως",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_AND_REFERENCE_NOT_REPRODUCED",
+      "contextAssessment": "Menand., Sam. 311 e Ael. Aristid. 46 p.223 D. ausentes do trecho correspondente; oposição δικαίως permanece.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 130,
+      "line": 13240,
+      "id": "entry-adikos-adv-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "blob": "334ff4c77fde1d9d8e6d80e8b139367b30bf9864",
+      "card": 6,
+      "index": 5,
+      "form": "ἀ. πάσχειν",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_AND_REFERENCE_NOT_REPRODUCED",
+      "contextAssessment": "Jos., Ant. 10,115 e expressão abreviada não reproduzidos no trecho imerecidamente.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 130,
+      "line": 13240,
+      "id": "entry-adikos-adv-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "blob": "334ff4c77fde1d9d8e6d80e8b139367b30bf9864",
+      "card": 6,
+      "index": 6,
+      "form": "δικαίως πάσχειν",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_AND_REFERENCE_NOT_REPRODUCED",
+      "contextAssessment": "Ael. Aristid. 35 p.671 D.; TestSim 4:3 não reproduzidos no trecho correspondente; πάσχων ἀ. não equivale ao exemplo oposto.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 140,
+      "line": 13288,
+      "id": "entry-adunateo-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "blob": "334ff4c77fde1d9d8e6d80e8b139367b30bf9864",
+      "card": 16,
+      "index": 5,
+      "form": "π. τῷ θεῷ) πᾶν ῥῆμα",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "SEGMENTATION_REORDERING",
+      "contextAssessment": "Lc 1.37: πᾶν ῥῆμα preservado antes de v.l.; π. expandido para παρὰ, variante deslocada.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 143,
+      "line": 13320,
+      "id": "entry-ado-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "blob": "334ff4c77fde1d9d8e6d80e8b139367b30bf9864",
+      "card": 19,
+      "index": 5,
+      "form": "χορεύειν, ὀρχεῖσθαι",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "SEGMENTATION_REORDERING",
+      "contextAssessment": "Hs 9,11,5: χορεύειν e ὀρχεῖσθαι; vírgula substituída pela conjunção portuguesa.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 143,
+      "line": 13320,
+      "id": "entry-ado-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "blob": "334ff4c77fde1d9d8e6d80e8b139367b30bf9864",
+      "card": 19,
+      "index": 23,
+      "form": "λόγος ᾂδεται=",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "PARTIAL_MARKER_OR_QUALIFIER_LOSS",
+      "contextAssessment": "Fílon, Sacr. Abel. 131 λόγος ᾂδεται preservado; sinal = e interpretação a teaching is presented não reproduzidos.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 143,
+      "line": 13320,
+      "id": "entry-ado-bdag",
+      "path": "lexicons/bdag-part-0011.js",
+      "blob": "334ff4c77fde1d9d8e6d80e8b139367b30bf9864",
+      "card": 19,
+      "index": 25,
+      "form": "τοιαῦτα",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "QUOTATION_TEXT_NOT_REPRODUCED",
+      "contextAssessment": "Aelian, NA 17,5 Φύλαρχος ᾂδει …; τοιαῦτα e glosa [=says] não reproduzidos.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 146,
+      "line": 13348,
+      "id": "entry-aetos-bdag",
+      "path": "lexicons/bdag-part-0012.js",
+      "blob": "f327d0b1c5fdd48ed0ccbe4ecb97aca1f6b13439",
+      "card": 3,
+      "index": 4,
+      "form": "ἐκεῖ (ἐπι)συναχθήσονται οἱ ἀ",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "UNRESOLVED",
+      "priorCandidate": null,
+      "candidateFound": false,
+      "cardContext": null,
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "UNRESOLVED_CONTEXTUAL_REVIEW",
+      "cleared": false,
+      "contextCategory": "PARTIAL_MARKER_OR_QUALIFIER_LOSS",
+      "contextAssessment": "Mt 24.28; Lc 17.37: ἐκεῖ … συναχθήσονται οἱ ἀ.; prefixo opcional (ἐπι) não reproduzido.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    },
+    {
+      "ordinal": 155,
+      "line": 13406,
+      "id": "entry-atha-bdag",
+      "path": "lexicons/bdag-part-0012.js",
+      "blob": "f327d0b1c5fdd48ed0ccbe4ecb97aca1f6b13439",
+      "card": 12,
+      "index": 1,
+      "form": "μαρὰν ἀθᾶ.",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "priorReview": "SEGMENTATION_CANDIDATE",
+      "priorCandidate": "μαράνα θά.",
+      "candidateFound": true,
+      "cardContext": " ἀθᾶ⟦athâ⟧BDAG Tradução literal Veja μαράνα θά. ",
+      "sourceMarkerVerified": true,
+      "actual": false,
+      "nfc": false,
+      "classification": "CANDIDATE_GRAPHIC_OR_DIACRITIC",
+      "cleared": false,
+      "contextCategory": "ORTHOGRAPHY_SEGMENTATION_REMISSION",
+      "contextAssessment": "Remissão μαρὰν ἀθᾶ → μαράνα θά: resegmentação e acentos divergentes; identidade do destino funcional não certificada.",
+      "historicalAbsenceRetained": true,
+      "closure": false
+    }
+  ],
+  "limits": [
+    "Documentary classification from corresponding source line and card passages, no lexical modification or clearance.",
+    "Historical literal/NFC results immutable. Missing reproduction is not automatically omission of meaning.",
+    "No functional navigation, multiplicity, or full translation audit; 341 historical affected records remains inherited, not independently reconstructed in full."
+  ]
+}

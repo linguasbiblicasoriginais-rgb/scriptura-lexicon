@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L38 somente mediante autorização expressa; reconciliação global de pendências, sem F05.",
+      "next": "F04-L39 exclusivamente após autorização expressa; triagem contextual das exceções L06, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1383,18 +1383,16 @@
         },
         "nextAuthorized": {
           "phase": "F04",
-          "cycle": "F04-L38",
+          "cycle": "F04-L39",
           "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-          "scope": "Proposta: reconciliação global das evidências F04, triagem documental dos 561 segmentos históricos não localizados literal/NFC em 341 registros, delimitar primeiro sublote por evidência efetiva e teto de 240 posições, preservar bloqueios, colisões, diferenças, independência das séries e denominador indeterminado; não iniciar F05, corrigir corpus ou recontar módulos/posições.",
-          "remainingHistoricalPositions": 0,
-          "remainingIndividualC72ChecksL01": 0,
-          "historicalC72Exceptions": 561,
-          "historicalAffectedRecords": 341,
+          "scope": "Proposta: continuar triagem documental contextual pelas exceções da série F04-L06, ordinais 169–382, 87 segmentos históricos não localizados, recuperar evidências A/B e confrontar cada posição afetada, teto de 240 posições; sem F05, alteração lexical ou resolução automática.",
+          "historicalBatch": "F04-L06",
+          "firstOrdinal": 169,
+          "lastOrdinal": 382,
+          "expectedHistoricalExceptions": 87,
+          "remainingContextualTriageSegments": 529,
+          "remainingContextualTriageRecordsDerived": 323,
           "sourcePrefixC71": 7500,
-          "terminalRegionClosed": true,
-          "terminalOrdinal": 8110,
-          "terminalLine": 78660,
-          "terminalOffset": 8287,
           "indirectLot032": false,
           "corpusMutation": false,
           "pr": false,
@@ -1474,6 +1472,67 @@
             "combinedC72Literal": 33097,
             "combinedC72Nfc": 3,
             "combinedC72NotLocated": 561
+          }
+        },
+        "contextualTriageL38": {
+          "cycle": "F04-L38",
+          "status": "CONCLUIDA_COM_PENDENCIAS",
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L38_20261212.json",
+          "checkpointBlob": "9807b13c8e256e8d4c67cc5525d07bfe5d17843b",
+          "evidence": [
+            "docs/BDAG_F04_L38_EVIDENCIAS_A_20261212.json",
+            "docs/BDAG_F04_L38_EVIDENCIAS_B_20261212.json",
+            "docs/BDAG_F04_L38_EVIDENCIAS_C_20261212.json",
+            "docs/BDAG_F04_L38_EVIDENCIAS_D_20261212.json"
+          ],
+          "evidenceBlobs": [
+            "5803de62675f2c407d50571279a5b2ef614208ce",
+            "72e1df81595478bb190ab92a178c2c309d00b0ba",
+            "3ef0dbf1ec9006c7c80b950c248c8adefadb3682",
+            "186e45698caa15d580c8c4feddc5fd3c681589b7"
+          ],
+          "signature": "e8b59f6d",
+          "deltaByUnit": {
+            "positionsTriaged": 18,
+            "segmentsTriaged": 32,
+            "historicalBatch": "F04-L05",
+            "historicalOrdinalRange": [
+              1,
+              168
+            ],
+            "firstAffectedOrdinal": 1,
+            "lastAffectedOrdinal": 155,
+            "firstAffectedLine": 12155,
+            "lastAffectedLine": 13406,
+            "contextCategories": {
+              "TYPOGRAPHIC_NOTATION": 3,
+              "DIACRITIC_VARIANT": 5,
+              "PARTIAL_MARKER_OR_QUALIFIER_LOSS": 4,
+              "DIPLOMATIC_TRANSCRIPTION_VARIANT": 1,
+              "TRANSLATED_QUOTATION": 5,
+              "SEGMENTATION_REORDERING": 3,
+              "QUOTATION_TEXT_NOT_REPRODUCED": 7,
+              "QUOTATION_AND_REFERENCE_NOT_REPRODUCED": 3,
+              "ORTHOGRAPHY_SEGMENTATION_REMISSION": 1
+            },
+            "originalLiteralAbsencesRetained": 32,
+            "exceptionsCleared": 0,
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0
+          },
+          "contextualTriage": {
+            "status": "EM_EXECUCAO_COM_PENDENCIAS",
+            "totalHistoricalExceptions": 561,
+            "totalHistoricalAffectedRecords": 341,
+            "triagedSegments": 32,
+            "triagedRecords": 18,
+            "notYetContextuallyTriagedSegments": 529,
+            "notYetContextuallyTriagedRecords": 323,
+            "exceptionsCleared": 0,
+            "globalCertification": false,
+            "scope": "Contextual triage separate from original presence metrics; remaining record count derived from inherited total, not independent full census."
           }
         }
       },
@@ -1560,18 +1619,16 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L38",
+    "cycle": "F04-L39",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta: reconciliação global das evidências F04, triagem documental dos 561 segmentos históricos não localizados literal/NFC em 341 registros, delimitar primeiro sublote por evidência efetiva e teto de 240 posições, preservar bloqueios, colisões, diferenças, independência das séries e denominador indeterminado; não iniciar F05, corrigir corpus ou recontar módulos/posições.",
-    "remainingHistoricalPositions": 0,
-    "remainingIndividualC72ChecksL01": 0,
-    "historicalC72Exceptions": 561,
-    "historicalAffectedRecords": 341,
+    "scope": "Proposta: continuar triagem documental contextual pelas exceções da série F04-L06, ordinais 169–382, 87 segmentos históricos não localizados, recuperar evidências A/B e confrontar cada posição afetada, teto de 240 posições; sem F05, alteração lexical ou resolução automática.",
+    "historicalBatch": "F04-L06",
+    "firstOrdinal": 169,
+    "lastOrdinal": 382,
+    "expectedHistoricalExceptions": 87,
+    "remainingContextualTriageSegments": 529,
+    "remainingContextualTriageRecordsDerived": 323,
     "sourcePrefixC71": 7500,
-    "terminalRegionClosed": true,
-    "terminalOrdinal": 8110,
-    "terminalLine": 78660,
-    "terminalOffset": 8287,
     "indirectLot032": false,
     "corpusMutation": false,
     "pr": false,
@@ -1739,7 +1796,12 @@
       "docs/BDAG_F04_L37_EVIDENCIAS_A_20261212.json",
       "docs/BDAG_F04_L37_EVIDENCIAS_B_20261212.json",
       "docs/BDAG_F04_L37_EVIDENCIAS_C_20261212.json",
-      "docs/BDAG_F04_CHECKPOINT_L37_20261212.json"
+      "docs/BDAG_F04_CHECKPOINT_L37_20261212.json",
+      "docs/BDAG_F04_L38_EVIDENCIAS_A_20261212.json",
+      "docs/BDAG_F04_L38_EVIDENCIAS_B_20261212.json",
+      "docs/BDAG_F04_L38_EVIDENCIAS_C_20261212.json",
+      "docs/BDAG_F04_L38_EVIDENCIAS_D_20261212.json",
+      "docs/BDAG_F04_CHECKPOINT_L38_20261212.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -2756,18 +2818,16 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L38",
+      "cycle": "F04-L39",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta: reconciliação global das evidências F04, triagem documental dos 561 segmentos históricos não localizados literal/NFC em 341 registros, delimitar primeiro sublote por evidência efetiva e teto de 240 posições, preservar bloqueios, colisões, diferenças, independência das séries e denominador indeterminado; não iniciar F05, corrigir corpus ou recontar módulos/posições.",
-      "remainingHistoricalPositions": 0,
-      "remainingIndividualC72ChecksL01": 0,
-      "historicalC72Exceptions": 561,
-      "historicalAffectedRecords": 341,
+      "scope": "Proposta: continuar triagem documental contextual pelas exceções da série F04-L06, ordinais 169–382, 87 segmentos históricos não localizados, recuperar evidências A/B e confrontar cada posição afetada, teto de 240 posições; sem F05, alteração lexical ou resolução automática.",
+      "historicalBatch": "F04-L06",
+      "firstOrdinal": 169,
+      "lastOrdinal": 382,
+      "expectedHistoricalExceptions": 87,
+      "remainingContextualTriageSegments": 529,
+      "remainingContextualTriageRecordsDerived": 323,
       "sourcePrefixC71": 7500,
-      "terminalRegionClosed": true,
-      "terminalOrdinal": 8110,
-      "terminalLine": 78660,
-      "terminalOffset": 8287,
       "indirectLot032": false,
       "corpusMutation": false,
       "pr": false,
@@ -4409,22 +4469,21 @@
       "L36 180 posições novas da série histórica, 9 módulos 0347–0355 completos; 650/650 c72 literais, 178 cabeçalhos coincidentes, duas variações documentadas. 149 candidatos heurísticos, 28 iniciais, 23 imediatos todos literais; cinco referências relativas (7216, 7262, 7274, 7310, 7311) preservadas por construção; 22 candidatos históricos com 23 segmentos c72 presentes, quatro candidatos agrupados de c71 único. Sem teste funcional, contexto ou multiplicidade.",
       "L36 ligação 7326–7330, inventário 031: cinco registros já na série terminal L01; módulo 0356 relido integralmente e 20/20 pares cotejados com L01. 33/33 c72 dos cinco registros literais; 7329 τελωνεῖον → τελώνιον presente, navegação não testada. Não contar novamente módulo nem posições no total combinado; 929 c72 de L01 ainda sem teste individual após ponte.",
       "L36: inventário 029 240/240, 030 140/140, 031 5/5 por ligação; zero posições históricas pendentes. Série histórica 7330 ordinais, 7325 IDs, 7500 c71, 30541 c72, 29977 literais, 3 NFC, 561 não localizados literalmente/NFC em 341 registros, 354 módulos numerados + base monolítica; série terminal 785 ordinais, sobreposição 5. União por posição 8110, c71 8287, c72 33661, 395 componentes (354 + 1 + 40), não prova bijeção, autonomia ou censo definitivo. Preservadas 162 anotações, bloqueio 025, offset 7500, C012 prospectivo, colisões/438–439 e todas as ressalvas. Certificação global F04 continua aberta; nenhum F05, L37, indireto 032, A–J, PR, merge ou deploy.",
-      "L37: 235 posições existentes 7331–7565, 12 módulos 0356–0367 relidos (0356 cartões 06–20 no escopo); 929/929 c72 literais; assinaturas FNV A a15f5743, B 9ca93fe4, C de20374d, total f2176514; ponte L36 33 e L02–L04 2191, total terminal 3153/3153 individualmente confrontados, zero testes individuais residuais L01. Nenhuma nova posição, módulo ou artigo. União c72 33661, 33097 literais, 3 NFC, 561 não localizados em 341 registros históricos; não prova multiplicidade, contexto, integralidade ou bijeção. 166 anotações anteriores preservadas; bloqueio 025, C012 prospectivo, colisões e 438–439 mantidos; F04 global não certificada."
+      "L37: 235 posições existentes 7331–7565, 12 módulos 0356–0367 relidos (0356 cartões 06–20 no escopo); 929/929 c72 literais; assinaturas FNV A a15f5743, B 9ca93fe4, C de20374d, total f2176514; ponte L36 33 e L02–L04 2191, total terminal 3153/3153 individualmente confrontados, zero testes individuais residuais L01. Nenhuma nova posição, módulo ou artigo. União c72 33661, 33097 literais, 3 NFC, 561 não localizados em 341 registros históricos; não prova multiplicidade, contexto, integralidade ou bijeção. 166 anotações anteriores preservadas; bloqueio 025, C012 prospectivo, colisões e 438–439 mantidos; F04 global não certificada.",
+      "L38: triagem contextual documental das 32 exceções de L05 em 18 posições, ordinais afetados 1–155, fonte 12155–13406. Todos os c72 históricos reconfirmados nos índices originais, cartões e blobs originais relidos; 10 candidatos da revisão L06 reencontrados; classificação contextual: 3 notações tipográficas, 5 diacríticos, 4 perdas parciais de marcador/qualificador, 1 variante de transcrição diplomática, 5 citações traduzidas, 3 segmentações/reordenações, 7 citações não reproduzidas, 3 citações e referências não reproduzidas, 1 remissão com ortografia/segmentação. Nenhuma resolução definitiva ou alteração lexical; 561 ausências históricas mantidas; 529 segmentos ainda por triar, 323 registros por diferença do total herdado. 32 lotes L05–L36 e 126 referências de evidência/checkpoint confirmados por árvore, soma 561, ordinais contínuos 1–7330; não recenseados individualmente todos os 341 registros. 167 anotações preservadas, bloqueio 025, C012 prospectivo, colisões e ordinais 438–439 mantidos. F04 global aberta."
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L38",
+      "cycle": "F04-L39",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta: reconciliação global das evidências F04, triagem documental dos 561 segmentos históricos não localizados literal/NFC em 341 registros, delimitar primeiro sublote por evidência efetiva e teto de 240 posições, preservar bloqueios, colisões, diferenças, independência das séries e denominador indeterminado; não iniciar F05, corrigir corpus ou recontar módulos/posições.",
-      "remainingHistoricalPositions": 0,
-      "remainingIndividualC72ChecksL01": 0,
-      "historicalC72Exceptions": 561,
-      "historicalAffectedRecords": 341,
+      "scope": "Proposta: continuar triagem documental contextual pelas exceções da série F04-L06, ordinais 169–382, 87 segmentos históricos não localizados, recuperar evidências A/B e confrontar cada posição afetada, teto de 240 posições; sem F05, alteração lexical ou resolução automática.",
+      "historicalBatch": "F04-L06",
+      "firstOrdinal": 169,
+      "lastOrdinal": 382,
+      "expectedHistoricalExceptions": 87,
+      "remainingContextualTriageSegments": 529,
+      "remainingContextualTriageRecordsDerived": 323,
       "sourcePrefixC71": 7500,
-      "terminalRegionClosed": true,
-      "terminalOrdinal": 8110,
-      "terminalLine": 78660,
-      "terminalOffset": 8287,
       "indirectLot032": false,
       "corpusMutation": false,
       "pr": false,
@@ -4473,6 +4532,67 @@
       "combinedC72Literal": 33097,
       "combinedC72Nfc": 3,
       "combinedC72NotLocated": 561
+    },
+    "contextualTriageL38": {
+      "cycle": "F04-L38",
+      "status": "CONCLUIDA_COM_PENDENCIAS",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L38_20261212.json",
+      "checkpointBlob": "9807b13c8e256e8d4c67cc5525d07bfe5d17843b",
+      "evidence": [
+        "docs/BDAG_F04_L38_EVIDENCIAS_A_20261212.json",
+        "docs/BDAG_F04_L38_EVIDENCIAS_B_20261212.json",
+        "docs/BDAG_F04_L38_EVIDENCIAS_C_20261212.json",
+        "docs/BDAG_F04_L38_EVIDENCIAS_D_20261212.json"
+      ],
+      "evidenceBlobs": [
+        "5803de62675f2c407d50571279a5b2ef614208ce",
+        "72e1df81595478bb190ab92a178c2c309d00b0ba",
+        "3ef0dbf1ec9006c7c80b950c248c8adefadb3682",
+        "186e45698caa15d580c8c4feddc5fd3c681589b7"
+      ],
+      "signature": "e8b59f6d",
+      "deltaByUnit": {
+        "positionsTriaged": 18,
+        "segmentsTriaged": 32,
+        "historicalBatch": "F04-L05",
+        "historicalOrdinalRange": [
+          1,
+          168
+        ],
+        "firstAffectedOrdinal": 1,
+        "lastAffectedOrdinal": 155,
+        "firstAffectedLine": 12155,
+        "lastAffectedLine": 13406,
+        "contextCategories": {
+          "TYPOGRAPHIC_NOTATION": 3,
+          "DIACRITIC_VARIANT": 5,
+          "PARTIAL_MARKER_OR_QUALIFIER_LOSS": 4,
+          "DIPLOMATIC_TRANSCRIPTION_VARIANT": 1,
+          "TRANSLATED_QUOTATION": 5,
+          "SEGMENTATION_REORDERING": 3,
+          "QUOTATION_TEXT_NOT_REPRODUCED": 7,
+          "QUOTATION_AND_REFERENCE_NOT_REPRODUCED": 3,
+          "ORTHOGRAPHY_SEGMENTATION_REMISSION": 1
+        },
+        "originalLiteralAbsencesRetained": 32,
+        "exceptionsCleared": 0,
+        "newDocumentaryPositions": 0,
+        "newCompleteModules": 0,
+        "articlesAdded": 0,
+        "atomicAuditsCompleted": 0
+      },
+      "contextualTriage": {
+        "status": "EM_EXECUCAO_COM_PENDENCIAS",
+        "totalHistoricalExceptions": 561,
+        "totalHistoricalAffectedRecords": 341,
+        "triagedSegments": 32,
+        "triagedRecords": 18,
+        "notYetContextuallyTriagedSegments": 529,
+        "notYetContextuallyTriagedRecords": 323,
+        "exceptionsCleared": 0,
+        "globalCertification": false,
+        "scope": "Contextual triage separate from original presence metrics; remaining record count derived from inherited total, not independent full census."
+      }
     }
   }
 }
