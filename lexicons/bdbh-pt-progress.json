@@ -44,12 +44,12 @@
   "editorially_collated": 7401,
   "validated_statically": 7401,
   "last_round_source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
-  "last_round_parent_head": "db8522bb8d4a0864dadf8968ddb46fcb01acebae",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-17.json",
+  "last_round_parent_head": "3a6f4a23b207588664f2c938ab990f5b8ca34e03",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-18.json",
   "last_completed_ordinal": 7955,
   "last_completed_ref": "BDB, פַּנַּג",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "7957: âncoras 289–296; 8 compatíveis; próxima âncora 297; sem novas traduções.",
+  "last_round_verified_scope": "7957: âncoras 297–308; 12 compatíveis; próxima âncora 309; sem novas traduções.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -13746,9 +13746,9 @@
     "next_actionable_ordinal": 7956,
     "biblical": {
       "total": 1708,
-      "recovered": 740,
-      "awaiting_recovery": 968,
-      "compatible": 719,
+      "recovered": 752,
+      "awaiting_recovery": 956,
+      "compatible": 731,
       "divergent": 21,
       "awaiting_collation": 0
     },
@@ -13760,7 +13760,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "48 admissões, 10 retenções, 42 decisões pendentes; 740 destinos bíblicos recuperados e colacionados, 67 remissões classificadas. 7956 e 7957 pendentes; 7957 âncoras 1–296 colacionadas, cinco divergências bíblicas (114,116,251,277,286; 286 textual) e 14 lexicais (77,82,165,176,177,179,188,194,199,202,213,218,219,220); próximo ponto do censo 297.",
+    "limits": "48 admissões, 10 retenções, 42 decisões pendentes; 752 destinos bíblicos recuperados e colacionados, 67 remissões classificadas. 7956 e 7957 pendentes; 7957 âncoras 1–308 colacionadas, cinco divergências bíblicas (114,116,251,277,286; 286 textual) e 14 lexicais (77,82,165,176,177,179,188,194,199,202,213,218,219,220); próximo ponto do censo 309.",
     "first_sublot": {
       "range": [
         7901,
@@ -14728,6 +14728,19 @@
         "census_blob": "07402a2002ec863ff3c84dd6dd41e26b0c82e5d5",
         "biblical": 8,
         "biblical_compatible": 8,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      "census_7957_group_18": {
+        "occurrences": [
+          297,
+          308
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-18.json",
+        "census_blob": "c66c636505c2bfe2b07e9b103ccfe6a589e89bd5",
+        "biblical": 12,
+        "biblical_compatible": 12,
         "biblical_divergent": 0,
         "lexical": 0,
         "status": "COLACAO_PARCIAL"
