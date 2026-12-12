@@ -123,6 +123,51 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07908-07911-admissao-retencao.json"
+    },
+    {
+      "ordinal": 7912,
+      "headword": "פָּלַט",
+      "ref": "BDB, פָּלַט",
+      "html": "† <big><big>[<span dir=\"rtl\">פָּלַט</span>]</big></big>  <strong>vb. escapar (</strong>NH id.<em>;</em> fen. em n.pr.; árabe <span dir=\"rtl\">فلت</span> iv. <em>escapar</em>, ár. vulg. <span dir=\"rtl\">فلط</span>; aramaico antigo <span dir=\"rtl\">פלט</span> Pa. <em>resgatar</em>, 𝔗 <span dir=\"rtl\">פְּלַט</span>, siríaco <span dir=\"rtl\">ܦܠܰܛ</span> <strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 pl. consec. <span dir=\"rtl\">וּפָֽלְטוּ</span> <a data-ref=\"Ezekiel 7:16\" href=\"/Ezekiel.7.16\">Ez 7:16</a> <em>e</em> (se) os fugitivos dentre eles <em>escaparem.</em><br><strong>Pi.</strong>  causat.: Impf. 3 ms. sf. <span dir=\"rtl\">יְפַלְּטֵם</span>; 2 ms. <span dir=\"rtl\">תְּפַלֵּט</span> <a data-ref=\"Micah 6:14\" href=\"/Micah.6.14\">Mi 6:14</a>, etc.; Imv. ms. <span dir=\"rtl\">פַּלְּטָה</span> <a data-ref=\"Psalms 17:13\" href=\"/Psalms.17.13\">ψ 17:13</a>, etc.; Pt. sf. <span dir=\"rtl\">מְפַלְּטִי</span> <a data-ref=\"Psalms 18:3\" href=\"/Psalms.18.3\">18:3</a> +;— <strong>1.</strong>  <em>levar a lugar seguro</em> <a data-ref=\"Micah 6:14\" href=\"/Micah.6.14\">Mi 6:14</a>; especialmente de <span dir=\"rtl\">י׳</span>, <em>livrar</em>, c. acc. pers., <a data-ref=\"Psalms 22:5\" href=\"/Psalms.22.5\">ψ 22:5</a>, <a data-ref=\"Psalms 22:9\" href=\"/Psalms.22.9\">9</a>; <a data-ref=\"Psalms 31:2\" href=\"/Psalms.31.2\">31:2</a>; <a data-ref=\"Psalms 37:40\" href=\"/Psalms.37.40\">37:40</a>; <a data-ref=\"Psalms 71:2\" href=\"/Psalms.71.2\">71:2</a> (+ <span dir=\"rtl\">הִצִּיל</span>), <a data-ref=\"Psalms 82:4\" href=\"/Psalms.82.4\">82:4</a>; <a data-ref=\"Psalms 91:14\" href=\"/Psalms.91.14\">91:14</a>; + <span dir=\"rtl\">מִן</span> <em>de</em> <a data-ref=\"II Samuel 22:44\" href=\"/II_Samuel.22.44\">2 S 22:44</a> = <a data-ref=\"Psalms 18:44\" href=\"/Psalms.18.44\">ψ 18:44</a>, <a data-ref=\"Psalms 18:49\" href=\"/Psalms.18.49\">ψ 18:49</a> (<span dir=\"rtl\">מוֹצִיא</span> ‖ <a data-ref=\"II Samuel 22:49\" href=\"/II_Samuel.22.49\">2 S 22:49</a>), <a data-ref=\"Psalms 17:13\" href=\"/Psalms.17.13\">17:13</a>; <a data-ref=\"Psalms 37:40\" href=\"/Psalms.37.40\">37:40</a>; <a data-ref=\"Psalms 43:1\" href=\"/Psalms.43.1\">43:1</a>; <a data-ref=\"Psalms 71:4\" href=\"/Psalms.71.4\">71:4</a>; pt. c. sf., <em>meu libertador</em> <a data-ref=\"II Samuel 22:2\" href=\"/II_Samuel.22.2\">2 S 22:2</a> = <a data-ref=\"Psalms 18:3\" href=\"/Psalms.18.3\">ψ 18:3</a>, <a data-ref=\"Psalms 40:18\" href=\"/Psalms.40.18\">ψ 40:18</a>; <a data-ref=\"Psalms 70:6\" href=\"/Psalms.70.6\">70:6</a>; <a data-ref=\"Psalms 144:2\" href=\"/Psalms.144.2\">144:2</a>. <strong>2.</strong>  <em>fazer escapar, lançar para fora</em>, de vaca parindo <a data-ref=\"Job 21:10\" href=\"/Job.21.10\">Jb 21:10</a> (cf. [<a data-ref=\"BDB, מָלַט\" href=\"/BDB,_מָלַט\", dir=\"rtl\">מָלַט</a>] <strong>Hiph.</strong>, também 𝔗 <em>vomitar</em> para fora, e assim <span dir=\"rtl\">ܦܰܠܶܛ</span>). <strong>3.</strong>  aparentemente intrans. <em>ser libertado</em>, c. <span dir=\"rtl\">מִן</span> <a data-ref=\"Job 23:7\" href=\"/Job.23.7\">Jb 23:7</a>, mas duv.; Bu <strong>Qal</strong> (‘talvez’); 𝔊 Du leem <span dir=\"rtl\">מִשְׁפָּטִי</span> como obj. (mas alhures <span dir=\"rtl\">י׳</span> subj. de <strong>Pi.</strong>).<br><strong>Hiph.</strong>  <em>levar a lugar seguro;</em> Impf. 3 ms. <span dir=\"rtl\">יַפְלִיט</span> <a data-ref=\"Isaiah 5:29\" href=\"/Isaiah.5.29\">Is 5:29</a> da Assíria, sob a figura do leão que arrebata a presa (op. <span dir=\"rtl\">הִצִּיל</span>); 2 ms. <span dir=\"rtl\">תַּפְלִיט</span> <a data-ref=\"Micah 6:14\" href=\"/Micah.6.14\">Mi 6:14</a> (cf. <strong>Pi. 1</strong>).",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פָּלַט ] vb. escapar ( NH id. ; fen. em n.pr.; árabe فلت iv. escapar , ár. vulg. فلط ; aramaico antigo פלט Pa. resgatar , 𝔗 פְּלַט , siríaco ܦܠܰܛ ) ;— Qal Pf. 3 pl. consec. וּפָֽלְטוּ Ez 7:16 e (se) os fugitivos dentre eles escaparem. Pi. causat.: Impf. 3 ms. sf. יְפַלְּטֵם ; 2 ms. תְּפַלֵּט Mi 6:14 , etc.; Imv. ms. פַּלְּטָה ψ 17:13 , etc.; Pt. sf. מְפַלְּטִי 18:3 +;— 1. levar a lugar seguro Mi 6:14 ; especialmente de י׳ , livrar , c. acc. pers., ψ 22:5 , 9 ; 31:2 ; 37:40 ; 71:2 (+ הִצִּיל ), 82:4 ; 91:14 ; + מִן de 2 S 22:44 = ψ 18:44 , ψ 18:49 ( מוֹצִיא ‖ 2 S 22:49 ), 17:13 ; 37:40 ; 43:1 ; 71:4 ; pt. c. sf., meu libertador 2 S 22:2 = ψ 18:3 , ψ 40:18 ; 70:6 ; 144:2 . 2. fazer escapar, lançar para fora , de vaca parindo Jb 21:10 (cf. [ מָלַט ] Hiph. , também 𝔗 vomitar para fora, e assim ܦܰܠܶܛ ). 3. aparentemente intrans. ser libertado , c. מִן Jb 23:7 , mas duv.; Bu Qal (‘talvez’); 𝔊 Du leem מִשְׁפָּטִי como obj. (mas alhures י׳ subj. de Pi. ). Hiph. levar a lugar seguro; Impf. 3 ms. יַפְלִיט Is 5:29 da Assíria, sob a figura do leão que arrebata a presa (op. הִצִּיל ); 2 ms. תַּפְלִיט Mi 6:14 (cf. Pi. 1 ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07912-07914-admissao.json"
+    },
+    {
+      "ordinal": 7913,
+      "headword": "פֶּ֫לֶט",
+      "ref": "BDB, פֶּ֫לֶט",
+      "html": "† <big><span dir=\"rtl\">פֶּ֫לֶט</span></big>  <strong>n.pr.m. </strong><br><strong>1.</strong>  <a data-ref=\"I Chronicles 2:47\" href=\"/I_Chronicles.2.47\">1 Ch 2:47</a>, Φαλεκ[γ, τ].<br><strong>2.</strong>  <a data-ref=\"I Chronicles 12:3\" href=\"/I_Chronicles.12.3\">1 Ch 12:3</a>, Ιωφαλητ, Φαλετ, etc.—V. <a ,=\"\" data-ref=\"BDB, בֵּית פָּ֑לֶט\" dir=\"rtl\" href=\"/BDB,_בֵּית פָּ֑לֶט\">בֵּית פָּ֑לֶט</a>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פֶּ֫לֶט n.pr.m. 1. 1 Ch 2:47 , Φαλεκ[γ, τ]. 2. 1 Ch 12:3 , Ιωφαλητ, Φαλετ, etc.—V. בֵּית פָּ֑לֶט .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07912-07914-admissao.json"
+    },
+    {
+      "ordinal": 7914,
+      "headword": "פַּלְטִי",
+      "ref": "BDB, פַּלְטִי",
+      "html": "I. <big><span dir=\"rtl\">פַּלְטִי</span></big>  <strong>adj.gent.</strong> v. <a data-ref=\"BDB, בֵּית פָּ֑לֶט\" href=\"/BDB,_בֵּית פָּ֑לֶט\", dir=\"rtl\">בֵּית פָּ֑לֶט</a>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I. פַּלְטִי adj.gent. v. בֵּית פָּ֑לֶט .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-11-07912-07914-admissao.json"
     }
   ]
 };
