@@ -1,0 +1,54 @@
+{
+  "schema": "BDAG_F04_L55_CONTEXTUAL_TRIAGE_v1",
+  "cycle": "F04-L55",
+  "baseHead": "78f867448d9263588258d9e7ff163f60f9e31359",
+  "priorEvidence": [
+    "da155b75d3a3ad9bbf77c15964c13bb7e7829b0d",
+    "97dd1e07ccec6908e7e9687e7d4b43558d15c8ba",
+    "8fd1b6dce53a978ca6be504aa2931e73c34047f6"
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "sourceIndexSignature": "d87e8528",
+  "sourceIndexSignatureAlgorithm": "FNV-1a UTF-16 JSON ordered [ordinal,line,index,form] matched against Python BS4 indexed source.",
+  "method": "Python BS4 indexed c72, 2/2 exact matches and ordinals/lines; manual bibliographic contextual comparison; JS row/card position and ID, text with tags removed and whitespace collapsed, literal/NFC. Historical status preserved; no definitive closure.",
+  "records": [
+    {
+      "ordinal": 3935,
+      "line": 43550,
+      "id": "entry-bdag-0186-10",
+      "path": "lexicons/bdag-part-0186.js",
+      "blob": "0cf80c4fb7236a79792bc7d852d680f2ea041a2e",
+      "card": 10,
+      "index": 5,
+      "form": "κάρα, δεχομαι",
+      "priorEvidence": "97dd1e07ccec6908e7e9687e7d4b43558d15c8ba",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "sourceMarkerVerified": true,
+      "contextCategory": "SEGMENTATION_REORDERING",
+      "contextAssessment": "Na remissão final ao DELG s.v., o cartão preserva ambos os lemas, inclusive δεχομαι sem acento, substituindo a vírgula pela conjunção portuguesa e. A referência DELG e o contexto de variante textual de Fp 1:20 por ἀποκαραδοκία permanecem; não confundir com δέχομαι acentuado na etimologia inicial.",
+      "historicalAbsenceRetained": true,
+      "closure": false,
+      "cardLiteralNow": false,
+      "cardNfcNow": false
+    },
+    {
+      "ordinal": 4016,
+      "line": 44282,
+      "id": "entry-bdag-0190-11",
+      "path": "lexicons/bdag-part-0190.js",
+      "blob": "19874d665a7c39e24c1076b7dbebfa0db7883903",
+      "card": 11,
+      "index": 7,
+      "form": "διαλλασσομαι, πρεσβεύω",
+      "priorEvidence": "8fd1b6dce53a978ca6be504aa2931e73c34047f6",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "sourceMarkerVerified": true,
+      "contextCategory": "SEGMENTATION_REORDERING",
+      "contextAssessment": "Na remissão de 2Co 5:19, ambos os lemas permanecem, inclusive διαλλασσομαι sem acento, com conjunção portuguesa e no lugar da vírgula. IPriene 53, Dio Chrys. 38, 18, FDanker, Augsburg Comm: II Cor ’89, 83 e Breytenbach 64f preservados no mesmo contexto.",
+      "historicalAbsenceRetained": true,
+      "closure": false,
+      "cardLiteralNow": false,
+      "cardNfcNow": false
+    }
+  ]
+}
