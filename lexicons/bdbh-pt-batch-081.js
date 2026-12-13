@@ -213,6 +213,51 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8018,
+      "headword": "פָּצַר",
+      "ref": "BDB, פָּצַר",
+      "html": "† <big><big>[<span dir=\"rtl\">פָּצַר</span>]</big></big>  <strong>vb. empurrar, pressionar (</strong>talvez relacionado, por transposição, ao árabe <span dir=\"rtl\">فَرَضَ</span> <em>designar, prescrever</em>, assírio <em>parṣu</em>, <em>ordem</em>, cf. Ba<sup>ZMG xliii (1889), 188</sup><strong>)</strong>;—<br><strong>Qal</strong>  Impf. 3 ms. <span dir=\"rtl\">וַיִּפְצַר־</span> <a data-ref=\"Genesis 19:3\" href=\"/Genesis.19.3\">Gn 19:3</a> +, 3 mpl. <span dir=\"rtl\">וַיִּפְצְרוּ</span> v <a data-ref=\"Genesis 19:9\" href=\"/Genesis.19.9\">9</a> <a data-ref=\"II Kings 2:17\" href=\"/II_Kings.2.17\">2 K 2:17</a>;—<em>empurrar, pressionar</em>, contra (<span dir=\"rtl\">ב</span> pess.) fisicamente <a data-ref=\"Genesis 19:9\" href=\"/Genesis.19.9\">Gn 19:9</a>; = <em>instar, insistir</em> v <a data-ref=\"Genesis 19:3\" href=\"/Genesis.19.3\">3</a> <a data-ref=\"Genesis 33:11\" href=\"/Genesis.33.11\">33:11</a> <a data-ref=\"Judges 19:7\" href=\"/Judges.19.7\">Ju 19:7</a> <a data-ref=\"II Kings 2:17\" href=\"/II_Kings.2.17\">2 K 2:17</a>, + inf. <a data-ref=\"II Kings 5:16\" href=\"/II_Kings.5.16\">5:16</a>; leia-se também, provavelmente, <span dir=\"rtl\">וַיִּפְצַר־בּוֹ</span> <a data-ref=\"II Samuel 13:25\" href=\"/II_Samuel.13.25\">2 S 13:25</a>, <a data-ref=\"II Samuel 13:27\" href=\"/II_Samuel.13.27\">27</a> <a data-ref=\"II Kings 5:23\" href=\"/II_Kings.5.23\">2 K 5:23</a> (em lugar de <span dir=\"rtl\">וַיִּפְרָץ־</span>), <span dir=\"rtl\">וַיִּפְצְרוּ־בוֹ</span> <a data-ref=\"I Samuel 28:23\" href=\"/I_Samuel.28.23\">1 S 28:23</a> (em lugar de <span dir=\"rtl\">וַיִּפְרְצוּ־</span>), Tanchum (cf. The), Weir em Dr <a data-ref=\"I Samuel 28:23\" href=\"/I_Samuel.28.23\">1 S 28:23</a> Kit<sup>id.</sup> Bu HPS Löhr.<br><strong>Hiph.</strong>  Inf. abs. <span dir=\"rtl\">הַפְצַ֑ר</span> <a data-ref=\"I Samuel 15:23\" href=\"/I_Samuel.15.23\">1 S 15:23</a> <em>manifestar insistência</em> (isto é, arrogância, presunção; ‖ <span dir=\"rtl\">מֶ֔רִי</span>; cf. Dr).",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פָּצַר ] vb. empurrar, pressionar ( talvez relacionado, por transposição, ao árabe فَرَضَ designar, prescrever , assírio parṣu , ordem , cf. Ba ZMG xliii (1889), 188 ) ;— Qal Impf. 3 ms. וַיִּפְצַר־ Gn 19:3 +, 3 mpl. וַיִּפְצְרוּ v 9 2 K 2:17 ;— empurrar, pressionar , contra ( ב pess.) fisicamente Gn 19:9 ; = instar, insistir v 3 33:11 Ju 19:7 2 K 2:17 , + inf. 5:16 ; leia-se também, provavelmente, וַיִּפְצַר־בּוֹ 2 S 13:25 , 27 2 K 5:23 (em lugar de וַיִּפְרָץ־ ), וַיִּפְצְרוּ־בוֹ 1 S 28:23 (em lugar de וַיִּפְרְצוּ־ ), Tanchum (cf. The), Weir em Dr 1 S 28:23 Kit id. Bu HPS Löhr. Hiph. Inf. abs. הַפְצַ֑ר 1 S 15:23 manifestar insistência (isto é, arrogância, presunção; ‖ מֶ֔רִי ; cf. Dr).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08018-08020-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8019,
+      "headword": "פְּצִירָה",
+      "ref": "BDB, פְּצִירָה",
+      "html": "† <big><span dir=\"rtl\">פְּצִירָה</span></big>  aparentemente <strong>n.f.</strong> de √ <span dir=\"rtl\">פצר</span>, <a data-ref=\"I Samuel 13:21\" href=\"/I_Samuel.13.21\">1 S 13:21</a>; duvidoso; provavelmente irremediavelmente corrompido; AV <em>lima</em> a partir de 𝔗 𝔖 Rabb., Ke <em>falta de fio;</em> ambas as interpretações carecem de fundamento filológico; v. especialmente Dr.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פְּצִירָה aparentemente n.f. de √ פצר , 1 S 13:21 ; duvidoso; provavelmente irremediavelmente corrompido; AV lima a partir de 𝔗 𝔖 Rabb., Ke falta de fio; ambas as interpretações carecem de fundamento filológico; v. especialmente Dr.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08018-08020-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8020,
+      "headword": "פִּק",
+      "ref": "BDB, פִּק",
+      "html": "<big><span dir=\"rtl\">פִּק</span></big>  v. <a data-ref=\"BDB, פִּיק²\" href=\"/BDB,_פִּיק²\", dir=\"rtl\">פִּיק</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "פִּק v. פִּיק .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08018-08020-admissao-parcial.json"
     }
   ]
 };
