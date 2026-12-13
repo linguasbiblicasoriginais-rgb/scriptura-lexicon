@@ -45,11 +45,11 @@
   "validated_statically": 7435,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
   "last_round_parent_head": "289f22ad3022b8e2372706d6640398888809646a",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-03.json",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08002-rascunho-preliminar.json",
   "last_completed_ordinal": 8001,
   "last_completed_ref": "BDB, פָּעַם",
   "last_round_translated_count": 1,
-  "last_round_verified_scope": "8002: âncoras 1–45 colacionadas, 44 compatíveis, 1 divergente.",
+  "last_round_verified_scope": "8002: rascunho integral preliminar preservado; âncoras 1–45 colacionadas, 44 compatíveis, uma divergente; faltam 46–77.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -16837,6 +16837,12 @@
         "biblical_compatible": 10,
         "biblical_divergent": 0,
         "status": "COLACAO_PARCIAL"
+      },
+      "draft_8002": {
+        "path": "relatorios/bdbh-pt-2026-12-13-08002-rascunho-preliminar.json",
+        "blob": "621146249998382c1943aff34c88dd8022df440a",
+        "status": "RASCUNHO_INTEGRAL_PRELIMINAR",
+        "anchors": 77
       }
     },
     "limits": "NÃO TESTADO: DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 99 decisões. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo."
