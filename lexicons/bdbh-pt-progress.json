@@ -44,12 +44,12 @@
   "editorially_collated": 7451,
   "validated_statically": 7451,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "99571974ebdfc417fabf3ffcc883755540057191",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-04.json",
+  "last_round_parent_head": "10f9e8bb110a7a8fb44155dc9283991a3fb256b9",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-05.json",
   "last_completed_ordinal": 8020,
   "last_completed_ref": "BDB, פִּק",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "8021, grupos 03–04: ocorrências 30–56, 27 bíblicas compatíveis; sem nova admissão.",
+  "last_round_verified_scope": "8021, grupo 05: ocorrências 57–70, 14 bíblicas compatíveis; sem nova admissão.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -16776,11 +16776,11 @@
     "next_actionable_ordinal": 8021,
     "biblical": {
       "total": 957,
-      "recovered": 223,
-      "awaiting_recovery": 734,
-      "compatible": 221,
+      "recovered": 237,
+      "awaiting_recovery": 720,
+      "compatible": 235,
       "divergent": 2,
-      "awaiting_collation": 734
+      "awaiting_collation": 720
     },
     "lexical": {
       "total": 32,
@@ -17271,10 +17271,10 @@
         "ordinal": 8021,
         "total_biblical": 180,
         "total_lexical": 3,
-        "last_occurrence": 56,
-        "next_occurrence": 57,
-        "biblical_recovered": 55,
-        "biblical_compatible": 55,
+        "last_occurrence": 70,
+        "next_occurrence": 71,
+        "biblical_recovered": 69,
+        "biblical_compatible": 69,
         "biblical_divergent": 0,
         "lexical_compatible": 1,
         "groups": [
@@ -17330,6 +17330,20 @@
             "blob": "070d5093d1558c2d610d525193de54d9c4af93b8",
             "biblical": 13,
             "compatible": 13,
+            "divergent": 0,
+            "lexical": 0,
+            "lexical_compatible": 0
+          },
+          {
+            "group": 5,
+            "occurrences": [
+              57,
+              70
+            ],
+            "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-05.json",
+            "blob": "a671615982f58165591c4fbd022bd72383b580c1",
+            "biblical": 14,
+            "compatible": 14,
             "divergent": 0,
             "lexical": 0,
             "lexical_compatible": 0
