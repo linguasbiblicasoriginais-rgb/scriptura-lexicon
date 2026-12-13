@@ -1,0 +1,54 @@
+{
+  "schema": "BDAG_F04_L56_CONTEXTUAL_TRIAGE_v1",
+  "cycle": "F04-L56",
+  "baseHead": "62b2c9bcdb506a820d4e413ad014c27ef9fcb1e9",
+  "priorEvidence": [
+    "8c371eb1ee3f5298131f3da3f7d374dd39b8c430",
+    "36ee902379d44598d4206578492a6cd748ddfe01",
+    "33055fbcc0481cb0a54e011058fff5f5724d2631"
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "sourceIndexSignature": "064fc15b",
+  "sourceIndexSignatureAlgorithm": "FNV-1a UTF-16 JSON ordered [ordinal,line,index,form] matched against independently computed Python BS4 indexed source.",
+  "method": "Python BS4 indexed c72, 2/2 exact matches and ordinals/lines; manual bibliographic contextual comparison; JS row/card position and ID, text with tags removed and whitespace collapsed, literal/NFC. Original historical status NOT_LOCATED preserved; no definitive closure.",
+  "records": [
+    {
+      "ordinal": 4026,
+      "line": 44362,
+      "id": "entry-bdag-0191-01",
+      "path": "lexicons/bdag-part-0191.js",
+      "blob": "19005342c64edf27606f401d7cd0262959ceb1bb",
+      "card": 1,
+      "index": 1,
+      "form": "κατάθεμα, ἀνάθεμα",
+      "priorEvidence": "8c371eb1ee3f5298131f3da3f7d374dd39b8c430",
+      "priorStatus": "NOT_LOCATED",
+      "sourceMarkerVerified": true,
+      "contextCategory": "SEGMENTATION_REORDERING",
+      "contextAssessment": "Na remissão inicial, ambos os lemas κατάθεμα e ἀνάθεμα permanecem, substituída a vírgula pela conjunção portuguesa e. Contexto de Ap 22:3, leitura erasmiana, remissão a κατάθεμα e DELG s.v. τίθημι preservados. Não demonstrada omissão lexical.",
+      "historicalAbsenceRetained": true,
+      "closure": false,
+      "cardLiteralNow": false,
+      "cardNfcNow": false
+    },
+    {
+      "ordinal": 4204,
+      "line": 45563,
+      "id": "entry-bdag-0199-19",
+      "path": "lexicons/bdag-part-0199.js",
+      "blob": "8f811fe520b8aa1c3ce6dd8d47b517b49327b2b5",
+      "card": 19,
+      "index": 3,
+      "form": "=ματαιολογία",
+      "priorEvidence": "33055fbcc0481cb0a54e011058fff5f5724d2631",
+      "priorStatus": "NOT_LOCATED",
+      "sourceMarkerVerified": true,
+      "contextCategory": "GRAPHIC_SPACING",
+      "contextAssessment": "Cartão contém = ματαιολογία, com espaço após o sinal de igualdade, preservando o lema e a equivalência no contexto de Hesychius e Suda, Diosc., Mat. Med. Praef. 2 W., Porphyr., Adv. Christ. 58, 15 Harnack e 1Tm 6:20; 2Tm 2:16. Não demonstrada omissão lexical.",
+      "historicalAbsenceRetained": true,
+      "closure": false,
+      "cardLiteralNow": false,
+      "cardNfcNow": false
+    }
+  ]
+}
