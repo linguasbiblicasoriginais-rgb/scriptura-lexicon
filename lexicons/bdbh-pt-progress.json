@@ -39,17 +39,17 @@
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_081_SUBLOTE_01_CONCLUIDO_EDITORIALMENTE",
+  "last_round_status": "MODULO_081_SUBLOTE_02_COLACAO_PARCIAL",
   "registered_translation_records": 7451,
   "editorially_collated": 7451,
   "validated_statically": 7451,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "d90e071e250062a660324dd1c14906724a10e540",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-081-sublote-01-consolidado.json",
+  "last_round_parent_head": "3ec8f1ae1fca7d64afd2c482ec11dbfe5b2cc9ff",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-01.json",
   "last_completed_ordinal": 8020,
   "last_completed_ref": "BDB, פִּק",
-  "last_round_translated_count": 3,
-  "last_round_verified_scope": "8001–8020: 17 admissões e três retenções, 168 âncoras bíblicas/textuais colacionadas (166 compatíveis, duas divergentes), cinco lexicais compatíveis; regressão JS real.",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8021, grupo 01: ocorrências 1–16, 15 bíblicas e uma lexical compatíveis; sem nova admissão.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -16744,7 +16744,7 @@
     ],
     "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
     "parent_head": "289f22ad3022b8e2372706d6640398888809646a",
-    "status": "SUBLOTE_01_CONCLUIDO_EDITORIALMENTE",
+    "status": "SUBLOTE_02_COLACAO_PARCIAL",
     "identified": 100,
     "admitted": 17,
     "held": 3,
@@ -16776,17 +16776,17 @@
     "next_actionable_ordinal": 8021,
     "biblical": {
       "total": 957,
-      "recovered": 168,
-      "awaiting_recovery": 789,
-      "compatible": 166,
+      "recovered": 183,
+      "awaiting_recovery": 774,
+      "compatible": 181,
       "divergent": 2,
-      "awaiting_collation": 789
+      "awaiting_collation": 774
     },
     "lexical": {
       "total": 32,
-      "compatible": 5,
+      "compatible": 6,
       "divergent": 0,
-      "pending": 27
+      "pending": 26
     },
     "inventory": "relatorios/bdbh-pt-2026-12-13-081-inventario.json",
     "inventory_blob": "834f7752b14bcc30d85dcb12b9cee8360a043161",
@@ -17225,7 +17225,7 @@
       "consolidated_report": "relatorios/bdbh-pt-2026-12-13-081-sublote-01-consolidado.json",
       "consolidated_report_blob": "8680652816856d5cec79e845a274b9110bbbdcc1"
     },
-    "limits": "DOM/navegador, auditoria atômica, integração e Vercel do módulo 081 não certificados. Restam 80 decisões nos quatro sublotes. Reinvestigação histórica documentada; ambas retenções mantidas.",
+    "limits": "DOM/navegador, auditoria atômica, integração e Vercel do módulo 081 não certificados. Restam 80 decisões; ordinal 8021 em colação parcial. Reinvestigação histórica documentada.",
     "last_processed_ordinal": 8020,
     "priority_reinvestigation": {
       "path": "relatorios/bdbh-pt-2026-12-13-081-reinvestigacao-03640-03826.json",
@@ -17236,6 +17236,64 @@
         3826
       ],
       "regularized": 0
+    },
+    "second_sublot": {
+      "range": [
+        8021,
+        8040
+      ],
+      "status": "COLACAO_PARCIAL",
+      "admitted_ordinals": [],
+      "held": [],
+      "pending_ordinals": [
+        8021,
+        8022,
+        8023,
+        8024,
+        8025,
+        8026,
+        8027,
+        8028,
+        8029,
+        8030,
+        8031,
+        8032,
+        8033,
+        8034,
+        8035,
+        8036,
+        8037,
+        8038,
+        8039,
+        8040
+      ],
+      "census_8021": {
+        "ordinal": 8021,
+        "total_biblical": 180,
+        "total_lexical": 3,
+        "last_occurrence": 16,
+        "next_occurrence": 17,
+        "biblical_recovered": 15,
+        "biblical_compatible": 15,
+        "biblical_divergent": 0,
+        "lexical_compatible": 1,
+        "groups": [
+          {
+            "group": 1,
+            "occurrences": [
+              1,
+              16
+            ],
+            "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-01.json",
+            "blob": "ea6ac55ccff3c0363acb8f28c57fd11d688dc3d7",
+            "biblical": 15,
+            "compatible": 15,
+            "divergent": 0,
+            "lexical": 1,
+            "lexical_compatible": 1
+          }
+        ]
+      }
     }
   }
 }
