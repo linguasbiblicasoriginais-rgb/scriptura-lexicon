@@ -78,9 +78,25 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08003-08006-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8008,
+      "headword": "פָּצָה",
+      "ref": "BDB, פָּצָה",
+      "html": "† <big><big>[<span dir=\"rtl\">פָּצָה</span>]</big></big>  <strong>vb. separar, abrir (</strong>árabe <span dir=\"rtl\">فَصَى</span> i, ii. <em>separar, remover;</em> aramaico <span dir=\"rtl\">פְּצָא</span> especialmente <em>libertar</em>, <span dir=\"rtl\">ܦܰܨܺܐ</span> Pa. <em>libertar</em><strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 fs. <span dir=\"rtl\">פָּֽצְתָה</span> <a data-ref=\"Genesis 4:11\" href=\"/Genesis.4.11\">Gn 4:11</a> +, 2 ms. <span dir=\"rtl\">פָּצִיתָ</span> <a data-ref=\"Judges 11:36\" href=\"/Judges.11.36\">Ju 11:36</a>, etc.; Impf. 3 ms. <span dir=\"rtl\">יִפְצֶה</span> <a data-ref=\"Job 35:16\" href=\"/Job.35.16\">Jb 35:16</a>; Imv. ms. <span dir=\"rtl\">פְּצֵה</span> <a data-ref=\"Ezekiel 2:8\" href=\"/Ezekiel.2.8\">Ez 2:8</a>, sf. <span dir=\"rtl\">פְּצֵנִי</span> <a data-ref=\"Psalms 144:7\" href=\"/Psalms.144.7\">ψ 144:7</a>, <a data-ref=\"Psalms 144:11\" href=\"/Psalms.144.11\">11</a>; Pt. <span dir=\"rtl\">פֹּצֶה</span> <a data-ref=\"Isaiah 10:14\" href=\"/Isaiah.10.14\">Is 10:14</a>, <span dir=\"rtl\">פּוֹ׳</span> <a data-ref=\"Psalms 144:10\" href=\"/Psalms.144.10\">ψ 144:10</a>;— <strong>1.</strong>  <em>abrir</em> a boca: <strong>a.</strong>  para engolir, fig., da terra, <span dir=\"rtl\">הָאֲדָמָה</span> <a data-ref=\"Genesis 4:11\" href=\"/Genesis.4.11\">Gn 4:11</a> (J), <a data-ref=\"Numbers 16:30\" href=\"/Numbers.16.30\">Nu 16:30</a> (JE), <span dir=\"rtl\">הָאָרֶץ</span> <a data-ref=\"Deuteronomy 11:6\" href=\"/Deuteronomy.11.6\">Dt 11:6</a>; dos inimigos, + <span dir=\"rtl\">עַל</span> pess. <a data-ref=\"Lamentations 2:16\" href=\"/Lamentations.2.16\">La 2:16</a>; <a data-ref=\"Lamentations 3:46\" href=\"/Lamentations.3.46\">3:46</a> <a data-ref=\"Psalms 22:14\" href=\"/Psalms.22.14\">ψ 22:14</a>; lit. <a data-ref=\"Ezekiel 2:8\" href=\"/Ezekiel.2.8\">Ez 2:8</a>. <strong>b.</strong>  para falar <a data-ref=\"Judges 11:35\" href=\"/Judges.11.35\">Ju 11:35</a>, <a data-ref=\"Judges 11:36\" href=\"/Judges.11.36\">36</a> (proferir um voto, + <span dir=\"rtl\">אֶל־י׳</span>); <a data-ref=\"Job 35:16\" href=\"/Job.35.16\">Jb 35:16</a>; daí = <em>proferir</em>, <span dir=\"rtl\">אֲשֶׁר פָּצוּ שְׁפָתַי</span> <a data-ref=\"Psalms 66:14\" href=\"/Psalms.66.14\">ψ 66:14</a>; de ave que chilreia <span dir=\"rtl\">פֹּצֶה פֶה</span> <a data-ref=\"Isaiah 10:14\" href=\"/Isaiah.10.14\">Is 10:14</a> (em fig.). <strong>2.</strong>  <em>arrebatar, libertar</em> (empréstimo aramaico), somente <a data-ref=\"Psalms 144\" href=\"/Psalms.144\">ψ 144</a>, + <span dir=\"rtl\">הִצִּיל</span> c. <span dir=\"rtl\">מִן</span> v <a data-ref=\"Psalms 144:7\" href=\"/Psalms.144.7\">7</a>, <a data-ref=\"Psalms 144:11\" href=\"/Psalms.144.11\">11</a>; <span dir=\"rtl\">פ׳</span> c. <span dir=\"rtl\">מִן</span> v <a data-ref=\"Psalms 144:10\" href=\"/Psalms.144.10\">10</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פָּצָה ] vb. separar, abrir ( árabe فَصَى i, ii. separar, remover; aramaico פְּצָא especialmente libertar , ܦܰܨܺܐ Pa. libertar ) ;— Qal Pf. 3 fs. פָּֽצְתָה Gn 4:11 +, 2 ms. פָּצִיתָ Ju 11:36 , etc.; Impf. 3 ms. יִפְצֶה Jb 35:16 ; Imv. ms. פְּצֵה Ez 2:8 , sf. פְּצֵנִי ψ 144:7 , 11 ; Pt. פֹּצֶה Is 10:14 , פּוֹ׳ ψ 144:10 ;— 1. abrir a boca: a. para engolir, fig., da terra, הָאֲדָמָה Gn 4:11 (J), Nu 16:30 (JE), הָאָרֶץ Dt 11:6 ; dos inimigos, + עַל pess. La 2:16 ; 3:46 ψ 22:14 ; lit. Ez 2:8 . b. para falar Ju 11:35 , 36 (proferir um voto, + אֶל־י׳ ); Jb 35:16 ; daí = proferir , אֲשֶׁר פָּצוּ שְׁפָתַי ψ 66:14 ; de ave que chilreia פֹּצֶה פֶה Is 10:14 (em fig.). 2. arrebatar, libertar (empréstimo aramaico), somente ψ 144 , + הִצִּיל c. מִן v 7 , 11 ; פ׳ c. מִן v 10 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08008-admissao-parcial.json"
     }
   ]
 };
+
 function overlayBdbhPt081(mod,translations){
   if(!mod||!window.ScripturaBDBHptFormat)throw Error("BDB-H/PT: módulo 081 indisponível");
   const count=mod.sourceRecords.length;
