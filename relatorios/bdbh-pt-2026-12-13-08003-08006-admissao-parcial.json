@@ -1,0 +1,56 @@
+{
+  "module": "081",
+  "range": [
+    8003,
+    8006
+  ],
+  "editorial_base": "388762d95912de4e4559317ac43f07d19cb59c5d",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted_ordinals": [
+    8003,
+    8004,
+    8005,
+    8006
+  ],
+  "held": [],
+  "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08003-08006.json",
+  "census_blob": "b1a7aad36602394f758150e87ece6e1cd6ace8c0",
+  "draft_path": "relatorios/bdbh-pt-2026-12-13-08003-08006-rascunhos.json",
+  "draft_blob": "9a75eaa77cf696b12be19e0eb9847f1bc78e75ec",
+  "overlay_blob": "4aca5a30bd717cd8b70818f74bcab0aa2729d086",
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8003,
+      8004,
+      8005,
+      8006
+    ],
+    "rowNew": [
+      8003,
+      8004,
+      8005,
+      8006
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 5,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "review": "Tradução integral e confronto direto; 8004 remissão exata, sem acréscimo de definição; 8003 conserva contagens ×2; 8005 conserva testemunhos comparativos e oposição de sentidos; 8006 conserva identificação do BDB.",
+  "limits": "Navegador, fac-símile e auditoria atômica não certificados."
+}

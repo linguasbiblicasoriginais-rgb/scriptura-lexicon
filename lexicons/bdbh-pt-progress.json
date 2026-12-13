@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 380,
-  "fully_collated": 7435,
+  "fully_collated": 7439,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7435 traduções editoriais, 7434 confirmadas em produção. Módulo 081 parcial, não integrado.",
+  "publication_note": "7439 traduções editoriais, 7434 em produção; módulo 081 parcial.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
   "last_round_status": "MODULO_081_PARCIAL_SUBLOTE_01",
-  "registered_translation_records": 7435,
-  "editorially_collated": 7435,
-  "validated_statically": 7435,
+  "registered_translation_records": 7439,
+  "editorially_collated": 7439,
+  "validated_statically": 7439,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "0665ec588510a511af089d0abfbaaaa23def2a7e",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08002-retencao.json",
-  "last_completed_ordinal": 8001,
-  "last_completed_ref": "BDB, פָּעַם",
-  "last_round_translated_count": 1,
-  "last_round_verified_scope": "8002: 77/77 colacionadas, 76 compatíveis e uma divergente; tradução integral preservada, retenção formal.",
+  "last_round_parent_head": "388762d95912de4e4559317ac43f07d19cb59c5d",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08003-08006-admissao-parcial.json",
+  "last_completed_ordinal": 8006,
+  "last_completed_ref": "BDB, פַּעֲרַי",
+  "last_round_translated_count": 4,
+  "last_round_verified_scope": "8003–8006: quatro admissões, dez âncoras bíblicas e uma lexical compatíveis, regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8003,
+  "next_actionable_ordinal": 8007,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4572,7 +4572,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7434
   },
-  "next_actionable_ref": "BDB, פַּעֲמֹן",
+  "next_actionable_ref": "BDB, פְּעוֹר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -16730,29 +16730,33 @@
     "parent_head": "289f22ad3022b8e2372706d6640398888809646a",
     "status": "PARCIAL_SUBLOTE_01",
     "identified": 100,
-    "admitted": 1,
+    "admitted": 5,
     "held": 1,
-    "pending_decisions": 98,
+    "pending_decisions": 94,
     "admitted_ordinals": [
-      8001
+      8001,
+      8003,
+      8004,
+      8005,
+      8006
     ],
     "held_ordinals": [
       8002
     ],
-    "next_actionable_ordinal": 8003,
+    "next_actionable_ordinal": 8007,
     "biblical": {
       "total": 957,
-      "recovered": 82,
-      "awaiting_recovery": 875,
-      "compatible": 81,
+      "recovered": 92,
+      "awaiting_recovery": 865,
+      "compatible": 91,
       "divergent": 1,
-      "awaiting_collation": 875
+      "awaiting_collation": 865
     },
     "lexical": {
       "total": 32,
-      "compatible": 0,
+      "compatible": 1,
       "divergent": 0,
-      "pending": 32
+      "pending": 31
     },
     "inventory": "relatorios/bdbh-pt-2026-12-13-081-inventario.json",
     "inventory_blob": "834f7752b14bcc30d85dcb12b9cee8360a043161",
@@ -16763,16 +16767,16 @@
       ],
       "status": "PARCIAL",
       "admitted_ordinals": [
-        8001
+        8001,
+        8003,
+        8004,
+        8005,
+        8006
       ],
       "held": [
         8002
       ],
       "pending_ordinals": [
-        8003,
-        8004,
-        8005,
-        8006,
         8007,
         8008,
         8009,
@@ -16898,9 +16902,62 @@
         "draft_blob": "98d61d529eceece84b0cd0263c77c7f7a2b6fc2b",
         "report": "relatorios/bdbh-pt-2026-12-13-08002-retencao.json",
         "report_blob": "9a69d9a64a515a91a7b772ea9a7e973a15f47545"
+      },
+      "group_8003_8006": {
+        "range": [
+          8003,
+          8006
+        ],
+        "admitted_ordinals": [
+          8003,
+          8004,
+          8005,
+          8006
+        ],
+        "held": [],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08003-08006.json",
+        "census_blob": "b1a7aad36602394f758150e87ece6e1cd6ace8c0",
+        "draft_path": "relatorios/bdbh-pt-2026-12-13-08003-08006-rascunhos.json",
+        "draft_blob": "9a75eaa77cf696b12be19e0eb9847f1bc78e75ec",
+        "report": "relatorios/bdbh-pt-2026-12-13-08003-08006-admissao-parcial.json",
+        "report_blob": "fa07962f3d7bedadd20d605b55113c856dd3498f",
+        "overlay_blob": "4aca5a30bd717cd8b70818f74bcab0aa2729d086",
+        "regression": {
+          "method": "Execução JS real em três janelas isoladas",
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "uniqueTargets": 100,
+          "matchedTargets": true,
+          "newChanged": [
+            8003,
+            8004,
+            8005,
+            8006
+          ],
+          "rowNew": [
+            8003,
+            8004,
+            8005,
+            8006
+          ],
+          "changedOrdinals": [
+            8001,
+            8003,
+            8004,
+            8005,
+            8006
+          ],
+          "sourceRecordsIdentical": true,
+          "prior_records_preserved": true,
+          "portugueseSections": 5,
+          "brokenLinks": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
       }
     },
     "limits": "NÃO TESTADO: DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 99 decisões. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo.",
-    "last_processed_ordinal": 8002
+    "last_processed_ordinal": 8006
   }
 }
