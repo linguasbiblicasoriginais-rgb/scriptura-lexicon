@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L49 exclusivamente após autorização expressa; triagem contextual de L16, sem F05.",
+      "next": "F04-L50 exclusivamente após autorização expressa; triagem contextual de L17, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,15 +1956,15 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L49",
+    "cycle": "F04-L50",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta somente: triagem documental contextual de F04-L16, ordinais 2346–2585, 4 segmentos históricos não localizados; recuperar evidências A/B/C, até 240 posições; sem F05 ou resolução automática.",
-    "historicalBatch": "F04-L16",
-    "firstOrdinal": 2346,
-    "lastOrdinal": 2585,
-    "expectedHistoricalExceptions": 4,
-    "remainingContextualTriageSegments": 61,
-    "remainingContextualTriageRecordsDerived": 56,
+    "scope": "Proposta somente: triagem documental contextual de F04-L17, ordinais 2586–2825, 13 segmentos históricos não localizados; recuperar evidências A/B/C, até 240 posições; sem F05 ou resolução automática.",
+    "historicalBatch": "F04-L17",
+    "firstOrdinal": 2586,
+    "lastOrdinal": 2825,
+    "expectedHistoricalExceptions": 13,
+    "remainingContextualTriageSegments": 57,
+    "remainingContextualTriageRecordsDerived": 52,
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2162,7 +2162,9 @@
       "docs/BDAG_F04_L47_EVIDENCIAS_20261212.json",
       "docs/BDAG_F04_CHECKPOINT_L47_20261212.json",
       "docs/BDAG_F04_L48_EVIDENCIAS_20261213.json",
-      "docs/BDAG_F04_CHECKPOINT_L48_20261213.json"
+      "docs/BDAG_F04_CHECKPOINT_L48_20261213.json",
+      "docs/BDAG_F04_L49_EVIDENCIAS_20261213.json",
+      "docs/BDAG_F04_CHECKPOINT_L49_20261213.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -3179,15 +3181,15 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L49",
+      "cycle": "F04-L50",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta somente: triagem documental contextual de F04-L16, ordinais 2346–2585, 4 segmentos históricos não localizados; recuperar evidências A/B/C, até 240 posições; sem F05 ou resolução automática.",
-      "historicalBatch": "F04-L16",
-      "firstOrdinal": 2346,
-      "lastOrdinal": 2585,
-      "expectedHistoricalExceptions": 4,
-      "remainingContextualTriageSegments": 61,
-      "remainingContextualTriageRecordsDerived": 56,
+      "scope": "Proposta somente: triagem documental contextual de F04-L17, ordinais 2586–2825, 13 segmentos históricos não localizados; recuperar evidências A/B/C, até 240 posições; sem F05 ou resolução automática.",
+      "historicalBatch": "F04-L17",
+      "firstOrdinal": 2586,
+      "lastOrdinal": 2825,
+      "expectedHistoricalExceptions": 13,
+      "remainingContextualTriageSegments": 57,
+      "remainingContextualTriageRecordsDerived": 52,
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -3853,6 +3855,55 @@
         "triagedRecords": 285,
         "notYetContextuallyTriagedSegments": 61,
         "notYetContextuallyTriagedRecords": 56,
+        "exceptionsCleared": 0,
+        "globalCertification": false,
+        "scope": "Triagem contextual separada das métricas originais; registros restantes por diferença do total herdado, não censo independente."
+      }
+    },
+    "contextualTriageL49": {
+      "cycle": "F04-L49",
+      "status": "CONCLUIDA_COM_PENDENCIAS",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L49_20261213.json",
+      "checkpointBlob": "9e3282aa62f756858616c2121621b1a924fffd74",
+      "evidence": [
+        "docs/BDAG_F04_L49_EVIDENCIAS_20261213.json"
+      ],
+      "evidenceBlobs": [
+        "802d9f52ff29ec7cefd17bed2af7bebbe1001f6c"
+      ],
+      "signature": "974c619c",
+      "deltaByUnit": {
+        "positionsTriaged": 4,
+        "segmentsTriaged": 4,
+        "historicalBatch": "F04-L16",
+        "historicalOrdinalRange": [
+          2346,
+          2585
+        ],
+        "firstAffectedOrdinal": 2444,
+        "lastAffectedOrdinal": 2531,
+        "firstAffectedLine": 31087,
+        "lastAffectedLine": 31734,
+        "contextCategories": {
+          "DIACRITIC_VARIANT": 2,
+          "PROPER_NAME_TRANSLATED": 1,
+          "SEGMENTATION_REORDERING": 1
+        },
+        "originalLiteralAbsencesRetained": 4,
+        "exceptionsCleared": 0,
+        "newDocumentaryPositions": 0,
+        "newCompleteModules": 0,
+        "articlesAdded": 0,
+        "atomicAuditsCompleted": 0
+      },
+      "contextualTriage": {
+        "status": "EM_EXECUCAO_COM_PENDENCIAS",
+        "totalHistoricalExceptions": 561,
+        "totalHistoricalAffectedRecords": 341,
+        "triagedSegments": 504,
+        "triagedRecords": 289,
+        "notYetContextuallyTriagedSegments": 57,
+        "notYetContextuallyTriagedRecords": 52,
         "exceptionsCleared": 0,
         "globalCertification": false,
         "scope": "Triagem contextual separada das métricas originais; registros restantes por diferença do total herdado, não censo independente."
@@ -5374,15 +5425,15 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L49",
+      "cycle": "F04-L50",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta somente: triagem documental contextual de F04-L16, ordinais 2346–2585, 4 segmentos históricos não localizados; recuperar evidências A/B/C, até 240 posições; sem F05 ou resolução automática.",
-      "historicalBatch": "F04-L16",
-      "firstOrdinal": 2346,
-      "lastOrdinal": 2585,
-      "expectedHistoricalExceptions": 4,
-      "remainingContextualTriageSegments": 61,
-      "remainingContextualTriageRecordsDerived": 56,
+      "scope": "Proposta somente: triagem documental contextual de F04-L17, ordinais 2586–2825, 13 segmentos históricos não localizados; recuperar evidências A/B/C, até 240 posições; sem F05 ou resolução automática.",
+      "historicalBatch": "F04-L17",
+      "firstOrdinal": 2586,
+      "lastOrdinal": 2825,
+      "expectedHistoricalExceptions": 13,
+      "remainingContextualTriageSegments": 57,
+      "remainingContextualTriageRecordsDerived": 52,
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -6028,6 +6079,55 @@
         "triagedRecords": 285,
         "notYetContextuallyTriagedSegments": 61,
         "notYetContextuallyTriagedRecords": 56,
+        "exceptionsCleared": 0,
+        "globalCertification": false,
+        "scope": "Triagem contextual separada das métricas originais; registros restantes por diferença do total herdado, não censo independente."
+      }
+    },
+    "contextualTriageL49": {
+      "cycle": "F04-L49",
+      "status": "CONCLUIDA_COM_PENDENCIAS",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L49_20261213.json",
+      "checkpointBlob": "9e3282aa62f756858616c2121621b1a924fffd74",
+      "evidence": [
+        "docs/BDAG_F04_L49_EVIDENCIAS_20261213.json"
+      ],
+      "evidenceBlobs": [
+        "802d9f52ff29ec7cefd17bed2af7bebbe1001f6c"
+      ],
+      "signature": "974c619c",
+      "deltaByUnit": {
+        "positionsTriaged": 4,
+        "segmentsTriaged": 4,
+        "historicalBatch": "F04-L16",
+        "historicalOrdinalRange": [
+          2346,
+          2585
+        ],
+        "firstAffectedOrdinal": 2444,
+        "lastAffectedOrdinal": 2531,
+        "firstAffectedLine": 31087,
+        "lastAffectedLine": 31734,
+        "contextCategories": {
+          "DIACRITIC_VARIANT": 2,
+          "PROPER_NAME_TRANSLATED": 1,
+          "SEGMENTATION_REORDERING": 1
+        },
+        "originalLiteralAbsencesRetained": 4,
+        "exceptionsCleared": 0,
+        "newDocumentaryPositions": 0,
+        "newCompleteModules": 0,
+        "articlesAdded": 0,
+        "atomicAuditsCompleted": 0
+      },
+      "contextualTriage": {
+        "status": "EM_EXECUCAO_COM_PENDENCIAS",
+        "totalHistoricalExceptions": 561,
+        "totalHistoricalAffectedRecords": 341,
+        "triagedSegments": 504,
+        "triagedRecords": 289,
+        "notYetContextuallyTriagedSegments": 57,
+        "notYetContextuallyTriagedRecords": 52,
         "exceptionsCleared": 0,
         "globalCertification": false,
         "scope": "Triagem contextual separada das métricas originais; registros restantes por diferença do total herdado, não censo independente."
