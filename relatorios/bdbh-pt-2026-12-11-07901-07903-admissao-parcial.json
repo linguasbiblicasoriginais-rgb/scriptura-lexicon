@@ -1,0 +1,42 @@
+{
+  "module": "080",
+  "range": [
+    7901,
+    7903
+  ],
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "admitted_ordinals": [
+    7901,
+    7902,
+    7903
+  ],
+  "held": [],
+  "census_blob": "4e71cd67a21827ebce54d0944c8dc69d4c5072ad",
+  "overlay_blob": "bb683569cec82c9b526bbe4e2cb8b79f7d4c3767",
+  "regression": {
+    "method": "Execução JavaScript real: fonte + formatador protegido + overlay candidato, janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "changedOrdinals": [
+      7901,
+      7902,
+      7903
+    ],
+    "rowChanged": [
+      7901,
+      7902,
+      7903
+    ],
+    "unchanged": 97,
+    "sourceRecordsIdentical": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "anchors": 5,
+    "tags": 54,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "matchedTargets": true
+  },
+  "notes": "3 traduções colacionadas com fonte integral e 5 ocorrências UXLC; nenhum impedimento novo. A primeira execução do controle de links contou incorretamente o atributo de proveniência data-bdbh-source-href; corrigido o padrão para href real e repetida a regressão, sem alteração do formatador. Fac-símile, DOM e auditoria atômica não certificados. Demais 17 rascunhos aguardam revisão e censo."
+}

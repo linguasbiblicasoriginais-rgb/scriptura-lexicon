@@ -1,0 +1,78 @@
+{
+  "module": "080",
+  "range": [
+    7912,
+    7914
+  ],
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "census_blob": "a590e16459fe9787436de5b19fbef65cefa02d6f",
+  "admitted_ordinals": [
+    7912,
+    7913,
+    7914
+  ],
+  "revisions": {
+    "7912": [
+      [
+        "fugitivos dentre eles",
+        "os fugitivos dentre eles"
+      ],
+      [
+        "(cf. [",
+        "(cf. ["
+      ],
+      [
+        "ser livrado",
+        "ser libertado"
+      ],
+      [
+        "da Assíria, sob a fig. de leão, levando a presa",
+        "da Assíria, sob a figura do leão que arrebata a presa"
+      ]
+    ],
+    "7913": [],
+    "7914": []
+  },
+  "overlay_blob": "73929a9958a0deac750a31400019460f0e19b915",
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "changedOrdinals": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906,
+      7908,
+      7910,
+      7911,
+      7912,
+      7913,
+      7914
+    ],
+    "rowChanged": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906,
+      7908,
+      7910,
+      7911,
+      7912,
+      7913,
+      7914
+    ],
+    "unchanged": 89,
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "anchors": 55,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "notes": "15 colações bíblicas contextuais, 3 remissões lexicais verificadas na fonte. Sem fac-símile, DOM ou auditoria atômica. As formas de particípio com grafia variante no UXLC foram contextualizadas, sem emendar o original."
+}

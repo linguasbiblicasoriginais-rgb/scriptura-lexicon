@@ -1,0 +1,112 @@
+{
+  "module": "080",
+  "ordinal": 7957,
+  "occurrences": [
+    198,
+    205
+  ],
+  "editorial_base": "489ca79f009ac01330e7c948edfd0cf95e8d2cc0",
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "records": [
+    {
+      "occurrence": 198,
+      "ref": "BDB, מְגַמָּה",
+      "label": "מְגַמָּה",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 1873,
+      "target_blob": "7783537b7319b487339c28fe0d3233df54b57c3a",
+      "note": "מְגַמָּה, Hc 1.9, מְגַמַּת פְּנֵיהֶם קָדִימָה; sentido incerto e hipótese de corrupção textual preservados."
+    },
+    {
+      "occurrence": 199,
+      "ref": "BDB, מוּל²",
+      "label": "מוּל",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_DIVERGENTE",
+      "target_ordinal": 5158,
+      "target_blob": "03809aa119955cb11e63312ba9a4c74600e3e893",
+      "expected_ordinal": 5157,
+      "expected_blob": "03809aa119955cb11e63312ba9a4c74600e3e893",
+      "note": "II. מוּל circuncidar não corresponde ao rótulo I. מוּל, substantivo/preposição frente, diante; 2Sm 11.15 e Êx 28.27."
+    },
+    {
+      "occurrence": 200,
+      "ref": "BDB, מַשֹּא",
+      "label": "מַשּׂא",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 6540,
+      "target_blob": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+      "note": "מַשֹּא, construto מ׳ פָנִים, 2Cr 19.7, parcialidade."
+    },
+    {
+      "occurrence": 201,
+      "ref": "BDB, נָבַט",
+      "label": "נָבַט",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 6037,
+      "target_blob": "f09d35123f0de275313c5b0872071ea056c24f75",
+      "note": "נָבַט Hiph. 3, sujeito divino, olhar/considerar; Lm 4.16, Sl 84.10."
+    },
+    {
+      "occurrence": 202,
+      "ref": "BDB, נָגַד",
+      "label": "נֶגֶד",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_DIVERGENTE",
+      "target_ordinal": 6058,
+      "target_blob": "f09d35123f0de275313c5b0872071ea056c24f75",
+      "expected_ordinal": 6059,
+      "expected_blob": "f09d35123f0de275313c5b0872071ea056c24f75",
+      "note": "נָגַד, verbo declarar, não é נֶ֫גֶד, acepções 1 e 2c; Os 7.2 נֶגֶד פָּנַי הָיוּ e 1Sm 26.20 מנ׳ פני י׳."
+    },
+    {
+      "occurrence": 203,
+      "ref": "BDB, נָכַר",
+      "label": "נָכַר",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 6328,
+      "target_blob": "2e10cf6f831ea0e667ff8bfc1abeda2bab8a1a4e",
+      "note": "נָכַר Hiph. 1, הִכִּיר פָּנִים, parcialidade; Dt 1.17; 16.19; Pv 24.23; 28.21."
+    },
+    {
+      "occurrence": 204,
+      "ref": "BDB, נָפַל",
+      "label": "נָפַל",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 6431,
+      "target_blob": "1c62b5f6ed75fc5613309c92296f78bb3d9b8ca5",
+      "note": "נָפַל Qal 3b prostrar-se, Js 5.14; 7.6; Hiph. 5 fazer cair o semblante, Jr 3.12, cf. Jó 29.24."
+    },
+    {
+      "occurrence": 205,
+      "ref": "BDB, נָשָׂא",
+      "label": "נָשָׂא",
+      "kind": "lexical",
+      "ordinal": 7957,
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "target_ordinal": 6533,
+      "target_blob": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
+      "note": "נָשָׂא Qal 1b(3), levantar o próprio rosto ou o de outrem, Nm 6.26 e Gn 19.21."
+    }
+  ],
+  "counts": {
+    "biblical_recovered": 0,
+    "biblical_compatible": 0,
+    "biblical_divergent": 0,
+    "lexical_compatible": 6,
+    "lexical_divergent": 2
+  },
+  "limits": "Colação parcial das remissões lexicais da acepção I.7. Sem tradução integral, decisão final ou teste funcional; tabela de correções preservada."
+}

@@ -1,0 +1,79 @@
+{
+  "module": "080",
+  "range": [
+    7979,
+    7980
+  ],
+  "editorial_base": "0793debf70dd3ea628aac34398aabd99066b43c5",
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "records": [
+    {
+      "occurrence": 1,
+      "ref": "I Kings 5:4",
+      "label": "1 K 5:4",
+      "kind": "biblical",
+      "ordinal": 7979,
+      "path": "scriptures/texts/uxlc-1-kings-5.js",
+      "blob": "388c89759003c4993a6a155f2ec364deb3a6e983",
+      "verseText": "כִּי־ה֞וּא רֹדֶ֣ה ׀ בְּכָל־עֵ֣בֶר הַנָּהָ֗ר מִתִּפְסַח֙ וְעַד־עַזָּ֔ה בְּכָל־מַלְכֵ֖י עֵ֣בֶר הַנָּהָ֑ר וְשָׁל֗וֹם הָ֥יָה ל֛וֹ מִכָּל־עֲבָרָ֖יו מִסָּבִֽיב׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מִתִּפְסַח וְעַד־עַזָּה, limite do domínio de Salomão."
+    },
+    {
+      "occurrence": 1,
+      "ref": "I Kings 18:21",
+      "label": "1 K 18:21",
+      "kind": "biblical",
+      "ordinal": 7980,
+      "path": "scriptures/texts/uxlc-1-kings-18.js",
+      "blob": "b2aa67ec5cb28512da7367e663c421aa7d7abf4b",
+      "verseText": "וַיִּגַּ֨שׁ אֵלִיָּ֜הוּ אֶל־כָּל־הָעָ֗ם וַיֹּ֙אמֶר֙ עַד־מָתַ֞י אַתֶּ֣ם פֹּסְחִים֮ עַל־שְׁתֵּ֣י הַסְּעִפִּים֒ אִם־יְהוָ֤ה הָֽאֱלֹהִים֙ לְכ֣וּ אַחֲרָ֔יו וְאִם־הַבַּ֖עַל לְכ֣וּ אַחֲרָ֑יו וְלֹֽא־עָנ֥וּ הָעָ֛ם אֹת֖וֹ דָּבָֽר׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים, expressão figurada."
+    },
+    {
+      "occurrence": 2,
+      "ref": "BDB, סְעִפָּה",
+      "label": "סְעִפָּה",
+      "kind": "lexical",
+      "ordinal": 7980,
+      "target_ordinal": 6827,
+      "target_module": "069",
+      "target_blob": "546a07bd77a8e9a6a63f0c39c239f9ae825a2561",
+      "target_ref": "BDB, סְעִפָּה",
+      "status": "REMISSAO_LEXICAL_COMPATIVEL",
+      "note": "Remissão à entrada סְעִפָּה; a entrada explica a expressão de 1Rs 18.21."
+    },
+    {
+      "occurrence": 3,
+      "ref": "II Samuel 4:4",
+      "label": "2 S 4:4",
+      "kind": "biblical",
+      "ordinal": 7980,
+      "path": "scriptures/texts/uxlc-2-samuel-4.js",
+      "blob": "a69f0e3b02404f6b9b53250f0ac26c4851b438cf",
+      "verseText": "וְלִיהֽוֹנָתָן֙ בֶּן־שָׁא֔וּל בֵּ֖ן נְכֵ֣ה רַגְלָ֑יִם בֶּן־חָמֵ֣שׁ שָׁנִ֣ים הָיָ֡ה בְּבֹ֣א שְׁמֻעַת֩ שָׁא֨וּל וִיהֽוֹנָתָ֜ן מִֽיִּזְרְעֶ֗אל וַתִּשָּׂאֵ֤הוּ אֹֽמַנְתּוֹ֙ וַתָּנֹ֔ס וַיְהִ֞י בְּחָפְזָ֥הּ לָנ֛וּס וַיִּפֹּ֥ל וַיִּפָּסֵ֖חַ וּשְׁמ֥וֹ מְפִיבֹֽשֶׁת׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וַיִּפֹּל וַיִּפָּסֵחַ, queda e condição de coxo."
+    },
+    {
+      "occurrence": 4,
+      "ref": "I Kings 18:26",
+      "label": "1 K 18:26",
+      "kind": "biblical",
+      "ordinal": 7980,
+      "path": "scriptures/texts/uxlc-1-kings-18.js",
+      "blob": "b2aa67ec5cb28512da7367e663c421aa7d7abf4b",
+      "verseText": "וַ֠יִּקְחוּ אֶת־הַפָּ֨ר אֲשֶׁר־נָתַ֣ן לָהֶם֮ וַֽיַּעֲשׂוּ֒ וַיִּקְרְא֣וּ בְשֵׁם־הַ֠בַּעַל מֵהַבֹּ֨קֶר וְעַד־הַצָּהֳרַ֤יִם לֵאמֹר֙ הַבַּ֣עַל עֲנֵ֔נוּ וְאֵ֥ין ק֖וֹל וְאֵ֣ין עֹנֶ֑ה וַֽיְפַסְּח֔וּ עַל־הַמִּזְבֵּ֖חַ אֲשֶׁ֥ר עָשָֽׂה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וַיְפַסְּחוּ עַל־הַמִּזְבֵּחַ, movimento ritual junto ao altar; conjectura alternativa expressa pelo autor."
+    }
+  ],
+  "counts": {
+    "biblical": 4,
+    "compatible": 4,
+    "divergent": 0,
+    "lexical": 1,
+    "lexical_compatible": 1
+  }
+}

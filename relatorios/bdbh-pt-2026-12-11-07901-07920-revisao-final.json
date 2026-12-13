@@ -1,0 +1,155 @@
+{
+  "module": "080",
+  "range": [
+    7901,
+    7920
+  ],
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "census_blob": "7df176d586e5e92f27898aecf36528feb60f5fcf",
+  "admitted_ordinals": [
+    7901,
+    7902,
+    7903,
+    7905,
+    7906,
+    7908,
+    7910,
+    7911,
+    7912,
+    7913,
+    7914,
+    7915,
+    7917,
+    7918,
+    7919,
+    7920
+  ],
+  "held": [
+    7904,
+    7907,
+    7909,
+    7916
+  ],
+  "last_decisions": {
+    "admitted": [
+      7915,
+      7917,
+      7918,
+      7919,
+      7920
+    ],
+    "held": [
+      7916
+    ],
+    "hold_reasons": {
+      "7916": "Ob 1.14: פְּלְיטָיו na fonte contra פְּלִיטָיו no UXLC, divergência vocálica explícita, sem conjectura indicada. Rascunho preservado."
+    }
+  },
+  "revisions": {
+    "7915": [
+      [
+        "si vera l., propõe Inf. do precedente",
+        "se a leitura for correta, propõe-se Inf. do precedente"
+      ],
+      [
+        "(dub., v. Comm.)",
+        "(duv., v. comentários)"
+      ],
+      [
+        "<em>por</em> (sua) <em>iniquidade pesar</em> para eles (retribuição)",
+        "<em>por</em> (sua) <em>iniquidade pesar</em> para eles (a retribuição)"
+      ]
+    ],
+    "7917": [],
+    "7918": [
+      [
+        "n.f. escape (",
+        "n.f. fuga ("
+      ],
+      [
+        "escape, livramento",
+        "fuga, livramento"
+      ],
+      [
+        "de vegetação (dos gafanhotos)",
+        "de vegetação (que escapou dos gafanhotos)"
+      ],
+      [
+        "daqueles <em>que</em> de Judá <em>escaparam</em> do assírio",
+        "<em>daqueles</em> de Judá que <em>escaparam</em> dos assírios"
+      ],
+      [
+        "da Bab.",
+        "da Babilônia"
+      ],
+      [
+        "após o <span dir=\"rtl\">י׳</span> juízo futuro de",
+        "após o juízo futuro de <span dir=\"rtl\">י׳</span>"
+      ]
+    ],
+    "7919": [],
+    "7920": []
+  },
+  "overlay_blob": "3e12ea77e6f6ad9ef636036f4595d5c855d2c3eb",
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "changedOrdinals": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906,
+      7908,
+      7910,
+      7911,
+      7912,
+      7913,
+      7914,
+      7915,
+      7917,
+      7918,
+      7919,
+      7920
+    ],
+    "rowChanged": [
+      7901,
+      7902,
+      7903,
+      7905,
+      7906,
+      7908,
+      7910,
+      7911,
+      7912,
+      7913,
+      7914,
+      7915,
+      7917,
+      7918,
+      7919,
+      7920
+    ],
+    "unchanged": 84,
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "anchors": 97,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "census_counts": {
+    "biblical_total": 165,
+    "recovered": 165,
+    "awaiting_recovery": 0,
+    "awaiting_collation": 0,
+    "lexical_pending": 0,
+    "compatible": 159,
+    "divergent": 6,
+    "lexical_compatible": 4
+  },
+  "notes": "Sublote percorrido integralmente: 16 admissões e 4 retenções. 165 ocorrências bíblicas e 4 remissões lexicais colacionadas; sem fac-símile, DOM ou auditoria atômica."
+}
