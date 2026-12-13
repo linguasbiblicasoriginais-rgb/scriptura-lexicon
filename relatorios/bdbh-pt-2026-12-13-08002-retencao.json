@@ -1,0 +1,81 @@
+{
+  "module": "081",
+  "ordinal": 8002,
+  "headword": "פַּ֫עַם",
+  "editorial_base": "0665ec588510a511af089d0abfbaaaa23def2a7e",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "decision": "RETIDO",
+  "reason": "Âncora 2: Jz 16:23 não contém פעם; Jz 16:28 contém הַפַּעַם הַזֶּה, candidato coerente com a nota de masculino e citado na âncora 68. Sem autorização de alteração da tabela ou da fonte.",
+  "census": {
+    "groups": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-01.json",
+        "blob": "1a8a3bd870c9095505c0478ddcdfe18e96c3dbb5",
+        "occurrences": [
+          1,
+          20
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-02.json",
+        "blob": "ab8eff0b452c3c4d7243a1993c1dd1b7eb1ecbd5",
+        "occurrences": [
+          21,
+          35
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-03.json",
+        "blob": "aef5c5a5bcad743afedcfd5bd88315ec8e3b6a45",
+        "occurrences": [
+          36,
+          45
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-04.json",
+        "blob": "b350cadf7fa8285d487255e7c9f3ba2c8ff9fa96",
+        "occurrences": [
+          46,
+          55
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-05.json",
+        "blob": "3d67eefb7fd1eac2941c7b15345c8b3f11c6edec",
+        "occurrences": [
+          56,
+          66
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-06.json",
+        "blob": "76239b69e3d386399089ce8bbb164e82a3140572",
+        "occurrences": [
+          67,
+          77
+        ]
+      }
+    ],
+    "biblical": 77,
+    "compatible": 76,
+    "divergent": 1,
+    "lexical": 0,
+    "divergent_occurrences": [
+      2
+    ]
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-13-08002-rascunho-retido.json",
+    "blob": "98d61d529eceece84b0cd0263c77c7f7a2b6fc2b"
+  },
+  "checks": {
+    "tags": 323,
+    "protected_blocks": 121,
+    "anchors": 77,
+    "identical_tags": true,
+    "identical_protected_blocks": true
+  },
+  "overlay_preserved": "ceb83ff8093cfd74c7ee3921fd02d470f0133add",
+  "limits": "Sem admissão, sem alteração do overlay, DOM e fac-símile não certificados."
+}

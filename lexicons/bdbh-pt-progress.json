@@ -44,12 +44,12 @@
   "editorially_collated": 7435,
   "validated_statically": 7435,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "289f22ad3022b8e2372706d6640398888809646a",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-06.json",
+  "last_round_parent_head": "0665ec588510a511af089d0abfbaaaa23def2a7e",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08002-retencao.json",
   "last_completed_ordinal": 8001,
   "last_completed_ref": "BDB, פָּעַם",
   "last_round_translated_count": 1,
-  "last_round_verified_scope": "8002: âncoras 1–77 colacionadas, 76 compatíveis, 1 divergente; revisão final e decisão pendentes.",
+  "last_round_verified_scope": "8002: 77/77 colacionadas, 76 compatíveis e uma divergente; tradução integral preservada, retenção formal.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8002,
+  "next_actionable_ordinal": 8003,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4554,6 +4554,14 @@
       "reason": "Âncora 2: Hb 1.1 não contém o lema; candidato Hb 1.5 confirmado. Âncora 25: 1Cr 11.32 não contém o lema; candidato 1Cr 11.22, paralelo de 2Sm 23.20, confirmado. Sem emenda autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-12-13-07995-08000-revisao-final.json",
       "draft": "relatorios/bdbh-pt-2026-12-13-07995-08000-rascunhos.json"
+    },
+    {
+      "ordinal": 8002,
+      "ref": "BDB, פַּ֫עַם",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Âncora 2: Jz 16:23 não contém פעם; Jz 16:28 contém הַפַּעַם הַזֶּה, candidato coerente com a nota de masculino e citado na âncora 68. Sem autorização de alteração da tabela ou da fonte.",
+      "evidence": "relatorios/bdbh-pt-2026-12-13-08002-retencao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-13-08002-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4564,7 +4572,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7434
   },
-  "next_actionable_ref": "BDB, פַּ֫עַם",
+  "next_actionable_ref": "BDB, פַּעֲמֹן",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -16723,13 +16731,15 @@
     "status": "PARCIAL_SUBLOTE_01",
     "identified": 100,
     "admitted": 1,
-    "held": 0,
-    "pending_decisions": 99,
+    "held": 1,
+    "pending_decisions": 98,
     "admitted_ordinals": [
       8001
     ],
-    "held_ordinals": [],
-    "next_actionable_ordinal": 8002,
+    "held_ordinals": [
+      8002
+    ],
+    "next_actionable_ordinal": 8003,
     "biblical": {
       "total": 957,
       "recovered": 82,
@@ -16755,9 +16765,10 @@
       "admitted_ordinals": [
         8001
       ],
-      "held": [],
+      "held": [
+        8002
+      ],
       "pending_ordinals": [
-        8002,
         8003,
         8004,
         8005,
@@ -16879,8 +16890,17 @@
         "biblical_compatible": 11,
         "biblical_divergent": 0,
         "status": "COLACAO_CONCLUIDA"
+      },
+      "retention_8002": {
+        "ordinal": 8002,
+        "decision": "RETIDO",
+        "draft": "relatorios/bdbh-pt-2026-12-13-08002-rascunho-retido.json",
+        "draft_blob": "98d61d529eceece84b0cd0263c77c7f7a2b6fc2b",
+        "report": "relatorios/bdbh-pt-2026-12-13-08002-retencao.json",
+        "report_blob": "9a69d9a64a515a91a7b772ea9a7e973a15f47545"
       }
     },
-    "limits": "NÃO TESTADO: DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 99 decisões. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo."
+    "limits": "NÃO TESTADO: DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 99 decisões. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo.",
+    "last_processed_ordinal": 8002
   }
 }
