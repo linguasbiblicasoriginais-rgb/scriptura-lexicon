@@ -34,12 +34,12 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "7434 traduções editoriais e integradas; 7353 confirmadas em produção. Módulo 080 integrado, aguardando READY e alias independente.",
+  "unintegrated": false,
+  "publication_note": "7434 traduções editoriais e confirmadas em produção (67.49%). Módulo 080 integrado e certificado Vercel com retenções documentadas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_080_INTEGRADO_AGUARDANDO_CERTIFICACAO_VERCEL",
+  "last_round_status": "MODULO_080_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
   "registered_translation_records": 7434,
   "editorially_collated": 7434,
   "validated_statically": 7434,
@@ -4557,12 +4557,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "78ada17de7d11f98d70bfc50d917c65def063797",
-    "integrated_sha": "a15e8414ffbf0bb31bf02eb59a7974304a8de7e0",
-    "pr": 647,
-    "deployment": "dpl_2gp9ErsPhMoyG3iQPaVFoDU2GvMq",
+    "editorial_sha": "62f6f8ea615a37a1f09adfc62abd262e13ebfc06",
+    "integrated_sha": "6e3070fa3fb22ac827a29be7f82573214d766d84",
+    "pr": 648,
+    "deployment": "dpl_2TfQTfWgL7GMLehbyjpnan9ZwgXp",
     "deployment_state": "READY",
-    "registered_translation_records": 7353
+    "registered_translation_records": 7434
   },
   "next_actionable_ref": "BDB, פָּעַם",
   "resolved_deferred_ordinals": [
@@ -4676,7 +4676,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-13-integracao-080.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-13-certificacao-vercel-080.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -13809,7 +13809,7 @@
     ],
     "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
     "parent_head": "489ca79f009ac01330e7c948edfd0cf95e8d2cc0",
-    "status": "MODULO_080_INTEGRADO_AGUARDANDO_CERTIFICACAO_VERCEL",
+    "status": "MODULO_080_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
     "identified": 100,
     "drafts_preliminary": 100,
     "admitted": 81,
@@ -13832,7 +13832,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "81 admissões, 19 retenções, 100 decisões, zero referências pendentes. Integração seletiva confirmada; certificação Vercel pendente. DOM, fac-símile e auditoria atômica não certificados.",
+    "limits": "81 admissões, 19 retenções, 100 decisões, zero referências pendentes; integração seletiva e Vercel certificados. DOM, fac-símile e auditoria atômica não certificados; histórico 3640/3826 preservado.",
     "first_sublot": {
       "range": [
         7901,
@@ -16703,10 +16703,13 @@
       "manifest_refs": 2409,
       "selected_files": 141,
       "deployment": "dpl_2TfQTfWgL7GMLehbyjpnan9ZwgXp",
-      "deployment_state": "BUILDING",
+      "deployment_state": "READY",
       "report": "relatorios/bdbh-pt-2026-12-13-integracao-080.md",
       "report_blob": "6ffb7c3afe600e114c4535a6fcfa9542caba11b9",
-      "target": "production"
+      "target": "production",
+      "alias": "scriptura-lexicon.vercel.app",
+      "aliasError": null,
+      "certification_report": "relatorios/bdbh-pt-2026-12-13-certificacao-vercel-080.md"
     }
   }
 }
