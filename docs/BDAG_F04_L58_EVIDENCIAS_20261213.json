@@ -1,0 +1,59 @@
+{
+  "schema": "BDAG_F04_L58_CONTEXTUAL_TRIAGE_v1",
+  "cycle": "F04-L58",
+  "baseHead": "934de874c991010d69e9051638da9fbbf6635e78",
+  "priorEvidence": [
+    "62cd3ef217326dd6ff60ba3b5041ad3d06a5babb",
+    "539403f5d0d45924148bc1ec7c14476a392001b4",
+    "743032cfd184dceeb84dd39603805ee53aeecea7"
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "sourceIndexSignature": "457e94a9",
+  "sourceIndexSignatureAlgorithm": "FNV-1a UTF-16 JSON ordered [ordinal,line,index,form] matched against independently computed Python BS4 indexed source.",
+  "method": "Python BS4 indexed c72, exact ordinal/line/index and text; manual bibliographic contextual comparison; JS row/card position and ID, text with tags removed and whitespace collapsed, literal/NFC. Original historical status NOT_LOCATED_LITERAL preserved (not conflated with NOT_LOCATED). Module provenance verified against historical and current trees and identical path content; historical reported SHA returned 404 and remains an open documentary discrepancy. No definitive closure.",
+  "records": [
+    {
+      "ordinal": 5672,
+      "line": 58816,
+      "id": "entry-bdag-0273-07",
+      "path": "lexicons/bdag-part-0273.js",
+      "blob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "card": 7,
+      "index": 1,
+      "form": "θηρίον ὅμοιον παρδάλει",
+      "priorEvidence": "743032cfd184dceeb84dd39603805ee53aeecea7",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "sourceMarkerVerified": true,
+      "contextCategory": "SEGMENTATION_REORDERING",
+      "contextAssessment": "Na fonte, o qualificativo inglês «apocalyptic» antecede o segmento c72 θηρίον ὅμοιον παρδάλει; o cartão desloca sua tradução «apocalíptico:» para depois de θηρίον, intercalando-a antes de ὅμοιον παρδάλει. Os três vocábulos gregos permanecem na ordem original, com glosa «semelhante a um leopardo». O contexto de Rv 13:2, Da 7:6, DELG e M-M e as referências bibliográficas precedentes permanecem reconhecíveis. A descontinuidade explica a ausência literal e NFC; não demonstra omissão lexical do segmento nem equivale a colação integral.",
+      "historicalAbsenceRetained": true,
+      "closure": false,
+      "cardLiteralNow": false,
+      "cardNfcNow": false,
+      "originalException": {
+        "index": 1,
+        "form": "θηρίον ὅμοιον παρδάλει",
+        "status": "NOT_LOCATED_LITERAL"
+      },
+      "originalDiagnostic": "Segmento θηρίον ὅμοιον παρδάλει descontinuado pela interpolação portuguesa 'apocalíptico:' entre θηρίον e ὅμοιον; ambas as partes presentes. Não é prova de omissão lexical. Pendente de cotejo A–J.",
+      "rowCardPositionVerified": true,
+      "sourceLemma": "πάρδαλις, εως, ἡ",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "provenanceDiscrepancy": {
+        "status": "HISTORICAL_BLOB_REFERENCE_DISCREPANCY_OPEN",
+        "path": "lexicons/bdag-part-0273.js",
+        "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+        "reportedBlobAccess": "HTTP 404 NOT_FOUND; not recovered",
+        "verifiedHistoricalTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+        "verifiedCurrentTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+        "historicalBaseHead": "77ad18467eb7a22dbeefdb402fbf490779bf7c4c",
+        "historicalBaseTree": "ed1e2864e1bf1bbd3d09c2e376ef8798c8d723e0",
+        "currentBaseHead": "934de874c991010d69e9051638da9fbbf6635e78",
+        "currentBaseTree": "e29d80b6575ef531e60947eb3343088c34a28548",
+        "reportedReferencesInL29C": 20,
+        "historicalAndCurrentPathContentIdentical": true,
+        "scope": "Triagem individual apenas de 5672; não recotejados os outros 19 registros. Identidade pelo caminho no commit-base de L29 e árvore REST, não pelo SHA divergente. Preservado o apontamento original; divergência documental permanece aberta para revisão posterior, sem inferir causa."
+      }
+    }
+  ]
+}
