@@ -1,0 +1,45 @@
+{
+  "module": "080",
+  "ordinal": 7968,
+  "headword": "פִּנָּה",
+  "editorial_base": "1d06f03e0a6b4768f612a029065ae82b4a7fd15e",
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "decision": "RETIDO",
+  "reason": "Âncoras 3 e 20: Jó 38.9 não contém פִּנָּה; Jó 38.6 contém אֶבֶן פִּנָּתָהּ. Âncora 16: Pv 7.12 esquina da rua, não do terraço. Âncoras 10 e 28: leituras alternativas expressamente documentadas em 1Rs 7.30 e 2Cr 25.23, preservadas. Sem emenda autorizada.",
+  "census": {
+    "groups": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-13-080-07968-censo-grupo-01.json",
+        "blob": "648ed9c1c5e273e7b6e923191c0e6bd0f7d83f7c"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-13-080-07968-censo-grupo-02.json",
+        "blob": "685b37db46d4a83519a30cc63de2b974ad5fa9cc"
+      }
+    ],
+    "biblical": 35,
+    "compatible": 30,
+    "divergent": 5,
+    "lexical": 1,
+    "lexical_compatible": 1,
+    "divergent_occurrences": [
+      3,
+      10,
+      16,
+      20,
+      28
+    ]
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-13-07968-rascunho-retido.json",
+    "blob": "d50f18f133d8f99595b758b7fda1741f73a1da99"
+  },
+  "checks": {
+    "segments": 39,
+    "protectedTokens": 77,
+    "anchors": 36,
+    "identical": true
+  },
+  "overlay_preserved": "8fe2cc81d34edd8aaae988f0b6cf75b5ca5b161f",
+  "limits": "Sem admissão. Sem teste de navegador, sem inspeção visual do impresso; sem nova execução de overlay porque não foi alterado."
+}
