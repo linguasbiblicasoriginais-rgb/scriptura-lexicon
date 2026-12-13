@@ -1,0 +1,903 @@
+{
+  "module": "080",
+  "ordinal": 7957,
+  "ref": "BDB, פָּנֶה",
+  "editorial_base": "68a617c889972035689b54ce14051d88ab56bc2b",
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "decision": "RETIDO",
+  "reason": "23 divergências bíblicas e 14 lexicais documentadas nos 47 grupos; destinos e formas divergentes preservados, sem emenda autorizada. Rascunho integral retido, não admitido no overlay.",
+  "draft": "relatorios/bdbh-pt-2026-12-13-07957-rascunho-retido.json",
+  "draft_blob": "f7a3abd6109afbfed119dbab5806c8ca91d08174",
+  "checks": {
+    "source_reassembled_exactly": true,
+    "protected_sequence_exact": true,
+    "anchors": 779,
+    "translated_segments": 736,
+    "protected_tokens": 1739,
+    "source_chars": 73009,
+    "translation_chars": 73932,
+    "applied": [
+      [
+        "(por influência de <span dir=\"rtl\">י׳</span>, Ges",
+        "(por influência de <span dir=\"rtl\">י׳</span> interposto, Ges"
+      ],
+      [
+        "do comparecimento de todos os varões nas três <span",
+        "do comparecimento de todos os varões nas três festas anuais <span"
+      ],
+      [
+        "<strong>f. face</strong>",
+        "<strong>fem. face</strong>"
+      ]
+    ]
+  },
+  "census": {
+    "total": 779,
+    "biblical": 716,
+    "biblical_compatible": 693,
+    "biblical_divergent": 23,
+    "lexical": 63,
+    "lexical_compatible": 49,
+    "lexical_divergent": 14,
+    "groups": [
+      {
+        "group": "census_7957_group_01",
+        "occurrences": [
+          1,
+          30
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-01.json",
+        "census_blob": "55e087ec3bffbfa07b6cc4548929f9058aa85fbf",
+        "biblical": 29,
+        "lexical": 1,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_02",
+        "occurrences": [
+          31,
+          60
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-02.json",
+        "census_blob": "9dd1d3c3c7ec655c83164aa46529950ed9eb4329",
+        "biblical": 30,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_03",
+        "occurrences": [
+          61,
+          90
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-03.json",
+        "census_blob": "626a8e26451acbf5810e6ef9831840340c065a80",
+        "biblical": 27,
+        "lexical": 3,
+        "lexical_compatible": 1,
+        "lexical_divergent": 2,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_04",
+        "occurrences": [
+          91,
+          120
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-04.json",
+        "census_blob": "81ec732333e01752ecc8a16fdd92a62ab8a0582f",
+        "biblical": 30,
+        "biblical_compatible": 28,
+        "biblical_divergent": 2,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_05",
+        "occurrences": [
+          121,
+          150
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-05.json",
+        "census_blob": "3934c2436ace408d44ccaf5bb17d01c276a619ce",
+        "biblical": 29,
+        "biblical_compatible": 29,
+        "biblical_divergent": 0,
+        "lexical": 1,
+        "lexical_compatible": 1,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_06",
+        "occurrences": [
+          151,
+          175
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-06.json",
+        "census_blob": "bdc3f02a082256372add30a2c55a243ca528efa3",
+        "biblical": 23,
+        "biblical_compatible": 23,
+        "biblical_divergent": 0,
+        "lexical": 2,
+        "lexical_compatible": 1,
+        "lexical_divergent": 1,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_07",
+        "occurrences": [
+          176,
+          190
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-07.json",
+        "census_blob": "9ff8851479e65ebdc49ff0d8a2594d865543e0db",
+        "biblical": 0,
+        "lexical": 15,
+        "lexical_compatible": 11,
+        "lexical_divergent": 4,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_08",
+        "occurrences": [
+          191,
+          197
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-08.json",
+        "census_blob": "e3a4a2ba1670698dda59c0a43ee6cf18b9df206e",
+        "biblical": 0,
+        "lexical": 7,
+        "lexical_compatible": 6,
+        "lexical_divergent": 1,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_09",
+        "occurrences": [
+          198,
+          205
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-09.json",
+        "census_blob": "bb7132124f2bc7dc1c8c5d3f65576f0cf4cb3420",
+        "biblical": 0,
+        "lexical": 8,
+        "lexical_compatible": 6,
+        "lexical_divergent": 2,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_10",
+        "occurrences": [
+          206,
+          221
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-10.json",
+        "census_blob": "176b8ea4c7fa2c59321acbbddc18973fd8e540e2",
+        "biblical": 0,
+        "lexical": 16,
+        "lexical_compatible": 12,
+        "lexical_divergent": 4,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_11",
+        "occurrences": [
+          222,
+          242
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-11.json",
+        "census_blob": "b8df7014f3e95ed67d53a78caa522c01b67beec2",
+        "biblical": 21,
+        "biblical_compatible": 21,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL",
+        "addendum_218": true,
+        "transcription_addendum": {
+          "path": "relatorios/bdbh-pt-2026-12-12-080-adendo-grupo-11-reinvestigacao-03640-03826.json",
+          "blob": "c07a4dd1efe19aefceb7f145d39130a81670b79a",
+          "corrected_occurrences": [
+            234,
+            240,
+            241
+          ],
+          "classification_unchanged": true
+        }
+      },
+      {
+        "group": "census_7957_group_12",
+        "occurrences": [
+          243,
+          252
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-12.json",
+        "census_blob": "054c854adf695ec240828623021594371aadf934",
+        "biblical": 10,
+        "biblical_compatible": 9,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_13",
+        "occurrences": [
+          253,
+          264
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-13.json",
+        "census_blob": "bb1d9bb9a77c61d285747a0ac08e88ea954c1f8c",
+        "biblical": 12,
+        "biblical_compatible": 12,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_14",
+        "occurrences": [
+          265,
+          271
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-14.json",
+        "census_blob": "061472f1842a4cec331152489cc83caef8c8f271",
+        "biblical": 6,
+        "biblical_compatible": 6,
+        "biblical_divergent": 0,
+        "lexical": 1,
+        "lexical_compatible": 1,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_15",
+        "occurrences": [
+          272,
+          280
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-15.json",
+        "census_blob": "9d9ee6558e4e6c975c0bbb0b58546382313c7121",
+        "biblical": 9,
+        "biblical_compatible": 8,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_16",
+        "occurrences": [
+          281,
+          288
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-16.json",
+        "census_blob": "fbb98565d3691ddd9c9908b01a34dbec93df3c28",
+        "biblical": 8,
+        "biblical_compatible": 7,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_17",
+        "occurrences": [
+          289,
+          296
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-17.json",
+        "census_blob": "07402a2002ec863ff3c84dd6dd41e26b0c82e5d5",
+        "biblical": 8,
+        "biblical_compatible": 8,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_18",
+        "occurrences": [
+          297,
+          308
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-18.json",
+        "census_blob": "c66c636505c2bfe2b07e9b103ccfe6a589e89bd5",
+        "biblical": 12,
+        "biblical_compatible": 12,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_19",
+        "occurrences": [
+          309,
+          320
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-19.json",
+        "census_blob": "e70dee4c53a1416673ef8e71dc5d173ddf6c6463",
+        "biblical": 12,
+        "biblical_compatible": 11,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_20",
+        "occurrences": [
+          321,
+          332
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-20.json",
+        "census_blob": "753a1928996718f3d16d0bbaf94995ba7e30ac6d",
+        "biblical": 12,
+        "biblical_compatible": 11,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_21",
+        "occurrences": [
+          333,
+          345
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-21.json",
+        "census_blob": "9dca9f1930aebf5424239e81a79271f0ac550a8a",
+        "biblical": 13,
+        "biblical_compatible": 13,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_22",
+        "occurrences": [
+          346,
+          359
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-22.json",
+        "census_blob": "29bfdc6c6690fb34d885d0d023af1978af7c51f0",
+        "biblical": 13,
+        "biblical_compatible": 11,
+        "biblical_divergent": 2,
+        "lexical": 1,
+        "lexical_compatible": 1,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_23",
+        "occurrences": [
+          360,
+          373
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-23.json",
+        "census_blob": "850bd2bab3abd8b9570d0a16a39d43a653bc3aca",
+        "biblical": 14,
+        "biblical_compatible": 14,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_24",
+        "occurrences": [
+          374,
+          392
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-24.json",
+        "census_blob": "ee926f379313ed047c6c636791530c3b80b06f29",
+        "biblical": 18,
+        "biblical_compatible": 18,
+        "biblical_divergent": 0,
+        "lexical": 1,
+        "lexical_compatible": 1,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_25",
+        "occurrences": [
+          393,
+          409
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-25.json",
+        "census_blob": "0b23e7b3c2af358ccba1ce8dcf5e92c0e5a7a30c",
+        "biblical": 14,
+        "biblical_compatible": 14,
+        "biblical_divergent": 0,
+        "lexical": 3,
+        "lexical_compatible": 3,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_26",
+        "occurrences": [
+          410,
+          423
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-26.json",
+        "census_blob": "63d2473266cb51e391d414c155bdf287c0f587e1",
+        "biblical": 14,
+        "biblical_compatible": 14,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_27",
+        "occurrences": [
+          424,
+          440
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-27.json",
+        "census_blob": "64419f80b1c78d2b55707749370a97bb9adf9ac9",
+        "biblical": 17,
+        "biblical_compatible": 17,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_28",
+        "occurrences": [
+          441,
+          457
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-28.json",
+        "census_blob": "a6d976914eeb49d1533d7e550516d16dd03af4b6",
+        "biblical": 17,
+        "biblical_compatible": 16,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_29",
+        "occurrences": [
+          458,
+          475
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-29.json",
+        "census_blob": "bf4c904bd8b16c8b1118b1e2bf5b981aef60629f",
+        "biblical": 18,
+        "biblical_compatible": 17,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_30",
+        "occurrences": [
+          476,
+          493
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-30.json",
+        "census_blob": "d2bce728f1d0f4e982e56fa380d811b0b5dbf27f",
+        "biblical": 18,
+        "biblical_compatible": 18,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_31",
+        "occurrences": [
+          494,
+          511
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-31.json",
+        "census_blob": "5c709ad85586996c98c41d71e0829ec6fa00f4f5",
+        "biblical": 18,
+        "biblical_compatible": 17,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_32",
+        "occurrences": [
+          512,
+          527
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-32.json",
+        "census_blob": "a0d78d14bc21a323f3c48f44fbf8a951760937c2",
+        "biblical": 16,
+        "biblical_compatible": 15,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_33",
+        "occurrences": [
+          528,
+          543
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-33.json",
+        "census_blob": "dbd89a4b05e0e51dd08a73d8028e8378e30ce6b7",
+        "biblical": 16,
+        "biblical_compatible": 16,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_34",
+        "occurrences": [
+          544,
+          562
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-34.json",
+        "census_blob": "d5c979fac03daef1e3745d1ab35b2eb0ac5a7800",
+        "biblical": 19,
+        "biblical_compatible": 17,
+        "biblical_divergent": 2,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_35",
+        "occurrences": [
+          563,
+          574
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-35.json",
+        "census_blob": "023d6202dfcebd5705ada0177f93eddaa06fbe16",
+        "biblical": 12,
+        "biblical_compatible": 12,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_36",
+        "occurrences": [
+          575,
+          590
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-36.json",
+        "census_blob": "e85555bd8bdae592222bcf97803d1d4f866f945f",
+        "biblical": 15,
+        "biblical_compatible": 15,
+        "biblical_divergent": 0,
+        "lexical": 1,
+        "lexical_compatible": 1,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_37",
+        "occurrences": [
+          591,
+          609
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-37.json",
+        "census_blob": "0f4fc513c2dc9c71e7204943c3c67268ba96b2d9",
+        "biblical": 17,
+        "biblical_compatible": 17,
+        "biblical_divergent": 0,
+        "lexical": 2,
+        "lexical_compatible": 2,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_38",
+        "occurrences": [
+          610,
+          625
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-12-080-07957-censo-grupo-38.json",
+        "census_blob": "7a1d40d5084d2bedccaf6569e5b2b5e32deae4b5",
+        "biblical": 16,
+        "biblical_compatible": 16,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_39",
+        "occurrences": [
+          626,
+          643
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-39.json",
+        "census_blob": "c8ae099df1f94bc2171cd2b65e11d9ed14033abf",
+        "biblical": 18,
+        "biblical_compatible": 18,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_40",
+        "occurrences": [
+          644,
+          660
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-40.json",
+        "census_blob": "b3c14b22c591ae2ca1b8fc8573f10ebbc1c3a0b4",
+        "biblical": 17,
+        "biblical_compatible": 17,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_41",
+        "occurrences": [
+          661,
+          676
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-41.json",
+        "census_blob": "d420ccc288d033985d034138bd2243bda6f83276",
+        "biblical": 15,
+        "biblical_compatible": 14,
+        "biblical_divergent": 1,
+        "lexical": 1,
+        "lexical_compatible": 1,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_42",
+        "occurrences": [
+          677,
+          692
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-42.json",
+        "census_blob": "c9cfb9aea8b564a0996a9b6a05a4c9f42226cfba",
+        "biblical": 16,
+        "biblical_compatible": 13,
+        "biblical_divergent": 3,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_43",
+        "occurrences": [
+          693,
+          710
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-43.json",
+        "census_blob": "68db2d39feec8af8850209f260b7f37fec2bfaef",
+        "biblical": 18,
+        "biblical_compatible": 17,
+        "biblical_divergent": 1,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_44",
+        "occurrences": [
+          711,
+          728
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-44.json",
+        "census_blob": "c9dfdc2ff70d9cd9e1e3540e3b2870e1ee432847",
+        "biblical": 18,
+        "biblical_compatible": 18,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_45",
+        "occurrences": [
+          729,
+          746
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-45.json",
+        "census_blob": "e9fea684d0eedd740fb007ee30268a0f9d0563aa",
+        "biblical": 18,
+        "biblical_compatible": 15,
+        "biblical_divergent": 3,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_46",
+        "occurrences": [
+          747,
+          763
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-46.json",
+        "census_blob": "2f38643611482a9ed673de15e412f5b1c3557711",
+        "biblical": 17,
+        "biblical_compatible": 17,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "group": "census_7957_group_47",
+        "occurrences": [
+          764,
+          779
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07957-censo-grupo-47.json",
+        "census_blob": "b3528d00973bbdce3999bf85e826fef8bc6b6bb0",
+        "biblical": 16,
+        "biblical_compatible": 16,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      }
+    ],
+    "groups_rechecked_against_source_this_pass": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "occurrences_rechecked": 154,
+    "earlier_group_evidence": "Classificações recuperadas dos relatórios publicados; não nova colação contextual integral nesta passagem.",
+    "biblical_divergences": [
+      {
+        "i": 114,
+        "anchor": "<a data-ref=\"I Chronicles 12:8\" href=\"/I_Chronicles.12.8\">1 Ch 12:8</a>"
+      },
+      {
+        "i": 116,
+        "anchor": "<a data-ref=\"Job 41:6\" href=\"/Job.41.6\">Jb 41:6</a>"
+      },
+      {
+        "i": 251,
+        "anchor": "<a data-ref=\"I Samuel 2:27\" href=\"/I_Samuel.2.27\">27</a>"
+      },
+      {
+        "i": 277,
+        "anchor": "<a data-ref=\"Joshua 21:42\" href=\"/Joshua.21.42\">21:42</a>"
+      },
+      {
+        "i": 286,
+        "anchor": "<a data-ref=\"Genesis 18:22\" href=\"/Genesis.18.22\">Gn 18:22</a>"
+      },
+      {
+        "i": 315,
+        "anchor": "<a data-ref=\"Isaiah 47:12\" href=\"/Isaiah.47.12\">Is 47:12</a>"
+      },
+      {
+        "i": 332,
+        "anchor": "<a data-ref=\"Genesis 10:13\" href=\"/Genesis.10.13\">13</a>"
+      },
+      {
+        "i": 356,
+        "anchor": "<a data-ref=\"Deuteronomy 15:12\" href=\"/Deuteronomy.15.12\">12</a>"
+      },
+      {
+        "i": 357,
+        "anchor": "<a data-ref=\"Deuteronomy 15:18\" href=\"/Deuteronomy.15.18\">18</a>"
+      },
+      {
+        "i": 452,
+        "anchor": "<a data-ref=\"I Samuel 30:20\" href=\"/I_Samuel.30.20\">1 S 30:20</a>"
+      },
+      {
+        "i": 462,
+        "anchor": "<a data-ref=\"Micah 1:13\" href=\"/Micah.1.13\">Mi 1:13</a>"
+      },
+      {
+        "i": 508,
+        "anchor": "<a data-ref=\"Genesis 4:6\" href=\"/Genesis.4.6\">Gn 4:6</a>"
+      },
+      {
+        "i": 523,
+        "anchor": "<a data-ref=\"Genesis 23:8\" href=\"/Genesis.23.8\">3</a>"
+      },
+      {
+        "i": 559,
+        "anchor": "<a data-ref=\"II Chronicles 32:12\" href=\"/II_Chronicles.32.12\">2 Ch 32:12</a>"
+      },
+      {
+        "i": 560,
+        "anchor": "<a data-ref=\"II Chronicles 32:23\" href=\"/II_Chronicles.32.23\">23</a>"
+      },
+      {
+        "i": 670,
+        "anchor": "<a data-ref=\"II Samuel 15:23\" href=\"/II_Samuel.15.23\">23</a>"
+      },
+      {
+        "i": 677,
+        "anchor": "<a data-ref=\"Job 1:11\" href=\"/Job.1.11\">Jb 1:11</a>"
+      },
+      {
+        "i": 681,
+        "anchor": "<a data-ref=\"Numbers 3:4\" href=\"/Numbers.3.4\">Nu 3:4</a>"
+      },
+      {
+        "i": 691,
+        "anchor": "<a data-ref=\"Ezekiel 42:8\" href=\"/Ezekiel.42.8\">Ez 42:3</a>"
+      },
+      {
+        "i": 699,
+        "anchor": "<a data-ref=\"Genesis 49:18\" href=\"/Genesis.49.18\">18a</a>"
+      },
+      {
+        "i": 742,
+        "anchor": "<a data-ref=\"I Samuel 11:4\" href=\"/I_Samuel.11.4\">11:4</a>"
+      },
+      {
+        "i": 743,
+        "anchor": "<a data-ref=\"I Samuel 11:8\" href=\"/I_Samuel.11.8\">8</a>"
+      },
+      {
+        "i": 744,
+        "anchor": "<a data-ref=\"I Samuel 11:9\" href=\"/I_Samuel.11.9\">9</a>"
+      }
+    ],
+    "lexical_divergences": [
+      {
+        "i": 77,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, לָחֶם\" dir=\"rtl\" href=\"/BDB,_לָחֶם\">לֶחֶם</a>"
+      },
+      {
+        "i": 82,
+        "anchor": "<a data-ref=\"BDB, נפשׁ\" href=\"/BDB,_נפשׁ\", dir=\"rtl\">נפשׁ</a>"
+      },
+      {
+        "i": 165,
+        "anchor": "<a data-ref=\"BDB, לִפְנָ֑י²\" href=\"/BDB,_לִפְנָ֑י²\", dir=\"rtl\">לִפְנֵי</a>"
+      },
+      {
+        "i": 176,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, אוֹר²\" dir=\"rtl\" href=\"/BDB,_אוֹר²\">אוֹר</a>"
+      },
+      {
+        "i": 177,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, אוֹרָה\" dir=\"rtl\" href=\"/BDB,_אוֹרָה\">אוֹר</a>"
+      },
+      {
+        "i": 179,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, בשׁס\" dir=\"rtl\" href=\"/BDB,_בשׁס\">בּשֶׁת</a>"
+      },
+      {
+        "i": 188,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, חלה\" dir=\"rtl\" href=\"/BDB,_חלה\">II. חלה</a>"
+      },
+      {
+        "i": 194,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, כּוּן²\" dir=\"rtl\" href=\"/BDB,_כּוּן²\">כּוּן</a>"
+      },
+      {
+        "i": 199,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, מוּל²\" dir=\"rtl\" href=\"/BDB,_מוּל²\">מוּל</a>"
+      },
+      {
+        "i": 202,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, נָגַד\" dir=\"rtl\" href=\"/BDB,_נָגַד\">נֶגֶד</a>"
+      },
+      {
+        "i": 213,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, עֻמָּה²\" dir=\"rtl\" href=\"/BDB,_עֻמָּה²\">עֻמָּה</a>"
+      },
+      {
+        "i": 218,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, שִׁית²\" dir=\"rtl\" href=\"/BDB,_שִׁית²\">שִׁית</a>"
+      },
+      {
+        "i": 219,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, שׁנה\" dir=\"rtl\" href=\"/BDB,_שׁנה\">II. שָׁנָה</a>"
+      },
+      {
+        "i": 220,
+        "anchor": "<a ,=\"\" data-ref=\"BDB, תֹּפֶת\" dir=\"rtl\" href=\"/BDB,_תֹּפֶת\">תֹּפֶת</a>"
+      }
+    ]
+  },
+  "notes": [
+    "Preservados os data-ref e rótulos da fonte, inclusive destinos errados.",
+    "A forma inglesa 'proposes' na abertura II.4 foi traduzida conforme fonte digital; possível corrupção documental não emendada.",
+    "Não realizada nova regressão do overlay, pois não houve modificação do overlay."
+  ],
+  "protected": {
+    "overlay": "8e1d09359a77083530ff3a11fd61a95f874a0115",
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "source": "8814ebceb334a0126ab2a45e089095d322990279"
+  }
+}
