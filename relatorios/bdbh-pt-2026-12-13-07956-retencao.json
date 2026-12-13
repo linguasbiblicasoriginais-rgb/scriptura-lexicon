@@ -1,0 +1,161 @@
+{
+  "module": "080",
+  "ordinal": 7956,
+  "headword": "פָּנָה",
+  "editorial_base": "41e4a7f3a3dc5ab56438821d0e0b9da50237b8f0",
+  "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+  "decision": "RETIDO",
+  "reason": "Âncoras 87 e 88: Ez 46.2 (rótulo 2) e data-ref Ez 47.8 (rótulo 47.9) não contêm פנה no contexto de orientação; candidatos Ez 46.12 e 47.2 comprovados no UXLC, sem autorização para emenda. Anomalia inglesa 'except' em Qal 2d, fragmento ';s' e pontuação irregular preservados sem reconstrução conjectural.",
+  "census": {
+    "groups": [
+      {
+        "occurrences": [
+          1,
+          18
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07956-censo-grupo-01.json",
+        "census_blob": "cc11428ed2a2e441d9559c2fd5dc6604e0452b75",
+        "biblical": 18,
+        "biblical_compatible": 18,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "occurrences": [
+          19,
+          35
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07956-censo-grupo-02.json",
+        "census_blob": "1a8189489654378400977af3e21b80f3029da6b8",
+        "biblical": 17,
+        "biblical_compatible": 17,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "occurrences": [
+          36,
+          52
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07956-censo-grupo-03.json",
+        "census_blob": "6007e1c6fc2bcd5cd15892163f486c7cb97d9165",
+        "biblical": 17,
+        "biblical_compatible": 17,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "occurrences": [
+          53,
+          70
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07956-censo-grupo-04.json",
+        "census_blob": "69bc4ff474ef75f071b2fb5e96a307866c5ef159",
+        "biblical": 18,
+        "biblical_compatible": 18,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "occurrences": [
+          71,
+          86
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07956-censo-grupo-05.json",
+        "census_blob": "0bcfa346b3a39e732d243f2d9922afd0fbc9d710",
+        "biblical": 16,
+        "biblical_compatible": 16,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "occurrences": [
+          87,
+          102
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07956-censo-grupo-06.json",
+        "census_blob": "61a32775c919568cdde29d08fad3920f57d65159",
+        "biblical": 16,
+        "biblical_compatible": 14,
+        "biblical_divergent": 2,
+        "lexical": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "occurrences": [
+          103,
+          119
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07956-censo-grupo-07.json",
+        "census_blob": "f2b9c9d4b681546d75f8d5c6b9e96fa09ac8b7fa",
+        "biblical": 16,
+        "biblical_compatible": 16,
+        "biblical_divergent": 0,
+        "lexical": 1,
+        "lexical_compatible": 1,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      },
+      {
+        "occurrences": [
+          120,
+          135
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-080-07956-censo-grupo-08.json",
+        "census_blob": "bdc82a4094605371359384b4f3e30be4e18f3969",
+        "biblical": 16,
+        "biblical_compatible": 16,
+        "biblical_divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0,
+        "lexical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      }
+    ],
+    "anchors_total": 135,
+    "biblical_total": 134,
+    "compatible": 132,
+    "divergent": 2,
+    "lexical_total": 1,
+    "lexical_compatible": 1,
+    "awaiting_recovery": 0,
+    "awaiting_collation": 0,
+    "anchor_sequence_and_labels_verified": true
+  },
+  "divergences": [
+    {
+      "occurrence": 87,
+      "source_data_ref": "Ezekiel 46:2",
+      "candidate": "Ezekiel 46:12",
+      "uxlc_blob": "63d3597af43bb444526dc663532448476e53b0db"
+    },
+    {
+      "occurrence": 88,
+      "source_label": "47:9",
+      "source_data_ref": "Ezekiel 47:8",
+      "candidate": "Ezekiel 47:2",
+      "uxlc_blob": "b6e80641d91dd0cc27ca928b53e177de8c1f0902"
+    }
+  ],
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-13-07956-rascunho-retido.json",
+    "blob": "03a252029c1eba8a5650de3b58d9731530eb56ed",
+    "translation_status": "TRADUCAO_INTEGRAL",
+    "collation_status": "COLACIONADO_COM_DIVERGENCIAS_DOCUMENTAIS",
+    "structural_checks": {
+      "text_segments_reviewed": 164,
+      "html_markers": 554,
+      "anchors": 135,
+      "protected_blocks": 83,
+      "identical_sequences": true
+    }
+  },
+  "overlay_preserved": "8e1d09359a77083530ff3a11fd61a95f874a0115",
+  "formatter_preserved": "db77a69e071ac47e7703f5589b362827690589fb",
+  "limits": "Sem admissão, sem alteração da fonte, overlay ou tabela protegida. Revisão do rascunho e comparação estrutural executadas; regressão do overlay e navegação não executadas neste grupo documental. Fac-símile não inspecionado."
+}
