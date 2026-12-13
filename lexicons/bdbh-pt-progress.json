@@ -35,11 +35,11 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7434 traduções editoriais; 7353 em produção. Módulo 080 concluído editorialmente, integração pendente.",
+  "publication_note": "7434 traduções editoriais e integradas; 7353 confirmadas em produção. Módulo 080 integrado, aguardando READY e alias independente.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_080_CONCLUIDO_EDITORIALMENTE",
+  "last_round_status": "MODULO_080_INTEGRADO_AGUARDANDO_CERTIFICACAO_VERCEL",
   "registered_translation_records": 7434,
   "editorially_collated": 7434,
   "validated_statically": 7434,
@@ -4676,7 +4676,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-11-certificacao-vercel-079.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-13-integracao-080.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -13809,7 +13809,7 @@
     ],
     "source_sha": "8814ebceb334a0126ab2a45e089095d322990279",
     "parent_head": "489ca79f009ac01330e7c948edfd0cf95e8d2cc0",
-    "status": "MODULO_080_CONCLUIDO_EDITORIALMENTE",
+    "status": "MODULO_080_INTEGRADO_AGUARDANDO_CERTIFICACAO_VERCEL",
     "identified": 100,
     "drafts_preliminary": 100,
     "admitted": 81,
@@ -13832,7 +13832,7 @@
     },
     "inventory": "relatorios/bdbh-pt-2026-12-11-080-inventario.json",
     "inventory_blob": "4a6a89276aee4a8e6300afec94d4a0d67ecefa4a",
-    "limits": "81 admissões, 19 retenções, 100 decisões; 1708 referências bíblicas colacionadas e 89 remissões classificadas; integração seletiva pendente.",
+    "limits": "81 admissões, 19 retenções, 100 decisões, zero referências pendentes. Integração seletiva confirmada; certificação Vercel pendente. DOM, fac-símile e auditoria atômica não certificados.",
     "first_sublot": {
       "range": [
         7901,
@@ -16693,6 +16693,20 @@
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
       }
+    },
+    "integration": {
+      "pr": 648,
+      "editorial_sha": "62f6f8ea615a37a1f09adfc62abd262e13ebfc06",
+      "integrated_sha": "6e3070fa3fb22ac827a29be7f82573214d766d84",
+      "integrated_tree": "22d0df890d5601da742bedfdb156e8653c9ae7e6",
+      "manifest_blob": "25d01c343151cdbd1e5031007529e181d7364fec",
+      "manifest_refs": 2409,
+      "selected_files": 141,
+      "deployment": "dpl_2TfQTfWgL7GMLehbyjpnan9ZwgXp",
+      "deployment_state": "BUILDING",
+      "report": "relatorios/bdbh-pt-2026-12-13-integracao-080.md",
+      "report_blob": "6ffb7c3afe600e114c4535a6fcfa9542caba11b9",
+      "target": "production"
     }
   }
 }
