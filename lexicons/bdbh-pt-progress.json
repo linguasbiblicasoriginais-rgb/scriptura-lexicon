@@ -16976,7 +16976,17 @@
         "report_blob": "767e5f4af61f15479678efd5e8908cde1b93acfb"
       }
     },
-    "limits": "NÃO TESTADO: regressão JS nesta retenção, DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 93 decisões. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo.",
-    "last_processed_ordinal": 8007
+    "limits": "NÃO TESTADO: regressão JS nesta retenção, DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 93 decisões. Reinvestigação histórica documentada; ambas as retenções mantidas.",
+    "last_processed_ordinal": 8007,
+    "priority_reinvestigation": {
+      "path": "relatorios/bdbh-pt-2026-12-13-081-reinvestigacao-03640-03826.json",
+      "blob": "5e7d14e439bc155eae4eab209441d58374f06ab2",
+      "status": "REINVESTIGACAO_DOCUMENTADA_SEM_REGULARIZACAO",
+      "ordinals": [
+        3640,
+        3826
+      ],
+      "regularized": 0
+    }
   }
 }
