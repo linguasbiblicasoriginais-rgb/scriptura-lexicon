@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 380,
-  "fully_collated": 7440,
+  "fully_collated": 7445,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7440 traduções editoriais, 7434 em produção; módulo 081 parcial.",
+  "publication_note": "7445 traduções editoriais, 7434 em produção; módulo 081 parcial.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
   "last_round_status": "MODULO_081_PARCIAL_SUBLOTE_01",
-  "registered_translation_records": 7440,
-  "editorially_collated": 7440,
-  "validated_statically": 7440,
+  "registered_translation_records": 7445,
+  "editorially_collated": 7445,
+  "validated_statically": 7445,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "3712436cb1c86e98910a9b91ed2a41e52c101383",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08008-admissao-parcial.json",
-  "last_completed_ordinal": 8008,
-  "last_completed_ref": "BDB, פָּצָה",
-  "last_round_translated_count": 1,
-  "last_round_verified_scope": "8008: tradução integral, 24 âncoras bíblicas/textuais compatíveis, regressão JS real.",
+  "last_round_parent_head": "736573f0c8bbca0b1d51a0f875290becb1197de6",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08009-08013-admissao-parcial.json",
+  "last_completed_ordinal": 8013,
+  "last_completed_ref": "BDB, פָּצַע",
+  "last_round_translated_count": 5,
+  "last_round_verified_scope": "8009–8013: cinco traduções integrais, 16 âncoras bíblicas/textuais compatíveis, regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8009,
+  "next_actionable_ordinal": 8014,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4580,7 +4580,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7434
   },
-  "next_actionable_ref": "BDB, פָּצַח",
+  "next_actionable_ref": "BDB, פֶּ֫צַע",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -16738,29 +16738,34 @@
     "parent_head": "289f22ad3022b8e2372706d6640398888809646a",
     "status": "PARCIAL_SUBLOTE_01",
     "identified": 100,
-    "admitted": 6,
+    "admitted": 11,
     "held": 2,
-    "pending_decisions": 92,
+    "pending_decisions": 87,
     "admitted_ordinals": [
       8001,
       8003,
       8004,
       8005,
       8006,
-      8008
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013
     ],
     "held_ordinals": [
       8002,
       8007
     ],
-    "next_actionable_ordinal": 8009,
+    "next_actionable_ordinal": 8014,
     "biblical": {
       "total": 957,
-      "recovered": 124,
-      "awaiting_recovery": 833,
-      "compatible": 122,
+      "recovered": 140,
+      "awaiting_recovery": 817,
+      "compatible": 138,
       "divergent": 2,
-      "awaiting_collation": 833
+      "awaiting_collation": 817
     },
     "lexical": {
       "total": 32,
@@ -16782,18 +16787,18 @@
         8004,
         8005,
         8006,
-        8008
+        8008,
+        8009,
+        8010,
+        8011,
+        8012,
+        8013
       ],
       "held": [
         8002,
         8007
       ],
       "pending_ordinals": [
-        8009,
-        8010,
-        8011,
-        8012,
-        8013,
         8014,
         8015,
         8016,
@@ -17019,10 +17024,71 @@
           "englishDuplications": 0,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
+      },
+      "group_8009_8013": {
+        "range": [
+          8009,
+          8013
+        ],
+        "admitted_ordinals": [
+          8009,
+          8010,
+          8011,
+          8012,
+          8013
+        ],
+        "held": [],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08009-08013.json",
+        "census_blob": "dc516d50616ad6419950886c126f3dab171061b5",
+        "draft_path": "relatorios/bdbh-pt-2026-12-13-08009-08013-rascunhos.json",
+        "draft_blob": "c2a66bc0a0077ac5ae3600658624a10ddabdf5cc",
+        "report": "relatorios/bdbh-pt-2026-12-13-08009-08013-admissao-parcial.json",
+        "report_blob": "80724473204cc5b0ae1602e3efaef406116d49ed",
+        "overlay_blob": "0fd6bf3a35ae17472db064b1a323531a68dbf039",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "uniqueTargets": 100,
+          "matchedTargets": true,
+          "newChanged": [
+            8009,
+            8010,
+            8011,
+            8012,
+            8013
+          ],
+          "rowNew": [
+            8009,
+            8010,
+            8011,
+            8012,
+            8013
+          ],
+          "changedOrdinals": [
+            8001,
+            8003,
+            8004,
+            8005,
+            8006,
+            8008,
+            8009,
+            8010,
+            8011,
+            8012,
+            8013
+          ],
+          "sourceRecordsIdentical": true,
+          "prior_records_preserved": true,
+          "portugueseSections": 11,
+          "brokenLinks": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
       }
     },
-    "limits": "DOM/navegador, auditoria atômica, integração e Vercel do módulo 081 não certificados. Restam 92 decisões. Reinvestigação histórica documentada; ambas retenções mantidas.",
-    "last_processed_ordinal": 8008,
+    "limits": "DOM/navegador, auditoria atômica, integração e Vercel do módulo 081 não certificados. Restam 87 decisões. Reinvestigação histórica documentada; ambas retenções mantidas.",
+    "last_processed_ordinal": 8013,
     "priority_reinvestigation": {
       "path": "relatorios/bdbh-pt-2026-12-13-081-reinvestigacao-03640-03826.json",
       "blob": "5e7d14e439bc155eae4eab209441d58374f06ab2",

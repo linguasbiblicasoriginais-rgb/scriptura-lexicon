@@ -1,0 +1,113 @@
+{
+  "module": "081",
+  "range": [
+    8009,
+    8013
+  ],
+  "editorial_base": "736573f0c8bbca0b1d51a0f875290becb1197de6",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted": [
+    8009,
+    8010,
+    8011,
+    8012,
+    8013
+  ],
+  "held": [],
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-13-081-censo-08009-08013.json",
+    "blob": "dc516d50616ad6419950886c126f3dab171061b5",
+    "biblical_total": 16,
+    "compatible": 16,
+    "divergent": 0
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-13-08009-08013-rascunhos.json",
+    "blob": "c2a66bc0a0077ac5ae3600658624a10ddabdf5cc"
+  },
+  "checks": [
+    {
+      "ordinal": 8009,
+      "tags": 66,
+      "protected_blocks": 19,
+      "anchors": 8,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8010,
+      "tags": 33,
+      "protected_blocks": 9,
+      "anchors": 2,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8011,
+      "tags": 10,
+      "protected_blocks": 3,
+      "anchors": 1,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8012,
+      "tags": 27,
+      "protected_blocks": 6,
+      "anchors": 2,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8013,
+      "tags": 41,
+      "protected_blocks": 9,
+      "anchors": 3,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    }
+  ],
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas com Function(window)",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8009,
+      8010,
+      8011,
+      8012,
+      8013
+    ],
+    "rowNew": [
+      8009,
+      8010,
+      8011,
+      8012,
+      8013
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 11,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "overlay_blob": "0fd6bf3a35ae17472db064b1a323531a68dbf039",
+  "limits": "DOM/navegador, auditoria atômica e integração não certificados."
+}
