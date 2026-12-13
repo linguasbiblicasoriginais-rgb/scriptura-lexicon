@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 380,
-  "fully_collated": 7445,
+  "fully_collated": 7448,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7445 traduções editoriais, 7434 em produção; módulo 081 parcial.",
+  "publication_note": "7448 traduções editoriais, 7434 em produção; módulo 081 parcial.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
   "last_round_status": "MODULO_081_PARCIAL_SUBLOTE_01",
-  "registered_translation_records": 7445,
-  "editorially_collated": 7445,
-  "validated_statically": 7445,
+  "registered_translation_records": 7448,
+  "editorially_collated": 7448,
+  "validated_statically": 7448,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "736573f0c8bbca0b1d51a0f875290becb1197de6",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08009-08013-admissao-parcial.json",
-  "last_completed_ordinal": 8013,
-  "last_completed_ref": "BDB, פָּצַע",
-  "last_round_translated_count": 5,
-  "last_round_verified_scope": "8009–8013: cinco traduções integrais, 16 âncoras bíblicas/textuais compatíveis, regressão JS real.",
+  "last_round_parent_head": "65e9251f09b973cdacbcc8dc05d6eedafa76d336",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json",
+  "last_completed_ordinal": 8017,
+  "last_completed_ref": "BDB, פַּצֵּץ",
+  "last_round_translated_count": 3,
+  "last_round_verified_scope": "8014–8017: três admissões, uma retenção documental, 12 âncoras bíblicas/textuais e uma lexical compatíveis, regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8014,
+  "next_actionable_ordinal": 8018,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4570,6 +4570,14 @@
       "reason": "Âncora 5: 𝔊 Js 15:59a contém Φαγὼρ junto de Βαιθλεὲμ na LXX instalada; data-ref Joshua 15:59 remete ao UXLC, que não contém a adição. A citação da LXX é documentalmente correta; o destino navegável não corresponde ao testemunho. Não há autorização para alterar a tabela/formatador.",
       "evidence": "relatorios/bdbh-pt-2026-12-13-08007-retencao.json",
       "draft": "relatorios/bdbh-pt-2026-12-13-08007-rascunho-retido.json"
+    },
+    {
+      "ordinal": 8015,
+      "ref": "BDB, פָּצַץ",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Cabeçalho final Hithpōʿ. sem desenvolvimento; OCR não revisado p. 823 termina após Pilpel; imagem indisponível; Hc 3:6 candidato morfológico, não emenda demonstrada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-13-08014-08017-rascunhos.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4580,7 +4588,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7434
   },
-  "next_actionable_ref": "BDB, פֶּ֫צַע",
+  "next_actionable_ref": "BDB, פָּצַר",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -16738,9 +16746,9 @@
     "parent_head": "289f22ad3022b8e2372706d6640398888809646a",
     "status": "PARCIAL_SUBLOTE_01",
     "identified": 100,
-    "admitted": 11,
-    "held": 2,
-    "pending_decisions": 87,
+    "admitted": 14,
+    "held": 3,
+    "pending_decisions": 83,
     "admitted_ordinals": [
       8001,
       8003,
@@ -16752,26 +16760,30 @@
       8010,
       8011,
       8012,
-      8013
+      8013,
+      8014,
+      8016,
+      8017
     ],
     "held_ordinals": [
       8002,
-      8007
+      8007,
+      8015
     ],
-    "next_actionable_ordinal": 8014,
+    "next_actionable_ordinal": 8018,
     "biblical": {
       "total": 957,
-      "recovered": 140,
-      "awaiting_recovery": 817,
-      "compatible": 138,
+      "recovered": 152,
+      "awaiting_recovery": 805,
+      "compatible": 150,
       "divergent": 2,
-      "awaiting_collation": 817
+      "awaiting_collation": 805
     },
     "lexical": {
       "total": 32,
-      "compatible": 3,
+      "compatible": 4,
       "divergent": 0,
-      "pending": 29
+      "pending": 28
     },
     "inventory": "relatorios/bdbh-pt-2026-12-13-081-inventario.json",
     "inventory_blob": "834f7752b14bcc30d85dcb12b9cee8360a043161",
@@ -16792,17 +16804,17 @@
         8010,
         8011,
         8012,
-        8013
+        8013,
+        8014,
+        8016,
+        8017
       ],
       "held": [
         8002,
-        8007
+        8007,
+        8015
       ],
       "pending_ordinals": [
-        8014,
-        8015,
-        8016,
-        8017,
         8018,
         8019,
         8020
@@ -17085,10 +17097,70 @@
           "englishDuplications": 0,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
+      },
+      "group_8014_8017": {
+        "range": [
+          8014,
+          8017
+        ],
+        "admitted_ordinals": [
+          8014,
+          8016,
+          8017
+        ],
+        "held": [
+          8015
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08014-08017.json",
+        "census_blob": "f81076b62da1dcc16b0aa0ed5b8d3f614b4a3cca",
+        "draft_path": "relatorios/bdbh-pt-2026-12-13-08014-08017-rascunhos.json",
+        "draft_blob": "0d632581c38fcfdf598ba303f405289ac46de3ed",
+        "report": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json",
+        "report_blob": "e41a353149f8be72f1e73a4ea09339f89b210a01",
+        "overlay_blob": "8ed74011bf181bb697ca1d156ba73eafbb7bae05",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "uniqueTargets": 100,
+          "matchedTargets": true,
+          "newChanged": [
+            8014,
+            8016,
+            8017
+          ],
+          "rowNew": [
+            8014,
+            8016,
+            8017
+          ],
+          "changedOrdinals": [
+            8001,
+            8003,
+            8004,
+            8005,
+            8006,
+            8008,
+            8009,
+            8010,
+            8011,
+            8012,
+            8013,
+            8014,
+            8016,
+            8017
+          ],
+          "sourceRecordsIdentical": true,
+          "prior_records_preserved": true,
+          "portugueseSections": 14,
+          "brokenLinks": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
       }
     },
-    "limits": "DOM/navegador, auditoria atômica, integração e Vercel do módulo 081 não certificados. Restam 87 decisões. Reinvestigação histórica documentada; ambas retenções mantidas.",
-    "last_processed_ordinal": 8013,
+    "limits": "DOM/navegador, auditoria atômica, integração e Vercel do módulo 081 não certificados. Restam 83 decisões. Reinvestigação histórica documentada; ambas retenções mantidas.",
+    "last_processed_ordinal": 8017,
     "priority_reinvestigation": {
       "path": "relatorios/bdbh-pt-2026-12-13-081-reinvestigacao-03640-03826.json",
       "blob": "5e7d14e439bc155eae4eab209441d58374f06ab2",

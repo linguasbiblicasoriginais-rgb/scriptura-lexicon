@@ -168,6 +168,51 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08009-08013-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8014,
+      "headword": "פֶּ֫צַע",
+      "ref": "BDB, פֶּ֫צַע",
+      "html": "† <big><span dir=\"rtl\">פֶּ֫צַע</span></big>  <strong>n.m.</strong><sup><a data-ref=\"Proverbs 27:6\" href=\"/Proverbs.27.6\">Pr 27:6</a></sup> <strong>contusão, ferida</strong>;—abs. <span dir=\"rtl\">פ׳</span> <a data-ref=\"Exodus 21:25\" href=\"/Exodus.21.25\">Ex 21:25</a>; <a data-ref=\"Isaiah 1:6\" href=\"/Isaiah.1.6\">Is 1:6</a> (fig.), <a data-ref=\"Proverbs 20:30\" href=\"/Proverbs.20.30\">Pr 20:30</a>, <span dir=\"rtl\">פָּ֑צַע</span> <a data-ref=\"Exodus 21:25\" href=\"/Exodus.21.25\">Ex 21:25</a>; sf. <span dir=\"rtl\">פִּצְעִי</span> <a data-ref=\"Genesis 4:23\" href=\"/Genesis.4.23\">Gn 4:23</a>; pl. <span dir=\"rtl\">פְּצָעִים</span> <a data-ref=\"Proverbs 23:29\" href=\"/Proverbs.23.29\">Pr 23:29</a>; fig. também cstr. <span dir=\"rtl\">פִּצְעֵי</span> <a data-ref=\"Proverbs 27:6\" href=\"/Proverbs.27.6\">27:6</a> e sf. <span dir=\"rtl\">פְּצָעַי</span> <a data-ref=\"Job 9:17\" href=\"/Job.9.17\">Jb 9:17</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פֶּ֫צַע n.m. Pr 27:6 contusão, ferida ;—abs. פ׳ Ex 21:25 ; Is 1:6 (fig.), Pr 20:30 , פָּ֑צַע Ex 21:25 ; sf. פִּצְעִי Gn 4:23 ; pl. פְּצָעִים Pr 23:29 ; fig. também cstr. פִּצְעֵי 27:6 e sf. פְּצָעַי Jb 9:17 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8016,
+      "headword": "פִּצֵּץ",
+      "ref": "BDB, פִּצֵּץ",
+      "html": "† <big><span dir=\"rtl\">פִּצֵּץ</span></big>  somente <span dir=\"rtl\">הַפּ׳</span> <strong>n.pr.m.</strong> nome sacerdotal <a data-ref=\"I Chronicles 24:15\" href=\"/I_Chronicles.24.15\">1 Ch 24:15</a>; τῷ Φεταια, A Αφεσση, 𝔊L Αφεσσει.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פִּצֵּץ somente הַפּ׳ n.pr.m. nome sacerdotal 1 Ch 24:15 ; τῷ Φεταια, A Αφεσση, 𝔊L Αφεσσει.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8017,
+      "headword": "פַּצֵּץ",
+      "ref": "BDB, פַּצֵּץ",
+      "html": "<big><span dir=\"rtl\">פַּצֵּץ</span></big>  v. <a data-ref=\"BDB, בֵּית פַּצֵּץ\" href=\"/BDB,_בֵּית פַּצֵּץ\", dir=\"rtl\">בֵּית פַּצֵּץ</a> p. 112.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "פַּצֵּץ v. בֵּית פַּצֵּץ p. 112.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json"
     }
   ]
 };
