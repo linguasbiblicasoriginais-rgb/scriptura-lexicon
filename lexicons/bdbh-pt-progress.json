@@ -44,12 +44,12 @@
   "editorially_collated": 7439,
   "validated_statically": 7439,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "388762d95912de4e4559317ac43f07d19cb59c5d",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08003-08006-admissao-parcial.json",
-  "last_completed_ordinal": 8006,
-  "last_completed_ref": "BDB, פַּעֲרַי",
-  "last_round_translated_count": 4,
-  "last_round_verified_scope": "8003–8006: quatro admissões, dez âncoras bíblicas e uma lexical compatíveis, regressão JS real.",
+  "last_round_parent_head": "135be48e2980b44138a77183338455af71b3f767",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-13-08007-retencao.json",
+  "last_completed_ordinal": 8007,
+  "last_completed_ref": "BDB, פְּעוֹר",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8007: retenção, oito âncoras bíblicas/textuais colacionadas (sete compatíveis e uma divergência de destino), duas remissões lexicais compatíveis.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8007,
+  "next_actionable_ordinal": 8008,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4562,6 +4562,14 @@
       "reason": "Âncora 2: Jz 16:23 não contém פעם; Jz 16:28 contém הַפַּעַם הַזֶּה, candidato coerente com a nota de masculino e citado na âncora 68. Sem autorização de alteração da tabela ou da fonte.",
       "evidence": "relatorios/bdbh-pt-2026-12-13-08002-retencao.json",
       "draft": "relatorios/bdbh-pt-2026-12-13-08002-rascunho-retido.json"
+    },
+    {
+      "ordinal": 8007,
+      "ref": "BDB, פְּעוֹר",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Âncora 5: 𝔊 Js 15:59a contém Φαγὼρ junto de Βαιθλεὲμ na LXX instalada; data-ref Joshua 15:59 remete ao UXLC, que não contém a adição. A citação da LXX é documentalmente correta; o destino navegável não corresponde ao testemunho. Não há autorização para alterar a tabela/formatador.",
+      "evidence": "relatorios/bdbh-pt-2026-12-13-08007-retencao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-13-08007-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4572,7 +4580,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7434
   },
-  "next_actionable_ref": "BDB, פְּעוֹר",
+  "next_actionable_ref": "BDB, פָּצָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -16731,8 +16739,8 @@
     "status": "PARCIAL_SUBLOTE_01",
     "identified": 100,
     "admitted": 5,
-    "held": 1,
-    "pending_decisions": 94,
+    "held": 2,
+    "pending_decisions": 93,
     "admitted_ordinals": [
       8001,
       8003,
@@ -16741,22 +16749,23 @@
       8006
     ],
     "held_ordinals": [
-      8002
+      8002,
+      8007
     ],
-    "next_actionable_ordinal": 8007,
+    "next_actionable_ordinal": 8008,
     "biblical": {
       "total": 957,
-      "recovered": 92,
-      "awaiting_recovery": 865,
-      "compatible": 91,
-      "divergent": 1,
-      "awaiting_collation": 865
+      "recovered": 100,
+      "awaiting_recovery": 857,
+      "compatible": 98,
+      "divergent": 2,
+      "awaiting_collation": 857
     },
     "lexical": {
       "total": 32,
-      "compatible": 1,
+      "compatible": 3,
       "divergent": 0,
-      "pending": 31
+      "pending": 29
     },
     "inventory": "relatorios/bdbh-pt-2026-12-13-081-inventario.json",
     "inventory_blob": "834f7752b14bcc30d85dcb12b9cee8360a043161",
@@ -16774,10 +16783,10 @@
         8006
       ],
       "held": [
-        8002
+        8002,
+        8007
       ],
       "pending_ordinals": [
-        8007,
         8008,
         8009,
         8010,
@@ -16955,9 +16964,19 @@
           "englishDuplications": 0,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
+      },
+      "retention_8007": {
+        "ordinal": 8007,
+        "decision": "RETIDO",
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08007.json",
+        "census_blob": "0e0b7d46513932532f1aa0b2d456f7d8d77a54ba",
+        "draft": "relatorios/bdbh-pt-2026-12-13-08007-rascunho-retido.json",
+        "draft_blob": "ca3f7d15d05241b82facf06a8af52fe4c214d5b0",
+        "report": "relatorios/bdbh-pt-2026-12-13-08007-retencao.json",
+        "report_blob": "767e5f4af61f15479678efd5e8908cde1b93acfb"
       }
     },
-    "limits": "NÃO TESTADO: DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 99 decisões. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo.",
-    "last_processed_ordinal": 8006
+    "limits": "NÃO TESTADO: regressão JS nesta retenção, DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 93 decisões. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo.",
+    "last_processed_ordinal": 8007
   }
 }

@@ -1,0 +1,34 @@
+{
+  "module": "081",
+  "ordinal": 8007,
+  "headword": "פְּעוֹר",
+  "editorial_base": "135be48e2980b44138a77183338455af71b3f767",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "decision": "RETIDO",
+  "reason": "Âncora 5: 𝔊 Js 15:59a contém Φαγὼρ junto de Βαιθλεὲμ na LXX instalada; data-ref Joshua 15:59 remete ao UXLC, que não contém a adição. A citação da LXX é documentalmente correta; o destino navegável não corresponde ao testemunho. Não há autorização para alterar a tabela/formatador.",
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-13-081-censo-08007.json",
+    "blob": "0e0b7d46513932532f1aa0b2d456f7d8d77a54ba",
+    "biblical": 8,
+    "compatible": 7,
+    "divergent": 1,
+    "lexical": 2,
+    "lexical_compatible": 2,
+    "divergent_occurrences": [
+      5
+    ]
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-13-08007-rascunho-retido.json",
+    "blob": "ca3f7d15d05241b82facf06a8af52fe4c214d5b0"
+  },
+  "checks": {
+    "tags": 52,
+    "protected_blocks": 17,
+    "anchors": 10,
+    "identical_tags": true,
+    "identical_protected_blocks": true
+  },
+  "overlay_preserved": "4aca5a30bd717cd8b70818f74bcab0aa2729d086",
+  "limits": "Sem admissão ou alteração de overlay. Não executados: regressão JS do overlay, DOM, auditoria atômica. Rota LXX não certificada."
+}
