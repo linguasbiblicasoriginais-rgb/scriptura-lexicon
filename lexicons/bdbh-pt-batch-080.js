@@ -1158,6 +1158,66 @@ window.ScripturaBDBHpt.batch080={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07985-07994-admissao-parcial.json"
+    },
+    {
+      "ordinal": 7997,
+      "headword": "פְּעֻלָּה",
+      "ref": "BDB, פְּעֻלָּה",
+      "html": "† <big>[<span dir=\"rtl\">פְּעֻלָּה</span>]</big>  <strong>n.f. trabalho, recompensa</strong> (poét. e tardio);—cstr. <span dir=\"rtl\">פְּעֻלַּת</span> <a data-ref=\"Leviticus 19:13\" href=\"/Leviticus.19.13\">Lv 19:13</a> +, sf. <span dir=\"rtl\">פְּעֻלָּתִי</span> <a data-ref=\"Isaiah 49:4\" href=\"/Isaiah.49.4\">Is 49:4</a>, etc.; pl. cstr. <span dir=\"rtl\">פְּעֻלּוֹת</span> <a data-ref=\"Psalms 17:4\" href=\"/Psalms.17.4\">ψ 17:4</a>, -<span dir=\"rtl\">לֹת</span> <a data-ref=\"Psalms 28:5\" href=\"/Psalms.28.5\">28:5</a>;—<br><strong>1.</strong>  <em>obra:</em> <strong>a.</strong>  pl. <em>atos de</em> <span dir=\"rtl\">י׳</span> <a data-ref=\"Psalms 28:5\" href=\"/Psalms.28.5\">ψ 28:5</a>. <strong>b.</strong>  de homens, <a data-ref=\"Psalms 17:4\" href=\"/Psalms.17.4\">ψ 17:4</a> (pl.); labuta, sofrimento <a data-ref=\"Jeremiah 31:16\" href=\"/Jeremiah.31.16\">Je 31:16</a>; ação boa <a data-ref=\"II Chronicles 15:7\" href=\"/II_Chronicles.15.7\">2 Ch 15:7</a>, perversa <a data-ref=\"Isaiah 65:7\" href=\"/Isaiah.65.7\">Is 65:7</a>, <span dir=\"rtl\">פ׳ שָׁ֑קֶר</span> <a data-ref=\"Proverbs 11:18\" href=\"/Proverbs.11.18\">Pr 11:18</a>.<br><strong>2.</strong>  <em>salário</em> (como ganho pelo trabalho) <a data-ref=\"Leviticus 19:13\" href=\"/Leviticus.19.13\">Lv 19:13</a> <a data-ref=\"Proverbs 10:16\" href=\"/Proverbs.10.16\">Pr 10:16</a> (‖ <span dir=\"rtl\">תְּבוּאָה</span>), <a data-ref=\"Ezekiel 29:20\" href=\"/Ezekiel.29.20\">Ez 29:20</a>; <em>recompensa</em> (de <span dir=\"rtl\">י׳</span>) <a data-ref=\"Isaiah 49:4\" href=\"/Isaiah.49.4\">Is 49:4</a>; <a data-ref=\"Isaiah 61:8\" href=\"/Isaiah.61.8\">61:8</a>; prov. fig. de povo reconquistado por <span dir=\"rtl\">י׳</span> em guerra <a data-ref=\"Isaiah 40:10\" href=\"/Isaiah.40.10\">40:10</a>; <a data-ref=\"Isaiah 62:11\" href=\"/Isaiah.62.11\">62:11</a> (‖ <span dir=\"rtl\">שָׂכָר</span>); de punição, <a data-ref=\"Psalms 109:20\" href=\"/Psalms.109.20\">ψ 109:20</a>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פְּעֻלָּה ] n.f. trabalho, recompensa (poét. e tardio);—cstr. פְּעֻלַּת Lv 19:13 +, sf. פְּעֻלָּתִי Is 49:4 , etc.; pl. cstr. פְּעֻלּוֹת ψ 17:4 , - לֹת 28:5 ;— 1. obra: a. pl. atos de י׳ ψ 28:5 . b. de homens, ψ 17:4 (pl.); labuta, sofrimento Je 31:16 ; ação boa 2 Ch 15:7 , perversa Is 65:7 , פ׳ שָׁ֑קֶר Pr 11:18 . 2. salário (como ganho pelo trabalho) Lv 19:13 Pr 10:16 (‖ תְּבוּאָה ), Ez 29:20 ; recompensa (de י׳ ) Is 49:4 ; 61:8 ; prov. fig. de povo reconquistado por י׳ em guerra 40:10 ; 62:11 (‖ שָׂכָר ); de punição, ψ 109:20 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07995-08000-revisao-final.json"
+    },
+    {
+      "ordinal": 7998,
+      "headword": "פְּעֻלְּתַי",
+      "ref": "BDB, פְּעֻלְּתַי",
+      "html": "† <big><span dir=\"rtl\">פְּעֻלְּתַי</span></big>  <strong>n.pr.m.</strong> levita <a data-ref=\"I Chronicles 26:5\" href=\"/I_Chronicles.26.5\">1 Ch 26:5</a>, Ιαφθοσλααθι, A Φολλαθι, 𝔊L Φελλαθι.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פְּעֻלְּתַי n.pr.m. levita 1 Ch 26:5 , Ιαφθοσλααθι, A Φολλαθι, 𝔊L Φελλαθι.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07995-08000-revisao-final.json"
+    },
+    {
+      "ordinal": 7999,
+      "headword": "מִפְעָל²",
+      "ref": "BDB, מִפְעָל²",
+      "html": "† <big>[<span dir=\"rtl\">מִפְעָל</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>obra, coisa feita</strong> (por <span dir=\"rtl\">י׳</span>);—pl. sf. <span dir=\"rtl\">מִפְעָלָיו</span> <a data-ref=\"Proverbs 8:22\" href=\"/Proverbs.8.22\">Pr 8:22</a>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ מִפְעָל ] n. [ m. ] obra, coisa feita (por י׳ );—pl. sf. מִפְעָלָיו Pr 8:22 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07995-08000-revisao-final.json"
+    },
+    {
+      "ordinal": 8000,
+      "headword": "מִפְעָלָה",
+      "ref": "BDB, מִפְעָלָה",
+      "html": "† <big>[<span dir=\"rtl\">מִפְעָלָה</span>]</big>  <strong>n.</strong>[<strong>f.</strong>] <strong>ato</strong> (de <span dir=\"rtl\">י׳</span>);—pl. cstr. <span dir=\"rtl\">מִפְעֲלוֹת י׳</span> <a data-ref=\"Psalms 46:9\" href=\"/Psalms.46.9\">ψ 46:9</a>, <span dir=\"rtl\">מ׳ אֱלֹהִים</span> <a data-ref=\"Psalms 66:5\" href=\"/Psalms.66.5\">66:5</a>.",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ מִפְעָלָה ] n. [ f. ] ato (de י׳ );—pl. cstr. מִפְעֲלוֹת י׳ ψ 46:9 , מ׳ אֱלֹהִים 66:5 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07995-08000-revisao-final.json"
     }
   ]
 };
