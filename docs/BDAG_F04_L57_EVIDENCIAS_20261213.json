@@ -1,0 +1,49 @@
+{
+  "schema": "BDAG_F04_L57_CONTEXTUAL_TRIAGE_v1",
+  "cycle": "F04-L57",
+  "baseHead": "b3703535743b9b2999fb05f1a37484b7f4486472",
+  "priorEvidence": [
+    "bb6db7515c97faeb2b03d551b0c43c0ec98cd23a",
+    "99fa6261cd673aa392ccc22ad8fcc0abe0fd323a",
+    "bae07adce9cbb4eb6fb16a26e242573eefb14aba"
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "sourceIndexSignature": "934a35b9",
+  "sourceIndexSignatureAlgorithm": "FNV-1a UTF-16 JSON ordered [ordinal,line,index,form] matched against independently computed Python BS4 indexed source.",
+  "method": "Python BS4 indexed c72, exact ordinal/line/index and text; manual bibliographic contextual comparison; JS row/card position and ID, text with tags removed and whitespace collapsed, literal/NFC. Original historical status NOT_LOCATED preserved; no definitive closure.",
+  "records": [
+    {
+      "ordinal": 4301,
+      "line": 46283,
+      "id": "entry-bdag-0204-16",
+      "path": "lexicons/bdag-part-0204.js",
+      "blob": "12657cfecadf0f3400502d5ca62f48e3d24dfaa0",
+      "card": 16,
+      "index": 7,
+      "form": "τρυφῆς ἕνεκα:",
+      "priorEvidence": "bb6db7515c97faeb2b03d551b0c43c0ec98cd23a",
+      "priorStatus": "NOT_LOCATED",
+      "sourceMarkerVerified": true,
+      "contextCategory": "PUNCTUATION_VARIANT",
+      "contextAssessment": "A expressão grega τρυφῆς ἕνεκα permanece integralmente no cartão, com vírgula em vez dos dois-pontos do c72 e glosa portuguesa «por prazer», seguida dos dois-pontos antes de Plut., Mor. 167b. O contexto de κνῆσις ὤτων, 2 Ti 4:3 e Clem. Al., Strom. I 3, 22, 5 p. 15 Stähl. permanece reconhecível. Não demonstrada omissão lexical do segmento; não equivale a colação integral.",
+      "historicalAbsenceRetained": true,
+      "closure": false,
+      "cardLiteralNow": false,
+      "cardNfcNow": false,
+      "originalException": {
+        "form": "τρυφῆς ἕνεκα:",
+        "individualTokensPresent": [
+          {
+            "text": "τρυφῆς ἕνεκα:",
+            "present": false
+          }
+        ],
+        "cardExcerpt": "τρυφῆς ἕνεκα, por prazer",
+        "classification": "PUNCTUATION_VARIATION_COLON_TO_COMMA",
+        "greekWithoutTerminalPunctuationPresent": true
+      },
+      "rowCardPositionVerified": true,
+      "sourceLemma": "κνήθω"
+    }
+  ]
+}
