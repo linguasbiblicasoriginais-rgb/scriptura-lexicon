@@ -933,6 +933,36 @@ window.ScripturaBDBHpt.batch080={
       "validation_status": "VALIDADO_ESTATICAMENTE",
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO"
+    },
+    {
+      "ordinal": 7979,
+      "headword": "תִּפְסַח",
+      "ref": "BDB, תִּפְסַח",
+      "html": "† <big><span dir=\"rtl\">תִּפְסַח</span></big>  <strong>n.pr.loc.</strong> sobre o Eufrates <strong>(</strong>prov. <em>vau</em> (embora Lag<sup>BN 131</sup> duvide); Lewy<sup>Fremdw. 146</sup> cf. Λάμψακος (sobre o Bósforo), explicado como <span dir=\"rtl\">לַפֶּסַח</span><strong>)</strong>;—<a data-ref=\"I Kings 5:4\" href=\"/I_Kings.5.4\">1 K 5:4</a>, limite NE do domínio de Salomão; = gr. ΘάψακοςXenoph<sup>Anab. i. 4</sup> etc.; identificado com <em>Kal’at Dibse</em>, na grande curva oriental do rio, aprox. lat. 35° 55<em>ˊ</em> N, long. 38° 20<em>ˊ</em> E, JPPeters<sup>Nation, May 23, 1889; Nippur i. 96 ff.</sup>",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† תִּפְסַח n.pr.loc. sobre o Eufrates ( prov. vau (embora Lag BN 131 duvide); Lewy Fremdw. 146 cf. Λάμψακος (sobre o Bósforo), explicado como לַפֶּסַח ) ;— 1 K 5:4 , limite NE do domínio de Salomão; = gr. ΘάψακοςXenoph Anab. i. 4 etc.; identificado com Kal’at Dibse , na grande curva oriental do rio, aprox. lat. 35° 55 ˊ N, long. 38° 20 ˊ E, JPPeters Nation, May 23, 1889; Nippur i. 96 ff.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07978-07980-revisao-final.json"
+    },
+    {
+      "ordinal": 7980,
+      "headword": "פָּסַח²",
+      "ref": "BDB, פָּסַח²",
+      "html": "† II. <big><big>[<span dir=\"rtl\">פָּסַח</span>]</big></big>  <strong>vb. coxear (</strong>Thes sob I. <span dir=\"rtl\">פ׳</span>, mas duv.; árabe <span dir=\"rtl\">فَسَخَ</span> é <em>deslocar;</em> segundo Gerber<sup>73</sup> II. <span dir=\"rtl\">פ׳</span> é denominativo de <span dir=\"rtl\">פִּסֵּחַ</span> [e este sob I. <span dir=\"rtl\">פ׳</span>?]<strong>)</strong>;—<br><strong>Qal</strong>  partic. pl. <span dir=\"rtl\">פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים</span> <a data-ref=\"I Kings 18:21\" href=\"/I_Kings.18.21\">1 K 18:21</a> fig. (v. [<a data-ref=\"BDB, סְעִפָּה\" href=\"/BDB,_סְעִפָּה\", dir=\"rtl\">סְעִפָּה</a>]).<br><strong>Niph.</strong>  imperf. 3 ms. <span dir=\"rtl\">וַיִּפֹּל וַיִּפָּסֵחַ</span> <a data-ref=\"II Samuel 4:4\" href=\"/II_Samuel.4.4\">2 S 4:4</a> <em>e caiu e ficou coxeando</em> (coxo).<br><strong>Pi.</strong>  imperf. 3 mpl. <span dir=\"rtl\">וַיְפַסְּחוּ עַל־הַמִּזְבֵּחַ</span> <a data-ref=\"I Kings 18:26\" href=\"/I_Kings.18.26\">1 K 18:26</a> <em>iam coxeando</em> (junto ao altar), isto é, prov. em sua dança, v. Kit Pietschm<sup>Phön. 220</sup> (Gr <span dir=\"rtl\">ויפסעו</span> [= <span dir=\"rtl\">וַיִּפְשְׂעוּ</span>] <em>deram passos</em>).",
+      "source_blob_sha": "8814ebceb334a0126ab2a45e089095d322990279",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† II. [ פָּסַח ] vb. coxear ( Thes sob I. פ׳ , mas duv.; árabe فَسَخَ é deslocar; segundo Gerber 73 II. פ׳ é denominativo de פִּסֵּחַ [e este sob I. פ׳ ?] ) ;— Qal partic. pl. פֹּסְחִים עַל־שְׁתֵּי הַסְּעִפִּים 1 K 18:21 fig. (v. [ סְעִפָּה ]). Niph. imperf. 3 ms. וַיִּפֹּל וַיִּפָּסֵחַ 2 S 4:4 e caiu e ficou coxeando (coxo). Pi. imperf. 3 mpl. וַיְפַסְּחוּ עַל־הַמִּזְבֵּחַ 1 K 18:26 iam coxeando (junto ao altar), isto é, prov. em sua dança, v. Kit Pietschm Phön. 220 (Gr ויפסעו [= וַיִּפְשְׂעוּ ] deram passos ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-13-07978-07980-revisao-final.json"
     }
   ]
 };
