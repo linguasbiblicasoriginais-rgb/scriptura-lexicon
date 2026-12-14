@@ -1,0 +1,2392 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L61",
+  "part": "C",
+  "range": [
+    169,
+    240
+  ],
+  "sourceFnv": "81bb16ce",
+  "sourceMethod": "Python BS4 independently extracted ordered arrays; JavaScript FNV-1a over historical arrays",
+  "records": [
+    {
+      "ordinal": 169,
+      "line": 13503,
+      "sourceFnv": "68ad4caf",
+      "markers": [
+        {
+          "index": 172,
+          "inLine": 1,
+          "text": "ἀθλητής, οῦ, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 1,
+      "id": "entry-athletes-bdag",
+      "rowId": "entry-athletes-bdag",
+      "cardId": "entry-athletes-bdag",
+      "rowLemma": "ἀθλητής",
+      "cardLemma": "ἀθλητής",
+      "rowClass": "Substantivo",
+      "cardMeta": "οῦ, ὁ·⟦athlētḗs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 170,
+      "line": 13507,
+      "sourceFnv": "de8fae57",
+      "markers": [
+        {
+          "index": 173,
+          "inLine": 1,
+          "text": "ἄθραυστος, ον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 2,
+      "id": "entry-athraustos-bdag",
+      "rowId": "entry-athraustos-bdag",
+      "cardId": "entry-athraustos-bdag",
+      "rowLemma": "ἄθραυστος",
+      "cardLemma": "ἄθραυστος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ον·⟦áthraustos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 171,
+      "line": 13511,
+      "sourceFnv": "4500eade",
+      "markers": [
+        {
+          "index": 174,
+          "inLine": 1,
+          "text": "ἀθροίζω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 3,
+      "id": "entry-athroizo-bdag",
+      "rowId": "entry-athroizo-bdag",
+      "cardId": "entry-athroizo-bdag",
+      "rowLemma": "ἀθροίζω",
+      "cardLemma": "ἀθροίζω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦athroízō⟧·fut. ἀθροίσω; 1 aor. ἤθροισα · pass. 1 aor. ἠθροίσθητε, ἠθροίσθησαν; pf. ptc. ἠθροισμένος",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 172,
+      "line": 13515,
+      "sourceFnv": "c83d0a60",
+      "markers": [
+        {
+          "index": 175,
+          "inLine": 1,
+          "text": "ἀθυμέω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 4,
+      "id": "entry-athumeo-bdag",
+      "rowId": "entry-athumeo-bdag",
+      "cardId": "entry-athumeo-bdag",
+      "rowLemma": "ἀθυμέω",
+      "cardLemma": "ἀθυμέω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦athuméō⟧·1 aor. 3 sg. ἠθύμησεν",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 173,
+      "line": 13519,
+      "sourceFnv": "9f917aaf",
+      "markers": [
+        {
+          "index": 176,
+          "inLine": 1,
+          "text": "ἀθυμία, ας, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 5,
+      "id": "entry-athumia-bdag",
+      "rowId": "entry-athumia-bdag",
+      "cardId": "entry-athumia-bdag",
+      "rowLemma": "ἀθυμία",
+      "cardLemma": "ἀθυμία",
+      "rowClass": "Substantivo",
+      "cardMeta": "ας, ἡ·⟦athumía⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 174,
+      "line": 13523,
+      "sourceFnv": "c5251432",
+      "markers": [
+        {
+          "index": 177,
+          "inLine": 1,
+          "text": "ἀθῷος, ον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 6,
+      "id": "entry-athoos-bdag",
+      "rowId": "entry-athoos-bdag",
+      "cardId": "entry-athoos-bdag",
+      "rowLemma": "ἀθῷος",
+      "cardLemma": "ἀθῷος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ον·⟦athō̂os⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 175,
+      "line": 13527,
+      "sourceFnv": "28e50146",
+      "markers": [
+        {
+          "index": 178,
+          "inLine": 1,
+          "text": "αἴγειος, εία, ειον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 7,
+      "id": "entry-aigeios-bdag",
+      "rowId": "entry-aigeios-bdag",
+      "cardId": "entry-aigeios-bdag",
+      "rowLemma": "αἴγειος",
+      "cardLemma": "αἴγειος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "εία, ειον·⟦aígeios⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 176,
+      "line": 13531,
+      "sourceFnv": "72a591f8",
+      "markers": [
+        {
+          "index": 179,
+          "inLine": 1,
+          "text": "αἰγιαλός"
+        },
+        {
+          "index": 180,
+          "inLine": 2,
+          "text": ", οῦ, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 8,
+      "id": "entry-aigialos-bdag",
+      "rowId": "entry-aigialos-bdag",
+      "cardId": "entry-aigialos-bdag",
+      "rowLemma": "αἰγιαλός",
+      "cardLemma": "αἰγιαλός",
+      "rowClass": "Substantivo",
+      "cardMeta": "οῦ, ὁ·⟦aigialós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 177,
+      "line": 13535,
+      "sourceFnv": "41ace233",
+      "markers": [
+        {
+          "index": 181,
+          "inLine": 1,
+          "text": "Αἰγύπτιος"
+        },
+        {
+          "index": 182,
+          "inLine": 2,
+          "text": ", ία, ιον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 9,
+      "id": "entry-aigyptios-bdag",
+      "rowId": "entry-aigyptios-bdag",
+      "cardId": "entry-aigyptios-bdag",
+      "rowLemma": "Αἰγύπτιος",
+      "cardLemma": "Αἰγύπτιος",
+      "rowClass": "Adjetivo/Substantivo",
+      "cardMeta": "ία, ιον·⟦Aigúptios⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 178,
+      "line": 13539,
+      "sourceFnv": "f77c6123",
+      "markers": [
+        {
+          "index": 183,
+          "inLine": 1,
+          "text": "Αἴγυπτος"
+        },
+        {
+          "index": 184,
+          "inLine": 2,
+          "text": ", ου, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 10,
+      "id": "entry-aigyptos-bdag",
+      "rowId": "entry-aigyptos-bdag",
+      "cardId": "entry-aigyptos-bdag",
+      "rowLemma": "Αἴγυπτος",
+      "cardLemma": "Αἴγυπτος",
+      "rowClass": "Nome próprio",
+      "cardMeta": "ου, ἡ·⟦Aíguptos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 179,
+      "line": 13543,
+      "sourceFnv": "2f70b11f",
+      "markers": [
+        {
+          "index": 185,
+          "inLine": 1,
+          "text": "αἰδέομαι"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 11,
+      "id": "entry-aideomai-bdag",
+      "rowId": "entry-aideomai-bdag",
+      "cardId": "entry-aideomai-bdag",
+      "rowLemma": "αἰδέομαι",
+      "cardLemma": "αἰδέομαι",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aidéomai⟧·1 aor. ᾐδέσθην; 1 aor. mid. ᾐδέσατο",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 180,
+      "line": 13547,
+      "sourceFnv": "f485a44e",
+      "markers": [
+        {
+          "index": 186,
+          "inLine": 1,
+          "text": "ἀί̈διος, ον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 12,
+      "id": "entry-aidios-bdag",
+      "rowId": "entry-aidios-bdag",
+      "cardId": "entry-aidios-bdag",
+      "rowLemma": "ἀΐδιος",
+      "cardLemma": "ἀΐδιος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ον·⟦aḯdios⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "REVIEW",
+      "historicalComparison": "REVIEW",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 181,
+      "line": 13551,
+      "sourceFnv": "3dab2ff2",
+      "markers": [
+        {
+          "index": 187,
+          "inLine": 1,
+          "text": "αἰδοῖον"
+        },
+        {
+          "index": 188,
+          "inLine": 2,
+          "text": ", ου, τό"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 13,
+      "id": "entry-aidoion-bdag",
+      "rowId": "entry-aidoion-bdag",
+      "cardId": "entry-aidoion-bdag",
+      "rowLemma": "αἰδοῖον",
+      "cardLemma": "αἰδοῖον",
+      "rowClass": "Substantivo",
+      "cardMeta": "ου, τό·⟦aidoîon⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 182,
+      "line": 13556,
+      "sourceFnv": "455ec5b1",
+      "markers": [
+        {
+          "index": 189,
+          "inLine": 1,
+          "text": "αἰδώς, οῦς, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 14,
+      "id": "entry-aidos-bdag",
+      "rowId": "entry-aidos-bdag",
+      "cardId": "entry-aidos-bdag",
+      "rowLemma": "αἰδώς",
+      "cardLemma": "αἰδώς",
+      "rowClass": "Substantivo",
+      "cardMeta": "οῦς, ἡ·⟦aidṓs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 183,
+      "line": 13567,
+      "sourceFnv": "c92c9d5f",
+      "markers": [
+        {
+          "index": 190,
+          "inLine": 1,
+          "text": "Αἰθίοψ, οπος, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 15,
+      "id": "entry-aithiops-bdag",
+      "rowId": "entry-aithiops-bdag",
+      "cardId": "entry-aithiops-bdag",
+      "rowLemma": "Αἰθίοψ",
+      "cardLemma": "Αἰθίοψ",
+      "rowClass": "Substantivo/Adjetivo",
+      "cardMeta": "οπος, ὁ·⟦Aithíops⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 184,
+      "line": 13571,
+      "sourceFnv": "58baff4e",
+      "markers": [
+        {
+          "index": 191,
+          "inLine": 1,
+          "text": "αἴθριος"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 16,
+      "id": "entry-aithrios-bdag",
+      "rowId": "entry-aithrios-bdag",
+      "cardId": "entry-aithrios-bdag",
+      "rowLemma": "αἴθριος",
+      "cardLemma": "αἴθριος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "⟦aíthrios⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 185,
+      "line": 13575,
+      "sourceFnv": "6feccd48",
+      "markers": [
+        {
+          "index": 192,
+          "inLine": 1,
+          "text": "αἰκία, ίας, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 17,
+      "id": "entry-aikia-bdag",
+      "rowId": "entry-aikia-bdag",
+      "cardId": "entry-aikia-bdag",
+      "rowLemma": "αἰκία",
+      "cardLemma": "αἰκία",
+      "rowClass": "Substantivo",
+      "cardMeta": "ίας, ἡ·⟦aikía⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 186,
+      "line": 13579,
+      "sourceFnv": "3d98250f",
+      "markers": [
+        {
+          "index": 193,
+          "inLine": 1,
+          "text": "αἴκισμα, ατος, τό"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 18,
+      "id": "entry-aikisma-bdag",
+      "rowId": "entry-aikisma-bdag",
+      "cardId": "entry-aikisma-bdag",
+      "rowLemma": "αἴκισμα",
+      "cardLemma": "αἴκισμα",
+      "rowClass": "Substantivo",
+      "cardMeta": "ατος, τό·⟦aíkisma⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 187,
+      "line": 13583,
+      "sourceFnv": "f8dffd68",
+      "markers": [
+        {
+          "index": 194,
+          "inLine": 1,
+          "text": "αἰκισμός, οῦ, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 19,
+      "id": "entry-aikismos-bdag",
+      "rowId": "entry-aikismos-bdag",
+      "cardId": "entry-aikismos-bdag",
+      "rowLemma": "αἰκισμός",
+      "cardLemma": "αἰκισμός",
+      "rowClass": "Substantivo",
+      "cardMeta": "οῦ, ὁ·⟦aikismós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 188,
+      "line": 13587,
+      "sourceFnv": "3580b299",
+      "markers": [
+        {
+          "index": 195,
+          "inLine": 1,
+          "text": "Αἰλαμίτης"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 20,
+      "id": "entry-ailamites-bdag",
+      "rowId": "entry-ailamites-bdag",
+      "cardId": "entry-ailamites-bdag",
+      "rowLemma": "Αἰλαμίτης",
+      "cardLemma": "Αἰλαμίτης",
+      "rowClass": "Remissão",
+      "cardMeta": "⟦Ailamítēs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 189,
+      "line": 13591,
+      "sourceFnv": "287b9136",
+      "markers": [
+        {
+          "index": 196,
+          "inLine": 1,
+          "text": "αἴλουρος, ου, ὁ, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "position": 21,
+      "id": "entry-ailouros-bdag",
+      "rowId": "entry-ailouros-bdag",
+      "cardId": "entry-ailouros-bdag",
+      "rowLemma": "αἴλουρος",
+      "cardLemma": "αἴλουρος",
+      "rowClass": "Substantivo",
+      "cardMeta": "ου, ὁ, ἡ·⟦aílouros⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 13
+    },
+    {
+      "ordinal": 190,
+      "line": 13596,
+      "sourceFnv": "6fb43de6",
+      "markers": [
+        {
+          "index": 197,
+          "inLine": 1,
+          "text": "αἷμα, ατος, τό"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 1,
+      "id": "entry-haima-bdag",
+      "rowId": "entry-haima-bdag",
+      "cardId": "entry-haima-bdag",
+      "rowLemma": "αἷμα",
+      "cardLemma": "αἷμα",
+      "rowClass": "Substantivo",
+      "cardMeta": "ατος, τό·⟦haîma⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 191,
+      "line": 13622,
+      "sourceFnv": "fa68b895",
+      "markers": [
+        {
+          "index": 198,
+          "inLine": 1,
+          "text": "αἱματεκχυσία, ας, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 2,
+      "id": "entry-haimatekchusia-bdag",
+      "rowId": "entry-haimatekchusia-bdag",
+      "cardId": "entry-haimatekchusia-bdag",
+      "rowLemma": "αἱματεκχυσία",
+      "cardLemma": "αἱματεκχυσία",
+      "rowClass": "Substantivo",
+      "cardMeta": "ας, ἡ·⟦haimatekchusía⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 192,
+      "line": 13626,
+      "sourceFnv": "9c73c700",
+      "markers": [
+        {
+          "index": 199,
+          "inLine": 1,
+          "text": "αἱματώδης, ες"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 3,
+      "id": "entry-haimatodes-bdag",
+      "rowId": "entry-haimatodes-bdag",
+      "cardId": "entry-haimatodes-bdag",
+      "rowLemma": "αἱματώδης",
+      "cardLemma": "αἱματώδης",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ες·⟦haimatṓdēs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 193,
+      "line": 13630,
+      "sourceFnv": "b6f06efa",
+      "markers": [
+        {
+          "index": 200,
+          "inLine": 1,
+          "text": "αἱμορροέω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 4,
+      "id": "entry-haimorreo-bdag",
+      "rowId": "entry-haimorreo-bdag",
+      "cardId": "entry-haimorreo-bdag",
+      "rowLemma": "αἱμορροέω",
+      "cardLemma": "αἱμορροέω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦haimorroéō⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 194,
+      "line": 13634,
+      "sourceFnv": "1eb271c3",
+      "markers": [
+        {
+          "index": 201,
+          "inLine": 1,
+          "text": "Αἰνέας, ου, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 5,
+      "id": "entry-aineas-bdag",
+      "rowId": "entry-aineas-bdag",
+      "cardId": "entry-aineas-bdag",
+      "rowLemma": "Αἰνέας",
+      "cardLemma": "Αἰνέας",
+      "rowClass": "Nome próprio",
+      "cardMeta": "ου, ὁ·⟦Ainéas⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 195,
+      "line": 13638,
+      "sourceFnv": "ad157f15",
+      "markers": [
+        {
+          "index": 202,
+          "inLine": 1,
+          "text": "αἴνεσις, εως, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 6,
+      "id": "entry-ainesis-bdag",
+      "rowId": "entry-ainesis-bdag",
+      "cardId": "entry-ainesis-bdag",
+      "rowLemma": "αἴνεσις",
+      "cardLemma": "αἴνεσις",
+      "rowClass": "Substantivo",
+      "cardMeta": "εως, ἡ·⟦aínesis⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 196,
+      "line": 13642,
+      "sourceFnv": "aad2e0a8",
+      "markers": [
+        {
+          "index": 203,
+          "inLine": 1,
+          "text": "αἰνέω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 7,
+      "id": "entry-aineo-bdag",
+      "rowId": "entry-aineo-bdag",
+      "cardId": "entry-aineo-bdag",
+      "rowLemma": "αἰνέω",
+      "cardLemma": "αἰνέω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦ainéō⟧·fut. αἰνέσω; 1 aor. ᾔνεσα",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 197,
+      "line": 13647,
+      "sourceFnv": "29905c62",
+      "markers": [
+        {
+          "index": 204,
+          "inLine": 1,
+          "text": "αἴνιγμα, ατος, τό"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 8,
+      "id": "entry-ainigma-bdag",
+      "rowId": "entry-ainigma-bdag",
+      "cardId": "entry-ainigma-bdag",
+      "rowLemma": "αἴνιγμα",
+      "cardLemma": "αἴνιγμα",
+      "rowClass": "Substantivo",
+      "cardMeta": "ατος, τό·⟦aínigma⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 198,
+      "line": 13658,
+      "sourceFnv": "2459cc1a",
+      "markers": [
+        {
+          "index": 205,
+          "inLine": 1,
+          "text": "αἶνος, ου, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 9,
+      "id": "entry-ainos-bdag",
+      "rowId": "entry-ainos-bdag",
+      "cardId": "entry-ainos-bdag",
+      "rowLemma": "αἶνος",
+      "cardLemma": "αἶνος",
+      "rowClass": "Substantivo",
+      "cardMeta": "ου, ὁ·⟦aînos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 199,
+      "line": 13662,
+      "sourceFnv": "85c71fa4",
+      "markers": [
+        {
+          "index": 206,
+          "inLine": 1,
+          "text": "Αἰνών, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 10,
+      "id": "entry-ainon-bdag",
+      "rowId": "entry-ainon-bdag",
+      "cardId": "entry-ainon-bdag",
+      "rowLemma": "Αἰνών",
+      "cardLemma": "Αἰνών",
+      "rowClass": "Nome próprio",
+      "cardMeta": "ἡ·⟦Ainṓn⟧·indeclinável",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 200,
+      "line": 13666,
+      "sourceFnv": "d1d99f17",
+      "markers": [
+        {
+          "index": 207,
+          "inLine": 1,
+          "text": "αἴξ, αἰγός, ὁ, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 11,
+      "id": "entry-aix-bdag",
+      "rowId": "entry-aix-bdag",
+      "cardId": "entry-aix-bdag",
+      "rowLemma": "αἴξ",
+      "cardLemma": "αἴξ",
+      "rowClass": "Substantivo",
+      "cardMeta": "αἰγός, ὁ, ἡ·⟦aíx⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 201,
+      "line": 13671,
+      "sourceFnv": "6f6d5b31",
+      "markers": [
+        {
+          "index": 208,
+          "inLine": 1,
+          "text": "αἵρεσις, έσεως, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 12,
+      "id": "entry-hairesis-bdag",
+      "rowId": "entry-hairesis-bdag",
+      "cardId": "entry-hairesis-bdag",
+      "rowLemma": "αἵρεσις",
+      "cardLemma": "αἵρεσις",
+      "rowClass": "Substantivo",
+      "cardMeta": "έσεως, ἡ·⟦haíresis⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 202,
+      "line": 13691,
+      "sourceFnv": "041e82be",
+      "markers": [
+        {
+          "index": 209,
+          "inLine": 1,
+          "text": "αἱρετίζω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 13,
+      "id": "entry-hairetizo-bdag",
+      "rowId": "entry-hairetizo-bdag",
+      "cardId": "entry-hairetizo-bdag",
+      "rowLemma": "αἱρετίζω",
+      "cardLemma": "αἱρετίζω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦hairetízō⟧·fut. αἱρετιῶ; 1 aor. ᾑρέτισα; pf. ᾑρέτικα",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 203,
+      "line": 13695,
+      "sourceFnv": "ef945d72",
+      "markers": [
+        {
+          "index": 210,
+          "inLine": 1,
+          "text": "αἱρετικός, ή, όν"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 14,
+      "id": "entry-hairetikos-bdag",
+      "rowId": "entry-hairetikos-bdag",
+      "cardId": "entry-hairetikos-bdag",
+      "rowLemma": "αἱρετικός",
+      "cardLemma": "αἱρετικός",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ή, όν·⟦hairetikós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 204,
+      "line": 13699,
+      "sourceFnv": "3cc3ac4f",
+      "markers": [
+        {
+          "index": 211,
+          "inLine": 1,
+          "text": "αἱρετός, ή, όν"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 15,
+      "id": "entry-hairetos-bdag",
+      "rowId": "entry-hairetos-bdag",
+      "cardId": "entry-hairetos-bdag",
+      "rowLemma": "αἱρετός",
+      "cardLemma": "αἱρετός",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ή, όν·⟦hairetós⟧·comp. αἱρετώτερος",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 205,
+      "line": 13704,
+      "sourceFnv": "314609d7",
+      "markers": [
+        {
+          "index": 212,
+          "inLine": 1,
+          "text": "αἱρέω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "position": 16,
+      "id": "entry-haireo-bdag",
+      "rowId": "entry-haireo-bdag",
+      "cardId": "entry-haireo-bdag",
+      "rowLemma": "αἱρέω",
+      "cardLemma": "αἱρέω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦hairéō⟧·fut. méd. αἱρήσομαι; 2 aor. εἱλόμην e εἱλάμην",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 14
+    },
+    {
+      "ordinal": 206,
+      "line": 13716,
+      "sourceFnv": "e05b4082",
+      "markers": [
+        {
+          "index": 213,
+          "inLine": 1,
+          "text": "αἴρω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 1,
+      "id": "entry-airo-bdag",
+      "rowId": "entry-airo-bdag",
+      "cardId": "entry-airo-bdag",
+      "rowLemma": "αἴρω",
+      "cardLemma": "αἴρω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aírō⟧·fut. ἀρῶ; 1 aor. ᾖρα (ἦρα v.l.); pf. ἦρκα · pass. fut. ἀρθήσομαι; 1 aor. ἤρθην; pf. ἦρμαι",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 207,
+      "line": 13752,
+      "sourceFnv": "dcd27619",
+      "markers": [
+        {
+          "index": 214,
+          "inLine": 1,
+          "text": "αἰσθάνομαι"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 2,
+      "id": "entry-aisthanomai-bdag",
+      "rowId": "entry-aisthanomai-bdag",
+      "cardId": "entry-aisthanomai-bdag",
+      "rowLemma": "αἰσθάνομαι",
+      "cardLemma": "αἰσθάνομαι",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aisthánomai⟧·fut. αἰσθήσῃ / αἰσθηθήσεσθε / αἰσθανθήσεται; 2 aor. ᾐσθόμην; subj. αἴσθωμαι",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 208,
+      "line": 13764,
+      "sourceFnv": "bd9c7b28",
+      "markers": [
+        {
+          "index": 215,
+          "inLine": 1,
+          "text": "αἴσθησις, εως, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 3,
+      "id": "entry-aisthesis-bdag",
+      "rowId": "entry-aisthesis-bdag",
+      "cardId": "entry-aisthesis-bdag",
+      "rowLemma": "αἴσθησις",
+      "cardLemma": "αἴσθησις",
+      "rowClass": "Substantivo",
+      "cardMeta": "εως, ἡ·⟦aísthēsis⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 209,
+      "line": 13775,
+      "sourceFnv": "83c43129",
+      "markers": [
+        {
+          "index": 216,
+          "inLine": 1,
+          "text": "αἰσθητήριον, ου, τό"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 4,
+      "id": "entry-aisthterion-bdag",
+      "rowId": "entry-aisthterion-bdag",
+      "cardId": "entry-aisthterion-bdag",
+      "rowLemma": "αἰσθητήριον",
+      "cardLemma": "αἰσθητήριον",
+      "rowClass": "Substantivo",
+      "cardMeta": "ου, τό·⟦aisthētḗrion⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 210,
+      "line": 13779,
+      "sourceFnv": "062b2387",
+      "markers": [
+        {
+          "index": 217,
+          "inLine": 1,
+          "text": "αἰσχροκερδής"
+        },
+        {
+          "index": 218,
+          "inLine": 2,
+          "text": ", ές"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 5,
+      "id": "entry-aischrokerdes-bdag",
+      "rowId": "entry-aischrokerdes-bdag",
+      "cardId": "entry-aischrokerdes-bdag",
+      "rowLemma": "αἰσχροκερδής",
+      "cardLemma": "αἰσχροκερδής",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ές·⟦aischrokerdḗs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 211,
+      "line": 13783,
+      "sourceFnv": "91f58af3",
+      "markers": [
+        {
+          "index": 219,
+          "inLine": 1,
+          "text": "αἰσχροκερδῶς"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 6,
+      "id": "entry-aischrokerdos-bdag",
+      "rowId": "entry-aischrokerdos-bdag",
+      "cardId": "entry-aischrokerdos-bdag",
+      "rowLemma": "αἰσχροκερδῶς",
+      "cardLemma": "αἰσχροκερδῶς",
+      "rowClass": "Advérbio",
+      "cardMeta": "advérbio·⟦aischrokerdō̂s⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 212,
+      "line": 13787,
+      "sourceFnv": "611e56fd",
+      "markers": [
+        {
+          "index": 220,
+          "inLine": 1,
+          "text": "αἰσχρολογία, ας, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 7,
+      "id": "entry-aischrologia-bdag",
+      "rowId": "entry-aischrologia-bdag",
+      "cardId": "entry-aischrologia-bdag",
+      "rowLemma": "αἰσχρολογία",
+      "cardLemma": "αἰσχρολογία",
+      "rowClass": "Substantivo",
+      "cardMeta": "ας, ἡ·⟦aischrología⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 213,
+      "line": 13791,
+      "sourceFnv": "bfaf5103",
+      "markers": [
+        {
+          "index": 221,
+          "inLine": 1,
+          "text": "αἰσχρολόγος, ου, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 8,
+      "id": "entry-aischrologos-bdag",
+      "rowId": "entry-aischrologos-bdag",
+      "cardId": "entry-aischrologos-bdag",
+      "rowLemma": "αἰσχρολόγος",
+      "cardLemma": "αἰσχρολόγος",
+      "rowClass": "Substantivo",
+      "cardMeta": "ου, ὁ·⟦aischrológos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 214,
+      "line": 13795,
+      "sourceFnv": "98b998df",
+      "markers": [
+        {
+          "index": 222,
+          "inLine": 1,
+          "text": "αἰσχρός, ά, όν"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 9,
+      "id": "entry-aischros-bdag",
+      "rowId": "entry-aischros-bdag",
+      "cardId": "entry-aischros-bdag",
+      "rowLemma": "αἰσχρός",
+      "cardLemma": "αἰσχρός",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ά, όν·⟦aischrós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 13,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 215,
+      "line": 13799,
+      "sourceFnv": "c14df544",
+      "markers": [
+        {
+          "index": 223,
+          "inLine": 1,
+          "text": "αἰσχρότης, ητος, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 10,
+      "id": "entry-aischrotes-bdag",
+      "rowId": "entry-aischrotes-bdag",
+      "cardId": "entry-aischrotes-bdag",
+      "rowLemma": "αἰσχρότης",
+      "cardLemma": "αἰσχρότης",
+      "rowClass": "Substantivo",
+      "cardMeta": "ητος, ἡ·⟦aischrótēs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 216,
+      "line": 13804,
+      "sourceFnv": "d06b347a",
+      "markers": [
+        {
+          "index": 224,
+          "inLine": 1,
+          "text": "αἰσχύνη, ης, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 11,
+      "id": "entry-aischyne-bdag",
+      "rowId": "entry-aischyne-bdag",
+      "cardId": "entry-aischyne-bdag",
+      "rowLemma": "αἰσχύνη",
+      "cardLemma": "αἰσχύνη",
+      "rowClass": "Substantivo",
+      "cardMeta": "ης, ἡ·⟦aischúnē⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 217,
+      "line": 13818,
+      "sourceFnv": "73ad5b28",
+      "markers": [
+        {
+          "index": 225,
+          "inLine": 1,
+          "text": "αἰσχυντηρός, ά, όν"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 12,
+      "id": "entry-aischynteros-bdag",
+      "rowId": "entry-aischynteros-bdag",
+      "cardId": "entry-aischynteros-bdag",
+      "rowLemma": "αἰσχυντηρός",
+      "cardLemma": "αἰσχυντηρός",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ά, όν·⟦aischuntērós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 218,
+      "line": 13823,
+      "sourceFnv": "3cf34007",
+      "markers": [
+        {
+          "index": 226,
+          "inLine": 1,
+          "text": "αἰσχύνω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 13,
+      "id": "entry-aischyno-bdag",
+      "rowId": "entry-aischyno-bdag",
+      "cardId": "entry-aischyno-bdag",
+      "rowLemma": "αἰσχύνω",
+      "cardLemma": "αἰσχύνω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aischúnō⟧·impf. ᾐσχυνόμην; fut. pass. αἰσχυνθήσομαι; 1 aor. pass. ᾐσχύνθην; subj. αἰσχυνθῶ",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 219,
+      "line": 13834,
+      "sourceFnv": "e56630af",
+      "markers": [
+        {
+          "index": 227,
+          "inLine": 1,
+          "text": "αἰτέω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 14,
+      "id": "entry-aiteo-bdag",
+      "rowId": "entry-aiteo-bdag",
+      "cardId": "entry-aiteo-bdag",
+      "rowLemma": "αἰτέω",
+      "cardLemma": "αἰτέω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aitéō⟧·impv. αἴτει; fut. αἰτήσω; 1 aor. ᾔτησα; pf. ᾔτηκα · méd.: impv. αἰτοῦ; impf. ᾐτούμην; fut. αἰτήσομαι; 1 aor. ᾐτησάμην; impv. αἴτησαι",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 60,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 220,
+      "line": 13838,
+      "sourceFnv": "41f3a019",
+      "markers": [
+        {
+          "index": 228,
+          "inLine": 1,
+          "text": "αἴτημα, τος, τό"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 15,
+      "id": "entry-aitema-bdag",
+      "rowId": "entry-aitema-bdag",
+      "cardId": "entry-aitema-bdag",
+      "rowLemma": "αἴτημα",
+      "cardLemma": "αἴτημα",
+      "rowClass": "Substantivo",
+      "cardMeta": "τος, τό·⟦aítēma⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 221,
+      "line": 13842,
+      "sourceFnv": "e1c48170",
+      "markers": [
+        {
+          "index": 229,
+          "inLine": 1,
+          "text": "αἴτησις, εως, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 16,
+      "id": "entry-aitesis-bdag",
+      "rowId": "entry-aitesis-bdag",
+      "cardId": "entry-aitesis-bdag",
+      "rowLemma": "αἴτησις",
+      "cardLemma": "αἴτησις",
+      "rowClass": "Substantivo",
+      "cardMeta": "εως, ἡ·⟦aítēsis⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 222,
+      "line": 13847,
+      "sourceFnv": "cf96a2e4",
+      "markers": [
+        {
+          "index": 230,
+          "inLine": 1,
+          "text": "αἰτία, ας, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 17,
+      "id": "entry-aitia-bdag",
+      "rowId": "entry-aitia-bdag",
+      "cardId": "entry-aitia-bdag",
+      "rowLemma": "αἰτία",
+      "cardLemma": "αἰτία",
+      "rowClass": "Substantivo",
+      "cardMeta": "ας, ἡ·⟦aitía⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 223,
+      "line": 13867,
+      "sourceFnv": "c1cddb1c",
+      "markers": [
+        {
+          "index": 231,
+          "inLine": 1,
+          "text": "αἰτίαμα, τος, τό"
+        }
+      ],
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "position": 18,
+      "id": "entry-aitiama-bdag",
+      "rowId": "entry-aitiama-bdag",
+      "cardId": "entry-aitiama-bdag",
+      "rowLemma": "αἰτίαμα",
+      "cardLemma": "αἰτίαμα",
+      "rowClass": "Substantivo",
+      "cardMeta": "τος, τό·⟦aitíama⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 15
+    },
+    {
+      "ordinal": 224,
+      "line": 13871,
+      "sourceFnv": "fcc2f464",
+      "markers": [
+        {
+          "index": 232,
+          "inLine": 1,
+          "text": "αἰτιάομαι"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 1,
+      "id": "entry-aitiaomai-bdag",
+      "rowId": "entry-aitiaomai-bdag",
+      "cardId": "entry-aitiaomai-bdag",
+      "rowLemma": "αἰτιάομαι",
+      "cardLemma": "αἰτιάομαι",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aitiáomai⟧·fut. αἰτιάσομαι; 1 aor. 3 pl. ᾐτιάσαντο",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 225,
+      "line": 13875,
+      "sourceFnv": "aec72db0",
+      "markers": [
+        {
+          "index": 233,
+          "inLine": 1,
+          "text": "αἰτίζω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 2,
+      "id": "entry-aitizo-bdag",
+      "rowId": "entry-aitizo-bdag",
+      "cardId": "entry-aitizo-bdag",
+      "rowLemma": "αἰτίζω",
+      "cardLemma": "αἰτίζω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aitízō⟧·1 aor. pass. ᾐτίσθην",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 226,
+      "line": 13880,
+      "sourceFnv": "608aee26",
+      "markers": [
+        {
+          "index": 234,
+          "inLine": 1,
+          "text": "αἴτιος, ία, ον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 3,
+      "id": "entry-aitios-bdag",
+      "rowId": "entry-aitios-bdag",
+      "cardId": "entry-aitios-bdag",
+      "rowLemma": "αἴτιος",
+      "cardLemma": "αἴτιος",
+      "rowClass": "Adjetivo/Substantivo",
+      "cardMeta": "ία, ον·⟦aítios⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 227,
+      "line": 13897,
+      "sourceFnv": "26d067ea",
+      "markers": [
+        {
+          "index": 235,
+          "inLine": 1,
+          "text": "αἰτίωμα, τος, τό"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 4,
+      "id": "entry-aitioma-bdag",
+      "rowId": "entry-aitioma-bdag",
+      "cardId": "entry-aitioma-bdag",
+      "rowLemma": "αἰτίωμα",
+      "cardLemma": "αἰτίωμα",
+      "rowClass": "Substantivo",
+      "cardMeta": "τος, τό·⟦aítíōma⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 228,
+      "line": 13901,
+      "sourceFnv": "a30883a9",
+      "markers": [
+        {
+          "index": 236,
+          "inLine": 1,
+          "text": "αἰφνίδιος, ον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 5,
+      "id": "entry-aiphnidios-bdag",
+      "rowId": "entry-aiphnidios-bdag",
+      "cardId": "entry-aiphnidios-bdag",
+      "rowLemma": "αἰφνίδιος",
+      "cardLemma": "αἰφνίδιος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ον·⟦aiphnídios⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 229,
+      "line": 13906,
+      "sourceFnv": "f04438f9",
+      "markers": [
+        {
+          "index": 237,
+          "inLine": 1,
+          "text": "αἰχμαλωσία, ας, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 6,
+      "id": "entry-aichmalosia-bdag",
+      "rowId": "entry-aichmalosia-bdag",
+      "cardId": "entry-aichmalosia-bdag",
+      "rowLemma": "αἰχμαλωσία",
+      "cardLemma": "αἰχμαλωσία",
+      "rowClass": "Substantivo",
+      "cardMeta": "ας, ἡ·⟦aichmalōsía⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 230,
+      "line": 13917,
+      "sourceFnv": "5f9e0cb6",
+      "markers": [
+        {
+          "index": 238,
+          "inLine": 1,
+          "text": "αἰχμαλωτεύω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 7,
+      "id": "entry-aichmaloteuo-bdag",
+      "rowId": "entry-aichmaloteuo-bdag",
+      "cardId": "entry-aichmaloteuo-bdag",
+      "rowLemma": "αἰχμαλωτεύω",
+      "cardLemma": "αἰχμαλωτεύω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aichmalōteúō⟧·1 aor. ᾐχμαλώτευσα · pass. aor. ᾐχμαλωτεύθην; pf. 3 sg. ᾐχμαλώτευται",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 231,
+      "line": 13922,
+      "sourceFnv": "a8a79853",
+      "markers": [
+        {
+          "index": 239,
+          "inLine": 1,
+          "text": "αἰχμαλωτίζω"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 8,
+      "id": "entry-aichmalotizo-bdag",
+      "rowId": "entry-aichmalotizo-bdag",
+      "cardId": "entry-aichmalotizo-bdag",
+      "rowLemma": "αἰχμαλωτίζω",
+      "cardLemma": "αἰχμαλωτίζω",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦aichmalōtízō⟧·1 aor. ᾐχμαλώτισα; pf. 3 pl. ᾐχμαλωτίκασιν · pass. fut. αἰχμαλωτισθήσομαι; 1 aor. ᾐχμαλωτίσθην; pf. 3 sg. ᾐχμαλώτισται",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 232,
+      "line": 13939,
+      "sourceFnv": "ec09c732",
+      "markers": [
+        {
+          "index": 240,
+          "inLine": 1,
+          "text": "αἰχμαλωτισμός, οῦ, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 9,
+      "id": "entry-aichmalotismos-bdag",
+      "rowId": "entry-aichmalotismos-bdag",
+      "cardId": "entry-aichmalotismos-bdag",
+      "rowLemma": "αἰχμαλωτισμός",
+      "cardLemma": "αἰχμαλωτισμός",
+      "rowClass": "Substantivo",
+      "cardMeta": "οῦ, ὁ·⟦aichmalōtismós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 233,
+      "line": 13943,
+      "sourceFnv": "e929c5c7",
+      "markers": [
+        {
+          "index": 241,
+          "inLine": 1,
+          "text": "αἰχμάλωτος, ώτου, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 10,
+      "id": "entry-aichmalotos-bdag",
+      "rowId": "entry-aichmalotos-bdag",
+      "cardId": "entry-aichmalotos-bdag",
+      "rowLemma": "αἰχμάλωτος",
+      "cardLemma": "αἰχμάλωτος",
+      "rowClass": "Substantivo",
+      "cardMeta": "ώτου, ὁ·⟦aichmálōtos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 234,
+      "line": 13948,
+      "sourceFnv": "6fa10808",
+      "markers": [
+        {
+          "index": 242,
+          "inLine": 1,
+          "text": "αἰών, ῶνος, ὁ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 11,
+      "id": "entry-aion-bdag",
+      "rowId": "entry-aion-bdag",
+      "cardId": "entry-aion-bdag",
+      "rowLemma": "αἰών",
+      "cardLemma": "αἰών",
+      "rowClass": "Substantivo",
+      "cardMeta": "ῶνος, ὁ·⟦aiṓn⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 235,
+      "line": 13978,
+      "sourceFnv": "f6ff9756",
+      "markers": [
+        {
+          "index": 243,
+          "inLine": 1,
+          "text": "αἰώνιος"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 12,
+      "id": "entry-aionios-bdag",
+      "rowId": "entry-aionios-bdag",
+      "cardId": "entry-aionios-bdag",
+      "rowLemma": "αἰώνιος",
+      "cardLemma": "αἰώνιος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ον·⟦aiṓnios⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 236,
+      "line": 13993,
+      "sourceFnv": "f18490ed",
+      "markers": [
+        {
+          "index": 244,
+          "inLine": 1,
+          "text": "ἀκαθαρσία, ας, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 13,
+      "id": "entry-akatharsia-bdag",
+      "rowId": "entry-akatharsia-bdag",
+      "cardId": "entry-akatharsia-bdag",
+      "rowLemma": "ἀκαθαρσία",
+      "cardLemma": "ἀκαθαρσία",
+      "rowClass": "Substantivo",
+      "cardMeta": "ας, ἡ·⟦akatharsía⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 237,
+      "line": 14004,
+      "sourceFnv": "cfd1307f",
+      "markers": [
+        {
+          "index": 245,
+          "inLine": 1,
+          "text": "ἀκαθάρτης, ητος, ἡ"
+        }
+      ],
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "position": 14,
+      "id": "entry-akathartes-bdag",
+      "rowId": "entry-akathartes-bdag",
+      "cardId": "entry-akathartes-bdag",
+      "rowLemma": "ἀκαθάρτης",
+      "cardLemma": "ἀκαθάρτης",
+      "rowClass": "Substantivo",
+      "cardMeta": "ητος, ἡ·⟦akathártēs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 16
+    },
+    {
+      "ordinal": 238,
+      "line": 14009,
+      "sourceFnv": "6c94c83b",
+      "markers": [
+        {
+          "index": 246,
+          "inLine": 1,
+          "text": "ἀκάθαρτος, ον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0017.js",
+      "blob": "b6471df0accebaeadbffbba8085d626448a48af6",
+      "position": 1,
+      "id": "entry-akathartos-bdag",
+      "rowId": "entry-akathartos-bdag",
+      "cardId": "entry-akathartos-bdag",
+      "rowLemma": "ἀκάθαρτος",
+      "cardLemma": "ἀκάθαρτος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ον·⟦akáthartos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 17
+    },
+    {
+      "ordinal": 239,
+      "line": 14020,
+      "sourceFnv": "3e0ac533",
+      "markers": [
+        {
+          "index": 247,
+          "inLine": 1,
+          "text": "ἀκαιρέομαι"
+        }
+      ],
+      "path": "lexicons/bdag-part-0017.js",
+      "blob": "b6471df0accebaeadbffbba8085d626448a48af6",
+      "position": 2,
+      "id": "entry-akaireomai-bdag",
+      "rowId": "entry-akaireomai-bdag",
+      "cardId": "entry-akaireomai-bdag",
+      "rowLemma": "ἀκαιρέομαι",
+      "cardLemma": "ἀκαιρέομαι",
+      "rowClass": "Verbo",
+      "cardMeta": "⟦akairéomai⟧·impf. ἠκαιρούμην; 1 aor. ἠκαιρέθην",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 17
+    },
+    {
+      "ordinal": 240,
+      "line": 14024,
+      "sourceFnv": "84a60b58",
+      "markers": [
+        {
+          "index": 248,
+          "inLine": 1,
+          "text": "ἄκαιρος, ον"
+        }
+      ],
+      "path": "lexicons/bdag-part-0017.js",
+      "blob": "b6471df0accebaeadbffbba8085d626448a48af6",
+      "position": 3,
+      "id": "entry-akairos-bdag",
+      "rowId": "entry-akairos-bdag",
+      "cardId": "entry-akairos-bdag",
+      "rowLemma": "ἄκαιρος",
+      "cardLemma": "ἄκαιρος",
+      "rowClass": "Adjetivo",
+      "cardMeta": "ον·⟦ákairos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "45c66ab4ae4fd36329197bed8d66bab94eabac70",
+      "component": 17
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0013.js",
+      "blob": "8d78db25a40175360b7d525ea0199f473d6e5133",
+      "fullRows": 21,
+      "fullCards": 21,
+      "scope": [
+        169,
+        189
+      ],
+      "scopeRows": 21,
+      "scopeCards": 21,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false,
+      "outsideScopeRows": 0,
+      "outsideScopeCards": 0,
+      "registryPosition": 13
+    },
+    {
+      "path": "lexicons/bdag-part-0014.js",
+      "blob": "b890ce607a97a5d0bf88d8ef548bbfeb3a337149",
+      "fullRows": 16,
+      "fullCards": 16,
+      "scope": [
+        190,
+        205
+      ],
+      "scopeRows": 16,
+      "scopeCards": 16,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false,
+      "outsideScopeRows": 0,
+      "outsideScopeCards": 0,
+      "registryPosition": 14
+    },
+    {
+      "path": "lexicons/bdag-part-0015.js",
+      "blob": "7cd312215cc5a0b3326febee9d06586a22e3b57b",
+      "fullRows": 18,
+      "fullCards": 18,
+      "scope": [
+        206,
+        223
+      ],
+      "scopeRows": 18,
+      "scopeCards": 18,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false,
+      "outsideScopeRows": 0,
+      "outsideScopeCards": 0,
+      "registryPosition": 15
+    },
+    {
+      "path": "lexicons/bdag-part-0016.js",
+      "blob": "f6eac37adc2c3f158530ef3e7fc139c8b5458456",
+      "fullRows": 14,
+      "fullCards": 14,
+      "scope": [
+        224,
+        237
+      ],
+      "scopeRows": 14,
+      "scopeCards": 14,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false,
+      "outsideScopeRows": 0,
+      "outsideScopeCards": 0,
+      "registryPosition": 16
+    },
+    {
+      "path": "lexicons/bdag-part-0017.js",
+      "blob": "b6471df0accebaeadbffbba8085d626448a48af6",
+      "fullRows": 33,
+      "fullCards": 33,
+      "scope": [
+        238,
+        240
+      ],
+      "scopeRows": 3,
+      "scopeCards": 3,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true,
+      "outsideScopeRows": 30,
+      "outsideScopeCards": 30,
+      "registryPosition": 17
+    }
+  ]
+}

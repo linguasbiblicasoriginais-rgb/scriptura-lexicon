@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L61 proposto exclusivamente após autorização expressa: controle residual F04-R01; F04 global aberta, sem F05.",
+      "next": "F04-L62 proposto após autorização expressa: F04-R01 ordinais 241–480; F04 global aberta, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,9 +1956,9 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L61",
+    "cycle": "F04-L62",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta exclusiva F04: iniciar controle residual F04-R01, índice de correspondência e contraprova de lacunas/duplicações compensatórias por posições 1–240, até oito leituras históricas por chamada; preservar relações não bijetivas, colisões, 438–439, proveniência 0273, 168 anotações, séries e denominador indeterminado. Não iniciar F05, não alterar corpus, não resolver automaticamente.",
+    "scope": "Proposta exclusiva F04-R01: ordinais 241–480, começar pelos 30 pares restantes do módulo 0017; confrontar o índice L61 nas fronteiras e chaves cumulativas; preservar explicitamente 438–439, relações não bijetivas, colisões e discrepância 0273. Até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2181,7 +2181,11 @@
       "docs/BDAG_F04_CHECKPOINT_L59_20261214.json",
       "docs/BDAG_F04_L60_EVIDENCIAS_20261214.json",
       "docs/BDAG_F04_L60_DISCREPANCIA_PROVENIENCIA_20261214.json",
-      "docs/BDAG_F04_CHECKPOINT_L60_20261214.json"
+      "docs/BDAG_F04_CHECKPOINT_L60_20261214.json",
+      "docs/BDAG_F04_L61_INDICE_A_20261214.json",
+      "docs/BDAG_F04_L61_INDICE_B_20261214.json",
+      "docs/BDAG_F04_L61_INDICE_C_20261214.json",
+      "docs/BDAG_F04_CHECKPOINT_L61_20261214.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6117,9 +6121,9 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L61",
+      "cycle": "F04-L62",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta exclusiva F04: iniciar controle residual F04-R01, índice de correspondência e contraprova de lacunas/duplicações compensatórias por posições 1–240, até oito leituras históricas por chamada; preservar relações não bijetivas, colisões, 438–439, proveniência 0273, 168 anotações, séries e denominador indeterminado. Não iniciar F05, não alterar corpus, não resolver automaticamente.",
+      "scope": "Proposta exclusiva F04-R01: ordinais 241–480, começar pelos 30 pares restantes do módulo 0017; confrontar o índice L61 nas fronteiras e chaves cumulativas; preservar explicitamente 438–439, relações não bijetivas, colisões e discrepância 0273. Até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -7610,6 +7614,74 @@
         "limitations": "Não foi efetuado novo censo global independente, nem colação semântica integral, resolução de exceções, teste funcional ou auditoria A–J. Rbdag recuperada integralmente como texto; exame dirigido das disposições pertinentes, não releitura manual exaustiva de todos os apêndices históricos."
       },
       "globalCertification": false
+    },
+    "residualControlR01": {
+      "status": "EM_EXECUCAO_COM_PENDENCIAS",
+      "unit": "posições documentais indexadas nesta série residual independente",
+      "completed": 240,
+      "targetDocumentaryPositions": 8110,
+      "nextOrdinal": 241,
+      "globalCertification": false,
+      "batches": [
+        {
+          "cycle": "F04-L61",
+          "firstOrdinal": 1,
+          "lastOrdinal": 240,
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L61_20261214.json",
+          "checkpointBlob": "537a4a8584bfbb65098be07f7753179389e580ce",
+          "evidence": [
+            "docs/BDAG_F04_L61_INDICE_A_20261214.json",
+            "docs/BDAG_F04_L61_INDICE_B_20261214.json",
+            "docs/BDAG_F04_L61_INDICE_C_20261214.json"
+          ],
+          "evidenceBlobs": [
+            "2cbd2ef7e9be157ec28b1007a0451391b9e5399d",
+            "ebfa5600abef2710484acee36d90325b041e59f0",
+            "7b7bcc4157e37a3c889c64e7d0afe84a9b81d660"
+          ],
+          "deltaByUnit": {
+            "positionsIndexed": 240,
+            "sourceLines": 240,
+            "c71Markers": 248,
+            "c72Referenced": 1002,
+            "rows": 240,
+            "cards": 240,
+            "distinctIdsWithinLot": 240,
+            "completeComponentsInControl": 16,
+            "partialComponentsInControl": 1,
+            "doubleMarkerLines": 8,
+            "antiJoinExceptions": 0,
+            "localDuplicateIds": 0,
+            "sourceOrdinalGaps": 0,
+            "orderInversions": 0,
+            "newHistoricalPositions": 0,
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0
+          },
+          "signature": {
+            "markerKeys": "87f361f7",
+            "recordSignatures": "7488cab7",
+            "lineKeys": "32f15bee",
+            "sourceGroups": [
+              "e5962a8e",
+              "e54a2b57",
+              "81bb16ce"
+            ],
+            "method": "FNV-1a 32-bit UTF-16 JSON ordered keys; independent Python BS4 and JavaScript historical comparison; noncryptographic"
+          },
+          "status": "CONCLUIDA_COM_PENDENCIAS"
+        }
+      ],
+      "limitations": [
+        "Anti-junções por chave posição+ID no escopo local, multiplicidades individuais aferidas separadamente; não se infere unicidade global.",
+        "Módulo 0017 parcial, posições 1–3; restantes 30 fora do escopo. Contagem total física apenas delimita a fronteira, não certifica ordinais posteriores.",
+        "c72 referenciados na assinatura documental, não nova verificação literal ou funcional.",
+        "FNV não é autenticação criptográfica nem prova de igualdade sem possibilidade de colisão. SHA-256 autentica bytes C012. Nenhuma resolução de cabeçalho, remissão ou metadado é inferida.",
+        "Preservar 168 anotações, quatro colisões, 438–439, L60 0273 e discrepância aberta; não alterar métricas históricas ou denominador."
+      ]
     }
   }
 }
