@@ -1,0 +1,597 @@
+{
+  "module": "081",
+  "range": [
+    8086,
+    8089
+  ],
+  "editorial_base": "329e5e369f79270d0dcd1b861c52ba9e435ce1d0",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "occurrence": 1,
+      "ref": "BDB, פַּרְסָה",
+      "label": "פַּרְסָה",
+      "kind": "lexical",
+      "ordinal": 8086,
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Destino BDB, פַּרְסָה, ordinal 8088.",
+      "path": "lexicons/bdbh-batch-081.js",
+      "blob": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "target_ordinal": 8088
+    },
+    {
+      "occurrence": 2,
+      "ref": "Micah 3:3",
+      "label": "Mi 3:3",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-micah-3.js",
+      "blob": "af2c38a33224d46d74e85ba89d482e71132091ae",
+      "verseText": "וַאֲשֶׁ֣ר אָכְלוּ֮ שְׁאֵ֣ר עַמִּי֒ וְעוֹרָם֙ מֵעֲלֵיהֶ֣ם הִפְשִׁ֔יטוּ וְאֶת־עַצְמֹֽתֵיהֶ֖ם פִּצֵּ֑חוּ וּפָרְשׂוּ֙ כַּאֲשֶׁ֣ר בַּסִּ֔יר וּכְבָשָׂ֖ר בְּת֥וֹךְ קַלָּֽחַת׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּפָרְשׂוּ, perfeito 3pl, contexto de ossos e caldeirão; emenda Nö é hipótese."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Isaiah 58:7",
+      "label": "Is 58:7",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-isaiah-58.js",
+      "blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+      "verseText": "הֲל֨וֹא פָרֹ֤ס לָֽרָעֵב֙ לַחְמֶ֔ךָ וַעֲנִיִּ֥ים מְרוּדִ֖ים תָּ֣בִיא בָ֑יִת כִּֽי־תִרְאֶ֤ה עָרֹם֙ וְכִסִּית֔וֹ וּמִבְּשָׂרְךָ֖ לֹ֥א תִתְעַלָּֽם׃",
+      "status": "DIVERGENTE",
+      "note": "פָרֹס לָרָעֵב לַחְמֶךָ, sentido confirmado; fonte traz dageš inicial e atnah sob final de לַחְמֶךָ, testemunho contextual sem dageš e com zaqef."
+    },
+    {
+      "occurrence": 4,
+      "ref": "Jeremiah 16:7",
+      "label": "Je 16:7",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-jeremiah-16.js",
+      "blob": "45974e343516549f2dc777a57f40ff7655b99e16",
+      "verseText": "וְלֹֽא־יִפְרְס֥וּ לָהֶ֛ם עַל־אֵ֖בֶל לְנַחֲמ֣וֹ עַל־מֵ֑ת וְלֹֽא־יַשְׁק֤וּ אוֹתָם֙ כּ֣וֹס תַּנְחוּמִ֔ים עַל־אָבִ֖יו וְעַל־אִמּֽוֹ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "יִפְרְסוּ לָהֶם, sem לֶחֶם; emenda Gie mantida como hipótese."
+    },
+    {
+      "occurrence": 5,
+      "ref": "Lamentations 4:4",
+      "label": "La 4:4",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-lamentations-4.js",
+      "blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+      "verseText": "דָּבַ֨ק לְשׁ֥וֹן יוֹנֵ֛ק אֶל־חִכּ֖וֹ בַּצָּמָ֑א עֽוֹלָלִים֙ שָׁ֣אֲלוּ לֶ֔חֶם פֹּרֵ֖שׂ אֵ֥ין לָהֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פֹּרֵשׂ אֵין לָהֶם, com אֵין interposto; BDB abrevia construção; לֶחֶם no segmento precedente."
+    },
+    {
+      "occurrence": 6,
+      "ref": "Leviticus 11:6",
+      "label": "Lv 11:6",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "וְאֶת־הָאַרְנֶ֗בֶת כִּֽי־מַעֲלַ֤ת גֵּרָה֙ הִ֔וא וּפַרְסָ֖ה לֹ֣א הִפְרִ֑יסָה טְמֵאָ֥ה הִ֖וא לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הִפְרִיסָה, perfeito 3fs."
+    },
+    {
+      "occurrence": 7,
+      "ref": "Leviticus 11:5",
+      "label": "5",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "וְאֶת־הַשָּׁפָ֗ן כִּֽי־מַעֲלֵ֤ה גֵרָה֙ ה֔וּא וּפַרְסָ֖ה לֹ֣א יַפְרִ֑יס טָמֵ֥א ה֖וּא לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "יַפְרִיס, imperfeito 3ms."
+    },
+    {
+      "occurrence": 8,
+      "ref": "Leviticus 11:4",
+      "label": "4",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "אַ֤ךְ אֶת־זֶה֙ לֹ֣א תֹֽאכְל֔וּ מִֽמַּעֲלֵי֙ הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֖י הַפַּרְסָ֑ה אֶֽת־הַ֠גָּמָל כִּֽי־מַעֲלֵ֨ה גֵרָ֜ה ה֗וּא וּפַרְסָה֙ אֵינֶ֣נּוּ מַפְרִ֔יס טָמֵ֥א ה֖וּא לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרִיס, particípio."
+    },
+    {
+      "occurrence": 9,
+      "ref": "Leviticus 11:3",
+      "label": "3",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "כֹּ֣ל ׀ מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרֶסֶת, particípio feminino."
+    },
+    {
+      "occurrence": 10,
+      "ref": "Deuteronomy 14:6",
+      "label": "Dt 14:6",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-deuteronomy-14.js",
+      "blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+      "verseText": "וְכָל־בְּהֵמָ֞ה מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ שְׁתֵּ֣י פְרָס֔וֹת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרֶסֶת פַּרְסָה, objeto."
+    },
+    {
+      "occurrence": 11,
+      "ref": "Deuteronomy 14:7",
+      "label": "7",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-deuteronomy-14.js",
+      "blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+      "verseText": "אַ֣ךְ אֶת־זֶ֞ה לֹ֤א תֹֽאכְלוּ֙ מִמּֽ͏ַעֲלֵ֣י הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֥י הַפַּרְסָ֖ה הַשְּׁסוּעָ֑ה אֶֽת־הַ֠גָּמָל וְאֶת־הָאַרְנֶ֨בֶת וְאֶת־הַשָּׁפָ֜ן כִּֽי־מַעֲלֵ֧ה גֵרָ֣ה הֵ֗מָּה וּפַרְסָה֙ לֹ֣א הִפְרִ֔יסוּ טְמֵאִ֥ים הֵ֖ם לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הִפְרִיסוּ e פַּרְסָה, objeto."
+    },
+    {
+      "occurrence": 12,
+      "ref": "Deuteronomy 14:8",
+      "label": "8",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-deuteronomy-14.js",
+      "blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+      "verseText": "וְאֶת־הַ֠חֲזִיר כִּֽי־מַפְרִ֨יס פַּרְסָ֥ה הוּא֙ וְלֹ֣א גֵרָ֔ה טָמֵ֥א ה֖וּא לָכֶ֑ם מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וּבְנִבְלָתָ֖ם לֹ֥א תִגָּֽעוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרִיס פַּרְסָה."
+    },
+    {
+      "occurrence": 13,
+      "ref": "Leviticus 11:3",
+      "label": "Lv 11:3",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "כֹּ֣ל ׀ מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרֶסֶת פַּרְסָה."
+    },
+    {
+      "occurrence": 14,
+      "ref": "Leviticus 11:4",
+      "label": "4",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "אַ֤ךְ אֶת־זֶה֙ לֹ֣א תֹֽאכְל֔וּ מִֽמַּעֲלֵי֙ הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֖י הַפַּרְסָ֑ה אֶֽת־הַ֠גָּמָל כִּֽי־מַעֲלֵ֨ה גֵרָ֜ה ה֗וּא וּפַרְסָה֙ אֵינֶ֣נּוּ מַפְרִ֔יס טָמֵ֥א ה֖וּא לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרִיס פַּרְסָה, construção em ordem inversa."
+    },
+    {
+      "occurrence": 15,
+      "ref": "Leviticus 11:5",
+      "label": "5",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "וְאֶת־הַשָּׁפָ֗ן כִּֽי־מַעֲלֵ֤ה גֵרָה֙ ה֔וּא וּפַרְסָ֖ה לֹ֣א יַפְרִ֑יס טָמֵ֥א ה֖וּא לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פַּרְסָה ... יַפְרִיס."
+    },
+    {
+      "occurrence": 16,
+      "ref": "Leviticus 11:6",
+      "label": "6",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "וְאֶת־הָאַרְנֶ֗בֶת כִּֽי־מַעֲלַ֤ת גֵּרָה֙ הִ֔וא וּפַרְסָ֖ה לֹ֣א הִפְרִ֑יסָה טְמֵאָ֥ה הִ֖וא לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פַּרְסָה ... הִפְרִיסָה."
+    },
+    {
+      "occurrence": 17,
+      "ref": "Leviticus 11:7",
+      "label": "7",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "וְאֶת־הַ֠חֲזִיר כִּֽי־מַפְרִ֨יס פַּרְסָ֜ה ה֗וּא וְשֹׁסַ֥ע שֶׁ֙סַע֙ פַּרְסָ֔ה וְה֖וּא גֵּרָ֣ה לֹֽא־יִגָּ֑ר טָמֵ֥א ה֖וּא לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרִיס פַּרְסָה."
+    },
+    {
+      "occurrence": 18,
+      "ref": "Leviticus 11:26",
+      "label": "Lv 11:26",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "לְֽכָל־הַבְּהֵמָ֡ה אֲשֶׁ֣ר הִוא֩ מַפְרֶ֨סֶת פַּרְסָ֜ה וְשֶׁ֣סַע ׀ אֵינֶ֣נָּה שֹׁסַ֗עַת וְגֵרָה֙ אֵינֶ֣נָּה מַעֲלָ֔ה טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כָּל־הַנֹּגֵ֥עַ בָּהֶ֖ם יִטְמָֽא׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרֶסֶת פַּרְסָה."
+    },
+    {
+      "occurrence": 19,
+      "ref": "Deuteronomy 14:7",
+      "label": "Dt 14:7",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-deuteronomy-14.js",
+      "blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+      "verseText": "אַ֣ךְ אֶת־זֶ֞ה לֹ֤א תֹֽאכְלוּ֙ מִמּֽ͏ַעֲלֵ֣י הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֥י הַפַּרְסָ֖ה הַשְּׁסוּעָ֑ה אֶֽת־הַ֠גָּמָל וְאֶת־הָאַרְנֶ֨בֶת וְאֶת־הַשָּׁפָ֜ן כִּֽי־מַעֲלֵ֧ה גֵרָ֣ה הֵ֗מָּה וּפַרְסָה֙ לֹ֣א הִפְרִ֔יסוּ טְמֵאִ֥ים הֵ֖ם לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּמִמַּפְרִיסֵי הַפַּרְסָה, escrita plena."
+    },
+    {
+      "occurrence": 20,
+      "ref": "Leviticus 11:4",
+      "label": "Lv 11:4",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "אַ֤ךְ אֶת־זֶה֙ לֹ֣א תֹֽאכְל֔וּ מִֽמַּעֲלֵי֙ הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֖י הַפַּרְסָ֑ה אֶֽת־הַ֠גָּמָל כִּֽי־מַעֲלֵ֨ה גֵרָ֜ה ה֗וּא וּפַרְסָה֙ אֵינֶ֣נּוּ מַפְרִ֔יס טָמֵ֥א ה֖וּא לָכֶֽם׃",
+      "status": "DIVERGENTE",
+      "note": "UXLC מַפְרִיסֵי, plena, fonte מַפְרִסֵי, defectiva; não emendar."
+    },
+    {
+      "occurrence": 21,
+      "ref": "Psalms 69:32",
+      "label": "ψ 69:32",
+      "kind": "biblical",
+      "ordinal": 8086,
+      "path": "scriptures/texts/uxlc-psalms-69.js",
+      "blob": "61efc245cc1d42f42cefd12abadebb85f9923f6b",
+      "verseText": "וְתִיטַ֣ב לַֽ֭יהוָה מִשּׁ֥וֹר פָּ֗ר מַקְרִ֥ן מַפְרִֽיס׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַקְרִן מַפְרִיס, particípio absoluto denominativo."
+    },
+    {
+      "occurrence": 1,
+      "ref": "Deuteronomy 14:12",
+      "label": "Dt 14:12",
+      "kind": "biblical",
+      "ordinal": 8087,
+      "path": "scriptures/texts/uxlc-deuteronomy-14.js",
+      "blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+      "verseText": "וְזֶ֕ה אֲשֶׁ֥ר לֹֽא־תֹאכְל֖וּ מֵהֶ֑ם הַנֶּ֥שֶׁר וְהַפֶּ֖רֶס וְהָֽעָזְנִיָּֽה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הַפֶּרֶס, ave proibida como alimento; espécie apenas hipótese BDB."
+    },
+    {
+      "occurrence": 2,
+      "ref": "Leviticus 11:13",
+      "label": "Lv 11:13",
+      "kind": "biblical",
+      "ordinal": 8087,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "וְאֶת־אֵ֙לֶּה֙ תְּשַׁקְּצ֣וּ מִן־הָע֔וֹף לֹ֥א יֵאָכְל֖וּ שֶׁ֣קֶץ הֵ֑ם אֶת־הַנֶּ֙שֶׁר֙ וְאֶת־הַפֶּ֔רֶס וְאֵ֖ת הָעָזְנִיָּֽה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הַפֶּרֶס, paralelo de Dt 14.12."
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 8:9",
+      "label": "Gn 8:9",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-genesis-8.js",
+      "blob": "d13f7a280d806502f9ebc65edd51078888ec6d48",
+      "verseText": "וְלֹֽא־מָצְאָה֩ הַיּוֹנָ֨ה מָנ֜וֹחַ לְכַף־רַגְלָ֗הּ וַתָּ֤שָׁב אֵלָיו֙ אֶל־הַתֵּבָ֔ה כִּי־מַ֖יִם עַל־פְּנֵ֣י כָל־הָאָ֑רֶץ וַיִּשְׁלַ֤ח יָדוֹ֙ וַיִּקָּחֶ֔הָ וַיָּבֵ֥א אֹתָ֛הּ אֵלָ֖יו אֶל־הַתֵּבָֽה׃",
+      "status": "PENDENTE_TESTEMUNHO",
+      "note": "Hebraico לְכַף־רַגְלָהּ, planta do pé da pomba; citação BDB atribuída ao Targum Onkelos, cuja redação aramaica não foi diretamente recuperada."
+    },
+    {
+      "occurrence": 2,
+      "ref": "Jeremiah 47:3",
+      "label": "Je 47:3",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-jeremiah-47.js",
+      "blob": "58eca8032fd6e8cb75715dfb855f4db6281aa461",
+      "verseText": "מִקּ֗וֹל שַֽׁעֲטַת֙ פַּרְס֣וֹת אַבִּירָ֔יו מֵרַ֣עַשׁ לְרִכְבּ֔וֹ הֲמ֖וֹן גַּלְגִּלָּ֑יו לֹֽא־הִפְנ֤וּ אָבוֹת֙ אֶל־בָּנִ֔ים מֵֽרִפְי֖וֹן יָדָֽיִם׃",
+      "status": "PENDENTE_TESTEMUNHO",
+      "note": "Hebraico פַּרְסוֹת אַבִּירָיו, cascos de cavalos; afirmação precedente do BDB sobre aramaico de homens não confirmada sem testemunho aramaico."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Exodus 10:26",
+      "label": "Ex 10:26",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-exodus-10.js",
+      "blob": "16a84105a8335e1e8e1a31ed58eb67af4a408c05",
+      "verseText": "וְגַם־מִקְנֵ֜נוּ יֵלֵ֣ךְ עִמָּ֗נוּ לֹ֤א תִשָּׁאֵר֙ פַּרְסָ֔ה כִּ֚י מִמֶּ֣נּוּ נִקַּ֔ח לַעֲבֹ֖ד אֶת־יְהוָ֣ה אֱלֹהֵ֑ינוּ וַאֲנַ֣חְנוּ לֹֽא־נֵדַ֗ע מַֽה־נַּעֲבֹד֙ אֶת־יְהוָ֔ה עַד־בֹּאֵ֖נוּ שָֽׁמָּה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פַּרְסָה, forma absoluta; metonímia."
+    },
+    {
+      "occurrence": 4,
+      "ref": "Deuteronomy 14:6",
+      "label": "Dt 14:6",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-deuteronomy-14.js",
+      "blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+      "verseText": "וְכָל־בְּהֵמָ֞ה מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ שְׁתֵּ֣י פְרָס֔וֹת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "שְׁתֵּי פְרָסוֹת, plural pleno."
+    },
+    {
+      "occurrence": 5,
+      "ref": "Leviticus 11:3",
+      "label": "Lv 11:3",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "כֹּ֣ל ׀ מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פְּרָסֹת, plural defectivo."
+    },
+    {
+      "occurrence": 6,
+      "ref": "Isaiah 5:28",
+      "label": "Is 5:28",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-isaiah-5.js",
+      "blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "verseText": "אֲשֶׁ֤ר חִצָּיו֙ שְׁנוּנִ֔ים וְכָל־קַשְּׁתֹתָ֖יו דְּרֻכ֑וֹת פַּרְס֤וֹת סוּסָיו֙ כַּצַּ֣ר נֶחְשָׁ֔בוּ וְגַלְגִּלָּ֖יו כַּסּוּפָֽה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פַּרְסוֹת סוּסָיו, construto."
+    },
+    {
+      "occurrence": 7,
+      "ref": "Micah 4:13",
+      "label": "Mi 4:13",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-micah-4.js",
+      "blob": "b39355c3c985c1b9c1a63f0f023b6bb5ad704d18",
+      "verseText": "ק֧וּמִי וָד֣וֹשִׁי בַת־צִיּ֗וֹן כִּֽי־קַרְנֵ֞ךְ אָשִׂ֤ים בַּרְזֶל֙ וּפַרְסֹתַ֙יִךְ֙ אָשִׂ֣ים נְחוּשָׁ֔ה וַהֲדִקּ֖וֹת עַמִּ֣ים רַבִּ֑ים וְהַחֲרַמְתִּ֤י לַֽיהוָה֙ בִּצְעָ֔ם וְחֵילָ֖ם לַאֲד֥וֹן כָּל־הָאָֽרֶץ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּפַרְסֹתַיִךְ, sufixo 2fs."
+    },
+    {
+      "occurrence": 8,
+      "ref": "Zechariah 11:16",
+      "label": "Zc 11:16",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-zechariah-11.js",
+      "blob": "1e9cbd52083c46db2ecf9e48d3822e58cc79daf8",
+      "verseText": "כִּ֣י הִנֵּֽה־אָנֹכִי֩ מֵקִ֨ים רֹעֶ֜ה בָּאָ֗רֶץ הַנִּכְחָד֤וֹת לֹֽא־יִפְקֹד֙ הַנַּ֣עַר לֹֽא־יְבַקֵּ֔שׁ וְהַנִּשְׁבֶּ֖רֶת לֹ֣א יְרַפֵּ֑א הַנִּצָּבָה֙ לֹ֣א יְכַלְכֵּ֔ל וּבְשַׂ֤ר הַבְּרִיאָה֙ יֹאכַ֔ל וּפַרְסֵיהֶ֖ן יְפָרֵֽק׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּפַרְסֵיהֶן, sufixo 3fpl."
+    },
+    {
+      "occurrence": 9,
+      "ref": "Exodus 10:26",
+      "label": "Ex 10:26",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-exodus-10.js",
+      "blob": "16a84105a8335e1e8e1a31ed58eb67af4a408c05",
+      "verseText": "וְגַם־מִקְנֵ֜נוּ יֵלֵ֣ךְ עִמָּ֗נוּ לֹ֤א תִשָּׁאֵר֙ פַּרְסָ֔ה כִּ֚י מִמֶּ֣נּוּ נִקַּ֔ח לַעֲבֹ֖ד אֶת־יְהוָ֣ה אֱלֹהֵ֑ינוּ וַאֲנַ֣חְנוּ לֹֽא־נֵדַ֗ע מַֽה־נַּעֲבֹד֙ אֶת־יְהוָ֔ה עַד־בֹּאֵ֖נוּ שָֽׁמָּה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "לֹא תִשָּׁאֵר פַּרְסָה, metonímia."
+    },
+    {
+      "occurrence": 10,
+      "ref": "Micah 4:13",
+      "label": "Mi 4:13",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-micah-4.js",
+      "blob": "b39355c3c985c1b9c1a63f0f023b6bb5ad704d18",
+      "verseText": "ק֧וּמִי וָד֣וֹשִׁי בַת־צִיּ֗וֹן כִּֽי־קַרְנֵ֞ךְ אָשִׂ֤ים בַּרְזֶל֙ וּפַרְסֹתַ֙יִךְ֙ אָשִׂ֣ים נְחוּשָׁ֔ה וַהֲדִקּ֖וֹת עַמִּ֣ים רַבִּ֑ים וְהַחֲרַמְתִּ֤י לַֽיהוָה֙ בִּצְעָ֔ם וְחֵילָ֖ם לַאֲד֥וֹן כָּל־הָאָֽרֶץ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Cascos de bronze, filha de Sião, figura."
+    },
+    {
+      "occurrence": 11,
+      "ref": "Ezekiel 32:13",
+      "label": "Ez 32:13",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-ezekiel-32.js",
+      "blob": "12279a8fa5d1b0caa6463bdb73bedb716e352b3d",
+      "verseText": "וְהַֽאֲבַדְתִּי֙ אֶת־כָּל־בְּהֶמְתָּ֔הּ מֵעַ֖ל מַ֣יִם רַבִּ֑ים וְלֹ֨א תִדְלָחֵ֤ם רֶֽגֶל־אָדָם֙ ע֔וֹד וּפַרְס֥וֹת בְּהֵמָ֖ה לֹ֥א תִדְלָחֵֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פַּרְסוֹת בְּהֵמָה, contraste com pé humano."
+    },
+    {
+      "occurrence": 12,
+      "ref": "Zechariah 11:16",
+      "label": "Zc 11:16",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-zechariah-11.js",
+      "blob": "1e9cbd52083c46db2ecf9e48d3822e58cc79daf8",
+      "verseText": "כִּ֣י הִנֵּֽה־אָנֹכִי֩ מֵקִ֨ים רֹעֶ֜ה בָּאָ֗רֶץ הַנִּכְחָד֤וֹת לֹֽא־יִפְקֹד֙ הַנַּ֣עַר לֹֽא־יְבַקֵּ֔שׁ וְהַנִּשְׁבֶּ֖רֶת לֹ֣א יְרַפֵּ֑א הַנִּצָּבָה֙ לֹ֣א יְכַלְכֵּ֔ל וּבְשַׂ֤ר הַבְּרִיאָה֙ יֹאכַ֔ל וּפַרְסֵיהֶ֖ן יְפָרֵֽק׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּפַרְסֵיהֶן יְפָרֵק, pastor figurado."
+    },
+    {
+      "occurrence": 13,
+      "ref": "Deuteronomy 14:6",
+      "label": "Dt 14:6",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-deuteronomy-14.js",
+      "blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+      "verseText": "וְכָל־בְּהֵמָ֞ה מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ שְׁתֵּ֣י פְרָס֔וֹת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "שֶׁסַע שְׁתֵּי פְרָסוֹת."
+    },
+    {
+      "occurrence": 14,
+      "ref": "Leviticus 11:3",
+      "label": "Lv 11:3",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "כֹּ֣ל ׀ מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "שֶׁסַע פְּרָסֹת."
+    },
+    {
+      "occurrence": 15,
+      "ref": "Leviticus 11:7",
+      "label": "Lv 11:7",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "וְאֶת־הַ֠חֲזִיר כִּֽי־מַפְרִ֨יס פַּרְסָ֜ה ה֗וּא וְשֹׁסַ֥ע שֶׁ֙סַע֙ פַּרְסָ֔ה וְה֖וּא גֵּרָ֣ה לֹֽא־יִגָּ֑ר טָמֵ֥א ה֖וּא לָכֶֽם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "שֹׁסֵעַ שֶׁסַע פַּרְסָה."
+    },
+    {
+      "occurrence": 16,
+      "ref": "Leviticus 11:3",
+      "label": "3",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": "כֹּ֣ל ׀ מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרֶסֶת פַּרְסָה."
+    },
+    {
+      "occurrence": 17,
+      "ref": "Leviticus 11",
+      "label": "Lv 11",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "verseText": [
+        [
+          "3",
+          "כֹּ֣ל ׀ מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃"
+        ],
+        [
+          "4",
+          "אַ֤ךְ אֶת־זֶה֙ לֹ֣א תֹֽאכְל֔וּ מִֽמַּעֲלֵי֙ הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֖י הַפַּרְסָ֑ה אֶֽת־הַ֠גָּמָל כִּֽי־מַעֲלֵ֨ה גֵרָ֜ה ה֗וּא וּפַרְסָה֙ אֵינֶ֣נּוּ מַפְרִ֔יס טָמֵ֥א ה֖וּא לָכֶֽם׃"
+        ],
+        [
+          "5",
+          "וְאֶת־הַשָּׁפָ֗ן כִּֽי־מַעֲלֵ֤ה גֵרָה֙ ה֔וּא וּפַרְסָ֖ה לֹ֣א יַפְרִ֑יס טָמֵ֥א ה֖וּא לָכֶֽם׃"
+        ],
+        [
+          "6",
+          "וְאֶת־הָאַרְנֶ֗בֶת כִּֽי־מַעֲלַ֤ת גֵּרָה֙ הִ֔וא וּפַרְסָ֖ה לֹ֣א הִפְרִ֑יסָה טְמֵאָ֥ה הִ֖וא לָכֶֽם׃"
+        ],
+        [
+          "7",
+          "וְאֶת־הַ֠חֲזִיר כִּֽי־מַפְרִ֨יס פַּרְסָ֜ה ה֗וּא וְשֹׁסַ֥ע שֶׁ֙סַע֙ פַּרְסָ֔ה וְה֖וּא גֵּרָ֣ה לֹֽא־יִגָּ֑ר טָמֵ֥א ה֖וּא לָכֶֽם׃"
+        ],
+        [
+          "13",
+          "וְאֶת־אֵ֙לֶּה֙ תְּשַׁקְּצ֣וּ מִן־הָע֔וֹף לֹ֥א יֵאָכְל֖וּ שֶׁ֣קֶץ הֵ֑ם אֶת־הַנֶּ֙שֶׁר֙ וְאֶת־הַפֶּ֔רֶס וְאֵ֖ת הָעָזְנִיָּֽה׃"
+        ],
+        [
+          "26",
+          "לְֽכָל־הַבְּהֵמָ֡ה אֲשֶׁ֣ר הִוא֩ מַפְרֶ֨סֶת פַּרְסָ֜ה וְשֶׁ֣סַע ׀ אֵינֶ֣נָּה שֹׁסַ֗עַת וְגֵרָה֙ אֵינֶ֣נָּה מַעֲלָ֔ה טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כָּל־הַנֹּגֵ֥עַ בָּהֶ֖ם יִטְמָֽא׃"
+        ]
+      ],
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Capítulo, ocorrências de casco nos vv. 3–7 e 26; total agregado da fonte preservado."
+    },
+    {
+      "occurrence": 18,
+      "ref": "Deuteronomy 14",
+      "label": "Dt 14",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-deuteronomy-14.js",
+      "blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+      "verseText": [
+        [
+          "6",
+          "וְכָל־בְּהֵמָ֞ה מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ שְׁתֵּ֣י פְרָס֔וֹת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃"
+        ],
+        [
+          "7",
+          "אַ֣ךְ אֶת־זֶ֞ה לֹ֤א תֹֽאכְלוּ֙ מִמּֽ͏ַעֲלֵ֣י הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֥י הַפַּרְסָ֖ה הַשְּׁסוּעָ֑ה אֶֽת־הַ֠גָּמָל וְאֶת־הָאַרְנֶ֨בֶת וְאֶת־הַשָּׁפָ֜ן כִּֽי־מַעֲלֵ֧ה גֵרָ֣ה הֵ֗מָּה וּפַרְסָה֙ לֹ֣א הִפְרִ֔יסוּ טְמֵאִ֥ים הֵ֖ם לָכֶֽם׃"
+        ],
+        [
+          "8",
+          "וְאֶת־הַ֠חֲזִיר כִּֽי־מַפְרִ֨יס פַּרְסָ֥ה הוּא֙ וְלֹ֣א גֵרָ֔ה טָמֵ֥א ה֖וּא לָכֶ֑ם מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וּבְנִבְלָתָ֖ם לֹ֥א תִגָּֽעוּ׃"
+        ],
+        [
+          "12",
+          "וְזֶ֕ה אֲשֶׁ֥ר לֹֽא־תֹאכְל֖וּ מֵהֶ֑ם הַנֶּ֥שֶׁר וְהַפֶּ֖רֶס וְהָֽעָזְנִיָּֽה׃"
+        ]
+      ],
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Capítulo, vv. 6–8, Hiphil com casco."
+    },
+    {
+      "occurrence": 19,
+      "ref": "Isaiah 5:28",
+      "label": "Is 5:28",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-isaiah-5.js",
+      "blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "verseText": "אֲשֶׁ֤ר חִצָּיו֙ שְׁנוּנִ֔ים וְכָל־קַשְּׁתֹתָ֖יו דְּרֻכ֑וֹת פַּרְס֤וֹת סוּסָיו֙ כַּצַּ֣ר נֶחְשָׁ֔בוּ וְגַלְגִּלָּ֖יו כַּסּוּפָֽה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פַּרְסוֹת סוּסָיו, cascos de cavalos."
+    },
+    {
+      "occurrence": 20,
+      "ref": "Ezekiel 26:11",
+      "label": "Ez 26:11",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-ezekiel-26.js",
+      "blob": "d86f8b9b03abe8bc25761c3efa076034339532d3",
+      "verseText": "בְּפַרְס֣וֹת סוּסָ֔יו יִרְמֹ֖ס אֶת־כָּל־חֽוּצוֹתָ֑יִךְ עַמֵּךְ֙ בַּחֶ֣רֶב יַהֲרֹ֔ג וּמַצְּב֥וֹת עֻזֵּ֖ךְ לָאָ֥רֶץ תֵּרֵֽד׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "בְּפַרְסוֹת סוּסָיו, cascos de cavalos; atribuição Targum/siríaco conforme fonte."
+    },
+    {
+      "occurrence": 21,
+      "ref": "Jeremiah 47:3",
+      "label": "Je 47:3",
+      "kind": "biblical",
+      "ordinal": 8088,
+      "path": "scriptures/texts/uxlc-jeremiah-47.js",
+      "blob": "58eca8032fd6e8cb75715dfb855f4db6281aa461",
+      "verseText": "מִקּ֗וֹל שַֽׁעֲטַת֙ פַּרְס֣וֹת אַבִּירָ֔יו מֵרַ֣עַשׁ לְרִכְבּ֔וֹ הֲמ֖וֹן גַּלְגִּלָּ֑יו לֹֽא־הִפְנ֤וּ אָבוֹת֙ אֶל־בָּנִ֔ים מֵֽרִפְי֖וֹן יָדָֽיִם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פַּרְסוֹת אַבִּירָיו, cavalos."
+    }
+  ],
+  "biblical": 43,
+  "recovered_uxlc": 43,
+  "collated": 41,
+  "compatible": 39,
+  "divergent": 2,
+  "pending": 2,
+  "lexical": 1,
+  "lexical_compatible": 1,
+  "withoutAnchors": [
+    8089
+  ],
+  "limits": "Gn 8.9 e Jr 47.3 permanecem pendentes do testemunho aramaico pertinente, apesar de contexto hebraico recuperado. Não computados como colacionados."
+}

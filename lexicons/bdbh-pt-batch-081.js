@@ -948,6 +948,36 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08081-08085-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8087,
+      "headword": "פֶּ֫רֶס",
+      "ref": "BDB, פֶּ֫רֶס",
+      "html": "† <big><span dir=\"rtl\">פֶּ֫רֶס</span></big>  <strong>n.</strong>[<strong>m.</strong>] uma ave de rapina, talvez <strong>abutre-barbudo</strong> (<em>gypaetus barbatus</em>), ‘<strong>quebra-ossos</strong>’ <strong>(</strong>Tristr<sup>NHB 171; FFP 94</sup>; de <em>despedaçar</em> sua presa<strong>)</strong>;—proibida como alimento <a data-ref=\"Deuteronomy 14:12\" href=\"/Deuteronomy.14.12\">Dt 14:12</a> = <a data-ref=\"Leviticus 11:13\" href=\"/Leviticus.11.13\">Lv 11:13</a> (H).",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פֶּ֫רֶס n. [ m. ] uma ave de rapina, talvez abutre-barbudo ( gypaetus barbatus ), ‘ quebra-ossos ’ ( Tristr NHB 171; FFP 94 ; de despedaçar sua presa ) ;—proibida como alimento Dt 14:12 = Lv 11:13 (H).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08086-08089-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8089,
+      "headword": "פרע",
+      "ref": "BDB, פרע",
+      "html": "I. <big><big><span dir=\"rtl\">פרע</span></big></big>  <strong>(</strong>√ dos seguintes; cf. talvez o árabe <span dir=\"rtl\">فَرَعَ</span> <em>sobrepujar</em>, fig. <em>sobressair;</em> <span dir=\"rtl\">فَرْعٌ</span> <em>homem nobre, eminente;</em> Sab. <span dir=\"rtl\">פרע</span> <em>ser elevado</em> Os<sup>ZMG xix (1865), 178 f.</sup>, <span dir=\"rtl\">פדע</span> <em>parte mais alta</em> SabDenkm<sup>90</sup>, fig. <em>o melhor</em>, DHM<sup>ib., 32 f.</sup> CIS<sup>iv. No. 2, 1, 13</sup> especialmente de <em>oferenda</em> DHM<sup>ZMG xxxvii (1883), 341 ff.</sup> (cf. árabe <span dir=\"rtl\">فَرَعٌ</span> <em>primogênito oferecido aos deuses</em>)<strong>)</strong>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I. פרע ( √ dos seguintes; cf. talvez o árabe فَرَعَ sobrepujar , fig. sobressair; فَرْعٌ homem nobre, eminente; Sab. פרע ser elevado Os ZMG xix (1865), 178 f. , פדע parte mais alta SabDenkm 90 , fig. o melhor , DHM ib., 32 f. CIS iv. No. 2, 1, 13 especialmente de oferenda DHM ZMG xxxvii (1883), 341 ff. (cf. árabe فَرَعٌ primogênito oferecido aos deuses ) ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08086-08089-admissao-parcial.json"
     }
   ]
 };
