@@ -1,0 +1,86 @@
+{
+  "module": "082",
+  "range": [
+    8118,
+    8120
+  ],
+  "parent_head": "bde74a759dd6ba28814da21bae7e0c3e19cc53e8",
+  "source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+  "source_preserved": true,
+  "admitted": [
+    8119,
+    8120
+  ],
+  "held": [
+    8118
+  ],
+  "reason": "Remissão lexical de Mi 3.3 e Lm 4.4 a BDB, פָּרַס aponta para Pérsia (8084), não para o verbo פָּרַס² (8086), que contém ambas as citações. Ez 17.21: forma digital יִכָרְ֑שׂזּ diverge de יִפָּרֵשׂוּ no UXLC. Não alterar data-ref, fonte ou tabela protegida.",
+  "structural": [
+    {
+      "ordinal": 8118,
+      "tags": 373,
+      "anchors": 83,
+      "parity": true
+    },
+    {
+      "ordinal": 8119,
+      "tags": 26,
+      "anchors": 4,
+      "parity": true
+    },
+    {
+      "ordinal": 8120,
+      "tags": 24,
+      "anchors": 1,
+      "parity": true
+    }
+  ],
+  "censuses": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-082-08118-censo-grupo-01.json",
+      "blob": "6eadeda20ae8c5088ff3a160eee2a125bac2a458"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-082-08118-censo-grupo-02.json",
+      "blob": "defddb4c5d170986e2a0b3d754a214264ae76bc7"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-082-08118-08120-censo-final.json",
+      "blob": "ae1e8443adba23cd35cb31fd91021b9f25aaaf68"
+    }
+  ],
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-14-08118-rascunho.json",
+    "blob": "3505da16316a1d32cc2e02971a745cfa2dadd9d8"
+  },
+  "overlay": "b6ff2d3c1114da797c53d024db46d839eae02db7",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 14,
+    "newChanged": [
+      8119,
+      8120
+    ],
+    "rowChanged": [
+      8119,
+      8120
+    ],
+    "relativeLinks": 0,
+    "originalSourceHref": 112,
+    "englishDuplications": 0,
+    "pairIds": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "sublot": {
+    "range": [
+      8101,
+      8120
+    ],
+    "decided": 20,
+    "admitted": 14,
+    "held": 6
+  },
+  "limitations": "DOM, fac-símile, reinvestigação histórica, integração, deployment e auditoria atômica pendentes. Rascunho retido sem alteração da fonte."
+}

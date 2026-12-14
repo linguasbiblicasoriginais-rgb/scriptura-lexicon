@@ -183,6 +183,36 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08116-08117-censo-admissao.json"
+    },
+    {
+      "ordinal": 8119,
+      "headword": "מִפְרָשׂ²",
+      "ref": "BDB, מִפְרָשׂ²",
+      "html": "† <big>[<span dir=\"rtl\">מִפְרָשׂ</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>ato de estender, coisa estendida</strong>;—sf. <span dir=\"rtl\">מִפְרָשֵׂךְ</span> <a data-ref=\"Ezekiel 27:7\" href=\"/Ezekiel.27.7\">Ez 27:7</a> <em>teu pano estendido</em> (lona, como vela, cf. vb. <a data-ref=\"Isaiah 33:23\" href=\"/Isaiah.33.23\">Is 33:23</a>); pl. cstr. <span dir=\"rtl\">מִפְרְשֵׂי עָב</span> <a data-ref=\"Job 36:29\" href=\"/Job.36.29\">Jb 36:29</a>, assim talvez <a data-ref=\"Job 37:16\" href=\"/Job.37.16\">37:16</a> (em lugar de <span dir=\"rtl\">מִפְלְשֵׂי</span>).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ מִפְרָשׂ ] n. [ m. ] ato de estender, coisa estendida ;—sf. מִפְרָשֵׂךְ Ez 27:7 teu pano estendido (lona, como vela, cf. vb. Is 33:23 ); pl. cstr. מִפְרְשֵׂי עָב Jb 36:29 ",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08118-08120-admissao-sublote-01.json"
+    },
+    {
+      "ordinal": 8120,
+      "headword": "פַּרְשֵׂז",
+      "ref": "BDB, פַּרְשֵׂז",
+      "html": "† <big><span dir=\"rtl\">פַּרְשֵׂז</span></big>  (Baer, -<span dir=\"rtl\">שֵׁז</span> van d. H. Gi), Inf. abs. <strong>Piʿlēl</strong> (Ges<sup>§ 56</sup>) de <span dir=\"rtl\">פָּרַשׂ</span> (se a leitura for correta), <span dir=\"rtl\">פ׳ עָלָיו עֲנָנוֹ</span> <a data-ref=\"Job 26:9\" href=\"/Job.26.9\">Jb 26:9</a> <em>o estender de sua nuvem sobre ele</em> (mas Bu Du e outros leem <span dir=\"rtl\">פֹּרֵשׂ</span>, <span dir=\"rtl\">פָּרַשׂ</span>, ou <span dir=\"rtl\">פָרשֹׁ</span>).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פַּרְשֵׂז (Baer, - שֵׁז van d. H. Gi), Inf. abs. Piʿlēl (Ges § 56 ) de פָּרַשׂ (se a leitura for correta), פ׳ עָלָיו עֲנָנוֹ Jb 26:9 o estender de sua nuvem sobre ele (mas B",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08118-08120-admissao-sublote-01.json"
     }
   ]
 };
