@@ -1,0 +1,96 @@
+{
+  "module": "081",
+  "range": [
+    8030,
+    8030
+  ],
+  "editorial_base": "efc16af7d73f0858ef2660c26dcffd92626c2690",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted_ordinals": [
+    8030
+  ],
+  "held": [],
+  "censuses": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08030-censo-grupo-01.json",
+      "blob": "d256f9d7a7c1f97a93cf636c088ee92a344e0021"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08030-censo-grupo-02.json",
+      "blob": "dec2b54f5aef1c1aeda771ea7b2448bd3cc34cad"
+    }
+  ],
+  "draft_path": "relatorios/bdbh-pt-2026-12-14-08030-rascunho.json",
+  "draft_blob": "60676a485b5976df0a77449207ed724045ac23c6",
+  "overlay_blob": "94cd0ab041a08ba402696c3b00b31803ce15171e",
+  "biblical": {
+    "total": 31,
+    "compatible": 31,
+    "divergent": 0
+  },
+  "lexical": {
+    "total": 1,
+    "compatible": 1,
+    "divergent": 0
+  },
+  "records": [
+    {
+      "ordinal": 8030,
+      "ref": "BDB, פָּקַח",
+      "structural_check": {
+        "tags": 150,
+        "anchors": 32,
+        "protected_markup_identical": true
+      }
+    }
+  ],
+  "regression": {
+    "method": "Execução JavaScript real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8030
+    ],
+    "rowNew": [
+      8030
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020,
+      8022,
+      8023,
+      8024,
+      8025,
+      8026,
+      8027,
+      8028,
+      8029,
+      8030
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 26,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "DOM/navegador NÃO TESTADO; auditoria atômica e integração pendentes. Dn 9.18 Ketiv e Qere comprovados no índice de variantes UXLC."
+}
