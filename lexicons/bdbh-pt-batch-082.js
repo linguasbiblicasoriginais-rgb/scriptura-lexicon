@@ -93,6 +93,51 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08102-08107-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8109,
+      "headword": "פֶּ֫רֶק",
+      "ref": "BDB, פֶּ֫רֶק",
+      "html": "† <big><span dir=\"rtl\">פֶּ֫רֶק</span></big>  <strong>n.</strong>[<strong>m.</strong>]<br><strong>1.</strong>  <strong> bifurcação de caminhos</strong>, <a data-ref=\"Obadiah 1:14\" href=\"/Obadiah.1.14\">Ob 14</a>.<br><strong>2.</strong>  <strong> pilhagem</strong> (como algo <em>arrebatado</em>), <a data-ref=\"Nahum 3:1\" href=\"/Nahum.3.1\">Na 3:1</a>.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פֶּ֫רֶק n. [ m. ] 1. bifurcação de caminhos , Ob 14 . 2. pilhagem (como algo arrebatado ), Na 3:1 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08108-08111-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8110,
+      "headword": "פָּרָק",
+      "ref": "BDB, פָּרָק",
+      "html": "† <big>[<span dir=\"rtl\">פָּרָק</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>fragmento</strong>;—cstr. <span dir=\"rtl\">פְּרַק פִּגֻּלִים</span> <a data-ref=\"Isaiah 65:4\" href=\"/Isaiah.65.4\">Is 65:4</a> Kt, mas leia-se <span dir=\"rtl\">מְרַק</span>, v. <a data-ref=\"BDB, מָרָק\" href=\"/BDB,_מָרָק\", dir=\"rtl\">מָרָק</a>.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פָּרָק ] n. [ m. ] fragmento ;—cstr. פְּרַק פִּגֻּלִים Is 65:4 Kt, mas leia-se מְרַק , v. מָרָק .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08108-08111-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8111,
+      "headword": "מַפְרֶ֫קֶת²",
+      "ref": "BDB, מַפְרֶ֫קֶת²",
+      "html": "† <big>[<span dir=\"rtl\">מַפְרֶ֫קֶת</span>]</big>  <strong>n.f. pescoço (</strong><em>separando</em> a cabeça do corpo<strong>)</strong>;—sf. <span dir=\"rtl\">וַתִּשָּׁבֵר מַפְרַקְתּוֹ</span> <a data-ref=\"I Samuel 4:18\" href=\"/I_Samuel.4.18\">1 S 4:18</a>.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ מַפְרֶ֫קֶת ] n.f. pescoço ( separando a cabeça do corpo ) ;—sf. וַתִּשָּׁבֵר מַפְרַקְתּוֹ 1 S 4:18 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08108-08111-admissao-parcial.json"
     }
   ]
 };

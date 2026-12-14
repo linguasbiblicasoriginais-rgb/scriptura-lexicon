@@ -1,0 +1,124 @@
+{
+  "range": [
+    8108,
+    8111
+  ],
+  "source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+  "admitted": [
+    8109,
+    8110,
+    8111
+  ],
+  "held": [
+    8108
+  ],
+  "biblical": {
+    "total": 18,
+    "compatible": 17,
+    "divergent": 1
+  },
+  "lexical": {
+    "total": 1,
+    "compatible": 1
+  },
+  "census": "d3754f06b143f0326a865789f6db3ee4ef04278c",
+  "decisions": [
+    {
+      "ordinal": 8108,
+      "headword": "פָּרַק",
+      "ref": "BDB, פָּרַק",
+      "status": "RETIDO",
+      "structural": {
+        "anchors": 14,
+        "spans": 18,
+        "tags": 115,
+        "parity": true
+      }
+    },
+    {
+      "ordinal": 8109,
+      "headword": "פֶּ֫רֶק",
+      "ref": "BDB, פֶּ֫רֶק",
+      "status": "ADMITIDO",
+      "structural": {
+        "anchors": 2,
+        "spans": 1,
+        "tags": 24,
+        "parity": true
+      }
+    },
+    {
+      "ordinal": 8110,
+      "headword": "פָּרָק",
+      "ref": "BDB, פָּרָק",
+      "status": "ADMITIDO",
+      "structural": {
+        "anchors": 2,
+        "spans": 3,
+        "tags": 18,
+        "parity": true
+      }
+    },
+    {
+      "ordinal": 8111,
+      "headword": "מַפְרֶ֫קֶת²",
+      "ref": "BDB, מַפְרֶ֫קֶת²",
+      "status": "ADMITIDO",
+      "structural": {
+        "anchors": 1,
+        "spans": 2,
+        "tags": 14,
+        "parity": true
+      }
+    }
+  ],
+  "notes": [
+    "8108: Gn 27.10 não contém פרק; Gn 27.40 contém וּפָרַקְתָּ עֻלּוֹ מֵעַל צַוָּארֶךָ; correção não autorizada. Ex 32.3 apresenta הַזָּהָב em vez de הַוָּהָב do BDB; rascunho preservado.",
+    "8110: UXLC recuperado exibe Qere מְרַק, recomendação do próprio BDB. Ketiv פרק documentado no BDB 5843; não certificado independentemente no UXLC recuperado.",
+    "Complemento de 8103: destino lexical exato do rótulo Rimom-Perez localizado no ordinal 9379, módulo 094, blob 945c30ab22419ccb4b2b3e7c2b1962a813e0b991; sem alterar remissão.",
+    "DOM, fac-símile e auditoria atômica não certificados."
+  ],
+  "regression": {
+    "method": "Execução JS real em três estados: fonte, overlay anterior e overlay candidato",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "changedOrdinals": [
+      8101,
+      8102,
+      8104,
+      8105,
+      8106,
+      8107,
+      8109,
+      8110,
+      8111
+    ],
+    "rowChanged": [
+      8101,
+      8102,
+      8104,
+      8105,
+      8106,
+      8107,
+      8109,
+      8110,
+      8111
+    ],
+    "newChanged": [
+      8109,
+      8110,
+      8111
+    ],
+    "prior_preserved": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 9,
+    "englishDuplications": 0,
+    "relativeLinks": 0,
+    "internalBibleLinks": 101,
+    "lexicalLinks": 2,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  }
+}
