@@ -1,0 +1,935 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L68",
+  "part": "A",
+  "range": [
+    1681,
+    1705
+  ],
+  "sourceFnv": "0727c62b",
+  "sourceMethod": "Python BS4 independently extracted normalized ordered arrays; JS FNV-1a over [ordinal,line,c71 texts,c72 forms,c10 texts] from historical records; physical row/card reread",
+  "records": [
+    {
+      "ordinal": 1681,
+      "line": 24864,
+      "sourceFnv": "a227798f",
+      "markers": [
+        {
+          "index": 1743,
+          "inLine": 1,
+          "text": "γονυπετέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0073.js",
+      "blob": "cbf7404910115390ee6a57257d30666a7c111f9e",
+      "component": 73,
+      "position": 16,
+      "id": "entry-gonypeteo-bdag",
+      "rowId": "entry-gonypeteo-bdag",
+      "cardId": "entry-gonypeteo-bdag",
+      "rowLemma": "γονυπετέω",
+      "cardLemma": "γονυπετέω",
+      "cardMeta": "⟦gonypetéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1682,
+      "line": 24868,
+      "sourceFnv": "14e12494",
+      "markers": [
+        {
+          "index": 1744,
+          "inLine": 1,
+          "text": "γοργός"
+        },
+        {
+          "index": 1745,
+          "inLine": 2,
+          "text": ", ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0073.js",
+      "blob": "cbf7404910115390ee6a57257d30666a7c111f9e",
+      "component": 73,
+      "position": 17,
+      "id": "entry-gorgos-bdag",
+      "rowId": "entry-gorgos-bdag",
+      "cardId": "entry-gorgos-bdag",
+      "rowLemma": "γοργός, ή, όν",
+      "cardLemma": "γοργός, ή, όν",
+      "cardMeta": "⟦gorgós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1683,
+      "line": 24872,
+      "sourceFnv": "dd0903e1",
+      "markers": [
+        {
+          "index": 1746,
+          "inLine": 1,
+          "text": "γοῦν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0073.js",
+      "blob": "cbf7404910115390ee6a57257d30666a7c111f9e",
+      "component": 73,
+      "position": 18,
+      "id": "entry-goun-bdag",
+      "rowId": "entry-goun-bdag",
+      "cardId": "entry-goun-bdag",
+      "rowLemma": "γοῦν",
+      "cardLemma": "γοῦν",
+      "cardMeta": "⟦goûn⟧·partícula",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1684,
+      "line": 24876,
+      "sourceFnv": "00127e43",
+      "markers": [
+        {
+          "index": 1747,
+          "inLine": 1,
+          "text": "γραί̈ς"
+        },
+        {
+          "index": 1748,
+          "inLine": 2,
+          "text": ", ιδος, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0073.js",
+      "blob": "cbf7404910115390ee6a57257d30666a7c111f9e",
+      "component": 73,
+      "position": 19,
+      "id": "entry-grais-bdag",
+      "rowId": "entry-grais-bdag",
+      "cardId": "entry-grais-bdag",
+      "rowLemma": "γραί̈ς, ιδος, ἡ",
+      "cardLemma": "γραί̈ς, ιδος, ἡ",
+      "cardMeta": "⟦graḯs⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1685,
+      "line": 24881,
+      "sourceFnv": "ebaf135c",
+      "markers": [
+        {
+          "index": 1749,
+          "inLine": 1,
+          "text": "γράμμα"
+        },
+        {
+          "index": 1750,
+          "inLine": 2,
+          "text": ", ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0073.js",
+      "blob": "cbf7404910115390ee6a57257d30666a7c111f9e",
+      "component": 73,
+      "position": 20,
+      "id": "entry-gramma-bdag",
+      "rowId": "entry-gramma-bdag",
+      "cardId": "entry-gramma-bdag",
+      "rowLemma": "γράμμα, ατος, τό",
+      "cardLemma": "γράμμα, ατος, τό",
+      "cardMeta": "⟦grámma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1686,
+      "line": 24905,
+      "sourceFnv": "c173ae61",
+      "markers": [
+        {
+          "index": 1751,
+          "inLine": 1,
+          "text": "γραμματεύς"
+        },
+        {
+          "index": 1752,
+          "inLine": 2,
+          "text": ", έως, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 1,
+      "id": "entry-grammateus-bdag",
+      "rowId": "entry-grammateus-bdag",
+      "cardId": "entry-grammateus-bdag",
+      "rowLemma": "γραμματεύς, έως, ὁ",
+      "cardLemma": "γραμματεύς, έως, ὁ",
+      "cardMeta": "⟦grammateús⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1687,
+      "line": 24922,
+      "sourceFnv": "df0410f0",
+      "markers": [
+        {
+          "index": 1753,
+          "inLine": 1,
+          "text": "Γραπτή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 2,
+      "id": "entry-grapte-bdag",
+      "rowId": "entry-grapte-bdag",
+      "cardId": "entry-grapte-bdag",
+      "rowLemma": "Γραπτή, ῆς, ἡ",
+      "cardLemma": "Γραπτή, ῆς, ἡ",
+      "cardMeta": "⟦Graptḗ⟧·nome próprio feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1688,
+      "line": 24926,
+      "sourceFnv": "61bc27d5",
+      "markers": [
+        {
+          "index": 1754,
+          "inLine": 1,
+          "text": "γραπτός"
+        },
+        {
+          "index": 1755,
+          "inLine": 2,
+          "text": ", ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 3,
+      "id": "entry-graptos-bdag",
+      "rowId": "entry-graptos-bdag",
+      "cardId": "entry-graptos-bdag",
+      "rowLemma": "γραπτός, ή, όν",
+      "cardLemma": "γραπτός, ή, όν",
+      "cardMeta": "⟦graptós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1689,
+      "line": 24930,
+      "sourceFnv": "dcc4c565",
+      "markers": [
+        {
+          "index": 1756,
+          "inLine": 1,
+          "text": "γραφεῖον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 4,
+      "id": "entry-grapheion-bdag",
+      "rowId": "entry-grapheion-bdag",
+      "cardId": "entry-grapheion-bdag",
+      "rowLemma": "γραφεῖον, ου, τό",
+      "cardLemma": "γραφεῖον, ου, τό",
+      "cardMeta": "⟦grapheîon⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1690,
+      "line": 24935,
+      "sourceFnv": "172df951",
+      "markers": [
+        {
+          "index": 1757,
+          "inLine": 1,
+          "text": "γραφή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 5,
+      "id": "entry-graphe-bdag",
+      "rowId": "entry-graphe-bdag",
+      "cardId": "entry-graphe-bdag",
+      "rowLemma": "γραφή, ῆς, ἡ",
+      "cardLemma": "γραφή, ῆς, ἡ",
+      "cardMeta": "⟦graphḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1691,
+      "line": 24959,
+      "sourceFnv": "0231fce7",
+      "markers": [
+        {
+          "index": 1758,
+          "inLine": 1,
+          "text": "γράφω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 6,
+      "id": "entry-grapho-bdag",
+      "rowId": "entry-grapho-bdag",
+      "cardId": "entry-grapho-bdag",
+      "rowLemma": "γράφω",
+      "cardLemma": "γράφω",
+      "cardMeta": "⟦gráphō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1692,
+      "line": 24982,
+      "sourceFnv": "7c752b07",
+      "markers": [
+        {
+          "index": 1759,
+          "inLine": 1,
+          "text": "γραώδης, ες"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 7,
+      "id": "entry-graodes-bdag",
+      "rowId": "entry-graodes-bdag",
+      "cardId": "entry-graodes-bdag",
+      "rowLemma": "γραώδης, ες",
+      "cardLemma": "γραώδης, ες",
+      "cardMeta": "⟦graṓdēs⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1693,
+      "line": 24987,
+      "sourceFnv": "875e86ab",
+      "markers": [
+        {
+          "index": 1760,
+          "inLine": 1,
+          "text": "γρηγορέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 8,
+      "id": "entry-gregoreo-bdag",
+      "rowId": "entry-gregoreo-bdag",
+      "cardId": "entry-gregoreo-bdag",
+      "rowLemma": "γρηγορέω",
+      "cardLemma": "γρηγορέω",
+      "cardMeta": "⟦grēgoréō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1694,
+      "line": 25001,
+      "sourceFnv": "7ee0e6fa",
+      "markers": [
+        {
+          "index": 1761,
+          "inLine": 1,
+          "text": "γρόνθος"
+        },
+        {
+          "index": 1762,
+          "inLine": 2,
+          "text": ", ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 9,
+      "id": "entry-gronthos-bdag",
+      "rowId": "entry-gronthos-bdag",
+      "cardId": "entry-gronthos-bdag",
+      "rowLemma": "γρόνθος, ου, ὁ",
+      "cardLemma": "γρόνθος, ου, ὁ",
+      "cardMeta": "⟦grónthos⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1695,
+      "line": 25005,
+      "sourceFnv": "a892e62d",
+      "markers": [
+        {
+          "index": 1763,
+          "inLine": 1,
+          "text": "γρύζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 10,
+      "id": "entry-gryzo-bdag",
+      "rowId": "entry-gryzo-bdag",
+      "cardId": "entry-gryzo-bdag",
+      "rowLemma": "γρύζω",
+      "cardLemma": "γρύζω",
+      "cardMeta": "⟦grýzō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1696,
+      "line": 25009,
+      "sourceFnv": "71ba032b",
+      "markers": [
+        {
+          "index": 1764,
+          "inLine": 1,
+          "text": "γυμνάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 11,
+      "id": "entry-gymnazo-bdag",
+      "rowId": "entry-gymnazo-bdag",
+      "cardId": "entry-gymnazo-bdag",
+      "rowLemma": "γυμνάζω",
+      "cardLemma": "γυμνάζω",
+      "cardMeta": "⟦gymnázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 12,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1697,
+      "line": 25013,
+      "sourceFnv": "81c31419",
+      "markers": [
+        {
+          "index": 1765,
+          "inLine": 1,
+          "text": "γυμνασία"
+        },
+        {
+          "index": 1766,
+          "inLine": 2,
+          "text": ", ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 12,
+      "id": "entry-gymnasia-bdag",
+      "rowId": "entry-gymnasia-bdag",
+      "cardId": "entry-gymnasia-bdag",
+      "rowLemma": "γυμνασία, ας, ἡ",
+      "cardLemma": "γυμνασία, ας, ἡ",
+      "cardMeta": "⟦gymnasía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1698,
+      "line": 25017,
+      "sourceFnv": "32a8564a",
+      "markers": [
+        {
+          "index": 1767,
+          "inLine": 1,
+          "text": "γυμνητεύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 13,
+      "id": "entry-gymneteuō-bdag",
+      "rowId": "entry-gymneteuō-bdag",
+      "cardId": "entry-gymneteuō-bdag",
+      "rowLemma": "γυμνητεύω",
+      "cardLemma": "γυμνητεύω",
+      "cardMeta": "⟦gymnēteúō⟧·verbo; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1699,
+      "line": 25021,
+      "sourceFnv": "fc1c3fb0",
+      "markers": [
+        {
+          "index": 1768,
+          "inLine": 1,
+          "text": "γυμνιτεύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 14,
+      "id": "entry-gymniteuō-bdag",
+      "rowId": "entry-gymniteuō-bdag",
+      "cardId": "entry-gymniteuō-bdag",
+      "rowLemma": "γυμνιτεύω",
+      "cardLemma": "γυμνιτεύω",
+      "cardMeta": "⟦gymniteúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1700,
+      "line": 25026,
+      "sourceFnv": "9ed7003f",
+      "markers": [
+        {
+          "index": 1769,
+          "inLine": 1,
+          "text": "γυμνός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 15,
+      "id": "entry-gymnos-bdag",
+      "rowId": "entry-gymnos-bdag",
+      "cardId": "entry-gymnos-bdag",
+      "rowLemma": "γυμνός, ή, όν",
+      "cardLemma": "γυμνός, ή, όν",
+      "cardMeta": "⟦gymnós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1701,
+      "line": 25047,
+      "sourceFnv": "5d398e29",
+      "markers": [
+        {
+          "index": 1770,
+          "inLine": 1,
+          "text": "γυμνότης"
+        },
+        {
+          "index": 1771,
+          "inLine": 2,
+          "text": ", ητος, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 16,
+      "id": "entry-gymnotes-bdag",
+      "rowId": "entry-gymnotes-bdag",
+      "cardId": "entry-gymnotes-bdag",
+      "rowLemma": "γυμνότης, ητος, ἡ",
+      "cardLemma": "γυμνότης, ητος, ἡ",
+      "cardMeta": "⟦gymnótēs⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1702,
+      "line": 25058,
+      "sourceFnv": "67736271",
+      "markers": [
+        {
+          "index": 1772,
+          "inLine": 1,
+          "text": "γυμνόω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 17,
+      "id": "entry-gymnoo-bdag",
+      "rowId": "entry-gymnoo-bdag",
+      "cardId": "entry-gymnoo-bdag",
+      "rowLemma": "γυμνόω",
+      "cardLemma": "γυμνόω",
+      "cardMeta": "⟦gymnóō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1703,
+      "line": 25062,
+      "sourceFnv": "e3eb625c",
+      "markers": [
+        {
+          "index": 1773,
+          "inLine": 1,
+          "text": "γυναικάριον, ου τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 18,
+      "id": "entry-gynaikarion-bdag",
+      "rowId": "entry-gynaikarion-bdag",
+      "cardId": "entry-gynaikarion-bdag",
+      "rowLemma": "γυναικάριον, ου, τό",
+      "cardLemma": "γυναικάριον, ου, τό",
+      "cardMeta": "⟦gynaikárion⟧·substantivo neutro diminutivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "HEADER_PUNCTUATION_ADDED",
+      "historicalComparison": "HEADER_PUNCTUATION_ADDED",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1704,
+      "line": 25066,
+      "sourceFnv": "1c6e53ca",
+      "markers": [
+        {
+          "index": 1774,
+          "inLine": 1,
+          "text": "γυναικεῖος"
+        },
+        {
+          "index": 1775,
+          "inLine": 2,
+          "text": ", α, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 19,
+      "id": "entry-gynaikeios-bdag",
+      "rowId": "entry-gynaikeios-bdag",
+      "cardId": "entry-gynaikeios-bdag",
+      "rowLemma": "γυναικεῖος, α, ον",
+      "cardLemma": "γυναικεῖος, α, ον",
+      "cardMeta": "⟦gynaikeîos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    },
+    {
+      "ordinal": 1705,
+      "line": 25071,
+      "sourceFnv": "d282c6d7",
+      "markers": [
+        {
+          "index": 1776,
+          "inLine": 1,
+          "text": "γυνή, αικός, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "component": 74,
+      "position": 20,
+      "id": "entry-gyne-bdag",
+      "rowId": "entry-gyne-bdag",
+      "cardId": "entry-gyne-bdag",
+      "rowLemma": "γυνή, αικός, ἡ",
+      "cardLemma": "γυνή, αικός, ἡ",
+      "cardMeta": "⟦gynḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "f95a49ba2546b49565035abc3056bc783882cc32"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0073.js",
+      "blob": "cbf7404910115390ee6a57257d30666a7c111f9e",
+      "registryPosition": 73,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        1681,
+        1685
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    },
+    {
+      "path": "lexicons/bdag-part-0074.js",
+      "blob": "a27408a6c61d6cd38413c719ea8777c4db49f82f",
+      "registryPosition": 74,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        1686,
+        1705
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    }
+  ]
+}

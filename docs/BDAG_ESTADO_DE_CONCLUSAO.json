@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L68 proposto após autorização expressa: F04-R01 ordinais 1681–1920; F04 global aberta, sem F05.",
+      "next": "F04-L69 proposto após autorização expressa: F04-R01 ordinais 1921–2160; F04 global aberta, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,9 +1956,9 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L68",
+    "cycle": "F04-L69",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta exclusiva F04-R01: ordinais 1681–1920; começar pelos cinco pares restantes de 0073, após posição 15, ordinal 1680, γόνυ, ατος, τό, linha 24860, marcador 1742; próximo γονυπετέω, linha 24864, marcador 1743; contraprova cumulativa com L61–L67, preservar 438–439, quatro colisões herdadas e discrepância 0273; até 240 posições, oito leituras históricas por chamada; sem F05 ou alteração lexical.",
+    "scope": "Proposta exclusiva F04-R01: ordinais 1921–2160; começar pelos cinco pares restantes de 0085, após posição 15, ordinal 1920, διαστέλλω, linha 26696, marcador 2013; próximo διάστημα, ατος, τό, linha 26700, marcador 2014; contraprova cumulativa com L61–L68, preservar 438–439, quatro colisões herdadas e discrepância 0273; até 240 posições, oito leituras históricas por chamada; sem F05 ou alteração lexical.",
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -6136,9 +6136,9 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L68",
+      "cycle": "F04-L69",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta exclusiva F04-R01: ordinais 1681–1920; começar pelos cinco pares restantes de 0073, após posição 15, ordinal 1680, γόνυ, ατος, τό, linha 24860, marcador 1742; próximo γονυπετέω, linha 24864, marcador 1743; contraprova cumulativa com L61–L67, preservar 438–439, quatro colisões herdadas e discrepância 0273; até 240 posições, oito leituras históricas por chamada; sem F05 ou alteração lexical.",
+      "scope": "Proposta exclusiva F04-R01: ordinais 1921–2160; começar pelos cinco pares restantes de 0085, após posição 15, ordinal 1920, διαστέλλω, linha 26696, marcador 2013; próximo διάστημα, ατος, τό, linha 26700, marcador 2014; contraprova cumulativa com L61–L68, preservar 438–439, quatro colisões herdadas e discrepância 0273; até 240 posições, oito leituras históricas por chamada; sem F05 ou alteração lexical.",
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -7633,9 +7633,9 @@
     "residualControlR01": {
       "status": "EM_EXECUCAO_COM_PENDENCIAS",
       "unit": "posições documentais indexadas nesta série residual independente",
-      "completed": 1680,
+      "completed": 1920,
       "targetDocumentaryPositions": 8110,
-      "nextOrdinal": 1681,
+      "nextOrdinal": 1921,
       "globalCertification": false,
       "batches": [
         {
@@ -8006,6 +8006,59 @@
             "method": "FNV-1a UTF-16 JSON independently computed Python and JS; noncryptographic"
           },
           "status": "CONCLUIDA_COM_PENDENCIAS"
+        },
+        {
+          "cycle": "F04-L68",
+          "firstOrdinal": 1681,
+          "lastOrdinal": 1920,
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L68_20261214.json",
+          "checkpointBlob": "2a69612197bfed574ffe3aaab89e27b9d82f1c32",
+          "evidence": [
+            "docs/BDAG_F04_L68_INDICE_A_20261214.json",
+            "docs/BDAG_F04_L68_INDICE_B_20261214.json",
+            "docs/BDAG_F04_L68_INDICE_C_20261214.json",
+            "docs/BDAG_F04_L68_INDICE_D_20261214.json"
+          ],
+          "evidenceBlobs": [
+            "b283db2aeeb4c604ba586f7fbb462ab762233c5e",
+            "c8b5cd88b6a79f90faf10b802fe0f3b9d9ad466a",
+            "c7b3e04d253d4d525b775f7cf180cf88f26dc225",
+            "2c127540a196fb323c451c5ffe5f6bb40348a05b"
+          ],
+          "deltaByUnit": {
+            "positionsIndexed": 240,
+            "sourceLines": 240,
+            "c71Markers": 271,
+            "c72Referenced": 1059,
+            "rows": 240,
+            "cards": 240,
+            "distinctIdsWithinLot": 240,
+            "completeComponentsNewlyCovered": 12,
+            "partialComponentsInControl": 1,
+            "doubleMarkerLines": 31,
+            "sharedSourceLinePairs": 0,
+            "antiJoinExceptions": 0,
+            "localDuplicateIds": 0,
+            "unexplainedDuplicateIds": 0,
+            "sourceOrdinalGaps": 0,
+            "orderInversions": 0,
+            "newHistoricalPositions": 0,
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0
+          },
+          "signature": {
+            "sourceGroups": [
+              "0727c62b",
+              "e8988f58",
+              "32362cea",
+              "e614bdb7"
+            ],
+            "method": "FNV-1a UTF-16 JSON independently computed Python and JS; noncryptographic"
+          },
+          "status": "CONCLUIDA_COM_PENDENCIAS"
         }
       ],
       "limitations": [
@@ -8015,19 +8068,20 @@
         "Preservadas 168 anotações, quatro colisões, 438–439, L60 0273 e discrepância aberta; nenhuma alteração de métricas históricas ou denominador.",
         "Metadados e classes de cabeçalho herdados dos registros históricos cujo blob coincide; sem nova verificação literal de c72 nem testes funcionais.",
         "Regras recuperadas integralmente como texto; não se declara leitura exaustiva de todos os anexos históricos.",
-        "0061 encerrado no acumulado; 0073 parcial 15/20, restantes 5 fora do escopo.",
-        "Offsets 1493–1742 exclusivamente da série residual; prefixo histórico 7500 permanece congelado.",
-        "Interseções L67 com 23 índices L61–L66 testadas em seis chamadas de até oito leituras totais; multiplicidades internas anteriores preservadas pelo checkpoint L66 e blobs idênticos.",
-        "A leitura literal de regras foi recuperada integralmente; os anexos históricos não foram todos examinados novamente. A assinatura FNV é não criptográfica."
+        "A leitura literal de regras foi recuperada integralmente; os anexos históricos não foram todos examinados novamente. A assinatura FNV é não criptográfica.",
+        "0073 encerrado no acumulado; 0085 parcial 15/20, restantes 5 fora do escopo.",
+        "Offsets 1742–2013 exclusivamente da série residual; prefixo histórico 7500 permanece congelado.",
+        "Interseções L68 com 27 índices L61–L67 testadas em sete chamadas de até oito leituras totais; multiplicidades internas anteriores preservadas pelo checkpoint L67 e blobs idênticos.",
+        "Regras recuperadas como texto; não se declara releitura exaustiva de todos os anexos históricos. A assinatura FNV é não criptográfica."
       ],
       "cumulative": {
-        "positions": 1680,
-        "sourceLines": 1680,
-        "markers": 1742,
-        "c72Referenced": 7003,
-        "pairs": 1679,
-        "distinctIds": 1679,
-        "completeComponents": 72,
+        "positions": 1920,
+        "sourceLines": 1920,
+        "markers": 2013,
+        "c72Referenced": 8062,
+        "pairs": 1919,
+        "distinctIds": 1919,
+        "completeComponents": 84,
         "partialComponents": 1,
         "unexplainedDuplicates": 0
       }
