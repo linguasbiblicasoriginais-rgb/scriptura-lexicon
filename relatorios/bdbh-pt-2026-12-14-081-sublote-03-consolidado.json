@@ -1,0 +1,248 @@
+{
+  "module": "081",
+  "range": [
+    8041,
+    8060
+  ],
+  "editorial_base": "ef87d8c5e56e789370d5fa8423213f0c73f50eb2",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "last_group": {
+    "range": [
+      8053,
+      8060
+    ],
+    "admitted_ordinals": [
+      8054,
+      8057,
+      8058,
+      8059,
+      8060
+    ],
+    "held": [
+      8053,
+      8055,
+      8056
+    ],
+    "censuses": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08053-censo-grupo-01.json",
+        "blob": "20c78b2d075fec4d48d9600ce93c1733701d6b6f"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08053-censo-grupo-02.json",
+        "blob": "4823fc69c2f9fa85907671e63c449cea0d4d746e"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08053-censo-grupo-03.json",
+        "blob": "7fdc73dc2a387789d1ade352e5675cbd7efee909"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08053-censo-grupo-04.json",
+        "blob": "6645c5754fb25e245dde5fad46e05f8fd84083e8"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08053-censo-grupo-05.json",
+        "blob": "08739df3351e9115ed547d8941c75922ded297fc"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08054-08060-censo.json",
+        "blob": "d52ebabae5734a8d8f502df8630f6f66380e98ae"
+      }
+    ],
+    "draft_path": "relatorios/bdbh-pt-2026-12-14-08053-08060-rascunhos.json",
+    "draft_blob": "b96be3990ff16781721ce3c32487f0b95f85bcc7",
+    "report": "relatorios/bdbh-pt-2026-12-14-081-sublote-03-consolidado.json",
+    "overlay_blob": "6af02b639f24c9afd17ba2e05b630c3ccb8ddfc3",
+    "regression": {
+      "method": "Execução JavaScript real em três janelas isoladas",
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "uniqueTargets": 100,
+      "matchedTargets": true,
+      "newChanged": [
+        8054,
+        8057,
+        8058,
+        8059,
+        8060
+      ],
+      "rowNew": [
+        8054,
+        8057,
+        8058,
+        8059,
+        8060
+      ],
+      "changedOrdinals": [
+        8001,
+        8003,
+        8004,
+        8005,
+        8006,
+        8008,
+        8009,
+        8010,
+        8011,
+        8012,
+        8013,
+        8014,
+        8016,
+        8017,
+        8018,
+        8019,
+        8020,
+        8022,
+        8023,
+        8024,
+        8025,
+        8026,
+        8027,
+        8028,
+        8029,
+        8030,
+        8031,
+        8032,
+        8033,
+        8034,
+        8036,
+        8037,
+        8038,
+        8039,
+        8040,
+        8041,
+        8042,
+        8046,
+        8048,
+        8050,
+        8051,
+        8052,
+        8054,
+        8057,
+        8058,
+        8059,
+        8060
+      ],
+      "sourceRecordsIdentical": true,
+      "prior_records_preserved": true,
+      "portugueseSections": 47,
+      "brokenLinks": 0,
+      "englishDuplications": 0,
+      "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+    }
+  },
+  "admitted": [
+    8041,
+    8042,
+    8046,
+    8048,
+    8050,
+    8051,
+    8052,
+    8054,
+    8057,
+    8058,
+    8059,
+    8060
+  ],
+  "held": [
+    8043,
+    8044,
+    8045,
+    8047,
+    8049,
+    8053,
+    8055,
+    8056
+  ],
+  "pending": [],
+  "new_biblical_compatible": 78,
+  "new_biblical_divergent": 4,
+  "new_lexical_compatible": 3,
+  "new_lexical_divergent": 2,
+  "retentions": [
+    {
+      "ordinal": 8053,
+      "ref": "BDB, פְּרִי",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "76 âncoras: Jr 12.12, Ez 17.14 e Ct 4.12 não contêm פרי; em Pv 11.30 a forma da fonte צְדִּיק diverge de צַדִּיק UXLC. Candidatos documentados sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-03-consolidado.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08053-08060-rascunhos.json"
+    },
+    {
+      "ordinal": 8055,
+      "ref": "BDB, פֶּרֶה",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Autorreferência a 8055, rótulo פֶּרֶא; candidato 8041 documenta variante de Jr 2.24.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-03-consolidado.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08053-08060-rascunhos.json"
+    },
+    {
+      "ordinal": 8056,
+      "ref": "BDB, פֵּרָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Rótulo תֲפַרְפָּרָה diverge do destino autônomo חֲפַרְפָּרָה (3353); Is 2.20 confirma פֵּרוֹת. Sem emenda da consoante.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-03-consolidado.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08053-08060-rascunhos.json"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 8053,
+      "ref": "BDB, פְּרִי",
+      "tags": 249,
+      "anchors": 76,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8054,
+      "ref": "BDB, פָּרָה²",
+      "tags": 6,
+      "anchors": 1,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8055,
+      "ref": "BDB, פֶּרֶה",
+      "tags": 6,
+      "anchors": 1,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8056,
+      "ref": "BDB, פֵּרָה",
+      "tags": 10,
+      "anchors": 2,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8057,
+      "ref": "BDB, פֻּרָה",
+      "tags": 10,
+      "anchors": 2,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8058,
+      "ref": "BDB, פַּרְוָ֑יִם",
+      "tags": 18,
+      "anchors": 1,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8059,
+      "ref": "BDB, פַּרְוָר",
+      "tags": 42,
+      "anchors": 3,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8060,
+      "ref": "BDB, פָּרוּר²",
+      "tags": 8,
+      "anchors": 1,
+      "protected_markup_identical": true
+    }
+  ],
+  "limits": "DOM/navegador NÃO TESTADO; auditoria atômica e integração pendentes."
+}

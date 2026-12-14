@@ -1,0 +1,143 @@
+{
+  "module": "081",
+  "editorial_base": "6704cbc08305ac88a9e750b61035f182fa75ddac",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "range": [
+    8041,
+    8044
+  ],
+  "admitted_ordinals": [
+    8041,
+    8042
+  ],
+  "held": [
+    8043,
+    8044
+  ],
+  "census": "relatorios/bdbh-pt-2026-12-14-081-08041-08044-censo.json",
+  "census_blob": "6e46cb2c60c91fc04429493521ded62af9af46cc",
+  "draft_path": "relatorios/bdbh-pt-2026-12-14-08041-08044-rascunhos.json",
+  "draft_blob": "d6293fbaa92850b06732465a081e140a07e1ae92",
+  "report": "relatorios/bdbh-pt-2026-12-14-08041-08044-admissao-parcial.json",
+  "overlay_blob": "9359d5b9a6ae532132901d254798e315b2392b02",
+  "regression": {
+    "method": "Execução JavaScript real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8041,
+      8042
+    ],
+    "rowNew": [
+      8041,
+      8042
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020,
+      8022,
+      8023,
+      8024,
+      8025,
+      8026,
+      8027,
+      8028,
+      8029,
+      8030,
+      8031,
+      8032,
+      8033,
+      8034,
+      8036,
+      8037,
+      8038,
+      8039,
+      8040,
+      8041,
+      8042
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 37,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "biblical": {
+    "total": 17,
+    "compatible": 17,
+    "divergent": 0
+  },
+  "lexical": {
+    "total": 3,
+    "compatible": 1,
+    "divergent": 2
+  },
+  "retentions": [
+    {
+      "ordinal": 8043,
+      "ref": "BDB, פֹּרֹאת",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo פֹּארָה aponta para פָּאַר (7767); artigo nominal autônomo 7771 é candidato. Não alterar destino sem autorização.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08041-08044-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08041-08044-rascunhos.json"
+    },
+    {
+      "ordinal": 8044,
+      "ref": "BDB, פַּרְבָּר",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo פַּרְוָר aponta para topônimo פַּרְוָ֑יִם (8058); 8059 contém פַּרְבָּר. Não alterar destino sem autorização.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08041-08044-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08041-08044-rascunhos.json"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 8041,
+      "ref": "BDB, פֶּ֫רֶא",
+      "tags": 72,
+      "anchors": 17,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8042,
+      "ref": "BDB, פִּרְאָם",
+      "tags": 8,
+      "anchors": 1,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8043,
+      "ref": "BDB, פֹּרֹאת",
+      "tags": 6,
+      "anchors": 1,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8044,
+      "ref": "BDB, פַּרְבָּר",
+      "tags": 6,
+      "anchors": 1,
+      "protected_markup_identical": true
+    }
+  ],
+  "limits": "DOM/navegador NÃO TESTADO; auditoria atômica e integração pendentes."
+}

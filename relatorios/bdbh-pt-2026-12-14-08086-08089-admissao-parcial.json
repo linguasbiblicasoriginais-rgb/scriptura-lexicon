@@ -1,0 +1,86 @@
+{
+  "module": "081",
+  "range": [
+    8086,
+    8089
+  ],
+  "editorial_base": "329e5e369f79270d0dcd1b861c52ba9e435ce1d0",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "group": {
+    "range": [
+      8086,
+      8089
+    ],
+    "admitted_ordinals": [
+      8087,
+      8089
+    ],
+    "held": [
+      8086,
+      8088
+    ],
+    "censuses": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08086-08089-censo.json",
+        "blob": "ee5ae679e6e9a460e6ca798fc250870155153e72"
+      }
+    ],
+    "draft_path": "relatorios/bdbh-pt-2026-12-14-08086-08089-rascunhos.json",
+    "draft_blob": "7bb173a4fd101df16116ccd17723793ed3705430",
+    "report": "relatorios/bdbh-pt-2026-12-14-08086-08089-admissao-parcial.json",
+    "overlay_blob": "7cecba199d21b34a1a750ad3076d8dbe01c141aa",
+    "regression": {
+      "method": "Execução JavaScript real em três janelas isoladas",
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "uniqueTargets": 100,
+      "matchedTargets": true,
+      "sourceRecordsIdentical": true,
+      "prior_records_preserved": true,
+      "portugueseSections": 65,
+      "englishDuplications": 0,
+      "relativeLinks": 0,
+      "newChanged": [
+        8087,
+        8089
+      ],
+      "rowNew": [
+        8087,
+        8089
+      ],
+      "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+    }
+  },
+  "admitted": [
+    8087,
+    8089
+  ],
+  "held": [
+    8086,
+    8088
+  ],
+  "retentions": [
+    {
+      "ordinal": 8086,
+      "ref": "BDB, פָּרַס²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Is 58.7 diferenças de vocalização/acentuação; Lv 11.4 forma defectiva na fonte versus plena no UXLC; Lm 4.4 abreviação da construção, preservada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08086-08089-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08086-08089-rascunhos.json"
+    },
+    {
+      "ordinal": 8088,
+      "ref": "BDB, פַּרְסָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Gn 8.9 e Jr 47.3: testemunho aramaico pertinente não recuperado; contexto hebraico recuperado mas não certifica a alegação comparativa.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08086-08089-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08086-08089-rascunhos.json"
+    }
+  ],
+  "new_biblical_compatible": 39,
+  "new_biblical_divergent": 2,
+  "new_biblical_pending": 2,
+  "new_lexical_compatible": 1,
+  "limits": "43 contextos UXLC recuperados; 41 colacionados; duas referências pendentes de testemunho aramaico. Sem fac-símile, DOM, auditoria atômica ou integração."
+}

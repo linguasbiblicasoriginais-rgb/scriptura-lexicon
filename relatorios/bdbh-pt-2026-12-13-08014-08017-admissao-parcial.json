@@ -1,0 +1,109 @@
+{
+  "module": "081",
+  "range": [
+    8014,
+    8017
+  ],
+  "editorial_base": "65e9251f09b973cdacbcc8dc05d6eedafa76d336",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted": [
+    8014,
+    8016,
+    8017
+  ],
+  "held": [
+    {
+      "ordinal": 8015,
+      "reason": "Cabeçalho final Hithpōʿ. sem desenvolvimento. OCR não revisado de BDB p. 823 termina após Pilpel; imagem indisponível. Hc 3:6 confirma uma ocorrência morfológica candidata, mas não permite restaurar o texto do BDB ou atribuí-lo ao cabeçalho. Retenção por possível lacuna documental."
+    }
+  ],
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-13-081-censo-08014-08017.json",
+    "blob": "f81076b62da1dcc16b0aa0ed5b8d3f614b4a3cca",
+    "biblical_total": 12,
+    "compatible": 12,
+    "divergent": 0,
+    "lexical_total": 1,
+    "lexical_compatible": 1
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-13-08014-08017-rascunhos.json",
+    "blob": "0d632581c38fcfdf598ba303f405289ac46de3ed"
+  },
+  "checks": [
+    {
+      "ordinal": 8014,
+      "tags": 40,
+      "protected_blocks": 16,
+      "anchors": 9,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8015,
+      "tags": 43,
+      "protected_blocks": 8,
+      "anchors": 2,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8016,
+      "tags": 10,
+      "protected_blocks": 3,
+      "anchors": 1,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8017,
+      "tags": 6,
+      "protected_blocks": 2,
+      "anchors": 1,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    }
+  ],
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas com Function(window)",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8014,
+      8016,
+      8017
+    ],
+    "rowNew": [
+      8014,
+      8016,
+      8017
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 14,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "overlay_blob": "8ed74011bf181bb697ca1d156ba73eafbb7bae05",
+  "limits": "DOM/navegador, auditoria atômica e integração não certificados."
+}

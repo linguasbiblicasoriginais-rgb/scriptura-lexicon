@@ -1,0 +1,222 @@
+{
+  "module": "081",
+  "ordinal": 8045,
+  "group": 2,
+  "occurrences": [
+    23,
+    39
+  ],
+  "editorial_base": "ab7df081527adad7c3b6fd7bf0b6c13f9bc7a704",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "ordinal": 8045,
+      "occurrence": 23,
+      "ref": "Proverbs 19:4",
+      "label": "Pr 19:4",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-19.js",
+      "blob": "5601ed62583b9fe650b294607583f2a83a459ff9",
+      "verseText": "ה֗וֹן יֹ֭סִיף רֵעִ֣ים רַבִּ֑ים וְ֝דָ֗ל מֵרֵ֥עהוּ יִפָּרֵֽד׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "יִפָּרֵד, perda da amizade."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 24,
+      "ref": "Hosea 4:14",
+      "label": "Ho 4:14",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-hosea-4.js",
+      "blob": "d7352225d48ebf8b60f5ef38b0df31dc5cb509de",
+      "verseText": "לֹֽא־אֶפְק֨וֹד עַל־בְּנוֹתֵיכֶ֜ם כִּ֣י תִזְנֶ֗ינָה וְעַל־כַּלּֽוֹתֵיכֶם֙ כִּ֣י תְנָאַ֔פְנָה כִּי־הֵם֙ עִם־הַזֹּנ֣וֹת יְפָרֵ֔דוּ וְעִם־הַקְּדֵשׁ֖וֹת יְזַבֵּ֑חוּ וְעָ֥ם לֹֽא־יָבִ֖ין יִלָּבֵֽט׃",
+      "status": "DIVERGENTE",
+      "note": "UXLC יְפָרֵדוּ, Piel 3mpl, com עִם־הַזֹּנוֹת; fonte רְפָרֵ֑דוּ e rubrica 3ms divergem. Conservar leitura documental."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 25,
+      "ref": "Esther 3:8",
+      "label": "Est 3:8",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-esther-3.js",
+      "blob": "392cbf5002006adac82cf4defacc88abdc265f38",
+      "verseText": "וַיֹּ֤אמֶר הָמָן֙ לַמֶּ֣לֶךְ אֲחַשְׁוֵר֔וֹשׁ יֶשְׁנ֣וֹ עַם־אֶחָ֗ד מְפֻזָּ֤ר וּמְפֹרָד֙ בֵּ֣ין הָֽעַמִּ֔ים בְּכֹ֖ל מְדִינ֣וֹת מַלְכוּתֶ֑ךָ וְדָתֵיהֶ֞ם שֹׁנ֣וֹת מִכָּל־עָ֗ם וְאֶת־דָּתֵ֤י הַמֶּ֙לֶךְ֙ אֵינָ֣ם עֹשִׂ֔ים וְלַמֶּ֥לֶךְ אֵין־שֹׁוֶ֖ה לְהַנִּיחָֽם׃",
+      "status": "DIVERGENTE",
+      "note": "UXLC מְפֻזָּר וּמְפֹרָד; forma-alvo מְפֹרָד compatível, mas a primeira palavra da citação da fonte é מְפֻוָּר. Divergência textual conservada."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 26,
+      "ref": "Genesis 30:40",
+      "label": "Gn 30:40",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-genesis-30.js",
+      "blob": "15bd64f2d253c3be5ff4f5495991a14440f76402",
+      "verseText": "וְהַכְּשָׂבִים֮ הִפְרִ֣יד יַעֲקֹב֒ וַ֠יִּתֵּן פְּנֵ֨י הַצֹּ֧אן אֶל־עָקֹ֛ד וְכָל־ח֖וּם בְּצֹ֣אן לָבָ֑ן וַיָּֽשֶׁת־ל֤וֹ עֲדָרִים֙ לְבַדּ֔וֹ וְלֹ֥א שָׁתָ֖ם עַל־צֹ֥אן לָבָֽן׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הִפְרִיד, Hifil perfeito 3ms, separação das ovelhas por Jacó."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 27,
+      "ref": "Ruth 1:17",
+      "label": "Ru 1:17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ruth-1.js",
+      "blob": "4630a5d5c50b82e3e337425e0f691bb8b2b5a032",
+      "verseText": "בַּאֲשֶׁ֤ר תָּמ֙וּתִי֙ אָמ֔וּת וְשָׁ֖ם אֶקָּבֵ֑ר כֹּה֩ יַעֲשֶׂ֨ה יְהוָ֥ה לִי֙ וְכֹ֣ה יֹסִ֔יף כִּ֣י הַמָּ֔וֶת יַפְרִ֖יד בֵּינִ֥י וּבֵינֵֽךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "יַפְרִיד, a morte separa Rute e Noemi."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 28,
+      "ref": "Proverbs 18:18",
+      "label": "Pr 18:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-18.js",
+      "blob": "cadd52472c2d1e8e47e114ddb788c06960a2816b",
+      "verseText": "מִ֭דְיָנִים יַשְׁבִּ֣ית הַגּוֹרָ֑ל וּבֵ֖ין עֲצוּמִ֣ים יַפְרִֽיד׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "יַפְרִיד, sorte separa litigantes."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 29,
+      "ref": "II Kings 2:11",
+      "label": "2 K 2:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-kings-2.js",
+      "blob": "64454d2eb004f1ae33320bbb898147abb18613b6",
+      "verseText": "וַיְהִ֗י הֵ֣מָּה הֹלְכִ֤ים הָלוֹךְ֙ וְדַבֵּ֔ר וְהִנֵּ֤ה רֶֽכֶב־אֵשׁ֙ וְס֣וּסֵי אֵ֔שׁ וַיַּפְרִ֖דוּ בֵּ֣ין שְׁנֵיהֶ֑ם וַיַּ֙עַל֙ אֵ֣לִיָּ֔הוּ בַּֽסְעָרָ֖ה הַשָּׁמָֽיִם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וַיַּפְרִדוּ, carro e cavalos de fogo separam os dois."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 30,
+      "ref": "Deuteronomy 32:8",
+      "label": "Dt 32:8",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-deuteronomy-32.js",
+      "blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "verseText": "בְּהַנְחֵ֤ל עֶלְיוֹן֙ גּוֹיִ֔ם בְּהַפְרִיד֖וֹ בְּנֵ֣י אָדָ֑ם יַצֵּב֙ גְּבֻלֹ֣ת עַמִּ֔ים לְמִסְפַּ֖ר בְּנֵ֥י יִשְׂרָאֵֽל׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "בְּהַפְרִידוֹ, infinitivo construto sufixado."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 31,
+      "ref": "Proverbs 16:28",
+      "label": "Pr 16:28",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-16.js",
+      "blob": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+      "verseText": "אִ֣ישׁ תַּ֭הְפֻּכוֹת יְשַׁלַּ֣ח מָד֑וֹן וְ֝נִרְגָּ֗ן מַפְרִ֥יד אַלּֽוּף׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרִיד, particípio: separa amigos."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 32,
+      "ref": "Proverbs 17:9",
+      "label": "17:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-17.js",
+      "blob": "cc8ab27faf54bc079ad84f5d2012390c1531d590",
+      "verseText": "מְֽכַסֶּה־פֶּ֭שַׁע מְבַקֵּ֣שׁ אַהֲבָ֑ה וְשֹׁנֶ֥ה בְ֝דָבָ֗ר מַפְרִ֥יד אַלּֽוּף׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרִיד, particípio: separa amigos."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 33,
+      "ref": "Genesis 30:40",
+      "label": "Gn 30:40",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-genesis-30.js",
+      "blob": "15bd64f2d253c3be5ff4f5495991a14440f76402",
+      "verseText": "וְהַכְּשָׂבִים֮ הִפְרִ֣יד יַעֲקֹב֒ וַ֠יִּתֵּן פְּנֵ֨י הַצֹּ֧אן אֶל־עָקֹ֛ד וְכָל־ח֖וּם בְּצֹ֣אן לָבָ֑ן וַיָּֽשֶׁת־ל֤וֹ עֲדָרִים֙ לְבַדּ֔וֹ וְלֹ֥א שָׁתָ֖ם עַל־צֹ֥אן לָבָֽן׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הִפְרִיד, separação das ovelhas."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 34,
+      "ref": "Deuteronomy 32:8",
+      "label": "Dt 32:8",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-deuteronomy-32.js",
+      "blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "verseText": "בְּהַנְחֵ֤ל עֶלְיוֹן֙ גּוֹיִ֔ם בְּהַפְרִיד֖וֹ בְּנֵ֣י אָדָ֑ם יַצֵּב֙ גְּבֻלֹ֣ת עַמִּ֔ים לְמִסְפַּ֖ר בְּנֵ֥י יִשְׂרָאֵֽל׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "בְּהַפְרִידוֹ, repartição dos povos."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 35,
+      "ref": "Proverbs 16:28",
+      "label": "Pr 16:28",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-16.js",
+      "blob": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+      "verseText": "אִ֣ישׁ תַּ֭הְפֻּכוֹת יְשַׁלַּ֣ח מָד֑וֹן וְ֝נִרְגָּ֗ן מַפְרִ֥יד אַלּֽוּף׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרִיד אַלּוּף, separar amigo."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 36,
+      "ref": "Proverbs 17:9",
+      "label": "17:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-17.js",
+      "blob": "cc8ab27faf54bc079ad84f5d2012390c1531d590",
+      "verseText": "מְֽכַסֶּה־פֶּ֭שַׁע מְבַקֵּ֣שׁ אַהֲבָ֑ה וְשֹׁנֶ֥ה בְ֝דָבָ֗ר מַפְרִ֥יד אַלּֽוּף׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "מַפְרִיד אַלּוּף, separar amigo."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 37,
+      "ref": "II Kings 2:11",
+      "label": "2 K 2:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-kings-2.js",
+      "blob": "64454d2eb004f1ae33320bbb898147abb18613b6",
+      "verseText": "וַיְהִ֗י הֵ֣מָּה הֹלְכִ֤ים הָלוֹךְ֙ וְדַבֵּ֔ר וְהִנֵּ֤ה רֶֽכֶב־אֵשׁ֙ וְס֣וּסֵי אֵ֔שׁ וַיַּפְרִ֖דוּ בֵּ֣ין שְׁנֵיהֶ֑ם וַיַּ֙עַל֙ אֵ֣לִיָּ֔הוּ בַּֽסְעָרָ֖ה הַשָּׁמָֽיִם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וַיַּפְרִדוּ בֵּין שְׁנֵיהֶם, separação entre ambos."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 38,
+      "ref": "Ruth 1:17",
+      "label": "Ru 1:17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ruth-1.js",
+      "blob": "4630a5d5c50b82e3e337425e0f691bb8b2b5a032",
+      "verseText": "בַּאֲשֶׁ֤ר תָּמ֙וּתִי֙ אָמ֔וּת וְשָׁ֖ם אֶקָּבֵ֑ר כֹּה֩ יַעֲשֶׂ֨ה יְהוָ֥ה לִי֙ וְכֹ֣ה יֹסִ֔יף כִּ֣י הַמָּ֔וֶת יַפְרִ֖יד בֵּינִ֥י וּבֵינֵֽךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "יַפְרִיד בֵּינִי וּבֵינֵךְ, separar entre duas pessoas."
+    },
+    {
+      "ordinal": 8045,
+      "occurrence": 39,
+      "ref": "Proverbs 18:18",
+      "label": "Pr 18:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-proverbs-18.js",
+      "blob": "cadd52472c2d1e8e47e114ddb788c06960a2816b",
+      "verseText": "מִ֭דְיָנִים יַשְׁבִּ֣ית הַגּוֹרָ֑ל וּבֵ֖ין עֲצוּמִ֣ים יַפְרִֽיד׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "בֵין עֲצוּמִים יַפְרִיד, separar contendores."
+    }
+  ],
+  "biblical": {
+    "total": 17,
+    "compatible": 15,
+    "divergent": 2
+  }
+}

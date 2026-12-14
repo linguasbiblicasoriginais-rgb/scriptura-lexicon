@@ -1,0 +1,75 @@
+{
+  "module": "081",
+  "range": [
+    8001,
+    8001
+  ],
+  "editorial_base": "289f22ad3022b8e2372706d6640398888809646a",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "occurrence": 1,
+      "ref": "Judges 13:25",
+      "label": "Ju 13:25",
+      "kind": "biblical",
+      "ordinal": 8001,
+      "path": "scriptures/texts/uxlc-judges-13.js",
+      "blob": "2c86826675dfe962bd60a52463b20d0c7d498a7e",
+      "verseText": "וַתָּ֙חֶל֙ ר֣וּחַ יְהוָ֔ה לְפַעֲמ֖וֹ בְּמַחֲנֵה־דָ֑ן בֵּ֥ין צָרְעָ֖ה וּבֵ֥ין אֶשְׁתָּאֹֽל׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Infinitivo construto com sufixo לְפַעֲמוֹ, espírito de YHWH começa a impeli-lo."
+    },
+    {
+      "occurrence": 2,
+      "ref": "Psalms 77:5",
+      "label": "ψ 77:5",
+      "kind": "biblical",
+      "ordinal": 8001,
+      "path": "scriptures/texts/uxlc-psalms-77.js",
+      "blob": "f4f5ff08ad09e7396cc13d9c59e91436b4824948",
+      "verseText": "אָ֭חַזְתָּ שְׁמֻר֣וֹת עֵינָ֑י נִ֝פְעַ֗מְתִּי וְלֹ֣א אֲדַבֵּֽר׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Nifal perfeito 1ª singular נִפְעַמְתִּי, perturbação e incapacidade de falar."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Genesis 41:8",
+      "label": "Gn 41:8",
+      "kind": "biblical",
+      "ordinal": 8001,
+      "path": "scriptures/texts/uxlc-genesis-41.js",
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "verseText": "וַיְהִ֤י בַבֹּ֙קֶר֙ וַתִּפָּ֣עֶם רוּח֔וֹ וַיִּשְׁלַ֗ח וַיִּקְרָ֛א אֶת־כָּל־חַרְטֻמֵּ֥י מִצְרַ֖יִם וְאֶת־כָּל־חֲכָמֶ֑יהָ וַיְסַפֵּ֨ר פַּרְעֹ֤ה לָהֶם֙ אֶת־חֲלֹמ֔וֹ וְאֵין־פּוֹתֵ֥ר אוֹתָ֖ם לְפַרְעֹֽה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Nifal imperfeito consecutivo 3ª feminina singular, וַתִּפָּעֶם רוּחוֹ; espírito de Faraó."
+    },
+    {
+      "occurrence": 4,
+      "ref": "Daniel 2:3",
+      "label": "Dn 2:3",
+      "kind": "biblical",
+      "ordinal": 8001,
+      "path": "scriptures/texts/uxlc-daniel-2.js",
+      "blob": "052df7c318f253ecd45f25942b718082431e8692",
+      "verseText": "וַיֹּ֧אמֶר לָהֶ֛ם הַמֶּ֖לֶךְ חֲל֣וֹם חָלָ֑מְתִּי וַתִּפָּ֣עֶם רוּחִ֔י לָדַ֖עַת אֶֽת־הַחֲלֽוֹם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Mesmo verbo Nifal e construção com רוּחַ, mas sufixo 1ª singular רוּחִי no UXLC. Compatibilidade contextual, não identidade literal."
+    },
+    {
+      "occurrence": 5,
+      "ref": "Daniel 2:1",
+      "label": "Dn 2:1",
+      "kind": "biblical",
+      "ordinal": 8001,
+      "path": "scriptures/texts/uxlc-daniel-2.js",
+      "blob": "052df7c318f253ecd45f25942b718082431e8692",
+      "verseText": "וּבִשְׁנַ֣ת שְׁתַּ֗יִם לְמַלְכוּת֙ נְבֻֽכַדְנֶצַּ֔ר חָלַ֥ם נְבֻֽכַדְנֶצַּ֖ר חֲלֹמ֑וֹת וַתִּתְפָּ֣עֶם רוּח֔וֹ וּשְׁנָת֖וֹ נִהְיְתָ֥ה עָלָֽיו׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Hitpael imperfeito consecutivo 3ª feminina singular וַתִּתְפָּעֶם רוּחוֹ; espírito de Nabucodonosor."
+    }
+  ],
+  "biblical_total": 5,
+  "biblical_compatible": 5,
+  "biblical_divergent": 0,
+  "lexical_total": 0
+}

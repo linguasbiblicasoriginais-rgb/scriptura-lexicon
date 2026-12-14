@@ -1,0 +1,61 @@
+{
+  "module": "081",
+  "range": [
+    8008,
+    8008
+  ],
+  "editorial_base": "3712436cb1c86e98910a9b91ed2a41e52c101383",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted": [
+    8008
+  ],
+  "held": [],
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-13-081-censo-08008.json",
+    "blob": "5e4d04d45538b68afb51f5eaadddf53671517799",
+    "biblical_total": 24,
+    "compatible": 24,
+    "divergent": 0
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-13-08008-rascunho.json",
+    "blob": "6f1d95106d30d25290884e25c187e95fc3c96d59"
+  },
+  "checks": {
+    "tags": 121,
+    "protected_blocks": 45,
+    "anchors": 24,
+    "identical_tags": true,
+    "identical_protected_blocks": true
+  },
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas com Function(window), fonte + formatador + overlay anterior e candidato",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8008
+    ],
+    "rowNew": [
+      8008
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 6,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "overlay_blob": "81d5d5bb771db2d217a917f058fc8000e4c21274",
+  "limits": "DOM/navegador, auditoria atômica e integração não certificados."
+}

@@ -1,0 +1,105 @@
+{
+  "module": "081",
+  "range": [
+    8022,
+    8023
+  ],
+  "editorial_base": "9e8656e0413c23241a1310d41f4f0113be893856",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted_ordinals": [
+    8022,
+    8023
+  ],
+  "held": [],
+  "censuses": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08022-censo-grupo-01.json",
+      "blob": "055df5e3845a6195ac3f38dc65a129fbabce2575"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08022-censo-grupo-02.json",
+      "blob": "251160d6795236d0d944a5f792c53f55cbd98b1e"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08023-censo.json",
+      "blob": "2679d002c7e489daa319a658b9e2b001a55335de"
+    }
+  ],
+  "biblical": {
+    "total": 35,
+    "compatible": 35,
+    "divergent": 0
+  },
+  "lexical": {
+    "total": 1,
+    "compatible": 1,
+    "divergent": 0
+  },
+  "draft_path": "relatorios/bdbh-pt-2026-12-14-08022-08023-rascunhos.json",
+  "draft_blob": "df606352921a86ab95deec9e1ed4984deab18a08",
+  "overlay_blob": "61b1033c2a50d270a465844d3b37c983afad4571",
+  "records": [
+    {
+      "ordinal": 8022,
+      "ref": "BDB, פְּקֻדָּה",
+      "structural_check": {
+        "tags": 140,
+        "anchors": 35,
+        "protected_markup_identical": true
+      }
+    },
+    {
+      "ordinal": 8023,
+      "ref": "BDB, פְּקוּדִים",
+      "structural_check": {
+        "tags": 16,
+        "anchors": 1,
+        "protected_markup_identical": true
+      }
+    }
+  ],
+  "regression": {
+    "method": "Execução JavaScript real do módulo-fonte, formatador e overlay em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8022,
+      8023
+    ],
+    "rowNew": [
+      8022,
+      8023
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020,
+      8022,
+      8023
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 19,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Auditoria atômica, DOM/navegador e integração pendentes; remissão indireta de 8022 preservada conforme fonte."
+}

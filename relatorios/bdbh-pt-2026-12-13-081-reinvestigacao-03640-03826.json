@@ -1,0 +1,45 @@
+{
+  "module": "081",
+  "date": "2026-12-13",
+  "parent": "148e0e91a6ef682c5480ebc483908651765a962b",
+  "status": "REINVESTIGACAO_DOCUMENTADA_SEM_REGULARIZACAO",
+  "findings": [
+    {
+      "ordinal": 3640,
+      "lemma": "טָבַל",
+      "source_blob": "0c025059768d01718a0412555f46d4053d011942",
+      "canonical_issue": "Niph. deslocado antes de vb. dip e Qal; Ni. isolado após Qal.",
+      "evidence": [
+        {
+          "url": "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/395",
+          "printed_page": 371,
+          "kind": "OCR não revisado; imagem indisponível nesta consulta"
+        },
+        {
+          "url": "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/1148",
+          "printed_page": 1124,
+          "kind": "OCR não revisado dos Addenda et Corrigenda; imagem indisponível nesta consulta",
+          "finding": "A instrução de acrescentar Niph. Pf. 3 mpl., Js 3:15, be dipped, of water, está expressa nos Addenda. O OCR não permite certificar todos os caracteres hebraicos nem a posição exata de inserção."
+        }
+      ],
+      "decision": "Manter retenção. Evidência nova de origem editorial do acréscimo; não corrigir por conjectura."
+    },
+    {
+      "ordinal": 3826,
+      "lemma": "יָדָה",
+      "source_blob": "36a075a9bfd9afb24dbcdc4afddd9e15f67614f3",
+      "canonical_issue": "Fragmento corrompido após etimologia, antes de Pi., sem cabeçalho Qal.",
+      "evidence": [
+        {
+          "url": "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/416",
+          "printed_page": 392,
+          "kind": "Fac-símile visualmente inspecionado",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/A_Hebrew_and_English_Lexicon_%28Brown-Driver-Briggs%29.djvu/page416-1280px-A_Hebrew_and_English_Lexicon_%28Brown-Driver-Briggs%29.djvu.jpg",
+          "finding": "Na coluna esquerda, após a etimologia e antes de Pi., consta Qal Imv., seguido de construção hebraica, glosa shoot (arrows) at, referência Je 50:14 e nota de leitura alternativa. A lacuna na fonte digital canônica fica demonstrada. Não se certifica aqui a transcrição diplomática de todos os sinais."
+        }
+      ],
+      "decision": "Manter retenção e preservar imagem como evidência para eventual reconstrução autorizada; nenhuma emenda na fonte."
+    }
+  ],
+  "limits": "Sem alteração da fonte, formatador, tabela protegida, UXLC, overlay, históricos ou contadores de regularização. A evidência nova não equivale à regularização."
+}

@@ -1,0 +1,44 @@
+{
+  "module": "081",
+  "range": [
+    8001,
+    8001
+  ],
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "parent_head": "289f22ad3022b8e2372706d6640398888809646a",
+  "admitted": [
+    8001
+  ],
+  "held": [],
+  "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08001.json",
+  "census_blob": "92f74a6427f238e1645a06b3e77141a075641ca1",
+  "inventory": "relatorios/bdbh-pt-2026-12-13-081-inventario.json",
+  "inventory_blob": "834f7752b14bcc30d85dcb12b9cee8360a043161",
+  "overlay_blob": "ceb83ff8093cfd74c7ee3921fd02d470f0133add",
+  "html_tags": 49,
+  "ancient_spans": 7,
+  "translation_review": "Tradução integral dos três binyanim e nota etimológica; abreviaturas documentais preservadas; comparação direta com a fonte. Dn 2:3 possui sufixo de primeira pessoa, registrado no censo sem emenda da fonte.",
+  "regression": {
+    "method": "Execução JS real do módulo-fonte, formatador e overlay em janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "changedOrdinals": [
+      8001
+    ],
+    "rowChanged": [
+      8001
+    ],
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 1,
+    "englishDuplications": 0,
+    "brokenLinks": 0,
+    "internalBibleLinks": 5,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "validation_note": "Primeira expressão de detecção contou data-bdbh-source-href; a expressão corrigida exige espaço imediatamente antes de href; cinco links navegáveis internos confirmados.",
+  "limitations": "NÃO TESTADO: DOM/navegador, auditoria atômica, integração e Vercel do módulo 081. Restam 99 decisões. Reinvestigação histórica 3640/3826 ainda não executada neste ciclo.",
+  "next_actionable_ordinal": 8002
+}

@@ -1,0 +1,148 @@
+{
+  "module": "081",
+  "range": [
+    8061,
+    8066
+  ],
+  "editorial_base": "a83b621e7e5f2e46742f85ef2941927b5bb6b220",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "last_group": {
+    "range": [
+      8061,
+      8066
+    ],
+    "admitted_ordinals": [
+      8062,
+      8064,
+      8066
+    ],
+    "held": [
+      8061,
+      8063,
+      8065
+    ],
+    "censuses": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08061-08066-censo.json",
+        "blob": "98b5ee23c17570c4c08c23bfe1e3f7ae7ed8f70e"
+      }
+    ],
+    "draft_path": "relatorios/bdbh-pt-2026-12-14-08061-08066-rascunhos.json",
+    "draft_blob": "1e5bf420c37f975f23e116e4d4332d40bad0edb8",
+    "report": "relatorios/bdbh-pt-2026-12-14-08061-08066-admissao-parcial.json",
+    "overlay_blob": "31293bc3c7859a507f513529f53a717b5cf14ede",
+    "regression": {
+      "method": "Execução JavaScript real em três janelas isoladas",
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "uniqueTargets": 100,
+      "matchedTargets": true,
+      "newChanged": [
+        8062,
+        8064,
+        8066
+      ],
+      "rowNew": [
+        8062,
+        8064,
+        8066
+      ],
+      "sourceRecordsIdentical": true,
+      "prior_records_preserved": true,
+      "portugueseSections": 50,
+      "brokenLinks": 0,
+      "englishDuplications": 0,
+      "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+    }
+  },
+  "admitted": [
+    8062,
+    8064,
+    8066
+  ],
+  "held": [
+    8061,
+    8063,
+    8065
+  ],
+  "pending": [
+    8067,
+    8068,
+    8069,
+    8070,
+    8071,
+    8072,
+    8073,
+    8074,
+    8075,
+    8076,
+    8077,
+    8078,
+    8079,
+    8080
+  ],
+  "new_biblical_compatible": 15,
+  "new_biblical_divergent": 2,
+  "new_lexical_compatible": 0,
+  "new_lexical_divergent": 2,
+  "retentions": [
+    {
+      "ordinal": 8061,
+      "ref": "BDB, פֶּ֫רֶז",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte digital termina em n.[m. sem fechamento do colchete nem definição. Fragmento traduzido sem reconstrução conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08061-08066-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08061-08066-rascunhos.json"
+    },
+    {
+      "ordinal": 8063,
+      "ref": "BDB, פְרָזָה",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Zc 2.8: vocalização de יְרוּשָׁלַםִ deslocada no original; referência não ancorada וָשַׁב anômala. Jz 5.7 conjectura expressa preservada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08061-08066-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08061-08066-rascunhos.json"
+    },
+    {
+      "ordinal": 8065,
+      "ref": "BDB, פְּרָזוֹן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Jz 5.11 grafia plena da fonte versus defectiva UXLC; remissão פֶּרֶז aponta à raiz 8062, candidato 8061 truncado; outro rótulo diverge em dagesh inicial.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08061-08066-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08061-08066-rascunhos.json"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 8061,
+      "ref": "BDB, פֶּ֫רֶז",
+      "status": "RETIDO"
+    },
+    {
+      "ordinal": 8062,
+      "ref": "BDB, פרז",
+      "status": "PUBLICADO_ORIGEM"
+    },
+    {
+      "ordinal": 8063,
+      "ref": "BDB, פְרָזָה",
+      "status": "RETIDO"
+    },
+    {
+      "ordinal": 8064,
+      "ref": "BDB, פְּרָזִי",
+      "status": "PUBLICADO_ORIGEM"
+    },
+    {
+      "ordinal": 8065,
+      "ref": "BDB, פְּרָזוֹן",
+      "status": "RETIDO"
+    },
+    {
+      "ordinal": 8066,
+      "ref": "BDB, פְּרִזִּי",
+      "status": "PUBLICADO_ORIGEM"
+    }
+  ],
+  "limits": "Sem fac-símile para 8061; DOM, auditoria atômica e integração pendentes."
+}

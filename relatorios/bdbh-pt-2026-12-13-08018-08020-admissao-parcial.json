@@ -1,0 +1,99 @@
+{
+  "module": "081",
+  "range": [
+    8018,
+    8020
+  ],
+  "editorial_base": "d90e071e250062a660324dd1c14906724a10e540",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted": [
+    8018,
+    8019,
+    8020
+  ],
+  "held": [],
+  "census": {
+    "path": "relatorios/bdbh-pt-2026-12-13-081-censo-08018-08020.json",
+    "blob": "2526e704c46a0f6584220dd941e6357dc8e16d49",
+    "biblical_total": 16,
+    "compatible": 16,
+    "divergent": 0,
+    "lexical_total": 1,
+    "lexical_compatible": 1
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-13-08018-08020-rascunhos.json",
+    "blob": "fb1c183614c494966fda46fb332f6cf22455ede8"
+  },
+  "checks": [
+    {
+      "ordinal": 8018,
+      "tags": 82,
+      "protected_blocks": 28,
+      "anchors": 15,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8019,
+      "tags": 14,
+      "protected_blocks": 3,
+      "anchors": 1,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    },
+    {
+      "ordinal": 8020,
+      "tags": 6,
+      "protected_blocks": 2,
+      "anchors": 1,
+      "identical_tags": true,
+      "identical_protected_blocks": true
+    }
+  ],
+  "regression": {
+    "method": "Execução JS real em três janelas isoladas com Function(window)",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8018,
+      8019,
+      8020
+    ],
+    "rowNew": [
+      8018,
+      8019,
+      8020
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 17,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "overlay_blob": "fe2ff5ec87045a351a71dc03c92350709e293512",
+  "limits": "DOM/navegador, auditoria atômica e integração não certificados."
+}

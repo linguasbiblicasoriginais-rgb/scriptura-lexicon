@@ -1,0 +1,89 @@
+{
+  "module": "081",
+  "range": [
+    8081,
+    8085
+  ],
+  "editorial_base": "ea16591b514f16d868ffb86f78fd22b203a46ffc",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "group": {
+    "range": [
+      8081,
+      8085
+    ],
+    "admitted_ordinals": [
+      8082,
+      8083,
+      8085
+    ],
+    "held": [
+      8081,
+      8084
+    ],
+    "censuses": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08081-08085-censo.json",
+        "blob": "a542d39b47fe76be35d97076a62d0e64be154f5a"
+      }
+    ],
+    "draft_path": "relatorios/bdbh-pt-2026-12-14-08081-08085-rascunhos.json",
+    "draft_blob": "d115bece9a29b99053dba8f51ea445c59c4b9932",
+    "report": "relatorios/bdbh-pt-2026-12-14-08081-08085-admissao-parcial.json",
+    "overlay_blob": "0a6931ecd31a913da4490fc2241113de498b5082",
+    "regression": {
+      "method": "Execução JavaScript real em três janelas isoladas",
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "uniqueTargets": 100,
+      "matchedTargets": true,
+      "sourceRecordsIdentical": true,
+      "prior_records_preserved": true,
+      "portugueseSections": 63,
+      "englishDuplications": 0,
+      "relativeLinks": 0,
+      "newChanged": [
+        8082,
+        8083,
+        8085
+      ],
+      "rowNew": [
+        8082,
+        8083,
+        8085
+      ],
+      "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+    }
+  },
+  "admitted": [
+    8082,
+    8083,
+    8085
+  ],
+  "held": [
+    8081,
+    8084
+  ],
+  "retentions": [
+    {
+      "ordinal": 8081,
+      "ref": "BDB, פָּרַם",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Lv 10.6: תִּפְרֹ֑מוּ na fonte versus תִפְרֹמוּ no UXLC; dageš e atnah divergentes.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08081-08085-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08081-08085-rascunhos.json"
+    },
+    {
+      "ordinal": 8084,
+      "ref": "BDB, פָּרַס",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "2Cr 36.20: atnah na fonte, silluq no UXLC; vocalização pausal compatível, retenção cautelar sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08081-08085-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08081-08085-rascunhos.json"
+    }
+  ],
+  "new_biblical_compatible": 23,
+  "new_biblical_divergent": 2,
+  "new_lexical_compatible": 0,
+  "limits": "Sem inspeção independente de variantes gregas, fac-símile, DOM, auditoria atômica ou integração."
+}

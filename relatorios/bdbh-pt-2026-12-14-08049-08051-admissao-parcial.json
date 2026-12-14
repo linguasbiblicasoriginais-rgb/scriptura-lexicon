@@ -1,0 +1,139 @@
+{
+  "module": "081",
+  "editorial_base": "493b9ec36744db187b49d5434c1763a27ff7b1db",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "range": [
+    8049,
+    8051
+  ],
+  "admitted_ordinals": [
+    8050,
+    8051
+  ],
+  "held": [
+    8049
+  ],
+  "censuses": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08049-censo.json",
+      "blob": "2982444b89567ee5242c822ea76b3b4a15369aa4"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08050-08051-censo.json",
+      "blob": "62a1ca63abd1c473a198d6a76944483b91b9879c"
+    }
+  ],
+  "draft_path": "relatorios/bdbh-pt-2026-12-14-08049-08051-rascunhos.json",
+  "draft_blob": "c9ba0c3e76a0e252d6c2f389774c8d213b842f3c",
+  "report": "relatorios/bdbh-pt-2026-12-14-08049-08051-admissao-parcial.json",
+  "overlay_blob": "fcd882f1bd8d455d25760f10e98a6a226c5ba489",
+  "regression": {
+    "method": "Execução JavaScript real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8050,
+      8051
+    ],
+    "rowNew": [
+      8050,
+      8051
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020,
+      8022,
+      8023,
+      8024,
+      8025,
+      8026,
+      8027,
+      8028,
+      8029,
+      8030,
+      8031,
+      8032,
+      8033,
+      8034,
+      8036,
+      8037,
+      8038,
+      8039,
+      8040,
+      8041,
+      8042,
+      8046,
+      8048,
+      8050,
+      8051
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 41,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "biblical": {
+    "total": 26,
+    "compatible": 22,
+    "divergent": 4
+  },
+  "lexical": {
+    "total": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "retentions": [
+    {
+      "ordinal": 8049,
+      "ref": "BDB, פֶּ֫רֶד",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "2Sm 18.19 não contém lema (18.9 contém); Ne 7.67 (rótulo 7.68) e 7.68 UXLC não contêm פרד; 1Cr 12.40 não contém lema, 12.41 contém. Quatro âncoras divergentes, nenhuma correção não autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08049-08051-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08049-08051-rascunhos.json"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 8049,
+      "ref": "BDB, פֶּ֫רֶד",
+      "tags": 64,
+      "anchors": 19,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8050,
+      "ref": "BDB, פִּרְדָּה",
+      "tags": 16,
+      "anchors": 3,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8051,
+      "ref": "BDB, פַּרְדֵּס",
+      "tags": 58,
+      "anchors": 4,
+      "protected_markup_identical": true
+    }
+  ],
+  "limits": "DOM/navegador NÃO TESTADO; auditoria atômica e integração pendentes."
+}

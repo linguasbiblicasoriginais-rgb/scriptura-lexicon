@@ -1,0 +1,33 @@
+{
+  "module": "081",
+  "ordinals": [
+    8024,
+    8026
+  ],
+  "date": "2026-12-14",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "source": "Wikisource, A Hebrew and English Lexicon (Brown-Driver-Briggs).djvu/848, oldid 7066657",
+  "url": "https://en.wikisource.org/w/index.php?title=Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/848&oldid=7066657",
+  "status": "TRANSCRICAO_NAO_REVISADA",
+  "findings": [
+    {
+      "ordinal": 8024,
+      "canonical": "c. sf. of Levites",
+      "auxiliary": "c. sf. of Levites",
+      "result": "Coincidência da rubrica na transcrição auxiliar; não é validação visual do impresso."
+    },
+    {
+      "ordinal": 8026,
+      "canonical": "proposes thing appointed, charge",
+      "auxiliary": "prop, thing appointed, charge",
+      "result": "Indício de abreviatura prop. (provável properly), não confirmação visual; preservar leitura canônica e tradução atual."
+    }
+  ],
+  "image_attempt": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/A_Hebrew_and_English_Lexicon_%28Brown-Driver-Briggs%29.djvu/page848-1280px-A_Hebrew_and_English_Lexicon_%28Brown-Driver-Briggs%29.djvu.jpg",
+    "status": "INACESSIVEL",
+    "note": "Consulta via web retornou erro de acesso; tentativa de obtenção local não disponibilizou imagem."
+  },
+  "decision": "SEM_EMENDA; FACSIMILE_PENDENTE",
+  "regularized": 0
+}

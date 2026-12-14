@@ -1,0 +1,200 @@
+{
+  "module": "081",
+  "range": [
+    8076,
+    8080
+  ],
+  "editorial_base": "e6ffd847c808635a16ac368fda7df57b3e1a6b43",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "occurrence": 1,
+      "ref": "BDB, פָּרָה",
+      "label": "פרה",
+      "kind": "lexical",
+      "ordinal": 8076,
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Rótulo consonantal פרה identifica o destino vocalizado פָּרָה, ordinal 8052, já admitido; remissão coerente.",
+      "path": "lexicons/bdbh-batch-081.js",
+      "blob": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "target_ordinal": 8052
+    },
+    {
+      "occurrence": 1,
+      "ref": "Leviticus 25:53",
+      "label": "Lv 25:53",
+      "kind": "biblical",
+      "ordinal": 8078,
+      "path": "scriptures/texts/uxlc-leviticus-25.js",
+      "blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "verseText": "כִּשְׂכִ֥יר שָׁנָ֛ה בְּשָׁנָ֖ה יִהְיֶ֣ה עִמּ֑וֹ לֹֽא־יִרְדֶּ֥נּֽוּ בְּפֶ֖רֶךְ לְעֵינֶֽיךָ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "לֹא־יִרְדֶּנּוּ בְּפֶרֶךְ, com רדה."
+    },
+    {
+      "occurrence": 2,
+      "ref": "Leviticus 25:43",
+      "label": "43",
+      "kind": "biblical",
+      "ordinal": 8078,
+      "path": "scriptures/texts/uxlc-leviticus-25.js",
+      "blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "verseText": "לֹא־תִרְדֶּ֥ה ב֖וֹ בְּפָ֑רֶךְ וְיָרֵ֖אתָ מֵאֱלֹהֶֽיךָ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "לֹא־תִרְדֶּה בּוֹ בְּפָרֶךְ, forma pausal."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Leviticus 25:46",
+      "label": "46",
+      "kind": "biblical",
+      "ordinal": 8078,
+      "path": "scriptures/texts/uxlc-leviticus-25.js",
+      "blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "verseText": "וְהִתְנַחֲלְתֶּ֨ם אֹתָ֜ם לִבְנֵיכֶ֤ם אַחֲרֵיכֶם֙ לָרֶ֣שֶׁת אֲחֻזָּ֔ה לְעֹלָ֖ם בָּהֶ֣ם תַּעֲבֹ֑דוּ וּבְאַ֨חֵיכֶ֤ם בְּנֵֽי־יִשְׂרָאֵל֙ אִ֣ישׁ בְּאָחִ֔יו לֹא־תִרְדֶּ֥ה ב֖וֹ בְּפָֽרֶךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "לֹא־תִרְדֶּה בּוֹ בְּפָרֶךְ, forma pausal."
+    },
+    {
+      "occurrence": 4,
+      "ref": "Ezekiel 34:4",
+      "label": "Ez 34:4",
+      "kind": "biblical",
+      "ordinal": 8078,
+      "path": "scriptures/texts/uxlc-ezekiel-34.js",
+      "blob": "0b0864ce67e5865d9de9725945291c1fb27bcbb7",
+      "verseText": "אֶֽת־הַנַּחְלוֹת֩ לֹ֨א חִזַּקְתֶּ֜ם וְאֶת־הַחוֹלָ֣ה לֹֽא־רִפֵּאתֶ֗ם וְלַנִּשְׁבֶּ֙רֶת֙ לֹ֣א חֲבַשְׁתֶּ֔ם וְאֶת־הַנִּדַּ֙חַת֙ לֹ֣א הֲשֵׁבֹתֶ֔ם וְאֶת־הָאֹבֶ֖דֶת לֹ֣א בִקַּשְׁתֶּ֑ם וּבְחָזְקָ֛ה רְדִיתֶ֥ם אֹתָ֖ם וּבְפָֽרֶךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "רְדִיתֶם ... וּבְפָרֶךְ, com רדה."
+    },
+    {
+      "occurrence": 5,
+      "ref": "Exodus 1:13",
+      "label": "Ex 1:13",
+      "kind": "biblical",
+      "ordinal": 8078,
+      "path": "scriptures/texts/uxlc-exodus-1.js",
+      "blob": "a3e03d5d79568ca34ab5279065ec31f1ac3da558",
+      "verseText": "וַיַּעֲבִ֧דוּ מִצְרַ֛יִם אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל בְּפָֽרֶךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וַיַּעֲבִדוּ ... בְּפָרֶךְ, fazer trabalhar."
+    },
+    {
+      "occurrence": 6,
+      "ref": "Exodus 1:14",
+      "label": "14",
+      "kind": "biblical",
+      "ordinal": 8078,
+      "path": "scriptures/texts/uxlc-exodus-1.js",
+      "blob": "a3e03d5d79568ca34ab5279065ec31f1ac3da558",
+      "verseText": "וַיְמָרְר֨וּ אֶת־חַיֵּיהֶ֜ם בַּעֲבֹדָ֣ה קָשָׁ֗ה בְּחֹ֙מֶר֙ וּבִלְבֵנִ֔ים וּבְכָל־עֲבֹדָ֖ה בַּשָּׂדֶ֑ה אֵ֚ת כָּל־עֲבֹ֣דָתָ֔ם אֲשֶׁר־עָבְד֥וּ בָהֶ֖ם בְּפָֽרֶךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "עֲבֹדָה ... בְּפָרֶךְ, trabalho."
+    },
+    {
+      "occurrence": 1,
+      "ref": "Exodus 26:31",
+      "label": "Ex 26:31",
+      "kind": "biblical",
+      "ordinal": 8080,
+      "path": "scriptures/texts/uxlc-exodus-26.js",
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "verseText": "וְעָשִׂ֣יתָ פָרֹ֗כֶת תְּכֵ֧לֶת וְאַרְגָּמָ֛ן וְתוֹלַ֥עַת שָׁנִ֖י וְשֵׁ֣שׁ מָשְׁזָ֑ר מַעֲשֵׂ֥ה חֹשֵׁ֛ב יַעֲשֶׂ֥ה אֹתָ֖הּ כְּרֻבִֽים׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פָרֹכֶת, cortina do tabernáculo."
+    },
+    {
+      "occurrence": 2,
+      "ref": "Exodus 35:12",
+      "label": "Ex 35:12",
+      "kind": "biblical",
+      "ordinal": 8080,
+      "path": "scriptures/texts/uxlc-exodus-35.js",
+      "blob": "04c0d82125e7d997bc63554e4765f5932c104847",
+      "verseText": "אֶת־הָאָרֹ֥ן וְאֶת־בַּדָּ֖יו אֶת־הַכַּפֹּ֑רֶת וְאֵ֖ת פָּרֹ֥כֶת הַמָּסָֽךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פָּרֹכֶת הַמָּסָךְ, cortina de cobertura."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Exodus 39:34",
+      "label": "39:34",
+      "kind": "biblical",
+      "ordinal": 8080,
+      "path": "scriptures/texts/uxlc-exodus-39.js",
+      "blob": "b03bee7400163a9ae23c0d17e856663c5656b801",
+      "verseText": "וְאֶת־מִכְסֵ֞ה עוֹרֹ֤ת הָֽאֵילִם֙ הַמְאָדָּמִ֔ים וְאֶת־מִכְסֵ֖ה עֹרֹ֣ת הַתְּחָשִׁ֑ים וְאֵ֖ת פָּרֹ֥כֶת הַמָּסָֽךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פָּרֹכֶת הַמָּסָךְ, cortina de cobertura."
+    },
+    {
+      "occurrence": 4,
+      "ref": "Exodus 40:21",
+      "label": "40:21",
+      "kind": "biblical",
+      "ordinal": 8080,
+      "path": "scriptures/texts/uxlc-exodus-40.js",
+      "blob": "84d2b062ff1ce7a105e2528b841c39202ee990bb",
+      "verseText": "וַיָּבֵ֣א אֶת־הָאָרֹן֮ אֶל־הַמִּשְׁכָּן֒ וַיָּ֗שֶׂם אֵ֚ת פָּרֹ֣כֶת הַמָּסָ֔ךְ וַיָּ֕סֶךְ עַ֖ל אֲר֣וֹן הָעֵד֑וּת כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פָּרֹכֶת הַמָּסָךְ, diante da arca."
+    },
+    {
+      "occurrence": 5,
+      "ref": "Numbers 4:5",
+      "label": "Nu 4:5",
+      "kind": "biblical",
+      "ordinal": 8080,
+      "path": "scriptures/texts/uxlc-numbers-4.js",
+      "blob": "53c0d3feac0850a364f34bca25620f22f2ff2a55",
+      "verseText": "וּבָ֨א אַהֲרֹ֤ן וּבָנָיו֙ בִּנְסֹ֣עַ הַֽמַּחֲנֶ֔ה וְהוֹרִ֕דוּ אֵ֖ת פָּרֹ֣כֶת הַמָּסָ֑ךְ וְכִ֨סּוּ־בָ֔הּ אֵ֖ת אֲרֹ֥ן הָעֵדֻֽת׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פָּרֹכֶת הַמָּסָךְ, cobertura da arca."
+    },
+    {
+      "occurrence": 6,
+      "ref": "Leviticus 4:6",
+      "label": "Lv 4:6",
+      "kind": "biblical",
+      "ordinal": 8080,
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "verseText": "וְטָבַ֧ל הַכֹּהֵ֛ן אֶת־אֶצְבָּע֖וֹ בַּדָּ֑ם וְהִזָּ֨ה מִן־הַדָּ֜ם שֶׁ֤בַע פְּעָמִים֙ לִפְנֵ֣י יְהוָ֔ה אֶת־פְּנֵ֖י פָּרֹ֥כֶת הַקֹּֽדֶשׁ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פָּרֹכֶת הַקֹּדֶשׁ, véu do santuário."
+    },
+    {
+      "occurrence": 7,
+      "ref": "Leviticus 24:3",
+      "label": "24:3",
+      "kind": "biblical",
+      "ordinal": 8080,
+      "path": "scriptures/texts/uxlc-leviticus-24.js",
+      "blob": "50195adc133ff4e95bd69f2a964dbfe19f7bc7f8",
+      "verseText": "מִחוּץ֩ לְפָרֹ֨כֶת הָעֵדֻ֜ת בְּאֹ֣הֶל מוֹעֵ֗ד יַעֲרֹךְ֩ אֹת֨וֹ אַהֲרֹ֜ן מֵעֶ֧רֶב עַד־בֹּ֛קֶר לִפְנֵ֥י יְהוָ֖ה תָּמִ֑יד חֻקַּ֥ת עוֹלָ֖ם לְדֹרֹֽתֵיכֶֽם׃",
+      "status": "DIVERGENTE",
+      "note": "UXLC לְפָרֹכֶת הָעֵדֻת, grafia defectiva; fonte הָעֵדוּת plena. Não emendar."
+    },
+    {
+      "occurrence": 8,
+      "ref": "II Chronicles 3:14",
+      "label": "2 Ch 3:14",
+      "kind": "biblical",
+      "ordinal": 8080,
+      "path": "scriptures/texts/uxlc-2-chronicles-3.js",
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "verseText": "וַיַּ֙עַשׂ֙ אֶת־הַפָּרֹ֔כֶת תְּכֵ֥לֶת וְאַרְגָּמָ֖ן וְכַרְמִ֣יל וּב֑וּץ וַיַּ֥עַל עָלָ֖יו כְּרוּבִֽים׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הַפָּרֹכֶת, véu no templo."
+    }
+  ],
+  "biblical": 14,
+  "compatible": 13,
+  "divergent": 1,
+  "lexical": 1,
+  "lexical_compatible": 1,
+  "withoutAnchors": [
+    8077,
+    8079
+  ]
+}

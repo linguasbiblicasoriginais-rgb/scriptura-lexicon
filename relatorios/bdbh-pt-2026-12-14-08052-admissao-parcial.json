@@ -1,0 +1,119 @@
+{
+  "module": "081",
+  "editorial_base": "3e9fdb306f567664f10152140a01eecc06aa964a",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "range": [
+    8052,
+    8052
+  ],
+  "admitted_ordinals": [
+    8052
+  ],
+  "held": [],
+  "censuses": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08052-censo-grupo-01.json",
+      "blob": "74d1951e6ef5bcee89a7723ed93f1e60eafcbbea"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08052-censo-grupo-02.json",
+      "blob": "edf480cb7a9eea8a3143f62826c03a0acbe4f9f4"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08052-censo-grupo-03.json",
+      "blob": "6569c6a515d957d3124e8d9624c0e7e3a35430d4"
+    }
+  ],
+  "draft_path": "relatorios/bdbh-pt-2026-12-14-08052-rascunho.json",
+  "draft_blob": "9a88ec43baa239ed1702ad582d3ba968d2a012c7",
+  "report": "relatorios/bdbh-pt-2026-12-14-08052-admissao-parcial.json",
+  "overlay_blob": "a291d414f7291f3ea3a81da0b622f566b777bed6",
+  "regression": {
+    "method": "Execução JavaScript real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8052
+    ],
+    "rowNew": [
+      8052
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020,
+      8022,
+      8023,
+      8024,
+      8025,
+      8026,
+      8027,
+      8028,
+      8029,
+      8030,
+      8031,
+      8032,
+      8033,
+      8034,
+      8036,
+      8037,
+      8038,
+      8039,
+      8040,
+      8041,
+      8042,
+      8046,
+      8048,
+      8050,
+      8051,
+      8052
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 42,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "biblical": {
+    "total": 38,
+    "compatible": 38,
+    "divergent": 0
+  },
+  "lexical": {
+    "total": 1,
+    "compatible": 1,
+    "divergent": 0
+  },
+  "records": [
+    {
+      "ordinal": 8052,
+      "ref": "BDB, פָּרָה",
+      "tags": 220,
+      "anchors": 39,
+      "protected_markup_identical": true
+    }
+  ],
+  "research": {
+    "path": "relatorios/bdbh-pt-2026-12-14-081-reinvestigacao-08024-08026.json",
+    "blob": "41ca7623f3ca33bdff0d4c8c19df596f65c05382"
+  },
+  "limits": "DOM/navegador NÃO TESTADO; auditoria atômica e integração pendentes."
+}

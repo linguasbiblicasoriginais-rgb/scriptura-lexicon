@@ -1,0 +1,59 @@
+{
+  "module": "081",
+  "range": [
+    8046,
+    8048
+  ],
+  "editorial_base": "ab7df081527adad7c3b6fd7bf0b6c13f9bc7a704",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "ordinal": 8046,
+      "occurrence": 1,
+      "ref": "Joel 1:17",
+      "label": "Jo 1:17",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-joel-1.js",
+      "blob": "7e3ba55c8bfb4e8a07322dfca1df5569f4c73751",
+      "verseText": "עָבְשׁ֣וּ פְרֻד֗וֹת תַּ֚חַת מֶגְרְפֹ֣תֵיהֶ֔ם נָשַׁ֙מּוּ֙ אֹֽצָר֔וֹת נֶהֶרְס֖וּ מַמְּגֻר֑וֹת כִּ֥י הֹבִ֖ישׁ דָּגָֽן׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פְרֻדוֹת no contexto de sementes e cereal."
+    },
+    {
+      "ordinal": 8047,
+      "occurrence": 1,
+      "ref": "Ezra 2:55",
+      "label": "Ezr 2:55",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ezra-2.js",
+      "blob": "c13c63b9b3e9fc4414c4da0acfe25390e1d94a41",
+      "verseText": "בְּנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה בְּנֵי־סֹטַ֥י בְּנֵי־הַסֹּפֶ֖רֶת בְּנֵ֥י פְרוּדָֽא׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פְרוּדָא, nome na lista de servos de Salomão."
+    },
+    {
+      "ordinal": 8047,
+      "occurrence": 2,
+      "ref": "Nehemiah 7:56",
+      "label": "Ne 7:57",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-nehemiah-7.js",
+      "blob": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+      "verseText": "בְּנֵ֥י נְצִ֖יחַ בְּנֵ֥י חֲטִיפָֽא׃",
+      "status": "DIVERGENTE",
+      "note": "Rótulo Ne 7:57 aponta para 7:56, sem פְרִידָא. Candidato UXLC 7:57 contém a variante; sem emenda autorizada.",
+      "candidate_ref": "Nehemiah 7:57",
+      "candidate_text": "בְּנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה בְּנֵי־סוֹטַ֥י בְּנֵי־סוֹפֶ֖רֶת בְּנֵ֥י פְרִידָֽא׃"
+    }
+  ],
+  "biblical": {
+    "total": 3,
+    "compatible": 2,
+    "divergent": 1
+  },
+  "lexical": {
+    "total": 0,
+    "compatible": 0,
+    "divergent": 0
+  }
+}

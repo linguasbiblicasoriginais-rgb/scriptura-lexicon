@@ -1,0 +1,155 @@
+{
+  "module": "081",
+  "range": [
+    8054,
+    8060
+  ],
+  "editorial_base": "ef87d8c5e56e789370d5fa8423213f0c73f50eb2",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "ordinal": 8054,
+      "occurrence": 1,
+      "ref": "BDB, פרר",
+      "label": "III. פרר",
+      "kind": "lexical",
+      "path": "lexicons/bdbh-batch-082.js",
+      "blob": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "target_ordinal": 8114,
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Raiz III פרר menciona פָּרָה."
+    },
+    {
+      "ordinal": 8055,
+      "occurrence": 1,
+      "ref": "BDB, פֶּרֶה",
+      "label": "פֶּרֶא",
+      "kind": "lexical",
+      "path": "lexicons/bdbh-batch-081.js",
+      "blob": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "target_ordinal": 8055,
+      "status": "DIVERGENTE",
+      "candidate_ordinal": 8041,
+      "candidate_ref": "BDB, פֶּ֫רֶא",
+      "note": "Autorreferência ao próprio ordinal em vez do substantivo asno selvagem, que documenta a variante em Jr 2.24."
+    },
+    {
+      "ordinal": 8056,
+      "occurrence": 1,
+      "ref": "Isaiah 2:20",
+      "label": "Is 2:20",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-isaiah-2.js",
+      "blob": "908f619bbb451855c80fd7554eae55d55e6dce1d",
+      "verseText": "בַּיּ֤וֹם הַהוּא֙ יַשְׁלִ֣יךְ הָאָדָ֔ם אֵ֚ת אֱלִילֵ֣י כַסְפּ֔וֹ וְאֵ֖ת אֱלִילֵ֣י זְהָב֑וֹ אֲשֶׁ֤ר עָֽשׂוּ־לוֹ֙ לְהִֽשְׁתַּחֲוֺ֔ת לַחְפֹּ֥ר פֵּר֖וֹת וְלָעֲטַלֵּפִֽים׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פֵּרוֹת no contexto de לַחְפֹּר פֵּרוֹת; forma atestada e remissão preservada."
+    },
+    {
+      "ordinal": 8056,
+      "occurrence": 2,
+      "ref": "BDB, חֲפַרְפָּרָה",
+      "label": "תֲפַרְפָּרָה",
+      "kind": "lexical",
+      "path": "lexicons/bdbh-batch-034.js",
+      "blob": "346b8dd8ef352cff14bf2289d1c49f73303bf19c",
+      "target_ordinal": 3353,
+      "status": "DIVERGENTE",
+      "note": "Destino חֲפַרְפָּרָה existe, mas rótulo תֲפַרְפָּרָה tem consoante inicial divergente; não corrigir silenciosamente."
+    },
+    {
+      "ordinal": 8057,
+      "occurrence": 1,
+      "ref": "Judges 7:10",
+      "label": "Ju 7:10",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-judges-7.js",
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "verseText": "וְאִם־יָרֵ֥א אַתָּ֖ה לָרֶ֑דֶת רֵ֥ד אַתָּ֛ה וּפֻרָ֥ה נַעַרְךָ֖ אֶל־הַֽמַּחֲנֶֽה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּפֻרָה, servo de Gideão."
+    },
+    {
+      "ordinal": 8057,
+      "occurrence": 2,
+      "ref": "Judges 7:11",
+      "label": "11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-judges-7.js",
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "verseText": "וְשָֽׁמַעְתָּ֙ מַה־יְדַבֵּ֔רוּ וְאַחַר֙ תֶּחֱזַ֣קְנָה יָדֶ֔יךָ וְיָרַדְתָּ֖ בַּֽמַּחֲנֶ֑ה וַיֵּ֤רֶד הוּא֙ וּפֻרָ֣ה נַעֲר֔וֹ אֶל־קְצֵ֥ה הַחֲמֻשִׁ֖ים אֲשֶׁ֥ר בַּֽמַּחֲנֶֽה׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּפֻרָה נַעֲרוֹ, servo de Gideão."
+    },
+    {
+      "ordinal": 8058,
+      "occurrence": 1,
+      "ref": "II Chronicles 3:6",
+      "label": "2 Ch 3:6",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-chronicles-3.js",
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "verseText": "וַיְצַ֧ף אֶת־הַבַּ֛יִת אֶ֥בֶן יְקָרָ֖ה לְתִפְאָ֑רֶת וְהַזָּהָ֖ב זְהַ֥ב פַּרְוָֽיִם׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "זְהַב פַּרְוָיִם, ouro de Parvaim; hipótese geográfica do BDB preservada."
+    },
+    {
+      "ordinal": 8059,
+      "occurrence": 1,
+      "ref": "II Kings 23:11",
+      "label": "2 K 23:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-kings-23.js",
+      "blob": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+      "verseText": "וַיַּשְׁבֵּ֣ת אֶת־הַסּוּסִ֗ים אֲשֶׁ֣ר נָתְנוּ֩ מַלְכֵ֨י יְהוּדָ֤ה לַשֶּׁ֙מֶשׁ֙ מִבֹּ֣א בֵית־יְהוָ֔ה אֶל־לִשְׁכַּת֙ נְתַן־מֶ֣לֶךְ הַסָּרִ֔יס אֲשֶׁ֖ר בַּפַּרְוָרִ֑ים וְאֶת־מַרְכְּב֥וֹת הַשֶּׁ֖מֶשׁ שָׂרַ֥ף בָּאֵֽשׁ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "בַּפַּרְוָרִים, plural, contexto do templo."
+    },
+    {
+      "ordinal": 8059,
+      "occurrence": 2,
+      "ref": "I Chronicles 26:18",
+      "label": "1 Ch 26:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-chronicles-26.js",
+      "blob": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+      "verseText": "לַפַּרְבָּ֖ר לַֽמַּעֲרָ֑ב אַרְבָּעָה֙ לַֽמְסִלָּ֔ה שְׁנַ֖יִם לַפַּרְבָּֽר׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Duas ocorrências לַפַּרְבָּר, lado ocidental."
+    },
+    {
+      "ordinal": 8059,
+      "occurrence": 3,
+      "ref": "II Kings 23:11",
+      "label": "2 K 23:11",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-2-kings-23.js",
+      "blob": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+      "verseText": "וַיַּשְׁבֵּ֣ת אֶת־הַסּוּסִ֗ים אֲשֶׁ֣ר נָתְנוּ֩ מַלְכֵ֨י יְהוּדָ֤ה לַשֶּׁ֙מֶשׁ֙ מִבֹּ֣א בֵית־יְהוָ֔ה אֶל־לִשְׁכַּת֙ נְתַן־מֶ֣לֶךְ הַסָּרִ֔יס אֲשֶׁ֖ר בַּפַּרְוָרִ֑ים וְאֶת־מַרְכְּב֥וֹת הַשֶּׁ֖מֶשׁ שָׂרַ֥ף בָּאֵֽשׁ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "בַּפַּרְוָרִים, proposta de inserção pós-exílica pertence ao BDB."
+    },
+    {
+      "ordinal": 8060,
+      "occurrence": 1,
+      "ref": "BDB, פור",
+      "label": "I. פור",
+      "kind": "lexical",
+      "path": "lexicons/bdbh-batch-079.js",
+      "blob": "aba1924df20ed2adb08a366707836f14869bdb06",
+      "target_ordinal": 7829,
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Raiz I פור, conforme o rótulo; o artigo de pote פָּרוּר (7831) figura entre os derivados subsequentes."
+    }
+  ],
+  "biblical": {
+    "total": 7,
+    "compatible": 7,
+    "divergent": 0
+  },
+  "lexical": {
+    "total": 4,
+    "compatible": 2,
+    "divergent": 2
+  }
+}

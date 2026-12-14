@@ -1,0 +1,100 @@
+{
+  "module": "081",
+  "range": [
+    8050,
+    8051
+  ],
+  "editorial_base": "493b9ec36744db187b49d5434c1763a27ff7b1db",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "ordinal": 8050,
+      "occurrence": 1,
+      "ref": "I Kings 1:33",
+      "label": "1 K 1:33",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-kings-1.js",
+      "blob": "c703f5f57205c2531061f30da767bc49bb3b8243",
+      "verseText": "וַיֹּ֨אמֶר הַמֶּ֜לֶךְ לָהֶ֗ם קְח֤וּ עִמָּכֶם֙ אֶת־עַבְדֵ֣י אֲדֹנֵיכֶ֔ם וְהִרְכַּבְתֶּם֙ אֶת־שְׁלֹמֹ֣ה בְנִ֔י עַל־הַפִּרְדָּ֖ה אֲשֶׁר־לִ֑י וְהוֹרַדְתֶּ֥ם אֹת֖וֹ אֶל־גִּחֽוֹן׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הַפִּרְדָּה, mula de Davi, destinada a Salomão."
+    },
+    {
+      "ordinal": 8050,
+      "occurrence": 2,
+      "ref": "I Kings 1:38",
+      "label": "38",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-kings-1.js",
+      "blob": "c703f5f57205c2531061f30da767bc49bb3b8243",
+      "verseText": "וַיֵּ֣רֶד צָד֣וֹק הַ֠כֹּהֵן וְנָתָ֨ן הַנָּבִ֜יא וּבְנָיָ֣הוּ בֶן־יְהוֹיָדָ֗ע וְהַכְּרֵתִי֙ וְהַפְּלֵתִ֔י וַיַּרְכִּ֙בוּ֙ אֶת־שְׁלֹמֹ֔ה עַל־פִּרְדַּ֖ת הַמֶּ֣לֶךְ דָּוִ֑ד וַיֹּלִ֥כוּ אֹת֖וֹ עַל־גִּחֽוֹן׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פִּרְדַּת הַמֶּלֶךְ דָּוִד, estado construto."
+    },
+    {
+      "ordinal": 8050,
+      "occurrence": 3,
+      "ref": "I Kings 1:44",
+      "label": "44",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-1-kings-1.js",
+      "blob": "c703f5f57205c2531061f30da767bc49bb3b8243",
+      "verseText": "וַיִּשְׁלַ֣ח אִתּֽוֹ־הַ֠מֶּלֶךְ אֶת־צָד֨וֹק הַכֹּהֵ֜ן וְאֶת־נָתָ֣ן הַנָּבִ֗יא וּבְנָיָ֙הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע וְהַכְּרֵתִ֖י וְהַפְּלֵתִ֑י וַיַּרְכִּ֣בוּ אֹת֔וֹ עַ֖ל פִּרְדַּ֥ת הַמֶּֽלֶךְ׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פִּרְדַּת הַמֶּלֶךְ, estado construto."
+    },
+    {
+      "ordinal": 8051,
+      "occurrence": 1,
+      "ref": "Genesis 2:8",
+      "label": "Gn 2:8",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-genesis-2.js",
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "verseText": "וַיִּטַּ֞ע יְהוָ֧ה אֱלֹהִ֛ים גַּן־בְּעֵ֖דֶן מִקֶּ֑דֶם וַיָּ֣שֶׂם שָׁ֔ם אֶת־הָֽאָדָ֖ם אֲשֶׁ֥ר יָצָֽר׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Gn 2.8 contém גַּן, jardim do Éden; referência comparativa etimológica a παράδεισος, não ocorrência do lema."
+    },
+    {
+      "ordinal": 8051,
+      "occurrence": 2,
+      "ref": "Nehemiah 2:8",
+      "label": "Ne 2:8",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-nehemiah-2.js",
+      "blob": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+      "verseText": "וְאִגֶּ֡רֶת אֶל־אָסָף֩ שֹׁמֵ֨ר הַפַּרְדֵּ֜ס אֲשֶׁ֣ר לַמֶּ֗לֶךְ אֲשֶׁ֣ר יִתֶּן־לִ֣י עֵצִ֡ים לְ֠קָרוֹת אֶת־שַׁעֲרֵ֨י הַבִּירָ֤ה אֲשֶׁר־לַבַּ֙יִת֙ וּלְחוֹמַ֣ת הָעִ֔יר וְלַבַּ֖יִת אֲשֶׁר־אָב֣וֹא אֵלָ֑יו וַיִּתֶּן־לִ֣י הַמֶּ֔לֶךְ כְּיַד־אֱלֹהַ֖י הַטּוֹבָ֥ה עָלָֽי׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הַפַּרְדֵּס, parque real de onde se obtém madeira."
+    },
+    {
+      "ordinal": 8051,
+      "occurrence": 3,
+      "ref": "Song of Songs 4:13",
+      "label": "Ct 4:13",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-song-of-songs-4.js",
+      "blob": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+      "verseText": "שְׁלָחַ֙יִךְ֙ פַּרְדֵּ֣ס רִמּוֹנִ֔ים עִ֖ם פְּרִ֣י מְגָדִ֑ים כְּפָרִ֖ים עִם־נְרָדִֽים׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פַּרְדֵּס רִמּוֹנִים, parque de romãzeiras."
+    },
+    {
+      "ordinal": 8051,
+      "occurrence": 4,
+      "ref": "Ecclesiastes 2:5",
+      "label": "Ec 2:5",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-ecclesiastes-2.js",
+      "blob": "259380062ffcdc80e230c3bb9424c3193e76c041",
+      "verseText": "עָשִׂ֣יתִי לִ֔י גַּנּ֖וֹת וּפַרְדֵּסִ֑ים וְנָטַ֥עְתִּי בָהֶ֖ם עֵ֥ץ כָּל־פֶּֽרִי׃",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּפַרְדֵּסִים, plural, coordenado a jardins."
+    }
+  ],
+  "biblical": {
+    "total": 7,
+    "compatible": 7,
+    "divergent": 0
+  }
+}

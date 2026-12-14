@@ -1,0 +1,99 @@
+{
+  "module": "081",
+  "range": [
+    8028,
+    8029
+  ],
+  "editorial_base": "239acb8dfa7ece4034e74ade2e5fba3a5deceed3",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted_ordinals": [
+    8028,
+    8029
+  ],
+  "held": [],
+  "census": "relatorios/bdbh-pt-2026-12-14-081-08028-08029-censo.json",
+  "census_blob": "d96668defa6a8d57de629366d75dc60d52646918",
+  "draft_path": "relatorios/bdbh-pt-2026-12-14-08028-08029-rascunhos.json",
+  "draft_blob": "a89a8a258c022ee4207fa0b5529ecdf961d134e5",
+  "overlay_blob": "b1ed483358666702d9bd44d2fc7ef8ebd335e426",
+  "biblical": {
+    "total": 7,
+    "compatible": 7,
+    "divergent": 0
+  },
+  "lexical": {
+    "total": 1,
+    "compatible": 1,
+    "divergent": 0
+  },
+  "records": [
+    {
+      "ordinal": 8028,
+      "ref": "BDB, מִפְקָד²",
+      "structural_check": {
+        "tags": 49,
+        "anchors": 6,
+        "protected_markup_identical": true
+      }
+    },
+    {
+      "ordinal": 8029,
+      "ref": "BDB, פְּקוֹד",
+      "structural_check": {
+        "tags": 20,
+        "anchors": 2,
+        "protected_markup_identical": true
+      }
+    }
+  ],
+  "regression": {
+    "method": "Execução JavaScript real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8028,
+      8029
+    ],
+    "rowNew": [
+      8028,
+      8029
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020,
+      8022,
+      8023,
+      8024,
+      8025,
+      8026,
+      8027,
+      8028,
+      8029
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 25,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "DOM/navegador NÃO TESTADO; auditoria atômica e integração pendentes. Peculiaridades de 8024 e 8026 não emendadas; reinvestigação independente pendente."
+}

@@ -1,0 +1,507 @@
+{
+  "module": "081",
+  "range": [
+    8001,
+    8020
+  ],
+  "status": "CONCLUIDO_EDITORIALMENTE",
+  "editorial_base": "d90e071e250062a660324dd1c14906724a10e540",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted": [
+    8001,
+    8003,
+    8004,
+    8005,
+    8006,
+    8008,
+    8009,
+    8010,
+    8011,
+    8012,
+    8013,
+    8014,
+    8016,
+    8017,
+    8018,
+    8019,
+    8020
+  ],
+  "held": [
+    8002,
+    8007,
+    8015
+  ],
+  "pending": [],
+  "biblical": 168,
+  "biblical_compatible": 166,
+  "biblical_divergent": 2,
+  "lexical_compatible": 5,
+  "overlay": "fe2ff5ec87045a351a71dc03c92350709e293512",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8018,
+      8019,
+      8020
+    ],
+    "rowNew": [
+      8018,
+      8019,
+      8020
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 17,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "groups": [
+    {
+      "key": "census_blob",
+      "evidence": "92f74a6427f238e1645a06b3e77141a075641ca1"
+    },
+    {
+      "key": "census_8002_group_01",
+      "evidence": {
+        "occurrences": [
+          1,
+          20
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-01.json",
+        "census_blob": "1a8a3bd870c9095505c0478ddcdfe18e96c3dbb5",
+        "biblical": 20,
+        "biblical_compatible": 19,
+        "biblical_divergent": 1,
+        "status": "COLACAO_PARCIAL"
+      }
+    },
+    {
+      "key": "census_8002_group_02",
+      "evidence": {
+        "occurrences": [
+          21,
+          35
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-02.json",
+        "census_blob": "ab8eff0b452c3c4d7243a1993c1dd1b7eb1ecbd5",
+        "biblical": 15,
+        "biblical_compatible": 15,
+        "biblical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      }
+    },
+    {
+      "key": "census_8002_group_03",
+      "evidence": {
+        "occurrences": [
+          36,
+          45
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-03.json",
+        "census_blob": "aef5c5a5bcad743afedcfd5bd88315ec8e3b6a45",
+        "biblical": 10,
+        "biblical_compatible": 10,
+        "biblical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      }
+    },
+    {
+      "key": "census_8002_group_04",
+      "evidence": {
+        "occurrences": [
+          46,
+          55
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-04.json",
+        "census_blob": "b350cadf7fa8285d487255e7c9f3ba2c8ff9fa96",
+        "biblical": 10,
+        "biblical_compatible": 10,
+        "biblical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      }
+    },
+    {
+      "key": "census_8002_group_05",
+      "evidence": {
+        "occurrences": [
+          56,
+          66
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-05.json",
+        "census_blob": "3d67eefb7fd1eac2941c7b15345c8b3f11c6edec",
+        "biblical": 11,
+        "biblical_compatible": 11,
+        "biblical_divergent": 0,
+        "status": "COLACAO_PARCIAL"
+      }
+    },
+    {
+      "key": "census_8002_group_06",
+      "evidence": {
+        "occurrences": [
+          67,
+          77
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-08002-censo-grupo-06.json",
+        "census_blob": "76239b69e3d386399089ce8bbb164e82a3140572",
+        "biblical": 11,
+        "biblical_compatible": 11,
+        "biblical_divergent": 0,
+        "status": "COLACAO_CONCLUIDA"
+      }
+    },
+    {
+      "key": "retention_8002",
+      "evidence": {
+        "ordinal": 8002,
+        "decision": "RETIDO",
+        "draft": "relatorios/bdbh-pt-2026-12-13-08002-rascunho-retido.json",
+        "draft_blob": "98d61d529eceece84b0cd0263c77c7f7a2b6fc2b",
+        "report": "relatorios/bdbh-pt-2026-12-13-08002-retencao.json",
+        "report_blob": "9a69d9a64a515a91a7b772ea9a7e973a15f47545"
+      }
+    },
+    {
+      "key": "group_8003_8006",
+      "evidence": {
+        "range": [
+          8003,
+          8006
+        ],
+        "admitted_ordinals": [
+          8003,
+          8004,
+          8005,
+          8006
+        ],
+        "held": [],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08003-08006.json",
+        "census_blob": "b1a7aad36602394f758150e87ece6e1cd6ace8c0",
+        "draft_path": "relatorios/bdbh-pt-2026-12-13-08003-08006-rascunhos.json",
+        "draft_blob": "9a75eaa77cf696b12be19e0eb9847f1bc78e75ec",
+        "report": "relatorios/bdbh-pt-2026-12-13-08003-08006-admissao-parcial.json",
+        "report_blob": "fa07962f3d7bedadd20d605b55113c856dd3498f",
+        "overlay_blob": "4aca5a30bd717cd8b70818f74bcab0aa2729d086",
+        "regression": {
+          "method": "Execução JS real em três janelas isoladas",
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "uniqueTargets": 100,
+          "matchedTargets": true,
+          "newChanged": [
+            8003,
+            8004,
+            8005,
+            8006
+          ],
+          "rowNew": [
+            8003,
+            8004,
+            8005,
+            8006
+          ],
+          "changedOrdinals": [
+            8001,
+            8003,
+            8004,
+            8005,
+            8006
+          ],
+          "sourceRecordsIdentical": true,
+          "prior_records_preserved": true,
+          "portugueseSections": 5,
+          "brokenLinks": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    },
+    {
+      "key": "retention_8007",
+      "evidence": {
+        "ordinal": 8007,
+        "decision": "RETIDO",
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08007.json",
+        "census_blob": "0e0b7d46513932532f1aa0b2d456f7d8d77a54ba",
+        "draft": "relatorios/bdbh-pt-2026-12-13-08007-rascunho-retido.json",
+        "draft_blob": "ca3f7d15d05241b82facf06a8af52fe4c214d5b0",
+        "report": "relatorios/bdbh-pt-2026-12-13-08007-retencao.json",
+        "report_blob": "767e5f4af61f15479678efd5e8908cde1b93acfb"
+      }
+    },
+    {
+      "key": "group_8008",
+      "evidence": {
+        "range": [
+          8008,
+          8008
+        ],
+        "admitted_ordinals": [
+          8008
+        ],
+        "held": [],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08008.json",
+        "census_blob": "5e4d04d45538b68afb51f5eaadddf53671517799",
+        "draft_path": "relatorios/bdbh-pt-2026-12-13-08008-rascunho.json",
+        "draft_blob": "6f1d95106d30d25290884e25c187e95fc3c96d59",
+        "report": "relatorios/bdbh-pt-2026-12-13-08008-admissao-parcial.json",
+        "report_blob": "8abf5c01c4586c0e2073d9c7fbb15c1264761946",
+        "overlay_blob": "81d5d5bb771db2d217a917f058fc8000e4c21274",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "uniqueTargets": 100,
+          "matchedTargets": true,
+          "newChanged": [
+            8008
+          ],
+          "rowNew": [
+            8008
+          ],
+          "changedOrdinals": [
+            8001,
+            8003,
+            8004,
+            8005,
+            8006,
+            8008
+          ],
+          "sourceRecordsIdentical": true,
+          "prior_records_preserved": true,
+          "portugueseSections": 6,
+          "brokenLinks": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    },
+    {
+      "key": "group_8009_8013",
+      "evidence": {
+        "range": [
+          8009,
+          8013
+        ],
+        "admitted_ordinals": [
+          8009,
+          8010,
+          8011,
+          8012,
+          8013
+        ],
+        "held": [],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08009-08013.json",
+        "census_blob": "dc516d50616ad6419950886c126f3dab171061b5",
+        "draft_path": "relatorios/bdbh-pt-2026-12-13-08009-08013-rascunhos.json",
+        "draft_blob": "c2a66bc0a0077ac5ae3600658624a10ddabdf5cc",
+        "report": "relatorios/bdbh-pt-2026-12-13-08009-08013-admissao-parcial.json",
+        "report_blob": "80724473204cc5b0ae1602e3efaef406116d49ed",
+        "overlay_blob": "0fd6bf3a35ae17472db064b1a323531a68dbf039",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "uniqueTargets": 100,
+          "matchedTargets": true,
+          "newChanged": [
+            8009,
+            8010,
+            8011,
+            8012,
+            8013
+          ],
+          "rowNew": [
+            8009,
+            8010,
+            8011,
+            8012,
+            8013
+          ],
+          "changedOrdinals": [
+            8001,
+            8003,
+            8004,
+            8005,
+            8006,
+            8008,
+            8009,
+            8010,
+            8011,
+            8012,
+            8013
+          ],
+          "sourceRecordsIdentical": true,
+          "prior_records_preserved": true,
+          "portugueseSections": 11,
+          "brokenLinks": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    },
+    {
+      "key": "group_8014_8017",
+      "evidence": {
+        "range": [
+          8014,
+          8017
+        ],
+        "admitted_ordinals": [
+          8014,
+          8016,
+          8017
+        ],
+        "held": [
+          8015
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08014-08017.json",
+        "census_blob": "f81076b62da1dcc16b0aa0ed5b8d3f614b4a3cca",
+        "draft_path": "relatorios/bdbh-pt-2026-12-13-08014-08017-rascunhos.json",
+        "draft_blob": "0d632581c38fcfdf598ba303f405289ac46de3ed",
+        "report": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json",
+        "report_blob": "e41a353149f8be72f1e73a4ea09339f89b210a01",
+        "overlay_blob": "8ed74011bf181bb697ca1d156ba73eafbb7bae05",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "uniqueTargets": 100,
+          "matchedTargets": true,
+          "newChanged": [
+            8014,
+            8016,
+            8017
+          ],
+          "rowNew": [
+            8014,
+            8016,
+            8017
+          ],
+          "changedOrdinals": [
+            8001,
+            8003,
+            8004,
+            8005,
+            8006,
+            8008,
+            8009,
+            8010,
+            8011,
+            8012,
+            8013,
+            8014,
+            8016,
+            8017
+          ],
+          "sourceRecordsIdentical": true,
+          "prior_records_preserved": true,
+          "portugueseSections": 14,
+          "brokenLinks": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    },
+    {
+      "key": "group_8018_8020",
+      "evidence": {
+        "range": [
+          8018,
+          8020
+        ],
+        "admitted_ordinals": [
+          8018,
+          8019,
+          8020
+        ],
+        "held": [],
+        "census": "relatorios/bdbh-pt-2026-12-13-081-censo-08018-08020.json",
+        "census_blob": "2526e704c46a0f6584220dd941e6357dc8e16d49",
+        "draft_path": "relatorios/bdbh-pt-2026-12-13-08018-08020-rascunhos.json",
+        "draft_blob": "fb1c183614c494966fda46fb332f6cf22455ede8",
+        "report": "relatorios/bdbh-pt-2026-12-13-08018-08020-admissao-parcial.json",
+        "report_blob": "573d819ccc3453a6022be71078e27be6611b2a99",
+        "overlay_blob": "fe2ff5ec87045a351a71dc03c92350709e293512",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "uniqueTargets": 100,
+          "matchedTargets": true,
+          "newChanged": [
+            8018,
+            8019,
+            8020
+          ],
+          "rowNew": [
+            8018,
+            8019,
+            8020
+          ],
+          "changedOrdinals": [
+            8001,
+            8003,
+            8004,
+            8005,
+            8006,
+            8008,
+            8009,
+            8010,
+            8011,
+            8012,
+            8013,
+            8014,
+            8016,
+            8017,
+            8018,
+            8019,
+            8020
+          ],
+          "sourceRecordsIdentical": true,
+          "prior_records_preserved": true,
+          "portugueseSections": 17,
+          "brokenLinks": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    }
+  ],
+  "historical_reinvestigation": {
+    "path": "relatorios/bdbh-pt-2026-12-13-081-reinvestigacao-03640-03826.json",
+    "blob": "5e7d14e439bc155eae4eab209441d58374f06ab2",
+    "status": "REINVESTIGACAO_DOCUMENTADA_SEM_REGULARIZACAO",
+    "ordinals": [
+      3640,
+      3826
+    ],
+    "regularized": 0
+  },
+  "limits": "DOM/navegador, auditoria atômica, integração e Vercel do módulo 081 não certificados. Restam 80 decisões nos quatro sublotes. Reinvestigação histórica documentada; ambas retenções mantidas."
+}
