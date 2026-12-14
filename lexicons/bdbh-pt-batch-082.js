@@ -168,6 +168,21 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08113-08114-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8117,
+      "headword": "פָּרָה⁴",
+      "ref": "BDB, פָּרָה⁴",
+      "html": "† II. <big><span dir=\"rtl\">פָּרָה</span></big>  <strong>n.pr.loc.</strong> em Benj., <span dir=\"rtl\">הַפּ׳</span> <a data-ref=\"Joshua 18:23\" href=\"/Joshua.18.23\">Jos 18:23</a>, Φαρα, Αφρα.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† II. פָּרָה n.pr.loc. em Benj., הַפּ׳ Jos 18:23, Φαρα, Αφρα.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08116-08117-censo-admissao.json"
     }
   ]
 };
