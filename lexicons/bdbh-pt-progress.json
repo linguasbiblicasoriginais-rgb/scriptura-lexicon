@@ -44,12 +44,12 @@
   "editorially_collated": 7516,
   "validated_statically": 7516,
   "last_round_source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
-  "last_round_parent_head": "cc350e30ccc126a51371741a2d404fe7317332c3",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-08108-08111-admissao-parcial.json",
+  "last_round_parent_head": "5018936be91053a2a3fefdfa66f87be810567c80",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-082-08112-censo-grupo-01.json",
   "last_completed_ordinal": 8111,
   "last_completed_ref": "BDB, מַפְרֶ֫קֶת²",
-  "last_round_translated_count": 3,
-  "last_round_verified_scope": "8108–8111: 18 referências textuais, uma lexical, três admissões e uma retenção; regressão JS real 100 pares, nove seções portuguesas",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8112: ocorrências 1–18 colacionadas, nenhuma decisão nova",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -19354,10 +19354,10 @@
       "total": 1307,
       "UXLC": 1306,
       "extracanonical": 1,
-      "recovered": 133,
-      "compatible": 131,
+      "recovered": 151,
+      "compatible": 149,
       "divergent": 2,
-      "awaiting_collation": 1174
+      "awaiting_collation": 1156
     },
     "lexical": {
       "total": 30,
@@ -19586,9 +19586,22 @@
           "lexicalLinks": 2,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
+      },
+      "census_8112_group_01": {
+        "ordinal": 8112,
+        "occurrences": [
+          1,
+          18
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-14-082-08112-censo-grupo-01.json",
+        "census_blob": "e5cfe8fe89a3742b9a156daa96512ed3d962d18b",
+        "compatible": 18,
+        "divergent": 0,
+        "pending": 50,
+        "status": "COLACAO_CONTEXTUAL_PARCIAL"
       }
     },
-    "limits": "8101–8111: nove admissões, duas retenções, 89 decisões pendentes. 133 referências textuais colacionadas, 131 compatíveis e duas divergentes; três lexicais colacionadas, duas compatíveis e uma divergente; DOM, fac-símile, reinvestigação histórica, integração e auditoria atômica pendentes.",
+    "limits": "8101–8111: nove admissões, duas retenções, 89 decisões pendentes. 8112: primeiras 18 de 68 ocorrências colacionadas. 151 referências textuais colacionadas, 149 compatíveis e duas divergentes; três lexicais colacionadas, duas compatíveis e uma divergente; DOM, fac-símile, reinvestigação histórica, integração e auditoria atômica pendentes.",
     "admitted_ordinals": [
       8101,
       8102,
