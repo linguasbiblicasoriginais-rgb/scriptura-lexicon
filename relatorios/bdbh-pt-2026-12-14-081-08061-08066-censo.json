@@ -1,0 +1,251 @@
+{
+  "module": "081",
+  "range": [
+    8061,
+    8066
+  ],
+  "editorial_base": "a83b621e7e5f2e46742f85ef2941927b5bb6b220",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "ordinal": 8063,
+      "occurrence": 1,
+      "ref": "Ezekiel 38:11",
+      "label": "Ez 38:11",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "אֶרֶץ פְּרָזוֹת e oposição a muralha confirmadas.",
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "verseText": "וְאָמַרְתָּ֗ אֶֽעֱלֶה֙ עַל־אֶ֣רֶץ פְּרָז֔וֹת אָבוֹא֙ הַשֹּׁ֣קְטִ֔ים יֹשְׁבֵ֖י לָבֶ֑טַח כֻּלָּ֗ם יֹֽשְׁבִים֙ בְּאֵ֣ין חוֹמָ֔ה וּבְרִ֥יחַ וּדְלָתַ֖יִם אֵ֥ין לָהֶֽם׃"
+    },
+    {
+      "ordinal": 8063,
+      "occurrence": 2,
+      "ref": "Zechariah 2:8",
+      "label": "Zc 2:8",
+      "kind": "biblical",
+      "status": "DIVERGENTE",
+      "note": "פְּרָזוֹת תֵּשֵׁב יְרוּשָׁלִַם; fonte desloca o hiriq para mem final e traz וָשַׁב na remissão não ancorada. Não emendar.",
+      "path": "scriptures/texts/uxlc-zechariah-2.js",
+      "blob": "be0c7a9d53e5877ce2b2bec28499a97b7a08ba3a",
+      "verseText": "וַיֹּ֣אמֶר אֵלָ֔ו רֻ֗ץ דַּבֵּ֛ר אֶל־הַנַּ֥עַר הַלָּ֖ז לֵאמֹ֑ר פְּרָזוֹת֙ תֵּשֵׁ֣ב יְרוּשָׁלִַ֔ם מֵרֹ֥ב אָדָ֛ם וּבְהֵמָ֖ה בְּתוֹכָֽהּ׃"
+    },
+    {
+      "ordinal": 8063,
+      "occurrence": 3,
+      "ref": "Esther 9:19",
+      "label": "Est 9:19",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "בְּעָרֵי הַפְּרָזוֹת, confirmado.",
+      "path": "scriptures/texts/uxlc-esther-9.js",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "verseText": "עַל־כֵּ֞ן הַיְּהוּדִ֣ים הַפְּרָזִ֗ים הַיֹּשְׁבִים֮ בְּעָרֵ֣י הַפְּרָזוֹת֒ עֹשִׂ֗ים אֵ֠ת י֣וֹם אַרְבָּעָ֤ה עָשָׂר֙ לְחֹ֣דֶשׁ אֲדָ֔ר שִׂמְחָ֥ה וּמִשְׁתֶּ֖ה וְי֣וֹם ט֑וֹב וּמִשְׁל֥וֹחַ מָנ֖וֹת אִ֥ישׁ לְרֵעֵֽהוּ׃"
+    },
+    {
+      "ordinal": 8063,
+      "occurrence": 4,
+      "ref": "Esther 9:18",
+      "label": "18",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Contraste com שׁוּשָׁן, expressamente comparativo.",
+      "path": "scriptures/texts/uxlc-esther-9.js",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "verseText": "וְהַיְּהוּדִ֣ים אֲשֶׁר־בְּשׁוּשָׁ֗ן נִקְהֲלוּ֙ בִּשְׁלֹשָׁ֤ה עָשָׂר֙ בּ֔וֹ וּבְאַרְבָּעָ֥ה עָשָׂ֖ר בּ֑וֹ וְנ֗וֹחַ בַּחֲמִשָּׁ֤ה עָשָׂר֙ בּ֔וֹ וְעָשֹׂ֣ה אֹת֔וֹ י֖וֹם מִשְׁתֶּ֥ה וְשִׂמְחָֽה׃"
+    },
+    {
+      "ordinal": 8063,
+      "occurrence": 5,
+      "ref": "Judges 5:7",
+      "label": "Ju 5:7",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פְרָזוֹן é a leitura do UXLC; substituição por פ׳ explicitamente conjectural no BDB.",
+      "path": "scriptures/texts/uxlc-judges-5.js",
+      "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "verseText": "חָדְל֧וּ פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל חָדֵ֑לּוּ עַ֤ד שַׁקַּ֙מְתִּי֙ דְּבוֹרָ֔ה שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל׃"
+    },
+    {
+      "ordinal": 8064,
+      "occurrence": 1,
+      "ref": "I Samuel 6:18",
+      "label": "1 S 6:18",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "כֹּפֶר הַפְּרָזִי em contraste com עִיר מִבְצָר.",
+      "path": "scriptures/texts/uxlc-1-samuel-6.js",
+      "blob": "0911640d5ce64083d4fd20acb1ba9a2d4aa5012f",
+      "verseText": "וְעַכְבְּרֵ֣י הַזָּהָ֗ב מִסְפַּ֞ר כָּל־עָרֵ֤י פְלִשְׁתִּים֙ לַחֲמֵ֣שֶׁת הַסְּרָנִ֔ים מֵעִ֣יר מִבְצָ֔ר וְעַ֖ד כֹּ֣פֶר הַפְּרָזִ֑י וְעַ֣ד ׀ אָבֵ֣ל הַגְּדוֹלָ֗ה אֲשֶׁ֨ר הִנִּ֤יחוּ עָלֶ֙יהָ֙ אֵ֚ת אֲר֣וֹן יְהוָ֔ה עַ֚ד הַיּ֣וֹם הַזֶּ֔ה בִּשְׂדֵ֥ה יְהוֹשֻׁ֖עַ בֵּ֥ית הַשִּׁמְשִֽׁי׃"
+    },
+    {
+      "ordinal": 8064,
+      "occurrence": 2,
+      "ref": "Deuteronomy 3:5",
+      "label": "Dt 3:5",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "עָרֵי הַפְּרָזִי contrapostas a cidades fortificadas.",
+      "path": "scriptures/texts/uxlc-deuteronomy-3.js",
+      "blob": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+      "verseText": "כָּל־אֵ֜לֶּה עָרִ֧ים בְּצֻר֛וֹת חוֹמָ֥ה גְבֹהָ֖ה דְּלָתַ֣יִם וּבְרִ֑יחַ לְבַ֛ד מֵעָרֵ֥י הַפְּרָזִ֖י הַרְבֵּ֥ה מְאֹֽד׃"
+    },
+    {
+      "ordinal": 8064,
+      "occurrence": 3,
+      "ref": "Esther 9:19",
+      "label": "Est 9:19",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Qere הַפְּרָזִים; Ketiv הפרוזים confirmado em ScripturaScriptureUXLCVariants.",
+      "path": "scriptures/texts/uxlc-esther-9.js",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "verseText": "עַל־כֵּ֞ן הַיְּהוּדִ֣ים הַפְּרָזִ֗ים הַיֹּשְׁבִים֮ בְּעָרֵ֣י הַפְּרָזוֹת֒ עֹשִׂ֗ים אֵ֠ת י֣וֹם אַרְבָּעָ֤ה עָשָׂר֙ לְחֹ֣דֶשׁ אֲדָ֔ר שִׂמְחָ֥ה וּמִשְׁתֶּ֖ה וְי֣וֹם ט֑וֹב וּמִשְׁל֥וֹחַ מָנ֖וֹת אִ֥ישׁ לְרֵעֵֽהוּ׃"
+    },
+    {
+      "ordinal": 8065,
+      "occurrence": 1,
+      "ref": "Judges 5:7",
+      "label": "Ju 5:7",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פְרָזוֹן, forma atestada; definição incerta no BDB.",
+      "path": "scriptures/texts/uxlc-judges-5.js",
+      "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "verseText": "חָדְל֧וּ פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל חָדֵ֑לּוּ עַ֤ד שַׁקַּ֙מְתִּי֙ דְּבוֹרָ֔ה שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל׃"
+    },
+    {
+      "ordinal": 8065,
+      "occurrence": 2,
+      "ref": "Judges 5:11",
+      "label": "11",
+      "kind": "biblical",
+      "status": "DIVERGENTE",
+      "note": "פִּרְזֹנוֹ (grafia defectiva) no UXLC contra פִּרְזוֹנוֹ no texto digital; preservar discrepância.",
+      "path": "scriptures/texts/uxlc-judges-5.js",
+      "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "verseText": "מִקּ֣וֹל מְחַֽצְצִ֗ים בֵּ֚ין מַשְׁאַבִּ֔ים שָׁ֤ם יְתַנּוּ֙ צִדְק֣וֹת יְהוָ֔ה צִדְקֹ֥ת פִּרְזֹנ֖וֹ בְּיִשְׂרָאֵ֑ל אָ֛ז יָרְד֥וּ לַשְּׁעָרִ֖ים עַם־יְהוָֽה׃"
+    },
+    {
+      "ordinal": 8065,
+      "occurrence": 3,
+      "ref": "BDB, פרז",
+      "label": "פֶּרֶז",
+      "kind": "lexical",
+      "status": "DIVERGENTE",
+      "note": "Rótulo פֶּרֶז remete a פרז, raiz 8062; candidato 8061 é o artigo nominal truncado.",
+      "path": "lexicons/bdbh-batch-081.js",
+      "blob": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "target_ordinal": 8062,
+      "candidate_ordinal": 8061,
+      "candidate_ref": "BDB, פֶּ֫רֶז"
+    },
+    {
+      "ordinal": 8065,
+      "occurrence": 4,
+      "ref": "Judges 5:7",
+      "label": "7",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "פְרָזוֹן atestado; remissão interna à hipótese de 8063.",
+      "path": "scriptures/texts/uxlc-judges-5.js",
+      "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "verseText": "חָדְל֧וּ פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל חָדֵ֑לּוּ עַ֤ד שַׁקַּ֙מְתִּי֙ דְּבוֹרָ֔ה שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל׃"
+    },
+    {
+      "ordinal": 8065,
+      "occurrence": 5,
+      "ref": "BDB, פְרָזָה",
+      "label": "פְּרָזָה",
+      "kind": "lexical",
+      "status": "DIVERGENTE",
+      "note": "Destino nominal פְרָזָה 8063 existe; rótulo פְּרָזָה apresenta dagesh inicial, diferença de pontuação registrada.",
+      "path": "lexicons/bdbh-batch-081.js",
+      "blob": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "target_ordinal": 8063
+    },
+    {
+      "ordinal": 8066,
+      "occurrence": 1,
+      "ref": "Genesis 13:7",
+      "label": "Gn 13:7",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "הַפְּרִזִּי coordenado a הַכְּנַעֲנִי.",
+      "path": "scriptures/texts/uxlc-genesis-13.js",
+      "blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+      "verseText": "וֽ͏ַיְהִי־רִ֗יב בֵּ֚ין רֹעֵ֣י מִקְנֵֽה־אַבְרָ֔ם וּבֵ֖ין רֹעֵ֣י מִקְנֵה־ל֑וֹט וְהַֽכְּנַעֲנִי֙ וְהַפְּרִזִּ֔י אָ֖ז יֹשֵׁ֥ב בָּאָֽרֶץ׃"
+    },
+    {
+      "ordinal": 8066,
+      "occurrence": 2,
+      "ref": "Genesis 34:30",
+      "label": "34:30",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וּבַפְּרִזִּי, coordenado aos cananeus.",
+      "path": "scriptures/texts/uxlc-genesis-34.js",
+      "blob": "0ed2351735f311cd97fd1fe50285e6755403867c",
+      "verseText": "וַיֹּ֨אמֶר יַעֲקֹ֜ב אֶל־שִׁמְע֣וֹן וְאֶל־לֵוִי֮ עֲכַרְתֶּ֣ם אֹתִי֒ לְהַבְאִישֵׁ֙נִי֙ בְּיֹשֵׁ֣ב הָאָ֔רֶץ בַּֽכְּנַעֲנִ֖י וּבַפְּרִזִּ֑י וַאֲנִי֙ מְתֵ֣י מִסְפָּ֔ר וְנֶאֶסְפ֤וּ עָלַי֙ וְהִכּ֔וּנִי וְנִשְׁמַדְתִּ֖י אֲנִ֥י וּבֵיתִֽי׃"
+    },
+    {
+      "ordinal": 8066,
+      "occurrence": 3,
+      "ref": "Judges 1:4",
+      "label": "Ju 1:4",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וְהַפְּרִזִּי, coordenado aos cananeus.",
+      "path": "scriptures/texts/uxlc-judges-1.js",
+      "blob": "27bcc50e601a92763eff1edc4c6263670abea329",
+      "verseText": "וַיַּ֣עַל יְהוּדָ֔ה וַיִּתֵּ֧ן יְהוָ֛ה אֶת־הַכְּנַעֲנִ֥י וְהַפְּרִזִּ֖י בְּיָדָ֑ם וַיַּכּ֣וּם בְּבֶ֔זֶק עֲשֶׂ֥רֶת אֲלָפִ֖ים אִֽישׁ׃"
+    },
+    {
+      "ordinal": 8066,
+      "occurrence": 4,
+      "ref": "Judges 1:5",
+      "label": "5",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וְאֶת־הַפְּרִזִּי, coordenado aos cananeus.",
+      "path": "scriptures/texts/uxlc-judges-1.js",
+      "blob": "27bcc50e601a92763eff1edc4c6263670abea329",
+      "verseText": "וַֽ֠יִּמְצְאוּ אֶת־אֲדֹנִ֥י בֶ֙זֶק֙ בְּבֶ֔זֶק וַיִּֽלָּחֲמ֖וּ בּ֑וֹ וַיַּכּ֕וּ אֶת־הַֽכְּנַעֲנִ֖י וְאֶת־הַפְּרִזִּֽי׃"
+    },
+    {
+      "ordinal": 8066,
+      "occurrence": 5,
+      "ref": "Genesis 15:20",
+      "label": "Gn 15:20",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וְאֶת־הַפְּרִזִּי na lista de povos.",
+      "path": "scriptures/texts/uxlc-genesis-15.js",
+      "blob": "3d7945d80d71c19469285995de7fdafba972c173",
+      "verseText": "וְאֶת־הַחִתִּ֥י וְאֶת־הַפְּרִזִּ֖י וְאֶת־הָרְפָאִֽים׃"
+    },
+    {
+      "ordinal": 8066,
+      "occurrence": 6,
+      "ref": "Exodus 3:8",
+      "label": "Ex 3:8",
+      "kind": "biblical",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "וְהַפְּרִזִּי na lista de povos.",
+      "path": "scriptures/texts/uxlc-exodus-3.js",
+      "blob": "ad00e88ab6d138cad4caac8e7b66fe1efe2a9139",
+      "verseText": "וָאֵרֵ֞ד לְהַצִּיל֣וֹ ׀ מִיַּ֣ד מִצְרַ֗יִם וּֽלְהַעֲלֹתוֹ֮ מִן־הָאָ֣רֶץ הַהִוא֒ אֶל־אֶ֤רֶץ טוֹבָה֙ וּרְחָבָ֔ה אֶל־אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָ֑שׁ אֶל־מְק֤וֹם הַֽכְּנַעֲנִי֙ וְהַ֣חִתִּ֔י וְהָֽאֱמֹרִי֙ וְהַפְּרִזִּ֔י וְהַחִוִּ֖י וְהַיְבוּסִֽי׃"
+    }
+  ],
+  "biblical": {
+    "total": 17,
+    "compatible": 15,
+    "divergent": 2
+  },
+  "lexical": {
+    "total": 2,
+    "compatible": 0,
+    "divergent": 2
+  }
+}
