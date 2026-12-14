@@ -1,0 +1,408 @@
+{
+  "module": "082",
+  "range": [
+    8121,
+    8128
+  ],
+  "source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+  "parent_head": "7615e8ccc98073f58137625181ef1709ccd6986d",
+  "UXLC_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "admitted": [
+    8121,
+    8122,
+    8123,
+    8124,
+    8125,
+    8126,
+    8127,
+    8128
+  ],
+  "held": [],
+  "records": [
+    {
+      "ordinal": 8121,
+      "occurrence": 1,
+      "ref": "Leviticus 24:12",
+      "label": "Lv 24:12",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-leviticus-24.js",
+      "blob": "50195adc133ff4e95bd69f2a964dbfe19f7bc7f8",
+      "form": "לִפְרֹשׁ לָהֶם עַל־פִּי יְהוָה",
+      "context": "Infinitivo Qal; aguardar declaração segundo a palavra de YHWH.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8121,
+      "occurrence": 2,
+      "ref": "Ezekiel 34:12",
+      "label": "Ez 34:12",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-ezekiel-34.js",
+      "blob": "0b0864ce67e5865d9de9725945291c1fb27bcbb7",
+      "form": "נִפְרָשׁוֹת",
+      "context": "Ovelhas dispersas; leitura com sin proposta explicitamente, não aplicada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8121,
+      "occurrence": 3,
+      "ref": "BDB, פָּרַשׂ",
+      "label": "פרשׂ",
+      "kind": "lexical",
+      "path": "lexicons/bdbh-batch-082.js",
+      "blob": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "target_ordinal": 8118,
+      "context": "Remete ao verbo com sin, artigo 8118, cuja seção Niph. cita Ez 34.12; fonte inglesa permanece disponível, embora tradução retida.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8121,
+      "occurrence": 4,
+      "ref": "Numbers 15:34",
+      "label": "Nu 15:34",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-numbers-15.js",
+      "blob": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+      "form": "לֹא פֹרַשׁ",
+      "context": "Pu., não estava declarado o que se faria ao homem.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8121,
+      "occurrence": 5,
+      "ref": "Nehemiah 8:8",
+      "label": "Ne 8:8",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-nehemiah-8.js",
+      "blob": "40067b06c202ca8d6cbb1d011640452972001d39",
+      "form": "מְפֹרָשׁ",
+      "context": "Leitura da lei, com explicitação do sentido; interpretações do BDB preservadas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8121,
+      "occurrence": 6,
+      "ref": "Ezra 4:18",
+      "label": "Ezr 4:18",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-ezra-4.js",
+      "blob": "c4c3d39bf76e9a81c74cb1ee576eed46d986e4be",
+      "form": "מְפָרַשׁ",
+      "context": "Comparação expressa com aramaico bíblico; carta lida diante do rei.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8122,
+      "occurrence": 1,
+      "ref": "Esther 4:7",
+      "label": "Est 4:7",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-esther-4.js",
+      "blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+      "form": "פָּרָשַׁת הַכֶּסֶף",
+      "context": "Estado construto; declaração exata da quantia prometida por Hamã.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8122,
+      "occurrence": 2,
+      "ref": "Esther 10:2",
+      "label": "10:2",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-esther-10.js",
+      "blob": "f433e240c7464571130d3f42d49594929545ad1f",
+      "form": "וּפָרָשַׁת גְּדֻלַּת מָרְדֳּכַי",
+      "context": "Estado construto; relato da grandeza de Mardoqueu.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8123,
+      "occurrence": 1,
+      "ref": "Proverbs 23:32",
+      "label": "Pr 23:32",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-proverbs-23.js",
+      "blob": "af48245771c7cce835f6be802ad940a7a69296d9",
+      "form": "יַפְרִשׁ",
+      "context": "Hiphil; efeito do vinho comparado à picada de serpente; dúvida semântica preservada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8125,
+      "occurrence": 1,
+      "ref": "Malachi 2:3",
+      "label": "Mal 2:3",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-malachi-2.js",
+      "blob": "de636c3c309d8b9ec9769bf3692ff6b2f1ab29a8",
+      "form": "פֶרֶשׁ",
+      "context": "Primeira ocorrência, absoluto; dejetos lançados aos rostos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8125,
+      "occurrence": 2,
+      "ref": "Malachi 2:3",
+      "label": "3",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-malachi-2.js",
+      "blob": "de636c3c309d8b9ec9769bf3692ff6b2f1ab29a8",
+      "form": "פֶּרֶשׁ חַגֵּיכֶם",
+      "context": "Segunda ocorrência, construto; resíduos dos sacrifícios festivos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8125,
+      "occurrence": 3,
+      "ref": "Exodus 29:14",
+      "label": "Ex 29:14",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-exodus-29.js",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "form": "פִּרְשׁוֹ",
+      "context": "Resíduos do novilho queimados fora do acampamento.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8125,
+      "occurrence": 4,
+      "ref": "Leviticus 4:11",
+      "label": "Lv 4:11",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "form": "וּפִרְשׁוֹ",
+      "context": "Resíduos e entranhas do novilho.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8125,
+      "occurrence": 5,
+      "ref": "Leviticus 8:17",
+      "label": "8:17",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-leviticus-8.js",
+      "blob": "590e188a0792089504f51627a8447561f8a0a83d",
+      "form": "פִּרְשׁוֹ",
+      "context": "Resíduos queimados fora do acampamento.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8125,
+      "occurrence": 6,
+      "ref": "Numbers 19:5",
+      "label": "Nu 19:5",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-numbers-19.js",
+      "blob": "64e24da671d9590b86e2e7ccdd86a88295ac4817",
+      "form": "פִּרְשָׁהּ",
+      "context": "Sufixo feminino singular; resíduos da novilha.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8125,
+      "occurrence": 7,
+      "ref": "Leviticus 16:27",
+      "label": "Lv 16:27",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-leviticus-16.js",
+      "blob": "330c0b0a8dac154fb42e5a2627e3c74b363b98e0",
+      "form": "פִּרְשָׁם",
+      "context": "Sufixo plural; resíduos dos animais sacrificados.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8126,
+      "occurrence": 1,
+      "ref": "I Chronicles 7:16",
+      "label": "1 Ch 7:16",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-1-chronicles-7.js",
+      "blob": "e6496f6039f0fc3b61d29598d3598b77b9fc294b",
+      "form": "פֶּרֶשׁ",
+      "context": "Nome próprio do filho de Maquir e Maaca, genealogia de Manassés.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8128,
+      "occurrence": 1,
+      "ref": "Ezekiel 27:14",
+      "label": "Ez 27:14",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-ezekiel-27.js",
+      "blob": "5e8f0269d5f96a3c0525985f6e390c8ec9fa2c43",
+      "form": "וּפָרָשִׁים",
+      "context": "Plural; lista de animais de Togarma; proposta de vocalização de Kö não aplicada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8128,
+      "occurrence": 2,
+      "ref": "Isaiah 28:28",
+      "label": "Is 28:28",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-isaiah-28.js",
+      "blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+      "form": "וּפָרָשָׁיו",
+      "context": "Sufixo 3ms; contexto de debulha.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8128,
+      "occurrence": 3,
+      "ref": "I Samuel 8:11",
+      "label": "1 S 8:11",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-1-samuel-8.js",
+      "blob": "95ec71b276ccd7d6ba97e01b7db55adeb905d4a4",
+      "form": "וּבְפָרָשָׁיו",
+      "context": "Sufixo 3ms; carros e cavalaria do rei; acepção incerta preservada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8128,
+      "occurrence": 4,
+      "ref": "Ezekiel 27:14",
+      "label": "Ez 27:14",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-ezekiel-27.js",
+      "blob": "5e8f0269d5f96a3c0525985f6e390c8ec9fa2c43",
+      "form": "וּפָרָשִׁים",
+      "context": "Corcéis na lista de bens provenientes de Togarma.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8128,
+      "occurrence": 5,
+      "ref": "Joel 2:4",
+      "label": "Jo 2:4",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-joel-2.js",
+      "blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+      "form": "וּכְפָרָשִׁים",
+      "context": "Comparação de rapidez; paralelismo com cavalos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8128,
+      "occurrence": 6,
+      "ref": "Isaiah 28:28",
+      "label": "Is 28:28",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-isaiah-28.js",
+      "blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+      "form": "וּפָרָשָׁיו",
+      "context": "Debulha; acepção provável segundo BDB.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8128,
+      "occurrence": 7,
+      "ref": "Jeremiah 46:4",
+      "label": "Je 46:4",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-jeremiah-46.js",
+      "blob": "cb1af84a2e65a71c09049f653c2fce8fcea89d43",
+      "form": "הַפָּרָשִׁים",
+      "context": "Ordem de montar; paralelismo com cavalos, acepção provável no BDB.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8128,
+      "occurrence": 8,
+      "ref": "I Samuel 8:11",
+      "label": "1 S 8:11",
+      "kind": "UXLC",
+      "path": "scriptures/texts/uxlc-1-samuel-8.js",
+      "blob": "95ec71b276ccd7d6ba97e01b7db55adeb905d4a4",
+      "form": "וּבְפָרָשָׁיו",
+      "context": "Recrutamento pelo rei; acepção apenas possível no BDB.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "textual_compatible": 24,
+  "lexical_compatible": 1,
+  "divergent": 0,
+  "structural": [
+    {
+      "ordinal": 8121,
+      "tags": 67,
+      "anchors": 6,
+      "parity": true
+    },
+    {
+      "ordinal": 8122,
+      "tags": 14,
+      "anchors": 2,
+      "parity": true
+    },
+    {
+      "ordinal": 8123,
+      "tags": 35,
+      "anchors": 1,
+      "parity": true
+    },
+    {
+      "ordinal": 8124,
+      "tags": 38,
+      "anchors": 0,
+      "parity": true
+    },
+    {
+      "ordinal": 8125,
+      "tags": 32,
+      "anchors": 7,
+      "parity": true
+    },
+    {
+      "ordinal": 8126,
+      "tags": 8,
+      "anchors": 1,
+      "parity": true
+    },
+    {
+      "ordinal": 8127,
+      "tags": 22,
+      "anchors": 0,
+      "parity": true
+    },
+    {
+      "ordinal": 8128,
+      "tags": 60,
+      "anchors": 8,
+      "parity": true
+    }
+  ],
+  "overlay": "5fa750c66e278a2b57a704876bff8c5abc92e2e8",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 22,
+    "newChanged": [
+      8121,
+      8122,
+      8123,
+      8124,
+      8125,
+      8126,
+      8127,
+      8128
+    ],
+    "rowChanged": [
+      8121,
+      8122,
+      8123,
+      8124,
+      8125,
+      8126,
+      8127,
+      8128
+    ],
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "pairIds": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limitations": "DOM, fac-símile, reinvestigações históricas, integração, deployment e auditoria atômica pendentes; formas sem cantilação. 8124 e 8127 sem âncoras na fonte. 8121 remete ao artigo inglês 8118, tradução retida."
+}

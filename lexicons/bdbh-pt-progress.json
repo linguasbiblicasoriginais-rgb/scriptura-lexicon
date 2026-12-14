@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 385,
-  "fully_collated": 7521,
+  "fully_collated": 7529,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7521 traduções editoriais; 7507 integradas e confirmadas em produção no último checkpoint. Módulo 082 parcial.",
+  "publication_note": "7529 traduções editoriais; 7507 integradas e confirmadas em produção no último checkpoint. Módulo 082 parcial.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_082_SUBLOTE_01_CONCLUIDO_COM_RETENCOES",
-  "registered_translation_records": 7521,
-  "editorially_collated": 7521,
-  "validated_statically": 7521,
+  "last_round_status": "MODULO_082_SUBLOTE_02_PARCIAL",
+  "registered_translation_records": 7529,
+  "editorially_collated": 7529,
+  "validated_statically": 7529,
   "last_round_source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
-  "last_round_parent_head": "bde74a759dd6ba28814da21bae7e0c3e19cc53e8",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-082-08118-08120-admissao-sublote-01.json",
-  "last_completed_ordinal": 8120,
-  "last_completed_ref": "BDB, פַּרְשֵׂז",
-  "last_round_translated_count": 2,
-  "last_round_verified_scope": "8118–8120: colação contextual, duas admissões, uma retenção; regressão JS real de 100 pares; DOM, fac-símile, reinvestigações, integração e auditoria atômica pendentes.",
+  "last_round_parent_head": "7615e8ccc98073f58137625181ef1709ccd6986d",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-082-08121-08128-admissao-parcial.json",
+  "last_completed_ordinal": 8128,
+  "last_completed_ref": "BDB, פָּרָשׁ",
+  "last_round_translated_count": 8,
+  "last_round_verified_scope": "8121–8128: oito admissões, 24 referências textuais e uma lexical compatíveis; regressão JS real de 100 pares; DOM, fac-símile, integração e auditoria atômica pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8121,
+  "next_actionable_ordinal": 8129,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4828,7 +4828,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7507
   },
-  "next_actionable_ref": "BDB, פָּרַשׁ",
+  "next_actionable_ref": "BDB, פָּרָשׁ²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -19374,28 +19374,28 @@
     ],
     "source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
     "parent_head": "39f88f408cdfd9b305ea67ec76b174ab7ee0e812",
-    "status": "MODULO_082_SUBLOTE_01_CONCLUIDO_COM_RETENCOES",
+    "status": "MODULO_082_SUBLOTE_02_PARCIAL",
     "identified": 100,
-    "admitted": 14,
+    "admitted": 22,
     "held": 6,
-    "pending_decisions": 80,
-    "next_actionable_ordinal": 8121,
+    "pending_decisions": 72,
+    "next_actionable_ordinal": 8129,
     "inventory": "relatorios/bdbh-pt-2026-12-14-082-inventario.json",
     "inventory_blob": "1cba146607dffdc224fd57bd67c6473bea513d9e",
     "biblical": {
       "total": 1307,
       "UXLC": 1306,
       "extracanonical": 1,
-      "recovered": 374,
-      "compatible": 368,
+      "recovered": 398,
+      "compatible": 392,
       "divergent": 6,
-      "awaiting_collation": 933
+      "awaiting_collation": 909
     },
     "lexical": {
       "total": 30,
-      "compatible": 4,
+      "compatible": 5,
       "divergent": 3,
-      "pending": 23
+      "pending": 22
     },
     "first_sublot": {
       "range": [
@@ -19811,7 +19811,7 @@
         }
       }
     },
-    "limits": "8101–8120: 14 admissões, seis retenções, 80 decisões pendentes. 374 referências textuais colacionadas, 368 compatíveis e seis divergentes; sete lexicais, quatro compatíveis e três divergentes. DOM, fac-símile, reinvestigações e integração pendentes.",
+    "limits": "8101–8128: 22 admissões, seis retenções, 72 decisões pendentes. 398 referências textuais colacionadas, 392 compatíveis e seis divergentes; oito lexicais, cinco compatíveis e três divergentes. DOM, fac-símile, reinvestigações e integração pendentes.",
     "admitted_ordinals": [
       8101,
       8102,
@@ -19826,7 +19826,15 @@
       8114,
       8117,
       8119,
-      8120
+      8120,
+      8121,
+      8122,
+      8123,
+      8124,
+      8125,
+      8126,
+      8127,
+      8128
     ],
     "held_ordinals": [
       8103,
@@ -19836,6 +19844,88 @@
       8116,
       8118
     ],
-    "last_processed_ordinal": 8120
+    "last_processed_ordinal": 8128,
+    "second_sublot": {
+      "range": [
+        8121,
+        8140
+      ],
+      "status": "EM_EXECUCAO",
+      "admitted_ordinals": [
+        8121,
+        8122,
+        8123,
+        8124,
+        8125,
+        8126,
+        8127,
+        8128
+      ],
+      "held": [],
+      "pending_ordinals": [
+        8129,
+        8130,
+        8131,
+        8132,
+        8133,
+        8134,
+        8135,
+        8136,
+        8137,
+        8138,
+        8139,
+        8140
+      ],
+      "group_8121_8128": {
+        "range": [
+          8121,
+          8128
+        ],
+        "admitted_ordinals": [
+          8121,
+          8122,
+          8123,
+          8124,
+          8125,
+          8126,
+          8127,
+          8128
+        ],
+        "held": [],
+        "report": "relatorios/bdbh-pt-2026-12-14-082-08121-08128-admissao-parcial.json",
+        "report_blob": "c2770c35bf844399759ccec9f0f08cfb9739eaf9",
+        "overlay_blob": "5fa750c66e278a2b57a704876bff8c5abc92e2e8",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 22,
+          "newChanged": [
+            8121,
+            8122,
+            8123,
+            8124,
+            8125,
+            8126,
+            8127,
+            8128
+          ],
+          "rowChanged": [
+            8121,
+            8122,
+            8123,
+            8124,
+            8125,
+            8126,
+            8127,
+            8128
+          ],
+          "relativeLinks": 0,
+          "englishDuplications": 0,
+          "pairIds": true,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    }
   }
 }
