@@ -588,6 +588,36 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08045-08048-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8050,
+      "headword": "פִּרְדָּה",
+      "ref": "BDB, פִּרְדָּה",
+      "html": "† <big><span dir=\"rtl\">פִּרְדָּה</span></big>  <strong>n.f. mula</strong>;—<span dir=\"rtl\">פ׳</span> montada pelo rei <a data-ref=\"I Kings 1:33\" href=\"/I_Kings.1.33\">1 K 1:33</a>, cstr. <span dir=\"rtl\">פִּרְדַּת הַמֶּלֶךְ</span> v <a data-ref=\"I Kings 1:38\" href=\"/I_Kings.1.38\">38</a>, <a data-ref=\"I Kings 1:44\" href=\"/I_Kings.1.44\">44</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פִּרְדָּה n.f. mula ;— פ׳ montada pelo rei 1 K 1:33 , cstr. פִּרְדַּת הַמֶּלֶךְ v 38 , 44 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08049-08051-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8051,
+      "headword": "פַּרְדֵּס",
+      "ref": "BDB, פַּרְדֵּס",
+      "html": "† <big><span dir=\"rtl\">פַּרְדֵּס</span></big>  <strong>n.</strong>[<strong>m.</strong>] <strong>reserva, parque (</strong>empréstimo do zende <em>pairi-daêza</em>, <em>recinto cercado</em>, Spieg Haug in Ew<sup>Jarhb. v. 162f.</sup>, cf. Spieg<sup>Avesta i, 293</sup>; persa <span dir=\"rtl\">پاليز</span>, <em>pâlêz</em> Lag<sup>Ges. Abh. 75, 211</sup>, curdo <em>parês</em> Nö<sup>ZMG xxxvi (1882), 182</sup>; daí o armênio <em>paṛtêz</em> Lag<sup>Arm. Stud. § 1878</sup>, assírio tardio <em>pardîsu</em> Meissn<sup>ZA vi. 290</sup>, árabe <span dir=\"rtl\">فِرْدَوْسٌ</span>; gr. παράδεισος; cf. também Dl<sup>Pa 95 ff.</sup> Di <a data-ref=\"Genesis 2:8\" href=\"/Genesis.2.8\">Gn 2:8</a><strong>)</strong>;—<span dir=\"rtl\">הַפּ׳</span> <a data-ref=\"Nehemiah 2:8\" href=\"/Nehemiah.2.8\">Ne 2:8</a> (contendo árvores); cstr. <span dir=\"rtl\">פַּרְדֵּס רִמּוֹנִים</span> <a data-ref=\"Song of Songs 4:13\" href=\"/Song_of_Songs.4.13\">Ct 4:13</a> (árvores frutíferas e plantas preciosas); pl. <span dir=\"rtl\">פַּרְדֵּסִים</span> <a data-ref=\"Ecclesiastes 2:5\" href=\"/Ecclesiastes.2.5\">Ec 2:5</a> (+ <span dir=\"rtl\">גַּנּוֹת</span>).",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פַּרְדֵּס n. [ m. ] reserva, parque ( empréstimo do zende pairi-daêza , recinto cercado , Spieg Haug in Ew Jarhb. v. 162f. , cf. Spieg Avesta i, 293 ; persa پاليز , pâlêz Lag Ges. Abh. 75, 211 , curdo parês Nö ZMG xxxvi (1882), 182 ; daí o armênio paṛtêz Lag Arm. Stud. § 1878 , assírio tardio pardîsu Meissn ZA vi. 290 , árabe فِرْدَوْسٌ ; gr. παράδεισος; cf. também Dl Pa 95 ff. Di Gn 2:8 ) ;— הַפּ׳ Ne 2:8 (contendo árvores); cstr. פַּרְדֵּס רִמּוֹנִים Ct 4:13 (árvores frutíferas e plantas preciosas); pl. פַּרְדֵּסִים Ec 2:5 (+ גַּנּוֹת ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08049-08051-admissao-parcial.json"
     }
   ]
 };
