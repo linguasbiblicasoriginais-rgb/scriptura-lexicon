@@ -1,0 +1,77 @@
+{
+  "module": "081",
+  "range": [
+    8090,
+    8095
+  ],
+  "editorial_base": "92229da9e9ec8f3ceab90871cbdfd0039163fedf",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "group": {
+    "range": [
+      8090,
+      8095
+    ],
+    "admitted_ordinals": [
+      8090,
+      8091,
+      8092,
+      8093,
+      8094,
+      8095
+    ],
+    "held": [],
+    "censuses": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08090-08095-censo.json",
+        "blob": "b56e69241255346ab3fba037a79230dace7a4162"
+      }
+    ],
+    "draft_path": "relatorios/bdbh-pt-2026-12-14-08090-08095-rascunhos.json",
+    "draft_blob": "a343ae0050402a264c36859bb3c8cd35425617d4",
+    "report": "relatorios/bdbh-pt-2026-12-14-08090-08095-admissao-parcial.json",
+    "overlay_blob": "7235aef7861fb151e143778e2d9551ccbaa47500",
+    "regression": {
+      "method": "Execução JavaScript real em três janelas isoladas",
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "uniqueTargets": 100,
+      "matchedTargets": true,
+      "sourceRecordsIdentical": true,
+      "prior_records_preserved": true,
+      "portugueseSections": 71,
+      "englishDuplications": 0,
+      "relativeLinks": 0,
+      "newChanged": [
+        8090,
+        8091,
+        8092,
+        8093,
+        8094,
+        8095
+      ],
+      "rowNew": [
+        8090,
+        8091,
+        8092,
+        8093,
+        8094,
+        8095
+      ],
+      "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+    }
+  },
+  "admitted": [
+    8090,
+    8091,
+    8092,
+    8093,
+    8094,
+    8095
+  ],
+  "held": [],
+  "new_biblical_compatible": 13,
+  "new_biblical_divergent": 0,
+  "new_lexical_compatible": 1,
+  "limits": "Hipóteses e atribuições de versões antigas preservadas; sem inspeção independente de manuscritos, DOM, auditoria atômica ou integração."
+}
