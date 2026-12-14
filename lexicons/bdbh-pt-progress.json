@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 385,
+  "registered_translation_drafts": 386,
   "fully_collated": 7529,
   "validated": 0,
   "validated_published": 0,
@@ -44,12 +44,12 @@
   "editorially_collated": 7529,
   "validated_statically": 7529,
   "last_round_source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
-  "last_round_parent_head": "7615e8ccc98073f58137625181ef1709ccd6986d",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-082-08121-08128-admissao-parcial.json",
-  "last_completed_ordinal": 8128,
-  "last_completed_ref": "BDB, פָּרָשׁ",
-  "last_round_translated_count": 8,
-  "last_round_verified_scope": "8121–8128: oito admissões, 24 referências textuais e uma lexical compatíveis; regressão JS real de 100 pares; DOM, fac-símile, integração e auditoria atômica pendentes.",
+  "last_round_parent_head": "4078bc0e813b292c12ef8b243145f76c77a63e76",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-082-08129-censo.json",
+  "last_completed_ordinal": 8129,
+  "last_completed_ref": "BDB, פָּרָשׁ²",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8129: 56 referências textuais colacionadas, 55 compatíveis e uma divergente; rascunho integral retido; overlay intacto.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8129,
+  "next_actionable_ordinal": 8130,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4818,6 +4818,14 @@
       "reason": "Remissão lexical de Mi 3.3 e Lm 4.4 a BDB, פָּרַס aponta para Pérsia (8084), não para o verbo פָּרַס² (8086), que contém ambas as citações. Ez 17.21: forma digital יִכָרְ֑שׂזּ diverge de יִפָּרֵשׂוּ no UXLC. Não alterar data-ref, fonte ou tabela protegida.",
       "evidence": "relatorios/bdbh-pt-2026-12-14-082-08118-08120-censo-final.json",
       "draft": "relatorios/bdbh-pt-2026-12-14-08118-rascunho.json"
+    },
+    {
+      "ordinal": 8129,
+      "ref": "BDB, פָּרָשׁ²",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "2Rs 18.34 sem lema; 18.24 contém וּלְפָרָשִׁים, paralelo de Is 36.9; emenda não autorizada",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-082-08129-censo.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08129-rascunho.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4828,7 +4836,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7507
   },
-  "next_actionable_ref": "BDB, פָּרָשׁ²",
+  "next_actionable_ref": "BDB, פַּרְשֶׁ֫גֶן",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -19377,19 +19385,19 @@
     "status": "MODULO_082_SUBLOTE_02_PARCIAL",
     "identified": 100,
     "admitted": 22,
-    "held": 6,
-    "pending_decisions": 72,
-    "next_actionable_ordinal": 8129,
+    "held": 7,
+    "pending_decisions": 71,
+    "next_actionable_ordinal": 8130,
     "inventory": "relatorios/bdbh-pt-2026-12-14-082-inventario.json",
     "inventory_blob": "1cba146607dffdc224fd57bd67c6473bea513d9e",
     "biblical": {
       "total": 1307,
       "UXLC": 1306,
       "extracanonical": 1,
-      "recovered": 398,
-      "compatible": 392,
-      "divergent": 6,
-      "awaiting_collation": 909
+      "recovered": 454,
+      "compatible": 447,
+      "divergent": 7,
+      "awaiting_collation": 853
     },
     "lexical": {
       "total": 30,
@@ -19811,7 +19819,7 @@
         }
       }
     },
-    "limits": "8101–8128: 22 admissões, seis retenções, 72 decisões pendentes. 398 referências textuais colacionadas, 392 compatíveis e seis divergentes; oito lexicais, cinco compatíveis e três divergentes. DOM, fac-símile, reinvestigações e integração pendentes.",
+    "limits": "8101–8129: 22 admissões, sete retenções, 71 decisões pendentes. 454 referências textuais colacionadas, 447 compatíveis e sete divergentes; oito lexicais, cinco compatíveis e três divergentes. DOM, fac-símile, reinvestigações e integração pendentes.",
     "admitted_ordinals": [
       8101,
       8102,
@@ -19842,9 +19850,10 @@
       8112,
       8115,
       8116,
-      8118
+      8118,
+      8129
     ],
-    "last_processed_ordinal": 8128,
+    "last_processed_ordinal": 8129,
     "second_sublot": {
       "range": [
         8121,
@@ -19861,9 +19870,10 @@
         8127,
         8128
       ],
-      "held": [],
+      "held": [
+        8129
+      ],
       "pending_ordinals": [
-        8129,
         8130,
         8131,
         8132,
@@ -19925,6 +19935,20 @@
           "pairIds": true,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
+      },
+      "group_8129": {
+        "range": [
+          8129,
+          8129
+        ],
+        "admitted_ordinals": [],
+        "held": [
+          8129
+        ],
+        "report": "relatorios/bdbh-pt-2026-12-14-082-08129-censo.json",
+        "report_blob": "72cd9b28ce199b7a366ca4b825897afc4c75adcf",
+        "draft_path": "relatorios/bdbh-pt-2026-12-14-08129-rascunho.json",
+        "draft_blob": "d3e1c213b7d43a63018ed51643a2a19b659c79e0"
       }
     }
   }
