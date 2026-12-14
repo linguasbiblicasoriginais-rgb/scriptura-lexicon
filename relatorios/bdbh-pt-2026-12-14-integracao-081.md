@@ -1,0 +1,12 @@
+# Integração seletiva — BDB-H/PT 081
+
+- 2026-12-14. Módulo 081, ordinais 8001–8100: 73 admissões, 27 retenções, zero decisões pendentes. Nesta retomada 8068–8100: 23 admissões e 10 retenções.
+- Censo: 957 referências textuais, 952 colacionadas, 922 compatíveis, 30 divergentes, 5 pendentes; 32 lexicais, 25 compatíveis, 6 divergentes, 1 pendente. Pendências documentais permanecem em artigos retidos. Contextos hebraicos recuperados para 8088 não certificam testemunhos aramaicos.
+- Regressão JS real: 100 pares linha/cartão, 100 IDs e destinos únicos correspondentes, 73 seções portuguesas, 27 pares preservados, zero duplicações inglesas e href relativos ativos nas traduções; sourceRecords preservados.
+- Origem editorial 484163602f1486a80ae7e0779468040522265c28, árvore b3a1771ce66e7ca98fe7c6d4a694718f2b3dd429, 11602 objetos, overlay 525d6bffe9bf059ee70d535a5f2cf80712ad9b7e, progresso 2c700b930ff7fe83cb96bb76fa117a4038b3ca47. Nesta retomada: 11544 blobs anteriores preservados, 2 modificados, 20 acrescentados, zero excluídos.
+- PR 649: conflito resolvido mediante árvore seletiva sobre 6e3070fa3fb22ac827a29be7f82573214d766d84; 125 arquivos selecionados (122 relatórios novos, overlay, progresso e manifesto), 11582 blobs anteriores preservados, zero removidos e zero mudanças alheias.
+- Manifesto integrado ba064abe4d0c38c38f3f1203b480090cc88f3214, 2410 referências; preservadas as 2409 anteriores e inserido overlay 081 imediatamente após a fonte 081.
+- HEAD integrado a50eaf73046857959dbeeedc95fa6f2821f1d7ba, árvore 74c1254442f640d6428e361bc1b8702d57e4465c, 11743 objetos sem truncamento, pais 6e3070fa3fb22ac827a29be7f82573214d766d84 e 484163602f1486a80ae7e0779468040522265c28. expected_sha, force=false; PR closed, merged=true e HEAD confirmados por REST.
+- Deployment solicitado: dpl_DYjGzFioHT8tW6ui7mfuoqi4kDq4, target production, SHA integrado exato. Certificação READY e alias em registro separado.
+- Global editorial 7507/11015, 593 impedimentos, 381 rascunhos históricos, 12 regularizações, zero auditorias atômicas. Fonte 80ddfea5be56d143eda0849287cd5159abc408ae; formatador db77a69e071ac47e7703f5589b362827690589fb; UXLC 45b77de5da1f46879a0e0d487c504d6ed8e3ff81; main 4c8102f8dea4e47f84fde003d14e004869ee70c1.
+- Sem nova certificação DOM/navegador, fac-símile ou auditoria atômica; reinvestigações anteriores preservadas. Próximo ordinal 8101, פָּרַץ, fonte 082 14acfecb9294da15f123fc3b09657e4c291b4749.
