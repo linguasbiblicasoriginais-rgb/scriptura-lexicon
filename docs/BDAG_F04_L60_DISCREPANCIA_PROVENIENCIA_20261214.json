@@ -1,0 +1,228 @@
+{
+  "schema": "BDAG_F04_L60_PROVENANCE_DISCREPANCY_v1",
+  "cycle": "F04-L60",
+  "status": "HISTORICAL_BLOB_REFERENCE_DISCREPANCY_OPEN",
+  "path": "lexicons/bdag-part-0273.js",
+  "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+  "reportedBlobAccess": "HTTP 404 NOT_FOUND reproduzido em L60",
+  "verifiedHistoricalTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+  "verifiedCurrentTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+  "historicalBaseHead": "77ad18467eb7a22dbeefdb402fbf490779bf7c4c",
+  "historicalBaseTree": "ed1e2864e1bf1bbd3d09c2e376ef8798c8d723e0",
+  "currentBaseHead": "dde04567286d98fed8fbc75ffb64503bed21f3ce",
+  "currentBaseTree": "72054fb83abc42027c8a99df422bcc5340024d4a",
+  "reportedReferencesInL29C": 20,
+  "historicalAndCurrentPathContentIdentical": true,
+  "scope": "20/20 registros recotejados individualmente; 19 inéditos, um reiterado; referência original intocada; sem inferir causa nem resolução automática.",
+  "originalEvidence": "743032cfd184dceeb84dd39603805ee53aeecea7",
+  "inventory023": "4983b2f8546574adf0962ec6e912052cf817ec32",
+  "positionsRechecked": 20,
+  "positionsPreviouslyUnreviewed": 19,
+  "cause": null,
+  "closure": false,
+  "deltaByUnit": {
+    "positionsRechecked": 20,
+    "previouslyUnreviewedPositions": 19,
+    "repeatedPositions": 1,
+    "sourceMatches": 20,
+    "rowCardMatches": 20,
+    "inventoryMatches": 20,
+    "uniqueIdsWithinModule": 20,
+    "c72Checks": 87,
+    "c72Literal": 86,
+    "c72Nfc": 0,
+    "c72NotLocated": 1,
+    "remissionRecords": 4,
+    "remissionTargetsLiteral": 4,
+    "exceptionsCleared": 0,
+    "newHistoricalPositions": 0,
+    "newDocumentaryPositions": 0,
+    "newCompleteModules": 0,
+    "articlesAdded": 0,
+    "atomicAuditsCompleted": 0
+  },
+  "sourceFnv": "1ce86945",
+  "recordReferences": [
+    {
+      "ordinal": 5666,
+      "line": 58792,
+      "id": "entry-bdag-0273-01",
+      "sourceFnv": "568c86ee",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5667,
+      "line": 58796,
+      "id": "entry-bdag-0273-02",
+      "sourceFnv": "8bc694eb",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5668,
+      "line": 58800,
+      "id": "entry-bdag-0273-03",
+      "sourceFnv": "ffca5bb2",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5669,
+      "line": 58804,
+      "id": "entry-bdag-0273-04",
+      "sourceFnv": "63d33b9a",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5670,
+      "line": 58808,
+      "id": "entry-bdag-0273-05",
+      "sourceFnv": "20795033",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5671,
+      "line": 58812,
+      "id": "entry-bdag-0273-06",
+      "sourceFnv": "611fa89d",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5672,
+      "line": 58816,
+      "id": "entry-bdag-0273-07",
+      "sourceFnv": "cd315997",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5673,
+      "line": 58820,
+      "id": "entry-bdag-0273-08",
+      "sourceFnv": "8a426ef7",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5674,
+      "line": 58824,
+      "id": "entry-bdag-0273-09",
+      "sourceFnv": "0839a6d1",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5675,
+      "line": 58828,
+      "id": "entry-bdag-0273-10",
+      "sourceFnv": "24a100b4",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5676,
+      "line": 58832,
+      "id": "entry-bdag-0273-11",
+      "sourceFnv": "55c5bb84",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5677,
+      "line": 58836,
+      "id": "entry-bdag-0273-12",
+      "sourceFnv": "9347c4e4",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5678,
+      "line": 58840,
+      "id": "entry-bdag-0273-13",
+      "sourceFnv": "aef678da",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5679,
+      "line": 58845,
+      "id": "entry-bdag-0273-14",
+      "sourceFnv": "7267c2fd",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5680,
+      "line": 58862,
+      "id": "entry-bdag-0273-15",
+      "sourceFnv": "1e6f511c",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5681,
+      "line": 58866,
+      "id": "entry-bdag-0273-16",
+      "sourceFnv": "aec84a66",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5682,
+      "line": 58870,
+      "id": "entry-bdag-0273-17",
+      "sourceFnv": "2fffb0a5",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5683,
+      "line": 58874,
+      "id": "entry-bdag-0273-18",
+      "sourceFnv": "59ec40ce",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5684,
+      "line": 58878,
+      "id": "entry-bdag-0273-19",
+      "sourceFnv": "2e5b13d2",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    },
+    {
+      "ordinal": 5685,
+      "line": 58882,
+      "id": "entry-bdag-0273-20",
+      "sourceFnv": "66e73108",
+      "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331"
+    }
+  ],
+  "originalEvidencePreserved": true
+}

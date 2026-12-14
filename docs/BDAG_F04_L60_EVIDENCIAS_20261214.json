@@ -1,0 +1,1411 @@
+{
+  "schema": "BDAG_F04_L60_ACCEPTANCE_EVIDENCE_v1",
+  "cycle": "F04-L60",
+  "status": "CONCLUIDA_COM_PENDENCIAS",
+  "baseHead": "dde04567286d98fed8fbc75ffb64503bed21f3ce",
+  "baseTree": "72054fb83abc42027c8a99df422bcc5340024d4a",
+  "sourceIdentity": {
+    "witness": "F01-C012",
+    "driveFileId": "18hEAMjRPJrXKVp9YFb7QpI2xjDfERF9n",
+    "retrievalId": "file_00000000d3e4820e973af5c3be672922",
+    "method": "Caminho C, raw; Python hashlib e Node.js crypto independentes",
+    "sha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+    "bytes": 30790409,
+    "lf": 78663,
+    "crlf": 0,
+    "bom": false,
+    "utf8Strict": true,
+    "replacement": 0,
+    "markers": {
+      "c71": 8287,
+      "c72": 33661,
+      "c69": 25,
+      "c10": 51,
+      "c22": 8124,
+      "c25": 10026
+    },
+    "distinctC71Lines": 8110,
+    "historicalPrefix": {
+      "ordinal": 7330,
+      "line": 72353,
+      "c71": 7500
+    },
+    "historicalBytesAuthenticated": false,
+    "redistributed": false
+  },
+  "priorManifest": "0c95655b3e6544155856151917c46f4965755ff8",
+  "priorCheckpoint": "9088fe9176a67de714371fb4ea4363bfcab7ede5",
+  "priorL59Evidence": "37173c12dbbb525d8551eb08ae72b9748d817afc",
+  "priorL59Signatures": {
+    "signature": "e2ac1fdb",
+    "sourceIndexSignature": "259bc37d",
+    "reproduced": true
+  },
+  "originalL29C": "743032cfd184dceeb84dd39603805ee53aeecea7",
+  "historicalInventory023": "4983b2f8546574adf0962ec6e912052cf817ec32",
+  "method": "Python BS4 por intervalo de linhas c71; FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10] por registro e módulo; confronto JavaScript com L29-C, inventário 023 e módulo, linha/cartão/ID/metadados e presença literal/NFC. FNV não criptográfico.",
+  "sourceFnv": "1ce86945",
+  "records": [
+    {
+      "ordinal": 5666,
+      "line": 58792,
+      "position": 1,
+      "id": "entry-bdag-0273-01",
+      "rowId": "entry-bdag-0273-01",
+      "sourceHeader": "παραχαράσσω",
+      "rowLemma": "παραχαράσσω",
+      "cardLemma": "παραχαράσσω",
+      "rowMeta": "verbo",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "568c86ee",
+      "pythonSourceFnv": "568c86ee",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 3,
+      "c72Exact": 3,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5667,
+      "line": 58796,
+      "position": 2,
+      "id": "entry-bdag-0273-02",
+      "rowId": "entry-bdag-0273-02",
+      "sourceHeader": "παραχειμάζω",
+      "rowLemma": "παραχειμάζω",
+      "cardLemma": "παραχειμάζω",
+      "rowMeta": "verbo",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "8bc694eb",
+      "pythonSourceFnv": "8bc694eb",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 7,
+      "c72Exact": 7,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5668,
+      "line": 58800,
+      "position": 3,
+      "id": "entry-bdag-0273-03",
+      "rowId": "entry-bdag-0273-03",
+      "sourceHeader": "παραχειμασία, ας, ἡ",
+      "rowLemma": "παραχειμασία, ας, ἡ",
+      "cardLemma": "παραχειμασία, ας, ἡ",
+      "rowMeta": "substantivo feminino",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceFnv": "ffca5bb2",
+      "pythonSourceFnv": "ffca5bb2",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 3,
+      "c72Exact": 3,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5669,
+      "line": 58804,
+      "position": 4,
+      "id": "entry-bdag-0273-04",
+      "rowId": "entry-bdag-0273-04",
+      "sourceHeader": "παραχέω",
+      "rowLemma": "παραχέω",
+      "cardLemma": "παραχέω",
+      "rowMeta": "verbo",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "63d33b9a",
+      "pythonSourceFnv": "63d33b9a",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 3,
+      "c72Exact": 3,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5670,
+      "line": 58808,
+      "position": 5,
+      "id": "entry-bdag-0273-05",
+      "rowId": "entry-bdag-0273-05",
+      "sourceHeader": "παραχράομαι",
+      "rowLemma": "παραχράομαι",
+      "cardLemma": "παραχράομαι",
+      "rowMeta": "verbo médio depoente",
+      "cardMeta": "verbo médio depoente",
+      "sourceTag": "BDAG",
+      "sourceFnv": "20795033",
+      "pythonSourceFnv": "20795033",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 6,
+      "c72Exact": 6,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5671,
+      "line": 58812,
+      "position": 6,
+      "id": "entry-bdag-0273-06",
+      "rowId": "entry-bdag-0273-06",
+      "sourceHeader": "παραχρῆμα",
+      "rowLemma": "παραχρῆμα",
+      "cardLemma": "παραχρῆμα",
+      "rowMeta": "advérbio",
+      "cardMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "sourceFnv": "611fa89d",
+      "pythonSourceFnv": "611fa89d",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 4,
+      "c72Exact": 4,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5672,
+      "line": 58816,
+      "position": 7,
+      "id": "entry-bdag-0273-07",
+      "rowId": "entry-bdag-0273-07",
+      "sourceHeader": "πάρδαλις, εως, ἡ",
+      "rowLemma": "πάρδαλις, εως, ἡ",
+      "cardLemma": "πάρδαλις, εως, ἡ",
+      "rowMeta": "substantivo feminino",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceFnv": "cd315997",
+      "pythonSourceFnv": "cd315997",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 1,
+      "c72Exact": 0,
+      "c72Nfc": 0,
+      "c72Miss": 1,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "NOT_LOCATED_LITERAL",
+          "currentStatus": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [
+        {
+          "index": 1,
+          "form": "θηρίον ὅμοιον παρδάλει",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "closure": false
+    },
+    {
+      "ordinal": 5673,
+      "line": 58820,
+      "position": 8,
+      "id": "entry-bdag-0273-08",
+      "rowId": "entry-bdag-0273-08",
+      "sourceHeader": "παρέβην",
+      "rowLemma": "παρέβην",
+      "cardLemma": "παρέβην",
+      "rowMeta": "remissão verbal",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "sourceFnv": "8a426ef7",
+      "pythonSourceFnv": "8a426ef7",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 1,
+      "c72Exact": 1,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [
+        {
+          "target": "παραβαίνω",
+          "cardLiteral": true,
+          "functionalTest": false
+        }
+      ],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5674,
+      "line": 58824,
+      "position": 9,
+      "id": "entry-bdag-0273-09",
+      "rowId": "entry-bdag-0273-09",
+      "sourceHeader": "παρεγγυάω",
+      "rowLemma": "παρεγγυάω",
+      "cardLemma": "παρεγγυάω",
+      "rowMeta": "verbo",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "0839a6d1",
+      "pythonSourceFnv": "0839a6d1",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 4,
+      "c72Exact": 4,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5675,
+      "line": 58828,
+      "position": 10,
+      "id": "entry-bdag-0273-10",
+      "rowId": "entry-bdag-0273-10",
+      "sourceHeader": "παρεδρεύω",
+      "rowLemma": "παρεδρεύω",
+      "cardLemma": "παρεδρεύω",
+      "rowMeta": "verbo",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "24a100b4",
+      "pythonSourceFnv": "24a100b4",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 12,
+      "c72Exact": 12,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5676,
+      "line": 58832,
+      "position": 11,
+      "id": "entry-bdag-0273-11",
+      "rowId": "entry-bdag-0273-11",
+      "sourceHeader": "πάρεδρος, ον",
+      "rowLemma": "πάρεδρος, ον",
+      "cardLemma": "πάρεδρος, ον",
+      "rowMeta": "adjetivo substantivado",
+      "cardMeta": "adjetivo substantivado",
+      "sourceTag": "BDAG",
+      "sourceFnv": "55c5bb84",
+      "pythonSourceFnv": "55c5bb84",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 8,
+      "c72Exact": 8,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5677,
+      "line": 58836,
+      "position": 12,
+      "id": "entry-bdag-0273-12",
+      "rowId": "entry-bdag-0273-12",
+      "sourceHeader": "παρεῖδον",
+      "rowLemma": "παρεῖδον",
+      "cardLemma": "παρεῖδον",
+      "rowMeta": "remissão verbal",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "sourceFnv": "9347c4e4",
+      "pythonSourceFnv": "9347c4e4",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 1,
+      "c72Exact": 1,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [
+        {
+          "target": "παροράω",
+          "cardLiteral": true,
+          "functionalTest": false
+        }
+      ],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5678,
+      "line": 58840,
+      "position": 13,
+      "id": "entry-bdag-0273-13",
+      "rowId": "entry-bdag-0273-13",
+      "sourceHeader": "παρειμένος",
+      "rowLemma": "παρειμένος",
+      "cardLemma": "παρειμένος",
+      "rowMeta": "remissão verbal",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "sourceFnv": "aef678da",
+      "pythonSourceFnv": "aef678da",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 1,
+      "c72Exact": 1,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [
+        {
+          "target": "παρίημι",
+          "cardLiteral": true,
+          "functionalTest": false
+        }
+      ],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5679,
+      "line": 58845,
+      "position": 14,
+      "id": "entry-bdag-0273-14",
+      "rowId": "entry-bdag-0273-14",
+      "sourceHeader": "πάρειμι",
+      "rowLemma": "πάρειμι",
+      "cardLemma": "πάρειμι",
+      "rowMeta": "verbo",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "7267c2fd",
+      "pythonSourceFnv": "7267c2fd",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 5,
+      "c72Exact": 5,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5680,
+      "line": 58862,
+      "position": 15,
+      "id": "entry-bdag-0273-15",
+      "rowId": "entry-bdag-0273-15",
+      "sourceHeader": "παρεισάγω",
+      "rowLemma": "παρεισάγω",
+      "cardLemma": "παρεισάγω",
+      "rowMeta": "verbo",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "1e6f511c",
+      "pythonSourceFnv": "1e6f511c",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 5,
+      "c72Exact": 5,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5681,
+      "line": 58866,
+      "position": 16,
+      "id": "entry-bdag-0273-16",
+      "rowId": "entry-bdag-0273-16",
+      "sourceHeader": "παρείσακτος, ον",
+      "rowLemma": "παρείσακτος, ον",
+      "cardLemma": "παρείσακτος, ον",
+      "rowMeta": "adjetivo",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "aec84a66",
+      "pythonSourceFnv": "aec84a66",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 6,
+      "c72Exact": 6,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5682,
+      "line": 58870,
+      "position": 17,
+      "id": "entry-bdag-0273-17",
+      "rowId": "entry-bdag-0273-17",
+      "sourceHeader": "παρεισδύ(ν)ω",
+      "rowLemma": "παρεισδύ(ν)ω",
+      "cardLemma": "παρεισδύ(ν)ω",
+      "rowMeta": "verbo",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "sourceFnv": "2fffb0a5",
+      "pythonSourceFnv": "2fffb0a5",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 7,
+      "c72Exact": 7,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5683,
+      "line": 58874,
+      "position": 18,
+      "id": "entry-bdag-0273-18",
+      "rowId": "entry-bdag-0273-18",
+      "sourceHeader": "παρείσδυσις, εως, ἡ",
+      "rowLemma": "παρείσδυσις, εως, ἡ",
+      "cardLemma": "παρείσδυσις, εως, ἡ",
+      "rowMeta": "substantivo feminino",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "sourceFnv": "59ec40ce",
+      "pythonSourceFnv": "59ec40ce",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 7,
+      "c72Exact": 7,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5684,
+      "line": 58878,
+      "position": 19,
+      "id": "entry-bdag-0273-19",
+      "rowId": "entry-bdag-0273-19",
+      "sourceHeader": "παρεισενέγκας",
+      "rowLemma": "παρεισενέγκας",
+      "cardLemma": "παρεισενέγκας",
+      "rowMeta": "remissão verbal",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "sourceFnv": "2e5b13d2",
+      "pythonSourceFnv": "2e5b13d2",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 1,
+      "c72Exact": 1,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [
+        {
+          "target": "παρεισφέρω",
+          "cardLiteral": true,
+          "functionalTest": false
+        }
+      ],
+      "historicalException": [],
+      "closure": false
+    },
+    {
+      "ordinal": 5685,
+      "line": 58882,
+      "position": 20,
+      "id": "entry-bdag-0273-20",
+      "rowId": "entry-bdag-0273-20",
+      "sourceHeader": "παρεισέρχομαι",
+      "rowLemma": "παρεισέρχομαι",
+      "cardLemma": "παρεισέρχομαι",
+      "rowMeta": "verbo médio depoente",
+      "cardMeta": "verbo médio depoente",
+      "sourceTag": "BDAG",
+      "sourceFnv": "66e73108",
+      "pythonSourceFnv": "66e73108",
+      "sourceMatch": true,
+      "rowCardMatch": true,
+      "inventoryMatch": true,
+      "inventoryBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "historicalReportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+      "verifiedTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+      "c72Count": 2,
+      "c72Exact": 2,
+      "c72Nfc": 0,
+      "c72Miss": 0,
+      "c72StatusMatch": true,
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "remissionTargets": [],
+      "historicalException": [],
+      "closure": false
+    }
+  ],
+  "deltaByUnit": {
+    "positionsRechecked": 20,
+    "previouslyUnreviewedPositions": 19,
+    "repeatedPositions": 1,
+    "sourceMatches": 20,
+    "rowCardMatches": 20,
+    "inventoryMatches": 20,
+    "uniqueIdsWithinModule": 20,
+    "c72Checks": 87,
+    "c72Literal": 86,
+    "c72Nfc": 0,
+    "c72NotLocated": 1,
+    "remissionRecords": 4,
+    "remissionTargetsLiteral": 4,
+    "exceptionsCleared": 0,
+    "newHistoricalPositions": 0,
+    "newDocumentaryPositions": 0,
+    "newCompleteModules": 0,
+    "articlesAdded": 0,
+    "atomicAuditsCompleted": 0
+  },
+  "provenanceDiscrepancy": {
+    "status": "HISTORICAL_BLOB_REFERENCE_DISCREPANCY_OPEN",
+    "path": "lexicons/bdag-part-0273.js",
+    "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+    "reportedBlobAccess": "HTTP 404 NOT_FOUND reproduzido em L60",
+    "verifiedHistoricalTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+    "verifiedCurrentTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+    "historicalBaseHead": "77ad18467eb7a22dbeefdb402fbf490779bf7c4c",
+    "historicalBaseTree": "ed1e2864e1bf1bbd3d09c2e376ef8798c8d723e0",
+    "currentBaseHead": "dde04567286d98fed8fbc75ffb64503bed21f3ce",
+    "currentBaseTree": "72054fb83abc42027c8a99df422bcc5340024d4a",
+    "reportedReferencesInL29C": 20,
+    "historicalAndCurrentPathContentIdentical": true,
+    "scope": "20/20 registros recotejados individualmente; 19 inéditos, um reiterado; referência original intocada; sem inferir causa nem resolução automática.",
+    "originalEvidence": "743032cfd184dceeb84dd39603805ee53aeecea7",
+    "inventory023": "4983b2f8546574adf0962ec6e912052cf817ec32",
+    "positionsRechecked": 20,
+    "positionsPreviouslyUnreviewed": 19,
+    "cause": null,
+    "closure": false
+  },
+  "contextualSeriesClosure": {
+    "status": "SERIE_TRIAGEM_CONTEXTUAL_CONCLUIDA_COM_PENDENCIAS",
+    "cycles": 22,
+    "nonzeroHistoricalBatches": 22,
+    "series": [
+      {
+        "cycle": "F04-L38",
+        "batch": "F04-L05",
+        "segments": 32,
+        "records": 18,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L39",
+        "batch": "F04-L06",
+        "segments": 87,
+        "records": 35,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L40",
+        "batch": "F04-L07",
+        "segments": 23,
+        "records": 21,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L41",
+        "batch": "F04-L08",
+        "segments": 32,
+        "records": 27,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L42",
+        "batch": "F04-L09",
+        "segments": 126,
+        "records": 69,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L43",
+        "batch": "F04-L10",
+        "segments": 44,
+        "records": 20,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L44",
+        "batch": "F04-L11",
+        "segments": 104,
+        "records": 45,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L45",
+        "batch": "F04-L12",
+        "segments": 13,
+        "records": 13,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L46",
+        "batch": "F04-L13",
+        "segments": 18,
+        "records": 16,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L47",
+        "batch": "F04-L14",
+        "segments": 9,
+        "records": 9,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L48",
+        "batch": "F04-L15",
+        "segments": 12,
+        "records": 12,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L49",
+        "batch": "F04-L16",
+        "segments": 4,
+        "records": 4,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L50",
+        "batch": "F04-L17",
+        "segments": 13,
+        "records": 12,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L51",
+        "batch": "F04-L18",
+        "segments": 15,
+        "records": 11,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L52",
+        "batch": "F04-L19",
+        "segments": 6,
+        "records": 6,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L53",
+        "batch": "F04-L20",
+        "segments": 12,
+        "records": 12,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L54",
+        "batch": "F04-L21",
+        "segments": 4,
+        "records": 4,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L55",
+        "batch": "F04-L22",
+        "segments": 2,
+        "records": 2,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L56",
+        "batch": "F04-L23",
+        "segments": 2,
+        "records": 2,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L57",
+        "batch": "F04-L24",
+        "segments": 1,
+        "records": 1,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L58",
+        "batch": "F04-L29",
+        "segments": 1,
+        "records": 1,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L59",
+        "batch": "F04-L35",
+        "segments": 1,
+        "records": 1,
+        "cleared": 0
+      }
+    ],
+    "totals": {
+      "segments": 561,
+      "records": 341,
+      "cleared": 0
+    },
+    "method": "Recontagem dos deltas documentais do manifesto L38–L58 e delta L59; cada lote original com exceções corresponde a exatamente um ciclo contextual e ao respectivo total histórico. Total de registros por soma dos deltas herdados, não novo censo individual independente.",
+    "globalF04Certification": false,
+    "definitiveResolutions": 0,
+    "priorProvenanceDiscrepancyOpen": true
+  },
+  "acceptanceReview": {
+    "status": "ACCEPTANCE_REVIEW_WITH_OPEN_CONTROLS",
+    "globalF04Certification": false,
+    "planBlob": "d02478f6a0a4b9d6e194a51997e11a7d27daa2c5",
+    "criteria": [
+      {
+        "criterion": 1,
+        "status": "PARCIAL_COM_PENDENCIAS",
+        "evidence": "7330 posições históricas e 785 terminais, sobreposição cinco; 8110 posições e 395 componentes por união documental L36/L37; 0273 recotejado. Não prova bijeção.",
+        "residual": "Construir índice global por ordinal/linha/marcador→componente/posição/ID, verificar cardinalidade de cada lado, colisões e casos não bijetivos com contraprova; preservar ordinais 438–439 e as quatro colisões herdadas."
+      },
+      {
+        "criterion": 2,
+        "status": "DOCUMENTADO_NA_SERIE_TERMINAL",
+        "evidence": "L01–L04: 40 módulos 0356–0395, 785 posições, fronteira 7326–7330 e 780 novas posições. Base monolítica: 19 cartões; 354 módulos históricos numerados e 40 terminais.",
+        "residual": "Confirmar integridade global do registro, base monolítica, correspondência de componentes e fronteiras sem alterar indicadores congelados. Não inferir contagem de artigos."
+      },
+      {
+        "criterion": 3,
+        "status": "BLOQUEADO_PARA_ACEITACAO_GLOBAL",
+        "evidence": "L37: 33661 verificações individuais c72, 33097 literais, 3 NFC, 561 ausências; L38–L59: 561 segmentos e 341 registros por deltas herdados, zero resoluções. L60: 20 posições, 87 segmentos, 86 literais, um ausente, quatro remissões autônomas com alvo literal.",
+        "residual": "Provar ausência de lacunas/duplicações compensatórias por multiconjuntos e anti-junções bidirecionais, não por totais; confrontar linhas duplas e relações não bijetivas, ordem e fronteiras; revisar metadados morfológicos, homógrafos, remissões agrupadas e relativas com chave de destino; separar presença textual de validação funcional, que não foi executada; manter exceções c72 e discrepância documental abertas."
+      }
+    ],
+    "residualControls": [
+      {
+        "id": "F04-R01",
+        "control": "Mapeamento global de posições e contraprova de lacunas/duplicações compensatórias",
+        "method": "Em lotes até 240 posições, ler evidências originais, registrar chave ordinal/linha/marcador e módulo/posição/ID; anti-junções nos dois sentidos, multiplicidades e contiguidade; evidenciar exceções e cobertura global cumulativa sem censo F05."
+      },
+      {
+        "id": "F04-R02",
+        "control": "Relações não bijetivas e linhas duplas",
+        "method": "Preservar 438–439 e quatro colisões; examinar cada relação 1:n/n:1, homógrafos, subdivisões, agrupamentos e os 177 casos de linhas duplas segundo o mapa documental, não decidir denominador."
+      },
+      {
+        "id": "F04-R03",
+        "control": "Remissões",
+        "method": "Inventariar remissões a partir da fonte e evidências por heurística identificada, confrontar alvo literal e chave de destino/ID, discriminar relativas, agrupadas, não resolvidas e validação funcional não testada."
+      },
+      {
+        "id": "F04-R04",
+        "control": "Metadados, ordem e fronteiras",
+        "method": "Comparar título, classe, data-source, data-target, ID, metadados históricos e marcadores; documentar extensões, reduções, variantes, seções e diferenças sem emendar corpus."
+      },
+      {
+        "id": "F04-R05",
+        "control": "Proveniência e exceções abertas",
+        "method": "Preservar referências L29-C, documentação L58/L59 e nova evidência L60; não fechar sem decisão sustentada. 168 anotações anteriores, séries e métricas originais imutáveis."
+      }
+    ],
+    "limitations": "Não foi efetuado novo censo global independente, nem colação semântica integral, resolução de exceções, teste funcional ou auditoria A–J. Rbdag recuperada integralmente como texto; exame dirigido das disposições pertinentes, não releitura manual exaustiva de todos os apêndices históricos."
+  },
+  "dependencies": {
+    "scope": "Referências SHA por chaves blob/evidence/inventory/checkpoint/rule/audit/registry/manifest nos documentos L59 e manifesto: 286 distintas, 236 na árvore, 49 blobs destacados recuperados, 1 SHA divergente 404. Referências path+SHA 144 históricas/terminais/F03 e 51 contextuais conferidas, zero divergências; não nova releitura integral de cada evidência.",
+    "maxHistoricalReadsPerCall": 8
+  },
+  "preservation": {
+    "annotations": 168,
+    "offset7500": true,
+    "blocked025": true,
+    "definitiveDenominator": null,
+    "originalEvidenceUnmodified": true
+  }
+}

@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "Revisão de aceitação F04 proposta como F04-L60, exclusivamente após autorização expressa; começar pela proveniência L58, sem F05.",
+      "next": "F04-L61 proposto exclusivamente após autorização expressa: controle residual F04-R01; F04 global aberta, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,9 +1956,9 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L60",
+    "cycle": "F04-L61",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta: revisão documental de aceitação F04 conforme critérios do plano mestre, começando pela ressalva de proveniência L58 no módulo 0273 (20 registros, 19 ainda não recotejados individualmente), confronto entre evidência histórica, árvore e fonte C012, registro separado de discrepâncias, e delimitação dos controles residuais de lacunas/duplicações compensatórias, relações não bijetivas, remissões e metadados. Até 240 posições e oito leituras históricas por chamada; sem resolução automática, sem censo F05 ou alterações lexicais. A conclusão global F04 depende de evidência suficiente dos critérios.",
+    "scope": "Proposta exclusiva F04: iniciar controle residual F04-R01, índice de correspondência e contraprova de lacunas/duplicações compensatórias por posições 1–240, até oito leituras históricas por chamada; preservar relações não bijetivas, colisões, 438–439, proveniência 0273, 168 anotações, séries e denominador indeterminado. Não iniciar F05, não alterar corpus, não resolver automaticamente.",
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2178,7 +2178,10 @@
       "docs/BDAG_F04_L58_EVIDENCIAS_20261213.json",
       "docs/BDAG_F04_CHECKPOINT_L58_20261213.json",
       "docs/BDAG_F04_L59_EVIDENCIAS_20261214.json",
-      "docs/BDAG_F04_CHECKPOINT_L59_20261214.json"
+      "docs/BDAG_F04_CHECKPOINT_L59_20261214.json",
+      "docs/BDAG_F04_L60_EVIDENCIAS_20261214.json",
+      "docs/BDAG_F04_L60_DISCREPANCIA_PROVENIENCIA_20261214.json",
+      "docs/BDAG_F04_CHECKPOINT_L60_20261214.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6114,9 +6117,9 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L60",
+      "cycle": "F04-L61",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta: revisão documental de aceitação F04 conforme critérios do plano mestre, começando pela ressalva de proveniência L58 no módulo 0273 (20 registros, 19 ainda não recotejados individualmente), confronto entre evidência histórica, árvore e fonte C012, registro separado de discrepâncias, e delimitação dos controles residuais de lacunas/duplicações compensatórias, relações não bijetivas, remissões e metadados. Até 240 posições e oito leituras históricas por chamada; sem resolução automática, sem censo F05 ou alterações lexicais. A conclusão global F04 depende de evidência suficiente dos critérios.",
+      "scope": "Proposta exclusiva F04: iniciar controle residual F04-R01, índice de correspondência e contraprova de lacunas/duplicações compensatórias por posições 1–240, até oito leituras históricas por chamada; preservar relações não bijetivas, colisões, 438–439, proveniência 0273, 168 anotações, séries e denominador indeterminado. Não iniciar F05, não alterar corpus, não resolver automaticamente.",
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -7496,6 +7499,117 @@
         "definitiveResolutions": 0,
         "priorProvenanceDiscrepancyOpen": true
       }
+    },
+    "acceptanceReviewL60": {
+      "cycle": "F04-L60",
+      "status": "CONCLUIDA_COM_PENDENCIAS",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L60_20261214.json",
+      "checkpointBlob": "0e2c6a86de1c9f50d33ba526175100bc8ac44f4f",
+      "evidence": [
+        "docs/BDAG_F04_L60_EVIDENCIAS_20261214.json",
+        "docs/BDAG_F04_L60_DISCREPANCIA_PROVENIENCIA_20261214.json"
+      ],
+      "evidenceBlobs": [
+        "df203a108bb696eaab17008da09e57c968ef22e3",
+        "64a01eca4863faf763bdc5054271cd9decad8842"
+      ],
+      "sourceFnv": "1ce86945",
+      "deltaByUnit": {
+        "positionsRechecked": 20,
+        "previouslyUnreviewedPositions": 19,
+        "repeatedPositions": 1,
+        "sourceMatches": 20,
+        "rowCardMatches": 20,
+        "inventoryMatches": 20,
+        "uniqueIdsWithinModule": 20,
+        "c72Checks": 87,
+        "c72Literal": 86,
+        "c72Nfc": 0,
+        "c72NotLocated": 1,
+        "remissionRecords": 4,
+        "remissionTargetsLiteral": 4,
+        "exceptionsCleared": 0,
+        "newHistoricalPositions": 0,
+        "newDocumentaryPositions": 0,
+        "newCompleteModules": 0,
+        "articlesAdded": 0,
+        "atomicAuditsCompleted": 0
+      },
+      "provenanceDiscrepancy": {
+        "status": "HISTORICAL_BLOB_REFERENCE_DISCREPANCY_OPEN",
+        "path": "lexicons/bdag-part-0273.js",
+        "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+        "reportedBlobAccess": "HTTP 404 NOT_FOUND reproduzido em L60",
+        "verifiedHistoricalTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+        "verifiedCurrentTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+        "historicalBaseHead": "77ad18467eb7a22dbeefdb402fbf490779bf7c4c",
+        "historicalBaseTree": "ed1e2864e1bf1bbd3d09c2e376ef8798c8d723e0",
+        "currentBaseHead": "dde04567286d98fed8fbc75ffb64503bed21f3ce",
+        "currentBaseTree": "72054fb83abc42027c8a99df422bcc5340024d4a",
+        "reportedReferencesInL29C": 20,
+        "historicalAndCurrentPathContentIdentical": true,
+        "scope": "20/20 registros recotejados individualmente; 19 inéditos, um reiterado; referência original intocada; sem inferir causa nem resolução automática.",
+        "originalEvidence": "743032cfd184dceeb84dd39603805ee53aeecea7",
+        "inventory023": "4983b2f8546574adf0962ec6e912052cf817ec32",
+        "positionsRechecked": 20,
+        "positionsPreviouslyUnreviewed": 19,
+        "cause": null,
+        "closure": false
+      },
+      "acceptanceReview": {
+        "status": "ACCEPTANCE_REVIEW_WITH_OPEN_CONTROLS",
+        "globalF04Certification": false,
+        "planBlob": "d02478f6a0a4b9d6e194a51997e11a7d27daa2c5",
+        "criteria": [
+          {
+            "criterion": 1,
+            "status": "PARCIAL_COM_PENDENCIAS",
+            "evidence": "7330 posições históricas e 785 terminais, sobreposição cinco; 8110 posições e 395 componentes por união documental L36/L37; 0273 recotejado. Não prova bijeção.",
+            "residual": "Construir índice global por ordinal/linha/marcador→componente/posição/ID, verificar cardinalidade de cada lado, colisões e casos não bijetivos com contraprova; preservar ordinais 438–439 e as quatro colisões herdadas."
+          },
+          {
+            "criterion": 2,
+            "status": "DOCUMENTADO_NA_SERIE_TERMINAL",
+            "evidence": "L01–L04: 40 módulos 0356–0395, 785 posições, fronteira 7326–7330 e 780 novas posições. Base monolítica: 19 cartões; 354 módulos históricos numerados e 40 terminais.",
+            "residual": "Confirmar integridade global do registro, base monolítica, correspondência de componentes e fronteiras sem alterar indicadores congelados. Não inferir contagem de artigos."
+          },
+          {
+            "criterion": 3,
+            "status": "BLOQUEADO_PARA_ACEITACAO_GLOBAL",
+            "evidence": "L37: 33661 verificações individuais c72, 33097 literais, 3 NFC, 561 ausências; L38–L59: 561 segmentos e 341 registros por deltas herdados, zero resoluções. L60: 20 posições, 87 segmentos, 86 literais, um ausente, quatro remissões autônomas com alvo literal.",
+            "residual": "Provar ausência de lacunas/duplicações compensatórias por multiconjuntos e anti-junções bidirecionais, não por totais; confrontar linhas duplas e relações não bijetivas, ordem e fronteiras; revisar metadados morfológicos, homógrafos, remissões agrupadas e relativas com chave de destino; separar presença textual de validação funcional, que não foi executada; manter exceções c72 e discrepância documental abertas."
+          }
+        ],
+        "residualControls": [
+          {
+            "id": "F04-R01",
+            "control": "Mapeamento global de posições e contraprova de lacunas/duplicações compensatórias",
+            "method": "Em lotes até 240 posições, ler evidências originais, registrar chave ordinal/linha/marcador e módulo/posição/ID; anti-junções nos dois sentidos, multiplicidades e contiguidade; evidenciar exceções e cobertura global cumulativa sem censo F05."
+          },
+          {
+            "id": "F04-R02",
+            "control": "Relações não bijetivas e linhas duplas",
+            "method": "Preservar 438–439 e quatro colisões; examinar cada relação 1:n/n:1, homógrafos, subdivisões, agrupamentos e os 177 casos de linhas duplas segundo o mapa documental, não decidir denominador."
+          },
+          {
+            "id": "F04-R03",
+            "control": "Remissões",
+            "method": "Inventariar remissões a partir da fonte e evidências por heurística identificada, confrontar alvo literal e chave de destino/ID, discriminar relativas, agrupadas, não resolvidas e validação funcional não testada."
+          },
+          {
+            "id": "F04-R04",
+            "control": "Metadados, ordem e fronteiras",
+            "method": "Comparar título, classe, data-source, data-target, ID, metadados históricos e marcadores; documentar extensões, reduções, variantes, seções e diferenças sem emendar corpus."
+          },
+          {
+            "id": "F04-R05",
+            "control": "Proveniência e exceções abertas",
+            "method": "Preservar referências L29-C, documentação L58/L59 e nova evidência L60; não fechar sem decisão sustentada. 168 anotações anteriores, séries e métricas originais imutáveis."
+          }
+        ],
+        "limitations": "Não foi efetuado novo censo global independente, nem colação semântica integral, resolução de exceções, teste funcional ou auditoria A–J. Rbdag recuperada integralmente como texto; exame dirigido das disposições pertinentes, não releitura manual exaustiva de todos os apêndices históricos."
+      },
+      "globalCertification": false
     }
   }
 }
