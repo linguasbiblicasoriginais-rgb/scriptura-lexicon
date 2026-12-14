@@ -39,7 +39,7 @@
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_081_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
+  "last_round_status": "MODULO_082_PREPARACAO_COLACAO_PARCIAL",
   "registered_translation_records": 7507,
   "editorially_collated": 7507,
   "validated_statically": 7507,
@@ -19317,5 +19317,85 @@
       "aliasError": null,
       "certification_report": "relatorios/bdbh-pt-2026-12-14-certificacao-vercel-081.md"
     }
+  },
+  "partial_module_082": {
+    "module": "082",
+    "range": [
+      8101,
+      8200
+    ],
+    "source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+    "parent_head": "39f88f408cdfd9b305ea67ec76b174ab7ee0e812",
+    "status": "INVENTARIO_E_COLACAO_PARCIAL",
+    "identified": 100,
+    "admitted": 0,
+    "held": 0,
+    "pending_decisions": 100,
+    "next_actionable_ordinal": 8101,
+    "inventory": "relatorios/bdbh-pt-2026-12-14-082-inventario.json",
+    "inventory_blob": "1cba146607dffdc224fd57bd67c6473bea513d9e",
+    "biblical": {
+      "total": 1307,
+      "UXLC": 1306,
+      "extracanonical": 1,
+      "recovered": 16,
+      "compatible": 16,
+      "divergent": 0,
+      "awaiting_collation": 1291
+    },
+    "lexical": {
+      "total": 30,
+      "compatible": 0,
+      "divergent": 0,
+      "pending": 30
+    },
+    "first_sublot": {
+      "range": [
+        8101,
+        8120
+      ],
+      "status": "EM_EXECUCAO",
+      "admitted_ordinals": [],
+      "held": [],
+      "pending_ordinals": [
+        8101,
+        8102,
+        8103,
+        8104,
+        8105,
+        8106,
+        8107,
+        8108,
+        8109,
+        8110,
+        8111,
+        8112,
+        8113,
+        8114,
+        8115,
+        8116,
+        8117,
+        8118,
+        8119,
+        8120
+      ],
+      "census_8101_group_01": {
+        "occurrences": [
+          1,
+          16
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-14-082-08101-censo-grupo-01.json",
+        "census_blob": "87934058bab9fb055f3c32e902d47b50f1218af6",
+        "compatible": 16,
+        "divergent": 0,
+        "pending": 49
+      },
+      "draft_8101": {
+        "path": "relatorios/bdbh-pt-2026-12-14-08101-rascunho-preliminar.json",
+        "blob": "d394eb456c181066c2f5b5490122f6606a0c7048",
+        "status": "RASCUNHO_PRELIMINAR_NAO_ADMITIDO"
+      }
+    },
+    "limits": "Inventário completo; 16 contextos do ordinal 8101 colacionados; rascunho preliminar com marcadores e blocos protegidos preservados, revisão semântica, demais referências, regressão JS, reinvestigação histórica e integração 082 pendentes. Nenhum artigo admitido ou retido nesta etapa."
   }
 }
