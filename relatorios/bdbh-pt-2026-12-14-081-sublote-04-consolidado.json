@@ -1,0 +1,157 @@
+{
+  "module": "081",
+  "range": [
+    8061,
+    8080
+  ],
+  "editorial_base": "e6ffd847c808635a16ac368fda7df57b3e1a6b43",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted": [
+    8062,
+    8064,
+    8066,
+    8070,
+    8071,
+    8072,
+    8073,
+    8074,
+    8075,
+    8076,
+    8077,
+    8078,
+    8079
+  ],
+  "held": [
+    8061,
+    8063,
+    8065,
+    8067,
+    8068,
+    8069,
+    8080
+  ],
+  "pending": [],
+  "group": {
+    "range": [
+      8068,
+      8080
+    ],
+    "admitted_ordinals": [
+      8070,
+      8071,
+      8072,
+      8073,
+      8074,
+      8075,
+      8076,
+      8077,
+      8078,
+      8079
+    ],
+    "held": [
+      8068,
+      8069,
+      8080
+    ],
+    "censuses": [
+      {
+        "range": [
+          8068,
+          8070
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08068-08070-censo.json",
+        "blob": "2f5059be1e0d6118fc4b08f9b6cfc3babc5ea7f9"
+      },
+      {
+        "range": [
+          8071,
+          8075
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08071-08075-censo.json",
+        "blob": "f54533694c80242ac623f7a3bc6a062384ac65e8"
+      },
+      {
+        "range": [
+          8076,
+          8080
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08076-08080-censo.json",
+        "blob": "1a2ef90c38f2a9db101e18c034a261b0f9469d89"
+      }
+    ],
+    "draft_path": "relatorios/bdbh-pt-2026-12-14-08068-08080-rascunhos.json",
+    "draft_blob": "46673ed67762f96e954ca5f8d6a97baa91c998e2",
+    "report": "relatorios/bdbh-pt-2026-12-14-081-sublote-04-consolidado.json",
+    "overlay_blob": "ebbb8c4de1c4798e7afae3951664e61842e06dd0",
+    "regression": {
+      "method": "Execução JavaScript real em três janelas isoladas: fonte, formatador e overlays antigo/novo",
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "uniqueTargets": 100,
+      "matchedTargets": true,
+      "sourceRecordsIdentical": true,
+      "prior_records_preserved": true,
+      "portugueseSections": 60,
+      "englishDuplications": 0,
+      "relativeLinks": 0,
+      "newChanged": [
+        8070,
+        8071,
+        8072,
+        8073,
+        8074,
+        8075,
+        8076,
+        8077,
+        8078,
+        8079
+      ],
+      "rowNew": [
+        8070,
+        8071,
+        8072,
+        8073,
+        8074,
+        8075,
+        8076,
+        8077,
+        8078,
+        8079
+      ],
+      "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+    }
+  },
+  "retentions": [
+    {
+      "ordinal": 8068,
+      "ref": "BDB, פֶּ֫רַח",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Na 1.4: fonte מְּרַח, UXLC וּפֶרַח; sem emenda sem testemunho.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-04-consolidado.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08068-08080-rascunhos.json"
+    },
+    {
+      "ordinal": 8069,
+      "ref": "BDB, פִּרְחָח",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Jó 30.12: cabeçalho פִּרְחָח versus ocorrência פִּרְחַח; crowed provável gralha por crowd, tradução conjectural retida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-04-consolidado.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08068-08080-rascunhos.json"
+    },
+    {
+      "ordinal": 8080,
+      "ref": "BDB, פָּרֹ֫כֶת",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Lv 24.3: grafia plena הָעֵדוּת na fonte versus defectiva הָעֵדֻת no UXLC.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-04-consolidado.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08068-08080-rascunhos.json"
+    }
+  ],
+  "new_biblical_compatible": 52,
+  "new_biblical_divergent": 3,
+  "new_lexical_compatible": 2,
+  "new_lexical_divergent": 0,
+  "previous_groups_preserved": true,
+  "limits": "Retenções sem emenda conjectural; 8067 ainda tem 3 remissões pendentes; não houve inspeção de fac-símile/manuscritos externos, DOM, auditoria atômica ou integração. A tradução de 8069 é provisória."
+}
