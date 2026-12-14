@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L59 exclusivamente após autorização expressa; triagem contextual de L35, sem F05; preservar ressalva documental L58.",
+      "next": "Revisão de aceitação F04 proposta como F04-L60, exclusivamente após autorização expressa; começar pela proveniência L58, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,15 +1956,9 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L59",
+    "cycle": "F04-L60",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta somente: triagem documental contextual de F04-L35, ordinais 6906–7145, um segmento histórico não localizado; recuperar evidências A/B/C, até 240 posições; preservar divergência documental de proveniência L58, sem F05 ou resolução automática.",
-    "historicalBatch": "F04-L35",
-    "firstOrdinal": 6906,
-    "lastOrdinal": 7145,
-    "expectedHistoricalExceptions": 1,
-    "remainingContextualTriageSegments": 1,
-    "remainingContextualTriageRecordsDerived": 1,
+    "scope": "Proposta: revisão documental de aceitação F04 conforme critérios do plano mestre, começando pela ressalva de proveniência L58 no módulo 0273 (20 registros, 19 ainda não recotejados individualmente), confronto entre evidência histórica, árvore e fonte C012, registro separado de discrepâncias, e delimitação dos controles residuais de lacunas/duplicações compensatórias, relações não bijetivas, remissões e metadados. Até 240 posições e oito leituras históricas por chamada; sem resolução automática, sem censo F05 ou alterações lexicais. A conclusão global F04 depende de evidência suficiente dos critérios.",
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2182,7 +2176,9 @@
       "docs/BDAG_F04_L57_EVIDENCIAS_20261213.json",
       "docs/BDAG_F04_CHECKPOINT_L57_20261213.json",
       "docs/BDAG_F04_L58_EVIDENCIAS_20261213.json",
-      "docs/BDAG_F04_CHECKPOINT_L58_20261213.json"
+      "docs/BDAG_F04_CHECKPOINT_L58_20261213.json",
+      "docs/BDAG_F04_L59_EVIDENCIAS_20261214.json",
+      "docs/BDAG_F04_CHECKPOINT_L59_20261214.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -3199,15 +3195,9 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L59",
+      "cycle": "F04-L60",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta somente: triagem documental contextual de F04-L35, ordinais 6906–7145, um segmento histórico não localizado; recuperar evidências A/B/C, até 240 posições; preservar divergência documental de proveniência L58, sem F05 ou resolução automática.",
-      "historicalBatch": "F04-L35",
-      "firstOrdinal": 6906,
-      "lastOrdinal": 7145,
-      "expectedHistoricalExceptions": 1,
-      "remainingContextualTriageSegments": 1,
-      "remainingContextualTriageRecordsDerived": 1,
+      "scope": "Proposta: revisão documental de aceitação F04 conforme critérios do plano mestre, começando pela ressalva de proveniência L58 no módulo 0273 (20 registros, 19 ainda não recotejados individualmente), confronto entre evidência histórica, árvore e fonte C012, registro separado de discrepâncias, e delimitação dos controles residuais de lacunas/duplicações compensatórias, relações não bijetivas, remissões e metadados. Até 240 posições e oito leituras históricas por chamada; sem resolução automática, sem censo F05 ou alterações lexicais. A conclusão global F04 depende de evidência suficiente dos critérios.",
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -4388,6 +4378,224 @@
         "reportedReferencesInL29C": 20,
         "historicalAndCurrentPathContentIdentical": true,
         "scope": "Triagem individual apenas de 5672; não recotejados os outros 19 registros. Identidade pelo caminho no commit-base de L29 e árvore REST, não pelo SHA divergente. Preservado o apontamento original; divergência documental permanece aberta para revisão posterior, sem inferir causa."
+      }
+    },
+    "contextualTriageL59": {
+      "cycle": "F04-L59",
+      "status": "CONCLUIDA_COM_PENDENCIAS",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L59_20261214.json",
+      "checkpointBlob": "9088fe9176a67de714371fb4ea4363bfcab7ede5",
+      "evidence": [
+        "docs/BDAG_F04_L59_EVIDENCIAS_20261214.json"
+      ],
+      "evidenceBlobs": [
+        "37173c12dbbb525d8551eb08ae72b9748d817afc"
+      ],
+      "signature": "e2ac1fdb",
+      "sourceIndexSignature": "259bc37d",
+      "deltaByUnit": {
+        "positionsTriaged": 1,
+        "segmentsTriaged": 1,
+        "historicalBatch": "F04-L35",
+        "historicalOrdinalRange": [
+          6906,
+          7145
+        ],
+        "firstAffectedOrdinal": 6941,
+        "lastAffectedOrdinal": 6941,
+        "firstAffectedLine": 69348,
+        "lastAffectedLine": 69348,
+        "contextCategories": {
+          "SEGMENTATION_REORDERING": 1
+        },
+        "originalLiteralAbsencesRetained": 1,
+        "exceptionsCleared": 0,
+        "newDocumentaryPositions": 0,
+        "newCompleteModules": 0,
+        "articlesAdded": 0,
+        "atomicAuditsCompleted": 0
+      },
+      "contextualTriage": {
+        "status": "CONCLUIDA_COM_PENDENCIAS",
+        "totalHistoricalExceptions": 561,
+        "totalHistoricalAffectedRecords": 341,
+        "triagedSegments": 561,
+        "triagedRecords": 341,
+        "notYetContextuallyTriagedSegments": 0,
+        "notYetContextuallyTriagedRecords": 0,
+        "exceptionsCleared": 0,
+        "globalCertification": false,
+        "scope": "Série contextual encerrada por soma dos deltas herdados (22 ciclos), separada das métricas originais; total de registros não é censo independente. Nenhuma exceção resolvida definitivamente; F04 global permanece aberta."
+      },
+      "contextualSeriesClosure": {
+        "status": "SERIE_TRIAGEM_CONTEXTUAL_CONCLUIDA_COM_PENDENCIAS",
+        "cycles": 22,
+        "nonzeroHistoricalBatches": 22,
+        "series": [
+          {
+            "cycle": "F04-L38",
+            "batch": "F04-L05",
+            "segments": 32,
+            "records": 18,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L39",
+            "batch": "F04-L06",
+            "segments": 87,
+            "records": 35,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L40",
+            "batch": "F04-L07",
+            "segments": 23,
+            "records": 21,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L41",
+            "batch": "F04-L08",
+            "segments": 32,
+            "records": 27,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L42",
+            "batch": "F04-L09",
+            "segments": 126,
+            "records": 69,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L43",
+            "batch": "F04-L10",
+            "segments": 44,
+            "records": 20,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L44",
+            "batch": "F04-L11",
+            "segments": 104,
+            "records": 45,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L45",
+            "batch": "F04-L12",
+            "segments": 13,
+            "records": 13,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L46",
+            "batch": "F04-L13",
+            "segments": 18,
+            "records": 16,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L47",
+            "batch": "F04-L14",
+            "segments": 9,
+            "records": 9,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L48",
+            "batch": "F04-L15",
+            "segments": 12,
+            "records": 12,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L49",
+            "batch": "F04-L16",
+            "segments": 4,
+            "records": 4,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L50",
+            "batch": "F04-L17",
+            "segments": 13,
+            "records": 12,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L51",
+            "batch": "F04-L18",
+            "segments": 15,
+            "records": 11,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L52",
+            "batch": "F04-L19",
+            "segments": 6,
+            "records": 6,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L53",
+            "batch": "F04-L20",
+            "segments": 12,
+            "records": 12,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L54",
+            "batch": "F04-L21",
+            "segments": 4,
+            "records": 4,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L55",
+            "batch": "F04-L22",
+            "segments": 2,
+            "records": 2,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L56",
+            "batch": "F04-L23",
+            "segments": 2,
+            "records": 2,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L57",
+            "batch": "F04-L24",
+            "segments": 1,
+            "records": 1,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L58",
+            "batch": "F04-L29",
+            "segments": 1,
+            "records": 1,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L59",
+            "batch": "F04-L35",
+            "segments": 1,
+            "records": 1,
+            "cleared": 0
+          }
+        ],
+        "totals": {
+          "segments": 561,
+          "records": 341,
+          "cleared": 0
+        },
+        "method": "Recontagem dos deltas documentais do manifesto L38–L58 e delta L59; cada lote original com exceções corresponde a exatamente um ciclo contextual e ao respectivo total histórico. Total de registros por soma dos deltas herdados, não novo censo individual independente.",
+        "globalF04Certification": false,
+        "definitiveResolutions": 0,
+        "priorProvenanceDiscrepancyOpen": true
       }
     }
   },
@@ -5906,15 +6114,9 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L59",
+      "cycle": "F04-L60",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta somente: triagem documental contextual de F04-L35, ordinais 6906–7145, um segmento histórico não localizado; recuperar evidências A/B/C, até 240 posições; preservar divergência documental de proveniência L58, sem F05 ou resolução automática.",
-      "historicalBatch": "F04-L35",
-      "firstOrdinal": 6906,
-      "lastOrdinal": 7145,
-      "expectedHistoricalExceptions": 1,
-      "remainingContextualTriageSegments": 1,
-      "remainingContextualTriageRecordsDerived": 1,
+      "scope": "Proposta: revisão documental de aceitação F04 conforme critérios do plano mestre, começando pela ressalva de proveniência L58 no módulo 0273 (20 registros, 19 ainda não recotejados individualmente), confronto entre evidência histórica, árvore e fonte C012, registro separado de discrepâncias, e delimitação dos controles residuais de lacunas/duplicações compensatórias, relações não bijetivas, remissões e metadados. Até 240 posições e oito leituras históricas por chamada; sem resolução automática, sem censo F05 ou alterações lexicais. A conclusão global F04 depende de evidência suficiente dos critérios.",
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -7075,6 +7277,224 @@
         "reportedReferencesInL29C": 20,
         "historicalAndCurrentPathContentIdentical": true,
         "scope": "Triagem individual apenas de 5672; não recotejados os outros 19 registros. Identidade pelo caminho no commit-base de L29 e árvore REST, não pelo SHA divergente. Preservado o apontamento original; divergência documental permanece aberta para revisão posterior, sem inferir causa."
+      }
+    },
+    "contextualTriageL59": {
+      "cycle": "F04-L59",
+      "status": "CONCLUIDA_COM_PENDENCIAS",
+      "checkpoint": "docs/BDAG_F04_CHECKPOINT_L59_20261214.json",
+      "checkpointBlob": "9088fe9176a67de714371fb4ea4363bfcab7ede5",
+      "evidence": [
+        "docs/BDAG_F04_L59_EVIDENCIAS_20261214.json"
+      ],
+      "evidenceBlobs": [
+        "37173c12dbbb525d8551eb08ae72b9748d817afc"
+      ],
+      "signature": "e2ac1fdb",
+      "sourceIndexSignature": "259bc37d",
+      "deltaByUnit": {
+        "positionsTriaged": 1,
+        "segmentsTriaged": 1,
+        "historicalBatch": "F04-L35",
+        "historicalOrdinalRange": [
+          6906,
+          7145
+        ],
+        "firstAffectedOrdinal": 6941,
+        "lastAffectedOrdinal": 6941,
+        "firstAffectedLine": 69348,
+        "lastAffectedLine": 69348,
+        "contextCategories": {
+          "SEGMENTATION_REORDERING": 1
+        },
+        "originalLiteralAbsencesRetained": 1,
+        "exceptionsCleared": 0,
+        "newDocumentaryPositions": 0,
+        "newCompleteModules": 0,
+        "articlesAdded": 0,
+        "atomicAuditsCompleted": 0
+      },
+      "contextualTriage": {
+        "status": "CONCLUIDA_COM_PENDENCIAS",
+        "totalHistoricalExceptions": 561,
+        "totalHistoricalAffectedRecords": 341,
+        "triagedSegments": 561,
+        "triagedRecords": 341,
+        "notYetContextuallyTriagedSegments": 0,
+        "notYetContextuallyTriagedRecords": 0,
+        "exceptionsCleared": 0,
+        "globalCertification": false,
+        "scope": "Série contextual encerrada por soma dos deltas herdados (22 ciclos), separada das métricas originais; total de registros não é censo independente. Nenhuma exceção resolvida definitivamente; F04 global permanece aberta."
+      },
+      "contextualSeriesClosure": {
+        "status": "SERIE_TRIAGEM_CONTEXTUAL_CONCLUIDA_COM_PENDENCIAS",
+        "cycles": 22,
+        "nonzeroHistoricalBatches": 22,
+        "series": [
+          {
+            "cycle": "F04-L38",
+            "batch": "F04-L05",
+            "segments": 32,
+            "records": 18,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L39",
+            "batch": "F04-L06",
+            "segments": 87,
+            "records": 35,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L40",
+            "batch": "F04-L07",
+            "segments": 23,
+            "records": 21,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L41",
+            "batch": "F04-L08",
+            "segments": 32,
+            "records": 27,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L42",
+            "batch": "F04-L09",
+            "segments": 126,
+            "records": 69,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L43",
+            "batch": "F04-L10",
+            "segments": 44,
+            "records": 20,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L44",
+            "batch": "F04-L11",
+            "segments": 104,
+            "records": 45,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L45",
+            "batch": "F04-L12",
+            "segments": 13,
+            "records": 13,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L46",
+            "batch": "F04-L13",
+            "segments": 18,
+            "records": 16,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L47",
+            "batch": "F04-L14",
+            "segments": 9,
+            "records": 9,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L48",
+            "batch": "F04-L15",
+            "segments": 12,
+            "records": 12,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L49",
+            "batch": "F04-L16",
+            "segments": 4,
+            "records": 4,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L50",
+            "batch": "F04-L17",
+            "segments": 13,
+            "records": 12,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L51",
+            "batch": "F04-L18",
+            "segments": 15,
+            "records": 11,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L52",
+            "batch": "F04-L19",
+            "segments": 6,
+            "records": 6,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L53",
+            "batch": "F04-L20",
+            "segments": 12,
+            "records": 12,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L54",
+            "batch": "F04-L21",
+            "segments": 4,
+            "records": 4,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L55",
+            "batch": "F04-L22",
+            "segments": 2,
+            "records": 2,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L56",
+            "batch": "F04-L23",
+            "segments": 2,
+            "records": 2,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L57",
+            "batch": "F04-L24",
+            "segments": 1,
+            "records": 1,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L58",
+            "batch": "F04-L29",
+            "segments": 1,
+            "records": 1,
+            "cleared": 0
+          },
+          {
+            "cycle": "F04-L59",
+            "batch": "F04-L35",
+            "segments": 1,
+            "records": 1,
+            "cleared": 0
+          }
+        ],
+        "totals": {
+          "segments": 561,
+          "records": 341,
+          "cleared": 0
+        },
+        "method": "Recontagem dos deltas documentais do manifesto L38–L58 e delta L59; cada lote original com exceções corresponde a exatamente um ciclo contextual e ao respectivo total histórico. Total de registros por soma dos deltas herdados, não novo censo individual independente.",
+        "globalF04Certification": false,
+        "definitiveResolutions": 0,
+        "priorProvenanceDiscrepancyOpen": true
       }
     }
   }

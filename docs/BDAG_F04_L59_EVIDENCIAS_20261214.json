@@ -1,0 +1,234 @@
+{
+  "schema": "BDAG_F04_L59_CONTEXTUAL_TRIAGE_v1",
+  "cycle": "F04-L59",
+  "baseHead": "3a5d020e8531848edfc684b87e5b7e8fa7c61764",
+  "priorEvidence": [
+    "eefb505e832bfb39b9a35e0a9f5eeaca75ca8e38",
+    "7c5177f5ff24f15d180e320ad55e756f6d0f42f8",
+    "3919de695d28174069ffe2ef333aaf7ea2338781"
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "sourceIndexSignature": "259bc37d",
+  "sourceIndexSignatureAlgorithm": "FNV-1a UTF-16 JSON ordered [ordinal,line,index,form] matched against independently computed Python BS4 indexed source.",
+  "method": "Python BS4 indexed c72, exact ordinal/line/index and text; bibliographic contextual comparison; JS row/card position and ID, text with tags removed and whitespace collapsed, literal/NFC. Historical and current path/module SHA and content match; NOT_LOCATED_LITERAL preserved, no closure of exception.",
+  "records": [
+    {
+      "ordinal": 6941,
+      "line": 69348,
+      "id": "entry-bdag-0336-16",
+      "path": "lexicons/bdag-part-0336.js",
+      "blob": "4f071a5fd8eb4a9a3683d733ba96aca315369321",
+      "card": 16,
+      "index": 3,
+      "form": "σύζυγος:",
+      "priorEvidence": "eefb505e832bfb39b9a35e0a9f5eeaca75ca8e38",
+      "priorStatus": "NOT_LOCATED_LITERAL",
+      "sourceMarkerVerified": true,
+      "contextCategory": "SEGMENTATION_REORDERING",
+      "contextAssessment": "No contexto dos gladiadores, o possessivo inglês que antecede σύζυγος na fonte é traduzido pelo complemento português «de seu adversário», posposto a σύζυγος e intercalado antes dos dois-pontos. O vocábulo grego permanece no contexto correspondente; RHerzog, Koische Forschungen u. Funde 1899 n.º 133, CIG 4175, Kaibel 318, 2 e Thieme 32 permanecem reconhecíveis. A descontinuidade explica a ausência literal/NFC do segmento pontuado, sem demonstrar omissão lexical nem equivaler a colação integral.",
+      "historicalAbsenceRetained": true,
+      "closure": false,
+      "cardLiteralNow": false,
+      "cardNfcNow": false,
+      "originalException": {
+        "index": 3,
+        "form": "σύζυγος:",
+        "status": "NOT_LOCATED_LITERAL"
+      },
+      "rowCardPositionVerified": true,
+      "sourceLemma": "σύζυγος, ον",
+      "moduleProvenance": {
+        "historicalBaseHead": "28be10044014630ed0979905045d9754e99aff9b",
+        "historicalBaseTree": "5ae5eea661a95e616c0ef23c52a4b4731195e6f4",
+        "historicalTreeBlob": "4f071a5fd8eb4a9a3683d733ba96aca315369321",
+        "currentTreeBlob": "4f071a5fd8eb4a9a3683d733ba96aca315369321",
+        "identicalPathContent": true
+      }
+    }
+  ],
+  "contextualSeriesClosure": {
+    "status": "SERIE_TRIAGEM_CONTEXTUAL_CONCLUIDA_COM_PENDENCIAS",
+    "cycles": 22,
+    "nonzeroHistoricalBatches": 22,
+    "series": [
+      {
+        "cycle": "F04-L38",
+        "batch": "F04-L05",
+        "segments": 32,
+        "records": 18,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L39",
+        "batch": "F04-L06",
+        "segments": 87,
+        "records": 35,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L40",
+        "batch": "F04-L07",
+        "segments": 23,
+        "records": 21,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L41",
+        "batch": "F04-L08",
+        "segments": 32,
+        "records": 27,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L42",
+        "batch": "F04-L09",
+        "segments": 126,
+        "records": 69,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L43",
+        "batch": "F04-L10",
+        "segments": 44,
+        "records": 20,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L44",
+        "batch": "F04-L11",
+        "segments": 104,
+        "records": 45,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L45",
+        "batch": "F04-L12",
+        "segments": 13,
+        "records": 13,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L46",
+        "batch": "F04-L13",
+        "segments": 18,
+        "records": 16,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L47",
+        "batch": "F04-L14",
+        "segments": 9,
+        "records": 9,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L48",
+        "batch": "F04-L15",
+        "segments": 12,
+        "records": 12,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L49",
+        "batch": "F04-L16",
+        "segments": 4,
+        "records": 4,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L50",
+        "batch": "F04-L17",
+        "segments": 13,
+        "records": 12,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L51",
+        "batch": "F04-L18",
+        "segments": 15,
+        "records": 11,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L52",
+        "batch": "F04-L19",
+        "segments": 6,
+        "records": 6,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L53",
+        "batch": "F04-L20",
+        "segments": 12,
+        "records": 12,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L54",
+        "batch": "F04-L21",
+        "segments": 4,
+        "records": 4,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L55",
+        "batch": "F04-L22",
+        "segments": 2,
+        "records": 2,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L56",
+        "batch": "F04-L23",
+        "segments": 2,
+        "records": 2,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L57",
+        "batch": "F04-L24",
+        "segments": 1,
+        "records": 1,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L58",
+        "batch": "F04-L29",
+        "segments": 1,
+        "records": 1,
+        "cleared": 0
+      },
+      {
+        "cycle": "F04-L59",
+        "batch": "F04-L35",
+        "segments": 1,
+        "records": 1,
+        "cleared": 0
+      }
+    ],
+    "totals": {
+      "segments": 561,
+      "records": 341,
+      "cleared": 0
+    },
+    "method": "Recontagem dos deltas documentais do manifesto L38–L58 e delta L59; cada lote original com exceções corresponde a exatamente um ciclo contextual e ao respectivo total histórico. Total de registros por soma dos deltas herdados, não novo censo individual independente.",
+    "globalF04Certification": false,
+    "definitiveResolutions": 0,
+    "priorProvenanceDiscrepancyOpen": true
+  },
+  "priorL58ProvenanceDiscrepancy": {
+    "status": "HISTORICAL_BLOB_REFERENCE_DISCREPANCY_OPEN",
+    "path": "lexicons/bdag-part-0273.js",
+    "reportedBlob": "8e716356986c664a8b8489da2f48a7b682328331",
+    "reportedBlobAccess": "HTTP 404 NOT_FOUND; not recovered",
+    "verifiedHistoricalTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+    "verifiedCurrentTreeBlob": "8e716356986c664a8b8489da2f48a7b682378331",
+    "historicalBaseHead": "77ad18467eb7a22dbeefdb402fbf490779bf7c4c",
+    "historicalBaseTree": "ed1e2864e1bf1bbd3d09c2e376ef8798c8d723e0",
+    "currentBaseHead": "934de874c991010d69e9051638da9fbbf6635e78",
+    "currentBaseTree": "e29d80b6575ef531e60947eb3343088c34a28548",
+    "reportedReferencesInL29C": 20,
+    "historicalAndCurrentPathContentIdentical": true,
+    "scope": "Triagem individual apenas de 5672; não recotejados os outros 19 registros. Identidade pelo caminho no commit-base de L29 e árvore REST, não pelo SHA divergente. Preservado o apontamento original; divergência documental permanece aberta para revisão posterior, sem inferir causa."
+  }
+}
