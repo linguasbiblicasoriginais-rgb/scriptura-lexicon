@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L64 proposto após autorização expressa: F04-R01 ordinais 721–960; F04 global aberta, sem F05.",
+      "next": "F04-L65 proposto após autorização expressa: F04-R01 ordinais 961–1200; F04 global aberta, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,9 +1956,9 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L64",
+    "cycle": "F04-L65",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta exclusiva F04-R01: ordinais 721–960, começar pelos 15 pares restantes de 0036; contraprova cumulativa com L61–L63, preservar 438–439, quatro colisões herdadas e discrepância 0273; até 240 posições, oito leituras históricas por chamada; sem F05 ou alteração lexical.",
+    "scope": "Proposta exclusiva F04-R01: ordinais 961–1200, começar pelos 17 pares restantes de 0044; contraprova cumulativa com L61–L64, preservar 438–439, quatro colisões herdadas e discrepância 0273; até 240 posições, oito leituras históricas por chamada; sem F05 ou alteração lexical.",
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2195,7 +2195,12 @@
       "docs/BDAG_F04_L63_INDICE_B_20261214.json",
       "docs/BDAG_F04_L63_INDICE_C_20261214.json",
       "docs/BDAG_F04_L63_INDICE_D_20261214.json",
-      "docs/BDAG_F04_CHECKPOINT_L63_20261214.json"
+      "docs/BDAG_F04_CHECKPOINT_L63_20261214.json",
+      "docs/BDAG_F04_L64_INDICE_A_20261214.json",
+      "docs/BDAG_F04_L64_INDICE_B_20261214.json",
+      "docs/BDAG_F04_L64_INDICE_C_20261214.json",
+      "docs/BDAG_F04_L64_INDICE_D_20261214.json",
+      "docs/BDAG_F04_CHECKPOINT_L64_20261214.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6131,9 +6136,9 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L64",
+      "cycle": "F04-L65",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta exclusiva F04-R01: ordinais 721–960, começar pelos 15 pares restantes de 0036; contraprova cumulativa com L61–L63, preservar 438–439, quatro colisões herdadas e discrepância 0273; até 240 posições, oito leituras históricas por chamada; sem F05 ou alteração lexical.",
+      "scope": "Proposta exclusiva F04-R01: ordinais 961–1200, começar pelos 17 pares restantes de 0044; contraprova cumulativa com L61–L64, preservar 438–439, quatro colisões herdadas e discrepância 0273; até 240 posições, oito leituras históricas por chamada; sem F05 ou alteração lexical.",
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -7628,9 +7633,9 @@
     "residualControlR01": {
       "status": "EM_EXECUCAO_COM_PENDENCIAS",
       "unit": "posições documentais indexadas nesta série residual independente",
-      "completed": 720,
+      "completed": 960,
       "targetDocumentaryPositions": 8110,
-      "nextOrdinal": 721,
+      "nextOrdinal": 961,
       "globalCertification": false,
       "batches": [
         {
@@ -7789,6 +7794,59 @@
             "method": "FNV-1a UTF-16 JSON independently computed Python and JS; noncryptographic"
           },
           "status": "CONCLUIDA_COM_PENDENCIAS"
+        },
+        {
+          "cycle": "F04-L64",
+          "firstOrdinal": 721,
+          "lastOrdinal": 960,
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L64_20261214.json",
+          "checkpointBlob": "665adcdc03dea3a7b6dbb0cb1471174db122a9fe",
+          "evidence": [
+            "docs/BDAG_F04_L64_INDICE_A_20261214.json",
+            "docs/BDAG_F04_L64_INDICE_B_20261214.json",
+            "docs/BDAG_F04_L64_INDICE_C_20261214.json",
+            "docs/BDAG_F04_L64_INDICE_D_20261214.json"
+          ],
+          "evidenceBlobs": [
+            "b4aeb2fb58a7644a4c79e4148df1ca987824dfcd",
+            "41c26e88b34f0141e04412bae621be2a273471c3",
+            "16665079316af71c05bc0797781c455be3ba810c",
+            "c1982103d9e7d7eda442b2af106bd2d3e0af9d3d"
+          ],
+          "deltaByUnit": {
+            "positionsIndexed": 240,
+            "sourceLines": 240,
+            "c71Markers": 251,
+            "c72Referenced": 1048,
+            "rows": 240,
+            "cards": 240,
+            "distinctIdsWithinLot": 240,
+            "completeComponentsNewlyCovered": 8,
+            "partialComponentsInControl": 1,
+            "doubleMarkerLines": 11,
+            "sharedSourceLinePairs": 0,
+            "antiJoinExceptions": 0,
+            "localDuplicateIds": 0,
+            "unexplainedDuplicateIds": 0,
+            "sourceOrdinalGaps": 0,
+            "orderInversions": 0,
+            "newHistoricalPositions": 0,
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0
+          },
+          "signature": {
+            "sourceGroups": [
+              "5bc5ffda",
+              "49c489d7",
+              "56e09776",
+              "907863d1"
+            ],
+            "method": "FNV-1a UTF-16 JSON independently computed Python and JS; noncryptographic"
+          },
+          "status": "CONCLUIDA_COM_PENDENCIAS"
         }
       ],
       "limitations": [
@@ -7797,17 +7855,18 @@
         "FNV não é autenticação criptográfica nem prova de igualdade sem possibilidade de colisão. SHA-256 autentica bytes C012. Nenhuma resolução de cabeçalho, remissão ou metadado é inferida.",
         "Preservar 168 anotações, quatro colisões, 438–439, L60 0273 e discrepância aberta; não alterar métricas históricas ou denominador.",
         "Metadados e classes de cabeçalho herdados dos registros históricos cujo blob coincide; sem nova verificação literal de c72 nem testes funcionais.",
-        "0029 encerrado; 0036 parcial 21/36, restantes 15 fora do escopo.",
-        "Offsets 496–744 exclusivamente da série residual; prefixo histórico 7500 permanece congelado."
+        "0036 encerrado; 0044 parcial 24/41, restantes 17 fora do escopo.",
+        "Offsets 744–995 exclusivamente da série residual; prefixo histórico 7500 permanece congelado.",
+        "Interseções L64 com os onze índices L61–L63 testadas em três chamadas de até oito leituras; multiplicidades internas anteriores preservadas pelo checkpoint L63 e pelos blobs idênticos."
       ],
       "cumulative": {
-        "positions": 720,
-        "sourceLines": 720,
-        "markers": 744,
-        "c72Referenced": 3044,
-        "pairs": 719,
-        "distinctIds": 719,
-        "completeComponents": 35,
+        "positions": 960,
+        "sourceLines": 960,
+        "markers": 995,
+        "c72Referenced": 4092,
+        "pairs": 959,
+        "distinctIds": 959,
+        "completeComponents": 43,
         "partialComponents": 1,
         "unexplainedDuplicates": 0
       }
