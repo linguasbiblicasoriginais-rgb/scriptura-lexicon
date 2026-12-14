@@ -1,0 +1,230 @@
+{
+  "module": "082",
+  "ordinal": 8103,
+  "source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+  "UXLC_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "occurrences": [
+    1,
+    19
+  ],
+  "compatible": 17,
+  "divergent": 1,
+  "lexical_divergent": 1,
+  "status": "COLACAO_CONCLUIDA_COM_DIVERGENCIAS",
+  "records": [
+    {
+      "occurrence": 1,
+      "ref": "Genesis 46:12",
+      "label": "Gn 46:12",
+      "path": "scriptures/texts/uxlc-genesis-46.js",
+      "blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+      "verse": "וּבְנֵ֣י יְהוּדָ֗ה עֵ֧ר וְאוֹנָ֛ן וְשֵׁלָ֖ה וָפֶ֣רֶץ וָזָ֑רַח וַיָּ֨מָת עֵ֤ר וְאוֹנָן֙ בְּאֶ֣רֶץ כְּנַ֔עַן וַיִּהְי֥וּ בְנֵי־פֶ֖רֶץ חֶצְר֥וֹן וְחָמֽוּל׃",
+      "form": "וָפֶרֶץ",
+      "context": "Filho de Judá; duas ocorrências (nome e filhos).",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Genesis 38:29",
+      "label": "38:29",
+      "path": "scriptures/texts/uxlc-genesis-38.js",
+      "blob": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "verse": "וַיְהִ֣י ׀ כְּמֵשִׁ֣יב יָד֗וֹ וְהִנֵּה֙ יָצָ֣א אָחִ֔יו וַתֹּ֕אמֶר מַה־פָּרַ֖צְתָּ עָלֶ֣יךָ פָּ֑רֶץ וַיִּקְרָ֥א שְׁמ֖וֹ פָּֽרֶץ׃",
+      "form": "פָּרֶץ",
+      "context": "Forma pausada no contexto do nascimento, nome próprio.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Genesis 38:29",
+      "label": "Gn 38:29",
+      "path": "scriptures/texts/uxlc-genesis-38.js",
+      "blob": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "verse": "וַיְהִ֣י ׀ כְּמֵשִׁ֣יב יָד֗וֹ וְהִנֵּה֙ יָצָ֣א אָחִ֔יו וַתֹּ֕אמֶר מַה־פָּרַ֖צְתָּ עָלֶ֣יךָ פָּ֑רֶץ וַיִּקְרָ֥א שְׁמ֖וֹ פָּֽרֶץ׃",
+      "form": "פָּרֶץ",
+      "context": "Nome de Perez no nascimento.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Genesis 46:12",
+      "label": "46:12",
+      "path": "scriptures/texts/uxlc-genesis-46.js",
+      "blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+      "verse": "וּבְנֵ֣י יְהוּדָ֗ה עֵ֧ר וְאוֹנָ֛ן וְשֵׁלָ֖ה וָפֶ֣רֶץ וָזָ֑רַח וַיָּ֨מָת עֵ֤ר וְאוֹנָן֙ בְּאֶ֣רֶץ כְּנַ֔עַן וַיִּהְי֥וּ בְנֵי־פֶ֖רֶץ חֶצְר֥וֹן וְחָמֽוּל׃",
+      "form": "בְנֵי־פֶרֶץ",
+      "context": "Nome e descendentes, duas ocorrências.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Numbers 26:20",
+      "label": "Nu 26:20",
+      "path": "scriptures/texts/uxlc-numbers-26.js",
+      "blob": "97869910315ef1967584a9162998cf0b4c8bae43",
+      "verse": "וַיִּהְי֣וּ בְנֵי־יְהוּדָה֮ לְמִשְׁפְּחֹתָם֒ לְשֵׁלָ֗ה מִשְׁפַּ֙חַת֙ הַשֵּׁ֣לָנִ֔י לְפֶ֕רֶץ מִשְׁפַּ֖חַת הַפַּרְצִ֑י לְזֶ֕רַח מִשְׁפַּ֖חַת הַזַּרְחִֽי׃",
+      "form": "לְפֶרֶץ",
+      "context": "Família de Perez, gentílico correspondente.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Numbers 26:21",
+      "label": "21",
+      "path": "scriptures/texts/uxlc-numbers-26.js",
+      "blob": "97869910315ef1967584a9162998cf0b4c8bae43",
+      "verse": "וַיִּהְי֣וּ בְנֵי־פֶ֔רֶץ לְחֶצְרֹ֕ן מִשְׁפַּ֖חַת הַֽחֶצְרֹנִ֑י לְחָמ֕וּל מִשְׁפַּ֖חַת הֶחָמוּלִֽי׃",
+      "form": "בְנֵי־פֶרֶץ",
+      "context": "Filhos de Perez.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Ruth 4:12",
+      "label": "Ru 4:12",
+      "path": "scriptures/texts/uxlc-ruth-4.js",
+      "blob": "51739205444102097de7d93443b9bed370f1990a",
+      "verse": "וִיהִ֤י בֵֽיתְךָ֙ כְּבֵ֣ית פֶּ֔רֶץ אֲשֶׁר־יָלְדָ֥ה תָמָ֖ר לִֽיהוּדָ֑ה מִן־הַזֶּ֗רַע אֲשֶׁ֨ר יִתֵּ֤ן יְהוָה֙ לְךָ֔ מִן־הַֽנַּעֲרָ֖ה הַזֹּֽאת׃",
+      "form": "פֶּרֶץ",
+      "context": "Tamar e Judá, casa de Perez.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Ruth 4:18",
+      "label": "18",
+      "path": "scriptures/texts/uxlc-ruth-4.js",
+      "blob": "51739205444102097de7d93443b9bed370f1990a",
+      "verse": "וְאֵ֙לֶּה֙ תּוֹלְד֣וֹת פָּ֔רֶץ פֶּ֖רֶץ הוֹלִ֥יד אֶת־חֶצְרֽוֹן׃",
+      "form": "פָּרֶץ פֶּרֶץ",
+      "context": "Genealogia de Perez, duas ocorrências.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "I Chronicles 2:4",
+      "label": "1 Ch 2:4",
+      "path": "scriptures/texts/uxlc-1-chronicles-2.js",
+      "blob": "5fde1b6176d4c5470675fe6b290a6c28de3e4fa2",
+      "verse": "וְתָמָר֙ כַּלָּת֔וֹ יָ֥לְדָה לּ֖וֹ אֶת־פֶּ֣רֶץ וְאֶת־זָ֑רַח כָּל־בְּנֵ֥י יְהוּדָ֖ה חֲמִשָּֽׁה׃",
+      "form": "פֶּרֶץ",
+      "context": "Tamar dá à luz Perez.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "I Chronicles 2:5",
+      "label": "5",
+      "path": "scriptures/texts/uxlc-1-chronicles-2.js",
+      "blob": "5fde1b6176d4c5470675fe6b290a6c28de3e4fa2",
+      "verse": "בְּנֵי־פֶ֖רֶץ חֶצְר֥וֹן וְחָמֽוּל׃",
+      "form": "בְּנֵי־פֶרֶץ",
+      "context": "Filhos de Perez.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "I Chronicles 4:1",
+      "label": "4:1",
+      "path": "scriptures/texts/uxlc-1-chronicles-4.js",
+      "blob": "6adc23bcd911fc86447f65e434d41b26ba9cb2d1",
+      "verse": "בְּנֵ֖י יְהוּדָ֑ה פֶּ֧רֶץ חֶצְר֛וֹן וְכַרְמִ֖י וְח֥וּר וְשׁוֹבָֽל׃",
+      "form": "פֶּרֶץ",
+      "context": "Genealogia de Judá.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "I Chronicles 9:4",
+      "label": "9:4",
+      "path": "scriptures/texts/uxlc-1-chronicles-9.js",
+      "blob": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+      "verse": "עוּתַ֨י בֶּן־עַמִּיה֤וּד בֶּן־עָמְרִי֙ בֶּן־אִמְרִ֣י בֶן־בָּנִ֔י מִן־בְּנֵי־פֶ֖רֶץ בֶּן־יְהוּדָֽה׃",
+      "form": "בְּנֵי־פֶרֶץ",
+      "context": "Descendente de Perez, filho de Judá.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "I Chronicles 27:3",
+      "label": "27:3",
+      "path": "scriptures/texts/uxlc-1-chronicles-27.js",
+      "blob": "30c8eb15cdb3ee1053f87d37c8a9d4a21ecc6c03",
+      "verse": "מִן־בְּנֵי־פֶ֗רֶץ הָרֹ֛אשׁ לְכָל־שָׂרֵ֥י הַצְּבָא֖וֹת לַחֹ֥דֶשׁ הָרִאשֽׁוֹן׃",
+      "form": "בְּנֵי־פֶרֶץ",
+      "context": "Descendentes de Perez.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Nehemiah 11:4",
+      "label": "Ne 11:4",
+      "path": "scriptures/texts/uxlc-nehemiah-11.js",
+      "blob": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+      "verse": "וּבִֽירוּשָׁלִַ֙ם֙ יָֽשְׁב֔וּ מִבְּנֵ֥י יְהוּדָ֖ה וּמִבְּנֵ֣י בִנְיָמִ֑ן מִבְּנֵ֣י יְ֠הוּדָה עֲתָיָ֨ה בֶן־עֻזִּיָּ֜ה בֶּן־זְכַרְיָ֧ה בֶן־אֲמַרְיָ֛ה בֶּן־שְׁפַטְיָ֥ה בֶן־מַהֲלַלְאֵ֖ל מִבְּנֵי־פָֽרֶץ׃",
+      "form": "בְּנֵי־פָרֶץ",
+      "context": "Descendentes de Perez, forma pausada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Nehemiah 11:6",
+      "label": "6",
+      "path": "scriptures/texts/uxlc-nehemiah-11.js",
+      "blob": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+      "verse": "כָּל־בְּנֵי־פֶ֕רֶץ הַיֹּשְׁבִ֖ים בִּירוּשָׁלָ֑͏ִם אַרְבַּ֥ע מֵא֛וֹת שִׁשִּׁ֥ים וּשְׁמֹנָ֖ה אַנְשֵׁי־חָֽיִל׃",
+      "form": "בְּנֵי־פֶרֶץ",
+      "context": "Descendentes de Perez em Jerusalém.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "II Samuel 6:8",
+      "label": "2 S 6:8",
+      "path": "scriptures/texts/uxlc-2-samuel-6.js",
+      "blob": "0d84fd3faf1439f3b01d185ab936deb4d60db405",
+      "verse": "וַיִּ֣חַר לְדָוִ֔ד עַל֩ אֲשֶׁ֨ר פָּרַ֧ץ יְהוָ֛ה פֶּ֖רֶץ בְּעֻזָּ֑ה וַיִּקְרָ֞א לַמָּק֤וֹם הַהוּא֙ פֶּ֣רֶץ עֻזָּ֔ה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃",
+      "form": "פֶּרֶץ עֻזָּה",
+      "context": "Topônimo Perez-Uzá, nomeado por Davi.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "II Chronicles 13:11",
+      "label": "2 Ch 13:11",
+      "path": "scriptures/texts/uxlc-2-chronicles-13.js",
+      "blob": "acfacc5e85ab3aac2356fa4672b902930182f433",
+      "verse": "וּמַקְטִרִ֣ים לַיהוָ֡ה עֹל֣וֹת בַּבֹּֽקֶר־בַּבֹּ֣קֶר וּבָעֶֽרֶב־בָּעֶ֣רֶב וּקְטֹֽרֶת־סַמִּים֩ וּמַעֲרֶ֨כֶת לֶ֜חֶם עַל־הַשֻּׁלְחָ֣ן הַטָּה֗וֹר וּמְנוֹרַ֨ת הַזָּהָ֤ב וְנֵרֹתֶ֙יהָ֙ לְבָעֵר֙ בָּעֶ֣רֶב בָּעֶ֔רֶב כִּֽי־שֹׁמְרִ֣ים אֲנַ֔חְנוּ אֶת־מִשְׁמֶ֖רֶת יְהוָ֣ה אֱלֹהֵ֑ינוּ וְאַתֶּ֖ם עֲזַבְתֶּ֥ם אֹתֽוֹ׃",
+      "alternative": {
+        "ref": "I Chronicles 13:11",
+        "blob": "af030ce98116774e22b137c5473602f1660bd405",
+        "verse": "וַיִּ֣חַר לְדָוִ֔יד כִּֽי־פָרַ֧ץ יְהוָ֛ה פֶּ֖רֶץ בְּעֻזָּ֑א וַיִּקְרָ֞א לַמָּק֤וֹם הַהוּא֙ פֶּ֣רֶץ עֻזָּ֔א עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+      },
+      "context": "Destino 2Cr 13.11 trata do culto, não de Perez-Uzá; paralelo efetivo 1Cr 13.11, fora da tabela protegida.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Isaiah 28:21",
+      "label": "Is 28:21",
+      "path": "scriptures/texts/uxlc-isaiah-28.js",
+      "blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+      "verse": "כִּ֤י כְהַר־פְּרָצִים֙ יָק֣וּם יְהוָ֔ה כְּעֵ֖מֶק בְּגִבְע֣וֹן יִרְגָּ֑ז לַעֲשׂ֤וֹת מַעֲשֵׂ֙הוּ֙ זָ֣ר מַעֲשֵׂ֔הוּ וְלַֽעֲבֹד֙ עֲבֹ֣דָת֔וֹ נָכְרִיָּ֖ה עֲבֹדָתֽוֹ׃",
+      "form": "כְהַר־פְּרָצִים",
+      "context": "Monte de Perazim, comparação com ação divina.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "BDB, פֶּ֫רֶץ",
+      "label": "רִמֹּן פָּ֑רֶץ",
+      "kind": "lexical",
+      "path": "lexicons/bdbh-batch-082.js",
+      "blob": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "actualTargetOrdinal": 8102,
+      "actualTargetHeadword": "פֶּ֫רֶץ",
+      "context": "Rótulo Rimom-Perez aponta ao artigo 8102 (substantivo comum), não ao topônimo; destino exato não certificado.",
+      "status": "DIVERGENTE"
+    }
+  ]
+}

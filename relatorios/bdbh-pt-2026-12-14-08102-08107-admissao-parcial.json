@@ -1,0 +1,150 @@
+{
+  "range": [
+    8102,
+    8107
+  ],
+  "source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+  "admitted": [
+    8102,
+    8104,
+    8105,
+    8106,
+    8107
+  ],
+  "held": [
+    8103
+  ],
+  "biblical": {
+    "total": 51,
+    "compatible": 50,
+    "divergent": 1
+  },
+  "lexical": {
+    "total": 1,
+    "divergent": 1
+  },
+  "census": [
+    "f924ecd4ca66c38084fb4ab640d9697b508678a0",
+    "dd45e53e6c2a6fa99d4d5799600a5d5547e21544",
+    "bf330b2449f876b6b32c283ab14523f5992afd84"
+  ],
+  "decisions": [
+    {
+      "ordinal": 8102,
+      "headword": "פֶּ֫רֶץ",
+      "ref": "BDB, פֶּ֫רֶץ",
+      "status": "ADMITIDO",
+      "structural": {
+        "anchors": 25,
+        "spans": 17,
+        "tags": 112,
+        "parity": true
+      }
+    },
+    {
+      "ordinal": 8103,
+      "headword": "פֶּ֫רֶץ²",
+      "ref": "BDB, פֶּ֫רֶץ²",
+      "status": "RETIDO",
+      "structural": {
+        "anchors": 19,
+        "spans": 6,
+        "tags": 72,
+        "parity": true
+      }
+    },
+    {
+      "ordinal": 8104,
+      "headword": "פַּרְצִי",
+      "ref": "BDB, פַּרְצִי",
+      "status": "ADMITIDO",
+      "structural": {
+        "anchors": 1,
+        "spans": 2,
+        "tags": 12,
+        "parity": true
+      }
+    },
+    {
+      "ordinal": 8105,
+      "headword": "פָּרִיץ",
+      "ref": "BDB, פָּרִיץ",
+      "status": "ADMITIDO",
+      "structural": {
+        "anchors": 6,
+        "spans": 7,
+        "tags": 30,
+        "parity": true
+      }
+    },
+    {
+      "ordinal": 8106,
+      "headword": "פרץ",
+      "ref": "BDB, פרץ",
+      "status": "ADMITIDO",
+      "structural": {
+        "anchors": 0,
+        "spans": 4,
+        "tags": 22,
+        "parity": true
+      }
+    },
+    {
+      "ordinal": 8107,
+      "headword": "מִפְרָץ²",
+      "ref": "BDB, מִפְרָץ²",
+      "status": "ADMITIDO",
+      "structural": {
+        "anchors": 1,
+        "spans": 2,
+        "tags": 14,
+        "parity": true
+      }
+    }
+  ],
+  "notes": [
+    "8102: Ez 13.5, grafia בַּפְּרָצוֹה na fonte versus בַּפְּרָצוֹת no UXLC; contexto compatível; não emendada a fonte.",
+    "8103 retido: 2Cr 13.11 não contém Perez-Uzá; paralelo efetivo 1Cr 13.11 fora da tabela; remissão Rimom-Perez aponta para o substantivo comum 8102, destino exato não certificado.",
+    "8106: raiz comparativa sem âncoras bíblicas; tradução da glosa árabe, sem certificação independente da etimologia.",
+    "DOM, fac-símile e auditoria atômica não certificados."
+  ],
+  "regression": {
+    "method": "Execução JS real em três estados: fonte, overlay anterior e overlay candidato",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "changedOrdinals": [
+      8101,
+      8102,
+      8104,
+      8105,
+      8106,
+      8107
+    ],
+    "rowChanged": [
+      8101,
+      8102,
+      8104,
+      8105,
+      8106,
+      8107
+    ],
+    "newChanged": [
+      8102,
+      8104,
+      8105,
+      8106,
+      8107
+    ],
+    "prior_preserved": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 6,
+    "englishDuplications": 0,
+    "relativeLinks": 0,
+    "internalBibleLinks": 97,
+    "lexicalLinks": 1,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  }
+}
