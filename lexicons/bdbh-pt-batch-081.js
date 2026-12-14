@@ -288,6 +288,66 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08022-08023-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8024,
+      "headword": "פָּקִיד",
+      "ref": "BDB, פָּקִיד",
+      "html": "† <big><span dir=\"rtl\">פָּקִיד</span></big>  <strong>n.m. comissário, delegado, supervisor</strong>;—abs. <span dir=\"rtl\">פ׳</span> <a data-ref=\"Jeremiah 20:1\" href=\"/Jeremiah.20.1\">Je 20:1</a> +; cstr. <span dir=\"rtl\">פְּקִיד</span> <a data-ref=\"II Chronicles 24:11\" href=\"/II_Chronicles.24.11\">2 Ch 24:11</a>; <a data-ref=\"Nehemiah 11:22\" href=\"/Nehemiah.11.22\">Ne 11:22</a>; sf. <span dir=\"rtl\">פְּקִידוֹ</span> <a data-ref=\"Judges 9:28\" href=\"/Judges.9.28\">Ju 9:28</a>; pl. <span dir=\"rtl\">פְּקִדִים</span> <a data-ref=\"Genesis 41:34\" href=\"/Genesis.41.34\">Gn 41:34</a> <a data-ref=\"Jeremiah 29:26\" href=\"/Jeremiah.29.26\">Je 29:26</a>, <span dir=\"rtl\">פְּקִידִים</span> <a data-ref=\"II Chronicles 31:13\" href=\"/II_Chronicles.31.13\">2 Ch 31:13</a>; <a data-ref=\"Esther 2:3\" href=\"/Esther.2.3\">Est 2:3</a>;—<em>comissário</em>, para encargo especial <a data-ref=\"Genesis 41:34\" href=\"/Genesis.41.34\">Gn 41:34</a> (E), <a data-ref=\"Esther 2:3\" href=\"/Esther.2.3\">Est 2:3</a>; permanente <em>delegado</em> do rei <a data-ref=\"Judges 9:28\" href=\"/Judges.9.28\">Ju 9:28</a>, do sacerdote <a data-ref=\"II Chronicles 24:11\" href=\"/II_Chronicles.24.11\">2 Ch 24:11</a>, dos levitas <a data-ref=\"II Chronicles 31:13\" href=\"/II_Chronicles.31.13\">31:13</a>; <em>supervisor, encarregado</em> de homens, c. <span dir=\"rtl\">עַל</span> de soldados <a data-ref=\"II Kings 25:19\" href=\"/II_Kings.25.19\">2 K 25:19</a> = <a data-ref=\"Jeremiah 52:25\" href=\"/Jeremiah.52.25\">Je 52:25</a>, benjaminitas <a data-ref=\"Nehemiah 11:9\" href=\"/Nehemiah.11.9\">Ne 11:9</a>, sacerdotes v. <a data-ref=\"Nehemiah 11:14\" href=\"/Nehemiah.11.14\">14</a>; abs., sem <span dir=\"rtl\">עַל</span> <a data-ref=\"Jeremiah 29:26\" href=\"/Jeremiah.29.26\">Je 29:26</a> (do sacerdote no templo, lendo <span dir=\"rtl\">פָּקִיד</span> Vrss Gie), cf. <a data-ref=\"Jeremiah 20:1\" href=\"/Jeremiah.20.1\">20:1</a> (v. <a data-ref=\"BDB, נָגִיד\" href=\"/BDB,_נָגִיד\", dir=\"rtl\">נָגִיד</a> <strong>3</strong>); c. sf. dos levitas <a data-ref=\"Nehemiah 11:22\" href=\"/Nehemiah.11.22\">Ne 11:22</a>, cantores <a data-ref=\"Nehemiah 12:42\" href=\"/Nehemiah.12.42\">12:42</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פָּקִיד n.m. comissário, delegado, supervisor ;—abs. פ׳ Je 20:1 +; cstr. פְּקִיד 2 Ch 24:11 ; Ne 11:22 ; sf. פְּקִידוֹ Ju 9:28 ; pl. פְּקִדִים Gn 41:34 Je 29:26 , פְּקִידִים 2 Ch 31:13 ; Est 2:3 ;— comissário , para encargo especial Gn 41:34 (E), Est 2:3 ; permanente delegado do rei Ju 9:28 , do sacerdote 2 Ch 24:11 , dos levitas 31:13 ; supervisor, encarregado de homens, c. עַל de soldados 2 K 25:19 = Je 52:25 , benjaminitas Ne 11:9 , sacerdotes v. 14 ; abs., sem עַל Je 29:26 (do sacerdote no templo, lendo פָּקִיד Vrss Gie), cf. 20:1 (v. נָג",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08024-08027-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8025,
+      "headword": "פְּקִדֻת",
+      "ref": "BDB, פְּקִדֻת",
+      "html": "† <big><span dir=\"rtl\">פְּקִדֻת</span></big>  <strong>n.f. supervisão</strong>;—<span dir=\"rtl\">בַּעַל פ׳</span> <a data-ref=\"Jeremiah 37:13\" href=\"/Jeremiah.37.13\">Je 37:13</a> <em>sentinela</em>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פְּקִדֻת n.f. supervisão ;— בַּעַל פ׳ Je 37:13 sentinela .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08024-08027-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8026,
+      "headword": "פִּקּוּד",
+      "ref": "BDB, פִּקּוּד",
+      "html": "<big>[<span dir=\"rtl\">פִּקּוּד</span></big><sub>24</sub><big>]</big>  <strong>n.m.</strong> <a data-ref=\"Psalms 19:9\" href=\"/Psalms.19.9\">ψ 19:9</a> <strong>preceito</strong> (de <span dir=\"rtl\">י׳</span>; propõe <em>coisa designada, encargo</em>, cf. √<strong>B 2</strong>), nos ψψ <strong>(</strong>cf. siríaco <span dir=\"rtl\">ܦܽܘܩܳܕܳܐ</span>, <span dir=\"rtl\">ܦܽܘܩܕܳܢܳܐ</span> <strong>)</strong>;—somente pl. cstr. <span dir=\"rtl\">פִּקּוּדֵי י׳</span> <a data-ref=\"Psalms 19:9\" href=\"/Psalms.19.9\">ψ 19:9</a>, e sf. <span dir=\"rtl\">פִּקּוּדָיו</span> <a data-ref=\"Psalms 111:7\" href=\"/Psalms.111.7\">111:7</a>, <span dir=\"rtl\">פִּקֻּדָיו</span> <a data-ref=\"Psalms 103:18\" href=\"/Psalms.103.18\">103:18</a>; alhures <span dir=\"rtl\">פִּקּוּדֶיךָ</span> <a data-ref=\"Psalms 119:15\" href=\"/Psalms.119.15\">119:15</a>, <a data-ref=\"Psalms 119:27\" href=\"/Psalms.119.27\">27</a> + 10 vezes <a data-ref=\"Psalms 119\" href=\"/Psalms.119\">119</a> + v. <a data-ref=\"Psalms 119:128\" href=\"/Psalms.119.128\">128</a> (por MT <span dir=\"rtl\">פִּקּוּדֵי כֹל</span>, 𝔊 𝔙 e a maioria); <span dir=\"rtl\">פִּקֻּדֶיךָ</span> v <a data-ref=\"Psalms 119:4\" href=\"/Psalms.119.4\">4</a>, <a data-ref=\"Psalms 119:45\" href=\"/Psalms.119.45\">45</a> + 6 vezes <a data-ref=\"Psalms 119\" href=\"/Psalms.119\">119</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "[ פִּקּוּד 24 ] n.m. ψ 19:9 preceito (de י׳ ; propõe coisa designada, encargo , cf. √ B 2 ), nos ψψ ( cf. siríaco ܦܽܘܩܳܕܳܐ , ܦܽܘܩܕܳܢܳܐ ) ;—somente pl. cstr. פִּקּוּדֵי י׳ ψ 19:9 , e sf. פִּקּוּדָיו 111:7 , פִּקֻּדָיו 103:18 ; alhures פִּקּוּדֶיךָ 119:15 , 27 + 10 vezes 119 + v. 128 (por MT פִּקּוּדֵי כֹל , 𝔊 𝔙 e a maioria); פִּקֻּדֶיךָ v 4 , 45 + 6 vezes 119 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08024-08027-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8027,
+      "headword": "פִּקָּדוֹן",
+      "ref": "BDB, פִּקָּדוֹן",
+      "html": "† <big><span dir=\"rtl\">פִּקָּדוֹן</span></big>  <strong>n.m.</strong> <sup><a data-ref=\"Leviticus 5:23\" href=\"/Leviticus.5.23\">Lv 5:23</a></sup> <strong>depósito, reserva</strong> (cf. √<strong>Qal B 2</strong>; <strong>Hiph. 2</strong>);—<span dir=\"rtl\">פּ׳</span> abs., de cereal armazenado contra a fome <a data-ref=\"Genesis 41:36\" href=\"/Genesis.41.36\">Gn 41:36</a>; coisa confiada à guarda de alguém <a data-ref=\"Leviticus 5:21\" href=\"/Leviticus.5.21\">Lv 5:21</a>, <a data-ref=\"Leviticus 5:23\" href=\"/Leviticus.5.23\">23</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פִּקָּדוֹן n.m. Lv 5:23 depósito, reserva (cf. √ Qal B 2 ; Hiph. 2 );— פּ׳ abs., de cereal armazenado contra a fome Gn 41:36 ; coisa confiada à guarda de alguém Lv 5:21 , 23 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08024-08027-admissao-parcial.json"
     }
   ]
 };

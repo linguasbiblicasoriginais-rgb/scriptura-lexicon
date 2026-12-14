@@ -1,0 +1,129 @@
+{
+  "module": "081",
+  "range": [
+    8024,
+    8027
+  ],
+  "editorial_base": "ff398c47a0018c1870b45acb3054c900a8d5b616",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "admitted_ordinals": [
+    8024,
+    8025,
+    8026,
+    8027
+  ],
+  "held": [],
+  "censuses": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08024-08025-censo.json",
+      "blob": "d4fc036c3db5ee946bed28d511199c4734dd8ec7"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08026-08027-censo.json",
+      "blob": "347d32203182074f8a6f2c267e0388888352bae7"
+    }
+  ],
+  "biblical": {
+    "total": 37,
+    "compatible": 37,
+    "divergent": 0
+  },
+  "lexical": {
+    "total": 1,
+    "compatible": 1,
+    "divergent": 0
+  },
+  "draft_path": "relatorios/bdbh-pt-2026-12-14-08024-08027-rascunhos.json",
+  "draft_blob": "0ea90f8c8b99711237f466ff6ee57ab62d893f80",
+  "overlay_blob": "c27700652e704394c77e7b355d273899abeb8a2f",
+  "records": [
+    {
+      "ordinal": 8024,
+      "ref": "BDB, פָּקִיד",
+      "structural_check": {
+        "tags": 74,
+        "anchors": 22,
+        "protected_markup_identical": true
+      }
+    },
+    {
+      "ordinal": 8025,
+      "ref": "BDB, פְּקִדֻת",
+      "structural_check": {
+        "tags": 12,
+        "anchors": 1,
+        "protected_markup_identical": true
+      }
+    },
+    {
+      "ordinal": 8026,
+      "ref": "BDB, פִּקּוּד",
+      "structural_check": {
+        "tags": 60,
+        "anchors": 11,
+        "protected_markup_identical": true
+      }
+    },
+    {
+      "ordinal": 8027,
+      "ref": "BDB, פִּקָּדוֹן",
+      "structural_check": {
+        "tags": 24,
+        "anchors": 4,
+        "protected_markup_identical": true
+      }
+    }
+  ],
+  "regression": {
+    "method": "Execução JavaScript real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8024,
+      8025,
+      8026,
+      8027
+    ],
+    "rowNew": [
+      8024,
+      8025,
+      8026,
+      8027
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020,
+      8022,
+      8023,
+      8024,
+      8025,
+      8026,
+      8027
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 23,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Auditoria atômica, DOM/navegador e integração pendentes. Rubrica c. sf. de 8024, proposes de 8026 e variantes ortográficas do Sl 119 conservadas sem emenda; comparação contextual não certifica testemunhos externos."
+}

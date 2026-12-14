@@ -1,0 +1,369 @@
+{
+  "module": "081",
+  "range": [
+    8026,
+    8027
+  ],
+  "editorial_base": "ff398c47a0018c1870b45acb3054c900a8d5b616",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "records": [
+    {
+      "ordinal": 8026,
+      "occurrence": 1,
+      "ref": "Psalms 19:9",
+      "label": "ψ 19:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-19.js",
+      "blob": "31a13aeb28f85b5b3a384e10d7e21c8a89c58032",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Plural construto פִּקּוּדֵי, preceitos do Senhor, substantivo masculino segundo o BDB.",
+      "verseText": "פִּקּ֘וּדֵ֤י יְהוָ֣ה יְ֭שָׁרִים מְשַׂמְּחֵי־לֵ֑ב מִצְוַ֥ת יְהוָ֥ה בָּ֝רָ֗ה מְאִירַ֥ת עֵינָֽיִם׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 2,
+      "ref": "Psalms 19:9",
+      "label": "ψ 19:9",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-19.js",
+      "blob": "31a13aeb28f85b5b3a384e10d7e21c8a89c58032",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Forma construta plural em פִּקּוּדֵי יְהוָה.",
+      "verseText": "פִּקּ֘וּדֵ֤י יְהוָ֣ה יְ֭שָׁרִים מְשַׂמְּחֵי־לֵ֑ב מִצְוַ֥ת יְהוָ֥ה בָּ֝רָ֗ה מְאִירַ֥ת עֵינָֽיִם׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 3,
+      "ref": "Psalms 111:7",
+      "label": "111:7",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-111.js",
+      "blob": "9891d22e423146d46c9da376b7acdba8f3149dfa",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Plural com sufixo 3ms, preceitos fiéis.",
+      "verseText": "מַעֲשֵׂ֣י יָ֭דָיו אֱמֶ֣ת וּמִשְׁפָּ֑ט נֶ֝אֱמָנִ֗ים כָּל־פִּקּוּדָֽיו׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 4,
+      "ref": "Psalms 103:18",
+      "label": "103:18",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-103.js",
+      "blob": "b7c87a166f7bc48e6ffaa14786def901384c410d",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Plural defectivo com sufixo 3ms, preceitos a serem praticados.",
+      "verseText": "לְשֹׁמְרֵ֥י בְרִית֑וֹ וּלְזֹכְרֵ֥י פִ֝קֻּדָ֗יו לַעֲשׂוֹתָֽם׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 5,
+      "ref": "Psalms 119:15",
+      "label": "119:15",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Plural com sufixo 2ms; UXLC tem grafia defectiva פִקֻּדֶיךָ, embora o BDB cite aqui a forma plena; mesmo lema e contexto.",
+      "verseText": "בְּפִקֻּדֶ֥יךָ אָשִׂ֑יחָה וְ֝אַבִּ֗יטָה אֹרְחֹתֶֽיךָ׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 6,
+      "ref": "Psalms 119:27",
+      "label": "27",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Plural pleno com sufixo 2ms, caminho dos preceitos.",
+      "verseText": "דֶּֽרֶךְ־פִּקּוּדֶ֥יךָ הֲבִינֵ֑נִי וְ֝אָשִׂ֗יחָה בְּנִפְלְאוֹתֶֽיךָ׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 7,
+      "ref": "Psalms 119",
+      "label": "119",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Referência ao capítulo completo, conjunto de ocorrências; não é versículo 119. O UXLC registra variação plena/defectiva e grafia peculiar em v.87; os totais por grafia do BDB são mantidos como informação histórica, não equiparados automaticamente aos do UXLC.",
+      "chapter": true,
+      "matching": [
+        {
+          "verse": "4",
+          "verseText": "אַ֭תָּה צִוִּ֥יתָה פִקֻּדֶ֗יךָ לִשְׁמֹ֥ר מְאֹֽד׃"
+        },
+        {
+          "verse": "15",
+          "verseText": "בְּפִקֻּדֶ֥יךָ אָשִׂ֑יחָה וְ֝אַבִּ֗יטָה אֹרְחֹתֶֽיךָ׃"
+        },
+        {
+          "verse": "27",
+          "verseText": "דֶּֽרֶךְ־פִּקּוּדֶ֥יךָ הֲבִינֵ֑נִי וְ֝אָשִׂ֗יחָה בְּנִפְלְאוֹתֶֽיךָ׃"
+        },
+        {
+          "verse": "40",
+          "verseText": "הִ֭נֵּה תָּאַ֣בְתִּי לְפִקֻּדֶ֑יךָ בְּצִדְקָתְךָ֥ חַיֵּֽנִי׃"
+        },
+        {
+          "verse": "45",
+          "verseText": "וְאֶתְהַלְּכָ֥ה בָרְחָבָ֑ה כִּ֖י פִקֻּדֶ֣יךָ דָרָֽשְׁתִּי׃"
+        },
+        {
+          "verse": "56",
+          "verseText": "זֹ֥את הָֽיְתָה־לִּ֑י כִּ֖י פִקֻּדֶ֣יךָ נָצָֽרְתִּי׃"
+        },
+        {
+          "verse": "63",
+          "verseText": "חָבֵ֣ר אָ֭נִי לְכָל־אֲשֶׁ֣ר יְרֵא֑וּךָ וּ֝לְשֹׁמְרֵ֗י פִּקּוּדֶֽיךָ׃"
+        },
+        {
+          "verse": "69",
+          "verseText": "טָפְל֬וּ עָלַ֣י שֶׁ֣קֶר זֵדִ֑ים אֲ֝נִ֗י בְּכָל־לֵ֤ב ׀ אֱצֹּ֬ר פִּקּוּדֶֽיךָ׃"
+        },
+        {
+          "verse": "78",
+          "verseText": "יֵבֹ֣שׁוּ זֵ֭דִים כִּי־שֶׁ֣קֶר עִוְּת֑וּנִי אֲ֝נִ֗י אָשִׂ֥יחַ בְּפִקּוּדֶֽיךָ׃"
+        },
+        {
+          "verse": "87",
+          "verseText": "כִּ֭מְעַט כִּלּ֣וּנִי בָאָ֑רֶץ וַ֝אֲנִ֗י לֹא־עָזַ֥בְתִּי פִקֻּודֶֽיךָ׃"
+        },
+        {
+          "verse": "93",
+          "verseText": "לְ֭עוֹלָם לֹא־אֶשְׁכַּ֣ח פִּקּוּדֶ֑יךָ כִּ֥י בָ֝֗ם חִיִּיתָֽנִי׃"
+        },
+        {
+          "verse": "94",
+          "verseText": "לְֽךָ־אֲ֭נִי הוֹשִׁיעֵ֑נִי כִּ֖י פִקּוּדֶ֣יךָ דָרָֽשְׁתִּי׃"
+        },
+        {
+          "verse": "100",
+          "verseText": "מִזְּקֵנִ֥ים אֶתְבּוֹנָ֑ן כִּ֖י פִקּוּדֶ֣יךָ נָצָֽרְתִּי׃"
+        },
+        {
+          "verse": "104",
+          "verseText": "מִפִּקּוּדֶ֥יךָ אֶתְבּוֹנָ֑ן עַל־כֵּ֝ן שָׂנֵ֤אתִי ׀ כָּל־אֹ֬רַח שָֽׁקֶר׃"
+        },
+        {
+          "verse": "110",
+          "verseText": "נָתְנ֬וּ רְשָׁעִ֣ים פַּ֣ח לִ֑י וּ֝מִפִּקּוּדֶ֗יךָ לֹ֣א תָעִֽיתִי׃"
+        },
+        {
+          "verse": "128",
+          "verseText": "עַל־כֵּ֤ן ׀ כָּל־פִּקּ֣וּדֵי כֹ֣ל יִשָּׁ֑רְתִּי כָּל־אֹ֖רַח שֶׁ֣קֶר שָׂנֵֽאתִי׃"
+        },
+        {
+          "verse": "134",
+          "verseText": "פְּ֭דֵנִי מֵעֹ֣שֶׁק אָדָ֑ם וְ֝אֶשְׁמְרָ֗ה פִּקּוּדֶֽיךָ׃"
+        },
+        {
+          "verse": "141",
+          "verseText": "צָעִ֣יר אָנֹכִ֣י וְנִבְזֶ֑ה פִּ֝קֻּדֶ֗יךָ לֹ֣א שָׁכָֽחְתִּי׃"
+        },
+        {
+          "verse": "159",
+          "verseText": "רְ֭אֵה כִּי־פִקּוּדֶ֣יךָ אָהָ֑בְתִּי יְ֝הוָ֗ה כְּֽחַסְדְּךָ֥ חַיֵּֽנִי׃"
+        },
+        {
+          "verse": "168",
+          "verseText": "שָׁמַ֣רְתִּי פִ֭קּוּדֶיךָ וְעֵדֹתֶ֑יךָ כִּ֖י כָל־דְּרָכַ֣י נֶגְדֶּֽךָ׃"
+        },
+        {
+          "verse": "173",
+          "verseText": "תְּהִֽי־יָדְךָ֥ לְעָזְרֵ֑נִי כִּ֖י פִקּוּדֶ֣יךָ בָחָֽרְתִּי׃"
+        }
+      ]
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 8,
+      "ref": "Psalms 119:128",
+      "label": "128",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "UXLC כָּל־פִּקּוּדֵי כֹל, exatamente a leitura do TM contraposta à variante citada pelo BDB; testemunhos gregos/latinos não certificados independentemente.",
+      "verseText": "עַל־כֵּ֤ן ׀ כָּל־פִּקּ֣וּדֵי כֹ֣ל יִשָּׁ֑רְתִּי כָּל־אֹ֖רַח שֶׁ֣קֶר שָׂנֵֽאתִי׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 9,
+      "ref": "Psalms 119:4",
+      "label": "4",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Plural defectivo com sufixo 2ms, ordenados para serem guardados.",
+      "verseText": "אַ֭תָּה צִוִּ֥יתָה פִקֻּדֶ֗יךָ לִשְׁמֹ֥ר מְאֹֽד׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 10,
+      "ref": "Psalms 119:45",
+      "label": "45",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Plural defectivo com sufixo 2ms, preceitos buscados.",
+      "verseText": "וְאֶתְהַלְּכָ֥ה בָרְחָבָ֑ה כִּ֖י פִקֻּדֶ֣יךָ דָרָֽשְׁתִּי׃"
+    },
+    {
+      "ordinal": 8026,
+      "occurrence": 11,
+      "ref": "Psalms 119",
+      "label": "119",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-psalms-119.js",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Referência ao capítulo completo, incidências da forma defectiva; ver conjunto integral e variações documentadas.",
+      "chapter": true,
+      "matching": [
+        {
+          "verse": "4",
+          "verseText": "אַ֭תָּה צִוִּ֥יתָה פִקֻּדֶ֗יךָ לִשְׁמֹ֥ר מְאֹֽד׃"
+        },
+        {
+          "verse": "15",
+          "verseText": "בְּפִקֻּדֶ֥יךָ אָשִׂ֑יחָה וְ֝אַבִּ֗יטָה אֹרְחֹתֶֽיךָ׃"
+        },
+        {
+          "verse": "27",
+          "verseText": "דֶּֽרֶךְ־פִּקּוּדֶ֥יךָ הֲבִינֵ֑נִי וְ֝אָשִׂ֗יחָה בְּנִפְלְאוֹתֶֽיךָ׃"
+        },
+        {
+          "verse": "40",
+          "verseText": "הִ֭נֵּה תָּאַ֣בְתִּי לְפִקֻּדֶ֑יךָ בְּצִדְקָתְךָ֥ חַיֵּֽנִי׃"
+        },
+        {
+          "verse": "45",
+          "verseText": "וְאֶתְהַלְּכָ֥ה בָרְחָבָ֑ה כִּ֖י פִקֻּדֶ֣יךָ דָרָֽשְׁתִּי׃"
+        },
+        {
+          "verse": "56",
+          "verseText": "זֹ֥את הָֽיְתָה־לִּ֑י כִּ֖י פִקֻּדֶ֣יךָ נָצָֽרְתִּי׃"
+        },
+        {
+          "verse": "63",
+          "verseText": "חָבֵ֣ר אָ֭נִי לְכָל־אֲשֶׁ֣ר יְרֵא֑וּךָ וּ֝לְשֹׁמְרֵ֗י פִּקּוּדֶֽיךָ׃"
+        },
+        {
+          "verse": "69",
+          "verseText": "טָפְל֬וּ עָלַ֣י שֶׁ֣קֶר זֵדִ֑ים אֲ֝נִ֗י בְּכָל־לֵ֤ב ׀ אֱצֹּ֬ר פִּקּוּדֶֽיךָ׃"
+        },
+        {
+          "verse": "78",
+          "verseText": "יֵבֹ֣שׁוּ זֵ֭דִים כִּי־שֶׁ֣קֶר עִוְּת֑וּנִי אֲ֝נִ֗י אָשִׂ֥יחַ בְּפִקּוּדֶֽיךָ׃"
+        },
+        {
+          "verse": "87",
+          "verseText": "כִּ֭מְעַט כִּלּ֣וּנִי בָאָ֑רֶץ וַ֝אֲנִ֗י לֹא־עָזַ֥בְתִּי פִקֻּודֶֽיךָ׃"
+        },
+        {
+          "verse": "93",
+          "verseText": "לְ֭עוֹלָם לֹא־אֶשְׁכַּ֣ח פִּקּוּדֶ֑יךָ כִּ֥י בָ֝֗ם חִיִּיתָֽנִי׃"
+        },
+        {
+          "verse": "94",
+          "verseText": "לְֽךָ־אֲ֭נִי הוֹשִׁיעֵ֑נִי כִּ֖י פִקּוּדֶ֣יךָ דָרָֽשְׁתִּי׃"
+        },
+        {
+          "verse": "100",
+          "verseText": "מִזְּקֵנִ֥ים אֶתְבּוֹנָ֑ן כִּ֖י פִקּוּדֶ֣יךָ נָצָֽרְתִּי׃"
+        },
+        {
+          "verse": "104",
+          "verseText": "מִפִּקּוּדֶ֥יךָ אֶתְבּוֹנָ֑ן עַל־כֵּ֝ן שָׂנֵ֤אתִי ׀ כָּל־אֹ֬רַח שָֽׁקֶר׃"
+        },
+        {
+          "verse": "110",
+          "verseText": "נָתְנ֬וּ רְשָׁעִ֣ים פַּ֣ח לִ֑י וּ֝מִפִּקּוּדֶ֗יךָ לֹ֣א תָעִֽיתִי׃"
+        },
+        {
+          "verse": "128",
+          "verseText": "עַל־כֵּ֤ן ׀ כָּל־פִּקּ֣וּדֵי כֹ֣ל יִשָּׁ֑רְתִּי כָּל־אֹ֖רַח שֶׁ֣קֶר שָׂנֵֽאתִי׃"
+        },
+        {
+          "verse": "134",
+          "verseText": "פְּ֭דֵנִי מֵעֹ֣שֶׁק אָדָ֑ם וְ֝אֶשְׁמְרָ֗ה פִּקּוּדֶֽיךָ׃"
+        },
+        {
+          "verse": "141",
+          "verseText": "צָעִ֣יר אָנֹכִ֣י וְנִבְזֶ֑ה פִּ֝קֻּדֶ֗יךָ לֹ֣א שָׁכָֽחְתִּי׃"
+        },
+        {
+          "verse": "159",
+          "verseText": "רְ֭אֵה כִּי־פִקּוּדֶ֣יךָ אָהָ֑בְתִּי יְ֝הוָ֗ה כְּֽחַסְדְּךָ֥ חַיֵּֽנִי׃"
+        },
+        {
+          "verse": "168",
+          "verseText": "שָׁמַ֣רְתִּי פִ֭קּוּדֶיךָ וְעֵדֹתֶ֑יךָ כִּ֖י כָל־דְּרָכַ֣י נֶגְדֶּֽךָ׃"
+        },
+        {
+          "verse": "173",
+          "verseText": "תְּהִֽי־יָדְךָ֥ לְעָזְרֵ֑נִי כִּ֖י פִקּוּדֶ֣יךָ בָחָֽרְתִּי׃"
+        }
+      ]
+    },
+    {
+      "ordinal": 8027,
+      "occurrence": 1,
+      "ref": "Leviticus 5:23",
+      "label": "Lv 5:23",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Substantivo absoluto com artigo, coisa depositada sob custódia a ser restituída.",
+      "verseText": "וְהָיָה֮ כִּֽי־יֶחֱטָ֣א וְאָשֵׁם֒ וְהֵשִׁ֨יב אֶת־הַגְּזֵלָ֜ה אֲשֶׁ֣ר גָּזָ֗ל א֤וֹ אֶת־הָעֹ֙שֶׁק֙ אֲשֶׁ֣ר עָשָׁ֔ק א֚וֹ אֶת־הַפִּקָּד֔וֹן אֲשֶׁ֥ר הָפְקַ֖ד אִתּ֑וֹ א֥וֹ אֶת־הָאֲבֵדָ֖ה אֲשֶׁ֥ר מָצָֽא׃"
+    },
+    {
+      "ordinal": 8027,
+      "occurrence": 2,
+      "ref": "Genesis 41:36",
+      "label": "Gn 41:36",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-genesis-41.js",
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Reserva de cereal contra os anos de fome.",
+      "verseText": "וְהָיָ֨ה הָאֹ֤כֶל לְפִקָּדוֹן֙ לָאָ֔רֶץ לְשֶׁ֙בַע֙ שְׁנֵ֣י הָרָעָ֔ב אֲשֶׁ֥ר תִּהְיֶ֖יןָ בְּאֶ֣רֶץ מִצְרָ֑יִם וְלֹֽא־תִכָּרֵ֥ת הָאָ֖רֶץ בָּרָעָֽב׃"
+    },
+    {
+      "ordinal": 8027,
+      "occurrence": 3,
+      "ref": "Leviticus 5:21",
+      "label": "Lv 5:21",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Depósito confiado, objeto da fraude contra o próximo.",
+      "verseText": "נֶ֚פֶשׁ כִּ֣י תֶחֱטָ֔א וּמָעֲלָ֥ה מַ֖עַל בַּיהוָ֑ה וְכִחֵ֨שׁ בַּעֲמִית֜וֹ בְּפִקָּד֗וֹן אֽוֹ־בִתְשׂ֤וּמֶת יָד֙ א֣וֹ בְגָזֵ֔ל א֖וֹ עָשַׁ֥ק אֶת־עֲמִיתֽוֹ׃"
+    },
+    {
+      "ordinal": 8027,
+      "occurrence": 4,
+      "ref": "Leviticus 5:23",
+      "label": "23",
+      "kind": "biblical",
+      "path": "scriptures/texts/uxlc-leviticus-5.js",
+      "blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "status": "COMPATIVEL_CONTEXTUAL",
+      "note": "Coisa confiada a alguém e a ser restituída.",
+      "verseText": "וְהָיָה֮ כִּֽי־יֶחֱטָ֣א וְאָשֵׁם֒ וְהֵשִׁ֨יב אֶת־הַגְּזֵלָ֜ה אֲשֶׁ֣ר גָּזָ֗ל א֤וֹ אֶת־הָעֹ֙שֶׁק֙ אֲשֶׁ֣ר עָשָׁ֔ק א֚וֹ אֶת־הַפִּקָּד֔וֹן אֲשֶׁ֥ר הָפְקַ֖ד אִתּ֑וֹ א֥וֹ אֶת־הָאֲבֵדָ֖ה אֲשֶׁ֥ר מָצָֽא׃"
+    }
+  ],
+  "biblical_total": 15,
+  "biblical_compatible": 15,
+  "biblical_divergent": 0,
+  "lexical_total": 0,
+  "lexical_compatible": 0,
+  "limits": "Diferenças ortográficas do Sl 119 e testemunhos externos preservados; nenhuma divergência de destino contextual."
+}
