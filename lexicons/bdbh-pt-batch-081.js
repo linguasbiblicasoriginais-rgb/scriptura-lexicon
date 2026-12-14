@@ -1068,6 +1068,36 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08090-08095-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8099,
+      "headword": "פַּרְעֹשׁ²",
+      "ref": "BDB, פַּרְעֹשׁ²",
+      "html": "† II. <big><span dir=\"rtl\">פַּרְעֹשׁ</span></big>  <strong>n.pr.m.</strong> Φορος, Φαρες, etc. <strong>(</strong>pulga; cf. Gray<sup>Prop. N. 94</sup><strong>)</strong>;—<br><strong>1.</strong>  chefe de família pós-exílica <a data-ref=\"Ezra 2:3\" href=\"/Ezra.2.3\">Ezr 2:3</a> = <a data-ref=\"Nehemiah 7:8\" href=\"/Nehemiah.7.8\">Ne 7:8</a>; <a data-ref=\"Ezra 8:3\" href=\"/Ezra.8.3\">Ezr 8:3</a>; <a data-ref=\"Ezra 10:25\" href=\"/Ezra.10.25\">10:25</a>; <a data-ref=\"Nehemiah 3:25\" href=\"/Nehemiah.3.25\">Ne 3:25</a>.<br><strong>2.</strong>  <a data-ref=\"Nehemiah 10:15\" href=\"/Nehemiah.10.15\">Ne 10:15</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† II. פַּרְעֹשׁ n.pr.m. Φορος, Φαρες, etc. ( pulga; cf. Gray Prop. N. 94 ) ;— 1. chefe de família pós-exílica Ezr 2:3 = Ne 7:8 ; Ezr 8:3 ; 10:25 ; Ne 3:25 . 2. Ne 10:15 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-05-consolidado.json"
+    },
+    {
+      "ordinal": 8100,
+      "headword": "פַּרְפַּר",
+      "ref": "BDB, פַּרְפַּר",
+      "html": "† <big><span dir=\"rtl\">פַּרְפַּר</span></big>  <strong>n.pr.flum.</strong> perto de Damasco <a data-ref=\"II Kings 5:12\" href=\"/II_Kings.5.12\">2 K 5:12</a>, (Α)φαρφαρ; A Φαρφαρα; talvez o moderno <em>ʿAwaj</em>, ao S de Damasco Rob<sup>BR iii. 447 f.</sup>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פַּרְפַּר n.pr.flum. perto de Damasco 2 K 5:12 , (Α)φαρφαρ; A Φαρφαρα; talvez o moderno ʿAwaj , ao S de Damasco Rob BR iii. 447 f. .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-05-consolidado.json"
     }
   ]
 };
