@@ -138,6 +138,36 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08108-08111-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8113,
+      "headword": "פָּרַר²",
+      "ref": "BDB, פָּרַר²",
+      "html": "† II. <big><big>[<span dir=\"rtl\">פָּרַר</span>]</big></big>  <strong>vb. fender, dividir (</strong>como <a data-ref=\"Psalms 74:13\" href=\"/Psalms.74.13\">ψ 74:13</a> parece requerer [mas a √ <span dir=\"rtl\">פור</span> de SS é possível], cf. árabe <span dir=\"rtl\">فَرْفَرَ</span> <em>fender, rasgar, dilacerar;</em> talvez = I.; > Buhl<sup>Lex.</sup> <em>sacudir, tremer</em>, citando o árabe <span dir=\"rtl\">فَرْفَرَ</span> <em>sacudir</em>, aramaico <span dir=\"rtl\">אִתְפַּרְפַּר</span>, <span dir=\"rtl\">ܦܰܪܦܰܪ</span>, cf. NH <span dir=\"rtl\">פִּרְפֵּר</span><strong>)</strong>;—<br><strong>Qal</strong>  Inf. abs. + <strong>Hithpōʿ.</strong> Pf. 3 fs. <span dir=\"rtl\">פּוֹר הִתְפּוֹרְרָה אֶרֶץ</span> <a data-ref=\"Isaiah 24:19\" href=\"/Isaiah.24.19\">Is 24:19</a> <em>fendida</em> ou <em>inteiramente rachada está a terra</em> (Che<sup>Heb. Hpt..</sup> <span dir=\"rtl\">פרוק התפרקה</span>). <strong>Pōʿ.</strong> Pf. 2 ms. <span dir=\"rtl\">פּוֹרַרְתָּ</span> <a data-ref=\"Psalms 74:13\" href=\"/Psalms.74.13\">ψ 74:13</a> <em>tu</em> <span dir=\"rtl\">[י׳]</span> <em>dividiste</em> o mar.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† II. [ פָּרַר ] vb. fender, dividir ( como ψ 74:13 parece requerer [mas a √ פור de SS é possível], cf. árabe فَرْفَرَ fender, rasgar, dilacerar; talvez = I.; > Buhl Lex. sacudir, ",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08113-08114-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8114,
+      "headword": "פרר",
+      "ref": "BDB, פרר",
+      "html": "III. <big><big><span dir=\"rtl\">פרר</span></big></big>  <strong>(</strong>√ dos seguintes; cf. NH <span dir=\"rtl\">פַּר</span>, <span dir=\"rtl\">פָּרָה</span> = BH; árabe <span dir=\"rtl\">فُرَارٌ</span> <em>filhote</em> de ovelha, vaca ou cabra; siríaco <span dir=\"rtl\">ܦܰܪܬܳܐ</span> <em>ovelha</em> (cf. Nö<sup>ZMG xi (1886), 734</sup>), e assim o assírio <em>parru</em>, segundo Jen e Zim<sup>ZA iii. 202</sup><strong>)</strong>.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "III. פרר ( √ dos seguintes; cf. NH פַּר , פָּרָה = BH; árabe فُرَارٌ filhote de ovelha, vaca ou cabra; siríaco ܦܰܪܬܳܐ ovelha (cf. Nö ZMG xi (1886), 734 ), e assim o assírio parru ,",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08113-08114-admissao-parcial.json"
     }
   ]
 };
