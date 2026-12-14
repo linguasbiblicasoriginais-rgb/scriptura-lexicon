@@ -39,17 +39,17 @@
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_081_SUBLOTE_04_EM_ANDAMENTO",
+  "last_round_status": "MODULO_081_SUBLOTE_04_COLACAO_8067_PARCIAL",
   "registered_translation_records": 7484,
   "editorially_collated": 7484,
   "validated_statically": 7484,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "a83b621e7e5f2e46742f85ef2941927b5bb6b220",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-08061-08066-admissao-parcial.json",
+  "last_round_parent_head": "f37b306a651d0b313bf3d8aeed54cdc741bc1c03",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-081-08067-censo-grupo-01.json",
   "last_completed_ordinal": 8066,
   "last_completed_ref": "BDB, פְּרִזִּי",
-  "last_round_translated_count": 3,
-  "last_round_verified_scope": "8061–8066: três admissões, três retenções",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8067: 31 ocorrências UXLC colacionadas, 29 compatíveis, 2 divergentes; 3 remissões pendentes; sem nova admissão.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -16926,11 +16926,11 @@
     "next_actionable_ordinal": 8067,
     "biblical": {
       "total": 957,
-      "recovered": 710,
-      "awaiting_recovery": 247,
-      "compatible": 692,
-      "divergent": 18,
-      "awaiting_collation": 247
+      "recovered": 741,
+      "awaiting_recovery": 216,
+      "compatible": 721,
+      "divergent": 20,
+      "awaiting_collation": 216
     },
     "lexical": {
       "total": 32,
@@ -17375,7 +17375,7 @@
       "consolidated_report": "relatorios/bdbh-pt-2026-12-13-081-sublote-01-consolidado.json",
       "consolidated_report_blob": "8680652816856d5cec79e845a274b9110bbbdcc1"
     },
-    "limits": "50 admitidos, 16 retidos, 34 decisões pendentes; DOM, auditoria atômica e integração pendentes.",
+    "limits": "50 admitidos, 16 retidos, 34 decisões pendentes; 8067 em colação parcial. DOM, auditoria atômica e integração pendentes.",
     "last_processed_ordinal": 8066,
     "priority_reinvestigation": {
       "path": "relatorios/bdbh-pt-2026-12-13-081-reinvestigacao-03640-03826.json",
@@ -18635,6 +18635,23 @@
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         },
         "report_blob": "49a1e15b6d003b0a1b00ed76c9955a52308eb21c"
+      },
+      "census_8067_group_01": {
+        "occurrences": [
+          4,
+          34
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08067-censo-grupo-01.json",
+        "blob": "cb48821cfbb6c0604e80e763b6444463042b2886",
+        "biblical": 31,
+        "compatible": 29,
+        "divergent": 2,
+        "status": "COLACAO_PARCIAL",
+        "pending_occurrences": [
+          1,
+          2,
+          3
+        ]
       }
     }
   }
