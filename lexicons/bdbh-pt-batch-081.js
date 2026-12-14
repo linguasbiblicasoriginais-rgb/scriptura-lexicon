@@ -903,6 +903,51 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-081-sublote-04-consolidado.json"
+    },
+    {
+      "ordinal": 8082,
+      "headword": "פַּרְמַשְׁתָּא",
+      "ref": "BDB, פַּרְמַשְׁתָּא",
+      "html": "† <big><span dir=\"rtl\">פַּרְמַשְׁתָּא</span></big>  <strong>n.pr.m.</strong> filho de Hamã <a data-ref=\"Esther 9:9\" href=\"/Esther.9.9\">Est 9:9</a>, Μαρμασιμ(ν)α.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פַּרְמַשְׁתָּא n.pr.m. filho de Hamã Est 9:9 , Μαρμασιμ(ν)α.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08081-08085-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8083,
+      "headword": "פַּרְנָךְ",
+      "ref": "BDB, פַּרְנָךְ",
+      "html": "† <big><span dir=\"rtl\">פַּרְנָךְ</span></big>  <strong>n.pr.m.</strong> de Zebulom <a data-ref=\"Numbers 34:25\" href=\"/Numbers.34.25\">Nu 34:25</a>, Φαρ(α)ναχ.*",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פַּרְנָךְ n.pr.m. de Zebulom Nu 34:25 , Φαρ(α)ναχ.*",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08081-08085-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8085,
+      "headword": "פַּרְסִי",
+      "ref": "BDB, פַּרְסִי",
+      "html": "† <big><span dir=\"rtl\">פַּרְסִי</span></big>  <strong>adj.gent. persa</strong>;—<span dir=\"rtl\">הַפּ׳</span> <a data-ref=\"Nehemiah 12:22\" href=\"/Nehemiah.12.22\">Ne 12:22</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פַּרְסִי adj.gent. persa ;— הַפּ׳ Ne 12:22 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08081-08085-admissao-parcial.json"
     }
   ]
 };
