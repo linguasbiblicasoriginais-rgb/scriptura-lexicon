@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 380,
+  "registered_translation_drafts": 381,
   "fully_collated": 7451,
   "validated": 0,
   "validated_published": 0,
@@ -44,12 +44,12 @@
   "editorially_collated": 7451,
   "validated_statically": 7451,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "1d5f387ce548871cf728633ae045a30ddbbe41bc",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-08021-rascunho-preliminar.json",
-  "last_completed_ordinal": 8020,
-  "last_completed_ref": "BDB, פִּק",
+  "last_round_parent_head": "0bacf3033e898ef86c5a0e700c11d382b8caefc4",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-08021-retencao.json",
+  "last_completed_ordinal": 8021,
+  "last_completed_ref": "BDB, פָּקַד",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "Módulo 081, ordinal 8021: rascunho integral preliminar; 183 âncoras e markup protegido preservados; revisão final pendente",
+  "last_round_verified_scope": "8021: revisão integral digital, retenção formal; 183 âncoras; sem admissão",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8021,
+  "next_actionable_ordinal": 8022,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4578,6 +4578,14 @@
       "reason": "Cabeçalho final Hithpōʿ. sem desenvolvimento; OCR não revisado p. 823 termina após Pilpel; imagem indisponível; Hc 3:6 candidato morfológico, não emenda demonstrada.",
       "evidence": "relatorios/bdbh-pt-2026-12-13-08014-08017-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-13-08014-08017-rascunhos.json"
+    },
+    {
+      "ordinal": 8021,
+      "ref": "BDB, פָּקַד",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Âncora 132: data-ref I Samuel 25:27 (fala de Abigail, sem פקד ou מקום); candidato contextual 1Sm 20.27 (וַיִּפָּקֵ֖ד מְק֣וֹם דָּוִ֑ד). Sem autorização para corrigir a tabela protegida ou fonte.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08021-retencao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08021-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4588,7 +4596,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7434
   },
-  "next_actionable_ref": "BDB, פָּקַד",
+  "next_actionable_ref": "BDB, פְּקֻדָּה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -16747,8 +16755,8 @@
     "status": "SUBLOTE_02_COLACAO_PARCIAL",
     "identified": 100,
     "admitted": 17,
-    "held": 3,
-    "pending_decisions": 80,
+    "held": 4,
+    "pending_decisions": 79,
     "admitted_ordinals": [
       8001,
       8003,
@@ -16771,9 +16779,10 @@
     "held_ordinals": [
       8002,
       8007,
-      8015
+      8015,
+      8021
     ],
-    "next_actionable_ordinal": 8021,
+    "next_actionable_ordinal": 8022,
     "biblical": {
       "total": 957,
       "recovered": 348,
@@ -17225,8 +17234,8 @@
       "consolidated_report": "relatorios/bdbh-pt-2026-12-13-081-sublote-01-consolidado.json",
       "consolidated_report_blob": "8680652816856d5cec79e845a274b9110bbbdcc1"
     },
-    "limits": "Censo 8021 concluído: 180 bíblicas/textuais (179 compatíveis, uma divergente) e três lexicais compatíveis. Rascunho integral preliminar preservado; revisão filológica final e decisão editorial pendentes. Restam 80 decisões. DOM/navegador, auditoria atômica, integração e Vercel 081 não certificados.",
-    "last_processed_ordinal": 8020,
+    "limits": "8021 retido, rascunho integral revisado; 79 decisões restantes; DOM, auditoria atômica, integração e Vercel 081 pendentes.",
+    "last_processed_ordinal": 8021,
     "priority_reinvestigation": {
       "path": "relatorios/bdbh-pt-2026-12-13-081-reinvestigacao-03640-03826.json",
       "blob": "5e7d14e439bc155eae4eab209441d58374f06ab2",
@@ -17244,9 +17253,10 @@
       ],
       "status": "COLACAO_PARCIAL",
       "admitted_ordinals": [],
-      "held": [],
+      "held": [
+        8021
+      ],
       "pending_ordinals": [
-        8021,
         8022,
         8023,
         8024,
@@ -17454,6 +17464,14 @@
         "blob": "e1d9a4c6063b5d3800512ca549d86fd73453faa9",
         "status": "RASCUNHO_INTEGRAL_PRELIMINAR",
         "anchors": 183
+      },
+      "retention_8021": {
+        "ordinal": 8021,
+        "decision": "RETIDO",
+        "draft": "relatorios/bdbh-pt-2026-12-14-08021-rascunho-retido.json",
+        "draft_blob": "eb1e324631c1d9da4fd609a8c145b3519b43a459",
+        "report": "relatorios/bdbh-pt-2026-12-14-08021-retencao.json",
+        "report_blob": "466fd6393799a1de53fc37e351814806f7cc353f"
       }
     }
   }

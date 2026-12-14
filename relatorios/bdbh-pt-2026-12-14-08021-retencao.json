@@ -1,0 +1,581 @@
+{
+  "module": "081",
+  "ordinal": 8021,
+  "headword": "פָּקַד",
+  "editorial_base": "0bacf3033e898ef86c5a0e700c11d382b8caefc4",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "decision": "RETIDO",
+  "reason": "Âncora 132: data-ref I Samuel 25:27 (fala de Abigail, sem פקד ou מקום); candidato contextual 1Sm 20.27 (וַיִּפָּקֵ֖ד מְק֣וֹם דָּוִ֑ד). Sem autorização para corrigir a tabela protegida ou fonte.",
+  "census": {
+    "groups": [
+      {
+        "group": 1,
+        "occurrences": [
+          1,
+          16
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-01.json",
+        "blob": "ea6ac55ccff3c0363acb8f28c57fd11d688dc3d7",
+        "biblical": 15,
+        "compatible": 15,
+        "divergent": 0,
+        "lexical": 1,
+        "lexical_compatible": 1
+      },
+      {
+        "group": 2,
+        "occurrences": [
+          17,
+          29
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-02.json",
+        "blob": "511da94ea898677c3288ef6d208abdc5249e4329",
+        "biblical": 13,
+        "compatible": 13,
+        "divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0
+      },
+      {
+        "group": 3,
+        "occurrences": [
+          30,
+          43
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-03.json",
+        "blob": "2356ade402788e8f7e2258ffe0bd6c56767f0713",
+        "biblical": 14,
+        "compatible": 14,
+        "divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0
+      },
+      {
+        "group": 4,
+        "occurrences": [
+          44,
+          56
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-04.json",
+        "blob": "070d5093d1558c2d610d525193de54d9c4af93b8",
+        "biblical": 13,
+        "compatible": 13,
+        "divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0
+      },
+      {
+        "group": 5,
+        "occurrences": [
+          57,
+          70
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-05.json",
+        "blob": "a671615982f58165591c4fbd022bd72383b580c1",
+        "biblical": 14,
+        "compatible": 14,
+        "divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0
+      },
+      {
+        "group": 6,
+        "occurrences": [
+          71,
+          86
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-06.json",
+        "blob": "7e2cbda0e1d64700455a639eed451cc8c4b98782",
+        "biblical": 16,
+        "compatible": 16,
+        "divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0
+      },
+      {
+        "group": 7,
+        "occurrences": [
+          87,
+          104
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-13-081-08021-censo-grupo-07.json",
+        "blob": "2550cf9f3b333bd4582ff58de520e28ed1d0fd52",
+        "biblical": 18,
+        "compatible": 18,
+        "divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0
+      },
+      {
+        "group": 8,
+        "occurrences": [
+          105,
+          130
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08021-censo-grupo-08.json",
+        "blob": "aa8db1b511fcf03084b76434b01ab81f26588b33",
+        "biblical": 25,
+        "compatible": 25,
+        "divergent": 0,
+        "lexical": 1,
+        "lexical_compatible": 1
+      },
+      {
+        "group": 9,
+        "occurrences": [
+          131,
+          145
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08021-censo-grupo-09.json",
+        "blob": "9eb6b76089dcb585a1222bb3a1ece6912309fa43",
+        "biblical": 15,
+        "compatible": 14,
+        "divergent": 1,
+        "lexical": 0,
+        "lexical_compatible": 0
+      },
+      {
+        "group": 10,
+        "occurrences": [
+          146,
+          162
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08021-censo-grupo-10.json",
+        "blob": "e8a9c952197f0ec79d89236f25a2c10afc4a0396",
+        "biblical": 17,
+        "compatible": 17,
+        "divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0
+      },
+      {
+        "group": 11,
+        "occurrences": [
+          163,
+          174
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08021-censo-grupo-11.json",
+        "blob": "de485e1fd7481f31e0b80746240eee3ccc600359",
+        "biblical": 11,
+        "compatible": 11,
+        "divergent": 0,
+        "lexical": 1,
+        "lexical_compatible": 1
+      },
+      {
+        "group": 12,
+        "occurrences": [
+          175,
+          183
+        ],
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08021-censo-grupo-12.json",
+        "blob": "acd7be5997775f076c3983cd71e888bdd52415c7",
+        "biblical": 9,
+        "compatible": 9,
+        "divergent": 0,
+        "lexical": 0,
+        "lexical_compatible": 0
+      }
+    ],
+    "biblical": 180,
+    "compatible": 179,
+    "divergent": 1,
+    "lexical": 3,
+    "divergent_occurrences": [
+      132
+    ]
+  },
+  "draft": {
+    "path": "relatorios/bdbh-pt-2026-12-14-08021-rascunho-retido.json",
+    "blob": "eb1e324631c1d9da4fd609a8c145b3519b43a459"
+  },
+  "checks": {
+    "protected_markup_identical": true,
+    "anchors": 183,
+    "tags": 764
+  },
+  "changes": [
+    {
+      "segment": 20,
+      "before": "vb.",
+      "after": "v."
+    },
+    {
+      "segment": 26,
+      "before": "NH id., ",
+      "after": "hebraico pós-bíblico, id., "
+    },
+    {
+      "segment": 30,
+      "before": " Ph. ",
+      "after": " fenício "
+    },
+    {
+      "segment": 36,
+      "before": " acádio (assírio) ",
+      "after": " assírio "
+    },
+    {
+      "segment": 40,
+      "before": " = BH; árabe ",
+      "after": " = hebraico bíblico; árabe "
+    },
+    {
+      "segment": 58,
+      "before": ", etc.; Nab. ",
+      "after": ", etc.; nabateu "
+    },
+    {
+      "segment": 86,
+      "before": "  Pf. 3 ms. ",
+      "after": "  perf. 3 ms. "
+    },
+    {
+      "segment": 94,
+      "before": " +, etc.; Impf. 3 ms. ",
+      "after": " +, etc.; imperf. 3 ms. "
+    },
+    {
+      "segment": 98,
+      "before": " +, etc.; Imv. ms. ",
+      "after": " +, etc.; imperat. ms. "
+    },
+    {
+      "segment": 106,
+      "before": " +; cstr. ",
+      "after": " +; constr. "
+    },
+    {
+      "segment": 118,
+      "before": " +, cstr. ",
+      "after": " +, constr. "
+    },
+    {
+      "segment": 334,
+      "before": "visitar sobre",
+      "after": "fazer recair sobre"
+    },
+    {
+      "segment": 338,
+      "before": " subj., + acc. rei (de pecado) ",
+      "after": " como sujeito, + acus. da coisa (pecado) "
+    },
+    {
+      "segment": 650,
+      "before": " accomp.; v. Di). ",
+      "after": " de acompanhamento; v. Di). "
+    },
+    {
+      "segment": 656,
+      "before": "ser visitado sobre",
+      "after": "ser feito recair sobre"
+    },
+    {
+      "segment": 670,
+      "before": "o mal não será visitado",
+      "after": "o mal não será infligido"
+    },
+    {
+      "segment": 722,
+      "before": "ser levado a carecer",
+      "after": "ser levado a sentir falta"
+    },
+    {
+      "segment": 736,
+      "before": "sentido como ausente por;",
+      "after": "dado por ausente quanto a;"
+    },
+    {
+      "segment": 744,
+      "before": "sou punido, privado de",
+      "after": "sou punido, multado com a perda de"
+    },
+    {
+      "segment": 826,
+      "before": "constituir",
+      "after": "colocar"
+    },
+    {
+      "segment": 834,
+      "before": "fazer supervisor",
+      "after": "constituir supervisor"
+    },
+    {
+      "segment": 862,
+      "before": "onde o designaste",
+      "after": "onde o colocaste"
+    },
+    {
+      "segment": 926,
+      "before": " em punição, Pf. 3 ms. ",
+      "after": " para punição, perf. 3 ms. "
+    },
+    {
+      "segment": 110,
+      "before": " +, etc.; Pt. act. ",
+      "after": " +, etc.; part. act. "
+    },
+    {
+      "segment": 140,
+      "before": " c. acc. pers. + rei ",
+      "after": " c. acus. pess. + da coisa "
+    },
+    {
+      "segment": 142,
+      "before": " (J), c. acc. pers. ",
+      "after": " (J), c. acus. pess. "
+    },
+    {
+      "segment": 154,
+      "before": "); c. acc. rei ",
+      "after": "); c. acus. da coisa "
+    },
+    {
+      "segment": 194,
+      "before": ", c. acc. pers. ",
+      "after": ", c. acus. pess. "
+    },
+    {
+      "segment": 232,
+      "before": ", e o árabe e o etíope acima), c. acc. pers. ",
+      "after": ", e o árabe e o etíope acima), c. acus. pess. "
+    },
+    {
+      "segment": 236,
+      "before": ", rei ",
+      "after": ", da coisa "
+    },
+    {
+      "segment": 248,
+      "before": ", c. acc., com diferentes propósitos: com ",
+      "after": ", c. acus., com diferentes propósitos: com "
+    },
+    {
+      "segment": 292,
+      "before": " para examinar, provar, acc. pers. ",
+      "after": " para examinar, provar, acus. pess. "
+    },
+    {
+      "segment": 308,
+      "before": "; acc. pers. om. ",
+      "after": "; acus. pess. om. "
+    },
+    {
+      "segment": 314,
+      "before": " rei (de pecado) ",
+      "after": " da coisa (de pecado) "
+    },
+    {
+      "segment": 320,
+      "before": " (aqui + ב pers.); acc. rei ",
+      "after": " (aqui + ב pess.); acus. da coisa "
+    },
+    {
+      "segment": 332,
+      "before": " pers., ",
+      "after": " pess., "
+    },
+    {
+      "segment": 352,
+      "before": " + 10 vezes; acc. rei om., = ",
+      "after": " + 10 vezes; acus. da coisa om., = "
+    },
+    {
+      "segment": 364,
+      "before": " + 10 vezes em Je, + 8 vezes; + כ rei ",
+      "after": " + 10 vezes em Je, + 8 vezes; + כ da coisa "
+    },
+    {
+      "segment": 372,
+      "before": " pers. ",
+      "after": " pess. "
+    },
+    {
+      "segment": 384,
+      "before": "; subj. indef. c. ",
+      "after": "; suj. indef. c. "
+    },
+    {
+      "segment": 404,
+      "before": "), c. acc., ",
+      "after": "), c. acus., "
+    },
+    {
+      "segment": 420,
+      "before": " + 16 vezes em Nu (P); acc. om. ",
+      "after": " + 16 vezes em Nu (P); acus. om. "
+    },
+    {
+      "segment": 432,
+      "before": "; especialmente pt. pass., pessoas ou coisas ",
+      "after": "; especialmente part. pass., pessoas ou coisas "
+    },
+    {
+      "segment": 468,
+      "before": "  c. acc. pers. + ",
+      "after": "  c. acus. pess. + "
+    },
+    {
+      "segment": 474,
+      "before": " pers. sobre quem ",
+      "after": " pess. sobre quem "
+    },
+    {
+      "segment": 488,
+      "before": "; c. acc. pers. somente ",
+      "after": "; c. acus. pess. somente "
+    },
+    {
+      "segment": 494,
+      "before": "; pt. pass. pl. ",
+      "after": "; part. pass. pl. "
+    },
+    {
+      "segment": 510,
+      "before": "  c. acc. rei, ",
+      "after": "  c. acus. da coisa, "
+    },
+    {
+      "segment": 516,
+      "before": " pers. a quem, ",
+      "after": " pess. a quem, "
+    },
+    {
+      "segment": 518,
+      "before": " (quanto ao texto, v. Di); c. acc. rei somente, v. ",
+      "after": " (quanto ao texto, v. Di); c. acus. da coisa somente, v. "
+    },
+    {
+      "segment": 530,
+      "before": " pers.) ",
+      "after": " pess.) "
+    },
+    {
+      "segment": 548,
+      "before": ", c. acc. rei + ב loc., ",
+      "after": ", c. acus. da coisa + ב loc., "
+    },
+    {
+      "segment": 558,
+      "before": "  Pf. 3 ms. ",
+      "after": "  perf. 3 ms. "
+    },
+    {
+      "segment": 566,
+      "before": "; Impf. 3 ms. ",
+      "after": "; imperf. 3 ms. "
+    },
+    {
+      "segment": 574,
+      "before": "; cstr. ",
+      "after": "; constr. "
+    },
+    {
+      "segment": 660,
+      "before": " pers., ",
+      "after": " pess., "
+    },
+    {
+      "segment": 662,
+      "before": " (subj. ",
+      "after": " (suj. "
+    },
+    {
+      "segment": 700,
+      "before": " um exército, Pt. ",
+      "after": " um exército, part. "
+    },
+    {
+      "segment": 716,
+      "before": ", Pf. 3 ms. ",
+      "after": ", perf. 3 ms. "
+    },
+    {
+      "segment": 728,
+      "before": " c. acc. rei. ",
+      "after": " c. acus. da coisa. "
+    },
+    {
+      "segment": 756,
+      "before": ", Pf. 3 pl. ",
+      "after": ", perf. 3 pl. "
+    },
+    {
+      "segment": 762,
+      "before": "; Impf. 3 ms. ",
+      "after": "; imperf. 3 ms. "
+    },
+    {
+      "segment": 778,
+      "before": "  id., Pf. 3 pl. ",
+      "after": "  id., perf. 3 pl. "
+    },
+    {
+      "segment": 802,
+      "before": "  Pf. 3 ms. ",
+      "after": "  perf. 3 ms. "
+    },
+    {
+      "segment": 806,
+      "before": " +, 2 ms. sf. ",
+      "after": " +, 2 ms. suf. "
+    },
+    {
+      "segment": 810,
+      "before": ", etc.; Impf. 3 ms. ",
+      "after": ", etc.; imperf. 3 ms. "
+    },
+    {
+      "segment": 814,
+      "before": ", etc.; Imv. ms. ",
+      "after": ", etc.; imperat. ms. "
+    },
+    {
+      "segment": 824,
+      "before": "  c. acc. pers., ",
+      "after": "  c. acus. pess., "
+    },
+    {
+      "segment": 846,
+      "before": " + 8 vezes, fig., acc. de punição, ",
+      "after": " + 8 vezes, fig., acus. de punição, "
+    },
+    {
+      "segment": 876,
+      "before": "  c. acc. rei (implícito), ",
+      "after": "  c. acus. da coisa (implícito), "
+    },
+    {
+      "segment": 892,
+      "before": "; c. acc. ",
+      "after": "; c. acus. "
+    },
+    {
+      "segment": 906,
+      "before": ", c. acc. rei + ב loc. ",
+      "after": ", c. acus. da coisa + ב loc. "
+    },
+    {
+      "segment": 910,
+      "before": "; acc. pers. (Jer. como prisioneiro) + ב loc. ",
+      "after": "; acus. pess. (Jer. como prisioneiro) + ב loc. "
+    },
+    {
+      "segment": 946,
+      "before": " (subj. ",
+      "after": " (suj. "
+    },
+    {
+      "segment": 956,
+      "before": " Pt. ",
+      "after": " part. "
+    },
+    {
+      "segment": 976,
+      "before": " pers. ",
+      "after": " pess. "
+    }
+  ],
+  "overlay_preserved": "fe2ff5ec87045a351a71dc03c92350709e293512",
+  "limits": "Sem admissão, DOM, fac-símile e auditoria atômica não certificados."
+}
