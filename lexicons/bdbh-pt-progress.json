@@ -44,12 +44,12 @@
   "editorially_collated": 7451,
   "validated_statically": 7451,
   "last_round_source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
-  "last_round_parent_head": "a733fae5a9828808d88d8447f06485719ee165e7",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-081-08021-censo-grupo-11.json",
+  "last_round_parent_head": "567bc0339868aeec1dc09113236136df93da0440",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-081-08021-censo-grupo-12.json",
   "last_completed_ordinal": 8020,
   "last_completed_ref": "BDB, פִּק",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "Módulo 081, ordinal 8021, grupo 11, âncoras 163–174",
+  "last_round_verified_scope": "Módulo 081, ordinal 8021, grupo 12; censo 183/183, divergência pendente de decisão",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -16776,11 +16776,11 @@
     "next_actionable_ordinal": 8021,
     "biblical": {
       "total": 957,
-      "recovered": 339,
-      "awaiting_recovery": 618,
-      "compatible": 336,
+      "recovered": 348,
+      "awaiting_recovery": 609,
+      "compatible": 345,
       "divergent": 3,
-      "awaiting_collation": 618
+      "awaiting_collation": 609
     },
     "lexical": {
       "total": 32,
@@ -17225,7 +17225,7 @@
       "consolidated_report": "relatorios/bdbh-pt-2026-12-13-081-sublote-01-consolidado.json",
       "consolidated_report_blob": "8680652816856d5cec79e845a274b9110bbbdcc1"
     },
-    "limits": "DOM/navegador, auditoria atômica, integração e Vercel do módulo 081 não certificados. Restam 80 decisões; ordinal 8021 em colação parcial. Reinvestigação histórica documentada.",
+    "limits": "Censo 8021 concluído com uma divergência; tradução integral e decisão editorial pendentes. Restam 80 decisões. DOM/navegador, auditoria atômica, integração e Vercel 081 não certificados.",
     "last_processed_ordinal": 8020,
     "priority_reinvestigation": {
       "path": "relatorios/bdbh-pt-2026-12-13-081-reinvestigacao-03640-03826.json",
@@ -17271,10 +17271,10 @@
         "ordinal": 8021,
         "total_biblical": 180,
         "total_lexical": 3,
-        "last_occurrence": 174,
-        "next_occurrence": 175,
-        "biblical_recovered": 171,
-        "biblical_compatible": 170,
+        "last_occurrence": 183,
+        "next_occurrence": null,
+        "biblical_recovered": 180,
+        "biblical_compatible": 179,
         "biblical_divergent": 1,
         "lexical_compatible": 3,
         "groups": [
@@ -17431,8 +17431,23 @@
             "divergent": 0,
             "lexical": 1,
             "lexical_compatible": 1
+          },
+          {
+            "group": 12,
+            "occurrences": [
+              175,
+              183
+            ],
+            "path": "relatorios/bdbh-pt-2026-12-14-081-08021-censo-grupo-12.json",
+            "blob": "acd7be5997775f076c3983cd71e888bdd52415c7",
+            "biblical": 9,
+            "compatible": 9,
+            "divergent": 0,
+            "lexical": 0,
+            "lexical_compatible": 0
           }
-        ]
+        ],
+        "status": "COLACAO_CONCLUIDA_COM_DIVERGENCIA"
       }
     }
   }
