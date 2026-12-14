@@ -558,6 +558,36 @@ window.ScripturaBDBHpt.batch081={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08041-08044-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8046,
+      "headword": "פְּרֻדָה",
+      "ref": "BDB, פְּרֻדָה",
+      "html": "† <big>[<span dir=\"rtl\">פְּרֻדָה</span>]</big>  <strong>n.f. grão</strong> de semente (?) <strong>(</strong>propõe, se a leitura for verdadeira, o <em>separado;</em> cf. siríaco <span dir=\"rtl\">ܦܶܪܕܳܐ</span>, <span dir=\"rtl\">ܦܪܳܕܳܐ</span>, Talm. <span dir=\"rtl\">פְּרִידָא</span>, <em>seixo, baga</em><strong>)</strong>;—somente pl. <span dir=\"rtl\">פְּרֻדוֹת</span> <a data-ref=\"Joel 1:17\" href=\"/Joel.1.17\">Jo 1:17</a>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פְּרֻדָה ] n.f. grão de semente (?) ( propõe, se a leitura for verdadeira, o separado; cf. siríaco ܦܶܪܕܳܐ , ܦܪܳܕܳܐ , Talm. פְּרִידָא , seixo, baga ) ;—somente pl. פְּרֻדוֹת Jo 1:17 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08045-08048-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8048,
+      "headword": "פרד",
+      "ref": "BDB, פרד",
+      "html": "II. <big><big><span dir=\"rtl\">פרד</span></big></big>  <strong>(</strong>√ do seguinte; cf. siríaco <span dir=\"rtl\">ܦܪܰܕ</span> <em>fugir, escapar</em>, assim 𝔗 em acepção derivada; NH <span dir=\"rtl\">פֶּרֶד</span> = BH<strong>)</strong>.",
+      "source_blob_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "II. פרד ( √ do seguinte; cf. siríaco ܦܪܰܕ fugir, escapar , assim 𝔗 em acepção derivada; NH פֶּרֶד = BH ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-08045-08048-admissao-parcial.json"
     }
   ]
 };

@@ -1,0 +1,161 @@
+{
+  "module": "081",
+  "editorial_base": "ab7df081527adad7c3b6fd7bf0b6c13f9bc7a704",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "range": [
+    8045,
+    8048
+  ],
+  "admitted_ordinals": [
+    8046,
+    8048
+  ],
+  "held": [
+    8045,
+    8047
+  ],
+  "censuses": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08045-censo-grupo-01.json",
+      "blob": "6887577697d1238e0a63d604eb7bf0eeadf7f997"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08045-censo-grupo-02.json",
+      "blob": "12301b083ab764315517756e36ee06cb03e4cd6b"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08045-censo-grupo-03.json",
+      "blob": "5c3143952d23a469d46f798a1da8da1449aad7fd"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-14-081-08046-08048-censo.json",
+      "blob": "f4e025c6ad424ebacc442ce8146061142120c79c"
+    }
+  ],
+  "draft_path": "relatorios/bdbh-pt-2026-12-14-08045-08048-rascunhos.json",
+  "draft_blob": "d4835687514db52788286b7cc15b3c39689b44d8",
+  "report": "relatorios/bdbh-pt-2026-12-14-08045-08048-admissao-parcial.json",
+  "overlay_blob": "91cba298b62d3e2108658a590f8fc0c90a89e4ef",
+  "regression": {
+    "method": "Execução JavaScript real em três janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "newChanged": [
+      8046,
+      8048
+    ],
+    "rowNew": [
+      8046,
+      8048
+    ],
+    "changedOrdinals": [
+      8001,
+      8003,
+      8004,
+      8005,
+      8006,
+      8008,
+      8009,
+      8010,
+      8011,
+      8012,
+      8013,
+      8014,
+      8016,
+      8017,
+      8018,
+      8019,
+      8020,
+      8022,
+      8023,
+      8024,
+      8025,
+      8026,
+      8027,
+      8028,
+      8029,
+      8030,
+      8031,
+      8032,
+      8033,
+      8034,
+      8036,
+      8037,
+      8038,
+      8039,
+      8040,
+      8041,
+      8042,
+      8046,
+      8048
+    ],
+    "sourceRecordsIdentical": true,
+    "prior_records_preserved": true,
+    "portugueseSections": 39,
+    "brokenLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "biblical": {
+    "total": 50,
+    "compatible": 45,
+    "divergent": 5
+  },
+  "lexical": {
+    "total": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "retentions": [
+    {
+      "ordinal": 8045,
+      "ref": "BDB, פָּרַד",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "47 âncoras colacionadas: Pv 10.5 e 10.32 em vez de Gn 10.5 e 10.32; divergências da forma e rubrica em Os 4.14 e da citação em Et 3.8. Sem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08045-08048-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08045-08048-rascunhos.json"
+    },
+    {
+      "ordinal": 8047,
+      "ref": "BDB, פְּרוּדָא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7.57 rótulo aponta para Ne 7.56, que não contém פְרִידָא; candidato Ne 7.57 confirmado no UXLC. Não alterar tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-14-08045-08048-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-14-08045-08048-rascunhos.json"
+    }
+  ],
+  "records": [
+    {
+      "ordinal": 8045,
+      "ref": "BDB, פָּרַד",
+      "tags": 216,
+      "anchors": 47,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8046,
+      "ref": "BDB, פְּרֻדָה",
+      "tags": 24,
+      "anchors": 1,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8047,
+      "ref": "BDB, פְּרוּדָא",
+      "tags": 12,
+      "anchors": 2,
+      "protected_markup_identical": true
+    },
+    {
+      "ordinal": 8048,
+      "ref": "BDB, פרד",
+      "tags": 16,
+      "anchors": 0,
+      "protected_markup_identical": true
+    }
+  ],
+  "limits": "DOM/navegador NÃO TESTADO; auditoria atômica e integração pendentes. 8046 preserva o sujeito não explicitado de proposes; não emendar."
+}
