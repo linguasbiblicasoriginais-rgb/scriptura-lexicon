@@ -1,0 +1,899 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L67",
+  "part": "A",
+  "range": [
+    1441,
+    1465
+  ],
+  "sourceFnv": "56160ab7",
+  "sourceMethod": "Python BS4 independently extracted normalized ordered arrays; JS FNV-1a over [ordinal,line,c71 texts,c72 forms,c10 texts] from historical records; physical row/card reread",
+  "records": [
+    {
+      "ordinal": 1441,
+      "line": 22807,
+      "sourceFnv": "916f8306",
+      "markers": [
+        {
+          "index": 1494,
+          "inLine": 1,
+          "text": "βαστάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0061.js",
+      "blob": "d779bac551e08a4ed820f9683f222e13db4b14fb",
+      "component": 61,
+      "position": 16,
+      "id": "entry-bastazo-bdag",
+      "rowId": "entry-bastazo-bdag",
+      "cardId": "entry-bastazo-bdag",
+      "rowLemma": "βαστάζω",
+      "cardLemma": "βαστάζω",
+      "cardMeta": "⟦bastázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1442,
+      "line": 22842,
+      "sourceFnv": "1e65f48e",
+      "markers": [
+        {
+          "index": 1495,
+          "inLine": 1,
+          "text": "βάτος, ου, ἡ, ὁ"
+        }
+      ],
+      "c10": [
+        "I."
+      ],
+      "path": "lexicons/bdag-part-0061.js",
+      "blob": "d779bac551e08a4ed820f9683f222e13db4b14fb",
+      "component": 61,
+      "position": 17,
+      "id": "entry-batos-i-bdag",
+      "rowId": "entry-batos-i-bdag",
+      "cardId": "entry-batos-i-bdag",
+      "rowLemma": "βάτος, ου, ἡ, ὁ",
+      "cardLemma": "βάτος, ου, ἡ, ὁ",
+      "cardMeta": "⟦bátos⟧·substantivo feminino ou masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1443,
+      "line": 22846,
+      "sourceFnv": "a913cf40",
+      "markers": [
+        {
+          "index": 1496,
+          "inLine": 1,
+          "text": "βάτος, ου, ὁ"
+        }
+      ],
+      "c10": [
+        "II."
+      ],
+      "path": "lexicons/bdag-part-0061.js",
+      "blob": "d779bac551e08a4ed820f9683f222e13db4b14fb",
+      "component": 61,
+      "position": 18,
+      "id": "entry-batos-ii-bdag",
+      "rowId": "entry-batos-ii-bdag",
+      "cardId": "entry-batos-ii-bdag",
+      "rowLemma": "βάτος, ου, ὁ",
+      "cardLemma": "βάτος, ου, ὁ",
+      "cardMeta": "⟦bátos⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1444,
+      "line": 22850,
+      "sourceFnv": "5fc60f74",
+      "markers": [
+        {
+          "index": 1497,
+          "inLine": 1,
+          "text": "βάτραχος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0061.js",
+      "blob": "d779bac551e08a4ed820f9683f222e13db4b14fb",
+      "component": 61,
+      "position": 19,
+      "id": "entry-batrachos-bdag",
+      "rowId": "entry-batrachos-bdag",
+      "cardId": "entry-batrachos-bdag",
+      "rowLemma": "βάτραχος, ου, ὁ",
+      "cardLemma": "βάτραχος, ου, ὁ",
+      "cardMeta": "⟦bátrachos⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1445,
+      "line": 22854,
+      "sourceFnv": "6c26fa92",
+      "markers": [
+        {
+          "index": 1498,
+          "inLine": 1,
+          "text": "βατταλογέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0061.js",
+      "blob": "d779bac551e08a4ed820f9683f222e13db4b14fb",
+      "component": 61,
+      "position": 20,
+      "id": "entry-battalogeo-bdag",
+      "rowId": "entry-battalogeo-bdag",
+      "cardId": "entry-battalogeo-bdag",
+      "rowLemma": "βατταλογέω",
+      "cardLemma": "βατταλογέω",
+      "cardMeta": "⟦battalogéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1446,
+      "line": 22859,
+      "sourceFnv": "b63aa502",
+      "markers": [
+        {
+          "index": 1499,
+          "inLine": 1,
+          "text": "βδέλυγμα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 1,
+      "id": "entry-bdelygma-bdag",
+      "rowId": "entry-bdelygma-bdag",
+      "cardId": "entry-bdelygma-bdag",
+      "rowLemma": "βδέλυγμα, ατος, τό",
+      "cardLemma": "βδέλυγμα, ατος, τό",
+      "cardMeta": "⟦bdélygma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1447,
+      "line": 22871,
+      "sourceFnv": "bc2e9d4c",
+      "markers": [
+        {
+          "index": 1500,
+          "inLine": 1,
+          "text": "βδελυκτός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 2,
+      "id": "entry-bdelyktos-bdag",
+      "rowId": "entry-bdelyktos-bdag",
+      "cardId": "entry-bdelyktos-bdag",
+      "rowLemma": "βδελυκτός, ή, όν",
+      "cardLemma": "βδελυκτός, ή, όν",
+      "cardMeta": "⟦bdelyktós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1448,
+      "line": 22882,
+      "sourceFnv": "f2493ef6",
+      "markers": [
+        {
+          "index": 1501,
+          "inLine": 1,
+          "text": "βδελύσσομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 3,
+      "id": "entry-bdelyssomai-bdag",
+      "rowId": "entry-bdelyssomai-bdag",
+      "cardId": "entry-bdelyssomai-bdag",
+      "rowLemma": "βδελύσσομαι",
+      "cardLemma": "βδελύσσομαι",
+      "cardMeta": "⟦bdelyssomai⟧·verbo médio/depoente",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1449,
+      "line": 22887,
+      "sourceFnv": "9efd342c",
+      "markers": [
+        {
+          "index": 1502,
+          "inLine": 1,
+          "text": "βέβαιος, α, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 4,
+      "id": "entry-bebaios-bdag",
+      "rowId": "entry-bebaios-bdag",
+      "cardId": "entry-bebaios-bdag",
+      "rowLemma": "βέβαιος, α, ον",
+      "cardLemma": "βέβαιος, α, ον",
+      "cardMeta": "⟦bébaios⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1450,
+      "line": 22902,
+      "sourceFnv": "078983c6",
+      "markers": [
+        {
+          "index": 1503,
+          "inLine": 1,
+          "text": "βεβαιόω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 5,
+      "id": "entry-bebaioo-bdag",
+      "rowId": "entry-bebaioo-bdag",
+      "cardId": "entry-bebaioo-bdag",
+      "rowLemma": "βεβαιόω",
+      "cardLemma": "βεβαιόω",
+      "cardMeta": "⟦bebaióō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1451,
+      "line": 22914,
+      "sourceFnv": "5c06f4d8",
+      "markers": [
+        {
+          "index": 1504,
+          "inLine": 1,
+          "text": "βεβαίως"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 6,
+      "id": "entry-bebaios-adv-bdag",
+      "rowId": "entry-bebaios-adv-bdag",
+      "cardId": "entry-bebaios-adv-bdag",
+      "rowLemma": "βεβαίως",
+      "cardLemma": "βεβαίως",
+      "cardMeta": "⟦bebaíōs⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1452,
+      "line": 22925,
+      "sourceFnv": "24f795ec",
+      "markers": [
+        {
+          "index": 1505,
+          "inLine": 1,
+          "text": "βεβαίωσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 7,
+      "id": "entry-bebaiosis-bdag",
+      "rowId": "entry-bebaiosis-bdag",
+      "cardId": "entry-bebaiosis-bdag",
+      "rowLemma": "βεβαίωσις, εως, ἡ",
+      "cardLemma": "βεβαίωσις, εως, ἡ",
+      "cardMeta": "⟦bebaíōsis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1453,
+      "line": 22929,
+      "sourceFnv": "152b762c",
+      "markers": [
+        {
+          "index": 1506,
+          "inLine": 1,
+          "text": "βεβαιωσύνη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 8,
+      "id": "entry-bebaiosyne-bdag",
+      "rowId": "entry-bebaiosyne-bdag",
+      "cardId": "entry-bebaiosyne-bdag",
+      "rowLemma": "βεβαιωσύνη, ης, ἡ",
+      "cardLemma": "βεβαιωσύνη, ης, ἡ",
+      "cardMeta": "⟦bebaiōsýnē⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1454,
+      "line": 22933,
+      "sourceFnv": "2e195728",
+      "markers": [
+        {
+          "index": 1507,
+          "inLine": 1,
+          "text": "βεβαμμένος"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 9,
+      "id": "entry-bebammenos-bdag",
+      "rowId": "entry-bebammenos-bdag",
+      "cardId": "entry-bebammenos-bdag",
+      "rowLemma": "βεβαμμένος",
+      "cardLemma": "βεβαμμένος",
+      "cardMeta": "⟦bebamménos⟧·particípio perfeito médio/passivo; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1455,
+      "line": 22938,
+      "sourceFnv": "24a5a750",
+      "markers": [
+        {
+          "index": 1508,
+          "inLine": 1,
+          "text": "βέβηλος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 10,
+      "id": "entry-bebelos-bdag",
+      "rowId": "entry-bebelos-bdag",
+      "cardId": "entry-bebelos-bdag",
+      "rowLemma": "βέβηλος, ον",
+      "cardLemma": "βέβηλος, ον",
+      "cardMeta": "⟦bébēlos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1456,
+      "line": 22949,
+      "sourceFnv": "e42185e9",
+      "markers": [
+        {
+          "index": 1509,
+          "inLine": 1,
+          "text": "βεβηλόω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 11,
+      "id": "entry-bebeloo-bdag",
+      "rowId": "entry-bebeloo-bdag",
+      "cardId": "entry-bebeloo-bdag",
+      "rowLemma": "βεβηλόω",
+      "cardLemma": "βεβηλόω",
+      "cardMeta": "⟦bebēlóō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1457,
+      "line": 22953,
+      "sourceFnv": "acb82c9d",
+      "markers": [
+        {
+          "index": 1510,
+          "inLine": 1,
+          "text": "βέβληκα, βέβλημαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 12,
+      "id": "entry-bebleka-beblemai-bdag",
+      "rowId": "entry-bebleka-beblemai-bdag",
+      "cardId": "entry-bebleka-beblemai-bdag",
+      "rowLemma": "βέβληκα, βέβλημαι",
+      "cardLemma": "βέβληκα, βέβλημαι",
+      "cardMeta": "⟦béblēka, béblēmai⟧·formas verbais; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1458,
+      "line": 22957,
+      "sourceFnv": "78709b40",
+      "markers": [
+        {
+          "index": 1511,
+          "inLine": 1,
+          "text": "βέβρωκα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 13,
+      "id": "entry-bebroka-bdag",
+      "rowId": "entry-bebroka-bdag",
+      "cardId": "entry-bebroka-bdag",
+      "rowLemma": "βέβρωκα",
+      "cardLemma": "βέβρωκα",
+      "cardMeta": "⟦bébrōka⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1459,
+      "line": 22961,
+      "sourceFnv": "3b6ee6c5",
+      "markers": [
+        {
+          "index": 1512,
+          "inLine": 1,
+          "text": "Βεελζεβούλ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 14,
+      "id": "entry-beelzeboul-bdag",
+      "rowId": "entry-beelzeboul-bdag",
+      "cardId": "entry-beelzeboul-bdag",
+      "rowLemma": "Βεελζεβούλ, ὁ",
+      "cardLemma": "Βεελζεβούλ, ὁ",
+      "cardMeta": "⟦Beelzeboúl⟧·nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 11,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1460,
+      "line": 22965,
+      "sourceFnv": "27820ce3",
+      "markers": [
+        {
+          "index": 1513,
+          "inLine": 1,
+          "text": "Βελζεθά"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 15,
+      "id": "entry-belzetha-bdag",
+      "rowId": "entry-belzetha-bdag",
+      "cardId": "entry-belzetha-bdag",
+      "rowLemma": "Βελζεθά",
+      "cardLemma": "Βελζεθά",
+      "cardMeta": "⟦Belzethá⟧·nome próprio; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1461,
+      "line": 22969,
+      "sourceFnv": "fa476e82",
+      "markers": [
+        {
+          "index": 1514,
+          "inLine": 1,
+          "text": "Βελιάρ"
+        },
+        {
+          "index": 1515,
+          "inLine": 2,
+          "text": ", ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 16,
+      "id": "entry-beliar-bdag",
+      "rowId": "entry-beliar-bdag",
+      "cardId": "entry-beliar-bdag",
+      "rowLemma": "Βελιάρ, ὁ",
+      "cardLemma": "Βελιάρ, ὁ",
+      "cardMeta": "⟦Beliár⟧·nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1462,
+      "line": 22973,
+      "sourceFnv": "a3c5c16d",
+      "markers": [
+        {
+          "index": 1516,
+          "inLine": 1,
+          "text": "βελόνη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 17,
+      "id": "entry-belone-bdag",
+      "rowId": "entry-belone-bdag",
+      "cardId": "entry-belone-bdag",
+      "rowLemma": "βελόνη, ης, ἡ",
+      "cardLemma": "βελόνη, ης, ἡ",
+      "cardMeta": "⟦belónē⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1463,
+      "line": 22977,
+      "sourceFnv": "cc22b70c",
+      "markers": [
+        {
+          "index": 1517,
+          "inLine": 1,
+          "text": "βέλος, ους, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 18,
+      "id": "entry-belos-bdag",
+      "rowId": "entry-belos-bdag",
+      "cardId": "entry-belos-bdag",
+      "rowLemma": "βέλος, ους, τό",
+      "cardLemma": "βέλος, ους, τό",
+      "cardMeta": "⟦bélos⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1464,
+      "line": 22981,
+      "sourceFnv": "3f7fe76a",
+      "markers": [
+        {
+          "index": 1518,
+          "inLine": 1,
+          "text": "βελτιόω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 19,
+      "id": "entry-beltioo-bdag",
+      "rowId": "entry-beltioo-bdag",
+      "cardId": "entry-beltioo-bdag",
+      "rowLemma": "βελτιόω",
+      "cardLemma": "βελτιόω",
+      "cardMeta": "⟦beltióō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    },
+    {
+      "ordinal": 1465,
+      "line": 22985,
+      "sourceFnv": "60cd1140",
+      "markers": [
+        {
+          "index": 1519,
+          "inLine": 1,
+          "text": "βελτίων, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "component": 62,
+      "position": 20,
+      "id": "entry-beltion-bdag",
+      "rowId": "entry-beltion-bdag",
+      "cardId": "entry-beltion-bdag",
+      "rowLemma": "βελτίων, ον",
+      "cardLemma": "βελτίων, ον",
+      "cardMeta": "⟦beltíōn⟧·adjetivo comparativo; advérbio em uso neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "35a8305aa931bace92526bd0097579c39bc68df6"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0061.js",
+      "blob": "d779bac551e08a4ed820f9683f222e13db4b14fb",
+      "registryPosition": 61,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        1441,
+        1445
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    },
+    {
+      "path": "lexicons/bdag-part-0062.js",
+      "blob": "748a541aca075e91e515190704caf67dc4824c27",
+      "registryPosition": 62,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        1446,
+        1465
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    }
+  ]
+}
