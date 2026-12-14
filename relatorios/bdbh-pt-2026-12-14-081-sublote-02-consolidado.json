@@ -1,0 +1,148 @@
+{
+  "module": 81,
+  "range": [
+    8021,
+    8040
+  ],
+  "last_group": {
+    "range": [
+      8031,
+      8040
+    ],
+    "admitted_ordinals": [
+      8031,
+      8032,
+      8033,
+      8034,
+      8036,
+      8037,
+      8038,
+      8039,
+      8040
+    ],
+    "held": [
+      8035
+    ],
+    "censuses": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08031-08034-censo.json",
+        "blob": "25bc568184ff57fb2fb453de2674e95ee67b50af"
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-14-081-08035-08040-censo.json",
+        "blob": "ddb30e5c3a52d35036c3be2c0271874fe193acfd"
+      }
+    ],
+    "draft_path": "relatorios/bdbh-pt-2026-12-14-08031-08040-rascunhos.json",
+    "draft_blob": "e91db0a7d0ea3458e3fd2a8614b932f74dfe6a5b",
+    "report": "relatorios/bdbh-pt-2026-12-14-081-sublote-02-consolidado.json",
+    "overlay_blob": "425d902e55e72c0f9cce8321927a8aed8fcc28ac",
+    "regression": {
+      "method": "Execução JavaScript real em três janelas isoladas",
+      "pairs": 100,
+      "rows": 100,
+      "uniqueIds": 100,
+      "uniqueTargets": 100,
+      "matchedTargets": true,
+      "newChanged": [
+        8031,
+        8032,
+        8033,
+        8034,
+        8036,
+        8037,
+        8038,
+        8039,
+        8040
+      ],
+      "rowNew": [
+        8031,
+        8032,
+        8033,
+        8034,
+        8036,
+        8037,
+        8038,
+        8039,
+        8040
+      ],
+      "changedOrdinals": [
+        8001,
+        8003,
+        8004,
+        8005,
+        8006,
+        8008,
+        8009,
+        8010,
+        8011,
+        8012,
+        8013,
+        8014,
+        8016,
+        8017,
+        8018,
+        8019,
+        8020,
+        8022,
+        8023,
+        8024,
+        8025,
+        8026,
+        8027,
+        8028,
+        8029,
+        8030,
+        8031,
+        8032,
+        8033,
+        8034,
+        8036,
+        8037,
+        8038,
+        8039,
+        8040
+      ],
+      "sourceRecordsIdentical": true,
+      "prior_records_preserved": true,
+      "portugueseSections": 35,
+      "brokenLinks": 0,
+      "englishDuplications": 0,
+      "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+    }
+  },
+  "admitted": [
+    8022,
+    8023,
+    8024,
+    8025,
+    8026,
+    8027,
+    8028,
+    8029,
+    8030,
+    8031,
+    8032,
+    8033,
+    8034,
+    8036,
+    8037,
+    8038,
+    8039,
+    8040
+  ],
+  "held": [
+    8021,
+    8035
+  ],
+  "pending": [],
+  "new_biblical_compatible": 22,
+  "new_textual_blocked": 1,
+  "new_lexical_compatible": 3,
+  "notes": [
+    "Ben Sira 46:17: apenas LXX auxiliar recuperada; mantém-se pendência de testemunho hebraico e rota certificada, sem alteração da tabela.",
+    "8035 tem rascunho integral retido, não inserido no overlay.",
+    "8024 e 8026 preservados; investigação documental independente ainda pendente.",
+    "DOM e auditoria atômica não executados; integração após conclusão do módulo."
+  ]
+}

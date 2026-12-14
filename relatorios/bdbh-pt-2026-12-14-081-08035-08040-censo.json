@@ -1,0 +1,85 @@
+{
+  "module": 81,
+  "range": [
+    8035,
+    8040
+  ],
+  "base": "40f287c98d49b4c52c2bd1468ee8647c2946e7dd",
+  "biblical_compatible": 4,
+  "textual_blocked": 1,
+  "lexical_compatible": 2,
+  "records": [
+    {
+      "ordinal": 8036,
+      "anchor": 1,
+      "path": "scriptures/texts/uxlc-1-kings-7.js",
+      "sha": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+      "verse": 24,
+      "hebrew": "וּפְקָעִים֩ מִתַּ֨חַת לִשְׂפָת֤וֹ ׀ סָבִיב֙ סֹבְבִ֣ים אֹת֔וֹ עֶ֚שֶׂר בָּֽאַמָּ֔ה מַקִּפִ֥ים אֶת־הַיָּ֖ם סָבִ֑יב שְׁנֵ֤י טוּרִים֙ הַפְּקָעִ֔ים יְצֻקִ֖ים בִּיצֻקָתֽוֹ׃",
+      "status": "COMPATIVEL",
+      "note": "ornamentos de metal fundido"
+    },
+    {
+      "ordinal": 8036,
+      "anchor": 2,
+      "path": "scriptures/texts/uxlc-1-kings-6.js",
+      "sha": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "verse": 18,
+      "hebrew": "וְאֶ֤רֶז אֶל־הַבַּ֙יִת֙ פְּנִ֔ימָה מִקְלַ֣עַת פְּקָעִ֔ים וּפְטוּרֵ֖י צִצִּ֑ים הַכֹּ֣ל אֶ֔רֶז אֵ֥ין אֶ֖בֶן נִרְאָֽה׃",
+      "status": "COMPATIVEL",
+      "note": "ornamentos de madeira entalhada"
+    },
+    {
+      "ordinal": 8036,
+      "anchor": 3,
+      "path": "scriptures/texts/uxlc-1-kings-7.js",
+      "sha": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+      "verse": 24,
+      "hebrew": "וּפְקָעִים֩ מִתַּ֨חַת לִשְׂפָת֤וֹ ׀ סָבִיב֙ סֹבְבִ֣ים אֹת֔וֹ עֶ֚שֶׂר בָּֽאַמָּ֔ה מַקִּפִ֥ים אֶת־הַיָּ֖ם סָבִ֑יב שְׁנֵ֤י טוּרִים֙ הַפְּקָעִ֔ים יְצֻקִ֖ים בִּיצֻקָתֽוֹ׃",
+      "status": "COMPATIVEL",
+      "note": "mesmo contexto, segunda âncora documental"
+    },
+    {
+      "ordinal": 8037,
+      "anchor": 1,
+      "path": "scriptures/texts/uxlc-2-kings-4.js",
+      "sha": "ad00bbf346fb21d06b9aede9c1ab1af947d74a59",
+      "verse": 39,
+      "hebrew": "וַיֵּצֵ֨א אֶחָ֣ד אֶל־הַשָּׂדֶה֮ לְלַקֵּ֣ט אֹרֹת֒ וַיִּמְצָא֙ גֶּ֣פֶן שָׂדֶ֔ה וַיְלַקֵּ֥ט מִמֶּ֛נּוּ פַּקֻּעֹ֥ת שָׂדֶ֖ה מְלֹ֣א בִגְד֑וֹ וַיָּבֹ֗א וַיְפַלַּ֛ח אֶל־סִ֥יר הַנָּזִ֖יד כִּֽי־לֹ֥א יָדָֽעוּ׃",
+      "status": "COMPATIVEL",
+      "note": "פַּקֻּעֹת שָׂדֶה; planta silvestre no contexto alimentar"
+    },
+    {
+      "ordinal": 8035,
+      "anchor": 1,
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "source": "Ben Sira 46:17",
+      "auxiliary_path": "scriptures/texts/lxx-sir-46.js",
+      "auxiliary_sha": "ccc909f4ba26d0408ad79045cff753f455492998",
+      "auxiliary_text": "Καὶ ἐβρόντησεν ἀπʼ οὐρανοῦ Κύριος, καὶ ἐν ἤχῳ μεγάλῳ ἀκουστὴν ἐποίησε τὴν φωνὴν αὐτοῦ.",
+      "note": "LXX Brenton auxiliar: trovão, voz em grande estrondo; não comprova o hebraico פקע. Execução real do formatador rejeita Ben Sira 46:17; não ampliar tabela protegida."
+    },
+    {
+      "ordinal": 8038,
+      "anchor": 1,
+      "status": "COMPATIVEL",
+      "type": "lexical",
+      "target": "פרר",
+      "target_ordinal": 8114,
+      "path": "lexicons/bdbh-batch-082.js",
+      "sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "note": "Raiz III contém פַּר e פָּרָה."
+    },
+    {
+      "ordinal": 8039,
+      "anchor": 1,
+      "status": "COMPATIVEL",
+      "type": "lexical",
+      "target": "פָּרָה",
+      "target_ordinal": 8052,
+      "path": "lexicons/bdbh-batch-081.js",
+      "sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+      "note": "Forma יַפְרִיא verificada no artigo de destino."
+    }
+  ]
+}
