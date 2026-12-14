@@ -1,0 +1,930 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L70",
+  "part": "A",
+  "range": [
+    2161,
+    2185
+  ],
+  "sourceFnv": "ce00dd9e",
+  "sourceMethod": "Python BS4 independently extracted normalized ordered arrays; JS FNV-1a over [ordinal,line,c71 texts,c72 forms,c10 texts] from historical records; physical row/card reread",
+  "records": [
+    {
+      "ordinal": 2161,
+      "line": 28579,
+      "sourceFnv": "5731e53a",
+      "markers": [
+        {
+          "index": 2282,
+          "inLine": 1,
+          "text": "ἕβδομος"
+        },
+        {
+          "index": 2283,
+          "inLine": 2,
+          "text": ", η, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0097.js",
+      "blob": "f7c2cd483ab4bb22da5120f5422a932a2ad5fdeb",
+      "component": 97,
+      "position": 16,
+      "id": "entry-hebdomos-bdag",
+      "rowId": "entry-hebdomos-bdag",
+      "cardId": "entry-hebdomos-bdag",
+      "rowLemma": "ἕβδομος, η, ον",
+      "cardLemma": "ἕβδομος, η, ον",
+      "cardMeta": "⟦hébdomos⟧·adjetivo numeral ordinal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2162,
+      "line": 28583,
+      "sourceFnv": "2e04d10d",
+      "markers": [
+        {
+          "index": 2284,
+          "inLine": 1,
+          "text": "ἐβεβλήκει, ἐβέβλητο"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0097.js",
+      "blob": "f7c2cd483ab4bb22da5120f5422a932a2ad5fdeb",
+      "component": 97,
+      "position": 17,
+      "id": "entry-ebeblekei-ebebleto-bdag",
+      "rowId": "entry-ebeblekei-ebebleto-bdag",
+      "cardId": "entry-ebeblekei-ebebleto-bdag",
+      "rowLemma": "ἐβεβλήκει, ἐβέβλητο",
+      "cardLemma": "ἐβεβλήκει, ἐβέβλητο",
+      "cardMeta": "⟦ebeblḗkei, ebéblēto⟧·formas verbais remissivas",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2163,
+      "line": 28587,
+      "sourceFnv": "2c5247f4",
+      "markers": [
+        {
+          "index": 2285,
+          "inLine": 1,
+          "text": "Ἔβερ"
+        },
+        {
+          "index": 2286,
+          "inLine": 2,
+          "text": ", ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0097.js",
+      "blob": "f7c2cd483ab4bb22da5120f5422a932a2ad5fdeb",
+      "component": 97,
+      "position": 18,
+      "id": "entry-eber-name-bdag",
+      "rowId": "entry-eber-name-bdag",
+      "cardId": "entry-eber-name-bdag",
+      "rowLemma": "Ἔβερ, ὁ",
+      "cardLemma": "Ἔβερ, ὁ",
+      "cardMeta": "⟦Éber⟧·nome próprio masculino indeclinável",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2164,
+      "line": 28591,
+      "sourceFnv": "150ec273",
+      "markers": [
+        {
+          "index": 2287,
+          "inLine": 1,
+          "text": "ἐβλήθην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0097.js",
+      "blob": "f7c2cd483ab4bb22da5120f5422a932a2ad5fdeb",
+      "component": 97,
+      "position": 19,
+      "id": "entry-eblethen-bdag",
+      "rowId": "entry-eblethen-bdag",
+      "cardId": "entry-eblethen-bdag",
+      "rowLemma": "ἐβλήθην",
+      "cardLemma": "ἐβλήθην",
+      "cardMeta": "⟦eblḗthēn⟧·forma verbal remissiva",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2165,
+      "line": 28595,
+      "sourceFnv": "f064a465",
+      "markers": [
+        {
+          "index": 2288,
+          "inLine": 1,
+          "text": "Ἑβραϊκός"
+        },
+        {
+          "index": 2289,
+          "inLine": 2,
+          "text": ", ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0097.js",
+      "blob": "f7c2cd483ab4bb22da5120f5422a932a2ad5fdeb",
+      "component": 97,
+      "position": 20,
+      "id": "entry-hebraikos-bdag",
+      "rowId": "entry-hebraikos-bdag",
+      "cardId": "entry-hebraikos-bdag",
+      "rowLemma": "Ἑβραϊκός, ή, όν",
+      "cardLemma": "Ἑβραϊκός, ή, όν",
+      "cardMeta": "⟦Hebraïkós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2166,
+      "line": 28600,
+      "sourceFnv": "32be259d",
+      "markers": [
+        {
+          "index": 2290,
+          "inLine": 1,
+          "text": "Ἑβραῖος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 1,
+      "id": "entry-hebraios-bdag",
+      "rowId": "entry-hebraios-bdag",
+      "cardId": "entry-hebraios-bdag",
+      "rowLemma": "Ἑβραῖος, ου, ὁ",
+      "cardLemma": "Ἑβραῖος, ου, ὁ",
+      "cardMeta": "⟦Hebraîos⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2167,
+      "line": 28611,
+      "sourceFnv": "41904ab9",
+      "markers": [
+        {
+          "index": 2291,
+          "inLine": 1,
+          "text": "Ἑβραί̈ς"
+        },
+        {
+          "index": 2292,
+          "inLine": 2,
+          "text": ", ί̈δος, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 2,
+      "id": "entry-hebrais-dialektos-bdag",
+      "rowId": "entry-hebrais-dialektos-bdag",
+      "cardId": "entry-hebrais-dialektos-bdag",
+      "rowLemma": "Ἑβραί̈ς, ί̈δος, ἡ",
+      "cardLemma": "Ἑβραί̈ς, ί̈δος, ἡ",
+      "cardMeta": "⟦Hebraḯs⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2168,
+      "line": 28615,
+      "sourceFnv": "ba40cbe6",
+      "markers": [
+        {
+          "index": 2293,
+          "inLine": 1,
+          "text": "Ἑβραϊστί"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 3,
+      "id": "entry-hebraisti-bdag",
+      "rowId": "entry-hebraisti-bdag",
+      "cardId": "entry-hebraisti-bdag",
+      "rowLemma": "Ἑβραϊστί",
+      "cardLemma": "Ἑβραϊστί",
+      "cardMeta": "⟦Hebraïstí⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2169,
+      "line": 28619,
+      "sourceFnv": "ed3f6274",
+      "markers": [
+        {
+          "index": 2294,
+          "inLine": 1,
+          "text": "ἐγγεννάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 4,
+      "id": "entry-engennao-bdag",
+      "rowId": "entry-engennao-bdag",
+      "cardId": "entry-engennao-bdag",
+      "rowLemma": "ἐγγεννάω",
+      "cardLemma": "ἐγγεννάω",
+      "cardMeta": "⟦engennáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2170,
+      "line": 28624,
+      "sourceFnv": "28e26d7b",
+      "markers": [
+        {
+          "index": 2295,
+          "inLine": 1,
+          "text": "ἐγγίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 5,
+      "id": "entry-engizo-bdag",
+      "rowId": "entry-engizo-bdag",
+      "cardId": "entry-engizo-bdag",
+      "rowLemma": "ἐγγίζω",
+      "cardLemma": "ἐγγίζω",
+      "cardMeta": "⟦engízō⟧·verbo intransitivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2171,
+      "line": 28647,
+      "sourceFnv": "1fe018c8",
+      "markers": [
+        {
+          "index": 2296,
+          "inLine": 1,
+          "text": "ἔγγιστα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 6,
+      "id": "entry-engista-bdag",
+      "rowId": "entry-engista-bdag",
+      "cardId": "entry-engista-bdag",
+      "rowLemma": "ἔγγιστα",
+      "cardLemma": "ἔγγιστα",
+      "cardMeta": "⟦éngista⟧·advérbio superlativo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2172,
+      "line": 28651,
+      "sourceFnv": "d1f73c02",
+      "markers": [
+        {
+          "index": 2297,
+          "inLine": 1,
+          "text": "ἔγγραφος"
+        },
+        {
+          "index": 2298,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 7,
+      "id": "entry-engraphos-bdag",
+      "rowId": "entry-engraphos-bdag",
+      "cardId": "entry-engraphos-bdag",
+      "rowLemma": "ἔγγραφος, ον",
+      "cardLemma": "ἔγγραφος, ον",
+      "cardMeta": "⟦éngraphos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2173,
+      "line": 28656,
+      "sourceFnv": "e77da152",
+      "markers": [
+        {
+          "index": 2299,
+          "inLine": 1,
+          "text": "ἐγγράφω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 8,
+      "id": "entry-engrapho-bdag",
+      "rowId": "entry-engrapho-bdag",
+      "cardId": "entry-engrapho-bdag",
+      "rowLemma": "ἐγγράφω",
+      "cardLemma": "ἐγγράφω",
+      "cardMeta": "⟦engráphō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2174,
+      "line": 28667,
+      "sourceFnv": "76f28a5c",
+      "markers": [
+        {
+          "index": 2300,
+          "inLine": 1,
+          "text": "ἔγγυος"
+        },
+        {
+          "index": 2301,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 9,
+      "id": "entry-engyos-bdag",
+      "rowId": "entry-engyos-bdag",
+      "cardId": "entry-engyos-bdag",
+      "rowLemma": "ἔγγυος, ον",
+      "cardLemma": "ἔγγυος, ον",
+      "cardMeta": "⟦éngyos⟧·adjetivo e substantivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2175,
+      "line": 28672,
+      "sourceFnv": "7e0f7b0e",
+      "markers": [
+        {
+          "index": 2302,
+          "inLine": 1,
+          "text": "ἐγγύς"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 10,
+      "id": "entry-engys-bdag",
+      "rowId": "entry-engys-bdag",
+      "cardId": "entry-engys-bdag",
+      "rowLemma": "ἐγγύς",
+      "cardLemma": "ἐγγύς",
+      "cardMeta": "⟦engýs⟧·advérbio e preposição",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2176,
+      "line": 28704,
+      "sourceFnv": "5f1f6064",
+      "markers": [
+        {
+          "index": 2303,
+          "inLine": 1,
+          "text": "ἐγεγόνει"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 11,
+      "id": "entry-egegonei-bdag",
+      "rowId": "entry-egegonei-bdag",
+      "cardId": "entry-egegonei-bdag",
+      "rowLemma": "ἐγεγόνει",
+      "cardLemma": "ἐγεγόνει",
+      "cardMeta": "⟦egegónei⟧·forma verbal remissiva",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2177,
+      "line": 28709,
+      "sourceFnv": "46617335",
+      "markers": [
+        {
+          "index": 2304,
+          "inLine": 1,
+          "text": "ἐγείρω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 12,
+      "id": "entry-egeiro-bdag",
+      "rowId": "entry-egeiro-bdag",
+      "cardId": "entry-egeiro-bdag",
+      "rowLemma": "ἐγείρω",
+      "cardLemma": "ἐγείρω",
+      "cardMeta": "⟦egeírō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2178,
+      "line": 28759,
+      "sourceFnv": "8819f71b",
+      "markers": [
+        {
+          "index": 2305,
+          "inLine": 1,
+          "text": "ἔγερσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 13,
+      "id": "entry-egersis-bdag",
+      "rowId": "entry-egersis-bdag",
+      "cardId": "entry-egersis-bdag",
+      "rowLemma": "ἔγερσις, εως, ἡ",
+      "cardLemma": "ἔγερσις, εως, ἡ",
+      "cardMeta": "⟦égersis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2179,
+      "line": 28763,
+      "sourceFnv": "5b1e701c",
+      "markers": [
+        {
+          "index": 2306,
+          "inLine": 1,
+          "text": "ἐγκάθετος"
+        },
+        {
+          "index": 2307,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 14,
+      "id": "entry-enkathetos-bdag",
+      "rowId": "entry-enkathetos-bdag",
+      "cardId": "entry-enkathetos-bdag",
+      "rowLemma": "ἐγκάθετος, ον",
+      "cardLemma": "ἐγκάθετος, ον",
+      "cardMeta": "⟦enkáthetos⟧·adjetivo e substantivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2180,
+      "line": 28767,
+      "sourceFnv": "a84dba63",
+      "markers": [
+        {
+          "index": 2308,
+          "inLine": 1,
+          "text": "ἐγκάθημαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 15,
+      "id": "entry-enkathemai-bdag",
+      "rowId": "entry-enkathemai-bdag",
+      "cardId": "entry-enkathemai-bdag",
+      "rowLemma": "ἐγκάθημαι",
+      "cardLemma": "ἐγκάθημαι",
+      "cardMeta": "⟦enkáthēmai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2181,
+      "line": 28771,
+      "sourceFnv": "76dc6212",
+      "markers": [
+        {
+          "index": 2309,
+          "inLine": 1,
+          "text": "ἐγκαίνια"
+        },
+        {
+          "index": 2310,
+          "inLine": 2,
+          "text": ", ίων, τά"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 16,
+      "id": "entry-enkainia-bdag",
+      "rowId": "entry-enkainia-bdag",
+      "cardId": "entry-enkainia-bdag",
+      "rowLemma": "ἐγκαίνια, ίων, τά",
+      "cardLemma": "ἐγκαίνια, ίων, τά",
+      "cardMeta": "⟦enkaínia⟧·substantivo neutro plural",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2182,
+      "line": 28776,
+      "sourceFnv": "8271e17c",
+      "markers": [
+        {
+          "index": 2311,
+          "inLine": 1,
+          "text": "ἐγκαινίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 17,
+      "id": "entry-enkainizo-bdag",
+      "rowId": "entry-enkainizo-bdag",
+      "cardId": "entry-enkainizo-bdag",
+      "rowLemma": "ἐγκαινίζω",
+      "cardLemma": "ἐγκαινίζω",
+      "cardMeta": "⟦enkainízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2183,
+      "line": 28788,
+      "sourceFnv": "f650e507",
+      "markers": [
+        {
+          "index": 2312,
+          "inLine": 1,
+          "text": "ἐγκακέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 18,
+      "id": "entry-enkakeo-bdag",
+      "rowId": "entry-enkakeo-bdag",
+      "cardId": "entry-enkakeo-bdag",
+      "rowLemma": "ἐγκακέω",
+      "cardLemma": "ἐγκακέω",
+      "cardMeta": "⟦enkakéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2184,
+      "line": 28799,
+      "sourceFnv": "e89e86da",
+      "markers": [
+        {
+          "index": 2313,
+          "inLine": 1,
+          "text": "ἐγκαλέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 19,
+      "id": "entry-enkaleo-bdag",
+      "rowId": "entry-enkaleo-bdag",
+      "cardId": "entry-enkaleo-bdag",
+      "rowLemma": "ἐγκαλέω",
+      "cardLemma": "ἐγκαλέω",
+      "cardMeta": "⟦enkaléō⟧·verbo jurídico",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 21,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    },
+    {
+      "ordinal": 2185,
+      "line": 28803,
+      "sourceFnv": "0c971572",
+      "markers": [
+        {
+          "index": 2314,
+          "inLine": 1,
+          "text": "ἐγκάρδια, ίων, τά"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "component": 98,
+      "position": 20,
+      "id": "entry-enkardia-bdag",
+      "rowId": "entry-enkardia-bdag",
+      "cardId": "entry-enkardia-bdag",
+      "rowLemma": "ἐγκάρδια, ίων, τά",
+      "cardLemma": "ἐγκάρδια, ίων, τά",
+      "cardMeta": "⟦enkárdia⟧·substantivo neutro plural",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "019ded693d09760c66c3c9bc00e5b84f73bf64cd"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0097.js",
+      "blob": "f7c2cd483ab4bb22da5120f5422a932a2ad5fdeb",
+      "registryPosition": 97,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        2161,
+        2165
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    },
+    {
+      "path": "lexicons/bdag-part-0098.js",
+      "blob": "63b70f1a6748ae2d9064ffc61bb401b8f9820fc6",
+      "registryPosition": 98,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        2166,
+        2185
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    }
+  ]
+}
