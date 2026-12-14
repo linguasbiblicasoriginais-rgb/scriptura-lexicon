@@ -1,0 +1,68 @@
+{
+  "module": "081",
+  "range": [
+    8067,
+    8067
+  ],
+  "editorial_base": "4a41601704fca95821d2a27c3f10b0903cd2426a",
+  "source_sha": "80ddfea5be56d143eda0849287cd5159abc408ae",
+  "decision": "RETIDO",
+  "retention": {
+    "ordinal": 8067,
+    "ref": "BDB, פָּרַח",
+    "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+    "reason": "Ben Sira 49:10 e 40:19 sem mapeamento no formatador; erro JS real em 49:10. Is 66.14: diferenças de dageš e sin/shin conservadas; remissão lexical ainda sem destino certificado. Rascunho integral preservado.",
+    "evidence": "relatorios/bdbh-pt-2026-12-14-08067-retencao.json",
+    "draft": "relatorios/bdbh-pt-2026-12-14-08067-rascunho-retido.json"
+  },
+  "draft_blob": "bb2e1f4415907dbc461042fc25a04244e90660df",
+  "census": {
+    "occurrences": [
+      4,
+      34
+    ],
+    "path": "relatorios/bdbh-pt-2026-12-14-081-08067-censo-grupo-01.json",
+    "blob": "cb48821cfbb6c0604e80e763b6444463042b2886",
+    "biblical": 31,
+    "compatible": 29,
+    "divergent": 2,
+    "status": "COLACAO_PARCIAL",
+    "pending_occurrences": [
+      1,
+      2,
+      3
+    ]
+  },
+  "auxiliary": [
+    {
+      "ref": "Ben Sira 49:10",
+      "url": "https://www.sefaria.org/Ben_Sira.49.10",
+      "finding": "Índice textual Sefaria da edição The Wisdom of Ben Sira (Cambridge, 1899) exibiu a leitura פרחת, associada aos ossos dos doze profetas; abertura direta não retornou o texto completo. Evidência auxiliar, não fac-símile."
+    },
+    {
+      "ref": "Ben Sira 40:19",
+      "url": "https://www.academia.edu/36564810/Reymond_2016_New_Readings_in_Ben_Sira_40_9_49_11_Ms_B_RevQ_107_pdf",
+      "finding": "Eric D. Reymond, RevQ 107 (2016), DOI 10.2143/RQ.28.1.3149527: atesta יפריחו em 40:19c+ do MS B; não substitui a consulta integral do testemunho."
+    }
+  ],
+  "lexical_search": {
+    "ref": "BDB, אֶפְרֹחַ",
+    "result": "Busca GitHub retornou zero e busca REST incomplete_results=true; não comprova ausência do alvo."
+  },
+  "formatter_error": "BDB-H/PT: referência sem mapeamento certificado: Ben Sira 49:10",
+  "regression": {
+    "method": "Execução JS real da fonte e formatador com/sem overlay em janelas isoladas",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 50,
+    "englishDuplications": 0,
+    "relativeLinks": 0,
+    "overlay": "31293bc3c7859a507f513529f53a717b5cf14ede",
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Sem incorporação de 8067. Duas remissões de Ben Sira e uma lexical continuam pendentes de colação/destino completos; evidência auxiliar não incrementa o censo. DOM e auditoria atômica não executados."
+}
