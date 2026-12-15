@@ -1,0 +1,239 @@
+{
+  "module": "083",
+  "ordinal": 8289,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "66181e61bc427703b619d55abccea10a2d5a1cf1",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    51,
+    70
+  ],
+  "biblical": {
+    "examined": 20,
+    "compatible": 20,
+    "divergent": 0
+  },
+  "anchors": [
+    {
+      "occurrence": 51,
+      "ref": "II Samuel 7:7",
+      "label": "2 S 7:7",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-7",
+      "uxlc_blob": "5c0f95ac3b1e228c1b3a9be9fb5e948bd0787dba",
+      "text_excerpt": "אֲשֶׁ֣ר צִוִּ֗יתִי לִרְע֛וֹת אֶת־עַמִּ֥י",
+      "reason": "Incumbência de apascentar o povo; infinitivo, sem על."
+    },
+    {
+      "occurrence": 52,
+      "ref": "I Chronicles 17:6",
+      "label": "1 Ch 17:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-chronicles-17",
+      "uxlc_blob": "040f8e11c049153437353705aad17b86638e8c85",
+      "text_excerpt": "אֲשֶׁ֥ר צִוִּ֛יתִי לִרְע֥וֹת אֶת־עַמִּ֖י",
+      "reason": "Paralelo de 2Sm 7.7; incumbência com infinitivo."
+    },
+    {
+      "occurrence": 53,
+      "ref": "Numbers 27:19",
+      "label": "Nu 27:19",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-27",
+      "uxlc_blob": "65f7db705c346d737b576c54d851e957b2d89bf8",
+      "text_excerpt": "וְצִוִּיתָ֥ה אֹת֖וֹ לְעֵינֵיהֶֽם",
+      "reason": "Investidura de Josué perante a congregação."
+    },
+    {
+      "occurrence": 54,
+      "ref": "Numbers 27:23",
+      "label": "23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-27",
+      "uxlc_blob": "65f7db705c346d737b576c54d851e957b2d89bf8",
+      "text_excerpt": "וַיִּסְמֹ֧ךְ אֶת־יָדָ֛יו עָלָ֖יו וַיְצַוֵּ֑הוּ",
+      "reason": "Investidura de Josué com imposição de mãos; comparação citada."
+    },
+    {
+      "occurrence": 55,
+      "ref": "Genesis 12:20",
+      "label": "Gn 12:20",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-12",
+      "uxlc_blob": "5c9cba964ae5c2d22b2e42da8f569c4aec95bf6b",
+      "text_excerpt": "וַיְצַ֥ו עָלָ֛יו פַּרְעֹ֖ה אֲנָשִׁ֑ים",
+      "reason": "Faraó dá ordens a homens a respeito de Abraão."
+    },
+    {
+      "occurrence": 56,
+      "ref": "Numbers 8:22",
+      "label": "Nu 8:22",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-8",
+      "uxlc_blob": "fa2bcbb964ff3fdddc6dd51db2ae67b6c4f1efd8",
+      "text_excerpt": "צִוָּ֨ה יְהוָ֤ה אֶת־מֹשֶׁה֙ עַל־הַלְוִיִּ֔ם",
+      "reason": "Ordem a Moisés a respeito dos levitas."
+    },
+    {
+      "occurrence": 57,
+      "ref": "II Samuel 14:8",
+      "label": "2 S 14:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-14",
+      "uxlc_blob": "2f4d238746812de579d504974a68ddbf79bc67f8",
+      "text_excerpt": "וַאֲנִ֖י אֲצַוֶּ֥ה עָלָֽיִךְ",
+      "reason": "Rei promete dar ordens a respeito da mulher."
+    },
+    {
+      "occurrence": 58,
+      "ref": "II Samuel 18:5",
+      "label": "18:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-18",
+      "uxlc_blob": "c096c134761b2b4c65caee782f3ab84c7933411e",
+      "text_excerpt": "בְּצַוֺּ֥ת הַמֶּ֛לֶךְ אֶת־כָּל־הַשָּׂרִ֖ים עַל־דְּבַ֥ר אַבְשָׁלֽוֹם",
+      "reason": "Ordem aos comandantes a respeito de Absalão."
+    },
+    {
+      "occurrence": 59,
+      "ref": "Jeremiah 7:22",
+      "label": "Je 7:22",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-7",
+      "uxlc_blob": "74ef6f33981fbf7533eb0361d2d7c25a90a4fc07",
+      "text_excerpt": "וְלֹ֣א צִוִּיתִ֔ים",
+      "reason": "Ordem negada aos pais, a respeito dos sacrifícios (על־דברי)."
+    },
+    {
+      "occurrence": 60,
+      "ref": "Jeremiah 39:11",
+      "label": "39:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-39",
+      "uxlc_blob": "146e898fce254f5a5579923eb6cca4d30f6721de",
+      "text_excerpt": "וַיְצַ֛ו נְבוּכַדְרֶאצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל עַֽל־יִרְמְיָ֑הוּ",
+      "reason": "Ordem de Nabucodonosor acerca de Jeremias."
+    },
+    {
+      "occurrence": 61,
+      "ref": "Isaiah 45:12",
+      "label": "Is 45:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-45",
+      "uxlc_blob": "2b05d017e9f74776758553a530ed1408944b7eb7",
+      "text_excerpt": "וְכָל־צְבָאָ֖ם צִוֵּֽיתִי",
+      "reason": "Ordem ao exército celeste; interpretações alternativas preservadas."
+    },
+    {
+      "occurrence": 62,
+      "ref": "Isaiah 10:6",
+      "label": "10:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-10",
+      "uxlc_blob": "95b3bdd93e848072594007a2559f2dc747accfe9",
+      "text_excerpt": "וְעַל־עַ֥ם עֶבְרָתִ֖י אֲצַוֶּ֑נּוּ",
+      "reason": "Ordem contra/acerca do povo da ira; alternativa da fonte."
+    },
+    {
+      "occurrence": 63,
+      "ref": "Nahum 1:14",
+      "label": "Na 1:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nahum-1",
+      "uxlc_blob": "fef60a7c180bc97ba1b7369acbabafed57882e66",
+      "text_excerpt": "וְצִוָּ֤ה עָלֶ֙יךָ֙ יְהוָ֔ה",
+      "reason": "Decreto divino a respeito do destinatário, com על."
+    },
+    {
+      "occurrence": 64,
+      "ref": "Numbers 9:8",
+      "label": "Nu 9:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-9",
+      "uxlc_blob": "77a5987eb3ec8d7e200645951d6ff12e20506bda",
+      "text_excerpt": "מַה־יְצַוֶּ֥ה יְהוָ֖ה לָכֶֽם",
+      "reason": "Ordem divina para os destinatários, ל."
+    },
+    {
+      "occurrence": 65,
+      "ref": "Numbers 32:28",
+      "label": "32:28",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-32",
+      "uxlc_blob": "c78e628d859375c7158428f57e913b8530555949",
+      "text_excerpt": "וַיְצַ֤ו לָהֶם֙ מֹשֶׁ֔ה",
+      "reason": "Ordem de Moisés a respeito deles, com ל e acusativo dos encarregados."
+    },
+    {
+      "occurrence": 66,
+      "ref": "Psalms 91:11",
+      "label": "ψ 91:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-91",
+      "uxlc_blob": "41b3235911807abb374b4ad91e80ad718833ec5e",
+      "text_excerpt": "מַ֭לְאָכָיו יְצַוֶּה־לָּ֑ךְ",
+      "reason": "Ordem aos anjos em favor do destinatário, ל."
+    },
+    {
+      "occurrence": 67,
+      "ref": "Lamentations 1:17",
+      "label": "La 1:17",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "lamentations-1",
+      "uxlc_blob": "c470b4db93e5307130cb4ec00c643e58a0d6b752",
+      "text_excerpt": "צִוָּ֧ה יְהוָ֛ה לְיַעֲקֹ֖ב סְבִיבָ֣יו צָרָ֑יו",
+      "reason": "Ordem divina relativa a Jacó, com ל."
+    },
+    {
+      "occurrence": 68,
+      "ref": "Esther 3:2",
+      "label": "Est 3:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "esther-3",
+      "uxlc_blob": "392cbf5002006adac82cf4defacc88abdc265f38",
+      "text_excerpt": "כִּי־כֵ֖ן צִוָּה־ל֣וֹ הַמֶּ֑לֶךְ",
+      "reason": "Ordem do rei relativa a Hamã, com ל."
+    },
+    {
+      "occurrence": 69,
+      "ref": "Isaiah 23:11",
+      "label": "Is 23:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-23",
+      "uxlc_blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+      "text_excerpt": "יְהוָה֙ צִוָּ֣ה אֶל־כְּנַ֔עַן לַשְׁמִ֖ד מָעֻזְנֶֽיהָ",
+      "reason": "Ordem referente a Canaã, com אל."
+    },
+    {
+      "occurrence": 70,
+      "ref": "Jeremiah 47:7",
+      "label": "Je 47:7",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-47",
+      "uxlc_blob": "58eca8032fd6e8cb75715dfb855f4db6281aa461",
+      "text_excerpt": "וַֽיהוָ֖ה צִוָּה־לָ֑הּ אֶֽל־אַשְׁקְל֛וֹן",
+      "reason": "Ordem divina à espada contra Ascalom; construção אל."
+    }
+  ]
+}

@@ -21636,10 +21636,10 @@
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 1257,
-      "compatible": 1222,
+      "recovered": 1307,
+      "compatible": 1272,
       "divergent": 35,
-      "awaiting_collation": 358
+      "awaiting_collation": 308
     },
     "lexical": {
       "total": 34,
@@ -22908,10 +22908,10 @@
         "report_blob": "90c5f21219250057df727eca38224d182b2f4ff9",
         "biblical": {
           "total": 186,
-          "examined": 20,
-          "compatible": 20,
+          "examined": 70,
+          "compatible": 70,
           "divergent": 0,
-          "pending": 166
+          "pending": 116
         },
         "lexical": {
           "total": 0,
@@ -22929,9 +22929,28 @@
           "internalLinks": 476,
           "missingHref": 0,
           "englishDuplications": 0,
-          "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-          "method": "Execução real da fonte, formatador e overlay JavaScript no V8; atributos href delimitados por espaço, distintos de data-bdbh-source-href."
-        }
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        },
+        "additional_reports": [
+          {
+            "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-02.json",
+            "blob": "19ff2105da279f82415d5fed8ab639750af7ba03",
+            "range": [
+              21,
+              50
+            ],
+            "examined": 30
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-03.json",
+            "blob": "20d043271ae7a3dee08a41e0a0079706992bf4c0",
+            "range": [
+              51,
+              70
+            ],
+            "examined": 20
+          }
+        ]
       }
     }
   }
