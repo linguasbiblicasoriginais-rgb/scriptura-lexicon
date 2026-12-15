@@ -1,0 +1,205 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L78",
+  "part": "A",
+  "range": {
+    "first": 4081,
+    "last": 4085
+  },
+  "sourceFnv": "51e9210b",
+  "sourceMethod": "C012 Python BS4 / JS historical FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]",
+  "records": [
+    {
+      "ordinal": 4081,
+      "line": 44754,
+      "sourceFnv": "d137eebf",
+      "markers": [
+        {
+          "index": 4228,
+          "inLine": 1,
+          "text": "καταστρηνιάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0193.js",
+      "blob": "8dc83e29a9bddf943ba4f52affbfa10e588e6204",
+      "component": 193,
+      "position": 16,
+      "id": "entry-bdag-0193-16",
+      "rowId": "entry-bdag-0193-16",
+      "cardId": "entry-bdag-0193-16",
+      "rowLemma": "καταστρηνιάω",
+      "cardLemma": "καταστρηνιάω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8c371eb1ee3f5298131f3da3f7d374dd39b8c430"
+    },
+    {
+      "ordinal": 4082,
+      "line": 44759,
+      "sourceFnv": "ecdae132",
+      "markers": [
+        {
+          "index": 4229,
+          "inLine": 1,
+          "text": "καταστροφή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0193.js",
+      "blob": "8dc83e29a9bddf943ba4f52affbfa10e588e6204",
+      "component": 193,
+      "position": 17,
+      "id": "entry-bdag-0193-17",
+      "rowId": "entry-bdag-0193-17",
+      "cardId": "entry-bdag-0193-17",
+      "rowLemma": "καταστροφή, ῆς, ἡ",
+      "cardLemma": "καταστροφή, ῆς, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "8c371eb1ee3f5298131f3da3f7d374dd39b8c430"
+    },
+    {
+      "ordinal": 4083,
+      "line": 44771,
+      "sourceFnv": "da4221fa",
+      "markers": [
+        {
+          "index": 4230,
+          "inLine": 1,
+          "text": "καταστρώννυμι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0193.js",
+      "blob": "8dc83e29a9bddf943ba4f52affbfa10e588e6204",
+      "component": 193,
+      "position": 18,
+      "id": "entry-bdag-0193-18",
+      "rowId": "entry-bdag-0193-18",
+      "cardId": "entry-bdag-0193-18",
+      "rowLemma": "καταστρώννυμι",
+      "cardLemma": "καταστρώννυμι",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8c371eb1ee3f5298131f3da3f7d374dd39b8c430"
+    },
+    {
+      "ordinal": 4084,
+      "line": 44782,
+      "sourceFnv": "f7c8cdd3",
+      "markers": [
+        {
+          "index": 4231,
+          "inLine": 1,
+          "text": "κατασύρω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0193.js",
+      "blob": "8dc83e29a9bddf943ba4f52affbfa10e588e6204",
+      "component": 193,
+      "position": 19,
+      "id": "entry-bdag-0193-19",
+      "rowId": "entry-bdag-0193-19",
+      "cardId": "entry-bdag-0193-19",
+      "rowLemma": "κατασύρω",
+      "cardLemma": "κατασύρω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8c371eb1ee3f5298131f3da3f7d374dd39b8c430"
+    },
+    {
+      "ordinal": 4085,
+      "line": 44786,
+      "sourceFnv": "6c68d327",
+      "markers": [
+        {
+          "index": 4232,
+          "inLine": 1,
+          "text": "κατασφάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0193.js",
+      "blob": "8dc83e29a9bddf943ba4f52affbfa10e588e6204",
+      "component": 193,
+      "position": 20,
+      "id": "entry-bdag-0193-20",
+      "rowId": "entry-bdag-0193-20",
+      "cardId": "entry-bdag-0193-20",
+      "rowLemma": "κατασφάζω",
+      "cardLemma": "κατασφάζω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "8c371eb1ee3f5298131f3da3f7d374dd39b8c430"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0193.js",
+      "blob": "8dc83e29a9bddf943ba4f52affbfa10e588e6204",
+      "registryPosition": 193,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        4081,
+        4085
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
