@@ -1,0 +1,756 @@
+{
+  "module": "083",
+  "range": [
+    8241,
+    8249
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "24a99d1bd6133b4a440033c80d140afa1c731d15",
+  "status": "CONCLUIDO_COM_RETENCAO",
+  "admitted_ordinals": [
+    8241,
+    8242,
+    8243,
+    8245,
+    8246,
+    8247,
+    8248,
+    8249
+  ],
+  "held_ordinals": [
+    8244
+  ],
+  "biblical": {
+    "examined": 48,
+    "compatible": 47,
+    "divergent": 1
+  },
+  "lexical": {
+    "examined": 3,
+    "compatible": 3,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8241,
+      "headword": "צַד",
+      "ref": "BDB, צַד",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Exodus 25:32",
+          "label": "Ex 25:32",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-25",
+          "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+          "text_excerpt": "מִצִּדֶּ֑יהָ ... מִצִּדָּהּ֙ הָאֶחָ֔ד ... מִצִּדָּ֖הּ הַשֵּׁנִֽי",
+          "reason": "Três ocorrências, lados do candelabro."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 34:21",
+          "label": "Ez 34:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-34",
+          "uxlc_blob": "0b0864ce67e5865d9de9725945291c1fb27bcbb7",
+          "text_excerpt": "בְּצַ֤ד וּבְכָתֵף֙",
+          "reason": "Lado e ombro do gado, figura."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 60:4",
+          "label": "Is 60:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-60",
+          "uxlc_blob": "794e1974119db59d658cb6e006065f902f457703",
+          "text_excerpt": "וּבְנֹתַ֖יִךְ עַל־צַ֥ד תֵּאָמַֽנָה",
+          "reason": "Filhas carregadas ao lado."
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Samuel 2:16",
+          "label": "2 S 2:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-2",
+          "uxlc_blob": "a13e51a926bfd1b971d843005ea26edbe591d076",
+          "text_excerpt": "וְחַרְבּוֹ֙ בְּצַ֣ד רֵעֵ֔הוּ",
+          "reason": "Lado de pessoa em construto."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 6:16",
+          "label": "Gn 6:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-6",
+          "uxlc_blob": "fc243bc1fee2dae72541304f33b260d048c63063",
+          "text_excerpt": "וּפֶ֥תַח הַתֵּבָ֖ה בְּצִדָּ֣הּ",
+          "reason": "Lado da arca, sufixo."
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Samuel 20:20",
+          "label": "1 S 20:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-20",
+          "uxlc_blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+          "text_excerpt": "שְׁלֹ֥שֶׁת הַחִצִּ֖ים צִדָּ֣ה אוֹרֶ֑ה",
+          "reason": "Forma atestada; emendas explicitamente conjecturais."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Judges 2:3",
+          "label": "Ju 2:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-2",
+          "uxlc_blob": "27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52",
+          "text_excerpt": "וְהָי֤וּ לָכֶם֙ לְצִדִּ֔ים",
+          "reason": "Plural, conjectura expressa em relação a Nm 33.55."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Numbers 33:55",
+          "label": "Nu 33:55",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-33",
+          "uxlc_blob": "435f8d8a061427bcd849219c325bb9898df83216",
+          "text_excerpt": "וְלִצְנִינִ֖ם בְּצִדֵּיכֶ֑ם",
+          "reason": "Espinhos nos lados, paralelo conjectural."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Joshua 23:13",
+          "label": "Jos 23:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joshua-23",
+          "uxlc_blob": "afd591c71b6a03cba0c95ec1a754ae825f77bb00",
+          "text_excerpt": "וּלְשֹׁטֵ֤ט בְּצִדֵּיכֶם֙",
+          "reason": "Lados, plural sufixado."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Exodus 26:13",
+          "label": "Ex 26:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-26",
+          "uxlc_blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+          "text_excerpt": "עַל־צִדֵּ֧י הַמִּשְׁכָּ֛ן",
+          "reason": "Construto plural, lados do tabernáculo."
+        },
+        {
+          "occurrence": 11,
+          "ref": "II Samuel 2:16",
+          "label": "2 S 2:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-2",
+          "uxlc_blob": "a13e51a926bfd1b971d843005ea26edbe591d076",
+          "text_excerpt": "וְחַרְבּוֹ֙ בְּצַ֣ד רֵעֵ֔הוּ",
+          "reason": "Lado de pessoa em construto."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Numbers 33:55",
+          "label": "Nu 33:55",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-33",
+          "uxlc_blob": "435f8d8a061427bcd849219c325bb9898df83216",
+          "text_excerpt": "וְלִצְנִינִ֖ם בְּצִדֵּיכֶ֑ם",
+          "reason": "Espinhos nos lados, paralelo conjectural."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Joshua 23:13",
+          "label": "Jos 23:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joshua-23",
+          "uxlc_blob": "afd591c71b6a03cba0c95ec1a754ae825f77bb00",
+          "text_excerpt": "וּלְשֹׁטֵ֤ט בְּצִדֵּיכֶם֙",
+          "reason": "Lados, plural sufixado."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Judges 2:3",
+          "label": "Ju 2:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-2",
+          "uxlc_blob": "27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52",
+          "text_excerpt": "וְהָי֤וּ לָכֶם֙ לְצִדִּ֔ים",
+          "reason": "Plural, conjectura expressa em relação a Nm 33.55."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Numbers 33:55",
+          "label": "Nu 33:55",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-33",
+          "uxlc_blob": "435f8d8a061427bcd849219c325bb9898df83216",
+          "text_excerpt": "וְלִצְנִינִ֖ם בְּצִדֵּיכֶ֑ם",
+          "reason": "Espinhos nos lados, paralelo conjectural."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Ezekiel 4:4",
+          "label": "Ez 4:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "שְׁכַב֙ עַל־צִדְּךָ֣ הַשְּׂמָאלִ֔י",
+          "reason": "Deitar sobre lado esquerdo."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Ezekiel 4:6",
+          "label": "6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "וְשָׁ֨כַבְתָּ֜ עַל־צִדְּךָ֤ הַיְמָנִי֙",
+          "reason": "Deitar sobre lado direito."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Ezekiel 4:9",
+          "label": "9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "שׁוֹכֵ֣ב עַֽל־צִדְּךָ֗",
+          "reason": "Deitado de lado."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Ezekiel 4:8",
+          "label": "8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "וְלֹֽא־תֵהָפֵ֤ךְ מִֽצִּדְּךָ֙ אֶל־צִדֶּ֔ךָ",
+          "reason": "Virar de lado a lado."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Isaiah 60:4",
+          "label": "Is 60:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-60",
+          "uxlc_blob": "794e1974119db59d658cb6e006065f902f457703",
+          "text_excerpt": "וּבְנֹתַ֖יִךְ עַל־צַ֥ד תֵּאָמַֽנָה",
+          "reason": "Filhas carregadas ao lado."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Isaiah 66:12",
+          "label": "66:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-66",
+          "uxlc_blob": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+          "text_excerpt": "עַל־צַד֙ תִּנָּשֵׂ֔אוּ",
+          "reason": "Carregar ao lado."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Ezekiel 34:21",
+          "label": "Ez 34:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-34",
+          "uxlc_blob": "0b0864ce67e5865d9de9725945291c1fb27bcbb7",
+          "text_excerpt": "בְּצַ֤ד וּבְכָתֵף֙",
+          "reason": "Lado e ombro do gado, figura."
+        },
+        {
+          "occurrence": 23,
+          "ref": "I Samuel 20:20",
+          "label": "1 S 20:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-20",
+          "uxlc_blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+          "text_excerpt": "שְׁלֹ֥שֶׁת הַחִצִּ֖ים צִדָּ֣ה אוֹרֶ֑ה",
+          "reason": "Forma atestada; emendas explicitamente conjecturais."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Genesis 6:16",
+          "label": "Gn 6:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-6",
+          "uxlc_blob": "fc243bc1fee2dae72541304f33b260d048c63063",
+          "text_excerpt": "וּפֶ֥תַח הַתֵּבָ֖ה בְּצִדָּ֣הּ",
+          "reason": "Lado da arca, sufixo."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Exodus 25:32",
+          "label": "Ex 25:32",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-25",
+          "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+          "text_excerpt": "מִצִּדֶּ֑יהָ ... מִצִּדָּהּ֙ הָאֶחָ֔ד ... מִצִּדָּ֖הּ הַשֵּׁנִֽי",
+          "reason": "Três ocorrências, lados do candelabro."
+        },
+        {
+          "occurrence": 26,
+          "ref": "Exodus 37:18",
+          "label": "37:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-37",
+          "uxlc_blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+          "text_excerpt": "מִצִּדֶּ֑יהָ ... מִצִּדָּהּ֙ ... מִצִּדָּ֖הּ",
+          "reason": "Três ocorrências, paralelo do candelabro."
+        },
+        {
+          "occurrence": 27,
+          "ref": "Exodus 26:13",
+          "label": "26:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-26",
+          "uxlc_blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+          "text_excerpt": "עַל־צִדֵּ֧י הַמִּשְׁכָּ֛ן",
+          "reason": "Construto plural, lados do tabernáculo."
+        },
+        {
+          "occurrence": 28,
+          "ref": "Exodus 30:4",
+          "label": "30:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-30",
+          "uxlc_blob": "caaab219b2cf854607619882e330323fcfc6da5a",
+          "text_excerpt": "עַל־שְׁנֵ֣י צִדָּ֑יו",
+          "reason": "Dois lados do altar."
+        },
+        {
+          "occurrence": 29,
+          "ref": "Exodus 37:27",
+          "label": "37:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-37",
+          "uxlc_blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+          "text_excerpt": "עַ֖ל שְׁנֵ֣י צִדָּ֑יו",
+          "reason": "Paralelo, dois lados."
+        },
+        {
+          "occurrence": 30,
+          "ref": "Deuteronomy 31:26",
+          "label": "Dt 31:26",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-31",
+          "uxlc_blob": "3cb090316feed488130b12409edbf08379baa397",
+          "text_excerpt": "מִצַּ֛ד אֲר֥וֹן",
+          "reason": "Ao lado da arca."
+        },
+        {
+          "occurrence": 31,
+          "ref": "I Samuel 20:25",
+          "label": "1 S 20:25",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-20",
+          "uxlc_blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+          "text_excerpt": "מִצַּ֣ד שָׁא֑וּל",
+          "reason": "Ao lado de Saul."
+        },
+        {
+          "occurrence": 32,
+          "ref": "Ruth 2:14",
+          "label": "Ru 2:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ruth-2",
+          "uxlc_blob": "0a9f91c7e19e44e4c3c9ac074f9ab318fc38be09",
+          "text_excerpt": "מִצַּ֣ד הַקּֽוֹצְרִ֔ים",
+          "reason": "Ao lado dos ceifeiros."
+        },
+        {
+          "occurrence": 33,
+          "ref": "Psalms 91:7",
+          "label": "ψ 91:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-91",
+          "uxlc_blob": "41b3235911807abb374b4ad91e80ad718833ec5e",
+          "text_excerpt": "מִצִּדְּךָ֨",
+          "reason": "Ao teu lado."
+        },
+        {
+          "occurrence": 34,
+          "ref": "Joshua 3:16",
+          "label": "Jos 3:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joshua-3",
+          "uxlc_blob": "68ae8eb98b3d088286843b3673ef08d653f86551",
+          "text_excerpt": "מִצַּ֣ד צָֽרְתָ֔ן",
+          "reason": "Junto de Zaretã."
+        },
+        {
+          "occurrence": 35,
+          "ref": "Joshua 12:9",
+          "label": "12:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joshua-12",
+          "uxlc_blob": "79c4adca5aaab6f5338724144ce6dabea2846d32",
+          "text_excerpt": "אֲשֶׁר־מִצַּ֥ד בֵּֽית־אֵ֖ל",
+          "reason": "Junto de Betel."
+        },
+        {
+          "occurrence": 36,
+          "ref": "II Samuel 13:34",
+          "label": "2 S 13:34",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-13",
+          "uxlc_blob": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+          "text_excerpt": "מִצַּ֥ד הָהָֽר",
+          "reason": "Ao lado do monte."
+        },
+        {
+          "occurrence": 37,
+          "ref": "I Samuel 23:26",
+          "label": "1 S 23:26",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-23",
+          "uxlc_blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+          "text_excerpt": "מִצַּ֤ד הָהָר֙ מִזֶּ֔ה ... מִצַּ֥ד הָהָ֖ר מִזֶּ֑ה",
+          "reason": "Duas ocorrências em lados opostos."
+        },
+        {
+          "occurrence": 38,
+          "ref": "I Samuel 6:8",
+          "label": "1 S 6:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-6",
+          "uxlc_blob": "0911640d5ce64083d4fd20acb1ba9a2d4aa5012f",
+          "text_excerpt": "בָאַרְגַּ֖ז מִצִּדּ֑וֹ",
+          "reason": "Sufixo de coisa, junto dela."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 138,
+        "anchors": 38,
+        "protected_blocks": 17,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8242,
+      "headword": "צְדָד",
+      "ref": "BDB, צְדָד",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 34:8",
+          "label": "Nu 34:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-34",
+          "uxlc_blob": "d276bc5ac35b98ecbc8b0c3b4ca236c5ecf4facb",
+          "text_excerpt": "תּוֹצְאֹ֥ת הַגְּבֻ֖ל צְדָֽדָה",
+          "reason": "Topônimo com he locativo."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 47:15",
+          "label": "Ez 47:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-47",
+          "uxlc_blob": "b6e80641d91dd0cc27ca928b53e177de8c1f0902",
+          "text_excerpt": "לְב֥וֹא צְדָֽדָה",
+          "reason": "Topônimo na fronteira norte."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 24,
+        "anchors": 2,
+        "protected_blocks": 4,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8243,
+      "headword": "צִדִּים",
+      "ref": "BDB, צִדִּים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joshua 19:35",
+          "label": "Jos 19:35",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joshua-19",
+          "uxlc_blob": "0cba74b34b0353957c36f834fc73cab94d27764b",
+          "text_excerpt": "וְעָרֵ֖י מִבְצָ֑ר הַצִּדִּ֣ים",
+          "reason": "Cidade fortificada."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 10,
+        "anchors": 1,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8244,
+      "headword": "צָדָה",
+      "ref": "BDB, צָדָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Daniel 3:14",
+          "label": "Dn 3:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-3",
+          "uxlc_blob": "ad753bddc23b4311148e29c36aee643f7236ae87",
+          "text_excerpt": "הַצְדָּ֕א",
+          "reason": "Forma aramaica, relação condicional."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Exodus 21:13",
+          "label": "Ex 21:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-21",
+          "uxlc_blob": "87d61ad1b87b758add5287cda2285f73a4657ed3",
+          "text_excerpt": "וַאֲשֶׁר֙ לֹ֣א צָדָ֔ה",
+          "reason": "Perfeito absoluto, ausência de premeditação."
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Samuel 24:11",
+          "label": "1 S 24:11",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "1-samuel-24",
+          "uxlc_blob": "11ecd48669ab18930d8faaad66160b6b1c52e951",
+          "text_excerpt": "וָאֹמַ֗ר לֹא־אֶשְׁלַ֤ח יָדִי֙ בַּֽאדֹנִ֔י",
+          "reason": "Não contém צֹדֶה; referência alternativa da edição Gi."
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Samuel 24:12",
+          "label": "12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-24",
+          "uxlc_blob": "11ecd48669ab18930d8faaad66160b6b1c52e951",
+          "text_excerpt": "וְאַתָּ֛ה צֹדֶ֥ה אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ",
+          "reason": "Particípio com acusativo, leitura de van d. H. Baer."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 27,
+        "anchors": 4,
+        "protected_blocks": 4,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8245,
+      "headword": "צְדִיָּה",
+      "ref": "BDB, צְדִיָּה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 35:20",
+          "label": "Nu 35:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-35",
+          "uxlc_blob": "ac92d277f8d29a3af5bdab8c2905d5d78f758370",
+          "text_excerpt": "הִשְׁלִ֥יךְ עָלָ֛יו בִּצְדִיָּ֖ה",
+          "reason": "Intenção maliciosa."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Numbers 35:22",
+          "label": "22",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-35",
+          "uxlc_blob": "ac92d277f8d29a3af5bdab8c2905d5d78f758370",
+          "text_excerpt": "בְּלֹ֥א צְדִיָּֽה",
+          "reason": "Sem intenção maliciosa."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 12,
+        "anchors": 2,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8246,
+      "headword": "צָדָה²",
+      "ref": "BDB, צָדָה²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Zephaniah 3:6",
+          "label": "Zp 3:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zephaniah-3",
+          "uxlc_blob": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+          "text_excerpt": "נִצְדּ֧וּ עָרֵיהֶ֛ם",
+          "reason": "Nifal, cidades devastadas."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 25,
+        "anchors": 1,
+        "protected_blocks": 5,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8247,
+      "headword": "צֵדָה",
+      "ref": "BDB, צֵדָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צֵידָה",
+          "label": "צֵידָה",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8287,
+          "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+          "reason": "Alvo registra variante צֵדָה e provisão."
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צוד",
+          "label": "II. צוד",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8285,
+          "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+          "reason": "Raiz II צוד, provisões."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 8,
+        "anchors": 2,
+        "protected_blocks": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8248,
+      "headword": "צֵדְנִיֹּת",
+      "ref": "BDB, צֵדְנִיֹּת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צִידֹנִי",
+          "label": "צִידֹנִי",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8363,
+          "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+          "reason": "Alvo registra feminino plural צֵדְנִיֹּת."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 6,
+        "anchors": 1,
+        "protected_blocks": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8249,
+      "headword": "צדק",
+      "ref": "BDB, צדק",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 82,
+        "anchors": 0,
+        "protected_blocks": 13,
+        "structural_identity": true
+      }
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 42,
+    "relativeLinks": 0,
+    "internalLinks": 146,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8241,
+      8242,
+      8243,
+      8245,
+      8246,
+      8247,
+      8248,
+      8249
+    ],
+    "newRows": [
+      8241,
+      8242,
+      8243,
+      8245,
+      8246,
+      8247,
+      8248,
+      8249
+    ]
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8250
+}
