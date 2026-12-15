@@ -1,0 +1,239 @@
+{
+  "module": "083",
+  "ordinal": 8289,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "fb3e1a63b7a464e9ce8f07a6f1076525d4a20083",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    111,
+    130
+  ],
+  "biblical": {
+    "examined": 20,
+    "compatible": 20,
+    "divergent": 0
+  },
+  "anchors": [
+    {
+      "occurrence": 111,
+      "ref": "Leviticus 13:54",
+      "label": "13:54",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-13",
+      "uxlc_blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+      "text_excerpt": "וְצִוָּה֙ הַכֹּהֵ֔ן וְכִ֨בְּס֔וּ אֵ֥ת אֲשֶׁר־בּ֖וֹ הַנָּ֑גַע",
+      "reason": "Ordem do sacerdote, oração objetiva com perfeito consecutivo."
+    },
+    {
+      "occurrence": 112,
+      "ref": "Genesis 42:25",
+      "label": "Gn 42:25",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-42",
+      "uxlc_blob": "1dee1a86e6c1587a43f15ae90d2301d36f4a8a2e",
+      "text_excerpt": "וַיְצַ֣ו יוֹסֵ֗ף וַיְמַלְא֣וּ אֶת־כְּלֵיהֶם֮ בָּר֒",
+      "reason": "Ordem de José, oração objetiva sem acusativo de pessoa."
+    },
+    {
+      "occurrence": 113,
+      "ref": "I Kings 5:20",
+      "label": "1 K 5:20",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-5",
+      "uxlc_blob": "388c89759003c4993a6a155f2ec364deb3a6e983",
+      "text_excerpt": "וְעַתָּ֡ה צַוֵּה֩ וְיִכְרְתוּ־לִ֨י אֲרָזִ֜ים",
+      "reason": "Imperativo seguido de oração objetiva; destinatário não expresso."
+    },
+    {
+      "occurrence": 114,
+      "ref": "Judges 4:6",
+      "label": "Ju 4:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "judges-4",
+      "uxlc_blob": "681d01dcf703973b9bd8f4980b2a20c93ccc6080",
+      "text_excerpt": "הֲלֹ֥א צִוָּ֣ה ׀ יְהוָ֣ה אֱלֹהֵֽי־יִשְׂרָאֵ֗ל לֵ֤ךְ",
+      "reason": "Ordem divina com oração objetiva imperativa."
+    },
+    {
+      "occurrence": 115,
+      "ref": "Genesis 50:16",
+      "label": "Gn 50:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-50",
+      "uxlc_blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "text_excerpt": "אָבִ֣יךָ צִוָּ֔ה לִפְנֵ֥י מוֹת֖וֹ",
+      "reason": "Uso absoluto: ordem anterior à morte."
+    },
+    {
+      "occurrence": 116,
+      "ref": "Lamentations 3:37",
+      "label": "La 3:37",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "lamentations-3",
+      "uxlc_blob": "cf76cf0e3441f85ea214b36a81d73af580be6507",
+      "text_excerpt": "אֲדֹנָ֖י לֹ֥א צִוָּֽה",
+      "reason": "Uso absoluto: sem objeto expresso."
+    },
+    {
+      "occurrence": 117,
+      "ref": "Exodus 23:15",
+      "label": "Ex 23:15",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-23",
+      "uxlc_blob": "f19d883b4b8f4c0fed4a227ffe15e6df655e9124",
+      "text_excerpt": "כּֽ͏ַאֲשֶׁ֣ר צִוִּיתִ֗ךָ",
+      "reason": "Fórmula como ordenei a ti; acusativo pessoal sufixado."
+    },
+    {
+      "occurrence": 118,
+      "ref": "Genesis 7:9",
+      "label": "Gn 7:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-7",
+      "uxlc_blob": "a052e67153ff3460697ccfe255511f1c1340fb52",
+      "text_excerpt": "כּֽ͏ַאֲשֶׁ֛ר צִוָּ֥ה אֱלֹהִ֖ים אֶת־נֹֽחַ",
+      "reason": "Fórmula como Deus ordenou a Noé."
+    },
+    {
+      "occurrence": 119,
+      "ref": "Genesis 7:5",
+      "label": "Gn 7:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-7",
+      "uxlc_blob": "a052e67153ff3460697ccfe255511f1c1340fb52",
+      "text_excerpt": "כְּכֹ֥ל אֲשֶׁר־צִוָּ֖הוּ יְהוָֽה",
+      "reason": "Fórmula conforme tudo o que YHWH lhe ordenou."
+    },
+    {
+      "occurrence": 120,
+      "ref": "Exodus 29:35",
+      "label": "Ex 29:35",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-29",
+      "uxlc_blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "text_excerpt": "כְּכֹ֥ל אֲשֶׁר־צִוִּ֖יתִי אֹתָ֑כָה",
+      "reason": "Fórmula conforme tudo o que te ordenei."
+    },
+    {
+      "occurrence": 121,
+      "ref": "Exodus 12:28",
+      "label": "Ex 12:28",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-12",
+      "uxlc_blob": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "text_excerpt": "כַּאֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֥ה וְאַהֲרֹ֖ן",
+      "reason": "Fórmula como YHWH ordenou a Moisés e Arão."
+    },
+    {
+      "occurrence": 122,
+      "ref": "Exodus 12:50",
+      "label": "50",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-12",
+      "uxlc_blob": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "text_excerpt": "כַּאֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֥ה וְאֶֽת־אַהֲרֹ֖ן",
+      "reason": "Fórmula como YHWH ordenou a Moisés e Arão; repetição de את."
+    },
+    {
+      "occurrence": 123,
+      "ref": "Exodus 39:1",
+      "label": "39:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-39",
+      "uxlc_blob": "b03bee7400163a9ae23c0d17e856663c5656b801",
+      "text_excerpt": "כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה",
+      "reason": "Fórmula como YHWH ordenou a Moisés; vestes sagradas."
+    },
+    {
+      "occurrence": 124,
+      "ref": "Exodus 39:5",
+      "label": "5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-39",
+      "uxlc_blob": "b03bee7400163a9ae23c0d17e856663c5656b801",
+      "text_excerpt": "כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה",
+      "reason": "Mesma fórmula; cinto do éfode."
+    },
+    {
+      "occurrence": 125,
+      "ref": "Exodus 39:32",
+      "label": "39:32",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-39",
+      "uxlc_blob": "b03bee7400163a9ae23c0d17e856663c5656b801",
+      "text_excerpt": "כְּ֠כֹל אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֖ה",
+      "reason": "Fórmula conforme tudo que YHWH ordenou a Moisés."
+    },
+    {
+      "occurrence": 126,
+      "ref": "Exodus 39:42",
+      "label": "42",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-39",
+      "uxlc_blob": "b03bee7400163a9ae23c0d17e856663c5656b801",
+      "text_excerpt": "כְּכֹ֛ל אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶׁ֑ה",
+      "reason": "Mesma fórmula; execução da obra."
+    },
+    {
+      "occurrence": 127,
+      "ref": "Joshua 1:18",
+      "label": "Jos 1:18",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-1",
+      "uxlc_blob": "c71a0499d2b0661bf31411adbaf54181f745e8ee",
+      "text_excerpt": "לְכֹ֥ל אֲשֶׁר־תְּצַוֶּ֖נּוּ",
+      "reason": "Fórmula לכל אשר; sufixo pessoal."
+    },
+    {
+      "occurrence": 128,
+      "ref": "Joshua 22:2",
+      "label": "22:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-22",
+      "uxlc_blob": "2f901ce014786c5cca37b6845b15fa2dc7791967",
+      "text_excerpt": "לְכֹ֥ל אֲשֶׁר־צִוִּ֖יתִי אֶתְכֶֽם",
+      "reason": "Fórmula לכל אשר com acusativo pessoal plural."
+    },
+    {
+      "occurrence": 129,
+      "ref": "Jeremiah 35:8",
+      "label": "Je 35:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-35",
+      "uxlc_blob": "48839d7c7063cc04e26271ef260f9e2a85116c0a",
+      "text_excerpt": "לְכֹ֖ל אֲשֶׁ֣ר צִוָּ֑נוּ",
+      "reason": "Fórmula לכל אשר; ordem de Jonadabe, sufixo pessoal."
+    },
+    {
+      "occurrence": 130,
+      "ref": "Exodus 7:10",
+      "label": "Ex 7:10",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-7",
+      "uxlc_blob": "09b5f06b1ed1332b6611a13190200a030b5a6a91",
+      "text_excerpt": "כַּאֲשֶׁ֖ר צִוָּ֣ה יְהוָ֑ה",
+      "reason": "Fórmula como YHWH ordenou; acusativo pessoal omitido."
+    }
+  ]
+}

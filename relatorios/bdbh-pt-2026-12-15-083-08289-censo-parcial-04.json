@@ -1,0 +1,239 @@
+{
+  "module": "083",
+  "ordinal": 8289,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "fb3e1a63b7a464e9ce8f07a6f1076525d4a20083",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    71,
+    90
+  ],
+  "biblical": {
+    "examined": 20,
+    "compatible": 19,
+    "divergent": 1
+  },
+  "anchors": [
+    {
+      "occurrence": 71,
+      "ref": "Exodus 34:11",
+      "label": "Ex 34:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-34",
+      "uxlc_blob": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "text_excerpt": "אֵ֛ת אֲשֶׁ֥ר אָנֹכִ֖י מְצַוְּךָ֣ הַיּ֑וֹם",
+      "reason": "Fórmula da ordem divina com sufixo pessoal e objeto relativo."
+    },
+    {
+      "occurrence": 72,
+      "ref": "Deuteronomy 4:40",
+      "label": "Dt 4:40",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-4",
+      "uxlc_blob": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+      "text_excerpt": "אֲשֶׁ֨ר אָנֹכִ֤י מְצַוְּךָ֙ הַיּ֔וֹם",
+      "reason": "Fórmula deuteronômica; objeto são estatutos e mandamentos."
+    },
+    {
+      "occurrence": 73,
+      "ref": "Deuteronomy 6:2",
+      "label": "6:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-6",
+      "uxlc_blob": "96f1d1d2579fd5ac297340fbf92aecb268a0d3d3",
+      "text_excerpt": "אֲשֶׁ֣ר אָנֹכִ֣י מְצַוֶּךָ֒",
+      "reason": "Fórmula deuteronômica; estatutos e mandamentos ordenados ao destinatário."
+    },
+    {
+      "occurrence": 74,
+      "ref": "Deuteronomy 6:6",
+      "label": "6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-6",
+      "uxlc_blob": "96f1d1d2579fd5ac297340fbf92aecb268a0d3d3",
+      "text_excerpt": "אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם",
+      "reason": "Palavras ordenadas ao destinatário; fórmula citada."
+    },
+    {
+      "occurrence": 75,
+      "ref": "Deuteronomy 15:15",
+      "label": "15:15",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-15",
+      "uxlc_blob": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+      "text_excerpt": "אָנֹכִ֧י מְצַוְּךָ֛ אֶת־הַדָּבָ֥ר הַזֶּ֖ה הַיּֽוֹם",
+      "reason": "Sufixo pessoal e acusativo explícito de coisa."
+    },
+    {
+      "occurrence": 76,
+      "ref": "Deuteronomy 4:2",
+      "label": "Dt 4:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-4",
+      "uxlc_blob": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+      "text_excerpt": "אֲשֶׁ֤ר אָנֹכִי֙ מְצַוֶּ֣ה אֶתְכֶ֔ם",
+      "reason": "Fórmula plural repetida duas vezes no mesmo versículo, como indica o BDB."
+    },
+    {
+      "occurrence": 77,
+      "ref": "Deuteronomy 13:6",
+      "label": "Dt 13:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-13",
+      "uxlc_blob": "fd8af0047bf75eb1eab32c93147bacc1bf3f33b5",
+      "text_excerpt": "מִן־הַדֶּ֔רֶךְ אֲשֶׁ֧ר צִוְּךָ֛ יְהוָ֥ה אֱלֹהֶ֖יךָ לָלֶ֣כֶת בָּ֑הּ",
+      "reason": "Caminho que YHWH ordenou ao destinatário; fórmula citada."
+    },
+    {
+      "occurrence": 78,
+      "ref": "Exodus 32:8",
+      "label": "Ex 32:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-32",
+      "uxlc_blob": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+      "text_excerpt": "מִן־הַדֶּ֙רֶךְ֙ אֲשֶׁ֣ר צִוִּיתִ֔ם",
+      "reason": "Caminho ordenado aos israelitas; sufixo pessoal."
+    },
+    {
+      "occurrence": 79,
+      "ref": "Deuteronomy 5:27",
+      "label": "Dt 5:30",
+      "kind": "UXLC",
+      "status": "DIVERGENTE",
+      "uxlc_file": "deuteronomy-5",
+      "uxlc_blob": "db613c1e78e3022005327b55b1e691835e795f57",
+      "text_excerpt": "קְרַ֤ב אַתָּה֙ וּֽשֲׁמָ֔ע אֵ֛ת כָּל־אֲשֶׁ֥ר יֹאמַ֖ר יְהוָ֣ה",
+      "reason": "Divergência: data-ref Dt 5.27 não contém צוה; rótulo Dt 5.30 também não. UXLC 5.33 contém בְּכָל־הַדֶּ֗רֶךְ אֲשֶׁ֨ר צִוָּ֜ה יְהוָ֧ה אֱלֹהֵיכֶ֛ם אֶתְכֶ֖ם, compatível com o contexto específico do BDB; 5.32 contém o verbo mas não a fórmula do caminho. Destino 5.33 é candidato não autorizado, sem emenda. Tabela protegida não contempla 5.27."
+    },
+    {
+      "occurrence": 80,
+      "ref": "Deuteronomy 9:12",
+      "label": "9:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-9",
+      "uxlc_blob": "105e375b70d57e1965702dde1df17ef16e9e1226",
+      "text_excerpt": "מִן־הַדֶּ֙רֶךְ֙ אֲשֶׁ֣ר צִוִּיתִ֔ם",
+      "reason": "Caminho ordenado ao povo; paralelo de Êx 32.8."
+    },
+    {
+      "occurrence": 81,
+      "ref": "Deuteronomy 9:16",
+      "label": "16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-9",
+      "uxlc_blob": "105e375b70d57e1965702dde1df17ef16e9e1226",
+      "text_excerpt": "מִן־הַדֶּ֕רֶךְ אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה אֶתְכֶֽם",
+      "reason": "Caminho que YHWH ordenou aos destinatários."
+    },
+    {
+      "occurrence": 82,
+      "ref": "Deuteronomy 11:28",
+      "label": "11:28",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-11",
+      "uxlc_blob": "328965b21f859ec2e4c253e504f718cdf8cdeb05",
+      "text_excerpt": "מִן־הַדֶּ֔רֶךְ אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּ֑וֹם",
+      "reason": "Fórmula de caminho ordenado com objeto pessoal plural."
+    },
+    {
+      "occurrence": 83,
+      "ref": "Deuteronomy 31:29",
+      "label": "31:29",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-31",
+      "uxlc_blob": "3cb090316feed488130b12409edbf08379baa397",
+      "text_excerpt": "מִן־הַדֶּ֔רֶךְ אֲשֶׁ֥ר צִוִּ֖יתִי אֶתְכֶ֑ם",
+      "reason": "Caminho que Moisés ordenou aos destinatários."
+    },
+    {
+      "occurrence": 84,
+      "ref": "Genesis 50:2",
+      "label": "Gn 50:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-50",
+      "uxlc_blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "text_excerpt": "וַיְצַ֨ו יוֹסֵ֤ף אֶת־עֲבָדָיו֙ אֶת־הָרֹ֣פְאִ֔ים לַחֲנֹ֖ט אֶת־אָבִ֑יו",
+      "reason": "Acusativo de pessoa e oração objetiva infinitiva."
+    },
+    {
+      "occurrence": 85,
+      "ref": "Genesis 18:19",
+      "label": "18:19",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-18",
+      "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+      "text_excerpt": "יְצַוֶּ֜ה אֶת־בָּנָ֤יו וְאֶת־בֵּיתוֹ֙ אַחֲרָ֔יו וְשָֽׁמְרוּ֙ דֶּ֣רֶךְ יְהוָ֔ה",
+      "reason": "Acusativo de pessoa e perfeito consecutivo."
+    },
+    {
+      "occurrence": 86,
+      "ref": "Numbers 35:2",
+      "label": "Nu 35:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-35",
+      "uxlc_blob": "ac92d277f8d29a3af5bdab8c2905d5d78f758370",
+      "text_excerpt": "צַו֮ אֶת־בְּנֵ֣י יִשְׂרָאֵל֒ וְנָתְנ֣וּ לַלְוִיִּ֗ם",
+      "reason": "Acusativo de pessoa e perfeito consecutivo."
+    },
+    {
+      "occurrence": 87,
+      "ref": "II Samuel 4:12",
+      "label": "2 S 4:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-4",
+      "uxlc_blob": "a69f0e3b02404f6b9b53250f0ac26c4851b438cf",
+      "text_excerpt": "וַיְצַו֩ דָּוִ֨ד אֶת־הַנְּעָרִ֜ים וַיַּהַרְג֗וּם",
+      "reason": "Acusativo de pessoa e imperfeito consecutivo."
+    },
+    {
+      "occurrence": 88,
+      "ref": "I Kings 2:46",
+      "label": "1 K 2:46",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-2",
+      "uxlc_blob": "5dce837315e5cef4d438bbe019426178bf537637",
+      "text_excerpt": "וַיְצַ֣ו הַמֶּ֗לֶךְ אֶת־בְּנָיָ֙הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע וַיֵּצֵ֕א וַיִּפְגַּע־בּ֖וֹ",
+      "reason": "Acusativo de pessoa seguido de imperfeitos consecutivos."
+    },
+    {
+      "occurrence": 89,
+      "ref": "Exodus 27:20",
+      "label": "Ex 27:20",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-27",
+      "uxlc_blob": "efe589d9e7464376aa4f2e0106beacd28d9b9d17",
+      "text_excerpt": "תְּצַוֶּ֣ה ׀ אֶת־בְּנֵ֣י יִשְׂרָאֵ֗ל וְיִקְח֨וּ אֵלֶ֜יךָ",
+      "reason": "Acusativo de pessoa e imperfeito ligado por waw simples."
+    },
+    {
+      "occurrence": 90,
+      "ref": "Joshua 4:16",
+      "label": "Jos 4:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-4",
+      "uxlc_blob": "f143df02e7b86b51d3cf21b7180a34efccd4ed4f",
+      "text_excerpt": "צַוֵּה֙ אֶת־הַכֹּ֣הֲנִ֔ים נֹשְׂאֵ֖י אֲר֣וֹן הָעֵד֑וּת וְיַעֲל֖וּ מִן־הַיַּרְדֵּֽן",
+      "reason": "Imperativo com acusativo pessoal e imperfeito ligado por waw simples."
+    }
+  ]
+}

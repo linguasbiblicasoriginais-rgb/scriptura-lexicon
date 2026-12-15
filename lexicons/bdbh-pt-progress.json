@@ -21636,10 +21636,10 @@
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 1307,
-      "compatible": 1272,
-      "divergent": 35,
-      "awaiting_collation": 308
+      "recovered": 1367,
+      "compatible": 1331,
+      "divergent": 36,
+      "awaiting_collation": 248
     },
     "lexical": {
       "total": 34,
@@ -22908,10 +22908,10 @@
         "report_blob": "90c5f21219250057df727eca38224d182b2f4ff9",
         "biblical": {
           "total": 186,
-          "examined": 70,
-          "compatible": 70,
-          "divergent": 0,
-          "pending": 116
+          "examined": 130,
+          "compatible": 129,
+          "divergent": 1,
+          "pending": 56
         },
         "lexical": {
           "total": 0,
@@ -22949,6 +22949,39 @@
               70
             ],
             "examined": 20
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-04.json",
+            "blob": "48d0de2b65a090a9947992843a7a270b0d351d8b",
+            "range": [
+              71,
+              90
+            ],
+            "examined": 20,
+            "compatible": 19,
+            "divergent": 1
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-05.json",
+            "blob": "f2009eb652d5732eaa3ad21e7d71e443b0484ee7",
+            "range": [
+              91,
+              110
+            ],
+            "examined": 20,
+            "compatible": 20,
+            "divergent": 0
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-06.json",
+            "blob": "d683d6f5b3a0b17d02c595fa19459766fedbfc05",
+            "range": [
+              111,
+              130
+            ],
+            "examined": 20,
+            "compatible": 20,
+            "divergent": 0
           }
         ]
       }
