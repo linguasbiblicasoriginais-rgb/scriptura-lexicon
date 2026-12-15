@@ -44,12 +44,12 @@
   "editorially_collated": 7586,
   "validated_statically": 7586,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "cd7857bc931c7ffdbfa1f7363c0f427d33b0bdc1",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08204-censo-grupo-01.json",
+  "last_round_parent_head": "e12460b1b2c7c19afed3777e1f29e2435f1b055e",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08204-censo-grupo-02.json",
   "last_completed_ordinal": 8203,
   "last_completed_ref": "BDB, צאן",
   "last_round_translated_count": 2,
-  "last_round_verified_scope": "8201–8203: 2 admissões, 1 retenção. 8204: 36 ocorrências textuais examinadas, 35 destinos compatíveis (ressalvas filológicas), 1 divergente; 74 âncoras pendentes. Restam 97 decisões.",
+  "last_round_verified_scope": "8201–8203: 2 admissões, 1 retenção. 8204: 58 ocorrências textuais examinadas, 56 destinos compatíveis, 2 divergentes; 52 âncoras pendentes; rascunho preliminar preservado. Restam 97 decisões.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -21524,10 +21524,10 @@
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 39,
-      "compatible": 37,
-      "divergent": 2,
-      "awaiting_collation": 1576
+      "recovered": 61,
+      "compatible": 58,
+      "divergent": 3,
+      "awaiting_collation": 1554
     },
     "lexical": {
       "total": 34,
@@ -21615,6 +21615,23 @@
         "divergent": 1,
         "pending": 74,
         "status": "COLACAO_CONTEXTUAL_PARCIAL"
+      },
+      "census_8204_group_02": {
+        "occurrences": [
+          39,
+          61
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-15-083-08204-censo-grupo-02.json",
+        "census_blob": "fa649d65f3063bcb05ca3b708d0227fa452d08b6",
+        "compatible": 21,
+        "divergent": 1,
+        "pending": 52,
+        "status": "COLACAO_CONTEXTUAL_PARCIAL"
+      },
+      "draft_8204": {
+        "path": "relatorios/bdbh-pt-2026-12-15-08204-rascunho-preliminar.json",
+        "blob": "d938a87b89f52ebba1d093f6c1289d6ac1d7ffba",
+        "status": "RASCUNHO_PRELIMINAR_NAO_ADMITIDO"
       }
     },
     "admitted_ordinals": [
