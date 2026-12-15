@@ -44,12 +44,12 @@
   "editorially_collated": 7555,
   "validated_statically": 7555,
   "last_round_source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
-  "last_round_parent_head": "a9467ebbebdf8305e3245d14342a44db5dcf5611",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-082-08161-08165-admissao-parcial.json",
+  "last_round_parent_head": "e1d8700f23e81a79a24109fb17b477dafc516eac",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-082-08166-censo-grupo-01.json",
   "last_completed_ordinal": 8165,
   "last_completed_ref": "BDB, פָּתוֹת",
   "last_round_translated_count": 3,
-  "last_round_verified_scope": "8101–8165: 48 admissões, 17 retenções, 35 decisões pendentes. 851 referências textuais colacionadas; 26 lexicais. DOM, fac-símile, reinvestigações e integração pendentes.",
+  "last_round_verified_scope": "8101–8165: 48 admissões, 17 retenções, 35 decisões pendentes. 876 referências textuais colacionadas (856 compatíveis, 20 divergentes); 26 lexicais. 8166: ocorrências 1–25 colacionadas, 126 pendentes. DOM, fac-símile, reinvestigações e integração pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -19474,10 +19474,10 @@
       "total": 1307,
       "UXLC": 1306,
       "extracanonical": 1,
-      "recovered": 851,
-      "compatible": 831,
+      "recovered": 876,
+      "compatible": 856,
       "divergent": 20,
-      "awaiting_collation": 456
+      "awaiting_collation": 431
     },
     "lexical": {
       "total": 30,
@@ -19899,7 +19899,7 @@
         }
       }
     },
-    "limits": "8101–8165: 48 admissões, 17 retenções, 35 decisões pendentes. 851 referências textuais colacionadas; 26 lexicais. DOM, fac-símile, reinvestigações e integração pendentes.",
+    "limits": "8101–8165: 48 admissões, 17 retenções, 35 decisões pendentes. 876 referências textuais colacionadas (856 compatíveis, 20 divergentes); 26 lexicais. 8166: ocorrências 1–25 colacionadas, 126 pendentes. DOM, fac-símile, reinvestigações e integração pendentes.",
     "admitted_ordinals": [
       8101,
       8102,
@@ -20635,6 +20635,19 @@
           "englishDuplications": 0,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
+      },
+      "census_8166_group_01": {
+        "ordinal": 8166,
+        "occurrences": [
+          1,
+          25
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-15-082-08166-censo-grupo-01.json",
+        "census_blob": "8f60d9859fd7cc220b229350ee63374f24ab3db8",
+        "compatible": 25,
+        "divergent": 0,
+        "pending": 126,
+        "status": "COLACAO_CONTEXTUAL_PARCIAL"
       }
     }
   }
