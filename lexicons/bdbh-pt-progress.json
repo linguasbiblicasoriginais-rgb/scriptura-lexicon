@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 418,
+  "registered_translation_drafts": 419,
   "fully_collated": 7658,
   "validated": 0,
   "validated_published": 0,
@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7657 traduções editoriais; 7584 certificadas em produção; 631 impedimentos, 417 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7658 traduções editoriais; 7584 certificadas em produção; 633 impedimentos, 419 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
@@ -44,12 +44,12 @@
   "editorially_collated": 7658,
   "validated_statically": 7658,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "bc7b1da2c001f0ff2c4bdbdfc4e89abf7be28306",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08290-admissao-parcial.json",
-  "last_completed_ordinal": 8290,
-  "last_completed_ref": "BDB, צִיּוּן",
-  "last_round_translated_count": 1,
-  "last_round_verified_scope": "8290: uma admissão, três referências bíblicas compatíveis; dez decisões pendentes.",
+  "last_round_parent_head": "ae70592bd3df1cfb37c39aed25c7e65ddf857114",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-final.json",
+  "last_completed_ordinal": 8291,
+  "last_completed_ref": "BDB, מִצְוָה²",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8291 retido: 43 ocorrências adicionais compatíveis; censo completo 103/103, 101 compatíveis e duas divergentes; nove decisões pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8291,
+  "next_actionable_ordinal": 8292,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5082,6 +5082,14 @@
       "reason": "Ocorrência 79: rótulo Dt 5.30 vinculado a Deuteronomy 5:27, sem o verbo צוה. A fórmula do caminho ordenado está em UXLC Dt 5.33; 5.32 tem o verbo sem a fórmula. A tabela protegida não autoriza a emenda de 5.27. Reter sem alteração da fonte, do destino ou do formatador.",
       "evidence": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-final.json",
       "draft": "relatorios/bdbh-pt-2026-12-15-08289-rascunho.json"
+    },
+    {
+      "ordinal": 8291,
+      "ref": "BDB, מִצְוָה²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ocorrência 8: Ne 4.2 sem מִצְוָה; destino correto não demonstrado. Ocorrência 27: Dt 8.2 contém plural sufixado, enquanto seção 2a indica singular. Mantidas ambas as divergências documentadas, sem emenda da fonte nem tabela protegida. Ocorrência 79 confirmada pelo paralelismo Sl 89.31–32.",
+      "evidence": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-final.json",
+      "draft": "relatorios/bdbh-pt-2026-12-15-08291-rascunho.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5092,7 +5100,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7584
   },
-  "next_actionable_ref": "BDB, מִצְוָה²",
+  "next_actionable_ref": "BDB, צַו²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -21635,19 +21643,19 @@
     "status": "MODULO_083_SUBLOTE_05_EM_EXECUCAO",
     "identified": 100,
     "admitted": 74,
-    "held": 16,
-    "pending_decisions": 10,
-    "next_actionable_ordinal": 8291,
+    "held": 17,
+    "pending_decisions": 9,
+    "next_actionable_ordinal": 8292,
     "inventory": "relatorios/bdbh-pt-2026-12-15-083-inventario.json",
     "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
     "biblical": {
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 1486,
-      "compatible": 1448,
+      "recovered": 1529,
+      "compatible": 1491,
       "divergent": 38,
-      "awaiting_collation": 129
+      "awaiting_collation": 86
     },
     "lexical": {
       "total": 34,
@@ -22152,9 +22160,10 @@
       8275,
       8278,
       8284,
-      8289
+      8289,
+      8291
     ],
-    "last_processed_ordinal": 8290,
+    "last_processed_ordinal": 8291,
     "second_sublot": {
       "range": [
         8221,
@@ -22831,10 +22840,10 @@
       ],
       "held": [
         8284,
-        8289
+        8289,
+        8291
       ],
       "pending_ordinals": [
-        8291,
         8292,
         8293,
         8294,
@@ -23094,15 +23103,15 @@
         }
       },
       "census_8291": {
-        "status": "CENSO_PARCIAL_SEM_DECISAO",
+        "status": "CENSO_CONCLUIDO_RETIDO",
         "report": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-parcial-01.json",
         "report_blob": "d84ed3e7a9e46d926cbee92c71071feb04ae3d93",
         "biblical": {
           "total": 103,
-          "examined": 60,
-          "compatible": 58,
+          "examined": 103,
+          "compatible": 101,
           "divergent": 2,
-          "pending": 43
+          "pending": 0
         },
         "lexical": {
           "total": 0,
@@ -23120,14 +23129,7 @@
           "internalLinks": 479,
           "missingHref": 0,
           "englishDuplications": 0,
-          "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-          "newChanged": [
-            8290
-          ],
-          "newRows": [
-            8290
-          ],
-          "previousRecordsPreserved": true
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         },
         "additional_reports": [
           {
@@ -23152,7 +23154,38 @@
             "compatible": 20,
             "divergent": 0
           }
-        ]
+        ],
+        "final_report": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-final.json",
+        "final_report_blob": "dd5b25a7105c84a05e97710079b86c61cc181110"
+      },
+      "group_8291": {
+        "range": [
+          8291,
+          8291
+        ],
+        "admitted_ordinals": [],
+        "held": [
+          8291
+        ],
+        "report": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-final.json",
+        "report_blob": "dd5b25a7105c84a05e97710079b86c61cc181110",
+        "draft_path": "relatorios/bdbh-pt-2026-12-15-08291-rascunho.json",
+        "draft_blob": "1f058dee7e36c6c237fc7d03d6dcc96c9e9e616e",
+        "overlay_blob": "ce6cfa04e8bc764cb1f83eb5ec6d7aa154ad9771",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "cards": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 74,
+          "relativeLinks": 0,
+          "internalLinks": 479,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
       }
     }
   }
