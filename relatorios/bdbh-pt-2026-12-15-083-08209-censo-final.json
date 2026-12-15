@@ -1,0 +1,254 @@
+{
+  "module": "083",
+  "ordinal": 8209,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "parent_head": "61288bcfab0936ac29e54841867717a7de88b2d5",
+  "UXLC_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "status": "COLACAO_CONTEXTUAL_CONCLUIDA_COM_DIVERGENCIAS",
+  "occurrences": [
+    1,
+    238
+  ],
+  "previous_groups": [
+    {
+      "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-01.json",
+      "census_blob": "2f4a446bc35ef911d1e014752fec71b24e61bf02",
+      "occurrences": [
+        1,
+        29
+      ]
+    },
+    {
+      "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-02.json",
+      "census_blob": "64e090886c069b29e164eddb3ab9fb02033d21ab",
+      "occurrences": [
+        30,
+        54
+      ]
+    },
+    {
+      "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-03.json",
+      "census_blob": "9145285cda35d24575649a3de29472ea1d10ddcf",
+      "occurrences": [
+        55,
+        102
+      ]
+    },
+    {
+      "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-04.json",
+      "census_blob": "56fda252901897499d0158bfb0b8d33ce6ef32e2",
+      "occurrences": [
+        103,
+        150
+      ]
+    },
+    {
+      "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-05.json",
+      "census_blob": "589b4e0d18d5c57e877b921ef9a9c49a85022009",
+      "occurrences": [
+        151,
+        194
+      ]
+    },
+    {
+      "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-06.json",
+      "census_blob": "33f0182a0cf3533c5a964e9611071a38034fa610",
+      "occurrences": [
+        195,
+        238
+      ]
+    }
+  ],
+  "textual_total": 235,
+  "textual_compatible": 224,
+  "textual_divergent": 11,
+  "lexical_compatible": 3,
+  "lexical_divergent": 0,
+  "pending": 0,
+  "decision": "RETIDO",
+  "draft": "c9a8a4630a963bf04995fe58e5046f906c30d7f7",
+  "divergences": [
+    {
+      "occurrence": 8,
+      "ref": "Judges 8:9",
+      "label": "Ju 8:9",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-judges-8.js",
+      "blob": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+      "form": "בְּשׁוּבִ֣י בְשָׁל֔וֹם אֶתֹּ֖ץ אֶת־הַמִּגְדָּ֥ל",
+      "context": "Ausência de צבא no destino; Jz 8.6 contém לִֽצְבָאֲךָ֖, candidato confirmado textualmente, sem autorização de emenda.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Numbers 20:9",
+      "label": "Nu 20:9",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-numbers-20.js",
+      "blob": "27372498104ead68531be07d4e68d825d77d02bb",
+      "form": "וַיִּקַּ֥ח מֹשֶׁ֛ה אֶת־הַמַּטֶּ֖ה מִלִּפְנֵ֣י יְהוָ֑ה",
+      "context": "Ausência do substantivo no destino; não se determina emenda documental por conjectura.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 51,
+      "ref": "I Chronicles 12:14",
+      "label": "1 Ch 12:14",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-1-chronicles-12.js",
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "form": "יִרְמְיָ֙הוּ֙ הָעֲשִׂירִ֔י מַכְבַּנַּ֖י עַשְׁתֵּ֥י עָשָֽׂר",
+      "context": "Ausência de צבא; 1Cr 12.15 contém רָאשֵׁ֣י הַצָּבָ֑א, candidato confirmado no mesmo blob. Sem autorização de alteração.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 112,
+      "ref": "I Chronicles 12:33",
+      "label": "12:33",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-1-chronicles-12.js",
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "form": "יוֹדְעֵ֤י בִינָה֙ לַֽעִתִּ֔ים",
+      "context": "Forma ausente; 12.34 contém יוֹצְאֵ֣י צָבָ֗א, candidato confirmado.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 113,
+      "ref": "I Chronicles 12:36",
+      "label": "36",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-1-chronicles-12.js",
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "form": "עֹרְכֵ֣י מִלְחָמָ֔ה",
+      "context": "Forma ausente; 12.37 contém יוֹצְאֵ֥י צָבָ֛א, candidato confirmado.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 134,
+      "ref": "I Chronicles 12:25",
+      "label": "1 Ch 12:25",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-1-chronicles-12.js",
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "form": "חֲלוּצֵ֥י צָבָֽא",
+      "context": "Há צבא, porém a construção citada גבורי חיל לצבא está em 12.26, não 12.25.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 135,
+      "ref": "I Chronicles 12:37",
+      "label": "1 Ch 12:37",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-1-chronicles-12.js",
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "form": "יוֹצְאֵ֥י צָבָ֛א",
+      "context": "Há צבא, mas a construção כלי צבא está em 12.38.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 145,
+      "ref": "Daniel 8:1",
+      "label": "1",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-daniel-8.js",
+      "blob": "f532f7825b2a202b5a096991bcf7c961a60fb99b",
+      "form": "בִּשְׁנַ֣ת שָׁל֔וֹשׁ",
+      "context": "Referência v. 1b não contém צבא; v. 10b é candidato contextual, sem emenda autorizada.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 172,
+      "ref": "Isaiah 37:1",
+      "label": "1",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-isaiah-37.js",
+      "blob": "6cdf92b3681b79f50720da762cd93ef90977c42d",
+      "form": "וַיְהִ֗י כִּשְׁמֹ֙עַ֙ הַמֶּ֣לֶךְ חִזְקִיָּ֔הוּ",
+      "context": "Âncora espúria: o numeral 1 de 1st (primeiro אלהי omitido) foi transformado em Is 37.1, sem relação com o título. Não há emenda autorizada.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 212,
+      "ref": "Isaiah 2",
+      "label": "Is 2",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-isaiah-2.js",
+      "blob": "908f619bbb451855c80fd7554eae55d55e6dce1d",
+      "form": "לַיהוָ֧ה צְבָא֛וֹת",
+      "context": "O capítulo 2 existe e contém o título no v.12, mas 'Is 2 only' introduz Is 44.6 e 45.13, provavelmente designação de segunda parte de Isaías, não capítulo. Vínculo documental não seguro; não emendar.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 226,
+      "ref": "Zechariah 9:10-14",
+      "label": "10–14",
+      "kind": "UXLC",
+      "ordinal": 8209,
+      "path": "scriptures/texts/uxlc-zechariah-9.js",
+      "blob": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+      "form": "Ausente em Zc 9.10–14",
+      "context": "Destino errado: Zc 9.10–14 não contém a fórmula. Os capítulos 10–14 contêm 8 ocorrências, exatamente +8 do BDB. Sem emenda autorizada.",
+      "status": "DIVERGENTE",
+      "range_evidence": {
+        "method": "Censo de adjacência יהוה + צבאות sem sinais combinantes, incluindo títulos ampliados; versículos repetidos representam múltiplas ocorrências.",
+        "count": 8,
+        "chapters": [
+          {
+            "path": "scriptures/texts/uxlc-zechariah-10.js",
+            "blob": "3b19f3c5724198a1991bb2f2ce708e2b63aad1c4",
+            "verses": [
+              3
+            ]
+          },
+          {
+            "path": "scriptures/texts/uxlc-zechariah-11.js",
+            "blob": "1e9cbd52083c46db2ecf9e48d3822e58cc79daf8",
+            "verses": []
+          },
+          {
+            "path": "scriptures/texts/uxlc-zechariah-12.js",
+            "blob": "4d57a0a86fa335608f9b24c5e73ed23a19a88464",
+            "verses": [
+              5
+            ]
+          },
+          {
+            "path": "scriptures/texts/uxlc-zechariah-13.js",
+            "blob": "7b34f41188a7098918943231fcde944a989d6306",
+            "verses": [
+              2,
+              7
+            ]
+          },
+          {
+            "path": "scriptures/texts/uxlc-zechariah-14.js",
+            "blob": "d08badc124d71e6075e6253929094ab168b35758",
+            "verses": [
+              16,
+              17,
+              21,
+              21
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "structural": {
+    "tags": 788,
+    "anchors": 238,
+    "protected_blocks": 106,
+    "structural_identity": true
+  },
+  "limits": "Censo integral dos destinos documentais inventariados e revisão do rascunho. Contagem específica de 35 em Is 6–39 não reconciliada (47 adjacências brutas). Fac-símile, DOM e auditoria atômica não certificados. Não modificar tabela protegida nem admitir este ordinal."
+}
