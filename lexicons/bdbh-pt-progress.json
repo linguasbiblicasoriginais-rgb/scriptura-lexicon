@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 409,
+  "registered_translation_drafts": 410,
   "fully_collated": 7626,
   "validated": 0,
   "validated_published": 0,
@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7626 traduções editoriais; 7584 certificadas em produção; 623 impedimentos, 409 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7626 traduções editoriais; 7584 certificadas em produção; 624 impedimentos, 410 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
@@ -44,12 +44,12 @@
   "editorially_collated": 7626,
   "validated_statically": 7626,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "24a99d1bd6133b4a440033c80d140afa1c731d15",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08241-08249-admissao-parcial.json",
-  "last_completed_ordinal": 8249,
-  "last_completed_ref": "BDB, צדק",
-  "last_round_translated_count": 8,
-  "last_round_verified_scope": "8241–8249 decididos: 8 admitidos, 1 retido; 47 referências bíblicas compatíveis, 1 divergente; 3 lexicais compatíveis; 51 decisões pendentes.",
+  "last_round_parent_head": "5c1a049b3fd7f7329363b96ce96ff8e92c778ec8",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08250-censo-final.json",
+  "last_completed_ordinal": 8250,
+  "last_completed_ref": "BDB, צֶ֫דֶק",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8250 decidido: retido; 114 referências bíblicas examinadas, 113 compatíveis, 1 divergente; 1 lexical compatível; 50 decisões pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8250,
+  "next_actionable_ordinal": 8251,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5010,6 +5010,14 @@
       "reason": "1Sm 24.11 não contém a forma צֹדֶה; numeração alternativa 24.12 contém o texto. Sem emenda autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-12-15-083-08241-08249-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-15-08244-rascunho.json"
+    },
+    {
+      "ordinal": 8250,
+      "ref": "BDB, צֶ֫דֶק",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Is 58.3 não contém צדק nem כבוד; Is 58.8 contém ambos. Sem emenda autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-15-083-08250-censo-final.json",
+      "draft": "relatorios/bdbh-pt-2026-12-15-08250-rascunho.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5020,7 +5028,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7584
   },
-  "next_actionable_ref": "BDB, צֶ֫דֶק",
+  "next_actionable_ref": "BDB, צְדָקָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -21563,25 +21571,25 @@
     "status": "MODULO_083_SUBLOTE_03_EM_EXECUCAO",
     "identified": 100,
     "admitted": 42,
-    "held": 7,
-    "pending_decisions": 51,
-    "next_actionable_ordinal": 8250,
+    "held": 8,
+    "pending_decisions": 50,
+    "next_actionable_ordinal": 8251,
     "inventory": "relatorios/bdbh-pt-2026-12-15-083-inventario.json",
     "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
     "biblical": {
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 534,
-      "compatible": 512,
-      "divergent": 22,
-      "awaiting_collation": 1081
+      "recovered": 648,
+      "compatible": 625,
+      "divergent": 23,
+      "awaiting_collation": 967
     },
     "lexical": {
       "total": 34,
-      "compatible": 17,
+      "compatible": 18,
       "divergent": 1,
-      "pending": 16
+      "pending": 15
     },
     "first_sublot": {
       "range": [
@@ -22039,9 +22047,10 @@
       8210,
       8222,
       8232,
-      8244
+      8244,
+      8250
     ],
-    "last_processed_ordinal": 8249,
+    "last_processed_ordinal": 8250,
     "second_sublot": {
       "range": [
         8221,
@@ -22245,10 +22254,10 @@
         8249
       ],
       "held": [
-        8244
+        8244,
+        8250
       ],
       "pending_ordinals": [
-        8250,
         8251,
         8252,
         8253,
@@ -22316,6 +22325,36 @@
             8248,
             8249
           ]
+        }
+      },
+      "group_8250": {
+        "range": [
+          8250,
+          8250
+        ],
+        "admitted_ordinals": [],
+        "held": [
+          8250
+        ],
+        "report": "relatorios/bdbh-pt-2026-12-15-083-08250-censo-final.json",
+        "report_blob": "15cc9eb1347f0eafbf2aef4b96f0f7bae3284203",
+        "draft_path": "relatorios/bdbh-pt-2026-12-15-08250-rascunho.json",
+        "draft_blob": "10a2eda34197240d77d02fa56e2f26f1c545419f",
+        "overlay_blob": "a9a62d7556b4e9332ca7f57c32f2d6ef71c83e09",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "cards": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 42,
+          "relativeLinks": 0,
+          "internalLinks": 146,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+          "newChanged": []
         }
       }
     }
