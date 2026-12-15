@@ -33,6 +33,51 @@ window.ScripturaBDBHpt.batch083={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08201-08203-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8205,
+      "headword": "צַאֲנָן",
+      "ref": "BDB, צַאֲנָן",
+      "html": "† <big><span dir=\"rtl\">צַאֲנָן</span></big>  <strong>n.pr.loc.</strong> <a data-ref=\"Micah 1:11\" href=\"/Micah.1.11\">Mi 1:11</a> Σεννααρ [ν], talvez = <span dir=\"rtl\">צְנָן</span> na Sefelá de Judá <a data-ref=\"Joshua 15:37\" href=\"/Joshua.15.37\">Jos 15:37</a>, Σεννα(μ).",
+      "source_blob_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צַאֲנָן n.pr.loc. Mi 1:11 Σεννααρ [ν], talvez = צְנָן na Sefelá de Judá Jos 15:37 , Σεννα(μ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08205-08207-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8206,
+      "headword": "צֶאֱצָא²",
+      "ref": "BDB, צֶאֱצָא²",
+      "html": "<big>[<span dir=\"rtl\">צֶאֱצָא</span>]</big>  v. <a data-ref=\"BDB, יָצָא\" href=\"/BDB,_יָצָא\", dir=\"rtl\">יצא</a>.",
+      "source_blob_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "[ צֶאֱצָא ] v. יצא .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08205-08207-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8207,
+      "headword": "צָב",
+      "ref": "BDB, צָב",
+      "html": "I, II. <big><span dir=\"rtl\">צָב</span></big>  v. i<a data-ref=\"BDB, צבב\" href=\"/BDB,_צבב\", dir=\"rtl\">,</a> ii. <a data-ref=\"BDB, צבב²\" href=\"/BDB,_צבב²\", dir=\"rtl\">צבב</a>.",
+      "source_blob_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I, II. צָב v. i , ii. צבב .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08205-08207-admissao-parcial.json"
     }
   ]
 };

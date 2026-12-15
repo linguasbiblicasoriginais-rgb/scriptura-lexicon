@@ -1,0 +1,121 @@
+{
+  "module": "083",
+  "range": [
+    8205,
+    8207
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "parent_head": "ad7db3707b5d42089de245def3dab158e0453a47",
+  "UXLC_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "admitted": [
+    8205,
+    8206,
+    8207
+  ],
+  "held": [],
+  "records": [
+    {
+      "occurrence": 1,
+      "ref": "Micah 1:11",
+      "label": "Mi 1:11",
+      "kind": "UXLC",
+      "ordinal": 8205,
+      "path": "scriptures/texts/uxlc-micah-1.js",
+      "blob": "7e6c7dc43f9fe413f827ae1bdca476b152256457",
+      "form": "יוֹשֶׁ֣בֶת צַֽאֲנָ֔ן",
+      "context": "Topônimo em Mq 1.11; forma confirmada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Joshua 15:37",
+      "label": "Jos 15:37",
+      "kind": "UXLC",
+      "ordinal": 8205,
+      "path": "scriptures/texts/uxlc-joshua-15.js",
+      "blob": "b97c892adfc9af363191f33c16ed6b2054634454",
+      "form": "צְנָ֥ן",
+      "context": "Topônimo da lista de cidades da Sefelá; identificação com צַאֲנָן mantida como hipótese.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, יָצָא",
+      "label": "יצא",
+      "kind": "lexical",
+      "ordinal": 8206,
+      "path": "lexicons/bdbh-batch-041.js",
+      "blob": "618635d0de041842d1683ab0eba6bd6ca6dc980a",
+      "form": "יָצָא",
+      "context": "Raiz no ordinal 4098; derivado צֶאֱצָא no ordinal 4100, no mesmo módulo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, צבב",
+      "label": ",",
+      "kind": "lexical",
+      "ordinal": 8207,
+      "path": "lexicons/bdbh-batch-083.js",
+      "blob": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "form": "צבב",
+      "context": "Raiz I, ordinal 8212; discussão etimológica sobre carro. A âncora original envolve apenas a vírgula após i; destino exato comprovado, rótulo anômalo preservado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "BDB, צבב²",
+      "label": "צבב",
+      "kind": "lexical",
+      "ordinal": 8207,
+      "path": "lexicons/bdbh-batch-083.js",
+      "blob": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "form": "צבב²",
+      "context": "Raiz II, ordinal 8214; etimologia referente ao lagarto.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "textual_compatible": 2,
+  "textual_divergent": 0,
+  "lexical_compatible": 3,
+  "lexical_divergent": 0,
+  "structural": {
+    "tags_preserved": true
+  },
+  "overlay": "9205c8c3bb45ed97119113b9f8f7ad0e6a55263f",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 5,
+    "changedOrdinals": [
+      8201,
+      8203,
+      8205,
+      8206,
+      8207
+    ],
+    "newChanged": [
+      8205,
+      8206,
+      8207
+    ],
+    "rowChanged": [
+      8201,
+      8203,
+      8205,
+      8206,
+      8207
+    ],
+    "newRows": [
+      8205,
+      8206,
+      8207
+    ],
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "pairIds": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limits": "Fac-símile e DOM não certificados; âncora de vírgula em 8207 preservada documentalmente. Nenhuma auditoria atômica."
+}
