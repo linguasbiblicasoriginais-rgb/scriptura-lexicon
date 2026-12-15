@@ -1,0 +1,99 @@
+{
+  "module": "083",
+  "range": [
+    8290,
+    8290
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "acf4610af8517cdfc3ca8c2a5ed42c087b0296dc",
+  "status": "ADMITIDO",
+  "admitted_ordinals": [
+    8290
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 3,
+    "compatible": 3,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8290,
+      "headword": "צִיּוּן",
+      "ref": "BDB, צִיּוּן",
+      "decision": "ADMITIDO",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Kings 23:17",
+          "label": "2 K 23:17",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-23",
+          "uxlc_blob": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+          "text_excerpt": "מָ֚ה הַצִיּ֣וּן הַלָּ֔ז אֲשֶׁ֖ר אֲנִ֣י רֹאֶ֑ה",
+          "reason": "Marco tumular identificado como sepultura do homem de Deus."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 39:15",
+          "label": "Ez 39:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-39",
+          "uxlc_blob": "07c4e3527810fcd0272bcb86df4aae3a7b49027f",
+          "text_excerpt": "וְרָאָה֙ עֶ֣צֶם אָדָ֔ם וּבָנָ֥ה אֶצְל֖וֹ צִיּ֑וּן",
+          "reason": "Marco erigido junto a osso humano para posterior sepultamento."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Jeremiah 31:21",
+          "label": "Je 31:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-31",
+          "uxlc_blob": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+          "text_excerpt": "הַצִּ֧יבִי לָ֣ךְ צִיֻּנִ֗ים שִׂ֤מִי לָךְ֙ תַּמְרוּרִ֔ים",
+          "reason": "Plural; marcos de orientação, paralelo a תמרורים."
+        }
+      ],
+      "structural": {
+        "tags": 34,
+        "protected_blocks": 14,
+        "anchors": 3,
+        "structural_identity": true
+      }
+    }
+  ],
+  "overlay_blob": "ce6cfa04e8bc764cb1f83eb5ec6d7aa154ad9771",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 74,
+    "relativeLinks": 0,
+    "internalLinks": 479,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8290
+    ],
+    "newRows": [
+      8290
+    ],
+    "previousRecordsPreserved": true
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8291
+}

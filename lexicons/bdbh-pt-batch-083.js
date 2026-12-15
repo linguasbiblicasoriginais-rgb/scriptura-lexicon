@@ -1098,6 +1098,21 @@ window.ScripturaBDBHpt.batch083={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08281-08288-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8290,
+      "headword": "צִיּוּן",
+      "ref": "BDB, צִיּוּן",
+      "html": "† <big><span dir=\"rtl\">צִיּוּן</span></big>  <strong>s. m. marco indicador, monumento (</strong>hebr. pós-bíblico id. (<span dir=\"rtl\">צִיֵּין</span> Pi. denom.); prov. da √ no sentido físico original, v. especialmente árabe <span dir=\"rtl\">صُوَّةٌ</span>, <span dir=\"rtl\">صَوَّانٌ</span> siríaco <span dir=\"rtl\">ܨܘܳܝܳܐ</span>, cf. Schulth<sup>Hom. Wurz. 57</sup> Kö<sup>ii. 1. 154</sup>; > √ <span dir=\"rtl\">צין</span> Buhl<strong>)</strong>;—abs. <span dir=\"rtl\">צ׳</span>, pedra tumular <a data-ref=\"II Kings 23:17\" href=\"/II_Kings.23.17\">2 K 23:17</a>; marco indicador <a data-ref=\"Ezekiel 39:15\" href=\"/Ezekiel.39.15\">Ez 39:15</a>; marcos de orientação, pl. <span dir=\"rtl\">צִיֻּנִים</span> <a data-ref=\"Jeremiah 31:21\" href=\"/Jeremiah.31.21\">Je 31:21</a> (‖ <span dir=\"rtl\">תַּמְרוּרִים</span>).",
+      "source_blob_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צִיּוּן s. m. marco indicador, monumento ( hebr. pós-bíblico id. ( צִיֵּין Pi. denom.); prov. da √ no sentido físico original, v. especialmente árabe صُوَّةٌ , صَوَّانٌ siríaco ܨܘܳܝܳܐ , cf. Schulth Hom. Wurz. 57 Kö ii. 1. 154 ; > √ צין Buhl ) ;—abs. צ׳ , pedra tumular 2 K 23:17 ; marco indicador Ez 39:15 ; marcos de orientação, pl. צִיֻּנִים Je 31:21 (‖ תַּמְרוּרִים ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08290-admissao-parcial.json"
     }
   ]
 };
