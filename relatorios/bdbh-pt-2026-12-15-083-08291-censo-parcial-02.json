@@ -1,0 +1,241 @@
+{
+  "module": "083",
+  "ordinal": 8291,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "b0db2ef1ba6a14626e59e3b32f4078d1d5257457",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    21,
+    40
+  ],
+  "biblical": {
+    "examined": 20,
+    "compatible": 19,
+    "divergent": 1
+  },
+  "anchors": [
+    {
+      "occurrence": 21,
+      "ref": "Nehemiah 10:33",
+      "label": "Ne 10:33",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-10",
+      "uxlc_blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+      "text_excerpt": "וְהֶעֱמַ֤דְנוּ עָלֵ֙ינוּ֙ מִצְוֺ֔ת לָתֵ֥ת עָלֵ֛ינוּ שְׁלִשִׁ֥ית הַשֶּׁ֖קֶל",
+      "reason": "Plural de obrigações autoimpostas para serviço do templo."
+    },
+    {
+      "occurrence": 22,
+      "ref": "Jeremiah 32:11",
+      "label": "Je 32:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-32",
+      "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "text_excerpt": "סֵ֣פֶר הַמִּקְנָ֑ה אֶת־הֶֽחָת֛וּם הַמִּצְוָ֥ה וְהַחֻקִּ֖ים",
+      "reason": "Singular com artigo, no contexto do documento de compra."
+    },
+    {
+      "occurrence": 23,
+      "ref": "II Chronicles 8:13",
+      "label": "2 Ch 8:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-8",
+      "uxlc_blob": "241b0a544495fdc029fc6bffa74fb3bc60451e71",
+      "text_excerpt": "כְּמִצְוַ֣ת מֹשֶׁ֔ה",
+      "reason": "Singular construto, ordem de Moisés relativa ao culto."
+    },
+    {
+      "occurrence": 24,
+      "ref": "Ezra 10:3",
+      "label": "Ezr 10:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezra-10",
+      "uxlc_blob": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "text_excerpt": "בְּמִצְוַ֣ת אֱלֹהֵ֑ינוּ וְכַתּוֹרָ֖ה יֵעָשֶֽׂה",
+      "reason": "Mandamento de Deus, singular, em contexto legal."
+    },
+    {
+      "occurrence": 25,
+      "ref": "Psalms 19:9",
+      "label": "ψ 19:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-19",
+      "uxlc_blob": "31a13aeb28f85b5b3a384e10d7e21c8a89c58032",
+      "text_excerpt": "מִצְוַ֥ת יְהוָ֥ה בָּ֝רָ֗ה",
+      "reason": "Mandamento de YHWH, singular."
+    },
+    {
+      "occurrence": 26,
+      "ref": "Deuteronomy 8:1",
+      "label": "Dt 8:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-8",
+      "uxlc_blob": "cae63630361302f8eb5f1079f72f777861dc12ad",
+      "text_excerpt": "כָּל־הַמִּצְוָ֗ה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם תִּשְׁמְר֣וּן",
+      "reason": "Guardar o mandamento, singular, fórmula deuteronômica."
+    },
+    {
+      "occurrence": 27,
+      "ref": "Deuteronomy 8:2",
+      "label": "2",
+      "kind": "UXLC",
+      "status": "DIVERGENTE",
+      "uxlc_file": "deuteronomy-8",
+      "uxlc_blob": "cae63630361302f8eb5f1079f72f777861dc12ad",
+      "text_excerpt": "הֲתִשְׁמֹ֥ר מִצְוֺתָ֖יו אִם־לֹֽא",
+      "reason": "Divergência contextual de número: ocorre plural sufixado, não singular, embora a construção שׁמר מ׳ seja atestada. Destino existe e lema correto; não inferir emenda."
+    },
+    {
+      "occurrence": 28,
+      "ref": "Deuteronomy 6:25",
+      "label": "Dt 6:25",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-6",
+      "uxlc_blob": "96f1d1d2579fd5ac297340fbf92aecb268a0d3d3",
+      "text_excerpt": "לַעֲשׂ֜וֹת אֶת־כָּל־הַמִּצְוָ֣ה הַזֹּ֗את",
+      "reason": "Cumprir o mandamento, singular."
+    },
+    {
+      "occurrence": 29,
+      "ref": "Deuteronomy 15:5",
+      "label": "15:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-15",
+      "uxlc_blob": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+      "text_excerpt": "לַעֲשׂוֹת֙ אֶת־כָּל־הַמִּצְוָ֣ה הַזֹּ֔את",
+      "reason": "Cumprir o mandamento, singular."
+    },
+    {
+      "occurrence": 30,
+      "ref": "Deuteronomy 26:13",
+      "label": "Dt 26:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-26",
+      "uxlc_blob": "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+      "text_excerpt": "כְּכָל־מִצְוָתְךָ֖ אֲשֶׁ֣ר צִוִּיתָ֑נִי",
+      "reason": "Mandamento que foi ordenado, singular sufixado."
+    },
+    {
+      "occurrence": 31,
+      "ref": "Deuteronomy 30:11",
+      "label": "30:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-30",
+      "uxlc_blob": "737f1d3041c9585f1f6ed18827cc70b69805c84d",
+      "text_excerpt": "הַמִּצְוָ֣ה הַזֹּ֔את אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖",
+      "reason": "Mandamento ordenado, singular."
+    },
+    {
+      "occurrence": 32,
+      "ref": "Deuteronomy 31:5",
+      "label": "31:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-31",
+      "uxlc_blob": "3cb090316feed488130b12409edbf08379baa397",
+      "text_excerpt": "כְּכָל־הַמִּצְוָ֔ה אֲשֶׁ֥ר צִוִּ֖יתִי אֶתְכֶֽם",
+      "reason": "Mandamento ordenado, singular."
+    },
+    {
+      "occurrence": 33,
+      "ref": "Deuteronomy 17:20",
+      "label": "Dt 17:20",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-17",
+      "uxlc_blob": "dd3e78fe0a74793819b1180f58b3540f38c0c485",
+      "text_excerpt": "ס֥וּר מִן־הַמִּצְוָ֖ה",
+      "reason": "Construção desviar-se do mandamento, singular."
+    },
+    {
+      "occurrence": 34,
+      "ref": "Numbers 15:31",
+      "label": "Nu 15:31",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-15",
+      "uxlc_blob": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+      "text_excerpt": "וְאֶת־מִצְוָת֖וֹ הֵפַ֑ר",
+      "reason": "Construção infringir o mandamento, singular sufixado."
+    },
+    {
+      "occurrence": 35,
+      "ref": "Exodus 24:12",
+      "label": "Ex 24:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-24",
+      "uxlc_blob": "efa4fec079c827abf99ba29f38169103b24542b2",
+      "text_excerpt": "וְהַתּוֹרָה֙ וְהַמִּצְוָ֔ה",
+      "reason": "Mandamento singular ao lado de תורה."
+    },
+    {
+      "occurrence": 36,
+      "ref": "Joshua 22:5",
+      "label": "Jos 22:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-22",
+      "uxlc_blob": "2f901ce014786c5cca37b6845b15fa2dc7791967",
+      "text_excerpt": "אֶת־הַמִּצְוָ֣ה וְאֶת־הַתּוֹרָה֮",
+      "reason": "Mandamento singular ao lado de תורה."
+    },
+    {
+      "occurrence": 37,
+      "ref": "II Chronicles 14:3",
+      "label": "2 Ch 14:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-14",
+      "uxlc_blob": "44f712de7896680ed5ed8d59d31542c4d1511483",
+      "text_excerpt": "וְלַעֲשׂ֖וֹת הַתּוֹרָ֥ה וְהַמִּצְוָֽה",
+      "reason": "Mandamento singular junto à lei."
+    },
+    {
+      "occurrence": 38,
+      "ref": "II Chronicles 31:21",
+      "label": "31:21",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-31",
+      "uxlc_blob": "166d7f298fa32b042ff6fdb463fcd031c9bbdb33",
+      "text_excerpt": "וּבַתּוֹרָה֙ וּבַמִּצְוָ֔ה",
+      "reason": "Mandamento singular junto à lei."
+    },
+    {
+      "occurrence": 39,
+      "ref": "Deuteronomy 5:25",
+      "label": "Dt 5:28",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-5",
+      "uxlc_blob": "db613c1e78e3022005327b55b1e691835e795f57",
+      "text_excerpt": "אֵ֧ת כָּל־הַמִּצְוָ֛ה וְהַחֻקִּ֥ים וְהַמִּשְׁפָּטִ֖ים",
+      "reason": "Compatível mediante correção já autorizada no formatador: Deuteronomy 5:25 → Deuteronomy 5:31; trecho reproduzido de 5.31. Nem 5.25 nem 5.28 têm a expressão. Rascunho original preservado sem aplicação da emenda enquanto não admitido.",
+      "verified_ref": "Deuteronomy 5:31",
+      "authorized_correction": true
+    },
+    {
+      "occurrence": 40,
+      "ref": "Deuteronomy 6:1",
+      "label": "6:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-6",
+      "uxlc_blob": "96f1d1d2579fd5ac297340fbf92aecb268a0d3d3",
+      "text_excerpt": "הַמִּצְוָ֗ה הַֽחֻקִּים֙ וְהַמִּשְׁפָּטִ֔ים",
+      "reason": "Mandamento singular, estatutos e juízos."
+    }
+  ]
+}
