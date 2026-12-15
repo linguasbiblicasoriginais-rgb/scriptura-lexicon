@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 403,
+  "registered_translation_drafts": 404,
   "fully_collated": 7586,
   "validated": 0,
   "validated_published": 0,
@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7586 traduções editoriais; 7584 certificadas em produção; 617 impedimentos, 403 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7586 traduções editoriais; 7584 certificadas em produção; 618 impedimentos, 404 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
@@ -44,12 +44,12 @@
   "editorially_collated": 7586,
   "validated_statically": 7586,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "3148b32392909cd827eb315fdb1202112bd2471d",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08204-censo-grupo-03.json",
-  "last_completed_ordinal": 8203,
-  "last_completed_ref": "BDB, צאן",
-  "last_round_translated_count": 2,
-  "last_round_verified_scope": "8201–8203: 2 admissões, 1 retenção. 8204: 72 ocorrências textuais examinadas, 70 destinos compatíveis, 2 divergentes; 38 âncoras pendentes; rascunho preliminar preservado. Restam 97 decisões.",
+  "last_round_parent_head": "7fdec53239eec1809497b092ac0eeaf24b82ae1a",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08204-censo-final.json",
+  "last_completed_ordinal": 8204,
+  "last_completed_ref": "BDB, צֹאן",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8204: 110/110 âncoras colacionadas, 100 textuais compatíveis, seis divergentes, quatro lexicais compatíveis. Retido com rascunho integral. Restam 96 decisões.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8204,
+  "next_actionable_ordinal": 8205,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4962,6 +4962,14 @@
       "reason": "Job 2 em sequência bibliográfica AW De Job 2, sem ocorrência contextual do lema no UXLC; destino documental não comprovado.",
       "evidence": "relatorios/bdbh-pt-2026-12-15-083-08201-08203-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-15-08202-rascunho.json"
+    },
+    {
+      "ordinal": 8204,
+      "ref": "BDB, צֹאן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Âncoras 37,55,107,108 divergentes; formas citadas nas ocorrências 104,105 divergem do UXLC. Sem autorização de correção.",
+      "evidence": "relatorios/bdbh-pt-2026-12-15-083-08204-censo-final.json",
+      "draft": "relatorios/bdbh-pt-2026-12-15-08204-rascunho.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4972,7 +4980,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7584
   },
-  "next_actionable_ref": "BDB, צֹאן",
+  "next_actionable_ref": "BDB, צַאֲנָן",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -21515,25 +21523,25 @@
     "status": "MODULO_083_PARCIAL_SUBLOTE_01",
     "identified": 100,
     "admitted": 2,
-    "held": 1,
-    "pending_decisions": 97,
-    "next_actionable_ordinal": 8204,
+    "held": 2,
+    "pending_decisions": 96,
+    "next_actionable_ordinal": 8205,
     "inventory": "relatorios/bdbh-pt-2026-12-15-083-inventario.json",
     "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
     "biblical": {
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 75,
-      "compatible": 72,
-      "divergent": 3,
-      "awaiting_collation": 1540
+      "recovered": 109,
+      "compatible": 102,
+      "divergent": 7,
+      "awaiting_collation": 1506
     },
     "lexical": {
       "total": 34,
-      "compatible": 1,
+      "compatible": 5,
       "divergent": 0,
-      "pending": 33
+      "pending": 29
     },
     "first_sublot": {
       "range": [
@@ -21546,10 +21554,10 @@
         8203
       ],
       "held": [
-        8202
+        8202,
+        8204
       ],
       "pending_ordinals": [
-        8204,
         8205,
         8206,
         8207,
@@ -21644,6 +21652,20 @@
         "divergent": 0,
         "pending": 38,
         "status": "COLACAO_CONTEXTUAL_PARCIAL"
+      },
+      "census_8204_final": {
+        "census": "relatorios/bdbh-pt-2026-12-15-083-08204-censo-final.json",
+        "census_blob": "a01161d48cce375f503a4166c3d4d6ae19f12d25",
+        "textual_compatible": 100,
+        "textual_divergent": 6,
+        "lexical_compatible": 4,
+        "pending": 0,
+        "status": "RETIDO"
+      },
+      "draft_8204_final": {
+        "path": "relatorios/bdbh-pt-2026-12-15-08204-rascunho.json",
+        "blob": "bb8f25b7082df8a13dbdebcf6a7f7b2e27319f66",
+        "status": "RASCUNHO_INTEGRAL_RETIDO"
       }
     },
     "admitted_ordinals": [
@@ -21651,8 +21673,9 @@
       8203
     ],
     "held_ordinals": [
-      8202
+      8202,
+      8204
     ],
-    "last_processed_ordinal": 8203
+    "last_processed_ordinal": 8204
   }
 }
