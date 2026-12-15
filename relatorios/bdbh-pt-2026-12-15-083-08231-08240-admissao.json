@@ -1,0 +1,759 @@
+{
+  "module": "083",
+  "range": [
+    8231,
+    8240
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "3b9f3dcea01af3d8f51449a80456a64fa7c7edcd",
+  "status": "CONCLUIDO_COM_RETENCAO",
+  "admitted_ordinals": [
+    8231,
+    8233,
+    8234,
+    8235,
+    8236,
+    8237,
+    8238,
+    8239,
+    8240
+  ],
+  "held_ordinals": [
+    8232
+  ],
+  "biblical": {
+    "examined": 49,
+    "compatible": 48,
+    "divergent": 1
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8231,
+      "headword": "צבע²",
+      "ref": "BDB, צבע²",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 40,
+        "anchors": 0,
+        "protected_blocks": 7,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8232,
+      "headword": "אֶצְבַּע²",
+      "ref": "BDB, אֶצְבַּע²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Leviticus 14:6",
+          "label": "Lv 14:6",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "leviticus-14",
+          "uxlc_blob": "9168eea02defd161f8fbf2bbe47c1195ecc04009",
+          "text_excerpt": "וְטָבַ֨ל אוֹתָ֜ם וְאֵ֣ת ׀ הַצִּפֹּ֣ר הֽ͏ַחַיָּ֗ה בְּדַם֙",
+          "reason": "Não contém אצבע; referência inicial de gênero sem correspondência."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 58:9",
+          "label": "Is 58:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "שְׁלַ֥ח אֶצְבַּ֖ע",
+          "reason": "Gesto indicado."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Exodus 8:15",
+          "label": "Ex 8:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-8",
+          "uxlc_blob": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+          "text_excerpt": "אֶצְבַּ֥ע אֱלֹהִ֖ים הִ֑וא",
+          "reason": "Construto, dedo de Deus."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Leviticus 4:6",
+          "label": "Lv 4:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "leviticus-4",
+          "uxlc_blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+          "text_excerpt": "אֶת־אֶצְבָּע֖וֹ בַּדָּ֑ם",
+          "reason": "Forma sufixada, sangue."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 52:21",
+          "label": "Je 52:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-52",
+          "uxlc_blob": "57abf023b2cea7720b589ae561fba05e749de235",
+          "text_excerpt": "וְעָבְי֛וֹ אַרְבַּ֥ע אַצְבָּע֖וֹת",
+          "reason": "Quatro dedos de espessura; forma vocalizada אַצְבָּעוֹת."
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Samuel 21:20",
+          "label": "2 S 21:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-21",
+          "uxlc_blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+          "text_excerpt": "וְאֶצְבְּעֹ֣ת יָדָיו֩ וְאֶצְבְּעֹ֨ת רַגְלָ֜יו",
+          "reason": "Dedos das mãos e dos pés; construto."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Exodus 29:12",
+          "label": "Ex 29:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-29",
+          "uxlc_blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+          "text_excerpt": "וְנָתַתָּ֛ה עַל־קַרְנֹ֥ת הַמִּזְבֵּ֖חַ בְּאֶצְבָּעֶ֑ךָ",
+          "reason": "Aplicação de sangue com dedo."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Leviticus 4:6",
+          "label": "Lv 4:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "leviticus-4",
+          "uxlc_blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+          "text_excerpt": "אֶת־אֶצְבָּע֖וֹ בַּדָּ֑ם",
+          "reason": "Forma sufixada, sangue."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Leviticus 4:17",
+          "label": "17",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "leviticus-4",
+          "uxlc_blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+          "text_excerpt": "אֶצְבָּע֖וֹ מִן־הַדָּ֑ם",
+          "reason": "Dedo do sacerdote e sangue."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Leviticus 4:25",
+          "label": "25",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "leviticus-4",
+          "uxlc_blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+          "text_excerpt": "מִדַּ֤ם הַֽחַטָּאת֙ בְּאֶצְבָּע֔וֹ",
+          "reason": "Aplicação de sangue."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Leviticus 14:16",
+          "label": "14:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "leviticus-14",
+          "uxlc_blob": "9168eea02defd161f8fbf2bbe47c1195ecc04009",
+          "text_excerpt": "אֶת־אֶצְבָּע֣וֹ הַיְמָנִ֔ית מִן־הַשֶּׁ֕מֶן ... בְּאֶצְבָּע֛וֹ",
+          "reason": "Dedo do sacerdote no azeite, duas ocorrências."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Leviticus 14:27",
+          "label": "27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "leviticus-14",
+          "uxlc_blob": "9168eea02defd161f8fbf2bbe47c1195ecc04009",
+          "text_excerpt": "בְּאֶצְבָּע֣וֹ הַיְמָנִ֔ית מִן־הַשֶּׁ֕מֶן",
+          "reason": "Dedo direito e azeite."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Isaiah 58:9",
+          "label": "Is 58:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "שְׁלַ֥ח אֶצְבַּ֖ע",
+          "reason": "Gesto indicado."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Exodus 31:18",
+          "label": "Ex 31:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-31",
+          "uxlc_blob": "daf534b29750a22ea51568e90a1cd0f03e1ef03b",
+          "text_excerpt": "כְּתֻבִ֖ים בְּאֶצְבַּ֥ע אֱלֹהִֽים",
+          "reason": "Escrita pelo dedo de Deus."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Deuteronomy 9:10",
+          "label": "Dt 9:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-9",
+          "uxlc_blob": "105e375b70d57e1965702dde1df17ef16e9e1226",
+          "text_excerpt": "כְּתֻבִ֖ים בְּאֶצְבַּ֣ע אֱלֹהִ֑ים",
+          "reason": "Escrita pelo dedo de Deus."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Exodus 8:15",
+          "label": "Ex 8:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-8",
+          "uxlc_blob": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+          "text_excerpt": "אֶצְבַּ֥ע אֱלֹהִ֖ים הִ֑וא",
+          "reason": "Construto, dedo de Deus."
+        },
+        {
+          "occurrence": 17,
+          "ref": "II Samuel 21:20",
+          "label": "2 S 21:20a",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-21",
+          "uxlc_blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+          "text_excerpt": "וְאֶצְבְּעֹ֣ת יָדָיו֩ וְאֶצְבְּעֹ֨ת רַגְלָ֜יו",
+          "reason": "Dedos das mãos e dos pés; construto."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Isaiah 2:8",
+          "label": "Is 2:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-2",
+          "uxlc_blob": "908f619bbb451855c80fd7554eae55d46dce1d",
+          "text_excerpt": "אֲשֶׁ֥ר עָשׂ֖וּ אֶצְבְּעֹתָֽיו",
+          "reason": "Obra dos dedos."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Isaiah 17:8",
+          "label": "17:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-17",
+          "uxlc_blob": "4fcd8cd3fde719303c714ac0e15e458f62d78e54",
+          "text_excerpt": "וַאֲשֶׁ֨ר עָשׂ֤וּ אֶצְבְּעֹתָיו֙",
+          "reason": "Obra dos dedos."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Isaiah 59:3",
+          "label": "59:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-59",
+          "uxlc_blob": "64aeeb28fdfc7346acf157115e27233373b29210",
+          "text_excerpt": "וְאֶצְבְּעוֹתֵיכֶ֖ם בֶּֽעָוֺ֑ן",
+          "reason": "Dedos contaminados pela iniquidade."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Psalms 144:1",
+          "label": "ψ 144:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-144",
+          "uxlc_blob": "01d56d4c348a0d64944f9f3ac8102d26c49afcf0",
+          "text_excerpt": "אֶ֝צְבְּעוֹתַ֗י לַמִּלְחָמָֽה",
+          "reason": "Dedos para a guerra."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Proverbs 7:3",
+          "label": "Pr 7:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "proverbs-7",
+          "uxlc_blob": "5a51e4dde1a59990c4455e6751a116d5c8e3d9ec",
+          "text_excerpt": "קָשְׁרֵ֥ם עַל־אֶצְבְּעֹתֶ֑יךָ",
+          "reason": "Atar aos dedos."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Song of Songs 5:5",
+          "label": "Ct 5:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-5",
+          "uxlc_blob": "5c4b0cd74bb56a7f176d36d8e481cefc7cd48dda",
+          "text_excerpt": "וְאֶצְבְּעֹתַי֙ מ֣וֹר",
+          "reason": "Dedos e mirra."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Psalms 8:4",
+          "label": "ψ 8:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-8",
+          "uxlc_blob": "64945fef572a4c3b8b9fe2f1d56b33a294aa5f15",
+          "text_excerpt": "מַעֲשֵׂ֣י אֶצְבְּעֹתֶ֑יךָ",
+          "reason": "Obra dos dedos de Deus."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Proverbs 6:13",
+          "label": "Pr 6:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "proverbs-6",
+          "uxlc_blob": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+          "text_excerpt": "מֹ֝רֶ֗ה בְּאֶצְבְּעֹתָֽיו",
+          "reason": "Gesto de dedos."
+        },
+        {
+          "occurrence": 26,
+          "ref": "Jeremiah 52:21",
+          "label": "Je 52:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-52",
+          "uxlc_blob": "57abf023b2cea7720b589ae561fba05e749de235",
+          "text_excerpt": "וְעָבְי֛וֹ אַרְבַּ֥ע אַצְבָּע֖וֹת",
+          "reason": "Quatro dedos de espessura; forma vocalizada אַצְבָּעוֹת."
+        },
+        {
+          "occurrence": 27,
+          "ref": "II Samuel 21:20",
+          "label": "2 S 21:20b",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-21",
+          "uxlc_blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+          "text_excerpt": "וְאֶצְבְּעֹ֣ת יָדָיו֩ וְאֶצְבְּעֹ֨ת רַגְלָ֜יו",
+          "reason": "Dedos das mãos e dos pés; construto."
+        },
+        {
+          "occurrence": 28,
+          "ref": "I Chronicles 20:6",
+          "label": "1 Ch 20:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-20",
+          "uxlc_blob": "de46a12cb259d9d6590c4ebeb4fc2babf6884eb5",
+          "text_excerpt": "וְאֶצְבְּעֹתָ֤יו שֵׁשׁ־וָשֵׁשׁ֙ עֶשְׂרִ֣ים וְאַרְבַּ֔ע",
+          "reason": "Paralelo, 24 dedos."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 114,
+        "anchors": 28,
+        "protected_blocks": 10,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8233,
+      "headword": "צבע³",
+      "ref": "BDB, צבע³",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 24,
+        "anchors": 0,
+        "protected_blocks": 5,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8234,
+      "headword": "צִבְעוֹן",
+      "ref": "BDB, צִבְעוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 36:2",
+          "label": "Gn 36:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-36",
+          "uxlc_blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+          "text_excerpt": "בַּת־צִבְע֖וֹן הֽ͏ַחִוִּֽי",
+          "reason": "Nome na genealogia, chamado heveu neste versículo."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 36:14",
+          "label": "14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-36",
+          "uxlc_blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+          "text_excerpt": "בַת־עֲנָ֛ה בַּת־צִבְע֖וֹן",
+          "reason": "Nome na genealogia."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Genesis 36:20",
+          "label": "20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-36",
+          "uxlc_blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+          "text_excerpt": "בְנֵֽי־שֵׂעִיר֙ הַחֹרִ֔י ... וְצִבְע֥וֹן",
+          "reason": "Nome entre os filhos do horeu Seir."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 36:24",
+          "label": "24",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-36",
+          "uxlc_blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+          "text_excerpt": "בְנֵֽי־צִבְע֖וֹן ... לְצִבְע֥וֹן אָבִֽיו",
+          "reason": "Duas ocorrências do nome."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 36:29",
+          "label": "29",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-36",
+          "uxlc_blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+          "text_excerpt": "אַלּ֥וּף צִבְע֖וֹן",
+          "reason": "Chefe horeu."
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Chronicles 1:38",
+          "label": "1 Ch 1:38",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-1",
+          "uxlc_blob": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+          "text_excerpt": "וְצִבְע֣וֹן וֽ͏ַעֲנָ֑ה",
+          "reason": "Nome entre filhos de Seir."
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Chronicles 1:40",
+          "label": "40",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-1",
+          "uxlc_blob": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+          "text_excerpt": "וּבְנֵ֥י צִבְע֖וֹן אַיָּ֥ה וַעֲנָֽה",
+          "reason": "Filhos de Zibeão."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 32,
+        "anchors": 7,
+        "protected_blocks": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8235,
+      "headword": "צְבֹעִים",
+      "ref": "BDB, צְבֹעִים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Samuel 13:18",
+          "label": "1 S 13:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-13",
+          "uxlc_blob": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+          "text_excerpt": "עַל־גֵּ֥י הַצְּבֹעִ֖ים",
+          "reason": "Vale indicado."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Nehemiah 11:34",
+          "label": "Ne 11:34",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nehemiah-11",
+          "uxlc_blob": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+          "text_excerpt": "חָדִ֥יד צְבֹעִ֖ים נְבַלָּֽט",
+          "reason": "Topônimo em lista."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 28,
+        "anchors": 2,
+        "protected_blocks": 3,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8236,
+      "headword": "צָבַר",
+      "ref": "BDB, צָבַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 41:49",
+          "label": "Gn 41:49",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-41",
+          "uxlc_blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+          "text_excerpt": "וַיִּצְבֹּ֨ר יוֹסֵ֥ף בָּ֛ר",
+          "reason": "José acumula cereal."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Psalms 39:7",
+          "label": "ψ 39:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-39",
+          "uxlc_blob": "027036ea3b10dac26cb750d70d3ac0e07494ce6f",
+          "text_excerpt": "יִ֝צְבֹּ֗ר וְֽלֹא־יֵדַ֥ע מִי־אֹסְפָֽם",
+          "reason": "Acumular, objeto omitido."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Zechariah 9:3",
+          "label": "Zc 9:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-9",
+          "uxlc_blob": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+          "text_excerpt": "וַתִּצְבָּר־כֶּ֙סֶף֙ כֶּֽעָפָ֔ר",
+          "reason": "Acumula prata como pó."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 41:35",
+          "label": "Gn 41:35",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-41",
+          "uxlc_blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+          "text_excerpt": "וְיִצְבְּרוּ־בָ֞ר",
+          "reason": "Acumular cereal."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 41:49",
+          "label": "49",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-41",
+          "uxlc_blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+          "text_excerpt": "וַיִּצְבֹּ֨ר יוֹסֵ֥ף בָּ֛ר",
+          "reason": "José acumula cereal."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Exodus 8:10",
+          "label": "Ex 8:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-8",
+          "uxlc_blob": "5ba14166d395cfeaf7e98c2d9efcb84cfc5d626a",
+          "text_excerpt": "וַיִּצְבְּר֥וּ אֹתָ֖ם חֳמָרִ֣ם חֳמָרִ֑ם",
+          "reason": "Amontoar as rãs."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Habakkuk 1:10",
+          "label": "Hb 1:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "habakkuk-1",
+          "uxlc_blob": "c4c9ce0f1989076696c7c30f8decd5f29a9d67f1",
+          "text_excerpt": "וַיִּצְבֹּ֥ר עָפָ֖ר",
+          "reason": "Amontoar pó."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Zechariah 9:3",
+          "label": "Zc 9:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-9",
+          "uxlc_blob": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+          "text_excerpt": "וַתִּצְבָּר־כֶּ֙סֶף֙ כֶּֽעָפָ֔ר",
+          "reason": "Acumula prata como pó."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Job 27:16",
+          "label": "Jb 27:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-27",
+          "uxlc_blob": "a3428eff1f5fab5b48f9529827e8201cb191e991",
+          "text_excerpt": "אִם־יִצְבֹּ֣ר כֶּעָפָ֣ר כָּ֑סֶף",
+          "reason": "Amontoar prata como pó."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Psalms 39:7",
+          "label": "ψ 39:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-39",
+          "uxlc_blob": "027036ea3b10dac26cb750d70d3ac0e07494ce6f",
+          "text_excerpt": "יִ֝צְבֹּ֗ר וְֽלֹא־יֵדַ֥ע מִי־אֹסְפָֽם",
+          "reason": "Acumular, objeto omitido."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 51,
+        "anchors": 10,
+        "protected_blocks": 6,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8237,
+      "headword": "צִבּוּר",
+      "ref": "BDB, צִבּוּר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Kings 10:8",
+          "label": "2 K 10:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-10",
+          "uxlc_blob": "c2828bcdc389f919a8f8e6edee82d8e1872fa1a2",
+          "text_excerpt": "שְׁנֵ֧י צִבֻּרִ֛ים",
+          "reason": "Dois montes de cabeças."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 12,
+        "anchors": 1,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8238,
+      "headword": "צבת",
+      "ref": "BDB, צבת",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 22,
+        "anchors": 0,
+        "protected_blocks": 3,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8239,
+      "headword": "צְבָתִים",
+      "ref": "BDB, צְבָתִים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ruth 2:16",
+          "label": "Ru 2:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ruth-2",
+          "uxlc_blob": "0a9f91c7e19e44e4c3c9ac074f9ab318fc38be09",
+          "text_excerpt": "מִן־הַצְּבָתִ֑ים",
+          "reason": "Feixes de cereal."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 16,
+        "anchors": 1,
+        "protected_blocks": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8240,
+      "headword": "צדד",
+      "ref": "BDB, צדד",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 32,
+        "anchors": 0,
+        "protected_blocks": 7,
+        "structural_identity": true
+      }
+    }
+  ],
+  "complementary_correction": {
+    "ordinal": 8227,
+    "before": "to; so NH",
+    "after": "a; assim NH",
+    "reason": "Eliminação de dois conectivos ingleses residuais; sem incremento de traduções."
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 34,
+    "relativeLinks": 0,
+    "internalLinks": 99,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8227,
+      8231,
+      8233,
+      8234,
+      8235,
+      8236,
+      8237,
+      8238,
+      8239,
+      8240
+    ],
+    "newRows": [
+      8227,
+      8231,
+      8233,
+      8234,
+      8235,
+      8236,
+      8237,
+      8238,
+      8239,
+      8240
+    ]
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8241
+}

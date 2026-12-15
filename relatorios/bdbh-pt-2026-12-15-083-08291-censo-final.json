@@ -1,0 +1,579 @@
+{
+  "module": "083",
+  "range": [
+    8291,
+    8291
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "ae70592bd3df1cfb37c39aed25c7e65ddf857114",
+  "status": "RETIDO",
+  "admitted_ordinals": [],
+  "held_ordinals": [
+    8291
+  ],
+  "biblical": {
+    "examined": 103,
+    "compatible": 101,
+    "divergent": 2,
+    "pending": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "reports": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-parcial-01.json",
+      "blob": "d84ed3e7a9e46d926cbee92c71071feb04ae3d93",
+      "range": [
+        1,
+        20
+      ],
+      "examined": 20,
+      "compatible": 19,
+      "divergent": 1
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-parcial-02.json",
+      "blob": "e6c8e32260a960c8b26719333adaa5c5c79f183f",
+      "range": [
+        21,
+        40
+      ],
+      "examined": 20,
+      "compatible": 19,
+      "divergent": 1
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-parcial-03.json",
+      "blob": "67b918435f00dc84f48f047b3138160b4a67a64c",
+      "range": [
+        41,
+        60
+      ],
+      "examined": 20,
+      "compatible": 20,
+      "divergent": 0
+    }
+  ],
+  "new_range": [
+    61,
+    103
+  ],
+  "new_anchors": [
+    {
+      "occurrence": 61,
+      "ref": "Ezra 7:11",
+      "label": "Ezr 7:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezra-7",
+      "uxlc_blob": "6008a3687327b5e02816e157fd774c21ae4b85df",
+      "text_excerpt": "מִצְוֺת־יְהוָ֛ה וְחֻקָּ֖יו",
+      "reason": "Mandamentos e estatutos."
+    },
+    {
+      "occurrence": 62,
+      "ref": "Deuteronomy 26:17",
+      "label": "Dt 26:17",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-26",
+      "uxlc_blob": "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+      "text_excerpt": "חֻקָּ֧יו וּמִצְוֺתָ֛יו וּמִשְׁפָּטָ֖יו",
+      "reason": "Estatutos, mandamentos, juízos."
+    },
+    {
+      "occurrence": 63,
+      "ref": "I Kings 8:58",
+      "label": "1 K 8:58",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-8",
+      "uxlc_blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "text_excerpt": "מִצְוֺתָ֤יו וְחֻקָּיו֙ וּמִשְׁפָּטָ֔יו",
+      "reason": "Mandamentos, estatutos, juízos."
+    },
+    {
+      "occurrence": 64,
+      "ref": "Nehemiah 1:7",
+      "label": "Ne 1:7",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-1",
+      "uxlc_blob": "02aef56dfa65339d847dfd1a4e5871d8e0429ea5",
+      "text_excerpt": "הַמִּצְוֺ֗ת וְאֶת־הַֽחֻקִּים֙ וְאֶת־הַמִּשְׁפָּטִ֔ים",
+      "reason": "Mandamentos, estatutos, juízos."
+    },
+    {
+      "occurrence": 65,
+      "ref": "Nehemiah 10:30",
+      "label": "10:30",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-10",
+      "uxlc_blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+      "text_excerpt": "מִצְוֺת֙ יְהוָ֣ה אֲדֹנֵ֔ינוּ וּמִשְׁפָּטָ֖יו וְחֻקָּֽיו",
+      "reason": "Mandamentos, juízos, estatutos."
+    },
+    {
+      "occurrence": 66,
+      "ref": "Nehemiah 9:13",
+      "label": "Ne 9:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-9",
+      "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "text_excerpt": "מִשְׁפָּטִ֤ים יְשָׁרִים֙ וְתוֹר֣וֹת אֱמֶ֔ת חֻקִּ֥ים וּמִצְוֺ֖ת טוֹבִֽים",
+      "reason": "Juízos, instruções, estatutos e mandamentos."
+    },
+    {
+      "occurrence": 67,
+      "ref": "Nehemiah 9:14",
+      "label": "Ne 9:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-9",
+      "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "text_excerpt": "וּמִצְו֤וֹת וְחֻקִּים֙ וְתוֹרָ֔ה",
+      "reason": "Mandamentos, estatutos e lei."
+    },
+    {
+      "occurrence": 68,
+      "ref": "Deuteronomy 6:17",
+      "label": "Dt 6:17",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-6",
+      "uxlc_blob": "96f1d1d2579fd5ac297340fbf92aecb268a0d3d3",
+      "text_excerpt": "מִצְוֺ֖ת יְהוָ֣ה אֱלֹהֵיכֶ֑ם וְעֵדֹתָ֥יו וְחֻקָּ֖יו",
+      "reason": "Mandamentos, testemunhos e estatutos."
+    },
+    {
+      "occurrence": 69,
+      "ref": "I Chronicles 29:19",
+      "label": "1 Ch 29:19",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-chronicles-29",
+      "uxlc_blob": "3bc6c6561d925db4b119a3667d75311223726610",
+      "text_excerpt": "מִצְוֺתֶ֔יךָ עֵדְוֺתֶ֖יךָ וְחֻקֶּ֑יךָ",
+      "reason": "Mandamentos, testemunhos e estatutos."
+    },
+    {
+      "occurrence": 70,
+      "ref": "II Chronicles 34:31",
+      "label": "2 Ch 34:31",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-34",
+      "uxlc_blob": "8752da3f481f7812d12d688c07273cf8745c30eb",
+      "text_excerpt": "מִצְוֺתָיו֙ וְעֵֽדְוֺתָ֣יו וְחֻקָּ֔יו",
+      "reason": "Mandamentos, testemunhos e estatutos."
+    },
+    {
+      "occurrence": 71,
+      "ref": "Leviticus 26:3",
+      "label": "Lv 26:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-26",
+      "uxlc_blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+      "text_excerpt": "בְּחֻקֹּתַ֖י תֵּלֵ֑כוּ וְאֶת־מִצְוֺתַ֣י תִּשְׁמְר֔וּ",
+      "reason": "Estatutos e mandamentos."
+    },
+    {
+      "occurrence": 72,
+      "ref": "Deuteronomy 6:2",
+      "label": "Dt 6:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-6",
+      "uxlc_blob": "96f1d1d2579fd5ac297340fbf92aecb268a0d3d3",
+      "text_excerpt": "חֻקֹּתָ֣יו וּמִצְוֺתָיו֮",
+      "reason": "Estatutos e mandamentos."
+    },
+    {
+      "occurrence": 73,
+      "ref": "Deuteronomy 10:13",
+      "label": "10:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-10",
+      "uxlc_blob": "b91e5e2902cc64c84e6710990efacb78e69bb262",
+      "text_excerpt": "מִצְוֺ֤ת יְהוָה֙ וְאֶת־חֻקֹּתָ֔יו",
+      "reason": "Mandamentos e estatutos."
+    },
+    {
+      "occurrence": 74,
+      "ref": "Leviticus 26:15",
+      "label": "Lv 26:15",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-26",
+      "uxlc_blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+      "text_excerpt": "בְּחֻקֹּתַ֣י תִּמְאָ֔סוּ וְאִ֥ם אֶת־מִשְׁפָּטַ֖י",
+      "reason": "Estatutos e juízos; sequência do versículo contém אֶת־כָּל־מִצְוֺתַ֔י."
+    },
+    {
+      "occurrence": 75,
+      "ref": "Deuteronomy 8:11",
+      "label": "Dt 8:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-8",
+      "uxlc_blob": "cae63630361302f8eb5f1079f72f777861dc12ad",
+      "text_excerpt": "מִצְוֺתָיו֙ וּמִשְׁפָּטָ֣יו וְחֻקֹּתָ֔יו",
+      "reason": "Mandamentos, juízos, estatutos."
+    },
+    {
+      "occurrence": 76,
+      "ref": "Deuteronomy 11:1",
+      "label": "11:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-11",
+      "uxlc_blob": "328965b21f859ec2e4c253e504f718cdf8cdeb05",
+      "text_excerpt": "וְחֻקֹּתָ֧יו וּמִשְׁפָּטָ֛יו וּמִצְוֺתָ֖יו",
+      "reason": "Estatutos, juízos, mandamentos."
+    },
+    {
+      "occurrence": 77,
+      "ref": "Deuteronomy 30:16",
+      "label": "30:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-30",
+      "uxlc_blob": "737f1d3041c9585f1f6ed18827cc70b69805c84d",
+      "text_excerpt": "מִצְוֺתָ֥יו וְחֻקֹּתָ֖יו וּמִשְׁפָּטָ֑יו",
+      "reason": "Mandamentos, estatutos e juízos."
+    },
+    {
+      "occurrence": 78,
+      "ref": "I Kings 6:12",
+      "label": "1 K 6:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-6",
+      "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "text_excerpt": "בְּחֻקֹּתַי֙ וְאֶת־מִשְׁפָּטַ֣י תַּֽעֲשֶׂ֔ה וְשָׁמַרְתָּ֥ אֶת־כָּל־מִצְוֺתַ֖י",
+      "reason": "Estatutos, juízos e mandamentos."
+    },
+    {
+      "occurrence": 79,
+      "ref": "Psalms 89:32",
+      "label": "ψ 89:32",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-89",
+      "uxlc_blob": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+      "text_excerpt": "אִם־חֻקֹּתַ֥י יְחַלֵּ֑לוּ וּ֝מִצְוֺתַ֗י לֹ֣א יִשְׁמֹֽרוּ",
+      "reason": "Contexto imediato: v.31 contém תּוֹרָתִ֑י וּ֝בְמִשְׁפָּטַ֗י; v.32 estatutos e mandamentos. Associação no paralelismo, não no mesmo versículo."
+    },
+    {
+      "occurrence": 80,
+      "ref": "I Kings 2:3",
+      "label": "1 K 2:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-2",
+      "uxlc_blob": "5dce837315e5cef4d438bbe019426178bf537637",
+      "text_excerpt": "חֻקֹּתָ֤יו מִצְוֺתָיו֙ וּמִשְׁפָּטָ֣יו וְעֵדְוֺתָ֔יו",
+      "reason": "Estatutos, mandamentos, juízos e testemunhos."
+    },
+    {
+      "occurrence": 81,
+      "ref": "Genesis 26:5",
+      "label": "Gn 26:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-26",
+      "uxlc_blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+      "text_excerpt": "מִצְוֺתַ֖י חֻקּוֹתַ֥י וְתוֹרֹתָֽי",
+      "reason": "Mandamentos, estatutos e instruções."
+    },
+    {
+      "occurrence": 82,
+      "ref": "II Kings 23:3",
+      "label": "2 K 23:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-kings-23",
+      "uxlc_blob": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+      "text_excerpt": "מִצְוֺתָ֜יו וְאֶת־עֵדְוֺתָ֤יו וְאֶת־חֻקֹּתָיו֙",
+      "reason": "Mandamentos, testemunhos, estatutos."
+    },
+    {
+      "occurrence": 83,
+      "ref": "Numbers 36:13",
+      "label": "Nu 36:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-36",
+      "uxlc_blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "text_excerpt": "הַמִּצְוֺ֞ת וְהַמִּשְׁפָּטִ֗ים",
+      "reason": "Mandamentos e juízos."
+    },
+    {
+      "occurrence": 84,
+      "ref": "I Chronicles 28:7",
+      "label": "1 Ch 28:7",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-chronicles-28",
+      "uxlc_blob": "e38b9253083b8b884c0dfb8aaecbb666817e1b20",
+      "text_excerpt": "מִצְוֺתַ֥י וּמִשְׁפָּטַ֖י",
+      "reason": "Mandamentos e juízos."
+    },
+    {
+      "occurrence": 85,
+      "ref": "Nehemiah 9:29",
+      "label": "Ne 9:29",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-9",
+      "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "text_excerpt": "לְמִצְוֺתֶ֙יךָ֙ וּבְמִשְׁפָּטֶ֣יךָ",
+      "reason": "Mandamentos e juízos."
+    },
+    {
+      "occurrence": 86,
+      "ref": "Daniel 9:5",
+      "label": "Dn 9:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "daniel-9",
+      "uxlc_blob": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+      "text_excerpt": "מִמִּצְוֺתֶ֖ךָ וּמִמִּשְׁפָּטֶֽיךָ",
+      "reason": "Mandamentos e juízos."
+    },
+    {
+      "occurrence": 87,
+      "ref": "Exodus 16:28",
+      "label": "Ex 16:28",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-16",
+      "uxlc_blob": "6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0",
+      "text_excerpt": "מִצְוֺתַ֖י וְתוֹרֹתָֽי",
+      "reason": "Mandamentos e instruções."
+    },
+    {
+      "occurrence": 88,
+      "ref": "Nehemiah 9:34",
+      "label": "Ne 9:34",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-9",
+      "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "text_excerpt": "אֶל־מִצְוֺתֶ֔יךָ וּלְעֵ֣דְוֺתֶ֔יךָ",
+      "reason": "Mandamentos e testemunhos; fonte digital traz ערות, preservada sem emenda."
+    },
+    {
+      "occurrence": 89,
+      "ref": "I Samuel 13:13",
+      "label": "1 S 13:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-samuel-13",
+      "uxlc_blob": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+      "text_excerpt": "מִצְוַ֞ת יְהוָ֤ה אֱלֹהֶ֙יךָ֙",
+      "reason": "Ordem específica de Deus a Saul."
+    },
+    {
+      "occurrence": 90,
+      "ref": "I Kings 13:21",
+      "label": "1 K 13:21",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-13",
+      "uxlc_blob": "bb35ddb17433edd1e24447345a7dacd3ba389245",
+      "text_excerpt": "הַמִּצְוָ֔ה אֲשֶׁ֥ר צִוְּךָ֖ יְהוָ֥ה אֱלֹהֶֽיךָ",
+      "reason": "Ordem específica de Deus."
+    },
+    {
+      "occurrence": 91,
+      "ref": "II Chronicles 29:25",
+      "label": "2 Ch 29:25",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-29",
+      "uxlc_blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "text_excerpt": "כִּ֧י בְיַד־יְהוָ֛ה הַמִּצְוָ֖ה בְּיַד־נְבִיאָֽיו",
+      "reason": "Ordem divina mediada pelos profetas."
+    },
+    {
+      "occurrence": 92,
+      "ref": "Nehemiah 13:5",
+      "label": "Ne 13:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-13",
+      "uxlc_blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+      "text_excerpt": "מִצְוַת֙ הַלְוִיִּ֔ם וְהַמְשֹׁרְרִ֖ים וְהַשֹּׁעֲרִ֑ים",
+      "reason": "Prescrição de porções levíticas; destino e lema compatíveis com prescrição específica."
+    },
+    {
+      "occurrence": 93,
+      "ref": "Malachi 2:1",
+      "label": "Mal 2:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "malachi-2",
+      "uxlc_blob": "de636c3c309d8b9ec9769bf3692ff6b2f1ab29a8",
+      "text_excerpt": "הַמִּצְוָ֥ה הַזֹּ֖את הַכֹּהֲנִֽים",
+      "reason": "Mandamento dirigido aos sacerdotes."
+    },
+    {
+      "occurrence": 94,
+      "ref": "Malachi 2:4",
+      "label": "4",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "malachi-2",
+      "uxlc_blob": "de636c3c309d8b9ec9769bf3692ff6b2f1ab29a8",
+      "text_excerpt": "אֵ֖ת הַמִּצְוָ֣ה הַזֹּ֑את",
+      "reason": "Mandamento relacionado à aliança com Levi."
+    },
+    {
+      "occurrence": 95,
+      "ref": "Job 23:12",
+      "label": "Jb 23:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "job-23",
+      "uxlc_blob": "be97bb3cf89252ff9c6eb40a94e1450f9fe526de",
+      "text_excerpt": "מִצְוַ֣ת שְׂ֭פָתָיו",
+      "reason": "Mandamento dos lábios divinos."
+    },
+    {
+      "occurrence": 96,
+      "ref": "Proverbs 19:16",
+      "label": "Pr 19:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-19",
+      "uxlc_blob": "5601ed62583b9fe650b294607583f2a83a459ff9",
+      "text_excerpt": "שֹׁמֵ֣ר מִ֭צְוָה",
+      "reason": "Mandamento singular, sabedoria."
+    },
+    {
+      "occurrence": 97,
+      "ref": "Proverbs 6:23",
+      "label": "6:23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-6",
+      "uxlc_blob": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+      "text_excerpt": "נֵ֣ר מִ֭צְוָה וְת֣וֹרָה א֑וֹר",
+      "reason": "Mandamento singular em paralelo com lei."
+    },
+    {
+      "occurrence": 98,
+      "ref": "Proverbs 13:13",
+      "label": "13:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-13",
+      "uxlc_blob": "510e39ecad70f686a45832eab2fd4dcfb027e3bc",
+      "text_excerpt": "בָּ֣ז לְ֭דָבָר יֵחָ֣בֶל ל֑וֹ וִירֵ֥א מִ֝צְוָ֗ה",
+      "reason": "Mandamento singular em paralelo antitético com palavra."
+    },
+    {
+      "occurrence": 99,
+      "ref": "Proverbs 2:1",
+      "label": "2:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-2",
+      "uxlc_blob": "a06c3d75772055f0d63f303dea809d03b125aead",
+      "text_excerpt": "וּ֝מִצְוֺתַ֗י תִּצְפֹּ֥ן אִתָּֽךְ",
+      "reason": "Mandamentos plurais na instrução sapiencial."
+    },
+    {
+      "occurrence": 100,
+      "ref": "Proverbs 3:1",
+      "label": "3:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-3",
+      "uxlc_blob": "e5807bfcb640b41c09625266e1b485400a029cf1",
+      "text_excerpt": "וּ֝מִצְוֺתַ֗י יִצֹּ֥ר לִבֶּֽךָ",
+      "reason": "Mandamentos plurais."
+    },
+    {
+      "occurrence": 101,
+      "ref": "Proverbs 4:4",
+      "label": "4:4",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-4",
+      "uxlc_blob": "281614bc4043f3fd9d5d63f4912857edaf0eccbe",
+      "text_excerpt": "שְׁמֹ֖ר מִצְוֺתַ֣י וֽ͏ֶחְיֵֽה",
+      "reason": "Mandamentos plurais."
+    },
+    {
+      "occurrence": 102,
+      "ref": "Proverbs 7:1",
+      "label": "7:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-7",
+      "uxlc_blob": "5a51e4dde1a59990c4455e6751a116d5c8e3d9ec",
+      "text_excerpt": "וּ֝מִצְוֺתַ֗י תִּצְפֹּ֥ן אִתָּֽךְ",
+      "reason": "Mandamentos plurais."
+    },
+    {
+      "occurrence": 103,
+      "ref": "Proverbs 7:2",
+      "label": "2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-7",
+      "uxlc_blob": "5a51e4dde1a59990c4455e6751a116d5c8e3d9ec",
+      "text_excerpt": "שְׁמֹ֣ר מִצְוֺתַ֣י וֶחְיֵ֑ה",
+      "reason": "Mandamentos plurais."
+    }
+  ],
+  "aggregate_check": {
+    "count": 103,
+    "unique": 103,
+    "sequence": true
+  },
+  "articles": [
+    {
+      "ordinal": 8291,
+      "headword": "מִצְוָה²",
+      "ref": "BDB, מִצְוָה²",
+      "decision": "RETIDO",
+      "reason": "Ocorrência 8: Ne 4.2 sem מִצְוָה; destino correto não demonstrado. Ocorrência 27: Dt 8.2 contém plural sufixado, enquanto seção 2a indica singular. Mantidas ambas as divergências documentadas, sem emenda da fonte nem tabela protegida. Ocorrência 79 confirmada pelo paralelismo Sl 89.31–32.",
+      "draft_path": "relatorios/bdbh-pt-2026-12-15-08291-rascunho.json",
+      "draft_blob": "1f058dee7e36c6c237fc7d03d6dcc96c9e9e616e",
+      "structural": {
+        "tags": 343,
+        "protected_blocks": 155,
+        "anchors": 103,
+        "structural_identity": true
+      }
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 74,
+    "relativeLinks": 0,
+    "internalLinks": 479,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8292
+}

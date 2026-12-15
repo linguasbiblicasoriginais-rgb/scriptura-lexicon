@@ -1,0 +1,1147 @@
+{
+  "module": "083",
+  "range": [
+    8292,
+    8300
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "bdeae209e577d386f93e3ac2d7dbdb09995aa3ae",
+  "status": "ADMITIDO",
+  "admitted_ordinals": [
+    8292,
+    8293,
+    8294,
+    8295,
+    8296,
+    8297,
+    8298,
+    8299,
+    8300
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 86,
+    "compatible": 86,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8292,
+      "headword": "צַו²",
+      "ref": "BDB, צַו²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Hosea 5:11",
+          "label": "Ho 5:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "hosea-5",
+          "uxlc_blob": "250f1301846854f8bae82f99c3314a5eec091b49",
+          "text_excerpt": "הָלַ֖ךְ אַחֲרֵי־צָֽו",
+          "reason": "Expressão seguir צו; interpretação duvidosa preservada."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 28:10",
+          "label": "Is 28:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "צַ֤ו לָצָו֙ צַ֣ו לָצָ֔ו",
+          "reason": "Repetição imitativa."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 28:13",
+          "label": "13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "צַ֣ו לָצָ֞ו צַ֤ו לָצָו֙",
+          "reason": "Repetição em contexto de juízo."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 42,
+        "protected_blocks": 14,
+        "anchors": 3,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8293,
+      "headword": "צָוַח",
+      "ref": "BDB, צָוַח",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 42:11",
+          "label": "Is 42:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-42",
+          "uxlc_blob": "e677b6e821685b7e909d05c15041293feb6f3af7",
+          "text_excerpt": "מֵרֹ֥אשׁ הָרִ֖ים יִצְוָֽחוּ",
+          "reason": "Imperf. plural, clamor jubiloso."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 33,
+        "protected_blocks": 8,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8294,
+      "headword": "צְוָחָה",
+      "ref": "BDB, צְוָחָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Psalms 144:14",
+          "label": "ψ 144:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-144",
+          "uxlc_blob": "01d56d4c348a0d64944f9f3ac8102d26c49afcf0",
+          "text_excerpt": "אֵ֥ין צְ֝וָחָ֗ה בִּרְחֹבֹתֵֽינוּ",
+          "reason": "Clamor ausente das ruas."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Jeremiah 14:2",
+          "label": "Je 14:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-14",
+          "uxlc_blob": "f75184c8c42b6a0c6016ab42fc9339ca5bcaebf9",
+          "text_excerpt": "וְצִוְחַ֥ת יְרוּשָׁלַ֖͏ִם עָלָֽתָה",
+          "reason": "Construto; lamento de Jerusalém."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Jeremiah 46:12",
+          "label": "46:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-46",
+          "uxlc_blob": "cb1af84a2e65a71c09049f653c2fce8fcea89d43",
+          "text_excerpt": "וְצִוְחָתֵ֖ךְ מָלְאָ֣ה הָאָ֑רֶץ",
+          "reason": "Forma sufixada; clamor."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 24:11",
+          "label": "Is 24:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-24",
+          "uxlc_blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+          "text_excerpt": "צְוָחָ֥ה עַל־הַיַּ֖יִן",
+          "reason": "Clamor por causa do vinho."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 24,
+        "protected_blocks": 9,
+        "anchors": 4,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8295,
+      "headword": "צול",
+      "ref": "BDB, צול",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 14,
+        "protected_blocks": 2,
+        "anchors": 0,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8296,
+      "headword": "צוּלָה",
+      "ref": "BDB, צוּלָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 44:27",
+          "label": "Is 44:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-44",
+          "uxlc_blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+          "text_excerpt": "הָאֹמֵ֥ר לַצּוּלָ֖ה חֳרָ֑בִי",
+          "reason": "Profundidade ordenada a secar."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 8,
+        "protected_blocks": 2,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8297,
+      "headword": "מְצוֹלָה²",
+      "ref": "BDB, מְצוֹלָה²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Job 41:23",
+          "label": "Jb 41:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-41",
+          "uxlc_blob": "f6c2a29a13248e8355c4403c2f418b34f5fffb8a",
+          "text_excerpt": "יַרְתִּ֣יחַ כַּסִּ֣יר מְצוּלָ֑ה",
+          "reason": "Profundidade fervente; hipérbole."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Exodus 15:5",
+          "label": "Ex 15:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-15",
+          "uxlc_blob": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+          "text_excerpt": "יָרְד֥וּ בִמְצוֹלֹ֖ת כְּמוֹ־אָֽבֶן",
+          "reason": "Plural absoluto; profundezas do mar."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Nehemiah 9:11",
+          "label": "Ne 9:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nehemiah-9",
+          "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+          "text_excerpt": "הִשְׁלַ֧כְתָּ בִמְצוֹלֹ֛ת כְּמוֹ־אֶ֖בֶן",
+          "reason": "Profundezas, travessia marítima."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Psalms 88:7",
+          "label": "ψ 88:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-88",
+          "uxlc_blob": "70305dd3f2ebe81a26550f17a2fea96a95011e14",
+          "text_excerpt": "שַׁ֭תַּנִי בְּב֣וֹר תַּחְתִּיּ֑וֹת בְּ֝מַחֲשַׁכִּ֗ים בִּמְצֹלֽוֹת",
+          "reason": "Profundezas figuradas da aflição."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Zechariah 10:11",
+          "label": "Zc 10:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-10",
+          "uxlc_blob": "3b19f3c5724198a1991bb2f2ce708e2b63aad1c4",
+          "text_excerpt": "מְצוּל֣וֹת יְאֹ֑ר",
+          "reason": "Profundezas do Nilo."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Micah 7:19",
+          "label": "Mi 7:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "micah-7",
+          "uxlc_blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+          "text_excerpt": "בִּמְצֻל֥וֹת יָ֖ם",
+          "reason": "Profundezas do mar; construto."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Psalms 68:23",
+          "label": "ψ 68:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-68",
+          "uxlc_blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+          "text_excerpt": "מִֽמְּצֻל֥וֹת יָֽם",
+          "reason": "Profundezas do mar; construto."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Micah 7:19",
+          "label": "Mi 7:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "micah-7",
+          "uxlc_blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+          "text_excerpt": "בִּמְצֻל֥וֹת יָ֖ם",
+          "reason": "Profundezas do mar; construto."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Psalms 68:23",
+          "label": "ψ 68:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-68",
+          "uxlc_blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+          "text_excerpt": "מִֽמְּצֻל֥וֹת יָֽם",
+          "reason": "Profundezas do mar; construto."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Exodus 15:5",
+          "label": "Ex 15:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-15",
+          "uxlc_blob": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+          "text_excerpt": "יָרְד֥וּ בִמְצוֹלֹ֖ת כְּמוֹ־אָֽבֶן",
+          "reason": "Plural absoluto; profundezas do mar."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Nehemiah 9:11",
+          "label": "Ne 9:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nehemiah-9",
+          "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+          "text_excerpt": "הִשְׁלַ֧כְתָּ בִמְצוֹלֹ֛ת כְּמוֹ־אֶ֖בֶן",
+          "reason": "Profundezas, travessia marítima."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Psalms 88:7",
+          "label": "ψ 88:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-88",
+          "uxlc_blob": "70305dd3f2ebe81a26550f17a2fea96a95011e14",
+          "text_excerpt": "שַׁ֭תַּנִי בְּב֣וֹר תַּחְתִּיּ֑וֹת בְּ֝מַחֲשַׁכִּ֗ים בִּמְצֹלֽוֹת",
+          "reason": "Profundezas figuradas da aflição."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Zechariah 10:11",
+          "label": "Zc 10:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-10",
+          "uxlc_blob": "3b19f3c5724198a1991bb2f2ce708e2b63aad1c4",
+          "text_excerpt": "מְצוּל֣וֹת יְאֹ֑ר",
+          "reason": "Profundezas do Nilo."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Psalms 107:24",
+          "label": "ψ 107:24",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-107",
+          "uxlc_blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+          "text_excerpt": "וְ֝נִפְלְאוֹתָ֗יו בִּמְצוּלָֽה",
+          "reason": "Mar profundo."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Jonah 2:4",
+          "label": "Jon 2:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jonah-2",
+          "uxlc_blob": "790c55ea020f26babcccf8e8a0375bb2a58bdd62",
+          "text_excerpt": "מְצוּלָה֙ בִּלְבַ֣ב יַמִּ֔ים",
+          "reason": "Abismo marítimo."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Job 41:23",
+          "label": "Jb 41:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-41",
+          "uxlc_blob": "f6c2a29a13248e8355c4403c2f418b34f5fffb8a",
+          "text_excerpt": "יַרְתִּ֣יחַ כַּסִּ֣יר מְצוּלָ֑ה",
+          "reason": "Profundidade fervente; hipérbole."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Psalms 69:3",
+          "label": "ψ 69:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-69",
+          "uxlc_blob": "61efc245cc1d42f42cefd12abadebb85f9923f6b",
+          "text_excerpt": "בִּיוֵ֣ן מְ֭צוּלָה",
+          "reason": "Lodo profundo; aflição figurada."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Psalms 69:16",
+          "label": "16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-69",
+          "uxlc_blob": "61efc245cc1d42f42cefd12abadebb85f9923f6b",
+          "text_excerpt": "וְאַל־תִּבְלָעֵ֣נִי מְצוּלָ֑ה",
+          "reason": "Abismo que tragaria o suplicante."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 82,
+        "protected_blocks": 32,
+        "anchors": 18,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8298,
+      "headword": "מְצֻלָה²",
+      "ref": "BDB, מְצֻלָה²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Zechariah 1:8",
+          "label": "Zc 1:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-1",
+          "uxlc_blob": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+          "text_excerpt": "בֵּ֥ין הַהֲדַסִּ֖ים אֲשֶׁ֣ר בַּמְּצֻלָ֑ה",
+          "reason": "Localidade das murtas; etimologia incerta preservada."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 24,
+        "protected_blocks": 6,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8299,
+      "headword": "צוּם",
+      "ref": "BDB, צוּם",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Samuel 12:21",
+          "label": "2 S 12:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "צַ֣מְתָּ וַתֵּ֔בְךְּ",
+          "reason": "Perf. 2ª masc. sing.; jejum e choro."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Zechariah 7:5",
+          "label": "Zc 7:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-7",
+          "uxlc_blob": "ab4665cca0f2652928b9433c18e89f7db84de9ef",
+          "text_excerpt": "כִּֽי־צַמְתֶּ֨ם וְסָפ֜וֹד ... הֲצ֥וֹם צַמְתֻּ֖נִי אָֽנִי",
+          "reason": "Perf. 2ª plural, forma sufixada e infinitivo absoluto; jejum e lamento."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Zechariah 7:5",
+          "label": "5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-7",
+          "uxlc_blob": "ab4665cca0f2652928b9433c18e89f7db84de9ef",
+          "text_excerpt": "כִּֽי־צַמְתֶּ֨ם וְסָפ֜וֹד ... הֲצ֥וֹם צַמְתֻּ֖נִי אָֽנִי",
+          "reason": "Perf. 2ª plural, forma sufixada e infinitivo absoluto; jejum e lamento."
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Samuel 12:16",
+          "label": "2 S 12:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "וַיָּ֤צָם דָּוִד֙ צ֔וֹם",
+          "reason": "Verbo e acusativo cognato; intercessão."
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Kings 21:27",
+          "label": "1 K 21:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-21",
+          "uxlc_blob": "306b5ee760d7c689bee09895c334f3f76a5677ec",
+          "text_excerpt": "וַיָּצ֑וֹם",
+          "reason": "Jejum de Acabe em contrariedade."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Esther 4:16",
+          "label": "Est 4:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "esther-4",
+          "uxlc_blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+          "text_excerpt": "וְצ֣וּמוּ עָ֠לַי ... אָצ֣וּם כֵּ֑ן",
+          "reason": "Imperativo plural; imperfeito primeira singular; jejum por alguém."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Esther 4:16",
+          "label": "16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "esther-4",
+          "uxlc_blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+          "text_excerpt": "וְצ֣וּמוּ עָ֠לַי ... אָצ֣וּם כֵּ֑ן",
+          "reason": "Imperativo plural; imperfeito primeira singular; jejum por alguém."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Zechariah 7:5",
+          "label": "Zc 7:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-7",
+          "uxlc_blob": "ab4665cca0f2652928b9433c18e89f7db84de9ef",
+          "text_excerpt": "כִּֽי־צַמְתֶּ֨ם וְסָפ֜וֹד ... הֲצ֥וֹם צַמְתֻּ֖נִי אָֽנִי",
+          "reason": "Perf. 2ª plural, forma sufixada e infinitivo absoluto; jejum e lamento."
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Samuel 12:23",
+          "label": "2 S 12:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "אֲנִ֣י צָ֔ם",
+          "reason": "Particípio; cessação do jejum."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Nehemiah 1:4",
+          "label": "Ne 1:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nehemiah-1",
+          "uxlc_blob": "02aef56dfa65339d847dfd1a4e5871d8e0429ea5",
+          "text_excerpt": "וָֽאֱהִ֥י צָם֙ וּמִתְפַּלֵּ֔ל",
+          "reason": "Particípio em perífrase com oração."
+        },
+        {
+          "occurrence": 11,
+          "ref": "I Samuel 31:13",
+          "label": "1 S 31:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-31",
+          "uxlc_blob": "fce2fdaa71a549060ea039b2cabf425520de97e0",
+          "text_excerpt": "וַיָּצֻ֖מוּ שִׁבְעַ֥ת יָמִֽים",
+          "reason": "Jejum de sete dias em luto."
+        },
+        {
+          "occurrence": 12,
+          "ref": "I Chronicles 10:12",
+          "label": "1 Ch 10:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-10",
+          "uxlc_blob": "01775d627672c1c31c8c9fcaca52ab37dd69095b",
+          "text_excerpt": "וַיָּצ֖וּמוּ שִׁבְעַ֥ת יָמִֽים",
+          "reason": "Paralelo de luto de sete dias."
+        },
+        {
+          "occurrence": 13,
+          "ref": "II Samuel 1:12",
+          "label": "2 S 1:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-1",
+          "uxlc_blob": "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+          "text_excerpt": "וַֽיִּסְפְּדוּ֙ וַיִּבְכּ֔וּ וַיָּצֻ֖מוּ",
+          "reason": "Jejum no luto dos mortos."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Judges 20:26",
+          "label": "Ju 20:26",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-20",
+          "uxlc_blob": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+          "text_excerpt": "וַיָּצ֥וּמוּ בַיּוֹם־הַה֖וּא",
+          "reason": "Jejum cultual."
+        },
+        {
+          "occurrence": 15,
+          "ref": "I Samuel 7:6",
+          "label": "1 S 7:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-7",
+          "uxlc_blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+          "text_excerpt": "וַיָּצ֙וּמוּ֙ בַּיּ֣וֹם הַה֔וּא",
+          "reason": "Jejum e confissão."
+        },
+        {
+          "occurrence": 16,
+          "ref": "II Samuel 12:16",
+          "label": "2 S 12:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "וַיָּ֤צָם דָּוִד֙ צ֔וֹם",
+          "reason": "Verbo e acusativo cognato; intercessão."
+        },
+        {
+          "occurrence": 17,
+          "ref": "II Samuel 12:23",
+          "label": "23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "אֲנִ֣י צָ֔ם",
+          "reason": "Particípio; cessação do jejum."
+        },
+        {
+          "occurrence": 18,
+          "ref": "II Samuel 12:21",
+          "label": "21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "צַ֣מְתָּ וַתֵּ֔בְךְּ",
+          "reason": "Perf. 2ª masc. sing.; jejum e choro."
+        },
+        {
+          "occurrence": 19,
+          "ref": "II Samuel 12:22",
+          "label": "22",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "צַ֖מְתִּי וָֽאֶבְכֶּ֑ה",
+          "reason": "Jejum e choro na intercessão."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Jeremiah 14:12",
+          "label": "Je 14:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-14",
+          "uxlc_blob": "f75184c8c42b6a0c6016ab42fc9339ca5bcaebf9",
+          "text_excerpt": "כִּ֣י יָצֻ֗מוּ אֵינֶ֤נִּי שֹׁמֵ֙עַ֙",
+          "reason": "Jejum sem acolhimento divino."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Zechariah 7:5",
+          "label": "Zc 7:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-7",
+          "uxlc_blob": "ab4665cca0f2652928b9433c18e89f7db84de9ef",
+          "text_excerpt": "כִּֽי־צַמְתֶּ֨ם וְסָפ֜וֹד ... הֲצ֥וֹם צַמְתֻּ֖נִי אָֽנִי",
+          "reason": "Perf. 2ª plural, forma sufixada e infinitivo absoluto; jejum e lamento."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Zechariah 7:5",
+          "label": "5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-7",
+          "uxlc_blob": "ab4665cca0f2652928b9433c18e89f7db84de9ef",
+          "text_excerpt": "כִּֽי־צַמְתֶּ֨ם וְסָפ֜וֹד ... הֲצ֥וֹם צַמְתֻּ֖נִי אָֽנִי",
+          "reason": "Perf. 2ª plural, forma sufixada e infinitivo absoluto; jejum e lamento."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Nehemiah 1:4",
+          "label": "Ne 1:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nehemiah-1",
+          "uxlc_blob": "02aef56dfa65339d847dfd1a4e5871d8e0429ea5",
+          "text_excerpt": "וָֽאֱהִ֥י צָם֙ וּמִתְפַּלֵּ֔ל",
+          "reason": "Particípio em perífrase com oração."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Ezra 8:23",
+          "label": "Ezr 8:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezra-8",
+          "uxlc_blob": "04772adecedc49404883bd9007eff9bfff224286",
+          "text_excerpt": "וַנָּצ֛וּמָה וַנְּבַקְּשָׁ֥ה",
+          "reason": "Jejum e petição."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Esther 4:16",
+          "label": "Est 4:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "esther-4",
+          "uxlc_blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+          "text_excerpt": "וְצ֣וּמוּ עָ֠לַי ... אָצ֣וּם כֵּ֑ן",
+          "reason": "Imperativo plural; imperfeito primeira singular; jejum por alguém."
+        },
+        {
+          "occurrence": 26,
+          "ref": "Esther 4:16",
+          "label": "16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "esther-4",
+          "uxlc_blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+          "text_excerpt": "וְצ֣וּמוּ עָ֠לַי ... אָצ֣וּם כֵּ֑ן",
+          "reason": "Imperativo plural; imperfeito primeira singular; jejum por alguém."
+        },
+        {
+          "occurrence": 27,
+          "ref": "Isaiah 58:3",
+          "label": "Is 58:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "לָ֤מָּה צַּ֙מְנוּ֙ ... עִנִּ֥ינוּ נַפְשֵׁ֖נוּ ... בְּי֤וֹם צֹֽמְכֶם֙",
+          "reason": "Verbo, aflição da alma e substantivo sufixado."
+        },
+        {
+          "occurrence": 28,
+          "ref": "Isaiah 58:4",
+          "label": "4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "לְרִ֤יב וּמַצָּה֙ תָּצ֔וּמוּ ... לֹא־תָצ֣וּמוּ",
+          "reason": "Jejum para contenda; duas formas verbais."
+        },
+        {
+          "occurrence": 29,
+          "ref": "Isaiah 58:4",
+          "label": "4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "לְרִ֤יב וּמַצָּה֙ תָּצ֔וּמוּ ... לֹא־תָצ֣וּמוּ",
+          "reason": "Jejum para contenda; duas formas verbais."
+        },
+        {
+          "occurrence": 30,
+          "ref": "I Kings 21:27",
+          "label": "1 K 21:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-21",
+          "uxlc_blob": "306b5ee760d7c689bee09895c334f3f76a5677ec",
+          "text_excerpt": "וַיָּצ֑וֹם",
+          "reason": "Jejum de Acabe em contrariedade."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 131,
+        "protected_blocks": 56,
+        "anchors": 30,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8300,
+      "headword": "צוֹם",
+      "ref": "BDB, צוֹם",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 58:5",
+          "label": "Is 58:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "צ֣וֹם אֶבְחָרֵ֔הוּ י֛וֹם עַנּ֥וֹת אָדָ֖ם נַפְשׁ֑וֹ ... תִּקְרָא־צ֔וֹם",
+          "reason": "Jejum e dia de aflição; duas ocorrências nominais."
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Samuel 12:16",
+          "label": "2 S 12:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "וַיָּ֤צָם דָּוִד֙ צ֔וֹם",
+          "reason": "Verbo e acusativo cognato; intercessão."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Zechariah 8:19",
+          "label": "Zc 8:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-8",
+          "uxlc_blob": "7b54a50236c5be61331365a613020c290daf9440",
+          "text_excerpt": "צ֣וֹם הָרְבִיעִ֡י וְצ֣וֹם הַחֲמִישִׁי֩ וְצ֨וֹם הַשְּׁבִיעִ֜י וְצ֣וֹם הָעֲשִׂירִ֗י",
+          "reason": "Quatro construtos; jejuns periódicos."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 58:3",
+          "label": "Is 58:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "לָ֤מָּה צַּ֙מְנוּ֙ ... עִנִּ֥ינוּ נַפְשֵׁ֖נוּ ... בְּי֤וֹם צֹֽמְכֶם֙",
+          "reason": "Verbo, aflição da alma e substantivo sufixado."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Esther 9:31",
+          "label": "Est 9:31",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "esther-9",
+          "uxlc_blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+          "text_excerpt": "דִּבְרֵ֥י הַצֹּמ֖וֹת וְזַעֲקָתָֽם",
+          "reason": "Plural; jejuns periódicos."
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Samuel 12:16",
+          "label": "2 S 12:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-12",
+          "uxlc_blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+          "text_excerpt": "וַיָּ֤צָם דָּוִד֙ צ֔וֹם",
+          "reason": "Verbo e acusativo cognato; intercessão."
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Kings 21:9",
+          "label": "1 K 21:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-21",
+          "uxlc_blob": "306b5ee760d7c689bee09895c334f3f76a5677ec",
+          "text_excerpt": "קִֽרְאוּ־צ֔וֹם",
+          "reason": "Proclamação pública do jejum."
+        },
+        {
+          "occurrence": 8,
+          "ref": "I Kings 21:12",
+          "label": "12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-21",
+          "uxlc_blob": "306b5ee760d7c689bee09895c334f3f76a5677ec",
+          "text_excerpt": "קָרְא֖וּ צ֑וֹם",
+          "reason": "Proclamação pública do jejum."
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Chronicles 20:3",
+          "label": "2 Ch 20:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-20",
+          "uxlc_blob": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+          "text_excerpt": "וַיִּקְרָא־צ֖וֹם עַל־כָּל־יְהוּדָֽה",
+          "reason": "Proclamação pública."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Ezra 8:21",
+          "label": "Ezr 8:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezra-8",
+          "uxlc_blob": "04772adecedc49404883bd9007eff9bfff224286",
+          "text_excerpt": "וָאֶקְרָ֨א שָׁ֥ם צוֹם֙",
+          "reason": "Proclamar jejum."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Jeremiah 36:9",
+          "label": "Je 36:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-36",
+          "uxlc_blob": "ad1b2a42011edbf092ef052bdd01d4c7a01a48ee",
+          "text_excerpt": "קָרְא֨וּ צ֜וֹם לִפְנֵ֧י יְהוָ֛ה",
+          "reason": "Proclamação pública."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Jonah 3:5",
+          "label": "Jon 3:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jonah-3",
+          "uxlc_blob": "e1b3e778da8541fff64b0357029b256897338c64",
+          "text_excerpt": "וַיִּקְרְאוּ־צוֹם֙",
+          "reason": "Proclamação pública."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Joel 1:14",
+          "label": "Jo 1:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joel-1",
+          "uxlc_blob": "7e3ba55c8bfb4e8a07322dfca1df5569f4c73751",
+          "text_excerpt": "קַדְּשׁוּ־צוֹם֙",
+          "reason": "Santificar jejum."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Joel 2:15",
+          "label": "2:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joel-2",
+          "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "text_excerpt": "קַדְּשׁוּ־צ֖וֹם",
+          "reason": "Santificar jejum."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Jeremiah 36:6",
+          "label": "Je 36:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-36",
+          "uxlc_blob": "ad1b2a42011edbf092ef052bdd01d4c7a01a48ee",
+          "text_excerpt": "בְּי֣וֹם צ֑וֹם",
+          "reason": "Dia de jejum."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Isaiah 58:3",
+          "label": "Is 58:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "לָ֤מָּה צַּ֙מְנוּ֙ ... עִנִּ֥ינוּ נַפְשֵׁ֖נוּ ... בְּי֤וֹם צֹֽמְכֶם֙",
+          "reason": "Verbo, aflição da alma e substantivo sufixado."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Isaiah 58:5",
+          "label": "5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "צ֣וֹם אֶבְחָרֵ֔הוּ י֛וֹם עַנּ֥וֹת אָדָ֖ם נַפְשׁ֑וֹ ... תִּקְרָא־צ֔וֹם",
+          "reason": "Jejum e dia de aflição; duas ocorrências nominais."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Isaiah 58:5",
+          "label": "5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "צ֣וֹם אֶבְחָרֵ֔הוּ י֛וֹם עַנּ֥וֹת אָדָ֖ם נַפְשׁ֑וֹ ... תִּקְרָא־צ֔וֹם",
+          "reason": "Jejum e dia de aflição; duas ocorrências nominais."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Isaiah 58:6",
+          "label": "6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "צ֣וֹם אֶבְחָרֵהוּ֒",
+          "reason": "Jejum escolhido."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Zechariah 8:19",
+          "label": "Zc 8:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-8",
+          "uxlc_blob": "7b54a50236c5be61331365a613020c290daf9440",
+          "text_excerpt": "צ֣וֹם הָרְבִיעִ֡י וְצ֣וֹם הַחֲמִישִׁי֩ וְצ֨וֹם הַשְּׁבִיעִ֜י וְצ֣וֹם הָעֲשִׂירִ֗י",
+          "reason": "Quatro construtos; jejuns periódicos."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Esther 9:31",
+          "label": "Est 9:31",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "esther-9",
+          "uxlc_blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+          "text_excerpt": "דִּבְרֵ֥י הַצֹּמ֖וֹת וְזַעֲקָתָֽם",
+          "reason": "Plural; jejuns periódicos."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Nehemiah 9:1",
+          "label": "Ne 9:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nehemiah-9",
+          "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+          "text_excerpt": "בְּצ֣וֹם וּבְשַׂקִּ֔ים",
+          "reason": "Estado de jejum."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Joel 2:12",
+          "label": "Jo 2:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joel-2",
+          "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "text_excerpt": "וּבְצ֥וֹם וּבְבְכִ֖י וּבְמִסְפֵּֽד",
+          "reason": "Jejum e lamento."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Daniel 9:3",
+          "label": "Dn 9:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-9",
+          "uxlc_blob": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+          "text_excerpt": "בְּצ֖וֹם וְשַׂ֥ק וָאֵֽפֶר",
+          "reason": "Jejum com súplica."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Esther 4:3",
+          "label": "Est 4:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "esther-4",
+          "uxlc_blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+          "text_excerpt": "וְצ֥וֹם וּבְכִ֖י וּמִסְפֵּ֑ד",
+          "reason": "Jejum, choro e lamento."
+        },
+        {
+          "occurrence": 26,
+          "ref": "Psalms 35:13",
+          "label": "ψ 35:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-35",
+          "uxlc_blob": "4656e0564ee9dc1401ba6a74b7399862543ec157",
+          "text_excerpt": "עִנֵּ֣יתִי בַצּ֣וֹם נַפְשִׁ֑י",
+          "reason": "Aflição da alma por jejum."
+        },
+        {
+          "occurrence": 27,
+          "ref": "Psalms 69:11",
+          "label": "69:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-69",
+          "uxlc_blob": "61efc245cc1d42f42cefd12abadebb85f9923f6b",
+          "text_excerpt": "וָאֶבְכֶּ֣ה בַצּ֣וֹם נַפְשִׁ֑י",
+          "reason": "Jejum e choro."
+        },
+        {
+          "occurrence": 28,
+          "ref": "Psalms 109:24",
+          "label": "109:24",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-109",
+          "uxlc_blob": "6ee6fd4c96506f2a5fe83f81808274111c82cf95",
+          "text_excerpt": "בִּ֭רְכַּי כָּשְׁל֣וּ מִצּ֑וֹם",
+          "reason": "Debilidade física causada pelo jejum."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 94,
+        "protected_blocks": 41,
+        "anchors": 28,
+        "structural_identity": true
+      }
+    }
+  ],
+  "overlay_blob": "e2b17ede5626bdb9a482cfc4a2caa5e3bc5719f3",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 83,
+    "relativeLinks": 0,
+    "internalLinks": 565,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8292,
+      8293,
+      8294,
+      8295,
+      8296,
+      8297,
+      8298,
+      8299,
+      8300
+    ],
+    "newRows": [
+      8292,
+      8293,
+      8294,
+      8295,
+      8296,
+      8297,
+      8298,
+      8299,
+      8300
+    ],
+    "previousRecordsPreserved": true
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8301
+}

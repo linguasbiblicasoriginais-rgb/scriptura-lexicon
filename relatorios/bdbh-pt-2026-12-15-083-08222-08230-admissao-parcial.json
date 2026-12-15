@@ -1,0 +1,583 @@
+{
+  "module": "083",
+  "range": [
+    8222,
+    8230
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "3d468794f84909618dd6acbaff7ac0e6a55d4341",
+  "status": "CONCLUIDO_COM_RETENCAO",
+  "admitted_ordinals": [
+    8223,
+    8224,
+    8225,
+    8226,
+    8227,
+    8228,
+    8229,
+    8230
+  ],
+  "held_ordinals": [
+    8222
+  ],
+  "biblical": {
+    "examined": 35,
+    "compatible": 33,
+    "divergent": 2
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8222,
+      "headword": "צְבִי²",
+      "ref": "BDB, צְבִי²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 13:14",
+          "label": "Is 13:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-13",
+          "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+          "text_excerpt": "כִּצְבִ֣י מֻדָּ֔ח",
+          "reason": "Gazela dispersa; símile dos fugitivos."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Deuteronomy 12:15",
+          "label": "Dt 12:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-12",
+          "uxlc_blob": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+          "text_excerpt": "כַּצְּבִ֖י וְכָאַיָּֽל",
+          "reason": "Gazela e cervo como alimentos."
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Samuel 2:18",
+          "label": "2 S 2:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-2",
+          "uxlc_blob": "a13e51a926bfd1b971d843005ea26edbe591d076",
+          "text_excerpt": "כְּאַחַ֥ד הַצְּבָיִ֖ם",
+          "reason": "Asael rápido como gazela; plural."
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Chronicles 12:9",
+          "label": "1 Ch 12:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "וְכִצְבָאיִ֥ם עַל־הֶהָרִ֖ים לְמַהֵֽר",
+          "reason": "Forma plural e rapidez."
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Chronicles 12:8",
+          "label": "8",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "וְיוֹעֵאלָ֧ה וּזְבַדְיָ֛ה בְּנֵ֥י יְרֹחָ֖ם מִן־הַגְּדֽוֹר",
+          "reason": "Numeração alternativa citada de van d. H.; destino UXLC 12.8 não contém a gazela; 12.9 contém. Retenção sem emenda."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Song of Songs 2:7",
+          "label": "Ct 2:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-2",
+          "uxlc_blob": "f8463d6082e62900fa9b20ea63d56e5760b1809e",
+          "text_excerpt": "בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה",
+          "reason": "Plural em adjuração."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Song of Songs 3:5",
+          "label": "3:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-3",
+          "uxlc_blob": "57a0da7fa3ebb2d79249fef172668c2eef0007d0",
+          "text_excerpt": "בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה",
+          "reason": "Plural em adjuração."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Deuteronomy 14:5",
+          "label": "Dt 14:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-14",
+          "uxlc_blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+          "text_excerpt": "אַיָּ֥ל וּצְבִ֖י וְיַחְמ֑וּר",
+          "reason": "Enumeração de animais permitidos."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Deuteronomy 12:15",
+          "label": "12:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-12",
+          "uxlc_blob": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+          "text_excerpt": "כַּצְּבִ֖י וְכָאַיָּֽל",
+          "reason": "Gazela e cervo como alimentos."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Deuteronomy 12:22",
+          "label": "22",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-12",
+          "uxlc_blob": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+          "text_excerpt": "אֶֽת־הַצְּבִי֙ וְאֶת־הָ֣אַיָּ֔ל",
+          "reason": "Consumo de gazela e cervo."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Deuteronomy 15:22",
+          "label": "15:22",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "deuteronomy-15",
+          "uxlc_blob": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+          "text_excerpt": "כַּצְּבִ֖י וְכָאַיָּֽל",
+          "reason": "Gazela e cervo presentes; יַחְמוּר da indicação parentética não consta deste versículo, mas de 1Rs 5.3."
+        },
+        {
+          "occurrence": 12,
+          "ref": "I Kings 5:3",
+          "label": "1 K 5:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-5",
+          "uxlc_blob": "388c89759003c4993a6a155f2ec364deb3a6e983",
+          "text_excerpt": "מֵֽאַיָּ֤ל וּצְבִי֙ וְיַחְמ֔וּר",
+          "reason": "Gazela, cervo e gamo na lista."
+        },
+        {
+          "occurrence": 13,
+          "ref": "II Samuel 2:18",
+          "label": "2 S 2:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-2",
+          "uxlc_blob": "a13e51a926bfd1b971d843005ea26edbe591d076",
+          "text_excerpt": "כְּאַחַ֥ד הַצְּבָיִ֖ם",
+          "reason": "Asael rápido como gazela; plural."
+        },
+        {
+          "occurrence": 14,
+          "ref": "I Chronicles 12:9",
+          "label": "1 Ch 12:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "וְכִצְבָאיִ֥ם עַל־הֶהָרִ֖ים לְמַהֵֽר",
+          "reason": "Forma plural e rapidez."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Proverbs 6:5",
+          "label": "Pr 6:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "proverbs-6",
+          "uxlc_blob": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+          "text_excerpt": "הִ֭נָּצֵל כִּצְבִ֣י מִיָּ֑ד",
+          "reason": "Comparação com gazela que se livra."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Song of Songs 2:9",
+          "label": "Ct 2:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-2",
+          "uxlc_blob": "f8463d6082e62900fa9b20ea63d56e5760b1809e",
+          "text_excerpt": "דּוֹמֶ֤ה דוֹדִי֙ לִצְבִ֔י",
+          "reason": "Comparação do amado com gazela."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Song of Songs 2:17",
+          "label": "17",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-2",
+          "uxlc_blob": "f8463d6082e62900fa9b20ea63d56e5760b1809e",
+          "text_excerpt": "דְּמֵה־לְךָ֨ דוֹדִ֜י לִצְבִ֗י",
+          "reason": "Comparação do amado com gazela."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Song of Songs 8:14",
+          "label": "8:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-8",
+          "uxlc_blob": "c044f41dbe3f068eeb9e32ff9e9940b33e4da389",
+          "text_excerpt": "וּֽדְמֵה־לְךָ֤ לִצְבִי֙",
+          "reason": "Comparação do amado com gazela."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Song of Songs 2:7",
+          "label": "2:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-2",
+          "uxlc_blob": "f8463d6082e62900fa9b20ea63d56e5760b1809e",
+          "text_excerpt": "בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה",
+          "reason": "Plural em adjuração."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Song of Songs 3:5",
+          "label": "3:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-3",
+          "uxlc_blob": "57a0da7fa3ebb2d79249fef172668c2eef0007d0",
+          "text_excerpt": "בִּצְבָא֔וֹת א֖וֹ בְּאַיְל֣וֹת הַשָּׂדֶ֑ה",
+          "reason": "Plural em adjuração."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Isaiah 13:14",
+          "label": "Is 13:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-13",
+          "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+          "text_excerpt": "כִּצְבִ֣י מֻדָּ֔ח",
+          "reason": "Gazela dispersa; símile dos fugitivos."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 74,
+        "anchors": 21,
+        "protected_blocks": 10,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8223,
+      "headword": "צְבִיָּה",
+      "ref": "BDB, צְבִיָּה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Song of Songs 4:5",
+          "label": "Ct 4:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-4",
+          "uxlc_blob": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+          "text_excerpt": "תְּאוֹמֵ֣י צְבִיָּ֑ה",
+          "reason": "Gêmeos de gazela."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Song of Songs 7:4",
+          "label": "7:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-7",
+          "uxlc_blob": "273669ce93a6b18a95102372b75f22d94a3b537f",
+          "text_excerpt": "תָּאֳמֵ֥י צְבִיָּֽה",
+          "reason": "Gêmeos de gazela; vocalização variante."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 12,
+        "anchors": 2,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8224,
+      "headword": "צִבְיָא",
+      "ref": "BDB, צִבְיָא",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Chronicles 8:9",
+          "label": "1 Ch 8:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-8",
+          "uxlc_blob": "a02f090218e76794730b59852da772c1a3e7ac80",
+          "text_excerpt": "וְאֶת־צִבְיָ֔א",
+          "reason": "Nome próprio masculino na genealogia."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 8,
+        "anchors": 1,
+        "protected_blocks": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8225,
+      "headword": "צִבְיָה",
+      "ref": "BDB, צִבְיָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Kings 12:2",
+          "label": "2 K 12:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-12",
+          "uxlc_blob": "10824a34c1d24308851ba20b9c43beb1a136e348",
+          "text_excerpt": "וְשֵׁ֣ם אִמּ֔וֹ צִבְיָ֖ה",
+          "reason": "Mãe de Joás."
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Chronicles 24:1",
+          "label": "2 Ch 24:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-24",
+          "uxlc_blob": "fa9bd1512af21c6604443a7909061c03e9a6e0a8",
+          "text_excerpt": "וְשֵׁ֣ם אִמּ֔וֹ צִבְיָ֖ה",
+          "reason": "Mãe de Joás."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 18,
+        "anchors": 2,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8226,
+      "headword": "צְבֹיִים",
+      "ref": "BDB, צְבֹיִים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 14:2",
+          "label": "Gn 14:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-14",
+          "uxlc_blob": "42d68bbc6b219e986a6787f033846664f2e683fd",
+          "text_excerpt": "מֶ֣לֶךְ צְבוֹיִ֔ים",
+          "reason": "Topônimo no grupo das cidades; grafia UXLC com waw."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 14:8",
+          "label": "8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-14",
+          "uxlc_blob": "42d68bbc6b219e986a6787f033846664f2e683fd",
+          "text_excerpt": "מֶ֣לֶךְ צְבוֹיִ֔ם",
+          "reason": "Topônimo com grafia variante."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Deuteronomy 29:22",
+          "label": "Dt 29:22",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-29",
+          "uxlc_blob": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+          "text_excerpt": "אַדְמָ֣ה וּצְבוֹיִ֔ם",
+          "reason": "Topônimo junto a Admá; grafia variante."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 10:19",
+          "label": "Gn 10:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-10",
+          "uxlc_blob": "81ed6e066f854cb5d0aba082774e88bb8823f13a",
+          "text_excerpt": "וְאַדְמָ֥ה וּצְבֹיִ֖ם",
+          "reason": "Topônimo e grafia indicada."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Hosea 11:8",
+          "label": "Ho 11:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "hosea-11",
+          "uxlc_blob": "19d715420d3373edb43a0255f944bd444676d052",
+          "text_excerpt": "כִּצְבֹאיִ֑ם",
+          "reason": "Topônimo no contexto de Admá; leitor exibe forma consonantal com alef."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 22,
+        "anchors": 5,
+        "protected_blocks": 4,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8227,
+      "headword": "צָבַט",
+      "ref": "BDB, צָבַט",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ruth 2:14",
+          "label": "Ru 2:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ruth-2",
+          "uxlc_blob": "0a9f91c7e19e44e4c3c9ac074f9ab318fc38be09",
+          "text_excerpt": "וַיִּצְבָּט־לָ֣הּ קָלִ֔י",
+          "reason": "Boaz oferece grão torrado; forma verbal com ל."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 33,
+        "anchors": 1,
+        "protected_blocks": 5,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8228,
+      "headword": "צבע",
+      "ref": "BDB, צבע",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 28,
+        "anchors": 0,
+        "protected_blocks": 5,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8229,
+      "headword": "צֶ֫בַע",
+      "ref": "BDB, צֶ֫בַע",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Judges 5:30",
+          "label": "Ju 5:30",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-5",
+          "uxlc_blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+          "text_excerpt": "שְׁלַ֤ל צְבָעִים֙ לְסִ֣יסְרָ֔א שְׁלַ֥ל צְבָעִ֖ים רִקְמָ֑ה צֶ֥בַע רִקְמָתַ֖יִם",
+          "reason": "Plural duas vezes e singular em construto."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Judges 5:30",
+          "label": "30",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-5",
+          "uxlc_blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+          "text_excerpt": "שְׁלַ֤ל צְבָעִים֙ לְסִ֣יסְרָ֔א שְׁלַ֥ל צְבָעִ֖ים רִקְמָ֑ה צֶ֥בַע רִקְמָתַ֖יִם",
+          "reason": "Plural duas vezes e singular em construto."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 24,
+        "anchors": 2,
+        "protected_blocks": 4,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8230,
+      "headword": "צָבוּעַ",
+      "ref": "BDB, צָבוּעַ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 12:9",
+          "label": "Je 12:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-12",
+          "uxlc_blob": "f2184e3727277e715b5109e4531c5b54fdec6d36",
+          "text_excerpt": "הַעַ֨יִט צָב֤וּעַ",
+          "reason": "Ave de rapina e adjetivo."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 14,
+        "anchors": 1,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 25,
+    "relativeLinks": 0,
+    "internalLinks": 78,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8223,
+      8224,
+      8225,
+      8226,
+      8227,
+      8228,
+      8229,
+      8230
+    ],
+    "newRows": [
+      8223,
+      8224,
+      8225,
+      8226,
+      8227,
+      8228,
+      8229,
+      8230
+    ]
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8231
+}

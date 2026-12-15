@@ -1,0 +1,150 @@
+{
+  "module": "083",
+  "range": [
+    8289,
+    8289
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "044226fbd238159d2b6feaee46a457f462828010",
+  "status": "RETIDO",
+  "admitted_ordinals": [],
+  "held_ordinals": [
+    8289
+  ],
+  "biblical": {
+    "examined": 186,
+    "compatible": 185,
+    "divergent": 1,
+    "pending": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "reports": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-01.json",
+      "blob": "90c5f21219250057df727eca38224d182b2f4ff9",
+      "range": [
+        1,
+        20
+      ],
+      "examined": 20
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-02.json",
+      "blob": "19ff2105da279f82415d5fed8ab639750af7ba03",
+      "range": [
+        21,
+        50
+      ],
+      "examined": 30
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-03.json",
+      "blob": "20d043271ae7a3dee08a41e0a0079706992bf4c0",
+      "range": [
+        51,
+        70
+      ],
+      "examined": 20
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-04.json",
+      "blob": "48d0de2b65a090a9947992843a7a270b0d351d8b",
+      "range": [
+        71,
+        90
+      ],
+      "examined": 20,
+      "compatible": 19,
+      "divergent": 1
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-05.json",
+      "blob": "f2009eb652d5732eaa3ad21e7d71e443b0484ee7",
+      "range": [
+        91,
+        110
+      ],
+      "examined": 20,
+      "compatible": 20,
+      "divergent": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-06.json",
+      "blob": "d683d6f5b3a0b17d02c595fa19459766fedbfc05",
+      "range": [
+        111,
+        130
+      ],
+      "examined": 20,
+      "compatible": 20,
+      "divergent": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-07.json",
+      "blob": "217652ed98c9b89ed53f8c674d6efe9282f2c2c9",
+      "range": [
+        131,
+        160
+      ],
+      "examined": 30,
+      "compatible": 30,
+      "divergent": 0
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-08289-censo-parcial-08.json",
+      "blob": "26f54e1b2893dcf816aa598563c5eee988c4cd06",
+      "range": [
+        161,
+        186
+      ],
+      "examined": 26,
+      "compatible": 26,
+      "divergent": 0
+    }
+  ],
+  "aggregate_check": {
+    "count": 186,
+    "unique": 186,
+    "sequence": true
+  },
+  "articles": [
+    {
+      "ordinal": 8289,
+      "headword": "צָוָה",
+      "ref": "BDB, צָוָה",
+      "decision": "RETIDO",
+      "reason": "Ocorrência 79: rótulo Dt 5.30 vinculado a Deuteronomy 5:27, sem o verbo צוה. A fórmula do caminho ordenado está em UXLC Dt 5.33; 5.32 tem o verbo sem a fórmula. A tabela protegida não autoriza a emenda de 5.27. Reter sem alteração da fonte, do destino ou do formatador.",
+      "draft_path": "relatorios/bdbh-pt-2026-12-15-08289-rascunho.json",
+      "draft_blob": "34a0653accc136bd71921fb2235a6866557c0d8b",
+      "structural": {
+        "tags": 664,
+        "protected_blocks": 275,
+        "anchors": 186,
+        "structural_identity": true,
+        "method": "Blocos span/a/sup/sub completos; contagem 275 por este critério, anterior 274 preservada no relatório preliminar."
+      }
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 73,
+    "relativeLinks": 0,
+    "internalLinks": 476,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8290
+}

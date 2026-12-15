@@ -1,0 +1,349 @@
+{
+  "module": "083",
+  "ordinal": 8289,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "66181e61bc427703b619d55abccea10a2d5a1cf1",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    21,
+    50
+  ],
+  "biblical": {
+    "examined": 30,
+    "compatible": 30,
+    "divergent": 0
+  },
+  "anchors": [
+    {
+      "occurrence": 21,
+      "ref": "Genesis 2:16",
+      "label": "Gn 2:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-2",
+      "uxlc_blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "text_excerpt": "וַיְצַו֙ יְהוָ֣ה אֱלֹהִ֔ים עַל־הָֽאָדָ֖ם",
+      "reason": "Regência על de pessoa: Deus ordena ao homem."
+    },
+    {
+      "occurrence": 22,
+      "ref": "Genesis 28:6",
+      "label": "28:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-28",
+      "uxlc_blob": "b69f210eed61b24dc4604e7d48cee368500012ae",
+      "text_excerpt": "וַיְצַ֤ו עָלָיו֙ לֵאמֹ֔ר",
+      "reason": "Isaque ordena a Jacó; על com sufixo pessoal."
+    },
+    {
+      "occurrence": 23,
+      "ref": "I Kings 2:43",
+      "label": "1 K 2:43",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-2",
+      "uxlc_blob": "5dce837315e5cef4d438bbe019426178bf537637",
+      "text_excerpt": "אֲשֶׁר־צִוִּ֥יתִי עָלֶֽיךָ",
+      "reason": "Ordem imposta a Simei; על pessoal."
+    },
+    {
+      "occurrence": 24,
+      "ref": "I Kings 11:11",
+      "label": "11:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-11",
+      "uxlc_blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+      "text_excerpt": "אֲשֶׁ֥ר צִוִּ֖יתִי עָלֶ֑יךָ",
+      "reason": "Ordem divina a Salomão; על pessoal."
+    },
+    {
+      "occurrence": 25,
+      "ref": "Amos 2:12",
+      "label": "Am 2:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "amos-2",
+      "uxlc_blob": "3efc96093d6db10be795731a7d6864b3c6d13ecb",
+      "text_excerpt": "וְעַל־הַנְּבִיאִים֙ צִוִּיתֶ֣ם לֵאמֹ֔ר",
+      "reason": "Ordem dirigida aos profetas, על pessoal."
+    },
+    {
+      "occurrence": 26,
+      "ref": "Jeremiah 35:6",
+      "label": "Je 35:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-35",
+      "uxlc_blob": "48839d7c7063cc04e26271ef260f9e2a85116c0a",
+      "text_excerpt": "צִוָּ֤ה עָלֵ֙ינוּ֙ לֵאמֹ֔ר",
+      "reason": "Jonadabe ordenou aos descendentes; על pessoal."
+    },
+    {
+      "occurrence": 27,
+      "ref": "Isaiah 5:6",
+      "label": "Is 5:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-5",
+      "uxlc_blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "text_excerpt": "וְעַ֤ל הֶעָבִים֙ אֲצַוֶּ֔ה מֵהַמְטִ֥יר",
+      "reason": "Sobre as nuvens; על de coisa."
+    },
+    {
+      "occurrence": 28,
+      "ref": "Job 36:32",
+      "label": "Jb 36:32",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "job-36",
+      "uxlc_blob": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+      "text_excerpt": "וַיְצַ֖ו עָלֶ֣יהָ בְמַפְגִּֽיעַ",
+      "reason": "Comparação com regência על de coisa, conforme BDB."
+    },
+    {
+      "occurrence": 29,
+      "ref": "II Chronicles 7:13",
+      "label": "2 Ch 7:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-7",
+      "uxlc_blob": "3177d5db09215a2c1ac6f5e34a013bc2e7ec32b5",
+      "text_excerpt": "אֲצַוֶּ֥ה עַל־חָגָ֖ב לֶאֱכ֣וֹל הָאָ֑רֶץ",
+      "reason": "Ordem ao gafanhoto; על conforme a construção citada."
+    },
+    {
+      "occurrence": 30,
+      "ref": "Exodus 1:22",
+      "label": "Ex 1:22",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-1",
+      "uxlc_blob": "a3e03d5d79568ca34ab5279065ec31f1ac3da558",
+      "text_excerpt": "וַיְצַ֣ו פַּרְעֹ֔ה לְכָל־עַמּ֖וֹ לֵאמֹ֑ר",
+      "reason": "Ordem de Faraó ao povo; ל de pessoa."
+    },
+    {
+      "occurrence": 31,
+      "ref": "I Samuel 20:29",
+      "label": "1 S 20:29",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-samuel-20",
+      "uxlc_blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+      "text_excerpt": "וְה֤וּא צִוָּֽה־לִי֙ אָחִ֔י",
+      "reason": "Ordem do irmão; ל com sufixo de 1ª pessoa."
+    },
+    {
+      "occurrence": 32,
+      "ref": "I Chronicles 22:17",
+      "label": "1 Ch 22:17",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-chronicles-22",
+      "uxlc_blob": "bd447ee6a065abd4e77d166c1de589f4d191abac",
+      "text_excerpt": "וַיְצַ֤ו דָּוִיד֙ לְכָל־שָׂרֵ֣י יִשְׂרָאֵ֔ל",
+      "reason": "Ordem de Davi aos príncipes; ל pessoal."
+    },
+    {
+      "occurrence": 33,
+      "ref": "Isaiah 13:3",
+      "label": "Is 13:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-13",
+      "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+      "text_excerpt": "אֲנִ֥י צִוֵּ֖יתִי לִמְקֻדָּשָׁ֑י",
+      "reason": "Ordem aos consagrados; ל pessoal."
+    },
+    {
+      "occurrence": 34,
+      "ref": "Jeremiah 32:23",
+      "label": "Jer 32:23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-32",
+      "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "text_excerpt": "אֲשֶׁ֨ר צִוִּ֧יתָה לָהֶ֛ם לַעֲשׂ֖וֹת",
+      "reason": "Ordem a eles para fazer; ל pessoal."
+    },
+    {
+      "occurrence": 35,
+      "ref": "Psalms 105:8",
+      "label": "ψ 105:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-105",
+      "uxlc_blob": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+      "text_excerpt": "דָּבָ֥ר צִ֝וָּ֗ה לְאֶ֣לֶף דּֽוֹר",
+      "reason": "Palavra ordenada para mil gerações; construção com ל."
+    },
+    {
+      "occurrence": 36,
+      "ref": "Deuteronomy 33:4",
+      "label": "Dt 33:4",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-33",
+      "uxlc_blob": "989fd519e49d7326938028407ec0c265a320b5a5",
+      "text_excerpt": "תּוֹרָ֥ה צִוָּה־לָ֖נוּ מֹשֶׁ֑ה",
+      "reason": "Lei que Moisés nos ordenou; construção citada."
+    },
+    {
+      "occurrence": 37,
+      "ref": "Nehemiah 9:14",
+      "label": "Ne 9:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-9",
+      "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "text_excerpt": "וְתוֹרָ֔ה צִוִּ֣יתָ לָהֶ֔ם בְּיַ֖ד מֹשֶׁ֥ה",
+      "reason": "Lei ordenada a eles por meio de Moisés."
+    },
+    {
+      "occurrence": 38,
+      "ref": "II Kings 20:1",
+      "label": "2 K 20:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-kings-20",
+      "uxlc_blob": "8970adba27bd479d964b2b97c2d5b453ef7df250",
+      "text_excerpt": "צַ֣ו לְבֵיתֶ֔ךָ כִּ֛י מֵ֥ת אַתָּ֖ה",
+      "reason": "Dar ordem à casa em preparação para a morte."
+    },
+    {
+      "occurrence": 39,
+      "ref": "Isaiah 38:1",
+      "label": "Is 38:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-38",
+      "uxlc_blob": "02d54778b0f026b823cdcbfcbe70aa04d83e79a9",
+      "text_excerpt": "צַ֣ו לְבֵיתֶ֔ךָ כִּ֛י מֵ֥ת אַתָּ֖ה",
+      "reason": "Passagem paralela de 2Rs 20.1; mesma construção."
+    },
+    {
+      "occurrence": 40,
+      "ref": "Exodus 16:34",
+      "label": "Ex 16:34",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-16",
+      "uxlc_blob": "6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0",
+      "text_excerpt": "כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶל־מֹשֶׁ֑ה",
+      "reason": "Regência אל de pessoa; ordem de YHWH a Moisés."
+    },
+    {
+      "occurrence": 41,
+      "ref": "I Kings 11:10",
+      "label": "1 K 11:10",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-11",
+      "uxlc_blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+      "text_excerpt": "וְצִוָּ֤ה אֵלָיו֙ עַל־הַדָּבָ֣ר הַזֶּ֔ה",
+      "reason": "Regência אל de pessoa e על do assunto."
+    },
+    {
+      "occurrence": 42,
+      "ref": "II Samuel 17:23",
+      "label": "2 S 17:23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-17",
+      "uxlc_blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "text_excerpt": "וַיְצַ֥ו אֶל־בֵּית֖וֹ",
+      "reason": "Aitofel dispõe sobre a sua casa; construção citada."
+    },
+    {
+      "occurrence": 43,
+      "ref": "Nehemiah 7:2",
+      "label": "Ne 7:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-7",
+      "uxlc_blob": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+      "text_excerpt": "וָאֲצַוֶּ֞ה אֶת־חֲנָ֣נִי אָחִ֗י וְאֶת־חֲנַנְיָ֛ה",
+      "reason": "Nomeação de Hanani e Hananias sobre Jerusalém; acusativo pessoal e על."
+    },
+    {
+      "occurrence": 44,
+      "ref": "I Chronicles 22:12",
+      "label": "1 Ch 22:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-chronicles-22",
+      "uxlc_blob": "bd447ee6a065abd4e77d166c1de589f4d191abac",
+      "text_excerpt": "וִֽיצַוְּךָ֖ עַל־יִשְׂרָאֵ֑ל",
+      "reason": "Nomear sobre Israel; sufixo pessoal e על."
+    },
+    {
+      "occurrence": 45,
+      "ref": "II Samuel 6:21",
+      "label": "2 S 6:21",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-6",
+      "uxlc_blob": "0d84fd3faf1439f3b01d185ab936deb4d60db405",
+      "text_excerpt": "לְצַוֺּ֨ת אֹתִ֥י נָגִ֛יד עַל־עַ֥ם יְהוָ֖ה",
+      "reason": "Nomear Davi chefe sobre o povo."
+    },
+    {
+      "occurrence": 46,
+      "ref": "I Kings 1:35",
+      "label": "1 K 1:35",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-1",
+      "uxlc_blob": "c703f5f57205c2531061f30da767bc49bb3b8243",
+      "text_excerpt": "וְאֹת֤וֹ צִוִּ֙יתִי֙ לִֽהְי֣וֹת נָגִ֔יד עַל־יִשְׂרָאֵ֖ל",
+      "reason": "Nomeação de Salomão; להיות נגיד על."
+    },
+    {
+      "occurrence": 47,
+      "ref": "I Samuel 13:14",
+      "label": "1 S 13:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-samuel-13",
+      "uxlc_blob": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+      "text_excerpt": "וַיְצַוֵּ֨הוּ יְהוָ֤ה לְנָגִיד֙ עַל־עַמּ֔וֹ",
+      "reason": "Nomeação com לנגיד, conforme BDB."
+    },
+    {
+      "occurrence": 48,
+      "ref": "I Samuel 25:30",
+      "label": "25:30",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-samuel-25",
+      "uxlc_blob": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "text_excerpt": "וְצִוְּךָ֥ לְנָגִ֖יד עַל־יִשְׂרָאֵֽל",
+      "reason": "Nomeação com לנגיד, conforme BDB."
+    },
+    {
+      "occurrence": 49,
+      "ref": "II Samuel 7:11",
+      "label": "2 S 7:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-7",
+      "uxlc_blob": "5c0f95ac3b1e228c1b3a9be9fb5e948bd0787dba",
+      "text_excerpt": "אֲשֶׁ֨ר צִוִּ֤יתִי שֹֽׁפְטִים֙ עַל־עַמִּ֣י יִשְׂרָאֵ֔ל",
+      "reason": "Nomeação de juízes sobre o povo."
+    },
+    {
+      "occurrence": 50,
+      "ref": "I Chronicles 17:10",
+      "label": "1 Ch 17:10",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-chronicles-17",
+      "uxlc_blob": "040f8e11c049153437353705aad17b86638e8c85",
+      "text_excerpt": "אֲשֶׁ֨ר צִוִּ֤יתִי שֹֽׁפְטִים֙ עַל־עַמִּ֣י יִשְׂרָאֵ֔ל",
+      "reason": "Paralelo de 2Sm 7.11; nomeação de juízes."
+    }
+  ]
+}

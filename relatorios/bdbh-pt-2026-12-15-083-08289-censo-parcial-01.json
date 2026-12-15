@@ -1,0 +1,268 @@
+{
+  "module": "083",
+  "ordinal": 8289,
+  "headword": "צָוָה",
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "4612990bf12412aaff755aafc27a2b85e757dfa8",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "draft_path": "relatorios/bdbh-pt-2026-12-15-08289-rascunho-preliminar.json",
+  "draft_blob": "b16a65e96d831684a7d4e27bb6a5b33df500be9d",
+  "biblical": {
+    "total": 186,
+    "examined": 20,
+    "compatible": 20,
+    "divergent": 0,
+    "pending": 166
+  },
+  "lexical": {
+    "total": 0,
+    "pending": 0
+  },
+  "anchors": [
+    {
+      "occurrence": 1,
+      "ref": "Genesis 6:22",
+      "label": "Gn 6:22",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-6",
+      "uxlc_blob": "fc243bc1fee2dae72541304f33b260d048c63063",
+      "text_excerpt": "אֲשֶׁ֨ר צִוָּ֥ה אֹת֛וֹ אֱלֹהִ֖ים",
+      "reason": "Perfeito 3ª masc. sg.; Deus ordenou a Noé."
+    },
+    {
+      "occurrence": 2,
+      "ref": "Deuteronomy 4:5",
+      "label": "Dt 4:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-4",
+      "uxlc_blob": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+      "text_excerpt": "כַּאֲשֶׁ֥ר צִוַּ֖נִי יְהוָ֣ה אֱלֹהָ֑י",
+      "reason": "Perfeito com sufixo de 1ª sg.; YHWH ordenou a Moisés."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Deuteronomy 4:23",
+      "label": "Dt 4:23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-4",
+      "uxlc_blob": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+      "text_excerpt": "אֲשֶׁ֥ר צִוְּךָ֖ יְהוָ֥ה אֱלֹהֶֽיךָ",
+      "reason": "Perfeito com sufixo de 2ª masc. sg.; proibição divina."
+    },
+    {
+      "occurrence": 4,
+      "ref": "Genesis 7:5",
+      "label": "Gn 7:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-7",
+      "uxlc_blob": "a052e67153ff3460697ccfe255511f1c1340fb52",
+      "text_excerpt": "אֲשֶׁר־צִוָּ֖הוּ יְהוָֽה",
+      "reason": "Perfeito com sufixo de 3ª masc. sg.; ordem a Noé."
+    },
+    {
+      "occurrence": 5,
+      "ref": "Exodus 29:35",
+      "label": "Ex 29:35",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-29",
+      "uxlc_blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "text_excerpt": "אֲשֶׁר־צִוִּ֖יתִי אֹתָ֑כָה",
+      "reason": "Perfeito 1ª sg.; ordem referente a Arão e seus filhos."
+    },
+    {
+      "occurrence": 6,
+      "ref": "Leviticus 8:31",
+      "label": "Lv 8:31",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-8",
+      "uxlc_blob": "590e188a0792089504f51627a8447561f8a0a83d",
+      "text_excerpt": "כַּאֲשֶׁ֤ר צִוֵּ֙יתִי֙ לֵאמֹ֔ר",
+      "reason": "Perfeito 1ª sg., variante com tsere; ordem de Moisés."
+    },
+    {
+      "occurrence": 7,
+      "ref": "Genesis 18:19",
+      "label": "Gn 18:19",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-18",
+      "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+      "text_excerpt": "אֲשֶׁ֨ר יְצַוֶּ֜ה אֶת־בָּנָ֤יו",
+      "reason": "Imperfeito 3ª masc. sg.; Abraão ordenará aos filhos."
+    },
+    {
+      "occurrence": 8,
+      "ref": "Deuteronomy 28:8",
+      "label": "Dt 28:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-28",
+      "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "text_excerpt": "יְצַ֨ו יְהוָ֤ה אִתְּךָ֙ אֶת־הַבְּרָכָ֔ה",
+      "reason": "Forma curta; YHWH ordenará a bênção."
+    },
+    {
+      "occurrence": 9,
+      "ref": "Genesis 2:16",
+      "label": "Gn 2:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-2",
+      "uxlc_blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "text_excerpt": "וַיְצַו֙ יְהוָ֣ה אֱלֹהִ֔ים עַל־הָֽאָדָ֖ם",
+      "reason": "Forma narrativa; ordem divina ao homem."
+    },
+    {
+      "occurrence": 10,
+      "ref": "I Chronicles 22:12",
+      "label": "1 Ch 22:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-chronicles-22",
+      "uxlc_blob": "bd447ee6a065abd4e77d166c1de589f4d191abac",
+      "text_excerpt": "וִֽיצַוְּךָ֖ עַל־יִשְׂרָאֵ֑ל",
+      "reason": "Forma sufixada; incumbência sobre Israel."
+    },
+    {
+      "occurrence": 11,
+      "ref": "Ezra 8:17",
+      "label": "Ezr 8:17",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezra-8",
+      "uxlc_blob": "04772adecedc49404883bd9007eff9bfff224286",
+      "text_excerpt": "וָאֲצַוֶּ֤ה אוֹתָם֙ עַל־אִדּ֣וֹ",
+      "reason": "Forma 1ª sg. no texto UXLC; ressalva Qr/Kt da fonte preservada, aparato independente não certificado."
+    },
+    {
+      "occurrence": 12,
+      "ref": "Genesis 50:16",
+      "label": "Gn 50:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-50",
+      "uxlc_blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "text_excerpt": "וַיְצַוּ֕וּ אֶל־יוֹסֵ֖ף לֵאמֹ֑ר",
+      "reason": "Forma plural; mensagem transmitida a José."
+    },
+    {
+      "occurrence": 13,
+      "ref": "II Samuel 18:5",
+      "label": "2 S 18:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-18",
+      "uxlc_blob": "c096c134761b2b4c65caee782f3ab84c7933411e",
+      "text_excerpt": "בְּצַוֺּ֥ת הַמֶּ֛לֶךְ אֶת־כָּל־הַשָּׂרִ֖ים",
+      "reason": "Infinitivo construto; ordem do rei aos comandantes."
+    },
+    {
+      "occurrence": 14,
+      "ref": "Joshua 4:16",
+      "label": "Jos 4:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-4",
+      "uxlc_blob": "f143df02e7b86b51d3cf21b7180a34efccd4ed4f",
+      "text_excerpt": "צַוֵּה֙ אֶת־הַכֹּ֣הֲנִ֔ים",
+      "reason": "Imperativo masc. sg.; ordem aos sacerdotes."
+    },
+    {
+      "occurrence": 15,
+      "ref": "Leviticus 6:2",
+      "label": "Lv 6:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-6",
+      "uxlc_blob": "0e988f5ba04412b73fde2b3dfa0d9a8eeeaebc8d",
+      "text_excerpt": "צַ֤ו אֶֽת־אַהֲרֹן֙ וְאֶת־בָּנָ֣יו",
+      "reason": "Imperativo curto; ordem a Arão e filhos."
+    },
+    {
+      "occurrence": 16,
+      "ref": "Joshua 1:11",
+      "label": "Jos 1:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-1",
+      "uxlc_blob": "c71a0499d2b0661bf31411adbaf54181f745e8ee",
+      "text_excerpt": "וְצַוּ֤וּ אֶת־הָעָם֙ לֵאמֹ֔ר",
+      "reason": "Imperativo masc. pl.; ordem ao povo."
+    },
+    {
+      "occurrence": 17,
+      "ref": "Joshua 4:3",
+      "label": "4:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-4",
+      "uxlc_blob": "f143df02e7b86b51d3cf21b7180a34efccd4ed4f",
+      "text_excerpt": "וְצַוּ֣וּ אוֹתָם֮ לֵאמֹר֒",
+      "reason": "Imperativo masc. pl.; ordem para transportar pedras."
+    },
+    {
+      "occurrence": 18,
+      "ref": "Numbers 32:25",
+      "label": "Nu 32:25",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-32",
+      "uxlc_blob": "c78e628d859375c7158428f57e913b8530555949",
+      "text_excerpt": "כַּאֲשֶׁ֥ר אֲדֹנִ֖י מְצַוֶּֽה",
+      "reason": "Particípio masc. sg.; conforme meu senhor ordena."
+    },
+    {
+      "occurrence": 19,
+      "ref": "Isaiah 55:4",
+      "label": "Is 55:4",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-55",
+      "uxlc_blob": "30b795075fad1e9ebefed76879ab2311ba1a7216",
+      "text_excerpt": "נָגִ֥יד וּמְצַוֵּ֖ה לְאֻמִּֽים",
+      "reason": "Particípio construto; dirigente e ordenador dos povos."
+    },
+    {
+      "occurrence": 20,
+      "ref": "Genesis 27:8",
+      "label": "Gn 27:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-27",
+      "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "text_excerpt": "לַאֲשֶׁ֥ר אֲנִ֖י מְצַוָּ֥ה אֹתָֽךְ",
+      "reason": "Particípio feminino; Rebeca ordena a Jacó."
+    }
+  ],
+  "structural": {
+    "tags": 664,
+    "anchors": 186,
+    "tag_and_ref_identity": true
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 73,
+    "relativeLinks": 0,
+    "internalLinks": 476,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução real da fonte, formatador e overlay JavaScript no V8; atributos href delimitados por espaço, distintos de data-bdbh-source-href."
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8289,
+  "limits": "Apenas ocorrências 1–20 do paradigma Piel colacionadas; nenhuma decisão de admissão/retenção."
+}

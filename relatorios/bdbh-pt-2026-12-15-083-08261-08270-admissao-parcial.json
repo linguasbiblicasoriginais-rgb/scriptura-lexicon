@@ -1,0 +1,987 @@
+{
+  "module": "083",
+  "range": [
+    8261,
+    8270
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "3d617af33a7fcc37c1fccb197587afdf48df4667",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted_ordinals": [
+    8262,
+    8263,
+    8264,
+    8265,
+    8266,
+    8267,
+    8268,
+    8269,
+    8270
+  ],
+  "held_ordinals": [
+    8261
+  ],
+  "biblical": {
+    "examined": 68,
+    "compatible": 67,
+    "divergent": 1
+  },
+  "lexical": {
+    "examined": 2,
+    "compatible": 2,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8261,
+      "headword": "צהר",
+      "ref": "BDB, צהר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Psalms 43:3",
+          "label": "43:3",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-43",
+          "uxlc_blob": "709ffec56be8786ecc033f1542bcf6b447a2be43",
+          "text_excerpt": "שְׁלַח־אוֹרְךָ֣ וַ֭אֲמִתְּךָ הֵ֣מָּה יַנְח֑וּנִי יְבִיא֥וּנִי אֶל־הַֽר־קָ֝דְשְׁךָ֗ וְאֶל־מִשְׁכְּנוֹתֶֽיךָ׃",
+          "status": "DIVERGENTE",
+          "reason": "O texto cita Ecclus 43:3; a ligação digital aponta indevidamente para Salmos 43:3, sem הִצְהִיר."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 14,
+        "tags": 52,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "RETIDO",
+      "reason": "Ecclus 43:3 no texto-fonte é Eclesiástico, mas o data-ref aponta para Salmos 43:3, cujo texto UXLC não contém הִצְהִיר. Preservar a referência original e reter sem emenda autorizada."
+    },
+    {
+      "ordinal": 8262,
+      "headword": "צֹ֫הַר",
+      "ref": "BDB, צֹ֫הַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Deuteronomy 28:29",
+          "label": "Dt 28:29",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "וְהָיִ֜יתָ מְמַשֵּׁ֣שׁ בַּֽצָהֳרַ֗יִם כַּאֲשֶׁ֨ר יְמַשֵּׁ֤שׁ הַעִוֵּר֙ בָּאֲפֵלָ֔ה וְלֹ֥א תַצְלִ֖יחַ אֶת־דְּרָכֶ֑יךָ וְהָיִ֜יתָ אַ֣ךְ עָשׁ֧וּק וְגָז֛וּל כָּל־הַיָּמִ֖ים וְאֵ֥ין מוֹשִֽׁיעַ׃",
+          "status": "COMPATIVEL",
+          "reason": "Plural com preposição ב, meio-dia."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 43:16",
+          "label": "Gn 43:16",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-43",
+          "uxlc_blob": "00eecb4d24f9c6b2c45131a36334fe25d1c7ba92",
+          "text_excerpt": "וַיַּ֨רְא יוֹסֵ֣ף אִתָּם֮ אֶת־בִּנְיָמִין֒ וַיֹּ֙אמֶר֙ לַֽאֲשֶׁ֣ר עַל־בֵּית֔וֹ הָבֵ֥א אֶת־הָאֲנָשִׁ֖ים הַבָּ֑יְתָה וּטְבֹ֤חַ טֶ֙בַח֙ וְהָכֵ֔ן כִּ֥י אִתִּ֛י יֹאכְל֥וּ הָאֲנָשִׁ֖ים בַּֽצָּהֳרָֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma em pausa, meio-dia."
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Kings 18:29",
+          "label": "1 K 18:29",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-18",
+          "uxlc_blob": "b2aa67ec5cb28512da7367e663c421aa7d7abf4b",
+          "text_excerpt": "וַֽיְהִי֙ כַּעֲבֹ֣ר הַֽצָּהֳרַ֔יִם וַיִּֽתְנַבְּא֔וּ עַ֖ד לַעֲל֣וֹת הַמִּנְחָ֑ה וְאֵֽין־ק֥וֹל וְאֵין־עֹנֶ֖ה וְאֵ֥ין קָֽשֶׁב׃",
+          "status": "COMPATIVEL",
+          "reason": "Após o meio-dia."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 43:16",
+          "label": "Gn 43:16",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-43",
+          "uxlc_blob": "00eecb4d24f9c6b2c45131a36334fe25d1c7ba92",
+          "text_excerpt": "וַיַּ֨רְא יוֹסֵ֣ף אִתָּם֮ אֶת־בִּנְיָמִין֒ וַיֹּ֙אמֶר֙ לַֽאֲשֶׁ֣ר עַל־בֵּית֔וֹ הָבֵ֥א אֶת־הָאֲנָשִׁ֖ים הַבָּ֑יְתָה וּטְבֹ֤חַ טֶ֙בַח֙ וְהָכֵ֔ן כִּ֥י אִתִּ֛י יֹאכְל֥וּ הָאֲנָשִׁ֖ים בַּֽצָּהֳרָֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Refeição ao meio-dia."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 43:25",
+          "label": "25",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-43",
+          "uxlc_blob": "00eecb4d24f9c6b2c45131a36334fe25d1c7ba92",
+          "text_excerpt": "וַיָּכִ֙ינוּ֙ אֶת־הַמִּנְחָ֔ה עַד־בּ֥וֹא יוֹסֵ֖ף בַּֽצָּהֳרָ֑יִם כִּ֣י שָֽׁמְע֔וּ כִּי־שָׁ֖ם יֹ֥אכְלוּ לָֽחֶם׃",
+          "status": "COMPATIVEL",
+          "reason": "Chegada de José ao meio-dia."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Amos 8:9",
+          "label": "Am 8:9",
+          "kind": "UXLC",
+          "uxlc_file": "amos-8",
+          "uxlc_blob": "b0d14786c956c1b3939a60958d66e2cddf330f5b",
+          "text_excerpt": "וְהָיָ֣ה ׀ בַּיּ֣וֹם הַה֗וּא נְאֻם֙ אֲדֹנָ֣י יְהוִ֔ה וְהֵבֵאתִ֥י הַשֶּׁ֖מֶשׁ בַּֽצָּהֳרָ֑יִם וְהַחֲשַׁכְתִּ֥י לָאָ֖רֶץ בְּי֥וֹם אֽוֹר׃",
+          "status": "COMPATIVEL",
+          "reason": "Sol posto ao meio-dia."
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Kings 18:27",
+          "label": "1 K 18:27",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-18",
+          "uxlc_blob": "b2aa67ec5cb28512da7367e663c421aa7d7abf4b",
+          "text_excerpt": "וַיְהִ֨י בַֽצָּהֳרַ֜יִם וַיְהַתֵּ֧ל בָּהֶ֣ם אֵלִיָּ֗הוּ וַיֹּ֙אמֶר֙ קִרְא֤וּ בְקוֹל־גָּדוֹל֙ כִּֽי־אֱלֹהִ֣ים ה֔וּא כִּ֣י שִׂ֧יחַ וְכִֽי־שִׂ֛יג ל֖וֹ וְכִֽי־דֶ֣רֶךְ ל֑וֹ אוּלַ֛י יָשֵׁ֥ן ה֖וּא וְיִקָֽץ׃",
+          "status": "COMPATIVEL",
+          "reason": "Elias escarnece ao meio-dia."
+        },
+        {
+          "occurrence": 8,
+          "ref": "I Kings 20:16",
+          "label": "20:16",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-20",
+          "uxlc_blob": "7db2a833f50073d5f57c39416384550136df3874",
+          "text_excerpt": "וַיֵּצְא֖וּ בַּֽצָּהֳרָ֑יִם וּבֶן־הֲדַד֩ שֹׁתֶ֨ה שִׁכּ֜וֹר בַּסֻּכּ֗וֹת ה֧וּא וְהַמְּלָכִ֛ים שְׁלֹשִֽׁים־וּשְׁנַ֥יִם מֶ֖לֶךְ עֹזֵ֥ר אֹתֽוֹ׃",
+          "status": "COMPATIVEL",
+          "reason": "Saída ao meio-dia."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Song of Songs 1:7",
+          "label": "Ct 1:7",
+          "kind": "UXLC",
+          "uxlc_file": "song-of-songs-1",
+          "uxlc_blob": "715adf1b9bd312c1510504e3caf34d69c78e3763",
+          "text_excerpt": "הַגִּ֣ידָה לִּ֗י שֶׁ֤אָהֲבָה֙ נַפְשִׁ֔י אֵיכָ֣ה תִרְעֶ֔ה אֵיכָ֖ה תַּרְבִּ֣יץ בַּֽצָּהֳרָ֑יִם שַׁלָּמָ֤ה אֶֽהְיֶה֙ כְּעֹ֣טְיָ֔ה עַ֖ל עֶדְרֵ֥י חֲבֵרֶֽיךָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Repouso do rebanho ao meio-dia."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Jeremiah 6:4",
+          "label": "Je 6:4",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-6",
+          "uxlc_blob": "e76baaf027f8a197e648c83a281da08721152367",
+          "text_excerpt": "קַדְּשׁ֤וּ עָלֶ֙יהָ֙ מִלְחָמָ֔ה ק֖וּמוּ וְנַעֲלֶ֣ה בַֽצָּהֳרָ֑יִם א֥וֹי לָ֙נוּ֙ כִּי־פָנָ֣ה הַיּ֔וֹם כִּ֥י יִנָּט֖וּ צִלְלֵי־עָֽרֶב׃",
+          "status": "COMPATIVEL",
+          "reason": "Meio-dia contraposto às sombras da tarde."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Jeremiah 20:16",
+          "label": "Je 20:16",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-20",
+          "uxlc_blob": "a156e4be584c1f6f9ea13cbc6b1ceea3d4a4aac0",
+          "text_excerpt": "וְהָיָה֙ הָאִ֣ישׁ הַה֔וּא כֶּֽעָרִ֛ים אֲשֶׁר־הָפַ֥ךְ יְהוָ֖ה וְלֹ֣א נִחָ֑ם וְשָׁמַ֤ע זְעָקָה֙ בַּבֹּ֔קֶר וּתְרוּעָ֖ה בְּעֵ֥ת צָהֳרָֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Tempo do meio-dia, distinto da manhã."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Jeremiah 15:8",
+          "label": "Je 15:8",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-15",
+          "uxlc_blob": "bd4d65ff523ef6c79bbfbd28d0011e7be2355123",
+          "text_excerpt": "עָֽצְמוּ־לִ֤י אַלְמְנֹתָו֙ מֵח֣וֹל יַמִּ֔ים הֵבֵ֨אתִי לָהֶ֥ם עַל־אֵ֛ם בָּח֖וּר שֹׁדֵ֣ד בַּֽצָּהֳרָ֑יִם הִפַּ֤לְתִּי עָלֶ֙יהָ֙ פִּתְאֹ֔ם עִ֖יר וּבֶהָלֽוֹת׃",
+          "status": "COMPATIVEL",
+          "reason": "Destruidor ao meio-dia."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Zephaniah 2:4",
+          "label": "Zp 2:4",
+          "kind": "UXLC",
+          "uxlc_file": "zephaniah-2",
+          "uxlc_blob": "c86fa2779123238aeee1c7e396e99fdd5122a5d1",
+          "text_excerpt": "כִּ֤י עַזָּה֙ עֲזוּבָ֣ה תִֽהְיֶ֔ה וְאַשְׁקְל֖וֹן לִשְׁמָמָ֑ה אַשְׁדּ֗וֹד בַּֽצָּהֳרַ֙יִם֙ יְגָ֣רְשׁ֔וּהָ וְעֶקְר֖וֹן תֵּעָקֵֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Expulsão ao meio-dia."
+        },
+        {
+          "occurrence": 14,
+          "ref": "I Kings 18:26",
+          "label": "1 K 18:26",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-18",
+          "uxlc_blob": "b2aa67ec5cb28512da7367e663c421aa7d7abf4b",
+          "text_excerpt": "וַ֠יִּקְחוּ אֶת־הַפָּ֨ר אֲשֶׁר־נָתַ֣ן לָהֶם֮ וַֽיַּעֲשׂוּ֒ וַיִּקְרְא֣וּ בְשֵׁם־הַ֠בַּעַל מֵהַבֹּ֨קֶר וְעַד־הַצָּהֳרַ֤יִם לֵאמֹר֙ הַבַּ֣עַל עֲנֵ֔נוּ וְאֵ֥ין ק֖וֹל וְאֵ֣ין עֹנֶ֑ה וַֽיְפַסְּח֔וּ עַל־הַמִּזְבֵּ֖חַ אֲשֶׁ֥ר עָשָֽׂה׃",
+          "status": "COMPATIVEL",
+          "reason": "Desde manhã até meio-dia."
+        },
+        {
+          "occurrence": 15,
+          "ref": "II Kings 4:20",
+          "label": "2 K 4:20",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-4",
+          "uxlc_blob": "ad00bbf346fb21d06b9aede9c1ab1af947d74a59",
+          "text_excerpt": "וַיִּשָּׂאֵ֔הוּ וַיְבִיאֵ֖הוּ אֶל־אִמּ֑וֹ וַיֵּ֧שֶׁב עַל־בִּרְכֶּ֛יהָ עַד־הַֽצָּהֳרַ֖יִם וַיָּמֹֽת׃",
+          "status": "COMPATIVEL",
+          "reason": "Até meio-dia."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Psalms 55:18",
+          "label": "ψ 55:18",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-55",
+          "uxlc_blob": "7072e542a279467e83b19a1956265edbecbde24a",
+          "text_excerpt": "עֶ֤רֶב וָבֹ֣קֶר וְ֭צָהֳרַיִם אָשִׂ֣יחָה וְאֶהֱמֶ֑ה וַיִּשְׁמַ֥ע קוֹלִֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "Oração de tarde, manhã e meio-dia."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Psalms 91:6",
+          "label": "91:6",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-91",
+          "uxlc_blob": "41b3235911807abb374b4ad91e80ad718833ec5e",
+          "text_excerpt": "מִ֭דֶּבֶר בָּאֹ֣פֶל יַהֲלֹ֑ךְ מִ֝קֶּ֗טֶב יָשׁ֥וּד צָהֳרָֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Devastação ao meio-dia."
+        },
+        {
+          "occurrence": 18,
+          "ref": "II Samuel 4:5",
+          "label": "2 S 4:5",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-4",
+          "uxlc_blob": "a69f0e3b02404f6b9b53250f0ac26c4851b438cf",
+          "text_excerpt": "וַיֵּ֨לְכ֜וּ בְּנֵֽי־רִמּ֤וֹן הַבְּאֵֽרֹתִי֙ רֵכָ֣ב וּבַעֲנָ֔ה וַיָּבֹ֙אוּ֙ כְּחֹ֣ם הַיּ֔וֹם אֶל־בֵּ֖ית אִ֣ישׁ בֹּ֑שֶׁת וְה֣וּא שֹׁכֵ֔ב אֵ֖ת מִשְׁכַּ֥ב הַֽצָּהֳרָֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Repouso do meio-dia."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Isaiah 58:10",
+          "label": "Is 58:10",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "וְתָפֵ֤ק לָֽרָעֵב֙ נַפְשֶׁ֔ךָ וְנֶ֥פֶשׁ נַעֲנָ֖ה תַּשְׂבִּ֑יעַ וְזָרַ֤ח בַּחֹ֙שֶׁךְ֙ אוֹרֶ֔ךָ וַאֲפֵלָתְךָ֖ כַּֽצָּהֳרָֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Escuridão como meio-dia."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Psalms 37:6",
+          "label": "ψ 37:6",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-37",
+          "uxlc_blob": "321239343e2ecb681dcfd58396f87d4f1c193967",
+          "text_excerpt": "וְהוֹצִ֣יא כָא֣וֹר צִדְקֶ֑ךָ וּ֝מִשְׁפָּטֶ֗ךָ כַּֽצָּהֳרָֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Juízo como meio-dia, paralelo luz."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Job 11:17",
+          "label": "Jb 11:17",
+          "kind": "UXLC",
+          "uxlc_file": "job-11",
+          "uxlc_blob": "aa9f0d798d8a5de74fcab872fa0f52345f9bfde6",
+          "text_excerpt": "וּֽ֭מִצָּהֳרַיִם יָק֣וּם חָ֑לֶד תָּ֝עֻ֗פָה כַּבֹּ֥קֶר תִּהְיֶֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Vida mais luminosa que meio-dia."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Isaiah 16:3",
+          "label": "Is 16:3",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-16",
+          "uxlc_blob": "44c6ce6fa2923b2e3c6717383ee9b2fbc00ee5c4",
+          "text_excerpt": "הָבִ֤יאִי עֵצָה֙ עֲשׂ֣וּ פְלִילָ֔ה שִׁ֧יתִי כַלַּ֛יִל צִלֵּ֖ךְ בְּת֣וֹךְ צָהֳרָ֑יִם סַתְּרִי֙ נִדָּחִ֔ים נֹדֵ֖ד אַל־תְּגַלִּֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "Sombra em pleno meio-dia."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Deuteronomy 28:29",
+          "label": "Dt 28:29",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "וְהָיִ֜יתָ מְמַשֵּׁ֣שׁ בַּֽצָהֳרַ֗יִם כַּאֲשֶׁ֨ר יְמַשֵּׁ֤שׁ הַעִוֵּר֙ בָּאֲפֵלָ֔ה וְלֹ֥א תַצְלִ֖יחַ אֶת־דְּרָכֶ֑יךָ וְהָיִ֜יתָ אַ֣ךְ עָשׁ֧וּק וְגָז֛וּל כָּל־הַיָּמִ֖ים וְאֵ֥ין מוֹשִֽׁיעַ׃",
+          "status": "COMPATIVEL",
+          "reason": "Tatear ao meio-dia, como cego na escuridão."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Isaiah 59:10",
+          "label": "Is 59:10",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-59",
+          "uxlc_blob": "64aeeb28fdfc7346acf157115e27233373b29210",
+          "text_excerpt": "נְגַֽשְׁשָׁ֤ה כַֽעִוְרִים֙ קִ֔יר וּכְאֵ֥ין עֵינַ֖יִם נְגַשֵּׁ֑שָׁה כָּשַׁ֤לְנוּ בַֽצָּהֳרַ֙יִם֙ כַּנֶּ֔שֶׁף בָּאַשְׁמַנִּ֖ים כַּמֵּתִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Tropeçar ao meio-dia como ao crepúsculo."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Job 5:14",
+          "label": "Jb 5:14",
+          "kind": "UXLC",
+          "uxlc_file": "job-5",
+          "uxlc_blob": "32888daec32e896dfa45f533e7ffe075bc3ad311",
+          "text_excerpt": "יוֹמָ֥ם יְפַגְּשׁוּ־חֹ֑שֶׁךְ וְ֝כַלַּ֗יְלָה יְֽמַשְׁשׁ֥וּ בַֽצָּהֳרָֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Tatear ao meio-dia como à noite."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 44,
+        "tags": 116,
+        "anchors": 25,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8263,
+      "headword": "צֹ֫הַר²",
+      "ref": "BDB, צֹ֫הַר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 6:16",
+          "label": "Gn 6:16",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-6",
+          "uxlc_blob": "fc243bc1fee2dae72541304f33b260d048c63063",
+          "text_excerpt": "צֹ֣הַר ׀ תּֽ͏ַעֲשֶׂ֣ה לַתֵּבָ֗ה וְאֶל־אַמָּה֙ תְּכַלֶ֣נָּה מִלְמַ֔עְלָה וּפֶ֥תַח הַתֵּבָ֖ה בְּצִדָּ֣הּ תָּשִׂ֑ים תַּחְתִּיִּ֛ם שְׁנִיִּ֥ם וּשְׁלִשִׁ֖ים תּֽ͏ַעֲשֶֽׂהָ׃",
+          "status": "COMPATIVEL",
+          "reason": "צֹהַר da arca; alternativas teto, luz e janela preservadas."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 3,
+        "tags": 18,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8264,
+      "headword": "יִצְהָר²",
+      "ref": "BDB, יִצְהָר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Hosea 2:10",
+          "label": "Ho 2:10",
+          "kind": "UXLC",
+          "uxlc_file": "hosea-2",
+          "uxlc_blob": "353a7df09a7557ca0e09f5613eac72a1a0f8120c",
+          "text_excerpt": "וְהִיא֙ לֹ֣א יָֽדְעָ֔ה כִּ֤י אָֽנֹכִי֙ נָתַ֣תִּי לָ֔הּ הַדָּגָ֖ן וְהַתִּיר֣וֹשׁ וְהַיִּצְהָ֑ר וְכֶ֨סֶף הִרְבֵּ֥יתִי לָ֛הּ וְזָהָ֖ב עָשׂ֥וּ לַבָּֽעַל׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma absoluta com artigo, azeite."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Deuteronomy 7:13",
+          "label": "Dt 7:13",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-7",
+          "uxlc_blob": "6247971b96d2627b496a2a17c6b80b472b6817ca",
+          "text_excerpt": "וַאֲהֵ֣בְךָ֔ וּבֵרַכְךָ֖ וְהִרְבֶּ֑ךָ וּבֵרַ֣ךְ פְּרִֽי־בִטְנְךָ֣ וּפְרִֽי־אַ֠דְמָתֶךָ דְּגָ֨נְךָ֜ וְתִֽירֹשְׁךָ֣ וְיִצְהָרֶ֗ךָ שְׁגַר־אֲלָפֶ֙יךָ֙ וְעַשְׁתְּרֹ֣ת צֹאנֶ֔ךָ עַ֚ל הֽ͏ָאֲדָמָ֔ה אֲשֶׁר־נִשְׁבַּ֥ע לַאֲבֹתֶ֖יךָ לָ֥תֶת לָֽךְ׃",
+          "status": "COMPATIVEL",
+          "reason": "Sufixo 2ª m. sg."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Hosea 2:10",
+          "label": "Ho 2:10",
+          "kind": "UXLC",
+          "uxlc_file": "hosea-2",
+          "uxlc_blob": "353a7df09a7557ca0e09f5613eac72a1a0f8120c",
+          "text_excerpt": "וְהִיא֙ לֹ֣א יָֽדְעָ֔ה כִּ֤י אָֽנֹכִי֙ נָתַ֣תִּי לָ֔הּ הַדָּגָ֖ן וְהַתִּיר֣וֹשׁ וְהַיִּצְהָ֑ר וְכֶ֨סֶף הִרְבֵּ֥יתִי לָ֛הּ וְזָהָ֖ב עָשׂ֥וּ לַבָּֽעַל׃",
+          "status": "COMPATIVEL",
+          "reason": "Azeite dado por Deus, junto a cereal e vinho novo."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Hosea 2:24",
+          "label": "24",
+          "kind": "UXLC",
+          "uxlc_file": "hosea-2",
+          "uxlc_blob": "353a7df09a7557ca0e09f5613eac72a1a0f8120c",
+          "text_excerpt": "וְהָאָ֣רֶץ תַּעֲנֶ֔ה אֶת־הַדָּגָ֖ן וְאֶת־הַתִּיר֣וֹשׁ וְאֶת־הַיִּצְהָ֑ר וְהֵ֖ם יַעֲנ֥וּ אֶֽת־יִזְרְעֶֽאל׃",
+          "status": "COMPATIVEL",
+          "reason": "Azeite como produto da terra."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 31:12",
+          "label": "Je 31:12",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-31",
+          "uxlc_blob": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+          "text_excerpt": "וּבָאוּ֮ וְרִנְּנ֣וּ בִמְרוֹם־צִיּוֹן֒ וְנָהֲר֞וּ אֶל־ט֣וּב יְהוָ֗ה עַל־דָּגָן֙ וְעַל־תִּירֹ֣שׁ וְעַל־יִצְהָ֔ר וְעַל־בְּנֵי־צֹ֖אן וּבָקָ֑ר וְהָיְתָ֤ה נַפְשָׁם֙ כְּגַ֣ן רָוֶ֔ה וְלֹא־יוֹסִ֥יפוּ לְדַאֲבָ֖ה עֽוֹד׃",
+          "status": "COMPATIVEL",
+          "reason": "Azeite, cereal e vinho novo."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Deuteronomy 7:13",
+          "label": "Dt 7:13",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-7",
+          "uxlc_blob": "6247971b96d2627b496a2a17c6b80b472b6817ca",
+          "text_excerpt": "וַאֲהֵ֣בְךָ֔ וּבֵרַכְךָ֖ וְהִרְבֶּ֑ךָ וּבֵרַ֣ךְ פְּרִֽי־בִטְנְךָ֣ וּפְרִֽי־אַ֠דְמָתֶךָ דְּגָ֨נְךָ֜ וְתִֽירֹשְׁךָ֣ וְיִצְהָרֶ֗ךָ שְׁגַר־אֲלָפֶ֙יךָ֙ וְעַשְׁתְּרֹ֣ת צֹאנֶ֔ךָ עַ֚ל הֽ͏ָאֲדָמָ֔ה אֲשֶׁר־נִשְׁבַּ֥ע לַאֲבֹתֶ֖יךָ לָ֥תֶת לָֽךְ׃",
+          "status": "COMPATIVEL",
+          "reason": "Bênção da terra e azeite."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Deuteronomy 11:14",
+          "label": "11:14",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-11",
+          "uxlc_blob": "328965b21f859ec2e4c253e504f718cdf8cdeb05",
+          "text_excerpt": "וְנָתַתִּ֧י מְטַֽר־אַרְצְכֶ֛ם בְּעִתּ֖וֹ יוֹרֶ֣ה וּמַלְק֑וֹשׁ וְאָסַפְתָּ֣ דְגָנֶ֔ךָ וְתִֽירֹשְׁךָ֖ וְיִצְהָרֶֽךָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Colheita de azeite."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Joel 2:19",
+          "label": "Jo 2:19",
+          "kind": "UXLC",
+          "uxlc_file": "joel-2",
+          "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "text_excerpt": "וַיַּ֨עַן יְהוָ֜ה וַיֹּ֣אמֶר לְעַמּ֗וֹ הִנְנִ֨י שֹׁלֵ֤חַ לָכֶם֙ אֶת־הַדָּגָן֙ וְהַתִּיר֣וֹשׁ וְהַיִּצְהָ֔ר וּשְׂבַעְתֶּ֖ם אֹת֑וֹ וְלֹא־אֶתֵּ֨ן אֶתְכֶ֥ם ע֛וֹד חֶרְפָּ֖ה בַּגּוֹיִֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Dádiva de azeite."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Joel 2:24",
+          "label": "24",
+          "kind": "UXLC",
+          "uxlc_file": "joel-2",
+          "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "text_excerpt": "וּמָלְא֥וּ הַגֳּרָנ֖וֹת בָּ֑ר וְהֵשִׁ֥יקוּ הַיְקָבִ֖ים תִּיר֥וֹשׁ וְיִצְהָֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Lagares de vinho novo e azeite."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Numbers 18:12",
+          "label": "Nu 18:12",
+          "kind": "UXLC",
+          "uxlc_file": "numbers-18",
+          "uxlc_blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+          "text_excerpt": "כֹּ֚ל חֵ֣לֶב יִצְהָ֔ר וְכָל־חֵ֖לֶב תִּיר֣וֹשׁ וְדָגָ֑ן רֵאשִׁיתָ֛ם אֲשֶׁר־יִתְּנ֥וּ לַֽיהוָ֖ה לְךָ֥ נְתַתִּֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "O melhor do azeite, primícias."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Deuteronomy 28:51",
+          "label": "Dt 28:51",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "וְ֠אָכַל פְּרִ֨י בְהֶמְתְּךָ֥ וּפְרִֽי־אַדְמָתְךָ֮ עַ֣ד הִשָּֽׁמְדָךְ֒ אֲשֶׁ֨ר לֹֽא־יַשְׁאִ֜יר לְךָ֗ דָּגָן֙ תִּיר֣וֹשׁ וְיִצְהָ֔ר שְׁגַ֥ר אֲלָפֶ֖יךָ וְעַשְׁתְּרֹ֣ת צֹאנֶ֑ךָ עַ֥ד הַאֲבִיד֖וֹ אֹתָֽךְ׃",
+          "status": "COMPATIVEL",
+          "reason": "Perda dos produtos da terra."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Haggai 1:11",
+          "label": "Hg 1:11",
+          "kind": "UXLC",
+          "uxlc_file": "haggai-1",
+          "uxlc_blob": "4fec9c2e0f3d68fe5681be6eefa9d09b9466c9e3",
+          "text_excerpt": "וָאֶקְרָ֨א חֹ֜רֶב עַל־הָאָ֣רֶץ וְעַל־הֶהָרִ֗ים וְעַל־הַדָּגָן֙ וְעַל־הַתִּיר֣וֹשׁ וְעַל־הַיִּצְהָ֔ר וְעַ֛ל אֲשֶׁ֥ר תּוֹצִ֖יא הָאֲדָמָ֑ה וְעַל־הָֽאָדָם֙ וְעַל־הַבְּהֵמָ֔ה וְעַ֖ל כָּל־יְגִ֥יעַ כַּפָּֽיִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Seca sobre azeite e demais produtos."
+        },
+        {
+          "occurrence": 13,
+          "ref": "II Chronicles 32:28",
+          "label": "2 Ch 32:28",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-32",
+          "uxlc_blob": "00445897b1e99f263a0623b0544fcfd474aa3f58",
+          "text_excerpt": "וּמִ֨סְכְּנ֔וֹת לִתְבוּאַ֥ת דָּגָ֖ן וְתִיר֣וֹשׁ וְיִצְהָ֑ר וְאֻֽרָוֺת֙ לְכָל־בְּהֵמָ֣ה וּבְהֵמָ֔ה וַעֲדָרִ֖ים לָאֲוֵרֽוֹת׃",
+          "status": "COMPATIVEL",
+          "reason": "Armazéns de produtos."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Nehemiah 5:11",
+          "label": "Ne 5:11",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-5",
+          "uxlc_blob": "d0e5aa668418419bc24b8b58e98eb65a8489be32",
+          "text_excerpt": "הָשִׁיבוּ֩ נָ֨א לָהֶ֜ם כְּהַיּ֗וֹם שְׂדֹתֵיהֶ֛ם כַּרְמֵיהֶ֥ם זֵיתֵיהֶ֖ם וּבָתֵּיהֶ֑ם וּמְאַ֨ת הַכֶּ֤סֶף וְהַדָּגָן֙ הַתִּיר֣וֹשׁ וְהַיִּצְהָ֔ר אֲשֶׁ֥ר אַתֶּ֖ם נֹשִׁ֥ים בָּהֶֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Restituição dos produtos."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Deuteronomy 12:17",
+          "label": "Dt 12:17",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-12",
+          "uxlc_blob": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+          "text_excerpt": "לֹֽא־תוּכַ֞ל לֶאֱכֹ֣ל בִּשְׁעָרֶ֗יךָ מַעְשַׂ֤ר דְּגָֽנְךָ֙ וְתִֽירֹשְׁךָ֣ וְיִצְהָרֶ֔ךָ וּבְכֹרֹ֥ת בְּקָרְךָ֖ וְצֹאנֶ֑ךָ וְכָל־נְדָרֶ֙יךָ֙ אֲשֶׁ֣ר תִּדֹּ֔ר וְנִדְבֹתֶ֖יךָ וּתְרוּמַ֥ת יָדֶֽךָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Dízimo do azeite."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Deuteronomy 14:23",
+          "label": "14:23",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-14",
+          "uxlc_blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+          "text_excerpt": "וְאָכַלְתָּ֞ לִפְנֵ֣י ׀ יְהוָ֣ה אֱלֹהֶ֗יךָ בַּמָּק֣וֹם אֲשֶׁר־יִבְחַר֮ לְשַׁכֵּ֣ן שְׁמ֣וֹ שָׁם֒ מַעְשַׂ֤ר דְּגָֽנְךָ֙ תִּֽירֹשְׁךָ֣ וְיִצְהָרֶ֔ךָ וּבְכֹרֹ֥ת בְּקָרְךָ֖ וְצֹאנֶ֑ךָ לְמַ֣עַן תִּלְמַ֗ד לְיִרְאָ֛ה אֶת־יְהוָ֥ה אֱלֹהֶ֖יךָ כָּל־הַיָּמִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Dízimo do azeite."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Deuteronomy 18:4",
+          "label": "18:4",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-18",
+          "uxlc_blob": "32cad88ca6d53d71686338e751567b3fa9aecfcc",
+          "text_excerpt": "רֵאשִׁ֨ית דְּגֽ͏ָנְךָ֜ תִּֽירֹשְׁךָ֣ וְיִצְהָרֶ֗ךָ וְרֵאשִׁ֛ית גֵּ֥ז צֹאנְךָ֖ תִּתֶּן־לּֽוֹ׃",
+          "status": "COMPATIVEL",
+          "reason": "Primícias do azeite ao sacerdote."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Nehemiah 10:38",
+          "label": "Ne 10:38",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-10",
+          "uxlc_blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+          "text_excerpt": "וְאֶת־רֵאשִׁ֣ית עֲרִיסֹתֵ֣ינוּ וּ֠תְרוּמֹתֵינוּ וּפְרִ֨י כָל־עֵ֜ץ תִּיר֣וֹשׁ וְיִצְהָ֗ר נָבִ֤יא לַכֹּהֲנִים֙ אֶל־לִשְׁכ֣וֹת בֵּית־אֱלֹהֵ֔ינוּ וּמַעְשַׂ֥ר אַדְמָתֵ֖נוּ לַלְוִיִּ֑ם וְהֵם֙ הַלְוִיִּ֔ם הַֽמְעַשְּׂרִ֔ים בְּכֹ֖ל עָרֵ֥י עֲבֹדָתֵֽנוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Primícias de azeite para sacerdotes, dízimo para levitas."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Nehemiah 10:40",
+          "label": "40",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-10",
+          "uxlc_blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+          "text_excerpt": "כִּ֣י אֶל־הַ֠לְּשָׁכוֹת יָבִ֨יאוּ בְנֵי־יִשְׂרָאֵ֜ל וּבְנֵ֣י הַלֵּוִ֗י אֶת־תְּרוּמַ֣ת הַדָּגָן֮ הַתִּיר֣וֹשׁ וְהַיִּצְהָר֒ וְשָׁם֙ כְּלֵ֣י הַמִּקְדָּ֔שׁ וְהַכֹּהֲנִים֙ הַמְשָׁ֣רְתִ֔ים וְהַשּׁוֹעֲרִ֖ים וְהַמְשֹׁרְרִ֑ים וְלֹ֥א נַעֲזֹ֖ב אֶת־בֵּ֥ית אֱלֹהֵֽינוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Oferta de azeite nas câmaras."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Nehemiah 13:5",
+          "label": "13:5",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-13",
+          "uxlc_blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+          "text_excerpt": "וַיַּ֨עַשׂ ל֜וֹ לִשְׁכָּ֣ה גְדוֹלָ֗ה וְשָׁ֣ם הָי֪וּ לְפָנִ֟ים נֹ֠תְנִים אֶת־הַמִּנְחָ֨ה הַלְּבוֹנָ֜ה וְהַכֵּלִ֗ים וּמַעְשַׂ֤ר הַדָּגָן֙ הַתִּיר֣וֹשׁ וְהַיִּצְהָ֔ר מִצְוַת֙ הַלְוִיִּ֔ם וְהַמְשֹׁרְרִ֖ים וְהַשֹּׁעֲרִ֑ים וּתְרוּמַ֖ת הַכֹּהֲנִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Dízimo do azeite para levitas e outros ministros."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Nehemiah 13:12",
+          "label": "12",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-13",
+          "uxlc_blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+          "text_excerpt": "וְכָל־יְהוּדָ֗ה הֵבִ֜יאוּ מַעְשַׂ֧ר הַדָּגָ֛ן וְהַתִּיר֥וֹשׁ וְהַיִּצְהָ֖ר לָאוֹצָרֽוֹת׃",
+          "status": "COMPATIVEL",
+          "reason": "Dízimo do azeite aos depósitos."
+        },
+        {
+          "occurrence": 22,
+          "ref": "II Chronicles 31:5",
+          "label": "2 Ch 31:5",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-31",
+          "uxlc_blob": "166d7f298fa32b042ff6fdb463fcd031c9bbdb33",
+          "text_excerpt": "וְכִפְרֹ֣ץ הַדָּבָ֗ר הִרְבּ֤וּ בְנֵֽי־יִשְׂרָאֵל֙ רֵאשִׁ֣ית דָּגָ֗ן תִּיר֤וֹשׁ וְיִצְהָר֙ וּדְבַ֔שׁ וְכֹ֖ל תְּבוּאַ֣ת שָׂדֶ֑ה וּמַעְשַׂ֥ר הַכֹּ֛ל לָרֹ֖ב הֵבִֽיאוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Primícias e dízimos."
+        },
+        {
+          "occurrence": 23,
+          "ref": "II Kings 18:32",
+          "label": "2 K 18:32",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-18",
+          "uxlc_blob": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+          "text_excerpt": "עַד־בֹּאִי֩ וְלָקַחְתִּ֨י אֶתְכֶ֜ם אֶל־אֶ֣רֶץ כְּאַרְצְכֶ֗ם אֶרֶץ֩ דָּגָ֨ן וְתִיר֜וֹשׁ אֶ֧רֶץ לֶ֣חֶם וּכְרָמִ֗ים אֶ֣רֶץ זֵ֤ית יִצְהָר֙ וּדְבַ֔שׁ וִֽחְי֖וּ וְלֹ֣א תָמֻ֑תוּ וְאַֽל־תִּשְׁמְעוּ֙ אֶל־חִזְקִיָּ֔הוּ כִּֽי־יַסִּ֤ית אֶתְכֶם֙ לֵאמֹ֔ר יְהוָ֖ה יַצִּילֵֽנוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Expressão זֵית יִצְהָר, oliveira produtora de azeite."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Joel 1:10",
+          "label": "Jo 1:10",
+          "kind": "UXLC",
+          "uxlc_file": "joel-1",
+          "uxlc_blob": "7e3ba55c8bfb4e8a07322dfca1df5569f4c73751",
+          "text_excerpt": "שֻׁדַּ֣ד שָׂדֶ֔ה אָבְלָ֖ה אֲדָמָ֑ה כִּ֚י שֻׁדַּ֣ד דָּגָ֔ן הוֹבִ֥ישׁ תִּיר֖וֹשׁ אֻמְלַ֥ל יִצְהָֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Azeite como produto, definhar."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Zechariah 4:14",
+          "label": "Zc 4:14",
+          "kind": "UXLC",
+          "uxlc_file": "zechariah-4",
+          "uxlc_blob": "f43af622331fcb9082201697570c66285ff744c5",
+          "text_excerpt": "וַיֹּ֕אמֶר אֵ֖לֶּה שְׁנֵ֣י בְנֵֽי־הַיִּצְהָ֑ר הָעֹמְדִ֖ים עַל־אֲד֥וֹן כָּל־הָאָֽרֶץ׃",
+          "status": "COMPATIVEL",
+          "reason": "בְּנֵי הַיִּצְהָר, interpretação do BDB como ungidos."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 38,
+        "tags": 94,
+        "anchors": 25,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8265,
+      "headword": "צָהַר",
+      "ref": "BDB, צָהַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Job 24:11",
+          "label": "Jb 24:11",
+          "kind": "UXLC",
+          "uxlc_file": "job-24",
+          "uxlc_blob": "fa9e96ba871e0565d6c1917762dff0159134e74c",
+          "text_excerpt": "בֵּין־שׁוּרֹתָ֥ם יַצְהִ֑ירוּ יְקָבִ֥ים דָּ֝רְכ֗וּ וַיִּצְמָֽאוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Hifil imperfeito 3ª m. pl.; prensagem em paralelo a pisar lagares."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 3,
+        "tags": 15,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8266,
+      "headword": "יִצְהָר³",
+      "ref": "BDB, יִצְהָר³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Exodus 6:18",
+          "label": "Ex 6:18",
+          "kind": "UXLC",
+          "uxlc_file": "exodus-6",
+          "uxlc_blob": "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+          "text_excerpt": "וּבְנֵ֣י קְהָ֔ת עַמְרָ֣ם וְיִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵ֑ל וּשְׁנֵי֙ חַיֵּ֣י קְהָ֔ת שָׁלֹ֧שׁ וּשְׁלֹשִׁ֛ים וּמְאַ֖ת שָׁנָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Izar, filho de Coate."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Exodus 6:21",
+          "label": "21",
+          "kind": "UXLC",
+          "uxlc_file": "exodus-6",
+          "uxlc_blob": "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+          "text_excerpt": "וּבְנֵ֖י יִצְהָ֑ר קֹ֥רַח וָנֶ֖פֶג וְזִכְרִֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "Filhos de Izar."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Numbers 3:19",
+          "label": "Nu 3:19",
+          "kind": "UXLC",
+          "uxlc_file": "numbers-3",
+          "uxlc_blob": "a9ce69b4c598c6eb71af7cce199b87bab3e244ba",
+          "text_excerpt": "וּבְנֵ֥י קְהָ֖ת לְמִשְׁפְּחֹתָ֑ם עַמְרָ֣ם וְיִצְהָ֔ר חֶבְר֖וֹן וְעֻזִּיאֵֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Filhos de Coate."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Numbers 16:1",
+          "label": "16:1",
+          "kind": "UXLC",
+          "uxlc_file": "numbers-16",
+          "uxlc_blob": "154086b39f966970d6a22ad5757f9c06cd259fd9",
+          "text_excerpt": "וַיִּקַּ֣ח קֹ֔רַח בֶּן־יִצְהָ֥ר בֶּן־קְהָ֖ת בֶּן־לֵוִ֑י וְדָתָ֨ן וַאֲבִירָ֜ם בְּנֵ֧י אֱלִיאָ֛ב וְא֥וֹן בֶּן־פֶּ֖לֶת בְּנֵ֥י רְאוּבֵֽן׃",
+          "status": "COMPATIVEL",
+          "reason": "Corá filho de Izar."
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Chronicles 5:28",
+          "label": "1 Ch 5:28",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-5",
+          "uxlc_blob": "19a23b190e1d1371db577ed4cf12dff161714af7",
+          "text_excerpt": "וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם יִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Filhos de Coate."
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Chronicles 6:3",
+          "label": "6:3",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-6",
+          "uxlc_blob": "b6973c0d812eecdaa32a89988924796cda5580ad",
+          "text_excerpt": "וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם וְיִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Filhos de Coate."
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Chronicles 6:23",
+          "label": "23",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-6",
+          "uxlc_blob": "b6973c0d812eecdaa32a89988924796cda5580ad",
+          "text_excerpt": "בֶּן־יִצְהָ֣ר בֶּן־קְהָ֔ת בֶּן־לֵוִ֖י בֶּן־יִשְׂרָאֵֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Genealogia, filho de Izar, filho de Coate."
+        },
+        {
+          "occurrence": 8,
+          "ref": "I Chronicles 23:12",
+          "label": "23:12",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-23",
+          "uxlc_blob": "78e37e103a44baa9e6af8a6d053be972a2b4fcc1",
+          "text_excerpt": "בְּנֵ֣י קְהָ֗ת עַמְרָ֥ם יִצְהָ֛ר חֶבְר֥וֹן וְעֻזִּיאֵ֖ל אַרְבָּעָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Quatro filhos de Coate."
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Chronicles 23:18",
+          "label": "18",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-23",
+          "uxlc_blob": "78e37e103a44baa9e6af8a6d053be972a2b4fcc1",
+          "text_excerpt": "בְּנֵ֥י יִצְהָ֖ר שְׁלֹמִ֥ית הָרֹֽאשׁ׃",
+          "status": "COMPATIVEL",
+          "reason": "Filhos de Izar."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 10,
+        "tags": 24,
+        "anchors": 9,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8267,
+      "headword": "יִצְהָרִי",
+      "ref": "BDB, יִצְהָרִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 3:27",
+          "label": "Nu 3:27",
+          "kind": "UXLC",
+          "uxlc_file": "numbers-3",
+          "uxlc_blob": "a9ce69b4c598c6eb71af7cce199b87bab3e244ba",
+          "text_excerpt": "וְלִקְהָ֗ת מִשְׁפַּ֤חַת הֽ͏ַעַמְרָמִי֙ וּמִשְׁפַּ֣חַת הַיִּצְהָרִ֔י וּמִשְׁפַּ֙חַת֙ הֽ͏ַחֶבְרֹנִ֔י וּמִשְׁפַּ֖חַת הָֽעָזִּיאֵלִ֑י אֵ֥לֶּה הֵ֖ם מִשְׁפְּחֹ֥ת הַקְּהָתִֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "Família dos izaritas."
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 24:22",
+          "label": "1 Ch 24:22",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-24",
+          "uxlc_blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+          "text_excerpt": "לַיִּצְהָרִ֣י שְׁלֹמ֔וֹת לִבְנֵ֥י שְׁלֹמ֖וֹת יָֽחַת׃",
+          "status": "COMPATIVEL",
+          "reason": "Gentílico com artigo, Selomote."
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Chronicles 26:23",
+          "label": "26:23",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-26",
+          "uxlc_blob": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+          "text_excerpt": "לַֽעַמְרָמִי֙ לַיִּצְהָרִ֔י לַֽחֶבְרוֹנִ֖י לָֽעָזִּיאֵלִֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "Gentílico com artigo entre famílias."
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Chronicles 26:29",
+          "label": "29",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-26",
+          "uxlc_blob": "996aa9b2d675a11102bb7b38a1cfc05314b9f397",
+          "text_excerpt": "לַיִּצְהָרִ֞י כְּנַנְיָ֣הוּ וּבָנָ֗יו לַמְּלָאכָ֤ה הַחִֽיצוֹנָה֙ עַל־יִשְׂרָאֵ֔ל לְשֹׁטְרִ֖ים וּלְשֹׁפְטִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Gentílico com artigo, Quenanias."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 6,
+        "tags": 16,
+        "anchors": 4,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8268,
+      "headword": "צַו",
+      "ref": "BDB, צַו",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָוָה",
+          "label": "צוה",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "reason": "Remissão exata ao ordinal 8289, fonte do módulo 083, mesmo radical.",
+          "source_module": "083",
+          "source_ordinal": 8289,
+          "source_blob": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410"
+        }
+      ],
+      "structural": {
+        "protected_blocks": 2,
+        "tags": 6,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8269,
+      "headword": "צוא",
+      "ref": "BDB, צוא",
+      "anchors": [],
+      "structural": {
+        "protected_blocks": 8,
+        "tags": 34,
+        "anchors": 0,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8270,
+      "headword": "צֵאָה²",
+      "ref": "BDB, צֵאָה²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Deuteronomy 23:14",
+          "label": "Dt 23:14",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-23",
+          "uxlc_blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+          "text_excerpt": "וְיָתֵ֛ד תִּהְיֶ֥ה לְךָ֖ עַל־אֲזֵנֶ֑ךָ וְהָיָה֙ בְּשִׁבְתְּךָ֣ ח֔וּץ וְחָפַרְתָּ֣ה בָ֔הּ וְשַׁבְתָּ֖ וְכִסִּ֥יתָ אֶת־צֵאָתֶֽךָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma com sufixo 2ª m. sg., excremento."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 4:12",
+          "label": "Ez 4:12",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "וְעֻגַ֥ת שְׂעֹרִ֖ים תֹּֽאכֲלֶ֑נָּה וְהִ֗יא בְּגֶֽלְלֵי֙ צֵאַ֣ת הָֽאָדָ֔ם תְּעֻגֶ֖נָה לְעֵינֵיהֶֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Construto צֵאַת, excremento humano como combustível."
+        },
+        {
+          "occurrence": 3,
+          "ref": "BDB, גֵּל",
+          "label": "גֵּל",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "reason": "Remissão ao artigo de excremento, que cita Ez 4.12 e 4.15 como combustível.",
+          "source_module": "019",
+          "source_ordinal": 1831,
+          "source_blob": "7783537b7319b487339c28fe0d3233df54b57c3a"
+        }
+      ],
+      "structural": {
+        "protected_blocks": 6,
+        "tags": 18,
+        "anchors": 3,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 58,
+    "relativeLinks": 0,
+    "internalLinks": 388,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8262,
+      8263,
+      8264,
+      8265,
+      8266,
+      8267,
+      8268,
+      8269,
+      8270
+    ],
+    "newRows": [
+      8262,
+      8263,
+      8264,
+      8265,
+      8266,
+      8267,
+      8268,
+      8269,
+      8270
+    ],
+    "previousRecordsPreserved": true
+  },
+  "browser": "NAO_EXECUTADO",
+  "audit": "NAO_CERTIFICADA",
+  "next_actionable_ordinal": 8271
+}

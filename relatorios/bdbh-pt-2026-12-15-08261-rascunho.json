@@ -1,0 +1,22 @@
+{
+  "module": "083",
+  "records": [
+    {
+      "ordinal": 8261,
+      "headword": "צהר",
+      "ref": "BDB, צהר",
+      "html": "<big><big><span dir=\"rtl\">צהר</span></big></big>  <strong>(</strong>√ do seguinte; cf. árabe <span dir=\"rtl\">ظَهَرَ</span> <em>aparecer, subir</em>, <span dir=\"rtl\">ظَهْرٌ</span> <em>costas</em>, <span dir=\"rtl\">ظَهِيرَةٌ</span> <em>meio-dia;</em> assírio <em>ṣêru</em> (TelAm. <em>zuʾru</em>, etc.), <em>costas;</em> aramaico <span dir=\"rtl\">טִיהֲרָא</span>, <span dir=\"rtl\">ܛܰܗܪܳܐ</span> MI:15 <span dir=\"rtl\">הצהרם</span>, <em>meio-dia;</em> Lag<sup>BN 129</sup>; > Kö<sup>ii 1, 93</sup> (cf. Thes) = <em>brilhar</em>, ‖ <span dir=\"rtl\">זהר</span>, NH Hiph. (raro), pois isto é em aramaico <span dir=\"rtl\">צהר</span> (raro)<strong>)</strong>; <span dir=\"rtl\">הִצְהִיר</span> Eclo <a data-ref=\"Psalms 43:3\" href=\"/Psalms.43.3\">43:3</a> é denom. de <span dir=\"rtl\">צהרים</span>.",
+      "source_blob_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "translation_status": "RASCUNHO_INTEGRAL_RETIDO",
+      "collation_status": "COLACIONADO_COM_DIVERGENCIAS",
+      "validation_status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "NAO_ADMITIDO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08261-08270-admissao-parcial.json"
+    }
+  ],
+  "reason": "Ecclus 43:3 no texto-fonte é Eclesiástico, mas o data-ref aponta para Salmos 43:3, cujo texto UXLC não contém הִצְהִיר. Preservar a referência original e reter sem emenda autorizada.",
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "evidence": "relatorios/bdbh-pt-2026-12-15-083-08261-08270-admissao-parcial.json"
+}

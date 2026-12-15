@@ -1,0 +1,66 @@
+{
+  "module": "083",
+  "range": [
+    8221,
+    8221
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "df7150ff0f3a3af3174f4b48e6a795c4f2430fb7",
+  "status": "ADMISSAO_PARCIAL",
+  "admitted_ordinals": [
+    8221
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8221,
+      "headword": "צבה²",
+      "ref": "BDB, צבה²",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "source_html": "III. <big><big><span dir=\"rtl\">צבה</span></big></big>  <strong>(</strong>√ of foll.; NH <span dir=\"rtl\">צְבִי</span>, <span dir=\"rtl\">צְבִיָּה</span> = BH; so Assyrian <em>ṣabîtu</em>, Arabic <span dir=\"rtl\">ظَبْىٌ</span>, Aramaic <span dir=\"rtl\">טַבְיָה</span>, <span dir=\"rtl\">ܛܰܒܝܳܐ</span> <strong>)</strong>.",
+      "translation_html": "III. <big><big><span dir=\"rtl\">צבה</span></big></big>  <strong>(</strong>√ do seguinte; NH <span dir=\"rtl\">צְבִי</span>, <span dir=\"rtl\">צְבִיָּה</span> = BH; assim também assírio <em>ṣabîtu</em>, árabe <span dir=\"rtl\">ظَبْىٌ</span>, aramaico <span dir=\"rtl\">טַבְיָה</span>, <span dir=\"rtl\">ܛܰܒܝܳܐ</span> <strong>)</strong>.",
+      "collation": "Raiz do seguinte; relação NH/BH e testemunhos assírio, árabe, aramaico preservados; nenhum elemento omitido.",
+      "structural": {
+        "tags": 22,
+        "anchors": 0,
+        "protected_blocks": 6,
+        "structural_identity": true
+      }
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 17,
+    "relativeLinks": 0,
+    "internalLinks": 64,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8221
+    ],
+    "newRows": [
+      8221
+    ]
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8222
+}

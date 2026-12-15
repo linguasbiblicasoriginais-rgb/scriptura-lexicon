@@ -1,0 +1,96 @@
+{
+  "module": "083",
+  "range": [
+    8201,
+    8203
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "parent_head": "814d1c3b29091e0c9fc79a52d8c75b61026de345",
+  "UXLC_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "admitted": [
+    8201,
+    8203
+  ],
+  "held": [
+    8202
+  ],
+  "records": [
+    {
+      "ordinal": 8201,
+      "occurrence": 1,
+      "ref": "BDB, צוא",
+      "label": "צוא",
+      "kind": "lexical",
+      "status": "COMPATIVEL",
+      "form": "צוא",
+      "context": "Remissão explícita à raiz do grupo de צֵאָה e צֹאָה, localizada no ordinal 8269; cabeçalho e conteúdo da raiz conferidos na fonte 083.",
+      "path": "lexicons/bdbh-batch-083.js",
+      "blob": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410"
+    },
+    {
+      "ordinal": 8202,
+      "occurrence": 1,
+      "ref": "Job 2",
+      "label": "Job 2",
+      "kind": "UXLC",
+      "status": "DIVERGENTE",
+      "context": "A sequência bibliográfica 'AW De Job 2' aparece entre Saad. e o siríaco; o capítulo 2 do UXLC não contém o lema. Provável referência bibliográfica convertida em link bíblico; identificação bibliográfica e fac-símile não certificados. Retenção por destino contextual não comprovado.",
+      "path": "scriptures/texts/uxlc-job-2.js",
+      "blob": "6778315bc1d70b4336c41da0f006113a4fcf39c3"
+    },
+    {
+      "ordinal": 8202,
+      "occurrence": 2,
+      "ref": "Job 40:21",
+      "label": "Jb 40:21",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "form": "תַּֽחַת־צֶאֱלִ֥ים יִשְׁכָּ֑ב בְּסֵ֖תֶר קָנֶ֣ה וּבִצָּֽה׃",
+      "context": "Beemote deita-se sob os צֶאֱלִים.",
+      "path": "scriptures/texts/uxlc-job-40.js",
+      "blob": "9b89b229c4d3fc1169e62d9da4eb3882bc677957"
+    },
+    {
+      "ordinal": 8202,
+      "occurrence": 3,
+      "ref": "Job 40:22",
+      "label": "22",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "form": "יְסֻכֻּ֣הוּ צֶאֱלִ֣ים צִֽלֲל֑וֹ יְ֝סֻבּ֗וּהוּ עַרְבֵי־נָֽחַל׃",
+      "context": "Os צֶאֱלִים cobrem o animal com sua sombra.",
+      "path": "scriptures/texts/uxlc-job-40.js",
+      "blob": "9b89b229c4d3fc1169e62d9da4eb3882bc677957"
+    }
+  ],
+  "textual_compatible": 2,
+  "textual_divergent": 1,
+  "lexical_compatible": 1,
+  "lexical_divergent": 0,
+  "structural": {
+    "tags_preserved": true,
+    "articles": 3
+  },
+  "overlay": "ebbed75dca92d0d4daf7f040df0375f4be4a85bf",
+  "draft": "cf18d3cc7b13f236c81d7dba98d85a6c1b1d9244",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 2,
+    "changedOrdinals": [
+      8201,
+      8203
+    ],
+    "rowChanged": [
+      8201,
+      8203
+    ],
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "pairIds": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "lexicalLinks": 1
+  },
+  "limits": "Regressão JS real do formatador e overlay em ambiente V8, sem DOM. Fac-símile e auditoria atômica não certificados. Manifesto inalterado nesta etapa parcial; produção permanece módulo 082."
+}

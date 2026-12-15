@@ -1,0 +1,239 @@
+{
+  "module": "083",
+  "ordinal": 8291,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "b0db2ef1ba6a14626e59e3b32f4078d1d5257457",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    41,
+    60
+  ],
+  "biblical": {
+    "examined": 20,
+    "compatible": 20,
+    "divergent": 0
+  },
+  "anchors": [
+    {
+      "occurrence": 41,
+      "ref": "Judges 3:4",
+      "label": "Ju 3:4",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "judges-3",
+      "uxlc_blob": "8b9300beb9f077ad4c89307707646df096b8d482",
+      "text_excerpt": "הֲיִשְׁמְעוּ֙ אֶת־מִצְוֺ֣ת יְהוָ֔ה",
+      "reason": "Plural; exceção indicada no BDB."
+    },
+    {
+      "occurrence": 42,
+      "ref": "Leviticus 4:2",
+      "label": "Lv 4:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-4",
+      "uxlc_blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "text_excerpt": "מִכֹּל֙ מִצְוֺ֣ת יְהוָ֔ה אֲשֶׁ֖ר לֹ֣א תֵעָשֶׂ֑ינָה",
+      "reason": "Proibições em plural; contexto sacerdotal."
+    },
+    {
+      "occurrence": 43,
+      "ref": "Isaiah 48:18",
+      "label": "Is 48:18",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-48",
+      "uxlc_blob": "876100bfbb8b88bdb3ba8d74db58c473902e7944",
+      "text_excerpt": "ל֥וּא הִקְשַׁ֖בְתָּ לְמִצְוֺתָ֑י",
+      "reason": "Plural de mandamentos divinos."
+    },
+    {
+      "occurrence": 44,
+      "ref": "Psalms 119",
+      "label": "ψ 119",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-119",
+      "uxlc_blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "text_excerpt": "בְּ֝הַבִּיטִ֗י אֶל־כָּל־מִצְוֺתֶֽיךָ",
+      "reason": "Referência ao capítulo: 20 plurais inequívocos (6,10,19,21,32,35,47,48,60,66,73,86,115,127,131,143,151,166,172,176); v. 96 singular; v. 98 tem concordância singular com הִיא apesar da grafia. Contagem do BDB compatível com essa classificação, sem afirmar identidade histórica absoluta."
+    },
+    {
+      "occurrence": 45,
+      "ref": "Exodus 20:6",
+      "label": "Ex 20:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-20",
+      "uxlc_blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+      "text_excerpt": "וּלְשֹׁמְרֵ֥י מִצְוֺתָֽי",
+      "reason": "Guardar mandamentos."
+    },
+    {
+      "occurrence": 46,
+      "ref": "Leviticus 22:31",
+      "label": "Lv 22:31",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-22",
+      "uxlc_blob": "50469a59c14d18a671ee6127ca54adc45181c0a6",
+      "text_excerpt": "וּשְׁמַרְתֶּם֙ מִצְוֺתַ֔י",
+      "reason": "Guardar mandamentos."
+    },
+    {
+      "occurrence": 47,
+      "ref": "Deuteronomy 4:2",
+      "label": "Dt 4:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-4",
+      "uxlc_blob": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+      "text_excerpt": "לִשְׁמֹ֗ר אֶת־מִצְוֺת֙ יְהוָ֣ה אֱלֹהֵיכֶ֔ם",
+      "reason": "Guardar mandamentos."
+    },
+    {
+      "occurrence": 48,
+      "ref": "I Kings 14:8",
+      "label": "1 K 14:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-14",
+      "uxlc_blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+      "text_excerpt": "אֲשֶׁר֩ שָׁמַ֨ר מִצְוֺתַ֜י",
+      "reason": "Guardar mandamentos."
+    },
+    {
+      "occurrence": 49,
+      "ref": "II Kings 18:6",
+      "label": "2 K 18:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-kings-18",
+      "uxlc_blob": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "text_excerpt": "וַיִּשְׁמֹר֙ מִצְוֺתָ֔יו",
+      "reason": "Guardar mandamentos."
+    },
+    {
+      "occurrence": 50,
+      "ref": "Leviticus 26:14",
+      "label": "Lv 26:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-26",
+      "uxlc_blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+      "text_excerpt": "וְלֹ֣א תַעֲשׂ֔וּ אֵ֥ת כָּל־הַמִּצְוֺ֖ת",
+      "reason": "Cumprir mandamentos."
+    },
+    {
+      "occurrence": 51,
+      "ref": "Deuteronomy 11:13",
+      "label": "Dt 11:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-11",
+      "uxlc_blob": "328965b21f859ec2e4c253e504f718cdf8cdeb05",
+      "text_excerpt": "שָׁמֹ֤עַ תִּשְׁמְעוּ֙ אֶל־מִצְוֺתַ֔י",
+      "reason": "Ouvir/obedecer."
+    },
+    {
+      "occurrence": 52,
+      "ref": "Leviticus 27:34",
+      "label": "Lv 27:34",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-27",
+      "uxlc_blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "text_excerpt": "אֵ֣לֶּה הַמִּצְוֺ֗ת אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה",
+      "reason": "Mandamentos que YHWH ordenou."
+    },
+    {
+      "occurrence": 53,
+      "ref": "Deuteronomy 26:13",
+      "label": "Dt 26:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-26",
+      "uxlc_blob": "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+      "text_excerpt": "לֹֽא־עָבַ֥רְתִּי מִמִּצְוֺתֶ֖יךָ",
+      "reason": "Transgredir mandamentos."
+    },
+    {
+      "occurrence": 54,
+      "ref": "II Chronicles 24:20",
+      "label": "2 Ch 24:20",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-24",
+      "uxlc_blob": "fa9bd1512af21c6604443a7909061c03e9a6e0a8",
+      "text_excerpt": "אַתֶּ֨ם עֹבְרִ֜ים אֶת־מִצְוֺ֤ת יְהוָה֙",
+      "reason": "Transgredir mandamentos."
+    },
+    {
+      "occurrence": 55,
+      "ref": "I Kings 18:18",
+      "label": "1 K 18:18",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-18",
+      "uxlc_blob": "b2aa67ec5cb28512da7367e663c421aa7d7abf4b",
+      "text_excerpt": "בּֽ͏ַעַזָבְכֶם֙ אֶת־מִצְוֺ֣ת יְהוָ֔ה",
+      "reason": "Abandonar mandamentos."
+    },
+    {
+      "occurrence": 56,
+      "ref": "II Kings 17:16",
+      "label": "2 K 17:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-kings-17",
+      "uxlc_blob": "0364b8b8e4e6fb96a5c6e9909471bbc387083619",
+      "text_excerpt": "וַיַּעַזְב֗וּ אֶת־כָּל־מִצְוֺת֙ יְהוָ֣ה אֱלֹהֵיהֶ֔ם",
+      "reason": "Abandonar mandamentos."
+    },
+    {
+      "occurrence": 57,
+      "ref": "Ezra 9:10",
+      "label": "Ezr 9:10",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezra-9",
+      "uxlc_blob": "0247f125f3edf2c39efe569514e0b90ad11eafe9",
+      "text_excerpt": "כִּ֥י עָזַ֖בְנוּ מִצְוֺתֶֽיךָ",
+      "reason": "Abandonar mandamentos."
+    },
+    {
+      "occurrence": 58,
+      "ref": "Ezra 9:14",
+      "label": "Ezr 9:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezra-9",
+      "uxlc_blob": "0247f125f3edf2c39efe569514e0b90ad11eafe9",
+      "text_excerpt": "הֲנָשׁוּב֙ לְהָפֵ֣ר מִצְוֺתֶ֔יךָ",
+      "reason": "Infringir mandamentos."
+    },
+    {
+      "occurrence": 59,
+      "ref": "Exodus 15:26",
+      "label": "Ex 15:26",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-15",
+      "uxlc_blob": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+      "text_excerpt": "וְהֽ͏ַאֲזַנְתָּ֙ לְמִצְוֺתָ֔יו וְשָׁמַרְתָּ֖ כָּל־חֻקָּ֑יו",
+      "reason": "Mandamentos associados a estatutos."
+    },
+    {
+      "occurrence": 60,
+      "ref": "Deuteronomy 4:40",
+      "label": "Dt 4:40",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-4",
+      "uxlc_blob": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+      "text_excerpt": "וְשָׁמַרְתָּ֞ אֶת־חֻקָּ֣יו וְאֶת־מִצְוֺתָ֗יו",
+      "reason": "Mandamentos associados a estatutos."
+    }
+  ]
+}

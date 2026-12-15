@@ -1,0 +1,22 @@
+{
+  "module": "083",
+  "records": [
+    {
+      "ordinal": 8256,
+      "headword": "צָהֵב",
+      "ref": "BDB, צָהֵב",
+      "html": "† <big><big>[<span dir=\"rtl\">צָהֵב</span>, <span dir=\"rtl\">צָהֹב</span>, <span dir=\"rtl\"></span>cf. <span dir=\"rtl\"></span>Lag<sup>BN <span dir=\"rtl\"></span>31</sup>]</big></big>  <strong>v. brilhar (</strong>NH id. (de rosto, bronze, etc.); árabe <span dir=\"rtl\">صَهِبَ</span> <em>ser vermelho</em><strong>)</strong>;—<br><strong>Hoph.</strong>  Part. <span dir=\"rtl\">נְחשֶׁת מֻצְהָב</span> <a data-ref=\"Ezra 8:27\" href=\"/Ezra.8.27\">Ezr 8:27</a> <em>bronze de artefatos brilhantes</em> (assim NH e — aparentemente hebraísmo — 𝔗 <a data-ref=\"II Chronicles 4:16\" href=\"/II_Chronicles.4.16\">2 Ch 4:16</a>).",
+      "source_blob_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "translation_status": "RASCUNHO_INTEGRAL_RETIDO",
+      "collation_status": "COLACIONADO_COM_DIVERGENCIAS",
+      "validation_status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "NAO_ADMITIDO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08254-08260-admissao.json"
+    }
+  ],
+  "reason": "Três spans RTL vazios no cabeçalho canônico, inclusive junto à remissão Lag BN 31, comprometem a integridade documental. Não completar conjecturalmente nem alterar fonte protegida. Ed 8.27 atesta מֻצְהָב; 2Cr 4.16 é referência expressa ao Targum, não ocorrência hebraica do lema.",
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "evidence": "relatorios/bdbh-pt-2026-12-15-083-08254-08260-admissao.json"
+}

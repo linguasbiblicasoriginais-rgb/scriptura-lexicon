@@ -1,0 +1,239 @@
+{
+  "module": "083",
+  "ordinal": 8289,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "fb3e1a63b7a464e9ce8f07a6f1076525d4a20083",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    91,
+    110
+  ],
+  "biblical": {
+    "examined": 20,
+    "compatible": 20,
+    "divergent": 0
+  },
+  "anchors": [
+    {
+      "occurrence": 91,
+      "ref": "Joshua 1:9",
+      "label": "Jos 1:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-1",
+      "uxlc_blob": "c71a0499d2b0661bf31411adbaf54181f745e8ee",
+      "text_excerpt": "הֲל֤וֹא צִוִּיתִ֙יךָ֙ חֲזַ֣ק וֶאֱמָ֔ץ",
+      "reason": "Sufixo de pessoa e oração objetiva expressa por imperativos."
+    },
+    {
+      "occurrence": 92,
+      "ref": "I Samuel 18:22",
+      "label": "1 S 18:22",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-samuel-18",
+      "uxlc_blob": "849527710e1c568e0bf4211455575e7d95dded51",
+      "text_excerpt": "וַיְצַ֨ו שָׁא֜וּל אֶת־עֲבָדָ֗ו דַּבְּר֨וּ אֶל־דָּוִ֤ד",
+      "reason": "Acusativo de pessoa seguido de imperativo."
+    },
+    {
+      "occurrence": 93,
+      "ref": "Exodus 18:23",
+      "label": "Ex 18:23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-18",
+      "uxlc_blob": "e523414295873661bc364a9d657747d02847d0a2",
+      "text_excerpt": "וְצִוְּךָ֣ אֱלֹהִ֔ים",
+      "reason": "Acusativo pessoal sufixado; objeto de coisa não expresso."
+    },
+    {
+      "occurrence": 94,
+      "ref": "Genesis 49:33",
+      "label": "Gn 49:33",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-49",
+      "uxlc_blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "text_excerpt": "וַיְכַ֤ל יַעֲקֹב֙ לְצַוֺּ֣ת אֶת־בָּנָ֔יו",
+      "reason": "Ordem aos filhos; acusativo pessoal sem acusativo de coisa."
+    },
+    {
+      "occurrence": 95,
+      "ref": "Genesis 26:11",
+      "label": "Gn 26:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-26",
+      "uxlc_blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+      "text_excerpt": "וַיְצַ֣ו אֲבִימֶ֔לֶךְ אֶת־כָּל־הָעָ֖ם לֵאמֹ֑ר",
+      "reason": "Acusativo pessoal; conteúdo depois de לאמר."
+    },
+    {
+      "occurrence": 96,
+      "ref": "Genesis 32:18",
+      "label": "32:18",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-32",
+      "uxlc_blob": "be4653f63da4696c5d132b9ff73b95dc0271a24e",
+      "text_excerpt": "וַיְצַ֥ו אֶת־הָרִאשׁ֖וֹן לֵאמֹ֑ר",
+      "reason": "Acusativo de pessoa; conteúdo depois de לאמר."
+    },
+    {
+      "occurrence": 97,
+      "ref": "Genesis 32:20",
+      "label": "20",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-32",
+      "uxlc_blob": "be4653f63da4696c5d132b9ff73b95dc0271a24e",
+      "text_excerpt": "וַיְצַ֞ו גַּ֣ם אֶת־הַשֵּׁנִ֗י",
+      "reason": "Acusativos pessoais coordenados; conteúdo depois de לאמר."
+    },
+    {
+      "occurrence": 98,
+      "ref": "Leviticus 6:2",
+      "label": "Lv 6:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-6",
+      "uxlc_blob": "0e988f5ba04412b73fde2b3dfa0d9a8eeeaebc8d",
+      "text_excerpt": "צַ֤ו אֶֽת־אַהֲרֹן֙ וְאֶת־בָּנָ֣יו לֵאמֹ֔ר",
+      "reason": "Imperativo com acusativo pessoal; conteúdo depois de לאמר."
+    },
+    {
+      "occurrence": 99,
+      "ref": "Genesis 28:1",
+      "label": "Gn 28:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-28",
+      "uxlc_blob": "b69f210eed61b24dc4604e7d48cee368500012ae",
+      "text_excerpt": "וַיְצַוֵּ֙הוּ֙ וַיֹּ֣אמֶר ל֔וֹ",
+      "reason": "Acusativo pessoal sufixado; objeto expresso após ויאמר."
+    },
+    {
+      "occurrence": 100,
+      "ref": "Genesis 49:29",
+      "label": "49:29",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-49",
+      "uxlc_blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "text_excerpt": "וַיְצַ֣ו אוֹתָ֗ם וַיֹּ֤אמֶר אֲלֵהֶם֙",
+      "reason": "Acusativo pessoal; conteúdo da ordem após ויאמר."
+    },
+    {
+      "occurrence": 101,
+      "ref": "Psalms 111:9",
+      "label": "ψ 111:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-111",
+      "uxlc_blob": "9891d22e423146d46c9da376b7acdba8f3149dfa",
+      "text_excerpt": "צִוָּֽה־לְעוֹלָ֥ם בְּרִית֑וֹ",
+      "reason": "Acusativo de coisa: aliança; pessoa não expressa."
+    },
+    {
+      "occurrence": 102,
+      "ref": "Exodus 16:16",
+      "label": "Ex 16:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-16",
+      "uxlc_blob": "6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0",
+      "text_excerpt": "זֶ֤ה הַדָּבָר֙ אֲשֶׁ֣ר צִוָּ֣ה יְהוָ֔ה",
+      "reason": "Fórmula este é o assunto que YHWH ordenou."
+    },
+    {
+      "occurrence": 103,
+      "ref": "Exodus 16:32",
+      "label": "32",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-16",
+      "uxlc_blob": "6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0",
+      "text_excerpt": "זֶ֤ה הַדָּבָר֙ אֲשֶׁ֣ר צִוָּ֣ה יְהוָ֔ה",
+      "reason": "Mesma fórmula; ordem relativa à preservação do maná."
+    },
+    {
+      "occurrence": 104,
+      "ref": "Exodus 35:4",
+      "label": "35:4",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-35",
+      "uxlc_blob": "04c0d82125e7d997bc63554e4765f5932c104847",
+      "text_excerpt": "זֶ֣ה הַדָּבָ֔ר אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה לֵאמֹֽר",
+      "reason": "Fórmula demonstrativa com objeto de coisa."
+    },
+    {
+      "occurrence": 105,
+      "ref": "Leviticus 8:5",
+      "label": "Lv 8:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-8",
+      "uxlc_blob": "590e188a0792089504f51627a8447561f8a0a83d",
+      "text_excerpt": "זֶ֣ה הַדָּבָ֔ר אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה לַעֲשֽׂוֹת",
+      "reason": "Fórmula demonstrativa; ordem a executar."
+    },
+    {
+      "occurrence": 106,
+      "ref": "Leviticus 9:6",
+      "label": "9:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-9",
+      "uxlc_blob": "ff71bcc3a6c8a89bf32ae68675deaf0db930f616",
+      "text_excerpt": "זֶ֧ה הַדָּבָ֛ר אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה תַּעֲשׂ֑וּ",
+      "reason": "Fórmula demonstrativa; ordem divina."
+    },
+    {
+      "occurrence": 107,
+      "ref": "Leviticus 17:2",
+      "label": "17:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-17",
+      "uxlc_blob": "2d14db446261d0fdf461a118c4532c4c70c59329",
+      "text_excerpt": "זֶ֣ה הַדָּבָ֔ר אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה לֵאמֹֽר",
+      "reason": "Fórmula demonstrativa; conteúdo após לאמר."
+    },
+    {
+      "occurrence": 108,
+      "ref": "Numbers 30:2",
+      "label": "Nu 30:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-30",
+      "uxlc_blob": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "text_excerpt": "זֶ֣ה הַדָּבָ֔ר אֲשֶׁ֖ר צִוָּ֥ה יְהוָֽה",
+      "reason": "Fórmula demonstrativa; ordem sobre votos."
+    },
+    {
+      "occurrence": 109,
+      "ref": "Numbers 36:6",
+      "label": "36:6",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-36",
+      "uxlc_blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "text_excerpt": "זֶ֣ה הַדָּבָ֞ר אֲשֶׁר־צִוָּ֣ה יְהוָ֗ה לִבְנ֤וֹת צְלָפְחָד֙",
+      "reason": "Fórmula demonstrativa citada; destinatárias também expressas por ל."
+    },
+    {
+      "occurrence": 110,
+      "ref": "Leviticus 8:34",
+      "label": "Lv 8:34",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-8",
+      "uxlc_blob": "590e188a0792089504f51627a8447561f8a0a83d",
+      "text_excerpt": "צִוָּ֧ה יְהוָ֛ה לַעֲשֹׂ֖ת לְכַפֵּ֥ר עֲלֵיכֶֽם",
+      "reason": "Oração objetiva infinitiva; pessoa não expressa como acusativo."
+    }
+  ]
+}

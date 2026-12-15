@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-15",
+  "module": "083",
+  "parent": "b00d995e1068f6ff5a6c421ce1cc272658d0c3ca",
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "UXLC_tree": "45b77de5da1f46879a0e0d487c504d6ed8e3ff81",
+  "status": "REINVESTIGADOS_SEM_REGULARIZACAO",
+  "records": [
+    {
+      "ordinal": 3640,
+      "lemma": "טבל",
+      "sources": [
+        "https://biblehub.com/bdb/2881.htm",
+        "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/1148"
+      ],
+      "observation": "Transcrição eletrônica apresenta Nifal ao fim da seção Qal; OCR não revisado da adição impressa p.1124 confirma acréscimo de Niph. Pf. 3 mpl. e Js 3.15. Não se certificou imagem da página original nesta execução.",
+      "uxlc": {
+        "ref": "Joshua 3:15",
+        "blob": "68ae8eb98b3d088286843b3673ef08d653f86551",
+        "form": "נִטְבְּל֖וּ בִּקְצֵ֣ה הַמָּ֑יִם"
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 3826,
+      "lemma": "ידה",
+      "sources": [
+        "https://biblehub.com/bdb/3034.htm",
+        "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/416"
+      ],
+      "observation": "Transcrição eletrônica recupera Qal imperativo יְדוּ e Jr 50.14, com conjectura יְרוּ; OCR da p.392 não revisado, com caracteres corrompidos. Não substitui colação diplomática.",
+      "uxlc": {
+        "ref": "Jeremiah 50:14",
+        "blob": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+        "form": "יְד֣וּ אֵלֶ֔יהָ"
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8202,
+      "lemma": "צֶאֱלִים",
+      "sources": [
+        "https://biblehub.com/bdb/6628.htm",
+        "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/862",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/A_Hebrew_and_English_Lexicon_%28Brown-Driver-Briggs%29.djvu/page862-1280px-A_Hebrew_and_English_Lexicon_%28Brown-Driver-Briggs%29.djvu.jpg"
+      ],
+      "observation": "Imagem p.838 efetivamente recuperada e inspecionada: AW De Job com 2 sobrescrito pertence ao aparato bibliográfico; Jó 40.21–22 são as referências bíblicas ao fim do artigo. A edição eletrônica também distingue a indicação bibliográfica. O data-ref Job 2 da fonte não deve ser tratado como ocorrência bíblica legítima; alteração depende de procedimento autorizado.",
+      "uxlc": {
+        "ref": "Job 40:21-22",
+        "blob": "9b89b229c4d3fc1169e62d9da4eb3882bc677957",
+        "forms": [
+          "תַּֽחַת־צֶאֱלִ֥ים",
+          "יְסֻכֻּ֣הוּ צֶאֱלִ֣ים"
+        ]
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8204,
+      "lemma": "צֹאן",
+      "sources": [
+        "https://biblehub.com/bdb/6629.htm",
+        "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/862"
+      ],
+      "observation": "Imagem impressa p.838 recuperada. Reconsulta dos seis pontos divergentes em UXLC; não se certifica transcrição diplomática de todos os sinais da imagem. Não emendar fonte nem tabela protegida.",
+      "divergences": [
+        {
+          "occurrence": 37,
+          "source": "Exodus 36:38",
+          "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+          "candidate": "Ezekiel 36:38",
+          "candidate_blob": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+          "form": "כְּצֹ֣אן קָֽדָשִׁ֗ים"
+        },
+        {
+          "occurrence": 55,
+          "source": "I Samuel 25:5",
+          "note": "Dez jovens; não contém צאן. Destino correto não estabelecido.",
+          "path": "scriptures/texts/uxlc-1-samuel-25.js"
+        },
+        {
+          "occurrences": [
+            104,
+            105
+          ],
+          "refs": [
+            "Zechariah 11:4",
+            "Zechariah 11:7"
+          ],
+          "blob": "1e9cbd52083c46db2ecf9e48d3822e58cc79daf8",
+          "source_form": "חַהֲרֵגָה",
+          "UXLC_form": "הַהֲרֵגָה"
+        },
+        {
+          "occurrences": [
+            107,
+            108
+          ],
+          "source_refs": [
+            "Psalms 44:7",
+            "Psalms 44:11"
+          ],
+          "source_blob": "14e3078d499788190f4f677a24e6eb25ceda13a5",
+          "candidate_refs": [
+            "Zechariah 11:7",
+            "Zechariah 11:11"
+          ],
+          "candidate_blob": "1e9cbd52083c46db2ecf9e48d3822e58cc79daf8",
+          "form": "עֲנִיֵּי הַצֹּאן"
+        }
+      ],
+      "decision": "RETIDO"
+    }
+  ],
+  "regularizations": 0,
+  "source_changed": false,
+  "correction_table_changed": false,
+  "counts_changed": false
+}
