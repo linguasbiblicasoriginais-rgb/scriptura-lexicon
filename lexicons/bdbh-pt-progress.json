@@ -21580,10 +21580,10 @@
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 648,
-      "compatible": 625,
+      "recovered": 672,
+      "compatible": 649,
       "divergent": 23,
-      "awaiting_collation": 967
+      "awaiting_collation": 943
     },
     "lexical": {
       "total": 34,
@@ -22369,6 +22369,38 @@
       "report_blob": "cdcb4817847ee5a9b8b45d332459855510935905",
       "status": "REINVESTIGADOS_SEM_REGULARIZACAO",
       "regularizations": 0
+    },
+    "ordinal_8251_preparation": {
+      "status": "CENSO_PARCIAL_SEM_DECISAO",
+      "report": "relatorios/bdbh-pt-2026-12-15-083-08251-censo-parcial-01.json",
+      "report_blob": "c0926c03e5b9d141c0263d70649dadf15888b894",
+      "draft_path": "relatorios/bdbh-pt-2026-12-15-08251-rascunho-parcial.json",
+      "draft_blob": "b0105016ec72474c29992dd4f01897e5092e201a",
+      "biblical": {
+        "total": 130,
+        "examined": 24,
+        "compatible": 24,
+        "divergent": 0,
+        "pending": 106
+      },
+      "lexical": {
+        "total": 1,
+        "pending": 1
+      },
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "cards": 100,
+        "uniqueIds": 100,
+        "pairIds": true,
+        "sourceRecordsIdentical": true,
+        "portugueseSections": 42,
+        "relativeLinks": 0,
+        "internalLinks": 146,
+        "missingHref": 0,
+        "englishDuplications": 0,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+      }
     }
   }
 }
