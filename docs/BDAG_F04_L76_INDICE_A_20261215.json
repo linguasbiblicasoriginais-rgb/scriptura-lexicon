@@ -1,0 +1,205 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L76",
+  "part": "A",
+  "range": {
+    "first": 3601,
+    "last": 3605
+  },
+  "sourceFnv": "e8d6dd49",
+  "sourceMethod": "C012 Python BS4 / JS historical FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]",
+  "records": [
+    {
+      "ordinal": 3601,
+      "line": 40446,
+      "sourceFnv": "2ce7129b",
+      "markers": [
+        {
+          "index": 3747,
+          "inLine": 1,
+          "text": "θορυβάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 16,
+      "id": "entry-bdag-0169-16",
+      "rowId": "entry-bdag-0169-16",
+      "cardId": "entry-bdag-0169-16",
+      "rowLemma": "θορυβάζω",
+      "cardLemma": "θορυβάζω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6"
+    },
+    {
+      "ordinal": 3602,
+      "line": 40451,
+      "sourceFnv": "8666457b",
+      "markers": [
+        {
+          "index": 3748,
+          "inLine": 1,
+          "text": "θορυβέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 17,
+      "id": "entry-bdag-0169-17",
+      "rowId": "entry-bdag-0169-17",
+      "cardId": "entry-bdag-0169-17",
+      "rowLemma": "θορυβέω",
+      "cardLemma": "θορυβέω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6"
+    },
+    {
+      "ordinal": 3603,
+      "line": 40463,
+      "sourceFnv": "8ac229ee",
+      "markers": [
+        {
+          "index": 3749,
+          "inLine": 1,
+          "text": "θόρυβος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 18,
+      "id": "entry-bdag-0169-18",
+      "rowId": "entry-bdag-0169-18",
+      "cardId": "entry-bdag-0169-18",
+      "rowLemma": "θόρυβος, ου, ὁ",
+      "cardLemma": "θόρυβος, ου, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6"
+    },
+    {
+      "ordinal": 3604,
+      "line": 40483,
+      "sourceFnv": "b04eaaa8",
+      "markers": [
+        {
+          "index": 3750,
+          "inLine": 1,
+          "text": "θράσος, ους, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 19,
+      "id": "entry-bdag-0169-19",
+      "rowId": "entry-bdag-0169-19",
+      "cardId": "entry-bdag-0169-19",
+      "rowLemma": "θράσος, ους, τό",
+      "cardLemma": "θράσος, ους, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6"
+    },
+    {
+      "ordinal": 3605,
+      "line": 40487,
+      "sourceFnv": "3d9e0a47",
+      "markers": [
+        {
+          "index": 3751,
+          "inLine": 1,
+          "text": "θρασύτης, ητος, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 20,
+      "id": "entry-bdag-0169-20",
+      "rowId": "entry-bdag-0169-20",
+      "cardId": "entry-bdag-0169-20",
+      "rowLemma": "θρασύτης, ητος, ἡ",
+      "cardLemma": "θρασύτης, ητος, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "registryPosition": 169,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        3601,
+        3605
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
