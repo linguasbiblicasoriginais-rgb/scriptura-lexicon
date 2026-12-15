@@ -453,6 +453,51 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08130-08140-admissao-sublote-02.json"
+    },
+    {
+      "ordinal": 8141,
+      "headword": "פָּשַׂק",
+      "ref": "BDB, פָּשַׂק",
+      "html": "† <big><big>[<span dir=\"rtl\">פָּשַׂק</span>]</big></big>  <strong>vb. separar, abrir largamente (</strong>NH <span dir=\"rtl\">פָּסַק</span>, aramaico <span dir=\"rtl\">פְּסַק</span>, <span dir=\"rtl\">ܦܣܰܩ</span>, todos <em>cortar, separar, fender</em><strong>)</strong>;—<br><strong>Qal</strong>  Pt. <span dir=\"rtl\">פֹּשֵׂק שְׂפָתָיו</span> <a data-ref=\"Proverbs 13:3\" href=\"/Proverbs.13.3\">Pr 13:3</a> isto é, um falador.<br><strong>Pi.</strong>  Impf. 2 fs. <span dir=\"rtl\">וַתְּפַשְּׂקִי אֶת־רַגְלַיִךְ</span> <a data-ref=\"Ezekiel 16:25\" href=\"/Ezekiel.16.25\">Ez 16:25</a> (c. ל pers.; sentido obscuro).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פָּשַׂק ] vb. separar, abrir largamente ( NH פָּסַק , aramaico פְּסַק , ܦܣܰܩ , todos cortar, separar, fender ) ;— Qal Pt. פֹּשֵׂק שְׂפָתָיו Pr 13:3 isto é, um falador. Pi.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08141-08144-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8142,
+      "headword": "פַּשׁ",
+      "ref": "BDB, פַּשׁ",
+      "html": "† <big><span dir=\"rtl\">פַּשׁ</span></big>  <strong>n.</strong>[<strong>m.</strong>] <a data-ref=\"Job 35:15\" href=\"/Job.35.15\">Jb 35:15</a> se a leitura for correta, de √ <span dir=\"rtl\">פשׁשׁ</span> <strong>(</strong>cf. árabe <span dir=\"rtl\">فَسِيسٌ</span> <em>fraco</em> de mente ou de corpo, <span dir=\"rtl\">فَسْفَاسٌ</span> <em>muito estúpido</em><strong>)</strong>;—isto é, <strong>insensatez</strong>; mas leia-se <span dir=\"rtl\">פֶּשַׁע</span> (𝔊 Theod Symm 𝔙 Di Bae<sup>Kau</sup> Du).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פַּשׁ n. [ m. ] Jb 35:15 se a leitura for correta, de √ פשׁשׁ ( cf. árabe فَسِيسٌ fraco de mente ou de corpo, فَسْفَاسٌ muito estúpido ) ;—isto é, insensatez ; mas leia-se פ",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08141-08144-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8143,
+      "headword": "פָּשַׁח",
+      "ref": "BDB, פָּשַׁח",
+      "html": "† <big><big>[<span dir=\"rtl\">פָּשַׁח</span>]</big></big>  <strong>vb. </strong><br><strong>Pi.</strong>  <strong> despedaçar (</strong>NH <span dir=\"rtl\">פָּשַׁח</span>; aramaico <span dir=\"rtl\">פְּשַׁח</span> <a data-ref=\"I Samuel 15:33\" href=\"/I_Samuel.15.33\">1 S 15:33</a> (Agague), <span dir=\"rtl\">ܦܫܰܚ</span>, <span dir=\"rtl\">ܦܰܫܰܚ</span> <strong>)</strong>;—Impf. 3 ms. sf. <span dir=\"rtl\">וַיְפַשְּׁחֵנִי</span> <a data-ref=\"Lamentations 3:11\" href=\"/Lamentations.3.11\">La 3:11</a> (de leão, em fig.).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פָּשַׁח ] vb. Pi. despedaçar ( NH פָּשַׁח ; aramaico פְּשַׁח 1 S 15:33 (Agague), ܦܫܰܚ , ܦܰܫܰܚ ) ;—Impf. 3 ms. sf. וַיְפַשְּׁחֵנִי La 3:11 (de leão, em fig.).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-14-082-08141-08144-admissao-parcial.json"
     }
   ]
 };
