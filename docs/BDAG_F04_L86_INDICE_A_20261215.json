@@ -1,0 +1,205 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L86",
+  "part": "A",
+  "range": {
+    "first": 6001,
+    "last": 6005
+  },
+  "sourceFnv": "2d6305b6",
+  "sourceMethod": "C012 Python BS4 / Node.js spans / JS historical FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]",
+  "records": [
+    {
+      "ordinal": 6001,
+      "line": 61996,
+      "sourceFnv": "ba3721bd",
+      "markers": [
+        {
+          "index": 6163,
+          "inLine": 1,
+          "text": "πλήσσω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0289.js",
+      "blob": "4ee82aff1de66ed0ab6a59aa5d1e8ba82046bb3b",
+      "component": 289,
+      "position": 16,
+      "id": "entry-bdag-0289-16",
+      "rowId": "entry-bdag-0289-16",
+      "cardId": "entry-bdag-0289-16",
+      "rowLemma": "πλήσσω",
+      "cardLemma": "πλήσσω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 14,
+      "historicalEvidence": "f889622b47d056a3db4853ebbe23ec0fd6a28fd0"
+    },
+    {
+      "ordinal": 6002,
+      "line": 62000,
+      "sourceFnv": "e9b911d0",
+      "markers": [
+        {
+          "index": 6164,
+          "inLine": 1,
+          "text": "πλοιάριον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0289.js",
+      "blob": "4ee82aff1de66ed0ab6a59aa5d1e8ba82046bb3b",
+      "component": 289,
+      "position": 17,
+      "id": "entry-bdag-0289-17",
+      "rowId": "entry-bdag-0289-17",
+      "cardId": "entry-bdag-0289-17",
+      "rowLemma": "πλοιάριον, ου, τό",
+      "cardLemma": "πλοιάριον, ου, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "f889622b47d056a3db4853ebbe23ec0fd6a28fd0"
+    },
+    {
+      "ordinal": 6003,
+      "line": 62005,
+      "sourceFnv": "7642bb5f",
+      "markers": [
+        {
+          "index": 6165,
+          "inLine": 1,
+          "text": "πλοῖον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0289.js",
+      "blob": "4ee82aff1de66ed0ab6a59aa5d1e8ba82046bb3b",
+      "component": 289,
+      "position": 18,
+      "id": "entry-bdag-0289-18",
+      "rowId": "entry-bdag-0289-18",
+      "cardId": "entry-bdag-0289-18",
+      "rowLemma": "πλοῖον, ου, τό",
+      "cardLemma": "πλοῖον, ου, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "f889622b47d056a3db4853ebbe23ec0fd6a28fd0"
+    },
+    {
+      "ordinal": 6004,
+      "line": 62019,
+      "sourceFnv": "e0230807",
+      "markers": [
+        {
+          "index": 6166,
+          "inLine": 1,
+          "text": "πλόκαμος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0289.js",
+      "blob": "4ee82aff1de66ed0ab6a59aa5d1e8ba82046bb3b",
+      "component": 289,
+      "position": 19,
+      "id": "entry-bdag-0289-19",
+      "rowId": "entry-bdag-0289-19",
+      "cardId": "entry-bdag-0289-19",
+      "rowLemma": "πλόκαμος, ου, ὁ",
+      "cardLemma": "πλόκαμος, ου, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "f889622b47d056a3db4853ebbe23ec0fd6a28fd0"
+    },
+    {
+      "ordinal": 6005,
+      "line": 62023,
+      "sourceFnv": "240ca52d",
+      "markers": [
+        {
+          "index": 6167,
+          "inLine": 1,
+          "text": "πλοκή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0289.js",
+      "blob": "4ee82aff1de66ed0ab6a59aa5d1e8ba82046bb3b",
+      "component": 289,
+      "position": 20,
+      "id": "entry-bdag-0289-20",
+      "rowId": "entry-bdag-0289-20",
+      "cardId": "entry-bdag-0289-20",
+      "rowLemma": "πλοκή, ῆς, ἡ",
+      "cardLemma": "πλοκή, ῆς, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "f889622b47d056a3db4853ebbe23ec0fd6a28fd0"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0289.js",
+      "blob": "4ee82aff1de66ed0ab6a59aa5d1e8ba82046bb3b",
+      "registryPosition": 289,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        6001,
+        6005
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
