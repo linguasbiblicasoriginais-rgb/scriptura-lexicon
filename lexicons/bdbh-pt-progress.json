@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 396,
+  "registered_translation_drafts": 397,
   "fully_collated": 7555,
   "validated": 0,
   "validated_published": 0,
@@ -44,12 +44,12 @@
   "editorially_collated": 7555,
   "validated_statically": 7555,
   "last_round_source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
-  "last_round_parent_head": "650c6f69713b96aa1b0330dd8210ba8874a93990",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-082-08166-censo-grupo-03.json",
-  "last_completed_ordinal": 8165,
-  "last_completed_ref": "BDB, פָּתוֹת",
-  "last_round_translated_count": 3,
-  "last_round_verified_scope": "8101–8165: 48 admissões, 17 retenções, 35 decisões pendentes. 941 referências textuais colacionadas (919 compatíveis, 22 divergentes); 26 lexicais. 8166: ocorrências 1–90 colacionadas, 61 pendentes. DOM, fac-símile, reinvestigações e integração pendentes.",
+  "last_round_parent_head": "b2ba8f205af7f91ac86ed0f4e31b068b8669d27a",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-082-08166-censo-grupo-04.json",
+  "last_completed_ordinal": 8166,
+  "last_completed_ref": "BDB, פָּתַח",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8101–8166: 48 admissões, 18 retenções, 34 decisões pendentes. 1002 referências textuais colacionadas (978 compatíveis, 24 divergentes); 26 lexicais. 8166: 151/151, 147 compatíveis e quatro divergentes. DOM, fac-símile, reinvestigações e integração pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8166,
+  "next_actionable_ordinal": 8167,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4906,6 +4906,14 @@
       "reason": "Equivalência Gn 10.2 = 1Cr 1.4 e agrupamento 1Cr 1.5 sob forma pausada divergentes; sem emenda autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-12-15-082-08161-08165-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-15-08161-08162-rascunhos.json"
+    },
+    {
+      "ordinal": 8166,
+      "ref": "BDB, פָּתַח",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Sl 78.33 versus 78.23, Jó 32.21 (numeração Gi) versus 32.20, Ez 24.27 vocalização divergente no paradigma Nifal, Is 24.13 versus 24.18. Ketiv Is 52.2 não conferido no leitor.",
+      "evidence": "relatorios/bdbh-pt-2026-12-15-082-08166-censo-grupo-04.json",
+      "draft": "relatorios/bdbh-pt-2026-12-15-08166-rascunho.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4916,7 +4924,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7507
   },
-  "next_actionable_ref": "BDB, פָּתַח",
+  "next_actionable_ref": "BDB, פֶּ֫תַח",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -19465,19 +19473,19 @@
     "status": "MODULO_082_SUBLOTE_04_PARCIAL",
     "identified": 100,
     "admitted": 48,
-    "held": 17,
-    "pending_decisions": 35,
-    "next_actionable_ordinal": 8166,
+    "held": 18,
+    "pending_decisions": 34,
+    "next_actionable_ordinal": 8167,
     "inventory": "relatorios/bdbh-pt-2026-12-14-082-inventario.json",
     "inventory_blob": "1cba146607dffdc224fd57bd67c6473bea513d9e",
     "biblical": {
       "total": 1307,
       "UXLC": 1306,
       "extracanonical": 1,
-      "recovered": 941,
-      "compatible": 919,
-      "divergent": 22,
-      "awaiting_collation": 366
+      "recovered": 1002,
+      "compatible": 978,
+      "divergent": 24,
+      "awaiting_collation": 305
     },
     "lexical": {
       "total": 30,
@@ -19899,7 +19907,7 @@
         }
       }
     },
-    "limits": "8101–8165: 48 admissões, 17 retenções, 35 decisões pendentes. 941 referências textuais colacionadas (919 compatíveis, 22 divergentes); 26 lexicais. 8166: ocorrências 1–90 colacionadas, 61 pendentes. DOM, fac-símile, reinvestigações e integração pendentes.",
+    "limits": "8101–8166: 48 admissões, 18 retenções, 34 decisões pendentes. 1002 referências textuais colacionadas (978 compatíveis, 24 divergentes); 26 lexicais. 8166: 151/151, 147 compatíveis e quatro divergentes. DOM, fac-símile, reinvestigações e integração pendentes.",
     "admitted_ordinals": [
       8101,
       8102,
@@ -19967,9 +19975,10 @@
       8147,
       8158,
       8161,
-      8162
+      8162,
+      8166
     ],
-    "last_processed_ordinal": 8165,
+    "last_processed_ordinal": 8166,
     "second_sublot": {
       "range": [
         8121,
@@ -20488,10 +20497,10 @@
       ],
       "held": [
         8161,
-        8162
+        8162,
+        8166
       ],
       "pending_ordinals": [
-        8166,
         8167,
         8168,
         8169,
@@ -20674,6 +20683,24 @@
         "divergent": 1,
         "pending": 61,
         "status": "COLACAO_CONTEXTUAL_PARCIAL"
+      },
+      "census_8166_group_04": {
+        "ordinal": 8166,
+        "occurrences": [
+          91,
+          151
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-15-082-08166-censo-grupo-04.json",
+        "census_blob": "2de27c03dcefbf699e6d2da531f696b099fff1a7",
+        "compatible": 59,
+        "divergent": 2,
+        "pending": 0,
+        "status": "COLACAO_CONTEXTUAL_CONCLUIDA_COM_DIVERGENCIAS"
+      },
+      "draft_8166": {
+        "path": "relatorios/bdbh-pt-2026-12-15-08166-rascunho.json",
+        "blob": "1d88bc35ed9d1095f778ad393b475cb3249f31ab",
+        "status": "RETIDO"
       }
     }
   }
