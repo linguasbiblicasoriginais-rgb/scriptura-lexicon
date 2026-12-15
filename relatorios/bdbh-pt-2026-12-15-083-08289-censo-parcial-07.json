@@ -1,0 +1,349 @@
+{
+  "module": "083",
+  "ordinal": 8289,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "044226fbd238159d2b6feaee46a457f462828010",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    131,
+    160
+  ],
+  "biblical": {
+    "examined": 30,
+    "compatible": 30,
+    "divergent": 0
+  },
+  "anchors": [
+    {
+      "occurrence": 131,
+      "ref": "Numbers 32:25",
+      "label": "Nu 32:25",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-32",
+      "uxlc_blob": "c78e628d859375c7158428f57e913b8530555949",
+      "text_excerpt": "כַּאֲשֶׁ֥ר אֲדֹנִ֖י מְצַוֶּֽה",
+      "reason": "Fórmula כאשר sem acusativo pessoal expresso."
+    },
+    {
+      "occurrence": 132,
+      "ref": "II Kings 11:9",
+      "label": "2 K 11:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-kings-11",
+      "uxlc_blob": "d49277e19c057302ec38be35e38509048d0a4b8d",
+      "text_excerpt": "כְּכֹ֣ל אֲשֶׁר־צִוָּה֮ יְהוֹיָדָ֣ע הַכֹּהֵן֒",
+      "reason": "Fórmula ככל אשר sem acusativo pessoal."
+    },
+    {
+      "occurrence": 133,
+      "ref": "II Chronicles 23:8",
+      "label": "2 Ch 23:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-23",
+      "uxlc_blob": "b14f5fcedd133b17a885106e7a8e0152eb7751c4",
+      "text_excerpt": "כְּכֹ֣ל אֲשֶׁר־צִוָּה֮ יְהוֹיָדָ֣ע הַכֹּהֵן֒",
+      "reason": "Paralelo de 2Rs 11.9; mesma fórmula."
+    },
+    {
+      "occurrence": 134,
+      "ref": "Exodus 36:1",
+      "label": "Ex 36:1",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-36",
+      "uxlc_blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "text_excerpt": "לְכֹ֥ל אֲשֶׁר־צִוָּ֖ה יְהוָֽה",
+      "reason": "Fórmula לכל אשר sem acusativo pessoal."
+    },
+    {
+      "occurrence": 135,
+      "ref": "Exodus 6:13",
+      "label": "Ex 6:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-6",
+      "uxlc_blob": "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+      "text_excerpt": "וַיְצַוֵּם֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאֶל־פַּרְעֹ֖ה",
+      "reason": "Comissão aos intermediários para transmitir ordem a outros, sufixo pessoal e אל."
+    },
+    {
+      "occurrence": 136,
+      "ref": "Exodus 25:22",
+      "label": "25:22",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-25",
+      "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "text_excerpt": "אֵ֣ת כָּל־אֲשֶׁ֧ר אֲצַוֶּ֛ה אוֹתְךָ֖ אֶל־בְּנֵ֥י יִשְׂרָאֵֽל",
+      "reason": "Comissão com acusativos de pessoa e coisa, אל do destinatário."
+    },
+    {
+      "occurrence": 137,
+      "ref": "Leviticus 27:34",
+      "label": "Lv 27:34",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-27",
+      "uxlc_blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "text_excerpt": "אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֖ה אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל",
+      "reason": "Mandamentos a Moisés para Israel; acusativo e אל."
+    },
+    {
+      "occurrence": 138,
+      "ref": "Deuteronomy 1:3",
+      "label": "Dt 1:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-1",
+      "uxlc_blob": "61391c98db1c2e545915e761b45bfeab648684ee",
+      "text_excerpt": "אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֹת֖וֹ אֲלֵהֶֽם",
+      "reason": "Comissão de Moisés para o povo; acusativo e אל."
+    },
+    {
+      "occurrence": 139,
+      "ref": "Jeremiah 27:4",
+      "label": "Je 27:4",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-27",
+      "uxlc_blob": "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+      "text_excerpt": "וְצִוִּיתָ֣ אֹתָ֔ם אֶל־אֲדֹֽנֵיהֶ֖ם לֵאמֹ֑ר",
+      "reason": "Comissão dos mensageiros para seus senhores."
+    },
+    {
+      "occurrence": 140,
+      "ref": "Esther 4:10",
+      "label": "Est 4:10",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "esther-4",
+      "uxlc_blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+      "text_excerpt": "וַתְּצַוֵּ֖הוּ אֶֽל־מָרְדֳּכָֽי",
+      "reason": "Ester incumbe Hataque para falar com Mordecai."
+    },
+    {
+      "occurrence": 141,
+      "ref": "Genesis 50:16",
+      "label": "Gn 50:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-50",
+      "uxlc_blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "text_excerpt": "וַיְצַוּ֕וּ אֶל־יוֹסֵ֖ף לֵאמֹ֑ר",
+      "reason": "Mensagem a José, intermediário sem acusativo expresso."
+    },
+    {
+      "occurrence": 142,
+      "ref": "Esther 3:12",
+      "label": "Est 3:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "esther-3",
+      "uxlc_blob": "392cbf5002006adac82cf4defacc88abdc265f38",
+      "text_excerpt": "כְּֽכָל־אֲשֶׁר־צִוָּ֣ה הָמָ֡ן אֶ֣ל אֲחַשְׁדַּרְפְּנֵֽי־הַ֠מֶּלֶךְ",
+      "reason": "Ordem de Hamã transmitida aos sátrapas, com אל."
+    },
+    {
+      "occurrence": 143,
+      "ref": "Esther 8:9",
+      "label": "8:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "esther-8",
+      "uxlc_blob": "b195ec90dfb86eab8c519f6eed3dc8392634289c",
+      "text_excerpt": "כְּֽכָל־אֲשֶׁר־צִוָּ֣ה מָרְדֳּכַ֣י אֶל־הַיְּהוּדִ֡ים",
+      "reason": "Ordem transmitida por Mordecai, com אל."
+    },
+    {
+      "occurrence": 144,
+      "ref": "Numbers 15:23",
+      "label": "Nu 15:23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-15",
+      "uxlc_blob": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+      "text_excerpt": "אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֲלֵיכֶ֖ם בְּיַד־מֹשֶׁ֑ה",
+      "reason": "Intermediação בְּיַד de Moisés e אל dos destinatários."
+    },
+    {
+      "occurrence": 145,
+      "ref": "Numbers 36:13",
+      "label": "36:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-36",
+      "uxlc_blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "text_excerpt": "אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה בְּיַד־מֹשֶׁ֖ה אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל",
+      "reason": "Intermediação בְּיַד e destinatário אל."
+    },
+    {
+      "occurrence": 146,
+      "ref": "Leviticus 8:36",
+      "label": "Lv 8:36",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-8",
+      "uxlc_blob": "590e188a0792089504f51627a8447561f8a0a83d",
+      "text_excerpt": "אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה בְּיַד־מֹשֶֽׁה",
+      "reason": "Intermediação בְּיַד, sem אל expresso."
+    },
+    {
+      "occurrence": 147,
+      "ref": "Ezra 9:11",
+      "label": "Ezr 9:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezra-9",
+      "uxlc_blob": "0247f125f3edf2c39efe569514e0b90ad11eafe9",
+      "text_excerpt": "אֲשֶׁ֣ר צִוִּ֗יתָ בְּיַ֨ד עֲבָדֶ֣יךָ הַנְּבִיאִים֮",
+      "reason": "Intermediação dos profetas, בְּיַד; אל omitido."
+    },
+    {
+      "occurrence": 148,
+      "ref": "Nehemiah 8:14",
+      "label": "Ne 8:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-8",
+      "uxlc_blob": "40067b06c202ca8d6cbb1d011640452972001d39",
+      "text_excerpt": "אֲשֶׁ֨ר צִוָּ֤ה יְהוָה֙ בְּיַד־מֹשֶׁ֔ה",
+      "reason": "Intermediação de Moisés, בְּיַד; אל omitido."
+    },
+    {
+      "occurrence": 149,
+      "ref": "Ezra 8:17",
+      "label": "Ezr 8:17",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezra-8",
+      "uxlc_blob": "04772adecedc49404883bd9007eff9bfff224286",
+      "text_excerpt": "וָאֲצַוֶּ֤ה אוֹתָם֙ עַל־אִדּ֣וֹ",
+      "reason": "Acusativo pessoal e על no lugar de אל; comissão a Ido."
+    },
+    {
+      "occurrence": 150,
+      "ref": "I Chronicles 22:13",
+      "label": "1 Ch 22:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-chronicles-22",
+      "uxlc_blob": "bd447ee6a065abd4e77d166c1de589f4d191abac",
+      "text_excerpt": "אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֖ה עַל־יִשְׂרָאֵ֑ל",
+      "reason": "Comissão a Moisés com על de Israel."
+    },
+    {
+      "occurrence": 151,
+      "ref": "Malachi 3:22",
+      "label": "Mal 3:22",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "malachi-3",
+      "uxlc_blob": "9228beab5c59020fbf404d99d26ab8414f57f7c4",
+      "text_excerpt": "אֲשֶׁר֩ צִוִּ֨יתִי אוֹת֤וֹ בְחֹרֵב֙ עַל־כָּל־יִשְׂרָאֵ֔ל",
+      "reason": "Comissão a Moisés em Horebe com על de Israel."
+    },
+    {
+      "occurrence": 152,
+      "ref": "Esther 4:5",
+      "label": "Est 4:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "esther-4",
+      "uxlc_blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+      "text_excerpt": "וַתְּצַוֵּ֖הוּ עַֽל־מָרְדֳּכָ֑י",
+      "reason": "Comissão de Hataque com על; paralelo de Et 4.10."
+    },
+    {
+      "occurrence": 153,
+      "ref": "Leviticus 25:21",
+      "label": "Lv 25:21",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-25",
+      "uxlc_blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "text_excerpt": "וְצִוִּ֤יתִי אֶת־בִּרְכָתִי֙ לָכֶ֔ם",
+      "reason": "Ordenar a bênção; acusativo de coisa e ל."
+    },
+    {
+      "occurrence": 154,
+      "ref": "Deuteronomy 28:8",
+      "label": "Dt 28:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-28",
+      "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "text_excerpt": "יְצַ֨ו יְהוָ֤ה אִתְּךָ֙ אֶת־הַבְּרָכָ֔ה",
+      "reason": "Ordenar a bênção, com אִתְּךָ."
+    },
+    {
+      "occurrence": 155,
+      "ref": "Psalms 133:3",
+      "label": "ψ 133:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-133",
+      "uxlc_blob": "3a05dccf5bd289e9fb25c29f39d3b6c66d7926c7",
+      "text_excerpt": "צִוָּ֣ה יְ֭הוָה אֶת־הַבְּרָכָ֑ה",
+      "reason": "Ordenar a bênção; comparação citada."
+    },
+    {
+      "occurrence": 156,
+      "ref": "Psalms 42:9",
+      "label": "42:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-42",
+      "uxlc_blob": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "text_excerpt": "יְצַוֶּ֬ה יְהוָ֨ה ׀ חַסְדּ֗וֹ",
+      "reason": "Ordenar a sua benignidade, acusativo de coisa."
+    },
+    {
+      "occurrence": 157,
+      "ref": "Job 38:12",
+      "label": "Jb 38:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "job-38",
+      "uxlc_blob": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+      "text_excerpt": "צִוִּ֣יתָ בֹּ֑קֶר",
+      "reason": "Ordenar a manhã, acusativo de coisa."
+    },
+    {
+      "occurrence": 158,
+      "ref": "Amos 9:3",
+      "label": "Am 9:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "amos-9",
+      "uxlc_blob": "7f7dc103a91150d7fa7843526c11fcc52c09c81b",
+      "text_excerpt": "אֲצַוֶּ֥ה אֶת־הַנָּחָ֖שׁ",
+      "reason": "Ordenar à serpente, acusativo."
+    },
+    {
+      "occurrence": 159,
+      "ref": "Amos 9:4",
+      "label": "4",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "amos-9",
+      "uxlc_blob": "7f7dc103a91150d7fa7843526c11fcc52c09c81b",
+      "text_excerpt": "אֲצַוֶּ֥ה אֶת־הַחֶ֖רֶב",
+      "reason": "Ordenar à espada, acusativo."
+    },
+    {
+      "occurrence": 160,
+      "ref": "Isaiah 45:12",
+      "label": "Is 45:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-45",
+      "uxlc_blob": "2b05d017e9f74776758553a530ed1408944b7eb7",
+      "text_excerpt": "וְכָל־צְבָאָ֖ם צִוֵּֽיתִי",
+      "reason": "Ato divino na criação: ordenação do exército dos céus."
+    }
+  ]
+}

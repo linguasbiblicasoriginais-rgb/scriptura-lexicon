@@ -1,0 +1,305 @@
+{
+  "module": "083",
+  "ordinal": 8289,
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "044226fbd238159d2b6feaee46a457f462828010",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    161,
+    186
+  ],
+  "biblical": {
+    "examined": 26,
+    "compatible": 26,
+    "divergent": 0
+  },
+  "anchors": [
+    {
+      "occurrence": 161,
+      "ref": "Psalms 33:9",
+      "label": "ψ 33:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-33",
+      "uxlc_blob": "7b0a8c75becaf8d9e8f5756dc8bcb7151834966a",
+      "text_excerpt": "הֽוּא־צִ֝וָּ֗ה וֽ͏ַיַּעֲמֹֽד",
+      "reason": "Ato criador divino; ordenou e subsistiu."
+    },
+    {
+      "occurrence": 162,
+      "ref": "Psalms 148:5",
+      "label": "148:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-148",
+      "uxlc_blob": "3fc401721ef571a162fee260ee5e98288c384255",
+      "text_excerpt": "כִּ֤י ה֖וּא צִוָּ֣ה וְנִבְרָֽאוּ",
+      "reason": "Ato criador divino; ordenou e foram criados."
+    },
+    {
+      "occurrence": 163,
+      "ref": "II Samuel 17:14",
+      "label": "2 S 17:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-samuel-17",
+      "uxlc_blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "text_excerpt": "וַיהוָ֣ה צִוָּ֗ה לְהָפֵ֞ר אֶת־עֲצַ֤ת אֲחִיתֹ֙פֶל֙ הַטּוֹבָ֔ה",
+      "reason": "Providência divina: frustrar o conselho."
+    },
+    {
+      "occurrence": 164,
+      "ref": "Amos 6:11",
+      "label": "Am 6:11",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "amos-6",
+      "uxlc_blob": "5bd9c227cac9afa1eb8651286ab6e05e4aca2837",
+      "text_excerpt": "כִּֽי־הִנֵּ֤ה יְהוָה֙ מְצַוֶּ֔ה",
+      "reason": "Providência divina: ordem de juízo."
+    },
+    {
+      "occurrence": 165,
+      "ref": "Amos 9:9",
+      "label": "9:9",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "amos-9",
+      "uxlc_blob": "7f7dc103a91150d7fa7843526c11fcc52c09c81b",
+      "text_excerpt": "כִּֽי־הִנֵּ֤ה אָֽנֹכִי֙ מְצַוֶּ֔ה וַהֲנִע֥וֹתִי",
+      "reason": "Providência divina: ordem de dispersão."
+    },
+    {
+      "occurrence": 166,
+      "ref": "Job 37:12",
+      "label": "Jb 37:12",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "job-37",
+      "uxlc_blob": "e21ff34d9755dc116999612860988a9714cb6d8b",
+      "text_excerpt": "כֹּ֖ל אֲשֶׁ֥ר יְצַוֵּ֓ם",
+      "reason": "Providência divina: ordem aos fenômenos descritos."
+    },
+    {
+      "occurrence": 167,
+      "ref": "Psalms 78:23",
+      "label": "ψ 78:23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-78",
+      "uxlc_blob": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+      "text_excerpt": "וַיְצַ֣ו שְׁחָקִ֣ים מִמָּ֑עַל",
+      "reason": "Providência divina: ordem aos céus."
+    },
+    {
+      "occurrence": 168,
+      "ref": "Isaiah 34:16",
+      "label": "Is 34:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-34",
+      "uxlc_blob": "43746cc4d23325d6561d8ad74d8d29770aed111a",
+      "text_excerpt": "כִּֽי־פִי֙ ה֣וּא צִוָּ֔ה וְרוּח֖וֹ ה֥וּא קִבְּצָֽן",
+      "reason": "Providência divina: ordem e reunião."
+    },
+    {
+      "occurrence": 169,
+      "ref": "Psalms 7:7",
+      "label": "ψ 7:7",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-7",
+      "uxlc_blob": "3ec6f097ef985a1e82db423d6cf59c54cfffd032",
+      "text_excerpt": "מִשְׁפָּ֥ט צִוִּֽיתָ",
+      "reason": "Ato divino no contexto da súplica por julgamento."
+    },
+    {
+      "occurrence": 170,
+      "ref": "Psalms 44:5",
+      "label": "44:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-44",
+      "uxlc_blob": "14e3078d499788190f4f677a24e6eb25ceda13a5",
+      "text_excerpt": "צַ֝וֵּ֗ה יְשׁוּע֥וֹת יַעֲקֹֽב",
+      "reason": "Redenção: ordenar salvações para Jacó."
+    },
+    {
+      "occurrence": 171,
+      "ref": "Psalms 68:29",
+      "label": "68:29",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-68",
+      "uxlc_blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "text_excerpt": "צִוָּ֥ה אֱלֹהֶ֗יךָ עֻ֫זֶּ֥ךָ",
+      "reason": "Redenção: ordem divina de força, conforme classificação do BDB."
+    },
+    {
+      "occurrence": 172,
+      "ref": "Psalms 71:3",
+      "label": "71:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-71",
+      "uxlc_blob": "56e499b873239ecc3ab037131c82911ad73540e4",
+      "text_excerpt": "צִוִּ֥יתָ לְהוֹשִׁיעֵ֑נִי",
+      "reason": "Redenção: ordem para salvar."
+    },
+    {
+      "occurrence": 173,
+      "ref": "Isaiah 48:5",
+      "label": "Is 48:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-48",
+      "uxlc_blob": "876100bfbb8b88bdb3ba8d74db58c473902e7944",
+      "text_excerpt": "עָצְבִּ֣י עָשָׂ֔ם וּפִסְלִ֥י וְנִסְכִּ֖י צִוָּֽם",
+      "reason": "Ordem atribuída a ídolo, paralela a עשׂה, conforme BDB."
+    },
+    {
+      "occurrence": 174,
+      "ref": "Numbers 3:16",
+      "label": "Nu 3:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-3",
+      "uxlc_blob": "a9ce69b4c598c6eb71af7cce199b87bab3e244ba",
+      "text_excerpt": "כַּאֲשֶׁ֖ר צֻוָּֽה",
+      "reason": "Pual perfeito 3ª masc. sg."
+    },
+    {
+      "occurrence": 175,
+      "ref": "Numbers 36:2",
+      "label": "36:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-36",
+      "uxlc_blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "text_excerpt": "וַֽאדֹנִי֙ צֻוָּ֣ה בַֽיהוָ֔ה",
+      "reason": "Pual perfeito 3ª masc. sg."
+    },
+    {
+      "occurrence": 176,
+      "ref": "Genesis 45:19",
+      "label": "Gn 45:19",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-45",
+      "uxlc_blob": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+      "text_excerpt": "וְאַתָּ֥ה צֻוֵּ֖יתָה",
+      "reason": "Pual perfeito 2ª masc. sg."
+    },
+    {
+      "occurrence": 177,
+      "ref": "Exodus 34:34",
+      "label": "Ex 34:34",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-34",
+      "uxlc_blob": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "text_excerpt": "אֵ֖ת אֲשֶׁ֥ר יְצֻוֶּֽה",
+      "reason": "Pual imperfeito 3ª masc. sg."
+    },
+    {
+      "occurrence": 178,
+      "ref": "Genesis 45:19",
+      "label": "Gn 45:19",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-45",
+      "uxlc_blob": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+      "text_excerpt": "וְאַתָּ֥ה צֻוֵּ֖יתָה זֹ֣את עֲשׂ֑וּ",
+      "reason": "Pual: receber ordem; sujeito pessoal."
+    },
+    {
+      "occurrence": 179,
+      "ref": "Numbers 36:2",
+      "label": "Nu 36:2",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-36",
+      "uxlc_blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "text_excerpt": "וַֽאדֹנִי֙ צֻוָּ֣ה בַֽיהוָ֔ה",
+      "reason": "Pual: receber ordem; agente expresso por ב."
+    },
+    {
+      "occurrence": 180,
+      "ref": "Exodus 34:34",
+      "label": "Ex 34:34",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "exodus-34",
+      "uxlc_blob": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "text_excerpt": "אֵ֖ת אֲשֶׁ֥ר יְצֻוֶּֽה",
+      "reason": "Pual na construção relativa אשר."
+    },
+    {
+      "occurrence": 181,
+      "ref": "Leviticus 8:35",
+      "label": "Lv 8:35",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-8",
+      "uxlc_blob": "590e188a0792089504f51627a8447561f8a0a83d",
+      "text_excerpt": "כִּי־כֵ֖ן צֻוֵּֽיתִי",
+      "reason": "Pual na fórmula כי כן; perfeito 1ª sg."
+    },
+    {
+      "occurrence": 182,
+      "ref": "Leviticus 10:13",
+      "label": "10:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-10",
+      "uxlc_blob": "44e035b45a412e66c28553a307e5ecaf233a4def",
+      "text_excerpt": "כִּי־כֵ֖ן צֻוֵּֽיתִי",
+      "reason": "Mesma fórmula passiva."
+    },
+    {
+      "occurrence": 183,
+      "ref": "Numbers 3:16",
+      "label": "Nu 3:16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-3",
+      "uxlc_blob": "a9ce69b4c598c6eb71af7cce199b87bab3e244ba",
+      "text_excerpt": "כַּאֲשֶׁ֖ר צֻוָּֽה",
+      "reason": "Pual na fórmula כאשר."
+    },
+    {
+      "occurrence": 184,
+      "ref": "Ezekiel 12:7",
+      "label": "Ez 12:7",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezekiel-12",
+      "uxlc_blob": "25e24cd9a0002447fdb8e105d7993e34cdfc4a14",
+      "text_excerpt": "וָאַ֣עַשׂ כֵּן֮ כַּאֲשֶׁ֣ר צֻוֵּיתִי֒",
+      "reason": "Pual na fórmula quando/como recebi ordem."
+    },
+    {
+      "occurrence": 185,
+      "ref": "Ezekiel 24:18",
+      "label": "24:18",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezekiel-24",
+      "uxlc_blob": "5ca2f13cbd7d733bd16adf8bdbb18d3df4aec86d",
+      "text_excerpt": "וָאַ֥עַשׂ בַּבֹּ֖קֶר כַּאֲשֶׁ֥ר צֻוֵּֽיתִי",
+      "reason": "Pual na fórmula conforme me foi ordenado."
+    },
+    {
+      "occurrence": 186,
+      "ref": "Ezekiel 37:7",
+      "label": "37:7",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "ezekiel-37",
+      "uxlc_blob": "c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e",
+      "text_excerpt": "וְנִבֵּ֖אתִי כַּאֲשֶׁ֣ר צֻוֵּ֑יתִי",
+      "reason": "Pual na fórmula conforme me foi ordenado."
+    }
+  ]
+}
