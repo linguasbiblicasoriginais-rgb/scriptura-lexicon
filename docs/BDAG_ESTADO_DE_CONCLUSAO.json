@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L73 proposto após autorização expressa: F04-R01 ordinais 2881–3120; F04 global aberta, sem F05.",
+      "next": "F04-L74 proposto após autorização expressa: F04-R01 ordinais 3121–3360; F04 global aberta, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,9 +1956,9 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L73",
+    "cycle": "F04-L74",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta exclusiva F04-R01: ordinais 2881–3120, cinco pares restantes de 0133, posição 16, ἐπαφρίζω, linha 34425, marcador 3024; contraprova cumulativa L61–L72; preservar 438–439, quatro colisões, recotejo 0273 e discrepância aberta; até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
+    "scope": "Proposta exclusiva F04-R01: ordinais 3121–3360, cinco pares restantes de 0145, posição 16, ἐρείδω, linha 36405, marcador 3264; contraprova cumulativa L61–L73; preservar 438–439, quatro colisões, recotejo 0273 e discrepância aberta; até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2215,7 +2215,12 @@
       "docs/BDAG_F04_L72_INDICE_B_20261214.json",
       "docs/BDAG_F04_L72_INDICE_C_20261214.json",
       "docs/BDAG_F04_L72_INDICE_D_20261214.json",
-      "docs/BDAG_F04_CHECKPOINT_L72_20261214.json"
+      "docs/BDAG_F04_CHECKPOINT_L72_20261214.json",
+      "docs/BDAG_F04_L73_INDICE_A_20261214.json",
+      "docs/BDAG_F04_L73_INDICE_B_20261214.json",
+      "docs/BDAG_F04_L73_INDICE_C_20261214.json",
+      "docs/BDAG_F04_L73_INDICE_D_20261214.json",
+      "docs/BDAG_F04_CHECKPOINT_L73_20261214.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6151,9 +6156,9 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L73",
+      "cycle": "F04-L74",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta exclusiva F04-R01: ordinais 2881–3120, cinco pares restantes de 0133, posição 16, ἐπαφρίζω, linha 34425, marcador 3024; contraprova cumulativa L61–L72; preservar 438–439, quatro colisões, recotejo 0273 e discrepância aberta; até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
+      "scope": "Proposta exclusiva F04-R01: ordinais 3121–3360, cinco pares restantes de 0145, posição 16, ἐρείδω, linha 36405, marcador 3264; contraprova cumulativa L61–L73; preservar 438–439, quatro colisões, recotejo 0273 e discrepância aberta; até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -7648,9 +7653,9 @@
     "residualControlR01": {
       "status": "EM_EXECUCAO_COM_PENDENCIAS",
       "unit": "posições documentais indexadas nesta série residual independente",
-      "completed": 2880,
+      "completed": 3120,
       "targetDocumentaryPositions": 8110,
-      "nextOrdinal": 2881,
+      "nextOrdinal": 3121,
       "globalCertification": false,
       "batches": [
         {
@@ -8289,25 +8294,79 @@
             "method": "FNV-1a UTF-16 JSON independently computed Python and JS; noncryptographic"
           },
           "status": "CONCLUIDA_COM_PENDENCIAS"
+        },
+        {
+          "cycle": "F04-L73",
+          "firstOrdinal": 2881,
+          "lastOrdinal": 3120,
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L73_20261214.json",
+          "checkpointBlob": "9cd736d470ddd45b561399e156c4412c9c837fcc",
+          "evidence": [
+            "docs/BDAG_F04_L73_INDICE_A_20261214.json",
+            "docs/BDAG_F04_L73_INDICE_B_20261214.json",
+            "docs/BDAG_F04_L73_INDICE_C_20261214.json",
+            "docs/BDAG_F04_L73_INDICE_D_20261214.json"
+          ],
+          "evidenceBlobs": [
+            "791adc58b64c8fd8fd044686f8da628410ee006e",
+            "1f04e623f89d9c1234c0efafc6498467548245c5",
+            "7029d3f7e8aa4c2a0882efe0abc86f6fec71c51c",
+            "b3e4ef395799eb4fe81a6a2d55af8596634b1d50"
+          ],
+          "deltaByUnit": {
+            "positionsIndexed": 240,
+            "sourceLines": 240,
+            "c71Markers": 240,
+            "c72Referenced": 1059,
+            "rows": 240,
+            "cards": 240,
+            "distinctIdsWithinLot": 240,
+            "completeComponentsNewlyCovered": 12,
+            "partialComponentsInControl": 1,
+            "doubleMarkerLines": 0,
+            "sharedSourceLinePairs": 0,
+            "antiJoinExceptions": 0,
+            "localDuplicateIds": 0,
+            "unexplainedDuplicateIds": 0,
+            "sourceOrdinalGaps": 0,
+            "orderInversions": 0,
+            "newHistoricalPositions": 0,
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0
+          },
+          "signature": {
+            "sourceGroups": [
+              "5e0ba1d2",
+              "d4876106",
+              "0018eb12",
+              "e52b3dad"
+            ],
+            "combined": "37627e62",
+            "method": "FNV-1a UTF-16 JSON independently computed Python and JS; noncryptographic"
+          },
+          "status": "CONCLUIDA_COM_PENDENCIAS"
         }
       ],
       "limitations": [
-        "Anti-junções bidirecionais por ID e ordem posição+ID verificadas nos 13 componentes físicos de L72, incluindo posições fora do recorte local quando necessárias para fechar a correspondência do componente. Multiplicidades locais aferidas separadamente.",
+        "Anti-junções bidirecionais por ID e ordem posição+ID verificadas nos 13 componentes físicos de L73, incluindo posições fora do recorte local quando necessárias para fechar a correspondência do componente. Multiplicidades locais aferidas separadamente.",
         "c72 referenciados, não novos testes literais nem funcionais. FNV não é autenticação criptográfica; SHA-256 autentica C012 prospectivo.",
         "Preservadas 168 anotações, quatro colisões, 438–439, L60 0273 e discrepância aberta; métricas históricas e denominador intactos.",
-        "Regras recuperadas integralmente como texto; não se declara releitura exaustiva de todos os anexos históricos.",
-        "43 índices anteriores relidos em grupos 8/8/8/8/7/4; interseções entre L72 e cada grupo anteriores vazias nas sete chaves. Multiplicidades entre grupos anteriores herdadas da certificação L71, não integralmente recomputadas entre si.",
-        "0121 encerrado no acumulado; 0133 parcial 15/20. Offset residual 2780–3023; prefixo histórico 7500 congelado.",
-        "Classificações históricas NUMBERED_HEADER_SCOPE_DIFFERENCE 2770–2771 preservadas, IDs distintos; três linhas duplas 2822, 2823, 2854; nenhuma emenda."
+        "Regras recuperadas como texto; não se declara releitura exaustiva de todos os anexos históricos.",
+        "47 índices anteriores relidos em grupos 8/8/8/8/7/8; interseções entre L73 e cada grupo anterior vazias nas sete chaves. Multiplicidades entre grupos anteriores herdadas da certificação L72, não integralmente recomputadas entre si.",
+        "0133 encerrado no acumulado; 0145 parcial 15/20. Offset residual 3023–3263; prefixo histórico 7500 congelado.",
+        "240 cabeçalhos EXACT_FULL_HEADER, zero linhas duplas; nenhuma emenda."
       ],
       "cumulative": {
-        "positions": 2880,
-        "sourceLines": 2880,
-        "markers": 3023,
-        "c72Referenced": 12110,
-        "pairs": 2879,
-        "distinctIds": 2879,
-        "completeComponents": 132,
+        "positions": 3120,
+        "sourceLines": 3120,
+        "markers": 3263,
+        "c72Referenced": 13169,
+        "pairs": 3119,
+        "distinctIds": 3119,
+        "completeComponents": 144,
         "partialComponents": 1,
         "unexplainedDuplicates": 0
       }
