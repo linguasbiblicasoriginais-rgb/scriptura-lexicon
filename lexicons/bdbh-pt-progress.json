@@ -44,12 +44,12 @@
   "editorially_collated": 7590,
   "validated_statically": 7590,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "cc8b3d8a4983fc39e558d8e8d4238086db4ed55f",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-02.json",
+  "last_round_parent_head": "253beb2e01f3f6ad9a898a72efb8718dd2243c28",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-08209-rascunho-preliminar.json",
   "last_completed_ordinal": 8208,
   "last_completed_ref": "BDB, צָבָא",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "8209: ocorrências 1–54 de 238 colacionadas, 51 compatíveis e 3 divergentes. Nenhuma nova decisão editorial; 92 pendentes.",
+  "last_round_verified_scope": "8209: rascunho preliminar integral preparado com identidade estrutural; 54/238 ocorrências colacionadas, 51 compatíveis e 3 divergentes; 184 pendentes. Sem decisão editorial final.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -21784,6 +21784,17 @@
         "divergent": 1,
         "pending": 184,
         "status": "COLACAO_CONTEXTUAL_PARCIAL"
+      },
+      "draft_8209": {
+        "path": "relatorios/bdbh-pt-2026-12-15-08209-rascunho-preliminar.json",
+        "blob": "fa02379c9cd7382818d7cfd0255d83501609e094",
+        "status": "RASCUNHO_PRELIMINAR_NAO_ADMITIDO",
+        "validation": {
+          "tags": 788,
+          "anchors": 238,
+          "protected_blocks": 106,
+          "structural_identity": true
+        }
       }
     },
     "admitted_ordinals": [
