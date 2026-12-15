@@ -44,12 +44,12 @@
   "editorially_collated": 7590,
   "validated_statically": 7590,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "b036035e3de986613b93016b19c6c6eed1a979f9",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-03.json",
+  "last_round_parent_head": "0c0ec90e6325a9b0e6daaf26029cc3f0f551c5b6",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-04.json",
   "last_completed_ordinal": 8208,
   "last_completed_ref": "BDB, צָבָא",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "8209: 102/238 ocorrências colacionadas, 99 compatíveis e 3 divergentes; 136 pendentes. Rascunho preliminar preservado, nenhuma nova decisão final.",
+  "last_round_verified_scope": "8209: 150/238 ocorrências colacionadas, 140 bíblicas compatíveis, 8 divergentes, 2 lexicais compatíveis; 88 pendentes. Sem decisão final.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -21532,16 +21532,16 @@
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 238,
-      "compatible": 228,
-      "divergent": 10,
-      "awaiting_collation": 1377
+      "recovered": 284,
+      "compatible": 269,
+      "divergent": 15,
+      "awaiting_collation": 1331
     },
     "lexical": {
       "total": 34,
-      "compatible": 8,
+      "compatible": 10,
       "divergent": 0,
-      "pending": 26
+      "pending": 24
     },
     "first_sublot": {
       "range": [
@@ -21806,6 +21806,19 @@
         "compatible": 48,
         "divergent": 0,
         "pending": 136,
+        "status": "COLACAO_CONTEXTUAL_PARCIAL"
+      },
+      "census_8209_group_04": {
+        "occurrences": [
+          103,
+          150
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-04.json",
+        "census_blob": "56fda252901897499d0158bfb0b8d33ce6ef32e2",
+        "compatible": 41,
+        "divergent": 5,
+        "lexical_compatible": 2,
+        "pending": 88,
         "status": "COLACAO_CONTEXTUAL_PARCIAL"
       }
     },
