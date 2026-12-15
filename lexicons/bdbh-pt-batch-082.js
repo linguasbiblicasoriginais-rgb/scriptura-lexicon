@@ -633,6 +633,51 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08148-08156-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8157,
+      "headword": "פָּתָה",
+      "ref": "BDB, פָּתָה",
+      "html": "<big><big>[<span dir=\"rtl\">פָּתָה</span>]</big></big>  <strong>vb. ser espaçoso, largo, aberto (</strong>aramaico <span dir=\"rtl\">פְּתָא</span> <em>ser espaçoso</em>, <span dir=\"rtl\">ܦܬܳܐ</span> <em>ser espaçoso, abundante;</em> cf. árabe <span dir=\"rtl\">فَتُوَ</span>, <span dir=\"rtl\">فَتِىَ</span>, <em>ser jovem, estar no vigor da vida</em>, <span dir=\"rtl\">فَتًى</span> <em>jovem, pessoa no vigor da vida</em> (desenvolvimento dos vários sentidos a partir da √ não inteiramente claro, cf. Nö<sup>ZMG xi (1886). 735</sup>)<strong>)</strong>;—<br><strong>Qal</strong>  Pt. <span dir=\"rtl\">פֹּתֶה</span> <a data-ref=\"Proverbs 20:19\" href=\"/Proverbs.20.19\">Pr 20:19</a> possivelmente <em>aquele que é aberto</em> quanto aos lábios, mas v. <a ,=\"\" data-ref=\"BDB, פָּתָה²\" dir=\"rtl\" href=\"/BDB,_פָּתָה²\">פָּתָה</a> denom. abaixo<br><strong>Hiph.</strong>  Impf. 3 ms. juss. <span dir=\"rtl\">יַפְתְּ א׳ לְיֶפֶת</span> <a data-ref=\"Genesis 9:27\" href=\"/Genesis.9.27\">Gn 9:27</a> <em>que Deus alargue para Jafé</em> (dê-lhe uma herança extensa).—Pf. possivelmente <a data-ref=\"Proverbs 24:28\" href=\"/Proverbs.24.28\">Pr 24:28</a> (lendo <span dir=\"rtl\">וְהִפְתִּיתָ בִּשְׂפָתֶ֑יךָ</span>; <em>alarga com</em> (abre largamente) <em>teus lábios</em>, em lugar do TM <span dir=\"rtl\">וַהֲפִתִּיתָ בִּשׂ׳</span>, assim SS; mas cf. <a data-ref=\"BDB, פָּתָה²\" href=\"/BDB,_פָּתָה²\", dir=\"rtl\">פָּתָה</a> denom. <strong>Pi.</strong>).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "[ פָּתָה ] vb. ser espaçoso, largo, aberto ( aramaico פְּתָא ser espaçoso , ܦܬܳܐ ser espaçoso, abundante; cf. árabe فَتُوَ , فَتِىَ , ser jovem, estar no vigor da vida , فَتًى jovem, pessoa no vigor da vida (desenvolvimento dos vários sentidos a partir da √ não inteiramente claro, cf. Nö ZMG xi (1886). 735 ) ) ;— Qal Pt. פֹּתֶה Pr 20:19 possivelmente aquele que é aberto quanto aos lábios, mas v. פָּתָה denom. abaixo Hiph. Impf. 3 ms. juss. יַפְתְּ א׳ לְיֶפֶת Gn 9:27 que Deus alargue para Jafé (d",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08157-08160-admissao-sublote-03.json"
+    },
+    {
+      "ordinal": 8159,
+      "headword": "פְּתִי",
+      "ref": "BDB, פְּתִי",
+      "html": "† <big>[<span dir=\"rtl\">פְּתִי</span>]</big>  <strong>n.f. simplicidade</strong> (i.e. falta de sabedoria), <span dir=\"rtl\">עַד־מָתַי פְּתָיִם תְּאֵהֲבוּ־פֶ֑תִי</span> <a data-ref=\"Proverbs 1:22\" href=\"/Proverbs.1.22\">Pr 1:22</a>.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פְּתִי ] n.f. simplicidade (i.e. falta de sabedoria), עַד־מָתַי פְּתָיִם תְּאֵהֲבוּ־פֶ֑תִי Pr 1:22 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08157-08160-admissao-sublote-03.json"
+    },
+    {
+      "ordinal": 8160,
+      "headword": "פְּתַיּוּת",
+      "ref": "BDB, פְּתַיּוּת",
+      "html": "† <big><span dir=\"rtl\">פְּתַיּוּת</span></big>  <strong>n.f.</strong> id. <a data-ref=\"Proverbs 9:13\" href=\"/Proverbs.9.13\">Pr 9:13</a> (Toy conjectura <span dir=\"rtl\">מְפַּתָּה</span>).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פְּתַיּוּת n.f. id. Pr 9:13 (Toy conjectura מְפַּתָּה ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08157-08160-admissao-sublote-03.json"
     }
   ]
 };
