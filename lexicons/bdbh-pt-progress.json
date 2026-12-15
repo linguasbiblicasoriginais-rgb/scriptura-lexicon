@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 404,
-  "fully_collated": 7589,
+  "fully_collated": 7590,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7589 traduções editoriais; 7584 certificadas em produção; 618 impedimentos, 404 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7590 traduções editoriais; 7584 certificadas em produção; 618 impedimentos, 404 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
   "last_round_status": "MODULO_083_PARCIAL_SUBLOTE_01",
-  "registered_translation_records": 7589,
-  "editorially_collated": 7589,
-  "validated_statically": 7589,
+  "registered_translation_records": 7590,
+  "editorially_collated": 7590,
+  "validated_statically": 7590,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "ad7db3707b5d42089de245def3dab158e0453a47",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08205-08207-admissao-parcial.json",
-  "last_completed_ordinal": 8207,
-  "last_completed_ref": "BDB, צָב",
-  "last_round_translated_count": 3,
-  "last_round_verified_scope": "8204 retido com censo integral; 8205–8207 admitidos, 2 textuais e 3 lexicais compatíveis; regressão JS real aprovada. Restam 93 decisões.",
+  "last_round_parent_head": "1b1e2c26211404e28b0cdbb5c107ae7b131056ef",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08208-admissao-parcial.json",
+  "last_completed_ordinal": 8208,
+  "last_completed_ref": "BDB, צָבָא",
+  "last_round_translated_count": 1,
+  "last_round_verified_scope": "8208 admitido com 25 referências textuais compatíveis e regressão JS real aprovada. Restam 92 decisões.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8208,
+  "next_actionable_ordinal": 8209,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4980,7 +4980,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7584
   },
-  "next_actionable_ref": "BDB, צָבָא",
+  "next_actionable_ref": "BDB, צָבָא²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -21522,20 +21522,20 @@
     "parent_head": "4fc86a048e37705b497c3f8f2aafc8c18735a50c",
     "status": "MODULO_083_PARCIAL_SUBLOTE_01",
     "identified": 100,
-    "admitted": 5,
+    "admitted": 6,
     "held": 2,
-    "pending_decisions": 93,
-    "next_actionable_ordinal": 8208,
+    "pending_decisions": 92,
+    "next_actionable_ordinal": 8209,
     "inventory": "relatorios/bdbh-pt-2026-12-15-083-inventario.json",
     "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
     "biblical": {
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 111,
-      "compatible": 104,
+      "recovered": 136,
+      "compatible": 129,
       "divergent": 7,
-      "awaiting_collation": 1504
+      "awaiting_collation": 1479
     },
     "lexical": {
       "total": 34,
@@ -21554,14 +21554,14 @@
         8203,
         8205,
         8206,
-        8207
+        8207,
+        8208
       ],
       "held": [
         8202,
         8204
       ],
       "pending_ordinals": [
-        8208,
         8209,
         8210,
         8211,
@@ -21715,6 +21715,51 @@
           "pairIds": true,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
+      },
+      "group_8208": {
+        "range": [
+          8208,
+          8208
+        ],
+        "admitted_ordinals": [
+          8208
+        ],
+        "held": [],
+        "report": "relatorios/bdbh-pt-2026-12-15-083-08208-admissao-parcial.json",
+        "report_blob": "8a83050a520d06f87dc43d678b19d3ca930087f6",
+        "overlay_blob": "b57d7a28417307a22171a7ad727835b34d2f9e9d",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 6,
+          "changedOrdinals": [
+            8201,
+            8203,
+            8205,
+            8206,
+            8207,
+            8208
+          ],
+          "newChanged": [
+            8208
+          ],
+          "rowChanged": [
+            8201,
+            8203,
+            8205,
+            8206,
+            8207,
+            8208
+          ],
+          "newRows": [
+            8208
+          ],
+          "relativeLinks": 0,
+          "englishDuplications": 0,
+          "pairIds": true,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
       }
     },
     "admitted_ordinals": [
@@ -21722,12 +21767,13 @@
       8203,
       8205,
       8206,
-      8207
+      8207,
+      8208
     ],
     "held_ordinals": [
       8202,
       8204
     ],
-    "last_processed_ordinal": 8207
+    "last_processed_ordinal": 8208
   }
 }
