@@ -1,0 +1,71 @@
+{
+  "ordinal": 8101,
+  "ref": "BDB, פָּרַץ",
+  "source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+  "decision": "ADMITIDO",
+  "contextual": {
+    "biblical": 64,
+    "compatible": 64,
+    "lexical": 1,
+    "lexical_compatible": 1,
+    "groups": [
+      "87934058bab9fb055f3c32e902d47b50f1218af6",
+      "7c7a4c9b00c5f23e60befae3c7efd7f904b07a40",
+      "7ff00730763c771aa1b2b223ad13c3b421548472",
+      "70742561b1939abf3175fd77828b9b1e2e070444"
+    ]
+  },
+  "structural": {
+    "anchors": 65,
+    "spans": 43,
+    "tags": 324,
+    "parity": true
+  },
+  "review": {
+    "notes": [
+      "Cabeçalho duplicado na fonte digital, preservado; não se constatou perda de conteúdo nas acepções.",
+      "Ne 1.3: diferença de vocalização מְפרָ֑צֶת / מְפֹרָצֶת; destino compatível, forma documental preservada.",
+      "Conjecturas do BDB em 1Cr 13.2, 2Cr 11.23, 1Sm 3.1 e remissão a פצר não convertidas em afirmações."
+    ],
+    "changes": [
+      [
+        "in",
+        "em"
+      ],
+      [
+        "lagares de vinho",
+        "cubas de vinho"
+      ],
+      [
+        "nenhuma visão difundida",
+        "nenhuma visão se difundia"
+      ],
+      [
+        "escravos que fogem",
+        "escravos que se libertam"
+      ]
+    ],
+    "limits": "DOM e fac-símile não certificados; auditoria atômica pendente."
+  },
+  "regression": {
+    "method": "Execução JS real do módulo fonte, formatador e overlay com objeto window isolado",
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "uniqueTargets": 100,
+    "matchedTargets": true,
+    "changedOrdinals": [
+      8101
+    ],
+    "rowChanged": [
+      8101
+    ],
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 1,
+    "englishDuplications": 0,
+    "relativeLinks": 0,
+    "internalBibleLinks": 64,
+    "lexicalLinks": 1,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  }
+}

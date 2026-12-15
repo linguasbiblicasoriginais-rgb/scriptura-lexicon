@@ -1,0 +1,7 @@
+# Reinvestigação documental — BDB-H/PT, módulo 082
+
+- 2026-12-15. Nenhuma regularização nova. Mantidos 616 impedimentos, 402 rascunhos e 12 regularizações históricas. Nenhuma alteração nas fontes, na tabela protegida ou nos rascunhos anteriores.
+- 3640: reconsulta da transcrição OCR das adições do BDB na Wikisource, p. 1124; a nota acrescenta Niph. Pf. 3 mpl. e Js 3.15, “be dipped”, da água. O fac-símile da página da adição e da p. 371 não foi recuperado nesta revisão. Não certifica transcrição diplomática.
+- 3826: reconsulta da transcrição OCR da p. 392 e inspeção visual da imagem da página impressa 392 (DjVu, página digital 416), https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/A_Hebrew_and_English_Lexicon_%28Brown-Driver-Briggs%29.djvu/page416-1280px-A_Hebrew_and_English_Lexicon_%28Brown-Driver-Briggs%29.djvu.jpg . Resolução insuficiente para certificar a transcrição diplomática da forma discutida; nenhuma emenda. Evidências históricas do módulo 081 preservadas (blob 5e7d14e439bc155eae4eab209441d58374f06ab2).
+- 8188: testemunho grego instalado LXX-SIR 39.30, blob db7cdb5b7d3931ee879bcbda17375a828b26ba15, contém ἔχεις. Não substitui testemunho hebraico Ben Sira, nem certifica mapeamento funcional. Retenção integral mantida.
+- Limite: reconsulta de dois casos históricos, não reinvestigação exaustiva dos 616 impedimentos. DOM, acessibilidade, fac-símiles integrais e auditoria atômica NÃO TESTADOS.

@@ -1,0 +1,82 @@
+{
+  "module": "082",
+  "range": [
+    8113,
+    8114
+  ],
+  "source": "14acfecb9294da15f123fc3b09657e4c291b4749",
+  "prior_head": "62ba974a4eda26fcb39f993b4521ac5500365428",
+  "admitted_ordinals": [
+    8113,
+    8114
+  ],
+  "held": [],
+  "structural": [
+    {
+      "ordinal": 8113,
+      "tags": 61,
+      "spans": 11,
+      "anchors": 3
+    },
+    {
+      "ordinal": 8114,
+      "tags": 28,
+      "spans": 5,
+      "anchors": 0
+    }
+  ],
+  "collation": [
+    {
+      "ordinal": 8113,
+      "occurrence": 1,
+      "reference": "Psalms 74:13",
+      "blob": "ec5926ba96e7b37c11f73da8f50270a383c4d20d",
+      "verse": "אַתָּ֤ה פוֹרַ֣רְתָּ בְעָזְּךָ֣ יָ֑ם שִׁבַּ֖רְתָּ רָאשֵׁ֥י תַ֝נִּינִ֗ים עַל־הַמָּֽיִם׃",
+      "decision": "COMPATIVEL",
+      "reason": "Divisão do mar; a raiz alternativa consta como possibilidade no artigo."
+    },
+    {
+      "ordinal": 8113,
+      "occurrence": 2,
+      "reference": "Isaiah 24:19",
+      "blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+      "verse": "רֹ֥עָה הִֽתְרֹעֲעָ֖ה הָאָ֑רֶץ פּ֤וֹר הִֽתְפּוֹרְרָה֙ אֶ֔רֶץ מ֥וֹט הִֽתְמוֹטְטָ֖ה אָֽרֶץ׃",
+      "decision": "COMPATIVEL",
+      "reason": "Infinitivo absoluto seguido de forma reflexiva, terra como sujeito; proposta de emenda preservada como proposta."
+    },
+    {
+      "ordinal": 8113,
+      "occurrence": 3,
+      "reference": "Psalms 74:13",
+      "blob": "ec5926ba96e7b37c11f73da8f50270a383c4d20d",
+      "verse": "אַתָּ֤ה פוֹרַ֣רְתָּ בְעָזְּךָ֣ יָ֑ם שִׁבַּ֖רְתָּ רָאשֵׁ֥י תַ֝נִּינִ֗ים עַל־הַמָּֽיִם׃",
+      "decision": "COMPATIVEL",
+      "reason": "Verbo de segunda pessoa masculina singular; diferença de dageš inicial contextual não modifica a referência."
+    },
+    {
+      "ordinal": 8114,
+      "anchors": 0,
+      "decision": "SEM_ANCORAS",
+      "reason": "Raiz remissiva e comparação semítica; formas e atribuições preservadas, sem inventar referência."
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 11,
+    "newChanged": [
+      8113,
+      8114
+    ],
+    "rowChanged": [
+      8113,
+      8114
+    ],
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "pairIds": true
+  },
+  "limits": "Regressão JS real; contagem de href relativos restrita às seções portuguesas, evitando falso positivo do cartão inteiro. DOM, fac-símile, reinvestigação histórica, auditoria atômica e integração pendentes. Comparações semíticas mantidas como dados atribuídos ao BDB."
+}
