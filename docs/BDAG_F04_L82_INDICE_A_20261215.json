@@ -1,0 +1,205 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L82",
+  "part": "A",
+  "range": {
+    "first": 5041,
+    "last": 5045
+  },
+  "sourceFnv": "ec7be632",
+  "sourceMethod": "C012 Python BS4 / Node.js spans / JS historical FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]",
+  "records": [
+    {
+      "ordinal": 5041,
+      "line": 52850,
+      "sourceFnv": "2a21c313",
+      "markers": [
+        {
+          "index": 5195,
+          "inLine": 1,
+          "text": "μωρῶς"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0241.js",
+      "blob": "0c1d1abe90d9b14cb798dc4476a0c3156bfa6e32",
+      "component": 241,
+      "position": 16,
+      "id": "entry-bdag-0241-16",
+      "rowId": "entry-bdag-0241-16",
+      "cardId": "entry-bdag-0241-16",
+      "rowLemma": "μωρῶς",
+      "cardLemma": "μωρῶς",
+      "cardMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "79167a201ca7cd5d312e8a62ec394601c12ac9c9"
+    },
+    {
+      "ordinal": 5042,
+      "line": 52854,
+      "sourceFnv": "208820ab",
+      "markers": [
+        {
+          "index": 5196,
+          "inLine": 1,
+          "text": "Μωσῆς"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0241.js",
+      "blob": "0c1d1abe90d9b14cb798dc4476a0c3156bfa6e32",
+      "component": 241,
+      "position": 17,
+      "id": "entry-bdag-0241-17",
+      "rowId": "entry-bdag-0241-17",
+      "cardId": "entry-bdag-0241-17",
+      "rowLemma": "Μωσῆς",
+      "cardLemma": "Μωσῆς",
+      "cardMeta": "remissão nominal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "79167a201ca7cd5d312e8a62ec394601c12ac9c9"
+    },
+    {
+      "ordinal": 5043,
+      "line": 52858,
+      "sourceFnv": "64d25ed1",
+      "markers": [
+        {
+          "index": 5197,
+          "inLine": 1,
+          "text": "Μωϋσῆς"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0241.js",
+      "blob": "0c1d1abe90d9b14cb798dc4476a0c3156bfa6e32",
+      "component": 241,
+      "position": 18,
+      "id": "entry-bdag-0241-18",
+      "rowId": "entry-bdag-0241-18",
+      "cardId": "entry-bdag-0241-18",
+      "rowLemma": "Μωϋσῆς",
+      "cardLemma": "Μωϋσῆς",
+      "cardMeta": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 23,
+      "historicalEvidence": "79167a201ca7cd5d312e8a62ec394601c12ac9c9"
+    },
+    {
+      "ordinal": 5044,
+      "line": 52866,
+      "sourceFnv": "f3ed7bc6",
+      "markers": [
+        {
+          "index": 5198,
+          "inLine": 1,
+          "text": "Ναασσών, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0241.js",
+      "blob": "0c1d1abe90d9b14cb798dc4476a0c3156bfa6e32",
+      "component": 241,
+      "position": 19,
+      "id": "entry-bdag-0241-19",
+      "rowId": "entry-bdag-0241-19",
+      "cardId": "entry-bdag-0241-19",
+      "rowLemma": "Ναασσών, ὁ",
+      "cardLemma": "Ναασσών, ὁ",
+      "cardMeta": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "79167a201ca7cd5d312e8a62ec394601c12ac9c9"
+    },
+    {
+      "ordinal": 5045,
+      "line": 52870,
+      "sourceFnv": "e2a9e937",
+      "markers": [
+        {
+          "index": 5199,
+          "inLine": 1,
+          "text": "Νάβαλ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0241.js",
+      "blob": "0c1d1abe90d9b14cb798dc4476a0c3156bfa6e32",
+      "component": 241,
+      "position": 20,
+      "id": "entry-bdag-0241-20",
+      "rowId": "entry-bdag-0241-20",
+      "cardId": "entry-bdag-0241-20",
+      "rowLemma": "Νάβαλ, ὁ",
+      "cardLemma": "Νάβαλ, ὁ",
+      "cardMeta": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "79167a201ca7cd5d312e8a62ec394601c12ac9c9"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0241.js",
+      "blob": "0c1d1abe90d9b14cb798dc4476a0c3156bfa6e32",
+      "registryPosition": 241,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        5041,
+        5045
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
