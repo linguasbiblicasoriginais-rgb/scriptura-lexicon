@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "Módulo 083 concluído editorialmente com retenções; integração e Vercel pendentes.",
+  "unintegrated": false,
+  "publication_note": "83 admissões integradas; produção ainda não certificada.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_083_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
+  "last_round_status": "MODULO_083_INTEGRADO_AGUARDANDO_CERTIFICACAO_VERCEL",
   "registered_translation_records": 7667,
   "editorially_collated": 7667,
   "validated_statically": 7667,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "6aa385594cd920cdc6a6d20fa523a270f1a1ec58",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-revisao-final.json",
+  "last_round_parent_head": "fb0b5b288f011790cada8f997d44f1eb81be11d9",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-integracao-083.md",
   "last_completed_ordinal": 8300,
   "last_completed_ref": "BDB, צוֹם",
   "last_round_translated_count": 9,
-  "last_round_verified_scope": "Revisão final estrutural cumulativa e censo consolidado; integração e produção pendentes.",
+  "last_round_verified_scope": "Módulo 083 integrado; certificação Vercel pendente.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -5212,7 +5212,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-15-integracao-082.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-15-integracao-083.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -21640,7 +21640,7 @@
     ],
     "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
     "parent_head": "4fc86a048e37705b497c3f8f2aafc8c18735a50c",
-    "status": "MODULO_083_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
+    "status": "MODULO_083_INTEGRADO_AGUARDANDO_CERTIFICACAO_VERCEL",
     "identified": 100,
     "admitted": 83,
     "held": 17,
@@ -23275,6 +23275,24 @@
       "held": 17,
       "pending": 0
     },
-    "limits": "8201–8300: 83 admissões, 17 retenções, zero decisões pendentes. Censo 1615 referências bíblicas (1577 compatíveis, 38 divergentes) e 34 lexicais (32 compatíveis, duas divergentes). Reinvestigações documentadas sem regularização. DOM, fac-símile integral e auditoria atômica não certificados."
+    "limits": "8201–8300: 83 admissões, 17 retenções, zero decisões pendentes. Censo 1615 referências bíblicas (1577 compatíveis, 38 divergentes) e 34 lexicais (32 compatíveis, duas divergentes). Reinvestigações documentadas sem regularização. DOM, fac-símile integral e auditoria atômica não certificados.",
+    "integration": {
+      "editorial_sha": "fb0b5b288f011790cada8f997d44f1eb81be11d9",
+      "integrated_sha": "6af33ac715cd3e0fd081fd07a233c1d377e0764c",
+      "pr": 651,
+      "deployment": "dpl_GNfXCN3fLzjSgL1xN91A5jhabHvL",
+      "deployment_state": "BUILDING",
+      "registered_translation_records": 7667,
+      "integrated_tree": "4f1c22333d02320aae1898ea937c451667e7c1e3",
+      "manifest_blob": "e421ea5acff38d4d6eefff856f64dd008820e8f4",
+      "manifest_refs": 2412,
+      "selected_files": 73,
+      "report": "relatorios/bdbh-pt-2026-12-15-integracao-083.md",
+      "report_blob": "59b32d2c06deaaa061208eda847c1462eb624f59",
+      "target": "production",
+      "alias": "scriptura-lexicon.vercel.app",
+      "aliasError": null,
+      "observed_alias_deployment": "dpl_FcazNtWEAPeetRXAWc4kP25M7JZA"
+    }
   }
 }
