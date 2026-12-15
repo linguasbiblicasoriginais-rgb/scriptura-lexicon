@@ -44,12 +44,12 @@
   "editorially_collated": 7590,
   "validated_statically": 7590,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "0c0ec90e6325a9b0e6daaf26029cc3f0f551c5b6",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-04.json",
+  "last_round_parent_head": "f4fcd6286269a3abf1fc268dfd7956cfba3340a0",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-05.json",
   "last_completed_ordinal": 8208,
   "last_completed_ref": "BDB, צָבָא",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "8209: 150/238 ocorrências colacionadas, 140 bíblicas compatíveis, 8 divergentes, 2 lexicais compatíveis; 88 pendentes. Sem decisão final.",
+  "last_round_verified_scope": "8209: 194/238 ocorrências colacionadas, 183 bíblicas compatíveis, 9 divergentes, 2 lexicais compatíveis; 44 pendentes. Sem decisão final.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -21532,10 +21532,10 @@
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 284,
-      "compatible": 269,
-      "divergent": 15,
-      "awaiting_collation": 1331
+      "recovered": 328,
+      "compatible": 312,
+      "divergent": 16,
+      "awaiting_collation": 1287
     },
     "lexical": {
       "total": 34,
@@ -21819,6 +21819,18 @@
         "divergent": 5,
         "lexical_compatible": 2,
         "pending": 88,
+        "status": "COLACAO_CONTEXTUAL_PARCIAL"
+      },
+      "census_8209_group_05": {
+        "occurrences": [
+          151,
+          194
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-05.json",
+        "census_blob": "589b4e0d18d5c57e877b921ef9a9c49a85022009",
+        "compatible": 43,
+        "divergent": 1,
+        "pending": 44,
         "status": "COLACAO_CONTEXTUAL_PARCIAL"
       }
     },
