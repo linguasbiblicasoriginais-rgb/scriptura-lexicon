@@ -44,12 +44,12 @@
   "editorially_collated": 7590,
   "validated_statically": 7590,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "c7f92fee07b560df5cc9753858c565fe55c6cbcb",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-01.json",
+  "last_round_parent_head": "cc8b3d8a4983fc39e558d8e8d4238086db4ed55f",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-02.json",
   "last_completed_ordinal": 8208,
   "last_completed_ref": "BDB, צָבָא",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "8209: ocorrências 1–29 de 238 colacionadas, 27 compatíveis e 2 divergentes. Nenhuma nova decisão editorial; 92 pendentes.",
+  "last_round_verified_scope": "8209: ocorrências 1–54 de 238 colacionadas, 51 compatíveis e 3 divergentes. Nenhuma nova decisão editorial; 92 pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -21532,10 +21532,10 @@
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 165,
-      "compatible": 156,
-      "divergent": 9,
-      "awaiting_collation": 1450
+      "recovered": 190,
+      "compatible": 180,
+      "divergent": 10,
+      "awaiting_collation": 1425
     },
     "lexical": {
       "total": 34,
@@ -21771,6 +21771,18 @@
         "compatible": 27,
         "divergent": 2,
         "pending": 209,
+        "status": "COLACAO_CONTEXTUAL_PARCIAL"
+      },
+      "census_8209_group_02": {
+        "occurrences": [
+          30,
+          54
+        ],
+        "census": "relatorios/bdbh-pt-2026-12-15-083-08209-censo-grupo-02.json",
+        "census_blob": "64e090886c069b29e164eddb3ab9fb02033d21ab",
+        "compatible": 24,
+        "divergent": 1,
+        "pending": 184,
         "status": "COLACAO_CONTEXTUAL_PARCIAL"
       }
     },
