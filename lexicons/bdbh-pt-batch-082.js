@@ -678,6 +678,51 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08157-08160-admissao-sublote-03.json"
+    },
+    {
+      "ordinal": 8163,
+      "headword": "פְּתוּאֵל",
+      "ref": "BDB, פְּתוּאֵל",
+      "html": "† <big><span dir=\"rtl\">פְּתוּאֵל</span></big>  <strong>n.pr.m.</strong> pai do profeta Joel <a data-ref=\"Joel 1:1\" href=\"/Joel.1.1\">Jo 1:1</a> (𝔊 Βαθουηλ, i.e. <span dir=\"rtl\">בְּתוּאֵל</span>).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פְּתוּאֵל n.pr.m. pai do profeta Joel Jo 1:1 (𝔊 Βαθουηλ, i.e. בְּתוּאֵל ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08161-08165-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8164,
+      "headword": "פְּתוֹר",
+      "ref": "BDB, פְּתוֹר",
+      "html": "† <big><span dir=\"rtl\">פְּתוֹר</span></big>  <strong>n.pr.loc.</strong> morada de Balaão;—c. ה loc. <span dir=\"rtl\">פְּת֫וֹרָה</span> <a data-ref=\"Numbers 22:5\" href=\"/Numbers.22.5\">Nu 22:5</a>, Φαθουρα, A Βαθουρα; <span dir=\"rtl\">פ׳ אֲרַם נַהֲרַיִם</span> <a data-ref=\"Deuteronomy 23:5\" href=\"/Deuteronomy.23.5\">Dt 23:5</a>, mas om. <span dir=\"rtl\">פ׳</span> 𝔊;—cf. assírio <em>Pitru</em> (na margem ocidental do alto Eufrates) Schr<sup>KGF 220; COT</sup> <a data-ref=\"Numbers 22:5\" href=\"/Numbers.22.5\">Nu 22:5</a> Dl<sup>Pa 269</sup> Dr<sup>Hastings DB</sup>; egípcio <em>Pe-d-ru</em> WMM<sup>As. u. Eur. 291</sup>.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פְּתוֹר n.pr.loc. morada de Balaão;—c. ה loc. פְּת֫וֹרָה Nu 22:5 , Φαθουρα, A Βαθουρα; פ׳ אֲרַם נַהֲרַיִם Dt 23:5 , mas om. פ׳ 𝔊;—cf. assírio Pitru (na margem ocidental do alto Eufrates) Schr KGF 220; COT Nu 22:5 Dl Pa 269 Dr Hastings DB ; egípcio Pe-d-ru WMM As. u. Eur. 291 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08161-08165-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8165,
+      "headword": "פָּתוֹת",
+      "ref": "BDB, פָּתוֹת",
+      "html": "<big>[<span dir=\"rtl\">פָּתוֹת</span>]</big>  v. <a data-ref=\"BDB, פָּתַת\" href=\"/BDB,_פָּתַת\", dir=\"rtl\">פתת</a>.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "[ פָּתוֹת ] v. פתת .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08161-08165-admissao-parcial.json"
     }
   ]
 };
