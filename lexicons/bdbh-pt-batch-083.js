@@ -243,6 +243,21 @@ window.ScripturaBDBHpt.batch083={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08210-08220-admissao.json"
+    },
+    {
+      "ordinal": 8221,
+      "headword": "צבה²",
+      "ref": "BDB, צבה²",
+      "html": "III. <big><big><span dir=\"rtl\">צבה</span></big></big>  <strong>(</strong>√ do seguinte; NH <span dir=\"rtl\">צְבִי</span>, <span dir=\"rtl\">צְבִיָּה</span> = BH; assim também assírio <em>ṣabîtu</em>, árabe <span dir=\"rtl\">ظَبْىٌ</span>, aramaico <span dir=\"rtl\">טַבְיָה</span>, <span dir=\"rtl\">ܛܰܒܝܳܐ</span> <strong>)</strong>.",
+      "source_blob_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "III. צבה ( √ do seguinte; NH צְבִי , צְבִיָּה = BH; assim também assírio ṣabîtu , árabe ظَبْىٌ , aramaico טַבְיָה , ܛܰܒܝܳܐ ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-083-08221-admissao-parcial.json"
     }
   ]
 };
