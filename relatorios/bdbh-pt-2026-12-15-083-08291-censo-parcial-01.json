@@ -1,0 +1,247 @@
+{
+  "module": "083",
+  "ordinal": 8291,
+  "headword": "מִצְוָה²",
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "cc964d9e35932df52b023f9d37ed360d8189d2db",
+  "status": "CENSO_PARCIAL_SEM_DECISAO",
+  "range": [
+    1,
+    20
+  ],
+  "biblical": {
+    "total": 103,
+    "examined": 20,
+    "compatible": 19,
+    "divergent": 1,
+    "pending": 83
+  },
+  "anchors": [
+    {
+      "occurrence": 1,
+      "ref": "Proverbs 6:23",
+      "label": "Pr 6:23",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-6",
+      "uxlc_blob": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+      "text_excerpt": "כִּ֤י נֵ֣ר מִ֭צְוָה וְת֣וֹרָה א֑וֹר",
+      "reason": "Singular absoluto; mandamento comparado a lâmpada."
+    },
+    {
+      "occurrence": 2,
+      "ref": "Joshua 22:3",
+      "label": "Jos 22:3",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "joshua-22",
+      "uxlc_blob": "2f901ce014786c5cca37b6845b15fa2dc7791967",
+      "text_excerpt": "מִצְוַ֖ת יְהוָ֥ה אֱלֹהֵיכֶֽם",
+      "reason": "Singular construto, mandamento de YHWH."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Deuteronomy 26:13",
+      "label": "Dt 26:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "deuteronomy-26",
+      "uxlc_blob": "8ee07bc874de706afa592f2a7d4d2e88f008c3c5",
+      "text_excerpt": "כְּכָל־מִצְוָתְךָ֖ אֲשֶׁ֣ר צִוִּיתָ֑נִי",
+      "reason": "Singular com sufixo de 2ª masc. sg."
+    },
+    {
+      "occurrence": 4,
+      "ref": "Psalms 119:96",
+      "label": "ψ 119:96",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "psalms-119",
+      "uxlc_blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "text_excerpt": "רְחָבָ֖ה מִצְוָתְךָ֣ מְאֹֽד",
+      "reason": "Singular sufixado, conforme paradigma."
+    },
+    {
+      "occurrence": 5,
+      "ref": "Numbers 15:31",
+      "label": "Nu 15:31",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "numbers-15",
+      "uxlc_blob": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+      "text_excerpt": "וְאֶת־מִצְוָת֖וֹ הֵפַ֑ר",
+      "reason": "Singular sufixado de 3ª masc. sg."
+    },
+    {
+      "occurrence": 6,
+      "ref": "Leviticus 26:14",
+      "label": "Lv 26:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "leviticus-26",
+      "uxlc_blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+      "text_excerpt": "וְלֹ֣א תַעֲשׂ֔וּ אֵ֥ת כָּל־הַמִּצְוֺ֖ת הָאֵֽלֶּה",
+      "reason": "Plural absoluto com artigo."
+    },
+    {
+      "occurrence": 7,
+      "ref": "Nehemiah 9:14",
+      "label": "Ne 9:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "nehemiah-9",
+      "uxlc_blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "text_excerpt": "וּמִצְו֤וֹת וְחֻקִּים֙ וְתוֹרָ֔ה",
+      "reason": "Plural com grafia plena, como na fonte."
+    },
+    {
+      "occurrence": 8,
+      "ref": "Nehemiah 4:2",
+      "label": "4:2",
+      "kind": "UXLC",
+      "status": "DIVERGENTE",
+      "uxlc_file": "nehemiah-4",
+      "uxlc_blob": "dbe56008916b228387cfad57381928ca7cc2d91d",
+      "text_excerpt": "וַיִּקְשְׁר֤וּ כֻלָּם֙ יַחְדָּ֔ו לָב֖וֹא לְהִלָּחֵ֣ם בִּירוּשָׁלָ֑͏ִם",
+      "reason": "Divergente: Ne 4.2 não contém o substantivo; busca em Ne 3 e 4 não recuperou sequer sequência consonantal מצו. Ne 9 tem formas, mas não confirma destino específico. Não inferir emenda. Tabela protegida não contempla Ne 4.2."
+    },
+    {
+      "occurrence": 9,
+      "ref": "Genesis 26:5",
+      "label": "Gn 26:5",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "genesis-26",
+      "uxlc_blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+      "text_excerpt": "מִצְוֺתַ֖י חֻקּוֹתַ֥י וְתוֹרֹתָֽי",
+      "reason": "Plural com sufixo de 1ª sg."
+    },
+    {
+      "occurrence": 10,
+      "ref": "I Kings 2:43",
+      "label": "1 K 2:43",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "1-kings-2",
+      "uxlc_blob": "5dce837315e5cef4d438bbe019426178bf537637",
+      "text_excerpt": "וְאֶת־הַמִּצְוָ֖ה אֲשֶׁר־צִוִּ֥יתִי עָלֶֽיךָ",
+      "reason": "Mandamento humano, ordem do rei a Simei."
+    },
+    {
+      "occurrence": 11,
+      "ref": "II Kings 18:36",
+      "label": "2 K 18:36",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-kings-18",
+      "uxlc_blob": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "text_excerpt": "כִּי־מִצְוַ֨ת הַמֶּ֥לֶךְ הִ֛יא",
+      "reason": "Mandamento do rei; estado construto."
+    },
+    {
+      "occurrence": 12,
+      "ref": "Isaiah 36:21",
+      "label": "Is 36:21",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-36",
+      "uxlc_blob": "195cfbf91b5a5837e17824e9e378de0e18fa2417",
+      "text_excerpt": "כִּֽי־מִצְוַ֨ת הַמֶּ֥לֶךְ הִ֛יא",
+      "reason": "Paralelo de 2Rs 18.36."
+    },
+    {
+      "occurrence": 13,
+      "ref": "II Chronicles 8:15",
+      "label": "2 Ch 8:15",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "2-chronicles-8",
+      "uxlc_blob": "241b0a544495fdc029fc6bffa74fb3bc60451e71",
+      "text_excerpt": "וְלֹ֣א סָרוּ֩ מִצְוַ֨ת הַמֶּ֜לֶךְ",
+      "reason": "Mandamento do rei relativo a sacerdotes e levitas."
+    },
+    {
+      "occurrence": 14,
+      "ref": "Jeremiah 35:14",
+      "label": "Je 35:14",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-35",
+      "uxlc_blob": "48839d7c7063cc04e26271ef260f9e2a85116c0a",
+      "text_excerpt": "כִּ֣י שָֽׁמְע֔וּ אֵ֖ת מִצְוַ֣ת אֲבִיהֶ֑ם",
+      "reason": "Mandamento do pai (Jonadabe)."
+    },
+    {
+      "occurrence": 15,
+      "ref": "Jeremiah 35:16",
+      "label": "16",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-35",
+      "uxlc_blob": "48839d7c7063cc04e26271ef260f9e2a85116c0a",
+      "text_excerpt": "אֶת־מִצְוַ֥ת אֲבִיהֶ֖ם אֲשֶׁ֣ר צִוָּ֑ם",
+      "reason": "Mandamento do pai observado pelos descendentes."
+    },
+    {
+      "occurrence": 16,
+      "ref": "Jeremiah 35:18",
+      "label": "18",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-35",
+      "uxlc_blob": "48839d7c7063cc04e26271ef260f9e2a85116c0a",
+      "text_excerpt": "עַל־מִצְוַ֖ת יְהוֹנָדָ֣ב אֲבִיכֶ֑ם",
+      "reason": "Mandamento do pai Jonadabe; singular construto."
+    },
+    {
+      "occurrence": 17,
+      "ref": "Proverbs 6:20",
+      "label": "Pr 6:20",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-6",
+      "uxlc_blob": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+      "text_excerpt": "נְצֹ֣ר בְּ֭נִי מִצְוַ֣ת אָבִ֑יךָ",
+      "reason": "Mandamento do pai."
+    },
+    {
+      "occurrence": 18,
+      "ref": "Isaiah 29:13",
+      "label": "Is 29:13",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "isaiah-29",
+      "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+      "text_excerpt": "מִצְוַ֥ת אֲנָשִׁ֖ים מְלֻמָּדָֽה",
+      "reason": "Mandamento de homens; construção citada."
+    },
+    {
+      "occurrence": 19,
+      "ref": "Jeremiah 35:18",
+      "label": "Je 35:18",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "jeremiah-35",
+      "uxlc_blob": "48839d7c7063cc04e26271ef260f9e2a85116c0a",
+      "text_excerpt": "וַֽתִּשְׁמְרוּ֙ אֶת־כָּל־מִצְוֺתָ֔יו",
+      "reason": "Plural sufixado, mandamentos de Jonadabe."
+    },
+    {
+      "occurrence": 20,
+      "ref": "Proverbs 10:8",
+      "label": "Pr 10:8",
+      "kind": "UXLC",
+      "status": "COMPATIVEL",
+      "uxlc_file": "proverbs-10",
+      "uxlc_blob": "3cff4374ac70ced08fe7d7621edc95282a8383c7",
+      "text_excerpt": "חֲכַם־לֵ֭ב יִקַּ֣ח מִצְוֺ֑ת",
+      "reason": "Plural absoluto; mandamentos recebidos pelo sábio."
+    }
+  ],
+  "additional_checks": {
+    "nehemiah_3": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+    "nehemiah_4": "dbe56008916b228387cfad57381928ca7cc2d91d",
+    "nehemiah_9": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7"
+  }
+}

@@ -21644,10 +21644,10 @@
       "total": 1615,
       "UXLC": 1615,
       "extracanonical": 0,
-      "recovered": 1426,
-      "compatible": 1390,
-      "divergent": 36,
-      "awaiting_collation": 189
+      "recovered": 1446,
+      "compatible": 1409,
+      "divergent": 37,
+      "awaiting_collation": 169
     },
     "lexical": {
       "total": 34,
@@ -23060,6 +23060,54 @@
         "report": "relatorios/bdbh-pt-2026-12-15-083-08290-admissao-parcial.json",
         "report_blob": "15f0673ca0d326eee7e781e0e8a758a3282c9ff3",
         "overlay_blob": "ce6cfa04e8bc764cb1f83eb5ec6d7aa154ad9771",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "cards": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 74,
+          "relativeLinks": 0,
+          "internalLinks": 479,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+          "newChanged": [
+            8290
+          ],
+          "newRows": [
+            8290
+          ],
+          "previousRecordsPreserved": true
+        }
+      },
+      "draft_8291": {
+        "path": "relatorios/bdbh-pt-2026-12-15-08291-rascunho-preliminar.json",
+        "blob": "72acaaf874287f0fd01a5eb9eb9337e29dfc0dd0",
+        "status": "RASCUNHO_PRELIMINAR_NAO_ADMITIDO",
+        "validation": {
+          "protected_blocks": 155,
+          "tags": 343,
+          "anchors": 103,
+          "structural_identity": true
+        }
+      },
+      "census_8291": {
+        "status": "CENSO_PARCIAL_SEM_DECISAO",
+        "report": "relatorios/bdbh-pt-2026-12-15-083-08291-censo-parcial-01.json",
+        "report_blob": "d84ed3e7a9e46d926cbee92c71071feb04ae3d93",
+        "biblical": {
+          "total": 103,
+          "examined": 20,
+          "compatible": 19,
+          "divergent": 1,
+          "pending": 83
+        },
+        "lexical": {
+          "total": 0,
+          "pending": 0
+        },
         "regression": {
           "pairs": 100,
           "rows": 100,
