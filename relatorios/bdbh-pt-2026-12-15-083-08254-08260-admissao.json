@@ -1,0 +1,981 @@
+{
+  "module": "083",
+  "range": [
+    8254,
+    8260
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "197765b85ba17619350d50363c2fce0f583a2d7f",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted_ordinals": [
+    8254,
+    8255,
+    8257,
+    8258,
+    8259,
+    8260
+  ],
+  "held_ordinals": [
+    8256
+  ],
+  "biblical": {
+    "examined": 74,
+    "compatible": 74,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8254,
+      "headword": "צָדוֹק",
+      "ref": "BDB, צָדוֹק",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Kings 1:26",
+          "label": "1 K 1:26",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-1",
+          "uxlc_blob": "c703f5f57205c2531061f30da767bc49bb3b8243",
+          "text_excerpt": "וְלִ֣י אֲנִֽי־עַ֠בְדֶּךָ וּלְצָדֹ֨ק הַכֹּהֵ֜ן וְלִבְנָיָ֧הוּ בֶן־יְהוֹיָדָ֛ע וְלִשְׁלֹמֹ֥ה עַבְדְּךָ֖ לֹ֥א קָרָֽא׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma defectiva do nome do sacerdote."
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Samuel 8:17",
+          "label": "2 S 8:17",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-8",
+          "uxlc_blob": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+          "text_excerpt": "וְצָד֧וֹק בֶּן־אֲחִיט֛וּב וַאֲחִימֶ֥לֶךְ בֶּן־אֶבְיָתָ֖ר כֹּהֲנִ֑ים וּשְׂרָיָ֖ה סוֹפֵֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Zadoque filho de Aitube, sacerdote de Davi."
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Chronicles 18:16",
+          "label": "1 Ch 18:16",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-18",
+          "uxlc_blob": "2fa297d802f9a2d8de66c468c1ccf5e6cad04aff",
+          "text_excerpt": "וְצָד֧וֹק בֶּן־אֲחִיט֛וּב וַאֲבִימֶ֥לֶךְ בֶּן־אֶבְיָתָ֖ר כֹּהֲנִ֑ים וְשַׁוְשָׁ֖א סוֹפֵֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Paralelo de Samuel, mesmo sacerdote."
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Samuel 15:24",
+          "label": "2 S 15:24",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-15",
+          "uxlc_blob": "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+          "text_excerpt": "וְהִנֵּ֨ה גַם־צָד֜וֹק וְכָֽל־הַלְוִיִּ֣ם אִתּ֗וֹ נֹֽשְׂאִים֙ אֶת־אֲרוֹן֙ בְּרִ֣ית הָאֱלֹהִ֔ים וַיַּצִּ֙קוּ֙ אֶת־אֲר֣וֹן הָאֱלֹהִ֔ים וַיַּ֖עַל אֶבְיָתָ֑ר עַד־תֹּ֥ם כָּל־הָעָ֖ם לַעֲב֥וֹר מִן־הָעִֽיר׃",
+          "status": "COMPATIVEL",
+          "reason": "Zadoque com levitas e arca."
+        },
+        {
+          "occurrence": 5,
+          "ref": "II Samuel 15:25",
+          "label": "25",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-15",
+          "uxlc_blob": "e5c98785cca91cd0e7c1cc53ed5e6d28c4a0c81a",
+          "text_excerpt": "וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ לְצָד֔וֹק הָשֵׁ֛ב אֶת־אֲר֥וֹן הָאֱלֹהִ֖ים הָעִ֑יר אִם־אֶמְצָ֥א חֵן֙ בְּעֵינֵ֣י יְהוָ֔ה וֶהֱשִׁבַ֕נִי וְהִרְאַ֥נִי אֹת֖וֹ וְאֶת־נָוֵֽהוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Davi ordena a Zadoque retornar com a arca."
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Kings 2:35",
+          "label": "1 K 2:35",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-2",
+          "uxlc_blob": "5dce837315e5cef4d438bbe019426178bf537637",
+          "text_excerpt": "וַיִּתֵּ֨ן הַמֶּ֜לֶךְ אֶת־בְּנָיָ֧הוּ בֶן־יְהוֹיָדָ֛ע תַּחְתָּ֖יו עַל־הַצָּבָ֑א וְאֶת־צָד֤וֹק הַכֹּהֵן֙ נָתַ֣ן הַמֶּ֔לֶךְ תַּ֖חַת אֶבְיָתָֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Salomão nomeia Zadoque no lugar de Abiatar."
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Chronicles 29:22",
+          "label": "1 Ch 29:22",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-29",
+          "uxlc_blob": "3bc6c6561d925db4b119a3667d75311223726610",
+          "text_excerpt": "וַיֹּאכְל֨וּ וַיִּשְׁתּ֜וּ לִפְנֵ֧י יְהוָ֛ה בַּיּ֥וֹם הַה֖וּא בְּשִׂמְחָ֣ה גְדוֹלָ֑ה וַיַּמְלִ֤יכוּ שֵׁנִית֙ לִשְׁלֹמֹ֣ה בֶן־דָּוִ֔יד וַיִּמְשְׁח֧וּ לַיהוָ֛ה לְנָגִ֥יד וּלְצָד֖וֹק לְכֹהֵֽן׃",
+          "status": "COMPATIVEL",
+          "reason": "Unção de Zadoque como sacerdote."
+        },
+        {
+          "occurrence": 8,
+          "ref": "I Kings 4:2",
+          "label": "1 K 4:2",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-4",
+          "uxlc_blob": "3ffd935ccde28385aca7571ab72ba505aab424e2",
+          "text_excerpt": "וְאֵ֥לֶּה הַשָּׂרִ֖ים אֲשֶׁר־ל֑וֹ עֲזַרְיָ֥הוּ בֶן־צָד֖וֹק הַכֹּהֵֽן׃",
+          "status": "COMPATIVEL",
+          "reason": "Azarias filho de Zadoque."
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Kings 4:4",
+          "label": "4",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-4",
+          "uxlc_blob": "3ffd935ccde28385aca7571ab72ba505aab424e2",
+          "text_excerpt": "וּבְנָיָ֥הוּ בֶן־יְהוֹיָדָ֖ע עַל־הַצָּבָ֑א וְצָד֥וֹק וְאֶבְיָתָ֖ר כֹּהֲנִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Zadoque e Abiatar, sacerdotes."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Ezekiel 40:46",
+          "label": "Ez 40:46",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-40",
+          "uxlc_blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+          "text_excerpt": "וְהַלִּשְׁכָּ֗ה אֲשֶׁ֤ר פָּנֶ֙יהָ֙ דֶּ֣רֶךְ הַצָּפ֔וֹן לַכֹּ֣הֲנִ֔ים שֹׁמְרֵ֖י מִשְׁמֶ֣רֶת הַמִּזְבֵּ֑חַ הֵ֣מָּה בְנֵֽי־צָד֗וֹק הַקְּרֵבִ֧ים מִבְּנֵֽי־לֵוִ֛י אֶל־יְהוָ֖ה לְשָׁרְתֽוֹ׃",
+          "status": "COMPATIVEL",
+          "reason": "Filhos de Zadoque, serviço do altar."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Ezekiel 44:15",
+          "label": "44:15",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-44",
+          "uxlc_blob": "ccd01799108f13cb406d0ad76d942095ce6a8a6d",
+          "text_excerpt": "וְהַכֹּהֲנִ֨ים הַלְוִיִּ֜ם בְּנֵ֣י צָד֗וֹק אֲשֶׁ֨ר שָׁמְר֜וּ אֶת־מִשְׁמֶ֤רֶת מִקְדָּשִׁי֙ בִּתְע֤וֹת בְּנֵֽי־יִשְׂרָאֵל֙ מֵֽעָלַ֔י הֵ֛מָּה יִקְרְב֥וּ אֵלַ֖י לְשָֽׁרְתֵ֑נִי וְעָמְד֣וּ לְפָנַ֗י לְהַקְרִ֥יב לִי֙ חֵ֣לֶב וָדָ֔ם נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Sacerdotes levíticos filhos de Zadoque."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Ezekiel 48:11",
+          "label": "48:11",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-48",
+          "uxlc_blob": "86ae0521ea23607cf43e4c2064ccc73954d04106",
+          "text_excerpt": "לַכֹּהֲנִ֤ים הַֽמְקֻדָּשׁ֙ מִבְּנֵ֣י צָד֔וֹק אֲשֶׁ֥ר שָׁמְר֖וּ מִשְׁמַרְתִּ֑י אֲשֶׁ֣ר לֹֽא־תָע֗וּ בִּתְעוֹת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל כַּאֲשֶׁ֥ר תָּע֖וּ הַלְוִיִּֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Sacerdotes santificados dos filhos de Zadoque."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Ezekiel 43:19",
+          "label": "43:19",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-43",
+          "uxlc_blob": "8a9742f5d28be53047cfef6292fbf28e703431d7",
+          "text_excerpt": "וְנָתַתָּ֣ה אֶל־הַכֹּהֲנִ֣ים הַלְוִיִּ֡ם אֲשֶׁ֣ר הֵם֩ מִזֶּ֨רַע צָד֜וֹק הַקְּרֹבִ֣ים אֵלַ֗י נְאֻ֛ם אֲדֹנָ֥י יְהוִ֖ה לְשָֽׁרְתֵ֑נִי פַּ֥ר בֶּן־בָּקָ֖ר לְחַטָּֽאת׃",
+          "status": "COMPATIVEL",
+          "reason": "Descendência de Zadoque."
+        },
+        {
+          "occurrence": 14,
+          "ref": "II Chronicles 31:10",
+          "label": "2 Ch 31:10",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-31",
+          "uxlc_blob": "166d7f298fa32b042ff6fdb463fcd031c9bbdb33",
+          "text_excerpt": "וַיֹּ֣אמֶר אֵלָ֗יו עֲזַרְיָ֧הוּ הַכֹּהֵ֛ן הָרֹ֖אשׁ לְבֵ֣ית צָד֑וֹק וַ֠יֹּאמֶר מֵהָחֵ֨ל הַתְּרוּמָ֜ה לָבִ֣יא בֵית־יְהוָ֗ה אָכ֨וֹל וְשָׂב֤וֹעַ וְהוֹתֵר֙ עַד־לָר֔וֹב כִּ֤י יְהוָה֙ בֵּרַ֣ךְ אֶת־עַמּ֔וֹ וְהַנּוֹתָ֖ר אֶת־הֶהָמ֥וֹן הַזֶּֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Casa de Zadoque."
+        },
+        {
+          "occurrence": 15,
+          "ref": "I Chronicles 5:34",
+          "label": "1 Ch 5:34",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-5",
+          "uxlc_blob": "19a23b190e1d1371db577ed4cf12dff161714af7",
+          "text_excerpt": "וַאֲחִיטוּב֙ הוֹלִ֣יד אֶת־צָד֔וֹק וְצָד֖וֹק הוֹלִ֥יד אֶת־אֲחִימָֽעַץ׃",
+          "status": "COMPATIVEL",
+          "reason": "Genealogia sacerdotal, duas ocorrências."
+        },
+        {
+          "occurrence": 16,
+          "ref": "I Chronicles 5:38",
+          "label": "1 Ch 5:38",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-5",
+          "uxlc_blob": "19a23b190e1d1371db577ed4cf12dff161714af7",
+          "text_excerpt": "וַאֲחִיטוּב֙ הוֹלִ֣יד אֶת־צָד֔וֹק וְצָד֖וֹק הוֹלִ֥יד אֶת־שַׁלּֽוּם׃",
+          "status": "COMPATIVEL",
+          "reason": "Genealogia, dois registros de Zadoque."
+        },
+        {
+          "occurrence": 17,
+          "ref": "I Chronicles 9:11",
+          "label": "1 Ch 9:11",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-9",
+          "uxlc_blob": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+          "text_excerpt": "וַעֲזַרְיָ֨ה בֶן־חִלְקִיָּ֜ה בֶּן־מְשֻׁלָּ֣ם בֶּן־צָד֗וֹק בֶּן־מְרָיוֹת֙ בֶּן־אֲחִיט֔וּב נְגִ֖יד בֵּ֥ית הָאֱלֹהִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Genealogia de Azarias, Zadoque ancestral."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Nehemiah 11:11",
+          "label": "Ne 11:11",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-11",
+          "uxlc_blob": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+          "text_excerpt": "שְׂרָיָ֨ה בֶן־חִלְקִיָּ֜ה בֶּן־מְשֻׁלָּ֣ם בֶּן־צָד֗וֹק בֶּן־מְרָיוֹת֙ בֶּן־אֲחִיט֔וּב נְגִ֖ד בֵּ֥ית הָאֱלֹהִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Genealogia de Seraías, Zadoque ancestral."
+        },
+        {
+          "occurrence": 19,
+          "ref": "II Kings 15:33",
+          "label": "2 K 15:33",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-15",
+          "uxlc_blob": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+          "text_excerpt": "בֶּן־עֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ הָיָ֣ה בְמָלְכ֔וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלָ֑͏ִם וְשֵׁ֣ם אִמּ֔וֹ יְרוּשָׁ֖א בַּת־צָדֽוֹק׃",
+          "status": "COMPATIVEL",
+          "reason": "Jerusa filha de Zadoque, mãe de Jotão."
+        },
+        {
+          "occurrence": 20,
+          "ref": "II Chronicles 27:1",
+          "label": "2 Ch 27:1",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-27",
+          "uxlc_blob": "9072e334e2a51817629603c4ed00dec7d432aa54",
+          "text_excerpt": "בֶּן־עֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ יוֹתָ֣ם בְּמָלְכ֔וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה שָׁנָ֔ה מָלַ֖ךְ בִּֽירוּשָׁלָ֑͏ִם וְשֵׁ֣ם אִמּ֔וֹ יְרוּשָׁ֖ה בַּת־צָדֽוֹק׃",
+          "status": "COMPATIVEL",
+          "reason": "Paralelo, mãe de Jotão filha de Zadoque."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Nehemiah 3:4",
+          "label": "Ne 3:4",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-3",
+          "uxlc_blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+          "text_excerpt": "וְעַל־יָדָ֣ם הֶחֱזִ֗יק מְרֵמ֤וֹת בֶּן־אוּרִיָּה֙ בֶּן־הַקּ֔וֹץ וְעַל־יָדָ֣ם הֶחֱזִ֔יק מְשֻׁלָּ֥ם בֶּן־בֶּרֶכְיָ֖ה בֶּן־מְשֵׁיזַבְאֵ֑ל וְעַל־יָדָ֣ם הֶֽחֱזִ֔יק צָד֖וֹק בֶּֽן־בַּעֲנָֽא׃",
+          "status": "COMPATIVEL",
+          "reason": "Zadoque filho de Baaná, reparador da muralha."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Nehemiah 3:29",
+          "label": "29",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-3",
+          "uxlc_blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+          "text_excerpt": "אַחֲרָ֧יו הֶחֱזִ֛יק צָד֥וֹק בֶּן־אִמֵּ֖ר נֶ֣גֶד בֵּית֑וֹ וְאַחֲרָ֤יו הֶחֱזִיק֙ שְׁמַֽעְיָ֣ה בֶן־שְׁכַנְיָ֔ה שֹׁמֵ֖ר שַׁ֥עַר הַמִּזְרָֽח׃",
+          "status": "COMPATIVEL",
+          "reason": "Zadoque filho de Imer, reparador."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Nehemiah 10:22",
+          "label": "10:22",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-10",
+          "uxlc_blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+          "text_excerpt": "מְשֵׁיזַבְאֵ֥ל צָד֖וֹק יַדּֽוּעַ׃",
+          "status": "COMPATIVEL",
+          "reason": "Zadoque entre signatários; hipótese de identidade preservada."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Nehemiah 13:13",
+          "label": "13:13",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-13",
+          "uxlc_blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+          "text_excerpt": "וָאוֹצְרָ֣ה עַל־א֠וֹצָרוֹת שֶׁלֶמְיָ֨ה הַכֹּהֵ֜ן וְצָד֣וֹק הַסּוֹפֵ֗ר וּפְדָיָה֙ מִן־הַלְוִיִּ֔ם וְעַל־יָדָ֔ם חָנָ֥ן בֶּן־זַכּ֖וּר בֶּן־מַתַּנְיָ֑ה כִּ֤י נֶאֱמָנִים֙ נֶחְשָׁ֔בוּ וַעֲלֵיהֶ֖ם לַחֲלֹ֥ק לַאֲחֵיהֶֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Zadoque escriba."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 38,
+        "tags": 107,
+        "anchors": 24,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8255,
+      "headword": "צִדְקִיָּ֫הוּ",
+      "ref": "BDB, צִדְקִיָּ֫הוּ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Kings 24:17",
+          "label": "2 K 24:17",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-24",
+          "uxlc_blob": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+          "text_excerpt": "וַיַּמְלֵ֧ךְ מֶֽלֶךְ־בָּבֶ֛ל אֶת־מַתַּנְיָ֥ה דֹד֖וֹ תַּחְתָּ֑יו וַיַּסֵּ֥ב אֶת־שְׁמ֖וֹ צִדְקִיָּֽהוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Matanias renomeado Zedequias."
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Kings 24:18",
+          "label": "18",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-24",
+          "uxlc_blob": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+          "text_excerpt": "בֶּן־עֶשְׂרִ֨ים וְאַחַ֤ת שָׁנָה֙ צִדְקִיָּ֣הוּ בְמָלְכ֔וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלָ֑͏ִם וְשֵׁ֣ם אִמּ֔וֹ חֲמוּטַ֥ל בַּֽת־יִרְמְיָ֖הוּ מִלִּבְנָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Idade e reinado de Zedequias."
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Kings 24:20",
+          "label": "20",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-24",
+          "uxlc_blob": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+          "text_excerpt": "כִּ֣י ׀ עַל־אַ֣ף יְהוָ֗ה הָיְתָ֤ה בִירוּשָׁלִַ֙ם֙ וּבִ֣יהוּדָ֔ה עַד־הִשְׁלִכ֥וֹ אֹתָ֖ם מֵעַ֣ל פָּנָ֑יו וַיִּמְרֹ֥ד צִדְקִיָּ֖הוּ בְּמֶ֥לֶךְ בָּבֶֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Rebelião de Zedequias."
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Kings 25:2",
+          "label": "25:2",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-25",
+          "uxlc_blob": "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+          "text_excerpt": "וַתָּבֹ֥א הָעִ֖יר בַּמָּצ֑וֹר עַ֚ד עַשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ צִדְקִיָּֽהוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Cerco no ano onze de Zedequias."
+        },
+        {
+          "occurrence": 5,
+          "ref": "II Kings 25:7",
+          "label": "7",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-25",
+          "uxlc_blob": "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+          "text_excerpt": "וְאֶת־בְּנֵי֙ צִדְקִיָּ֔הוּ שָׁחֲט֖וּ לְעֵינָ֑יו וְאֶת־עֵינֵ֤י צִדְקִיָּ֙הוּ֙ עִוֵּ֔ר וַיַּאַסְרֵ֙הוּ֙ בַּֽנְחֻשְׁתַּ֔יִם וַיְבִאֵ֖הוּ בָּבֶֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Duas ocorrências do nome do rei."
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Chronicles 36:10",
+          "label": "2 Ch 36:10",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-36",
+          "uxlc_blob": "bacea82ce490a7c1546cb74de9a72ee473dd9eeb",
+          "text_excerpt": "וְלִתְשׁוּבַ֣ת הַשָּׁנָ֗ה שָׁלַח֙ הַמֶּ֣לֶךְ נְבֽוּכַדְנֶאצַ֔ר וַיְבִאֵ֣הוּ בָבֶ֔לָה עִם־כְּלֵ֖י חֶמְדַּ֣ת בֵּית־יְהוָ֑ה וַיַּמְלֵךְ֙ אֶת־צִדְקִיָּ֣הוּ אָחִ֔יו עַל־יְהוּדָ֖ה וִֽירוּשָׁלָֽ͏ִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Nomeação de Zedequias pelo rei babilônico."
+        },
+        {
+          "occurrence": 7,
+          "ref": "II Chronicles 36:11",
+          "label": "11",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-36",
+          "uxlc_blob": "bacea82ce490a7c1546cb74de9a72ee473dd9eeb",
+          "text_excerpt": "בֶּן־עֶשְׂרִ֧ים וְאַחַ֛ת שָׁנָ֖ה צִדְקִיָּ֣הוּ בְמָלְכ֑וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלָֽ͏ִם׃",
+          "status": "COMPATIVEL",
+          "reason": "Idade e reinado."
+        },
+        {
+          "occurrence": 8,
+          "ref": "I Chronicles 3:15",
+          "label": "1 Ch 3:15",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-3",
+          "uxlc_blob": "5db44faf9483f193e7f220397397b4ca0be9afad",
+          "text_excerpt": "וּבְנֵי֙ יֹאשִׁיָּ֔הוּ הַבְּכוֹר֙ יוֹחָנָ֔ן הַשֵּׁנִ֖י יְהוֹיָקִ֑ים הַשְּׁלִשִׁי֙ צִדְקִיָּ֔הוּ הָרְבִיעִ֖י שַׁלּֽוּם׃",
+          "status": "COMPATIVEL",
+          "reason": "Zedequias filho de Josias."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Jeremiah 1:3",
+          "label": "Je 1:3",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-1",
+          "uxlc_blob": "1ed8c9b5ee479f1f8ecf2e6d38e97c8a7568506d",
+          "text_excerpt": "וַיְהִ֗י בִּימֵ֨י יְהוֹיָקִ֤ים בֶּן־יֹאשִׁיָּ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה עַד־תֹּם֙ עַשְׁתֵּ֣י עֶשְׂרֵ֣ה שָׁנָ֔ה לְצִדְקִיָּ֥הוּ בֶן־יֹאשִׁיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה עַד־גְּל֥וֹת יְרוּשָׁלַ֖͏ִם בַּחֹ֥דֶשׁ הַחֲמִישִֽׁי׃",
+          "status": "COMPATIVEL",
+          "reason": "Reinado do filho de Josias."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Jeremiah 21:1",
+          "label": "21:1",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-21",
+          "uxlc_blob": "68c9c5ddd9a0a3efc6bf5812655ab898abb72078",
+          "text_excerpt": "הַדָּבָ֛ר אֲשֶׁר־הָיָ֥ה אֶֽל־יִרְמְיָ֖הוּ מֵאֵ֣ת יְהוָ֑ה בִּשְׁלֹ֨חַ אֵלָ֜יו הַמֶּ֣לֶךְ צִדְקִיָּ֗הוּ אֶת־פַּשְׁחוּר֙ בֶּן־מַלְכִּיָּ֔ה וְאֶת־צְפַנְיָ֧ה בֶן־מַעֲשֵׂיָ֛ה הַכֹּהֵ֖ן לֵאמֹֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Emissários do rei Zedequias."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Jeremiah 21:3",
+          "label": "3",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-21",
+          "uxlc_blob": "68c9c5ddd9a0a3efc6bf5812655ab898abb72078",
+          "text_excerpt": "וַיֹּ֥אמֶר יִרְמְיָ֖הוּ אֲלֵיהֶ֑ם כֹּ֥ה תֹאמְרֻ֖ן אֶל־צִדְקִיָּֽהוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Resposta dirigida a Zedequias."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Jeremiah 21:7",
+          "label": "7",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-21",
+          "uxlc_blob": "68c9c5ddd9a0a3efc6bf5812655ab898abb72078",
+          "text_excerpt": "וְאַחֲרֵי־כֵ֣ן נְאֻם־יְהוָ֡ה אֶתֵּ֣ן אֶת־צִדְקִיָּ֣הוּ מֶֽלֶךְ־יְהוּדָ֣ה וְאֶת־עֲבָדָ֣יו ׀ וְאֶת־הָעָ֡ם וְאֶת־הַנִּשְׁאָרִים֩ בָּעִ֨יר הַזֹּ֜את מִן־הַדֶּ֣בֶר ׀ מִן־הַחֶ֣רֶב וּמִן־הָרָעָ֗ב בְּיַד֙ נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֔ל וּבְיַד֙ אֹֽיְבֵיהֶ֔ם וּבְיַ֖ד מְבַקְשֵׁ֣י נַפְשָׁ֑ם וְהִכָּ֣ם לְפִי־חֶ֔רֶב לֹֽא־יָח֣וּס עֲלֵיהֶ֔ם וְלֹ֥א יַחְמֹ֖ל וְלֹ֥א יְרַחֵֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Rei de Judá entregue à Babilônia."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Jeremiah 27:12",
+          "label": "Je 27:12",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-27",
+          "uxlc_blob": "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+          "text_excerpt": "וְאֶל־צִדְקִיָּ֤ה מֶֽלֶךְ־יְהוּדָה֙ דִּבַּ֔רְתִּי כְּכָל־הַדְּבָרִ֥ים הָאֵ֖לֶּה לֵאמֹ֑ר הָבִ֨יאוּ אֶת־צַוְּארֵיכֶ֜ם בְּעֹ֣ל מֶֽלֶךְ־בָּבֶ֗ל וְעִבְד֥וּ אֹת֛וֹ וְעַמּ֖וֹ וִֽחְיֽוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma abreviada, rei de Judá."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Jeremiah 28:1",
+          "label": "28:1",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-28",
+          "uxlc_blob": "b97919fe794ad0943f37ed1f1328dd3325a87232",
+          "text_excerpt": "וַיְהִ֣י ׀ בַּשָּׁנָ֣ה הַהִ֗יא בְּרֵאשִׁית֙ מַמְלֶ֙כֶת֙ צִדְקִיָּ֣ה מֶֽלֶךְ־יְהוּדָ֔ה בַּשָּׁנָה֙ הָֽרְבִעִ֔ית בַּחֹ֖דֶשׁ הַחֲמִישִׁ֑י אָמַ֣ר אֵלַ֡י חֲנַנְיָה֩ בֶן־עַזּ֨וּר הַנָּבִ֜יא אֲשֶׁ֤ר מִגִּבְעוֹן֙ בְּבֵ֣ית יְהוָ֔ה לְעֵינֵ֧י הַכֹּהֲנִ֛ים וְכָל־הָעָ֖ם לֵאמֹֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma abreviada, reinado."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Jeremiah 29:3",
+          "label": "29:3",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-29",
+          "uxlc_blob": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+          "text_excerpt": "בְּיַד֙ אֶלְעָשָׂ֣ה בֶן־שָׁפָ֔ן וּגְמַרְיָ֖ה בֶּן־חִלְקִיָּ֑ה אֲשֶׁ֨ר שָׁלַ֜ח צִדְקִיָּ֣ה מֶֽלֶךְ־יְהוּדָ֗ה אֶל־נְבוּכַדְנֶאצַּ֛ר מֶ֥לֶךְ בָּבֶ֖ל בָּבֶ֥לָה לֵאמֹֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma abreviada, emissários à Babilônia."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Jeremiah 49:34",
+          "label": "49:34",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-49",
+          "uxlc_blob": "e49930aee967db6074704f10e51163517d7bf2c8",
+          "text_excerpt": "אֲשֶׁ֨ר הָיָ֧ה דְבַר־יְהוָ֛ה אֶל־יִרְמְיָ֥הוּ הַנָּבִ֖יא אֶל־עֵילָ֑ם בְּרֵאשִׁ֗ית מַלְכ֛וּת צִדְקִיָּ֥ה מֶֽלֶךְ־יְהוּדָ֖ה לֵאמֹֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma abreviada, início do reinado."
+        },
+        {
+          "occurrence": 17,
+          "ref": "I Kings 22:24",
+          "label": "1 K 22:24",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-22",
+          "uxlc_blob": "fd3a3acfa962c158e18cbff83a8ff06f4824bd40",
+          "text_excerpt": "וַיִּגַּשׁ֙ צִדְקִיָּ֣הוּ בֶֽן־כְּנַעֲנָ֔ה וַיַּכֶּ֥ה אֶת־מִיכָ֖יְהוּ עַל־הַלֶּ֑חִי וַיֹּ֕אמֶר אֵי־זֶ֨ה עָבַ֧ר רֽוּחַ־יְהוָ֛ה מֵאִתִּ֖י לְדַבֵּ֥ר אוֹתָֽךְ׃",
+          "status": "COMPATIVEL",
+          "reason": "Zedequias filho de Quenaana, profeta."
+        },
+        {
+          "occurrence": 18,
+          "ref": "II Chronicles 18:10",
+          "label": "2 Ch 18:10",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-18",
+          "uxlc_blob": "1989c5555ad79ddddc629648fc3414596957047b",
+          "text_excerpt": "וַיַּ֥עַשׂ ל֛וֹ צִדְקִיָּ֥הוּ בֶֽן־כְּנַעֲנָ֖ה קַרְנֵ֣י בַרְזֶ֑ל וַיֹּ֙אמֶר֙ כֹּֽה־אָמַ֣ר יְהוָ֔ה בְּאֵ֛לֶּה תְּנַגַּ֥ח אֶת־אֲרָ֖ם עַד־כַּלּוֹתָֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Paralelo, filho de Quenaana com chifres de ferro."
+        },
+        {
+          "occurrence": 19,
+          "ref": "II Chronicles 18:23",
+          "label": "23",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-18",
+          "uxlc_blob": "1989c5555ad79ddddc629648fc3414596957047b",
+          "text_excerpt": "וַיִּגַּשׁ֙ צִדְקִיָּ֣הוּ בֶֽן־כְּנַעֲנָ֔ה וַיַּ֥ךְ אֶת־מִיכָ֖יְהוּ עַל־הַלֶּ֑חִי וַיֹּ֗אמֶר אֵ֣י זֶ֤ה הַדֶּ֙רֶךְ֙ עָבַ֧ר רֽוּחַ־יְהוָ֛ה מֵאִתִּ֖י לְדַבֵּ֥ר אֹתָֽךְ׃",
+          "status": "COMPATIVEL",
+          "reason": "Paralelo da agressão a Micaías."
+        },
+        {
+          "occurrence": 20,
+          "ref": "I Kings 22:11",
+          "label": "1 K 22:11",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-22",
+          "uxlc_blob": "fd3a3acfa962c158e18cbff83a8ff06f4824bd40",
+          "text_excerpt": "וַיַּ֥עַשׂ ל֛וֹ צִדְקִיָּ֥ה בֶֽן־כְּנַעֲנָ֖ה קַרְנֵ֣י בַרְזֶ֑ל וַיֹּ֙אמֶר֙ כֹּֽה־אָמַ֣ר יְהוָ֔ה בְּאֵ֛לֶּה תְּנַגַּ֥ח אֶת־אֲרָ֖ם עַד־כַּלֹּתָֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma abreviada, profeta filho de Quenaana."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Jeremiah 29:21",
+          "label": "Je 29:21",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-29",
+          "uxlc_blob": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+          "text_excerpt": "כֹּֽה־אָמַר֩ יְהוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אֶל־אַחְאָ֤ב בֶּן־קֽוֹלָיָה֙ וְאֶל־צִדְקִיָּ֣הוּ בֶן־מַֽעֲשֵׂיָ֔ה הַֽנִבְּאִ֥ים לָכֶ֛ם בִּשְׁמִ֖י שָׁ֑קֶר הִנְנִ֣י ׀ נֹתֵ֣ן אֹתָ֗ם בְּיַד֙ נְבֽוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֔ל וְהִכָּ֖ם לְעֵינֵיכֶֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Falso profeta filho de Maaseias."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Jeremiah 29:22",
+          "label": "22",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-29",
+          "uxlc_blob": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+          "text_excerpt": "וְלֻקַּ֤ח מֵהֶם֙ קְלָלָ֔ה לְכֹל֙ גָּל֣וּת יְהוּדָ֔ה אֲשֶׁ֥ר בְּבָבֶ֖ל לֵאמֹ֑ר יְשִֽׂמְךָ֤ יְהוָה֙ כְּצִדְקִיָּ֣הוּ וּכְאֶחָ֔ב אֲשֶׁר־קָלָ֥ם מֶֽלֶךְ־בָּבֶ֖ל בָּאֵֽשׁ׃",
+          "status": "COMPATIVEL",
+          "reason": "Mesmo falso profeta, maldição proverbial."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Jeremiah 36:12",
+          "label": "Je 36:12",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-36",
+          "uxlc_blob": "ad1b2a42011edbf092ef052bdd01d4c7a01a48ee",
+          "text_excerpt": "וַיֵּ֤רֶד בֵּית־הַמֶּ֙לֶךְ֙ עַל־לִשְׁכַּ֣ת הַסֹּפֵ֔ר וְהִ֨נֵּה־שָׁ֔ם כָּל־הַשָּׂרִ֖ים יֽוֹשְׁבִ֑ים אֱלִישָׁמָ֣ע הַסֹּפֵ֡ר וּדְלָיָ֣הוּ בֶן־שְׁ֠מַעְיָהוּ וְאֶלְנָתָ֨ן בֶּן־עַכְבּ֜וֹר וּגְמַרְיָ֧הוּ בֶן־שָׁפָ֛ן וְצִדְקִיָּ֥הוּ בֶן־חֲנַנְיָ֖הוּ וְכָל־הַשָּׂרִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Zedequias filho de Hananias entre príncipes."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Nehemiah 10:2",
+          "label": "Ne 10:2",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-10",
+          "uxlc_blob": "4f4fea33f2d092272ab750f77b96ee4561a3f210",
+          "text_excerpt": "וְעַ֖ל הַחֲתוּמִ֑ים נְחֶמְיָ֧ה הַתִּרְשָׁ֛תָא בֶּן־חֲכַלְיָ֖ה וְצִדְקִיָּֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma abreviada entre signatários sacerdotais."
+        },
+        {
+          "occurrence": 25,
+          "ref": "I Chronicles 3:16",
+          "label": "1 Ch 3:16",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-3",
+          "uxlc_blob": "5db44faf9483f193e7f220397397b4ca0be9afad",
+          "text_excerpt": "וּבְנֵ֖י יְהוֹיָקִ֑ים יְכָנְיָ֥ה בְנ֖וֹ צִדְקִיָּ֥ה בְנֽוֹ׃",
+          "status": "COMPATIVEL",
+          "reason": "Genealogia de Jeoaquim; interpretação e hipótese de glosa do BDB preservadas."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 43,
+        "tags": 113,
+        "anchors": 25,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8256,
+      "headword": "צָהֵב",
+      "ref": "BDB, צָהֵב",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezra 8:27",
+          "label": "Ezr 8:27",
+          "kind": "UXLC",
+          "uxlc_file": "ezra-8",
+          "uxlc_blob": "04772adecedc49404883bd9007eff9bfff224286",
+          "text_excerpt": "וּכְפֹרֵ֤י זָהָב֙ עֶשְׂרִ֔ים לַאֲדַרְכֹנִ֖ים אָ֑לֶף וּכְלֵ֨י נְחֹ֜שֶׁת מֻצְהָ֤ב טוֹבָה֙ שְׁנַ֔יִם חֲמוּדֹ֖ת כַּזָּהָֽב׃",
+          "status": "COMPATIVEL",
+          "reason": "Particípio Hofal מֻצְהָב, bronze de qualidade."
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Chronicles 4:16",
+          "label": "2 Ch 4:16",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-4",
+          "uxlc_blob": "2f2c0195789fa6a75c4ffb1c0ee8bf41280a078e",
+          "text_excerpt": "וְאֶת־הַ֠סִּירוֹת וְאֶת־הַיָּעִ֤ים וְאֶת־הַמִּזְלָגוֹת֙ וְאֶת־כָּל־כְּלֵיהֶ֔ם עָשָׂ֞ה חוּרָ֥ם אָבִ֛יו לַמֶּ֥לֶךְ שְׁלֹמֹ֖ה לְבֵ֣ית יְהוָ֑ה נְחֹ֖שֶׁת מָרֽוּק׃",
+          "status": "COMPATIVEL",
+          "reason": "Contexto de bronze polido no texto hebraico; BDB cita expressamente o Targum, não ocorrência hebraica do lema. Texto targúmico não certificado independentemente."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 9,
+        "tags": 35,
+        "anchors": 2,
+        "structural_identity": true
+      },
+      "decision": "RETIDO",
+      "reason": "Três spans RTL vazios no cabeçalho canônico, inclusive junto à remissão Lag BN 31, comprometem a integridade documental. Não completar conjecturalmente nem alterar fonte protegida. Ed 8.27 atesta מֻצְהָב; 2Cr 4.16 é referência expressa ao Targum, não ocorrência hebraica do lema."
+    },
+    {
+      "ordinal": 8257,
+      "headword": "צָהֹב",
+      "ref": "BDB, צָהֹב",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Leviticus 13:30",
+          "label": "Lv 13:30",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-13",
+          "uxlc_blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+          "text_excerpt": "וְרָאָ֨ה הַכֹּהֵ֜ן אֶת־הַנֶּ֗גַע וְהִנֵּ֤ה מַרְאֵ֙הוּ֙ עָמֹ֣ק מִן־הָע֔וֹר וּב֛וֹ שֵׂעָ֥ר צָהֹ֖ב דָּ֑ק וְטִמֵּ֨א אֹת֤וֹ הַכֹּהֵן֙ נֶ֣תֶק ה֔וּא צָרַ֧עַת הָרֹ֛אשׁ א֥וֹ הַזָּקָ֖ן הֽוּא׃",
+          "status": "COMPATIVEL",
+          "reason": "Cabelo amarelo fino."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Leviticus 13:32",
+          "label": "32",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-13",
+          "uxlc_blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+          "text_excerpt": "וְרָאָ֨ה הַכֹּהֵ֣ן אֶת־הַנֶּגַע֮ בַּיּ֣וֹם הַשְּׁבִיעִי֒ וְהִנֵּה֙ לֹא־פָשָׂ֣ה הַנֶּ֔תֶק וְלֹא־הָ֥יָה ב֖וֹ שֵׂעָ֣ר צָהֹ֑ב וּמַרְאֵ֣ה הַנֶּ֔תֶק אֵ֥ין עָמֹ֖ק מִן־הָעֽוֹר׃",
+          "status": "COMPATIVEL",
+          "reason": "Ausência de cabelo amarelo."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Leviticus 13:36",
+          "label": "36",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-13",
+          "uxlc_blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+          "text_excerpt": "וְרָאָ֙הוּ֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה פָּשָׂ֥ה הַנֶּ֖תֶק בָּע֑וֹר לֹֽא־יְבַקֵּ֧ר הַכֹּהֵ֛ן לַשֵּׂעָ֥ר הַצָּהֹ֖ב טָמֵ֥א הֽוּא׃",
+          "status": "COMPATIVEL",
+          "reason": "Cabelo amarelo definido."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Leviticus 13:31",
+          "label": "31",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-13",
+          "uxlc_blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+          "text_excerpt": "וְכִֽי־יִרְאֶ֨ה הַכֹּהֵ֜ן אֶת־נֶ֣גַע הַנֶּ֗תֶק וְהִנֵּ֤ה אֵין־מַרְאֵ֙הוּ֙ עָמֹ֣ק מִן־הָע֔וֹר וְשֵׂעָ֥ר שָׁחֹ֖ר אֵ֣ין בּ֑וֹ וְהִסְגִּ֧יר הַכֹּהֵ֛ן אֶת־נֶ֥גַע הַנֶּ֖תֶק שִׁבְעַ֥ת יָמִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Antônimo explícito: cabelo preto."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Leviticus 13:37",
+          "label": "37",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-13",
+          "uxlc_blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+          "text_excerpt": "וְאִם־בְּעֵינָיו֩ עָמַ֨ד הַנֶּ֜תֶק וְשֵׂעָ֨ר שָׁחֹ֧ר צָֽמַח־בּ֛וֹ נִרְפָּ֥א הַנֶּ֖תֶק טָה֣וֹר ה֑וּא וְטִהֲר֖וֹ הַכֹּהֵֽן׃",
+          "status": "COMPATIVEL",
+          "reason": "Antônimo explícito: cabelo preto."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 8,
+        "tags": 20,
+        "anchors": 5,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8258,
+      "headword": "צָהַל",
+      "ref": "BDB, צָהַל",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Esther 8:15",
+          "label": "Est 8:15",
+          "kind": "UXLC",
+          "uxlc_file": "esther-8",
+          "uxlc_blob": "b195ec90dfb86eab8c519f6eed3dc8392634289c",
+          "text_excerpt": "וּמָרְדֳּכַ֞י יָצָ֣א ׀ מִלִּפְנֵ֣י הַמֶּ֗לֶךְ בִּלְב֤וּשׁ מַלְכוּת֙ תְּכֵ֣לֶת וָח֔וּר וַעֲטֶ֤רֶת זָהָב֙ גְּדוֹלָ֔ה וְתַכְרִ֥יךְ בּ֖וּץ וְאַרְגָּמָ֑ן וְהָעִ֣יר שׁוּשָׁ֔ן צָהֲלָ֖ה וְשָׂמֵֽחָה׃",
+          "status": "COMPATIVEL",
+          "reason": "Contexto hebraico: Susã exulta; BDB cita o Targum explicitamente. Texto targúmico não certificado independentemente."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Esther 8:15",
+          "label": "Est 8:15",
+          "kind": "UXLC",
+          "uxlc_file": "esther-8",
+          "uxlc_blob": "b195ec90dfb86eab8c519f6eed3dc8392634289c",
+          "text_excerpt": "וּמָרְדֳּכַ֞י יָצָ֣א ׀ מִלִּפְנֵ֣י הַמֶּ֗לֶךְ בִּלְב֤וּשׁ מַלְכוּת֙ תְּכֵ֣לֶת וָח֔וּר וַעֲטֶ֤רֶת זָהָב֙ גְּדוֹלָ֔ה וְתַכְרִ֥יךְ בּ֖וּץ וְאַרְגָּמָ֑ן וְהָעִ֣יר שׁוּשָׁ֔ן צָהֲלָ֖ה וְשָׂמֵֽחָה׃",
+          "status": "COMPATIVEL",
+          "reason": "Qal perfeito 3ª f. sg., Susã exultou."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 24:14",
+          "label": "Is 24:14",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-24",
+          "uxlc_blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+          "text_excerpt": "הֵ֛מָּה יִשְׂא֥וּ קוֹלָ֖ם יָרֹ֑נּוּ בִּגְא֣וֹן יְהוָ֔ה צָהֲל֖וּ מִיָּֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Qal perfeito 3ª pl., exultaram."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Jeremiah 5:8",
+          "label": "Je 5:8",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-5",
+          "uxlc_blob": "32551f2faed1446d18e2026db9fc64c7786a04f3",
+          "text_excerpt": "סוּסִ֥ים מְיֻזָּנִ֖ים מַשְׁכִּ֣ים הָי֑וּ אִ֛ישׁ אֶל־אֵ֥שֶׁת רֵעֵ֖הוּ יִצְהָֽלוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Qal imperfeito 3ª m. pl., relincho figurado."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 50:11",
+          "label": "50:11",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-50",
+          "uxlc_blob": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+          "text_excerpt": "כִּ֤י תִשְׂמְחוּ֙ כִּ֣י תַֽעֲלְז֔וּ שֹׁסֵ֖י נַחֲלָתִ֑י כִּ֤י תָפ֙וּשׁוּ֙ כְּעֶגְלָ֣ה דָשָׁ֔ה וְתִצְהֲל֖וּ כָּאֲבִּרִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Qere 2ª m. pl.; símile de garanhões, ressalva Kt/Qr preservada."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Isaiah 10:30",
+          "label": "Is 10:30",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-10",
+          "uxlc_blob": "95b3bdd93e848072594007a2559f2dc747accfe9",
+          "text_excerpt": "צַהֲלִ֥י קוֹלֵ֖ךְ בַּת־גַּלִּ֑ים הַקְשִׁ֥יבִי לַ֖יְשָׁה עֲנִיָּ֥ה עֲנָתֽוֹת׃",
+          "status": "COMPATIVEL",
+          "reason": "Imperativo f. sg., voz."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Jeremiah 31:7",
+          "label": "Je 31:7",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-31",
+          "uxlc_blob": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+          "text_excerpt": "כִּי־כֹ֣ה ׀ אָמַ֣ר יְהוָ֗ה רָנּ֤וּ לְיַֽעֲקֹב֙ שִׂמְחָ֔ה וְצַהֲל֖וּ בְּרֹ֣אשׁ הַגּוֹיִ֑ם הַשְׁמִ֤יעוּ הַֽלְלוּ֙ וְאִמְר֔וּ הוֹשַׁ֤ע יְהוָה֙ אֶֽת־עַמְּךָ֔ אֵ֖ת שְׁאֵרִ֥ית יִשְׂרָאֵֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Imperativo m. pl., exultação."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Jeremiah 5:8",
+          "label": "Je 5:8",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-5",
+          "uxlc_blob": "32551f2faed1446d18e2026db9fc64c7786a04f3",
+          "text_excerpt": "סוּסִ֥ים מְיֻזָּנִ֖ים מַשְׁכִּ֣ים הָי֑וּ אִ֛ישׁ אֶל־אֵ֥שֶׁת רֵעֵ֖הוּ יִצְהָֽלוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Relinchar figurado, regência אֶל."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Jeremiah 50:11",
+          "label": "50:11",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-50",
+          "uxlc_blob": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+          "text_excerpt": "כִּ֤י תִשְׂמְחוּ֙ כִּ֣י תַֽעֲלְז֔וּ שֹׁסֵ֖י נַחֲלָתִ֑י כִּ֤י תָפ֙וּשׁוּ֙ כְּעֶגְלָ֣ה דָשָׁ֔ה וְתִצְהֲל֖וּ כָּאֲבִּרִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Relinchar como garanhões."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Isaiah 10:30",
+          "label": "Is 10:30",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-10",
+          "uxlc_blob": "95b3bdd93e848072594007a2559f2dc747accfe9",
+          "text_excerpt": "צַהֲלִ֥י קוֹלֵ֖ךְ בַּת־גַּלִּ֑ים הַקְשִׁ֥יבִי לַ֖יְשָׁה עֲנִיָּ֥ה עֲנָתֽוֹת׃",
+          "status": "COMPATIVEL",
+          "reason": "Grito na aflição, acusativo de voz."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Isaiah 12:6",
+          "label": "12:6",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-12",
+          "uxlc_blob": "5697a7f51379231172d5e400017c79461887b9e5",
+          "text_excerpt": "צַהֲלִ֥י וָרֹ֖נִּי יוֹשֶׁ֣בֶת צִיּ֑וֹן כִּֽי־גָד֥וֹל בְּקִרְבֵּ֖ךְ קְד֥וֹשׁ יִשְׂרָאֵֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Grito jubiloso paralelo a רנן."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Isaiah 54:1",
+          "label": "54:1",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-54",
+          "uxlc_blob": "69926613e17766df1597e2614e1e0b4681525498",
+          "text_excerpt": "רָנִּ֥י עֲקָרָ֖ה לֹ֣א יָלָ֑דָה פִּצְחִ֨י רִנָּ֤ה וְצַהֲלִי֙ לֹא־חָ֔לָה כִּֽי־רַבִּ֧ים בְּֽנֵי־שׁוֹמֵמָ֛ה מִבְּנֵ֥י בְעוּלָ֖ה אָמַ֥ר יְהוָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Grito de alegria paralelo a רנן."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Jeremiah 31:7",
+          "label": "Je 31:7",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-31",
+          "uxlc_blob": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+          "text_excerpt": "כִּי־כֹ֣ה ׀ אָמַ֣ר יְהוָ֗ה רָנּ֤וּ לְיַֽעֲקֹב֙ שִׂמְחָ֔ה וְצַהֲל֖וּ בְּרֹ֣אשׁ הַגּוֹיִ֑ם הַשְׁמִ֤יעוּ הַֽלְלוּ֙ וְאִמְר֔וּ הוֹשַׁ֤ע יְהוָה֙ אֶֽת־עַמְּךָ֔ אֵ֖ת שְׁאֵרִ֥ית יִשְׂרָאֵֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "Exultação com בְּ."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Isaiah 24:14",
+          "label": "Is 24:14",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-24",
+          "uxlc_blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+          "text_excerpt": "הֵ֛מָּה יִשְׂא֥וּ קוֹלָ֖ם יָרֹ֑נּוּ בִּגְא֣וֹן יְהוָ֔ה צָהֲל֖וּ מִיָּֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Exultação diante da majestade divina."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Esther 8:15",
+          "label": "Est 8:15",
+          "kind": "UXLC",
+          "uxlc_file": "esther-8",
+          "uxlc_blob": "b195ec90dfb86eab8c519f6eed3dc8392634289c",
+          "text_excerpt": "וּמָרְדֳּכַ֞י יָצָ֣א ׀ מִלִּפְנֵ֣י הַמֶּ֗לֶךְ בִּלְב֤וּשׁ מַלְכוּת֙ תְּכֵ֣לֶת וָח֔וּר וַעֲטֶ֤רֶת זָהָב֙ גְּדוֹלָ֔ה וְתַכְרִ֥יךְ בּ֖וּץ וְאַרְגָּמָ֑ן וְהָעִ֣יר שׁוּשָׁ֔ן צָהֲלָ֖ה וְשָׂמֵֽחָה׃",
+          "status": "COMPATIVEL",
+          "reason": "Exultação e alegria em paralelo."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 29,
+        "tags": 85,
+        "anchors": 15,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8259,
+      "headword": "מִצְהָלָה²",
+      "ref": "BDB, מִצְהָלָה²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 8:16",
+          "label": "Je 8:16",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-8",
+          "uxlc_blob": "1dfcb6921a79b26a71b3aa53b918dc3ea11fadd8",
+          "text_excerpt": "מִדָּ֤ן נִשְׁמַע֙ נַחְרַ֣ת סוּסָ֔יו מִקּוֹל֙ מִצְהֲל֣וֹת אַבִּירָ֔יו רָעֲשָׁ֖ה כָּל־הָאָ֑רֶץ וַיָּב֗וֹאוּ וַיֹּֽאכְלוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֥שְׁבֵי בָֽהּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Plural construto, relinchos de corcéis em paralelo a resfolegar."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Jeremiah 13:27",
+          "label": "13:27",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-13",
+          "uxlc_blob": "d74edf2745002bcde260ae69ceaf6a2df006132b",
+          "text_excerpt": "נִֽאֻפַ֤יִךְ וּמִצְהֲלוֹתַ֙יִךְ֙ זִמַּ֣ת זְנוּתֵ֔ךְ עַל־גְּבָעוֹת֙ בַּשָּׂדֶ֔ה רָאִ֖יתִי שִׁקּוּצָ֑יִךְ א֥וֹי לָךְ֙ יְר֣וּשָׁלִַ֔ם לֹ֣א תִטְהֲרִ֔י אַחֲרֵ֥י מָתַ֖י עֹֽד׃",
+          "status": "COMPATIVEL",
+          "reason": "Plural com sufixo 2ª f. sg., metáfora de prostituição."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 8,
+        "tags": 20,
+        "anchors": 2,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8260,
+      "headword": "צָהַל²",
+      "ref": "BDB, צָהַל²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Psalms 104:15",
+          "label": "ψ 104:15",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-104",
+          "uxlc_blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+          "text_excerpt": "וְיַ֤יִן ׀ יְשַׂמַּ֬ח לְֽבַב־אֱנ֗וֹשׁ לְהַצְהִ֣יל פָּנִ֣ים מִשָּׁ֑מֶן וְ֝לֶ֗חֶם לְֽבַב־אֱנ֥וֹשׁ יִסְעָֽד׃",
+          "status": "COMPATIVEL",
+          "reason": "Infinitivo construto Hifil, fazer brilhar o rosto com óleo."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 5,
+        "tags": 23,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 49,
+    "relativeLinks": 0,
+    "internalLinks": 319,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8254,
+      8255,
+      8257,
+      8258,
+      8259,
+      8260
+    ],
+    "newRows": [
+      8254,
+      8255,
+      8257,
+      8258,
+      8259,
+      8260
+    ],
+    "previousRecordsPreserved": true
+  },
+  "browser": "NAO_EXECUTADO",
+  "audit": "NAO_CERTIFICADA",
+  "next_actionable_ordinal": 8261
+}
