@@ -1,0 +1,1287 @@
+{
+  "module": "083",
+  "range": [
+    8271,
+    8280
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "6b395441ce36ffb618abb275a0e20ee89544b97d",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted_ordinals": [
+    8271,
+    8272,
+    8273,
+    8274,
+    8276,
+    8277,
+    8279,
+    8280
+  ],
+  "held_ordinals": [
+    8275,
+    8278
+  ],
+  "biblical": {
+    "examined": 92,
+    "compatible": 87,
+    "divergent": 5
+  },
+  "lexical": {
+    "examined": 5,
+    "compatible": 4,
+    "divergent": 1
+  },
+  "articles": [
+    {
+      "ordinal": 8271,
+      "headword": "צֹאָה",
+      "ref": "BDB, צֹאָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 28:8",
+          "label": "Is 28:8",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "כִּ֚י כָּל־שֻׁלְחָנ֔וֹת מָלְא֖וּ קִ֣יא צֹאָ֑ה בְּלִ֖י מָקֽוֹם׃",
+          "status": "COMPATIVEL",
+          "reason": "Imundície em paralelo com vômito."
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, קִיא",
+          "label": "קִיא",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "reason": "Destino exato do verbo vomitar, pertinente ao vômito em Is 28.8; lacunas no artigo de destino não foram regularizadas.",
+          "source_module": "088",
+          "source_ordinal": 8774,
+          "source_blob": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 4:4",
+          "label": "Is 4:4",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-4",
+          "uxlc_blob": "6161b739fa5ab16cc45da79e1dadafea8eb55fb8",
+          "text_excerpt": "אִ֣ם ׀ רָחַ֣ץ אֲדֹנָ֗י אֵ֚ת צֹאַ֣ת בְּנוֹת־צִיּ֔וֹן וְאֶת־דְּמֵ֥י יְרוּשָׁלַ֖͏ִם יָדִ֣יחַ מִקִּרְבָּ֑הּ בְּר֥וּחַ מִשְׁפָּ֖ט וּבְר֥וּחַ בָּעֵֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Imundície das filhas de Sião, figurada."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Proverbs 30:12",
+          "label": "Pr 30:12",
+          "kind": "UXLC",
+          "uxlc_file": "proverbs-30",
+          "uxlc_blob": "1469c412915c3bd26f6aef363f93e3a9f520013d",
+          "text_excerpt": "דּ֭וֹר טָה֣וֹר בְּעֵינָ֑יו וּ֝מִצֹּאָת֗וֹ לֹ֣א רֻחָֽץ׃",
+          "status": "COMPATIVEL",
+          "reason": "Sufixo 3ª m. sg., imundície."
+        },
+        {
+          "occurrence": 5,
+          "ref": "II Kings 18:27",
+          "label": "2 K 18:27",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-18",
+          "uxlc_blob": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+          "text_excerpt": "וַיֹּ֨אמֶר אֲלֵיהֶ֜ם רַב־שָׁקֵ֗ה הַעַ֨ל אֲדֹנֶ֤יךָ וְאֵלֶ֙יךָ֙ שְׁלָחַ֣נִי אֲדֹנִ֔י לְדַבֵּ֖ר אֶת־הַדְּבָרִ֣ים הָאֵ֑לֶּה הֲלֹ֣א עַל־הָאֲנָשִׁ֗ים הַיֹּֽשְׁבִים֙ עַל־הַ֣חֹמָ֔ה לֶאֱכֹ֣ל אֶת צוֹאָתָ֗ם וְלִשְׁתּ֛וֹת אֶת־מימֵ֥י רַגְלֵיהֶ֖ם עִמָּכֶֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Excremento humano, leitura Qr preservada."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Isaiah 36:12",
+          "label": "Is 36:12",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-36",
+          "uxlc_blob": "195cfbf91b5a5837e17824e9e378de0e18fa2417",
+          "text_excerpt": "וַיֹּ֣אמֶר רַב־שָׁקֵ֗ה הַאֶ֨ל אֲדֹנֶ֤יךָ וְאֵלֶ֙יךָ֙ שְׁלָחַ֣נִי אֲדֹנִ֔י לְדַבֵּ֖ר אֶת־הַדְּבָרִ֣ים הָאֵ֑לֶּה הֲלֹ֣א עַל־הָאֲנָשִׁ֗ים הַיֹּֽשְׁבִים֙ עַל־הַ֣חוֹמָ֔ה לֶאֱכֹ֣ל אֶת־צוֹאָתָ֗ם וְלִשְׁתּ֛וֹת אֶת־מֵימֵ֥י רַגְלֵיהֶ֖ם עִמָּכֶֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Paralelo de 2Rs 18.27, leitura Qr."
+        },
+        {
+          "occurrence": 7,
+          "ref": "BDB, חֶרֶא",
+          "label": "חֶרֶא",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "reason": "Destino exato do lema citado na remissão sobre Kt חר(א)יהם; artigo de destino é lacunar e não se declara regularizado.",
+          "source_module": "035",
+          "source_ordinal": 3420,
+          "source_blob": "2474c913375764373d2e245b771b94daea04da26"
+        }
+      ],
+      "structural": {
+        "protected_blocks": 15,
+        "tags": 36,
+        "anchors": 7,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8272,
+      "headword": "צֹאִי",
+      "ref": "BDB, צֹאִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Zechariah 3:3",
+          "label": "Zc 3:3",
+          "kind": "UXLC",
+          "uxlc_file": "zechariah-3",
+          "uxlc_blob": "ed2a7189db0ca659b55186f62155e43c60d5dbcd",
+          "text_excerpt": "וִיהוֹשֻׁ֕עַ הָיָ֥ה לָבֻ֖שׁ בְּגָדִ֣ים צוֹאִ֑ים וְעֹמֵ֖ד לִפְנֵ֥י הַמַּלְאָֽךְ׃",
+          "status": "COMPATIVEL",
+          "reason": "Vestes imundas, plural."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Zechariah 3:4",
+          "label": "4",
+          "kind": "UXLC",
+          "uxlc_file": "zechariah-3",
+          "uxlc_blob": "ed2a7189db0ca659b55186f62155e43c60d5dbcd",
+          "text_excerpt": "וַיַּ֣עַן וַיֹּ֗אמֶר אֶל־הָעֹמְדִ֤ים לְפָנָיו֙ לֵאמֹ֔ר הָסִ֛ירוּ הַבְּגָדִ֥ים הַצֹּאִ֖ים מֵעָלָ֑יו וַיֹּ֣אמֶר אֵלָ֗יו רְאֵ֨ה הֶעֱבַ֤רְתִּי מֵעָלֶ֙יךָ֙ עֲוֺנֶ֔ךָ וְהַלְבֵּ֥שׁ אֹתְךָ֖ מַחֲלָצֽוֹת׃",
+          "status": "COMPATIVEL",
+          "reason": "Vestes imundas, plural com artigo."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 5,
+        "tags": 14,
+        "anchors": 2,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8273,
+      "headword": "צַוָּאר",
+      "ref": "BDB, צַוָּאר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צור",
+          "label": "I. צור",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "reason": "Raiz I. צור, artigo exato sobre raiz de derivados de pescoço.",
+          "source_module": "084",
+          "source_ordinal": 8322,
+          "source_blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a"
+        }
+      ],
+      "structural": {
+        "protected_blocks": 2,
+        "tags": 6,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8274,
+      "headword": "צוֹבָא",
+      "ref": "BDB, צוֹבָא",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Samuel 10:6",
+          "label": "2 S 10:6",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-10",
+          "uxlc_blob": "fbaeef8ef20349d69bbba25fe4f5c2cd546360bd",
+          "text_excerpt": "וַיִּרְאוּ֙ בְּנֵ֣י עַמּ֔וֹן כִּ֥י נִבְאֲשׁ֖וּ בְּדָוִ֑ד וַיִּשְׁלְח֣וּ בְנֵֽי־עַמּ֡וֹן וַיִּשְׂכְּרוּ֩ אֶת־אֲרַ֨ם בֵּית־רְח֜וֹב וְאֶת־אֲרַ֣ם צוֹבָ֗א עֶשְׂרִ֥ים אֶ֙לֶף֙ רַגְלִ֔י וְאֶת־מֶ֤לֶךְ מַֽעֲכָה֙ אֶ֣לֶף אִ֔ישׁ וְאִ֣ישׁ ט֔וֹב שְׁנֵים־עָשָׂ֥ר אֶ֖לֶף אִֽישׁ׃",
+          "status": "COMPATIVEL",
+          "reason": "Arã-Zobá, tropas mercenárias."
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Samuel 10:8",
+          "label": "8",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-10",
+          "uxlc_blob": "fbaeef8ef20349d69bbba25fe4f5c2cd546360bd",
+          "text_excerpt": "וַיֵּֽצְאוּ֙ בְּנֵ֣י עַמּ֔וֹן וַיַּעַרְכ֥וּ מִלְחָמָ֖ה פֶּ֣תַח הַשָּׁ֑עַר וַאֲרַ֨ם צוֹבָ֤א וּרְחוֹב֙ וְאִֽישׁ־ט֣וֹב וּמַֽעֲכָ֔ה לְבַדָּ֖ם בַּשָּׂדֶֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Arã-Zobá em batalha."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Psalms 60:2",
+          "label": "ψ 60:2",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-60",
+          "uxlc_blob": "bb54f19e6e690e70c37989630d8868eea52cec89",
+          "text_excerpt": "בְּהַצּוֹת֨וֹ ׀ אֶ֥ת אֲרַ֣ם נַהֲרַיִם֮ וְאֶת־אֲרַ֢ם צ֫וֹבָ֥ה וַיָּ֤שָׁב יוֹאָ֗ב וַיַּ֣ךְ אֶת־אֱד֣וֹם בְּגֵיא־מֶ֑לַח שְׁנֵ֖ים עָשָׂ֣ר אָֽלֶף׃",
+          "status": "COMPATIVEL",
+          "reason": "Título do salmo, Arã-Zobá."
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Samuel 8:3",
+          "label": "2 S 8:3",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-8",
+          "uxlc_blob": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+          "text_excerpt": "וַיַּ֣ךְ דָּוִ֔ד אֶת־הֲדַדְעֶ֥זֶר בֶּן־רְחֹ֖ב מֶ֣לֶךְ צוֹבָ֑ה בְּלֶכְתּ֕וֹ לְהָשִׁ֥יב יָד֖וֹ בִּֽנְהַר־פְרָֽת׃",
+          "status": "COMPATIVEL",
+          "reason": "Hadadezer rei de Zobá."
+        },
+        {
+          "occurrence": 5,
+          "ref": "II Samuel 8:5",
+          "label": "5",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-8",
+          "uxlc_blob": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+          "text_excerpt": "וַתָּבֹא֙ אֲרַ֣ם דַּמֶּ֔שֶׂק לַעְזֹ֕ר לַהֲדַדְעֶ֖זֶר מֶ֣לֶךְ צוֹבָ֑ה וַיַּ֤ךְ דָּוִד֙ בַּֽאֲרָ֔ם עֶשְׂרִֽים־וּשְׁנַ֥יִם אֶ֖לֶף אִֽישׁ׃",
+          "status": "COMPATIVEL",
+          "reason": "Hadadezer rei de Zobá."
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Samuel 8:12",
+          "label": "12",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-8",
+          "uxlc_blob": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+          "text_excerpt": "מֵאֲרָ֤ם וּמִמּוֹאָב֙ וּמִבְּנֵ֣י עַמּ֔וֹן וּמִפְּלִשְׁתִּ֖ים וּמֵֽעֲמָלֵ֑ק וּמִשְּׁלַ֛ל הֲדַדְעֶ֥זֶר בֶּן־רְחֹ֖ב מֶ֥לֶךְ צוֹבָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Despojos de Hadadezer rei de Zobá."
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Chronicles 18:3",
+          "label": "1 Ch 18:3",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-18",
+          "uxlc_blob": "2fa297d802f9a2d8de66c468c1ccf5e6cad04aff",
+          "text_excerpt": "וַיַּ֥ךְ דָּוִ֛יד אֶת־הֲדַדְעֶ֥זֶר מֶֽלֶךְ־צוֹבָ֖ה חֲמָ֑תָה בְּלֶכְתּ֕וֹ לְהַצִּ֥יב יָד֖וֹ בִּֽנְהַר־פְּרָֽת׃",
+          "status": "COMPATIVEL",
+          "reason": "Paralelo, Hadadezer rei de Zobá."
+        },
+        {
+          "occurrence": 8,
+          "ref": "I Chronicles 18:5",
+          "label": "5",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-18",
+          "uxlc_blob": "2fa297d802f9a2d8de66c468c1ccf5e6cad04aff",
+          "text_excerpt": "וַיָּבֹא֙ אֲרַ֣ם דַּרְמֶ֔שֶׂק לַעְז֕וֹר לַהֲדַדְעֶ֖זֶר מֶ֣לֶךְ צוֹבָ֑ה וַיַּ֤ךְ דָּוִיד֙ בַּאֲרָ֔ם עֶשְׂרִֽים־וּשְׁנַ֥יִם אֶ֖לֶף אִֽישׁ׃",
+          "status": "COMPATIVEL",
+          "reason": "Paralelo de 2Sm 8.5."
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Kings 11:23",
+          "label": "1 K 11:23",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-11",
+          "uxlc_blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+          "text_excerpt": "וַיָּ֨קֶם אֱלֹהִ֥ים לוֹ֙ שָׂטָ֔ן אֶת־רְז֖וֹן בֶּן־אֶלְיָדָ֑ע אֲשֶׁ֣ר בָּרַ֗ח מֵאֵ֛ת הֲדַדְעֶ֥זֶר מֶֽלֶךְ־צוֹבָ֖ה אֲדֹנָֽיו׃",
+          "status": "COMPATIVEL",
+          "reason": "Rezim servo de Hadadezer rei de Zobá."
+        },
+        {
+          "occurrence": 10,
+          "ref": "I Chronicles 18:9",
+          "label": "1 Ch 18:9",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-18",
+          "uxlc_blob": "2fa297d802f9a2d8de66c468c1ccf5e6cad04aff",
+          "text_excerpt": "וַיִּשְׁמַ֕ע תֹּ֖עוּ מֶ֣לֶךְ חֲמָ֑ת כִּ֚י הִכָּ֣ה דָוִ֔יד אֶת־כָּל־חֵ֖יל הֲדַדְעֶ֥זֶר מֶֽלֶךְ־צוֹבָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Exército do rei de Zobá derrotado."
+        },
+        {
+          "occurrence": 11,
+          "ref": "I Chronicles 19:6",
+          "label": "19:6",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-19",
+          "uxlc_blob": "6b92b8940230b32cba604290acc86effae62e066",
+          "text_excerpt": "וַיִּרְאוּ֙ בְּנֵ֣י עַמּ֔וֹן כִּ֥י הִֽתְבָּאֲשׁ֖וּ עִם־דָּוִ֑יד וַיִּשְׁלַ֣ח חָ֠נוּן וּבְנֵ֨י עַמּ֜וֹן אֶ֣לֶף כִּכַּר־כֶּ֗סֶף לִשְׂכֹּ֣ר לָ֠הֶם מִן־אֲרַ֨ם נַהֲרַ֜יִם וּמִן־אֲרַ֤ם מַעֲכָה֙ וּמִצּוֹבָ֔ה רֶ֖כֶב וּפָרָשִֽׁים׃",
+          "status": "COMPATIVEL",
+          "reason": "De Zobá, contratação de tropas."
+        },
+        {
+          "occurrence": 12,
+          "ref": "II Chronicles 8:3",
+          "label": "2 Ch 8:3",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-8",
+          "uxlc_blob": "241b0a544495fdc029fc6bffa74fb3bc60451e71",
+          "text_excerpt": "וַיֵּ֤לֶךְ שְׁלֹמֹה֙ חֲמָ֣ת צוֹבָ֔ה וַיֶּחֱזַ֖ק עָלֶֽיהָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Hamate-Zobá."
+        },
+        {
+          "occurrence": 13,
+          "ref": "II Samuel 23:36",
+          "label": "2 S 23:36",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-23",
+          "uxlc_blob": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+          "text_excerpt": "יִגְאָ֤ל בֶּן־נָתָן֙ מִצֹּבָ֔ה בָּנִ֖י הַגָּדִֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "Herói de Davi proveniente de Zobá."
+        },
+        {
+          "occurrence": 14,
+          "ref": "I Chronicles 11:38",
+          "label": "1 Ch 11:38",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-11",
+          "uxlc_blob": "a987422b89cfbf68221daf59384dfd3d68131eed",
+          "text_excerpt": "יוֹאֵל֙ אֲחִ֣י נָתָ֔ן מִבְחָ֖ר בֶּן־הַגְרִֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "O texto contém מִבְחָר, precisamente o nome objeto da conjectura expressa do BDB."
+        },
+        {
+          "occurrence": 15,
+          "ref": "I Samuel 14:47",
+          "label": "1 S 14:47",
+          "kind": "UXLC",
+          "uxlc_file": "1-samuel-14",
+          "uxlc_blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+          "text_excerpt": "וְשָׁא֛וּל לָכַ֥ד הַמְּלוּכָ֖ה עַל־יִשְׂרָאֵ֑ל וַיִלָ֣חֶם סָבִ֣יב ׀ בְּֽכָל־אֹיְבָ֡יו בְּמוֹאָ֣ב ׀ וּבִבְנֵי־עַמּ֨וֹן וּבֶאֱד֜וֹם וּבְמַלְכֵ֤י צוֹבָה֙ וּבַפְּלִשְׁתִּ֔ים וּבְכֹ֥ל אֲשֶׁר־יִפְנֶ֖ה יַרְשִֽׁיעַ׃",
+          "status": "COMPATIVEL",
+          "reason": "Reis de Zobá, época de Saul."
+        },
+        {
+          "occurrence": 16,
+          "ref": "II Samuel 8:3",
+          "label": "2 S 8:3",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-8",
+          "uxlc_blob": "5aa36a2b7f8250778be1252aa18f23a09b16591d",
+          "text_excerpt": "וַיַּ֣ךְ דָּוִ֔ד אֶת־הֲדַדְעֶ֥זֶר בֶּן־רְחֹ֖ב מֶ֣לֶךְ צוֹבָ֑ה בְּלֶכְתּ֕וֹ לְהָשִׁ֥יב יָד֖וֹ בִּֽנְהַר־פְרָֽת׃",
+          "status": "COMPATIVEL",
+          "reason": "Remissão bibliográfica a 2Sm 8.3, rei de Zobá."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 29,
+        "tags": 66,
+        "anchors": 16,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8275,
+      "headword": "צוּד",
+      "ref": "BDB, צוּד",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Lamentations 4:18",
+          "label": "La 4:18",
+          "kind": "UXLC",
+          "uxlc_file": "lamentations-4",
+          "uxlc_blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+          "text_excerpt": "צָד֣וּ צְעָדֵ֔ינוּ מִלֶּ֖כֶת בִּרְחֹבֹתֵ֑ינוּ קָרַ֥ב קִצֵּ֛ינוּ מָלְא֥וּ יָמֵ֖ינוּ כִּי־בָ֥א קִצֵּֽינוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Qal perfeito 3ª pl., caçaram os passos."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Lamentations 3:52",
+          "label": "3:52",
+          "kind": "UXLC",
+          "uxlc_file": "lamentations-3",
+          "uxlc_blob": "cf76cf0e3441f85ea214b36a81d73af580be6507",
+          "text_excerpt": "צ֥וֹד צָד֛וּנִי כַּצִּפּ֖וֹר אֹיְבַ֥י חִנָּֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Perfeito sufixado, caçaram-me."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Jeremiah 16:16",
+          "label": "Je 16:16",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-16",
+          "uxlc_blob": "45974e343516549f2dc777a57f40ff7655b99e16",
+          "text_excerpt": "הִנְנִ֨י שֹׁלֵ֜חַ לְדַיָּגִ֥ים רַבִּ֛ים נְאֻם־יְהוָ֖ה וְדִיג֑וּם וְאַֽחֲרֵי־כֵ֗ן אֶשְׁלַח֙ לְרַבִּ֣ים צַיָּדִ֔ים וְצָד֞וּם מֵעַ֤ל כָּל־הַר֙ וּמֵעַ֣ל כָּל־גִּבְעָ֔ה וּמִנְּקִיקֵ֖י הַסְּלָעִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Perfeito consecutivo sufixado, caçarão."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Leviticus 17:13",
+          "label": "Lv 17:13",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-17",
+          "uxlc_blob": "2d14db446261d0fdf461a118c4532c4c70c59329",
+          "text_excerpt": "וְאִ֨ישׁ אִ֜ישׁ מִבְּנֵ֣י יִשְׂרָאֵ֗ל וּמִן־הַגֵּר֙ הַגָּ֣ר בְּתוֹכָ֔ם אֲשֶׁ֨ר יָצ֜וּד צֵ֥יד חַיָּ֛ה אוֹ־ע֖וֹף אֲשֶׁ֣ר יֵאָכֵ֑ל וְשָׁפַךְ֙ אֶת־דָּמ֔וֹ וְכִסָּ֖הוּ בֶּעָפָֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Imperfeito Qal, caçar animal."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 27:3",
+          "label": "Gn 27:3",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וְעַתָּה֙ שָׂא־נָ֣א כֵלֶ֔יךָ תֶּלְיְךָ֖ וְקַשְׁתֶּ֑ךָ וְצֵא֙ הַשָּׂדֶ֔ה וְצ֥וּדָה לִּ֖י צָֽיִד׃",
+          "status": "COMPATIVEL",
+          "reason": "Imperativo m. sg. alongado."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Lamentations 3:52",
+          "label": "La 3:52",
+          "kind": "UXLC",
+          "uxlc_file": "lamentations-3",
+          "uxlc_blob": "cf76cf0e3441f85ea214b36a81d73af580be6507",
+          "text_excerpt": "צ֥וֹד צָד֛וּנִי כַּצִּפּ֖וֹר אֹיְבַ֥י חִנָּֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Infinitivo absoluto."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Genesis 27:5",
+          "label": "Gn 27:5",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וְרִבְקָ֣ה שֹׁמַ֔עַת בְּדַבֵּ֣ר יִצְחָ֔ק אֶל־עֵשָׂ֖ו בְּנ֑וֹ וַיֵּ֤לֶךְ עֵשָׂו֙ הַשָּׂדֶ֔ה לָצ֥וּד צַ֖יִד לְהָבִֽיא׃",
+          "status": "COMPATIVEL",
+          "reason": "Infinitivo construto."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Genesis 27:33",
+          "label": "33",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיֶּחֱרַ֨ד יִצְחָ֣ק חֲרָדָה֮ גְּדֹלָ֣ה עַד־מְאֹד֒ וַיֹּ֡אמֶר מִֽי־אֵפ֡וֹא ה֣וּא הַצָּֽד־צַיִד֩ וַיָּ֨בֵא לִ֜י וָאֹכַ֥ל מִכֹּ֛ל בְּטֶ֥רֶם תָּב֖וֹא וָאֲבָרֲכֵ֑הוּ גַּם־בָּר֖וּךְ יִהְיֶֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Particípio com artigo."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Genesis 27:3",
+          "label": "Gn 27:3",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וְעַתָּה֙ שָׂא־נָ֣א כֵלֶ֔יךָ תֶּלְיְךָ֖ וְקַשְׁתֶּ֑ךָ וְצֵא֙ הַשָּׂדֶ֔ה וְצ֥וּדָה לִּ֖י צָֽיִד׃",
+          "status": "COMPATIVEL",
+          "reason": "Acusativo de caça, Qr conforme a fonte."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Genesis 27:5",
+          "label": "5",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וְרִבְקָ֣ה שֹׁמַ֔עַת בְּדַבֵּ֣ר יִצְחָ֔ק אֶל־עֵשָׂ֖ו בְּנ֑וֹ וַיֵּ֤לֶךְ עֵשָׂו֙ הַשָּׂדֶ֔ה לָצ֥וּד צַ֖יִד לְהָבִֽיא׃",
+          "status": "COMPATIVEL",
+          "reason": "Caçar caça, acusativo."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Genesis 27:33",
+          "label": "33",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיֶּחֱרַ֨ד יִצְחָ֣ק חֲרָדָה֮ גְּדֹלָ֣ה עַד־מְאֹד֒ וַיֹּ֡אמֶר מִֽי־אֵפ֡וֹא ה֣וּא הַצָּֽד־צַיִד֩ וַיָּ֨בֵא לִ֜י וָאֹכַ֥ל מִכֹּ֛ל בְּטֶ֥רֶם תָּב֖וֹא וָאֲבָרֲכֵ֑הוּ גַּם־בָּר֖וּךְ יִהְיֶֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Particípio com objeto caça."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Leviticus 17:13",
+          "label": "Lv 17:13",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-17",
+          "uxlc_blob": "2d14db446261d0fdf461a118c4532c4c70c59329",
+          "text_excerpt": "וְאִ֨ישׁ אִ֜ישׁ מִבְּנֵ֣י יִשְׂרָאֵ֗ל וּמִן־הַגֵּר֙ הַגָּ֣ר בְּתוֹכָ֔ם אֲשֶׁ֨ר יָצ֜וּד צֵ֥יד חַיָּ֛ה אוֹ־ע֖וֹף אֲשֶׁ֣ר יֵאָכֵ֑ל וְשָׁפַךְ֙ אֶת־דָּמ֔וֹ וְכִסָּ֖הוּ בֶּעָפָֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Caça de animal, acusativo."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Job 38:39",
+          "label": "Jb 38:39",
+          "kind": "UXLC",
+          "uxlc_file": "job-38",
+          "uxlc_blob": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+          "text_excerpt": "הֲתָצ֣וּד לְלָבִ֣יא טָ֑רֶף וְחַיַּ֖ת כְּפִירִ֣ים תְּמַלֵּֽא׃",
+          "status": "COMPATIVEL",
+          "reason": "Caçar presa."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Micah 7:2",
+          "label": "Mi 7:2",
+          "kind": "UXLC",
+          "uxlc_file": "micah-7",
+          "uxlc_blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+          "text_excerpt": "אָבַ֤ד חָסִיד֙ מִן־הָאָ֔רֶץ וְיָשָׁ֥ר בָּאָדָ֖ם אָ֑יִן כֻּלָּם֙ לְדָמִ֣ים יֶאֱרֹ֔בוּ אִ֥ישׁ אֶת־אָחִ֖יהוּ יָצ֥וּדוּ חֵֽרֶם׃",
+          "status": "COMPATIVEL",
+          "reason": "Caçar o irmão com rede."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Jeremiah 16:16",
+          "label": "Je 16:16",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-16",
+          "uxlc_blob": "45974e343516549f2dc777a57f40ff7655b99e16",
+          "text_excerpt": "הִנְנִ֨י שֹׁלֵ֜חַ לְדַיָּגִ֥ים רַבִּ֛ים נְאֻם־יְהוָ֖ה וְדִיג֑וּם וְאַֽחֲרֵי־כֵ֗ן אֶשְׁלַח֙ לְרַבִּ֣ים צַיָּדִ֔ים וְצָד֞וּם מֵעַ֤ל כָּל־הַר֙ וּמֵעַ֣ל כָּל־גִּבְעָ֔ה וּמִנְּקִיקֵ֖י הַסְּלָעִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Caçar pessoas, com מעל."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Job 10:16",
+          "label": "Jb 10:16",
+          "kind": "UXLC",
+          "uxlc_file": "job-10",
+          "uxlc_blob": "5d87d3e0da0528ba8b8ce93a3d60145f98d99e44",
+          "text_excerpt": "וְ֭יִגְאֶה כַּשַּׁ֣חַל תְּצוּדֵ֑נִי וְ֝תָשֹׁ֗ב תִּתְפַּלָּא־בִֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "Caçar pessoa, sufixo."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Lamentations 3:52",
+          "label": "La 3:52",
+          "kind": "UXLC",
+          "uxlc_file": "lamentations-3",
+          "uxlc_blob": "cf76cf0e3441f85ea214b36a81d73af580be6507",
+          "text_excerpt": "צ֥וֹד צָד֛וּנִי כַּצִּפּ֖וֹר אֹיְבַ֥י חִנָּֽם׃",
+          "status": "COMPATIVEL",
+          "reason": "Caçar como pássaro."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Psalms 140:12",
+          "label": "ψ 140:12",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-140",
+          "uxlc_blob": "d1545dd7b7c5f21c67efe6686cd19460a7289eb0",
+          "text_excerpt": "אִ֥ישׁ לָשׁוֹן֮ בַּל־יִכּ֢וֹן בָּ֫אָ֥רֶץ אִישׁ־חָמָ֥ס רָ֑ע יְ֝צוּדֶ֗נּוּ לְמַדְחֵפֹֽת׃",
+          "status": "COMPATIVEL",
+          "reason": "Mal como sujeito, caçar homem violento."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Lamentations 4:18",
+          "label": "La 4:18",
+          "kind": "UXLC",
+          "uxlc_file": "lamentations-4",
+          "uxlc_blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+          "text_excerpt": "צָד֣וּ צְעָדֵ֔ינוּ מִלֶּ֖כֶת בִּרְחֹבֹתֵ֑ינוּ קָרַ֥ב קִצֵּ֛ינוּ מָלְא֥וּ יָמֵ֖ינוּ כִּי־בָ֥א קִצֵּֽינוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Caçar os passos."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Proverbs 6:26",
+          "label": "Pr 6:26",
+          "kind": "UXLC",
+          "uxlc_file": "proverbs-6",
+          "uxlc_blob": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+          "text_excerpt": "כִּ֤י בְעַד־אִשָּׁ֥ה זוֹנָ֗ה עַֽד־כִּכַּ֫ר לָ֥חֶם וְאֵ֥שֶׁת אִ֑ישׁ נֶ֖פֶשׁ יְקָרָ֣ה תָצֽוּד׃",
+          "status": "COMPATIVEL",
+          "reason": "Caçar vida preciosa."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Hosea 9:13",
+          "label": "Ho 9:13",
+          "kind": "UXLC",
+          "uxlc_file": "hosea-9",
+          "uxlc_blob": "e7e6cd0f3a9136b56523859812107740242a5a59",
+          "text_excerpt": "אֶפְרַ֛יִם כַּאֲשֶׁר־רָאִ֥יתִי לְצ֖וֹר שְׁתוּלָ֣ה בְנָוֶ֑ה וְאֶפְרַ֕יִם לְהוֹצִ֥יא אֶל־הֹרֵ֖ג בָּנָֽיו׃",
+          "status": "COMPATIVEL",
+          "reason": "O texto traz לְצוֹר, exatamente a leitura MT citada para a proposta de emenda; conjectura preservada."
+        },
+        {
+          "occurrence": 22,
+          "ref": "BDB, צֹר²",
+          "label": "צֹר",
+          "kind": "lexical",
+          "status": "DIVERGENTE",
+          "reason": "Destino 8613 é sílex/faca; o artigo 8569 BDB, צֹר (Tiro), explicita Os 9.13 e as mesmas propostas לָצוּד ou לָצַיִד. Não alterar sem autorização.",
+          "source_module": "087",
+          "source_ordinal": 8613,
+          "source_blob": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+          "candidate_module": "086",
+          "candidate_ordinal": 8569,
+          "candidate_blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Ezekiel 13:18",
+          "label": "Ez 13:18",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-13",
+          "uxlc_blob": "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+          "text_excerpt": "וְאָמַרְתָּ֞ כֹּה־אָמַ֣ר ׀ אֲדֹנָ֣י יְהוִ֗ה הוֹי֩ לִֽמְתַפְּר֨וֹת כְּסָת֜וֹת עַ֣ל ׀ כָּל־אַצִּילֵ֣י יָדַ֗י וְעֹשׂ֧וֹת הַמִּסְפָּח֛וֹת עַל־רֹ֥אשׁ כָּל־קוֹמָ֖ה לְצוֹדֵ֣ד נְפָשׁ֑וֹת הַנְּפָשׁוֹת֙ תְּצוֹדֵ֣דְנָה לְעַמִּ֔י וּנְפָשׁ֖וֹת לָכֶ֥נָה תְחַיֶּֽינָה׃",
+          "status": "COMPATIVEL",
+          "reason": "Pōʿel imperfeito f. pl., caçar almas."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Ezekiel 13:18",
+          "label": "18",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-13",
+          "uxlc_blob": "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+          "text_excerpt": "וְאָמַרְתָּ֞ כֹּה־אָמַ֣ר ׀ אֲדֹנָ֣י יְהוִ֗ה הוֹי֩ לִֽמְתַפְּר֨וֹת כְּסָת֜וֹת עַ֣ל ׀ כָּל־אַצִּילֵ֣י יָדַ֗י וְעֹשׂ֧וֹת הַמִּסְפָּח֛וֹת עַל־רֹ֥אשׁ כָּל־קוֹמָ֖ה לְצוֹדֵ֣ד נְפָשׁ֑וֹת הַנְּפָשׁוֹת֙ תְּצוֹדֵ֣דְנָה לְעַמִּ֔י וּנְפָשׁ֖וֹת לָכֶ֥נָה תְחַיֶּֽינָה׃",
+          "status": "COMPATIVEL",
+          "reason": "Pōʿel infinitivo construto."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Ezekiel 13:20",
+          "label": "20",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-13",
+          "uxlc_blob": "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+          "text_excerpt": "לָכֵ֞ן כֹּה־אָמַ֣ר ׀ אֲדֹנָ֣י יְהוִ֗ה הִנְנִ֤י אֶל־כִּסְּתוֹתֵיכֶ֙נָה֙ אֲשֶׁ֣ר אַ֠תֵּנָה מְצֹדְד֨וֹת שָׁ֤ם אֶת־הַנְּפָשׁוֹת֙ לְפֹ֣רְח֔וֹת וְקָרַעְתִּ֣י אֹתָ֔ם מֵעַ֖ל זְרוֹעֹֽתֵיכֶ֑ם וְשִׁלַּחְתִּי֙ אֶת־הַנְּפָשׁ֔וֹת אֲשֶׁ֥ר אַתֶּ֛ם מְצֹדְד֥וֹת אֶת־נְפָשִׁ֖ים לְפֹרְחֹֽת׃",
+          "status": "COMPATIVEL",
+          "reason": "Pōʿel particípio f. pl., duas ocorrências."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 58,
+        "tags": 139,
+        "anchors": 25,
+        "structural_identity": true
+      },
+      "decision": "RETIDO",
+      "reason": "Remissão lexical צֹר² aponta para sílex/faca (8613), enquanto o artigo de Tiro (8569, צֹר) explicita Os 9.13 e as conjecturas לָצוּד/לָצַיִד. Não emendar sem autorização."
+    },
+    {
+      "ordinal": 8276,
+      "headword": "צַ֫יִד",
+      "ref": "BDB, צַ֫יִד",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 10:9",
+          "label": "Gn 10:9",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-10",
+          "uxlc_blob": "81ed6e066f854cb5d0aba082774e88bb8823f13a",
+          "text_excerpt": "הֽוּא־הָיָ֥ה גִבֹּֽר־צַ֖יִד לִפְנֵ֣י יְהוָ֑ה עַל־כֵּן֙ יֵֽאָמַ֔ר כְּנִמְרֹ֛ד גִּבּ֥וֹר צַ֖יִד לִפְנֵ֥י יְהוָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma absoluta, caça, Nimrode."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 27:3",
+          "label": "27:3",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וְעַתָּה֙ שָׂא־נָ֣א כֵלֶ֔יךָ תֶּלְיְךָ֖ וְקַשְׁתֶּ֑ךָ וְצֵא֙ הַשָּׂדֶ֔ה וְצ֥וּדָה לִּ֖י צָֽיִד׃",
+          "status": "COMPATIVEL",
+          "reason": "Forma absoluta em pausa."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Nehemiah 13:15",
+          "label": "Ne 13:15",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-13",
+          "uxlc_blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+          "text_excerpt": "בַּיָּמִ֣ים הָהֵ֡מָּה רָאִ֣יתִי בִֽיהוּדָ֣ה ׀ דֹּֽרְכִֽים־גִּתּ֣וֹת ׀ בַּשַּׁבָּ֡ת וּמְבִיאִ֣ים הָעֲרֵמ֣וֹת וְֽעֹמְסִ֪ים עַל־הַחֲמֹרִ֟ים וְאַף־יַ֜יִן עֲנָבִ֤ים וּתְאֵנִים֙ וְכָל־מַשָּׂ֔א וּמְבִיאִ֥ים יְרוּשָׁלַ֖͏ִם בְּי֣וֹם הַשַּׁבָּ֑ת וָאָעִ֕יד בְּי֖וֹם מִכְרָ֥ם צָֽיִד׃",
+          "status": "COMPATIVEL",
+          "reason": "צָיִד no contexto de venda; classificação Qr/Kt preservada."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 27:25",
+          "label": "Gn 27:25",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיֹּ֗אמֶר הַגִּ֤שָׁה לִּי֙ וְאֹֽכְלָה֙ מִצֵּ֣יד בְּנִ֔י לְמַ֥עַן תְּבָֽרֶכְךָ֖ נַפְשִׁ֑י וַיַּגֶּשׁ־לוֹ֙ וַיֹּאכַ֔ל וַיָּ֧בֵא ל֦וֹ יַ֖יִן וַיֵּֽשְׁתְּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Construto, caça do filho."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 27:19",
+          "label": "19",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיֹּ֨אמֶר יַעֲקֹ֜ב אֶל־אָבִ֗יו אָנֹכִי֙ עֵשָׂ֣ו בְּכֹרֶ֔ךָ עָשִׂ֕יתִי כַּאֲשֶׁ֥ר דִּבַּ֖רְתָּ אֵלָ֑י קֽוּם־נָ֣א שְׁבָ֗ה וְאָכְלָה֙ מִצֵּידִ֔י בַּעֲב֖וּר תְּבָרֲכַ֥נִּי נַפְשֶֽׁךָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Sufixo 1ª sg."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Genesis 27:30",
+          "label": "Gn 27:30",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיְהִ֗י כַּאֲשֶׁ֨ר כִּלָּ֣ה יִצְחָק֮ לְבָרֵ֣ךְ אֶֽת־יַעֲקֹב֒ וַיְהִ֗י אַ֣ךְ יָצֹ֤א יָצָא֙ יַעֲקֹ֔ב מֵאֵ֥ת פְּנֵ֖י יִצְחָ֣ק אָבִ֑יו וְעֵשָׂ֣ו אָחִ֔יו בָּ֖א מִצֵּידֽוֹ׃",
+          "status": "COMPATIVEL",
+          "reason": "Sufixo 3ª m. sg."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Genesis 10:9",
+          "label": "10:9",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-10",
+          "uxlc_blob": "81ed6e066f854cb5d0aba082774e88bb8823f13a",
+          "text_excerpt": "הֽוּא־הָיָ֥ה גִבֹּֽר־צַ֖יִד לִפְנֵ֣י יְהוָ֑ה עַל־כֵּן֙ יֵֽאָמַ֔ר כְּנִמְרֹ֛ד גִּבּ֥וֹר צַ֖יִד לִפְנֵ֥י יְהוָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "גבור ציד duas vezes."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Genesis 25:27",
+          "label": "25:27",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-25",
+          "uxlc_blob": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+          "text_excerpt": "וֽ͏ַיִּגְדְּלוּ֙ הַנְּעָרִ֔ים וַיְהִ֣י עֵשָׂ֗ו אִ֛ישׁ יֹדֵ֥עַ צַ֖יִד אִ֣ישׁ שָׂדֶ֑ה וְיַעֲקֹב֙ אִ֣ישׁ תָּ֔ם יֹשֵׁ֖ב אֹהָלִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Conhecedor da caça."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Genesis 25:28",
+          "label": "Gn 25:28",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-25",
+          "uxlc_blob": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+          "text_excerpt": "וַיֶּאֱהַ֥ב יִצְחָ֛ק אֶת־עֵשָׂ֖ו כִּי־צַ֣יִד בְּפִ֑יו וְרִבְקָ֖ה אֹהֶ֥בֶת אֶֽת־יַעֲקֹֽב׃",
+          "status": "COMPATIVEL",
+          "reason": "Caça na boca de Isaque."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Genesis 27:3",
+          "label": "27:3",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וְעַתָּה֙ שָׂא־נָ֣א כֵלֶ֔יךָ תֶּלְיְךָ֖ וְקַשְׁתֶּ֑ךָ וְצֵא֙ הַשָּׂדֶ֔ה וְצ֥וּדָה לִּ֖י צָֽיִד׃",
+          "status": "COMPATIVEL",
+          "reason": "Caça capturada, imperativo."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Genesis 27:5",
+          "label": "5",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וְרִבְקָ֣ה שֹׁמַ֔עַת בְּדַבֵּ֣ר יִצְחָ֔ק אֶל־עֵשָׂ֖ו בְּנ֑וֹ וַיֵּ֤לֶךְ עֵשָׂו֙ הַשָּׂדֶ֔ה לָצ֥וּד צַ֖יִד לְהָבִֽיא׃",
+          "status": "COMPATIVEL",
+          "reason": "Caça a trazer."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Genesis 27:7",
+          "label": "7",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "הָבִ֨יאָה לִּ֥י צַ֛יִד וַעֲשֵׂה־לִ֥י מַטְעַמִּ֖ים וְאֹכֵ֑לָה וַאֲבָרֶכְכָ֛ה לִפְנֵ֥י יְהוָ֖ה לִפְנֵ֥י מוֹתִֽי׃",
+          "status": "COMPATIVEL",
+          "reason": "Trazer caça."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Genesis 27:19",
+          "label": "19",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיֹּ֨אמֶר יַעֲקֹ֜ב אֶל־אָבִ֗יו אָנֹכִי֙ עֵשָׂ֣ו בְּכֹרֶ֔ךָ עָשִׂ֕יתִי כַּאֲשֶׁ֥ר דִּבַּ֖רְתָּ אֵלָ֑י קֽוּם־נָ֣א שְׁבָ֗ה וְאָכְלָה֙ מִצֵּידִ֔י בַּעֲב֖וּר תְּבָרֲכַ֥נִּי נַפְשֶֽׁךָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Comer da minha caça."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Genesis 27:25",
+          "label": "25",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיֹּ֗אמֶר הַגִּ֤שָׁה לִּי֙ וְאֹֽכְלָה֙ מִצֵּ֣יד בְּנִ֔י לְמַ֥עַן תְּבָֽרֶכְךָ֖ נַפְשִׁ֑י וַיַּגֶּשׁ־לוֹ֙ וַיֹּאכַ֔ל וַיָּ֧בֵא ל֦וֹ יַ֖יִן וַיֵּֽשְׁתְּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Caça do filho."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Genesis 27:31",
+          "label": "31",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיַּ֤עַשׂ גַּם־הוּא֙ מַטְעַמִּ֔ים וַיָּבֵ֖א לְאָבִ֑יו וַיֹּ֣אמֶר לְאָבִ֗יו יָקֻ֤ם אָבִי֙ וְיֹאכַל֙ מִצֵּ֣יד בְּנ֔וֹ בַּעֲב֖וּר תְּבָרֲכַ֥נִּי נַפְשֶֽׁךָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Caça do filho."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Genesis 27:33",
+          "label": "33",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וַיֶּחֱרַ֨ד יִצְחָ֣ק חֲרָדָה֮ גְּדֹלָ֣ה עַד־מְאֹד֒ וַיֹּ֡אמֶר מִֽי־אֵפ֡וֹא ה֣וּא הַצָּֽד־צַיִד֩ וַיָּ֨בֵא לִ֜י וָאֹכַ֥ל מִכֹּ֛ל בְּטֶ֥רֶם תָּב֖וֹא וָאֲבָרֲכֵ֑הוּ גַּם־בָּר֖וּךְ יִהְיֶֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Caça capturada."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Proverbs 12:27",
+          "label": "Pr 12:27",
+          "kind": "UXLC",
+          "uxlc_file": "proverbs-12",
+          "uxlc_blob": "cc3409bf6902127a803de03582103b9b2880b296",
+          "text_excerpt": "לֹא־יַחֲרֹ֣ךְ רְמִיָּ֣ה צֵיד֑וֹ וְהוֹן־אָדָ֖ם יָקָ֣ר חָרֽוּץ׃",
+          "status": "COMPATIVEL",
+          "reason": "Sua caça, objeto de preparação."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Leviticus 17:13",
+          "label": "Lv 17:13",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-17",
+          "uxlc_blob": "2d14db446261d0fdf461a118c4532c4c70c59329",
+          "text_excerpt": "וְאִ֨ישׁ אִ֜ישׁ מִבְּנֵ֣י יִשְׂרָאֵ֗ל וּמִן־הַגֵּר֙ הַגָּ֣ר בְּתוֹכָ֔ם אֲשֶׁ֨ר יָצ֜וּד צֵ֥יד חַיָּ֛ה אוֹ־ע֖וֹף אֲשֶׁ֣ר יֵאָכֵ֑ל וְשָׁפַךְ֙ אֶת־דָּמ֔וֹ וְכִסָּ֖הוּ בֶּעָפָֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "Caça de animal ou ave."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 29,
+        "tags": 72,
+        "anchors": 18,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8277,
+      "headword": "צַיָּד",
+      "ref": "BDB, צַיָּד",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 16:16",
+          "label": "Je 16:16",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-16",
+          "uxlc_blob": "45974e343516549f2dc777a57f40ff7655b99e16",
+          "text_excerpt": "הִנְנִ֨י שֹׁלֵ֜חַ לְדַיָּגִ֥ים רַבִּ֛ים נְאֻם־יְהוָ֖ה וְדִיג֑וּם וְאַֽחֲרֵי־כֵ֗ן אֶשְׁלַח֙ לְרַבִּ֣ים צַיָּדִ֔ים וְצָד֞וּם מֵעַ֤ל כָּל־הַר֙ וּמֵעַ֣ל כָּל־גִּבְעָ֔ה וּמִנְּקִיקֵ֖י הַסְּלָעִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Plural de caçadores."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 3,
+        "tags": 10,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8278,
+      "headword": "מְצָד²",
+      "ref": "BDB, מְצָד²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 48:41",
+          "label": "Je 48:41",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-48",
+          "uxlc_blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+          "text_excerpt": "נִלְכְּדָה֙ הַקְּרִיּ֔וֹת וְהַמְּצָד֖וֹת נִתְפָּ֑שָׂה וְֽ֠הָיָה לֵ֞ב גִּבּוֹרֵ֤י מוֹאָב֙ בַּיּ֣וֹם הַה֔וּא כְּלֵ֖ב אִשָּׁ֥ה מְצֵרָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas de Moabe; forma plural e concordância singular."
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 11:7",
+          "label": "1 Ch 11:7",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-11",
+          "uxlc_blob": "a987422b89cfbf68221daf59384dfd3d68131eed",
+          "text_excerpt": "וַיֵּ֥שֶׁב דָּוִ֖יד בַּמְצָ֑ד עַל־כֵּ֥ן קָרְאוּ־ל֖וֹ עִ֥יר דָּוִֽיד׃",
+          "status": "COMPATIVEL",
+          "reason": "Davi habita na fortaleza."
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Chronicles 12:6",
+          "label": "12:6",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "אֶלְעוּזַ֤י וִירִימוֹת֙ וּבְעַלְיָ֣ה וּשְׁמַרְיָ֔הוּ וּשְׁפַטְיָ֖הוּ הַחֲרוּפִֽי׃",
+          "status": "DIVERGENTE",
+          "reason": "O destino 1Cr 12.6 contém somente nomes, sem מְצָד."
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Chronicles 12:8",
+          "label": "12:8",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "וְיוֹעֵאלָ֧ה וּזְבַדְיָ֛ה בְּנֵ֥י יְרֹחָ֖ם מִן־הַגְּדֽוֹר׃",
+          "status": "DIVERGENTE",
+          "reason": "O destino 1Cr 12.8 contém nomes, sem מְצַד; a forma ocorre em 12.9."
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Samuel 23:14",
+          "label": "1 S 23:14",
+          "kind": "UXLC",
+          "uxlc_file": "1-samuel-23",
+          "uxlc_blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+          "text_excerpt": "וַיֵּ֨שֶׁב דָּוִ֤ד בַּמִּדְבָּר֙ בַּמְּצָד֔וֹת וַיֵּ֥שֶׁב בָּהָ֖ר בְּמִדְבַּר־זִ֑יף וַיְבַקְשֵׁ֤הוּ שָׁאוּל֙ כָּל־הַיָּמִ֔ים וְלֹֽא־נְתָנ֥וֹ אֱלֹהִ֖ים בְּיָדֽוֹ׃",
+          "status": "COMPATIVEL",
+          "reason": "Plural de fortalezas no deserto."
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Samuel 23:19",
+          "label": "29",
+          "kind": "UXLC",
+          "uxlc_file": "1-samuel-23",
+          "uxlc_blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+          "text_excerpt": "וַיַּעֲל֤וּ זִפִים֙ אֶל־שָׁא֔וּל הַגִּבְעָ֖תָה לֵאמֹ֑ר הֲל֣וֹא דָ֠וִד מִסְתַּתֵּ֨ר עִמָּ֤נוּ בַמְּצָדוֹת֙ בַּחֹ֔רְשָׁה בְּגִבְעַת֙ הַֽחֲכִילָ֔ה אֲשֶׁ֖ר מִימִ֥ין הַיְשִׁימֽוֹן׃",
+          "status": "DIVERGENTE",
+          "reason": "Rótulo 29 não corresponde ao data-ref 23.19; 23.19 contém a forma, mas o rótulo digital é divergente."
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Samuel 24:1",
+          "label": "24:1",
+          "kind": "UXLC",
+          "uxlc_file": "1-samuel-24",
+          "uxlc_blob": "11ecd48669ab18930d8faaad66160b6b1c52e951",
+          "text_excerpt": "וַיַּ֥עַל דָּוִ֖ד מִשָּׁ֑ם וַיֵּ֖שֶׁב בִּמְצָד֥וֹת עֵֽין־גֶּֽדִי׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas de En-Gedi; variante editorial citada."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Isaiah 33:16",
+          "label": "Is 33:16",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-33",
+          "uxlc_blob": "15593ad933ce6dc93e71f514f423904f1c015eab",
+          "text_excerpt": "ה֚וּא מְרוֹמִ֣ים יִשְׁכֹּ֔ן מְצָד֥וֹת סְלָעִ֖ים מִשְׂגַּבּ֑וֹ לַחְמ֣וֹ נִתָּ֔ן מֵימָ֖יו נֶאֱמָנִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas de rochas."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Judges 6:2",
+          "label": "Ju 6:2",
+          "kind": "UXLC",
+          "uxlc_file": "judges-6",
+          "uxlc_blob": "80822e4957f54b18ce08d33f418f021420ffafed",
+          "text_excerpt": "וַתָּ֥עָז יַד־מִדְיָ֖ן עַל־יִשְׂרָאֵ֑ל מִפְּנֵ֨י מִדְיָ֜ן עָשֽׂוּ לָהֶ֣ם ׀ בְּנֵ֣י יִשְׂרָאֵ֗ל אֶת־הַמִּנְהָרוֹת֙ אֲשֶׁ֣ר בֶּֽהָרִ֔ים וְאֶת־הַמְּעָר֖וֹת וְאֶת־הַמְּצָדֽוֹת׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas nas montanhas."
+        },
+        {
+          "occurrence": 10,
+          "ref": "I Samuel 23:14",
+          "label": "1 S 23:14",
+          "kind": "UXLC",
+          "uxlc_file": "1-samuel-23",
+          "uxlc_blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+          "text_excerpt": "וַיֵּ֨שֶׁב דָּוִ֤ד בַּמִּדְבָּר֙ בַּמְּצָד֔וֹת וַיֵּ֥שֶׁב בָּהָ֖ר בְּמִדְבַּר־זִ֑יף וַיְבַקְשֵׁ֤הוּ שָׁאוּל֙ כָּל־הַיָּמִ֔ים וְלֹֽא־נְתָנ֥וֹ אֱלֹהִ֖ים בְּיָדֽוֹ׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas no deserto."
+        },
+        {
+          "occurrence": 11,
+          "ref": "I Samuel 23:19",
+          "label": "19",
+          "kind": "UXLC",
+          "uxlc_file": "1-samuel-23",
+          "uxlc_blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+          "text_excerpt": "וַיַּעֲל֤וּ זִפִים֙ אֶל־שָׁא֔וּל הַגִּבְעָ֖תָה לֵאמֹ֑ר הֲל֣וֹא דָ֠וִד מִסְתַּתֵּ֨ר עִמָּ֤נוּ בַמְּצָדוֹת֙ בַּחֹ֔רְשָׁה בְּגִבְעַת֙ הַֽחֲכִילָ֔ה אֲשֶׁ֖ר מִימִ֥ין הַיְשִׁימֽוֹן׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas em região arborizada."
+        },
+        {
+          "occurrence": 12,
+          "ref": "I Samuel 23:19",
+          "label": "19",
+          "kind": "UXLC",
+          "uxlc_file": "1-samuel-23",
+          "uxlc_blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+          "text_excerpt": "וַיַּעֲל֤וּ זִפִים֙ אֶל־שָׁא֔וּל הַגִּבְעָ֖תָה לֵאמֹ֑ר הֲל֣וֹא דָ֠וִד מִסְתַּתֵּ֨ר עִמָּ֤נוּ בַמְּצָדוֹת֙ בַּחֹ֔רְשָׁה בְּגִבְעַת֙ הַֽחֲכִילָ֔ה אֲשֶׁ֖ר מִימִ֥ין הַיְשִׁימֽוֹן׃",
+          "status": "COMPATIVEL",
+          "reason": "Repetição de 23.19, forma presente."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Ezekiel 33:27",
+          "label": "Ez 33:27",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-33",
+          "uxlc_blob": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+          "text_excerpt": "כֹּֽה־תֹאמַ֨ר אֲלֵהֶ֜ם כֹּה־אָמַ֨ר אֲדֹנָ֣י יְהוִה֮ חַי־אָנִי֒ אִם־לֹ֞א אֲשֶׁ֤ר בֶּֽחֳרָבוֹת֙ בַּחֶ֣רֶב יִפֹּ֔לוּ וַֽאֲשֶׁר֙ עַל־פְּנֵ֣י הַשָּׂדֶ֔ה לַחַיָּ֥ה נְתַתִּ֖יו לְאָכְל֑וֹ וַאֲשֶׁ֛ר בַּמְּצָד֥וֹת וּבַמְּעָר֖וֹת בַּדֶּ֥בֶר יָמֽוּתוּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas e cavernas."
+        },
+        {
+          "occurrence": 14,
+          "ref": "I Chronicles 12:8",
+          "label": "1 Ch 12:8",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "וְיוֹעֵאלָ֧ה וּזְבַדְיָ֛ה בְּנֵ֥י יְרֹחָ֖ם מִן־הַגְּדֽוֹר׃",
+          "status": "DIVERGENTE",
+          "reason": "Destino 12.8 não contém a forma; parêntese 12.9 identifica outra numeração, mas vínculo 12.8 permanece divergente."
+        },
+        {
+          "occurrence": 15,
+          "ref": "I Chronicles 12:9",
+          "label": "9",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "וּמִן־הַגָּדִ֡י נִבְדְּל֣וּ אֶל־דָּוִיד֩ לַמְצַ֨ד מִדְבָּ֜רָה גִּבֹּרֵ֣י הַחַ֗יִל אַנְשֵׁ֤י צָבָא֙ לַמִּלְחָמָ֔ה עֹרְכֵ֥י צִנָּ֖ה וָרֹ֑מַח וּפְנֵ֤י אַרְיֵה֙ פְּנֵיהֶ֔ם וְכִצְבָאיִ֥ם עַל־הֶהָרִ֖ים לְמַהֵֽר׃",
+          "status": "COMPATIVEL",
+          "reason": "12.9 contém לַמְצַד."
+        },
+        {
+          "occurrence": 16,
+          "ref": "I Chronicles 12:16",
+          "label": "16",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "אֵ֣לֶּה הֵ֗ם אֲשֶׁ֨ר עָבְר֤וּ אֶת־הַיַּרְדֵּן֙ בַּחֹ֣דֶשׁ הָרִאשׁ֔וֹן וְה֥וּא מְמַלֵּ֖א עַל־כָּל־גְּדוֹתָ֑יו וַיַּבְרִ֙יחוּ֙ אֶת־כָּל־הָ֣עֲמָקִ֔ים לַמִּזְרָ֖ח וְלַֽמַּעֲרָֽב׃",
+          "status": "DIVERGENTE",
+          "reason": "Destino 12.16 não contém a forma; parêntese 12.17 identifica outra numeração, mas vínculo 12.16 permanece divergente."
+        },
+        {
+          "occurrence": 17,
+          "ref": "I Chronicles 12:17",
+          "label": "17",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-12",
+          "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+          "text_excerpt": "וַיָּבֹ֗אוּ מִן־בְּנֵ֤י בִנְיָמִן֙ וִֽיהוּדָ֔ה עַד־לַמְצָ֖ד לְדָוִֽיד׃",
+          "status": "COMPATIVEL",
+          "reason": "12.17 contém לַמְצָד."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Isaiah 33:16",
+          "label": "Is 33:16",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-33",
+          "uxlc_blob": "15593ad933ce6dc93e71f514f423904f1c015eab",
+          "text_excerpt": "ה֚וּא מְרוֹמִ֣ים יִשְׁכֹּ֔ן מְצָד֥וֹת סְלָעִ֖ים מִשְׂגַּבּ֑וֹ לַחְמ֣וֹ נִתָּ֔ן מֵימָ֖יו נֶאֱמָנִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas de rochas."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Jeremiah 48:41",
+          "label": "Je 48:41",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-48",
+          "uxlc_blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+          "text_excerpt": "נִלְכְּדָה֙ הַקְּרִיּ֔וֹת וְהַמְּצָד֖וֹת נִתְפָּ֑שָׂה וְֽ֠הָיָה לֵ֞ב גִּבּוֹרֵ֤י מוֹאָב֙ בַּיּ֣וֹם הַה֔וּא כְּלֵ֖ב אִשָּׁ֥ה מְצֵרָֽה׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas de Moabe tomadas."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Jeremiah 51:30",
+          "label": "51:30",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-51",
+          "uxlc_blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+          "text_excerpt": "חָדְלוּ֩ גִבּוֹרֵ֨י בָבֶ֜ל לְהִלָּחֵ֗ם יָֽשְׁבוּ֙ בַּמְּצָד֔וֹת נָשְׁתָ֥ה גְבוּרָתָ֖ם הָי֣וּ לְנָשִׁ֑ים הִצִּ֥יתוּ מִשְׁכְּנֹתֶ֖יהָ נִשְׁבְּר֥וּ בְרִיחֶֽיהָ׃",
+          "status": "COMPATIVEL",
+          "reason": "Fortalezas de Babilônia."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Ezekiel 19:9",
+          "label": "Ez 19:9",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-19",
+          "uxlc_blob": "0dcdf5813e060cd3deb640c404b01a3d5a81a98d",
+          "text_excerpt": "וַֽיִּתְּנֻ֤הוּ בַסּוּגַר֙ בַּֽחַחִ֔ים וַיְבִאֻ֖הוּ אֶל־מֶ֣לֶךְ בָּבֶ֑ל יְבִאֻ֙הוּ֙ בַּמְּצֹד֔וֹת לְמַ֗עַן לֹא־יִשָּׁמַ֥ע קוֹל֛וֹ ע֖וֹד אֶל־הָרֵ֥י יִשְׂרָאֵֽל׃",
+          "status": "COMPATIVEL",
+          "reason": "מְצֹדוֹת, leitura e conjecturas preservadas."
+        },
+        {
+          "occurrence": 22,
+          "ref": "I Chronicles 11:7",
+          "label": "1 Ch 11:7",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-11",
+          "uxlc_blob": "a987422b89cfbf68221daf59384dfd3d68131eed",
+          "text_excerpt": "וַיֵּ֥שֶׁב דָּוִ֖יד בַּמְצָ֑ד עַל־כֵּ֥ן קָרְאוּ־ל֖וֹ עִ֥יר דָּוִֽיד׃",
+          "status": "COMPATIVEL",
+          "reason": "Cidadela de Jerusalém."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 31,
+        "tags": 86,
+        "anchors": 22,
+        "structural_identity": true
+      },
+      "decision": "RETIDO",
+      "reason": "Cinco ocorrências divergentes: 1Cr 12.6 e 12.8 sem forma do lema; rótulo 29 em 1Sm 23.19; links 1Cr 12.8 e 12.16 nas duplas 8(9) e 16(17), cujas formas estão somente em 9 e 17. Preservar numeração e dados canônicos."
+    },
+    {
+      "ordinal": 8279,
+      "headword": "מָצוֹד²",
+      "ref": "BDB, מָצוֹד²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ecclesiastes 9:14",
+          "label": "Ec 9:14",
+          "kind": "UXLC",
+          "uxlc_file": "ecclesiastes-9",
+          "uxlc_blob": "f68ca98366e8ffcf218431fc7b32834783db99a3",
+          "text_excerpt": "עִ֣יר קְטַנָּ֔ה וַאֲנָשִׁ֥ים בָּ֖הּ מְעָ֑ט וּבָֽא־אֵלֶ֜יהָ מֶ֤לֶךְ גָּדוֹל֙ וְסָבַ֣ב אֹתָ֔הּ וּבָנָ֥ה עָלֶ֖יהָ מְצוֹדִ֥ים גְּדֹלִֽים׃",
+          "status": "COMPATIVEL",
+          "reason": "Obras de cerco, מְצוֹדִים גְּדֹלִים; emenda proposta preservada."
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, מָצוֹר⁴",
+          "label": "מָצוֹר",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "reason": "Artigo I. מָצוֹר, cerco/fortificação, sentido 2 indicado.",
+          "source_module": "084",
+          "source_ordinal": 8326,
+          "source_blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a"
+        }
+      ],
+      "structural": {
+        "protected_blocks": 6,
+        "tags": 20,
+        "anchors": 2,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8280,
+      "headword": "מָצוֹד³",
+      "ref": "BDB, מָצוֹד³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Proverbs 12:12",
+          "label": "Pr 12:12",
+          "kind": "UXLC",
+          "uxlc_file": "proverbs-12",
+          "uxlc_blob": "cc3409bf6902127a803de03582103b9b2880b296",
+          "text_excerpt": "חָמַ֣ד רָ֭שָׁע מְצ֣וֹד רָעִ֑ים וְשֹׁ֖רֶשׁ צַדִּיקִ֣ים יִתֵּֽן׃",
+          "status": "COMPATIVEL",
+          "reason": "Construto מְצוֹד רָעִים, texto duvidoso conforme BDB."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Job 19:6",
+          "label": "Jb 19:6",
+          "kind": "UXLC",
+          "uxlc_file": "job-19",
+          "uxlc_blob": "93536b1926041d4b8f91273cbc1ca7f99bb90624",
+          "text_excerpt": "דְּֽעוּ־אֵ֭פוֹ כִּי־אֱל֣וֹהַּ עִוְּתָ֑נִי וּ֝מְצוּד֗וֹ עָלַ֥י הִקִּֽיף׃",
+          "status": "COMPATIVEL",
+          "reason": "Rede de Deus que cerca Jó."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Ecclesiastes 7:26",
+          "label": "Ec 7:26",
+          "kind": "UXLC",
+          "uxlc_file": "ecclesiastes-7",
+          "uxlc_blob": "f947a3cc98276a50a46d28a96d1bc3e01092470b",
+          "text_excerpt": "וּמוֹצֶ֨א אֲנִ֜י מַ֣ר מִמָּ֗וֶת אֶת־הָֽאִשָּׁה֙ אֲשֶׁר־הִ֨יא מְצוֹדִ֧ים וַחֲרָמִ֛ים לִבָּ֖הּ אֲסוּרִ֣ים יָדֶ֑יהָ ט֞וֹב לִפְנֵ֤י הָאֱלֹהִים֙ יִמָּלֵ֣ט מִמֶּ֔נָּה וְחוֹטֵ֖א יִלָּ֥כֶד בָּֽהּ׃",
+          "status": "COMPATIVEL",
+          "reason": "Redes e laços, metáfora da mulher."
+        }
+      ],
+      "structural": {
+        "protected_blocks": 9,
+        "tags": 30,
+        "anchors": 3,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 66,
+    "relativeLinks": 0,
+    "internalLinks": 438,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8271,
+      8272,
+      8273,
+      8274,
+      8276,
+      8277,
+      8279,
+      8280
+    ],
+    "newRows": [
+      8271,
+      8272,
+      8273,
+      8274,
+      8276,
+      8277,
+      8279,
+      8280
+    ],
+    "previousRecordsPreserved": true
+  },
+  "browser": "NAO_EXECUTADO",
+  "audit": "NAO_CERTIFICADA",
+  "next_actionable_ordinal": 8281
+}
