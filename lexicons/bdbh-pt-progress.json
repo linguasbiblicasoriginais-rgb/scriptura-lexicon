@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 391,
+  "registered_translation_drafts": 392,
   "fully_collated": 7540,
   "validated": 0,
   "validated_published": 0,
@@ -44,12 +44,12 @@
   "editorially_collated": 7540,
   "validated_statically": 7540,
   "last_round_source_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
-  "last_round_parent_head": "7dea339fcb2f2e4972f4c52523cbde2a20f3e368",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-14-082-08145-censo.json",
-  "last_completed_ordinal": 8145,
-  "last_completed_ref": "BDB, פָּשַׁט",
+  "last_round_parent_head": "ebb4f3f56cf7b3a03fe521e8e7969659d2488dd3",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-082-08146-censo.json",
+  "last_completed_ordinal": 8146,
+  "last_completed_ref": "BDB, פָּשַׁע",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "8145: 58 referências colacionadas, 57 compatíveis, uma divergente; rascunho retido; overlay intacto.",
+  "last_round_verified_scope": "8146: 48 referências colacionadas, 47 compatíveis, uma divergente; rascunho retido; overlay intacto.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8146,
+  "next_actionable_ordinal": 8147,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -4866,6 +4866,14 @@
       "reason": "Ez 26.1 não contém o lema; 26.16 contém יִפְשֹׁטוּ, mesma forma citada, correção não autorizada",
       "evidence": "relatorios/bdbh-pt-2026-12-14-082-08145-censo.json",
       "draft": "relatorios/bdbh-pt-2026-12-14-08145-rascunho.json"
+    },
+    {
+      "ordinal": 8146,
+      "ref": "BDB, פָּשַׁע",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Ez 10.13 não contém פשע; referência do infinitivo construto sem correspondência no UXLC. Emenda não autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-15-082-08146-censo.json",
+      "draft": "relatorios/bdbh-pt-2026-12-15-08146-rascunho.json"
     }
   ],
   "last_confirmed_integration": {
@@ -4876,7 +4884,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7507
   },
-  "next_actionable_ref": "BDB, פָּשַׁע",
+  "next_actionable_ref": "BDB, פֶּ֫שַׁע",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -19425,19 +19433,19 @@
     "status": "MODULO_082_SUBLOTE_03_PARCIAL",
     "identified": 100,
     "admitted": 33,
-    "held": 12,
-    "pending_decisions": 55,
-    "next_actionable_ordinal": 8146,
+    "held": 13,
+    "pending_decisions": 54,
+    "next_actionable_ordinal": 8147,
     "inventory": "relatorios/bdbh-pt-2026-12-14-082-inventario.json",
     "inventory_blob": "1cba146607dffdc224fd57bd67c6473bea513d9e",
     "biblical": {
       "total": 1307,
       "UXLC": 1306,
       "extracanonical": 1,
-      "recovered": 581,
-      "compatible": 568,
-      "divergent": 13,
-      "awaiting_collation": 726
+      "recovered": 629,
+      "compatible": 615,
+      "divergent": 14,
+      "awaiting_collation": 678
     },
     "lexical": {
       "total": 30,
@@ -19859,7 +19867,7 @@
         }
       }
     },
-    "limits": "8101–8145: 33 admissões, doze retenções, 55 decisões pendentes. 581 referências textuais colacionadas, 568 compatíveis e treze divergentes; 14 lexicais, dez compatíveis e quatro divergentes. DOM, fac-símile, reinvestigações e integração pendentes.",
+    "limits": "8101–8146: 33 admissões, 13 retenções, 54 decisões pendentes. 629 referências textuais colacionadas, 615 compatíveis e 14 divergentes; 14 lexicais, dez compatíveis e quatro divergentes. DOM, fac-símile, reinvestigações e integração pendentes.",
     "admitted_ordinals": [
       8101,
       8102,
@@ -19907,9 +19915,10 @@
       8135,
       8137,
       8144,
-      8145
+      8145,
+      8146
     ],
-    "last_processed_ordinal": 8145,
+    "last_processed_ordinal": 8146,
     "second_sublot": {
       "range": [
         8121,
@@ -20075,10 +20084,10 @@
       ],
       "held": [
         8144,
-        8145
+        8145,
+        8146
       ],
       "pending_ordinals": [
-        8146,
         8147,
         8148,
         8149,
@@ -20146,6 +20155,20 @@
         "report_blob": "6dc900aa4cf8a0c9decb95d177826358938ad5e8",
         "draft_path": "relatorios/bdbh-pt-2026-12-14-08145-rascunho.json",
         "draft_blob": "ef2c59b9b3165a59d7fd9064c71480bf23e7261d"
+      },
+      "group_8146": {
+        "range": [
+          8146,
+          8146
+        ],
+        "admitted_ordinals": [],
+        "held": [
+          8146
+        ],
+        "report": "relatorios/bdbh-pt-2026-12-15-082-08146-censo.json",
+        "report_blob": "118be6c9a0bbe78746bc04ab91f6fa1751b0cfdd",
+        "draft_path": "relatorios/bdbh-pt-2026-12-15-08146-rascunho.json",
+        "draft_blob": "e7cdb731fb1c237da2bf4760b1c4f6e31243881a"
       }
     }
   }
