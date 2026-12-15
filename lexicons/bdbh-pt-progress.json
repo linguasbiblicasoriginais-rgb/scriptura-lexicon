@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 419,
-  "fully_collated": 7658,
+  "fully_collated": 7667,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 083: 83 admitidos, 17 retidos, zero decisões pendentes; revisão final, integração e certificação de produção pendentes.",
+  "publication_note": "Módulo 083 concluído editorialmente com retenções; integração e Vercel pendentes.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_083_DECISOES_CONCLUIDAS_REVISAO_FINAL_PENDENTE",
+  "last_round_status": "MODULO_083_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
   "registered_translation_records": 7667,
   "editorially_collated": 7667,
   "validated_statically": 7667,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "bdeae209e577d386f93e3ac2d7dbdb09995aa3ae",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-08292-08300-admissao.json",
+  "last_round_parent_head": "6aa385594cd920cdc6a6d20fa523a270f1a1ec58",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-083-revisao-final.json",
   "last_completed_ordinal": 8300,
   "last_completed_ref": "BDB, צוֹם",
   "last_round_translated_count": 9,
-  "last_round_verified_scope": "8292–8300: tradução integral, censo contextual e regressão JS; revisão final e integração pendentes",
+  "last_round_verified_scope": "Revisão final estrutural cumulativa e censo consolidado; integração e produção pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -21640,7 +21640,7 @@
     ],
     "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
     "parent_head": "4fc86a048e37705b497c3f8f2aafc8c18735a50c",
-    "status": "MODULO_083_DECISOES_CONCLUIDAS_REVISAO_FINAL_PENDENTE",
+    "status": "MODULO_083_REVISAO_FINAL_CONCLUIDA_AGUARDANDO_INTEGRACAO",
     "identified": 100,
     "admitted": 83,
     "held": 17,
@@ -23253,6 +23253,28 @@
           "previousRecordsPreserved": true
         }
       }
-    }
+    },
+    "final_review": {
+      "path": "relatorios/bdbh-pt-2026-12-15-083-revisao-final.json",
+      "blob": "a7f33892be0e9ee36e7e59e438742fa424a571b6",
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "pairIds": true,
+        "sourceRecordsIdentical": true,
+        "portugueseSections": 83,
+        "internalLinks": 565,
+        "relativeLinks": 0,
+        "missingHref": 0,
+        "englishDuplications": 0,
+        "admittedExact": true,
+        "retainedIntact": true
+      },
+      "admitted": 83,
+      "held": 17,
+      "pending": 0
+    },
+    "limits": "8201–8300: 83 admissões, 17 retenções, zero decisões pendentes. Censo 1615 referências bíblicas (1577 compatíveis, 38 divergentes) e 34 lexicais (32 compatíveis, duas divergentes). Reinvestigações documentadas sem regularização. DOM, fac-símile integral e auditoria atômica não certificados."
   }
 }
