@@ -1,0 +1,600 @@
+{
+  "module": "083",
+  "range": [
+    8210,
+    8220
+  ],
+  "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+  "inventory_blob": "61cb5ab56f705646083d13853496739febc7dd17",
+  "parent_head": "27a5c9114bcf0ee717d2ab9d6c3093b40c6ec48c",
+  "status": "CONCLUIDO_COM_RETENCAO",
+  "admitted_ordinals": [
+    8211,
+    8212,
+    8213,
+    8214,
+    8215,
+    8216,
+    8217,
+    8218,
+    8219,
+    8220
+  ],
+  "held_ordinals": [
+    8210
+  ],
+  "biblical": {
+    "examined": 31,
+    "compatible": 31,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 4,
+    "compatible": 3,
+    "divergent": 1
+  },
+  "articles": [
+    {
+      "ordinal": 8210,
+      "headword": "צְבָאוֹת",
+      "ref": "BDB, צְבָאוֹת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צְבִי",
+          "label": ",",
+          "kind": "lexical",
+          "status": "DIVERGENTE",
+          "target_ordinal": 8220,
+          "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+          "reason": "Alvo existe, mas o rótulo da âncora é somente vírgula; retenção documental."
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צְבִי²",
+          "label": "צְבִי",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8222,
+          "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+          "reason": "Alvo confirma plural צְבָאוֹת."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 12,
+        "anchors": 2,
+        "protected_blocks": 3,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8211,
+      "headword": "צְבֹאִים",
+      "ref": "BDB, צְבֹאִים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צְבֹיִים",
+          "label": "צְבֹיִים",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8226,
+          "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+          "reason": "Alvo registra צְבֹאִים como Kt em Os 11.8."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 6,
+        "anchors": 1,
+        "protected_blocks": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8212,
+      "headword": "צבב",
+      "ref": "BDB, צבב",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 20,
+        "anchors": 0,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8213,
+      "headword": "צָב²",
+      "ref": "BDB, צָב²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 7:3",
+          "label": "Nu 7:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-7",
+          "uxlc_blob": "365aeef7f022208fdf4c23424435a6a6b67a4c",
+          "text_excerpt": "שֵׁשׁ־עֶגְלֹ֥ת צָב֙",
+          "reason": "Seis carros; substantivo associado a carro."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 66:20",
+          "label": "Is 66:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-66",
+          "uxlc_blob": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+          "text_excerpt": "וּבַצַּבִּ֨ים",
+          "reason": "Plural em enumeração de meios de transporte."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 26,
+        "anchors": 2,
+        "protected_blocks": 5,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8214,
+      "headword": "צבב²",
+      "ref": "BDB, צבב²",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 22,
+        "anchors": 0,
+        "protected_blocks": 6,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8215,
+      "headword": "צָב³",
+      "ref": "BDB, צָב³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Leviticus 11:29",
+          "label": "Lv 11:29",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "leviticus-11",
+          "uxlc_blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+          "text_excerpt": "וְהַצָּ֥ב לְמִינֵֽהוּ",
+          "reason": "Animal impuro."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 12,
+        "anchors": 1,
+        "protected_blocks": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8216,
+      "headword": "צֹבֵבָה",
+      "ref": "BDB, צֹבֵבָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Chronicles 4:8",
+          "label": "1 Ch 4:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-4",
+          "uxlc_blob": "6adc23bcd911fc86447f65e434d41b26ba9cb2d1",
+          "text_excerpt": "וְאֶת־הַצֹּבֵבָ֑ה",
+          "reason": "Nome na genealogia de Judá."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 10,
+        "anchors": 1,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8217,
+      "headword": "צָבָה",
+      "ref": "BDB, צָבָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 5:27",
+          "label": "Nu 5:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-5",
+          "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+          "text_excerpt": "וְצָבְתָ֣ה בִטְנָ֔הּ",
+          "reason": "Perfeito consecutivo; diferença de cantilação não lexical."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Numbers 5:22",
+          "label": "22",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-5",
+          "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+          "text_excerpt": "לַצְבּ֥וֹת בֶּ֖טֶן",
+          "reason": "Forma textual Hiphil; conjectura Qal do BDB explicitamente preservada."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 29:7",
+          "label": "Is 29:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וְכָל־צֹבֶ֙יהָ֙",
+          "reason": "Forma remetida a צָבָא."
+        },
+        {
+          "occurrence": 4,
+          "ref": "BDB, צָבָא",
+          "label": "צבא",
+          "kind": "lexical",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8208,
+          "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+          "reason": "Alvo registra צֹבֶיהָ em Is 29.7."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 38,
+        "anchors": 4,
+        "protected_blocks": 7,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8218,
+      "headword": "צָבֶה",
+      "ref": "BDB, צָבֶה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 5:21",
+          "label": "Nu 5:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-5",
+          "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+          "text_excerpt": "וְאֶת־בִּטְנֵ֖ךְ צָבָֽה",
+          "reason": "Adjetivo feminino."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 10,
+        "anchors": 1,
+        "protected_blocks": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8219,
+      "headword": "צבה",
+      "ref": "BDB, צבה",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 30,
+        "anchors": 0,
+        "protected_blocks": 6,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8220,
+      "headword": "צְבִי",
+      "ref": "BDB, צְבִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Samuel 1:19",
+          "label": "2 S 1:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-1",
+          "uxlc_blob": "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+          "text_excerpt": "הַצְּבִי֙ יִשְׂרָאֵ֔ל",
+          "reason": "Forma absoluta com artigo; interpretação Saul e Jônatas atribuída ao BDB."
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Samuel 1:19",
+          "label": "2 S 1:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-1",
+          "uxlc_blob": "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+          "text_excerpt": "הַצְּבִי֙ יִשְׂרָאֵ֔ל",
+          "reason": "Forma absoluta com artigo; interpretação Saul e Jônatas atribuída ao BDB."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Daniel 8:9",
+          "label": "Dn 8:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-8",
+          "uxlc_blob": "f532f7825b2a202b5a096991bcf7c961a60fb99b",
+          "text_excerpt": "וְאֶל־הַצֶּֽבִי",
+          "reason": "Variante de vocalização com segol; interpretação geográfica preservada."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 13:19",
+          "label": "Is 13:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-13",
+          "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+          "text_excerpt": "צְבִ֣י מַמְלָכ֔וֹת",
+          "reason": "Construto; Babilônia."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 3:19",
+          "label": "Je 3:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-3",
+          "uxlc_blob": "90bd81985ae000432877160898890f047e3f3fc6",
+          "text_excerpt": "נַחֲלַ֥ת צְבִ֖י צִבְא֣וֹת גּוֹיִ֑ם",
+          "reason": "Forma de plural construto; divergência etimológica do BDB preservada."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Ezekiel 7:20",
+          "label": "Ez 7:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-7",
+          "uxlc_blob": "86d5fd1cebb02057838c4f33a7181d2846397ef6",
+          "text_excerpt": "וּצְבִ֤י עֶדְיוֹ֙",
+          "reason": "Ornamento."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Isaiah 4:2",
+          "label": "Is 4:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-4",
+          "uxlc_blob": "6161b739fa5ab16cc45da79e1dadafea8eb55fb8",
+          "text_excerpt": "לִצְבִ֖י וּלְכָב֑וֹד",
+          "reason": "Predição relativa ao renovo e fruto da terra."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Isaiah 28:1",
+          "label": "Is 28:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "צְבִ֣י תִפְאַרְתּ֑וֹ",
+          "reason": "Grinalda figurada dos ébrios."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Isaiah 28:4",
+          "label": "4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "צְבִ֣י תִפְאַרְתּ֔וֹ",
+          "reason": "Grinalda figurada."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Isaiah 28:5",
+          "label": "5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "לַעֲטֶ֣רֶת צְבִ֔י",
+          "reason": "Deus como coroa."
+        },
+        {
+          "occurrence": 11,
+          "ref": "II Samuel 1:19",
+          "label": "2 S 1:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-1",
+          "uxlc_blob": "d3691e8ca1bdbe026d90c6f1388c07f2f51444fc",
+          "text_excerpt": "הַצְּבִי֙ יִשְׂרָאֵ֔ל",
+          "reason": "Forma absoluta com artigo; interpretação Saul e Jônatas atribuída ao BDB."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Isaiah 23:9",
+          "label": "Is 23:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-23",
+          "uxlc_blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+          "text_excerpt": "גְּא֣וֹן כָּל־צְבִ֔י",
+          "reason": "Honra de Tiro."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Isaiah 13:19",
+          "label": "13:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-13",
+          "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+          "text_excerpt": "צְבִ֣י מַמְלָכ֔וֹת",
+          "reason": "Construto; Babilônia."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Ezekiel 20:6",
+          "label": "Ez 20:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-20",
+          "uxlc_blob": "677007d3a0fb5f93189111886cea14f90d5507ce",
+          "text_excerpt": "צְבִ֥י הִ֖יא לְכָל־הָאֲרָצֽוֹת",
+          "reason": "Beleza das terras."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Ezekiel 20:15",
+          "label": "15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-20",
+          "uxlc_blob": "677007d3a0fb5f93189111886cea14f90d5507ce",
+          "text_excerpt": "צְבִ֥י הִ֖יא לְכָל־הָאֲרָצֽוֹת",
+          "reason": "Beleza das terras."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Jeremiah 3:19",
+          "label": "Je 3:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-3",
+          "uxlc_blob": "90bd81985ae000432877160898890f047e3f3fc6",
+          "text_excerpt": "נַחֲלַ֥ת צְבִ֖י צִבְא֣וֹת גּוֹיִ֑ם",
+          "reason": "Forma de plural construto; divergência etimológica do BDB preservada."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Daniel 8:9",
+          "label": "Dn 8:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-8",
+          "uxlc_blob": "f532f7825b2a202b5a096991bcf7c961a60fb99b",
+          "text_excerpt": "וְאֶל־הַצֶּֽבִי",
+          "reason": "Variante de vocalização com segol; interpretação geográfica preservada."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Daniel 11:16",
+          "label": "11:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-11",
+          "uxlc_blob": "f7566b43e8b9cf8667af1fc0b05a62141249d8b3",
+          "text_excerpt": "בְּאֶֽרֶץ־הַצְּבִ֖י",
+          "reason": "Terra formosa."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Daniel 11:41",
+          "label": "41",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-11",
+          "uxlc_blob": "f7566b43e8b9cf8667af1fc0b05a62141249d8b3",
+          "text_excerpt": "בְּאֶ֣רֶץ הַצְּבִ֔י",
+          "reason": "Terra formosa."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Daniel 11:45",
+          "label": "45",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-11",
+          "uxlc_blob": "f7566b43e8b9cf8667af1fc0b05a62141249d8b3",
+          "text_excerpt": "לְהַר־צְבִי־קֹ֑דֶשׁ",
+          "reason": "Monte santo."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Ezekiel 25:9",
+          "label": "Ez 25:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-25",
+          "uxlc_blob": "88f977eabce66903f338fb4f45925126a4c81a8b",
+          "text_excerpt": "צְבִ֗י אֶ֚רֶץ",
+          "reason": "Cidades de Moabe."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Isaiah 24:16",
+          "label": "Is 24:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-24",
+          "uxlc_blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+          "text_excerpt": "צְבִ֣י לַצַּדִּ֔יק",
+          "reason": "Honra ao justo."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Ezekiel 26:20",
+          "label": "Ez 26:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-26",
+          "uxlc_blob": "d86f8b9b03abe8bc25761c3efa076034339532d3",
+          "text_excerpt": "וְנָתַתִּ֥י צְבִ֖י בְּאֶ֥רֶץ חַיִּֽים",
+          "reason": "Forma textual; conjectura וְתִתְיַצְּבִי do BDB explicitamente preservada."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 116,
+        "anchors": 23,
+        "protected_blocks": 24,
+        "structural_identity": true
+      }
+    }
+  ],
+  "overlay_blob": "452385fbdbebe0d8b99cfb4f3026b4c8acd210f0",
+  "draft_blob": "ecf1b772861218d2a779182f66773771ad2156e6",
+  "draft_path": "relatorios/bdbh-pt-2026-12-15-08210-rascunho.json",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 16,
+    "relativeLinks": 0,
+    "internalLinks": 64,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "newChanged": [
+      8211,
+      8212,
+      8213,
+      8214,
+      8215,
+      8216,
+      8217,
+      8218,
+      8219,
+      8220
+    ]
+  },
+  "limitations": "Regressão JavaScript executada; DOM de navegador e auditoria atômica não executados. Traduções editoriais ainda não integradas. A âncora defeituosa de 8210 permanece intacta no rascunho."
+}
