@@ -723,6 +723,51 @@ window.ScripturaBDBHpt.batch082={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08161-08165-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8168,
+      "headword": "פֵּ֫תַח",
+      "ref": "BDB, פֵּ֫תַח",
+      "html": "† <big><span dir=\"rtl\">פֵּ֫תַח</span></big>  <strong>n.m. abertura, desdobramento</strong>;—cstr. <span dir=\"rtl\">פ׳ דְּבָרֶיךָ יָאִיר</span> <a data-ref=\"Psalms 119:130\" href=\"/Psalms.119.130\">ψ 119:130</a>, assim 𝔊 e a maioria; > Symm Jer Bae <span dir=\"rtl\">פֶּתַח</span> (=<em>tuas palavras como um vão de porta</em>).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פֵּ֫תַח n.m. abertura, desdobramento ;—cstr. פ׳ דְּבָרֶיךָ יָאִיר ψ 119:130 , assim 𝔊 e a maioria; > Symm Jer Bae פֶּתַח (= tuas palavras como um vão de porta ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08167-08170-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8169,
+      "headword": "פִּתְחוֹן",
+      "ref": "BDB, פִּתְחוֹן",
+      "html": "† <big><span dir=\"rtl\">פִּתְחוֹן</span></big>  <strong>n.</strong>[<strong>m.</strong>] <strong>abertura</strong>;—cstr. <span dir=\"rtl\">פִּתְחוֹן פֶּה</span> <em>abertura da boca</em> na fala ou no canto <a data-ref=\"Ezekiel 16:63\" href=\"/Ezekiel.16.63\">Ez 16:63</a>; <a data-ref=\"Ezekiel 29:21\" href=\"/Ezekiel.29.21\">29:21</a>.",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† פִּתְחוֹן n. [ m. ] abertura ;—cstr. פִּתְחוֹן פֶּה abertura da boca na fala ou no canto Ez 16:63 ; 29:21 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08167-08170-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8170,
+      "headword": "פְּתִיחָה",
+      "ref": "BDB, פְּתִיחָה",
+      "html": "† <big>[<span dir=\"rtl\">פְּתִיחָה</span> <strong>n.</strong>]</big>  <strong>espada desembainhada</strong>;—pl. <span dir=\"rtl\">פְּתִחוֹת</span> <a data-ref=\"Psalms 55:22\" href=\"/Psalms.55.22\">ψ 55:22</a> (fig. das palavras; cf. <a data-ref=\"Ezekiel 21:33\" href=\"/Ezekiel.21.33\">Ez 21:33</a> <a data-ref=\"Psalms 37:14\" href=\"/Psalms.37.14\">ψ 37:14</a>).",
+      "source_blob_sha": "14acfecb9294da15f123fc3b09657e4c291b4749",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ פְּתִיחָה n. ] espada desembainhada ;—pl. פְּתִחוֹת ψ 55:22 (fig. das palavras; cf. Ez 21:33 ψ 37:14 ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-15-082-08167-08170-admissao-parcial.json"
     }
   ]
 };
