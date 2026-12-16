@@ -29948,6 +29948,22 @@
         "draft": "relatorios/bdbh-pt-2026-12-16-087-08674-rascunho-retido.json",
         "draft_blob": "7432b94a3557bd4f4b3caea6e7d8a9c24ea9b1ea",
         "census": 128
+      },
+      "ordinal_8675_partial_draft": {
+        "status": "RASCUNHO_INTEGRAL_PRELIMINAR",
+        "collation_status": "COLACAO_COMPLEMENTAR_PENDENTE",
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08675-rascunho-preliminar.json",
+        "blob": "331ffef6ba9a5cb7ce2a30469c98e78077c1469d"
+      },
+      "ordinal_8675_preliminary_counterproof": {
+        "status": "CONTRAPROVA_PRELIMINAR_SEM_DECISAO_FINAL",
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08675-contraprova-preliminar.json",
+        "blob": "bb84ea8ba1c4ee99a6b3293c4f3ff1d4af399cc4",
+        "occurrences": [
+          40,
+          115
+        ],
+        "certified_census_increment": 0
       }
     }
   }
