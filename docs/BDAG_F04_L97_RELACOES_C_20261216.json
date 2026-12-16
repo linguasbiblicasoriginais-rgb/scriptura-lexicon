@@ -1,0 +1,4087 @@
+{
+  "schema": "BDAG_F04_R02_RELATIONS_v1",
+  "cycle": "F04-L97",
+  "control": "F04-R02",
+  "part": "C",
+  "range": [
+    609,
+    684
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "42d7ede583da8aa66c5f2c393d28050c47462035",
+  "sourceFnv": "4129b58e",
+  "records": [
+    {
+      "ordinal": 609,
+      "line": 16643,
+      "sourceFnv": "aeba73f0",
+      "markers": [
+        {
+          "index": 627,
+          "inLine": 1,
+          "text": "ἀνεκτός, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 1,
+      "id": "entry-anektos-bdag",
+      "rowId": "entry-anektos-bdag",
+      "cardId": "entry-anektos-bdag",
+      "rowLemma": "ἀνεκτός",
+      "cardLemma": "ἀνεκτός",
+      "cardMeta": "όν·⟦anektós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "όν",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "όν",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 610,
+      "line": 16647,
+      "sourceFnv": "a73c4cf4",
+      "markers": [
+        {
+          "index": 628,
+          "inLine": 1,
+          "text": "ἀνελεήμων, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 2,
+      "id": "entry-aneleemon-bdag",
+      "rowId": "entry-aneleemon-bdag",
+      "cardId": "entry-aneleemon-bdag",
+      "rowLemma": "ἀνελεήμων",
+      "cardLemma": "ἀνελεήμων",
+      "cardMeta": "ον·⟦aneleḗmōn⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 611,
+      "line": 16651,
+      "sourceFnv": "74372271",
+      "markers": [
+        {
+          "index": 629,
+          "inLine": 1,
+          "text": "ἀνελεῖν, ἀνέλω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 3,
+      "id": "entry-anelein-anelo-bdag",
+      "rowId": "entry-anelein-anelo-bdag",
+      "cardId": "entry-anelein-anelo-bdag",
+      "rowLemma": "ἀνελεῖν, ἀνέλω",
+      "cardLemma": "ἀνελεῖν, ἀνέλω",
+      "cardMeta": "⟦aneleîn⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_GROUPED_HEADER",
+      "historicalComparison": "EXACT_GROUPED_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ἀνέλω",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ἀνέλω",
+          "status": "EXACT_CARD_TEXT"
+        },
+        {
+          "kind": "GROUPED_REMISSION_HEADER",
+          "detail": "Duas formas no mesmo marcador e cartão, alvo documental preservado.",
+          "target": "ἀναιρέω.",
+          "physicalRead": true
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀναιρέω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 612,
+      "line": 16655,
+      "sourceFnv": "3e58421e",
+      "markers": [
+        {
+          "index": 630,
+          "inLine": 1,
+          "text": "ἀνέλεος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 4,
+      "id": "entry-aneleos-bdag",
+      "rowId": "entry-aneleos-bdag",
+      "cardId": "entry-aneleos-bdag",
+      "rowLemma": "ἀνέλεος",
+      "cardLemma": "ἀνέλεος",
+      "cardMeta": "ον·⟦anéleos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 613,
+      "line": 16659,
+      "sourceFnv": "667d70d5",
+      "markers": [
+        {
+          "index": 631,
+          "inLine": 1,
+          "text": "ἀνελήμφθην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 5,
+      "id": "entry-anelemphthen-bdag",
+      "rowId": "entry-anelemphthen-bdag",
+      "cardId": "entry-anelemphthen-bdag",
+      "rowLemma": "ἀνελήμφθην",
+      "cardLemma": "ἀνελήμφθην",
+      "cardMeta": "⟦anelḗmphthēn⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀναλαμβάνω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 614,
+      "line": 16663,
+      "sourceFnv": "d6114387",
+      "markers": [
+        {
+          "index": 632,
+          "inLine": 1,
+          "text": "ἀνεμίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 6,
+      "id": "entry-anemizo-bdag",
+      "rowId": "entry-anemizo-bdag",
+      "cardId": "entry-anemizo-bdag",
+      "rowLemma": "ἀνεμίζω",
+      "cardLemma": "ἀνεμίζω",
+      "cardMeta": "⟦anemízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 615,
+      "line": 16668,
+      "sourceFnv": "ebe0e382",
+      "markers": [
+        {
+          "index": 633,
+          "inLine": 1,
+          "text": "ἄνεμος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 7,
+      "id": "entry-anemos-bdag",
+      "rowId": "entry-anemos-bdag",
+      "cardId": "entry-anemos-bdag",
+      "rowLemma": "ἄνεμος",
+      "cardLemma": "ἄνεμος",
+      "cardMeta": "ου, ὁ·⟦ánemos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 0,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ου, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ου, ὁ",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 616,
+      "line": 16682,
+      "sourceFnv": "cbd0fc5e",
+      "markers": [
+        {
+          "index": 634,
+          "inLine": 1,
+          "text": "ἀνεμπόδιστος"
+        },
+        {
+          "index": 635,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 8,
+      "id": "entry-anempodistos-bdag",
+      "rowId": "entry-anempodistos-bdag",
+      "cardId": "entry-anempodistos-bdag",
+      "rowLemma": "ἀνεμπόδιστος",
+      "cardLemma": "ἀνεμπόδιστος",
+      "cardMeta": "ον·⟦anempódistos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Segundo marcador contém complemento morfológico: , ον"
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 617,
+      "line": 16686,
+      "sourceFnv": "b161f557",
+      "markers": [
+        {
+          "index": 636,
+          "inLine": 1,
+          "text": "ἀνένδεκτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 9,
+      "id": "entry-anendektos-bdag",
+      "rowId": "entry-anendektos-bdag",
+      "cardId": "entry-anendektos-bdag",
+      "rowLemma": "ἀνένδεκτος",
+      "cardLemma": "ἀνένδεκτος",
+      "cardMeta": "ον·⟦anéndektos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 618,
+      "line": 16690,
+      "sourceFnv": "e4dcae38",
+      "markers": [
+        {
+          "index": 637,
+          "inLine": 1,
+          "text": "ἀνενέγκαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 10,
+      "id": "entry-anenenkai-bdag",
+      "rowId": "entry-anenenkai-bdag",
+      "cardId": "entry-anenenkai-bdag",
+      "rowLemma": "ἀνενέγκαι",
+      "cardLemma": "ἀνενέγκαι",
+      "cardMeta": "⟦anenénkai⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀναφέρω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 619,
+      "line": 16694,
+      "sourceFnv": "490c0469",
+      "markers": [
+        {
+          "index": 638,
+          "inLine": 1,
+          "text": "ἀνεξεραύνητος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 11,
+      "id": "entry-anexeraunetos-bdag",
+      "rowId": "entry-anexeraunetos-bdag",
+      "cardId": "entry-anexeraunetos-bdag",
+      "rowLemma": "ἀνεξεραύνητος",
+      "cardLemma": "ἀνεξεραύνητος",
+      "cardMeta": "ον·⟦anexeraúnētos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 620,
+      "line": 16698,
+      "sourceFnv": "17223002",
+      "markers": [
+        {
+          "index": 639,
+          "inLine": 1,
+          "text": "ἀνεξίκακος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 12,
+      "id": "entry-anexikakos-bdag",
+      "rowId": "entry-anexikakos-bdag",
+      "cardId": "entry-anexikakos-bdag",
+      "rowLemma": "ἀνεξίκακος",
+      "cardLemma": "ἀνεξίκακος",
+      "cardMeta": "ον·⟦anexíkakos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 621,
+      "line": 16702,
+      "sourceFnv": "2c38cc44",
+      "markers": [
+        {
+          "index": 640,
+          "inLine": 1,
+          "text": "ἀνεξιχνίαστος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 13,
+      "id": "entry-anexichniastos-bdag",
+      "rowId": "entry-anexichniastos-bdag",
+      "cardId": "entry-anexichniastos-bdag",
+      "rowLemma": "ἀνεξιχνίαστος",
+      "cardLemma": "ἀνεξιχνίαστος",
+      "cardMeta": "ον·⟦anexichníastos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 622,
+      "line": 16706,
+      "sourceFnv": "cd07b0e8",
+      "markers": [
+        {
+          "index": 641,
+          "inLine": 1,
+          "text": "ἀνεπαίσχυντος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 14,
+      "id": "entry-anepaischuntos-bdag",
+      "rowId": "entry-anepaischuntos-bdag",
+      "cardId": "entry-anepaischuntos-bdag",
+      "rowLemma": "ἀνεπαίσχυντος",
+      "cardLemma": "ἀνεπαίσχυντος",
+      "cardMeta": "ον·⟦anepaíschuntos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 623,
+      "line": 16710,
+      "sourceFnv": "e34d7cd0",
+      "markers": [
+        {
+          "index": 642,
+          "inLine": 1,
+          "text": "ἀνέπεσα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 15,
+      "id": "entry-anepesa-bdag",
+      "rowId": "entry-anepesa-bdag",
+      "cardId": "entry-anepesa-bdag",
+      "rowLemma": "ἀνέπεσα",
+      "cardLemma": "ἀνέπεσα",
+      "cardMeta": "⟦anépesa⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀναπίπτω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 624,
+      "line": 16714,
+      "sourceFnv": "e9b8d076",
+      "markers": [
+        {
+          "index": 643,
+          "inLine": 1,
+          "text": "ἀνεπιδεής, ές"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 16,
+      "id": "entry-anepidees-bdag",
+      "rowId": "entry-anepidees-bdag",
+      "cardId": "entry-anepidees-bdag",
+      "rowLemma": "ἀνεπιδεής",
+      "cardLemma": "ἀνεπιδεής",
+      "cardMeta": "ές·⟦anepideḗs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ές",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ές",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 625,
+      "line": 16718,
+      "sourceFnv": "7f3116dd",
+      "markers": [
+        {
+          "index": 644,
+          "inLine": 1,
+          "text": "ἀνεπίλη(μ)πτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 17,
+      "id": "entry-anepilemptos-bdag",
+      "rowId": "entry-anepilemptos-bdag",
+      "cardId": "entry-anepilemptos-bdag",
+      "rowLemma": "ἀνεπίλη(μ)πτος",
+      "cardLemma": "ἀνεπίλη(μ)πτος",
+      "cardMeta": "ον·⟦anepílē(m)ptos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 626,
+      "line": 16722,
+      "sourceFnv": "f0214246",
+      "markers": [
+        {
+          "index": 645,
+          "inLine": 1,
+          "text": "ἀνέρχομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 18,
+      "id": "entry-anerchomai-bdag",
+      "rowId": "entry-anerchomai-bdag",
+      "cardId": "entry-anerchomai-bdag",
+      "rowLemma": "ἀνέρχομαι",
+      "cardLemma": "ἀνέρχομαι",
+      "cardMeta": "⟦anérchomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 13,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 13,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 627,
+      "line": 16726,
+      "sourceFnv": "62bbd71c",
+      "markers": [
+        {
+          "index": 646,
+          "inLine": 1,
+          "text": "ἀνερωτάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 19,
+      "id": "entry-anerotao-bdag",
+      "rowId": "entry-anerotao-bdag",
+      "cardId": "entry-anerotao-bdag",
+      "rowLemma": "ἀνερωτάω",
+      "cardLemma": "ἀνερωτάω",
+      "cardMeta": "⟦anerōtáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 628,
+      "line": 16731,
+      "sourceFnv": "b00bf2aa",
+      "markers": [
+        {
+          "index": 647,
+          "inLine": 1,
+          "text": "ἄνεσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 20,
+      "id": "entry-anesis-bdag",
+      "rowId": "entry-anesis-bdag",
+      "cardId": "entry-anesis-bdag",
+      "rowLemma": "ἄνεσις",
+      "cardLemma": "ἄνεσις",
+      "cardMeta": "εως, ἡ·⟦ánesis⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "εως, ἡ",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 629,
+      "line": 16742,
+      "sourceFnv": "f8497c5a",
+      "markers": [
+        {
+          "index": 648,
+          "inLine": 1,
+          "text": "ἀνέστην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 21,
+      "id": "entry-anesten-bdag",
+      "rowId": "entry-anesten-bdag",
+      "cardId": "entry-anesten-bdag",
+      "rowLemma": "ἀνέστην",
+      "cardLemma": "ἀνέστην",
+      "cardMeta": "⟦anéstēn⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀνίστημι.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 630,
+      "line": 16746,
+      "sourceFnv": "d20e011b",
+      "markers": [
+        {
+          "index": 649,
+          "inLine": 1,
+          "text": "ἀνετάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 22,
+      "id": "entry-anetazo-bdag",
+      "rowId": "entry-anetazo-bdag",
+      "cardId": "entry-anetazo-bdag",
+      "rowLemma": "ἀνετάζω",
+      "cardLemma": "ἀνετάζω",
+      "cardMeta": "⟦anetázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 631,
+      "line": 16751,
+      "sourceFnv": "45a2cb17",
+      "markers": [
+        {
+          "index": 650,
+          "inLine": 1,
+          "text": "ἄνευ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 23,
+      "id": "entry-aneu-bdag",
+      "rowId": "entry-aneu-bdag",
+      "cardId": "entry-aneu-bdag",
+      "rowLemma": "ἄνευ",
+      "cardLemma": "ἄνευ",
+      "cardMeta": "⟦áneu⟧·preposição com genitivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 632,
+      "line": 16762,
+      "sourceFnv": "8451f896",
+      "markers": [
+        {
+          "index": 651,
+          "inLine": 1,
+          "text": "ἀνεύθετος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 24,
+      "id": "entry-aneuthetos-bdag",
+      "rowId": "entry-aneuthetos-bdag",
+      "cardId": "entry-aneuthetos-bdag",
+      "rowLemma": "ἀνεύθετος",
+      "cardLemma": "ἀνεύθετος",
+      "cardMeta": "ον·⟦aneúthetos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 633,
+      "line": 16766,
+      "sourceFnv": "0c4b3a1e",
+      "markers": [
+        {
+          "index": 652,
+          "inLine": 1,
+          "text": "ἀνευρίσκω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 25,
+      "id": "entry-aneurisko-bdag",
+      "rowId": "entry-aneurisko-bdag",
+      "cardId": "entry-aneurisko-bdag",
+      "rowLemma": "ἀνευρίσκω",
+      "cardLemma": "ἀνευρίσκω",
+      "cardMeta": "⟦aneurískō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 634,
+      "line": 16770,
+      "sourceFnv": "804d655a",
+      "markers": [
+        {
+          "index": 653,
+          "inLine": 1,
+          "text": "ἀνευφημέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 26,
+      "id": "entry-aneuphemeo-bdag",
+      "rowId": "entry-aneuphemeo-bdag",
+      "cardId": "entry-aneuphemeo-bdag",
+      "rowLemma": "ἀνευφημέω",
+      "cardLemma": "ἀνευφημέω",
+      "cardMeta": "⟦aneuphēméō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 635,
+      "line": 16775,
+      "sourceFnv": "2223106f",
+      "markers": [
+        {
+          "index": 654,
+          "inLine": 1,
+          "text": "ἀνέχω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 27,
+      "id": "entry-anecho-bdag",
+      "rowId": "entry-anecho-bdag",
+      "cardId": "entry-anecho-bdag",
+      "rowLemma": "ἀνέχω",
+      "cardLemma": "ἀνέχω",
+      "cardMeta": "⟦anéchō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 10,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 10,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 636,
+      "line": 16810,
+      "sourceFnv": "906ec508",
+      "markers": [
+        {
+          "index": 655,
+          "inLine": 1,
+          "text": "ἀνεψιός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 28,
+      "id": "entry-anepsios-bdag",
+      "rowId": "entry-anepsios-bdag",
+      "cardId": "entry-anepsios-bdag",
+      "rowLemma": "ἀνεψιός",
+      "cardLemma": "ἀνεψιός",
+      "cardMeta": "οῦ, ὁ·⟦anepsiós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "οῦ, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "οῦ, ὁ",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 637,
+      "line": 16814,
+      "sourceFnv": "2fd76a87",
+      "markers": [
+        {
+          "index": 656,
+          "inLine": 1,
+          "text": "ἀνέῳγα, ἀνέῳξα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 29,
+      "id": "entry-aneoga-aneoxa-bdag",
+      "rowId": "entry-aneoga-aneoxa-bdag",
+      "cardId": "entry-aneoga-aneoxa-bdag",
+      "rowLemma": "ἀνέῳγα, ἀνέῳξα",
+      "cardLemma": "ἀνέῳγα, ἀνέῳξα",
+      "cardMeta": "⟦anéōga⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_GROUPED_HEADER",
+      "historicalComparison": "EXACT_GROUPED_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ἀνέῳξα",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ἀνέῳξα",
+          "status": "EXACT_CARD_TEXT"
+        },
+        {
+          "kind": "GROUPED_REMISSION_HEADER",
+          "detail": "Duas formas no mesmo marcador e cartão, alvo documental preservado.",
+          "target": "ἀνοίγω.",
+          "physicalRead": true
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀνοίγω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 638,
+      "line": 16818,
+      "sourceFnv": "4115fd61",
+      "markers": [
+        {
+          "index": 657,
+          "inLine": 1,
+          "text": "ἀνήγαγον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 30,
+      "id": "entry-anegagon-bdag",
+      "rowId": "entry-anegagon-bdag",
+      "cardId": "entry-anegagon-bdag",
+      "rowLemma": "ἀνήγαγον",
+      "cardLemma": "ἀνήγαγον",
+      "cardMeta": "⟦anḗgagon⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀνάγω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 639,
+      "line": 16822,
+      "sourceFnv": "b0e7048d",
+      "markers": [
+        {
+          "index": 658,
+          "inLine": 1,
+          "text": "ἀνήγγειλα, ἀνηγγέλην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 31,
+      "id": "entry-anengeila-anengele-bdag",
+      "rowId": "entry-anengeila-anengele-bdag",
+      "cardId": "entry-anengeila-anengele-bdag",
+      "rowLemma": "ἀνήγγειλα, ἀνηγγέλην",
+      "cardLemma": "ἀνήγγειλα, ἀνηγγέλην",
+      "cardMeta": "⟦anḗngeila⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_GROUPED_HEADER",
+      "historicalComparison": "EXACT_GROUPED_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ἀνηγγέλην",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ἀνηγγέλην",
+          "status": "EXACT_CARD_TEXT"
+        },
+        {
+          "kind": "GROUPED_REMISSION_HEADER",
+          "detail": "Duas formas no mesmo marcador e cartão, alvo documental preservado.",
+          "target": "ἀναγγέλλω.",
+          "physicalRead": true
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀναγγέλλω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 640,
+      "line": 16826,
+      "sourceFnv": "15d6e64d",
+      "markers": [
+        {
+          "index": 659,
+          "inLine": 1,
+          "text": "ἄνηθον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 32,
+      "id": "entry-anethon-bdag",
+      "rowId": "entry-anethon-bdag",
+      "cardId": "entry-anethon-bdag",
+      "rowLemma": "ἄνηθον",
+      "cardLemma": "ἄνηθον",
+      "cardMeta": "ου, τό·⟦ánēthon⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ου, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ου, τό",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 641,
+      "line": 16830,
+      "sourceFnv": "7a0c0508",
+      "markers": [
+        {
+          "index": 660,
+          "inLine": 1,
+          "text": "ἀνῆκα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 33,
+      "id": "entry-aneka-bdag",
+      "rowId": "entry-aneka-bdag",
+      "cardId": "entry-aneka-bdag",
+      "rowLemma": "ἀνῆκα",
+      "cardLemma": "ἀνῆκα",
+      "cardMeta": "⟦anē̂ka⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀνίημι.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 642,
+      "line": 16835,
+      "sourceFnv": "d313d102",
+      "markers": [
+        {
+          "index": 661,
+          "inLine": 1,
+          "text": "ἀνήκω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 34,
+      "id": "entry-aneko-bdag",
+      "rowId": "entry-aneko-bdag",
+      "cardId": "entry-aneko-bdag",
+      "rowLemma": "ἀνήκω",
+      "cardLemma": "ἀνήκω",
+      "cardMeta": "⟦anḗkō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 643,
+      "line": 16846,
+      "sourceFnv": "b8ef0ecf",
+      "markers": [
+        {
+          "index": 662,
+          "inLine": 1,
+          "text": "ἀνήμερος"
+        },
+        {
+          "index": 663,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 35,
+      "id": "entry-anemeros-bdag",
+      "rowId": "entry-anemeros-bdag",
+      "cardId": "entry-anemeros-bdag",
+      "rowLemma": "ἀνήμερος",
+      "cardLemma": "ἀνήμερος",
+      "cardMeta": "ον·⟦anḗmeros⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Segundo marcador contém complemento morfológico: , ον"
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 644,
+      "line": 16850,
+      "sourceFnv": "32068f10",
+      "markers": [
+        {
+          "index": 664,
+          "inLine": 1,
+          "text": "ἀνήνεγκον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0033.js",
+      "blob": "9705d7b62f3766aad7821d8b00b90d9409f69223",
+      "component": 33,
+      "position": 36,
+      "id": "entry-anenenkon-bdag",
+      "rowId": "entry-anenenkon-bdag",
+      "cardId": "entry-anenenkon-bdag",
+      "rowLemma": "ἀνήνεγκον",
+      "cardLemma": "ἀνήνεγκον",
+      "cardMeta": "⟦anḗnenkon⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀναφέρω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 645,
+      "line": 16855,
+      "sourceFnv": "caf05d48",
+      "markers": [
+        {
+          "index": 665,
+          "inLine": 1,
+          "text": "ἀνήρ, ἀνδρός, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 1,
+      "id": "entry-aner-bdag",
+      "rowId": "entry-aner-bdag",
+      "cardId": "entry-aner-bdag",
+      "rowLemma": "ἀνήρ",
+      "cardLemma": "ἀνήρ",
+      "cardMeta": "ἀνδρός, ὁ·⟦anḗr⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 11,
+      "sourceC72Count": 0,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ἀνδρός, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ἀνδρός, ὁ",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 11,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 646,
+      "line": 16893,
+      "sourceFnv": "7923e2e6",
+      "markers": [
+        {
+          "index": 666,
+          "inLine": 1,
+          "text": "ἀνῃρέθην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 2,
+      "id": "entry-anerethen-bdag",
+      "rowId": "entry-anerethen-bdag",
+      "cardId": "entry-anerethen-bdag",
+      "rowLemma": "ἀνῃρέθην",
+      "cardLemma": "ἀνῃρέθην",
+      "cardMeta": "⟦anēréthēn⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀναιρέω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 647,
+      "line": 16897,
+      "sourceFnv": "a9b8cf68",
+      "markers": [
+        {
+          "index": 667,
+          "inLine": 1,
+          "text": "ἀνήφθην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 3,
+      "id": "entry-anephthen-bdag",
+      "rowId": "entry-anephthen-bdag",
+      "cardId": "entry-anephthen-bdag",
+      "rowLemma": "ἀνήφθην",
+      "cardLemma": "ἀνήφθην",
+      "cardMeta": "⟦anḗphthēn⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀνάπτω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 648,
+      "line": 16901,
+      "sourceFnv": "6940b353",
+      "markers": [
+        {
+          "index": 668,
+          "inLine": 1,
+          "text": "ἀνήχθην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 4,
+      "id": "entry-anechthen-bdag",
+      "rowId": "entry-anechthen-bdag",
+      "cardId": "entry-anechthen-bdag",
+      "rowLemma": "ἀνήχθην",
+      "cardLemma": "ἀνήχθην",
+      "cardMeta": "⟦anḗchthēn⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀνάγω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 649,
+      "line": 16905,
+      "sourceFnv": "3742fa2c",
+      "markers": [
+        {
+          "index": 669,
+          "inLine": 1,
+          "text": "ἀνθέξομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 5,
+      "id": "entry-anthexomai-bdag",
+      "rowId": "entry-anthexomai-bdag",
+      "cardId": "entry-anthexomai-bdag",
+      "rowLemma": "ἀνθέξομαι",
+      "cardLemma": "ἀνθέξομαι",
+      "cardMeta": "⟦anthéxomai⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀντέχω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 650,
+      "line": 16909,
+      "sourceFnv": "4c190377",
+      "markers": [
+        {
+          "index": 670,
+          "inLine": 1,
+          "text": "ἀνθέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 6,
+      "id": "entry-antheo-bdag",
+      "rowId": "entry-antheo-bdag",
+      "cardId": "entry-antheo-bdag",
+      "rowLemma": "ἀνθέω",
+      "cardLemma": "ἀνθέω",
+      "cardMeta": "⟦anthéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 651,
+      "line": 16913,
+      "sourceFnv": "b43af360",
+      "markers": [
+        {
+          "index": 671,
+          "inLine": 1,
+          "text": "ἀνθηρός, ά, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 7,
+      "id": "entry-antheros-bdag",
+      "rowId": "entry-antheros-bdag",
+      "cardId": "entry-antheros-bdag",
+      "rowLemma": "ἀνθηρός",
+      "cardLemma": "ἀνθηρός",
+      "cardMeta": "ά, όν·⟦anthērós⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ά, όν",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ά, όν",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 652,
+      "line": 16918,
+      "sourceFnv": "77f20e3e",
+      "markers": [
+        {
+          "index": 672,
+          "inLine": 1,
+          "text": "ἀνθίστημι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 8,
+      "id": "entry-anthistemi-bdag",
+      "rowId": "entry-anthistemi-bdag",
+      "cardId": "entry-anthistemi-bdag",
+      "rowLemma": "ἀνθίστημι",
+      "cardLemma": "ἀνθίστημι",
+      "cardMeta": "⟦anthístēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 653,
+      "line": 16935,
+      "sourceFnv": "5691b940",
+      "markers": [
+        {
+          "index": 673,
+          "inLine": 1,
+          "text": "ἀνθομολογέομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 9,
+      "id": "entry-anthomologeomai-bdag",
+      "rowId": "entry-anthomologeomai-bdag",
+      "cardId": "entry-anthomologeomai-bdag",
+      "rowLemma": "ἀνθομολογέομαι",
+      "cardLemma": "ἀνθομολογέομαι",
+      "cardMeta": "⟦anthomologéomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 654,
+      "line": 16940,
+      "sourceFnv": "cf02a53a",
+      "markers": [
+        {
+          "index": 674,
+          "inLine": 1,
+          "text": "ἄνθος, ους, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 10,
+      "id": "entry-anthos-bdag",
+      "rowId": "entry-anthos-bdag",
+      "cardId": "entry-anthos-bdag",
+      "rowLemma": "ἄνθος",
+      "cardLemma": "ἄνθος",
+      "cardMeta": "ους, τό·⟦ánthos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ους, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ους, τό",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 655,
+      "line": 16951,
+      "sourceFnv": "5a8c3f20",
+      "markers": [
+        {
+          "index": 675,
+          "inLine": 1,
+          "text": "ἀνθρακιά, ᾶς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 11,
+      "id": "entry-anthrakia-bdag",
+      "rowId": "entry-anthrakia-bdag",
+      "cardId": "entry-anthrakia-bdag",
+      "rowLemma": "ἀνθρακιά",
+      "cardLemma": "ἀνθρακιά",
+      "cardMeta": "ᾶς, ἡ·⟦anthrakiá⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ᾶς, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ᾶς, ἡ",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 656,
+      "line": 16955,
+      "sourceFnv": "20ac0370",
+      "markers": [
+        {
+          "index": 676,
+          "inLine": 1,
+          "text": "ἄνθραξ, ακος, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 12,
+      "id": "entry-anthrax-bdag",
+      "rowId": "entry-anthrax-bdag",
+      "cardId": "entry-anthrax-bdag",
+      "rowLemma": "ἄνθραξ",
+      "cardLemma": "ἄνθραξ",
+      "cardMeta": "ακος, ὁ·⟦ánthrax⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ακος, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ακος, ὁ",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 657,
+      "line": 16959,
+      "sourceFnv": "11300d39",
+      "markers": [
+        {
+          "index": 677,
+          "inLine": 1,
+          "text": "ἀνθρωπαρεσκέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 13,
+      "id": "entry-anthropareskeo-bdag",
+      "rowId": "entry-anthropareskeo-bdag",
+      "cardId": "entry-anthropareskeo-bdag",
+      "rowLemma": "ἀνθρωπαρεσκέω",
+      "cardLemma": "ἀνθρωπαρεσκέω",
+      "cardMeta": "⟦anthrōpareskéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 658,
+      "line": 16963,
+      "sourceFnv": "cc15fda6",
+      "markers": [
+        {
+          "index": 678,
+          "inLine": 1,
+          "text": "ἀνθρωπάρεσκος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 14,
+      "id": "entry-anthropareskos-bdag",
+      "rowId": "entry-anthropareskos-bdag",
+      "cardId": "entry-anthropareskos-bdag",
+      "rowLemma": "ἀνθρωπάρεσκος",
+      "cardLemma": "ἀνθρωπάρεσκος",
+      "cardMeta": "ον·⟦anthrōpáreskos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 659,
+      "line": 16968,
+      "sourceFnv": "fc73b23f",
+      "markers": [
+        {
+          "index": 679,
+          "inLine": 1,
+          "text": "ἀνθρώπινος, η, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 15,
+      "id": "entry-anthropinos-bdag",
+      "rowId": "entry-anthropinos-bdag",
+      "cardId": "entry-anthropinos-bdag",
+      "rowLemma": "ἀνθρώπινος",
+      "cardLemma": "ἀνθρώπινος",
+      "cardMeta": "η, ον·⟦anthrṓpinos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "η, ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "η, ον",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 660,
+      "line": 16982,
+      "sourceFnv": "cf5b2282",
+      "markers": [
+        {
+          "index": 680,
+          "inLine": 1,
+          "text": "ἀνθρωπίνως"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 16,
+      "id": "entry-anthropinos-adv-bdag",
+      "rowId": "entry-anthropinos-adv-bdag",
+      "cardId": "entry-anthropinos-adv-bdag",
+      "rowLemma": "ἀνθρωπίνως",
+      "cardLemma": "ἀνθρωπίνως",
+      "cardMeta": "⟦anthrōpínōs⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 661,
+      "line": 16986,
+      "sourceFnv": "1e88e8af",
+      "markers": [
+        {
+          "index": 681,
+          "inLine": 1,
+          "text": "ἀνθρωποκτόνος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 17,
+      "id": "entry-anthropoktonos-bdag",
+      "rowId": "entry-anthropoktonos-bdag",
+      "cardId": "entry-anthropoktonos-bdag",
+      "rowLemma": "ἀνθρωποκτόνος",
+      "cardLemma": "ἀνθρωποκτόνος",
+      "cardMeta": "ου, ὁ·⟦anthrōpoktónos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ου, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ου, ὁ",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 662,
+      "line": 16990,
+      "sourceFnv": "4b457fd8",
+      "markers": [
+        {
+          "index": 682,
+          "inLine": 1,
+          "text": "ἀνθρωπόμορφος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 18,
+      "id": "entry-anthropomorphos-bdag",
+      "rowId": "entry-anthropomorphos-bdag",
+      "cardId": "entry-anthropomorphos-bdag",
+      "rowLemma": "ἀνθρωπόμορφος",
+      "cardLemma": "ἀνθρωπόμορφος",
+      "cardMeta": "ον·⟦anthrōpómorphos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 663,
+      "line": 16994,
+      "sourceFnv": "adfe56f6",
+      "markers": [
+        {
+          "index": 683,
+          "inLine": 1,
+          "text": "ἀνθρωποποίητος"
+        },
+        {
+          "index": 684,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 19,
+      "id": "entry-anthropopoietos-bdag",
+      "rowId": "entry-anthropopoietos-bdag",
+      "cardId": "entry-anthropopoietos-bdag",
+      "rowLemma": "ἀνθρωποποίητος",
+      "cardLemma": "ἀνθρωποποίητος",
+      "cardMeta": "ον·⟦anthrōpopoíētos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Segundo marcador contém complemento morfológico: , ον"
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 664,
+      "line": 16999,
+      "sourceFnv": "9796c5df",
+      "markers": [
+        {
+          "index": 685,
+          "inLine": 1,
+          "text": "ἄνθρωπος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 20,
+      "id": "entry-anthropos-bdag",
+      "rowId": "entry-anthropos-bdag",
+      "cardId": "entry-anthropos-bdag",
+      "rowLemma": "ἄνθρωπος",
+      "cardLemma": "ἄνθρωπος",
+      "cardMeta": "ου, ὁ·⟦ánthrōpos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 30,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ου, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ου, ὁ",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 30,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 665,
+      "line": 17094,
+      "sourceFnv": "cc323e8f",
+      "markers": [
+        {
+          "index": 686,
+          "inLine": 1,
+          "text": "ἀνθυπατεύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 21,
+      "id": "entry-anthupateuo-bdag",
+      "rowId": "entry-anthupateuo-bdag",
+      "cardId": "entry-anthupateuo-bdag",
+      "rowLemma": "ἀνθυπατεύω",
+      "cardLemma": "ἀνθυπατεύω",
+      "cardMeta": "⟦anthupateúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 666,
+      "line": 17098,
+      "sourceFnv": "91ca6117",
+      "markers": [
+        {
+          "index": 687,
+          "inLine": 1,
+          "text": "ἀνθύπατος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 22,
+      "id": "entry-anthupatos-bdag",
+      "rowId": "entry-anthupatos-bdag",
+      "cardId": "entry-anthupatos-bdag",
+      "rowLemma": "ἀνθύπατος",
+      "cardLemma": "ἀνθύπατος",
+      "cardMeta": "ου, ὁ·⟦anthúpatos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ου, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ου, ὁ",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 667,
+      "line": 17102,
+      "sourceFnv": "865a8c0a",
+      "markers": [
+        {
+          "index": 688,
+          "inLine": 1,
+          "text": "ἀνίατος"
+        },
+        {
+          "index": 689,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 23,
+      "id": "entry-aniatos-bdag",
+      "rowId": "entry-aniatos-bdag",
+      "cardId": "entry-aniatos-bdag",
+      "rowLemma": "ἀνίατος",
+      "cardLemma": "ἀνίατος",
+      "cardMeta": "ον·⟦aníatos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Segundo marcador contém complemento morfológico: , ον"
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 668,
+      "line": 17107,
+      "sourceFnv": "e6ff2cb3",
+      "markers": [
+        {
+          "index": 690,
+          "inLine": 1,
+          "text": "ἀνίημι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0034.js",
+      "blob": "d341edb4e1bc0cb7b9273ef20d2dac8cdd7cb065",
+      "component": 34,
+      "position": 24,
+      "id": "entry-aniemi-bdag",
+      "rowId": "entry-aniemi-bdag",
+      "cardId": "entry-aniemi-bdag",
+      "rowLemma": "ἀνίημι",
+      "cardLemma": "ἀνίημι",
+      "cardMeta": "⟦aníēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 669,
+      "line": 17121,
+      "sourceFnv": "499ef2cf",
+      "markers": [
+        {
+          "index": 691,
+          "inLine": 1,
+          "text": "ἀνίλεως"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 1,
+      "id": "entry-anileos-bdag",
+      "rowId": "entry-anileos-bdag",
+      "cardId": "entry-anileos-bdag",
+      "rowLemma": "ἀνίλεως",
+      "cardLemma": "ἀνίλεως",
+      "cardMeta": "gen. ω·⟦aníleōs⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 670,
+      "line": 17125,
+      "sourceFnv": "6ea109b1",
+      "markers": [
+        {
+          "index": 692,
+          "inLine": 1,
+          "text": "ἀνίπταμαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 2,
+      "id": "entry-aniptamai-bdag",
+      "rowId": "entry-aniptamai-bdag",
+      "cardId": "entry-aniptamai-bdag",
+      "rowLemma": "ἀνίπταμαι",
+      "cardLemma": "ἀνίπταμαι",
+      "cardMeta": "⟦aníptamai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 671,
+      "line": 17129,
+      "sourceFnv": "199651c2",
+      "markers": [
+        {
+          "index": 693,
+          "inLine": 1,
+          "text": "ἄνιπτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 3,
+      "id": "entry-aniptos-bdag",
+      "rowId": "entry-aniptos-bdag",
+      "cardId": "entry-aniptos-bdag",
+      "rowLemma": "ἄνιπτος",
+      "cardLemma": "ἄνιπτος",
+      "cardMeta": "ον·⟦ániptos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 672,
+      "line": 17134,
+      "sourceFnv": "f0f3de77",
+      "markers": [
+        {
+          "index": 694,
+          "inLine": 1,
+          "text": "ἀνίστημι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 4,
+      "id": "entry-anistemi-bdag",
+      "rowId": "entry-anistemi-bdag",
+      "cardId": "entry-anistemi-bdag",
+      "rowLemma": "ἀνίστημι",
+      "cardLemma": "ἀνίστημι",
+      "cardMeta": "⟦anístēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 12,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 13,
+      "sourceC72Count": 12,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 13,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 673,
+      "line": 17179,
+      "sourceFnv": "52e8f5cb",
+      "markers": [
+        {
+          "index": 695,
+          "inLine": 1,
+          "text": "Ἅννα, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 5,
+      "id": "entry-hanna-bdag",
+      "rowId": "entry-hanna-bdag",
+      "cardId": "entry-hanna-bdag",
+      "rowLemma": "Ἅννα",
+      "cardLemma": "Ἅννα",
+      "cardMeta": "ας, ἡ·⟦Hánna⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ας, ἡ",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 674,
+      "line": 17191,
+      "sourceFnv": "08d30190",
+      "markers": [
+        {
+          "index": 696,
+          "inLine": 1,
+          "text": "Ἅννας, α, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 6,
+      "id": "entry-hannas-bdag",
+      "rowId": "entry-hannas-bdag",
+      "cardId": "entry-hannas-bdag",
+      "rowLemma": "Ἅννας",
+      "cardLemma": "Ἅννας",
+      "cardMeta": "α, ὁ·⟦Hánnas⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "α, ὁ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "α, ὁ",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 675,
+      "line": 17202,
+      "sourceFnv": "3037b79d",
+      "markers": [
+        {
+          "index": 697,
+          "inLine": 1,
+          "text": "ἀνοδία"
+        },
+        {
+          "index": 698,
+          "inLine": 2,
+          "text": ", ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 7,
+      "id": "entry-anodia-bdag",
+      "rowId": "entry-anodia-bdag",
+      "cardId": "entry-anodia-bdag",
+      "rowLemma": "ἀνοδία",
+      "cardLemma": "ἀνοδία",
+      "cardMeta": "ας, ἡ·⟦anodía⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Segundo marcador contém complemento morfológico: , ας, ἡ"
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ας, ἡ",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 676,
+      "line": 17207,
+      "sourceFnv": "edc4ce97",
+      "markers": [
+        {
+          "index": 699,
+          "inLine": 1,
+          "text": "ἀνόητος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 8,
+      "id": "entry-anoetos-bdag",
+      "rowId": "entry-anoetos-bdag",
+      "cardId": "entry-anoetos-bdag",
+      "rowLemma": "ἀνόητος",
+      "cardLemma": "ἀνόητος",
+      "cardMeta": "ον·⟦anóētos⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_METADATA"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 677,
+      "line": 17218,
+      "sourceFnv": "016b5bbf",
+      "markers": [
+        {
+          "index": 700,
+          "inLine": 1,
+          "text": "ἄνοια, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 9,
+      "id": "entry-anoia-bdag",
+      "rowId": "entry-anoia-bdag",
+      "cardId": "entry-anoia-bdag",
+      "rowLemma": "ἄνοια",
+      "cardLemma": "ἄνοια",
+      "cardMeta": "ας, ἡ·⟦ánoia⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ας, ἡ",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 678,
+      "line": 17223,
+      "sourceFnv": "cbd1bd50",
+      "markers": [
+        {
+          "index": 701,
+          "inLine": 1,
+          "text": "ἀνοίγω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 10,
+      "id": "entry-anoigo-bdag",
+      "rowId": "entry-anoigo-bdag",
+      "cardId": "entry-anoigo-bdag",
+      "rowLemma": "ἀνοίγω",
+      "cardLemma": "ἀνοίγω",
+      "cardMeta": "⟦anoígō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 25,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 11,
+      "sourceC72Count": 25,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 11,
+          "detail": "Classe tipográfica; não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 679,
+      "line": 17261,
+      "sourceFnv": "1044c689",
+      "markers": [
+        {
+          "index": 702,
+          "inLine": 1,
+          "text": "ἀνοικοδομέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 11,
+      "id": "entry-anoikodomeo-bdag",
+      "rowId": "entry-anoikodomeo-bdag",
+      "cardId": "entry-anoikodomeo-bdag",
+      "rowLemma": "ἀνοικοδομέω",
+      "cardLemma": "ἀνοικοδομέω",
+      "cardMeta": "⟦anoikodoméō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 680,
+      "line": 17265,
+      "sourceFnv": "f528647f",
+      "markers": [
+        {
+          "index": 703,
+          "inLine": 1,
+          "text": "ἄνοιξις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 12,
+      "id": "entry-anoixis-bdag",
+      "rowId": "entry-anoixis-bdag",
+      "cardId": "entry-anoixis-bdag",
+      "rowLemma": "ἄνοιξις",
+      "cardLemma": "ἄνοιξις",
+      "cardMeta": "εως, ἡ·⟦ánoixis⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "εως, ἡ",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 681,
+      "line": 17269,
+      "sourceFnv": "c8d517e9",
+      "markers": [
+        {
+          "index": 704,
+          "inLine": 1,
+          "text": "ἀνοίσω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 13,
+      "id": "entry-anoiso-bdag",
+      "rowId": "entry-anoiso-bdag",
+      "cardId": "entry-anoiso-bdag",
+      "rowLemma": "ἀνοίσω",
+      "cardLemma": "ἀνοίσω",
+      "cardMeta": "⟦anoísō⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀναφέρω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 682,
+      "line": 17273,
+      "sourceFnv": "c05394b0",
+      "markers": [
+        {
+          "index": 705,
+          "inLine": 1,
+          "text": "ἀνοιχθήσομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 14,
+      "id": "entry-anoichthesomai-bdag",
+      "rowId": "entry-anoichthesomai-bdag",
+      "cardId": "entry-anoichthesomai-bdag",
+      "rowLemma": "ἀνοιχθήσομαι",
+      "cardLemma": "ἀνοιχθήσομαι",
+      "cardMeta": "⟦anoichthḗsomai⟧·remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἀνοίγω.",
+          "literalStatus": "EXACT_TEXT_PRESENT",
+          "functionalValidation": false
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 683,
+      "line": 17277,
+      "sourceFnv": "8f39c891",
+      "markers": [
+        {
+          "index": 706,
+          "inLine": 1,
+          "text": "ἀνομέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 15,
+      "id": "entry-anomeo-bdag",
+      "rowId": "entry-anomeo-bdag",
+      "cardId": "entry-anomeo-bdag",
+      "rowLemma": "ἀνομέω",
+      "cardLemma": "ἀνομέω",
+      "cardMeta": "⟦anoméō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 684,
+      "line": 17281,
+      "sourceFnv": "aa6c4c7b",
+      "markers": [
+        {
+          "index": 707,
+          "inLine": 1,
+          "text": "ἀνόμημα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0035.js",
+      "blob": "04293b088b61245fe26f05504a083d8dca4c3a33",
+      "component": 35,
+      "position": 16,
+      "id": "entry-anomema-bdag",
+      "rowId": "entry-anomema-bdag",
+      "cardId": "entry-anomema-bdag",
+      "rowLemma": "ἀνόμημα",
+      "cardLemma": "ἀνόμημα",
+      "cardMeta": "ατος, τό·⟦anómēma⟧",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "3f39f21ba24758ff8aee12f6f786c4b1879e1ac7",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ατος, τό",
+      "sourceSuffixStatus": "EXACT_METADATA",
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico; correspondência individual verificada."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ατος, τό",
+          "status": "EXACT_METADATA"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ]
+}

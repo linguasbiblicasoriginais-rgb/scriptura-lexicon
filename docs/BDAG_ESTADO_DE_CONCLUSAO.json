@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L97 proposto após autorização expressa: R02 ordinais 481–720; F04 global aberta.",
+      "next": "F04-L98 proposto após autorização expressa: R02 ordinais 721–960; F04 global aberta.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,12 +1956,12 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L97",
+    "cycle": "F04-L98",
     "control": "F04-R02",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "F04-R02 ordinais 481–720: cotejo individual de relações não bijetivas, linhas duplas, homógrafos, agrupamentos e multiplicidades; preservar 438–439 comprovado documentalmente, sem decisão censitária nem mutação lexical.",
-    "firstOrdinal": 481,
-    "lastOrdinal": 720,
+    "scope": "F04-R02 ordinais 721–960: cotejo individual de relações não bijetivas, linhas duplas, homógrafos, agrupamentos e multiplicidades; preservar 438–439, 574 e 601 e todas as exceções, sem decisão censitária nem mutação lexical.",
+    "firstOrdinal": 721,
+    "lastOrdinal": 960,
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2317,7 +2317,12 @@
       "docs/BDAG_F04_L96_RELACOES_B_20261216.json",
       "docs/BDAG_F04_L96_RELACOES_C_20261216.json",
       "docs/BDAG_F04_L96_RELACOES_D_20261216.json",
-      "docs/BDAG_F04_CHECKPOINT_L96_20261216.json"
+      "docs/BDAG_F04_CHECKPOINT_L96_20261216.json",
+      "docs/BDAG_F04_L97_RELACOES_A_20261216.json",
+      "docs/BDAG_F04_L97_RELACOES_B_20261216.json",
+      "docs/BDAG_F04_L97_RELACOES_C_20261216.json",
+      "docs/BDAG_F04_L97_RELACOES_D_20261216.json",
+      "docs/BDAG_F04_CHECKPOINT_L97_20261216.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6253,12 +6258,12 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L97",
+      "cycle": "F04-L98",
       "control": "F04-R02",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "F04-R02 ordinais 481–720: cotejo individual de relações não bijetivas, linhas duplas, homógrafos, agrupamentos e multiplicidades; preservar 438–439 comprovado documentalmente, sem decisão censitária nem mutação lexical.",
-      "firstOrdinal": 481,
-      "lastOrdinal": 720,
+      "scope": "F04-R02 ordinais 721–960: cotejo individual de relações não bijetivas, linhas duplas, homógrafos, agrupamentos e multiplicidades; preservar 438–439, 574 e 601 e todas as exceções, sem decisão censitária nem mutação lexical.",
+      "firstOrdinal": 721,
+      "lastOrdinal": 960,
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -9772,11 +9777,11 @@
     "residualControlR02": {
       "status": "EM_EXECUCAO_COM_PENDENCIAS",
       "unit": "posições documentais examinadas nesta série R02",
-      "completed": 480,
+      "completed": 720,
       "targetDocumentaryPositions": 8110,
-      "doubleLinesExamined": 16,
+      "doubleLinesExamined": 24,
       "doubleLinesTarget": 177,
-      "nextOrdinal": 481,
+      "nextOrdinal": 721,
       "globalCertification": false,
       "batches": [
         {
@@ -9907,6 +9912,62 @@
             "corpusMutation": false,
             "interpretation": "Relação documental 2:1 historicamente registrada, não colisão de dois pares físicos nem lacuna comprovada. Não decidir autonomia censitária."
           }
+        },
+        {
+          "cycle": "F04-L97",
+          "status": "CONCLUIDA_COM_PENDENCIAS",
+          "control": "F04-R02",
+          "firstOrdinal": 481,
+          "lastOrdinal": 720,
+          "sourceFnv": "3680a019",
+          "individualDigest": "6e603716",
+          "deltaByUnit": {
+            "positionsExamined": 240,
+            "sourceLines": 240,
+            "c71": 248,
+            "c72Referenced": 1061,
+            "c10": 0,
+            "c22": 240,
+            "c25": 228,
+            "positionsWithC25": 55,
+            "singleMarkerLines": 232,
+            "doubleMarkerLines": 8,
+            "moreThanTwoMarkers": 0,
+            "physicalPairs": 240,
+            "distinctIds": 240,
+            "sharedPhysicalPairsWithinRange": 0,
+            "duplicateIdsDistinctPhysicalPairs": 0,
+            "groupedHeaders": 5,
+            "sourceSuffixStatuses": {
+              "EXACT_METADATA": 91,
+              "NOT_APPLICABLE": 140,
+              "EXACT_CARD_TEXT": 8,
+              "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX": 1
+            },
+            "documentaryTargets": 31,
+            "targetLiteralStatuses": {
+              "EXACT_TEXT_PRESENT": 30,
+              "NOT_LOCATED_LITERAL": 1
+            },
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0
+          },
+          "evidencePaths": [
+            "docs/BDAG_F04_L97_RELACOES_A_20261216.json",
+            "docs/BDAG_F04_L97_RELACOES_B_20261216.json",
+            "docs/BDAG_F04_L97_RELACOES_C_20261216.json",
+            "docs/BDAG_F04_L97_RELACOES_D_20261216.json"
+          ],
+          "evidenceBlobs": [
+            "65f16bcad7ad51559e21bf3feda3738e97221bf2",
+            "ff4980bbc654325c1d2c42a737a399cd7a8b6c4b",
+            "b2cdf74808af6e895d4b750c6e883b79639bddec",
+            "ad3daa982598066389a477efc7bf31f21c013cff"
+          ],
+          "globalCertification": false
         }
       ],
       "limitations": [
@@ -9921,24 +9982,29 @@
         "Relação compartilhada 438–439 revalidada no HTML e corpo do cartão; classificação documental 2:1 não resolve autonomia censitária e não autoriza alteração do corpus.",
         "Remissões e variantes selecionadas documentadas; sem validação funcional, auditoria semântica integral, A–J ou resolução das ausências c72. R03–R05 abertos.",
         "Rbdag, Rauditoria, plano e L60 recuperados; exame dirigido de disposições pertinentes, sem releitura manual exaustiva dos apêndices históricos.",
-        "L95: confirmação REST das duas árvores e todos os documentos, recontagem e assinatura da fonte; cruzamento com L96 por ordinal/linha/marcador/par/ID vazio. Não repetir R01 global nem recotejo 0273 fora da faixa."
+        "L95: confirmação REST das duas árvores e todos os documentos, recontagem e assinatura da fonte; cruzamento com L96 por ordinal/linha/marcador/par/ID vazio. Não repetir R01 global nem recotejo 0273 fora da faixa.",
+        "Cotejo por 240 assinaturas individuais de fonte extraídas em Python BS4 e Node.js regex; reconstrução JS dos arrays históricos, confronto de todos os registros R01 com evidências históricas e SHAs dos módulos na árvore. Não releitura física integral dos 240 cartões; releitura dirigida de dez cartões 543,574,575,576,601,603,605,611,637,639 nos três módulos correspondentes.",
+        "c25 é classe tipográfica de indentação; c22/c25 contados no intervalo entre linhas consecutivas c71, não denominador.",
+        "Cinco cabeçalhos agrupados verificados fisicamente; 574 sufixo não localizado e 601 alvo literal divergente preservados, sem resolução; 543,575,576 diferença de escopo/posição física revalidada.",
+        "Remissões documentais não constituem teste funcional nem auditoria semântica A–J. R03–R05 abertos. Rbdag e demais normas recuperadas, exame dirigido, sem releitura manual exaustiva dos apêndices.",
+        "L96 revalidado por REST, árvores, recontagem de quatro evidências, FNV Python/Node; digest individual e projeção c22/c25 Python confirmados. Cinco interseções L97 com L95 e L96 vazias. Recotejo 0273 e relação 438–439 não repetidos fisicamente fora da faixa."
       ],
       "cumulative": {
-        "positionsExamined": 480,
-        "doubleLinesExamined": 16,
-        "c71": 496,
-        "c72Referenced": 1983,
+        "positionsExamined": 720,
+        "doubleLinesExamined": 24,
+        "c71": 744,
+        "c72Referenced": 3044,
         "c10": 2,
-        "c22": 480,
-        "c25": 486,
-        "positionsWithC25": 126,
-        "physicalPairs": 479,
-        "distinctIds": 479,
+        "c22": 720,
+        "c25": 714,
+        "positionsWithC25": 181,
+        "physicalPairs": 719,
+        "distinctIds": 719,
         "sharedPhysicalPairs": 1,
         "definitiveDenominator": null
       },
-      "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L96_20261216.json",
-      "latestCheckpointBlob": "0745667d6bc071593c000a5c971d1479428d7e4b"
+      "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L97_20261216.json",
+      "latestCheckpointBlob": "c0b029c2df81f93c66bd4e7452837a2de82205ac"
     }
   }
 }
