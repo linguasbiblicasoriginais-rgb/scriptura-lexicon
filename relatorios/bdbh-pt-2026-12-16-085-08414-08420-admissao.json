@@ -1,0 +1,501 @@
+{
+  "module": "085",
+  "range": [
+    8414,
+    8420
+  ],
+  "parent_head": "b8446493531fc8247da3869807460c851335a827",
+  "source_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+  "inventory_blob": "6781d3e79b0b21d4b5e81af95bd856b3b2dc295f",
+  "overlay_blob": "921a6d367dfc465d1245d34dd73845149fc0380d",
+  "admitted_ordinals": [
+    8416,
+    8417,
+    8418,
+    8419,
+    8420
+  ],
+  "held": [
+    {
+      "ordinal": 8414,
+      "ref": "BDB, צֶ֫לֶם",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Na acepção 2, v 27:27 aponta para Genesis 27:27, que não contém צלם; o contexto e Gn 1:27 confirmado no próprio artigo indicam divergência. Não alterar tabela nem reconstruir link.",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08414-08415-rascunhos.json",
+      "draft_blob": "375309eaf5b5ca4a9cddbe53d1732d2c17ff3cbc"
+    },
+    {
+      "ordinal": 8415,
+      "ref": "BDB, צַלְמוֹן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Sl 68.14 aponta para Psalms 68:14, onde não ocorre צלמון; UXLC 68:15 contém תַּשְׁלֵ֥ג בְּצַלְמֽוֹן. Não alterar tabela protegida.",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08414-08415-rascunhos.json",
+      "draft_blob": "375309eaf5b5ca4a9cddbe53d1732d2c17ff3cbc"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8414,
+      "tags": 131,
+      "identical": true
+    },
+    {
+      "ordinal": 8415,
+      "tags": 22,
+      "identical": true
+    },
+    {
+      "ordinal": 8416,
+      "tags": 12,
+      "identical": true
+    },
+    {
+      "ordinal": 8417,
+      "tags": 6,
+      "identical": true
+    },
+    {
+      "ordinal": 8418,
+      "tags": 10,
+      "identical": true
+    },
+    {
+      "ordinal": 8419,
+      "tags": 16,
+      "identical": true
+    },
+    {
+      "ordinal": 8420,
+      "tags": 30,
+      "identical": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Ezekiel 16:17",
+      "label": "Ez 16:17",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "observed": "צלמי זכר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "BDB, פֶּ֫סֶל",
+      "label": "פֶּסֶל",
+      "kind": "LEXICAL",
+      "ordinal": 8414,
+      "blob": "8814ebceb334a0126ab2a45e089095d322990279",
+      "observed": "BDB, פֶּ֫סֶל — ordinal 7985",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Psalms 39:7",
+      "label": "ψ 39:7",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "027036ea3b10dac26cb750d70d3ac0e07494ce6f",
+      "observed": "בצלם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Genesis 1:27",
+      "label": "Gn 1:27",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "f92af8755ce50b61869424deb991029ee93b2409",
+      "observed": "בצלמו / בצלם אלהים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Genesis 1:27",
+      "label": "27",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "f92af8755ce50b61869424deb991029ee93b2409",
+      "observed": "בצלמו / בצלם אלהים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Genesis 5:3",
+      "label": "5:3",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "069635544163d995ba649d886475d70ca4576ba9",
+      "observed": "כצלמו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Genesis 1:26",
+      "label": "1:26",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "f92af8755ce50b61869424deb991029ee93b2409",
+      "observed": "בצלמנו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Psalms 73:20",
+      "label": "ψ 73:20",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "a9052e041988069a1c49069ed38f0dc67b944ec0",
+      "observed": "צלמם תבזה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "I Samuel 6:5",
+      "label": "1 S 6:5",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "0911640d5ce64083d4fd20acb1ba9a2d4aa5012f",
+      "observed": "צלמי טחריכם / צלמי עכבריכם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "II Kings 11:18",
+      "label": "2 K 11:18",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "d49277e19c057302ec38be35e38509048d0a4b8d",
+      "observed": "צלמיו שברו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "II Chronicles 23:17",
+      "label": "2 Ch 23:17",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "b14f5fcedd133b17a885106e7a8e0152eb7751c4",
+      "observed": "צלמיו שברו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Amos 5:26",
+      "label": "Am 5:26",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "37849efaceed89083a04720f4038c186852fcdc2",
+      "observed": "צלמיכם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "I Samuel 6:5",
+      "label": "1 S 6:5",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "0911640d5ce64083d4fd20acb1ba9a2d4aa5012f",
+      "observed": "צלמי טחריכם / צלמי עכבריכם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "I Samuel 6:11",
+      "label": "11",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "0911640d5ce64083d4fd20acb1ba9a2d4aa5012f",
+      "observed": "צלמי טחריהם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Amos 5:26",
+      "label": "Am 5:26",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "37849efaceed89083a04720f4038c186852fcdc2",
+      "observed": "צלמיכם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "II Kings 11:18",
+      "label": "2 K 11:18",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "d49277e19c057302ec38be35e38509048d0a4b8d",
+      "observed": "צלמיו שברו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "II Chronicles 23:17",
+      "label": "2 Ch 23:17",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "b14f5fcedd133b17a885106e7a8e0152eb7751c4",
+      "observed": "צלמיו שברו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Ezekiel 7:20",
+      "label": "Ez 7:20",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "86d5fd1cebb02057838c4f33a7181d2846397ef6",
+      "observed": "צלמי תועבתם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Ezekiel 16:17",
+      "label": "16:17",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "observed": "צלמי זכר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Numbers 33:52",
+      "label": "Nu 33:52",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "435f8d8a061427bcd849219c325bb9898df83216",
+      "observed": "צלמי מסכתם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "Ezekiel 23:14",
+      "label": "Ez 23:14",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+      "observed": "צלמי כשדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 22,
+      "ref": "Genesis 1:26",
+      "label": "Gn 1:26",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "f92af8755ce50b61869424deb991029ee93b2409",
+      "observed": "בצלמנו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 23,
+      "ref": "Genesis 27:27",
+      "label": "27:27",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "observed": "sem צלם; Gn 1:27 contém בצלמו / בצלם אלהים",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 24,
+      "ref": "Genesis 9:6",
+      "label": "9:6",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "7cb673bd5d6a35eb1f7a00c15df7ef0e372ed505",
+      "observed": "בצלם אלהים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 25,
+      "ref": "Genesis 5:3",
+      "label": "5:3",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "069635544163d995ba649d886475d70ca4576ba9",
+      "observed": "כצלמו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 26,
+      "ref": "Psalms 39:7",
+      "label": "ψ 39:7",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "027036ea3b10dac26cb750d70d3ac0e07494ce6f",
+      "observed": "בצלם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 27,
+      "ref": "Psalms 73:20",
+      "label": "73:20",
+      "kind": "UXLC",
+      "ordinal": 8414,
+      "blob": "a9052e041988069a1c49069ed38f0dc67b944ec0",
+      "observed": "צלמם תבזה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Judges 9:48",
+      "label": "Ju 9:48",
+      "kind": "UXLC",
+      "ordinal": 8415,
+      "blob": "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+      "observed": "הר־צלמון",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Psalms 68:14",
+      "label": "ψ 68:14",
+      "kind": "UXLC",
+      "ordinal": 8415,
+      "blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "observed": "sem צלמון; 68:15 contém בצלמון",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 1,
+      "ref": "II Samuel 23:28",
+      "label": "2 S 23:28",
+      "kind": "UXLC",
+      "ordinal": 8416,
+      "blob": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+      "observed": "צלמון האחחי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "I Chronicles 11:29",
+      "label": "1 Ch 11:29",
+      "kind": "UXLC",
+      "ordinal": 8416,
+      "blob": "a987422b89cfbf68221daf59384dfd3d68131eed",
+      "observed": "עילי האחוחי (forma paralela citada)",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, צָלַל³",
+      "label": "III. צלל",
+      "kind": "LEXICAL",
+      "ordinal": 8417,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "observed": "BDB, צָלַל³ — ordinal 8404",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Numbers 33:41",
+      "label": "Nu 33:41",
+      "kind": "UXLC",
+      "ordinal": 8418,
+      "blob": "435f8d8a061427bcd849219c325bb9898df83216",
+      "observed": "בצלמנה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Numbers 33:42",
+      "label": "42",
+      "kind": "UXLC",
+      "ordinal": 8418,
+      "blob": "435f8d8a061427bcd849219c325bb9898df83216",
+      "observed": "מצלמנה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Judges 8:5",
+      "label": "Ju 8:5",
+      "kind": "UXLC",
+      "ordinal": 8419,
+      "blob": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+      "observed": "זבח וצלמנע",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Judges 8",
+      "label": "Ju 8",
+      "kind": "UXLC",
+      "ordinal": 8419,
+      "blob": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+      "observed": "11 ocorrências em 5,6,7,10,12 (2),15 (2),18,21 (2), conforme censo do capítulo",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Psalms 83:12",
+      "label": "ψ 83:12",
+      "kind": "UXLC",
+      "ordinal": 8419,
+      "blob": "9894941a346ad2c9902b80d43e41d77878c89fd5",
+      "observed": "כזבח וכצלמנע",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 15,
+    "internalLinks": 92,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "changed": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420
+    ],
+    "changedRows": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420
+    ],
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "previousRecordsPreservedExceptDocumented8405": true
+  },
+  "complementary_correction": {
+    "ordinal": 8405,
+    "before": "so",
+    "after": "assim",
+    "reason": "Conectivo inglês residual identificado na revisão; não conta nova tradução."
+  },
+  "limits": "DOM, fac-símile integral, auditoria atômica e novas reinvestigações históricas não executados; integração do módulo pendente.",
+  "next_actionable_ordinal": 8421
+}
