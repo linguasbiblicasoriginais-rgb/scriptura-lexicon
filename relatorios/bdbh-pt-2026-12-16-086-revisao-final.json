@@ -1,0 +1,944 @@
+{
+  "module": "086",
+  "range": [
+    8501,
+    8600
+  ],
+  "parent_head": "5501051a51c155e60a903774b195c6a14f3b9119",
+  "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+  "inventory_blob": "ba912ecf902b0bc9ba1525f0b42558d8146a4369",
+  "previous_overlay_blob": "6c27b1cd7035007988bbdf42553ce785befbbdfe",
+  "overlay_blob": "efc48cb8cdfb8ea8eb3dd1b6dc85953825251f86",
+  "admitted_ordinals": [
+    8502,
+    8503,
+    8504,
+    8505,
+    8506,
+    8507,
+    8508,
+    8509,
+    8511,
+    8512,
+    8513,
+    8514,
+    8515,
+    8516,
+    8517,
+    8518,
+    8520,
+    8522,
+    8523,
+    8525,
+    8526,
+    8527,
+    8528,
+    8530,
+    8532,
+    8533,
+    8534,
+    8537,
+    8538,
+    8539,
+    8540,
+    8541,
+    8542,
+    8543,
+    8546,
+    8547,
+    8548,
+    8550,
+    8551,
+    8552,
+    8554,
+    8555,
+    8556,
+    8557,
+    8558,
+    8559,
+    8560,
+    8561,
+    8562,
+    8563,
+    8564,
+    8566,
+    8567,
+    8568,
+    8570,
+    8571,
+    8572,
+    8573,
+    8574,
+    8575,
+    8576,
+    8577,
+    8578,
+    8579,
+    8580,
+    8581,
+    8582,
+    8583,
+    8584,
+    8585,
+    8586,
+    8588,
+    8589,
+    8590,
+    8591,
+    8592,
+    8593,
+    8594,
+    8595,
+    8596,
+    8597,
+    8599,
+    8600
+  ],
+  "held_ordinals": [
+    8501,
+    8510,
+    8519,
+    8521,
+    8524,
+    8529,
+    8531,
+    8535,
+    8536,
+    8544,
+    8545,
+    8549,
+    8553,
+    8565,
+    8569,
+    8587,
+    8598
+  ],
+  "pending_ordinals": [],
+  "corrections": [
+    {
+      "ordinal": 8530,
+      "before": "part. passivo",
+      "after": "part. passivo.",
+      "reason": "Restituir ponto final documental."
+    },
+    {
+      "ordinal": 8579,
+      "before": "(veja)",
+      "after": "(veja esse verbete)",
+      "reason": "Explicitar q.v. sem mudar remissão."
+    },
+    {
+      "ordinal": 8583,
+      "before": "usado como esconderijos",
+      "after": "usados como esconderijos",
+      "reason": "Concordância com plural anterior."
+    },
+    {
+      "ordinal": 8599,
+      "before": "propõe ",
+      "after": "propõe-se ",
+      "reason": "Redação impessoal preservando a proposta."
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8502,
+      "tags": 10,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8503,
+      "tags": 26,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8504,
+      "tags": 24,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8505,
+      "tags": 12,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8506,
+      "tags": 50,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8507,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8508,
+      "tags": 31,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8509,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8511,
+      "tags": 32,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8512,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8513,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8514,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8515,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8516,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8517,
+      "tags": 47,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8518,
+      "tags": 116,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8520,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8522,
+      "tags": 10,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8523,
+      "tags": 38,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8525,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8526,
+      "tags": 12,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8527,
+      "tags": 10,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8528,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8530,
+      "tags": 18,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8532,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8533,
+      "tags": 22,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8534,
+      "tags": 12,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8537,
+      "tags": 26,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8538,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8539,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8540,
+      "tags": 38,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8541,
+      "tags": 18,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8542,
+      "tags": 18,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8543,
+      "tags": 10,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8546,
+      "tags": 18,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8547,
+      "tags": 43,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8548,
+      "tags": 40,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8550,
+      "tags": 36,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8551,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8552,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8554,
+      "tags": 24,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8555,
+      "tags": 42,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8556,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8557,
+      "tags": 28,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8558,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8559,
+      "tags": 56,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8560,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8561,
+      "tags": 22,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8562,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8563,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8564,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8566,
+      "tags": 28,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8567,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8568,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8570,
+      "tags": 24,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8571,
+      "tags": 33,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8572,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8573,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8574,
+      "tags": 12,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8575,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8576,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8577,
+      "tags": 34,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8578,
+      "tags": 34,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8579,
+      "tags": 12,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8580,
+      "tags": 76,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8581,
+      "tags": 48,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8582,
+      "tags": 28,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8583,
+      "tags": 36,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8584,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8585,
+      "tags": 10,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8586,
+      "tags": 26,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8588,
+      "tags": 22,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8589,
+      "tags": 95,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8590,
+      "tags": 88,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8591,
+      "tags": 18,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8592,
+      "tags": 10,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8593,
+      "tags": 42,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8594,
+      "tags": 4,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8595,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8596,
+      "tags": 233,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8597,
+      "tags": 18,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8599,
+      "tags": 22,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8600,
+      "tags": 240,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 83,
+    "changed": [
+      8502,
+      8503,
+      8504,
+      8505,
+      8506,
+      8507,
+      8508,
+      8509,
+      8511,
+      8512,
+      8513,
+      8514,
+      8515,
+      8516,
+      8517,
+      8518,
+      8520,
+      8522,
+      8523,
+      8525,
+      8526,
+      8527,
+      8528,
+      8530,
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540,
+      8541,
+      8542,
+      8543,
+      8546,
+      8547,
+      8548,
+      8550,
+      8551,
+      8552,
+      8554,
+      8555,
+      8556,
+      8557,
+      8558,
+      8559,
+      8560,
+      8561,
+      8562,
+      8563,
+      8564,
+      8566,
+      8567,
+      8568,
+      8570,
+      8571,
+      8572,
+      8573,
+      8574,
+      8575,
+      8576,
+      8577,
+      8578,
+      8579,
+      8580,
+      8581,
+      8582,
+      8583,
+      8584,
+      8585,
+      8586,
+      8588,
+      8589,
+      8590,
+      8591,
+      8592,
+      8593,
+      8594,
+      8595,
+      8596,
+      8597,
+      8599,
+      8600
+    ],
+    "changedRows": [
+      8502,
+      8503,
+      8504,
+      8505,
+      8506,
+      8507,
+      8508,
+      8509,
+      8511,
+      8512,
+      8513,
+      8514,
+      8515,
+      8516,
+      8517,
+      8518,
+      8520,
+      8522,
+      8523,
+      8525,
+      8526,
+      8527,
+      8528,
+      8530,
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540,
+      8541,
+      8542,
+      8543,
+      8546,
+      8547,
+      8548,
+      8550,
+      8551,
+      8552,
+      8554,
+      8555,
+      8556,
+      8557,
+      8558,
+      8559,
+      8560,
+      8561,
+      8562,
+      8563,
+      8564,
+      8566,
+      8567,
+      8568,
+      8570,
+      8571,
+      8572,
+      8573,
+      8574,
+      8575,
+      8576,
+      8577,
+      8578,
+      8579,
+      8580,
+      8581,
+      8582,
+      8583,
+      8584,
+      8585,
+      8586,
+      8588,
+      8589,
+      8590,
+      8591,
+      8592,
+      8593,
+      8594,
+      8595,
+      8596,
+      8597,
+      8599,
+      8600
+    ],
+    "heldPairsPreserved": true,
+    "internalLinks": 386,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "census": {
+    "total": 751,
+    "UXLC": 713,
+    "lexical": 38,
+    "exactOrderedMatchWithInventory": true,
+    "report_blobs": [
+      "da2bd8a385d2fd1ee83019648fb3679348a2bc0a",
+      "ff187f8edfb5b3576f8a1a91db6dc3246fb117c4",
+      "1e6a7f19b3383a875c9d85c55e68294be806508b",
+      "59a685a079dff73598c4db93fedceba02020991a",
+      "ec32af2df25c2dbf9b240b21977ccba7c2e8cd12",
+      "9156956b5892293dd3c1ef1f821aaee2ab038541",
+      "b7ffee80d7961d68cd5a0c7aea2810e74d1a51ea",
+      "6b3e803950c737549f379081ebf2fce2c933ad76",
+      "69987d595cb4e0eea4e2c9a51be49c9a78623a05",
+      "ee344df3caaebd12a09bbc045cce1bca8bf84bae",
+      "5c3c5933e96e097611cd32deabea8e45e8df3be9",
+      "f781ef13d8c3623327d592836dfd48109947ef31",
+      "7d2b4713ee614c79bdf0a855468cb3502bc56f3d",
+      "f9beae3858004b62abb88d20bb2bddfdabbc19a9",
+      "1b3747b99016802e15d3374c3ee0224d839c067c"
+    ]
+  },
+  "review": "Revisão complementar da prosa inglesa/portuguesa dos 83 artigos admitidos; quatro ajustes de redação; regressão efetiva em V8 do overlay corrigido; censo anterior confrontado com inventário.",
+  "limitations": "DOM, fac-símile integral, auditoria atômica e nova leitura independente de todos os testemunhos UXLC não certificados; integração e produção pendentes. Reinvestigações históricas preservadas.",
+  "global": {
+    "editorial": 7915,
+    "production": 7832,
+    "deferred": 685,
+    "drafts": 471,
+    "regularized": 12,
+    "audited": 0
+  },
+  "next_actionable_ordinal": 8601
+}
