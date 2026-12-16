@@ -1,0 +1,210 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L93",
+  "part": "A",
+  "range": {
+    "first": 7681,
+    "last": 7685
+  },
+  "sourceFnv": "9b03b872",
+  "sourceMethod": "C012 Python BS4 / Node.js spans / JS independent reconstruction from terminal c72Checks",
+  "records": [
+    {
+      "ordinal": 7681,
+      "line": 75081,
+      "sourceFnv": "78b6e52b",
+      "markers": [
+        {
+          "index": 7853,
+          "inLine": 1,
+          "text": "ὑφαίνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0373.js",
+      "blob": "d4885b01c5e57146f6ea90c19ee79c3a8123d55a",
+      "component": 373,
+      "position": 16,
+      "id": "entry-bdag-0373-16",
+      "rowId": "entry-bdag-0373-16",
+      "cardId": "entry-bdag-0373-16",
+      "rowLemma": "ὑφαίνω",
+      "cardLemma": "ὑφαίνω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "37e76432a534828fd35c8d43949507d329706098",
+      "terminalSeriesId": "F04-0356"
+    },
+    {
+      "ordinal": 7682,
+      "line": 75085,
+      "sourceFnv": "76cbcd0e",
+      "markers": [
+        {
+          "index": 7854,
+          "inLine": 1,
+          "text": "ὑφαντός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0373.js",
+      "blob": "d4885b01c5e57146f6ea90c19ee79c3a8123d55a",
+      "component": 373,
+      "position": 17,
+      "id": "entry-bdag-0373-17",
+      "rowId": "entry-bdag-0373-17",
+      "cardId": "entry-bdag-0373-17",
+      "rowLemma": "ὑφαντός, ή, όν",
+      "cardLemma": "ὑφαντός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "37e76432a534828fd35c8d43949507d329706098",
+      "terminalSeriesId": "F04-0357"
+    },
+    {
+      "ordinal": 7683,
+      "line": 75090,
+      "sourceFnv": "22a9fb74",
+      "markers": [
+        {
+          "index": 7855,
+          "inLine": 1,
+          "text": "ὑφίστημι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0373.js",
+      "blob": "d4885b01c5e57146f6ea90c19ee79c3a8123d55a",
+      "component": 373,
+      "position": 18,
+      "id": "entry-bdag-0373-18",
+      "rowId": "entry-bdag-0373-18",
+      "cardId": "entry-bdag-0373-18",
+      "rowLemma": "ὑφίστημι",
+      "cardLemma": "ὑφίστημι",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "37e76432a534828fd35c8d43949507d329706098",
+      "terminalSeriesId": "F04-0358"
+    },
+    {
+      "ordinal": 7684,
+      "line": 75102,
+      "sourceFnv": "3e14e51d",
+      "markers": [
+        {
+          "index": 7856,
+          "inLine": 1,
+          "text": "ὑψηλός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0373.js",
+      "blob": "d4885b01c5e57146f6ea90c19ee79c3a8123d55a",
+      "component": 373,
+      "position": 19,
+      "id": "entry-bdag-0373-19",
+      "rowId": "entry-bdag-0373-19",
+      "cardId": "entry-bdag-0373-19",
+      "rowLemma": "ὑψηλός, ή, όν",
+      "cardLemma": "ὑψηλός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "37e76432a534828fd35c8d43949507d329706098",
+      "terminalSeriesId": "F04-0359"
+    },
+    {
+      "ordinal": 7685,
+      "line": 75116,
+      "sourceFnv": "803a6e96",
+      "markers": [
+        {
+          "index": 7857,
+          "inLine": 1,
+          "text": "ὑψηλόφθαλμος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0373.js",
+      "blob": "d4885b01c5e57146f6ea90c19ee79c3a8123d55a",
+      "component": 373,
+      "position": 20,
+      "id": "entry-bdag-0373-20",
+      "rowId": "entry-bdag-0373-20",
+      "cardId": "entry-bdag-0373-20",
+      "rowLemma": "ὑψηλόφθαλμος, ον",
+      "cardLemma": "ὑψηλόφθαλμος, ον",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "37e76432a534828fd35c8d43949507d329706098",
+      "terminalSeriesId": "F04-0360"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0373.js",
+      "blob": "d4885b01c5e57146f6ea90c19ee79c3a8123d55a",
+      "registryPosition": 373,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        7681,
+        7685
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
