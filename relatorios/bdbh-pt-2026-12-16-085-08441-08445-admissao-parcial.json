@@ -1,0 +1,841 @@
+{
+  "module": "085",
+  "range": [
+    8441,
+    8445
+  ],
+  "parent_head": "c1c5f518153051c70288283cc9e4c07d8ad33cde",
+  "source_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+  "inventory_blob": "6781d3e79b0b21d4b5e81af95bd856b3b2dc295f",
+  "overlay_blob": "5698d36064c385d9722571307ec2b6f7e7a57f49",
+  "admitted_ordinals": [
+    8442,
+    8443,
+    8444,
+    8445
+  ],
+  "held": [
+    {
+      "ordinal": 8441,
+      "ref": "BDB, צָמַח",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "A fonte digital transforma o numeral gramatical '3' de '3 fpl.' em remissão Jó 5.3. UXLC Jó 5.3 contém משריש e não צמח; Jó 5.6 contém יצמח. Preservado o vínculo original no rascunho; sem emenda da tabela protegida.",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08441-rascunho.json",
+      "draft_blob": "48c66a8c69ab909ca021dfdddf65457b7be13f3f"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8441,
+      "tags": 207,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    },
+    {
+      "ordinal": 8442,
+      "tags": 95,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    },
+    {
+      "ordinal": 8443,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    },
+    {
+      "ordinal": 8444,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    },
+    {
+      "ordinal": 8445,
+      "tags": 28,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Leviticus 13:37",
+      "label": "Lv 13:37",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+      "observed": "צמח־בו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Isaiah 44:4",
+      "label": "Is 44:4",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+      "observed": "וצמחו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Job 5:6",
+      "label": "Jb 5:6",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "32888daec32e896dfa45f533e7ffe075bc3ad311",
+      "observed": "לא־יצמח עמל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Job 5:3",
+      "label": "3",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "32888daec32e896dfa45f533e7ffe075bc3ad311",
+      "observed": "אויל משריש; sem צמח",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Isaiah 42:9",
+      "label": "Is 42:9",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "e677b6e821685b7e909d05c15041293feb6f3af7",
+      "observed": "תצמחנה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Exodus 10:5",
+      "label": "Ex 10:5",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "16a84105a8335e1e8e1a31ed58eb67af4a408c05",
+      "observed": "העץ הצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Ecclesiastes 2:6",
+      "label": "Ec 2:6",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "259380062ffcdc80e230c3bb9424c3193e76c041",
+      "observed": "יער צומח עצים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Genesis 41:6",
+      "label": "Gn 41:6",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "observed": "שבלים ... צמחות",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Genesis 41:23",
+      "label": "23",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "observed": "שבלים ... צמחות",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Genesis 2:5",
+      "label": "Gn 2:5",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "observed": "עשב השדה טרם יצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Exodus 10:5",
+      "label": "Ex 10:5",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "16a84105a8335e1e8e1a31ed58eb67af4a408c05",
+      "observed": "העץ הצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Genesis 41:6",
+      "label": "Gn 41:6",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "observed": "שבלים ... צמחות",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Genesis 41:23",
+      "label": "23",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "observed": "שבלים ... צמחות",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Ezekiel 17:6",
+      "label": "Ez 17:6",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "47ac2ab7d4435025fe8f404839b891df2c33d1aa",
+      "observed": "ויצמח ויהי לגפן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Ecclesiastes 2:6",
+      "label": "Ec 2:6",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "259380062ffcdc80e230c3bb9424c3193e76c041",
+      "observed": "יער צומח עצים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "BDB, צֶ֫מַח",
+      "label": "צֶמַח",
+      "kind": "LEXICAL",
+      "ordinal": 8441,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "targetOrdinal": 8442,
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Zechariah 6:12",
+      "label": "Zc 6:12",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "7e5ac9bc440aa69aa3d72140949853ab304e8986",
+      "observed": "איש צמח שמו ומתחתיו יצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Isaiah 44:4",
+      "label": "Is 44:4",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+      "observed": "וצמחו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Job 8:19",
+      "label": "Jb 8:19",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "e7c8c8f0bc98aee80e7f2ef77c4809e730a8ee91",
+      "observed": "ומעפר אחר יצמחו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Job 5:6",
+      "label": "5:6",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "32888daec32e896dfa45f533e7ffe075bc3ad311",
+      "observed": "לא־יצמח עמל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "Psalms 85:12",
+      "label": "ψ 85:12",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "d3a77c4719b1b0688bd323505cb8e84bfb841831",
+      "observed": "אמת מארץ תצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 22,
+      "ref": "Isaiah 58:8",
+      "label": "Is 58:8",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+      "observed": "וארכתך מהרה תצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 23,
+      "ref": "Isaiah 42:9",
+      "label": "Is 42:9",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "e677b6e821685b7e909d05c15041293feb6f3af7",
+      "observed": "תצמחנה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 24,
+      "ref": "Leviticus 13:37",
+      "label": "Lv 13:37",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+      "observed": "צמח־בו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 25,
+      "ref": "Ezekiel 16:7",
+      "label": "Ez 16:7",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "observed": "כצמח השדה / ושערך צמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 26,
+      "ref": "II Samuel 10:5",
+      "label": "2 S 10:5",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "fbaeef8ef20349d69bbba25fe4f5c2cd546360bd",
+      "observed": "יצמח זקנכם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 27,
+      "ref": "I Chronicles 19:5",
+      "label": "1 Ch 19:5",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "6b92b8940230b32cba604290acc86effae62e066",
+      "observed": "יצמח זקנכם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 28,
+      "ref": "Judges 16:22",
+      "label": "Ju 16:22",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "0a7d05157a21c8b79340c478bb699d61566a2be3",
+      "observed": "שער־ראשו לצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 29,
+      "ref": "Isaiah 55:10",
+      "label": "Is 55:10",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "30b795075fad1e9ebefed76879ab2311ba1a7216",
+      "observed": "והולידה והצמיחה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 30,
+      "ref": "II Samuel 23:5",
+      "label": "2 S 23:5",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+      "observed": "כי־לא יצמיח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 31,
+      "ref": "Isaiah 61:11",
+      "label": "Is 61:11",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "4e49924f307984315d2c07328ef24c5a03ef8198",
+      "observed": "צמחה / זרועיה תצמיח / יהוה יצמיח צדקה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 32,
+      "ref": "Genesis 2:9",
+      "label": "Gn 2:9",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "observed": "ויצמח יהוה אלהים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 33,
+      "ref": "Job 38:27",
+      "label": "Jb 38:27",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+      "observed": "ולהצמיח מצא דשא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 34,
+      "ref": "Psalms 104:14",
+      "label": "ψ 104:14",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "observed": "מצמיח חציר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 35,
+      "ref": "Psalms 147:8",
+      "label": "147:8",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "466ce2a44ea2ce6635af3121336772463254cacb",
+      "observed": "המצמיח הרים חציר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 36,
+      "ref": "Genesis 2:9",
+      "label": "Gn 2:9",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "observed": "ויצמח יהוה אלהים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 37,
+      "ref": "Psalms 104:14",
+      "label": "ψ 104:14",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "observed": "מצמיח חציר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 38,
+      "ref": "Job 38:27",
+      "label": "Jb 38:27",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+      "observed": "ולהצמיח מצא דשא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 39,
+      "ref": "Psalms 147:8",
+      "label": "ψ 147:8",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "466ce2a44ea2ce6635af3121336772463254cacb",
+      "observed": "המצמיח הרים חציר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 40,
+      "ref": "Jeremiah 33:15",
+      "label": "Je 33:15",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "d56eec768163b5865ae705434abf5bc135cc645a",
+      "observed": "אצמיח לדוד צמח צדקה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 41,
+      "ref": "Ezekiel 29:21",
+      "label": "Ez 29:21",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "7e7f33badaae873d74e22cc3d6a5770283d2c40d",
+      "observed": "אצמיח קרן לבית ישראל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 42,
+      "ref": "Psalms 132:17",
+      "label": "ψ 132:17",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "e541485ef7ac9219cc32f95ecef2e0a3830ae9f2",
+      "observed": "אצמיח קרן לדוד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 43,
+      "ref": "Isaiah 61:11",
+      "label": "Is 61:11b",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "4e49924f307984315d2c07328ef24c5a03ef8198",
+      "observed": "צמחה / זרועיה תצמיח / יהוה יצמיח צדקה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 44,
+      "ref": "II Samuel 23:5",
+      "label": "2 S 23:5",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+      "observed": "כי־לא יצמיח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 45,
+      "ref": "Genesis 3:18",
+      "label": "Gn 3:18",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "0fcf5255086f8ad4a7c51a35a58e20abf8406a8e",
+      "observed": "וקוץ ודרדר תצמיח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 46,
+      "ref": "Isaiah 61:11",
+      "label": "Is 61:11a",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "4e49924f307984315d2c07328ef24c5a03ef8198",
+      "observed": "צמחה / זרועיה תצמיח / יהוה יצמיח צדקה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 47,
+      "ref": "Deuteronomy 29:22",
+      "label": "Dt 29:22",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+      "observed": "לא תזרע ולא תצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 48,
+      "ref": "Isaiah 45:8",
+      "label": "Is 45:8",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "2b05d017e9f74776758553a530ed1408944b7eb7",
+      "observed": "וצדקה תצמיח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 49,
+      "ref": "Isaiah 55:10",
+      "label": "Is 55:10",
+      "kind": "UXLC",
+      "ordinal": 8441,
+      "blob": "30b795075fad1e9ebefed76879ab2311ba1a7216",
+      "observed": "והולידה והצמיחה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Jeremiah 23:5",
+      "label": "Je 23:5",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "9527477128bd97c281451370856424ce511a41a9",
+      "observed": "והקמתי לדוד צמח צדיק",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Hosea 8:7",
+      "label": "Ho 8:7",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "bdf18403fdf6a1797cf12764ca9a2c6fb5047708",
+      "observed": "צמח בלי יעשה־קמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Zechariah 3:8",
+      "label": "Zc 3:8",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "ed2a7189db0ca659b55186f62155e43c60d5dbcd",
+      "observed": "את־עבדי צמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Genesis 19:25",
+      "label": "Gn 19:25",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+      "observed": "וצמח האדמה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Ezekiel 17:9",
+      "label": "Ez 17:9",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "47ac2ab7d4435025fe8f404839b891df2c33d1aa",
+      "observed": "טרפי צמחה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Genesis 19:25",
+      "label": "Gn 19:25",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+      "observed": "וצמח האדמה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Ezekiel 16:7",
+      "label": "Ez 16:7",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "observed": "כצמח השדה / ושערך צמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Isaiah 61:11",
+      "label": "Is 61:11",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "4e49924f307984315d2c07328ef24c5a03ef8198",
+      "observed": "צמחה / זרועיה תצמיח / יהוה יצמיח צדקה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Psalms 65:11",
+      "label": "ψ 65:11",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "09ee0e88b6ac1c7a04564b834cce77718d956762",
+      "observed": "צמחה תברך",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Isaiah 4:2",
+      "label": "Is 4:2",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "6161b739fa5ab16cc45da79e1dadafea8eb55fb8",
+      "observed": "צמח יהוה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Hosea 8:7",
+      "label": "Ho 8:7",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "bdf18403fdf6a1797cf12764ca9a2c6fb5047708",
+      "observed": "צמח בלי יעשה־קמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Ezekiel 17:9",
+      "label": "Ez 17:9",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "47ac2ab7d4435025fe8f404839b891df2c33d1aa",
+      "observed": "טרפי צמחה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Ezekiel 17:10",
+      "label": "Ez 17:10",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "47ac2ab7d4435025fe8f404839b891df2c33d1aa",
+      "observed": "ערגת צמחה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Psalms 132:17",
+      "label": "ψ 132:17",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "e541485ef7ac9219cc32f95ecef2e0a3830ae9f2",
+      "observed": "אצמיח קרן לדוד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Jeremiah 23:5",
+      "label": "Je 23:5",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "9527477128bd97c281451370856424ce511a41a9",
+      "observed": "והקמתי לדוד צמח צדיק",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Jeremiah 33:15",
+      "label": "33:15",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "d56eec768163b5865ae705434abf5bc135cc645a",
+      "observed": "אצמיח לדוד צמח צדקה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Zechariah 3:8",
+      "label": "Ze 3:8",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "ed2a7189db0ca659b55186f62155e43c60d5dbcd",
+      "observed": "את־עבדי צמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Zechariah 6:12",
+      "label": "6:12",
+      "kind": "UXLC",
+      "ordinal": 8442,
+      "blob": "7e5ac9bc440aa69aa3d72140949853ab304e8986",
+      "observed": "איש צמח שמו ומתחתיו יצמח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, צמם",
+      "label": "צמם",
+      "kind": "LEXICAL",
+      "ordinal": 8443,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "targetOrdinal": 8445,
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, צָמַת",
+      "label": "צמת",
+      "kind": "LEXICAL",
+      "ordinal": 8444,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "targetOrdinal": 8455,
+      "status": "COMPATIVEL"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 35,
+    "internalLinks": 202,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "changed": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440,
+      8442,
+      8443,
+      8444,
+      8445
+    ],
+    "changedRows": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440,
+      8442,
+      8443,
+      8444,
+      8445
+    ],
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "previousRecordsPreserved": true
+  },
+  "limits": "DOM, navegador, fac-símile e auditoria atômica não certificados. Censo contextual da fonte digital e UXLC; sem modificação da tabela.",
+  "next_actionable_ordinal": 8446
+}

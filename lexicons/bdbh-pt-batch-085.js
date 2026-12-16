@@ -468,6 +468,66 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json"
+    },
+    {
+      "ordinal": 8442,
+      "headword": "צֶ֫מַח",
+      "ref": "BDB, צֶ֫מַח",
+      "html": "† <big><span dir=\"rtl\">צֶ֫מַח</span></big>  <strong>s.m.</strong> <sup><a data-ref=\"Jeremiah 23:5\" href=\"/Jeremiah.23.5\">Je 23:5</a></sup> <strong>broto, crescimento</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Hosea 8:7\" href=\"/Hosea.8.7\">Ho 8:7</a> +, <span dir=\"rtl\">צֶ֑מַח</span> <a data-ref=\"Zechariah 3:8\" href=\"/Zechariah.3.8\">Zc 3:8</a>; cstr. <span dir=\"rtl\">צֶ֫מַח</span> <a data-ref=\"Genesis 19:25\" href=\"/Genesis.19.25\">Gn 19:25</a> +; sf. <span dir=\"rtl\">צִמְחָהּ</span> <a data-ref=\"Ezekiel 17:9\" href=\"/Ezekiel.17.9\">Ez 17:9</a> +;—<br><strong>1.</strong>  colet. <em>brotação, crescimento</em>, <span dir=\"rtl\">צ׳ הָאֲדָמָה</span> <a data-ref=\"Genesis 19:25\" href=\"/Genesis.19.25\">Gn 19:25</a> (J), <span dir=\"rtl\">צ׳ הַשָּׂדֶה</span> <a data-ref=\"Ezekiel 16:7\" href=\"/Ezekiel.16.7\">Ez 16:7</a> (semelhantemente), cf. <a data-ref=\"Isaiah 61:11\" href=\"/Isaiah.61.11\">Is 61:11</a> <a data-ref=\"Psalms 65:11\" href=\"/Psalms.65.11\">ψ 65:11</a>; assim <span dir=\"rtl\">צ׳ יהוה</span> <a data-ref=\"Isaiah 4:2\" href=\"/Isaiah.4.2\">Is 4:2</a>, <span dir=\"rtl\">צ׳</span> abs. <a data-ref=\"Hosea 8:7\" href=\"/Hosea.8.7\">Ho 8:7</a>; <em>crescimento</em> (= folhagem) da videira, <span dir=\"rtl\">טַרְפֵּי צ׳</span> <a data-ref=\"Ezekiel 17:9\" href=\"/Ezekiel.17.9\">Ez 17:9</a>.<br><strong>2.</strong>  processo de <em>crescimento</em>, da videira, <span dir=\"rtl\">עֲרֻגֹת צִמְחָהּ</span> <a data-ref=\"Ezekiel 17:10\" href=\"/Ezekiel.17.10\">Ez 17:10</a> = <em>os canteiros onde cresceu</em>.<br><strong>3.</strong>  governante futuro, sob a fig. de <em>broto</em> da árvore davídica (cf. <a data-ref=\"Psalms 132:17\" href=\"/Psalms.132.17\">ψ 132:17</a>) <span dir=\"rtl\">וַהֲקִמֹתִי לְדָוִד צ׳ צַדִּיק</span> <a data-ref=\"Jeremiah 23:5\" href=\"/Jeremiah.23.5\">Je 23:5</a> <em>um broto justo, rebento</em>, = <span dir=\"rtl\">אַצְמִיחַ לְדָוִד צ׳ צְדָקָה</span> <a data-ref=\"Jeremiah 33:15\" href=\"/Jeremiah.33.15\">33:15</a>; daí (como n. pr.) <span dir=\"rtl\">עַבְדִּי צ׳</span> <a data-ref=\"Zechariah 3:8\" href=\"/Zechariah.3.8\">Ze 3:8</a>, de Josué <span dir=\"rtl\">אִישׁ צ׳ שְׁמוֹ</span> <a data-ref=\"Zechariah 6:12\" href=\"/Zechariah.6.12\">6:12</a>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צֶ֫מַח s.m. Je 23:5 broto, crescimento ;—abs. צ׳ Ho 8:7 +, צֶ֑מַח Zc 3:8 ; cstr. צֶ֫מַח Gn 19:25 +; sf. צִמְחָהּ Ez 17:9 +;— 1. colet. brotação, crescimento , צ׳ הָאֲדָמָה Gn 19:25 (J), צ׳ הַשָּׂדֶה Ez 16:7 (semelhantemente), cf. Is 61:11 ψ 65:11 ; assim צ׳ יהוה Is 4:2 , צ׳ abs. Ho 8:7 ; crescimento (= folhagem) da videira, טַרְפֵּי צ׳ Ez 17:9 . 2. processo de crescimento , da videira, עֲרֻגֹת צִמְחָהּ Ez 17:10 = os canteiros onde cresceu . 3. governante futuro, sob a fig. de broto da árvore d",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08441-08445-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8443,
+      "headword": "צַמִּים",
+      "ref": "BDB, צַמִּים",
+      "html": "<big><span dir=\"rtl\">צַמִּים</span></big>  veja <a data-ref=\"BDB, צמם\" href=\"/BDB,_צמם\", dir=\"rtl\">צמם</a>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "צַמִּים veja צמם .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08441-08445-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8444,
+      "headword": "צְמִיתֻת",
+      "ref": "BDB, צְמִיתֻת",
+      "html": "<big><span dir=\"rtl\">צְמִיתֻת</span></big>  veja <a data-ref=\"BDB, צָמַת\" href=\"/BDB,_צָמַת\", dir=\"rtl\">צמת</a>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "צְמִיתֻת veja צמת .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08441-08445-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8445,
+      "headword": "צמם",
+      "ref": "BDB, צמם",
+      "html": "<big><big><span dir=\"rtl\">צמם</span></big></big>  <strong>(</strong>√ do que segue; cf. árabe <span dir=\"rtl\">ضَمَّ</span> <em>juntar</em>, ou <span dir=\"rtl\">صَمَّ</span> <em>enfaixar</em> (uma ferida), <em>ser compacto;</em> hebr. pós-bíblico <span dir=\"rtl\">צִמְצֵם</span> <em>comprimir;</em> 𝔗<sup>Jer</sup> Palp. Ithpalp. <em>velar</em> (?denom.)<strong>)</strong>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "צמם ( √ do que segue; cf. árabe ضَمَّ juntar , ou صَمَّ enfaixar (uma ferida), ser compacto; hebr. pós-bíblico צִמְצֵם comprimir; 𝔗 Jer Palp. Ithpalp. velar (?denom.) ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08441-08445-admissao-parcial.json"
     }
   ]
 };
