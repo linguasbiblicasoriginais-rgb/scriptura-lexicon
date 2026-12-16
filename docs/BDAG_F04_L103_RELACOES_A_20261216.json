@@ -1,0 +1,2972 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L103",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    1921,
+    1945
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "0a2c0abd3060759ebf1c669eb0bbd8b3a50939ee",
+  "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+  "sourceFnv": "afb9fe1a",
+  "sourceIndividualDigest": "5e07a45f",
+  "sourceProjectionDigest": "d695efcc",
+  "records": [
+    {
+      "ordinal": 1921,
+      "line": 26700,
+      "sourceFnv": "5b8e3f31",
+      "markers": [
+        {
+          "index": 2014,
+          "inLine": 1,
+          "text": "διάστημα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 16,
+      "id": "entry-diastema-bdag",
+      "rowId": "entry-diastema-bdag",
+      "cardId": "entry-diastema-bdag",
+      "rowLemma": "διάστημα, ατος, τό",
+      "cardLemma": "διάστημα, ατος, τό",
+      "cardMeta": "⟦diástēma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1921,
+          "line": 26700,
+          "id": "entry-diastema-bdag",
+          "expected": "διάστημα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diastema-bdag",
+        "cardId": "entry-diastema-bdag",
+        "rowLemma": "διάστημα, ατος, τό",
+        "cardLemma": "διάστημα, ατος, τό",
+        "meta": "⟦diástēma⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1922,
+      "line": 26704,
+      "sourceFnv": "1d72677b",
+      "markers": [
+        {
+          "index": 2015,
+          "inLine": 1,
+          "text": "διαστολή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 17,
+      "id": "entry-diastole-bdag",
+      "rowId": "entry-diastole-bdag",
+      "cardId": "entry-diastole-bdag",
+      "rowLemma": "διαστολή, ῆς, ἡ",
+      "cardLemma": "διαστολή, ῆς, ἡ",
+      "cardMeta": "⟦diastolḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διαστέλλω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1922,
+          "line": 26704,
+          "id": "entry-diastole-bdag",
+          "expected": "διαστολή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diastole-bdag",
+        "cardId": "entry-diastole-bdag",
+        "rowLemma": "διαστολή, ῆς, ἡ",
+        "cardLemma": "διαστολή, ῆς, ἡ",
+        "meta": "⟦diastolḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "διαστέλλω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1923,
+      "line": 26709,
+      "sourceFnv": "e42b022d",
+      "markers": [
+        {
+          "index": 2016,
+          "inLine": 1,
+          "text": "διαστρέφω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 18,
+      "id": "entry-diastrepho-bdag",
+      "rowId": "entry-diastrepho-bdag",
+      "cardId": "entry-diastrepho-bdag",
+      "rowLemma": "διαστρέφω",
+      "cardLemma": "διαστρέφω",
+      "cardMeta": "⟦diastréphō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diastrepho-bdag",
+        "cardId": "entry-diastrepho-bdag",
+        "rowLemma": "διαστρέφω",
+        "cardLemma": "διαστρέφω",
+        "meta": "⟦diastréphō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1924,
+      "line": 26723,
+      "sourceFnv": "c2e8d210",
+      "markers": [
+        {
+          "index": 2017,
+          "inLine": 1,
+          "text": "διασῴζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 19,
+      "id": "entry-diasozo-bdag",
+      "rowId": "entry-diasozo-bdag",
+      "cardId": "entry-diasozo-bdag",
+      "rowLemma": "διασῴζω",
+      "cardLemma": "διασῴζω",
+      "cardMeta": "⟦diasṓzō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 18,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 18,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diasozo-bdag",
+        "cardId": "entry-diasozo-bdag",
+        "rowLemma": "διασῴζω",
+        "cardLemma": "διασῴζω",
+        "meta": "⟦diasṓzō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1925,
+      "line": 26727,
+      "sourceFnv": "44a46bbd",
+      "markers": [
+        {
+          "index": 2018,
+          "inLine": 1,
+          "text": "διαταγή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 20,
+      "id": "entry-diatage-bdag",
+      "rowId": "entry-diatage-bdag",
+      "cardId": "entry-diatage-bdag",
+      "rowLemma": "διαταγή, ῆς, ἡ",
+      "cardLemma": "διαταγή, ῆς, ἡ",
+      "cardMeta": "⟦diatagḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1925,
+          "line": 26727,
+          "id": "entry-diatage-bdag",
+          "expected": "διαταγή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diatage-bdag",
+        "cardId": "entry-diatage-bdag",
+        "rowLemma": "διαταγή, ῆς, ἡ",
+        "cardLemma": "διαταγή, ῆς, ἡ",
+        "meta": "⟦diatagḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1926,
+      "line": 26731,
+      "sourceFnv": "0520d644",
+      "markers": [
+        {
+          "index": 2019,
+          "inLine": 1,
+          "text": "διάταγμα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 1,
+      "id": "entry-diatagma-bdag",
+      "rowId": "entry-diatagma-bdag",
+      "cardId": "entry-diatagma-bdag",
+      "rowLemma": "διάταγμα, ατος, τό",
+      "cardLemma": "διάταγμα, ατος, τό",
+      "cardMeta": "⟦diátagma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1926,
+          "line": 26731,
+          "id": "entry-diatagma-bdag",
+          "expected": "διάταγμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diatagma-bdag",
+        "cardId": "entry-diatagma-bdag",
+        "rowLemma": "διάταγμα, ατος, τό",
+        "cardLemma": "διάταγμα, ατος, τό",
+        "meta": "⟦diátagma⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1927,
+      "line": 26735,
+      "sourceFnv": "082ce3c8",
+      "markers": [
+        {
+          "index": 2020,
+          "inLine": 1,
+          "text": "διάταξις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 2,
+      "id": "entry-diataxis-bdag",
+      "rowId": "entry-diataxis-bdag",
+      "cardId": "entry-diataxis-bdag",
+      "rowLemma": "διάταξις, εως, ἡ",
+      "cardLemma": "διάταξις, εως, ἡ",
+      "cardMeta": "⟦diátaxis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1927,
+          "line": 26735,
+          "id": "entry-diataxis-bdag",
+          "expected": "διάταξις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diataxis-bdag",
+        "cardId": "entry-diataxis-bdag",
+        "rowLemma": "διάταξις, εως, ἡ",
+        "cardLemma": "διάταξις, εως, ἡ",
+        "meta": "⟦diátaxis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1928,
+      "line": 26739,
+      "sourceFnv": "3bf1fae2",
+      "markers": [
+        {
+          "index": 2021,
+          "inLine": 1,
+          "text": "διαταράσσω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 3,
+      "id": "entry-diatarasso-bdag",
+      "rowId": "entry-diatarasso-bdag",
+      "cardId": "entry-diatarasso-bdag",
+      "rowLemma": "διαταράσσω",
+      "cardLemma": "διαταράσσω",
+      "cardMeta": "⟦diatarássō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diatarasso-bdag",
+        "cardId": "entry-diatarasso-bdag",
+        "rowLemma": "διαταράσσω",
+        "cardLemma": "διαταράσσω",
+        "meta": "⟦diatarássō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1929,
+      "line": 26744,
+      "sourceFnv": "78231a61",
+      "markers": [
+        {
+          "index": 2022,
+          "inLine": 1,
+          "text": "διατάσσω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 4,
+      "id": "entry-diatasso-bdag",
+      "rowId": "entry-diatasso-bdag",
+      "cardId": "entry-diatasso-bdag",
+      "rowLemma": "διατάσσω",
+      "cardLemma": "διατάσσω",
+      "cardMeta": "⟦diatássō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 14,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 14,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diatasso-bdag",
+        "cardId": "entry-diatasso-bdag",
+        "rowLemma": "διατάσσω",
+        "cardLemma": "διατάσσω",
+        "meta": "⟦diatássō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1930,
+      "line": 26755,
+      "sourceFnv": "213c1a01",
+      "markers": [
+        {
+          "index": 2023,
+          "inLine": 1,
+          "text": "διατελέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 5,
+      "id": "entry-diateleo-bdag",
+      "rowId": "entry-diateleo-bdag",
+      "cardId": "entry-diateleo-bdag",
+      "rowLemma": "διατελέω",
+      "cardLemma": "διατελέω",
+      "cardMeta": "⟦diateléō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diateleo-bdag",
+        "cardId": "entry-diateleo-bdag",
+        "rowLemma": "διατελέω",
+        "cardLemma": "διατελέω",
+        "meta": "⟦diateléō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1931,
+      "line": 26760,
+      "sourceFnv": "ce4688c9",
+      "markers": [
+        {
+          "index": 2024,
+          "inLine": 1,
+          "text": "διατηρέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 6,
+      "id": "entry-diatereo-bdag",
+      "rowId": "entry-diatereo-bdag",
+      "cardId": "entry-diatereo-bdag",
+      "rowLemma": "διατηρέω",
+      "cardLemma": "διατηρέω",
+      "cardMeta": "⟦diatēréō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diatereo-bdag",
+        "cardId": "entry-diatereo-bdag",
+        "rowLemma": "διατηρέω",
+        "cardLemma": "διατηρέω",
+        "meta": "⟦diatēréō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1932,
+      "line": 26771,
+      "sourceFnv": "7aac2b75",
+      "markers": [
+        {
+          "index": 2025,
+          "inLine": 1,
+          "text": "διατί"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 7,
+      "id": "entry-diati-bdag",
+      "rowId": "entry-diati-bdag",
+      "cardId": "entry-diati-bdag",
+      "rowLemma": "διατί",
+      "cardLemma": "διατί",
+      "cardMeta": "⟦diatí⟧·expressão interrogativa",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διά",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diati-bdag",
+        "cardId": "entry-diati-bdag",
+        "rowLemma": "διατί",
+        "cardLemma": "διατί",
+        "meta": "⟦diatí⟧·expressão interrogativa",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "διά",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1933,
+      "line": 26776,
+      "sourceFnv": "fbc37c91",
+      "markers": [
+        {
+          "index": 2026,
+          "inLine": 1,
+          "text": "διατίθημι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 8,
+      "id": "entry-diatithemi-bdag",
+      "rowId": "entry-diatithemi-bdag",
+      "cardId": "entry-diatithemi-bdag",
+      "rowLemma": "διατίθημι",
+      "cardLemma": "διατίθημι",
+      "cardMeta": "⟦diatíthēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 10,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diatithemi-bdag",
+        "cardId": "entry-diatithemi-bdag",
+        "rowLemma": "διατίθημι",
+        "cardLemma": "διατίθημι",
+        "meta": "⟦diatíthēmi⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1934,
+      "line": 26790,
+      "sourceFnv": "23de2dc6",
+      "markers": [
+        {
+          "index": 2027,
+          "inLine": 1,
+          "text": "διατρίβω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 9,
+      "id": "entry-diatribo-bdag",
+      "rowId": "entry-diatribo-bdag",
+      "cardId": "entry-diatribo-bdag",
+      "rowLemma": "διατρίβω",
+      "cardLemma": "διατρίβω",
+      "cardMeta": "⟦diatríbō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 19,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 19,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diatribo-bdag",
+        "cardId": "entry-diatribo-bdag",
+        "rowLemma": "διατρίβω",
+        "cardLemma": "διατρίβω",
+        "meta": "⟦diatríbō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1935,
+      "line": 26794,
+      "sourceFnv": "3859fac9",
+      "markers": [
+        {
+          "index": 2028,
+          "inLine": 1,
+          "text": "διατροφή"
+        },
+        {
+          "index": 2029,
+          "inLine": 2,
+          "text": ", ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 10,
+      "id": "entry-diatrophe-bdag",
+      "rowId": "entry-diatrophe-bdag",
+      "cardId": "entry-diatrophe-bdag",
+      "rowLemma": "διατροφή, ῆς, ἡ",
+      "cardLemma": "διατροφή, ῆς, ἡ",
+      "cardMeta": "⟦diatrophḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": ", ῆς, ἡ",
+      "sourceSuffixStatus": "EXACT_IN_HEADER",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1935,
+          "line": 26794,
+          "id": "entry-diatrophe-bdag",
+          "expected": "διατροφή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 1935,
+          "line": 26794,
+          "sourceParts": [
+            "διατροφή",
+            ", ῆς, ἡ"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "διατροφή, ῆς, ἡ",
+          "c72Count": 2,
+          "id": "entry-diatrophe-bdag",
+          "path": "lexicons/bdag-part-0086.js",
+          "sha": "923601e36958c132723f8fabe35a1d84f6ede09e",
+          "rowLemma": "διατροφή, ῆς, ἡ",
+          "cardLemma": "διατροφή, ῆς, ἡ",
+          "cardId": "entry-diatrophe-bdag",
+          "meta": "⟦diatrophḗ⟧·substantivo feminino",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diatrophe-bdag",
+        "cardId": "entry-diatrophe-bdag",
+        "rowLemma": "διατροφή, ῆς, ἡ",
+        "cardLemma": "διατροφή, ῆς, ἡ",
+        "meta": "⟦diatrophḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "MULTIPLE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1936,
+      "line": 26799,
+      "sourceFnv": "5b5e4177",
+      "markers": [
+        {
+          "index": 2030,
+          "inLine": 1,
+          "text": "διαυγάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 11,
+      "id": "entry-diaugazo-bdag",
+      "rowId": "entry-diaugazo-bdag",
+      "cardId": "entry-diaugazo-bdag",
+      "rowLemma": "διαυγάζω",
+      "cardLemma": "διαυγάζω",
+      "cardMeta": "⟦diaugázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaugazo-bdag",
+        "cardId": "entry-diaugazo-bdag",
+        "rowLemma": "διαυγάζω",
+        "cardLemma": "διαυγάζω",
+        "meta": "⟦diaugázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1937,
+      "line": 26810,
+      "sourceFnv": "9837a050",
+      "markers": [
+        {
+          "index": 2031,
+          "inLine": 1,
+          "text": "διαυγής"
+        },
+        {
+          "index": 2032,
+          "inLine": 2,
+          "text": ", ές"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 12,
+      "id": "entry-diauges-bdag",
+      "rowId": "entry-diauges-bdag",
+      "cardId": "entry-diauges-bdag",
+      "rowLemma": "διαυγής, ές",
+      "cardLemma": "διαυγής, ές",
+      "cardMeta": "⟦diaugḗs⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": ", ές",
+      "sourceSuffixStatus": "EXACT_IN_HEADER",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1937,
+          "line": 26810,
+          "id": "entry-diauges-bdag",
+          "expected": "διαυγής, ές",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 1937,
+          "line": 26810,
+          "sourceParts": [
+            "διαυγής",
+            ", ές"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "διαυγής, ές",
+          "c72Count": 4,
+          "id": "entry-diauges-bdag",
+          "path": "lexicons/bdag-part-0086.js",
+          "sha": "923601e36958c132723f8fabe35a1d84f6ede09e",
+          "rowLemma": "διαυγής, ές",
+          "cardLemma": "διαυγής, ές",
+          "cardId": "entry-diauges-bdag",
+          "meta": "⟦diaugḗs⟧·adjetivo",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diauges-bdag",
+        "cardId": "entry-diauges-bdag",
+        "rowLemma": "διαυγής, ές",
+        "cardLemma": "διαυγής, ές",
+        "meta": "⟦diaugḗs⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "MULTIPLE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1938,
+      "line": 26814,
+      "sourceFnv": "c615af13",
+      "markers": [
+        {
+          "index": 2033,
+          "inLine": 1,
+          "text": "διαφαίνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 13,
+      "id": "entry-diaphaino-bdag",
+      "rowId": "entry-diaphaino-bdag",
+      "cardId": "entry-diaphaino-bdag",
+      "rowLemma": "διαφαίνω",
+      "cardLemma": "διαφαίνω",
+      "cardMeta": "⟦diaphaínō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaphaino-bdag",
+        "cardId": "entry-diaphaino-bdag",
+        "rowLemma": "διαφαίνω",
+        "cardLemma": "διαφαίνω",
+        "meta": "⟦diaphaínō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1939,
+      "line": 26818,
+      "sourceFnv": "ad55aa8e",
+      "markers": [
+        {
+          "index": 2034,
+          "inLine": 1,
+          "text": "διαφανής, ές"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 14,
+      "id": "entry-diaphanes-bdag",
+      "rowId": "entry-diaphanes-bdag",
+      "cardId": "entry-diaphanes-bdag",
+      "rowLemma": "διαφανής, ές",
+      "cardLemma": "διαφανής, ές",
+      "cardMeta": "⟦diaphanḗs⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1939,
+          "line": 26818,
+          "id": "entry-diaphanes-bdag",
+          "expected": "διαφανής, ές",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaphanes-bdag",
+        "cardId": "entry-diaphanes-bdag",
+        "rowLemma": "διαφανής, ές",
+        "cardLemma": "διαφανής, ές",
+        "meta": "⟦diaphanḗs⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1940,
+      "line": 26822,
+      "sourceFnv": "ca80d3d7",
+      "markers": [
+        {
+          "index": 2035,
+          "inLine": 1,
+          "text": "διάφαυμα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 15,
+      "id": "entry-diaphauma-bdag",
+      "rowId": "entry-diaphauma-bdag",
+      "cardId": "entry-diaphauma-bdag",
+      "rowLemma": "διάφαυμα, ατος, τό",
+      "cardLemma": "διάφαυμα, ατος, τό",
+      "cardMeta": "⟦diáphauma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1940,
+          "line": 26822,
+          "id": "entry-diaphauma-bdag",
+          "expected": "διάφαυμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaphauma-bdag",
+        "cardId": "entry-diaphauma-bdag",
+        "rowLemma": "διάφαυμα, ατος, τό",
+        "cardLemma": "διάφαυμα, ατος, τό",
+        "meta": "⟦diáphauma⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1941,
+      "line": 26827,
+      "sourceFnv": "c6c2635a",
+      "markers": [
+        {
+          "index": 2036,
+          "inLine": 1,
+          "text": "διαφέρω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 16,
+      "id": "entry-diaphero-bdag",
+      "rowId": "entry-diaphero-bdag",
+      "cardId": "entry-diaphero-bdag",
+      "rowLemma": "διαφέρω",
+      "cardLemma": "διαφέρω",
+      "cardMeta": "⟦diaphérō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaphero-bdag",
+        "cardId": "entry-diaphero-bdag",
+        "rowLemma": "διαφέρω",
+        "cardLemma": "διαφέρω",
+        "meta": "⟦diaphérō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1942,
+      "line": 26844,
+      "sourceFnv": "ab9908cb",
+      "markers": [
+        {
+          "index": 2037,
+          "inLine": 1,
+          "text": "διαφεύγω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 17,
+      "id": "entry-diapheugo-bdag",
+      "rowId": "entry-diapheugo-bdag",
+      "cardId": "entry-diapheugo-bdag",
+      "rowLemma": "διαφεύγω",
+      "cardLemma": "διαφεύγω",
+      "cardMeta": "⟦diapheúgō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diapheugo-bdag",
+        "cardId": "entry-diapheugo-bdag",
+        "rowLemma": "διαφεύγω",
+        "cardLemma": "διαφεύγω",
+        "meta": "⟦diapheúgō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1943,
+      "line": 26848,
+      "sourceFnv": "2698f865",
+      "markers": [
+        {
+          "index": 2038,
+          "inLine": 1,
+          "text": "διαφημίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 18,
+      "id": "entry-diaphemizo-bdag",
+      "rowId": "entry-diaphemizo-bdag",
+      "cardId": "entry-diaphemizo-bdag",
+      "rowLemma": "διαφημίζω",
+      "cardLemma": "διαφημίζω",
+      "cardMeta": "⟦diaphēmízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaphemizo-bdag",
+        "cardId": "entry-diaphemizo-bdag",
+        "rowLemma": "διαφημίζω",
+        "cardLemma": "διαφημίζω",
+        "meta": "⟦diaphēmízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1944,
+      "line": 26853,
+      "sourceFnv": "3e3188a1",
+      "markers": [
+        {
+          "index": 2039,
+          "inLine": 1,
+          "text": "διαφθείρω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 19,
+      "id": "entry-diaphtheiro-bdag",
+      "rowId": "entry-diaphtheiro-bdag",
+      "cardId": "entry-diaphtheiro-bdag",
+      "rowLemma": "διαφθείρω",
+      "cardLemma": "διαφθείρω",
+      "cardMeta": "⟦diaphtheírō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaphtheiro-bdag",
+        "cardId": "entry-diaphtheiro-bdag",
+        "rowLemma": "διαφθείρω",
+        "cardLemma": "διαφθείρω",
+        "meta": "⟦diaphtheírō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    },
+    {
+      "ordinal": 1945,
+      "line": 26864,
+      "sourceFnv": "4e8d9ace",
+      "markers": [
+        {
+          "index": 2040,
+          "inLine": 1,
+          "text": "διαφθορά"
+        },
+        {
+          "index": 2041,
+          "inLine": 2,
+          "text": ", ᾶς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "component": 86,
+      "position": 20,
+      "id": "entry-diaphthora-bdag",
+      "rowId": "entry-diaphthora-bdag",
+      "cardId": "entry-diaphthora-bdag",
+      "rowLemma": "διαφθορά",
+      "cardLemma": "διαφθορά",
+      "cardMeta": "⟦diaphthorá⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "MORPHOLOGY_EXPLICITLY_MISSING",
+      "historicalComparison": "MORPHOLOGY_EXPLICITLY_MISSING",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": ", ᾶς, ἡ",
+      "sourceSuffixStatus": "NOT_LOCATED_LITERAL_AS_CONTIGUOUS_SUFFIX",
+      "documentaryTarget": "διαφθείρω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [
+        {
+          "ordinal": 1945,
+          "line": 26864,
+          "id": "entry-diaphthora-bdag",
+          "kind": "MORPHOLOGY_EXPLICITLY_MISSING",
+          "expected": "διαφθορά, ᾶς, ἡ",
+          "actual": "διαφθορά",
+          "note": "gênero feminino indicado nos metadados; genitivo ᾶς e artigo ἡ não explicitados no título/metadados/corpo consultado; sem emenda"
+        }
+      ],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 1945,
+          "line": 26864,
+          "id": "entry-diaphthora-bdag",
+          "expected": "διαφθορά, ᾶς, ἡ",
+          "status": "MORPHOLOGY_EXPLICITLY_MISSING",
+          "detail": "gênero feminino indicado nos metadados; genitivo ᾶς e artigo ἡ não explicitados no título/metadados/corpo consultado; sem emenda"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 1945,
+          "line": 26864,
+          "sourceParts": [
+            "διαφθορά",
+            ", ᾶς, ἡ"
+          ],
+          "separators": [
+            ""
+          ],
+          "sourceHeader": "διαφθορά, ᾶς, ἡ",
+          "c72Count": 6,
+          "id": "entry-diaphthora-bdag",
+          "path": "lexicons/bdag-part-0086.js",
+          "sha": "923601e36958c132723f8fabe35a1d84f6ede09e",
+          "rowLemma": "διαφθορά",
+          "cardLemma": "διαφθορά",
+          "cardId": "entry-diaphthora-bdag",
+          "meta": "⟦diaphthorá⟧·substantivo feminino",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "MORPHOLOGY_EXPLICITLY_MISSING",
+          "rowCard": true
+        }
+      ],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaphthora-bdag",
+        "cardId": "entry-diaphthora-bdag",
+        "rowLemma": "διαφθορά",
+        "cardLemma": "διαφθορά",
+        "meta": "⟦diaphthorá⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "διαφθείρω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "MULTIPLE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "MORPHOLOGY_EXPLICITLY_MISSING"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L103 source tuples authenticated in independent Python and Node.js; historical evidence reproduced in JS; current pinned module row/card reread and literal check; no functional certification."
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "registryPosition": 85,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        1921,
+        1925
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    },
+    {
+      "path": "lexicons/bdag-part-0086.js",
+      "blob": "923601e36958c132723f8fabe35a1d84f6ede09e",
+      "registryPosition": 86,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        1926,
+        1945
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    }
+  ]
+}
