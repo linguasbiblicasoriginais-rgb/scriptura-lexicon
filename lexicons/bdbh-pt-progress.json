@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 488,
+  "registered_translation_drafts": 489,
   "fully_collated": 7955,
   "validated": 0,
   "validated_published": 0,
@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7955 traduções editoriais, 7915 certificadas em produção; 702 impedimentos, 488 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7955 traduções editoriais, 7915 certificadas em produção; 703 impedimentos, 489 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
@@ -44,12 +44,12 @@
   "editorially_collated": 7955,
   "validated_statically": 7955,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "f8a98c8502e3b80ee6c44caf6b1b73de3f66368e",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08655-censo-retificacao.json",
+  "last_round_parent_head": "4b4f2122bd5234d932a792656a1456c957f4ff61",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08654-decisao.json",
   "last_completed_ordinal": 8652,
   "last_completed_ref": "BDB, קדם",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "Ordinal 8655 retido; 25 referências examinadas; retificação de cantilação da evidência por extração direta do UXLC; regressão JS real preservada.",
+  "last_round_verified_scope": "Ordinal 8654 retido; 34 referências examinadas; regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -5643,6 +5643,14 @@
       "reason": "Nm 3:28 (data-ref Numbers 3:28) não contém קֵדְמָה; Nm 3:38 contém a forma locativa e é candidato documental. Tabela protegida não contém o par. Preservar rótulo e data-ref, sem emenda não autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08655-decisao.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-087-08655-rascunho-retido.json"
+    },
+    {
+      "ordinal": 8654,
+      "ref": "BDB, קָדַם",
+      "status": "BLOQUEADO_DIVERGENCIA_DESTINO_DOCUMENTAL",
+      "reason": "Sl 88:1 é um link indevido sobre o numeral 1 da indicação morfológica 1 s.; Sl 68:28 não contém a forma verbal, ao passo que Sl 68:26 contém קִדְּמ֣וּ שָׁ֭רִים. Nenhuma regularização autorizada no formatador.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08654-decisao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08654-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -29030,8 +29038,8 @@
     "status": "ADMISSAO_PARCIAL",
     "identified": 100,
     "admitted": 40,
-    "held": 17,
-    "pending_decisions": 43,
+    "held": 18,
+    "pending_decisions": 42,
     "next_actionable_ordinal": 8653,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
@@ -29134,6 +29142,7 @@
       8642,
       8645,
       8647,
+      8654,
       8655,
       8660
     ],
@@ -29187,8 +29196,8 @@
     "inventory_classification_review": {
       "path": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
       "blob": "9250cea24a4f2615c2fd511345ac16dadd88d901",
-      "examined": 682,
-      "pending": 1207,
+      "examined": 716,
+      "pending": 1173,
       "supplement": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
       "supplement_blob": "2cadcc222a91ac90bf7d38533bab7333079611b9",
       "second_supplement": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-decisoes.json",
@@ -29202,7 +29211,9 @@
       "sixth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08641-decisao.json",
       "sixth_supplement_blob": "df1f2514c725481875b4a8bd02ea5b929c35fa33",
       "seventh_supplement": "relatorios/bdbh-pt-2026-12-16-087-08655-decisao.json",
-      "seventh_supplement_blob": "bb2c59dbf390282b77d9e153c5c5b40badf9fc35"
+      "seventh_supplement_blob": "bb2c59dbf390282b77d9e153c5c5b40badf9fc35",
+      "eighth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08654-decisao.json",
+      "eighth_supplement_blob": "8e7626edea6ca383ee74e48d32b40f50bf1e1cb9"
     },
     "third_sublot": {
       "range": [
@@ -29211,8 +29222,8 @@
       ],
       "status": "ADMISSAO_PARCIAL",
       "admitted": 12,
-      "held": 5,
-      "census_certified": 154,
+      "held": 6,
+      "census_certified": 188,
       "admitted_ordinals": [
         8641,
         8643,
@@ -29231,12 +29242,12 @@
         8642,
         8645,
         8647,
+        8654,
         8655,
         8660
       ],
       "pending_ordinals": [
         8653,
-        8654,
         8659
       ],
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
@@ -29474,6 +29485,14 @@
         "census": 25,
         "census_rectification": "relatorios/bdbh-pt-2026-12-16-087-08655-censo-retificacao.json",
         "census_rectification_blob": "d5899535561a058013dc95f0cbe1dea647b6d4c2"
+      },
+      "ordinal_8654": {
+        "status": "RETIDO",
+        "report": "relatorios/bdbh-pt-2026-12-16-087-08654-decisao.json",
+        "report_blob": "8e7626edea6ca383ee74e48d32b40f50bf1e1cb9",
+        "draft": "relatorios/bdbh-pt-2026-12-16-087-08654-rascunho-retido.json",
+        "draft_blob": "a84e67784550ad49a845ef15a8891feec66a802c",
+        "census": 34
       }
     }
   }
