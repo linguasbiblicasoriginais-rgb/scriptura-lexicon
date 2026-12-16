@@ -1,0 +1,210 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L92",
+  "part": "A",
+  "range": {
+    "first": 7441,
+    "last": 7445
+  },
+  "sourceFnv": "4d23d5fc",
+  "sourceMethod": "Python/Node individual signatures; inherited terminal projection verified FNV 099eebca; no full c72 recomputation in JS",
+  "records": [
+    {
+      "ordinal": 7441,
+      "line": 73284,
+      "sourceFnv": "5998e5e3",
+      "markers": [
+        {
+          "index": 7612,
+          "inLine": 1,
+          "text": "Τρεῖς Ταβέρναι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0361.js",
+      "blob": "3af152b3603ae47eea6a011d83482dffce394c8a",
+      "component": 361,
+      "position": 16,
+      "id": "entry-bdag-0361-16",
+      "rowId": "entry-bdag-0361-16",
+      "cardId": "entry-bdag-0361-16",
+      "rowLemma": "Τρεῖς Ταβέρναι",
+      "cardLemma": "Τρεῖς Ταβέρναι",
+      "cardMeta": "nome próprio plural",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "b897e7f55b1e86502dc4bd9f2c0adf55f228a8bf",
+      "terminalSeriesId": "F04-0116"
+    },
+    {
+      "ordinal": 7442,
+      "line": 73289,
+      "sourceFnv": "8ddbb5aa",
+      "markers": [
+        {
+          "index": 7613,
+          "inLine": 1,
+          "text": "τρέμω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0361.js",
+      "blob": "3af152b3603ae47eea6a011d83482dffce394c8a",
+      "component": 361,
+      "position": 17,
+      "id": "entry-bdag-0361-17",
+      "rowId": "entry-bdag-0361-17",
+      "cardId": "entry-bdag-0361-17",
+      "rowLemma": "τρέμω",
+      "cardLemma": "τρέμω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "b897e7f55b1e86502dc4bd9f2c0adf55f228a8bf",
+      "terminalSeriesId": "F04-0117"
+    },
+    {
+      "ordinal": 7443,
+      "line": 73301,
+      "sourceFnv": "b14d96f7",
+      "markers": [
+        {
+          "index": 7614,
+          "inLine": 1,
+          "text": "τρέπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0361.js",
+      "blob": "3af152b3603ae47eea6a011d83482dffce394c8a",
+      "component": 361,
+      "position": 18,
+      "id": "entry-bdag-0361-18",
+      "rowId": "entry-bdag-0361-18",
+      "cardId": "entry-bdag-0361-18",
+      "rowLemma": "τρέπω",
+      "cardLemma": "τρέπω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "b897e7f55b1e86502dc4bd9f2c0adf55f228a8bf",
+      "terminalSeriesId": "F04-0118"
+    },
+    {
+      "ordinal": 7444,
+      "line": 73313,
+      "sourceFnv": "894494ff",
+      "markers": [
+        {
+          "index": 7615,
+          "inLine": 1,
+          "text": "τρέφω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0361.js",
+      "blob": "3af152b3603ae47eea6a011d83482dffce394c8a",
+      "component": 361,
+      "position": 19,
+      "id": "entry-bdag-0361-19",
+      "rowId": "entry-bdag-0361-19",
+      "cardId": "entry-bdag-0361-19",
+      "rowLemma": "τρέφω",
+      "cardLemma": "τρέφω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "b897e7f55b1e86502dc4bd9f2c0adf55f228a8bf",
+      "terminalSeriesId": "F04-0119"
+    },
+    {
+      "ordinal": 7445,
+      "line": 73325,
+      "sourceFnv": "f3e84933",
+      "markers": [
+        {
+          "index": 7616,
+          "inLine": 1,
+          "text": "τρέχω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0361.js",
+      "blob": "3af152b3603ae47eea6a011d83482dffce394c8a",
+      "component": 361,
+      "position": 20,
+      "id": "entry-bdag-0361-20",
+      "rowId": "entry-bdag-0361-20",
+      "cardId": "entry-bdag-0361-20",
+      "rowLemma": "τρέχω",
+      "cardLemma": "τρέχω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "b897e7f55b1e86502dc4bd9f2c0adf55f228a8bf",
+      "terminalSeriesId": "F04-0120"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0361.js",
+      "blob": "3af152b3603ae47eea6a011d83482dffce394c8a",
+      "registryPosition": 361,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        7441,
+        7445
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
