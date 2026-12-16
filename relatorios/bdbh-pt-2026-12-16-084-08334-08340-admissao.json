@@ -1,0 +1,339 @@
+{
+  "module": "084",
+  "range": [
+    8334,
+    8340
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "ea0501b07bec3bb5a164add3abd825ef9eec3d3d",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted_ordinals": [
+    8334,
+    8335,
+    8336,
+    8338,
+    8339,
+    8340
+  ],
+  "held_ordinals": [
+    8337
+  ],
+  "biblical": {
+    "examined": 12,
+    "compatible": 12,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 3,
+    "compatible": 2,
+    "divergent": 1
+  },
+  "articles": [
+    {
+      "ordinal": 8334,
+      "headword": "צוּר⁵",
+      "ref": "BDB, צוּר⁵",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 25:15",
+          "label": "Nu 25:15",
+          "kind": "UXLC",
+          "uxlc_blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+          "text_excerpt": "כָּזְבִּ֣י בַת־צ֑וּר רֹ֣אשׁ אֻמּ֥וֹת",
+          "reason": "Zur, chefe midianita, pai de Cozbi.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-25"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Numbers 31:8",
+          "label": "31:8",
+          "kind": "UXLC",
+          "uxlc_blob": "d00ec4d73f961dd2c1ba7e39435d34748178c581",
+          "text_excerpt": "וְאֶת־צ֤וּר וְאֶת־חוּר֙",
+          "reason": "Zur entre os reis de Midiã.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-31"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Joshua 13:21",
+          "label": "Jos 13:21",
+          "kind": "UXLC",
+          "uxlc_blob": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+          "text_excerpt": "וְאֶת־נְשִׂיאֵ֣י מִדְיָ֗ן ... וְאֶת־צ֤וּר",
+          "reason": "Zur entre os príncipes de Midiã.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joshua-13"
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Chronicles 8:30",
+          "label": "1 Ch 8:30",
+          "kind": "UXLC",
+          "uxlc_blob": "a02f090218e76794730b59852da772c1a3e7ac80",
+          "text_excerpt": "וְצ֥וּר וְקִ֖ישׁ",
+          "reason": "Zur na genealogia gibeonita.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-8"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Chronicles 9:36",
+          "label": "9:36",
+          "kind": "UXLC",
+          "uxlc_blob": "3fdd0ea19e7220b2d92562e20535fbeb51cf0663",
+          "text_excerpt": "וְצ֣וּר וְקִ֔ישׁ",
+          "reason": "Genealogia paralela.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-9"
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 34,
+        "protected_blocks": 8,
+        "anchors": 5,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8335,
+      "headword": "צוּרִיאֵל",
+      "ref": "BDB, צוּרִיאֵל",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 3:35",
+          "label": "Nu 3:35",
+          "kind": "UXLC",
+          "uxlc_blob": "a9ce69b4c598c6eb71af7cce199b87bab3e244ba",
+          "text_excerpt": "לְמִשְׁפְּחֹ֣ת מְרָרִ֔י צוּרִיאֵ֖ל",
+          "reason": "Zuriel, chefe merarita.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-3"
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 12,
+        "protected_blocks": 2,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8336,
+      "headword": "צוּרִישַׁדָּ֑י",
+      "ref": "BDB, צוּרִישַׁדָּ֑י",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 1:6",
+          "label": "Nu 1:6",
+          "kind": "UXLC",
+          "uxlc_blob": "dd63914662ae3d9e2da01b172e41c08f4b9f1692",
+          "text_excerpt": "לְשִׁמְע֕וֹן שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי",
+          "reason": "Pai de Selumiel, de Simeão.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-1"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Numbers 2:12",
+          "label": "2:12",
+          "kind": "UXLC",
+          "uxlc_blob": "f509eb0956466ce9aaed9ced7c4f21ad91c80f78",
+          "text_excerpt": "שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽי־שַׁדָּֽי",
+          "reason": "Mesmo nome com maqqef.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-2"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Numbers 7:36",
+          "label": "7:36",
+          "kind": "UXLC",
+          "uxlc_blob": "365aeef7f022208fdf4c23424435a6a6b67a4c",
+          "text_excerpt": "שְׁלֻֽמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי",
+          "reason": "Genealogia do príncipe de Simeão.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-7"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Numbers 7:41",
+          "label": "41",
+          "kind": "UXLC",
+          "uxlc_blob": "365aeef7f022208fdf4c23424435a6a6b67a4c",
+          "text_excerpt": "שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי",
+          "reason": "Mesmo nome em relato da oferta.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-7"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Numbers 10:19",
+          "label": "10:19",
+          "kind": "UXLC",
+          "uxlc_blob": "e7d6398452b9230fffbb8d4ba0945893f7c2231f",
+          "text_excerpt": "שְׁלֻֽמִיאֵ֖ל בֶּן־צוּרִֽי שַׁדָּֽי",
+          "reason": "Mesmo nome em duas palavras.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-10"
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 22,
+        "protected_blocks": 6,
+        "anchors": 5,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8337,
+      "headword": "צוֹר",
+      "ref": "BDB, צוֹר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צֹר²",
+          "label": "צֹר",
+          "kind": "LEXICAL",
+          "target_ordinal": 8613,
+          "target_blob": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+          "reason": "DIVERGENTE: alvo é sílex; Tiro consta no 8569 BDB, צֹר (ea942a42fcafdd01babd4f4eb929db411ed5d19e).",
+          "status": "DIVERGENTE"
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 8,
+        "protected_blocks": 2,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8338,
+      "headword": "צַוָּר צַוְּרֹנִים",
+      "ref": "BDB, צַוָּר צַוְּרֹנִים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צַוָּאר²",
+          "label": "צַוָּאר",
+          "kind": "LEXICAL",
+          "target_ordinal": 8323,
+          "target_blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+          "reason": "Artigo pescoço, incluindo צַוָּרָם, seguido de derivado צַוָּרוֹן 8324 com מִצַּוְּרֹנָ֑יִךְ; remissão ao grupo lexical pertinente.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 6,
+        "protected_blocks": 2,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8339,
+      "headword": "צוּת",
+      "ref": "BDB, צוּת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 27:4",
+          "label": "Is 27:4",
+          "kind": "UXLC",
+          "uxlc_blob": "732580c3d7be7cedca02e2f2a2f5f16209dff1fb",
+          "text_excerpt": "אֲצִיתֶ֥נָּה יָּֽחַד",
+          "reason": "Hiphil; destino lexical יָצַת contém forma e referência.",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-27"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, יָצַת",
+          "label": "יצת",
+          "kind": "LEXICAL",
+          "target_ordinal": 4121,
+          "target_blob": "ba593cc80ac248bb86846c8473781853b78d033e",
+          "reason": "Artigo Hiphil contém אֲצִיתֶנָּה e Is 27.4 explicitamente.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 10,
+        "protected_blocks": 3,
+        "anchors": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8340,
+      "headword": "צַח",
+      "ref": "BDB, צַח",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 6,
+        "protected_blocks": 2,
+        "anchors": 0,
+        "structural_identity": true
+      },
+      "unlinked_remission": {
+        "target_ordinal": 8342,
+        "target_blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+        "reason": "צחה é raiz dos artigos seguintes, localizada; sem âncora na fonte, preservada como texto."
+      }
+    }
+  ],
+  "drafts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08337-rascunho.json",
+      "blob": "fae3610349019919f23a74769ffdc358c5862fb0"
+    }
+  ],
+  "overlay_blob": "a943ee332de44709d84ac9b9c4bd1dfc0cede784",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 32,
+    "internalLinks": 176,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8334,
+      8335,
+      8336,
+      8338,
+      8339,
+      8340
+    ],
+    "newRows": [
+      8334,
+      8335,
+      8336,
+      8338,
+      8339,
+      8340
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8341
+}
