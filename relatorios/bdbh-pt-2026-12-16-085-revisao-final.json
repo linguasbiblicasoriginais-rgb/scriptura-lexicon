@@ -1,0 +1,1031 @@
+{
+  "module": "085",
+  "range": [
+    8401,
+    8500
+  ],
+  "parent_head": "4e11989757864fddbb51167700d6e8428ba825b5",
+  "source_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+  "inventory_blob": "6781d3e79b0b21d4b5e81af95bd856b3b2dc295f",
+  "overlay_blob": "935ab681281507ce0bf26bd34a01266c6838d24f",
+  "admitted_ordinals": [
+    8401,
+    8402,
+    8403,
+    8405,
+    8406,
+    8409,
+    8410,
+    8411,
+    8412,
+    8413,
+    8416,
+    8417,
+    8418,
+    8419,
+    8420,
+    8422,
+    8423,
+    8425,
+    8426,
+    8427,
+    8428,
+    8429,
+    8430,
+    8432,
+    8433,
+    8434,
+    8435,
+    8437,
+    8438,
+    8439,
+    8440,
+    8442,
+    8443,
+    8444,
+    8445,
+    8446,
+    8447,
+    8448,
+    8450,
+    8451,
+    8452,
+    8453,
+    8454,
+    8456,
+    8457,
+    8459,
+    8460,
+    8461,
+    8462,
+    8463,
+    8464,
+    8465,
+    8466,
+    8468,
+    8470,
+    8471,
+    8472,
+    8473,
+    8474,
+    8475,
+    8476,
+    8477,
+    8478,
+    8479,
+    8480,
+    8481,
+    8482,
+    8483,
+    8485,
+    8486,
+    8487,
+    8488,
+    8489,
+    8490,
+    8491,
+    8492,
+    8493,
+    8494,
+    8495,
+    8496,
+    8498,
+    8499,
+    8500
+  ],
+  "held_ordinals": [
+    8404,
+    8407,
+    8408,
+    8414,
+    8415,
+    8421,
+    8424,
+    8431,
+    8436,
+    8441,
+    8449,
+    8455,
+    8458,
+    8467,
+    8469,
+    8484,
+    8497
+  ],
+  "pending_ordinals": [],
+  "corrections": [
+    {
+      "ordinal": 8481,
+      "before": "<em>o som de tuas</em> (de água) <em>bicas</em>",
+      "after": "<em>o som de tuas</em> <em>bicas</em> (de água)",
+      "reason": "Sintaxe portuguesa; preservado o qualificativo de água."
+    },
+    {
+      "ordinal": 8483,
+      "before": "<em>e ele</em> (um poder invisível",
+      "after": "<em>e isso</em> (um poder invisível",
+      "reason": "Pronome neutro, compatível também com a hipótese de doença."
+    },
+    {
+      "ordinal": 8488,
+      "before": "a maioria <em>corrente para os passos</em>",
+      "after": "a maioria entende <em>corrente para os passos</em>",
+      "reason": "Explicitação sintática do verbo elíptico da fonte."
+    },
+    {
+      "ordinal": 8491,
+      "before": "todos <em>carregar</em> (animal de carga, etc.) = Heb.",
+      "after": "todos com o sentido de <em>carregar</em> (animal de carga, etc.) = hebr.",
+      "reason": "Precisão sintática e uniformidade da abreviatura."
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8401,
+      "tags": 14,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8402,
+      "tags": 44,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8403,
+      "tags": 37,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8405,
+      "tags": 207,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8406,
+      "tags": 12,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8409,
+      "tags": 10,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8410,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8411,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8412,
+      "tags": 12,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8413,
+      "tags": 34,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8416,
+      "tags": 12,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8417,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8418,
+      "tags": 10,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8419,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8420,
+      "tags": 30,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8422,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8423,
+      "tags": 31,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8425,
+      "tags": 12,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8426,
+      "tags": 28,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8427,
+      "tags": 12,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8428,
+      "tags": 10,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8429,
+      "tags": 10,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8430,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8432,
+      "tags": 78,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8433,
+      "tags": 60,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8434,
+      "tags": 12,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8435,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8437,
+      "tags": 108,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8438,
+      "tags": 38,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8439,
+      "tags": 12,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8440,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8442,
+      "tags": 95,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8443,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8444,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8445,
+      "tags": 28,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8446,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8447,
+      "tags": 40,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8448,
+      "tags": 31,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8450,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8451,
+      "tags": 86,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8452,
+      "tags": 26,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8453,
+      "tags": 56,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8454,
+      "tags": 22,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8456,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8457,
+      "tags": 36,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8459,
+      "tags": 22,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8460,
+      "tags": 31,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8461,
+      "tags": 23,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8462,
+      "tags": 10,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8463,
+      "tags": 38,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8464,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8465,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8466,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8468,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8470,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8471,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8472,
+      "tags": 29,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8473,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8474,
+      "tags": 59,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8475,
+      "tags": 32,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8476,
+      "tags": 10,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8477,
+      "tags": 46,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8478,
+      "tags": 28,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8479,
+      "tags": 14,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8480,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8481,
+      "tags": 24,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8482,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8483,
+      "tags": 104,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8485,
+      "tags": 14,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8486,
+      "tags": 22,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8487,
+      "tags": 10,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8488,
+      "tags": 26,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8489,
+      "tags": 22,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8490,
+      "tags": 62,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8491,
+      "tags": 43,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8492,
+      "tags": 44,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8493,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8494,
+      "tags": 42,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8495,
+      "tags": 22,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8496,
+      "tags": 6,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8498,
+      "tags": 94,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8499,
+      "tags": 47,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8500,
+      "tags": 56,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 83,
+    "internalLinks": 384,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "changed": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440,
+      8442,
+      8443,
+      8444,
+      8445,
+      8446,
+      8447,
+      8448,
+      8450,
+      8451,
+      8452,
+      8453,
+      8454,
+      8456,
+      8457,
+      8459,
+      8460,
+      8461,
+      8462,
+      8463,
+      8464,
+      8465,
+      8466,
+      8468,
+      8470,
+      8471,
+      8472,
+      8473,
+      8474,
+      8475,
+      8476,
+      8477,
+      8478,
+      8479,
+      8480,
+      8481,
+      8482,
+      8483,
+      8485,
+      8486,
+      8487,
+      8488,
+      8489,
+      8490,
+      8491,
+      8492,
+      8493,
+      8494,
+      8495,
+      8496,
+      8498,
+      8499,
+      8500
+    ],
+    "changedRows": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440,
+      8442,
+      8443,
+      8444,
+      8445,
+      8446,
+      8447,
+      8448,
+      8450,
+      8451,
+      8452,
+      8453,
+      8454,
+      8456,
+      8457,
+      8459,
+      8460,
+      8461,
+      8462,
+      8463,
+      8464,
+      8465,
+      8466,
+      8468,
+      8470,
+      8471,
+      8472,
+      8473,
+      8474,
+      8475,
+      8476,
+      8477,
+      8478,
+      8479,
+      8480,
+      8481,
+      8482,
+      8483,
+      8485,
+      8486,
+      8487,
+      8488,
+      8489,
+      8490,
+      8491,
+      8492,
+      8493,
+      8494,
+      8495,
+      8496,
+      8498,
+      8499,
+      8500
+    ],
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "heldPairsPreserved": true
+  },
+  "census": {
+    "biblical": {
+      "total": 678,
+      "UXLC": 677,
+      "extracanonical": 1,
+      "recovered": 678,
+      "compatible": 659,
+      "divergent": 19,
+      "awaiting_collation": 0
+    },
+    "lexical": {
+      "total": 25,
+      "compatible": 22,
+      "divergent": 3,
+      "pending": 0
+    },
+    "total": 703,
+    "groups": [
+      {
+        "range": "8401–8402",
+        "sha": "0a82548dc0335b2b3c78e49b8f1c97c447f1837a",
+        "count": 16,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8403–8413",
+        "sha": "70ce501951bf243c7080064fe5d434b99f479460",
+        "count": 91,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8414–8420",
+        "sha": "aff12287e9347d9c389333a43864039a077584b5",
+        "count": 37,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8421–8430",
+        "sha": "a7ab1a01677ba2461cd3641fdf51b55b3f23760a",
+        "count": 71,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8431–8440",
+        "sha": "16d7f1c0ce6bbaef8132df1083cc2994140a9709",
+        "count": 96,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8441–8445",
+        "sha": "83e9f9e3885703ac9ad04446086e0489b40ef4f8",
+        "count": 69,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8446–8450",
+        "sha": "7a557cf061df3d9e42d6d51d3ae02ee06f32fbdd",
+        "count": 16,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8451–8454",
+        "sha": "c794f3e96015ebbba2658e4c858f992444fa13e1",
+        "count": 33,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8455–8460",
+        "sha": "57692ed21464fd37cd386283236989d6008c1413",
+        "count": 39,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8461–8468",
+        "sha": "986e0ac6416869c3d5637c9f9dd4cde8a44120e8",
+        "count": 8,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8469–8480",
+        "sha": "ce5b5884c97c8613764e43ac3ce739b6011114f5",
+        "count": 52,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8481–8482",
+        "sha": "2cbfb07e3b0b6033d015060eb46ef19c7e7b9faa",
+        "count": 5,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8483–8490",
+        "sha": "cafe94ad6551a810b5b87439ad4ef9d8409b07a4",
+        "count": 50,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8491–8496",
+        "sha": "89083d82c6fd60715746b6a375c0131bfccd2877",
+        "count": 15,
+        "exactOrderedMatchWithInventory": true
+      },
+      {
+        "range": "8497–8500",
+        "sha": "8db826f637effd08e74b03a4ef5c8b3a5a0bd69d",
+        "count": 105,
+        "exactOrderedMatchWithInventory": true
+      }
+    ],
+    "rectification_8448": "a07856be45997a8a8adf0598b7f211f2de2d05c8"
+  },
+  "review": "Confronto complementar da prosa inglesa e portuguesa, inspeção de resíduos de inglês, preservação documental de todos os marcadores, blocos protegidos e referências. Quatro ajustes de redação documentados; sem novas traduções.",
+  "limitations": "DOM, fac-símile integral, auditoria atômica não certificados. Censo anterior reconciliado com os relatórios e inventário; não se declara nova leitura de todos os testemunhos históricos.",
+  "global": {
+    "editorial": 7832,
+    "production": 7749,
+    "deferred": 668,
+    "drafts": 454,
+    "regularized": 12,
+    "audited": 0
+  },
+  "next_actionable_ordinal": 8501
+}
