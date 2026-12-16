@@ -978,6 +978,36 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08469-08480-admissao.json"
+    },
+    {
+      "ordinal": 8481,
+      "headword": "צִנּוֹר",
+      "ref": "BDB, צִנּוֹר",
+      "html": "† <big><span dir=\"rtl\">צִנּוֹר</span></big>  <strong>s.m. tubo, bica, conduto (</strong>assim no hebr. pós-bíblico<strong>)</strong>;—abs. <span dir=\"rtl\">וְיִגַּע בַּצִּנּוֹר</span> <a data-ref=\"II Samuel 5:8\" href=\"/II_Samuel.5.8\">2 S 5:8</a> (isto é, se a leitura for correta, de Jerusalém, mas muito duvidosa, cf. Dr HPS); pl. sf. <span dir=\"rtl\">קוֹל צִנּוֹרֶיךָ</span> <a data-ref=\"Psalms 42:8\" href=\"/Psalms.42.8\">ψ 42:8</a> <em>o som de tuas</em> (de água) <em>bicas</em> fig., das comportas do céu abertas, cf. <a data-ref=\"BDB, אֲרֻבָּה\" href=\"/BDB,_אֲרֻבָּה\", dir=\"rtl\">אֲרֻבָּה</a>, <a data-ref=\"BDB, פֶּ֫לֶג\" href=\"/BDB,_פֶּ֫לֶג\", dir=\"rtl\">פֶּלֶג</a>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צִנּוֹר s.m. tubo, bica, conduto ( assim no hebr. pós-bíblico ) ;—abs. וְיִגַּע בַּצִּנּוֹר 2 S 5:8 (isto é, se a leitura for correta, de Jerusalém, mas muito duvidosa, cf. Dr HPS); pl. sf. קוֹל צִנּוֹרֶיךָ ψ 42:8 o som de tuas (de água) bicas fig., das comportas do céu abertas, cf. אֲרֻבָּה , פֶּלֶג .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08481-08482-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8482,
+      "headword": "צַנְתְּרוֹת",
+      "ref": "BDB, צַנְתְּרוֹת",
+      "html": "† <big><span dir=\"rtl\">צַנְתְּרוֹת</span></big>  <strong>s.m.pl.</strong> cstr. <strong>tubos</strong> que abastecem as lâmpadas de azeite <a data-ref=\"Zechariah 4:12\" href=\"/Zechariah.4.12\">Zc 4:12</a> (em visão) <strong>(</strong>formação mediante a inserção de ת segundo Bö<sup>§ 300 b</sup> Kö<sup>ii 1, 201</sup><strong>)</strong>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צַנְתְּרוֹת s.m.pl. cstr. tubos que abastecem as lâmpadas de azeite Zc 4:12 (em visão) ( formação mediante a inserção de ת segundo Bö § 300 b Kö ii 1, 201 ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08481-08482-admissao-parcial.json"
     }
   ]
 };
