@@ -25046,7 +25046,7 @@
         }
       }
     },
-    "limits": "DOM, fac-símile integral, auditoria atômica e novas reinvestigações históricas não executados; integração do módulo pendente.",
+    "limits": "DOM, fac-símile integral e auditoria atômica não certificados. Reinvestigação histórica auxiliar 3640 e 3826 concluída sem regularização. Integração do módulo pendente.",
     "second_sublot": {
       "range": [
         8421,
@@ -25268,6 +25268,16 @@
           "previousRecordsPreserved": true
         }
       }
+    },
+    "historical_reinvestigation": {
+      "ordinals": [
+        3640,
+        3826
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-16-085-reinvestigacao-03640-03826.json",
+      "report_blob": "1ab14c0e142e58c4adac4ab5c2e5a508d593d08e",
+      "status": "REINVESTIGACAO_AUXILIAR_SEM_REGULARIZACAO",
+      "regularizations": 0
     }
   }
 }
