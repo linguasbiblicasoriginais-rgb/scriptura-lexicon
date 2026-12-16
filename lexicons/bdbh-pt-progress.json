@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 496,
+  "registered_translation_drafts": 497,
   "fully_collated": 7968,
   "validated": 0,
   "validated_published": 0,
@@ -44,14 +44,14 @@
   "editorially_collated": 7968,
   "validated_statically": 7968,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "8c308ea72a04406a990fb4b89f4240697e8944d0",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-decisao.json",
-  "last_completed_ordinal": 8673,
-  "last_completed_ref": "BDB, קֹ֫דֶשׁ",
+  "last_round_parent_head": "f87b381a897ffbcf4635906860e7e85c6b683dbe",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08674-decisao.json",
+  "last_completed_ordinal": 8674,
+  "last_completed_ref": "BDB, קָדוֹשׁ",
   "last_round_translated_count": 0,
   "last_round_verified_scope": [
-    8673,
-    8673
+    8674,
+    8674
   ],
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
@@ -62,7 +62,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8674,
+  "next_actionable_ordinal": 8675,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5710,6 +5710,14 @@
       "reason": "Ne 7:65 é o rótulo da fonte, mas data-ref Nehemiah 7:64 não contém קֹדֶשׁ; o UXLC 7:65 contém מִקֹּדֶשׁ הַקֳּדָשִׁים. Correção Nehemiah 7:64 → 7:65 não autorizada. Ez 28:14: discrepância consonantal הַר קם אלהים/בְּהַר קֹדֶשׁ אֱלֹהִים; Dt 12:26, Ez 22:8 e Sl 93:5: diferenças de vocalização/grafia; Is 2:3 é paralelo temático sem o lema. Preservar a fonte e a tabela protegida.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-decisao.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-087-08673-rascunho-retido.json"
+    },
+    {
+      "ordinal": 8674,
+      "ref": "BDB, קָדוֹשׁ",
+      "status": "BLOQUEADO_DIVERGENCIA_DESTINO_DOCUMENTAL",
+      "reason": "Is 2 (ocorrência 45) foi ligado a Isaiah 31:2, cujo UXLC não contém קָדוֹשׁ. A hipótese de indicação do segundo Isaías exige fac-símile; não se emenda fonte ou tabela protegida. Grafias defectivas e sinal em Jó 15:15 preservados; conjecturas nominais do BDB em 2a não substituem o texto do UXLC.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08674-decisao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08674-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5720,7 +5728,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7915
   },
-  "next_actionable_ref": "BDB, קָדוֹשׁ",
+  "next_actionable_ref": "BDB, קָדַשׁ",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -29097,9 +29105,9 @@
     "status": "ADMISSAO_PARCIAL",
     "identified": 100,
     "admitted": 53,
-    "held": 25,
-    "pending_decisions": 22,
-    "next_actionable_ordinal": 8674,
+    "held": 26,
+    "pending_decisions": 21,
+    "next_actionable_ordinal": 8675,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
     "biblical": 1848,
@@ -29222,12 +29230,13 @@
       8662,
       8665,
       8673,
+      8674,
       8676,
       8679
     ],
     "partial_overlay_blob": "18d61c85671b106c4bbacec4aeabcfaf4ac3ac45",
-    "next_actionable_ref": "BDB, קָדוֹשׁ",
-    "last_processed_ordinal": 8673,
+    "next_actionable_ref": "BDB, קָדַשׁ",
+    "last_processed_ordinal": 8674,
     "second_sublot": {
       "range": [
         8621,
@@ -29275,8 +29284,8 @@
     "inventory_classification_review": {
       "path": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
       "blob": "9250cea24a4f2615c2fd511345ac16dadd88d901",
-      "examined": 1266,
-      "pending": 623,
+      "examined": 1394,
+      "pending": 495,
       "supplement": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
       "supplement_blob": "2cadcc222a91ac90bf7d38533bab7333079611b9",
       "second_supplement": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-decisoes.json",
@@ -29300,7 +29309,9 @@
       "eleventh_supplement": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json",
       "eleventh_supplement_blob": "1251559a3bcdc8cae69274da1582323b12701d21",
       "twelfth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08673-decisao.json",
-      "twelfth_supplement_blob": "ced191009a908d41d3756dfaa4e23f377dae260b"
+      "twelfth_supplement_blob": "ced191009a908d41d3756dfaa4e23f377dae260b",
+      "thirteenth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08674-decisao.json",
+      "thirteenth_supplement_blob": "4fa2a4c0a375754334026c82045539445379c910"
     },
     "third_sublot": {
       "range": [
@@ -29582,8 +29593,8 @@
       ],
       "status": "ADMISSAO_PARCIAL",
       "admitted": 13,
-      "held": 5,
-      "census_certified": 426,
+      "held": 6,
+      "census_certified": 554,
       "admitted_ordinals": [
         8661,
         8663,
@@ -29603,11 +29614,11 @@
         8662,
         8665,
         8673,
+        8674,
         8676,
         8679
       ],
       "pending_ordinals": [
-        8674,
         8675
       ],
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
@@ -29929,6 +29940,14 @@
         "draft": "relatorios/bdbh-pt-2026-12-16-087-08673-rascunho-retido.json",
         "draft_blob": "a70cf39bb32c72c7510eabdd17abe7cfd67b3a33",
         "census": 249
+      },
+      "ordinal_8674_decision": {
+        "status": "RETIDO",
+        "report": "relatorios/bdbh-pt-2026-12-16-087-08674-decisao.json",
+        "report_blob": "4fa2a4c0a375754334026c82045539445379c910",
+        "draft": "relatorios/bdbh-pt-2026-12-16-087-08674-rascunho-retido.json",
+        "draft_blob": "7432b94a3557bd4f4b3caea6e7d8a9c24ea9b1ea",
+        "census": 128
       }
     }
   }
