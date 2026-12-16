@@ -1,0 +1,1073 @@
+{
+  "module": "084",
+  "range": [
+    8350,
+    8360
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "809e28ac54755bb81aa247a50a56f8e982ada598",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted_ordinals": [
+    8352,
+    8354,
+    8355,
+    8356,
+    8357,
+    8358,
+    8359,
+    8360
+  ],
+  "held_ordinals": [
+    8350,
+    8351,
+    8353
+  ],
+  "biblical": {
+    "examined": 75,
+    "compatible": 70,
+    "divergent": 5
+  },
+  "lexical": {
+    "examined": 1,
+    "compatible": 1,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8350,
+      "headword": "צַחֲנָה",
+      "ref": "BDB, צַחֲנָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joel 2:20",
+          "label": "Jo 2:20",
+          "kind": "UXLC",
+          "uxlc_file": "joel-2",
+          "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "text_excerpt": "וְעָלָ֣ה בָאְשׁ֗וֹ וְתַ֙עַל֙ צַחֲנָת֔וֹ",
+          "reason": "Forma sufixada em paralelo com בָאְשׁוֹ.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ben Sira 11:12",
+          "label": "11:12",
+          "kind": "EXTRACANONICAL",
+          "reason": "Referência extracânonica sem mapeamento no formatador protegido; testemunho hebraico de Ben Sira não confirmado. Não substituir por Vulgata.",
+          "status": "DIVERGENTE"
+        }
+      ],
+      "structural": {
+        "tags": 16,
+        "protected_blocks": 6,
+        "anchors": 2,
+        "structural_identity": true
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8351,
+      "headword": "צָחַק",
+      "ref": "BDB, צָחַק",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, שָׂחַק",
+          "label": "שׂחק",
+          "kind": "LEXICAL",
+          "target_ordinal": 9655,
+          "target_blob": "bb60f03b8777f3d8bd1b5053a4be4b58cba1dc13",
+          "reason": "Verbo paralelo שָׂחַק, rir/brincar; Jz16.25 documenta a alternância.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 18:13",
+          "label": "Gn 18:13",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-18",
+          "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+          "text_excerpt": "צָחֲקָ֨ה שָׂרָ֜ה",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Genesis 21:6",
+          "label": "Gn 21:6",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "צְחֹ֕ק עָ֥שָׂה לִ֖י אֱלֹהִ֑ים כָּל־הַשֹּׁמֵ֖עַ יִֽצְחַק־לִֽי׃",
+          "reason": "Forma יִצֲחַק־ na fonte versus יִצְחַק־ no UXLC.",
+          "status": "DIVERGENTE"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 17:17",
+          "label": "17:17",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-17",
+          "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+          "text_excerpt": "וַיִּצְחָ֑ק",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 18:12",
+          "label": "18:12",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-18",
+          "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+          "text_excerpt": "וַתִּצְחַ֥ק שָׂרָ֖ה",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Genesis 18:12",
+          "label": "Gn 18:12",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-18",
+          "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+          "text_excerpt": "וַתִּצְחַ֥ק שָׂרָ֖ה",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Genesis 18:13",
+          "label": "13",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-18",
+          "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+          "text_excerpt": "צָחֲקָ֨ה שָׂרָ֜ה",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Genesis 18:15",
+          "label": "15",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-18",
+          "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+          "text_excerpt": "לֹ֥א צָחַ֖קְתִּי … לֹ֖א כִּ֥י צָחָֽקְתְּ׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Genesis 17:17",
+          "label": "17:17",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-17",
+          "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+          "text_excerpt": "וַיִּצְחָ֑ק",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Genesis 21:6",
+          "label": "21:6",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "צְחֹ֕ק עָ֥שָׂה לִ֖י אֱלֹהִ֑ים כָּל־הַשֹּׁמֵ֖עַ יִֽצְחַק־לִֽי׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Judges 16:25",
+          "label": "Ju 16:25",
+          "kind": "UXLC",
+          "uxlc_file": "judges-16",
+          "uxlc_blob": "0a7d05157a21c8b79340c478bb699d61566a2be3",
+          "text_excerpt": "וִישַֽׂחֶק־לָ֑נוּ … וַיְצַחֵק֙ לִפְנֵיהֶ֔ם",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Exodus 32:6",
+          "label": "Ex 32:6",
+          "kind": "UXLC",
+          "uxlc_file": "exodus-32",
+          "uxlc_blob": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "text_excerpt": "וַיָּקֻ֖מוּ לְצַחֵֽק׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Genesis 39:14",
+          "label": "Gn 39:14",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-39",
+          "uxlc_blob": "71c5ec0a1e8f83c49322e5a918eb436e495154bd",
+          "text_excerpt": "לְצַ֣חֶק בָּ֑נוּ",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Genesis 39:17",
+          "label": "17",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-39",
+          "uxlc_blob": "71c5ec0a1e8f83c49322e5a918eb436e495154bd",
+          "text_excerpt": "לְצַ֥חֶק בִּֽי׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Genesis 19:14",
+          "label": "Gn 19:14",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-19",
+          "uxlc_blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+          "text_excerpt": "וַיְהִ֥י כִמְצַחֵ֖ק בְּעֵינֵ֥י חֲתָנָֽיו׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Genesis 26:8",
+          "label": "26:8",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-26",
+          "uxlc_blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+          "text_excerpt": "וְהִנֵּ֤ה יִצְחָק֙ מְצַחֵ֔ק אֵ֖ת רִבְקָ֥ה אִשְׁתּֽוֹ׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Genesis 21:9",
+          "label": "21:9",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "לְאַבְרָהָ֖ם מְצַחֵֽק׃",
+          "reason": "Forma מְצַחֶ֑ק na fonte versus מְצַחֵֽק no UXLC.",
+          "status": "DIVERGENTE"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Genesis 19:14",
+          "label": "Gn 19:14",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-19",
+          "uxlc_blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+          "text_excerpt": "וַיְהִ֥י כִמְצַחֵ֖ק בְּעֵינֵ֥י חֲתָנָֽיו׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Genesis 21:9",
+          "label": "Gn 21:9",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "לְאַבְרָהָ֖ם מְצַחֵֽק׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Exodus 32:6",
+          "label": "Ex 32:6",
+          "kind": "UXLC",
+          "uxlc_file": "exodus-32",
+          "uxlc_blob": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "text_excerpt": "וַיָּקֻ֖מוּ לְצַחֵֽק׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Judges 16:25",
+          "label": "Ju 16:25",
+          "kind": "UXLC",
+          "uxlc_file": "judges-16",
+          "uxlc_blob": "0a7d05157a21c8b79340c478bb699d61566a2be3",
+          "text_excerpt": "וִישַֽׂחֶק־לָ֑נוּ … וַיְצַחֵק֙ לִפְנֵיהֶ֔ם",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Genesis 26:8",
+          "label": "Gn 26:8",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-26",
+          "uxlc_blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+          "text_excerpt": "וְהִנֵּ֤ה יִצְחָק֙ מְצַחֵ֔ק אֵ֖ת רִבְקָ֥ה אִשְׁתּֽוֹ׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Genesis 39:14",
+          "label": "39:14",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-39",
+          "uxlc_blob": "71c5ec0a1e8f83c49322e5a918eb436e495154bd",
+          "text_excerpt": "לְצַ֣חֶק בָּ֑נוּ",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Genesis 39:17",
+          "label": "17",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-39",
+          "uxlc_blob": "71c5ec0a1e8f83c49322e5a918eb436e495154bd",
+          "text_excerpt": "לְצַ֥חֶק בִּֽי׃",
+          "reason": "Forma verbal/contexto de riso, brincadeira ou zombaria no testemunho.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 118,
+        "protected_blocks": 42,
+        "anchors": 24,
+        "structural_identity": true
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8352,
+      "headword": "צְחֹק",
+      "ref": "BDB, צְחֹק",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 21:6",
+          "label": "Gn 21:6",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "צְחֹ֕ק עָ֥שָׂה לִ֖י אֱלֹהִ֑ים כָּל־הַשֹּׁמֵ֖עַ יִֽצְחַק־לִֽי׃",
+          "reason": "Substantivo צְחֹק no contexto citado; abreviação da fonte preservada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 23:32",
+          "label": "Ez 23:32",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-23",
+          "uxlc_blob": "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+          "text_excerpt": "תִּהְיֶ֥ה לִצְחֹ֛ק וּלְלַ֖עַג",
+          "reason": "Substantivo צְחֹק no contexto citado; abreviação da fonte preservada.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 24,
+        "protected_blocks": 6,
+        "anchors": 2,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8353,
+      "headword": "יִצְחָק",
+      "ref": "BDB, יִצְחָק",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 18:12",
+          "label": "Gn 18:12 f.",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-18",
+          "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+          "text_excerpt": "וַתִּצְחַ֥ק שָׂרָ֖ה",
+          "reason": "Jogo com o nome: Sara ri; Gn18.13 também consultado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 21:6",
+          "label": "21:6",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "צְחֹ֕ק עָ֥שָׂה לִ֖י אֱלֹהִ֑ים כָּל־הַשֹּׁמֵ֖עַ יִֽצְחַק־לִֽי׃",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Genesis 17:17",
+          "label": "17:17",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-17",
+          "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+          "text_excerpt": "וַיִּצְחָ֑ק",
+          "reason": "Jogo com o nome: Abraão ri.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 17:19",
+          "label": "19",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-17",
+          "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+          "text_excerpt": "וְקָרָ֥אתָ אֶת־שְׁמ֖וֹ יִצְחָ֑ק",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 26:8",
+          "label": "26:8",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-26",
+          "uxlc_blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+          "text_excerpt": "וְהִנֵּ֤ה יִצְחָק֙ מְצַחֵ֔ק אֵ֖ת רִבְקָ֥ה אִשְׁתּֽוֹ׃",
+          "reason": "Jogo com o nome: Isaque e o particípio מְצַחֵק.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Genesis 21:3",
+          "label": "Gn 21:3",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "שָׂרָ֖ה יִצְחָֽק׃",
+          "reason": "Forma יִצְּחָק com dagesh na fonte, יִצְחָק no UXLC; a série Gn21.3–5 apresenta a segunda forma.",
+          "status": "DIVERGENTE"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Genesis 21:4",
+          "label": "4",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "אֶת־יִצְחָ֣ק בְּנ֔וֹ",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Genesis 21:5",
+          "label": "5",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-21",
+          "uxlc_blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+          "text_excerpt": "אֵ֖ת יִצְחָ֥ק בְּנֽוֹ׃",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Genesis 24:62",
+          "label": "24:62",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-24",
+          "uxlc_blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "text_excerpt": "וְיִצְחָק֙ בָּ֣א",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Genesis 24:63",
+          "label": "63",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-24",
+          "uxlc_blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "text_excerpt": "וַיֵּצֵ֥א יִצְחָ֛ק לָשׂ֥וּחַ",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Genesis 24:67",
+          "label": "67",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-24",
+          "uxlc_blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+          "text_excerpt": "וַיְבִאֶ֣הָ יִצְחָ֗ק … וַיִּנָּחֵ֥ם יִצְחָ֖ק אַחֲרֵ֥י אִמּֽוֹ׃",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Genesis 17:19",
+          "label": "17:19",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-17",
+          "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+          "text_excerpt": "וְקָרָ֥אתָ אֶת־שְׁמ֖וֹ יִצְחָ֑ק",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Genesis 17:21",
+          "label": "21",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-17",
+          "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+          "text_excerpt": "אֶת־יִצְחָ֑ק אֲשֶׁר֩ תֵּלֵ֨ד לְךָ֤ שָׂרָה֙",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Leviticus 26:42",
+          "label": "Lv 26:42",
+          "kind": "UXLC",
+          "uxlc_file": "leviticus-26",
+          "uxlc_blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+          "text_excerpt": "אֶת־בְּרִיתִ֨י יִצְחָ֜ק",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Numbers 32:11",
+          "label": "Nu 32:11",
+          "kind": "UXLC",
+          "uxlc_file": "numbers-32",
+          "uxlc_blob": "c78e628d859375c7158428f57e913b8530555949",
+          "text_excerpt": "לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹ֑ב",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Joshua 24:3",
+          "label": "Jos 24:3",
+          "kind": "UXLC",
+          "uxlc_file": "joshua-24",
+          "uxlc_blob": "6d5c12ed21f56c64754fb71cee78480325da3639",
+          "text_excerpt": "וָֽאֶתֶּן־ל֖וֹ אֶת־יִצְחָֽק׃",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Joshua 24:4",
+          "label": "4",
+          "kind": "UXLC",
+          "uxlc_file": "joshua-24",
+          "uxlc_blob": "6d5c12ed21f56c64754fb71cee78480325da3639",
+          "text_excerpt": "וָאֶתֵּ֣ן לְיִצְחָ֔ק אֶֽת־יַעֲקֹ֖ב",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 18,
+          "ref": "I Kings 18:36",
+          "label": "1 K 18:36",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-18",
+          "uxlc_blob": "b2aa67ec5cb28512da7367e663c421aa7d7abf4b",
+          "text_excerpt": "אֱלֹהֵי֙ אַבְרָהָם֙ יִצְחָ֣ק וְיִשְׂרָאֵ֔ל",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 19,
+          "ref": "II Chronicles 13:23",
+          "label": "2 Ch 13:23",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-13",
+          "uxlc_blob": "acfacc5e85ab3aac2356fa4672b902930182f433",
+          "text_excerpt": "וַיִּשְׁכַּ֨ב אֲבִיָּ֜ה עִם־אֲבֹתָ֗יו … וַיִּמְלֹ֛ךְ אָסָ֥א בְנ֖וֹ",
+          "reason": "2Cr13.23 relata morte de Abias e sucessão de Asa, não Isaque.",
+          "status": "DIVERGENTE"
+        },
+        {
+          "occurrence": 20,
+          "ref": "I Chronicles 1:28",
+          "label": "1 Ch 1:28",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-1",
+          "uxlc_blob": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+          "text_excerpt": "בְּנֵי֙ אַבְרָהָ֔ם יִצְחָ֖ק וְיִשְׁמָעֵֽאל׃",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 21,
+          "ref": "I Chronicles 1:34",
+          "label": "34",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-1",
+          "uxlc_blob": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+          "text_excerpt": "וַיּ֥וֹלֶד אַבְרָהָ֖ם אֶת־יִצְחָ֑ק בְּנֵ֣י יִצְחָ֔ק",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 22,
+          "ref": "I Chronicles 16:16",
+          "label": "16:16",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-16",
+          "uxlc_blob": "e4f5f69d3373ab46327f3cd51e8b3149e5eb9a34",
+          "text_excerpt": "וּשְׁבוּעָת֖וֹ לְיִצְחָֽק׃",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 23,
+          "ref": "I Chronicles 29:18",
+          "label": "29:18",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-29",
+          "uxlc_blob": "3bc6c6561d925db4b119a3667d75311223726610",
+          "text_excerpt": "אַבְרָהָ֞ם יִצְחָ֤ק וְיִשְׂרָאֵל֙",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 24,
+          "ref": "II Chronicles 30:6",
+          "label": "2 Ch 30:6",
+          "kind": "UXLC",
+          "uxlc_file": "2-chronicles-30",
+          "uxlc_blob": "14255244572e13765a41803b8482c86ec6e9202e",
+          "text_excerpt": "אַבְרָהָם֙ יִצְחָ֣ק וְיִשְׂרָאֵ֔ל",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Jeremiah 33:26",
+          "label": "Je 33:26",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-33",
+          "uxlc_blob": "d56eec768163b5865ae705434abf5bc135cc645a",
+          "text_excerpt": "אַבְרָהָ֖ם יִשְׂחָ֣ק וְיַעֲקֹ֑ב",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Psalms 105:9",
+          "label": "ψ 105:9",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-105",
+          "uxlc_blob": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+          "text_excerpt": "וּשְׁבוּעָת֣וֹ לְיִשְׂחָֽק׃",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Amos 7:9",
+          "label": "Am 7:9",
+          "kind": "UXLC",
+          "uxlc_file": "amos-7",
+          "uxlc_blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+          "text_excerpt": "בָּמ֣וֹת יִשְׂחָ֔ק",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Amos 7:16",
+          "label": "16",
+          "kind": "UXLC",
+          "uxlc_file": "amos-7",
+          "uxlc_blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+          "text_excerpt": "עַל־בֵּ֥ית יִשְׂחָֽק׃",
+          "reason": "Nome de Isaque na forma ou variante indicada.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 88,
+        "protected_blocks": 37,
+        "anchors": 28,
+        "structural_identity": true
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8354,
+      "headword": "צחר",
+      "ref": "BDB, צחר",
+      "anchors": [],
+      "structural": {
+        "tags": 20,
+        "protected_blocks": 4,
+        "anchors": 0,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8355,
+      "headword": "צַ֫חַר",
+      "ref": "BDB, צַ֫חַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 27:18",
+          "label": "Ez 27:18",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-27",
+          "uxlc_blob": "5e8f0269d5f96a3c0525985f6e390c8ec9fa2c43",
+          "text_excerpt": "וְצֶ֥מֶר צָֽחַר׃",
+          "reason": "צֶמֶר צָחַר; conjectura toponímica e supressão preservadas.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 22,
+        "protected_blocks": 4,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8356,
+      "headword": "צָחֹר",
+      "ref": "BDB, צָחֹר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Judges 5:10",
+          "label": "Ju 5:10",
+          "kind": "UXLC",
+          "uxlc_file": "judges-5",
+          "uxlc_blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+          "text_excerpt": "אֲתֹנ֨וֹת צְחֹר֜וֹת",
+          "reason": "Plural feminino צְחֹרוֹת.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 10,
+        "protected_blocks": 3,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8357,
+      "headword": "צֹ֫חַר",
+      "ref": "BDB, צֹ֫חַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 23:8",
+          "label": "Gn 23:8",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-23",
+          "uxlc_blob": "b7b546244a15a1831bba1c4b642744e552662585",
+          "text_excerpt": "בְּעֶפְר֥וֹן בֶּן־צֹֽחַר׃",
+          "reason": "Nome próprio no contexto genealógico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 25:9",
+          "label": "25:9",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-25",
+          "uxlc_blob": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+          "text_excerpt": "עֶפְרֹ֤ן בֶּן־צֹ֙חַר֙ הַֽחִתִּ֔י",
+          "reason": "Nome próprio no contexto genealógico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Genesis 46:10",
+          "label": "Gn 46:10",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-46",
+          "uxlc_blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+          "text_excerpt": "וְיָכִ֣ין וְצֹ֑חַר",
+          "reason": "Nome próprio no contexto genealógico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Exodus 6:15",
+          "label": "Ex 6:15",
+          "kind": "UXLC",
+          "uxlc_file": "exodus-6",
+          "uxlc_blob": "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+          "text_excerpt": "וְיָכִ֣ין וְצֹ֔חַר",
+          "reason": "Nome próprio no contexto genealógico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Chronicles 4:7",
+          "label": "1 Ch 4:7",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-4",
+          "uxlc_blob": "6adc23bcd911fc86447f65e434d41b26ba9cb2d1",
+          "text_excerpt": "וּבְנֵ֖י חֶלְאָ֑ה צֶ֥רֶת וְצֹ֖חַר וְאֶתְנָֽן׃",
+          "reason": "Qere וְצֹחַר; ketiv יצחר confirmado no aparato UXLC.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 29,
+        "protected_blocks": 8,
+        "anchors": 5,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8358,
+      "headword": "יִצְחָר",
+      "ref": "BDB, יִצְחָר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Chronicles 4:7",
+          "label": "1 Ch 4:7",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-4",
+          "uxlc_blob": "6adc23bcd911fc86447f65e434d41b26ba9cb2d1",
+          "text_excerpt": "וּבְנֵ֖י חֶלְאָ֑ה צֶ֥רֶת וְצֹ֖חַר וְאֶתְנָֽן׃",
+          "reason": "Ketiv יצחר no aparato UXLC; qere וְצֹחַר.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 6,
+        "protected_blocks": 2,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8359,
+      "headword": "צִי",
+      "ref": "BDB, צִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 33:21",
+          "label": "Is 33:21",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-33",
+          "uxlc_blob": "15593ad933ce6dc93e71f514f423904f1c015eab",
+          "text_excerpt": "וְצִ֥י אַדִּ֖יר לֹ֥א יַעַבְרֶֽנּוּ׃",
+          "reason": "Forma nominal de navio no contexto.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 33:21",
+          "label": "Is 33:21",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-33",
+          "uxlc_blob": "15593ad933ce6dc93e71f514f423904f1c015eab",
+          "text_excerpt": "וְצִ֥י אַדִּ֖יר לֹ֥א יַעַבְרֶֽנּוּ׃",
+          "reason": "Forma nominal de navio no contexto.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Numbers 24:24",
+          "label": "Nu 24:24",
+          "kind": "UXLC",
+          "uxlc_file": "numbers-24",
+          "uxlc_blob": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+          "text_excerpt": "וְצִים֙ מִיַּ֣ד כִּתִּ֔ים",
+          "reason": "Forma nominal de navio no contexto.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Ezekiel 30:9",
+          "label": "Ez 30:9",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-30",
+          "uxlc_blob": "45201fc51294294eb23da22524593ba041860c3b",
+          "text_excerpt": "מַלְאָכִ֤ים מִלְּפָנַי֙ בַּצִּ֔ים",
+          "reason": "בַּצִּים; variante proposta explicitamente preservada.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 38,
+        "protected_blocks": 12,
+        "anchors": 4,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8360,
+      "headword": "צִי²",
+      "ref": "BDB, צִי²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 50:39",
+          "label": "Je 50:39",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-50",
+          "uxlc_blob": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+          "text_excerpt": "יֵשְׁב֤וּ צִיִּים֙ אֶת־אִיִּ֔ים",
+          "reason": "Forma צִיִּים no contexto indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 13:21",
+          "label": "Is 13:21",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-13",
+          "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+          "text_excerpt": "וְרָבְצוּ־שָׁ֣ם צִיִּ֔ים",
+          "reason": "Forma צִיִּים no contexto indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 13:22",
+          "label": "22",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-13",
+          "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+          "text_excerpt": "וְעָנָ֤ה אִיִּים֙ בְּאַלְמנוֹתָ֔יו",
+          "reason": "Contexto subsequente com אִיִּים.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 23:13",
+          "label": "23:13",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-23",
+          "uxlc_blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+          "text_excerpt": "אַשּׁ֖וּר יְסָדָ֣הּ לְצִיִּ֑ים",
+          "reason": "Forma צִיִּים no contexto indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Isaiah 34:14",
+          "label": "34:14",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-34",
+          "uxlc_blob": "43746cc4d23325d6561d8ad74d8d29770aed111a",
+          "text_excerpt": "וּפָגְשׁ֤וּ צִיִּים֙ אֶת־אִיִּ֔ים",
+          "reason": "Forma צִיִּים no contexto indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Jeremiah 50:39",
+          "label": "Je 50:39",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-50",
+          "uxlc_blob": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+          "text_excerpt": "יֵשְׁב֤וּ צִיִּים֙ אֶת־אִיִּ֔ים",
+          "reason": "Forma צִיִּים no contexto indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Psalms 74:14",
+          "label": "ψ 74:14",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-74",
+          "uxlc_blob": "ec5926ba96e7b37c11f73da8f50270a383c4d20d",
+          "text_excerpt": "מַ֝אֲכָ֗ל לְעָ֣ם לְצִיִּֽים׃",
+          "reason": "לְעַם לְצִיִּים; proposta de leitura preservada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Psalms 72:9",
+          "label": "72:9",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-72",
+          "uxlc_blob": "d0141f253610aa61bdd74747fab12ba3123e71da",
+          "text_excerpt": "לְ֭פָנָיו יִכְרְע֣וּ צִיִּ֑ים וְ֝אֹיְבָ֗יו",
+          "reason": "צִיִּים no texto, conjectura צָרִים explicitamente atribuída no BDB.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 66,
+        "protected_blocks": 23,
+        "anchors": 8,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 47,
+    "internalLinks": 207,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8352,
+      8354,
+      8355,
+      8356,
+      8357,
+      8358,
+      8359,
+      8360
+    ],
+    "newRows": [
+      8352,
+      8354,
+      8355,
+      8356,
+      8357,
+      8358,
+      8359,
+      8360
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "drafts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08350-rascunho.json",
+      "blob": "e35b16476bdc1692f11484cca5ebea237f4ecd10"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08351-rascunho.json",
+      "blob": "7964297efb481b2828ee33997a8afd8a6a8ab071"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08353-rascunho.json",
+      "blob": "552ccbf4d26b7b2b7c49810c0a5f9ae6717491cf"
+    }
+  ],
+  "limits": "Censo do intervalo concluído; Ben Sira sem testemunho hebraico confirmado e sem mapeamento autorizado; retenção. Sem certificação de DOM, fac-símile integral ou auditoria atômica."
+}
