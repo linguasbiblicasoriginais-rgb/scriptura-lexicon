@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 461,
-  "fully_collated": 7856,
+  "registered_translation_drafts": 463,
+  "fully_collated": 7863,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7856 traduções editoriais, 7832 certificadas em produção; 675 impedimentos, 461 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7863 traduções editoriais, 7832 certificadas em produção; 677 impedimentos, 463 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "MODULO_086_PARCIAL",
-  "registered_translation_records": 7856,
-  "editorially_collated": 7856,
-  "validated_statically": 7856,
+  "registered_translation_records": 7863,
+  "editorially_collated": 7863,
+  "validated_statically": 7863,
   "last_round_source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
-  "last_round_parent_head": "2d371709366c3013d24893be06e4bba77117f2fb",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-086-08531-admissao-parcial.json",
-  "last_completed_ordinal": 8531,
-  "last_completed_ref": "BDB, צָפוֹן",
-  "last_round_translated_count": 0,
-  "last_round_verified_scope": "Módulo 086: 31 decisões acumuladas, 24 admissões e 7 retenções; censo 315/751, regressão JS real; 69 decisões pendentes. Ordinal 8531 retido com rascunho integral e 76 remissões conferidas.",
+  "last_round_parent_head": "59bb10d8d98f1e669eab28a65f501fe9e62162c6",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+  "last_completed_ordinal": 8540,
+  "last_completed_ref": "BDB, צִפְעוֹנִי",
+  "last_round_translated_count": 7,
+  "last_round_verified_scope": "Módulo 086: 40 decisões acumuladas, 31 admissões e 9 retenções; censo 337/751, regressão JS real; 60 decisões pendentes. Segundo sublote concluído.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8532,
+  "next_actionable_ordinal": 8541,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5427,6 +5427,22 @@
       "reason": "Ez 42.20 (rótulo 20, data-ref Ezekiel 42:20) não contém דֶּרֶךְ הַצָּפוֹן; Ez 42.1 e 42.11 contêm a expressão. Destino correto não escolhido por conjectura; tabela protegida não autoriza emenda.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-086-08531-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-086-08531-rascunho.json"
+    },
+    {
+      "ordinal": 8535,
+      "ref": "BDB, צְפַנְיָה(וּ)",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Jr 22.25 e 22.29 não contêm צְפַנְיָה; Jr 29.25 e 29.29 contêm o sacerdote. Tabela protegida não autoriza emendas.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json"
+    },
+    {
+      "ordinal": 8536,
+      "ref": "BDB, מַצְפּוֹן",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Forma fonte מַצְפּוּנָיו diverge ortograficamente de מַצְפֻּנָיו no UXLC Ob 1.6 (šureq pleno versus qibbuṣ defectivo). Sem emenda; confronto documental necessário.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5437,7 +5453,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7832
   },
-  "next_actionable_ref": "BDB, צְפוֹנִי²",
+  "next_actionable_ref": "BDB, צפע²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -27810,19 +27826,19 @@
     "parent_head": "03e5d66ea9e973906740660f88a73bc488c81605",
     "status": "MODULO_086_PARCIAL",
     "identified": 100,
-    "admitted": 24,
-    "held": 7,
-    "pending_decisions": 69,
-    "next_actionable_ordinal": 8532,
+    "admitted": 31,
+    "held": 9,
+    "pending_decisions": 60,
+    "next_actionable_ordinal": 8541,
     "inventory": "relatorios/bdbh-pt-2026-12-16-086-inventario.json",
     "inventory_blob": "ba912ecf902b0bc9ba1525f0b42558d8146a4369",
     "biblical": {
       "total": 713,
-      "reviewed": 298
+      "reviewed": 318
     },
     "lexical": {
       "total": 38,
-      "reviewed": 17
+      "reviewed": 19
     },
     "admitted_ordinals": [
       8502,
@@ -27848,7 +27864,14 @@
       8526,
       8527,
       8528,
-      8530
+      8530,
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540
     ],
     "held_ordinals": [
       8501,
@@ -27857,9 +27880,11 @@
       8521,
       8524,
       8529,
-      8531
+      8531,
+      8535,
+      8536
     ],
-    "last_processed_ordinal": 8531,
+    "last_processed_ordinal": 8540,
     "first_sublot": {
       "range": [
         8501,
@@ -27878,18 +27903,21 @@
         8521,
         8540
       ],
-      "status": "PARCIAL",
-      "admitted": 7,
-      "held": 4,
-      "census": 138,
-      "previous_evidence": "relatorios/bdbh-pt-2026-12-16-086-08529-08530-admissao-parcial.json",
-      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08531-admissao-parcial.json",
-      "latest_evidence_blob": "ec32af2df25c2dbf9b240b21977ccba7c2e8cd12",
-      "latest_draft_blob": "032ee9ba00a6c75d5505d13afb1fb2a6742fcb8d",
+      "status": "CONCLUIDO_EDITORIALMENTE",
+      "admitted": 14,
+      "held": 6,
+      "census": 160,
+      "previous_evidence": "relatorios/bdbh-pt-2026-12-16-086-08531-admissao-parcial.json",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "latest_evidence_blob": "9156956b5892293dd3c1ef1f821aaee2ab038541",
+      "latest_draft_blob": "8bbf3bcf7610b55d40957c278f4286a4b57bd6eb",
       "latest_regression": {
         "pairs": 100,
         "rows": 100,
+        "uniqueIds": 100,
+        "pairIds": true,
         "sourceRecordsIdentical": true,
+        "portugueseSections": 31,
         "changed": [
           8502,
           8503,
@@ -27914,13 +27942,74 @@
           8526,
           8527,
           8528,
-          8530
+          8530,
+          8532,
+          8533,
+          8534,
+          8537,
+          8538,
+          8539,
+          8540
         ],
-        "preserved": 76,
-        "portugueseSections": 24,
-        "ordinal8531Preserved": true,
+        "changedRows": [
+          8502,
+          8503,
+          8504,
+          8505,
+          8506,
+          8507,
+          8508,
+          8509,
+          8511,
+          8512,
+          8513,
+          8514,
+          8515,
+          8516,
+          8517,
+          8518,
+          8520,
+          8522,
+          8523,
+          8525,
+          8526,
+          8527,
+          8528,
+          8530,
+          8532,
+          8533,
+          8534,
+          8537,
+          8538,
+          8539,
+          8540
+        ],
+        "delta": [
+          8532,
+          8533,
+          8534,
+          8537,
+          8538,
+          8539,
+          8540
+        ],
+        "deltaRows": [
+          8532,
+          8533,
+          8534,
+          8537,
+          8538,
+          8539,
+          8540
+        ],
+        "previousRecordsPreserved": true,
+        "heldPairsPreserved": true,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-        "method": "Execução efetiva dos três scripts canônicos em objeto window isolado no motor JavaScript V8; comparação dos 100 artigos, linhas e sourceRecords antes/depois."
+        "internalLinks": 95,
+        "relativeLinks": 0,
+        "missingHref": 0,
+        "englishDuplications": 0,
+        "method": "Execução efetiva em V8 da fonte, formatador e overlays anterior/novo. Âncoras verificadas na seção portuguesa, distinguindo href de data-bdbh-source-href."
       }
     }
   }

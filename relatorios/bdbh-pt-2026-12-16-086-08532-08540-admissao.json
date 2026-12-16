@@ -1,0 +1,447 @@
+{
+  "module": "086",
+  "range": [
+    8532,
+    8540
+  ],
+  "sublot": [
+    8521,
+    8540
+  ],
+  "parent_head": "59bb10d8d98f1e669eab28a65f501fe9e62162c6",
+  "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+  "inventory_blob": "ba912ecf902b0bc9ba1525f0b42558d8146a4369",
+  "admitted_ordinals": [
+    8532,
+    8533,
+    8534,
+    8537,
+    8538,
+    8539,
+    8540
+  ],
+  "held": [
+    {
+      "ordinal": 8535,
+      "ref": "BDB, צְפַנְיָה(וּ)",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Jr 22.25 e 22.29 não contêm צְפַנְיָה; Jr 29.25 e 29.29 contêm o sacerdote. Tabela protegida não autoriza emendas.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json"
+    },
+    {
+      "ordinal": 8536,
+      "ref": "BDB, מַצְפּוֹן",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Forma fonte מַצְפּוּנָיו diverge ortograficamente de מַצְפֻּנָיו no UXLC Ob 1.6 (šureq pleno versus qibbuṣ defectivo). Sem emenda; confronto documental necessário.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json"
+    }
+  ],
+  "overlay_blob": "461a76865a570d9387326d3ddfe3f08fe577376f",
+  "draft_blob": "8bbf3bcf7610b55d40957c278f4286a4b57bd6eb",
+  "parity": [
+    {
+      "ordinal": 8532,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8533,
+      "tags": 22,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8534,
+      "tags": 12,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8535,
+      "tags": 58,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8536,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8537,
+      "tags": 26,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8538,
+      "tags": 14,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8539,
+      "tags": 14,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8540,
+      "tags": 38,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Joel 2:20",
+      "label": "Jo 2:20",
+      "kind": "UXLC",
+      "ordinal": 8532,
+      "blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+      "observed": "וְֽאֶת־הַצְּפוֹנִ֞י אַרְחִ֣יק מֵעֲלֵיכֶ֗ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "BDB, צִפְיוֹן",
+      "label": "צִפְיוֹן",
+      "kind": "LEXICAL",
+      "ordinal": 8532,
+      "blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "observed": "ordinal 8514, BDB, צִפְיוֹן",
+      "status": "DESTINO_LEXICAL_CONFIRMADO"
+    },
+    {
+      "occurrence": 3,
+      "ref": "BDB, צָפָה³",
+      "label": "I. צפה",
+      "kind": "LEXICAL",
+      "ordinal": 8532,
+      "blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "observed": "ordinal 8510, BDB, צָפָה³",
+      "status": "DESTINO_LEXICAL_CONFIRMADO"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Joshua 13:27",
+      "label": "Jos 13:27",
+      "kind": "UXLC",
+      "ordinal": 8533,
+      "blob": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+      "observed": "וְסֻכּ֣וֹת וְצָפ֗וֹן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Judges 12:1",
+      "label": "Ju 12:1",
+      "kind": "UXLC",
+      "ordinal": 8533,
+      "blob": "24cdac09078a1a62ea24cc7e37fcc07fee77ea21",
+      "observed": "וַֽיַּעֲבֹ֖ר צָפ֑וֹנָה",
+      "status": "COMPATIVEL_INTERPRETACAO",
+      "note": "A forma admite leitura direcional ou toponímica; BDB preserva testemunhos gregos divergentes."
+    },
+    {
+      "occurrence": 1,
+      "ref": "Jeremiah 21:1",
+      "label": "Je 21:1",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "68c9c5ddd9a0a3efc6bf5812655ab898abb72078",
+      "observed": "וְאֶת־צְפַנְיָ֧ה בֶן־מַעֲשֵׂיָ֛ה הַכֹּהֵ֖ן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Jeremiah 22:25",
+      "label": "22:25",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "d3e3a59a09f8254d130ad3b0bc955ac75556cfe2",
+      "observed": "וּנְתַתִּ֗יךָ בְּיַד֙ מְבַקְשֵׁ֣י נַפְשֶׁ֔ךָ",
+      "status": "DIVERGENCIA_DOCUMENTAL",
+      "note": "Jr 29.25, blob 96db2f59fcb1099d702d6c5f8e75e3216628947b: וְאֶל־צְפַנְיָ֤ה בֶן־מַֽעֲשֵׂיָה֙ הַכֹּהֵ֔ן. Sem emenda."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Jeremiah 22:29",
+      "label": "29",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "d3e3a59a09f8254d130ad3b0bc955ac75556cfe2",
+      "observed": "אֶ֥רֶץ אֶ֖רֶץ אָ֑רֶץ שִׁמְעִ֖י דְּבַר־יְהוָֽה׃",
+      "status": "DIVERGENCIA_DOCUMENTAL",
+      "note": "Jr 29.29, blob 96db2f59fcb1099d702d6c5f8e75e3216628947b: וַיִּקְרָ֛א צְפַנְיָ֥ה הַכֹּהֵ֖ן."
+    },
+    {
+      "occurrence": 4,
+      "ref": "Jeremiah 52:24",
+      "label": "52:24",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "57abf023b2cea7720b589ae561fba05e749de235",
+      "observed": "וְאֶת־צְפַנְיָ֖ה כֹּהֵ֣ן הַמִּשְׁנֶ֑ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "II Kings 25:18",
+      "label": "2 K 25:18",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+      "observed": "וְאֶת־צְפַנְיָ֖הוּ כֹּהֵ֣ן מִשְׁנֶ֑ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Jeremiah 37:3",
+      "label": "Je 37:3",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "b2a0f166e594800fda7eb1a3ab7bd6b69defb782",
+      "observed": "וְאֶת־צְפַנְיָ֤הוּ בֶן־מַֽעֲשֵׂיָה֙ הַכֹּהֵ֔ן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Zephaniah 1:1",
+      "label": "Zp 1:1",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "5ffa4fe5ce99902093916cafa14b178ed16af6a8",
+      "observed": "אֶל־צְפַנְיָה֙ בֶּן־כּוּשִׁ֣י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Zechariah 6:10-14",
+      "label": "Zc 6:10–14",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "7e5ac9bc440aa69aa3d72140949853ab304e8986",
+      "observed": "v.10 יֹאשִׁיָּ֣ה בֶן־צְפַנְיָ֔ה; v.14 לְחֵ֖ן בֶּן־צְפַנְיָ֑ה",
+      "status": "COMPATIVEL",
+      "note": "Versículos 10–14 recuperados integralmente; nome em 10 e 14."
+    },
+    {
+      "occurrence": 9,
+      "ref": "I Chronicles 6:21",
+      "label": "1 Ch 6:21",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "b6973c0d812eecdaa32a89988924796cda5580ad",
+      "observed": "בֶּן־עֲזַרְיָ֖ה בֶּן־צְפַנְיָֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "I Chronicles 6:9",
+      "label": "9",
+      "kind": "UXLC",
+      "ordinal": 8535,
+      "blob": "b6973c0d812eecdaa32a89988924796cda5580ad",
+      "observed": "אוּרִיאֵ֣ל בְּנ֔וֹ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Obadiah 1:6",
+      "label": "Ob 6",
+      "kind": "UXLC",
+      "ordinal": 8536,
+      "blob": "5124023d0775e385a5608345f26d9bde17c6d6d1",
+      "observed": "נִבְע֖וּ מַצְפֻּנָֽיו",
+      "status": "DESTINO_COMPATIVEL_FORMA_DIVERGENTE",
+      "note": "BDB מַצְפּוּנָיו, UXLC מַצְפֻּנָיו; grafia plena/defectiva, não emendada."
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 41:45",
+      "label": "Gn 41:45",
+      "kind": "UXLC",
+      "ordinal": 8537,
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "observed": "צָֽפְנַ֣ת פַּעְנֵחַ֒",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 14:29",
+      "label": "Is 14:29",
+      "kind": "UXLC",
+      "ordinal": 8539,
+      "blob": "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+      "observed": "מִשֹּׁ֤רֶשׁ נָחָשׁ֙ יֵ֣צֵא צֶ֔פַע",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 11:8",
+      "label": "Is 11:8",
+      "kind": "UXLC",
+      "ordinal": 8540,
+      "blob": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+      "observed": "חֻ֣ר פָּ֑תֶן וְעַל֙ מְאוּרַ֣ת צִפְעוֹנִ֔י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Isaiah 59:5",
+      "label": "59:5",
+      "kind": "UXLC",
+      "ordinal": 8540,
+      "blob": "64aeeb28fdfc7346acf157115e27233373b29210",
+      "observed": "בֵּיצֵ֤י צִפְעוֹנִי֙ בִּקֵּ֔עוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Proverbs 23:32",
+      "label": "Pr 23:32",
+      "kind": "UXLC",
+      "ordinal": 8540,
+      "blob": "af48245771c7cce835f6be802ad940a7a69296d9",
+      "observed": "כְּנָחָ֣שׁ יִשָּׁ֑ךְ וּֽכְצִפְעֹנִ֥י יַפְרִֽשׁ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Jeremiah 8:17",
+      "label": "Je 8:17",
+      "kind": "UXLC",
+      "ordinal": 8540,
+      "blob": "1dfcb6921a79b26a71b3aa53b918dc3ea11fadd8",
+      "observed": "נְחָשִׁים֙ צִפְעֹנִ֔ים",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 31,
+    "changed": [
+      8502,
+      8503,
+      8504,
+      8505,
+      8506,
+      8507,
+      8508,
+      8509,
+      8511,
+      8512,
+      8513,
+      8514,
+      8515,
+      8516,
+      8517,
+      8518,
+      8520,
+      8522,
+      8523,
+      8525,
+      8526,
+      8527,
+      8528,
+      8530,
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540
+    ],
+    "changedRows": [
+      8502,
+      8503,
+      8504,
+      8505,
+      8506,
+      8507,
+      8508,
+      8509,
+      8511,
+      8512,
+      8513,
+      8514,
+      8515,
+      8516,
+      8517,
+      8518,
+      8520,
+      8522,
+      8523,
+      8525,
+      8526,
+      8527,
+      8528,
+      8530,
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540
+    ],
+    "delta": [
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540
+    ],
+    "deltaRows": [
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540
+    ],
+    "previousRecordsPreserved": true,
+    "heldPairsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "internalLinks": 95,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "method": "Execução efetiva em V8 da fonte, formatador e overlays anterior/novo. Âncoras verificadas na seção portuguesa, distinguindo href de data-bdbh-source-href."
+  },
+  "second_sublot": {
+    "decisions": 20,
+    "admitted": 14,
+    "held": 6,
+    "census": 160
+  },
+  "notes": [
+    "8534: remissão textual q.v. preservada sem criar âncora ausente na fonte.",
+    "8540: forma bibliográfica Further preservada tal como consta na fonte digital, não corrigida conjecturalmente para Furrer.",
+    "Censo recuperado de consultas efetivas da execução imediatamente anterior, a partir da mesma fonte e dos blobs imutáveis."
+  ],
+  "limits": "Fac-símile, DOM, auditoria atômica, integração e produção do módulo 086 não certificados."
+}
