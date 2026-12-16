@@ -1,0 +1,54 @@
+{
+  "module": "086",
+  "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+  "records": [
+    {
+      "ordinal": 8535,
+      "headword": "צְפַנְיָה(וּ)",
+      "ref": "BDB, צְפַנְיָה(וּ)",
+      "html": "† <big><span dir=\"rtl\">צְפַנְיָה(וּ)</span></big>  <strong>n.pr.m.</strong> Σοφονιας <strong>(</strong><span dir=\"rtl\">י׳</span> <em>entesourou;</em> hebr. antigo <span dir=\"rtl\">צפניהו</span>, fen. <span dir=\"rtl\">צפנבעל</span><strong>)</strong>;—<br><strong>1.</strong>  sacerdote, -<span dir=\"rtl\">יָה</span> <a data-ref=\"Jeremiah 21:1\" href=\"/Jeremiah.21.1\">Je 21:1</a>; <a data-ref=\"Jeremiah 22:25\" href=\"/Jeremiah.22.25\">22:25</a>, <a data-ref=\"Jeremiah 22:29\" href=\"/Jeremiah.22.29\">29</a>; <a data-ref=\"Jeremiah 52:24\" href=\"/Jeremiah.52.24\">52:24</a> = -<span dir=\"rtl\">יָהוּ</span> <a data-ref=\"II Kings 25:18\" href=\"/II_Kings.25.18\">2 K 25:18</a> (𝔊L Σαφανιας), <a data-ref=\"Jeremiah 37:3\" href=\"/Jeremiah.37.3\">Je 37:3</a>. Nos demais casos -<span dir=\"rtl\">יָה</span>:<br><strong>2.</strong>  o profeta <a data-ref=\"Zephaniah 1:1\" href=\"/Zephaniah.1.1\">Zp 1:1</a>.<br><strong>3.</strong>  um judeu <a data-ref=\"Zechariah 6:10-14\" href=\"/Zechariah.6.10-14\">Zc 6:10–14</a>.<br><strong>4.</strong>  antepassado de Hemã <a data-ref=\"I Chronicles 6:21\" href=\"/I_Chronicles.6.21\">1 Ch 6:21</a> (Σαφανιας; = <span dir=\"rtl\">אוּרִיאֵל</span> vers. <a data-ref=\"I Chronicles 6:9\" href=\"/I_Chronicles.6.9\">9</a>).",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צְפַנְיָה(וּ) n.pr.m. Σοφονιας ( י׳ entesourou; hebr. antigo צפניהו , fen. צפנבעל ) ;— 1. sacerdote, - יָה Je 21:1 ; 22:25 , 29 ; 52:24 = - יָהוּ 2 K 25:18 (𝔊L Σαφανιας), Je 37:3 . Nos demais casos - יָה : 2. o profeta Zp 1:1 . 3. um judeu Zc 6:10–14 . 4. antepassado de Hemã 1 Ch 6:21 (Σαφανιας; = אוּרִיאֵל vers. 9 ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "NAO_PUBLICADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+    },
+    {
+      "ordinal": 8536,
+      "headword": "מַצְפּוֹן",
+      "ref": "BDB, מַצְפּוֹן",
+      "html": "† <big>[<span dir=\"rtl\">מַצְפּוֹן</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>tesouro oculto, tesouro</strong>;—sf. <span dir=\"rtl\">מַצְפּוּנָיו</span> <a data-ref=\"Obadiah 1:6\" href=\"/Obadiah.1.6\">Ob 6</a> <em>seus tesouros</em>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ מַצְפּוֹן ] s. [ m. ] tesouro oculto, tesouro ;—sf. מַצְפּוּנָיו Ob 6 seus tesouros .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "NAO_PUBLICADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json"
+    }
+  ],
+  "held": [
+    {
+      "ordinal": 8535,
+      "ref": "BDB, צְפַנְיָה(וּ)",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Jr 22.25 e 22.29 não contêm צְפַנְיָה; Jr 29.25 e 29.29 contêm o sacerdote. Tabela protegida não autoriza emendas.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json"
+    },
+    {
+      "ordinal": 8536,
+      "ref": "BDB, מַצְפּוֹן",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Forma fonte מַצְפּוּנָיו diverge ortograficamente de מַצְפֻּנָיו no UXLC Ob 1.6 (šureq pleno versus qibbuṣ defectivo). Sem emenda; confronto documental necessário.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08532-08540-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08535-08536-rascunhos.json"
+    }
+  ]
+}

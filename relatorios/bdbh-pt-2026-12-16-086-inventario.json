@@ -1,0 +1,5216 @@
+{
+  "module": "086",
+  "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+  "source_total": 100,
+  "range": [
+    8501,
+    8600
+  ],
+  "totals": {
+    "articles": 100,
+    "anchors": 751,
+    "UXLC": 713,
+    "extracanonical": 0,
+    "lexical": 38
+  },
+  "status": "INVENTARIO_DOCUMENTAL_CONCLUIDO",
+  "contextual_census_status": "PENDENTE",
+  "first_headword": "צָעִיר",
+  "last_headword": "צָרַר",
+  "next_ref": "BDB, צַר²",
+  "parent_head": "dc6a102aa0bbf1e72ff155785a0e64d830fd3e33",
+  "articles": [
+    {
+      "ordinal": 8501,
+      "headword": "צָעִיר",
+      "ref": "BDB, צָעִיר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 25:23",
+          "label": "Gn 25:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 19:31",
+          "label": "Gn 19:31",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Samuel 9:21",
+          "label": "1 S 9:21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Job 30:1",
+          "label": "Jb 30:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 48:4",
+          "label": "Je 48:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "BDB, צֹ֫עַר",
+          "label": "צֹעַר",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Jeremiah 14:3",
+          "label": "Je 14:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Judges 6:15",
+          "label": "Ju 6:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Samuel 9:21",
+          "label": "1 S 9:21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Micah 5:1",
+          "label": "Mi 5:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Psalms 68:28",
+          "label": "ψ 68:28",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Isaiah 60:22",
+          "label": "Is 60:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Daniel 8:9",
+          "label": "Dn 8:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Jeremiah 49:20",
+          "label": "Je 49:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Jeremiah 50:45",
+          "label": "50:45",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Psalms 119:141",
+          "label": "ψ 119:141",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Jeremiah 14:3",
+          "label": "Je 14:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Jeremiah 48:4",
+          "label": "Je 48:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "BDB, צֹ֫עַר",
+          "label": "צֹעַר",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Genesis 43:33",
+          "label": "Gn 43:33",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Genesis 48:14",
+          "label": "48:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Joshua 6:26",
+          "label": "Jos 6:26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "I Kings 16:34",
+          "label": "1 K 16:34",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Genesis 25:23",
+          "label": "Gn 25:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Job 32:6",
+          "label": "Jb 32:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Job 30:1",
+          "label": "30:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Genesis 19:31",
+          "label": "Gn 19:31",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Genesis 19:34",
+          "label": "34",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Genesis 19:35",
+          "label": "35",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Genesis 19:38",
+          "label": "38",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Genesis 29:26",
+          "label": "29:26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 32,
+          "ref": "Job 30:1",
+          "label": "Jb 30:1",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8502,
+      "headword": "צָעִיר²",
+      "ref": "BDB, צָעִיר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Kings 8:21",
+          "label": "2 K 8:21",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8503,
+      "headword": "צְעִירָה",
+      "ref": "BDB, צְעִירָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 43:33",
+          "label": "Gn 43:33",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Jeremiah 48:4",
+          "label": "Je 48:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Jeremiah 14:3",
+          "label": "Je 14:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "BDB, צֹ֫עַר",
+          "label": "צֹעַר",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "BDB, צָעִיר",
+          "label": "צָעִיר",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8504,
+      "headword": "צוּעָר",
+      "ref": "BDB, צוּעָר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 1:8",
+          "label": "Nu 1:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Numbers 2:5",
+          "label": "2:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Numbers 7:18",
+          "label": "7:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Numbers 7:23",
+          "label": "23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Numbers 10:15",
+          "label": "10:15",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8505,
+      "headword": "צִיעֹר²",
+      "ref": "BDB, צִיעֹר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joshua 15:54",
+          "label": "Jos 15:54",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8506,
+      "headword": "מִצְעָר²",
+      "ref": "BDB, מִצְעָר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 19:20",
+          "label": "Gn 19:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Job 8:7",
+          "label": "Jb 8:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Chronicles 24:24",
+          "label": "2 Ch 24:24",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 63:18",
+          "label": "Is 63:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Psalms 42:7",
+          "label": "ψ 42:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "BDB, מִצְעָר³",
+          "label": "מ׳",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8507,
+      "headword": "מִצְעָר³",
+      "ref": "BDB, מִצְעָר³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Psalms 42:7",
+          "label": "ψ 42:7",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8508,
+      "headword": "צָפַד",
+      "ref": "BDB, צָפַד",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Lamentations 4:8",
+          "label": "La 4:8",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8509,
+      "headword": "צָפָה²",
+      "ref": "BDB, צָפָה²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 32:6",
+          "label": "Ez 32:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צוּף",
+          "label": "צוף",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8510,
+      "headword": "צָפָה³",
+      "ref": "BDB, צָפָה³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 31:49",
+          "label": "Gn 31:49",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 31:50",
+          "label": "50",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Psalms 66:7",
+          "label": "ψ 66:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Psalms 37:32",
+          "label": "ψ 37:32",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Song of Songs 7:5",
+          "label": "Ct 7:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Proverbs 31:27",
+          "label": "Pr 31:27",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Proverbs 15:3",
+          "label": "Pr 15:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "II Samuel 13:34",
+          "label": "2 S 13:34",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Samuel 14:16",
+          "label": "1 S 14:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Isaiah 56:10",
+          "label": "Is 56:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Isaiah 52:8",
+          "label": "Is 52:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "I Samuel 14:16",
+          "label": "1 S 14:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "II Samuel 13:34",
+          "label": "2 S 13:34",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Ezekiel 33:2",
+          "label": "Ez 33:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Ezekiel 33:6",
+          "label": "6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Isaiah 52:8",
+          "label": "Is 52:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Numbers 23:14",
+          "label": "Nu 23:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Hosea 9:8",
+          "label": "Ho 9:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Jeremiah 6:17",
+          "label": "Je 6:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Ezekiel 3:17",
+          "label": "Ez 3:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Ezekiel 33:7",
+          "label": "33:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Isaiah 56:10",
+          "label": "Is 56:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "I Samuel 1:1",
+          "label": "1 S 1:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "BDB, צוּפִי",
+          "label": "צוּפִי",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Job 15:22",
+          "label": "Jb 15:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Lamentations 4:17",
+          "label": "La 4:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Micah 7:7",
+          "label": "Mi 7:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Nahum 2:2",
+          "label": "Na 2:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Jeremiah 48:19",
+          "label": "Je 48:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "I Samuel 4:13",
+          "label": "1 S 4:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Isaiah 21:6",
+          "label": "Is 21:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 32,
+          "ref": "Micah 7:4",
+          "label": "Mi 7:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 33,
+          "ref": "Jeremiah 48:19",
+          "label": "Je 48:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 34,
+          "ref": "Nahum 2:2",
+          "label": "Na 2:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 35,
+          "ref": "Lamentations 4:17",
+          "label": "La 4:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 36,
+          "ref": "Micah 7:7",
+          "label": "Mi 7:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 37,
+          "ref": "I Samuel 4:13",
+          "label": "1 S 4:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 38,
+          "ref": "Habakkuk 2:1",
+          "label": "Hb 2:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 39,
+          "ref": "Psalms 5:4",
+          "label": "ψ 5:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 40,
+          "ref": "Isaiah 21:6",
+          "label": "Is 21:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 41,
+          "ref": "Micah 7:4",
+          "label": "Mi 7:4",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8511,
+      "headword": "צְפוֹ",
+      "ref": "BDB, צְפוֹ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 36:11",
+          "label": "Gn 36:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 36:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Genesis 36:43",
+          "label": "43",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Chronicles 1:36",
+          "label": "1 Ch 1:36",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8512,
+      "headword": "צְפוֹן",
+      "ref": "BDB, צְפוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צִפְיוֹן",
+          "label": "צִפְיוֹן",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8513,
+      "headword": "צִפִּיָּה",
+      "ref": "BDB, צִפִּיָּה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Lamentations 4:17",
+          "label": "La 4:17",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8514,
+      "headword": "צִפְיוֹן",
+      "ref": "BDB, צִפְיוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 46:16",
+          "label": "Gn 46:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Numbers 26:15",
+          "label": "Nu 26:15",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8515,
+      "headword": "צְפוֹנִי",
+      "ref": "BDB, צְפוֹנִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 26:15",
+          "label": "Nu 26:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צָפַן",
+          "label": "צפן",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8516,
+      "headword": "מִצְפֶּה²",
+      "ref": "BDB, מִצְפֶּה²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 21:8",
+          "label": "Is 21:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Chronicles 20:24",
+          "label": "2 Ch 20:24",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8517,
+      "headword": "מִצְפֶּה³",
+      "ref": "BDB, מִצְפֶּה³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joshua 15:38",
+          "label": "Jos 15:38",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Samuel 22:3",
+          "label": "1 S 22:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Judges 11:29",
+          "label": "Ju 11:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Joshua 13:26",
+          "label": "Jos 13:26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Joshua 11:8",
+          "label": "Jos 11:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Joshua 18:26",
+          "label": "18:26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "BDB, מִצְפָּה",
+          "label": "מִצְפָּה",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8518,
+      "headword": "מִצְפָּה",
+      "ref": "BDB, מִצְפָּה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Hosea 5:1",
+          "label": "Ho 5:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 31:49",
+          "label": "Gn 31:49",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Judges 10:17",
+          "label": "Ju 10:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Judges 11:11",
+          "label": "11:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Judges 11:34",
+          "label": "34",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Judges 10:17",
+          "label": "10:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Hosea 5:1",
+          "label": "Ho 5:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Joshua 11:3",
+          "label": "Jos 11:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Joshua 11:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Judges 20:1",
+          "label": "Ju 20:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "I Samuel 7:5",
+          "label": "1 S 7:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Judges 20:1",
+          "label": "Ju 20:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Judges 20:3",
+          "label": "3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Judges 21:1",
+          "label": "21:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Judges 21:5",
+          "label": "5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Judges 21:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "I Samuel 7:5",
+          "label": "1 S 7:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "I Samuel 7",
+          "label": "1 S 7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "I Samuel 10",
+          "label": "10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "I Kings 15:22",
+          "label": "1 K 15:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "II Chronicles 16:6",
+          "label": "2 Ch 16:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "II Kings 25:23",
+          "label": "2 K 25:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "II Kings 25:25",
+          "label": "25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Jeremiah 40:6",
+          "label": "Je 40:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Jeremiah 40",
+          "label": "40",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Jeremiah 41",
+          "label": "41",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Nehemiah 3:7",
+          "label": "Ne 3:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Nehemiah 3:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Nehemiah 3:19",
+          "label": "19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Joshua 18:26",
+          "label": "Jos 18:26",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8519,
+      "headword": "צָפָה⁴",
+      "ref": "BDB, צָפָה⁴",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 21:5",
+          "label": "Is 21:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צָפִית²",
+          "label": "צָפִית",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Kings 6:15",
+          "label": "1 K 6:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Exodus 25:11",
+          "label": "Ex 25:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Kings 6:20",
+          "label": "1 K 6:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Kings 6:20",
+          "label": "20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Exodus 26:29",
+          "label": "Ex 26:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "II Chronicles 3:10",
+          "label": "2 Ch 3:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Kings 6:20",
+          "label": "1 K 6:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "I Kings 6",
+          "label": "1 K 6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "I Kings 10:18",
+          "label": "10:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "II Chronicles 3:4",
+          "label": "2 Ch 3:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "II Chronicles 3:10",
+          "label": "10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "II Chronicles 4:9",
+          "label": "4:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "II Chronicles 9:17",
+          "label": "9:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Exodus 25:11",
+          "label": "Ex 25:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Exodus 25:13",
+          "label": "13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Exodus 25-38",
+          "label": "Ex 25–38",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "II Chronicles 3:6",
+          "label": "2 Ch 3:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "I Kings 6:15",
+          "label": "1 K 6:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "II Kings 18:16",
+          "label": "2 K 18:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Exodus 25:11",
+          "label": "Ex 25:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Exodus 38:28",
+          "label": "38:28",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "I Kings 6:32",
+          "label": "1 K 6:32",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "I Kings 6:35",
+          "label": "35",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "I Kings 6:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Proverbs 26:23",
+          "label": "Pr 26:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Exodus 26:32",
+          "label": "Ex 26:32",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8520,
+      "headword": "צִפּוּי",
+      "ref": "BDB, צִפּוּי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 30:22",
+          "label": "Is 30:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Exodus 38:17",
+          "label": "Ex 38:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Exodus 38:19",
+          "label": "19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Numbers 17:3",
+          "label": "Nu 17:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Numbers 17:4",
+          "label": "4",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8521,
+      "headword": "צָפִית",
+      "ref": "BDB, צָפִית",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 21:5",
+          "label": "Is 21:5",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8522,
+      "headword": "צֶ֫פֶת",
+      "ref": "BDB, צֶ֫פֶת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Chronicles 3:15",
+          "label": "2 Ch 3:15",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8523,
+      "headword": "צפח",
+      "ref": "BDB, צפח",
+      "anchors": []
+    },
+    {
+      "ordinal": 8524,
+      "headword": "צַפַּ֫חַת",
+      "ref": "BDB, צַפַּ֫חַת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Kings 17:12",
+          "label": "1 K 17:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Samuel 26:11",
+          "label": "1 S 26:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Samuel 26:11",
+          "label": "1 S 26:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Samuel 26:12",
+          "label": "12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Samuel 26:16",
+          "label": "16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Kings 19:6",
+          "label": "1 K 19:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Kings 17:12",
+          "label": "1 K 17:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "I Kings 17:14",
+          "label": "14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Kings 17:16",
+          "label": "16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "I Kings 17:14",
+          "label": "14",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8525,
+      "headword": "צַפִּיחִת",
+      "ref": "BDB, צַפִּיחִת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Exodus 16:31",
+          "label": "Ex 16:31",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8526,
+      "headword": "צוֹפַח",
+      "ref": "BDB, צוֹפַח",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Chronicles 7:35",
+          "label": "1 Ch 7:35",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 7:36",
+          "label": "36",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8527,
+      "headword": "צְפִי",
+      "ref": "BDB, צְפִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָפָה³",
+          "label": "I. צפה",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8528,
+      "headword": "צָפִית²",
+      "ref": "BDB, צָפִית²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָפָה⁴",
+          "label": "II. צפה",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8529,
+      "headword": "צָפַן",
+      "ref": "BDB, צָפַן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Proverbs 27:16",
+          "label": "Pr 27:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Job 10:13",
+          "label": "Jb 10:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Job 21:19",
+          "label": "Jb 21:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Proverbs 2:7",
+          "label": "Pr 2:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Psalms 27:5",
+          "label": "ψ 27:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Proverbs 27:16",
+          "label": "Pr 27:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Proverbs 13:22",
+          "label": "Pr. 13:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Psalms 17:14",
+          "label": "ψ 17:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Hosea 13:12",
+          "label": "Ho 13:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Exodus 2:2",
+          "label": "Ex 2:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Joshua 2:4",
+          "label": "Jos 2:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Proverbs 27:16",
+          "label": "Pr 27:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Psalms 27:5",
+          "label": "ψ 27:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Psalms 31:21",
+          "label": "31:21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Proverbs 10:14",
+          "label": "Pr 10:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Proverbs 2:1",
+          "label": "2:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Proverbs 7:1",
+          "label": "7:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Job 10:13",
+          "label": "Jb 10:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Psalms 119:11",
+          "label": "ψ 119:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Job 23:12",
+          "label": "Jb 23:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Proverbs 13:22",
+          "label": "Pr 13:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Song of Songs 7:14",
+          "label": "Ct 7:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Job 21:19",
+          "label": "Jb 21:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Psalms 31:20",
+          "label": "ψ 31:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Proverbs 2:7",
+          "label": "Pr 2:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Job 17:4",
+          "label": "Jb 17:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Hosea 13:12",
+          "label": "Ho 13:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Job 15:22",
+          "label": "Jb 15:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "BDB, צָפָה³",
+          "label": "I. צפה",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Ezekiel 7:22",
+          "label": "Ez 7:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Psalms 17:14",
+          "label": "ψ 17:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 32,
+          "ref": "Job 20:26",
+          "label": "Jb 20:26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 33,
+          "ref": "Psalms 83:4",
+          "label": "ψ 83:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 34,
+          "ref": "Psalms 56:7",
+          "label": "ψ 56:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 35,
+          "ref": "Proverbs 1:11",
+          "label": "Pr 1:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 36,
+          "ref": "Proverbs 1:18",
+          "label": "18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 37,
+          "ref": "Psalms 10:8",
+          "label": "ψ 10:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 38,
+          "ref": "Jeremiah 16:17",
+          "label": "Je 16:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 39,
+          "ref": "Job 24:1",
+          "label": "Jb 24:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 40,
+          "ref": "Job 15:20",
+          "label": "15:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 41,
+          "ref": "Job 14:13",
+          "label": "Jb 14:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 42,
+          "ref": "Psalms 56:7",
+          "label": "ψ 56:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 43,
+          "ref": "Exodus 2:3",
+          "label": "Ex 2:3",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8530,
+      "headword": "צָפִין",
+      "ref": "BDB, צָפִין",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Psalms 17:14",
+          "label": "ψ 17:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צָפַן",
+          "label": "צפן",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8531,
+      "headword": "צָפוֹן",
+      "ref": "BDB, צָפוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 43:6",
+          "label": "Is 43:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Jeremiah 25:26",
+          "label": "Je 25:26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Genesis 13:14",
+          "label": "Gn 13:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Jeremiah 3:12",
+          "label": "Je 3:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 1:13",
+          "label": "Je 1:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Joshua 8:11",
+          "label": "Jos 8:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Joshua 19:14",
+          "label": "19:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Judges 21:19",
+          "label": "Ju 21:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Genesis 13:14",
+          "label": "Gn 13:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Genesis 28:14",
+          "label": "28:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Exodus 27:11",
+          "label": "Ex 27:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Exodus 26:20",
+          "label": "Ex 26:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Joshua 15:5",
+          "label": "Jos 15:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "BDB, פֵּאָה",
+          "label": "פֵּאָה",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Exodus 26:35",
+          "label": "Ex 26:35",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Ezekiel 42:17",
+          "label": "Ez 42:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "II Kings 16:14",
+          "label": "2 K 16:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Numbers 34:7",
+          "label": "Nu 34:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Numbers 34:9",
+          "label": "9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Isaiah 14:13",
+          "label": "Is 14:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Ezekiel 38:6",
+          "label": "Ez 38:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Ezekiel 38:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "BDB, יַרְכָה",
+          "label": "יַרְכָה",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Ezekiel 40:35",
+          "label": "Ez 40:35",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Ezekiel 42:2",
+          "label": "42:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Proverbs 25:23",
+          "label": "Pr 25:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Song of Songs 4:16",
+          "label": "Ct 4:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Joshua 13:3",
+          "label": "Jos 13:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Ecclesiastes 1:6",
+          "label": "Ec 1:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Ezekiel 42:1",
+          "label": "Ez 42:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Ezekiel 8:14",
+          "label": "8:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 32,
+          "ref": "Ezekiel 40:23",
+          "label": "40:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 33,
+          "ref": "Ezekiel 42:20",
+          "label": "20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 34,
+          "ref": "Ezekiel 8:5",
+          "label": "8:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 35,
+          "ref": "Isaiah 14:31",
+          "label": "Is 14:31",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 36,
+          "ref": "Zephaniah 2:13",
+          "label": "Zp 2:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 37,
+          "ref": "Jeremiah 6:1",
+          "label": "Je 6:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 38,
+          "ref": "Jeremiah 6:22",
+          "label": "22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 39,
+          "ref": "Jeremiah 15:12",
+          "label": "15:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 40,
+          "ref": "Jeremiah 46:20",
+          "label": "46:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 41,
+          "ref": "Jeremiah 46:24",
+          "label": "24",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 42,
+          "ref": "Jeremiah 47:2",
+          "label": "47:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 43,
+          "ref": "Ezekiel 26:7",
+          "label": "Ez 26:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 44,
+          "ref": "Isaiah 41:25",
+          "label": "Is 41:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 45,
+          "ref": "Jeremiah 50:3",
+          "label": "Je 50:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 46,
+          "ref": "Jeremiah 50:9",
+          "label": "9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 47,
+          "ref": "Jeremiah 50:41",
+          "label": "41",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 48,
+          "ref": "Jeremiah 51:48",
+          "label": "51:48",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 49,
+          "ref": "Jeremiah 1:14",
+          "label": "Je 1:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 50,
+          "ref": "Jeremiah 1:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 51,
+          "ref": "Jeremiah 4:6",
+          "label": "4:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 52,
+          "ref": "Jeremiah 10:22",
+          "label": "10:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 53,
+          "ref": "Jeremiah 13:20",
+          "label": "13:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 54,
+          "ref": "Jeremiah 25:9",
+          "label": "25:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 55,
+          "ref": "Jeremiah 25:26",
+          "label": "26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 56,
+          "ref": "Ezekiel 38:6",
+          "label": "Ez 38:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 57,
+          "ref": "Ezekiel 38:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 58,
+          "ref": "Ezekiel 39:2",
+          "label": "39:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 59,
+          "ref": "Ezekiel 32:30",
+          "label": "32:30",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 60,
+          "ref": "Jeremiah 31:8",
+          "label": "Je 31:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 61,
+          "ref": "Zechariah 2:10",
+          "label": "Zc 2:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 62,
+          "ref": "Zechariah 6:6",
+          "label": "6:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 63,
+          "ref": "Zechariah 6:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 64,
+          "ref": "Jeremiah 3:18",
+          "label": "Je 3:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 65,
+          "ref": "Jeremiah 16:15",
+          "label": "16:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 66,
+          "ref": "Jeremiah 23:8",
+          "label": "23:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 67,
+          "ref": "Jeremiah 31:8",
+          "label": "31:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 68,
+          "ref": "Isaiah 43:6",
+          "label": "Is 43:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 69,
+          "ref": "Isaiah 49:12",
+          "label": "49:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 70,
+          "ref": "Daniel 11:6",
+          "label": "Dn 11:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 71,
+          "ref": "Daniel 11:7",
+          "label": "7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 72,
+          "ref": "Daniel 11:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 73,
+          "ref": "Daniel 11:11",
+          "label": "11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 74,
+          "ref": "Daniel 11:13",
+          "label": "13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 75,
+          "ref": "Daniel 11:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 76,
+          "ref": "Daniel 11:40",
+          "label": "40",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8532,
+      "headword": "צְפוֹנִי²",
+      "ref": "BDB, צְפוֹנִי²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joel 2:20",
+          "label": "Jo 2:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צִפְיוֹן",
+          "label": "צִפְיוֹן",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "BDB, צָפָה³",
+          "label": "I. צפה",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8533,
+      "headword": "צָפוֹן²",
+      "ref": "BDB, צָפוֹן²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joshua 13:27",
+          "label": "Jos 13:27",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Judges 12:1",
+          "label": "Ju 12:1",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8534,
+      "headword": "צְפוֹן²",
+      "ref": "BDB, צְפוֹן²",
+      "anchors": []
+    },
+    {
+      "ordinal": 8535,
+      "headword": "צְפַנְיָה(וּ)",
+      "ref": "BDB, צְפַנְיָה(וּ)",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 21:1",
+          "label": "Je 21:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Jeremiah 22:25",
+          "label": "22:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Jeremiah 22:29",
+          "label": "29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Jeremiah 52:24",
+          "label": "52:24",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "II Kings 25:18",
+          "label": "2 K 25:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Jeremiah 37:3",
+          "label": "Je 37:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Zephaniah 1:1",
+          "label": "Zp 1:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Zechariah 6:10-14",
+          "label": "Zc 6:10–14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Chronicles 6:21",
+          "label": "1 Ch 6:21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "I Chronicles 6:9",
+          "label": "9",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8536,
+      "headword": "מַצְפּוֹן",
+      "ref": "BDB, מַצְפּוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Obadiah 1:6",
+          "label": "Ob 6",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8537,
+      "headword": "צָֽפְנַת פַּעְנֵחַ",
+      "ref": "BDB, צָֽפְנַת פַּעְנֵחַ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 41:45",
+          "label": "Gn 41:45",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8538,
+      "headword": "צפע",
+      "ref": "BDB, צפע",
+      "anchors": []
+    },
+    {
+      "ordinal": 8539,
+      "headword": "צֶ֫פַע",
+      "ref": "BDB, צֶ֫פַע",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 14:29",
+          "label": "Is 14:29",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8540,
+      "headword": "צִפְעוֹנִי",
+      "ref": "BDB, צִפְעוֹנִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 11:8",
+          "label": "Is 11:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 59:5",
+          "label": "59:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Proverbs 23:32",
+          "label": "Pr 23:32",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Jeremiah 8:17",
+          "label": "Je 8:17",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8541,
+      "headword": "צפע²",
+      "ref": "BDB, צפע²",
+      "anchors": []
+    },
+    {
+      "ordinal": 8542,
+      "headword": "צָפִיעַ",
+      "ref": "BDB, צָפִיעַ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 4:15",
+          "label": "Ez 4:15",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8543,
+      "headword": "צפע³",
+      "ref": "BDB, צפע³",
+      "anchors": []
+    },
+    {
+      "ordinal": 8544,
+      "headword": "צְפִיעָה",
+      "ref": "BDB, צְפִיעָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 22:24",
+          "label": "Is 22:24",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8545,
+      "headword": "צָפַף",
+      "ref": "BDB, צָפַף",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 29:4",
+          "label": "Is 29:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 29:1",
+          "label": "1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 38:14",
+          "label": "38:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 10:14",
+          "label": "10:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Isaiah 8:19",
+          "label": "8:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Isaiah 10:14",
+          "label": "Is 10:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Isaiah 38:14",
+          "label": "38:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Isaiah 8:19",
+          "label": "Is 8:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Isaiah 29:4",
+          "label": "29:4",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8546,
+      "headword": "צַפְצָפָה",
+      "ref": "BDB, צַפְצָפָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 17:5",
+          "label": "Ez 17:5",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8547,
+      "headword": "צָפַר",
+      "ref": "BDB, צָפַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Judges 7:3",
+          "label": "Ju 7:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, גִּלְעָד",
+          "label": "גִּלְעָד",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Judges 7:4",
+          "label": "4",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8548,
+      "headword": "צפר",
+      "ref": "BDB, צפר",
+      "anchors": []
+    },
+    {
+      "ordinal": 8549,
+      "headword": "צִפּוֹר",
+      "ref": "BDB, צִפּוֹר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Amos 3:5",
+          "label": "Am 3:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Psalms 102:8",
+          "label": "ψ 102:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Psalms 104:17",
+          "label": "104:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Hosea 11:11",
+          "label": "Ho 11:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Genesis 15:10",
+          "label": "Gn 15:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Deuteronomy 4:17",
+          "label": "Dt 4:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Psalms 8:9",
+          "label": "ψ 8:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Leviticus 14:4",
+          "label": "Lv 14:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Amos 3:5",
+          "label": "Am 3:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Hosea 11:11",
+          "label": "Ho 11:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Lamentations 3:52",
+          "label": "La 3:52",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Job 40:29",
+          "label": "Jb 40:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Psalms 102:8",
+          "label": "ψ 102:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Psalms 124:7",
+          "label": "124:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Proverbs 6:5",
+          "label": "Pr 6:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Proverbs 7:23",
+          "label": "7:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Proverbs 26:2",
+          "label": "26:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Proverbs 27:8",
+          "label": "27:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Leviticus 14:5",
+          "label": "Lv 14:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Psalms 84:4",
+          "label": "Ps. 84:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Deuteronomy 4:17",
+          "label": "Dt 4:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Deuteronomy 14:11",
+          "label": "14:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Deuteronomy 22:6",
+          "label": "22:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Ecclesiastes 12:4",
+          "label": "Ec 12:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Isaiah 31:5",
+          "label": "Is 31:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Nehemiah 5:18",
+          "label": "Ne 5:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Leviticus 14:4",
+          "label": "Lv 14:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Leviticus 14:49",
+          "label": "49",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Psalms 104:17",
+          "label": "ψ 104:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Ecclesiastes 9:12",
+          "label": "Ec 9:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Genesis 15:10",
+          "label": "Gn 15:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 32,
+          "ref": "Psalms 11:1",
+          "label": "ψ 11:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 33,
+          "ref": "Psalms 8:9",
+          "label": "8:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 34,
+          "ref": "Ezekiel 39:17",
+          "label": "Ez 39:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 35,
+          "ref": "Psalms 148:10",
+          "label": "ψ 148:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 36,
+          "ref": "Genesis 7:14",
+          "label": "Gn 7:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 37,
+          "ref": "Ezekiel 17:23",
+          "label": "Ez 17:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 38,
+          "ref": "Ezekiel 39:4",
+          "label": "Ez 39:4",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8550,
+      "headword": "צִפּוֹר²",
+      "ref": "BDB, צִפּוֹר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 22:2",
+          "label": "Nu 22:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Numbers 22:4",
+          "label": "4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Numbers 22:16",
+          "label": "16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Joshua 24:9",
+          "label": "Jos 24:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Judges 11:25",
+          "label": "Ju 11:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Numbers 22:10",
+          "label": "Nu 22:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Numbers 23:18",
+          "label": "23:18",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8551,
+      "headword": "צִפֹּרָה",
+      "ref": "BDB, צִפֹּרָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Exodus 2:21",
+          "label": "Ex 2:21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Exodus 4:25",
+          "label": "4:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Exodus 18:2",
+          "label": "18:2",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8552,
+      "headword": "צפר²",
+      "ref": "BDB, צפר²",
+      "anchors": []
+    },
+    {
+      "ordinal": 8553,
+      "headword": "צְפִירָה",
+      "ref": "BDB, צְפִירָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 7:7",
+          "label": "Ez 7:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 7:10",
+          "label": "10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 28:5",
+          "label": "Is 28:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 28:5",
+          "label": "Is 28:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Ezekiel 7:7",
+          "label": "Ez 7:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Ezekiel 7:10",
+          "label": "10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Ezekiel 7:10",
+          "label": "10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Ezekiel 7:7",
+          "label": "7",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8554,
+      "headword": "צפר³",
+      "ref": "BDB, צפר³",
+      "anchors": []
+    },
+    {
+      "ordinal": 8555,
+      "headword": "צִפֹּ֫רֶן",
+      "ref": "BDB, צִפֹּ֫רֶן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 17:1",
+          "label": "Je 17:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Deuteronomy 21:12",
+          "label": "Dt 21:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Deuteronomy 21:12",
+          "label": "Dt 21:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Jeremiah 17:1",
+          "label": "Je 17:1",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8556,
+      "headword": "צפר⁴",
+      "ref": "BDB, צפר⁴",
+      "anchors": []
+    },
+    {
+      "ordinal": 8557,
+      "headword": "צָפִיר",
+      "ref": "BDB, צָפִיר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Daniel 8:5",
+          "label": "Dn 8:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Daniel 8:21",
+          "label": "21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Daniel 8:5",
+          "label": "5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Daniel 8:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "II Chronicles 29:21",
+          "label": "2 Ch 29:21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Ezra 8:35",
+          "label": "Ezr 8:35",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8558,
+      "headword": "צֹפַר",
+      "ref": "BDB, צֹפַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Job 2:11",
+          "label": "Jb 2:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Job 2:11",
+          "label": "Jb 2:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Job 11:1",
+          "label": "11:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Job 20:1",
+          "label": "20:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Job 42:9",
+          "label": "42:9",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8559,
+      "headword": "צְפַרְדֵּעַ",
+      "ref": "BDB, צְפַרְדֵּעַ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Exodus 8:2",
+          "label": "Ex 8:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Exodus 8:2",
+          "label": "Ex 8:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Psalms 78:45",
+          "label": "ψ 78:45",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Exodus 7:27",
+          "label": "Ex 7:27",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Exodus 7:28",
+          "label": "28",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Exodus 7:29",
+          "label": "29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Exodus 8:1",
+          "label": "8:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Exodus 8:3",
+          "label": "3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Exodus 8:4",
+          "label": "4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Exodus 8:5",
+          "label": "5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Exodus 8:7",
+          "label": "7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Exodus 8:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Exodus 8:9",
+          "label": "9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Psalms 105:30",
+          "label": "ψ 105:30",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8560,
+      "headword": "צֶ֫פֶת²",
+      "ref": "BDB, צֶ֫פֶת²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָפָה⁴",
+          "label": "II. צפה",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8561,
+      "headword": "צְפַ֑ת",
+      "ref": "BDB, צְפַ֑ת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Judges 1:17",
+          "label": "Ju 1:17",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8562,
+      "headword": "צְפַ֫תָה",
+      "ref": "BDB, צְפַ֫תָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Chronicles 14:9",
+          "label": "2 Ch 14:9",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8563,
+      "headword": "צִצִּים",
+      "ref": "BDB, צִצִּים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צִיץ",
+          "label": "צִיץ",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צוּץ",
+          "label": "I. צוץ",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8564,
+      "headword": "צָקוּן",
+      "ref": "BDB, צָקוּן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 26:16",
+          "label": "Is 26:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צוּק²",
+          "label": "II. צוק",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8565,
+      "headword": "צִֽקְלַג",
+      "ref": "BDB, צִֽקְלַג",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Chronicles 12:1",
+          "label": "1 Ch 12:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 12:21",
+          "label": "21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Samuel 27:6",
+          "label": "1 S 27:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Samuel 2:1",
+          "label": "2 S 2:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Chronicles 12:1",
+          "label": "1 Ch 12:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Joshua 15:31",
+          "label": "Jos 15:31",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Joshua 19:5",
+          "label": "19:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "I Samuel 27:6",
+          "label": "1 S 27:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "I Samuel 30:1",
+          "label": "30:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "I Samuel 30:14",
+          "label": "14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "I Samuel 30:26",
+          "label": "26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "II Samuel 1:1",
+          "label": "2 S 1:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "II Samuel 4:10",
+          "label": "4:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "I Chronicles 4:30",
+          "label": "1 Ch 4:30",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "I Chronicles 12:1",
+          "label": "12:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "I Chronicles 12:21",
+          "label": "21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "I Chronicles 12:20",
+          "label": "20",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8566,
+      "headword": "צִקָּלֹן",
+      "ref": "BDB, צִקָּלֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Kings 4:42",
+          "label": "2 K 4:42",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8567,
+      "headword": "צַר",
+      "ref": "BDB, צַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָרַר",
+          "label": "I",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צָרַר²",
+          "label": "II",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "BDB, צָרַר³",
+          "label": "III",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "BDB, צָרַר³",
+          "label": "צרר",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8568,
+      "headword": "צֵר",
+      "ref": "BDB, צֵר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joshua 19:35",
+          "label": "Jos 19:35",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8569,
+      "headword": "צֹר",
+      "ref": "BDB, צֹר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Samuel 24:7",
+          "label": "2 S 24:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Kings 5:15",
+          "label": "1 K 5:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Samuel 5:11",
+          "label": "2 S 5:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Kings 5:15",
+          "label": "1 K 5:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Kings 9:11",
+          "label": "9:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Kings 9:12",
+          "label": "12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Chronicles 14:1",
+          "label": "1 Ch 14:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "II Chronicles 2:2",
+          "label": "2 Ch 2:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Chronicles 2:10",
+          "label": "10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "I Kings 7:13",
+          "label": "1 K 7:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Psalms 45:13",
+          "label": "ψ 45:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "II Samuel 24:7",
+          "label": "2 S 24:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Joshua 19:29",
+          "label": "Jos 19:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Amos 1:9",
+          "label": "Am 1:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Amos 1:10",
+          "label": "10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Isaiah 23:1",
+          "label": "Is 23:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Isaiah 23:5",
+          "label": "5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Isaiah 23:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Isaiah 23:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Isaiah 23:17",
+          "label": "17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Jeremiah 25:22",
+          "label": "Je 25:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Jeremiah 27:3",
+          "label": "27:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Jeremiah 47:4",
+          "label": "47:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Ezekiel 26:2",
+          "label": "Ez 26:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Ezekiel 26:3",
+          "label": "3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Ezekiel 26:4",
+          "label": "4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Ezekiel 26:7",
+          "label": "7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Ezekiel 26:15",
+          "label": "15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Ezekiel 27:2",
+          "label": "27:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Ezekiel 27:3",
+          "label": "3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Ezekiel 27:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 32,
+          "ref": "Ezekiel 27:32",
+          "label": "32",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 33,
+          "ref": "Ezekiel 28:2",
+          "label": "28:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 34,
+          "ref": "Ezekiel 28:12",
+          "label": "12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 35,
+          "ref": "Ezekiel 29:18",
+          "label": "29:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 36,
+          "ref": "Ezekiel 29:18",
+          "label": "18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 37,
+          "ref": "Zechariah 9:2",
+          "label": "Zc 9:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 38,
+          "ref": "Zechariah 9:3",
+          "label": "3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 39,
+          "ref": "Joshua 4:4",
+          "label": "Jo 4:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 40,
+          "ref": "Psalms 83:8",
+          "label": "ψ 83:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 41,
+          "ref": "Psalms 87:4",
+          "label": "ψ 87:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 42,
+          "ref": "Hosea 9:13",
+          "label": "Ho 9:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 43,
+          "ref": "BDB, צָרַר³",
+          "label": "III. צרר",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8570,
+      "headword": "צֹרִי",
+      "ref": "BDB, צֹרִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Kings 7:14",
+          "label": "1 K 7:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Chronicles 2:13",
+          "label": "2 Ch 2:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Chronicles 22:4",
+          "label": "1 Ch 22:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Ezra 3:7",
+          "label": "Ezr 3:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Nehemiah 13:16",
+          "label": "Ne 13:16",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8571,
+      "headword": "צָרַב",
+      "ref": "BDB, צָרַב",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, זָרַב",
+          "label": "זרב",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 21:3",
+          "label": "Ez 21:3",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8572,
+      "headword": "צָרָב",
+      "ref": "BDB, צָרָב",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Proverbs 16:27",
+          "label": "Pr 16:27",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8573,
+      "headword": "צָרֶ֫בֶת",
+      "ref": "BDB, צָרֶ֫בֶת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Leviticus 13:23",
+          "label": "Lv 13:23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Leviticus 13:28",
+          "label": "28",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8574,
+      "headword": "צְרֵדָה",
+      "ref": "BDB, צְרֵדָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Kings 11:26",
+          "label": "1 K 11:26",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צְרֵרָה",
+          "label": "צְרֵרָה",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "BDB, צָֽרְתָן",
+          "label": "צָֽרְתָן",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8575,
+      "headword": "צְרֵדָתָה",
+      "ref": "BDB, צְרֵדָתָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Chronicles 4:17",
+          "label": "2 Ch 4:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צָֽרְתָן",
+          "label": "צָֽרְתָן",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8576,
+      "headword": "צָרָה",
+      "ref": "BDB, צָרָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָרַר",
+          "label": "I",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צָרַר²",
+          "label": "II. צרר",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8577,
+      "headword": "צרה",
+      "ref": "BDB, צרה",
+      "anchors": []
+    },
+    {
+      "ordinal": 8578,
+      "headword": "צֳרִי",
+      "ref": "BDB, צֳרִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 37:25",
+          "label": "Gn 37:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 27:17",
+          "label": "Ez 27:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Genesis 37:25",
+          "label": "Gn 37:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 43:11",
+          "label": "Gn 43:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 8:22",
+          "label": "Je 8:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Jeremiah 46:11",
+          "label": "46:11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Jeremiah 51:8",
+          "label": "51:8",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8579,
+      "headword": "צְרִי",
+      "ref": "BDB, צְרִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Chronicles 25:3",
+          "label": "1 Ch 25:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 25:11",
+          "label": "11",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8580,
+      "headword": "צְרוּיָה",
+      "ref": "BDB, צְרוּיָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Samuel 26:6",
+          "label": "1 S 26:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Samuel 14:1",
+          "label": "2 S 14:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Samuel 16:10",
+          "label": "16:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Samuel 23:37",
+          "label": "23:37",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Chronicles 2:16",
+          "label": "1 Ch 2:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Samuel 17:25",
+          "label": "2 S 17:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Samuel 26:6",
+          "label": "1 S 26:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "II Samuel 16:9",
+          "label": "2 S 16:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Samuel 18:2",
+          "label": "18:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "II Samuel 19:22",
+          "label": "19:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "II Samuel 21:17",
+          "label": "21:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "I Chronicles 18:12",
+          "label": "1 Ch 18:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "II Samuel 2:13",
+          "label": "2 S 2:13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "II Samuel 8:16",
+          "label": "8:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "I Chronicles 18:15",
+          "label": "1 Ch 18:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "II Samuel 14:1",
+          "label": "2 S 14:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "II Samuel 23:18",
+          "label": "23:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "II Samuel 23:37",
+          "label": "37",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "I Chronicles 11:39",
+          "label": "1 Ch 11:39",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "I Kings 1:7",
+          "label": "1 K 1:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "I Kings 2:5",
+          "label": "2:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "I Kings 2:22",
+          "label": "22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "I Chronicles 11:6",
+          "label": "1 Ch 11:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "I Chronicles 26:28",
+          "label": "26:28",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "I Chronicles 27:24",
+          "label": "27:24",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "II Samuel 2:18",
+          "label": "2 S 2:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "I Chronicles 2:16",
+          "label": "1 Ch 2:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "II Samuel 3:39",
+          "label": "2 S 3:39",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "II Samuel 16:10",
+          "label": "16:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "II Samuel 19:23",
+          "label": "19:23",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8581,
+      "headword": "צָרַח",
+      "ref": "BDB, צָרַח",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Zephaniah 1:14",
+          "label": "Zp 1:14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 42:13",
+          "label": "Is 42:13",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8582,
+      "headword": "צרח",
+      "ref": "BDB, צרח",
+      "anchors": []
+    },
+    {
+      "ordinal": 8583,
+      "headword": "צְרִיחַ",
+      "ref": "BDB, צְרִיחַ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Judges 9:49",
+          "label": "Ju 9:49",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Judges 9:46",
+          "label": "46",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Samuel 13:6",
+          "label": "1 S 13:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Samuel 13:6",
+          "label": "1 S 13:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Judges 9:46",
+          "label": "Ju 9:46",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Judges 9:49",
+          "label": "49",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8584,
+      "headword": "צֹרִי²",
+      "ref": "BDB, צֹרִי²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צֹר",
+          "label": "צֹר",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8585,
+      "headword": "צֳרִי²",
+      "ref": "BDB, צֳרִי²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צרה",
+          "label": "צרה",
+          "kind": "LEXICAL"
+        }
+      ]
+    },
+    {
+      "ordinal": 8586,
+      "headword": "צרך",
+      "ref": "BDB, צרך",
+      "anchors": []
+    },
+    {
+      "ordinal": 8587,
+      "headword": "צֹ֫רֶךְ",
+      "ref": "BDB, צֹ֫רֶךְ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Chronicles 2:15",
+          "label": "2 Ch 2:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ben Sira 8:9",
+          "label": "8:9",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8588,
+      "headword": "צרע",
+      "ref": "BDB, צרע",
+      "anchors": []
+    },
+    {
+      "ordinal": 8589,
+      "headword": "צָרַ֫עַת",
+      "ref": "BDB, צָרַ֫עַת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Deuteronomy 24:8",
+          "label": "Dt 24:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Leviticus 13:2",
+          "label": "Lv 13:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Kings 5:27",
+          "label": "2 K 5:27",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Kings 5:3",
+          "label": "2 K 5:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "II Kings 5:6",
+          "label": "6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Kings 5:7",
+          "label": "7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "II Kings 5:3",
+          "label": "2 K 5:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "II Kings 5:6",
+          "label": "6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Kings 5:7",
+          "label": "7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "II Kings 5:27",
+          "label": "27",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "II Chronicles 26:19",
+          "label": "2 Ch 26:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Deuteronomy 24:8",
+          "label": "Dt 24:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Leviticus 13",
+          "label": "Lv 13",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Leviticus 14",
+          "label": "14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Leviticus 14:57",
+          "label": "14:57",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Leviticus 13:2",
+          "label": "Lv 13:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Leviticus 13:8",
+          "label": "13:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Leviticus 13:47",
+          "label": "13:47",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Leviticus 13:49",
+          "label": "49",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Leviticus 13:51",
+          "label": "51",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Leviticus 13:52",
+          "label": "52",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Leviticus 13:59",
+          "label": "59",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Leviticus 14:34",
+          "label": "14:34",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Leviticus 14:44",
+          "label": "44",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Leviticus 14:55",
+          "label": "55",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8590,
+      "headword": "צָרַע",
+      "ref": "BDB, צָרַע",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Leviticus 13:44",
+          "label": "Lv 13:44",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Leviticus 13:45",
+          "label": "45",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Leviticus 14:3",
+          "label": "14:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Numbers 5:2",
+          "label": "Nu 5:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Leviticus 22:4",
+          "label": "Lv 22:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Samuel 3:29",
+          "label": "2 S 3:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "II Chronicles 26:20",
+          "label": "2 Ch 26:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "II Kings 7:3",
+          "label": "2 K 7:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Kings 7:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Exodus 4:6",
+          "label": "Ex 4:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Numbers 12:10",
+          "label": "Nu 12:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Exodus 4:6",
+          "label": "Ex 4:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Numbers 12:10",
+          "label": "Nu 12:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "II Kings 5:27",
+          "label": "2 K 5:27",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "II Chronicles 26:20",
+          "label": "2 Ch 26:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "II Kings 7:3",
+          "label": "2 K 7:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "II Samuel 3:29",
+          "label": "2 S 3:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "II Kings 5:1",
+          "label": "2 K 5:1",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "II Kings 5:11",
+          "label": "11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "II Kings 7:8",
+          "label": "7:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "II Kings 15:5",
+          "label": "15:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "II Chronicles 26:21",
+          "label": "2 Ch 26:21a",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "II Chronicles 26:21",
+          "label": "2 Ch 26:21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "II Chronicles 26:23",
+          "label": "23",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Leviticus 14:2",
+          "label": "Lv 14:2",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8591,
+      "headword": "צִרְעָה",
+      "ref": "BDB, צִרְעָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Exodus 23:28",
+          "label": "Ex 23:28",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Joshua 24:12",
+          "label": "Jos 24:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Deuteronomy 7:20",
+          "label": "Dt 7:20",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8592,
+      "headword": "צְרוּעָה",
+      "ref": "BDB, צְרוּעָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Kings 11:26",
+          "label": "1 K 11:26",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8593,
+      "headword": "צָרְעָה",
+      "ref": "BDB, צָרְעָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joshua 15:33",
+          "label": "Jos 15:33",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Joshua 19:41",
+          "label": "Dan 19:41",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Judges 13:2",
+          "label": "Ju 13:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Judges 13:25",
+          "label": "25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Judges 16:31",
+          "label": "16:31",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Judges 18:2",
+          "label": "18:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Judges 18:8",
+          "label": "8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Judges 18:11",
+          "label": "11",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Chronicles 11:10",
+          "label": "2 Ch 11:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Nehemiah 11:29",
+          "label": "Ne 11:29",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8594,
+      "headword": "צָרְעִי",
+      "ref": "BDB, צָרְעִי",
+      "anchors": []
+    },
+    {
+      "ordinal": 8595,
+      "headword": "צָרְעָתִי",
+      "ref": "BDB, צָרְעָתִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Chronicles 2:53",
+          "label": "1 Ch 2:53",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 4:2",
+          "label": "4:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Chronicles 2:54",
+          "label": "2:54",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8596,
+      "headword": "צָרַף",
+      "ref": "BDB, צָרַף",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 6:29",
+          "label": "Je 6:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Psalms 105:19",
+          "label": "ψ 105:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Psalms 17:3",
+          "label": "ψ 17:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 1:25",
+          "label": "Is 1:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Judges 7:4",
+          "label": "Ju 7:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Psalms 26:2",
+          "label": "ψ 26:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Jeremiah 6:29",
+          "label": "Je 6:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Daniel 11:35",
+          "label": "Dn 11:35",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Jeremiah 9:6",
+          "label": "Je 9:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Psalms 12:7",
+          "label": "ψ 12:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Jeremiah 6:29",
+          "label": "Je 6:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Isaiah 1:25",
+          "label": "Is 1:25",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Zechariah 13:9",
+          "label": "Zc 13:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Psalms 66:10",
+          "label": "ψ 66:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Psalms 12:7",
+          "label": "12:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Psalms 18:31",
+          "label": "ψ 18:31",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "II Samuel 22:31",
+          "label": "2 S 22:31",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Psalms 119:140",
+          "label": "ψ 119:140",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Proverbs 30:5",
+          "label": "Pr 30:5",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Daniel 11:35",
+          "label": "Dn 11:35",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Judges 7:4",
+          "label": "Ju 7:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Judges 7:3",
+          "label": "3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "BDB, צָפַר",
+          "label": "I. צפר",
+          "kind": "LEXICAL"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Jeremiah 9:6",
+          "label": "Je 9:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Isaiah 48:10",
+          "label": "Is 48:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Zechariah 13:9",
+          "label": "Zc 13:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Psalms 17:3",
+          "label": "ψ 17:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Psalms 26:2",
+          "label": "26:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Psalms 66:10",
+          "label": "66:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Psalms 105:19",
+          "label": "ψ 105:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Judges 17:4",
+          "label": "Ju 17:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 32,
+          "ref": "Jeremiah 10:9",
+          "label": "Je 10:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 33,
+          "ref": "Jeremiah 10:14",
+          "label": "14",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 34,
+          "ref": "Jeremiah 51:17",
+          "label": "51:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 35,
+          "ref": "Isaiah 40:19",
+          "label": "Is 40:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 36,
+          "ref": "Isaiah 41:7",
+          "label": "41:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 37,
+          "ref": "Isaiah 46:6",
+          "label": "46:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 38,
+          "ref": "Proverbs 25:4",
+          "label": "Pr 25:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 39,
+          "ref": "Nehemiah 3:8",
+          "label": "Ne 3:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 40,
+          "ref": "Nehemiah 3:32",
+          "label": "32",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 41,
+          "ref": "Daniel 12:10",
+          "label": "Dn 12:10",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 42,
+          "ref": "Malachi 3:2",
+          "label": "Mal 3:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 43,
+          "ref": "Malachi 3:3",
+          "label": "3",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8597,
+      "headword": "צֹרְפִי",
+      "ref": "BDB, צֹרְפִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Nehemiah 3:31",
+          "label": "Ne 3:31",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8598,
+      "headword": "צָֽרְפַת",
+      "ref": "BDB, צָֽרְפַת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Kings 17",
+          "label": "1 K 17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Kings 9",
+          "label": "9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Obadiah 1:20",
+          "label": "Ob 20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Kings 17:9",
+          "label": "1 K 17:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Kings 17:10",
+          "label": "10",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8599,
+      "headword": "מַצְרֵף²",
+      "ref": "BDB, מַצְרֵף²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Proverbs 17:3",
+          "label": "Pr 17:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Proverbs 27:21",
+          "label": "27:21",
+          "kind": "UXLC"
+        }
+      ]
+    },
+    {
+      "ordinal": 8600,
+      "headword": "צָרַר",
+      "ref": "BDB, צָרַר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Hosea 4:19",
+          "label": "Ho 4:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Proverbs 30:4",
+          "label": "Pr 30:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 8:16",
+          "label": "Is 8:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Proverbs 26:8",
+          "label": "Pr 26:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Job 26:8",
+          "label": "Jb 26:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Hosea 13:12",
+          "label": "Ho 13:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 7,
+          "ref": "I Samuel 25:29",
+          "label": "1 S 25:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Exodus 12:34",
+          "label": "Ex 12:34",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Samuel 20:3",
+          "label": "2 S 20:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Exodus 12:34",
+          "label": "Ex 12:34",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 11,
+          "ref": "I Samuel 25:29",
+          "label": "1 S 25:29",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Isaiah 8:16",
+          "label": "Is 8:16",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Hosea 13:12",
+          "label": "Ho 13:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Proverbs 30:4",
+          "label": "Pr 30:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Job 26:8",
+          "label": "Jb 26:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 16,
+          "ref": "II Samuel 20:3",
+          "label": "2 S 20:3",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Hosea 4:19",
+          "label": "Ho 4:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Proverbs 26:8",
+          "label": "Pr 26:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Joshua 9:4",
+          "label": "Jos 9:4",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Isaiah 28:20",
+          "label": "Is 28:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Proverbs 4:12",
+          "label": "Pr 4:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Job 20:22",
+          "label": "Jb 20:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Genesis 32:8",
+          "label": "Gn 32:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Isaiah 49:19",
+          "label": "Is 49:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Isaiah 28:20",
+          "label": "Is 28:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Isaiah 49:19",
+          "label": "Is 49:19",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Joshua 19:47",
+          "label": "Jos 19:47",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Proverbs 4:12",
+          "label": "Pr 4:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Job 18:7",
+          "label": "Jb 18:7",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Genesis 32:8",
+          "label": "Gn 32:8",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Judges 2:15",
+          "label": "Ju 2:15",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 32,
+          "ref": "II Samuel 13:2",
+          "label": "2 S 13:2",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 33,
+          "ref": "Job 20:22",
+          "label": "Jb 20:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 34,
+          "ref": "Judges 10:9",
+          "label": "Ju 10:9",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 35,
+          "ref": "I Samuel 30:6",
+          "label": "1 S 30:6",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 36,
+          "ref": "Deuteronomy 28:52",
+          "label": "Dt 28:52",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 37,
+          "ref": "Deuteronomy 28:52",
+          "label": "52",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 38,
+          "ref": "Jeremiah 10:18",
+          "label": "Je 10:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 39,
+          "ref": "Zephaniah 1:17",
+          "label": "Zp 1:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 40,
+          "ref": "I Kings 8:37",
+          "label": "1 K 8:37",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 41,
+          "ref": "II Chronicles 6:28",
+          "label": "2 Ch 6:28",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 42,
+          "ref": "II Chronicles 28:20",
+          "label": "2 Ch 28:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 43,
+          "ref": "Nehemiah 9:27",
+          "label": "Ne 9:27",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 44,
+          "ref": "II Chronicles 28:22",
+          "label": "2 Ch 28:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 45,
+          "ref": "II Chronicles 33:12",
+          "label": "33:12",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 46,
+          "ref": "Jeremiah 10:18",
+          "label": "Je 10:18",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 47,
+          "ref": "Zephaniah 1:17",
+          "label": "Zp 1:17",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 48,
+          "ref": "Deuteronomy 28:52",
+          "label": "Dt 28:52",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 49,
+          "ref": "I Kings 8:37",
+          "label": "1 K 8:37",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 50,
+          "ref": "II Chronicles 6:28",
+          "label": "2 Ch 6:28",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 51,
+          "ref": "Nehemiah 9:27",
+          "label": "Ne 9:27",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 52,
+          "ref": "II Chronicles 28:20",
+          "label": "2 Ch 28:20",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 53,
+          "ref": "II Chronicles 28:22",
+          "label": "2 Ch 28:22",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 54,
+          "ref": "II Chronicles 28:21",
+          "label": "21",
+          "kind": "UXLC"
+        },
+        {
+          "occurrence": 55,
+          "ref": "II Chronicles 33:12",
+          "label": "33:12",
+          "kind": "UXLC"
+        }
+      ]
+    }
+  ]
+}

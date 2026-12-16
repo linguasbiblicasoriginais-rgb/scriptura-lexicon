@@ -1,0 +1,54 @@
+{
+  "module": "086",
+  "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+  "records": [
+    {
+      "ordinal": 8521,
+      "headword": "צָפִית",
+      "ref": "BDB, צָפִית",
+      "html": "† <big><span dir=\"rtl\">צָפִית</span></big>  <strong>s.f. tapete, carpete (</strong><em>estendido</em><strong>)</strong>;—<span dir=\"rtl\">הַצָּפִית צָפֹה</span> <a data-ref=\"Isaiah 21:5\" href=\"/Isaiah.21.5\">Is 21:5</a>, assim atualmente a maioria, veja especialmente Che<sup>Intr. Is. 126</sup>; > <em>vigia, observação</em> (I. <span dir=\"rtl\">צפה</span>), Ges De al.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צָפִית s.f. tapete, carpete ( estendido ) ;— הַצָּפִית צָפֹה Is 21:5 , assim atualmente a maioria, veja especialmente Che Intr. Is. 126 ; > vigia, observação (I. צפה ), Ges De al.",
+      "validation_status": "RETIDO",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "NAO_PUBLICADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8524,
+      "headword": "צַפַּ֫חַת",
+      "ref": "BDB, צַפַּ֫חַת",
+      "html": "† <big><span dir=\"rtl\">צַפַּ֫חַת</span></big>  <strong>s.f. jarro, bilha</strong>, de forma achatada ou larga;—abs. <span dir=\"rtl\">צַפּ֑חַתּ</span> <a data-ref=\"I Kings 17:12\" href=\"/I_Kings.17.12\">1 K 17:12</a>; cstr. <span dir=\"rtl\">צַפַּחַת</span> <a data-ref=\"I Samuel 26:11\" href=\"/I_Samuel.26.11\">1 S 26:11</a> +;—<em>jarro</em> ou <em>bilha</em> para água <a data-ref=\"I Samuel 26:11\" href=\"/I_Samuel.26.11\">1 S 26:11</a>, <a data-ref=\"I Samuel 26:12\" href=\"/I_Samuel.26.12\">12</a>, <a data-ref=\"I Samuel 26:16\" href=\"/I_Samuel.26.16\">16</a>; <a data-ref=\"I Kings 19:6\" href=\"/I_Kings.19.6\">1 K 19:6</a>; para azeite <a data-ref=\"I Kings 17:12\" href=\"/I_Kings.17.12\">1 K 17:12</a>, <a data-ref=\"I Kings 17:14\" href=\"/I_Kings.17.14\">14</a>, <a data-ref=\"I Kings 17:16\" href=\"/I_Kings.17.16\">16</a> (sobre o verbo masc. <span dir=\"rtl\">חָסֵר</span> veja Ew<sup>§ 317 c</sup>, mas leia-se provavelmente <span dir=\"rtl\">חָסֵ֑רָה</span> SS Albr<sup>ZAW xvi (1896), 89</sup>, cf. v <a data-ref=\"I Kings 17:14\" href=\"/I_Kings.17.14\">14</a>).",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צַפַּ֫חַת s.f. jarro, bilha , de forma achatada ou larga;—abs. צַפּ֑חַתּ 1 K 17:12 ; cstr. צַפַּחַת 1 S 26:11 +;— jarro ou bilha para água 1 S 26:11 , 12 , 16 ; 1 K 19:6 ; para azeite 1 K 17:12 , 14 , 16 (sobre o verbo masc. חָסֵר veja Ew § 317 c , mas leia-se provavelmente חָסֵ֑רָה SS Albr ZAW xvi (1896), 89 , cf. v 14 ).",
+      "validation_status": "RETIDO",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "NAO_PUBLICADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+    }
+  ],
+  "held": [
+    {
+      "ordinal": 8521,
+      "ref": "BDB, צָפִית",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Is 21:5: ordem da forma citada הַצָּפִית צָפֹה divergente do UXLC צָפֹה הַצָּפִית, mesma divergência de 8519; preservada literalmente.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08521-08524-rascunhos.json"
+    },
+    {
+      "ordinal": 8524,
+      "ref": "BDB, צַפַּ֫חַת",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "1 Rs 17:12: forma absoluta citada צַפּ֑חַתּ diverge do UXLC בַּצַּפָּ֑חַת (vocalização e dageš final); requer confronto com impresso. Destino correto, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08521-08524-rascunhos.json"
+    }
+  ]
+}

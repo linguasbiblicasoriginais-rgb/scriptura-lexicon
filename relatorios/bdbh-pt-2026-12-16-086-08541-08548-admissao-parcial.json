@@ -1,0 +1,366 @@
+{
+  "module": "086",
+  "range": [
+    8541,
+    8548
+  ],
+  "sublot": [
+    8541,
+    8560
+  ],
+  "parent_head": "8cf98ceabe05766dd9715b4d90c4b7ce645afe88",
+  "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+  "inventory_blob": "ba912ecf902b0bc9ba1525f0b42558d8146a4369",
+  "admitted_ordinals": [
+    8541,
+    8542,
+    8543,
+    8546,
+    8547,
+    8548
+  ],
+  "held": [
+    {
+      "ordinal": 8544,
+      "ref": "BDB, צְפִיעָה",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Fonte הַצְּפִיעוֹת versus UXLC הַצְּפִעוֹת em Is 22.24: grafia plena/defectiva. Retenção coerente com o critério aplicado ao ordinal 8536; nenhuma alteração da fonte.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08544-08545-rascunhos.json"
+    },
+    {
+      "ordinal": 8545,
+      "ref": "BDB, צָפַף",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Âncora espúria Isaiah 29:1 recobre o numeral gramatical 1 de 1 s. antes de אֲצַפְצֵף; Is 29.1 não contém forma do verbo. Is 38.14 contém אֲצַפְצֵף. Sem remoção ou alteração da âncora documental não autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08544-08545-rascunhos.json"
+    }
+  ],
+  "overlay_blob": "4bff76dc657387bfe8fb207418f336756739cac7",
+  "draft_blob": "1a5b85e52324e980e4d1a10acc3bc2bb44e094cd",
+  "parity": [
+    {
+      "ordinal": 8541,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8542,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8543,
+      "tags": 10,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8544,
+      "tags": 14,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8545,
+      "tags": 67,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8546,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8547,
+      "tags": 43,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8548,
+      "tags": 40,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Ezekiel 4:15",
+      "label": "Ez 4:15",
+      "kind": "UXLC",
+      "ordinal": 8542,
+      "blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+      "observed": "צְפִיעֵ֣י הַבָּקָ֔ר תַּ֖חַת גֶּלְלֵ֣י הָֽאָדָ֑ם",
+      "status": "COMPATIVEL",
+      "note": "Aparato instalado: Kt צפועי; Qr צְפִיעֵ֣י."
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 22:24",
+      "label": "Is 22:24",
+      "kind": "UXLC",
+      "ordinal": 8544,
+      "blob": "77df8cc969080365b12933e904a14c9606945008",
+      "observed": "הַצֶּֽאֱצָאִים֙ וְהַצְּפִע֔וֹת",
+      "status": "DESTINO_COMPATIVEL_FORMA_DIVERGENTE",
+      "note": "Fonte apresenta grafia plena הַצְּפִיעוֹת; UXLC defectiva הַצְּפִעוֹת. A diferença é documental."
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 29:4",
+      "label": "Is 29:4",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+      "observed": "וּמֵעָפָ֖ר אִמְרָתֵ֥ךְ תְּצַפְצֵֽף",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Isaiah 29:1",
+      "label": "1",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+      "observed": "ה֚וֹי אֲרִיאֵ֣ל אֲרִיאֵ֔ל קִרְיַ֖ת חָנָ֣ה דָוִ֑ד",
+      "status": "DIVERGENCIA_DOCUMENTAL",
+      "note": "O numeral gramatical 1 s. recebeu âncora indevida; Is 38.14 contém אֲצַפְצֵף."
+    },
+    {
+      "occurrence": 3,
+      "ref": "Isaiah 38:14",
+      "label": "38:14",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "02d54778b0f026b823cdcbfcbe70aa04d83e79a9",
+      "observed": "כְּס֤וּס עָגוּר֙ כֵּ֣ן אֲצַפְצֵ֔ף אֶהְגֶּ֖ה כַּיּוֹנָ֑ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Isaiah 10:14",
+      "label": "10:14",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "95b3bdd93e848072594007a2559f2dc747accfe9",
+      "observed": "וְלֹ֥א הָיָה֙ נֹדֵ֣ד כָּנָ֔ף וּפֹצֶ֥ה פֶ֖ה וּמְצַפְצֵֽף",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Isaiah 8:19",
+      "label": "8:19",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+      "observed": "הַֽמְצַפְצְפִ֖ים וְהַמַּהְגִּ֑ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Isaiah 10:14",
+      "label": "Is 10:14",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "95b3bdd93e848072594007a2559f2dc747accfe9",
+      "observed": "וְלֹ֥א הָיָה֙ נֹדֵ֣ד כָּנָ֔ף וּפֹצֶ֥ה פֶ֖ה וּמְצַפְצֵֽף",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Isaiah 38:14",
+      "label": "38:14",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "02d54778b0f026b823cdcbfcbe70aa04d83e79a9",
+      "observed": "כְּס֤וּס עָגוּר֙ כֵּ֣ן אֲצַפְצֵ֔ף אֶהְגֶּ֖ה כַּיּוֹנָ֑ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Isaiah 8:19",
+      "label": "Is 8:19",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+      "observed": "הַֽמְצַפְצְפִ֖ים וְהַמַּהְגִּ֑ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Isaiah 29:4",
+      "label": "29:4",
+      "kind": "UXLC",
+      "ordinal": 8545,
+      "blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+      "observed": "וּמֵעָפָ֖ר אִמְרָתֵ֥ךְ תְּצַפְצֵֽף",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Ezekiel 17:5",
+      "label": "Ez 17:5",
+      "kind": "UXLC",
+      "ordinal": 8546,
+      "blob": "47ac2ab7d4435025fe8f404839b891df2c33d1aa",
+      "observed": "צַפְצָפָ֖ה שָׂמֽוֹ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Judges 7:3",
+      "label": "Ju 7:3",
+      "kind": "UXLC",
+      "ordinal": 8547,
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "observed": "יָשֹׁ֥ב וְיִצְפֹּ֖ר מֵהַ֣ר הַגִּלְעָ֑ד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "BDB, גִּלְעָד",
+      "label": "גִּלְעָד",
+      "kind": "LEXICAL",
+      "ordinal": 8547,
+      "blob": "7783537b7319b487339c28fe0d3233df54b57c3a",
+      "observed": "ordinal 1853, BDB, גִּלְעָד",
+      "status": "DESTINO_LEXICAL_CONFIRMADO"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Judges 7:4",
+      "label": "4",
+      "kind": "UXLC",
+      "ordinal": 8547,
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "observed": "וְאֶצְרְפֶ֥נּוּ לְךָ֖ שָׁ֑ם",
+      "status": "COMPATIVEL_CONJECTURA_EXPLICITA",
+      "note": "Forma conjectural וַיִּצְרְפֵם גִּדְעֹן é proposta de GFM, não texto UXLC."
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 37,
+    "changed": [
+      8502,
+      8503,
+      8504,
+      8505,
+      8506,
+      8507,
+      8508,
+      8509,
+      8511,
+      8512,
+      8513,
+      8514,
+      8515,
+      8516,
+      8517,
+      8518,
+      8520,
+      8522,
+      8523,
+      8525,
+      8526,
+      8527,
+      8528,
+      8530,
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540,
+      8541,
+      8542,
+      8543,
+      8546,
+      8547,
+      8548
+    ],
+    "changedRows": [
+      8502,
+      8503,
+      8504,
+      8505,
+      8506,
+      8507,
+      8508,
+      8509,
+      8511,
+      8512,
+      8513,
+      8514,
+      8515,
+      8516,
+      8517,
+      8518,
+      8520,
+      8522,
+      8523,
+      8525,
+      8526,
+      8527,
+      8528,
+      8530,
+      8532,
+      8533,
+      8534,
+      8537,
+      8538,
+      8539,
+      8540,
+      8541,
+      8542,
+      8543,
+      8546,
+      8547,
+      8548
+    ],
+    "delta": [
+      8541,
+      8542,
+      8543,
+      8546,
+      8547,
+      8548
+    ],
+    "deltaRows": [
+      8541,
+      8542,
+      8543,
+      8546,
+      8547,
+      8548
+    ],
+    "previousRecordsPreserved": true,
+    "heldPairsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "internalLinks": 100,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0
+  },
+  "limits": "Fac-símile, DOM, auditoria atômica, integração e produção não certificados."
+}

@@ -1,0 +1,31 @@
+{
+  "module": "086",
+  "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+  "records": [
+    {
+      "ordinal": 8587,
+      "headword": "צֹ֫רֶךְ",
+      "ref": "BDB, צֹ֫רֶךְ",
+      "html": "† <big>[<span dir=\"rtl\">צֹ֫רֶךְ</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>necessidade</strong> (aramaico);—sf. <span dir=\"rtl\">כְּכָל־צָרְכֶּ֑ךָ</span> <a data-ref=\"II Chronicles 2:15\" href=\"/II_Chronicles.2.15\">2 Ch 2:15</a> <em>conforme toda a tua necessidade</em>, cf. Ecclus <a data-ref=\"Ben Sira 8:9\" href=\"/Ben_Sira.8.9\">8:9</a> + frequentemente.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ צֹ֫רֶךְ ] n. [ m. ] necessidade (aramaico);—sf. כְּכָל־צָרְכֶּ֑ךָ 2 Ch 2:15 conforme toda a tua necessidade , cf. Ecclus 8:9 + frequentemente.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "NAO_PUBLICADO",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+    }
+  ],
+  "held": [
+    {
+      "ordinal": 8587,
+      "ref": "BDB, צֹ֫רֶךְ",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ben Sira 8.9: testemunho hebraico e destino no formatador protegido não certificados; não substituir por Vulgata, nem ampliar tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08587-rascunho.json"
+    }
+  ]
+}
