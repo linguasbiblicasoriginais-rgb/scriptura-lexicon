@@ -1,0 +1,205 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L89",
+  "part": "A",
+  "range": {
+    "first": 6721,
+    "last": 6725
+  },
+  "sourceFnv": "d1737c61",
+  "sourceMethod": "C012 Python BS4 / Node.js spans / JS historical FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]",
+  "records": [
+    {
+      "ordinal": 6721,
+      "line": 67668,
+      "sourceFnv": "efe8b293",
+      "markers": [
+        {
+          "index": 6886,
+          "inLine": 1,
+          "text": "σκιά, ᾶς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0325.js",
+      "blob": "8886fd4f66f9641ee482a3e6f25d7160d113c740",
+      "component": 325,
+      "position": 16,
+      "id": "entry-bdag-0325-16",
+      "rowId": "entry-bdag-0325-16",
+      "cardId": "entry-bdag-0325-16",
+      "rowLemma": "σκιά, ᾶς, ἡ",
+      "cardLemma": "σκιά, ᾶς, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_INHERITED_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "4a649bc497c06ef35901ba85c12e421801da4272"
+    },
+    {
+      "ordinal": 6722,
+      "line": 67688,
+      "sourceFnv": "b6553a41",
+      "markers": [
+        {
+          "index": 6887,
+          "inLine": 1,
+          "text": "σκιρτάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0325.js",
+      "blob": "8886fd4f66f9641ee482a3e6f25d7160d113c740",
+      "component": 325,
+      "position": 17,
+      "id": "entry-bdag-0325-17",
+      "rowId": "entry-bdag-0325-17",
+      "cardId": "entry-bdag-0325-17",
+      "rowLemma": "σκιρτάω",
+      "cardLemma": "σκιρτάω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_INHERITED_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "4a649bc497c06ef35901ba85c12e421801da4272"
+    },
+    {
+      "ordinal": 6723,
+      "line": 67692,
+      "sourceFnv": "d000082e",
+      "markers": [
+        {
+          "index": 6888,
+          "inLine": 1,
+          "text": "σκληροκαρδία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0325.js",
+      "blob": "8886fd4f66f9641ee482a3e6f25d7160d113c740",
+      "component": 325,
+      "position": 18,
+      "id": "entry-bdag-0325-18",
+      "rowId": "entry-bdag-0325-18",
+      "cardId": "entry-bdag-0325-18",
+      "rowLemma": "σκληροκαρδία, ας, ἡ",
+      "cardLemma": "σκληροκαρδία, ας, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_INHERITED_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "4a649bc497c06ef35901ba85c12e421801da4272"
+    },
+    {
+      "ordinal": 6724,
+      "line": 67697,
+      "sourceFnv": "f496eea9",
+      "markers": [
+        {
+          "index": 6889,
+          "inLine": 1,
+          "text": "σκληρός, ά, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0325.js",
+      "blob": "8886fd4f66f9641ee482a3e6f25d7160d113c740",
+      "component": 325,
+      "position": 19,
+      "id": "entry-bdag-0325-19",
+      "rowId": "entry-bdag-0325-19",
+      "cardId": "entry-bdag-0325-19",
+      "rowLemma": "σκληρός, ά, όν",
+      "cardLemma": "σκληρός, ά, όν",
+      "cardMeta": "adjetivo; substantivado",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_INHERITED_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "4a649bc497c06ef35901ba85c12e421801da4272"
+    },
+    {
+      "ordinal": 6725,
+      "line": 67720,
+      "sourceFnv": "77886892",
+      "markers": [
+        {
+          "index": 6890,
+          "inLine": 1,
+          "text": "σκληρότης, ητος, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0325.js",
+      "blob": "8886fd4f66f9641ee482a3e6f25d7160d113c740",
+      "component": 325,
+      "position": 20,
+      "id": "entry-bdag-0325-20",
+      "rowId": "entry-bdag-0325-20",
+      "cardId": "entry-bdag-0325-20",
+      "rowLemma": "σκληρότης, ητος, ἡ",
+      "cardLemma": "σκληρότης, ητος, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_INHERITED_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "4a649bc497c06ef35901ba85c12e421801da4272"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0325.js",
+      "blob": "8886fd4f66f9641ee482a3e6f25d7160d113c740",
+      "registryPosition": 325,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        6721,
+        6725
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}

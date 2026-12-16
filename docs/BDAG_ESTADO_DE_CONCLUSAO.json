@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L89 proposto após autorização expressa: F04-R01 ordinais 6721–6960; F04 global aberta, sem F05.",
+      "next": "F04-L90 proposto após autorização expressa: F04-R01 ordinais 6961–7200; F04 global aberta, sem F05.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,9 +1956,9 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L89",
+    "cycle": "F04-L90",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "Proposta exclusiva F04-R01: ordinais 6721–6960; cinco pares restantes de 0325, posição 16, σκιά, ᾶς, ἡ, linha 67668, marcador 6886; contraprova cumulativa L61–L89; preservar pendências e séries; até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
+    "scope": "Proposta exclusiva F04-R01: ordinais 6961–7200; cinco pares restantes de 0337, posição 16, συμβιβάζω, linha 69491, marcador 7128; contraprova cumulativa L61–L90; preservar pendências e séries; até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2275,7 +2275,12 @@
       "docs/BDAG_F04_L88_INDICE_B_20261216.json",
       "docs/BDAG_F04_L88_INDICE_C_20261216.json",
       "docs/BDAG_F04_L88_INDICE_D_20261216.json",
-      "docs/BDAG_F04_CHECKPOINT_L88_20261216.json"
+      "docs/BDAG_F04_CHECKPOINT_L88_20261216.json",
+      "docs/BDAG_F04_L89_INDICE_A_20261216.json",
+      "docs/BDAG_F04_L89_INDICE_B_20261216.json",
+      "docs/BDAG_F04_L89_INDICE_C_20261216.json",
+      "docs/BDAG_F04_L89_INDICE_D_20261216.json",
+      "docs/BDAG_F04_CHECKPOINT_L89_20261216.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6211,9 +6216,9 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L89",
+      "cycle": "F04-L90",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "Proposta exclusiva F04-R01: ordinais 6721–6960; cinco pares restantes de 0325, posição 16, σκιά, ᾶς, ἡ, linha 67668, marcador 6886; contraprova cumulativa L61–L89; preservar pendências e séries; até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
+      "scope": "Proposta exclusiva F04-R01: ordinais 6961–7200; cinco pares restantes de 0337, posição 16, συμβιβάζω, linha 69491, marcador 7128; contraprova cumulativa L61–L90; preservar pendências e séries; até 240 posições e oito leituras históricas por chamada; sem F05 ou alteração lexical.",
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -7708,9 +7713,9 @@
     "residualControlR01": {
       "status": "EM_EXECUCAO_COM_PENDENCIAS",
       "unit": "posições documentais indexadas nesta série residual independente",
-      "completed": 6720,
+      "completed": 6960,
       "targetDocumentaryPositions": 8110,
-      "nextOrdinal": 6721,
+      "nextOrdinal": 6961,
       "globalCertification": false,
       "batches": [
         {
@@ -9262,25 +9267,84 @@
             "method": "FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]; Python BS4 e Node.js spans: 480 assinaturas individuais L87/L88 iguais; JS evidências históricas: quatro grupos, total e digest de lista L88 iguais; não criptográfico."
           },
           "status": "CONCLUIDA_COM_PENDENCIAS"
+        },
+        {
+          "cycle": "F04-L89",
+          "firstOrdinal": 6721,
+          "lastOrdinal": 6960,
+          "checkpoint": "docs/BDAG_F04_CHECKPOINT_L89_20261216.json",
+          "checkpointBlob": "ef002fd846d668e2bb97a7c896bc1705ca6bc4f4",
+          "evidence": [
+            "docs/BDAG_F04_L89_INDICE_A_20261216.json",
+            "docs/BDAG_F04_L89_INDICE_B_20261216.json",
+            "docs/BDAG_F04_L89_INDICE_C_20261216.json",
+            "docs/BDAG_F04_L89_INDICE_D_20261216.json"
+          ],
+          "evidenceBlobs": [
+            "ac606b91e4f2da4b71b209417f180f1451df21a5",
+            "3b5df6f6f475f541aee3fe9f9719766f331a7a86",
+            "4e698eace2a8aac59f452e2251569fa794e3b4b9",
+            "20155f2ec3556a4accaf0e9d7f448959bd66aa4a"
+          ],
+          "deltaByUnit": {
+            "positionsIndexed": 240,
+            "sourceLines": 240,
+            "c71Markers": 242,
+            "c72Referenced": 880,
+            "rows": 240,
+            "cards": 240,
+            "distinctIdsWithinLot": 240,
+            "completeComponentsNewlyCovered": 12,
+            "partialComponentsInControl": 1,
+            "doubleMarkerLines": 2,
+            "sharedSourceLinePairs": 0,
+            "antiJoinExceptions": 0,
+            "localDuplicateIds": 0,
+            "unexplainedDuplicateIds": 0,
+            "sourceOrdinalGaps": 0,
+            "orderInversions": 0,
+            "newHistoricalPositions": 0,
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0,
+            "exactFullHeaders": 239,
+            "headerScopeVariantInBody": 0,
+            "headerScopeInflectionInBody": 0,
+            "headerSpacingBeforeComma": 0,
+            "groupedHeaderScopeVariantInBody": 1
+          },
+          "signature": {
+            "sourceGroups": [
+              "d1737c61",
+              "fe873ded",
+              "c97ee92f",
+              "22b3a273"
+            ],
+            "combined": "33875b11",
+            "method": "FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]: Python BS4 / Node.js spans, 480 assinaturas individuais L88/L89 iguais; JS evidências históricas quatro grupos, total e digest L89 concordantes; não criptográfico."
+          },
+          "status": "CONCLUIDA_COM_PENDENCIAS"
         }
       ],
       "limitations": [
         "F04-R01 estrutural, sem certificação global ou denominador definitivo.",
-        "107 índices precedentes relidos em 14 grupos (13×8+3), sete interseções com L88 vazias; contagens e continuidade anteriores reproduzidas, quatro colisões e 438–439 reencontrados; sem recomputar todos os cruzamentos antigos entre si. Interseção de linhas pelo intervalo conservador 66090–67656; IDs e posições pela fórmula confirmada nos 240 novos registros.",
-        "c72 referenciados, não nova auditoria literal integral ou funcional A–J; recotejo 0273 de L84 preservado (20/20, 87 segmentos, 86 literais, uma ausência no ordinal 5672), não repetido em L88.",
-        "Rbdag, Rauditoria e plano mestre recuperados; disposições pertinentes examinadas, sem releitura manual exaustiva dos apêndices históricos.",
+        "111 índices precedentes relidos em 14 grupos (13×8+7), SHA por caminho no HEAD congelado; sete interseções com L89 vazias, continuidade ordinal e de marcadores e somas anteriores reproduzidas; quatro colisões e 438–439 reencontrados. Cruzamentos antigos entre si não recomputados. Linhas verificadas pelo intervalo conservador 67668–69486, IDs e posições por fórmula confirmada em todos os 240 registros novos.",
+        "c72 referenciados, não nova auditoria literal integral ou funcional A–J; recotejo 0273 L84 preservado (20/20, 87 segmentos, 86 literais, ausência ordinal 5672), não repetido em L89.",
+        "Rbdag, Rauditoria e plano mestre recuperados; disposições pertinentes examinadas, sem releitura manual exaustiva de apêndices históricos.",
         "C012 prospectivo, bloqueio 025, discrepância 0273, 168 anotações, offset histórico 7500 e séries independentes preservados.",
-        "FNV-1a não criptográfico; Python e Node.js 480 assinaturas concordantes, matrizes históricas JS e digest L88 d64ad2d8.",
-        "6535: artigo feminino ἡ fora do c71 e presente no primeiro c72 e corpo do cartão; HEADER_SCOPE_INFLECTION_IN_BODY, REVIEW histórico preservado. Leitura por SHA de L33-C retornou 404; recuperação por caminho no HEAD congelado confirmou o SHA. Grupo B repetido após classificar diferença documentada 6535; sem alteração lexical."
+        "FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]: Python BS4 / Node.js spans, 480 assinaturas individuais L88/L89 iguais; JS evidências históricas quatro grupos, total e digest L89 concordantes; não criptográfico.",
+        "6744: diferença de escopo c71 agrupado, flexão presente no corpo do cartão; GROUPED_HEADER_SCOPE_VARIANT_IN_BODY, REVIEW histórico preservado. 6878: dois c71 com separador c10 /, cabeçalho exato; um par físico. Sem alteração lexical."
       ],
       "cumulative": {
-        "positions": 6720,
-        "sourceLines": 6720,
-        "markers": 6885,
-        "c72Referenced": 28268,
-        "pairs": 6719,
-        "distinctIds": 6715,
-        "completeComponents": 324,
+        "positions": 6960,
+        "sourceLines": 6960,
+        "markers": 7127,
+        "c72Referenced": 29148,
+        "pairs": 6959,
+        "distinctIds": 6955,
+        "completeComponents": 336,
         "partialComponents": 1,
         "unexplainedDuplicates": 0,
         "knownDuplicateIdsDistinctArticles": 4
