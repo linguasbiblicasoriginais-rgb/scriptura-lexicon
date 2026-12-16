@@ -1,0 +1,481 @@
+{
+  "module": "084",
+  "range": [
+    8381,
+    8388
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "db3a88a0a9389177260f7dfd5f32c454dd809955",
+  "admitted_ordinals": [
+    8381,
+    8382,
+    8383,
+    8384,
+    8385,
+    8386,
+    8387,
+    8388
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 29,
+    "compatible": 29,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 5,
+    "compatible": 5,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8381,
+      "ref": "BDB, ציר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Joshua 9:4",
+          "label": "Jos 9:4",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-joshua-9.js",
+          "uxlc_blob": "08ef30cf07409b60c8de00e073f123892d0bdded",
+          "excerpt": "וַיִּצְטַיָּ֑רוּ",
+          "status": "COMPATIVEL",
+          "note": "Remissão contextual ao Hithp. וַיִּצְטַיָּרוּ; artigo 8288 discute leitura variante."
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צִיד",
+          "label": "ציד",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8288,
+            "blob": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+            "excerpt": "†  [ צִיד ]    vb.denom.   Hithp.     supply oneself with provisions, take as one’s provision ;—Pf. 1 pl.  הִצְטַיַּדְנוּ   Jos 9:12  this bread  we took as our provision;  Impf. 3 mpl.  וַיִּצְטַיָּ֑דוּ  v  4  (so read for MT  וַיִּצְטַיָּ֑רוּ , Codd Vrss Thes al.), abs."
+          },
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "BDB, צוד",
+          "label": "II. צוד",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8285,
+            "blob": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+            "excerpt": "II.    צוד      ( √ of foll.; relation to I.  צוד  dub.; cf. Assyrian  ṣîdîtu , Arabic  زَادٌ (و) , Aramaic  זְוָדָה ,  ܙܘܳܕܳܐ , Palm.  זוד , all  provisions  (especially for journey); in Thes = I.  צוד ; on  game  as early food of nomads v. RS Sem i. 205; 2nd ed. 222f.  cf. Doughty Arab. Des. i. 70, 326, 562 ; ז (Arabic Aramaic) is then secondary ) ."
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8382,
+      "ref": "BDB, צִיר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Proverbs 25:13",
+          "label": "Pr 25:13",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-proverbs-25.js",
+          "uxlc_blob": "3f8ae8243165b94af94cfabc26dd7a0300bfb31f",
+          "excerpt": "צִ֣יר נֶ֭אֱמָן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Jeremiah 49:14",
+          "label": "Je 49:14",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-49.js",
+          "uxlc_blob": "e49930aee967db6074704f10e51163517d7bf2c8",
+          "excerpt": "וְצִ֖יר בַּגּוֹיִ֣ם שָׁל֑וּחַ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Proverbs 13:17",
+          "label": "Pr 13:17",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-proverbs-13.js",
+          "uxlc_blob": "510e39ecad70f686a45832eab2fd4dcfb027e3bc",
+          "excerpt": "וְצִ֖יר אֱמוּנִ֣ים מַרְפֵּֽא",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 18:2",
+          "label": "Is 18:2",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-18.js",
+          "uxlc_blob": "d48e84c6d374e50d95e5236f437ae70aa6c9a075",
+          "excerpt": "הַשֹּׁלֵ֨חַ בַּיָּ֜ם צִירִ֗ים",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Isaiah 57:9",
+          "label": "57:9",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-57.js",
+          "uxlc_blob": "1fdc81374b8634247feee2cc0b2b975421c40041",
+          "excerpt": "וַתְּשַׁלְּחִ֤י צִרַ֙יִךְ֙",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Isaiah 18:2",
+          "label": "Is 18:2",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-18.js",
+          "uxlc_blob": "d48e84c6d374e50d95e5236f437ae70aa6c9a075",
+          "excerpt": "הַשֹּׁלֵ֨חַ בַּיָּ֜ם צִירִ֗ים",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Isaiah 57:9",
+          "label": "57:9",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-57.js",
+          "uxlc_blob": "1fdc81374b8634247feee2cc0b2b975421c40041",
+          "excerpt": "וַתְּשַׁלְּחִ֤י צִרַ֙יִךְ֙",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Jeremiah 49:14",
+          "label": "Je 49:14",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-49.js",
+          "uxlc_blob": "e49930aee967db6074704f10e51163517d7bf2c8",
+          "excerpt": "וְצִ֖יר בַּגּוֹיִ֣ם שָׁל֑וּחַ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Obadiah 1:1",
+          "label": "Ob 1",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-obadiah-1.js",
+          "uxlc_blob": "5124023d0775e385a5608345f26d9bde17c6d6d1",
+          "excerpt": "וְצִיר֙ בַּגּוֹיִ֣ם שֻׁלָּ֔ח",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Proverbs 13:17",
+          "label": "Pr 13:17",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-proverbs-13.js",
+          "uxlc_blob": "510e39ecad70f686a45832eab2fd4dcfb027e3bc",
+          "excerpt": "וְצִ֖יר אֱמוּנִ֣ים מַרְפֵּֽא",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Proverbs 25:13",
+          "label": "25:13",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-proverbs-25.js",
+          "uxlc_blob": "3f8ae8243165b94af94cfabc26dd7a0300bfb31f",
+          "excerpt": "צִ֣יר נֶ֭אֱמָן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 12,
+          "ref": "BDB, צוּר³",
+          "label": "IV. צור",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8329,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "excerpt": "† IV.   [ צוּר ]     vb. fashion, delineate ( NH id. ;  so Aramaic  צוּר ,  ܨܘܪ ,  ܨܳܪ ;  ܨܽܘܪܬܳܐ   picture , Sab.  צור , pl.  צורת  Hom Chrest. 125  Mordtm Him. Inschr. 14, 15 ; Arabic  صُورَةٌ  is loan-word according to Fra 272  ) ;—  Qal   Pf. 2 ms.  וְצַרְתָּ֫   Ez 43:11  (for MT  צוּרַת ) according to 𝔊 We Sm Co Toy Berthol Krae,  and thou shalt delineate  the house (cf.  הַגֵּד  v  10 ,  הו"
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8383,
+      "ref": "BDB, ציר²",
+      "anchors": [],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8384,
+      "ref": "BDB, צִיר³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Proverbs 26:14",
+          "label": "Pr 26:14",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-proverbs-26.js",
+          "uxlc_blob": "fa289832bb5132c2a23883ad6321d64eb2f6a6d2",
+          "excerpt": "הַ֭דֶּלֶת תִּסּ֣וֹב עַל־צִירָ֑הּ",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8385,
+      "ref": "BDB, צִיר⁴",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 13:8",
+          "label": "Is 13:8",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-13.js",
+          "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+          "excerpt": "צִירִ֤ים וַֽחֲבָלִים֙ יֹֽאחֵז֔וּן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 21:3",
+          "label": "21:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-21.js",
+          "uxlc_blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+          "excerpt": "צִירִ֣ים אֲחָז֔וּנִי כְּצִירֵ֖י יֽוֹלֵדָ֑ה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 21:3",
+          "label": "21:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-21.js",
+          "uxlc_blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+          "excerpt": "צִירִ֣ים אֲחָז֔וּנִי כְּצִירֵ֖י יֽוֹלֵדָ֑ה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Daniel 10:16",
+          "label": "Dn 10:16",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-daniel-10.js",
+          "uxlc_blob": "249a54c3081124298b9d39ddcee0b664eeeefddc",
+          "excerpt": "נֶהֶפְכ֤וּ צִירַי֙ עָלַ֔י",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Samuel 4:19",
+          "label": "1 S 4:19",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-1-samuel-4.js",
+          "uxlc_blob": "a5d6a63fb662c937946711098e7df5dd9b15946d",
+          "excerpt": "כִּ֥י־נֶהֶפְכ֥וּ עָלֶ֖יהָ צִרֶֽיהָ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Samuel 4:19",
+          "label": "1 S 4:19",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-1-samuel-4.js",
+          "uxlc_blob": "a5d6a63fb662c937946711098e7df5dd9b15946d",
+          "excerpt": "כִּ֥י־נֶהֶפְכ֥וּ עָלֶ֖יהָ צִרֶֽיהָ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Isaiah 21:3",
+          "label": "Is 21:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-21.js",
+          "uxlc_blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+          "excerpt": "צִירִ֣ים אֲחָז֔וּנִי כְּצִירֵ֖י יֽוֹלֵדָ֑ה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Isaiah 13:8",
+          "label": "13:8",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-13.js",
+          "uxlc_blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+          "excerpt": "צִירִ֤ים וַֽחֲבָלִים֙ יֹֽאחֵז֔וּן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Isaiah 21:3",
+          "label": "21:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-21.js",
+          "uxlc_blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+          "excerpt": "צִירִ֣ים אֲחָז֔וּנִי כְּצִירֵ֖י יֽוֹלֵדָ֑ה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Daniel 10:16",
+          "label": "Dn 10:16",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-daniel-10.js",
+          "uxlc_blob": "249a54c3081124298b9d39ddcee0b664eeeefddc",
+          "excerpt": "נֶהֶפְכ֤וּ צִירַי֙ עָלַ֔י",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8386,
+      "ref": "BDB, צֵל",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָלַל³",
+          "label": "III. צלל",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8404,
+            "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+            "excerpt": "† III.   [ צָלַל ]     vb. be  or  grow dark ( cf. Arabic  ظَلَّ   be black ,  ظِلٌّ   shade;  Ethiopic ጸlለለ  be dark;  Assyrian  ṣillu, shade, ṣalâlu , Pi.  roof over , so Sab.  טֿלל  [ii.],  טלת   ceiling, roof , Hom Chrest. 125 , cf. Palm.  תטלילא ; Old Aramaic  טלל   overshadow , Aramaic  טְלָלָא ,  ܛܶܠܳܠܴܐ   shadow  ) ;—  Qal   Pf. 3 pl.  צָֽלְלוּ שַׁעֲרֵי יְר׳   Ne 13:19   the gates of Jerus"
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8387,
+      "ref": "BDB, צָלָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 44:16",
+          "label": "Is 44:16",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-44.js",
+          "uxlc_blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+          "excerpt": "יִצְלֶ֥ה צָלִ֖י",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 44:19",
+          "label": "19",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-44.js",
+          "uxlc_blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+          "excerpt": "אֶצְלֶ֥ה בָשָׂ֖ר",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Samuel 2:15",
+          "label": "1 S 2:15",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-1-samuel-2.js",
+          "uxlc_blob": "27cd05827205b7097e0ada3caca73ca2072733b1",
+          "excerpt": "תְּנָ֣ה בָשָׂ֔ר לִצְל֖וֹת",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8388,
+      "ref": "BDB, צָלִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Exodus 12:8",
+          "label": "Ex 12:8",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-exodus-12.js",
+          "uxlc_blob": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+          "excerpt": "צְלִי־אֵ֣שׁ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Exodus 12:9",
+          "label": "9",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-exodus-12.js",
+          "uxlc_blob": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+          "excerpt": "מְבֻשָּׁ֖ל בַּמָּ֑יִם כִּ֣י אִם־צְלִי־אֵ֔שׁ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 44:16",
+          "label": "Is 44:16",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-44.js",
+          "uxlc_blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+          "excerpt": "יִצְלֶ֥ה צָלִ֖י",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "BDB, צָלָה",
+          "label": "צָלָה",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8387,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "excerpt": "†   [ צָלָה ]     vb. roast  flesh  ( NH id. ;  so Arabic  صَلَا (ى) , Ethiopic ጸለወ:  ) ;—  Qal   Impf. 3 ms.  יִצְלֶה צָלִי   Is 44:16   he roasteth a roast;  1 s.  אֶצְלֶה בָשָׂר  v  19 ; Inf. cstr.  לִצְלוֹת   1 S 2:15  give flesh  (בָּשָׂר)   to roast ."
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 71,
+    "internalLinks": 303,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8381,
+      8382,
+      8383,
+      8384,
+      8385,
+      8386,
+      8387,
+      8388
+    ],
+    "newRows": [
+      8381,
+      8382,
+      8383,
+      8384,
+      8385,
+      8386,
+      8387,
+      8388
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  }
+}

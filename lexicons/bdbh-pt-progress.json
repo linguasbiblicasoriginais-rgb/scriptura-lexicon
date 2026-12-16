@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 436,
-  "fully_collated": 7730,
+  "fully_collated": 7738,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7730 traduções editoriais, 7667 certificadas em produção; 650 impedimentos, 436 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7738 traduções editoriais, 7667 certificadas em produção; 650 impedimentos, 436 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_084_SUBLOTE_04_CONCLUIDO",
-  "registered_translation_records": 7730,
-  "editorially_collated": 7730,
-  "validated_statically": 7730,
+  "last_round_status": "MODULO_084_SUBLOTE_05_PARCIAL",
+  "registered_translation_records": 7738,
+  "editorially_collated": 7738,
+  "validated_statically": 7738,
   "last_round_source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
-  "last_round_parent_head": "f887228a7a688e296fbfb9a89989730b0fb644f4",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08368-08380-admissao.json",
-  "last_completed_ordinal": 8380,
-  "last_completed_ref": "BDB, צִיקְלַג",
-  "last_round_translated_count": 12,
-  "last_round_verified_scope": "8368–8380: 12 admissões, uma retenção; censo de 9 referências bíblicas e 11 remissões lexicais completo; regressão JS real.",
+  "last_round_parent_head": "db3a88a0a9389177260f7dfd5f32c454dd809955",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+  "last_completed_ordinal": 8388,
+  "last_completed_ref": "BDB, צָלִי",
+  "last_round_translated_count": 8,
+  "last_round_verified_scope": "8381–8388: oito admissões, 29 referências bíblicas e cinco lexicais; regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8381,
+  "next_actionable_ordinal": 8389,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5235,7 +5235,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7667
   },
-  "next_actionable_ref": "BDB, ציר",
+  "next_actionable_ref": "BDB, צָלַח",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -23440,28 +23440,28 @@
     ],
     "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
     "parent_head": "9e279f642b1b2e1c401e1c90b9d7da82ab739367",
-    "status": "MODULO_084_SUBLOTE_04_CONCLUIDO",
+    "status": "MODULO_084_SUBLOTE_05_PARCIAL",
     "identified": 100,
-    "admitted": 63,
+    "admitted": 71,
     "held": 17,
-    "pending_decisions": 20,
-    "next_actionable_ordinal": 8381,
+    "pending_decisions": 12,
+    "next_actionable_ordinal": 8389,
     "inventory": "relatorios/bdbh-pt-2026-12-16-084-inventario.json",
     "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
     "biblical": {
       "total": 715,
       "UXLC": 714,
       "extracanonical": 1,
-      "recovered": 585,
-      "compatible": 566,
+      "recovered": 614,
+      "compatible": 595,
       "divergent": 19,
-      "awaiting_collation": 130
+      "awaiting_collation": 101
     },
     "lexical": {
       "total": 42,
-      "compatible": 30,
+      "compatible": 35,
       "divergent": 5,
-      "pending": 7
+      "pending": 2
     },
     "admitted_ordinals": [
       8301,
@@ -23526,7 +23526,15 @@
       8376,
       8377,
       8378,
-      8379
+      8379,
+      8381,
+      8382,
+      8383,
+      8384,
+      8385,
+      8386,
+      8387,
+      8388
     ],
     "held_ordinals": [
       8313,
@@ -23547,7 +23555,7 @@
       8367,
       8380
     ],
-    "last_processed_ordinal": 8380,
+    "last_processed_ordinal": 8388,
     "first_sublot": {
       "range": [
         8301,
@@ -24392,6 +24400,92 @@
             8377,
             8378,
             8379
+          ],
+          "previousRecordsPreserved": true,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    },
+    "fifth_sublot": {
+      "range": [
+        8381,
+        8400
+      ],
+      "status": "PARCIAL",
+      "admitted_ordinals": [
+        8381,
+        8382,
+        8383,
+        8384,
+        8385,
+        8386,
+        8387,
+        8388
+      ],
+      "held": [],
+      "pending_ordinals": [
+        8389,
+        8390,
+        8391,
+        8392,
+        8393,
+        8394,
+        8395,
+        8396,
+        8397,
+        8398,
+        8399,
+        8400
+      ],
+      "group_8381_8388": {
+        "range": [
+          8381,
+          8388
+        ],
+        "admitted_ordinals": [
+          8381,
+          8382,
+          8383,
+          8384,
+          8385,
+          8386,
+          8387,
+          8388
+        ],
+        "held": [],
+        "report": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json",
+        "report_blob": "1245dec70ca346a891cfe18319b4b384281cc6c6",
+        "overlay_blob": "eb9ff5f6506b00094ab855dcb700d59263af365a",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 71,
+          "internalLinks": 303,
+          "relativeLinks": 0,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "newChanged": [
+            8381,
+            8382,
+            8383,
+            8384,
+            8385,
+            8386,
+            8387,
+            8388
+          ],
+          "newRows": [
+            8381,
+            8382,
+            8383,
+            8384,
+            8385,
+            8386,
+            8387,
+            8388
           ],
           "previousRecordsPreserved": true,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
