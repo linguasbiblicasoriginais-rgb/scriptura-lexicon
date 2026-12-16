@@ -1,0 +1,210 @@
+{
+  "schema": "BDAG_F04_R01_INDEX_v1",
+  "cycle": "F04-L94",
+  "part": "A",
+  "range": {
+    "first": 7921,
+    "last": 7925
+  },
+  "sourceFnv": "32e00cb9",
+  "sourceMethod": "C012 Python BS4 / Node.js spans / JS terminal c72Checks FNV-1a UTF-16 JSON [ordinal,line,c71,c72,c10]",
+  "records": [
+    {
+      "ordinal": 7921,
+      "line": 77065,
+      "sourceFnv": "2450fe94",
+      "markers": [
+        {
+          "index": 8097,
+          "inLine": 1,
+          "text": "χειμάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0385.js",
+      "blob": "1eed098354fec8985ba311d023d4ce786901dd5a",
+      "component": 385,
+      "position": 16,
+      "id": "entry-bdag-0385-16",
+      "rowId": "entry-bdag-0385-16",
+      "cardId": "entry-bdag-0385-16",
+      "rowLemma": "χειμάζω",
+      "cardLemma": "χειμάζω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "ea2c873e36b8a0e025f543a733b376732d04830a",
+      "terminalSeriesId": "F04-0596"
+    },
+    {
+      "ordinal": 7922,
+      "line": 77076,
+      "sourceFnv": "379528ef",
+      "markers": [
+        {
+          "index": 8098,
+          "inLine": 1,
+          "text": "χείμαρος"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0385.js",
+      "blob": "1eed098354fec8985ba311d023d4ce786901dd5a",
+      "component": 385,
+      "position": 17,
+      "id": "entry-bdag-0385-17",
+      "rowId": "entry-bdag-0385-17",
+      "cardId": "entry-bdag-0385-17",
+      "rowLemma": "χείμαρος",
+      "cardLemma": "χείμαρος",
+      "cardMeta": "remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "ea2c873e36b8a0e025f543a733b376732d04830a",
+      "terminalSeriesId": "F04-0597"
+    },
+    {
+      "ordinal": 7923,
+      "line": 77080,
+      "sourceFnv": "f8c165e1",
+      "markers": [
+        {
+          "index": 8099,
+          "inLine": 1,
+          "text": "χείμαρροσ/χειμάρρους, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0385.js",
+      "blob": "1eed098354fec8985ba311d023d4ce786901dd5a",
+      "component": 385,
+      "position": 18,
+      "id": "entry-bdag-0385-18",
+      "rowId": "entry-bdag-0385-18",
+      "cardId": "entry-bdag-0385-18",
+      "rowLemma": "χείμαρροσ/χειμάρρους, ου, ὁ",
+      "cardLemma": "χείμαρροσ/χειμάρρους, ου, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 14,
+      "historicalEvidence": "ea2c873e36b8a0e025f543a733b376732d04830a",
+      "terminalSeriesId": "F04-0598"
+    },
+    {
+      "ordinal": 7924,
+      "line": 77084,
+      "sourceFnv": "98946753",
+      "markers": [
+        {
+          "index": 8100,
+          "inLine": 1,
+          "text": "χειμερινός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0385.js",
+      "blob": "1eed098354fec8985ba311d023d4ce786901dd5a",
+      "component": 385,
+      "position": 19,
+      "id": "entry-bdag-0385-19",
+      "rowId": "entry-bdag-0385-19",
+      "cardId": "entry-bdag-0385-19",
+      "rowLemma": "χειμερινός, ή, όν",
+      "cardLemma": "χειμερινός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "ea2c873e36b8a0e025f543a733b376732d04830a",
+      "terminalSeriesId": "F04-0599"
+    },
+    {
+      "ordinal": 7925,
+      "line": 77089,
+      "sourceFnv": "a06cefb2",
+      "markers": [
+        {
+          "index": 8101,
+          "inLine": 1,
+          "text": "χειμών, ῶνος, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0385.js",
+      "blob": "1eed098354fec8985ba311d023d4ce786901dd5a",
+      "component": 385,
+      "position": 20,
+      "id": "entry-bdag-0385-20",
+      "rowId": "entry-bdag-0385-20",
+      "cardId": "entry-bdag-0385-20",
+      "rowLemma": "χειμών, ῶνος, ὁ",
+      "cardLemma": "χειμών, ῶνος, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "ea2c873e36b8a0e025f543a733b376732d04830a",
+      "terminalSeriesId": "F04-0600"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0385.js",
+      "blob": "1eed098354fec8985ba311d023d4ce786901dd5a",
+      "registryPosition": 385,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        7921,
+        7925
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
