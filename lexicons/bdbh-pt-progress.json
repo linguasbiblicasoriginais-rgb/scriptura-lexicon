@@ -39,17 +39,17 @@
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
-  "last_round_status": "MODULO_086_INTEGRADO_PRODUCAO_CONFIRMADA",
+  "last_round_status": "MODULO_087_INVENTARIO_E_PREPARACAO_PARCIAL",
   "registered_translation_records": 7915,
   "editorially_collated": 7915,
   "validated_statically": 7915,
-  "last_round_source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
-  "last_round_parent_head": "c8b61ad62d306a63e30f0bd79842c0d64e5e2f42",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-integracao-086.md",
+  "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "last_round_parent_head": "fed86b309257eda704c454b819464e20674e6425",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
   "last_completed_ordinal": 8600,
   "last_completed_ref": "BDB, צָרַר",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "PR 654 merged=true; deployment READY, production, SHA exato e alias independente confirmados; regressão anterior recuperada; auditoria atômica pendente.",
+  "last_round_verified_scope": "Inventário documental completo; seis rascunhos preliminares; censo contextual, colação final e regressão pendentes; nenhuma nova tradução admitida.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -27888,7 +27888,7 @@
     ],
     "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
     "parent_head": "03e5d66ea9e973906740660f88a73bc488c81605",
-    "status": "INTEGRADO_PRODUCAO_CONFIRMADA",
+    "status": "MODULO_086_PUBLICADO_PRODUCAO_CONFIRMADO",
     "identified": 100,
     "admitted": 83,
     "held": 17,
@@ -28881,6 +28881,45 @@
       "certification_report_blob": "b073d6c73643e9bf776c39b5b99cd6cc0237422a",
       "alias": "scriptura-lexicon.vercel.app",
       "alias_deployment": "dpl_DFeEysZKUF75He6QcbWyhpmwYfkU"
+    }
+  },
+  "partial_module_087": {
+    "module": "087",
+    "range": [
+      8601,
+      8700
+    ],
+    "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+    "parent_head": "fed86b309257eda704c454b819464e20674e6425",
+    "status": "INVENTARIO_E_PREPARACAO_PARCIAL",
+    "identified": 100,
+    "admitted": 0,
+    "held": 0,
+    "pending_decisions": 100,
+    "next_actionable_ordinal": 8601,
+    "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
+    "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+    "biblical": 1850,
+    "lexical": 39,
+    "limits": {
+      "first": "צַר²",
+      "last": "קַוְקָו",
+      "next_ref": "BDB, מִקְוֶה"
+    },
+    "first_sublot": {
+      "range": [
+        8601,
+        8620
+      ],
+      "status": "PREPARACAO_PARCIAL",
+      "draft_range": [
+        8601,
+        8606
+      ],
+      "drafts_preliminary": 6,
+      "draft_path": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-rascunhos.json",
+      "draft_blob": "37a799fc9ea50f3daa68fbae9534b9b70634e1f1",
+      "census_certified": 0
     }
   }
 }
