@@ -1,0 +1,2306 @@
+{
+  "schema": "BDAG_F04_R02_RELATIONS_v1",
+  "cycle": "F04-L95",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    1,
+    56
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "2cbd2ef7e9be157ec28b1007a0451391b9e5399d",
+  "sourceFnv": "e5962a8e",
+  "records": [
+    {
+      "ordinal": 1,
+      "line": 12155,
+      "sourceFnv": "6becdb35",
+      "markers": [
+        {
+          "index": 1,
+          "inLine": 1,
+          "text": "Α, α, τό"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 15,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 1,
+      "id": "entry-alpha-bdag",
+      "rowId": "entry-alpha-bdag",
+      "cardId": "entry-alpha-bdag",
+      "cardLemma": "α",
+      "cardMeta": "α · τό · ⟦A⟧ · indeclinável",
+      "headerStatus": "CASE_VARIANT",
+      "historicalComparison": "CASE_VARIANT",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "CASE_VARIANT_PRESERVED",
+          "detail": "Maiúscula e minúscula no mesmo cabeçalho da letra; representação de título α preservada."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 2,
+      "line": 12159,
+      "sourceFnv": "a1d412cc",
+      "markers": [
+        {
+          "index": 2,
+          "inLine": 1,
+          "text": "Ἀαρών, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 2,
+      "id": "entry-aaron-bdag",
+      "rowId": "entry-aaron-bdag",
+      "cardId": "entry-aaron-bdag",
+      "cardLemma": "Ἀαρών",
+      "cardMeta": "ὁ · ⟦Aarṓn⟧ · indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 3,
+      "line": 12163,
+      "sourceFnv": "30d39ffa",
+      "markers": [
+        {
+          "index": 3,
+          "inLine": 1,
+          "text": "Ἀβαδδών, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 3,
+      "id": "entry-abaddon-bdag",
+      "rowId": "entry-abaddon-bdag",
+      "cardId": "entry-abaddon-bdag",
+      "cardLemma": "Ἀβαδδών",
+      "cardMeta": "ὁ · ⟦Abaddṓn⟧ · indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 4,
+      "line": 12167,
+      "sourceFnv": "3b5dff5b",
+      "markers": [
+        {
+          "index": 4,
+          "inLine": 1,
+          "text": "ἀβαναύσως"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 4,
+      "id": "entry-abanausos-bdag",
+      "rowId": "entry-abanausos-bdag",
+      "cardId": "entry-abanausos-bdag",
+      "cardLemma": "ἀβαναύσως",
+      "cardMeta": "⟦abanaúsōs⟧ · advérbio",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5,
+      "line": 12171,
+      "sourceFnv": "14f83760",
+      "markers": [
+        {
+          "index": 5,
+          "inLine": 1,
+          "text": "ἀβαρής, ές,"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 5,
+      "id": "entry-abares-bdag",
+      "rowId": "entry-abares-bdag",
+      "cardId": "entry-abares-bdag",
+      "cardLemma": "ἀβαρής",
+      "cardMeta": "ές · ⟦abarḗs⟧ · gen. οῦς · adjetivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 6,
+      "line": 12175,
+      "sourceFnv": "4ca25521",
+      "markers": [
+        {
+          "index": 6,
+          "inLine": 1,
+          "text": "ἀββα"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 6,
+      "id": "entry-abba-bdag",
+      "rowId": "entry-abba-bdag",
+      "cardId": "entry-abba-bdag",
+      "cardLemma": "ἀββα",
+      "cardMeta": "⟦abba⟧ · forma aramaica",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 7,
+      "line": 12179,
+      "sourceFnv": "c6eba3a2",
+      "markers": [
+        {
+          "index": 7,
+          "inLine": 1,
+          "text": "Ἀβ(ε)ιρών, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 7,
+      "id": "entry-abeiron-bdag",
+      "rowId": "entry-abeiron-bdag",
+      "cardId": "entry-abeiron-bdag",
+      "cardLemma": "Ἀβ(ε)ιρών",
+      "cardMeta": "ὁ · ⟦Ab(e)irṓn⟧ · indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "ORTHOGRAPHIC_VARIANT_IN_ONE_HEADER",
+          "detail": "Variante parentética ε integrada ao mesmo cabeçalho."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 8,
+      "line": 12183,
+      "sourceFnv": "4d3fc50d",
+      "markers": [
+        {
+          "index": 8,
+          "inLine": 1,
+          "text": "Ἅβελ, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 8,
+      "id": "entry-abel-bdag",
+      "rowId": "entry-abel-bdag",
+      "cardId": "entry-abel-bdag",
+      "cardLemma": "Ἅβελ",
+      "cardMeta": "ὁ · ⟦Hábel⟧ · indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 9,
+      "line": 12188,
+      "sourceFnv": "a3df6aa2",
+      "markers": [
+        {
+          "index": 9,
+          "inLine": 1,
+          "text": "Ἀβιά, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 9,
+      "id": "entry-abia-bdag",
+      "rowId": "entry-abia-bdag",
+      "cardId": "entry-abia-bdag",
+      "cardLemma": "Ἀβιά",
+      "cardMeta": "ὁ · ⟦Abiá⟧ · indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 2,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 10,
+      "line": 12199,
+      "sourceFnv": "062d06e7",
+      "markers": [
+        {
+          "index": 10,
+          "inLine": 1,
+          "text": "Ἀβιαθάρ, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 10,
+      "id": "entry-abiathar-bdag",
+      "rowId": "entry-abiathar-bdag",
+      "cardId": "entry-abiathar-bdag",
+      "cardLemma": "Ἀβιαθάρ",
+      "cardMeta": "ὁ · ⟦Abiathár⟧ · indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 11,
+      "line": 12203,
+      "sourceFnv": "50ec668d",
+      "markers": [
+        {
+          "index": 11,
+          "inLine": 1,
+          "text": "Ἀβιληνή, ῆς, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 11,
+      "id": "entry-abilene-bdag",
+      "rowId": "entry-abilene-bdag",
+      "cardId": "entry-abilene-bdag",
+      "cardLemma": "Ἀβιληνή",
+      "cardMeta": "ῆς · ἡ · ⟦Abilēnḗ⟧ · nome próprio geográfico",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 12,
+      "line": 12207,
+      "sourceFnv": "9bccd42c",
+      "markers": [
+        {
+          "index": 12,
+          "inLine": 1,
+          "text": "Ἀβιούδ, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 12,
+      "id": "entry-abiud-bdag",
+      "rowId": "entry-abiud-bdag",
+      "cardId": "entry-abiud-bdag",
+      "cardLemma": "Ἀβιούδ",
+      "cardMeta": "ὁ · ⟦Abioúd⟧ · indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 13,
+      "line": 12211,
+      "sourceFnv": "1e631b33",
+      "markers": [
+        {
+          "index": 13,
+          "inLine": 1,
+          "text": "Ἀβραάμ, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 15,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 13,
+      "id": "entry-abraham-bdag",
+      "rowId": "entry-abraham-bdag",
+      "cardId": "entry-abraham-bdag",
+      "cardLemma": "Ἀβραάμ",
+      "cardMeta": "ὁ · ⟦Abraám⟧ · indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 14,
+      "line": 12215,
+      "sourceFnv": "a754ce54",
+      "markers": [
+        {
+          "index": 14,
+          "inLine": 1,
+          "text": "ἀβροχία, ας, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 14,
+      "id": "entry-abrochia-bdag",
+      "rowId": "entry-abrochia-bdag",
+      "cardId": "entry-abrochia-bdag",
+      "cardLemma": "ἀβροχία",
+      "cardMeta": "ας · ἡ · ⟦abrochía⟧ · substantivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 15,
+      "line": 12219,
+      "sourceFnv": "0f077dc0",
+      "markers": [
+        {
+          "index": 15,
+          "inLine": 1,
+          "text": "ἄβρωτος, ον"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 15,
+      "id": "entry-abrotos-bdag",
+      "rowId": "entry-abrotos-bdag",
+      "cardId": "entry-abrotos-bdag",
+      "cardLemma": "ἄβρωτος",
+      "cardMeta": "ον · ⟦ábrōtos⟧ · adjetivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 16,
+      "line": 12224,
+      "sourceFnv": "6a3212d1",
+      "markers": [
+        {
+          "index": 16,
+          "inLine": 1,
+          "text": "ἄβυσσος, ου, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 16,
+      "id": "entry-abyssos-bdag",
+      "rowId": "entry-abyssos-bdag",
+      "cardId": "entry-abyssos-bdag",
+      "cardLemma": "ἄβυσσος",
+      "cardMeta": "ου · ἡ · ⟦ábussos⟧ · substantivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 2,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 17,
+      "line": 12235,
+      "sourceFnv": "8ba6b2dc",
+      "markers": [
+        {
+          "index": 17,
+          "inLine": 1,
+          "text": "Ἅγαβος, ου, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 17,
+      "id": "entry-agabus-bdag",
+      "rowId": "entry-agabus-bdag",
+      "cardId": "entry-agabus-bdag",
+      "cardLemma": "Ἅγαβος",
+      "cardMeta": "ου · ὁ · ⟦Hágabos⟧ · nome próprio",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 18,
+      "line": 12239,
+      "sourceFnv": "00e95580",
+      "markers": [
+        {
+          "index": 18,
+          "inLine": 1,
+          "text": "ἀγαγεῖν"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 18,
+      "id": "entry-agagein-bdag",
+      "rowId": "entry-agagein-bdag",
+      "cardId": "entry-agagein-bdag",
+      "cardLemma": "ἀγαγεῖν",
+      "cardMeta": "⟦agageîn⟧ · forma verbal",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "AUTONOMOUS_FORM_REMISSION",
+          "targetOrdinal": 100,
+          "detail": "Forma verbal remissiva para ἄγω; dois cabeçalhos e dois IDs.",
+          "targetId": "entry-ago-bdag",
+          "validation": "DOCUMENTARY_ONLY_NOT_FUNCTIONAL"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 19,
+      "line": 12243,
+      "sourceFnv": "daadc2ca",
+      "markers": [
+        {
+          "index": 19,
+          "inLine": 1,
+          "text": "ἀγαθά, ῶν, τά"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag.js",
+      "blob": "b7ed36d53096b903364632d4edcd67b503684c62",
+      "component": 1,
+      "position": 19,
+      "id": "entry-agatha-bdag",
+      "rowId": "entry-agatha-bdag",
+      "cardId": "entry-agatha-bdag",
+      "cardLemma": "ἀγαθά",
+      "cardMeta": "ῶν, τά · ⟦agathá⟧ · substantivo neutro plural",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "SUBSTANTIVIZED_FORM_TO_SUBDIVISION",
+          "targetOrdinal": 28,
+          "detail": "Neutro plural substantivado remetido a ἀγαθός 1b; cabeçalho próprio não se confunde com a subdivisão de destino.",
+          "targetId": "entry-agathos-bdag",
+          "validation": "DOCUMENTARY_ONLY_NOT_FUNCTIONAL"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 20,
+      "line": 12247,
+      "sourceFnv": "5e8d9bed",
+      "markers": [
+        {
+          "index": 20,
+          "inLine": 1,
+          "text": "ἀγαθοεργέω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "component": 2,
+      "position": 1,
+      "id": "entry-agathoergeo-bdag",
+      "rowId": "entry-agathoergeo-bdag",
+      "cardId": "entry-agathoergeo-bdag",
+      "cardLemma": "ἀγαθοεργέω",
+      "cardMeta": "⟦agathoergéō⟧ · verbo",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 21,
+      "line": 12251,
+      "sourceFnv": "abc1b47e",
+      "markers": [
+        {
+          "index": 21,
+          "inLine": 1,
+          "text": "ἀγαθοεργός, όν"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "component": 2,
+      "position": 2,
+      "id": "entry-agathoergos-bdag",
+      "rowId": "entry-agathoergos-bdag",
+      "cardId": "entry-agathoergos-bdag",
+      "cardLemma": "ἀγαθοεργός",
+      "cardMeta": "όν · ⟦agathoergós⟧ · adjetivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 22,
+      "line": 12255,
+      "sourceFnv": "f84f17f8",
+      "markers": [
+        {
+          "index": 22,
+          "inLine": 1,
+          "text": "ἀγαθόν, οῦ, τό"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "component": 2,
+      "position": 3,
+      "id": "entry-agathon-bdag",
+      "rowId": "entry-agathon-bdag",
+      "cardId": "entry-agathon-bdag",
+      "cardLemma": "ἀγαθόν",
+      "cardMeta": "οῦ, τό· ⟦agathón⟧· substantivo neutro",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "SUBSTANTIVIZED_FORM_TO_SUBDIVISION",
+          "targetOrdinal": 28,
+          "detail": "Neutro singular substantivado remetido a ἀγαθός 1b; cabeçalho próprio não se confunde com a subdivisão de destino.",
+          "targetId": "entry-agathos-bdag",
+          "validation": "DOCUMENTARY_ONLY_NOT_FUNCTIONAL"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 23,
+      "line": 12260,
+      "sourceFnv": "192d03b8",
+      "markers": [
+        {
+          "index": 23,
+          "inLine": 1,
+          "text": "ἀγαθοποιέω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "component": 2,
+      "position": 4,
+      "id": "entry-agathopoieo-bdag",
+      "rowId": "entry-agathopoieo-bdag",
+      "cardId": "entry-agathopoieo-bdag",
+      "cardLemma": "ἀγαθοποιέω",
+      "cardMeta": "⟦agathopoiéō⟧· verbo",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 2,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 24,
+      "line": 12271,
+      "sourceFnv": "9c40bfad",
+      "markers": [
+        {
+          "index": 24,
+          "inLine": 1,
+          "text": "ἀγαθοποίησις, εως, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "component": 2,
+      "position": 5,
+      "id": "entry-agathopoiesis-bdag",
+      "rowId": "entry-agathopoiesis-bdag",
+      "cardId": "entry-agathopoiesis-bdag",
+      "cardLemma": "ἀγαθοποίησις",
+      "cardMeta": "εως, ἡ· ⟦agathopoíēsis⟧· substantivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 25,
+      "line": 12275,
+      "sourceFnv": "ea0cc3c7",
+      "markers": [
+        {
+          "index": 25,
+          "inLine": 1,
+          "text": "ἀγαθοποιί̈α, ας, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "component": 2,
+      "position": 6,
+      "id": "entry-agathopoiia-bdag",
+      "rowId": "entry-agathopoiia-bdag",
+      "cardId": "entry-agathopoiia-bdag",
+      "cardLemma": "ἀγαθοποιΐα",
+      "cardMeta": "ας, ἡ· ⟦agathopoiḯa⟧· substantivo",
+      "headerStatus": "REVIEW",
+      "historicalComparison": "REVIEW",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "REVIEW_PRESERVED",
+          "detail": "Diacríticos da fonte e do título diferem na representação; não resolver REVIEW neste controle."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 26,
+      "line": 12279,
+      "sourceFnv": "1819a387",
+      "markers": [
+        {
+          "index": 26,
+          "inLine": 1,
+          "text": "ἀγαθοποιός, όν"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "component": 2,
+      "position": 7,
+      "id": "entry-agathopoios-bdag",
+      "rowId": "entry-agathopoios-bdag",
+      "cardId": "entry-agathopoios-bdag",
+      "cardLemma": "ἀγαθοποιός",
+      "cardMeta": "όν· ⟦agathopoiós⟧· adjetivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 27,
+      "line": 12283,
+      "sourceFnv": "0df5eb5e",
+      "markers": [
+        {
+          "index": 27,
+          "inLine": 1,
+          "text": "Ἀγαθόπους, ποδος, ὁ,"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0002.js",
+      "blob": "62831d866e588d6a71068f7e752cd5dfae0f730a",
+      "component": 2,
+      "position": 8,
+      "id": "entry-agathopous-bdag",
+      "rowId": "entry-agathopous-bdag",
+      "cardId": "entry-agathopous-bdag",
+      "cardLemma": "Ἀγαθόπους",
+      "cardMeta": "ποδος, ὁ· ⟦Agathópous⟧· nome próprio",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 28,
+      "line": 12288,
+      "sourceFnv": "d43eaa8e",
+      "markers": [
+        {
+          "index": 28,
+          "inLine": 1,
+          "text": "ἀγαθός, ή, όν"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 13,
+      "sourceC72Count": 10,
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "component": 3,
+      "position": 1,
+      "id": "entry-agathos-bdag",
+      "rowId": "entry-agathos-bdag",
+      "cardId": "entry-agathos-bdag",
+      "cardLemma": "ἀγαθός",
+      "cardMeta": "ή, όν· ⟦agathós⟧· adjetivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 13,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 29,
+      "line": 12332,
+      "sourceFnv": "26732e65",
+      "markers": [
+        {
+          "index": 29,
+          "inLine": 1,
+          "text": "ἀγαθότης, ητος, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "component": 3,
+      "position": 2,
+      "id": "entry-agathotes-bdag",
+      "rowId": "entry-agathotes-bdag",
+      "cardId": "entry-agathotes-bdag",
+      "cardLemma": "ἀγαθότης",
+      "cardMeta": "ητος, ἡ· ⟦agathótēs⟧· substantivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 30,
+      "line": 12336,
+      "sourceFnv": "21a9f8cb",
+      "markers": [
+        {
+          "index": 30,
+          "inLine": 1,
+          "text": "ἀγαθουργέω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "component": 3,
+      "position": 3,
+      "id": "entry-agathourgeo-bdag",
+      "rowId": "entry-agathourgeo-bdag",
+      "cardId": "entry-agathourgeo-bdag",
+      "cardLemma": "ἀγαθουργέω",
+      "cardMeta": "⟦agathourgéō⟧· verbo",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "AUTONOMOUS_VARIANT_REMISSION",
+          "targetOrdinal": 20,
+          "detail": "Remissão de ἀγαθουργέω a ἀγαθοεργέω, cabeçalhos e IDs distintos.",
+          "targetId": "entry-agathoergeo-bdag",
+          "validation": "DOCUMENTARY_ONLY_NOT_FUNCTIONAL"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 31,
+      "line": 12341,
+      "sourceFnv": "8931493a",
+      "markers": [
+        {
+          "index": 31,
+          "inLine": 1,
+          "text": "ἀγαθωσύνη, ης, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "component": 3,
+      "position": 4,
+      "id": "entry-agathosyne-bdag",
+      "rowId": "entry-agathosyne-bdag",
+      "cardId": "entry-agathosyne-bdag",
+      "cardLemma": "ἀγαθωσύνη",
+      "cardMeta": "ης, ἡ· ⟦agathōsúnē⟧· substantivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 2,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 32,
+      "line": 12352,
+      "sourceFnv": "10fcd969",
+      "markers": [
+        {
+          "index": 32,
+          "inLine": 1,
+          "text": "ἀγαλλίασις, εως, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0003.js",
+      "blob": "93112a6cbf6216147f4d855cb0a342cc1d2042d5",
+      "component": 3,
+      "position": 5,
+      "id": "entry-agalliasis-bdag",
+      "rowId": "entry-agalliasis-bdag",
+      "cardId": "entry-agalliasis-bdag",
+      "cardLemma": "ἀγαλλίασις",
+      "cardMeta": "εως, ἡ·⟦agallíasis⟧·substantivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 33,
+      "line": 12356,
+      "sourceFnv": "1f55756a",
+      "markers": [
+        {
+          "index": 33,
+          "inLine": 1,
+          "text": "ἀγαλλιάω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 40,
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "component": 4,
+      "position": 1,
+      "id": "entry-agalliao-bdag",
+      "rowId": "entry-agalliao-bdag",
+      "cardId": "entry-agalliao-bdag",
+      "cardLemma": "ἀγαλλιάω",
+      "cardMeta": "⟦agalliáō⟧·verbo",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 34,
+      "line": 12360,
+      "sourceFnv": "bcae138a",
+      "markers": [
+        {
+          "index": 34,
+          "inLine": 1,
+          "text": "ἀγάλλομαι"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "component": 4,
+      "position": 2,
+      "id": "entry-agallomai-bdag",
+      "rowId": "entry-agallomai-bdag",
+      "cardId": "entry-agallomai-bdag",
+      "cardLemma": "ἀγάλλομαι",
+      "cardMeta": "⟦agállomai⟧·verbo",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 35,
+      "line": 12364,
+      "sourceFnv": "774a51be",
+      "markers": [
+        {
+          "index": 35,
+          "inLine": 1,
+          "text": "ἄγαμος, ου, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "component": 4,
+      "position": 3,
+      "id": "entry-agamos-bdag",
+      "rowId": "entry-agamos-bdag",
+      "cardId": "entry-agamos-bdag",
+      "cardLemma": "ἄγαμος",
+      "cardMeta": "ου, ὁ·ἡ·⟦ágamos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 36,
+      "line": 12368,
+      "sourceFnv": "f453a149",
+      "markers": [
+        {
+          "index": 36,
+          "inLine": 1,
+          "text": "ἀγανακτέω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 12,
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "component": 4,
+      "position": 4,
+      "id": "entry-aganakteo-bdag",
+      "rowId": "entry-aganakteo-bdag",
+      "cardId": "entry-aganakteo-bdag",
+      "cardLemma": "ἀγανακτέω",
+      "cardMeta": "⟦aganaktéō⟧·verbo",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 37,
+      "line": 12372,
+      "sourceFnv": "4bc50b59",
+      "markers": [
+        {
+          "index": 37,
+          "inLine": 1,
+          "text": "ἀγανάκτησις, εως, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "component": 4,
+      "position": 5,
+      "id": "entry-aganaktesis-bdag",
+      "rowId": "entry-aganaktesis-bdag",
+      "cardId": "entry-aganaktesis-bdag",
+      "cardLemma": "ἀγανάκτησις",
+      "cardMeta": "εως, ἡ·⟦aganáktēsis⟧·substantivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 38,
+      "line": 12377,
+      "sourceFnv": "173e86e5",
+      "markers": [
+        {
+          "index": 38,
+          "inLine": 1,
+          "text": "ἀγαπάω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 9,
+      "sourceC72Count": 10,
+      "path": "lexicons/bdag-part-0004.js",
+      "blob": "55275a7aad8f6fdd3bea63653d627c9f3e17049b",
+      "component": 4,
+      "position": 6,
+      "id": "entry-agapao-bdag",
+      "rowId": "entry-agapao-bdag",
+      "cardId": "entry-agapao-bdag",
+      "cardLemma": "ἀγαπάω",
+      "cardMeta": "⟦agapáō⟧·verbo",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 9,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 39,
+      "line": 12410,
+      "sourceFnv": "7a4cecbb",
+      "markers": [
+        {
+          "index": 39,
+          "inLine": 1,
+          "text": "ἀγάπη, ης, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 11,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "component": 5,
+      "position": 1,
+      "id": "entry-agape-bdag",
+      "rowId": "entry-agape-bdag",
+      "cardId": "entry-agape-bdag",
+      "cardLemma": "ἀγάπη",
+      "cardMeta": "ης, ἡ·⟦agápē⟧·substantivo",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 11,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 40,
+      "line": 12449,
+      "sourceFnv": "83267800",
+      "markers": [
+        {
+          "index": 40,
+          "inLine": 1,
+          "text": "ἀγαπητός, ή, όν"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "component": 5,
+      "position": 2,
+      "id": "entry-agapetos-bdag",
+      "rowId": "entry-agapetos-bdag",
+      "cardId": "entry-agapetos-bdag",
+      "cardLemma": "ἀγαπητός",
+      "cardMeta": "ή, όν·⟦agapētós⟧·adjetivo verbal",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 2,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 41,
+      "line": 12460,
+      "sourceFnv": "be853b45",
+      "markers": [
+        {
+          "index": 41,
+          "inLine": 1,
+          "text": "Ἁγάρ, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "component": 5,
+      "position": 3,
+      "id": "entry-hagar-bdag",
+      "rowId": "entry-hagar-bdag",
+      "cardId": "entry-hagar-bdag",
+      "cardLemma": "Ἁγάρ",
+      "cardMeta": "ἡ·⟦Hagár⟧·indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 42,
+      "line": 12464,
+      "sourceFnv": "d0ac4f60",
+      "markers": [
+        {
+          "index": 42,
+          "inLine": 1,
+          "text": "ἀγγαρεύω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "component": 5,
+      "position": 4,
+      "id": "entry-angareuo-bdag",
+      "rowId": "entry-angareuo-bdag",
+      "cardId": "entry-angareuo-bdag",
+      "cardLemma": "ἀγγαρεύω",
+      "cardMeta": "⟦angareúō⟧·fut. ἀγγαρεύσω; 1 aor. ἠγγάρευσα",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 43,
+      "line": 12468,
+      "sourceFnv": "bc7e6ade",
+      "markers": [
+        {
+          "index": 43,
+          "inLine": 1,
+          "text": "ἀγγεῖον, ου, τό"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "component": 5,
+      "position": 5,
+      "id": "entry-angeion-bdag",
+      "rowId": "entry-angeion-bdag",
+      "cardId": "entry-angeion-bdag",
+      "cardLemma": "ἀγγεῖον",
+      "cardMeta": "ου, τό·⟦angeîon⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 44,
+      "line": 12473,
+      "sourceFnv": "2e6ba63a",
+      "markers": [
+        {
+          "index": 44,
+          "inLine": 1,
+          "text": "ἀγγελία, ας, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "component": 5,
+      "position": 6,
+      "id": "entry-angelia-bdag",
+      "rowId": "entry-angelia-bdag",
+      "cardId": "entry-angelia-bdag",
+      "cardLemma": "ἀγγελία",
+      "cardMeta": "ας, ἡ·⟦angelía⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 2,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 45,
+      "line": 12484,
+      "sourceFnv": "42135db1",
+      "markers": [
+        {
+          "index": 45,
+          "inLine": 1,
+          "text": "ἀγγελικός, ή, όν"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "component": 5,
+      "position": 7,
+      "id": "entry-angelikos-bdag",
+      "rowId": "entry-angelikos-bdag",
+      "cardId": "entry-angelikos-bdag",
+      "cardLemma": "ἀγγελικός",
+      "cardMeta": "ή, όν·⟦angelikós⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 46,
+      "line": 12488,
+      "sourceFnv": "02e3d385",
+      "markers": [
+        {
+          "index": 46,
+          "inLine": 1,
+          "text": "ἀγγέλλω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "path": "lexicons/bdag-part-0005.js",
+      "blob": "5fca959b1e672d09f7b92703319434eacd8febf2",
+      "component": 5,
+      "position": 8,
+      "id": "entry-angello-bdag",
+      "rowId": "entry-angello-bdag",
+      "cardId": "entry-angello-bdag",
+      "cardLemma": "ἀγγέλλω",
+      "cardMeta": "⟦angéllō⟧·1 aor. ἤγγειλα",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 47,
+      "line": 12493,
+      "sourceFnv": "97415dd7",
+      "markers": [
+        {
+          "index": 47,
+          "inLine": 1,
+          "text": "ἄγγελος, ου, ὁ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 7,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 1,
+      "id": "entry-angelos-bdag",
+      "rowId": "entry-angelos-bdag",
+      "cardId": "entry-angelos-bdag",
+      "cardLemma": "ἄγγελος",
+      "cardMeta": "ου, ὁ·⟦ángelos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 7,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 48,
+      "line": 12519,
+      "sourceFnv": "35c9ab14",
+      "markers": [
+        {
+          "index": 48,
+          "inLine": 1,
+          "text": "ἄγγος, ους, τό"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 2,
+      "id": "entry-angos-bdag",
+      "rowId": "entry-angos-bdag",
+      "cardId": "entry-angos-bdag",
+      "cardLemma": "ἄγγος",
+      "cardMeta": "ους, τό·⟦ángos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 49,
+      "line": 12523,
+      "sourceFnv": "ccb8ced3",
+      "markers": [
+        {
+          "index": 49,
+          "inLine": 1,
+          "text": "ἄγε"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 3,
+      "id": "entry-age-bdag",
+      "rowId": "entry-age-bdag",
+      "cardId": "entry-age-bdag",
+      "cardLemma": "ἄγε",
+      "cardMeta": "⟦áge⟧·interjeição",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 50,
+      "line": 12527,
+      "sourceFnv": "b34c4ce3",
+      "markers": [
+        {
+          "index": 50,
+          "inLine": 1,
+          "text": "ἀγέλη, ης, ἡ"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 4,
+      "id": "entry-agele-bdag",
+      "rowId": "entry-agele-bdag",
+      "cardId": "entry-agele-bdag",
+      "cardLemma": "ἀγέλη",
+      "cardMeta": "ης, ἡ·⟦agélē⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 51,
+      "line": 12531,
+      "sourceFnv": "adc5e1de",
+      "markers": [
+        {
+          "index": 51,
+          "inLine": 1,
+          "text": "ἀγενεαλόγητος, ον"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 5,
+      "id": "entry-agenealogetos-bdag",
+      "rowId": "entry-agenealogetos-bdag",
+      "cardId": "entry-agenealogetos-bdag",
+      "cardLemma": "ἀγενεαλόγητος",
+      "cardMeta": "ον·⟦agenealógētos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 52,
+      "line": 12535,
+      "sourceFnv": "3f884667",
+      "markers": [
+        {
+          "index": 52,
+          "inLine": 1,
+          "text": "ἀγενής, ές"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 6,
+      "id": "entry-agenes-bdag",
+      "rowId": "entry-agenes-bdag",
+      "cardId": "entry-agenes-bdag",
+      "cardLemma": "ἀγενής",
+      "cardMeta": "ές · gen. οῦς·⟦agenḗs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 53,
+      "line": 12539,
+      "sourceFnv": "2dd25ba8",
+      "markers": [
+        {
+          "index": 53,
+          "inLine": 1,
+          "text": "ἀγέννητος, ον"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 7,
+      "id": "entry-agennetos-bdag",
+      "rowId": "entry-agennetos-bdag",
+      "cardId": "entry-agennetos-bdag",
+      "cardLemma": "ἀγέννητος",
+      "cardMeta": "ον·⟦agénnētos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 54,
+      "line": 12543,
+      "sourceFnv": "dd6a54a9",
+      "markers": [
+        {
+          "index": 54,
+          "inLine": 1,
+          "text": "ἅγια"
+        },
+        {
+          "index": 55,
+          "inLine": 2,
+          "text": ", ων"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 8,
+      "id": "entry-hagia-pl-bdag",
+      "rowId": "entry-hagia-pl-bdag",
+      "cardId": "entry-hagia-pl-bdag",
+      "cardLemma": "ἅγια",
+      "cardMeta": "ων·⟦hágia⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_DOCUMENTARY_LINE_ONE_PHYSICAL_PAIR",
+          "detail": "O segundo c71 contém apenas a terminação de genitivo plural, iniciada por vírgula; ἅγια tem cartão próprio e remete à subdivisão 2b de ἅγιος (61)."
+        },
+        {
+          "kind": "SUBSTANTIVIZED_FORM_TO_SUBDIVISION",
+          "targetOrdinal": 61,
+          "detail": "Remissão 2b; a dupla marca morfológica não implica outro artigo.",
+          "targetId": "entry-hagios-bdag",
+          "validation": "DOCUMENTARY_ONLY_NOT_FUNCTIONAL"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 55,
+      "line": 12548,
+      "sourceFnv": "81015c14",
+      "markers": [
+        {
+          "index": 56,
+          "inLine": 1,
+          "text": "ἁγιάζω"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 12,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 9,
+      "id": "entry-hagiazo-bdag",
+      "rowId": "entry-hagiazo-bdag",
+      "cardId": "entry-hagiazo-bdag",
+      "cardLemma": "ἁγιάζω",
+      "cardMeta": "⟦hagiázō⟧·1 aor. ἡγίασα; impv. ἁγίασον; pf. ἡγίακα · pass. fut. ἁγιασθήσομαι; 1 aor. ἡγιάσθην; impv. ἁγιασθήτω; pf. ἡγίασμαι; ptc. ἡγιασμένος",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_SUBDIVISIONS_DOCUMENTARY",
+          "count": 4,
+          "detail": "Blocos c25 internos à posição delimitada pelos c71; não são novas posições c71 ou pares independentes no índice."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 56,
+      "line": 12565,
+      "sourceFnv": "206c10c2",
+      "markers": [
+        {
+          "index": 57,
+          "inLine": 1,
+          "text": "ἁγίασμα, ατος, τό"
+        }
+      ],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0006.js",
+      "blob": "3f7febf50802b64a6d9868660bbcebd736494cc9",
+      "component": 6,
+      "position": 10,
+      "id": "entry-hagiasma-bdag",
+      "rowId": "entry-hagiasma-bdag",
+      "cardId": "entry-hagiasma-bdag",
+      "cardLemma": "ἁγίασμα",
+      "cardMeta": "ατος, τό·⟦hagíasma⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "historicalEvidence": "888602877e65064be9eafb1c5df2c5b7be26f2e9",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca no intervalo, uma posição física e um ID, confirmados no índice R01 e na evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ]
+}
