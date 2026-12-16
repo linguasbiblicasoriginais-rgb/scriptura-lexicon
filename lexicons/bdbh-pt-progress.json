@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 434,
+  "registered_translation_drafts": 435,
   "fully_collated": 7718,
   "validated": 0,
   "validated_published": 0,
@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7718 traduções editoriais, 7667 certificadas em produção; 648 impedimentos, 434 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7718 traduções editoriais, 7667 certificadas em produção; 649 impedimentos, 435 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
@@ -44,12 +44,12 @@
   "editorially_collated": 7718,
   "validated_statically": 7718,
   "last_round_source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
-  "last_round_parent_head": "6a83fb2bc42bc2e440fa3fe4db3ff1c2bc8355d4",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08365-08366-admissao-parcial.json",
-  "last_completed_ordinal": 8366,
-  "last_completed_ref": "BDB, צָיוֹן",
-  "last_round_translated_count": 2,
-  "last_round_verified_scope": "8365–8366: duas admissões; 20 ocorrências bíblicas conferidas.",
+  "last_round_parent_head": "90ecd9c15283f09dff3c8e33e8b4425e0ff3a9f6",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08367-censo-final.json",
+  "last_completed_ordinal": 8367,
+  "last_completed_ref": "BDB, צִיּוֹן",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "8367: rascunho integral retido; 73 ocorrências bíblicas (72 compatíveis, 1 divergente), 3 remissões lexicais compatíveis.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8367,
+  "next_actionable_ordinal": 8368,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5210,6 +5210,14 @@
       "reason": "Gn49.3 trata de Rúben, sem Sidom; Gn49.13 contém צִידֹן. Sem correção autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-08362-rascunho.json"
+    },
+    {
+      "ordinal": 8367,
+      "ref": "BDB, צִיּוֹן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Am 6:7 não contém Sião; Am 6:1 contém בְּצִיּוֹן e בְּהַר שֹׁמְרוֹן; par não autorizado pela tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-084-08367-censo-final.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-08367-rascunho.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5220,7 +5228,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7667
   },
-  "next_actionable_ref": "BDB, צִיּוֹן",
+  "next_actionable_ref": "BDB, צָיוֹן²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -23428,25 +23436,25 @@
     "status": "MODULO_084_SUBLOTE_04_PARCIAL",
     "identified": 100,
     "admitted": 51,
-    "held": 15,
-    "pending_decisions": 34,
-    "next_actionable_ordinal": 8367,
+    "held": 16,
+    "pending_decisions": 33,
+    "next_actionable_ordinal": 8368,
     "inventory": "relatorios/bdbh-pt-2026-12-16-084-inventario.json",
     "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
     "biblical": {
       "total": 715,
       "UXLC": 714,
       "extracanonical": 1,
-      "recovered": 503,
-      "compatible": 485,
-      "divergent": 18,
-      "awaiting_collation": 212
+      "recovered": 576,
+      "compatible": 557,
+      "divergent": 19,
+      "awaiting_collation": 139
     },
     "lexical": {
       "total": 42,
-      "compatible": 17,
+      "compatible": 20,
       "divergent": 4,
-      "pending": 21
+      "pending": 18
     },
     "admitted_ordinals": [
       8301,
@@ -23516,9 +23524,10 @@
       8351,
       8353,
       8361,
-      8362
+      8362,
+      8367
     ],
-    "last_processed_ordinal": 8366,
+    "last_processed_ordinal": 8367,
     "first_sublot": {
       "range": [
         8301,
@@ -24162,10 +24171,10 @@
       ],
       "held": [
         8361,
-        8362
+        8362,
+        8367
       ],
       "pending_ordinals": [
-        8367,
         8368,
         8369,
         8370,
@@ -24264,6 +24273,33 @@
             8366
           ],
           "previousRecordsPreserved": true,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      },
+      "group_8367": {
+        "range": [
+          8367,
+          8367
+        ],
+        "admitted_ordinals": [],
+        "held": [
+          8367
+        ],
+        "report": "relatorios/bdbh-pt-2026-12-16-084-08367-censo-final.json",
+        "report_blob": "9d24659071e713c4168408736bc62e5398761f79",
+        "overlay_blob": "06875346688f855c4048199b4c57e8cadad74997",
+        "drafts": [
+          {
+            "path": "relatorios/bdbh-pt-2026-12-16-08367-rascunho.json",
+            "blob": "256b9225721f7e9a0901b17b68b2513ef4354e39"
+          }
+        ],
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "cards": 100,
+          "portugueseSections": 51,
+          "sourceRecordsIdentical": true,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
       }

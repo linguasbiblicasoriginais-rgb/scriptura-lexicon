@@ -1,0 +1,811 @@
+{
+  "module": "084",
+  "range": [
+    8367,
+    8367
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "90ecd9c15283f09dff3c8e33e8b4425e0ff3a9f6",
+  "status": "RETIDO_DESTINO_DOCUMENTAL",
+  "admitted_ordinals": [],
+  "held_ordinals": [
+    8367
+  ],
+  "biblical": {
+    "examined": 73,
+    "compatible": 72,
+    "divergent": 1
+  },
+  "lexical": {
+    "examined": 3,
+    "compatible": 3,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8367,
+      "headword": "צִיּוֹן",
+      "ref": "BDB, צִיּוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Samuel 5:7",
+          "label": "2 S 5:7",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-2-samuel-5.js",
+          "uxlc_blob": "b2ae1bdaab8ef8a66d76557c25c98c741a8b60cc",
+          "excerpt_without_cantillation": "מְצֻדַת צִיּוֹן הִיא עִיר דָּוִד",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Jeremiah 4:6",
+          "label": "Je 4:6",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-4.js",
+          "uxlc_blob": "044a3520aa8a01da69cf3e654283dee3aa0e07f4",
+          "excerpt_without_cantillation": "צִיּוֹנָה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Samuel 5:7",
+          "label": "2 S 5:7",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-2-samuel-5.js",
+          "uxlc_blob": "b2ae1bdaab8ef8a66d76557c25c98c741a8b60cc",
+          "excerpt_without_cantillation": "מְצֻדַת צִיּוֹן הִיא עִיר דָּוִד",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Chronicles 11:5",
+          "label": "1 Ch 11:5",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-1-chronicles-11.js",
+          "uxlc_blob": "a987422b89cfbf68221daf59384dfd3d68131eed",
+          "excerpt_without_cantillation": "מְצֻדַת צִיּוֹן הִיא עִיר דָּוִיד",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Kings 8:1",
+          "label": "1 K 8:1",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-1-kings-8.js",
+          "uxlc_blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+          "excerpt_without_cantillation": "מֵעִיר דָּוִד הִיא צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Chronicles 5:2",
+          "label": "2 Ch 5:2",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-2-chronicles-5.js",
+          "uxlc_blob": "d9b1b91ec6a232cd698bb7fc1376f9bd697d7aed",
+          "excerpt_without_cantillation": "מֵעִיר דָּוִיד הִיא צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Amos 6:7",
+          "label": "Am 6:7",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-amos-6.js",
+          "uxlc_blob": "5bd9c227cac9afa1eb8651286ab6e05e4aca2837",
+          "excerpt_without_cantillation": "לָכֵן עַתָּה יִגְלוּ בְּרֹאשׁ גֹּלִים",
+          "status": "DIVERGENTE",
+          "correct_ref": "Amos 6:1",
+          "correct_excerpt": "הַשַּׁאֲנַנִּים בְּצִיּוֹן וְהַבֹּטְחִים בְּהַר שֹׁמְרוֹן",
+          "authorized": false
+        },
+        {
+          "occurrence": 8,
+          "ref": "Micah 3:10",
+          "label": "Mi 3:10",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-micah-3.js",
+          "uxlc_blob": "af2c38a33224d46d74e85ba89d482e71132091ae",
+          "excerpt_without_cantillation": "בֹּנֶה צִיּוֹן בְּדָמִים וִירוּשָׁלִַם",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Micah 3:12",
+          "label": "12",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-micah-3.js",
+          "uxlc_blob": "af2c38a33224d46d74e85ba89d482e71132091ae",
+          "excerpt_without_cantillation": "צִיּוֹן שָׂדֶה תֵחָרֵשׁ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Jeremiah 26:18",
+          "label": "Je 26:18",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-26.js",
+          "uxlc_blob": "7514d4034886701ed0ed2f2c926b05e4f5bd07dc",
+          "excerpt_without_cantillation": "צִיּוֹן שָׂדֶה תֵחָרֵשׁ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Isaiah 4:3",
+          "label": "Is 4:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-4.js",
+          "uxlc_blob": "6161b739fa5ab16cc45da79e1dadafea8eb55fb8",
+          "excerpt_without_cantillation": "הַנִּשְׁאָר בְּצִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Isaiah 30:19",
+          "label": "30:19",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-30.js",
+          "uxlc_blob": "53685278b6624b723d5632f335fbbd8c4601fa59",
+          "excerpt_without_cantillation": "עַם בְּצִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Isaiah 40:9",
+          "label": "40:9",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-40.js",
+          "uxlc_blob": "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+          "excerpt_without_cantillation": "מְבַשֶּׂרֶת צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Isaiah 41:27",
+          "label": "41:27",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-41.js",
+          "uxlc_blob": "1469c1c17821150bfe271242fea4df8ceb711bed",
+          "excerpt_without_cantillation": "לְצִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Isaiah 52:1",
+          "label": "52:1",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-52.js",
+          "uxlc_blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+          "excerpt_without_cantillation": "צִיּוֹן ... יְרוּשָׁלִַם",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Isaiah 62:1",
+          "label": "62:1",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-62.js",
+          "uxlc_blob": "4953ef65bbda5ea2c8606c2b5bcf6c28e2ba6e9f",
+          "excerpt_without_cantillation": "לְמַעַן צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Isaiah 64:9",
+          "label": "64:9",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-64.js",
+          "uxlc_blob": "1f7b5006481e1afefb9db11f3b451ac5dd697ee4",
+          "excerpt_without_cantillation": "צִיּוֹן מִדְבָּר",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Zephaniah 3:16",
+          "label": "Zp 3:16",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-zephaniah-3.js",
+          "uxlc_blob": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+          "excerpt_without_cantillation": "צִיּוֹן אַל־יִרְפּוּ יָדָיִךְ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Zechariah 1:14",
+          "label": "Zc 1:14",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-zechariah-1.js",
+          "uxlc_blob": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+          "excerpt_without_cantillation": "וּלְצִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Zechariah 1:17",
+          "label": "17",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-zechariah-1.js",
+          "uxlc_blob": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+          "excerpt_without_cantillation": "אֶת־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Psalms 51:20",
+          "label": "ψ 51:20",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-51.js",
+          "uxlc_blob": "750e116f4e93882113fc1d93ed887b188eae4edd",
+          "excerpt_without_cantillation": "אֶת־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Isaiah 52:2",
+          "label": "Is 52:2",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-52.js",
+          "uxlc_blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+          "excerpt_without_cantillation": "בַּת־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Micah 4:8",
+          "label": "Mi 4:8",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-micah-4.js",
+          "uxlc_blob": "b39355c3c985c1b9c1a63f0f023b6bb5ad704d18",
+          "excerpt_without_cantillation": "בַּת־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Lamentations 2:13",
+          "label": "La 2:13",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-lamentations-2.js",
+          "uxlc_blob": "a33080b1f8b3f9e5f0723becb119a8802fdcd793",
+          "excerpt_without_cantillation": "בְּתוּלַת בַּת־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Jeremiah 51:35",
+          "label": "Je 51:35",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-51.js",
+          "uxlc_blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+          "excerpt_without_cantillation": "יֹשֶׁבֶת צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Isaiah 14:32",
+          "label": "Is 14:32",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-14.js",
+          "uxlc_blob": "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+          "excerpt_without_cantillation": "יִסַּד צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Isaiah 33:5",
+          "label": "33:5",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-33.js",
+          "uxlc_blob": "15593ad933ce6dc93e71f514f423904f1c015eab",
+          "excerpt_without_cantillation": "מִלֵּא צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Isaiah 3:16",
+          "label": "Is 3:16",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-3.js",
+          "uxlc_blob": "d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0",
+          "excerpt_without_cantillation": "בְּנוֹת צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Isaiah 3:17",
+          "label": "17",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-3.js",
+          "uxlc_blob": "d0dc9bf2159ccee58a895bab8dd24d03cd54b1d0",
+          "excerpt_without_cantillation": "בְּנוֹת צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Isaiah 4:4",
+          "label": "4:4",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-4.js",
+          "uxlc_blob": "6161b739fa5ab16cc45da79e1dadafea8eb55fb8",
+          "excerpt_without_cantillation": "בְּנוֹת־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Song of Songs 3:11",
+          "label": "Ct 3:11",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-song-of-songs-3.js",
+          "uxlc_blob": "57a0da7fa3ebb2d79249fef172668c2eef0007d0",
+          "excerpt_without_cantillation": "בְּנוֹת צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 32,
+          "ref": "Lamentations 4:2",
+          "label": "La 4:2",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-lamentations-4.js",
+          "uxlc_blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+          "excerpt_without_cantillation": "בְּנֵי צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 33,
+          "ref": "Joel 2:23",
+          "label": "Jo 2:23",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-joel-2.js",
+          "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "excerpt_without_cantillation": "וּבְנֵי צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 34,
+          "ref": "Psalms 149:2",
+          "label": "ψ 149:2",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-149.js",
+          "uxlc_blob": "e72c4e161e9a4e173175b0a911f5cd2c1144df0c",
+          "excerpt_without_cantillation": "בְּנֵי־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 35,
+          "ref": "Zechariah 9:13",
+          "label": "Zc 9:13",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-zechariah-9.js",
+          "uxlc_blob": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+          "excerpt_without_cantillation": "בָנַיִךְ צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 36,
+          "ref": "Isaiah 66:8",
+          "label": "Is 66:8",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-66.js",
+          "uxlc_blob": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+          "excerpt_without_cantillation": "יָלְדָה צִיּוֹן אֶת־בָּנֶיהָ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 37,
+          "ref": "II Kings 19:31",
+          "label": "2 K 19:31",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-2-kings-19.js",
+          "uxlc_blob": "8becb8788521d8f0fc115f3c325fa8444a5efbb6",
+          "excerpt_without_cantillation": "מֵהַר צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 38,
+          "ref": "Isaiah 37:32",
+          "label": "Is 37:32",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-37.js",
+          "uxlc_blob": "6cdf92b3681b79f50720da762cd93ef90977c42d",
+          "excerpt_without_cantillation": "מֵהַר צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 39,
+          "ref": "Isaiah 29:8",
+          "label": "Is 29:8",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-29.js",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "excerpt_without_cantillation": "עַל־הַר צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 40,
+          "ref": "Isaiah 29:7",
+          "label": "7",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-29.js",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "excerpt_without_cantillation": "עַל־אֲרִיאֵל",
+          "status": "COMPATIVEL",
+          "note": "Referência contextual ao paralelo indicado no BDB, não ocorrência do próprio lema."
+        },
+        {
+          "occurrence": 41,
+          "ref": "Obadiah 1:17",
+          "label": "Ob 17",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-obadiah-1.js",
+          "uxlc_blob": "5124023d0775e385a5608345f26d9bde17c6d6d1",
+          "excerpt_without_cantillation": "וּבְהַר צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 42,
+          "ref": "Obadiah 1:21",
+          "label": "21",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-obadiah-1.js",
+          "uxlc_blob": "5124023d0775e385a5608345f26d9bde17c6d6d1",
+          "excerpt_without_cantillation": "בְּהַר צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 43,
+          "ref": "Psalms 48:12",
+          "label": "ψ 48:12",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-48.js",
+          "uxlc_blob": "4acebce88a2e44585a7a80093b0548ea2e87db8c",
+          "excerpt_without_cantillation": "הַר־צִיּוֹן ... בְּנוֹת יְהוּדָה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 44,
+          "ref": "Psalms 125:1",
+          "label": "125:1",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-125.js",
+          "uxlc_blob": "59172a4e81992e27174ecd65414563e69dc51af1",
+          "excerpt_without_cantillation": "כְּהַר־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 45,
+          "ref": "Isaiah 16:1",
+          "label": "Is 16:1",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-16.js",
+          "uxlc_blob": "44c6ce6fa2923b2e3c6717383ee9b2fbc00ee5c4",
+          "excerpt_without_cantillation": "הַר בַּת־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 46,
+          "ref": "Isaiah 10:32",
+          "label": "10:32",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-10.js",
+          "uxlc_blob": "95b3bdd93e848072594007a2559f2dc747accfe9",
+          "excerpt_without_cantillation": "הַר בַּת־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 47,
+          "ref": "Jeremiah 31:12",
+          "label": "Je 31:12",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-31.js",
+          "uxlc_blob": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+          "excerpt_without_cantillation": "בִמְרוֹם־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 48,
+          "ref": "Isaiah 10:12",
+          "label": "Is 10:12",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-10.js",
+          "uxlc_blob": "95b3bdd93e848072594007a2559f2dc747accfe9",
+          "excerpt_without_cantillation": "בְּהַר צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 49,
+          "ref": "Isaiah 31:4",
+          "label": "31:4",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-31.js",
+          "uxlc_blob": "61731e33310fc8bf836b5a260b29f8f62237b85f",
+          "excerpt_without_cantillation": "עַל־הַר־צִיּוֹן וְעַל־גִּבְעָתָהּ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 50,
+          "ref": "Isaiah 31:5",
+          "label": "5",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-31.js",
+          "uxlc_blob": "61731e33310fc8bf836b5a260b29f8f62237b85f",
+          "excerpt_without_cantillation": "עַל־יְרוּשָׁלִַם",
+          "status": "COMPATIVEL",
+          "note": "Referência contextual ao paralelo indicado no BDB, não ocorrência do próprio lema."
+        },
+        {
+          "occurrence": 51,
+          "ref": "Lamentations 5:18",
+          "label": "La 5:18",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-lamentations-5.js",
+          "uxlc_blob": "0da606c0ce05b0e5bb3f9b8e1d1690713a95f095",
+          "excerpt_without_cantillation": "עַל הַר־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 52,
+          "ref": "Joel 3:5",
+          "label": "Jo 3:5",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-joel-3.js",
+          "uxlc_blob": "85fefce8f2f59eec9fca3d97a4da05712d83f136",
+          "excerpt_without_cantillation": "בְּהַר־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 53,
+          "ref": "Amos 1:2",
+          "label": "Am 1:2",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-amos-1.js",
+          "uxlc_blob": "77d6ad8550736e7cd8b3aabd4f01fef059b7269e",
+          "excerpt_without_cantillation": "מִצִיּוֹן יִשְׁאָג",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 54,
+          "ref": "Isaiah 31:9",
+          "label": "Is 31:9",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-31.js",
+          "uxlc_blob": "61731e33310fc8bf836b5a260b29f8f62237b85f",
+          "excerpt_without_cantillation": "בְּצִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 55,
+          "ref": "Zechariah 8:3",
+          "label": "Zc 8:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-zechariah-8.js",
+          "uxlc_blob": "7b54a50236c5be61331365a613020c290daf9440",
+          "excerpt_without_cantillation": "שַׁבְתִּי אֶל־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 56,
+          "ref": "Micah 4:2",
+          "label": "Mi 4:2",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-micah-4.js",
+          "uxlc_blob": "b39355c3c985c1b9c1a63f0f023b6bb5ad704d18",
+          "excerpt_without_cantillation": "מִצִיּוֹן תֵּצֵא תוֹרָה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 57,
+          "ref": "Isaiah 2:3",
+          "label": "Is 2:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-2.js",
+          "uxlc_blob": "908f619bbb451855c80fd7554eae55d55e6dce1d",
+          "excerpt_without_cantillation": "מִצִיּוֹן תֵּצֵא תוֹרָה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 58,
+          "ref": "Joel 4:16",
+          "label": "Jo 4:16",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-joel-4.js",
+          "uxlc_blob": "5e12f190e5a8ea77e50dbf1f357f78f741e3ef58",
+          "excerpt_without_cantillation": "מִצִּיּוֹן יִשְׁאָג",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 59,
+          "ref": "Psalms 102:22",
+          "label": "ψ 102:22",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-102.js",
+          "uxlc_blob": "86af379f258a715a9694cf1b8238043ce4b7c8b2",
+          "excerpt_without_cantillation": "בְּצִיּוֹן שֵׁם יְהוָה",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 60,
+          "ref": "Psalms 135:21",
+          "label": "135:21",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-135.js",
+          "uxlc_blob": "4f93b47a0bf111ffb5e148622f35cd934d539af0",
+          "excerpt_without_cantillation": "מִצִּיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 61,
+          "ref": "Psalms 147:12",
+          "label": "147:12",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-147.js",
+          "uxlc_blob": "466ce2a44ea2ce6635af3121336772463254cacb",
+          "excerpt_without_cantillation": "צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 62,
+          "ref": "Psalms 76:3",
+          "label": "76:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-76.js",
+          "uxlc_blob": "a7125c39fa3bfc42e1880e9fe71fa6e503722325",
+          "excerpt_without_cantillation": "מְעוֹנָתוֹ בְצִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 63,
+          "ref": "Psalms 20:3",
+          "label": "20:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-20.js",
+          "uxlc_blob": "f94722e68aad384dcd8a7ba56d22b68e3f0131ad",
+          "excerpt_without_cantillation": "וּמִצִיּוֹן יִסְעָדֶךָּ",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 64,
+          "ref": "Psalms 14:7",
+          "label": "14:7",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-14.js",
+          "uxlc_blob": "700c6aee773307e215c65a63aa5ab96d20a1145b",
+          "excerpt_without_cantillation": "מִצִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 65,
+          "ref": "Psalms 53:7",
+          "label": "53:7",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-53.js",
+          "uxlc_blob": "6b86007388ffe05be1ab7482861b6d438e6496f4",
+          "excerpt_without_cantillation": "מִצִּיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 66,
+          "ref": "Psalms 48:3",
+          "label": "ψ 48:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-48.js",
+          "uxlc_blob": "4acebce88a2e44585a7a80093b0548ea2e87db8c",
+          "excerpt_without_cantillation": "הַר־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 67,
+          "ref": "Psalms 78:68",
+          "label": "78:68",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-78.js",
+          "uxlc_blob": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "excerpt_without_cantillation": "הַר צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 68,
+          "ref": "Isaiah 24:23",
+          "label": "Is 24:23",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-24.js",
+          "uxlc_blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+          "excerpt_without_cantillation": "בְּהַר צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 69,
+          "ref": "Psalms 133:3",
+          "label": "ψ 133:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-133.js",
+          "uxlc_blob": "3a05dccf5bd289e9fb25c29f39d3b6c66d7926c7",
+          "excerpt_without_cantillation": "הַרְרֵי צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 70,
+          "ref": "Isaiah 4:5",
+          "label": "Is 4:5",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-4.js",
+          "uxlc_blob": "6161b739fa5ab16cc45da79e1dadafea8eb55fb8",
+          "excerpt_without_cantillation": "הַר־צִיּוֹן",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 71,
+          "ref": "Joel 2:1",
+          "label": "Jo 2:1",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-joel-2.js",
+          "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "excerpt_without_cantillation": "בְּצִיּוֹן ... בְּהַר קָדְשִׁי",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 72,
+          "ref": "Joel 4:17",
+          "label": "4:17",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-joel-4.js",
+          "uxlc_blob": "5e12f190e5a8ea77e50dbf1f357f78f741e3ef58",
+          "excerpt_without_cantillation": "בְּצִיּוֹן הַר־קָדְשִׁי",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 73,
+          "ref": "Psalms 2:6",
+          "label": "ψ 2:6",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-2.js",
+          "uxlc_blob": "9406d26301041446f6838711ad10b3bff419f80d",
+          "excerpt_without_cantillation": "צִיּוֹן הַר־קָדְשִׁי",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 74,
+          "ref": "BDB, בַּת",
+          "label": "בַּת",
+          "kind": "LEXICAL",
+          "target_file": "lexicons/bdbh-batch-014.js",
+          "target_ordinal": 1311,
+          "target_blob": "34a15e997d3ef90f3444bf39c90be60c1441e1cc",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 75,
+          "ref": "BDB, הַר²",
+          "label": "הַר",
+          "kind": "LEXICAL",
+          "target_file": "lexicons/bdbh-batch-026.js",
+          "target_ordinal": 2501,
+          "target_blob": "86353d06c36aeeefa667dd21f6f7dcee1ae8df58",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 76,
+          "ref": "BDB, יָשַׁב",
+          "label": "יָשַׁב",
+          "kind": "LEXICAL",
+          "target_file": "lexicons/bdbh-batch-043.js",
+          "target_ordinal": 4224,
+          "target_blob": "dfbe0e567379f94c0f53e01a400d50f7a6f5ebd3",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "reason": "Am 6:7 não contém Sião; Am 6:1 contém בְּצִיּוֹן e בְּהַר שֹׁמְרוֹן; o par Amos 6:7 → Amos 6:1 não consta da tabela protegida. Nenhuma alteração no destino original.",
+      "draft_blob": "256b9225721f7e9a0901b17b68b2513ef4354e39"
+    }
+  ],
+  "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "portugueseSections": 51,
+    "sourceRecordsIdentical": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limitations": "Verificação de JS do módulo, não teste de navegador; auditoria atômica pendente. Excertos da conferência sem cantilação, com reticências nos recortes."
+}
