@@ -29883,11 +29883,13 @@
       },
       "ordinal_8673_partial_census": {
         "status": "CENSO_CONTEXTUAL_PARCIAL_SEM_DECISAO",
-        "examined": 20,
+        "examined": 100,
         "total": 249,
-        "next_occurrence": 21,
-        "evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-censo-fonte-parte1.json",
-        "evidence_blob": "26f15b679b168f41b0a6e976af84987752b823fe"
+        "next_occurrence": 101,
+        "evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-censo-fonte-parte2.json",
+        "evidence_blob": "9a69f0297dc11277c53b184e7f4aca3a5b8d6b97",
+        "previous_evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-censo-fonte-parte1.json",
+        "previous_evidence_blob": "26f15b679b168f41b0a6e976af84987752b823fe"
       }
     }
   }
