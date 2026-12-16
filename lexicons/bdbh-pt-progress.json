@@ -34,17 +34,17 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
+  "unintegrated": false,
   "publication_note": "7749 traduções editoriais, 7667 certificadas em produção; 651 impedimentos, 437 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_084_CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+  "last_round_status": "MODULO_084_INTEGRADO_CERTIFICACAO_VERCEL_PENDENTE",
   "registered_translation_records": 7749,
   "editorially_collated": 7749,
   "validated_statically": 7749,
   "last_round_source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
-  "last_round_parent_head": "176e8e68245aed92964e27da822087e6d61bcdbb",
+  "last_round_parent_head": "3edcda9af57304acd7a45209faa95681083b3776",
   "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-revisao-final.json",
   "last_completed_ordinal": 8400,
   "last_completed_ref": "BDB, צֶלְצְלִים",
@@ -5355,7 +5355,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-15-integracao-083.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-16-integracao-084.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -23448,7 +23448,7 @@
     ],
     "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
     "parent_head": "9e279f642b1b2e1c401e1c90b9d7da82ab739367",
-    "status": "MODULO_084_CONCLUIDO_EDITORIALMENTE_COM_RETENCOES",
+    "status": "MODULO_084_INTEGRADO_CERTIFICACAO_VERCEL_PENDENTE",
     "identified": 100,
     "admitted": 82,
     "held": 18,
@@ -24659,6 +24659,23 @@
       "held": 18,
       "pending": 0
     },
-    "limits": "DOM, fac-símile integral e auditoria atômica não certificados. Retenção 8390 por anomalia textual independente da compatibilidade contextual dos destinos."
+    "limits": "DOM, fac-símile integral e auditoria atômica não certificados. Retenção 8390 por anomalia textual independente da compatibilidade contextual dos destinos.",
+    "integration": {
+      "editorial_sha": "3edcda9af57304acd7a45209faa95681083b3776",
+      "integrated_sha": "a82872d5a1e32218d0ddff5ff6b54e34a77ca761",
+      "pr": 652,
+      "deployment": "dpl_5PDPAqZxqtDsV4d9qA7VUjyAtku2",
+      "deployment_state": "BUILDING",
+      "registered_translation_records": 7749,
+      "integrated_tree": "f7d0e577e5c648d55cf9d213ce4483f88f38529d",
+      "manifest_blob": "13b172e3d9e8f0aa5a57d3d217c716272832616b",
+      "manifest_refs": 2413,
+      "selected_files": 43,
+      "report": "relatorios/bdbh-pt-2026-12-16-integracao-084.md",
+      "report_blob": "401ab136a399a14dc5f3275cff9b233d682abdc8",
+      "target": "production",
+      "alias": "scriptura-lexicon.vercel.app",
+      "observed_alias_deployment": "dpl_GNfXCN3fLzjSgL1xN91A5jhabHvL"
+    }
   }
 }
