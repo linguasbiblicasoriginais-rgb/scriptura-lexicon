@@ -29964,6 +29964,14 @@
           115
         ],
         "certified_census_increment": 0
+      },
+      "ordinal_8675_partial_census": {
+        "status": "CENSO_CONTEXTUAL_PARCIAL",
+        "examined": 16,
+        "total": 204,
+        "next_occurrence": 17,
+        "evidence": "relatorios/bdbh-pt-2026-12-16-087-08675-censo-fonte-parte1.json",
+        "evidence_blob": "5565d6ddb3fc2781887373aa2797fa8bcc871d66"
       }
     }
   }

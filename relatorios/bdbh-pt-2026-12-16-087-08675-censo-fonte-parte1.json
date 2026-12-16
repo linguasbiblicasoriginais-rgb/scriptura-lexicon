@@ -1,0 +1,199 @@
+{
+  "module": "087",
+  "ordinal": 8675,
+  "headword": "קָדַשׁ",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "inventory_sha": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+  "parent_head": "9075ca3263aa34848de51d2cfe3c024a89a65bfb",
+  "status": "CENSO_CONTEXTUAL_PARCIAL",
+  "scope": [
+    1,
+    16
+  ],
+  "examined_in_report": 16,
+  "accumulated": 16,
+  "remaining": 188,
+  "source_total": 204,
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Exodus 29:21",
+      "label": "Ex 29:21",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-29.js",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "context": "Qal perfeito 3 ms. וְקָדַשׁ, Aarão, filhos e vestes após aspersão de sangue e óleo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Isaiah 65:5",
+      "label": "Is 65:5",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-65.js",
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "context": "Qal perfeito com sufixo קְדַשְׁתִּיךָ; proibição de aproximação; interpretação discutida pelo BDB.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Numbers 17:2",
+      "label": "Nu 17:2",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-17.js",
+      "blob": "16eebddd81b99ea8bd048354a2407a6fcfdd6d9a",
+      "context": "Qal perfeito plural קָדֵשׁוּ, incensários retirados do incêndio.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 4,
+      "ref": "I Samuel 21:6",
+      "label": "1 S 21:6",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-1-samuel-21.js",
+      "blob": "cb62eb39c1f66a2e42affceb25982cf598ea0173",
+      "context": "Qal imperfeito יִקְדַּשׁ בַּכֶּלִי; paradigma atestado, passagem de interpretação difícil.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Exodus 29:37",
+      "label": "Ex 29:37",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-29.js",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "context": "Qal imperfeito יִקְדָּשׁ, quem toca o altar; o Pi. וְקִדַּשְׁתָּ também ocorre no versículo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 6,
+      "ref": "I Samuel 21:6",
+      "label": "1 S 21:6",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-1-samuel-21.js",
+      "blob": "cb62eb39c1f66a2e42affceb25982cf598ea0173",
+      "context": "Qal 1: יִקְדַּשׁ, contexto dos pães e dos utensílios; preservar ressalva e proposta יְקֻדַּשׁ do BDB, não confundi-la com UXLC.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Exodus 29:21",
+      "label": "Ex 29:21",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-29.js",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "context": "Qal 1: וְקָדַשׁ, consagração de Aarão e filhos pelo sangue e óleo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Isaiah 65:5",
+      "label": "Is 65:5",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-65.js",
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "context": "Qal 1: קְדַשְׁתִּיךָ, pessoa que exige distância; preservar atribuição alternativa ao Pi. no BDB.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Exodus 29:37",
+      "label": "Ex 29:37",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-29.js",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "context": "Qal 2: יִקְדָּשׁ, efeito do contato com altar consagrado.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Exodus 30:29",
+      "label": "30:29",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-30.js",
+      "blob": "caaab219b2cf854607619882e330323fcfc6da5a",
+      "context": "Qal 2: יִקְדָּשׁ, contato com os objetos sagrados.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Leviticus 6:11",
+      "label": "Lv 6:11",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-6.js",
+      "blob": "0e988f5ba04412b73fde2b3dfa0d9a8eeeaebc8d",
+      "context": "Qal 2: יִקְדָּשׁ, contato com as ofertas de YHWH.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Leviticus 6:20",
+      "label": "20",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-6.js",
+      "blob": "0e988f5ba04412b73fde2b3dfa0d9a8eeeaebc8d",
+      "context": "Qal 2: יִקְדָּשׁ, contato com a carne da oferta; lugar santo também mencionado.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Numbers 17:2",
+      "label": "Nu 17:2",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-17.js",
+      "blob": "16eebddd81b99ea8bd048354a2407a6fcfdd6d9a",
+      "context": "Qal 2: קָדֵשׁוּ, incensários consagrados.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Numbers 17:3",
+      "label": "3",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-17.js",
+      "blob": "16eebddd81b99ea8bd048354a2407a6fcfdd6d9a",
+      "context": "Qal 2: וַיִּקְדָּשׁוּ, incensários oferecidos perante YHWH destinados ao revestimento do altar.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Haggai 2:12",
+      "label": "Hg 2:12",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-haggai-2.js",
+      "blob": "49f56ab05ec815c0cc0be10cc59cf5c6331797a4",
+      "context": "Qal 2: הֲיִקְדָּשׁ, pergunta sobre transmissão da santidade por contato indireto, respondida negativamente pelos sacerdotes.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Deuteronomy 22:9",
+      "label": "Dt 22:9",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-deuteronomy-22.js",
+      "blob": "2107f8de531f80ff75787b3055c422d03f4651ab",
+      "context": "Qal 3: תִּקְדַּשׁ, interdição do produto da vinha semeada com mistura.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    }
+  ],
+  "limitations": [
+    "Censo sequencial parcial; ocorrências 40 e 115 já examinadas em contraprova preliminar, não somadas à contagem sequencial.",
+    "Decisão final e colação complementar pendentes."
+  ]
+}
