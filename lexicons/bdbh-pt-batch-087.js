@@ -378,6 +378,51 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8636,
+      "headword": "קִבּוּץ",
+      "ref": "BDB, קִבּוּץ",
+      "html": "† <big>[<span dir=\"rtl\">קִבּוּץ</span>]</big>  <strong>s.m. ajuntamento</strong>;—pl. sf. <span dir=\"rtl\">קִבּוּצַיִךְ</span> <a data-ref=\"Isaiah 57:13\" href=\"/Isaiah.57.13\">Is. 57:13</a> <em>teus agrupamentos</em> (de ídolos); mas Weir lê <span dir=\"rtl\">שִׁקּוּצַיִךְ</span> em Che, Che<sup>Hpt.</sup> Kit-Di Marti.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ קִבּוּץ ] s.m. ajuntamento ;—pl. sf. קִבּוּצַיִךְ Is. 57:13 teus agrupamentos (de ídolos); mas Weir lê שִׁקּוּצַיִךְ em Che, Che Hpt. Kit-Di Marti.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json"
+    },
+    {
+      "ordinal": 8637,
+      "headword": "קְבֻצָה",
+      "ref": "BDB, קְבֻצָה",
+      "html": "† <big>[<span dir=\"rtl\">קְבֻצָה</span>]</big>  <strong>s.f. uma reunião</strong>;—cstr. <span dir=\"rtl\">קְבֻצַת כֶּסֶף</span> … <span dir=\"rtl\">אֶל־תּוֹךְ כּוּר</span> <a data-ref=\"Ezekiel 22:20\" href=\"/Ezekiel.22.20\">Ez 22:20</a> (depois de <span dir=\"rtl\">קבץ אֶתְכֶם</span>, seguido de <span dir=\"rtl\">אֶקְבֹּץ</span>).",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ קְבֻצָה ] s.f. uma reunião ;—cstr. קְבֻצַת כֶּסֶף … אֶל־תּוֹךְ כּוּר Ez 22:20 (depois de קבץ אֶתְכֶם , seguido de אֶקְבֹּץ ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json"
+    },
+    {
+      "ordinal": 8639,
+      "headword": "קִבְצַיִם",
+      "ref": "BDB, קִבְצַיִם",
+      "html": "† <big><span dir=\"rtl\">קִבְצַיִם</span></big>  <strong>n.pr.loc. (</strong>Thes <em>dois montões</em><strong>)</strong>;—cidade levítica em Efraim <a data-ref=\"Joshua 21:22\" href=\"/Joshua.21.22\">Jos 21:22</a> 𝔊<sup>B</sup> omite, A Καβσαειμ, 𝔊L Καβσεμ), = <span dir=\"rtl\">יָקְמְעָם</span> [veja sob <a data-ref=\"BDB, קוּם\" href=\"/BDB,_קוּם\", dir=\"rtl\">קום</a>] <a data-ref=\"I Chronicles 6:53\" href=\"/I_Chronicles.6.53\">1 Ch 6:53</a>.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קִבְצַיִם n.pr.loc. ( Thes dois montões ) ;—cidade levítica em Efraim Jos 21:22 𝔊 B omite, A Καβσαειμ, 𝔊L Καβσεμ), = יָקְמְעָם [veja sob קום ] 1 Ch 6:53 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json"
     }
   ]
 };
