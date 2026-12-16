@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 470,
-  "fully_collated": 7908,
+  "fully_collated": 7911,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7908 traduções editoriais, 7832 certificadas em produção; 684 impedimentos, 470 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7911 traduções editoriais, 7832 certificadas em produção; 684 impedimentos, 470 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "MODULO_086_PARCIAL",
-  "registered_translation_records": 7908,
-  "editorially_collated": 7908,
-  "validated_statically": 7908,
+  "registered_translation_records": 7911,
+  "editorially_collated": 7911,
+  "validated_statically": 7911,
   "last_round_source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
-  "last_round_parent_head": "c72cbbb02a4da4b7bd31171d64bee6c61b477642",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json",
-  "last_completed_ordinal": 8592,
-  "last_completed_ref": "BDB, צְרוּעָה",
-  "last_round_translated_count": 4,
-  "last_round_verified_scope": "Módulo 086: 92 decisões, 76 admissões, 16 retenções; censo 632/751, regressão JS real; 8 decisões pendentes.",
+  "last_round_parent_head": "569d2e1c05c3621e731756cf585bb4c905333980",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json",
+  "last_completed_ordinal": 8595,
+  "last_completed_ref": "BDB, צָרְעָתִי",
+  "last_round_translated_count": 3,
+  "last_round_verified_scope": "Módulo 086: 95 decisões, 79 admissões, 16 retenções; censo 645/751; regressão JS real; 5 decisões pendentes.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8593,
+  "next_actionable_ordinal": 8596,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5509,7 +5509,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7832
   },
-  "next_actionable_ref": "BDB, צָרְעָה",
+  "next_actionable_ref": "BDB, צָרַף",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -27882,15 +27882,15 @@
     "parent_head": "03e5d66ea9e973906740660f88a73bc488c81605",
     "status": "MODULO_086_PARCIAL",
     "identified": 100,
-    "admitted": 76,
+    "admitted": 79,
     "held": 16,
-    "pending_decisions": 8,
-    "next_actionable_ordinal": 8593,
+    "pending_decisions": 5,
+    "next_actionable_ordinal": 8596,
     "inventory": "relatorios/bdbh-pt-2026-12-16-086-inventario.json",
     "inventory_blob": "ba912ecf902b0bc9ba1525f0b42558d8146a4369",
     "biblical": {
       "total": 713,
-      "reviewed": 595
+      "reviewed": 608
     },
     "lexical": {
       "total": 38,
@@ -27972,7 +27972,10 @@
       8589,
       8590,
       8591,
-      8592
+      8592,
+      8593,
+      8594,
+      8595
     ],
     "held_ordinals": [
       8501,
@@ -27992,7 +27995,7 @@
       8569,
       8587
     ],
-    "last_processed_ordinal": 8592,
+    "last_processed_ordinal": 8595,
     "first_sublot": {
       "range": [
         8501,
@@ -28456,10 +28459,10 @@
         8600
       ],
       "status": "PARCIAL",
-      "admitted": 11,
+      "admitted": 14,
       "held": 1,
-      "census": 66,
-      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json",
+      "census": 79,
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json",
       "latest_draft_blob": "7b1289f75e69eda4437787e2c8fdc0a2525a5b2d",
       "latest_regression": {
         "pairs": 100,
@@ -28467,7 +28470,7 @@
         "uniqueIds": 100,
         "pairIds": true,
         "sourceRecordsIdentical": true,
-        "portugueseSections": 76,
+        "portugueseSections": 79,
         "changed": [
           8502,
           8503,
@@ -28544,7 +28547,10 @@
           8589,
           8590,
           8591,
-          8592
+          8592,
+          8593,
+          8594,
+          8595
         ],
         "changedRows": [
           8502,
@@ -28622,28 +28628,29 @@
           8589,
           8590,
           8591,
-          8592
+          8592,
+          8593,
+          8594,
+          8595
         ],
         "delta": [
-          8589,
-          8590,
-          8591,
-          8592
+          8593,
+          8594,
+          8595
         ],
         "deltaRows": [
-          8589,
-          8590,
-          8591,
-          8592
+          8593,
+          8594,
+          8595
         ],
-        "internalLinks": 272,
+        "internalLinks": 285,
         "relativeLinks": 0,
         "missingHref": 0,
         "englishDuplications": 0,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-        "method": "Execução V8 real da fonte, formatador, overlay prévio e candidato."
+        "method": "Execução V8 real de fonte, formatador e overlays anterior e novo."
       },
-      "previous_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+      "previous_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
     }
   }
 }

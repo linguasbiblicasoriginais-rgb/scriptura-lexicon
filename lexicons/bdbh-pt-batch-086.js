@@ -1143,6 +1143,51 @@ window.ScripturaBDBHpt.batch086={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8593,
+      "headword": "צָרְעָה",
+      "ref": "BDB, צָרְעָה",
+      "html": "† <big><span dir=\"rtl\">צָרְעָה</span></big>  <strong>n.pr.loc.</strong> Σαραα, etc. (cf. também Lag<sup>BN 85</sup>), na Sefelá de Judá <strong>(</strong>TelAm. <em>Ṣarḫa</em>, mencionada juntamente com <em>Aialuna</em>, Ajalon<strong>)</strong>;—<a data-ref=\"Joshua 15:33\" href=\"/Joshua.15.33\">Jos 15:33</a>, mas atribuída à tribo de Dã em <a data-ref=\"Joshua 19:41\" href=\"/Joshua.19.41\">Dan 19:41</a>; <a data-ref=\"Judges 13:2\" href=\"/Judges.13.2\">Ju 13:2</a>, <a data-ref=\"Judges 13:25\" href=\"/Judges.13.25\">25</a>; <a data-ref=\"Judges 16:31\" href=\"/Judges.16.31\">16:31</a>; <a data-ref=\"Judges 18:2\" href=\"/Judges.18.2\">18:2</a>, <a data-ref=\"Judges 18:8\" href=\"/Judges.18.8\">8</a>, <a data-ref=\"Judges 18:11\" href=\"/Judges.18.11\">11</a>; <a data-ref=\"II Chronicles 11:10\" href=\"/II_Chronicles.11.10\">2 Ch 11:10</a> <a data-ref=\"Nehemiah 11:29\" href=\"/Nehemiah.11.29\">Ne 11:29</a>; mod. <em>Ṣarʿa</em>, 15 milhas a oeste de Jerusalém, cf. GASm<sup>Geogr. 218</sup> Buhl<sup>Geogr. 195</sup>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צָרְעָה n.pr.loc. Σαραα, etc. (cf. também Lag BN 85 ), na Sefelá de Judá ( TelAm. Ṣarḫa , mencionada juntamente com Aialuna , Ajalon ) ;— Jos 15:33 , mas atribuída à tribo de Dã em Dan 19:41 ; Ju 13:2 , 25 ; 16:31 ; 18:2 , 8 , 11 ; 2 Ch 11:10 Ne 11:29 ; mod. Ṣarʿa , 15 milhas a oeste de Jerusalém, cf. GASm Geogr. 218 Buhl Geogr. 195 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8594,
+      "headword": "צָרְעִי",
+      "ref": "BDB, צָרְעִי",
+      "html": "† <big><span dir=\"rtl\">צָרְעִי</span></big>  v. o seguinte.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צָרְעִי v. o seguinte.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8595,
+      "headword": "צָרְעָתִי",
+      "ref": "BDB, צָרְעָתִי",
+      "html": "† <big><span dir=\"rtl\">צָרְעָתִי</span></big>  <strong>adj. gent.</strong> com art., como subst. colet. <span dir=\"rtl\">הַצּ׳</span> <a data-ref=\"I Chronicles 2:53\" href=\"/I_Chronicles.2.53\">1 Ch 2:53</a>; <a data-ref=\"I Chronicles 4:2\" href=\"/I_Chronicles.4.2\">4:2</a> = <span dir=\"rtl\">הַצָּרְעִי</span> <a data-ref=\"I Chronicles 2:54\" href=\"/I_Chronicles.2.54\">2:54</a>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צָרְעָתִי adj. gent. com art., como subst. colet. הַצּ׳ 1 Ch 2:53 ; 4:2 = הַצָּרְעִי 2:54 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08593-08595-admissao-parcial.json"
     }
   ]
 };
