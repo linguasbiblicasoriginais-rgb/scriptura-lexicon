@@ -425,6 +425,21 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json"
     },
     {
+      "ordinal": 8643,
+      "headword": "קְבֻרָה",
+      "ref": "BDB, קְבֻרָה",
+      "html": "† <big>[<span dir=\"rtl\">קְבֻרָה</span>]</big>  e (4 vezes) <span dir=\"rtl\">קְבוּרָה</span> <strong>n.f. sepultura, sepultamento</strong>;—abs. <span dir=\"rtl\">קְבוּרָה</span> <a data-ref=\"Isaiah 14:20\" href=\"/Isaiah.14.20\">Is 14:20</a> + 2 vezes; constr. <span dir=\"rtl\">קְבוּרַת</span> <a data-ref=\"Jeremiah 22:19\" href=\"/Jeremiah.22.19\">Je 22:19</a>, <span dir=\"rtl\">קְבֻרַת</span> <a data-ref=\"Genesis 35:20\" href=\"/Genesis.35.20\">Gn 35:20</a> +; suf. <span dir=\"rtl\">קְבֻרָתוֹ</span> <a data-ref=\"Deuteronomy 34:6\" href=\"/Deuteronomy.34.6\">Dt 34:6</a> +;—<br><strong>1.</strong>  <em>sepultura</em> <a data-ref=\"Genesis 35:20\" href=\"/Genesis.35.20\">Gn 35:20</a><sup>(×2)</sup>; <a data-ref=\"Genesis 47:30\" href=\"/Genesis.47.30\">47:30</a>; <a data-ref=\"Deuteronomy 34:6\" href=\"/Deuteronomy.34.6\">Dt 34:6</a>; <a data-ref=\"I Samuel 10:2\" href=\"/I_Samuel.10.2\">1 S 10:2</a>; <a data-ref=\"II Kings 9:28\" href=\"/II_Kings.9.28\">2 K 9:28</a>; <a data-ref=\"II Kings 21:26\" href=\"/II_Kings.21.26\">21:26</a>; <a data-ref=\"II Kings 23:30\" href=\"/II_Kings.23.30\">23:30</a>; <a data-ref=\"Ezekiel 32:23\" href=\"/Ezekiel.32.23\">Ez 32:23</a>, <a data-ref=\"Ezekiel 32:24\" href=\"/Ezekiel.32.24\">24</a>; <span dir=\"rtl\">שְׂדֵה הַקּ׳</span> <a data-ref=\"II Chronicles 26:23\" href=\"/II_Chronicles.26.23\">2 Ch 26:23</a>.<br><strong>2.</strong>  <em>sepultamento</em>, <a data-ref=\"Isaiah 14:20\" href=\"/Isaiah.14.20\">Is 14:20</a>; <a data-ref=\"Ecclesiastes 6:3\" href=\"/Ecclesiastes.6.3\">Ec 6:3</a>; <span dir=\"rtl\">קְבוּרַת חֲמוֹר</span> <a data-ref=\"Jeremiah 22:19\" href=\"/Jeremiah.22.19\">Je 22:19</a>.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ קְבֻרָה ] e (4 vezes) קְבוּרָה n.f. sepultura, sepultamento ;—abs. קְבוּרָה Is 14:20 + 2 vezes; constr. קְבוּרַת Je 22:19 , קְבֻרַת Gn 35:20 +; suf. קְבֻרָתוֹ Dt 34:6 +;— 1. sepultura Gn 35:20 (×2) ; 47:30 ; Dt 34:6 ",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json"
+    },
+    {
       "ordinal": 8644,
       "headword": "קֳבָתָהּ",
       "ref": "BDB, קֳבָתָהּ",
@@ -468,6 +483,21 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8649,
+      "headword": "קָדַח",
+      "ref": "BDB, קָדַח",
+      "html": "† <big><big>[<span dir=\"rtl\">קָדַח</span>]</big></big>  <strong>v. acender-se, acender (</strong>hebraico pós-bíblico id., também <em>perfurar</em>, aramaico <span dir=\"rtl\">קְדַח</span>, <span dir=\"rtl\">ܩܕܰܚ</span> <em>perfurar, acender;</em> árabe <span dir=\"rtl\">قَدَحَ</span> <em>produzir fogo</em> (com sílex, etc.); fenício <span dir=\"rtl\">מקדח</span> é <em>acendedor de lâmpadas</em> (no templo) segundo CIS<sup>i. No. 352, 1, 3</sup><strong>)</strong>;—<br><strong>Qal</strong> <strong>1.</strong>  <em>acender-se:</em> perf. 3 fs. <span dir=\"rtl\">אֵשׁ קָֽדְחָה בְּאַפִּי</span> <a data-ref=\"Deuteronomy 32:22\" href=\"/Deuteronomy.32.22\">Dt 32:22</a> <a data-ref=\"Jeremiah 15:14\" href=\"/Jeremiah.15.14\">Je 15:14</a>; <a data-ref=\"Jeremiah 17:4\" href=\"/Jeremiah.17.4\">17:4</a> (lendo <span dir=\"rtl\">קָֽדְחָה</span> em lugar de <span dir=\"rtl\">קְדַחְתֶּם</span>), todos da ira de <span dir=\"rtl\">י׳</span>. <strong>2.</strong>  ativo. <em>acender;</em> inf. constr. <span dir=\"rtl\">כִּקְדֹחַ אֵשׁ הֲמָסִים</span> <a data-ref=\"Isaiah 64:1\" href=\"/Isaiah.64.1\">Is 64:1</a> (veja [<a data-ref=\"BDB, הֶ֫מֶס\" href=\"/BDB,_הֶ֫מֶס\", dir=\"rtl\">הֶמֶס</a>]); part. <span dir=\"rtl\">קֹדְחֵי אֵשׁ</span> <a data-ref=\"Isaiah 50:11\" href=\"/Isaiah.50.11\">50:11</a>.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ קָדַח ] v. acender-se, acender ( hebraico pós-bíblico id., também perfurar , aramaico קְדַח , ܩܕܰܚ perfurar, acender; árabe قَدَحَ produzir fogo (com sílex, etc.); fenício מקדח é acendedor de lâmpadas (no templo) seg",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json"
     },
     {
       "ordinal": 8650,
