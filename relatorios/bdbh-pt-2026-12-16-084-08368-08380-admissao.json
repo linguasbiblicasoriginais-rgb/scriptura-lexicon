@@ -1,0 +1,448 @@
+{
+  "module": "084",
+  "range": [
+    8368,
+    8380
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "f887228a7a688e296fbfb9a89989730b0fb644f4",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted_ordinals": [
+    8368,
+    8369,
+    8370,
+    8371,
+    8372,
+    8373,
+    8374,
+    8375,
+    8376,
+    8377,
+    8378,
+    8379
+  ],
+  "held_ordinals": [
+    8380
+  ],
+  "biblical": {
+    "examined": 9,
+    "compatible": 9,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 11,
+    "compatible": 10,
+    "divergent": 1
+  },
+  "articles": [
+    {
+      "ordinal": 8368,
+      "headword": "צָיוֹן²",
+      "ref": "BDB, צָיוֹן²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, ציה",
+          "label": "ציה",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8364,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "headword": "ציה",
+            "excerpt": "   ציה ,  צוה      ( √ of foll.; Arabic  صَوَا   be parched , so Aramaic  צְוָא ,  צְוִי  (not 𝔗),  ܨܘܳܐ  (chiefly in Lexx) ) ."
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8369,
+      "headword": "צִיּוּן²",
+      "ref": "BDB, צִיּוּן²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָוָה",
+          "label": "צוה",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8289,
+            "blob": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
+            "headword": "צָוָה",
+            "excerpt": "  [ צָוָה    485   ]     vb.   Pi.   lay charge (upon), give charge (to), charge, command, order  ( Ba ZMG xli (1887), 641  Gerber  124  cp. Arabic  وَصَى   combine , ii.  enjoin , iv.  charge;   وَصِيَّةٌ   injunction, command;  Syriac  ܨܘܳܐ ,  head up  stones,  ܨܘܳܝܳܐ ,  stone-heap , Arabic  صُوَّ"
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8370,
+      "headword": "צִיחָא",
+      "ref": "BDB, צִיחָא",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Nehemiah 11:21",
+          "label": "Ne 11:21",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-nehemiah-11.js",
+          "uxlc_blob": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+          "excerpt": "וְהַנְּתִינִ֖ים יֹשְׁבִ֣ים בָּעֹ֑פֶל וְצִיחָ֥א וְגִשְׁפָּ֖א עַל־הַנְּתִינִֽים׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezra 2:43",
+          "label": "Ezr 2:43",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-ezra-2.js",
+          "uxlc_blob": "c13c63b9b3e9fc4414c4da0acfe25390e1d94a41",
+          "excerpt": "הַנְּתִינִ֑ים בְּנֵי־צִיחָ֥א בְנֵי־חֲשׂוּפָ֖א בְּנֵ֥י טַבָּעֽוֹת׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Nehemiah 7:45",
+          "label": "Ne 7:46",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-nehemiah-7.js",
+          "uxlc_blob": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+          "excerpt": "הַשֹּֽׁעֲרִ֗ים בְּנֵֽי־שַׁלּ֤וּם בְּנֵֽי־אָטֵר֙ בְּנֵֽי־טַלְמֹ֣ן בְּנֵֽי־עַקּ֔וּב בְּנֵ֥י חֲטִיטָ֖א בְּנֵ֣י שֹׁבָ֑י מֵאָ֖ה שְׁלֹשִׁ֥ים וּשְׁמֹנָֽה׃",
+          "status": "COMPATIVEL",
+          "verified_ref": "Nehemiah 7:46",
+          "verified_excerpt": "הַנְּתִינִ֑ים בְּנֵי־צִחָ֥א בְנֵי־חֲשֻׂפָ֖א בְּנֵ֥י טַבָּעֽוֹת׃",
+          "authorized": true,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8371,
+      "headword": "צִיִּים",
+      "ref": "BDB, צִיִּים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צִי",
+          "label": ",",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8359,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "headword": "צִי",
+            "excerpt": "† I.   צִי     n.m.    Is 33:21   ship  ( loan-word from Egypt.  t’aī , according to Bondi  66 , cf. Erman ZMG xlvi (1892), 123  DHM VOJ viii. 7, 165  ) ;—abs.  צִי אַדִּיר   Is 33:21   a majestic ship;  pl.  צִים   Nu 24:24  (JE),  Ez 30:9  ( בַּצּ׳ ; but 𝔊 σπεύδοντες, cf. 𝔖, whence Co Berthol  א"
+          },
+          "status": "COMPATIVEL",
+          "note": "Rótulo vírgula preservado; remissão I ao artigo sobre navio, plural צים."
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צִי²",
+          "label": "צִי",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8360,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "headword": "צִי²",
+            "excerpt": "† II.  [ צִי ]    n.m.    Je 50:39   a wild beast, proposes either  desert-dweller ( denom. from  צִיָּה , so most ) ,  or crier, yelper ( √*  צוה  =  ضوى  [ yelp , Dozy], Ba NB 188 , cf. Ew § 146 g, note  ) ;—in any case a specif. animal, but not certainly identif.; Bo Hieroz. i, lib. 3, § 14 , cp."
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8372,
+      "headword": "צִין",
+      "ref": "BDB, צִין",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צִן",
+          "label": "צִן",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8457,
+            "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+            "headword": "צִן",
+            "excerpt": "†   צִן     n.pr.loc.  Σ(ε)ιν; name of wilderness S. of Canaan, where lay Kadesh Barnea, c. ה loc.  צִ֫נָה   Nu 34:4  (where Lag BN 47   חצן ),  Jos 15:3  (van d. H.  צִ֫נָּה  in Jos); elsewhere  מִדְבַּר־צִן   Nu 13:21 ;  20:1 ;  27:14  (×2) ;  33:36 ;  34:3   Dt 32:51 ;  Jos 15:1  (all P)."
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8373,
+      "headword": "צִינֹק",
+      "ref": "BDB, צִינֹק",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צנק",
+          "label": "צנק",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8478,
+            "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+            "headword": "צנק",
+            "excerpt": "   צנק      ( √ of foll.; cf. Sam.  ࠑࠍࠒ   shut up  or  in , and perhaps Ethiopic ጸቈነ:  hedge about , Prä BAS i. 374 ; cf. also Arabic  زَنَقَ   bind, restrain, straighten , Syriac  ܙܢܰܩ  (in Lexx; usually  throw ) ) ."
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8374,
+      "headword": "צִיעֹר",
+      "ref": "BDB, צִיעֹר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָעַר",
+          "label": "צער",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8499,
+            "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+            "headword": "צָעַר",
+            "excerpt": "†   [ צָעַר ]     vb. be , or  grow, insignificant ( ‖  זער ; NH id., Assyrian  ṣeḫêru ,  be small , Arabic  صَغُرَ  id. ;  Syriac  ܨܥܰܪ   be insignificant, despicable;  𝔗  צְעַר  trans.  despise, belittle  ) ;—  Qal   Impf. (opp.  כָּבֵד ), 3 mpl.  יִצְעֲרוּ   Jb 14:21 ,  יִצְעָ֑רוּ   Je 30:19 ; P"
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8375,
+      "headword": "ציף",
+      "ref": "BDB, ציף",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צוּף³",
+          "label": "צוּף",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8305,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "headword": "צוּף³",
+            "excerpt": "† II.   צוּף     n.pr.m.  Ephr.  ancestor of Elḳanah  and Samuel,  בֶּן־צ׳   1 S 1:1  (ἐν Νασειβ, 𝔊L υἱοῦ Σωφ),  1 Ch 6:20  Qr 𝔊 𝔙 (Kt  ציף ); appar. =  צוֹפַי  v  11  (Levite), Σουφ(ει): hence prob.  אֶרֶץ צוּף   1 S 9:5  (in Benj., τὴν (γὴν) Σ(ε)ιφ(α))."
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8376,
+      "headword": "צִיץ²",
+      "ref": "BDB, צִיץ²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צוּץ",
+          "label": "I.",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8310,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "headword": "צוּץ",
+            "excerpt": "† I.   [ צוּץ ,  צִיץ ]     vb.     1.     blossom .  2.     shine, sparkle  (perhaps orig. meaning of √, but connex. of  1, 2.  dub.)  ( NH id. Hiph., fig. senses,  צִיץ  n. = BH ) ;—  Qal   Pf.  1.   3 ms.  צָץ הַמַּטֶּה   Ez 7:10  (fig.; ‖  פָּרַח הַזָּדוֹן ); Impf. 3 ms.  יָצִיץ   ψ 90:6  (of gr"
+          },
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צוּץ",
+          "label": "צוּץ",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8310,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "headword": "צוּץ",
+            "excerpt": "† I.   [ צוּץ ,  צִיץ ]     vb.     1.     blossom .  2.     shine, sparkle  (perhaps orig. meaning of √, but connex. of  1, 2.  dub.)  ( NH id. Hiph., fig. senses,  צִיץ  n. = BH ) ;—  Qal   Pf.  1.   3 ms.  צָץ הַמַּטֶּה   Ez 7:10  (fig.; ‖  פָּרַח הַזָּדוֹן ); Impf. 3 ms.  יָצִיץ   ψ 90:6  (of gr"
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8377,
+      "headword": "צִיץ³",
+      "ref": "BDB, צִיץ³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Jeremiah 48:9",
+          "label": "Je 48:9",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-48.js",
+          "uxlc_blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+          "excerpt": "תְּנוּ־צִ֣יץ לְמוֹאָ֔ב כִּ֥י נָצֹ֖א תֵּצֵ֑א וְעָרֶ֙יהָ֙ לְשַׁמָּ֣ה תִֽהְיֶ֔ינָה מֵאֵ֥ין יוֹשֵׁ֖ב בָּהֵֽן׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO",
+      "note": "Fonte conserva sing-post; tradução poste indicador sustentada pela leitura צִיּוּן e pelo artigo 8290 (sign-post, monument), sem alterar a fonte."
+    },
+    {
+      "ordinal": 8378,
+      "headword": "צִיץ⁴",
+      "ref": "BDB, צִיץ⁴",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Chronicles 20:16",
+          "label": "2 Ch 20:16",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-2-chronicles-20.js",
+          "uxlc_blob": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+          "excerpt": "מָחָר֙ רְד֣וּ עֲלֵיהֶ֔ם הִנָּ֥ם עֹלִ֖ים בְּמַעֲלֵ֣ה הַצִּ֑יץ וּמְצָאתֶ֤ם אֹתָם֙ בְּס֣וֹף הַנַּ֔חַל פְּנֵ֖י מִדְבַּ֥ר יְרוּאֵֽל׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8379,
+      "headword": "צִיצִת",
+      "ref": "BDB, צִיצִת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Numbers 15:38",
+          "label": "Nu 15:38",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-numbers-15.js",
+          "uxlc_blob": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+          "excerpt": "דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם וְנָֽתְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף פְּתִ֥יל תְּכֵֽלֶת׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Numbers 15:39",
+          "label": "39",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-numbers-15.js",
+          "uxlc_blob": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+          "excerpt": "וְהָיָ֣ה לָכֶם֮ לְצִיצִת֒ וּרְאִיתֶ֣ם אֹת֗וֹ וּזְכַרְתֶּם֙ אֶת־כָּל־מִצְוֺ֣ת יְהוָ֔ה וַעֲשִׂיתֶ֖ם אֹתָ֑ם וְלֹֽא־תָתֻ֜רוּ אַחֲרֵ֤י לְבַבְכֶם֙ וְאַחֲרֵ֣י עֵֽינֵיכֶ֔ם אֲשֶׁר־אַתֶּ֥ם זֹנִ֖ים אַחֲרֵיהֶֽם׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Numbers 15:38",
+          "label": "38",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-numbers-15.js",
+          "uxlc_blob": "8dc70e1959a15aeea7aa41841fb6bdfa5708ea66",
+          "excerpt": "דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם וְנָֽתְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף פְּתִ֥יל תְּכֵֽלֶת׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Ezekiel 8:3",
+          "label": "Ez 8:3",
+          "kind": "UXLC",
+          "uxlc_file": "scriptures/texts/uxlc-ezekiel-8.js",
+          "uxlc_blob": "03c6c8787aecce9a4d79ec097f745a3c42f8fea5",
+          "excerpt": "וַיִּשְׁלַח֙ תַּבְנִ֣ית יָ֔ד וַיִּקָּחֵ֖נִי בְּצִיצִ֣ת רֹאשִׁ֑י וַתִּשָּׂ֣א אֹתִ֣י ר֣וּחַ ׀ בֵּֽין־הָאָ֣רֶץ וּבֵ֣ין הַשָּׁמַ֡יִם וַתָּבֵא֩ אֹתִ֨י יְרוּשָׁלְַ֜מָה בְּמַרְא֣וֹת אֱלֹהִ֗ים אֶל־פֶּ֜תַח שַׁ֤עַר הַפְּנִימִית֙ הַפּוֹנֶ֣ה צָפ֔וֹנָה אֲשֶׁר־שָׁ֣ם מוֹשַׁ֔ב סֵ֖מֶל הַקִּנְאָ֥ה הַמַּקְנֶֽה׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8380,
+      "headword": "צִיקְלַג",
+      "ref": "BDB, צִיקְלַג",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צִיצִת",
+          "label": "צִקְלַג",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8379,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "headword": "צִיצִת",
+            "excerpt": "†   צִיצִת     n.f. tassel, lock ( √ dub.; NH id., so 𝔗  צִיצִיתָא , Syriac  ܨܽܘܨܺܝܬܳܐ ; cf. Arabic  نَاصِيَةٌ   hair on forehead  ) ;— צ׳  abs.  Nu 15:38 ,  39   tassel  on flowing ends  (כַּנְפֵי)  of garments, cstr.  צ׳ הַכָּנָף  v  38  (v. Kennedy Hast. DB ii. 69, fringes );  צ׳ רֹאשִׁי   Ez 8:"
+          },
+          "status": "DIVERGENTE",
+          "correct_target": {
+            "ordinal": 8565,
+            "blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+            "headword": "צִֽקְלַג",
+            "excerpt": "†   צִֽקְלַג    and ( 1 Ch 12:1 ,  21   צִיק׳ )  n.pr.loc.  ( צִֽקְלָ֑ג   1 S 27:6  a +,  צִֽקְלָג֖   2 S 2:1 ,  צִיקְלָ֔ג   1 Ch 12:1 );—assigned to Judah  Jos 15:31 , to Simeon  19:5 ; Philistine city given to David  1 S 27:6  (×2) ;  30:1  (×3) ,  14 ,  26 ;  2 S 1:1 ;  4:10 ;  1 Ch 4:30 ;  12:1 "
+          },
+          "correct_ref": "BDB, צִֽקְלַג",
+          "authorized": false
+        }
+      ],
+      "structural_identity": true,
+      "decision": "RETIDO",
+      "reason": "Destino aponta a borla/mecha; topônimo corresponde ao ordinal 8565. Sem autorização de emenda lexical."
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 63,
+    "internalLinks": 269,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8368,
+      8369,
+      8370,
+      8371,
+      8372,
+      8373,
+      8374,
+      8375,
+      8376,
+      8377,
+      8378,
+      8379
+    ],
+    "newRows": [
+      8368,
+      8369,
+      8370,
+      8371,
+      8372,
+      8373,
+      8374,
+      8375,
+      8376,
+      8377,
+      8378,
+      8379
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  }
+}
