@@ -1,0 +1,401 @@
+{
+  "module": "087",
+  "parent_head": "c1bfc4133c9db7f7eff8344ac988bdc0b58de750",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "scope": [
+    8631,
+    8632
+  ],
+  "admitted_ordinals": [],
+  "held": [
+    {
+      "ordinal": 8631,
+      "ref": "BDB, קָבַל",
+      "status": "BLOQUEADO_DIVERGENCIA_DESTINO_DOCUMENTAL",
+      "reason": "1Cr 12:18, numeração expressamente atribuída a van der Hooght, é citada duas vezes; o UXLC 12:18 não contém וַיְקַבְּלֵם, presente em 12:19. Referência histórica preservada, mas o link literal no leitor UXLC não abre a ocorrência citada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-decisoes.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 8632,
+      "ref": "BDB, קְבֹל",
+      "status": "BLOQUEADO_DESTINO_EXTRACANONICO_SEM_MAPEAMENTO",
+      "reason": "Ben Sira 12:5 sem mapeamento protegido; Ez 26:9 contém קָֽבָלּ֔וֹ, com vocalização distinta da forma documental קָֽבֳלּוֹ; 2Rs 15:10 e remissão a קְטֹן (8758) conferidos. Sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-decisoes.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-rascunhos-retidos.json"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8631,
+      "tags": 166,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8632,
+      "tags": 82,
+      "identical": true,
+      "protectedIdentical": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Esther 4:4",
+      "label": "Est 4:4",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+      "observed": "וְלֹ֥א קִבֵּֽל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Esther 9:27",
+      "label": "9:27",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "observed": "וְקִבְּלֻ֣ו הַיְּהוּדִים֩ ׀ עֲלֵיהֶ֨ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Ezra 8:30",
+      "label": "Ezr 8:30",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "04772adecedc49404883bd9007eff9bfff224286",
+      "observed": "וְקִבְּלוּ֙ הַכֹּהֲנִ֣ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "I Chronicles 12:19",
+      "label": "1 Ch 12:19",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "observed": "וַיְקַבְּלֵ֣ם דָּוִ֔יד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "I Chronicles 12:18",
+      "label": "18",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "observed": "וַיֵּצֵ֣א דָוִיד֮ לִפְנֵיהֶם֒; a forma citada está no v. 19",
+      "status": "DIVERGENTE_VERSIFICACAO_ALTERNATIVA"
+    },
+    {
+      "occurrence": 6,
+      "ref": "II Chronicles 29:16",
+      "label": "2 Ch 29:16",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "observed": "וַֽיְקַבְּלוּ֙ הַלְוִיִּ֔ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "II Chronicles 29:22",
+      "label": "22",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "observed": "וַיְקַבְּל֤וּ הַכֹּֽהֲנִים֙ אֶת־הַדָּ֔ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Job 2:10",
+      "label": "Jb 2:10",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "6778315bc1d70b4336c41da0f006113a4fcf39c3",
+      "observed": "נְקַבֵּל֙ ... לֹ֣א נְקַבֵּ֑ל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Proverbs 19:20",
+      "label": "Pr 19:20",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "5601ed62583b9fe650b294607583f2a83a459ff9",
+      "observed": "וְקַבֵּ֣ל מוּסָ֑ר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "I Chronicles 21:11",
+      "label": "1 Ch 21:11",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "128885848c38ec1a9c13be7776ecdada157da0da",
+      "observed": "קַבֶּל־לָֽךְ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "II Chronicles 29:22",
+      "label": "2 Ch 29:22",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "observed": "וַיְקַבְּל֤וּ הַכֹּֽהֲנִים֙ אֶת־הַדָּ֔ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Ezra 8:30",
+      "label": "Ezr 8:30",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "04772adecedc49404883bd9007eff9bfff224286",
+      "observed": "וְקִבְּלוּ֙ הַכֹּהֲנִ֣ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "II Chronicles 29:16",
+      "label": "2 Ch 29:16",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "observed": "וַֽיְקַבְּלוּ֙ הַלְוִיִּ֔ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "I Chronicles 21:11",
+      "label": "1 Ch 21:11",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "128885848c38ec1a9c13be7776ecdada157da0da",
+      "observed": "קַבֶּל־לָֽךְ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "I Chronicles 12:19",
+      "label": "12:19",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "observed": "וַיְקַבְּלֵ֣ם דָּוִ֔יד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "I Chronicles 12:18",
+      "label": "18",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "observed": "וַיֵּצֵ֣א דָוִיד֮ לִפְנֵיהֶם֒; a forma citada está no v. 19",
+      "status": "DIVERGENTE_VERSIFICACAO_ALTERNATIVA"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Job 2:10",
+      "label": "Jb 2:10",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "6778315bc1d70b4336c41da0f006113a4fcf39c3",
+      "observed": "נְקַבֵּל֙ ... לֹ֣א נְקַבֵּ֑ל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Proverbs 19:20",
+      "label": "Pr 19:20",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "5601ed62583b9fe650b294607583f2a83a459ff9",
+      "observed": "וְקַבֵּ֣ל מוּסָ֑ר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Esther 4:4",
+      "label": "Est 4:4",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+      "observed": "וְלֹ֥א קִבֵּֽל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Esther 9:23",
+      "label": "Est 9:23",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "observed": "וְקִבֵּל֙ הַיְּהוּדִ֔ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "Esther 9:27",
+      "label": "27",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "observed": "וְקִבְּלֻ֣ו הַיְּהוּדִים֩ ׀ עֲלֵיהֶ֨ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 22,
+      "ref": "Exodus 26:5",
+      "label": "Ex 26:5",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "מַקְבִּילֹת֙ הַלֻּ֣לָאֹ֔ת",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 23,
+      "ref": "Exodus 36:12",
+      "label": "36:12",
+      "kind": "UXLC",
+      "ordinal": 8631,
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "observed": "מַקְבִּילֹת֙ הַלֻּ֣לָאֹ֔ת אַחַ֖ת אֶל־אֶחָֽת",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Ben Sira 12:5",
+      "label": "Ecclus 12:5",
+      "kind": "EXTRACANONICAL",
+      "ordinal": 8632,
+      "blob": null,
+      "observed": "Sem mapeamento protegido; texto extracânon não colacionado.",
+      "status": "BLOQUEADO_SEM_MAPEAMENTO"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Ezekiel 26:9",
+      "label": "Ez 26:9",
+      "kind": "UXLC",
+      "ordinal": 8632,
+      "blob": "d86f8b9b03abe8bc25761c3efa076034339532d3",
+      "observed": "וּמְחִ֣י קָֽבָלּ֔וֹ",
+      "status": "DIVERGENTE_VOCALIZACAO_DOCUMENTAL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "BDB, קְטֹן",
+      "label": "קְטֹן",
+      "kind": "LEXICAL",
+      "ordinal": 8632,
+      "blob": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "observed": "ordinal 8758, n.m. little (finger); sf. קָטֳנִּי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "II Kings 15:10",
+      "label": "2 K 15:10",
+      "kind": "UXLC",
+      "ordinal": 8632,
+      "blob": "366ba102eb61fcd3f8ab5918616508d7804ec5a1",
+      "observed": "וַיַּכֵּ֥הוּ קָֽבָלְ־עָ֖ם",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "formatChecks": [
+    {
+      "ordinal": 8631,
+      "mechanical": "PASS",
+      "links": 23,
+      "contextualBlock": "1Cr 12:18, numeração expressamente atribuída a van der Hooght, é citada duas vezes; o UXLC 12:18 não contém וַיְקַבְּלֵם, presente em 12:19. Referência histórica preservada, mas o link literal no leitor UXLC não abre a ocorrência citada."
+    },
+    {
+      "ordinal": 8632,
+      "mechanical": "BLOCKED",
+      "error": "Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 12:5"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "changed": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639
+    ],
+    "changedRows": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639
+    ],
+    "portugueseSections": 28,
+    "internalLinks": 105,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "overlay": "ca2c4af486880a2693260aff3fb2880ff2d3e6d7"
+  },
+  "limitations": "25 ocorrências UXLC consultadas, 1 remissão lexical consultada, 1 extracânon classificada sem mapeamento e sem colação do texto de Ben Sira. Nenhuma nova admissão. DOM, integração, auditoria atômica e reinvestigações históricas não executados."
+}
