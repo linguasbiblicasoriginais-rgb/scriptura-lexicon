@@ -1,0 +1,971 @@
+{
+  "schema": "BDAG_F04_R02_RELATIONS_v1",
+  "cycle": "F04-L96",
+  "control": "F04-R02",
+  "part": "D",
+  "range": [
+    459,
+    480
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "0386032e454f3dc5f8f5458a227e3d3de5e2cf3c",
+  "sourceFnv": "c2666712",
+  "records": [
+    {
+      "ordinal": 459,
+      "line": 15599,
+      "sourceFnv": "4902e16e",
+      "markers": [
+        {
+          "index": 475,
+          "inLine": 1,
+          "text": "ἄναγνος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 6,
+      "id": "entry-anagnos-bdag",
+      "rowId": "entry-anagnos-bdag",
+      "cardId": "entry-anagnos-bdag",
+      "cardLemma": "ἄναγνος",
+      "cardMeta": "ον·⟦ánagnos⟧·adjetivo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 460,
+      "line": 15603,
+      "sourceFnv": "2a4624b2",
+      "markers": [
+        {
+          "index": 476,
+          "inLine": 1,
+          "text": "ἀναγνωρίζω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 7,
+      "id": "entry-anagnorizo-bdag",
+      "rowId": "entry-anagnorizo-bdag",
+      "cardId": "entry-anagnorizo-bdag",
+      "cardLemma": "ἀναγνωρίζω",
+      "cardMeta": "⟦anagnōrízō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 461,
+      "line": 15608,
+      "sourceFnv": "47ade857",
+      "markers": [
+        {
+          "index": 477,
+          "inLine": 1,
+          "text": "ἀνάγνωσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 8,
+      "id": "entry-anagnosis-bdag",
+      "rowId": "entry-anagnosis-bdag",
+      "cardId": "entry-anagnosis-bdag",
+      "cardLemma": "ἀνάγνωσις",
+      "cardMeta": "εως, ἡ·⟦anágnōsis⟧·substantivo feminino",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 462,
+      "line": 15619,
+      "sourceFnv": "6173222d",
+      "markers": [
+        {
+          "index": 478,
+          "inLine": 1,
+          "text": "ἀναγραφή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 9,
+      "id": "entry-anagraphe-bdag",
+      "rowId": "entry-anagraphe-bdag",
+      "cardId": "entry-anagraphe-bdag",
+      "cardLemma": "ἀναγραφή",
+      "cardMeta": "ῆς, ἡ·⟦anagraphḗ⟧·substantivo feminino",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 463,
+      "line": 15623,
+      "sourceFnv": "d87c2508",
+      "markers": [
+        {
+          "index": 479,
+          "inLine": 1,
+          "text": "ἀναγράφω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 10,
+      "id": "entry-anagrapho-bdag",
+      "rowId": "entry-anagrapho-bdag",
+      "cardId": "entry-anagrapho-bdag",
+      "cardLemma": "ἀναγράφω",
+      "cardMeta": "⟦anagráphō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 464,
+      "line": 15628,
+      "sourceFnv": "01f38e63",
+      "markers": [
+        {
+          "index": 480,
+          "inLine": 1,
+          "text": "ἀνάγω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 11,
+      "id": "entry-anago-bdag",
+      "rowId": "entry-anago-bdag",
+      "cardId": "entry-anago-bdag",
+      "cardLemma": "ἀνάγω",
+      "cardMeta": "⟦anágō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 5,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 465,
+      "line": 15648,
+      "sourceFnv": "351b7d8b",
+      "markers": [
+        {
+          "index": 481,
+          "inLine": 1,
+          "text": "ἀναγωγεύς, έως, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 12,
+      "id": "entry-anagogeus-bdag",
+      "rowId": "entry-anagogeus-bdag",
+      "cardId": "entry-anagogeus-bdag",
+      "cardLemma": "ἀναγωγεύς",
+      "cardMeta": "έως, ὁ·⟦anagōgeús⟧·substantivo masculino",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 466,
+      "line": 15653,
+      "sourceFnv": "d322dfe0",
+      "markers": [
+        {
+          "index": 482,
+          "inLine": 1,
+          "text": "ἀναδείκνυμι"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 13,
+      "id": "entry-anadeiknymi-bdag",
+      "rowId": "entry-anadeiknymi-bdag",
+      "cardId": "entry-anadeiknymi-bdag",
+      "cardLemma": "ἀναδείκνυμι",
+      "cardMeta": "⟦anadeíknumi⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 467,
+      "line": 15664,
+      "sourceFnv": "aa2db4b1",
+      "markers": [
+        {
+          "index": 483,
+          "inLine": 1,
+          "text": "ἀνάδειξις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 14,
+      "id": "entry-anadeixis-bdag",
+      "rowId": "entry-anadeixis-bdag",
+      "cardId": "entry-anadeixis-bdag",
+      "cardLemma": "ἀνάδειξις",
+      "cardMeta": "εως, ἡ·⟦anádeixis⟧·substantivo feminino",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 468,
+      "line": 15669,
+      "sourceFnv": "70d1292a",
+      "markers": [
+        {
+          "index": 484,
+          "inLine": 1,
+          "text": "ἀναδέχομαι"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 15,
+      "id": "entry-anadechomai-bdag",
+      "rowId": "entry-anadechomai-bdag",
+      "cardId": "entry-anadechomai-bdag",
+      "cardLemma": "ἀναδέχομαι",
+      "cardMeta": "⟦anadéchomai⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 469,
+      "line": 15680,
+      "sourceFnv": "474b67ef",
+      "markers": [
+        {
+          "index": 485,
+          "inLine": 1,
+          "text": "ἀναδίδωμι"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 16,
+      "id": "entry-anadidomi-bdag",
+      "rowId": "entry-anadidomi-bdag",
+      "cardId": "entry-anadidomi-bdag",
+      "cardLemma": "ἀναδίδωμι",
+      "cardMeta": "⟦anadídōmi⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 470,
+      "line": 15685,
+      "sourceFnv": "37131b6f",
+      "markers": [
+        {
+          "index": 486,
+          "inLine": 1,
+          "text": "ἀναζάω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 17,
+      "id": "entry-anazao-bdag",
+      "rowId": "entry-anazao-bdag",
+      "cardId": "entry-anazao-bdag",
+      "cardLemma": "ἀναζάω",
+      "cardMeta": "⟦anazáō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 471,
+      "line": 15702,
+      "sourceFnv": "b98666d7",
+      "markers": [
+        {
+          "index": 487,
+          "inLine": 1,
+          "text": "ἀναζέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 18,
+      "id": "entry-anazeo-bdag",
+      "rowId": "entry-anazeo-bdag",
+      "cardId": "entry-anazeo-bdag",
+      "cardLemma": "ἀναζέω",
+      "cardMeta": "⟦anazéō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 472,
+      "line": 15706,
+      "sourceFnv": "0159e10b",
+      "markers": [
+        {
+          "index": 488,
+          "inLine": 1,
+          "text": "ἀναζητέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 19,
+      "id": "entry-anazeteo-bdag",
+      "rowId": "entry-anazeteo-bdag",
+      "cardId": "entry-anazeteo-bdag",
+      "cardLemma": "ἀναζητέω",
+      "cardMeta": "⟦anazētéō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 473,
+      "line": 15710,
+      "sourceFnv": "8faf2824",
+      "markers": [
+        {
+          "index": 489,
+          "inLine": 1,
+          "text": "ἀναζώννυμι"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 20,
+      "id": "entry-anazonnumi-bdag",
+      "rowId": "entry-anazonnumi-bdag",
+      "cardId": "entry-anazonnumi-bdag",
+      "cardLemma": "ἀναζώννυμι",
+      "cardMeta": "⟦anazṓnnumi⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 474,
+      "line": 15714,
+      "sourceFnv": "3caa943c",
+      "markers": [
+        {
+          "index": 490,
+          "inLine": 1,
+          "text": "ἀναζωοπυρέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 21,
+      "id": "entry-anazoopyreo-bdag",
+      "rowId": "entry-anazoopyreo-bdag",
+      "cardId": "entry-anazoopyreo-bdag",
+      "cardLemma": "ἀναζωοπυρέω",
+      "cardMeta": "⟦anazōopuréō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 475,
+      "line": 15719,
+      "sourceFnv": "97f7225a",
+      "markers": [
+        {
+          "index": 491,
+          "inLine": 1,
+          "text": "ἀναζωπυρέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 22,
+      "id": "entry-anazopyreo-bdag",
+      "rowId": "entry-anazopyreo-bdag",
+      "cardId": "entry-anazopyreo-bdag",
+      "cardLemma": "ἀναζωπυρέω",
+      "cardMeta": "⟦anazōpuréō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 476,
+      "line": 15731,
+      "sourceFnv": "5ab896b4",
+      "markers": [
+        {
+          "index": 492,
+          "inLine": 1,
+          "text": "ἀναθάλλω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 23,
+      "id": "entry-anathallo-bdag",
+      "rowId": "entry-anathallo-bdag",
+      "cardId": "entry-anathallo-bdag",
+      "cardLemma": "ἀναθάλλω",
+      "cardMeta": "⟦anathállō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 477,
+      "line": 15743,
+      "sourceFnv": "2b43224b",
+      "markers": [
+        {
+          "index": 493,
+          "inLine": 1,
+          "text": "ἀνάθεμα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0028.js",
+      "blob": "99d0ba8cb90fbff143c46bd4f0f06a648501a088",
+      "component": 28,
+      "position": 24,
+      "id": "entry-anathema-bdag",
+      "rowId": "entry-anathema-bdag",
+      "cardId": "entry-anathema-bdag",
+      "cardLemma": "ἀνάθεμα",
+      "cardMeta": "ατος, τό·⟦anáthema⟧·substantivo neutro",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        },
+        {
+          "kind": "DOCUMENTARY_VARIANT_OR_GROUP",
+          "detail": "Relação histórica de forma com ἀνάθημα; conservar os cabeçalhos separados."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 478,
+      "line": 15758,
+      "sourceFnv": "14c9c29f",
+      "markers": [
+        {
+          "index": 494,
+          "inLine": 1,
+          "text": "ἀναθεματίζω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0029.js",
+      "blob": "8908910abcc81c131f6d7bf89e3d1d0c08f6845f",
+      "component": 29,
+      "position": 1,
+      "id": "entry-anathematizo-bdag",
+      "rowId": "entry-anathematizo-bdag",
+      "cardId": "entry-anathematizo-bdag",
+      "cardLemma": "ἀναθεματίζω",
+      "cardMeta": "⟦anathematízō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 479,
+      "line": 15770,
+      "sourceFnv": "6e3619fc",
+      "markers": [
+        {
+          "index": 495,
+          "inLine": 1,
+          "text": "ἀναθεωρέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0029.js",
+      "blob": "8908910abcc81c131f6d7bf89e3d1d0c08f6845f",
+      "component": 29,
+      "position": 2,
+      "id": "entry-anatheoreo-bdag",
+      "rowId": "entry-anatheoreo-bdag",
+      "cardId": "entry-anatheoreo-bdag",
+      "cardLemma": "ἀναθεωρέω",
+      "cardMeta": "⟦anatheōréō⟧·verbo",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 480,
+      "line": 15781,
+      "sourceFnv": "60887274",
+      "markers": [
+        {
+          "index": 496,
+          "inLine": 1,
+          "text": "ἀνάθημα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0029.js",
+      "blob": "8908910abcc81c131f6d7bf89e3d1d0c08f6845f",
+      "component": 29,
+      "position": 3,
+      "id": "entry-anathema-votive-bdag",
+      "rowId": "entry-anathema-votive-bdag",
+      "cardId": "entry-anathema-votive-bdag",
+      "cardLemma": "ἀνάθημα",
+      "cardMeta": "ατος, τό·⟦anáthēma⟧·substantivo neutro",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "1e8bcd9dc41b6e3836bd95300b1f814e541751fb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ]
+}

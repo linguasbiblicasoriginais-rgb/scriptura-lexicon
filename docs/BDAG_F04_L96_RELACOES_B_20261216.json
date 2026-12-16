@@ -1,0 +1,4801 @@
+{
+  "schema": "BDAG_F04_R02_RELATIONS_v1",
+  "cycle": "F04-L96",
+  "control": "F04-R02",
+  "part": "B",
+  "range": [
+    271,
+    382
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "b3369c4f8753e0617f4bd2695f5e7a8fe12b6101",
+  "sourceFnv": "f3cced02",
+  "records": [
+    {
+      "ordinal": 271,
+      "line": 14179,
+      "sourceFnv": "9d2f73d9",
+      "markers": [
+        {
+          "index": 281,
+          "inLine": 1,
+          "text": "ἀκοή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 6,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 1,
+      "id": "entry-akoe-bdag",
+      "rowId": "entry-akoe-bdag",
+      "cardId": "entry-akoe-bdag",
+      "cardLemma": "ἀκοή",
+      "cardMeta": "ῆς, ἡ·⟦akoḗ⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 6,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 272,
+      "line": 14202,
+      "sourceFnv": "02e54eb9",
+      "markers": [
+        {
+          "index": 282,
+          "inLine": 1,
+          "text": "ἀκοίμητος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 2,
+      "id": "entry-akoimetos-bdag",
+      "rowId": "entry-akoimetos-bdag",
+      "cardId": "entry-akoimetos-bdag",
+      "cardLemma": "ἀκοίμητος",
+      "cardMeta": "ον·⟦akoímētos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 273,
+      "line": 14207,
+      "sourceFnv": "b3b14c8d",
+      "markers": [
+        {
+          "index": 283,
+          "inLine": 1,
+          "text": "ἀκολουθέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 3,
+      "id": "entry-akoloutheo-bdag",
+      "rowId": "entry-akoloutheo-bdag",
+      "cardId": "entry-akoloutheo-bdag",
+      "cardLemma": "ἀκολουθέω",
+      "cardMeta": "⟦akolouthéō⟧·impv. ἀκολούθει; impf. ἠκολούθουν; fut. ἀκολουθήσω; 1 aor. ἠκολούθησα; pf. ἠκολούθηκα",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 5,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 274,
+      "line": 14227,
+      "sourceFnv": "8ce775e8",
+      "markers": [
+        {
+          "index": 284,
+          "inLine": 1,
+          "text": "ἀκόλουθος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 4,
+      "id": "entry-akolouthos-bdag",
+      "rowId": "entry-akolouthos-bdag",
+      "cardId": "entry-akolouthos-bdag",
+      "cardLemma": "ἀκόλουθος",
+      "cardMeta": "ον·⟦akólouthos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 275,
+      "line": 14231,
+      "sourceFnv": "fb338d03",
+      "markers": [
+        {
+          "index": 285,
+          "inLine": 1,
+          "text": "ἀκοντίζω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 5,
+      "id": "entry-akontizo-bdag",
+      "rowId": "entry-akontizo-bdag",
+      "cardId": "entry-akontizo-bdag",
+      "cardLemma": "ἀκοντίζω",
+      "cardMeta": "⟦akontízō⟧·1 aor. pass. ἠκοντίσθην",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 276,
+      "line": 14235,
+      "sourceFnv": "cb8418a0",
+      "markers": [
+        {
+          "index": 286,
+          "inLine": 1,
+          "text": "ἀκόρεστος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 6,
+      "id": "entry-akorestos-bdag",
+      "rowId": "entry-akorestos-bdag",
+      "cardId": "entry-akorestos-bdag",
+      "cardLemma": "ἀκόρεστος",
+      "cardMeta": "ον·⟦akórestos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 277,
+      "line": 14239,
+      "sourceFnv": "6613a875",
+      "markers": [
+        {
+          "index": 287,
+          "inLine": 1,
+          "text": "ἀκουστός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 7,
+      "id": "entry-akoustos-bdag",
+      "rowId": "entry-akoustos-bdag",
+      "cardId": "entry-akoustos-bdag",
+      "cardLemma": "ἀκουστός",
+      "cardMeta": "ή, όν·⟦akoustós⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 278,
+      "line": 14243,
+      "sourceFnv": "da7894f4",
+      "markers": [
+        {
+          "index": 288,
+          "inLine": 1,
+          "text": "ἀκουτίζω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 8,
+      "id": "entry-akoutizo-bdag",
+      "rowId": "entry-akoutizo-bdag",
+      "cardId": "entry-akoutizo-bdag",
+      "cardLemma": "ἀκουτίζω",
+      "cardMeta": "⟦akoutízō⟧·fut. ἀκουτιῶ; 1 aor. ἠκούτισα",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 279,
+      "line": 14248,
+      "sourceFnv": "8952b3c0",
+      "markers": [
+        {
+          "index": 289,
+          "inLine": 1,
+          "text": "ἀκούω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 19,
+      "sourceC72Count": 9,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 9,
+      "id": "entry-akouo-bdag",
+      "rowId": "entry-akouo-bdag",
+      "cardId": "entry-akouo-bdag",
+      "cardLemma": "ἀκούω",
+      "cardMeta": "⟦akoúō⟧·fut. ἀκούσω / ἀκούσομαι; 1 aor. ἤκουσα; pf. ἀκήκοα; pass. fut. ἀκουσθήσομαι; 1 aor. ἠκούσθην; pf. ἤκουσται",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 19,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 280,
+      "line": 14310,
+      "sourceFnv": "86a3af2a",
+      "markers": [
+        {
+          "index": 290,
+          "inLine": 1,
+          "text": "ἀκρασία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 10,
+      "id": "entry-akrasia-bdag",
+      "rowId": "entry-akrasia-bdag",
+      "cardId": "entry-akrasia-bdag",
+      "cardLemma": "ἀκρασία",
+      "cardMeta": "ας, ἡ·⟦akrasía⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 281,
+      "line": 14314,
+      "sourceFnv": "2226afb5",
+      "markers": [
+        {
+          "index": 291,
+          "inLine": 1,
+          "text": "ἀκρατής, ές"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 11,
+      "id": "entry-akrates-bdag",
+      "rowId": "entry-akrates-bdag",
+      "cardId": "entry-akrates-bdag",
+      "cardLemma": "ἀκρατής",
+      "cardMeta": "ές·⟦akratḗs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 282,
+      "line": 14318,
+      "sourceFnv": "f00a0a09",
+      "markers": [
+        {
+          "index": 292,
+          "inLine": 1,
+          "text": "ἄκρατος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 12,
+      "id": "entry-akratos-bdag",
+      "rowId": "entry-akratos-bdag",
+      "cardId": "entry-akratos-bdag",
+      "cardLemma": "ἄκρατος",
+      "cardMeta": "ον·⟦ákratos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 283,
+      "line": 14322,
+      "sourceFnv": "ff32ab21",
+      "markers": [
+        {
+          "index": 293,
+          "inLine": 1,
+          "text": "ἀκρίβεια, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 13,
+      "id": "entry-akribeia-bdag",
+      "rowId": "entry-akribeia-bdag",
+      "cardId": "entry-akribeia-bdag",
+      "cardLemma": "ἀκρίβεια",
+      "cardMeta": "ας, ἡ·⟦akríbeia⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 284,
+      "line": 14326,
+      "sourceFnv": "2fbd60bc",
+      "markers": [
+        {
+          "index": 294,
+          "inLine": 1,
+          "text": "ἀκριβεύομαι"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 14,
+      "id": "entry-akribeuomai-bdag",
+      "rowId": "entry-akribeuomai-bdag",
+      "cardId": "entry-akribeuomai-bdag",
+      "cardLemma": "ἀκριβεύομαι",
+      "cardMeta": "⟦akribeúomai⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 285,
+      "line": 14330,
+      "sourceFnv": "36e762fd",
+      "markers": [
+        {
+          "index": 295,
+          "inLine": 1,
+          "text": "ἀκριβής"
+        },
+        {
+          "index": 296,
+          "inLine": 2,
+          "text": ", ές"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 15,
+      "id": "entry-akribes-bdag",
+      "rowId": "entry-akribes-bdag",
+      "cardId": "entry-akribes-bdag",
+      "cardLemma": "ἀκριβής",
+      "cardMeta": "ές·⟦akribḗs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Terminação neutra ές de adjetivo de duas terminações; o segundo c71 continua o cabeçalho; metadados do cartão preservam a flexão/artigo."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 286,
+      "line": 14334,
+      "sourceFnv": "295a5a16",
+      "markers": [
+        {
+          "index": 297,
+          "inLine": 1,
+          "text": "ἀκριβόω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 16,
+      "id": "entry-akriboo-bdag",
+      "rowId": "entry-akriboo-bdag",
+      "cardId": "entry-akriboo-bdag",
+      "cardLemma": "ἀκριβόω",
+      "cardMeta": "⟦akribóō⟧·1 aor. ἠκρίβωσα",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 287,
+      "line": 14338,
+      "sourceFnv": "adbcec5b",
+      "markers": [
+        {
+          "index": 298,
+          "inLine": 1,
+          "text": "ἀκριβῶς"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 22,
+      "path": "lexicons/bdag-part-0018.js",
+      "blob": "41388d536a3b046ac8962b376f435c4e77d4c7bc",
+      "component": 18,
+      "position": 17,
+      "id": "entry-akribos-bdag",
+      "rowId": "entry-akribos-bdag",
+      "cardId": "entry-akribos-bdag",
+      "cardLemma": "ἀκριβῶς",
+      "cardMeta": "⟦akribō̂s⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 288,
+      "line": 14342,
+      "sourceFnv": "b3647905",
+      "markers": [
+        {
+          "index": 299,
+          "inLine": 1,
+          "text": "ἀκρίς, ίδος, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 1,
+      "id": "entry-akris-bdag",
+      "rowId": "entry-akris-bdag",
+      "cardId": "entry-akris-bdag",
+      "cardLemma": "ἀκρίς",
+      "cardMeta": "ίδος, ἡ·⟦akrís⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 289,
+      "line": 14346,
+      "sourceFnv": "518e53de",
+      "markers": [
+        {
+          "index": 300,
+          "inLine": 1,
+          "text": "ἀκροατήριον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 2,
+      "id": "entry-akroaterion-bdag",
+      "rowId": "entry-akroaterion-bdag",
+      "cardId": "entry-akroaterion-bdag",
+      "cardLemma": "ἀκροατήριον",
+      "cardMeta": "ου, τό·⟦akroatḗrion⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 290,
+      "line": 14350,
+      "sourceFnv": "0bbbeb49",
+      "markers": [
+        {
+          "index": 301,
+          "inLine": 1,
+          "text": "ἀκροατής, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 3,
+      "id": "entry-akroates-bdag",
+      "rowId": "entry-akroates-bdag",
+      "cardId": "entry-akroates-bdag",
+      "cardLemma": "ἀκροατής",
+      "cardMeta": "οῦ, ὁ·⟦akroatḗs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 291,
+      "line": 14355,
+      "sourceFnv": "d77422f3",
+      "markers": [
+        {
+          "index": 302,
+          "inLine": 1,
+          "text": "ἀκροβυστία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 4,
+      "id": "entry-akrobustia-bdag",
+      "rowId": "entry-akrobustia-bdag",
+      "cardId": "entry-akrobustia-bdag",
+      "cardLemma": "ἀκροβυστία",
+      "cardMeta": "ας, ἡ·⟦akrobustía⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 292,
+      "line": 14369,
+      "sourceFnv": "486b7d3f",
+      "markers": [
+        {
+          "index": 303,
+          "inLine": 1,
+          "text": "ἀκρόβυστος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 5,
+      "id": "entry-akrobustos-bdag",
+      "rowId": "entry-akrobustos-bdag",
+      "cardId": "entry-akrobustos-bdag",
+      "cardLemma": "ἀκρόβυστος",
+      "cardMeta": "ου, ὁ·⟦akróbustos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 293,
+      "line": 14373,
+      "sourceFnv": "1de77f22",
+      "markers": [
+        {
+          "index": 304,
+          "inLine": 1,
+          "text": "ἀκρογωνιαῖος, α, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 6,
+      "id": "entry-akrogoniaios-bdag",
+      "rowId": "entry-akrogoniaios-bdag",
+      "cardId": "entry-akrogoniaios-bdag",
+      "cardLemma": "ἀκρογωνιαῖος",
+      "cardMeta": "α, ον·⟦akrogōniaîos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 294,
+      "line": 14377,
+      "sourceFnv": "0b57370f",
+      "markers": [
+        {
+          "index": 305,
+          "inLine": 1,
+          "text": "ἀκροθίνιον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 7,
+      "id": "entry-akrothinion-bdag",
+      "rowId": "entry-akrothinion-bdag",
+      "cardId": "entry-akrothinion-bdag",
+      "cardLemma": "ἀκροθίνιον",
+      "cardMeta": "ου, τό·⟦akrothínion⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 295,
+      "line": 14381,
+      "sourceFnv": "cb87f3c6",
+      "markers": [
+        {
+          "index": 306,
+          "inLine": 1,
+          "text": "ἄκρον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 14,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 8,
+      "id": "entry-akron-bdag",
+      "rowId": "entry-akron-bdag",
+      "cardId": "entry-akron-bdag",
+      "cardLemma": "ἄκρον",
+      "cardMeta": "ου, τό·⟦ákron⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 296,
+      "line": 14385,
+      "sourceFnv": "7695d181",
+      "markers": [
+        {
+          "index": 307,
+          "inLine": 1,
+          "text": "ἀκτίν"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 9,
+      "id": "entry-aktin-bdag",
+      "rowId": "entry-aktin-bdag",
+      "cardId": "entry-aktin-bdag",
+      "cardLemma": "ἀκτίν",
+      "cardMeta": "⟦aktín⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 297,
+      "line": 14389,
+      "sourceFnv": "ee9e02a1",
+      "markers": [
+        {
+          "index": 308,
+          "inLine": 1,
+          "text": "ἀκτίς, ῖνος, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 10,
+      "id": "entry-aktis-bdag",
+      "rowId": "entry-aktis-bdag",
+      "cardId": "entry-aktis-bdag",
+      "cardLemma": "ἀκτίς",
+      "cardMeta": "ῖνος, ἡ·⟦aktís⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 298,
+      "line": 14393,
+      "sourceFnv": "ed8403c9",
+      "markers": [
+        {
+          "index": 309,
+          "inLine": 1,
+          "text": "Ἀκύλας,"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 11,
+      "id": "entry-akylas-bdag",
+      "rowId": "entry-akylas-bdag",
+      "cardId": "entry-akylas-bdag",
+      "cardLemma": "Ἀκύλας",
+      "cardMeta": "acc. -αν, ὁ·⟦Akúlas⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 299,
+      "line": 14397,
+      "sourceFnv": "fc0d2241",
+      "markers": [
+        {
+          "index": 310,
+          "inLine": 1,
+          "text": "ἄκυρος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 12,
+      "id": "entry-akyros-bdag",
+      "rowId": "entry-akyros-bdag",
+      "cardId": "entry-akyros-bdag",
+      "cardLemma": "ἄκυρος",
+      "cardMeta": "ον·⟦ákuros⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 300,
+      "line": 14401,
+      "sourceFnv": "398f6492",
+      "markers": [
+        {
+          "index": 311,
+          "inLine": 1,
+          "text": "ἀκυρόω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 13,
+      "id": "entry-akyroo-bdag",
+      "rowId": "entry-akyroo-bdag",
+      "cardId": "entry-akyroo-bdag",
+      "cardLemma": "ἀκυρόω",
+      "cardMeta": "⟦akuróō⟧·1 aor. ἠκύρωσα",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 301,
+      "line": 14405,
+      "sourceFnv": "211814a9",
+      "markers": [
+        {
+          "index": 312,
+          "inLine": 1,
+          "text": "ἀκωλύτως"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 14,
+      "id": "entry-akolytos-adv-bdag",
+      "rowId": "entry-akolytos-adv-bdag",
+      "cardId": "entry-akolytos-adv-bdag",
+      "cardLemma": "ἀκωλύτως",
+      "cardMeta": "⟦akōlútōs⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 302,
+      "line": 14409,
+      "sourceFnv": "98416e11",
+      "markers": [
+        {
+          "index": 313,
+          "inLine": 1,
+          "text": "ἄκων, ἄκουσα, ἆκον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 15,
+      "id": "entry-akon-bdag",
+      "rowId": "entry-akon-bdag",
+      "cardId": "entry-akon-bdag",
+      "cardLemma": "ἄκων",
+      "cardMeta": "ἄκουσα, ἆκον·⟦ákōn⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 303,
+      "line": 14413,
+      "sourceFnv": "15977830",
+      "markers": [
+        {
+          "index": 314,
+          "inLine": 1,
+          "text": "ἅλα"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 16,
+      "id": "entry-hala-bdag",
+      "rowId": "entry-hala-bdag",
+      "cardId": "entry-hala-bdag",
+      "cardLemma": "ἅλα",
+      "cardMeta": "⟦hála⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἅλας",
+          "detail": "Indicação histórica preservada; não validação funcional."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 304,
+      "line": 14417,
+      "sourceFnv": "77fb6505",
+      "markers": [
+        {
+          "index": 315,
+          "inLine": 1,
+          "text": "ἀλάβαστρος, ου,"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 17,
+      "id": "entry-alabastros-bdag",
+      "rowId": "entry-alabastros-bdag",
+      "cardId": "entry-alabastros-bdag",
+      "cardLemma": "ἀλάβαστρος",
+      "cardMeta": "ου, ὁ e ἡ; também ἀλάβαστρον, τό·⟦alábastros⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "DOCUMENTARY_VARIANT_OR_GROUP",
+          "detail": "Gêneros masculino e feminino e forma neutra alternativa no mesmo cabeçalho; não inferir segundo par."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 305,
+      "line": 14421,
+      "sourceFnv": "871b81bb",
+      "markers": [
+        {
+          "index": 316,
+          "inLine": 1,
+          "text": "ἀλαζονεία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 12,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 18,
+      "id": "entry-alazoneia-bdag",
+      "rowId": "entry-alazoneia-bdag",
+      "cardId": "entry-alazoneia-bdag",
+      "cardLemma": "ἀλαζονεία",
+      "cardMeta": "ας, ἡ·⟦alazoneía⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "DOCUMENTARY_VARIANT_OR_GROUP",
+          "detail": "Variante em -ία explicitada no corpo inicial."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 306,
+      "line": 14425,
+      "sourceFnv": "c6b33b1f",
+      "markers": [
+        {
+          "index": 317,
+          "inLine": 1,
+          "text": "ἀλαζονεύομαι"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 19,
+      "id": "entry-alazoneuomai-bdag",
+      "rowId": "entry-alazoneuomai-bdag",
+      "cardId": "entry-alazoneuomai-bdag",
+      "cardLemma": "ἀλαζονεύομαι",
+      "cardMeta": "⟦alazoneúomai⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 307,
+      "line": 14429,
+      "sourceFnv": "dcabceb0",
+      "markers": [
+        {
+          "index": 318,
+          "inLine": 1,
+          "text": "ἀλαζών, όνος, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 20,
+      "id": "entry-alazon-bdag",
+      "rowId": "entry-alazon-bdag",
+      "cardId": "entry-alazon-bdag",
+      "cardLemma": "ἀλαζών",
+      "cardMeta": "όνος, ὁ e ἡ·⟦alazṓn⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 308,
+      "line": 14434,
+      "sourceFnv": "2df6fcc9",
+      "markers": [
+        {
+          "index": 319,
+          "inLine": 1,
+          "text": "ἀλαλάζω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 21,
+      "id": "entry-alalazo-bdag",
+      "rowId": "entry-alalazo-bdag",
+      "cardId": "entry-alalazo-bdag",
+      "cardLemma": "ἀλαλάζω",
+      "cardMeta": "fut. ἀλαλάξω; 1 aor. ἠλαλάξα (LXX)·⟦alalázō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 309,
+      "line": 14445,
+      "sourceFnv": "0e6810a6",
+      "markers": [
+        {
+          "index": 320,
+          "inLine": 1,
+          "text": "ἀλάλητος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 22,
+      "id": "entry-alaletos-bdag",
+      "rowId": "entry-alaletos-bdag",
+      "cardId": "entry-alaletos-bdag",
+      "cardLemma": "ἀλάλητος",
+      "cardMeta": "ον·⟦alálētos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 310,
+      "line": 14449,
+      "sourceFnv": "6efa41be",
+      "markers": [
+        {
+          "index": 321,
+          "inLine": 1,
+          "text": "ἄλαλος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 11,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 23,
+      "id": "entry-alalos-bdag",
+      "rowId": "entry-alalos-bdag",
+      "cardId": "entry-alalos-bdag",
+      "cardLemma": "ἄλαλος",
+      "cardMeta": "ον·⟦álalos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 311,
+      "line": 14454,
+      "sourceFnv": "929c8018",
+      "markers": [
+        {
+          "index": 322,
+          "inLine": 1,
+          "text": "ἅλας, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 24,
+      "id": "entry-halas-bdag",
+      "rowId": "entry-halas-bdag",
+      "cardId": "entry-halas-bdag",
+      "cardLemma": "ἅλας",
+      "cardMeta": "ατος, τό·⟦hálas⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 312,
+      "line": 14465,
+      "sourceFnv": "b3189ad8",
+      "markers": [
+        {
+          "index": 323,
+          "inLine": 1,
+          "text": "Ἄλασσα"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 25,
+      "id": "entry-alassa-bdag",
+      "rowId": "entry-alassa-bdag",
+      "cardId": "entry-alassa-bdag",
+      "cardLemma": "Ἄλασσα",
+      "cardMeta": "⟦Álassa⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 313,
+      "line": 14469,
+      "sourceFnv": "5f629eec",
+      "markers": [
+        {
+          "index": 324,
+          "inLine": 1,
+          "text": "ἀλατόμητος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 26,
+      "id": "entry-alatometos-bdag",
+      "rowId": "entry-alatometos-bdag",
+      "cardId": "entry-alatometos-bdag",
+      "cardLemma": "ἀλατόμητος",
+      "cardMeta": "ον·⟦alatómētos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 314,
+      "line": 14473,
+      "sourceFnv": "ac9afffe",
+      "markers": [
+        {
+          "index": 325,
+          "inLine": 1,
+          "text": "ἀλγέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 27,
+      "id": "entry-algeo-bdag",
+      "rowId": "entry-algeo-bdag",
+      "cardId": "entry-algeo-bdag",
+      "cardLemma": "ἀλγέω",
+      "cardMeta": "fut. ἀλγήσω; 1 aor. ἤλγησα (LXX)·⟦algéō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 315,
+      "line": 14477,
+      "sourceFnv": "41e2ade8",
+      "markers": [
+        {
+          "index": 326,
+          "inLine": 1,
+          "text": "ἁλεεῖς, οἱ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 28,
+      "id": "entry-haleeis-bdag",
+      "rowId": "entry-haleeis-bdag",
+      "cardId": "entry-haleeis-bdag",
+      "cardLemma": "ἁλεεῖς",
+      "cardMeta": "οἱ·⟦haleeîs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἁλιεύς",
+          "detail": "Indicação histórica preservada; não validação funcional."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 316,
+      "line": 14482,
+      "sourceFnv": "144e5fdf",
+      "markers": [
+        {
+          "index": 327,
+          "inLine": 1,
+          "text": "ἀλείφω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0019.js",
+      "blob": "b254e5f94609b7d8c92b9456a2107429417edfcb",
+      "component": 19,
+      "position": 29,
+      "id": "entry-aleipho-bdag",
+      "rowId": "entry-aleipho-bdag",
+      "cardId": "entry-aleipho-bdag",
+      "cardLemma": "ἀλείφω",
+      "cardMeta": "fut. 2 sg. ἀλείψεις; 1 aor. ἤλειψα; pf. inf. ἀληλιφέναι; méd. fut. ἀλείψομαι; 1 aor. impv. ἄλειψαι; pf. ptc. ἠλειμμένοι·⟦aleíphō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 317,
+      "line": 14493,
+      "sourceFnv": "892d3a8e",
+      "markers": [
+        {
+          "index": 328,
+          "inLine": 1,
+          "text": "ἀλεκτοροφωνία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 1,
+      "id": "entry-alektorophonia-bdag",
+      "rowId": "entry-alektorophonia-bdag",
+      "cardId": "entry-alektorophonia-bdag",
+      "cardLemma": "ἀλεκτοροφωνία",
+      "cardMeta": "ας, ἡ·⟦alektorophōnía⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 318,
+      "line": 14497,
+      "sourceFnv": "5992f3f9",
+      "markers": [
+        {
+          "index": 329,
+          "inLine": 1,
+          "text": "ἀλεκτρυών, όνος, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 2,
+      "id": "entry-alektryon-bdag",
+      "rowId": "entry-alektryon-bdag",
+      "cardId": "entry-alektryon-bdag",
+      "cardLemma": "ἀλεκτρυών",
+      "cardMeta": "όνος, ὁ·⟦alektruṓn⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 319,
+      "line": 14501,
+      "sourceFnv": "6a134c98",
+      "markers": [
+        {
+          "index": 330,
+          "inLine": 1,
+          "text": "ἀλέκτωρ, ορος, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 3,
+      "id": "entry-alektor-bdag",
+      "rowId": "entry-alektor-bdag",
+      "cardId": "entry-alektor-bdag",
+      "cardLemma": "ἀλέκτωρ",
+      "cardMeta": "ορος, ὁ·⟦aléktōr⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 320,
+      "line": 14505,
+      "sourceFnv": "25e7dcc0",
+      "markers": [
+        {
+          "index": 331,
+          "inLine": 1,
+          "text": "Ἀλεξανδρεύς, έως, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 4,
+      "id": "entry-alexandreus-bdag",
+      "rowId": "entry-alexandreus-bdag",
+      "cardId": "entry-alexandreus-bdag",
+      "cardLemma": "ἀλεξανδρεύς",
+      "cardMeta": "έως, ὁ·⟦Alexandreús⟧",
+      "headerStatus": "NORMALIZED_LEMMA",
+      "historicalComparison": "NORMALIZED_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "NORMALIZED_LEMMA_PRESERVED",
+          "detail": "Diferença de caixa no nome próprio; sem emenda."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 321,
+      "line": 14509,
+      "sourceFnv": "d15b5237",
+      "markers": [
+        {
+          "index": 332,
+          "inLine": 1,
+          "text": "Ἀλεξανδρῖνος, η, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 5,
+      "id": "entry-alexandrinos-bdag",
+      "rowId": "entry-alexandrinos-bdag",
+      "cardId": "entry-alexandrinos-bdag",
+      "cardLemma": "ἀλεξανδρῖνος",
+      "cardMeta": "η, ον·⟦Alexandrînos⟧",
+      "headerStatus": "NORMALIZED_LEMMA",
+      "historicalComparison": "NORMALIZED_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "NORMALIZED_LEMMA_PRESERVED",
+          "detail": "Diferença de caixa no nome próprio; sem emenda."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 322,
+      "line": 14514,
+      "sourceFnv": "7ce195ca",
+      "markers": [
+        {
+          "index": 333,
+          "inLine": 1,
+          "text": "Ἀλέξανδρος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 6,
+      "id": "entry-alexandros-bdag",
+      "rowId": "entry-alexandros-bdag",
+      "cardId": "entry-alexandros-bdag",
+      "cardLemma": "Ἀλέξανδρος",
+      "cardMeta": "ου, ὁ·⟦Aléxandros⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 323,
+      "line": 14531,
+      "sourceFnv": "e10ac0e4",
+      "markers": [
+        {
+          "index": 334,
+          "inLine": 1,
+          "text": "ἀλεσμός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 7,
+      "id": "entry-alesmos-bdag",
+      "rowId": "entry-alesmos-bdag",
+      "cardId": "entry-alesmos-bdag",
+      "cardLemma": "ἀλεσμός",
+      "cardMeta": "οῦ, ὁ·⟦alesmós⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 324,
+      "line": 14535,
+      "sourceFnv": "320281ab",
+      "markers": [
+        {
+          "index": 335,
+          "inLine": 1,
+          "text": "ἄλευρον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 8,
+      "id": "entry-aleuron-bdag",
+      "rowId": "entry-aleuron-bdag",
+      "cardId": "entry-aleuron-bdag",
+      "cardLemma": "ἄλευρον",
+      "cardMeta": "ου, τό·⟦áleuron⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 325,
+      "line": 14540,
+      "sourceFnv": "3309601d",
+      "markers": [
+        {
+          "index": 336,
+          "inLine": 1,
+          "text": "ἀλήθεια, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 9,
+      "id": "entry-aletheia-bdag",
+      "rowId": "entry-aletheia-bdag",
+      "cardId": "entry-aletheia-bdag",
+      "cardLemma": "ἀλήθεια",
+      "cardMeta": "ας, ἡ·⟦alḗtheia⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 5,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 326,
+      "line": 14560,
+      "sourceFnv": "eb24e5af",
+      "markers": [
+        {
+          "index": 337,
+          "inLine": 1,
+          "text": "ἀληθεύω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 10,
+      "id": "entry-aletheuo-bdag",
+      "rowId": "entry-aletheuo-bdag",
+      "cardId": "entry-aletheuo-bdag",
+      "cardLemma": "ἀληθεύω",
+      "cardMeta": "fut. 3 sg. ἀληθεύσει; 1 aor. impv. ἀλήθευσον·⟦alētheúō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 327,
+      "line": 14565,
+      "sourceFnv": "b697a689",
+      "markers": [
+        {
+          "index": 338,
+          "inLine": 1,
+          "text": "ἀληθής, ές"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0020.js",
+      "blob": "7e7d5e81d203c25fca0e1608c337b2f3c75b55cf",
+      "component": 20,
+      "position": 11,
+      "id": "entry-alethes-bdag",
+      "rowId": "entry-alethes-bdag",
+      "cardId": "entry-alethes-bdag",
+      "cardLemma": "ἀληθής",
+      "cardMeta": "ές·⟦alēthḗs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 328,
+      "line": 14580,
+      "sourceFnv": "6584731b",
+      "markers": [
+        {
+          "index": 339,
+          "inLine": 1,
+          "text": "ἀληθινός"
+        },
+        {
+          "index": 340,
+          "inLine": 2,
+          "text": ", ή, όν"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 1,
+      "id": "entry-alethinos-bdag",
+      "rowId": "entry-alethinos-bdag",
+      "cardId": "entry-alethinos-bdag",
+      "cardLemma": "ἀληθινός",
+      "cardMeta": "ή, όν·⟦alēthinós⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Terminações feminina ή e neutra όν; o segundo c71 continua o cabeçalho; metadados do cartão preservam a flexão/artigo."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 5,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 329,
+      "line": 14600,
+      "sourceFnv": "e049494c",
+      "markers": [
+        {
+          "index": 341,
+          "inLine": 1,
+          "text": "ἀλήθω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 2,
+      "id": "entry-aletho-bdag",
+      "rowId": "entry-aletho-bdag",
+      "cardId": "entry-aletho-bdag",
+      "cardLemma": "ἀλήθω",
+      "cardMeta": "⟦alḗthō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 330,
+      "line": 14605,
+      "sourceFnv": "080fc0db",
+      "markers": [
+        {
+          "index": 342,
+          "inLine": 1,
+          "text": "ἀληθῶς"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 3,
+      "id": "entry-alethos-bdag",
+      "rowId": "entry-alethos-bdag",
+      "cardId": "entry-alethos-bdag",
+      "cardLemma": "ἀληθῶς",
+      "cardMeta": "⟦alēthō̂s⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 331,
+      "line": 14616,
+      "sourceFnv": "9dfa2a8f",
+      "markers": [
+        {
+          "index": 343,
+          "inLine": 1,
+          "text": "ἁλιεύς, έως, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 4,
+      "id": "entry-halieus-bdag",
+      "rowId": "entry-halieus-bdag",
+      "cardId": "entry-halieus-bdag",
+      "cardLemma": "ἁλιεύς",
+      "cardMeta": "έως, ὁ·⟦halieús⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 332,
+      "line": 14620,
+      "sourceFnv": "3b37c08b",
+      "markers": [
+        {
+          "index": 344,
+          "inLine": 1,
+          "text": "ἁλιεύω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 5,
+      "id": "entry-halieuo-bdag",
+      "rowId": "entry-halieuo-bdag",
+      "cardId": "entry-halieuo-bdag",
+      "cardLemma": "ἁλιεύω",
+      "cardMeta": "⟦halieúō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 333,
+      "line": 14624,
+      "sourceFnv": "2ccce735",
+      "markers": [
+        {
+          "index": 345,
+          "inLine": 1,
+          "text": "ἁλίζω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 13,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 6,
+      "id": "entry-halizo-bdag",
+      "rowId": "entry-halizo-bdag",
+      "cardId": "entry-halizo-bdag",
+      "cardLemma": "ἁλίζω",
+      "cardMeta": "pass.: fut. ἁλισθήσομαι; 1 aor. ἡλίσθην; perf. ptc. ἡλισμένον·⟦halízō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 334,
+      "line": 14628,
+      "sourceFnv": "2a38d555",
+      "markers": [
+        {
+          "index": 346,
+          "inLine": 1,
+          "text": "ἀλισγέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 7,
+      "id": "entry-alisgeo-bdag",
+      "rowId": "entry-alisgeo-bdag",
+      "cardId": "entry-alisgeo-bdag",
+      "cardLemma": "ἀλισγέω",
+      "cardMeta": "⟦alisgéō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 335,
+      "line": 14632,
+      "sourceFnv": "bffe27c2",
+      "markers": [
+        {
+          "index": 347,
+          "inLine": 1,
+          "text": "ἀλίσγημα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 8,
+      "id": "entry-alisgema-bdag",
+      "rowId": "entry-alisgema-bdag",
+      "cardId": "entry-alisgema-bdag",
+      "cardLemma": "ἀλίσγημα",
+      "cardMeta": "ατος, τό·⟦alísgēma⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 336,
+      "line": 14636,
+      "sourceFnv": "2ed4dad9",
+      "markers": [
+        {
+          "index": 348,
+          "inLine": 1,
+          "text": "Ἄλκη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0021.js",
+      "blob": "3a4b49301a5a1b60208355cfca801862d71e1ccb",
+      "component": 21,
+      "position": 9,
+      "id": "entry-alke-bdag",
+      "rowId": "entry-alke-bdag",
+      "cardId": "entry-alke-bdag",
+      "cardLemma": "Ἄλκη",
+      "cardMeta": "ης, ἡ·⟦Álkē⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 337,
+      "line": 14641,
+      "sourceFnv": "052ab23a",
+      "markers": [
+        {
+          "index": 349,
+          "inLine": 1,
+          "text": "ἀλλά"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 9,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 1,
+      "id": "entry-alla-bdag",
+      "rowId": "entry-alla-bdag",
+      "cardId": "entry-alla-bdag",
+      "cardLemma": "ἀλλά",
+      "cardMeta": "⟦allá⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 9,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 338,
+      "line": 14673,
+      "sourceFnv": "5c0c4245",
+      "markers": [
+        {
+          "index": 350,
+          "inLine": 1,
+          "text": "ἀλλαγή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 2,
+      "id": "entry-allage-bdag",
+      "rowId": "entry-allage-bdag",
+      "cardId": "entry-allage-bdag",
+      "cardLemma": "ἀλλαγή",
+      "cardMeta": "ῆς, ἡ·⟦allagḗ⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 339,
+      "line": 14678,
+      "sourceFnv": "759a1392",
+      "markers": [
+        {
+          "index": 351,
+          "inLine": 1,
+          "text": "ἀλλάσσω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 3,
+      "id": "entry-allasso-bdag",
+      "rowId": "entry-allasso-bdag",
+      "cardId": "entry-allasso-bdag",
+      "cardLemma": "ἀλλάσσω",
+      "cardMeta": "fut. ἀλλάξω; 1 aor. ἤλλαξα; 2 fut. pass. ἀλλαγήσομαι·⟦allássō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 340,
+      "line": 14689,
+      "sourceFnv": "e6185090",
+      "markers": [
+        {
+          "index": 352,
+          "inLine": 1,
+          "text": "ἀλλαχόθεν"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 4,
+      "id": "entry-allachothen-bdag",
+      "rowId": "entry-allachothen-bdag",
+      "cardId": "entry-allachothen-bdag",
+      "cardLemma": "ἀλλαχόθεν",
+      "cardMeta": "⟦allachóthen⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 341,
+      "line": 14693,
+      "sourceFnv": "be101e31",
+      "markers": [
+        {
+          "index": 353,
+          "inLine": 1,
+          "text": "ἀλλαχοῦ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 5,
+      "id": "entry-allachou-bdag",
+      "rowId": "entry-allachou-bdag",
+      "cardId": "entry-allachou-bdag",
+      "cardLemma": "ἀλλαχοῦ",
+      "cardMeta": "⟦allachoû⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 342,
+      "line": 14697,
+      "sourceFnv": "41935521",
+      "markers": [
+        {
+          "index": 354,
+          "inLine": 1,
+          "text": "ἀλληγορέω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 6,
+      "id": "entry-allegoreo-bdag",
+      "rowId": "entry-allegoreo-bdag",
+      "cardId": "entry-allegoreo-bdag",
+      "cardLemma": "ἀλληγορέω",
+      "cardMeta": "⟦allēgoréō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 343,
+      "line": 14701,
+      "sourceFnv": "a837194b",
+      "markers": [
+        {
+          "index": 355,
+          "inLine": 1,
+          "text": "ἁλληλουϊά"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 7,
+      "id": "entry-hallelouia-bdag",
+      "rowId": "entry-hallelouia-bdag",
+      "cardId": "entry-hallelouia-bdag",
+      "cardLemma": "ἁλληλουϊά",
+      "cardMeta": "⟦hallēlouïá⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "DOCUMENTARY_VARIANT_OR_GROUP",
+          "detail": "Variante ortográfica no corpo inicial."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 344,
+      "line": 14705,
+      "sourceFnv": "1ec2fde8",
+      "markers": [
+        {
+          "index": 356,
+          "inLine": 1,
+          "text": "ἀλλήλων"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 24,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 8,
+      "id": "entry-allelon-bdag",
+      "rowId": "entry-allelon-bdag",
+      "cardId": "entry-allelon-bdag",
+      "cardLemma": "ἀλλήλων",
+      "cardMeta": "gen.; dat. ἀλλήλοις; acc. ἀλλήλους·⟦allḗlōn⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 345,
+      "line": 14709,
+      "sourceFnv": "2c8a94c6",
+      "markers": [
+        {
+          "index": 357,
+          "inLine": 1,
+          "text": "ἀλλογενής, ές"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 9,
+      "id": "entry-allogenes-bdag",
+      "rowId": "entry-allogenes-bdag",
+      "cardId": "entry-allogenes-bdag",
+      "cardLemma": "ἀλλογενής",
+      "cardMeta": "ές·⟦allogenḗs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 346,
+      "line": 14713,
+      "sourceFnv": "9ad67d20",
+      "markers": [
+        {
+          "index": 358,
+          "inLine": 1,
+          "text": "ἀλλοιόω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 11,
+      "path": "lexicons/bdag-part-0022.js",
+      "blob": "a1368976069ba3fc5437bdb28481b388233d4901",
+      "component": 22,
+      "position": 10,
+      "id": "entry-alloioo-bdag",
+      "rowId": "entry-alloioo-bdag",
+      "cardId": "entry-alloioo-bdag",
+      "cardLemma": "ἀλλοιόω",
+      "cardMeta": "fut. 3 sg. ἀλλοιώσει; 1 aor. ἠλλοίωσα; pass. fut. ἀλλοιωθήσομαι; aor. ἠλλοιώθην; perf. ἠλλοίωμαι·⟦alloióō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 347,
+      "line": 14718,
+      "sourceFnv": "b71de850",
+      "markers": [
+        {
+          "index": 359,
+          "inLine": 1,
+          "text": "ἅλλομαι"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 1,
+      "id": "entry-hallomai-bdag",
+      "rowId": "entry-hallomai-bdag",
+      "cardId": "entry-hallomai-bdag",
+      "cardLemma": "ἅλλομαι",
+      "cardMeta": "fut. ἁλούμαι; 1 aor. ἡλάμην·⟦hállomai⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 348,
+      "line": 14730,
+      "sourceFnv": "26029d60",
+      "markers": [
+        {
+          "index": 360,
+          "inLine": 1,
+          "text": "ἄλλος, η, ο"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 14,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 2,
+      "id": "entry-allos-bdag",
+      "rowId": "entry-allos-bdag",
+      "cardId": "entry-allos-bdag",
+      "cardLemma": "ἄλλος",
+      "cardMeta": "η, ο·⟦állos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 14,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 349,
+      "line": 14777,
+      "sourceFnv": "1fdcc76e",
+      "markers": [
+        {
+          "index": 361,
+          "inLine": 1,
+          "text": "ἀλλοτριεπίσκοπος"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 3,
+      "id": "entry-allotriepiskopos-bdag",
+      "rowId": "entry-allotriepiskopos-bdag",
+      "cardId": "entry-allotriepiskopos-bdag",
+      "cardLemma": "ἀλλοτριεπίσκοπος",
+      "cardMeta": "v.l. ἀλλοτριοεπίσκοπος; ου, ὁ·⟦allotriepískopos⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 350,
+      "line": 14782,
+      "sourceFnv": "da1d36f0",
+      "markers": [
+        {
+          "index": 362,
+          "inLine": 1,
+          "text": "ἀλλότριος, ία, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 7,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 4,
+      "id": "entry-allotrios-bdag",
+      "rowId": "entry-allotrios-bdag",
+      "cardId": "entry-allotrios-bdag",
+      "cardLemma": "ἀλλότριος",
+      "cardMeta": "ία, ον·⟦allótrios⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 7,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 351,
+      "line": 14808,
+      "sourceFnv": "da9ebccb",
+      "markers": [
+        {
+          "index": 363,
+          "inLine": 1,
+          "text": "ἀλλόφυλος"
+        },
+        {
+          "index": 364,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 5,
+      "id": "entry-allophylos-bdag",
+      "rowId": "entry-allophylos-bdag",
+      "cardId": "entry-allophylos-bdag",
+      "cardLemma": "ἀλλόφυλος",
+      "cardMeta": "ον·⟦allóphulos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "TWO_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Terminação adjetival neutra ον; o segundo c71 continua o cabeçalho; metadados do cartão preservam a flexão/artigo."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 352,
+      "line": 14812,
+      "sourceFnv": "b67950c0",
+      "markers": [
+        {
+          "index": 365,
+          "inLine": 1,
+          "text": "ἄλλως"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 6,
+      "id": "entry-allos-adv-bdag",
+      "rowId": "entry-allos-adv-bdag",
+      "cardId": "entry-allos-adv-bdag",
+      "cardLemma": "ἄλλως",
+      "cardMeta": "⟦állōs⟧·advérbio de ἄλλος",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 353,
+      "line": 14816,
+      "sourceFnv": "0b0ee481",
+      "markers": [
+        {
+          "index": 366,
+          "inLine": 1,
+          "text": "ἀλοάω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 7,
+      "id": "entry-aloao-bdag",
+      "rowId": "entry-aloao-bdag",
+      "cardId": "entry-aloao-bdag",
+      "cardLemma": "ἀλοάω",
+      "cardMeta": "fut. ἀλοήσω; 1 aor. ἠλόησα; fut. 3 pl. pass. ἀλοηθήσονται·⟦aloáō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 354,
+      "line": 14821,
+      "sourceFnv": "d7374c89",
+      "markers": [
+        {
+          "index": 367,
+          "inLine": 1,
+          "text": "ἄλογος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 8,
+      "id": "entry-alogos-bdag",
+      "rowId": "entry-alogos-bdag",
+      "cardId": "entry-alogos-bdag",
+      "cardLemma": "ἄλογος",
+      "cardMeta": "ον·⟦álogos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 355,
+      "line": 14832,
+      "sourceFnv": "95966827",
+      "markers": [
+        {
+          "index": 368,
+          "inLine": 1,
+          "text": "ἀλόη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 9,
+      "id": "entry-aloe-bdag",
+      "rowId": "entry-aloe-bdag",
+      "cardId": "entry-aloe-bdag",
+      "cardLemma": "ἀλόη",
+      "cardMeta": "ης, ἡ·⟦alóē⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 356,
+      "line": 14836,
+      "sourceFnv": "be563c8f",
+      "markers": [
+        {
+          "index": 369,
+          "inLine": 1,
+          "text": "ἅλς, ἁλός, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 10,
+      "id": "entry-hals-bdag",
+      "rowId": "entry-hals-bdag",
+      "cardId": "entry-hals-bdag",
+      "cardLemma": "ἅλς",
+      "cardMeta": "ἁλός, ὁ·⟦háls⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 357,
+      "line": 14840,
+      "sourceFnv": "9c61726e",
+      "markers": [
+        {
+          "index": 370,
+          "inLine": 1,
+          "text": "ἁλυκός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 11,
+      "id": "entry-halykos-bdag",
+      "rowId": "entry-halykos-bdag",
+      "cardId": "entry-halykos-bdag",
+      "cardLemma": "ἁλυκός",
+      "cardMeta": "ή, όν·⟦halukós⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 358,
+      "line": 14844,
+      "sourceFnv": "44ccb512",
+      "markers": [
+        {
+          "index": 371,
+          "inLine": 1,
+          "text": "ἀλύπητος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 12,
+      "id": "entry-alypetos-bdag",
+      "rowId": "entry-alypetos-bdag",
+      "cardId": "entry-alypetos-bdag",
+      "cardLemma": "ἀλύπητος",
+      "cardMeta": "ον·⟦alúpētos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 359,
+      "line": 14848,
+      "sourceFnv": "24934148",
+      "markers": [
+        {
+          "index": 372,
+          "inLine": 1,
+          "text": "ἄλυπος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 13,
+      "id": "entry-alypos-bdag",
+      "rowId": "entry-alypos-bdag",
+      "cardId": "entry-alypos-bdag",
+      "cardLemma": "ἄλυπος",
+      "cardMeta": "ον·⟦álupos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "λύπη",
+          "detail": "Indicação histórica preservada; não validação funcional."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 360,
+      "line": 14853,
+      "sourceFnv": "518d078b",
+      "markers": [
+        {
+          "index": 373,
+          "inLine": 1,
+          "text": "ἅλυσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 14,
+      "id": "entry-halysis-bdag",
+      "rowId": "entry-halysis-bdag",
+      "cardId": "entry-halysis-bdag",
+      "cardLemma": "ἅλυσις",
+      "cardMeta": "εως, ἡ·⟦hálusis⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 361,
+      "line": 14864,
+      "sourceFnv": "af658ee0",
+      "markers": [
+        {
+          "index": 374,
+          "inLine": 1,
+          "text": "ἀλυσιτελής, ές"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 15,
+      "id": "entry-alysiteles-bdag",
+      "rowId": "entry-alysiteles-bdag",
+      "cardId": "entry-alysiteles-bdag",
+      "cardLemma": "ἀλυσιτελής",
+      "cardMeta": "ές·⟦alusitelḗs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 362,
+      "line": 14868,
+      "sourceFnv": "c90c22a0",
+      "markers": [
+        {
+          "index": 375,
+          "inLine": 1,
+          "text": "ἄλφα, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 16,
+      "id": "entry-alpha-word-bdag",
+      "rowId": "entry-alpha-word-bdag",
+      "cardId": "entry-alpha-word-bdag",
+      "cardLemma": "ἄλφα",
+      "cardMeta": "τό·⟦álpha⟧·indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 363,
+      "line": 14873,
+      "sourceFnv": "8c33bc25",
+      "markers": [
+        {
+          "index": 376,
+          "inLine": 1,
+          "text": "Ἁλφαῖος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0023.js",
+      "blob": "6c885a4ee1c96d3c0163c598ca15b97606ac7788",
+      "component": 23,
+      "position": 17,
+      "id": "entry-halphaios-bdag",
+      "rowId": "entry-halphaios-bdag",
+      "cardId": "entry-halphaios-bdag",
+      "cardLemma": "Ἁλφαῖος",
+      "cardMeta": "ου, ὁ·⟦Halphaîos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 364,
+      "line": 14885,
+      "sourceFnv": "6458a5ac",
+      "markers": [
+        {
+          "index": 377,
+          "inLine": 1,
+          "text": "ἅλων, ωνος, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 1,
+      "id": "entry-halon-bdag",
+      "rowId": "entry-halon-bdag",
+      "cardId": "entry-halon-bdag",
+      "cardLemma": "ἅλων",
+      "cardMeta": "ωνος, ἡ·⟦hálōn⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        },
+        {
+          "kind": "DOCUMENTARY_VARIANT_OR_GROUP",
+          "detail": "Variante da forma ἅλως indicada no corpo."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 365,
+      "line": 14897,
+      "sourceFnv": "39784e27",
+      "markers": [
+        {
+          "index": 378,
+          "inLine": 1,
+          "text": "ἀλώπηξ, εκος, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 2,
+      "id": "entry-alopex-bdag",
+      "rowId": "entry-alopex-bdag",
+      "cardId": "entry-alopex-bdag",
+      "cardLemma": "ἀλώπηξ",
+      "cardMeta": "εκος, ἡ·⟦alṓpēx⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 366,
+      "line": 14908,
+      "sourceFnv": "12070b43",
+      "markers": [
+        {
+          "index": 379,
+          "inLine": 1,
+          "text": "ἅλως"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 3,
+      "id": "entry-halos-bdag",
+      "rowId": "entry-halos-bdag",
+      "cardId": "entry-halos-bdag",
+      "cardLemma": "ἅλως",
+      "cardMeta": "⟦hálōs⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "DOCUMENTARY_REMISSION_OR_RELATION",
+          "target": "ἅλων.",
+          "detail": "Indicação histórica preservada; não validação funcional."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 367,
+      "line": 14912,
+      "sourceFnv": "130994cc",
+      "markers": [
+        {
+          "index": 380,
+          "inLine": 1,
+          "text": "ἅλωσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 4,
+      "id": "entry-halosis-bdag",
+      "rowId": "entry-halosis-bdag",
+      "cardId": "entry-halosis-bdag",
+      "cardLemma": "ἅλωσις",
+      "cardMeta": "εως, ἡ·⟦hálōsis⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 368,
+      "line": 14917,
+      "sourceFnv": "c8fca396",
+      "markers": [
+        {
+          "index": 381,
+          "inLine": 1,
+          "text": "ἅμα"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 5,
+      "id": "entry-hama-bdag",
+      "rowId": "entry-hama-bdag",
+      "cardId": "entry-hama-bdag",
+      "cardLemma": "ἅμα",
+      "cardMeta": "⟦háma⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 369,
+      "line": 14934,
+      "sourceFnv": "dc4ead9c",
+      "markers": [
+        {
+          "index": 382,
+          "inLine": 1,
+          "text": "ἀμαθής, ές"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 6,
+      "id": "entry-amathes-bdag",
+      "rowId": "entry-amathes-bdag",
+      "cardId": "entry-amathes-bdag",
+      "cardLemma": "ἀμαθής",
+      "cardMeta": "ές·⟦amathḗs⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 370,
+      "line": 14938,
+      "sourceFnv": "d6331769",
+      "markers": [
+        {
+          "index": 383,
+          "inLine": 1,
+          "text": "Ἀμάθιος, ου"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 7,
+      "id": "entry-amathios-bdag",
+      "rowId": "entry-amathios-bdag",
+      "cardId": "entry-amathios-bdag",
+      "cardLemma": "Ἀμάθιος",
+      "cardMeta": "ου·⟦Amáthios⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 371,
+      "line": 14942,
+      "sourceFnv": "49f5bb2e",
+      "markers": [
+        {
+          "index": 384,
+          "inLine": 1,
+          "text": "Ἀμαλήκ, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 8,
+      "id": "entry-amalek-bdag",
+      "rowId": "entry-amalek-bdag",
+      "cardId": "entry-amalek-bdag",
+      "cardLemma": "Ἀμαλήκ",
+      "cardMeta": "ὁ·⟦Amalḗk⟧·indeclinável",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 372,
+      "line": 14946,
+      "sourceFnv": "bd9100da",
+      "markers": [
+        {
+          "index": 385,
+          "inLine": 1,
+          "text": "ἅμαξα, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 9,
+      "id": "entry-hamaxa-bdag",
+      "rowId": "entry-hamaxa-bdag",
+      "cardId": "entry-hamaxa-bdag",
+      "cardLemma": "ἅμαξα",
+      "cardMeta": "ης, ἡ·⟦hámaxa⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 373,
+      "line": 14950,
+      "sourceFnv": "1a65ab8e",
+      "markers": [
+        {
+          "index": 386,
+          "inLine": 1,
+          "text": "ἀμαράντινος, η, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 10,
+      "id": "entry-amarantinos-bdag",
+      "rowId": "entry-amarantinos-bdag",
+      "cardId": "entry-amarantinos-bdag",
+      "cardLemma": "ἀμαράντινος",
+      "cardMeta": "η, ον·⟦amarántinos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 374,
+      "line": 14955,
+      "sourceFnv": "42823a99",
+      "markers": [
+        {
+          "index": 387,
+          "inLine": 1,
+          "text": "ἀμάραντος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 11,
+      "id": "entry-amarantos-bdag",
+      "rowId": "entry-amarantos-bdag",
+      "cardId": "entry-amarantos-bdag",
+      "cardLemma": "ἀμάραντος",
+      "cardMeta": "ον·⟦amárantos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 375,
+      "line": 14967,
+      "sourceFnv": "748dae52",
+      "markers": [
+        {
+          "index": 388,
+          "inLine": 1,
+          "text": "ἁμαρτάνω"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 8,
+      "sourceC72Count": 10,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 12,
+      "id": "entry-hamartano-bdag",
+      "rowId": "entry-hamartano-bdag",
+      "cardId": "entry-hamartano-bdag",
+      "cardLemma": "ἁμαρτάνω",
+      "cardMeta": "⟦hamartánō⟧",
+      "headerStatus": "EXACT_TITLE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 8,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 376,
+      "line": 14996,
+      "sourceFnv": "2c331e89",
+      "markers": [
+        {
+          "index": 389,
+          "inLine": 1,
+          "text": "ἁμάρτημα, τος, τό"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 26,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 13,
+      "id": "entry-hamartema-bdag",
+      "rowId": "entry-hamartema-bdag",
+      "cardId": "entry-hamartema-bdag",
+      "cardLemma": "ἁμάρτημα",
+      "cardMeta": "τος, τό·⟦hamártēma⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 377,
+      "line": 15000,
+      "sourceFnv": "e50c19fc",
+      "markers": [
+        {
+          "index": 390,
+          "inLine": 1,
+          "text": "ἁμάρτησις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 14,
+      "id": "entry-hamartesis-bdag",
+      "rowId": "entry-hamartesis-bdag",
+      "cardId": "entry-hamartesis-bdag",
+      "cardLemma": "ἁμάρτησις",
+      "cardMeta": "εως, ἡ·⟦hamártēsis⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 378,
+      "line": 15005,
+      "sourceFnv": "bc970931",
+      "markers": [
+        {
+          "index": 391,
+          "inLine": 1,
+          "text": "ἁμαρτία, ίας, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 7,
+      "sourceC72Count": 1,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 15,
+      "id": "entry-hamartia-bdag",
+      "rowId": "entry-hamartia-bdag",
+      "cardId": "entry-hamartia-bdag",
+      "cardLemma": "ἁμαρτία",
+      "cardMeta": "ίας, ἡ·⟦hamartía⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 7,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 379,
+      "line": 15031,
+      "sourceFnv": "9a0e6c30",
+      "markers": [
+        {
+          "index": 392,
+          "inLine": 1,
+          "text": "ἀμάρτυρος, ον"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 16,
+      "id": "entry-amartyros-bdag",
+      "rowId": "entry-amartyros-bdag",
+      "cardId": "entry-amartyros-bdag",
+      "cardLemma": "ἀμάρτυρος",
+      "cardMeta": "ον·⟦amárturos⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 380,
+      "line": 15036,
+      "sourceFnv": "f4dd2331",
+      "markers": [
+        {
+          "index": 393,
+          "inLine": 1,
+          "text": "ἁμαρτωλός, όν"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 17,
+      "id": "entry-hamartolos-bdag",
+      "rowId": "entry-hamartolos-bdag",
+      "cardId": "entry-hamartolos-bdag",
+      "cardLemma": "ἁμαρτωλός",
+      "cardMeta": "όν·⟦hamartōlós⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Blocos tipográficos de indentação c25 dentro do intervalo; não equivalem necessariamente a subdivisões semânticas nem a novos artigos."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 381,
+      "line": 15053,
+      "sourceFnv": "a9df31ba",
+      "markers": [
+        {
+          "index": 394,
+          "inLine": 1,
+          "text": "Ἀμασίας, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 18,
+      "id": "entry-amasias-bdag",
+      "rowId": "entry-amasias-bdag",
+      "cardId": "entry-amasias-bdag",
+      "cardLemma": "Ἀμασίας",
+      "cardMeta": "ου, ὁ·⟦Amasías⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 382,
+      "line": 15057,
+      "sourceFnv": "5c29ac8e",
+      "markers": [
+        {
+          "index": 395,
+          "inLine": 1,
+          "text": "ἀμαύρωσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "path": "lexicons/bdag-part-0024.js",
+      "blob": "084f4c45868092d825e3d4ef09e11a4a7cc89e5f",
+      "component": 24,
+      "position": 19,
+      "id": "entry-amaurosis-bdag",
+      "rowId": "entry-amaurosis-bdag",
+      "cardId": "entry-amaurosis-bdag",
+      "cardLemma": "ἀμαύρωσις",
+      "cardMeta": "εως, ἡ·⟦amaúrōsis⟧",
+      "headerStatus": "LEMMATIC_TITLE_METADATA_SEPARATE",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "historicalEvidence": "0685a76805c29efbeea8651110dfefcfe48442eb",
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Uma marca e um par físico, correspondência individual confirmada pela fonte e evidência histórica."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ]
+}
