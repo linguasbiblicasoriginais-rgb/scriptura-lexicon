@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 465,
-  "fully_collated": 7869,
+  "registered_translation_drafts": 467,
+  "fully_collated": 7879,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7869 traduções editoriais, 7832 certificadas em produção; 679 impedimentos, 465 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7879 traduções editoriais, 7832 certificadas em produção; 681 impedimentos, 467 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "MODULO_086_PARCIAL",
-  "registered_translation_records": 7869,
-  "editorially_collated": 7869,
-  "validated_statically": 7869,
+  "registered_translation_records": 7879,
+  "editorially_collated": 7879,
+  "validated_statically": 7879,
   "last_round_source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
-  "last_round_parent_head": "8cf98ceabe05766dd9715b4d90c4b7ce645afe88",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
-  "last_completed_ordinal": 8548,
-  "last_completed_ref": "BDB, צפר",
-  "last_round_translated_count": 6,
-  "last_round_verified_scope": "Módulo 086: 48 decisões acumuladas, 37 admissões e 11 retenções; censo 352/751, regressão JS real; 52 decisões pendentes. Terceiro sublote parcial.",
+  "last_round_parent_head": "48fdfe93fdc058f1ec91923393cdc7e3d42160e3",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+  "last_completed_ordinal": 8560,
+  "last_completed_ref": "BDB, צֶ֫פֶת²",
+  "last_round_translated_count": 10,
+  "last_round_verified_scope": "Módulo 086: 60 decisões acumuladas, 47 admissões e 13 retenções; censo 438/751, regressão JS real; 40 decisões pendentes. Terceiro sublote concluído.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8549,
+  "next_actionable_ordinal": 8561,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5459,6 +5459,22 @@
       "reason": "Âncora espúria Isaiah 29:1 recobre o numeral gramatical 1 de 1 s. antes de אֲצַפְצֵף; Is 29.1 não contém forma do verbo. Is 38.14 contém אֲצַפְצֵף. Sem remoção ou alteração da âncora documental não autorizada.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-086-08544-08545-rascunhos.json"
+    },
+    {
+      "ordinal": 8549,
+      "ref": "BDB, צִפּוֹר",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "A fonte explicita צִפֹּר e צִפֹּר שָׁמַיִם em Sl 8.9, mas UXLC registra צִפּוֹר שָׁמַיִם (grafia plena). Retido conforme precedente 8536/8544, sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08549-08553-rascunhos.json"
+    },
+    {
+      "ordinal": 8553,
+      "ref": "BDB, צְפִירָה",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Fonte cita צ׳ תִּפְאָרַה em Is 28.5; UXLC וְלִצְפִירַת תִּפְאָרָה, com qameṣ e não pataḥ na última sílaba de תפארה. Sem emenda.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08549-08553-rascunhos.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5469,7 +5485,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7832
   },
-  "next_actionable_ref": "BDB, צִפּוֹר",
+  "next_actionable_ref": "BDB, צְפַ֑ת",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -27842,19 +27858,19 @@
     "parent_head": "03e5d66ea9e973906740660f88a73bc488c81605",
     "status": "MODULO_086_PARCIAL",
     "identified": 100,
-    "admitted": 37,
-    "held": 11,
-    "pending_decisions": 52,
-    "next_actionable_ordinal": 8549,
+    "admitted": 47,
+    "held": 13,
+    "pending_decisions": 40,
+    "next_actionable_ordinal": 8561,
     "inventory": "relatorios/bdbh-pt-2026-12-16-086-inventario.json",
     "inventory_blob": "ba912ecf902b0bc9ba1525f0b42558d8146a4369",
     "biblical": {
       "total": 713,
-      "reviewed": 332
+      "reviewed": 417
     },
     "lexical": {
       "total": 38,
-      "reviewed": 20
+      "reviewed": 21
     },
     "admitted_ordinals": [
       8502,
@@ -27893,7 +27909,17 @@
       8543,
       8546,
       8547,
-      8548
+      8548,
+      8550,
+      8551,
+      8552,
+      8554,
+      8555,
+      8556,
+      8557,
+      8558,
+      8559,
+      8560
     ],
     "held_ordinals": [
       8501,
@@ -27906,9 +27932,11 @@
       8535,
       8536,
       8544,
-      8545
+      8545,
+      8549,
+      8553
     ],
-    "last_processed_ordinal": 8548,
+    "last_processed_ordinal": 8560,
     "first_sublot": {
       "range": [
         8501,
@@ -28041,20 +28069,20 @@
         8541,
         8560
       ],
-      "status": "PARCIAL",
-      "admitted": 6,
-      "held": 2,
-      "census": 15,
-      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json",
-      "latest_evidence_blob": "b7ffee80d7961d68cd5a0c7aea2810e74d1a51ea",
-      "latest_draft_blob": "1a5b85e52324e980e4d1a10acc3bc2bb44e094cd",
+      "status": "CONCLUIDO_EDITORIALMENTE",
+      "admitted": 16,
+      "held": 4,
+      "census": 101,
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08549-08560-admissao.json",
+      "latest_evidence_blob": "6b3e803950c737549f379081ebf2fce2c933ad76",
+      "latest_draft_blob": "71136786fe1e1bdcbb86d2b70e4621e5da25bb87",
       "latest_regression": {
         "pairs": 100,
         "rows": 100,
         "uniqueIds": 100,
         "pairIds": true,
         "sourceRecordsIdentical": true,
-        "portugueseSections": 37,
+        "portugueseSections": 47,
         "changed": [
           8502,
           8503,
@@ -28092,7 +28120,17 @@
           8543,
           8546,
           8547,
-          8548
+          8548,
+          8550,
+          8551,
+          8552,
+          8554,
+          8555,
+          8556,
+          8557,
+          8558,
+          8559,
+          8560
         ],
         "changedRows": [
           8502,
@@ -28131,32 +28169,52 @@
           8543,
           8546,
           8547,
-          8548
+          8548,
+          8550,
+          8551,
+          8552,
+          8554,
+          8555,
+          8556,
+          8557,
+          8558,
+          8559,
+          8560
         ],
         "delta": [
-          8541,
-          8542,
-          8543,
-          8546,
-          8547,
-          8548
+          8550,
+          8551,
+          8552,
+          8554,
+          8555,
+          8556,
+          8557,
+          8558,
+          8559,
+          8560
         ],
         "deltaRows": [
-          8541,
-          8542,
-          8543,
-          8546,
-          8547,
-          8548
+          8550,
+          8551,
+          8552,
+          8554,
+          8555,
+          8556,
+          8557,
+          8558,
+          8559,
+          8560
         ],
         "previousRecordsPreserved": true,
         "heldPairsPreserved": true,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-        "internalLinks": 100,
+        "internalLinks": 140,
         "relativeLinks": 0,
         "missingHref": 0,
-        "englishDuplications": 0
-      }
+        "englishDuplications": 0,
+        "method": "Execução efetiva em V8 de fonte, formatador e overlays anterior e novo."
+      },
+      "previous_evidence": "relatorios/bdbh-pt-2026-12-16-086-08541-08548-admissao-parcial.json"
     }
   }
 }
