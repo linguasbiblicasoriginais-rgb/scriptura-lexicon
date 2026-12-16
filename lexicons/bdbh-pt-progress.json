@@ -44,12 +44,12 @@
   "editorially_collated": 7955,
   "validated_statically": 7955,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "c8a99f6ee6e7cd01340471dbc324c852ea189941",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08655-decisao.json",
+  "last_round_parent_head": "f8a98c8502e3b80ee6c44caf6b1b73de3f66368e",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08655-censo-retificacao.json",
   "last_completed_ordinal": 8652,
   "last_completed_ref": "BDB, קדם",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "Terceiro sublote parcial: ordinal 8655 retido, censo de 25 referências e regressão JS real.",
+  "last_round_verified_scope": "Ordinal 8655 retido; 25 referências examinadas; retificação de cantilação da evidência por extração direta do UXLC; regressão JS real preservada.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -29471,7 +29471,9 @@
         "report_blob": "bb2c59dbf390282b77d9e153c5c5b40badf9fc35",
         "draft": "relatorios/bdbh-pt-2026-12-16-087-08655-rascunho-retido.json",
         "draft_blob": "8afc83b8cc4eb8829d5a6aaa48aca396bbde9745",
-        "census": 25
+        "census": 25,
+        "census_rectification": "relatorios/bdbh-pt-2026-12-16-087-08655-censo-retificacao.json",
+        "census_rectification_blob": "d5899535561a058013dc95f0cbe1dea647b6d4c2"
       }
     }
   }
