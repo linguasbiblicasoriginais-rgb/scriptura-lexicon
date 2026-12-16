@@ -1,0 +1,4392 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L100",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    1201,
+    1262
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "cf19d8d637077cdfb7b6ebbf72be22404705da48",
+  "sourceFnv": "6a255219",
+  "records": [
+    {
+      "ordinal": 1201,
+      "line": 21085,
+      "sourceFnv": "0959aa14",
+      "markers": [
+        {
+          "index": 1246,
+          "inLine": 1,
+          "text": "ἀσπάζομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 17,
+      "id": "entry-aspazomai-bdag",
+      "rowId": "entry-aspazomai-bdag",
+      "cardId": "entry-aspazomai-bdag",
+      "rowLemma": "ἀσπάζομαι",
+      "cardLemma": "ἀσπάζομαι",
+      "cardMeta": "⟦aspázomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aspazomai-bdag",
+        "cardId": "entry-aspazomai-bdag",
+        "rowLemma": "ἀσπάζομαι",
+        "cardLemma": "ἀσπάζομαι",
+        "meta": "⟦aspázomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1202,
+      "line": 21103,
+      "sourceFnv": "9d4d7278",
+      "markers": [
+        {
+          "index": 1247,
+          "inLine": 1,
+          "text": "ἀσπασμός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 18,
+      "id": "entry-aspasmos-bdag",
+      "rowId": "entry-aspasmos-bdag",
+      "cardId": "entry-aspasmos-bdag",
+      "rowLemma": "ἀσπασμός, οῦ, ὁ",
+      "cardLemma": "ἀσπασμός, οῦ, ὁ",
+      "cardMeta": "⟦aspasmós⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aspasmos-bdag",
+        "cardId": "entry-aspasmos-bdag",
+        "rowLemma": "ἀσπασμός, οῦ, ὁ",
+        "cardLemma": "ἀσπασμός, οῦ, ὁ",
+        "meta": "⟦aspasmós⟧·substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1203,
+      "line": 21115,
+      "sourceFnv": "a7a14231",
+      "markers": [
+        {
+          "index": 1248,
+          "inLine": 1,
+          "text": "ἄσπιλος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 19,
+      "id": "entry-aspilos-bdag",
+      "rowId": "entry-aspilos-bdag",
+      "cardId": "entry-aspilos-bdag",
+      "rowLemma": "ἄσπιλος, ον",
+      "cardLemma": "ἄσπιλος, ον",
+      "cardMeta": "⟦áspilos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aspilos-bdag",
+        "cardId": "entry-aspilos-bdag",
+        "rowLemma": "ἄσπιλος, ον",
+        "cardLemma": "ἄσπιλος, ον",
+        "meta": "⟦áspilos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1204,
+      "line": 21126,
+      "sourceFnv": "a61d67dd",
+      "markers": [
+        {
+          "index": 1249,
+          "inLine": 1,
+          "text": "ἀσπίς, ίδος, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 20,
+      "id": "entry-aspis-bdag",
+      "rowId": "entry-aspis-bdag",
+      "cardId": "entry-aspis-bdag",
+      "rowLemma": "ἀσπίς, ίδος, ἡ",
+      "cardLemma": "ἀσπίς, ίδος, ἡ",
+      "cardMeta": "⟦aspís⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aspis-bdag",
+        "cardId": "entry-aspis-bdag",
+        "rowLemma": "ἀσπίς, ίδος, ἡ",
+        "cardLemma": "ἀσπίς, ίδος, ἡ",
+        "meta": "⟦aspís⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1205,
+      "line": 21130,
+      "sourceFnv": "2957ecc9",
+      "markers": [
+        {
+          "index": 1250,
+          "inLine": 1,
+          "text": "ἄσπλαγχνος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 21,
+      "id": "entry-asplanchnos-bdag",
+      "rowId": "entry-asplanchnos-bdag",
+      "cardId": "entry-asplanchnos-bdag",
+      "rowLemma": "ἄσπλαγχνος, ον",
+      "cardLemma": "ἄσπλαγχνος, ον",
+      "cardMeta": "⟦ásplanchnos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asplanchnos-bdag",
+        "cardId": "entry-asplanchnos-bdag",
+        "rowLemma": "ἄσπλαγχνος, ον",
+        "cardLemma": "ἄσπλαγχνος, ον",
+        "meta": "⟦ásplanchnos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1206,
+      "line": 21134,
+      "sourceFnv": "b7325ac3",
+      "markers": [
+        {
+          "index": 1251,
+          "inLine": 1,
+          "text": "ἄσπονδος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 22,
+      "id": "entry-aspondos-bdag",
+      "rowId": "entry-aspondos-bdag",
+      "cardId": "entry-aspondos-bdag",
+      "rowLemma": "ἄσπονδος, ον",
+      "cardLemma": "ἄσπονδος, ον",
+      "cardMeta": "⟦áspondos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aspondos-bdag",
+        "cardId": "entry-aspondos-bdag",
+        "rowLemma": "ἄσπονδος, ον",
+        "cardLemma": "ἄσπονδος, ον",
+        "meta": "⟦áspondos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1207,
+      "line": 21138,
+      "sourceFnv": "e433c3d8",
+      "markers": [
+        {
+          "index": 1252,
+          "inLine": 1,
+          "text": "ἀσσάριον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 23,
+      "id": "entry-assarion-bdag",
+      "rowId": "entry-assarion-bdag",
+      "cardId": "entry-assarion-bdag",
+      "rowLemma": "ἀσσάριον, ου, τό",
+      "cardLemma": "ἀσσάριον, ου, τό",
+      "cardMeta": "⟦assárion⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-assarion-bdag",
+        "cardId": "entry-assarion-bdag",
+        "rowLemma": "ἀσσάριον, ου, τό",
+        "cardLemma": "ἀσσάριον, ου, τό",
+        "meta": "⟦assárion⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1208,
+      "line": 21142,
+      "sourceFnv": "bcabd6fd",
+      "markers": [
+        {
+          "index": 1253,
+          "inLine": 1,
+          "text": "Ἀσσάρων, ωνος"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 24,
+      "id": "entry-assaron-bdag",
+      "rowId": "entry-assaron-bdag",
+      "cardId": "entry-assaron-bdag",
+      "rowLemma": "Ἀσσάρων, ωνος",
+      "cardLemma": "Ἀσσάρων, ωνος",
+      "cardMeta": "⟦Assárōn⟧·nome próprio geográfico",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-assaron-bdag",
+        "cardId": "entry-assaron-bdag",
+        "rowLemma": "Ἀσσάρων, ωνος",
+        "cardLemma": "Ἀσσάρων, ωνος",
+        "meta": "⟦Assárōn⟧·nome próprio geográfico",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1209,
+      "line": 21146,
+      "sourceFnv": "d1f5b168",
+      "markers": [
+        {
+          "index": 1254,
+          "inLine": 1,
+          "text": "ἆσσον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 25,
+      "id": "entry-asson-bdag",
+      "rowId": "entry-asson-bdag",
+      "cardId": "entry-asson-bdag",
+      "rowLemma": "ἆσσον",
+      "cardLemma": "ἆσσον",
+      "cardMeta": "⟦âsson⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asson-bdag",
+        "cardId": "entry-asson-bdag",
+        "rowLemma": "ἆσσον",
+        "cardLemma": "ἆσσον",
+        "meta": "⟦âsson⟧·advérbio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1210,
+      "line": 21150,
+      "sourceFnv": "07c94583",
+      "markers": [
+        {
+          "index": 1255,
+          "inLine": 1,
+          "text": "῏Ασσος, ου, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 26,
+      "id": "entry-assos-bdag",
+      "rowId": "entry-assos-bdag",
+      "cardId": "entry-assos-bdag",
+      "rowLemma": "Ἆσσος, ου, ἡ",
+      "cardLemma": "Ἆσσος, ου, ἡ",
+      "cardMeta": "⟦Âssos⟧·nome próprio geográfico feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "SPACING_DIACRITIC_VARIATION",
+      "historicalComparison": "SPACING_DIACRITIC_VARIATION",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [
+        {
+          "ordinal": 1210,
+          "line": 21150,
+          "id": "entry-assos-bdag",
+          "kind": "SPACING_DIACRITIC_VARIATION",
+          "source": "῏Ασσος, ου, ἡ",
+          "corpus": "Ἆσσος, ου, ἡ",
+          "sourceInitialCodePoints": [
+            "U+1FCF",
+            "U+0391"
+          ],
+          "corpusInitialCodePoints": [
+            "U+1F0E"
+          ],
+          "sourceNFD": [
+            "U+1FBF",
+            "U+0342",
+            "U+0391"
+          ],
+          "corpusNFD": [
+            "U+0391",
+            "U+0313",
+            "U+0342"
+          ],
+          "status": "diferença de representação gráfica, não equivalência NFC/NFD estrita; sufixos iguais; sem emenda"
+        }
+      ],
+      "physical": {
+        "rowId": "entry-assos-bdag",
+        "cardId": "entry-assos-bdag",
+        "rowLemma": "Ἆσσος, ου, ἡ",
+        "cardLemma": "Ἆσσος, ου, ἡ",
+        "meta": "⟦Âssos⟧·nome próprio geográfico feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "SPACING_DIACRITIC_VARIATION"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1211,
+      "line": 21154,
+      "sourceFnv": "8a3c5d93",
+      "markers": [
+        {
+          "index": 1256,
+          "inLine": 1,
+          "text": "ἀστατέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 27,
+      "id": "entry-astateo-bdag",
+      "rowId": "entry-astateo-bdag",
+      "cardId": "entry-astateo-bdag",
+      "rowLemma": "ἀστατέω",
+      "cardLemma": "ἀστατέω",
+      "cardMeta": "⟦astatéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astateo-bdag",
+        "cardId": "entry-astateo-bdag",
+        "rowLemma": "ἀστατέω",
+        "cardLemma": "ἀστατέω",
+        "meta": "⟦astatéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1212,
+      "line": 21158,
+      "sourceFnv": "8984f9c5",
+      "markers": [
+        {
+          "index": 1257,
+          "inLine": 1,
+          "text": "ἄστατος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 28,
+      "id": "entry-astatos-bdag",
+      "rowId": "entry-astatos-bdag",
+      "cardId": "entry-astatos-bdag",
+      "rowLemma": "ἄστατος, ον",
+      "cardLemma": "ἄστατος, ον",
+      "cardMeta": "⟦ástatos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astatos-bdag",
+        "cardId": "entry-astatos-bdag",
+        "rowLemma": "ἄστατος, ον",
+        "cardLemma": "ἄστατος, ον",
+        "meta": "⟦ástatos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1213,
+      "line": 21162,
+      "sourceFnv": "1bccf39c",
+      "markers": [
+        {
+          "index": 1258,
+          "inLine": 1,
+          "text": "ἄστεγος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 29,
+      "id": "entry-astegos-bdag",
+      "rowId": "entry-astegos-bdag",
+      "cardId": "entry-astegos-bdag",
+      "rowLemma": "ἄστεγος, ον",
+      "cardLemma": "ἄστεγος, ον",
+      "cardMeta": "⟦ástegos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astegos-bdag",
+        "cardId": "entry-astegos-bdag",
+        "rowLemma": "ἄστεγος, ον",
+        "cardLemma": "ἄστεγος, ον",
+        "meta": "⟦ástegos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1214,
+      "line": 21166,
+      "sourceFnv": "bc76298e",
+      "markers": [
+        {
+          "index": 1259,
+          "inLine": 1,
+          "text": "ἀστεῖος, α, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 30,
+      "id": "entry-asteios-bdag",
+      "rowId": "entry-asteios-bdag",
+      "cardId": "entry-asteios-bdag",
+      "rowLemma": "ἀστεῖος, α, ον",
+      "cardLemma": "ἀστεῖος, α, ον",
+      "cardMeta": "⟦asteîos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 11,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 11,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asteios-bdag",
+        "cardId": "entry-asteios-bdag",
+        "rowLemma": "ἀστεῖος, α, ον",
+        "cardLemma": "ἀστεῖος, α, ον",
+        "meta": "⟦asteîos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1215,
+      "line": 21170,
+      "sourceFnv": "63e1663e",
+      "markers": [
+        {
+          "index": 1260,
+          "inLine": 1,
+          "text": "ἀστήρ, έρος, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 31,
+      "id": "entry-aster-bdag",
+      "rowId": "entry-aster-bdag",
+      "cardId": "entry-aster-bdag",
+      "rowLemma": "ἀστήρ, έρος, ὁ",
+      "cardLemma": "ἀστήρ, έρος, ὁ",
+      "cardMeta": "⟦astḗr⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 20,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 20,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aster-bdag",
+        "cardId": "entry-aster-bdag",
+        "rowLemma": "ἀστήρ, έρος, ὁ",
+        "cardLemma": "ἀστήρ, έρος, ὁ",
+        "meta": "⟦astḗr⟧·substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1216,
+      "line": 21174,
+      "sourceFnv": "099265c2",
+      "markers": [
+        {
+          "index": 1261,
+          "inLine": 1,
+          "text": "ἀστήρικτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 32,
+      "id": "entry-asteriktos-bdag",
+      "rowId": "entry-asteriktos-bdag",
+      "cardId": "entry-asteriktos-bdag",
+      "rowLemma": "ἀστήρικτος, ον",
+      "cardLemma": "ἀστήρικτος, ον",
+      "cardMeta": "⟦astḗriktos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asteriktos-bdag",
+        "cardId": "entry-asteriktos-bdag",
+        "rowLemma": "ἀστήρικτος, ον",
+        "cardLemma": "ἀστήρικτος, ον",
+        "meta": "⟦astḗriktos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1217,
+      "line": 21178,
+      "sourceFnv": "68dbb7ca",
+      "markers": [
+        {
+          "index": 1262,
+          "inLine": 1,
+          "text": "ἀστομάχητος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 33,
+      "id": "entry-astomachetos-bdag",
+      "rowId": "entry-astomachetos-bdag",
+      "cardId": "entry-astomachetos-bdag",
+      "rowLemma": "ἀστομάχητος, ον",
+      "cardLemma": "ἀστομάχητος, ον",
+      "cardMeta": "⟦astomáchētos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astomachetos-bdag",
+        "cardId": "entry-astomachetos-bdag",
+        "rowLemma": "ἀστομάχητος, ον",
+        "cardLemma": "ἀστομάχητος, ον",
+        "meta": "⟦astomáchētos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1218,
+      "line": 21182,
+      "sourceFnv": "734d83ba",
+      "markers": [
+        {
+          "index": 1263,
+          "inLine": 1,
+          "text": "ἄστοργος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 34,
+      "id": "entry-astorgos-bdag",
+      "rowId": "entry-astorgos-bdag",
+      "cardId": "entry-astorgos-bdag",
+      "rowLemma": "ἄστοργος, ον",
+      "cardLemma": "ἄστοργος, ον",
+      "cardMeta": "⟦ástorgos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astorgos-bdag",
+        "cardId": "entry-astorgos-bdag",
+        "rowLemma": "ἄστοργος, ον",
+        "cardLemma": "ἄστοργος, ον",
+        "meta": "⟦ástorgos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1219,
+      "line": 21186,
+      "sourceFnv": "c57b83ae",
+      "markers": [
+        {
+          "index": 1264,
+          "inLine": 1,
+          "text": "ἀστοχέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 35,
+      "id": "entry-astocheo-bdag",
+      "rowId": "entry-astocheo-bdag",
+      "cardId": "entry-astocheo-bdag",
+      "rowLemma": "ἀστοχέω",
+      "cardLemma": "ἀστοχέω",
+      "cardMeta": "⟦astochéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astocheo-bdag",
+        "cardId": "entry-astocheo-bdag",
+        "rowLemma": "ἀστοχέω",
+        "cardLemma": "ἀστοχέω",
+        "meta": "⟦astochéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1220,
+      "line": 21190,
+      "sourceFnv": "71d59f3a",
+      "markers": [
+        {
+          "index": 1265,
+          "inLine": 1,
+          "text": "ἀστόχημα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 36,
+      "id": "entry-astochema-bdag",
+      "rowId": "entry-astochema-bdag",
+      "cardId": "entry-astochema-bdag",
+      "rowLemma": "ἀστόχημα, ατος, τό",
+      "cardLemma": "ἀστόχημα, ατος, τό",
+      "cardMeta": "⟦astóchēma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astochema-bdag",
+        "cardId": "entry-astochema-bdag",
+        "rowLemma": "ἀστόχημα, ατος, τό",
+        "cardLemma": "ἀστόχημα, ατος, τό",
+        "meta": "⟦astóchēma⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1221,
+      "line": 21195,
+      "sourceFnv": "6e33c28a",
+      "markers": [
+        {
+          "index": 1266,
+          "inLine": 1,
+          "text": "ἀστραπή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 37,
+      "id": "entry-astrape-bdag",
+      "rowId": "entry-astrape-bdag",
+      "cardId": "entry-astrape-bdag",
+      "rowLemma": "ἀστραπή, ῆς, ἡ",
+      "cardLemma": "ἀστραπή, ῆς, ἡ",
+      "cardMeta": "⟦astrapḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astrape-bdag",
+        "cardId": "entry-astrape-bdag",
+        "rowLemma": "ἀστραπή, ῆς, ἡ",
+        "cardLemma": "ἀστραπή, ῆς, ἡ",
+        "meta": "⟦astrapḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1222,
+      "line": 21206,
+      "sourceFnv": "40e24086",
+      "markers": [
+        {
+          "index": 1267,
+          "inLine": 1,
+          "text": "ἀστράπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 38,
+      "id": "entry-astrapto-bdag",
+      "rowId": "entry-astrapto-bdag",
+      "cardId": "entry-astrapto-bdag",
+      "rowLemma": "ἀστράπτω",
+      "cardLemma": "ἀστράπτω",
+      "cardMeta": "⟦astráptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astrapto-bdag",
+        "cardId": "entry-astrapto-bdag",
+        "rowLemma": "ἀστράπτω",
+        "cardLemma": "ἀστράπτω",
+        "meta": "⟦astráptō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1223,
+      "line": 21210,
+      "sourceFnv": "bba4387f",
+      "markers": [
+        {
+          "index": 1268,
+          "inLine": 1,
+          "text": "ἄστρον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 39,
+      "id": "entry-astron-bdag",
+      "rowId": "entry-astron-bdag",
+      "cardId": "entry-astron-bdag",
+      "rowLemma": "ἄστρον, ου, τό",
+      "cardLemma": "ἄστρον, ου, τό",
+      "cardMeta": "⟦ástron⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-astron-bdag",
+        "cardId": "entry-astron-bdag",
+        "rowLemma": "ἄστρον, ου, τό",
+        "cardLemma": "ἄστρον, ου, τό",
+        "meta": "⟦ástron⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1224,
+      "line": 21214,
+      "sourceFnv": "526f34bc",
+      "markers": [
+        {
+          "index": 1269,
+          "inLine": 1,
+          "text": "ἀσυγκρασία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 40,
+      "id": "entry-asunkrasia-bdag",
+      "rowId": "entry-asunkrasia-bdag",
+      "cardId": "entry-asunkrasia-bdag",
+      "rowLemma": "ἀσυγκρασία, ας, ἡ",
+      "cardLemma": "ἀσυγκρασία, ας, ἡ",
+      "cardMeta": "⟦asunkrasía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asunkrasia-bdag",
+        "cardId": "entry-asunkrasia-bdag",
+        "rowLemma": "ἀσυγκρασία, ας, ἡ",
+        "cardLemma": "ἀσυγκρασία, ας, ἡ",
+        "meta": "⟦asunkrasía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1225,
+      "line": 21218,
+      "sourceFnv": "425fd7b0",
+      "markers": [
+        {
+          "index": 1270,
+          "inLine": 1,
+          "text": "ἀσύγκριτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 41,
+      "id": "entry-asunkritos-adj-bdag",
+      "rowId": "entry-asunkritos-adj-bdag",
+      "cardId": "entry-asunkritos-adj-bdag",
+      "rowLemma": "ἀσύγκριτος, ον",
+      "cardLemma": "ἀσύγκριτος, ον",
+      "cardMeta": "⟦asúnkritos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asunkritos-adj-bdag",
+        "cardId": "entry-asunkritos-adj-bdag",
+        "rowLemma": "ἀσύγκριτος, ον",
+        "cardLemma": "ἀσύγκριτος, ον",
+        "meta": "⟦asúnkritos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1226,
+      "line": 21222,
+      "sourceFnv": "4b8645c8",
+      "markers": [
+        {
+          "index": 1271,
+          "inLine": 1,
+          "text": "Ἀσύγκριτος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 42,
+      "id": "entry-asunkritos-prop-bdag",
+      "rowId": "entry-asunkritos-prop-bdag",
+      "cardId": "entry-asunkritos-prop-bdag",
+      "rowLemma": "Ἀσύγκριτος, ου, ὁ",
+      "cardLemma": "Ἀσύγκριτος, ου, ὁ",
+      "cardMeta": "⟦Asúnkritos⟧·nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asunkritos-prop-bdag",
+        "cardId": "entry-asunkritos-prop-bdag",
+        "rowLemma": "Ἀσύγκριτος, ου, ὁ",
+        "cardLemma": "Ἀσύγκριτος, ου, ὁ",
+        "meta": "⟦Asúnkritos⟧·nome próprio masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1227,
+      "line": 21226,
+      "sourceFnv": "5b48392e",
+      "markers": [
+        {
+          "index": 1272,
+          "inLine": 1,
+          "text": "ἀσύμφορος"
+        },
+        {
+          "index": 1273,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 43,
+      "id": "entry-asumforos-bdag",
+      "rowId": "entry-asumforos-bdag",
+      "cardId": "entry-asumforos-bdag",
+      "rowLemma": "ἀσύμφορος, ον",
+      "cardLemma": "ἀσύμφορος, ον",
+      "cardMeta": "⟦asúmphoros⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asumforos-bdag",
+        "cardId": "entry-asumforos-bdag",
+        "rowLemma": "ἀσύμφορος, ον",
+        "cardLemma": "ἀσύμφορος, ον",
+        "meta": "⟦asúmphoros⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "SPLIT_HEADER_MORPHOLOGY"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1228,
+      "line": 21230,
+      "sourceFnv": "93e42c3c",
+      "markers": [
+        {
+          "index": 1274,
+          "inLine": 1,
+          "text": "ἀσύμφωνος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 44,
+      "id": "entry-asumfonos-bdag",
+      "rowId": "entry-asumfonos-bdag",
+      "cardId": "entry-asumfonos-bdag",
+      "rowLemma": "ἀσύμφωνος, ον",
+      "cardLemma": "ἀσύμφωνος, ον",
+      "cardMeta": "⟦asúmphōnos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asumfonos-bdag",
+        "cardId": "entry-asumfonos-bdag",
+        "rowLemma": "ἀσύμφωνος, ον",
+        "cardLemma": "ἀσύμφωνος, ον",
+        "meta": "⟦asúmphōnos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1229,
+      "line": 21235,
+      "sourceFnv": "3e7e310f",
+      "markers": [
+        {
+          "index": 1275,
+          "inLine": 1,
+          "text": "ἀσύνετος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 45,
+      "id": "entry-asunetos-bdag",
+      "rowId": "entry-asunetos-bdag",
+      "cardId": "entry-asunetos-bdag",
+      "rowLemma": "ἀσύνετος, ον",
+      "cardLemma": "ἀσύνετος, ον",
+      "cardMeta": "⟦asúnetos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asunetos-bdag",
+        "cardId": "entry-asunetos-bdag",
+        "rowLemma": "ἀσύνετος, ον",
+        "cardLemma": "ἀσύνετος, ον",
+        "meta": "⟦asúnetos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1230,
+      "line": 21246,
+      "sourceFnv": "a8021f95",
+      "markers": [
+        {
+          "index": 1276,
+          "inLine": 1,
+          "text": "ἀσύνθετος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 46,
+      "id": "entry-asunthetos-bdag",
+      "rowId": "entry-asunthetos-bdag",
+      "cardId": "entry-asunthetos-bdag",
+      "rowLemma": "ἀσύνθετος, ον",
+      "cardLemma": "ἀσύνθετος, ον",
+      "cardMeta": "⟦asúnthetos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asunthetos-bdag",
+        "cardId": "entry-asunthetos-bdag",
+        "rowLemma": "ἀσύνθετος, ον",
+        "cardLemma": "ἀσύνθετος, ον",
+        "meta": "⟦asúnthetos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1231,
+      "line": 21250,
+      "sourceFnv": "93a086d8",
+      "markers": [
+        {
+          "index": 1277,
+          "inLine": 1,
+          "text": "ἀσύνκ.,"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 47,
+      "id": "entry-asunk-bdag",
+      "rowId": "entry-asunk-bdag",
+      "cardId": "entry-asunk-bdag",
+      "rowLemma": "ἀσύνκ",
+      "cardLemma": "ἀσύνκ",
+      "cardMeta": "⟦asúnk⟧·forma remissiva",
+      "sourceTag": "BDAG",
+      "headerStatus": "ABBREVIATION_PUNCTUATION_VARIATION",
+      "historicalComparison": "ABBREVIATION_PUNCTUATION_VARIATION",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἀσύγκ.",
+      "targetLiteralStatus": "NOT_LOCATED_LITERAL",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [
+        {
+          "ordinal": 1231,
+          "line": 21250,
+          "id": "entry-asunk-bdag",
+          "kind": "ABBREVIATION_PUNCTUATION_VARIATION",
+          "source": "ἀσύνκ.,",
+          "corpus": "ἀσύνκ",
+          "target": "ἀσύγκ",
+          "status": "destino textual confirmado; pontuação abreviativa não preservada; sem emenda"
+        }
+      ],
+      "physical": {
+        "rowId": "entry-asunk-bdag",
+        "cardId": "entry-asunk-bdag",
+        "rowLemma": "ἀσύνκ",
+        "cardLemma": "ἀσύνκ",
+        "meta": "⟦asúnk⟧·forma remissiva",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": false,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "ABBREVIATION_PUNCTUATION_VARIATION"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1232,
+      "line": 21255,
+      "sourceFnv": "0ba6733c",
+      "markers": [
+        {
+          "index": 1278,
+          "inLine": 1,
+          "text": "ἀσφάλεια, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 48,
+      "id": "entry-asphaleia-bdag",
+      "rowId": "entry-asphaleia-bdag",
+      "cardId": "entry-asphaleia-bdag",
+      "rowLemma": "ἀσφάλεια, ας, ἡ",
+      "cardLemma": "ἀσφάλεια, ας, ἡ",
+      "cardMeta": "⟦aspháleia⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asphaleia-bdag",
+        "cardId": "entry-asphaleia-bdag",
+        "rowLemma": "ἀσφάλεια, ας, ἡ",
+        "cardLemma": "ἀσφάλεια, ας, ἡ",
+        "meta": "⟦aspháleia⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1233,
+      "line": 21270,
+      "sourceFnv": "7a5b2cc5",
+      "markers": [
+        {
+          "index": 1279,
+          "inLine": 1,
+          "text": "ἀσφαλής, ές"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 49,
+      "id": "entry-asphales-bdag",
+      "rowId": "entry-asphales-bdag",
+      "cardId": "entry-asphales-bdag",
+      "rowLemma": "ἀσφαλής, ές",
+      "cardLemma": "ἀσφαλής, ές",
+      "cardMeta": "⟦asphalḗs⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asphales-bdag",
+        "cardId": "entry-asphales-bdag",
+        "rowLemma": "ἀσφαλής, ές",
+        "cardLemma": "ἀσφαλής, ές",
+        "meta": "⟦asphalḗs⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1234,
+      "line": 21285,
+      "sourceFnv": "b480bc91",
+      "markers": [
+        {
+          "index": 1280,
+          "inLine": 1,
+          "text": "ἀσφαλίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0050.js",
+      "blob": "a762a07069b03e145cfefdf01d101e50d0017b9f",
+      "component": 50,
+      "position": 50,
+      "id": "entry-asphalizo-bdag",
+      "rowId": "entry-asphalizo-bdag",
+      "cardId": "entry-asphalizo-bdag",
+      "rowLemma": "ἀσφαλίζω",
+      "cardLemma": "ἀσφαλίζω",
+      "cardMeta": "⟦asphalízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asphalizo-bdag",
+        "cardId": "entry-asphalizo-bdag",
+        "rowLemma": "ἀσφαλίζω",
+        "cardLemma": "ἀσφαλίζω",
+        "meta": "⟦asphalízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 5
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1235,
+      "line": 21306,
+      "sourceFnv": "93c4c7b6",
+      "markers": [
+        {
+          "index": 1281,
+          "inLine": 1,
+          "text": "ἀσφαλῶς"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 1,
+      "id": "entry-asphalos-bdag",
+      "rowId": "entry-asphalos-bdag",
+      "cardId": "entry-asphalos-bdag",
+      "rowLemma": "ἀσφαλῶς",
+      "cardLemma": "ἀσφαλῶς",
+      "cardMeta": "⟦asphalō̂s⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asphalos-bdag",
+        "cardId": "entry-asphalos-bdag",
+        "rowLemma": "ἀσφαλῶς",
+        "cardLemma": "ἀσφαλῶς",
+        "meta": "⟦asphalō̂s⟧·advérbio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1236,
+      "line": 21317,
+      "sourceFnv": "0e1ea5fb",
+      "markers": [
+        {
+          "index": 1282,
+          "inLine": 1,
+          "text": "ἀσχημονέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 2,
+      "id": "entry-aschemonoe-bdag",
+      "rowId": "entry-aschemonoe-bdag",
+      "cardId": "entry-aschemonoe-bdag",
+      "rowLemma": "ἀσχημονέω",
+      "cardLemma": "ἀσχημονέω",
+      "cardMeta": "⟦aschēmonéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aschemonoe-bdag",
+        "cardId": "entry-aschemonoe-bdag",
+        "rowLemma": "ἀσχημονέω",
+        "cardLemma": "ἀσχημονέω",
+        "meta": "⟦aschēmonéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1237,
+      "line": 21322,
+      "sourceFnv": "4d4c256e",
+      "markers": [
+        {
+          "index": 1283,
+          "inLine": 1,
+          "text": "ἀσχημοσύνη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 3,
+      "id": "entry-aschemosune-bdag",
+      "rowId": "entry-aschemosune-bdag",
+      "cardId": "entry-aschemosune-bdag",
+      "rowLemma": "ἀσχημοσύνη, ης, ἡ",
+      "cardLemma": "ἀσχημοσύνη, ης, ἡ",
+      "cardMeta": "⟦aschēmosúnē⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aschemosune-bdag",
+        "cardId": "entry-aschemosune-bdag",
+        "rowLemma": "ἀσχημοσύνη, ης, ἡ",
+        "cardLemma": "ἀσχημοσύνη, ης, ἡ",
+        "meta": "⟦aschēmosúnē⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1238,
+      "line": 21339,
+      "sourceFnv": "c43d0f83",
+      "markers": [
+        {
+          "index": 1284,
+          "inLine": 1,
+          "text": "ἀσχήμων, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 4,
+      "id": "entry-aschemon-bdag",
+      "rowId": "entry-aschemon-bdag",
+      "cardId": "entry-aschemon-bdag",
+      "rowLemma": "ἀσχήμων, ον",
+      "cardLemma": "ἀσχήμων, ον",
+      "cardMeta": "⟦aschḗmōn⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-aschemon-bdag",
+        "cardId": "entry-aschemon-bdag",
+        "rowLemma": "ἀσχήμων, ον",
+        "cardLemma": "ἀσχήμων, ον",
+        "meta": "⟦aschḗmōn⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1239,
+      "line": 21343,
+      "sourceFnv": "87bc290b",
+      "markers": [
+        {
+          "index": 1285,
+          "inLine": 1,
+          "text": "ἀσώματος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 5,
+      "id": "entry-asomatos-bdag",
+      "rowId": "entry-asomatos-bdag",
+      "cardId": "entry-asomatos-bdag",
+      "rowLemma": "ἀσώματος, ον",
+      "cardLemma": "ἀσώματος, ον",
+      "cardMeta": "⟦asṓmatos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asomatos-bdag",
+        "cardId": "entry-asomatos-bdag",
+        "rowLemma": "ἀσώματος, ον",
+        "cardLemma": "ἀσώματος, ον",
+        "meta": "⟦asṓmatos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1240,
+      "line": 21347,
+      "sourceFnv": "8977f562",
+      "markers": [
+        {
+          "index": 1286,
+          "inLine": 1,
+          "text": "ἀσωτία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 6,
+      "id": "entry-asotia-bdag",
+      "rowId": "entry-asotia-bdag",
+      "cardId": "entry-asotia-bdag",
+      "rowLemma": "ἀσωτία, ας, ἡ",
+      "cardLemma": "ἀσωτία, ας, ἡ",
+      "cardMeta": "⟦asōtía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asotia-bdag",
+        "cardId": "entry-asotia-bdag",
+        "rowLemma": "ἀσωτία, ας, ἡ",
+        "cardLemma": "ἀσωτία, ας, ἡ",
+        "meta": "⟦asōtía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1241,
+      "line": 21351,
+      "sourceFnv": "ef6ce81f",
+      "markers": [
+        {
+          "index": 1287,
+          "inLine": 1,
+          "text": "ἀσώτως"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 7,
+      "id": "entry-asotos-bdag",
+      "rowId": "entry-asotos-bdag",
+      "cardId": "entry-asotos-bdag",
+      "rowLemma": "ἀσώτως",
+      "cardLemma": "ἀσώτως",
+      "cardMeta": "⟦asṓtōs⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 12,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 12,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-asotos-bdag",
+        "cardId": "entry-asotos-bdag",
+        "rowLemma": "ἀσώτως",
+        "cardLemma": "ἀσώτως",
+        "meta": "⟦asṓtōs⟧·advérbio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1242,
+      "line": 21355,
+      "sourceFnv": "4a44898a",
+      "markers": [
+        {
+          "index": 1288,
+          "inLine": 1,
+          "text": "ἀτακτέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 8,
+      "id": "entry-atakteo-bdag",
+      "rowId": "entry-atakteo-bdag",
+      "cardId": "entry-atakteo-bdag",
+      "rowLemma": "ἀτακτέω",
+      "cardLemma": "ἀτακτέω",
+      "cardMeta": "⟦ataktéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atakteo-bdag",
+        "cardId": "entry-atakteo-bdag",
+        "rowLemma": "ἀτακτέω",
+        "cardLemma": "ἀτακτέω",
+        "meta": "⟦ataktéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1243,
+      "line": 21360,
+      "sourceFnv": "00107dab",
+      "markers": [
+        {
+          "index": 1289,
+          "inLine": 1,
+          "text": "ἄτακτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 9,
+      "id": "entry-ataktos-bdag",
+      "rowId": "entry-ataktos-bdag",
+      "cardId": "entry-ataktos-bdag",
+      "rowLemma": "ἄτακτος, ον",
+      "cardLemma": "ἄτακτος, ον",
+      "cardMeta": "⟦átaktos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-ataktos-bdag",
+        "cardId": "entry-ataktos-bdag",
+        "rowLemma": "ἄτακτος, ον",
+        "cardLemma": "ἄτακτος, ον",
+        "meta": "⟦átaktos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1244,
+      "line": 21371,
+      "sourceFnv": "293cf68d",
+      "markers": [
+        {
+          "index": 1290,
+          "inLine": 1,
+          "text": "ἀτάκτως"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 10,
+      "id": "entry-ataktos-adv-bdag",
+      "rowId": "entry-ataktos-adv-bdag",
+      "cardId": "entry-ataktos-adv-bdag",
+      "rowLemma": "ἀτάκτως",
+      "cardLemma": "ἀτάκτως",
+      "cardMeta": "⟦atáktōs⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-ataktos-adv-bdag",
+        "cardId": "entry-ataktos-adv-bdag",
+        "rowLemma": "ἀτάκτως",
+        "cardLemma": "ἀτάκτως",
+        "meta": "⟦atáktōs⟧·advérbio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1245,
+      "line": 21375,
+      "sourceFnv": "504cb26b",
+      "markers": [
+        {
+          "index": 1291,
+          "inLine": 1,
+          "text": "ἀταράχως"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 11,
+      "id": "entry-atarachos-bdag",
+      "rowId": "entry-atarachos-bdag",
+      "cardId": "entry-atarachos-bdag",
+      "rowLemma": "ἀταράχως",
+      "cardLemma": "ἀταράχως",
+      "cardMeta": "⟦ataráchōs⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atarachos-bdag",
+        "cardId": "entry-atarachos-bdag",
+        "rowLemma": "ἀταράχως",
+        "cardLemma": "ἀταράχως",
+        "meta": "⟦ataráchōs⟧·advérbio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1246,
+      "line": 21379,
+      "sourceFnv": "b1dcebda",
+      "markers": [
+        {
+          "index": 1292,
+          "inLine": 1,
+          "text": "ἀτεκνία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 12,
+      "id": "entry-ateknia-bdag",
+      "rowId": "entry-ateknia-bdag",
+      "cardId": "entry-ateknia-bdag",
+      "rowLemma": "ἀτεκνία, ας, ἡ",
+      "cardLemma": "ἀτεκνία, ας, ἡ",
+      "cardMeta": "⟦ateknía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-ateknia-bdag",
+        "cardId": "entry-ateknia-bdag",
+        "rowLemma": "ἀτεκνία, ας, ἡ",
+        "cardLemma": "ἀτεκνία, ας, ἡ",
+        "meta": "⟦ateknía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1247,
+      "line": 21383,
+      "sourceFnv": "87ba9979",
+      "markers": [
+        {
+          "index": 1293,
+          "inLine": 1,
+          "text": "ἄτεκνος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 13,
+      "id": "entry-ateknos-bdag",
+      "rowId": "entry-ateknos-bdag",
+      "cardId": "entry-ateknos-bdag",
+      "rowLemma": "ἄτεκνος, ον",
+      "cardLemma": "ἄτεκνος, ον",
+      "cardMeta": "⟦áteknos⟧·adjetivo e substantivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-ateknos-bdag",
+        "cardId": "entry-ateknos-bdag",
+        "rowLemma": "ἄτεκνος, ον",
+        "cardLemma": "ἄτεκνος, ον",
+        "meta": "⟦áteknos⟧·adjetivo e substantivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1248,
+      "line": 21387,
+      "sourceFnv": "987b91d1",
+      "markers": [
+        {
+          "index": 1294,
+          "inLine": 1,
+          "text": "ἀτενίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 14,
+      "id": "entry-atenizo-bdag",
+      "rowId": "entry-atenizo-bdag",
+      "cardId": "entry-atenizo-bdag",
+      "rowLemma": "ἀτενίζω",
+      "cardLemma": "ἀτενίζω",
+      "cardMeta": "⟦atenízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atenizo-bdag",
+        "cardId": "entry-atenizo-bdag",
+        "rowLemma": "ἀτενίζω",
+        "cardLemma": "ἀτενίζω",
+        "meta": "⟦atenízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1249,
+      "line": 21391,
+      "sourceFnv": "ac2c138c",
+      "markers": [
+        {
+          "index": 1295,
+          "inLine": 1,
+          "text": "ἄτερ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 15,
+      "id": "entry-ater-bdag",
+      "rowId": "entry-ater-bdag",
+      "cardId": "entry-ater-bdag",
+      "rowLemma": "ἄτερ",
+      "cardLemma": "ἄτερ",
+      "cardMeta": "⟦áter⟧·preposição com genitivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-ater-bdag",
+        "cardId": "entry-ater-bdag",
+        "rowLemma": "ἄτερ",
+        "cardLemma": "ἄτερ",
+        "meta": "⟦áter⟧·preposição com genitivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1250,
+      "line": 21395,
+      "sourceFnv": "19ec592a",
+      "markers": [
+        {
+          "index": 1296,
+          "inLine": 1,
+          "text": "ἀτιμάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 16,
+      "id": "entry-atimazo-bdag",
+      "rowId": "entry-atimazo-bdag",
+      "cardId": "entry-atimazo-bdag",
+      "rowLemma": "ἀτιμάζω",
+      "cardLemma": "ἀτιμάζω",
+      "cardMeta": "⟦atimázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 13,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 13,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atimazo-bdag",
+        "cardId": "entry-atimazo-bdag",
+        "rowLemma": "ἀτιμάζω",
+        "cardLemma": "ἀτιμάζω",
+        "meta": "⟦atimázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1251,
+      "line": 21399,
+      "sourceFnv": "37f3b137",
+      "markers": [
+        {
+          "index": 1297,
+          "inLine": 1,
+          "text": "ἀτιμάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 17,
+      "id": "entry-atimao-bdag",
+      "rowId": "entry-atimao-bdag",
+      "cardId": "entry-atimao-bdag",
+      "rowLemma": "ἀτιμάω",
+      "cardLemma": "ἀτιμάω",
+      "cardMeta": "⟦atimáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atimao-bdag",
+        "cardId": "entry-atimao-bdag",
+        "rowLemma": "ἀτιμάω",
+        "cardLemma": "ἀτιμάω",
+        "meta": "⟦atimáō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1252,
+      "line": 21403,
+      "sourceFnv": "893ce6fa",
+      "markers": [
+        {
+          "index": 1298,
+          "inLine": 1,
+          "text": "ἀτιμία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 18,
+      "id": "entry-atimia-bdag",
+      "rowId": "entry-atimia-bdag",
+      "cardId": "entry-atimia-bdag",
+      "rowLemma": "ἀτιμία, ας, ἡ",
+      "cardLemma": "ἀτιμία, ας, ἡ",
+      "cardMeta": "⟦atimía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 12,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 12,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atimia-bdag",
+        "cardId": "entry-atimia-bdag",
+        "rowLemma": "ἀτιμία, ας, ἡ",
+        "cardLemma": "ἀτιμία, ας, ἡ",
+        "meta": "⟦atimía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1253,
+      "line": 21408,
+      "sourceFnv": "a90e8014",
+      "markers": [
+        {
+          "index": 1299,
+          "inLine": 1,
+          "text": "ἄτιμος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 19,
+      "id": "entry-atimos-bdag",
+      "rowId": "entry-atimos-bdag",
+      "cardId": "entry-atimos-bdag",
+      "rowLemma": "ἄτιμος, ον",
+      "cardLemma": "ἄτιμος, ον",
+      "cardMeta": "⟦átimos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atimos-bdag",
+        "cardId": "entry-atimos-bdag",
+        "rowLemma": "ἄτιμος, ον",
+        "cardLemma": "ἄτιμος, ον",
+        "meta": "⟦átimos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1254,
+      "line": 21419,
+      "sourceFnv": "212b6e85",
+      "markers": [
+        {
+          "index": 1300,
+          "inLine": 1,
+          "text": "ἀτιμόω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 20,
+      "id": "entry-atimoo-bdag",
+      "rowId": "entry-atimoo-bdag",
+      "cardId": "entry-atimoo-bdag",
+      "rowLemma": "ἀτιμόω",
+      "cardLemma": "ἀτιμόω",
+      "cardMeta": "⟦atimóō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atimoo-bdag",
+        "cardId": "entry-atimoo-bdag",
+        "rowLemma": "ἀτιμόω",
+        "cardLemma": "ἀτιμόω",
+        "meta": "⟦atimóō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1255,
+      "line": 21423,
+      "sourceFnv": "6ce1e66a",
+      "markers": [
+        {
+          "index": 1301,
+          "inLine": 1,
+          "text": "ἀτμίς, ίδος, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 21,
+      "id": "entry-atmis-bdag",
+      "rowId": "entry-atmis-bdag",
+      "cardId": "entry-atmis-bdag",
+      "rowLemma": "ἀτμίς, ίδος, ἡ",
+      "cardLemma": "ἀτμίς, ίδος, ἡ",
+      "cardMeta": "⟦atmís⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atmis-bdag",
+        "cardId": "entry-atmis-bdag",
+        "rowLemma": "ἀτμίς, ίδος, ἡ",
+        "cardLemma": "ἀτμίς, ίδος, ἡ",
+        "meta": "⟦atmís⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1256,
+      "line": 21427,
+      "sourceFnv": "a858dea0",
+      "markers": [
+        {
+          "index": 1302,
+          "inLine": 1,
+          "text": "ἄτομος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 22,
+      "id": "entry-atomos-bdag",
+      "rowId": "entry-atomos-bdag",
+      "cardId": "entry-atomos-bdag",
+      "rowLemma": "ἄτομος, ον",
+      "cardLemma": "ἄτομος, ον",
+      "cardMeta": "⟦átomos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atomos-bdag",
+        "cardId": "entry-atomos-bdag",
+        "rowLemma": "ἄτομος, ον",
+        "cardLemma": "ἄτομος, ον",
+        "meta": "⟦átomos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1257,
+      "line": 21431,
+      "sourceFnv": "d0690914",
+      "markers": [
+        {
+          "index": 1303,
+          "inLine": 1,
+          "text": "ἄτονος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 23,
+      "id": "entry-atonos-bdag",
+      "rowId": "entry-atonos-bdag",
+      "cardId": "entry-atonos-bdag",
+      "rowLemma": "ἄτονος, ον",
+      "cardLemma": "ἄτονος, ον",
+      "cardMeta": "⟦átonos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atonos-bdag",
+        "cardId": "entry-atonos-bdag",
+        "rowLemma": "ἄτονος, ον",
+        "cardLemma": "ἄτονος, ον",
+        "meta": "⟦átonos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1258,
+      "line": 21436,
+      "sourceFnv": "0732dffd",
+      "markers": [
+        {
+          "index": 1304,
+          "inLine": 1,
+          "text": "ἄτοπος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 24,
+      "id": "entry-atopos-bdag",
+      "rowId": "entry-atopos-bdag",
+      "cardId": "entry-atopos-bdag",
+      "rowLemma": "ἄτοπος, ον",
+      "cardLemma": "ἄτοπος, ον",
+      "cardMeta": "⟦átopos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atopos-bdag",
+        "cardId": "entry-atopos-bdag",
+        "rowLemma": "ἄτοπος, ον",
+        "cardLemma": "ἄτοπος, ον",
+        "meta": "⟦átopos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1259,
+      "line": 21447,
+      "sourceFnv": "b81ad537",
+      "markers": [
+        {
+          "index": 1305,
+          "inLine": 1,
+          "text": "ἄτρεπτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 25,
+      "id": "entry-atreptos-bdag",
+      "rowId": "entry-atreptos-bdag",
+      "cardId": "entry-atreptos-bdag",
+      "rowLemma": "ἄτρεπτος, ον",
+      "cardLemma": "ἄτρεπτος, ον",
+      "cardMeta": "⟦átreptos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-atreptos-bdag",
+        "cardId": "entry-atreptos-bdag",
+        "rowLemma": "ἄτρεπτος, ον",
+        "cardLemma": "ἄτρεπτος, ον",
+        "meta": "⟦átreptos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1260,
+      "line": 21451,
+      "sourceFnv": "569f0ca1",
+      "markers": [
+        {
+          "index": 1306,
+          "inLine": 1,
+          "text": "Ἀττάλεια, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 26,
+      "id": "entry-attaleia-bdag",
+      "rowId": "entry-attaleia-bdag",
+      "cardId": "entry-attaleia-bdag",
+      "rowLemma": "Ἀττάλεια, ας, ἡ",
+      "cardLemma": "Ἀττάλεια, ας, ἡ",
+      "cardMeta": "⟦Attáleia⟧·nome próprio geográfico feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-attaleia-bdag",
+        "cardId": "entry-attaleia-bdag",
+        "rowLemma": "Ἀττάλεια, ας, ἡ",
+        "cardLemma": "Ἀττάλεια, ας, ἡ",
+        "meta": "⟦Attáleia⟧·nome próprio geográfico feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1261,
+      "line": 21455,
+      "sourceFnv": "184298ba",
+      "markers": [
+        {
+          "index": 1307,
+          "inLine": 1,
+          "text": "Ἄτταλος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 27,
+      "id": "entry-attalos-bdag",
+      "rowId": "entry-attalos-bdag",
+      "cardId": "entry-attalos-bdag",
+      "rowLemma": "Ἄτταλος, ου, ὁ",
+      "cardLemma": "Ἄτταλος, ου, ὁ",
+      "cardMeta": "⟦Áttalos⟧·nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-attalos-bdag",
+        "cardId": "entry-attalos-bdag",
+        "rowLemma": "Ἄτταλος, ου, ὁ",
+        "cardLemma": "Ἄτταλος, ου, ὁ",
+        "meta": "⟦Áttalos⟧·nome próprio masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 1262,
+      "line": 21460,
+      "sourceFnv": "d3a003f1",
+      "markers": [
+        {
+          "index": 1308,
+          "inLine": 1,
+          "text": "αὐγάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0051.js",
+      "blob": "ef9b3872646e2f4fe137f733bc21078aed29bcda",
+      "component": 51,
+      "position": 28,
+      "id": "entry-augazo-bdag",
+      "rowId": "entry-augazo-bdag",
+      "cardId": "entry-augazo-bdag",
+      "rowLemma": "αὐγάζω",
+      "cardLemma": "αὐγάζω",
+      "cardMeta": "⟦augázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "36f3626c501cd418a4692c31ecd6564632fab6ad",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "physical": {
+        "rowId": "entry-augazo-bdag",
+        "cardId": "entry-augazo-bdag",
+        "rowLemma": "αὐγάζω",
+        "cardLemma": "αὐγάζω",
+        "meta": "⟦augázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null,
+        "sections": [
+          "Tradução literal"
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ]
+}
