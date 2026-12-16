@@ -1083,6 +1083,66 @@ window.ScripturaBDBHpt.batch086={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08581-08588-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8589,
+      "headword": "צָרַ֫עַת",
+      "ref": "BDB, צָרַ֫עַת",
+      "html": "<big><span dir=\"rtl\">צָרַ֫עַת</span></big><sub>35</sub>  <strong>n.f. lepra</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Deuteronomy 24:8\" href=\"/Deuteronomy.24.8\">Dt 24:8</a> +, <span dir=\"rtl\">צָרָ֑עַת</span> <a data-ref=\"Leviticus 13:2\" href=\"/Leviticus.13.2\">Lv 13:2</a> +; cstr. <span dir=\"rtl\">צָרַ֫עַת</span> <a data-ref=\"II Kings 5:27\" href=\"/II_Kings.5.27\">2 K 5:27</a> +; sf. <span dir=\"rtl\">צָרַעְתּוֹ</span> <a data-ref=\"II Kings 5:3\" href=\"/II_Kings.5.3\">2 K 5:3</a>, <a data-ref=\"II Kings 5:6\" href=\"/II_Kings.5.6\">6</a>, <a data-ref=\"II Kings 5:7\" href=\"/II_Kings.5.7\">7</a>;—<em>lepra</em> <a data-ref=\"II Kings 5:3\" href=\"/II_Kings.5.3\">2 K 5:3</a>, <a data-ref=\"II Kings 5:6\" href=\"/II_Kings.5.6\">6</a>, <a data-ref=\"II Kings 5:7\" href=\"/II_Kings.5.7\">7</a>, <a data-ref=\"II Kings 5:27\" href=\"/II_Kings.5.27\">27</a>; <a data-ref=\"II Chronicles 26:19\" href=\"/II_Chronicles.26.19\">2 Ch 26:19</a>; alhures somente nas leis: <span dir=\"rtl\">נֶגַע צ׳</span> <a data-ref=\"Deuteronomy 24:8\" href=\"/Deuteronomy.24.8\">Dt 24:8</a>, e <a data-ref=\"Leviticus 13\" href=\"/Leviticus.13\">Lv 13</a>, <a data-ref=\"Leviticus 14\" href=\"/Leviticus.14\">14</a> (P; 29 vezes): <span dir=\"rtl\">תּוֹרַת הַצּ׳</span> <a data-ref=\"Leviticus 14:57\" href=\"/Leviticus.14.57\">14:57</a>; especificamente de<br><strong>a.</strong>  doença humana (como acima) <span dir=\"rtl\">נֶגַע צ׳</span> <a data-ref=\"Leviticus 13:2\" href=\"/Leviticus.13.2\">Lv 13:2</a> + 8 vezes; sem <span dir=\"rtl\">נ׳</span> <a data-ref=\"Leviticus 13:8\" href=\"/Leviticus.13.8\">13:8</a> + 10 vezes<br><strong>b.</strong>  <em>lepra</em> numa veste <a data-ref=\"Leviticus 13:47\" href=\"/Leviticus.13.47\">13:47</a>, <a data-ref=\"Leviticus 13:49\" href=\"/Leviticus.13.49\">49</a>, <a data-ref=\"Leviticus 13:51\" href=\"/Leviticus.13.51\">51</a>, <a data-ref=\"Leviticus 13:52\" href=\"/Leviticus.13.52\">52</a>, <a data-ref=\"Leviticus 13:59\" href=\"/Leviticus.13.59\">59</a> <span dir=\"rtl\">(תּוֹרַת נֶגַע צ׳ בֶּגֶד)</span>.<br><strong>c.</strong>  numa casa <a data-ref=\"Leviticus 14:34\" href=\"/Leviticus.14.34\">14:34</a> <span dir=\"rtl\">(נֶגַע צ׳)</span>, v <a data-ref=\"Leviticus 14:44\" href=\"/Leviticus.14.44\">44</a>; casa ou veste v. <a data-ref=\"Leviticus 14:55\" href=\"/Leviticus.14.55\">55</a>.—Sentido exato de <strong>b.</strong> e <strong>c.</strong> duvidoso, talvez algum fungo ou mofo; v. especialmente Di Dr-Wh Baen.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "צָרַ֫עַת 35 n.f. lepra ;—abs. צ׳ Dt 24:8 +, צָרָ֑עַת Lv 13:2 +; cstr. צָרַ֫עַת 2 K 5:27 +; sf. צָרַעְתּוֹ 2 K 5:3 , 6 , 7 ;— lepra 2 K 5:3 , 6 , 7 , 27 ; 2 Ch 26:19 ; alhures somente nas leis: נֶגַע צ׳ Dt 24:8 , e Lv 13 , 14 (P; 29 vezes): תּוֹרַת הַצּ׳ 14:57 ; especificamente de a. doença humana (como acima) נֶגַע צ׳ Lv 13:2 + 8 vezes; sem נ׳ 13:8 + 10 vezes b. lepra numa veste 13:47 , 49 , 51 , 52 , 59 (תּוֹרַת נֶגַע צ׳ בֶּגֶד) . c. numa casa 14:34 (נֶגַע צ׳) , v 44 ; casa ou veste v. 55 .—Sentido exato de b. e c. duvidoso, talvez algum fungo ou mofo; v. especialmente Di Dr-Wh Baen.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8590,
+      "headword": "צָרַע",
+      "ref": "BDB, צָרַע",
+      "html": "† <big>[<span dir=\"rtl\">צָרַע</span>]</big>  <strong>vb. denom.</strong>, somente na passiva, <strong>ser acometido de lepra, leproso</strong>;—<br><strong>Qal</strong>  Pt. pass. <span dir=\"rtl\">אִישׁ צָרוּעַ</span> <a data-ref=\"Leviticus 13:44\" href=\"/Leviticus.13.44\">Lv 13:44</a>; alhures como subst., = <em>leproso</em>, v <a data-ref=\"Leviticus 13:45\" href=\"/Leviticus.13.45\">45</a> <a data-ref=\"Leviticus 14:3\" href=\"/Leviticus.14.3\">14:3</a>; <a data-ref=\"Numbers 5:2\" href=\"/Numbers.5.2\">Nu 5:2</a> (todos P), <a data-ref=\"Leviticus 22:4\" href=\"/Leviticus.22.4\">Lv 22:4</a> (H).<br><strong>Pu.</strong>  Pt. <span dir=\"rtl\">מְצֹרָע</span> <a data-ref=\"II Samuel 3:29\" href=\"/II_Samuel.3.29\">2 S 3:29</a> +, <span dir=\"rtl\">מְצוֹרָע</span> <a data-ref=\"II Chronicles 26:20\" href=\"/II_Chronicles.26.20\">2 Ch 26:20</a>; pl. <span dir=\"rtl\">מְצֹרָעִים</span> <a data-ref=\"II Kings 7:3\" href=\"/II_Kings.7.3\">2 K 7:3</a>, <a data-ref=\"II Kings 7:8\" href=\"/II_Kings.7.8\">8</a>; f. <span dir=\"rtl\">מְצֹרַ֫עַת</span> <a data-ref=\"Exodus 4:6\" href=\"/Exodus.4.6\">Ex 4:6</a> +, <span dir=\"rtl\">מְצֹרָ֑עַת</span> <a data-ref=\"Numbers 12:10\" href=\"/Numbers.12.10\">Nu 12:10</a>;—<em>leproso</em>, da mão <a data-ref=\"Exodus 4:6\" href=\"/Exodus.4.6\">Ex 4:6</a> (J), de pessoa <a data-ref=\"Numbers 12:10\" href=\"/Numbers.12.10\">Nu 12:10</a><sup>(×2)</sup> (E); <a data-ref=\"II Kings 5:27\" href=\"/II_Kings.5.27\">2 K 5:27</a>; <a data-ref=\"II Chronicles 26:20\" href=\"/II_Chronicles.26.20\">2 Ch 26:20</a>; <span dir=\"rtl\">אֲנָשִׁים מְצֹרָעִים</span> <a data-ref=\"II Kings 7:3\" href=\"/II_Kings.7.3\">2 K 7:3</a>; como subst. = <em>leproso</em> <a data-ref=\"II Samuel 3:29\" href=\"/II_Samuel.3.29\">2 S 3:29</a>; <a data-ref=\"II Kings 5:1\" href=\"/II_Kings.5.1\">2 K 5:1</a>, <a data-ref=\"II Kings 5:11\" href=\"/II_Kings.5.11\">11</a>; <a data-ref=\"II Kings 7:8\" href=\"/II_Kings.7.8\">7:8</a>; <a data-ref=\"II Kings 15:5\" href=\"/II_Kings.15.5\">15:5</a> = <a data-ref=\"II Chronicles 26:21\" href=\"/II_Chronicles.26.21\">2 Ch 26:21a</a>; <a data-ref=\"II Chronicles 26:21\" href=\"/II_Chronicles.26.21\">2 Ch 26:21</a> b, <a data-ref=\"II Chronicles 26:23\" href=\"/II_Chronicles.26.23\">23</a>; <span dir=\"rtl\">תּוֹרַת הַמְּצֹרָע</span> <a data-ref=\"Leviticus 14:2\" href=\"/Leviticus.14.2\">Lv 14:2</a>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ צָרַע ] vb. denom. , somente na passiva, ser acometido de lepra, leproso ;— Qal Pt. pass. אִישׁ צָרוּעַ Lv 13:44 ; alhures como subst., = leproso , v 45 14:3 ; Nu 5:2 (todos P), Lv 22:4 (H). Pu. Pt. מְצֹרָע 2 S 3:29 +, מְצוֹרָע 2 Ch 26:20 ; pl. מְצֹרָעִים 2 K 7:3 , 8 ; f. מְצֹרַ֫עַת Ex 4:6 +, מְצֹרָ֑עַת Nu 12:10 ;— leproso , da mão Ex 4:6 (J), de pessoa Nu 12:10 (×2) (E); 2 K 5:27 ; 2 Ch 26:20 ; אֲנָשִׁים מְצֹרָעִים 2 K 7:3 ; como subst. = leproso 2 S 3:29 ; 2 K 5:1 , 11 ; 7:8 ; 15:5 = 2 Ch 26:21a ; 2 Ch 26:21 b, 23 ; תּוֹרַת הַמְּצֹרָע Lv 14:2 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8591,
+      "headword": "צִרְעָה",
+      "ref": "BDB, צִרְעָה",
+      "html": "† <big><span dir=\"rtl\">צִרְעָה</span></big>  <strong>n.f. colet. vespões (</strong>? no sentido de <em>ferir, prostrar;</em> hebr. novo = hebr. bíblico<strong>)</strong>;—aliados de Israel;—<span dir=\"rtl\">הַצּ׳</span> <a data-ref=\"Exodus 23:28\" href=\"/Exodus.23.28\">Ex 23:28</a>; <a data-ref=\"Joshua 24:12\" href=\"/Joshua.24.12\">Jos 24:12</a> (ambos E), <a data-ref=\"Deuteronomy 7:20\" href=\"/Deuteronomy.7.20\">Dt 7:20</a>.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צִרְעָה n.f. colet. vespões ( ? no sentido de ferir, prostrar; hebr. novo = hebr. bíblico ) ;—aliados de Israel;— הַצּ׳ Ex 23:28 ; Jos 24:12 (ambos E), Dt 7:20 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8592,
+      "headword": "צְרוּעָה",
+      "ref": "BDB, צְרוּעָה",
+      "html": "† <big><span dir=\"rtl\">צְרוּעָה</span></big>  <strong>n.f.</strong> mãe de Jeroboão <a data-ref=\"I Kings 11:26\" href=\"/I_Kings.11.26\">1 K 11:26</a>, 𝔊<sup>A</sup> Σαρουα.",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צְרוּעָה n.f. mãe de Jeroboão 1 K 11:26 , 𝔊 A Σαρουα.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08589-08592-admissao-parcial.json"
     }
   ]
 };
