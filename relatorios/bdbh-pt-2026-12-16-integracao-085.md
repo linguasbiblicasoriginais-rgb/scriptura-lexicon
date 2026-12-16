@@ -1,0 +1,12 @@
+# Integração seletiva — BDB-H/PT 085
+
+- Ordinais 8401–8500: 83 admissões, 17 retenções, zero decisões pendentes; quinto sublote 18 admissões e duas retenções. Nesta retomada 8483–8500: 16 admissões, duas retenções, 169 ocorrências bíblicas e uma lexical.
+- Censo 678 bíblicas/extracanônicas (659 compatíveis, 19 divergentes), 25 lexicais (22 compatíveis, três divergentes), zero pendentes. Os quinze relatórios parciais foram confrontados com a sequência exata do inventário.
+- Revisão complementar e quatro ajustes de redação; regressão JS real 100 pares, 100 IDs, 83 seções portuguesas, 384 links internos, zero relativos indevidos, zero sem href, zero duplicações inglesas; sourceRecords e 17 pares retidos preservados. Revisão final e03e87b200371a09cf8f23577b51ca00cc81cfc4.
+- Origem editorial 980374a25e66eff484cfe494078aaf205ca51f81, árvore b715137283f456343b4d01077104c1bf05465432, overlay 935ab681281507ce0bf26bd34a01266c6838d24f, progresso aab2eb5f6657876cb9c63db437ca11009f910e8b.
+- PR 653 fechado e merged=true confirmado por REST; resolução seletiva sobre a82872d5a1e32218d0ddff5ff6b54e34a77ca761; 35 arquivos selecionados, 11880 blobs preservados, 33 novos, dois modificados (manifesto e progresso), zero removidos.
+- Commit integrado 429581a201b4b8c687a77c1fed4c9bf834269238, árvore 54aedcf58ed9d36f4dde7142105930f8eab02891, 11951 objetos sem truncamento; main 4c8102f8dea4e47f84fde003d14e004869ee70c1 preservado. Manifesto 72f0b1ad0755a7a7be08019ecc6b15bc69ebec65, 2414 referências, 2413 anteriores preservadas e inserção imediatamente após fonte 085. Regressão JS reexecutada a partir dos blobs integrados.
+- GitHub Actions: não encontrados runs associados ao SHA editorial nos eventos push/pull_request nem ao integrado no evento push. Build Vercel separado.
+- Deployment dpl_389e2ephrSwpf7TzJrZJBtUbQ9nN, target production, SHA exato 429581a201b4b8c687a77c1fed4c9bf834269238, estado observado BUILDING. Alias oficial consultado independentemente ainda aponta para dpl_5PDPAqZxqtDsV4d9qA7VUjyAtku2. Logs de build recuperados, clonagem do SHA e validação de manifesto de build com 5769 módulos. Certificação pendente nesta observação.
+- Global editorial e integrado 7832/11015, produção 7749, 668 impedimentos, 454 rascunhos, 12 regularizações, zero auditorias atômicas. DOM, fac-símile integral e auditoria atômica não certificados. Reinvestigação 3640/3826 preservada.
+- Próximo ordinal 8501, צָעִיר, após certificação. 
