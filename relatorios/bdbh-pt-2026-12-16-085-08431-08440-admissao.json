@@ -1,0 +1,1135 @@
+{
+  "module": "085",
+  "range": [
+    8431,
+    8440
+  ],
+  "parent_head": "354bcee8e0066b4d519604494e08a9c14aeb3101",
+  "source_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+  "inventory_blob": "6781d3e79b0b21d4b5e81af95bd856b3b2dc295f",
+  "overlay_blob": "95fbf0a384a446fbfd60631ac7f57fcb2cc54b8a",
+  "admitted_ordinals": [
+    8432,
+    8433,
+    8434,
+    8435,
+    8437,
+    8438,
+    8439,
+    8440
+  ],
+  "held": [
+    {
+      "ordinal": 8431,
+      "ref": "BDB, צָמֵא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Is 28.21 não contém צמאו; UXLC Is 48.21 contém ולא צמאו, também citado corretamente no próprio artigo. Não corrigir destino sem autorização da tabela.",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08431-08436-rascunhos.json",
+      "draft_blob": "350e97a773be512fb9ff65947807f0015f76de7f"
+    },
+    {
+      "ordinal": 8436,
+      "ref": "BDB, צָמַד",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte inglesa contém 'his lions' no contexto de espada atada; UXLC 2Sm 20.8 lê על־מתניו (sobre seus lombos). Preservado literalmente no rascunho, sem emenda conjectural para 'loins'.",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08431-08436-rascunhos.json",
+      "draft_blob": "350e97a773be512fb9ff65947807f0015f76de7f"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8431,
+      "tags": 89,
+      "identical": true
+    },
+    {
+      "ordinal": 8432,
+      "tags": 78,
+      "identical": true
+    },
+    {
+      "ordinal": 8433,
+      "tags": 60,
+      "identical": true
+    },
+    {
+      "ordinal": 8434,
+      "tags": 12,
+      "identical": true
+    },
+    {
+      "ordinal": 8435,
+      "tags": 18,
+      "identical": true
+    },
+    {
+      "ordinal": 8436,
+      "tags": 91,
+      "identical": true
+    },
+    {
+      "ordinal": 8437,
+      "tags": 108,
+      "identical": true
+    },
+    {
+      "ordinal": 8438,
+      "tags": 38,
+      "identical": true
+    },
+    {
+      "ordinal": 8439,
+      "tags": 12,
+      "identical": true
+    },
+    {
+      "ordinal": 8440,
+      "tags": 6,
+      "identical": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Psalms 42:3",
+      "label": "ψ 42:3",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "observed": "צמאה נפשי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Psalms 63:2",
+      "label": "63:2",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "9c5e3a77466be9835022d139366081729969be50",
+      "observed": "צמאה לך נפשי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Ruth 2:9",
+      "label": "Ru 2:9",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "0a9f91c7e19e44e4c3c9ac074f9ab318fc38be09",
+      "observed": "וצמת",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Judges 4:19",
+      "label": "Ju 4:19",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "681d01dcf703973b9bd8f4980b2a20c93ccc6080",
+      "observed": "צמאתי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Isaiah 28:21",
+      "label": "Is 28:21",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+      "observed": "sem צמאו; Is 48:21 contém ולא צמאו",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Exodus 17:3",
+      "label": "Ex 17:3",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "b758ad4bdf254e8475959e3a4c2e9a57f4bcb383",
+      "observed": "ויצמא / בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Judges 15:18",
+      "label": "Ju 15:18",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "87c184efa58d1bd1a8e4bcefe4e96ee8c3676f79",
+      "observed": "ויצמא / בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Isaiah 49:10",
+      "label": "Is 49:10",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+      "observed": "יצמאו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Job 24:11",
+      "label": "Jb 24:11",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "fa9e96ba871e0565d6c1917762dff0159134e74c",
+      "observed": "ויצמאו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Isaiah 65:13",
+      "label": "Is 65:13",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "observed": "תצמאו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Judges 4:19",
+      "label": "Ju 4:19",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "681d01dcf703973b9bd8f4980b2a20c93ccc6080",
+      "observed": "צמאתי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Judges 15:18",
+      "label": "15:18",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "87c184efa58d1bd1a8e4bcefe4e96ee8c3676f79",
+      "observed": "ויצמא / בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Ruth 2:9",
+      "label": "Ru 2:9",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "0a9f91c7e19e44e4c3c9ac074f9ab318fc38be09",
+      "observed": "וצמת",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Isaiah 48:21",
+      "label": "Is 48:21",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "876100bfbb8b88bdb3ba8d74db58c473902e7944",
+      "observed": "צמאו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Isaiah 49:10",
+      "label": "49:10",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+      "observed": "יצמאו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Isaiah 65:13",
+      "label": "65:13",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "b4799ea76e18c15424d991ab8cc02dd921d4a67b",
+      "observed": "תצמאו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Job 24:11",
+      "label": "Jb 24:11",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "fa9e96ba871e0565d6c1917762dff0159134e74c",
+      "observed": "ויצמאו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Exodus 17:3",
+      "label": "Ex 17:3",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "b758ad4bdf254e8475959e3a4c2e9a57f4bcb383",
+      "observed": "ויצמא / בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Psalms 42:3",
+      "label": "ψ 42:3",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "observed": "צמאה נפשי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Psalms 63:2",
+      "label": "63:2",
+      "kind": "UXLC",
+      "ordinal": 8431,
+      "blob": "9c5e3a77466be9835022d139366081729969be50",
+      "observed": "צמאה לך נפשי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Exodus 17:3",
+      "label": "Ex 17:3",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "b758ad4bdf254e8475959e3a4c2e9a57f4bcb383",
+      "observed": "ויצמא / בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Psalms 69:22",
+      "label": "ψ 69:22",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "61efc245cc1d42f42cefd12abadebb85f9923f6b",
+      "observed": "ולצמאי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Exodus 17:3",
+      "label": "Ex 17:3",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "b758ad4bdf254e8475959e3a4c2e9a57f4bcb383",
+      "observed": "ויצמא / בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Judges 15:18",
+      "label": "Ju 15:18",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "87c184efa58d1bd1a8e4bcefe4e96ee8c3676f79",
+      "observed": "ויצמא / בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Hosea 2:5",
+      "label": "Ho 2:5",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "353a7df09a7557ca0e09f5613eac72a1a0f8120c",
+      "observed": "בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Amos 8:13",
+      "label": "Am 8:13",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "b0d14786c956c1b3939a60958d66e2cddf330f5b",
+      "observed": "בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Lamentations 4:4",
+      "label": "La 4:4",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+      "observed": "בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Nehemiah 9:20",
+      "label": "Ne 9:20",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "observed": "לצמאם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Psalms 69:22",
+      "label": "ψ 69:22",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "61efc245cc1d42f42cefd12abadebb85f9923f6b",
+      "observed": "ולצמאי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Isaiah 5:13",
+      "label": "Is 5:13",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "observed": "צמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Deuteronomy 28:48",
+      "label": "Dt 28:48",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "observed": "ובצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Nehemiah 9:15",
+      "label": "Ne 9:15",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "5ad6e19ba953ec95f69d01c26f9600306c33d0b7",
+      "observed": "לצמאם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "II Chronicles 32:11",
+      "label": "2 Ch 32:11",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "00445897b1e99f263a0623b0544fcfd474aa3f58",
+      "observed": "ובצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Psalms 104:11",
+      "label": "ψ 104:11",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "observed": "צמאם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Isaiah 50:2",
+      "label": "Is 50:2",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "85d84b791e340dd9182081c857ebf0457eb0715e",
+      "observed": "ותמת בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Isaiah 44:3",
+      "label": "Is 44:3",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+      "observed": "על־צמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Isaiah 41:17",
+      "label": "Is 41:17",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "1469c1c17821150bfe271242fea4df8ceb711bed",
+      "observed": "בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Ezekiel 19:13",
+      "label": "Ez 19:13",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "0dcdf5813e060cd3deb640c404b01a3d5a81a98d",
+      "observed": "וצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Amos 8:11",
+      "label": "Am 8:11",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "b0d14786c956c1b3939a60958d66e2cddf330f5b",
+      "observed": "צמא למים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Jeremiah 48:18",
+      "label": "Je 48:18",
+      "kind": "UXLC",
+      "ordinal": 8432,
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+      "observed": "בצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 21:14",
+      "label": "Is 21:14",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+      "observed": "לקראת צמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Deuteronomy 29:18",
+      "label": "Dt 29:18",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+      "observed": "הצמאה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Psalms 107:5",
+      "label": "ψ 107:5",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+      "observed": "צמאים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "II Samuel 17:29",
+      "label": "2 S 17:29",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "observed": "וצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Proverbs 25:21",
+      "label": "Pr 25:21",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "3f8ae8243165b94af94cfabc26dd7a0300bfb31f",
+      "observed": "צמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Psalms 107:5",
+      "label": "ψ 107:5",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+      "observed": "צמאים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Isaiah 29:8",
+      "label": "Is 29:8",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+      "observed": "הצמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Isaiah 32:6",
+      "label": "32:6",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "dc5da1ca4f012f072d712511f5be0939e52df84c",
+      "observed": "משקה צמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Isaiah 21:14",
+      "label": "21:14",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+      "observed": "לקראת צמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Isaiah 55:1",
+      "label": "55:1",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "30b795075fad1e9ebefed76879ab2311ba1a7216",
+      "observed": "כל־צמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Isaiah 44:3",
+      "label": "44:3",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+      "observed": "על־צמא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Deuteronomy 29:18",
+      "label": "Dt 29:18",
+      "kind": "UXLC",
+      "ordinal": 8433,
+      "blob": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+      "observed": "הצמאה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Jeremiah 2:25",
+      "label": "Je 2:25",
+      "kind": "UXLC",
+      "ordinal": 8434,
+      "blob": "6e87e462ca4ec32cc5fa0c79ef6dd051f8b84400",
+      "observed": "מצמאה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Deuteronomy 8:15",
+      "label": "Dt 8:15",
+      "kind": "UXLC",
+      "ordinal": 8435,
+      "blob": "cae63630361302f8eb5f1079f72f777861dc12ad",
+      "observed": "וצמאון",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Isaiah 35:7",
+      "label": "Is 35:7",
+      "kind": "UXLC",
+      "ordinal": 8435,
+      "blob": "d88b1a5a965ce56b1c6cd4d57baff8e5c7ed1a40",
+      "observed": "וצמאון",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Psalms 107:33",
+      "label": "ψ 107:33",
+      "kind": "UXLC",
+      "ordinal": 8435,
+      "blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+      "observed": "לצמאון",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Numbers 25:3",
+      "label": "Nu 25:3",
+      "kind": "UXLC",
+      "ordinal": 8436,
+      "blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "observed": "ויצמד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Psalms 106:28",
+      "label": "ψ 106:28",
+      "kind": "UXLC",
+      "ordinal": 8436,
+      "blob": "45efa209cb4ca442d59d4539d059ef97b14f0ca9",
+      "observed": "ויצמדו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Numbers 25:5",
+      "label": "Nu 25:5",
+      "kind": "UXLC",
+      "ordinal": 8436,
+      "blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "observed": "הנצמדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Numbers 25:3",
+      "label": "Nu 25:3",
+      "kind": "UXLC",
+      "ordinal": 8436,
+      "blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "observed": "ויצמד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Numbers 25:5",
+      "label": "5",
+      "kind": "UXLC",
+      "ordinal": 8436,
+      "blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "observed": "הנצמדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Psalms 106:28",
+      "label": "ψ 106:28",
+      "kind": "UXLC",
+      "ordinal": 8436,
+      "blob": "45efa209cb4ca442d59d4539d059ef97b14f0ca9",
+      "observed": "ויצמדו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "II Samuel 20:8",
+      "label": "2 S 20:8",
+      "kind": "UXLC",
+      "ordinal": 8436,
+      "blob": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+      "observed": "חרב מצמדת על־מתניו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Psalms 50:19",
+      "label": "ψ 50:19",
+      "kind": "UXLC",
+      "ordinal": 8436,
+      "blob": "4f3bdd5d8e0e3f0adfc481f7968c87201846792c",
+      "observed": "תצמיד מרמה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "I Kings 19:19",
+      "label": "1 K 19:19",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "b5b08dd79a3f30cdddf37f1500d81cdf65e9cb5a",
+      "observed": "צמדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Judges 19:3",
+      "label": "Ju 19:3",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "8add5d90bed88ea8d97d4983f74599f90963eafa",
+      "observed": "צמד חמרים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Jeremiah 51:23",
+      "label": "Je 51:23",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+      "observed": "וצמדו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "I Kings 19:19",
+      "label": "1 K 19:19",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "b5b08dd79a3f30cdddf37f1500d81cdf65e9cb5a",
+      "observed": "צמדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "II Kings 9:25",
+      "label": "2 K 9:25",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "51acdb52afaf053dac4c46a9ff18b6c51c00a8ae",
+      "observed": "רכבים צמדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Isaiah 5:10",
+      "label": "Is 5:10",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "observed": "צמדי־כרם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Judges 19:3",
+      "label": "Ju 19:3",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "8add5d90bed88ea8d97d4983f74599f90963eafa",
+      "observed": "צמד חמרים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Judges 19:10",
+      "label": "10",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "8add5d90bed88ea8d97d4983f74599f90963eafa",
+      "observed": "צמד חמורים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "II Samuel 16:1",
+      "label": "2 S 16:1",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+      "observed": "צמד חמרים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "I Samuel 11:7",
+      "label": "1 S 11:7",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "346e7aad4e37444f3bcf046d4902008b06771343",
+      "observed": "צמד בקר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "I Kings 19:21",
+      "label": "1 K 19:21",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "b5b08dd79a3f30cdddf37f1500d81cdf65e9cb5a",
+      "observed": "צמד הבקר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "I Kings 19:19",
+      "label": "19",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "b5b08dd79a3f30cdddf37f1500d81cdf65e9cb5a",
+      "observed": "צמדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Job 1:3",
+      "label": "Jb 1:3",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "5f32b8493689ea90a5624782d5a12934e086ce6a",
+      "observed": "צמד־בקר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Job 42:12",
+      "label": "42:12",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "9632b9532356d762191a47e08e4929fb7990dc84",
+      "observed": "צמד בקר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "II Kings 5:17",
+      "label": "2 K 5:17",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "d3213cad739bc895d3b1aa4e27410007722c652e",
+      "observed": "צמד־פרדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Isaiah 21:7",
+      "label": "Is 21:7",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+      "observed": "צמד פרשים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Isaiah 21:9",
+      "label": "9",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+      "observed": "צמד פרשים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "II Kings 9:25",
+      "label": "2 K 9:25",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "51acdb52afaf053dac4c46a9ff18b6c51c00a8ae",
+      "observed": "רכבים צמדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Jeremiah 51:23",
+      "label": "Je 51:23",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+      "observed": "וצמדו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "I Samuel 14:14",
+      "label": "1 S 14:14",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "observed": "צמד שדה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "Isaiah 5:10",
+      "label": "Is 5:10",
+      "kind": "UXLC",
+      "ordinal": 8437,
+      "blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "observed": "צמדי־כרם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 24:22",
+      "label": "Gn 24:22",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "observed": "צמידים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Numbers 31:50",
+      "label": "Nu 31:50",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "d00ec4d73f961dd2c1ba7e39435d34748178c581",
+      "observed": "וצמיד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Genesis 24:22",
+      "label": "Gn 24:22",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "observed": "צמידים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Genesis 24:22",
+      "label": "Gn 24:22",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "observed": "צמידים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Genesis 24:30",
+      "label": "30",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "observed": "הצמדים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Genesis 24:47",
+      "label": "47",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "da7de4be4df352f1ef6cbff6872830e090fceef5",
+      "observed": "הצמידים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Numbers 31:50",
+      "label": "Nu 31:50",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "d00ec4d73f961dd2c1ba7e39435d34748178c581",
+      "observed": "וצמיד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Ezekiel 16:11",
+      "label": "Ez 16:11",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "observed": "צמידים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Ezekiel 23:42",
+      "label": "23:42",
+      "kind": "UXLC",
+      "ordinal": 8438,
+      "blob": "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+      "observed": "צמידים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Numbers 19:15",
+      "label": "Nu 19:15",
+      "kind": "UXLC",
+      "ordinal": 8439,
+      "blob": "64e24da671d9590b86e2e7ccdd86a88295ac4817",
+      "observed": "צמיד פתיל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, צמם",
+      "label": "צמם",
+      "kind": "LEXICAL",
+      "ordinal": 8440,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "observed": "BDB, צמם — ordinal 8445",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 31,
+    "internalLinks": 182,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "changed": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440
+    ],
+    "changedRows": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440
+    ],
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "previousRecordsPreserved": true
+  },
+  "limits": "DOM, fac-símile integral, auditoria atômica e novas reinvestigações históricas não executados; integração do módulo pendente.",
+  "next_actionable_ordinal": 8441
+}
