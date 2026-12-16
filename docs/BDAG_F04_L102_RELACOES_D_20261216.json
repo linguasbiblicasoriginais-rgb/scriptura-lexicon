@@ -1,0 +1,3956 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L102",
+  "control": "F04-R02",
+  "part": "D",
+  "range": [
+    1866,
+    1920
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "2c127540a196fb323c451c5ffe5f6bb40348a05b",
+  "sourceFnv": "e614bdb7",
+  "records": [
+    {
+      "ordinal": 1866,
+      "line": 26278,
+      "sourceFnv": "3501d20a",
+      "markers": [
+        {
+          "index": 1955,
+          "inLine": 1,
+          "text": "διακούω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 1,
+      "id": "entry-diakouo-bdag",
+      "rowId": "entry-diakouo-bdag",
+      "cardId": "entry-diakouo-bdag",
+      "rowLemma": "διακούω",
+      "cardLemma": "διακούω",
+      "cardMeta": "⟦diakoúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diakouo-bdag",
+        "cardId": "entry-diakouo-bdag",
+        "rowLemma": "διακούω",
+        "cardLemma": "διακούω",
+        "meta": "⟦diakoúō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1867,
+      "line": 26283,
+      "sourceFnv": "57b0daa3",
+      "markers": [
+        {
+          "index": 1956,
+          "inLine": 1,
+          "text": "διακρίνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 2,
+      "id": "entry-diakrino-bdag",
+      "rowId": "entry-diakrino-bdag",
+      "cardId": "entry-diakrino-bdag",
+      "rowLemma": "διακρίνω",
+      "cardLemma": "διακρίνω",
+      "cardMeta": "⟦diakrínō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 10,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diakrino-bdag",
+        "cardId": "entry-diakrino-bdag",
+        "rowLemma": "διακρίνω",
+        "cardLemma": "διακρίνω",
+        "meta": "⟦diakrínō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 10
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1868,
+      "line": 26319,
+      "sourceFnv": "fa87b89d",
+      "markers": [
+        {
+          "index": 1957,
+          "inLine": 1,
+          "text": "διάκρισις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 3,
+      "id": "entry-diakrisis-bdag",
+      "rowId": "entry-diakrisis-bdag",
+      "cardId": "entry-diakrisis-bdag",
+      "rowLemma": "διάκρισις, εως, ἡ",
+      "cardLemma": "διάκρισις, εως, ἡ",
+      "cardMeta": "⟦diákrisis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διακρίνω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diakrisis-bdag",
+        "cardId": "entry-diakrisis-bdag",
+        "rowLemma": "διάκρισις, εως, ἡ",
+        "cardLemma": "διάκρισις, εως, ἡ",
+        "meta": "⟦diákrisis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1869,
+      "line": 26330,
+      "sourceFnv": "dd69dece",
+      "markers": [
+        {
+          "index": 1958,
+          "inLine": 1,
+          "text": "διακυβερνάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 4,
+      "id": "entry-diakybernao-bdag",
+      "rowId": "entry-diakybernao-bdag",
+      "cardId": "entry-diakybernao-bdag",
+      "rowLemma": "διακυβερνάω",
+      "cardLemma": "διακυβερνάω",
+      "cardMeta": "⟦diakybernáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diakybernao-bdag",
+        "cardId": "entry-diakybernao-bdag",
+        "rowLemma": "διακυβερνάω",
+        "cardLemma": "διακυβερνάω",
+        "meta": "⟦diakybernáō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1870,
+      "line": 26334,
+      "sourceFnv": "9600e011",
+      "markers": [
+        {
+          "index": 1959,
+          "inLine": 1,
+          "text": "διακωλύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 5,
+      "id": "entry-diakolyo-bdag",
+      "rowId": "entry-diakolyo-bdag",
+      "cardId": "entry-diakolyo-bdag",
+      "rowLemma": "διακωλύω",
+      "cardLemma": "διακωλύω",
+      "cardMeta": "⟦diakōlýō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diakolyo-bdag",
+        "cardId": "entry-diakolyo-bdag",
+        "rowLemma": "διακωλύω",
+        "cardLemma": "διακωλύω",
+        "meta": "⟦diakōlýō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1871,
+      "line": 26338,
+      "sourceFnv": "c996f68e",
+      "markers": [
+        {
+          "index": 1960,
+          "inLine": 1,
+          "text": "διαλαλέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 6,
+      "id": "entry-dialaleo-bdag",
+      "rowId": "entry-dialaleo-bdag",
+      "cardId": "entry-dialaleo-bdag",
+      "rowLemma": "διαλαλέω",
+      "cardLemma": "διαλαλέω",
+      "cardMeta": "⟦dialaléō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "λαλέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialaleo-bdag",
+        "cardId": "entry-dialaleo-bdag",
+        "rowLemma": "διαλαλέω",
+        "cardLemma": "διαλαλέω",
+        "meta": "⟦dialaléō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1872,
+      "line": 26343,
+      "sourceFnv": "15f3a7bb",
+      "markers": [
+        {
+          "index": 1961,
+          "inLine": 1,
+          "text": "διαλέγομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 7,
+      "id": "entry-dialegomai-bdag",
+      "rowId": "entry-dialegomai-bdag",
+      "cardId": "entry-dialegomai-bdag",
+      "rowLemma": "διαλέγομαι",
+      "cardLemma": "διαλέγομαι",
+      "cardMeta": "⟦dialégomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialegomai-bdag",
+        "cardId": "entry-dialegomai-bdag",
+        "rowLemma": "διαλέγομαι",
+        "cardLemma": "διαλέγομαι",
+        "meta": "⟦dialégomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1873,
+      "line": 26354,
+      "sourceFnv": "28a43409",
+      "markers": [
+        {
+          "index": 1962,
+          "inLine": 1,
+          "text": "διαλείπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 8,
+      "id": "entry-dialeipo-bdag",
+      "rowId": "entry-dialeipo-bdag",
+      "cardId": "entry-dialeipo-bdag",
+      "rowLemma": "διαλείπω",
+      "cardLemma": "διαλείπω",
+      "cardMeta": "⟦dialeípō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 13,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 13,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialeipo-bdag",
+        "cardId": "entry-dialeipo-bdag",
+        "rowLemma": "διαλείπω",
+        "cardLemma": "διαλείπω",
+        "meta": "⟦dialeípō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1874,
+      "line": 26358,
+      "sourceFnv": "4e154db0",
+      "markers": [
+        {
+          "index": 1963,
+          "inLine": 1,
+          "text": "διάλεκτος, ου, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 9,
+      "id": "entry-dialektos-bdag",
+      "rowId": "entry-dialektos-bdag",
+      "cardId": "entry-dialektos-bdag",
+      "rowLemma": "διάλεκτος, ου, ἡ",
+      "cardLemma": "διάλεκτος, ου, ἡ",
+      "cardMeta": "⟦diálektos⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διαλέγομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialektos-bdag",
+        "cardId": "entry-dialektos-bdag",
+        "rowLemma": "διάλεκτος, ου, ἡ",
+        "cardLemma": "διάλεκτος, ου, ἡ",
+        "meta": "⟦diálektos⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1875,
+      "line": 26362,
+      "sourceFnv": "83e32d96",
+      "markers": [
+        {
+          "index": 1964,
+          "inLine": 1,
+          "text": "διαλιμπάνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 10,
+      "id": "entry-dialimpano-bdag",
+      "rowId": "entry-dialimpano-bdag",
+      "cardId": "entry-dialimpano-bdag",
+      "rowLemma": "διαλιμπάνω",
+      "cardLemma": "διαλιμπάνω",
+      "cardMeta": "⟦dialimpánō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialimpano-bdag",
+        "cardId": "entry-dialimpano-bdag",
+        "rowLemma": "διαλιμπάνω",
+        "cardLemma": "διαλιμπάνω",
+        "meta": "⟦dialimpánō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1876,
+      "line": 26366,
+      "sourceFnv": "7fea8f98",
+      "markers": [
+        {
+          "index": 1965,
+          "inLine": 1,
+          "text": "διαλλάσσομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 11,
+      "id": "entry-diallassomai-bdag",
+      "rowId": "entry-diallassomai-bdag",
+      "cardId": "entry-diallassomai-bdag",
+      "rowLemma": "διαλλάσσομαι",
+      "cardLemma": "διαλλάσσομαι",
+      "cardMeta": "⟦diallássomai⟧·verbo médio-passivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 12,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 12,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diallassomai-bdag",
+        "cardId": "entry-diallassomai-bdag",
+        "rowLemma": "διαλλάσσομαι",
+        "cardLemma": "διαλλάσσομαι",
+        "meta": "⟦diallássomai⟧·verbo médio-passivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1877,
+      "line": 26371,
+      "sourceFnv": "5aad402f",
+      "markers": [
+        {
+          "index": 1966,
+          "inLine": 1,
+          "text": "διαλογίζομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 12,
+      "id": "entry-dialogizomai-bdag",
+      "rowId": "entry-dialogizomai-bdag",
+      "cardId": "entry-dialogizomai-bdag",
+      "rowLemma": "διαλογίζομαι",
+      "cardLemma": "διαλογίζομαι",
+      "cardMeta": "⟦dialogízomai⟧·verbo médio depoente",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialogizomai-bdag",
+        "cardId": "entry-dialogizomai-bdag",
+        "rowLemma": "διαλογίζομαι",
+        "cardLemma": "διαλογίζομαι",
+        "meta": "⟦dialogízomai⟧·verbo médio depoente",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1878,
+      "line": 26383,
+      "sourceFnv": "1d31afff",
+      "markers": [
+        {
+          "index": 1967,
+          "inLine": 1,
+          "text": "διαλογισμός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 13,
+      "id": "entry-dialogismos-bdag",
+      "rowId": "entry-dialogismos-bdag",
+      "cardId": "entry-dialogismos-bdag",
+      "rowLemma": "διαλογισμός, οῦ, ὁ",
+      "cardLemma": "διαλογισμός, οῦ, ὁ",
+      "cardMeta": "⟦dialogismós⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διαλογίζομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialogismos-bdag",
+        "cardId": "entry-dialogismos-bdag",
+        "rowLemma": "διαλογισμός, οῦ, ὁ",
+        "cardLemma": "διαλογισμός, οῦ, ὁ",
+        "meta": "⟦dialogismós⟧·substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1879,
+      "line": 26400,
+      "sourceFnv": "695a470b",
+      "markers": [
+        {
+          "index": 1968,
+          "inLine": 1,
+          "text": "διάλυσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 14,
+      "id": "entry-dialysis-bdag",
+      "rowId": "entry-dialysis-bdag",
+      "cardId": "entry-dialysis-bdag",
+      "rowLemma": "διάλυσις, εως, ἡ",
+      "cardLemma": "διάλυσις, εως, ἡ",
+      "cardMeta": "⟦diálysis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διαλύω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialysis-bdag",
+        "cardId": "entry-dialysis-bdag",
+        "rowLemma": "διάλυσις, εως, ἡ",
+        "cardLemma": "διάλυσις, εως, ἡ",
+        "meta": "⟦diálysis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1880,
+      "line": 26405,
+      "sourceFnv": "5d34e188",
+      "markers": [
+        {
+          "index": 1969,
+          "inLine": 1,
+          "text": "διαλύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 15,
+      "id": "entry-dialyo-bdag",
+      "rowId": "entry-dialyo-bdag",
+      "cardId": "entry-dialyo-bdag",
+      "rowLemma": "διαλύω",
+      "cardLemma": "διαλύω",
+      "cardMeta": "⟦dialýō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dialyo-bdag",
+        "cardId": "entry-dialyo-bdag",
+        "rowLemma": "διαλύω",
+        "cardLemma": "διαλύω",
+        "meta": "⟦dialýō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 5
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1881,
+      "line": 26425,
+      "sourceFnv": "f08dacb7",
+      "markers": [
+        {
+          "index": 1970,
+          "inLine": 1,
+          "text": "διαμαρτάνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 16,
+      "id": "entry-diamartano-bdag",
+      "rowId": "entry-diamartano-bdag",
+      "cardId": "entry-diamartano-bdag",
+      "rowLemma": "διαμαρτάνω",
+      "cardLemma": "διαμαρτάνω",
+      "cardMeta": "⟦diamartánō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diamartano-bdag",
+        "cardId": "entry-diamartano-bdag",
+        "rowLemma": "διαμαρτάνω",
+        "cardLemma": "διαμαρτάνω",
+        "meta": "⟦diamartánō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1882,
+      "line": 26430,
+      "sourceFnv": "b244815f",
+      "markers": [
+        {
+          "index": 1971,
+          "inLine": 1,
+          "text": "διαμαρτύρομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 17,
+      "id": "entry-diamartyromai-bdag",
+      "rowId": "entry-diamartyromai-bdag",
+      "cardId": "entry-diamartyromai-bdag",
+      "rowLemma": "διαμαρτύρομαι",
+      "cardLemma": "διαμαρτύρομαι",
+      "cardMeta": "⟦diamartýromai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diamartyromai-bdag",
+        "cardId": "entry-diamartyromai-bdag",
+        "rowLemma": "διαμαρτύρομαι",
+        "cardLemma": "διαμαρτύρομαι",
+        "meta": "⟦diamartýromai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1883,
+      "line": 26441,
+      "sourceFnv": "7dc328c3",
+      "markers": [
+        {
+          "index": 1972,
+          "inLine": 1,
+          "text": "διαμάχομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 18,
+      "id": "entry-diamachomai-bdag",
+      "rowId": "entry-diamachomai-bdag",
+      "cardId": "entry-diamachomai-bdag",
+      "rowLemma": "διαμάχομαι",
+      "cardLemma": "διαμάχομαι",
+      "cardMeta": "⟦diamáchomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diamachomai-bdag",
+        "cardId": "entry-diamachomai-bdag",
+        "rowLemma": "διαμάχομαι",
+        "cardLemma": "διαμάχομαι",
+        "meta": "⟦diamáchomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1884,
+      "line": 26446,
+      "sourceFnv": "811fbdf0",
+      "markers": [
+        {
+          "index": 1973,
+          "inLine": 1,
+          "text": "διαμένω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 19,
+      "id": "entry-diameno-bdag",
+      "rowId": "entry-diameno-bdag",
+      "cardId": "entry-diameno-bdag",
+      "rowLemma": "διαμένω",
+      "cardLemma": "διαμένω",
+      "cardMeta": "⟦diaménō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diameno-bdag",
+        "cardId": "entry-diameno-bdag",
+        "rowLemma": "διαμένω",
+        "cardLemma": "διαμένω",
+        "meta": "⟦diaménō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1885,
+      "line": 26461,
+      "sourceFnv": "c9f2fcb2",
+      "markers": [
+        {
+          "index": 1974,
+          "inLine": 1,
+          "text": "διαμερίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0083.js",
+      "blob": "92dba85e63795b4e604a59863030bc8c53bdfe09",
+      "component": 83,
+      "position": 20,
+      "id": "entry-diamerizo-bdag",
+      "rowId": "entry-diamerizo-bdag",
+      "cardId": "entry-diamerizo-bdag",
+      "rowLemma": "διαμερίζω",
+      "cardLemma": "διαμερίζω",
+      "cardMeta": "⟦diamerízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 10,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diamerizo-bdag",
+        "cardId": "entry-diamerizo-bdag",
+        "rowLemma": "διαμερίζω",
+        "cardLemma": "διαμερίζω",
+        "meta": "⟦diamerízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1886,
+      "line": 26475,
+      "sourceFnv": "8ab12db8",
+      "markers": [
+        {
+          "index": 1975,
+          "inLine": 1,
+          "text": "διαμερισμός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 1,
+      "id": "entry-diamerismos-bdag",
+      "rowId": "entry-diamerismos-bdag",
+      "cardId": "entry-diamerismos-bdag",
+      "rowLemma": "διαμερισμός, οῦ, ὁ",
+      "cardLemma": "διαμερισμός, οῦ, ὁ",
+      "cardMeta": "⟦diamerismós⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diamerismos-bdag",
+        "cardId": "entry-diamerismos-bdag",
+        "rowLemma": "διαμερισμός, οῦ, ὁ",
+        "cardLemma": "διαμερισμός, οῦ, ὁ",
+        "meta": "⟦diamerismós⟧·substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1887,
+      "line": 26479,
+      "sourceFnv": "e7a7a7b7",
+      "markers": [
+        {
+          "index": 1976,
+          "inLine": 1,
+          "text": "διανέμω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 2,
+      "id": "entry-dianemo-bdag",
+      "rowId": "entry-dianemo-bdag",
+      "cardId": "entry-dianemo-bdag",
+      "rowLemma": "διανέμω",
+      "cardLemma": "διανέμω",
+      "cardMeta": "⟦dianémō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianemo-bdag",
+        "cardId": "entry-dianemo-bdag",
+        "rowLemma": "διανέμω",
+        "cardLemma": "διανέμω",
+        "meta": "⟦dianémō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1888,
+      "line": 26483,
+      "sourceFnv": "0be21330",
+      "markers": [
+        {
+          "index": 1977,
+          "inLine": 1,
+          "text": "διανεύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 3,
+      "id": "entry-dianeuo-bdag",
+      "rowId": "entry-dianeuo-bdag",
+      "cardId": "entry-dianeuo-bdag",
+      "rowLemma": "διανεύω",
+      "cardLemma": "διανεύω",
+      "cardMeta": "⟦dianeúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianeuo-bdag",
+        "cardId": "entry-dianeuo-bdag",
+        "rowLemma": "διανεύω",
+        "cardLemma": "διανεύω",
+        "meta": "⟦dianeúō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1889,
+      "line": 26487,
+      "sourceFnv": "8ac1a895",
+      "markers": [
+        {
+          "index": 1978,
+          "inLine": 1,
+          "text": "διανοέομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 4,
+      "id": "entry-dianoeomai-bdag",
+      "rowId": "entry-dianoeomai-bdag",
+      "cardId": "entry-dianoeomai-bdag",
+      "rowLemma": "διανοέομαι",
+      "cardLemma": "διανοέομαι",
+      "cardMeta": "⟦dianoéomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "νοέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianoeomai-bdag",
+        "cardId": "entry-dianoeomai-bdag",
+        "rowLemma": "διανοέομαι",
+        "cardLemma": "διανοέομαι",
+        "meta": "⟦dianoéomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1890,
+      "line": 26491,
+      "sourceFnv": "963dac0f",
+      "markers": [
+        {
+          "index": 1979,
+          "inLine": 1,
+          "text": "διανόημα"
+        },
+        {
+          "index": 1980,
+          "inLine": 2,
+          "text": ", ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 5,
+      "id": "entry-dianoema-bdag",
+      "rowId": "entry-dianoema-bdag",
+      "cardId": "entry-dianoema-bdag",
+      "rowLemma": "διανόημα, ατος, τό",
+      "cardLemma": "διανόημα, ατος, τό",
+      "cardMeta": "⟦dianóēma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διανοέομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianoema-bdag",
+        "cardId": "entry-dianoema-bdag",
+        "rowLemma": "διανόημα, ατος, τό",
+        "cardLemma": "διανόημα, ατος, τό",
+        "meta": "⟦dianóēma⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "SPLIT_MORPHOLOGICAL_HEADER"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1891,
+      "line": 26496,
+      "sourceFnv": "4feee9b0",
+      "markers": [
+        {
+          "index": 1981,
+          "inLine": 1,
+          "text": "διάνοια, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 6,
+      "id": "entry-dianoia-bdag",
+      "rowId": "entry-dianoia-bdag",
+      "cardId": "entry-dianoia-bdag",
+      "rowLemma": "διάνοια, ας, ἡ",
+      "cardLemma": "διάνοια, ας, ἡ",
+      "cardMeta": "⟦diánoia⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διανοέομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianoia-bdag",
+        "cardId": "entry-dianoia-bdag",
+        "rowLemma": "διάνοια, ας, ἡ",
+        "cardLemma": "διάνοια, ας, ἡ",
+        "meta": "⟦diánoia⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 5
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1892,
+      "line": 26517,
+      "sourceFnv": "73cf184f",
+      "markers": [
+        {
+          "index": 1982,
+          "inLine": 1,
+          "text": "διανοίγω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 7,
+      "id": "entry-dianoigo-bdag",
+      "rowId": "entry-dianoigo-bdag",
+      "cardId": "entry-dianoigo-bdag",
+      "rowLemma": "διανοίγω",
+      "cardLemma": "διανοίγω",
+      "cardMeta": "⟦dianoígō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianoigo-bdag",
+        "cardId": "entry-dianoigo-bdag",
+        "rowLemma": "διανοίγω",
+        "cardLemma": "διανοίγω",
+        "meta": "⟦dianoígō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1893,
+      "line": 26534,
+      "sourceFnv": "f83ad79d",
+      "markers": [
+        {
+          "index": 1983,
+          "inLine": 1,
+          "text": "διανυκτέρευσις"
+        },
+        {
+          "index": 1984,
+          "inLine": 2,
+          "text": ", εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 8,
+      "id": "entry-dianyktereusis-bdag",
+      "rowId": "entry-dianyktereusis-bdag",
+      "cardId": "entry-dianyktereusis-bdag",
+      "rowLemma": "διανυκτέρευσις, εως, ἡ",
+      "cardLemma": "διανυκτέρευσις, εως, ἡ",
+      "cardMeta": "⟦dianykteréusis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διανυκτερεύω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianyktereusis-bdag",
+        "cardId": "entry-dianyktereusis-bdag",
+        "rowLemma": "διανυκτέρευσις, εως, ἡ",
+        "cardLemma": "διανυκτέρευσις, εως, ἡ",
+        "meta": "⟦dianykteréusis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "SPLIT_MORPHOLOGICAL_HEADER"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1894,
+      "line": 26538,
+      "sourceFnv": "cb49fa9f",
+      "markers": [
+        {
+          "index": 1985,
+          "inLine": 1,
+          "text": "διανυκτερεύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 9,
+      "id": "entry-dianyktereuo-bdag",
+      "rowId": "entry-dianyktereuo-bdag",
+      "cardId": "entry-dianyktereuo-bdag",
+      "rowLemma": "διανυκτερεύω",
+      "cardLemma": "διανυκτερεύω",
+      "cardMeta": "⟦dianyktereúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianyktereuo-bdag",
+        "cardId": "entry-dianyktereuo-bdag",
+        "rowLemma": "διανυκτερεύω",
+        "cardLemma": "διανυκτερεύω",
+        "meta": "⟦dianyktereúō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1895,
+      "line": 26543,
+      "sourceFnv": "c70aca87",
+      "markers": [
+        {
+          "index": 1986,
+          "inLine": 1,
+          "text": "διανύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 10,
+      "id": "entry-dianyo-bdag",
+      "rowId": "entry-dianyo-bdag",
+      "cardId": "entry-dianyo-bdag",
+      "rowLemma": "διανύω",
+      "cardLemma": "διανύω",
+      "cardMeta": "⟦dianýō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-dianyo-bdag",
+        "cardId": "entry-dianyo-bdag",
+        "rowLemma": "διανύω",
+        "cardLemma": "διανύω",
+        "meta": "⟦dianýō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1896,
+      "line": 26554,
+      "sourceFnv": "659a31aa",
+      "markers": [
+        {
+          "index": 1987,
+          "inLine": 1,
+          "text": "διαπαντός"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 11,
+      "id": "entry-diapantos-bdag",
+      "rowId": "entry-diapantos-bdag",
+      "cardId": "entry-diapantos-bdag",
+      "rowLemma": "διαπαντός",
+      "cardLemma": "διαπαντός",
+      "cardMeta": "⟦diapantós⟧·expressão adverbial",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διά",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diapantos-bdag",
+        "cardId": "entry-diapantos-bdag",
+        "rowLemma": "διαπαντός",
+        "cardLemma": "διαπαντός",
+        "meta": "⟦diapantós⟧·expressão adverbial",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1897,
+      "line": 26558,
+      "sourceFnv": "f58a7377",
+      "markers": [
+        {
+          "index": 1988,
+          "inLine": 1,
+          "text": "διαπαρατριβή"
+        },
+        {
+          "index": 1989,
+          "inLine": 2,
+          "text": ", ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 12,
+      "id": "entry-diaparatribe-bdag",
+      "rowId": "entry-diaparatribe-bdag",
+      "cardId": "entry-diaparatribe-bdag",
+      "rowLemma": "διαπαρατριβή, ῆς, ἡ",
+      "cardLemma": "διαπαρατριβή, ῆς, ἡ",
+      "cardMeta": "⟦diaparatribḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaparatribe-bdag",
+        "cardId": "entry-diaparatribe-bdag",
+        "rowLemma": "διαπαρατριβή, ῆς, ἡ",
+        "cardLemma": "διαπαρατριβή, ῆς, ἡ",
+        "meta": "⟦diaparatribḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "SPLIT_MORPHOLOGICAL_HEADER"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1898,
+      "line": 26562,
+      "sourceFnv": "5cecc5ba",
+      "markers": [
+        {
+          "index": 1990,
+          "inLine": 1,
+          "text": "διαπειράζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 13,
+      "id": "entry-diapeirazo-bdag",
+      "rowId": "entry-diapeirazo-bdag",
+      "cardId": "entry-diapeirazo-bdag",
+      "rowLemma": "διαπειράζω",
+      "cardLemma": "διαπειράζω",
+      "cardMeta": "⟦diapeirázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "πειράζω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diapeirazo-bdag",
+        "cardId": "entry-diapeirazo-bdag",
+        "rowLemma": "διαπειράζω",
+        "cardLemma": "διαπειράζω",
+        "meta": "⟦diapeirázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1899,
+      "line": 26566,
+      "sourceFnv": "81e4897b",
+      "markers": [
+        {
+          "index": 1991,
+          "inLine": 1,
+          "text": "διαπειράω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 14,
+      "id": "entry-diapeirao-bdag",
+      "rowId": "entry-diapeirao-bdag",
+      "cardId": "entry-diapeirao-bdag",
+      "rowLemma": "διαπειράω",
+      "cardLemma": "διαπειράω",
+      "cardMeta": "⟦diapeiráō⟧·verbo; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διαπειράζω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diapeirao-bdag",
+        "cardId": "entry-diapeirao-bdag",
+        "rowLemma": "διαπειράω",
+        "cardLemma": "διαπειράω",
+        "meta": "⟦diapeiráō⟧·verbo; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1900,
+      "line": 26570,
+      "sourceFnv": "fc0a0d59",
+      "markers": [
+        {
+          "index": 1992,
+          "inLine": 1,
+          "text": "διαπέμπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 15,
+      "id": "entry-diapempo-bdag",
+      "rowId": "entry-diapempo-bdag",
+      "cardId": "entry-diapempo-bdag",
+      "rowLemma": "διαπέμπω",
+      "cardLemma": "διαπέμπω",
+      "cardMeta": "⟦diapémpō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diapempo-bdag",
+        "cardId": "entry-diapempo-bdag",
+        "rowLemma": "διαπέμπω",
+        "cardLemma": "διαπέμπω",
+        "meta": "⟦diapémpō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1901,
+      "line": 26574,
+      "sourceFnv": "a0587610",
+      "markers": [
+        {
+          "index": 1993,
+          "inLine": 1,
+          "text": "διαπεράω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 16,
+      "id": "entry-diaperao-bdag",
+      "rowId": "entry-diaperao-bdag",
+      "cardId": "entry-diaperao-bdag",
+      "rowLemma": "διαπεράω",
+      "cardLemma": "διαπεράω",
+      "cardMeta": "⟦diaperáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaperao-bdag",
+        "cardId": "entry-diaperao-bdag",
+        "rowLemma": "διαπεράω",
+        "cardLemma": "διαπεράω",
+        "meta": "⟦diaperáō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1902,
+      "line": 26578,
+      "sourceFnv": "02cddabd",
+      "markers": [
+        {
+          "index": 1994,
+          "inLine": 1,
+          "text": "διαπλανάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 17,
+      "id": "entry-diaplanao-bdag",
+      "rowId": "entry-diaplanao-bdag",
+      "cardId": "entry-diaplanao-bdag",
+      "rowLemma": "διαπλανάω",
+      "cardLemma": "διαπλανάω",
+      "cardMeta": "⟦diaplanáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "πλανάω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaplanao-bdag",
+        "cardId": "entry-diaplanao-bdag",
+        "rowLemma": "διαπλανάω",
+        "cardLemma": "διαπλανάω",
+        "meta": "⟦diaplanáō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1903,
+      "line": 26582,
+      "sourceFnv": "e443e5ba",
+      "markers": [
+        {
+          "index": 1995,
+          "inLine": 1,
+          "text": "διαπλέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 18,
+      "id": "entry-diapleo-bdag",
+      "rowId": "entry-diapleo-bdag",
+      "cardId": "entry-diapleo-bdag",
+      "rowLemma": "διαπλέω",
+      "cardLemma": "διαπλέω",
+      "cardMeta": "⟦diapléō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diapleo-bdag",
+        "cardId": "entry-diapleo-bdag",
+        "rowLemma": "διαπλέω",
+        "cardLemma": "διαπλέω",
+        "meta": "⟦diapléō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1904,
+      "line": 26586,
+      "sourceFnv": "ea84f96e",
+      "markers": [
+        {
+          "index": 1996,
+          "inLine": 1,
+          "text": "διαπονέομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 19,
+      "id": "entry-diaponeomai-bdag",
+      "rowId": "entry-diaponeomai-bdag",
+      "cardId": "entry-diaponeomai-bdag",
+      "rowLemma": "διαπονέομαι",
+      "cardLemma": "διαπονέομαι",
+      "cardMeta": "⟦diaponéomai⟧·verbo médio-passivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaponeomai-bdag",
+        "cardId": "entry-diaponeomai-bdag",
+        "rowLemma": "διαπονέομαι",
+        "cardLemma": "διαπονέομαι",
+        "meta": "⟦diaponéomai⟧·verbo médio-passivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1905,
+      "line": 26591,
+      "sourceFnv": "4d9fdc85",
+      "markers": [
+        {
+          "index": 1997,
+          "inLine": 1,
+          "text": "διαπορεύομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0084.js",
+      "blob": "e5d66b9b4a1c2eda88df668fbaf0193f44b87eee",
+      "component": 84,
+      "position": 20,
+      "id": "entry-diaporeuomai-bdag",
+      "rowId": "entry-diaporeuomai-bdag",
+      "cardId": "entry-diaporeuomai-bdag",
+      "rowLemma": "διαπορεύομαι",
+      "cardLemma": "διαπορεύομαι",
+      "cardMeta": "⟦diaporeúomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaporeuomai-bdag",
+        "cardId": "entry-diaporeuomai-bdag",
+        "rowLemma": "διαπορεύομαι",
+        "cardLemma": "διαπορεύομαι",
+        "meta": "⟦diaporeúomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1906,
+      "line": 26602,
+      "sourceFnv": "673a8bb6",
+      "markers": [
+        {
+          "index": 1998,
+          "inLine": 1,
+          "text": "διαπορέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 1,
+      "id": "entry-diaporeo-bdag",
+      "rowId": "entry-diaporeo-bdag",
+      "cardId": "entry-diaporeo-bdag",
+      "rowLemma": "διαπορέω",
+      "cardLemma": "διαπορέω",
+      "cardMeta": "⟦diaporéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaporeo-bdag",
+        "cardId": "entry-diaporeo-bdag",
+        "rowLemma": "διαπορέω",
+        "cardLemma": "διαπορέω",
+        "meta": "⟦diaporéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1907,
+      "line": 26606,
+      "sourceFnv": "f9c67c6f",
+      "markers": [
+        {
+          "index": 1999,
+          "inLine": 1,
+          "text": "διαπραγματεύομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 2,
+      "id": "entry-diapragmateuomai-bdag",
+      "rowId": "entry-diapragmateuomai-bdag",
+      "cardId": "entry-diapragmateuomai-bdag",
+      "rowLemma": "διαπραγματεύομαι",
+      "cardLemma": "διαπραγματεύομαι",
+      "cardMeta": "⟦diapragmateúomai⟧·verbo médio depoente",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diapragmateuomai-bdag",
+        "cardId": "entry-diapragmateuomai-bdag",
+        "rowLemma": "διαπραγματεύομαι",
+        "cardLemma": "διαπραγματεύομαι",
+        "meta": "⟦diapragmateúomai⟧·verbo médio depoente",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1908,
+      "line": 26610,
+      "sourceFnv": "4ed15e8f",
+      "markers": [
+        {
+          "index": 2000,
+          "inLine": 1,
+          "text": "διαπρίω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 3,
+      "id": "entry-diaprio-bdag",
+      "rowId": "entry-diaprio-bdag",
+      "cardId": "entry-diaprio-bdag",
+      "rowLemma": "διαπρίω",
+      "cardLemma": "διαπρίω",
+      "cardMeta": "⟦diapríō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaprio-bdag",
+        "cardId": "entry-diaprio-bdag",
+        "rowLemma": "διαπρίω",
+        "cardLemma": "διαπρίω",
+        "meta": "⟦diapríō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1909,
+      "line": 26614,
+      "sourceFnv": "9c0f31e6",
+      "markers": [
+        {
+          "index": 2001,
+          "inLine": 1,
+          "text": "διαρθρόω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 4,
+      "id": "entry-diarthroo-bdag",
+      "rowId": "entry-diarthroo-bdag",
+      "cardId": "entry-diarthroo-bdag",
+      "rowLemma": "διαρθρόω",
+      "cardLemma": "διαρθρόω",
+      "cardMeta": "⟦diarthróō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diarthroo-bdag",
+        "cardId": "entry-diarthroo-bdag",
+        "rowLemma": "διαρθρόω",
+        "cardLemma": "διαρθρόω",
+        "meta": "⟦diarthróō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1910,
+      "line": 26618,
+      "sourceFnv": "baeb6cd5",
+      "markers": [
+        {
+          "index": 2002,
+          "inLine": 1,
+          "text": "διαρπάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 5,
+      "id": "entry-diarpazo-bdag",
+      "rowId": "entry-diarpazo-bdag",
+      "cardId": "entry-diarpazo-bdag",
+      "rowLemma": "διαρπάζω",
+      "cardLemma": "διαρπάζω",
+      "cardMeta": "⟦diarpázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 14,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 14,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diarpazo-bdag",
+        "cardId": "entry-diarpazo-bdag",
+        "rowLemma": "διαρπάζω",
+        "cardLemma": "διαρπάζω",
+        "meta": "⟦diarpázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1911,
+      "line": 26623,
+      "sourceFnv": "8ba332a7",
+      "markers": [
+        {
+          "index": 2003,
+          "inLine": 1,
+          "text": "δια(ρ)ρήγνυμι"
+        },
+        {
+          "index": 2004,
+          "inLine": 2,
+          "text": "διαρήσσω"
+        }
+      ],
+      "c10": [
+        "/"
+      ],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 6,
+      "id": "entry-diarrhegnymi-bdag",
+      "rowId": "entry-diarrhegnymi-bdag",
+      "cardId": "entry-diarrhegnymi-bdag",
+      "rowLemma": "δια(ρ)ρήγνυμι",
+      "cardLemma": "δια(ρ)ρήγνυμι",
+      "cardMeta": "⟦dia(r)rhḗgnymi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "GROUPED_HEADER_VARIANT_IN_BODY",
+      "historicalComparison": "GROUPED_HEADER_VARIANT_IN_BODY",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [
+        {
+          "ordinal": 1911,
+          "line": 26623,
+          "id": "entry-diarrhegnymi-bdag",
+          "kind": "GROUPED_HEADER_VARIANT_IN_BODY",
+          "expected": "δια(ρ)ρήγνυμι/διαρήσσω",
+          "actual": "δια(ρ)ρήγνυμι",
+          "c10": "/",
+          "note": "forma jônica διαρήσσω explicitamente preservada no início do corpo; cabeçalho conjunto c71/c10/c71, um artigo"
+        }
+      ],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diarrhegnymi-bdag",
+        "cardId": "entry-diarrhegnymi-bdag",
+        "rowLemma": "δια(ρ)ρήγνυμι",
+        "cardLemma": "δια(ρ)ρήγνυμι",
+        "meta": "⟦dia(r)rhḗgnymi⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": true
+      },
+      "classification": [
+        {
+          "kind": "GROUPED_HEADER_VARIANT_IN_BODY"
+        },
+        {
+          "kind": "GROUPED_HEADER_VARIANT_IN_BODY"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1912,
+      "line": 26641,
+      "sourceFnv": "655b5ecc",
+      "markers": [
+        {
+          "index": 2005,
+          "inLine": 1,
+          "text": "διασαφέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 7,
+      "id": "entry-diasapheo-bdag",
+      "rowId": "entry-diasapheo-bdag",
+      "cardId": "entry-diasapheo-bdag",
+      "rowLemma": "διασαφέω",
+      "cardLemma": "διασαφέω",
+      "cardMeta": "⟦diasaphéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diasapheo-bdag",
+        "cardId": "entry-diasapheo-bdag",
+        "rowLemma": "διασαφέω",
+        "cardLemma": "διασαφέω",
+        "meta": "⟦diasaphéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1913,
+      "line": 26652,
+      "sourceFnv": "72879c98",
+      "markers": [
+        {
+          "index": 2006,
+          "inLine": 1,
+          "text": "διασείω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 8,
+      "id": "entry-diaseio-bdag",
+      "rowId": "entry-diaseio-bdag",
+      "cardId": "entry-diaseio-bdag",
+      "rowLemma": "διασείω",
+      "cardLemma": "διασείω",
+      "cardMeta": "⟦diaseíō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaseio-bdag",
+        "cardId": "entry-diaseio-bdag",
+        "rowLemma": "διασείω",
+        "cardLemma": "διασείω",
+        "meta": "⟦diaseíō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1914,
+      "line": 26657,
+      "sourceFnv": "73fd1992",
+      "markers": [
+        {
+          "index": 2007,
+          "inLine": 1,
+          "text": "διασκορπίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 9,
+      "id": "entry-diaskorpizo-bdag",
+      "rowId": "entry-diaskorpizo-bdag",
+      "cardId": "entry-diaskorpizo-bdag",
+      "rowLemma": "διασκορπίζω",
+      "cardLemma": "διασκορπίζω",
+      "cardMeta": "⟦diaskorpízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaskorpizo-bdag",
+        "cardId": "entry-diaskorpizo-bdag",
+        "rowLemma": "διασκορπίζω",
+        "cardLemma": "διασκορπίζω",
+        "meta": "⟦diaskorpízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1915,
+      "line": 26668,
+      "sourceFnv": "05986872",
+      "markers": [
+        {
+          "index": 2008,
+          "inLine": 1,
+          "text": "διασπαράσσω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 10,
+      "id": "entry-diasparasso-bdag",
+      "rowId": "entry-diasparasso-bdag",
+      "cardId": "entry-diasparasso-bdag",
+      "rowLemma": "διασπαράσσω",
+      "cardLemma": "διασπαράσσω",
+      "cardMeta": "⟦diasparássō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diasparasso-bdag",
+        "cardId": "entry-diasparasso-bdag",
+        "rowLemma": "διασπαράσσω",
+        "cardLemma": "διασπαράσσω",
+        "meta": "⟦diasparássō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1916,
+      "line": 26672,
+      "sourceFnv": "b288e8a9",
+      "markers": [
+        {
+          "index": 2009,
+          "inLine": 1,
+          "text": "διασπάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 11,
+      "id": "entry-diaspao-bdag",
+      "rowId": "entry-diaspao-bdag",
+      "cardId": "entry-diaspao-bdag",
+      "rowLemma": "διασπάω",
+      "cardLemma": "διασπάω",
+      "cardMeta": "⟦diaspáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 15,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 15,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaspao-bdag",
+        "cardId": "entry-diaspao-bdag",
+        "rowLemma": "διασπάω",
+        "cardLemma": "διασπάω",
+        "meta": "⟦diaspáō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1917,
+      "line": 26676,
+      "sourceFnv": "9488d0f3",
+      "markers": [
+        {
+          "index": 2010,
+          "inLine": 1,
+          "text": "διασπείρω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 12,
+      "id": "entry-diaspeiro-bdag",
+      "rowId": "entry-diaspeiro-bdag",
+      "cardId": "entry-diaspeiro-bdag",
+      "rowLemma": "διασπείρω",
+      "cardLemma": "διασπείρω",
+      "cardMeta": "⟦diaspeírō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaspeiro-bdag",
+        "cardId": "entry-diaspeiro-bdag",
+        "rowLemma": "διασπείρω",
+        "cardLemma": "διασπείρω",
+        "meta": "⟦diaspeírō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1918,
+      "line": 26681,
+      "sourceFnv": "6be7a7fe",
+      "markers": [
+        {
+          "index": 2011,
+          "inLine": 1,
+          "text": "διασπορά, ᾶς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 13,
+      "id": "entry-diaspora-bdag",
+      "rowId": "entry-diaspora-bdag",
+      "cardId": "entry-diaspora-bdag",
+      "rowLemma": "διασπορά, ᾶς, ἡ",
+      "cardLemma": "διασπορά, ᾶς, ἡ",
+      "cardMeta": "⟦diasporá⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διασπείρω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diaspora-bdag",
+        "cardId": "entry-diaspora-bdag",
+        "rowLemma": "διασπορά, ᾶς, ἡ",
+        "cardLemma": "διασπορά, ᾶς, ἡ",
+        "meta": "⟦diasporá⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1919,
+      "line": 26692,
+      "sourceFnv": "afb694a4",
+      "markers": [
+        {
+          "index": 2012,
+          "inLine": 1,
+          "text": "διάσταλμα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 14,
+      "id": "entry-diastalma-bdag",
+      "rowId": "entry-diastalma-bdag",
+      "cardId": "entry-diastalma-bdag",
+      "rowLemma": "διάσταλμα, ατος, τό",
+      "cardLemma": "διάσταλμα, ατος, τό",
+      "cardMeta": "⟦diástalma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diastalma-bdag",
+        "cardId": "entry-diastalma-bdag",
+        "rowLemma": "διάσταλμα, ατος, τό",
+        "cardLemma": "διάσταλμα, ατος, τό",
+        "meta": "⟦diástalma⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    },
+    {
+      "ordinal": 1920,
+      "line": 26696,
+      "sourceFnv": "ef9ec80c",
+      "markers": [
+        {
+          "index": 2013,
+          "inLine": 1,
+          "text": "διαστέλλω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0085.js",
+      "blob": "f7a5bb71106808b5d49daea9459dc3a88b9ce50a",
+      "component": 85,
+      "position": 15,
+      "id": "entry-diastello-bdag",
+      "rowId": "entry-diastello-bdag",
+      "cardId": "entry-diastello-bdag",
+      "rowLemma": "διαστέλλω",
+      "cardLemma": "διαστέλλω",
+      "cardMeta": "⟦diastéllō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 14,
+      "historicalEvidence": "9a2c0a9d4638d7034f746da3d8881fc0008d363a",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 14,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "διαστολή",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-diastello-bdag",
+        "cardId": "entry-diastello-bdag",
+        "rowLemma": "διαστέλλω",
+        "cardLemma": "διαστέλλω",
+        "meta": "⟦diastéllō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "variantInBody": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "verificationProvenance": "Physical identity and literal targets verified in preceding authorized turns; historical sections retained, not independently rechecked here."
+    }
+  ]
+}
