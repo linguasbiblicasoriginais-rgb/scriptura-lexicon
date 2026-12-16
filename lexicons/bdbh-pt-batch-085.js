@@ -648,6 +648,66 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08451-08454-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8456,
+      "headword": "צְמִיתֻת²",
+      "ref": "BDB, צְמִיתֻת²",
+      "html": "† <big><span dir=\"rtl\">צְמִיתֻת</span></big>  <strong>s.f. conclusão, caráter definitivo</strong>, somente na expr. <span dir=\"rtl\">לִצ׳</span>, <span dir=\"rtl\">לַצּ׳</span> = <em>em perpetuidade</em>, de alienação de terra; <span dir=\"rtl\">לִצְמִתֻת</span> <a data-ref=\"Leviticus 25:23\" href=\"/Leviticus.25.23\">Lv 25:23</a>, <span dir=\"rtl\">לַצְּמִיתֻת</span> v <a data-ref=\"Leviticus 25:30\" href=\"/Leviticus.25.30\">30</a> (P).",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צְמִיתֻת s.f. conclusão, caráter definitivo , somente na expr. לִצ׳ , לַצּ׳ = em perpetuidade , de alienação de terra; לִצְמִתֻת Lv 25:23 , לַצְּמִיתֻת v 30 (P).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08455-08460-admissao.json"
+    },
+    {
+      "ordinal": 8457,
+      "headword": "צִן",
+      "ref": "BDB, צִן",
+      "html": "† <big><span dir=\"rtl\">צִן</span></big>  <strong>n.pr.loc.</strong> Σ(ε)ιν; nome do deserto ao S. de Canaã, onde ficava Cades-Barneia, c. ה loc. <span dir=\"rtl\">צִ֫נָה</span> <a data-ref=\"Numbers 34:4\" href=\"/Numbers.34.4\">Nu 34:4</a> (onde Lag<sup>BN 47</sup> <span dir=\"rtl\">חצן</span>), <a data-ref=\"Joshua 15:3\" href=\"/Joshua.15.3\">Jos 15:3</a> (van d. H. <span dir=\"rtl\">צִ֫נָּה</span> em Js); alhures <span dir=\"rtl\">מִדְבַּר־צִן</span> <a data-ref=\"Numbers 13:21\" href=\"/Numbers.13.21\">Nu 13:21</a>; <a data-ref=\"Numbers 20:1\" href=\"/Numbers.20.1\">20:1</a>; <a data-ref=\"Numbers 27:14\" href=\"/Numbers.27.14\">27:14</a><sup>(×2)</sup>; <a data-ref=\"Numbers 33:36\" href=\"/Numbers.33.36\">33:36</a>; <a data-ref=\"Numbers 34:3\" href=\"/Numbers.34.3\">34:3</a> <a data-ref=\"Deuteronomy 32:51\" href=\"/Deuteronomy.32.51\">Dt 32:51</a>; <a data-ref=\"Joshua 15:1\" href=\"/Joshua.15.1\">Jos 15:1</a> (todos P).",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צִן n.pr.loc. Σ(ε)ιν; nome do deserto ao S. de Canaã, onde ficava Cades-Barneia, c. ה loc. צִ֫נָה Nu 34:4 (onde Lag BN 47 חצן ), Jos 15:3 (van d. H. צִ֫נָּה em Js); alhures מִדְבַּר־צִן Nu 13:21 ; 20:1 ; 27:14 (×2) ; 33:36 ; 34:3 Dt 32:51 ; Jos 15:1 (todos P).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08455-08460-admissao.json"
+    },
+    {
+      "ordinal": 8459,
+      "headword": "צֹנֶה",
+      "ref": "BDB, צֹנֶה",
+      "html": "† <big><span dir=\"rtl\">צֹנֶה</span></big>  <span dir=\"rtl\">[צֹנֶא]</span> [<strong>s.m.</strong>] <strong>rebanhos (</strong>forma ‖ de <span dir=\"rtl\">צֹאן</span> q.v.<strong>)</strong>;—abs. <span dir=\"rtl\">צֹנֶה</span> <a data-ref=\"Psalms 8:8\" href=\"/Psalms.8.8\">ψ 8:8</a>; sf. <span dir=\"rtl\">צֹנַאֲכֶם</span> <a data-ref=\"Numbers 32:24\" href=\"/Numbers.32.24\">Nu 32:24</a> (JE).",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צֹנֶה [צֹנֶא] [ s.m. ] rebanhos ( forma ‖ de צֹאן q.v. ) ;—abs. צֹנֶה ψ 8:8 ; sf. צֹנַאֲכֶם Nu 32:24 (JE).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08455-08460-admissao.json"
+    },
+    {
+      "ordinal": 8460,
+      "headword": "צָנַח",
+      "ref": "BDB, צָנַח",
+      "html": "† <big><big>[<span dir=\"rtl\">צָנַח</span>]</big></big>  <strong>v. descer (</strong>sentido inferido do contexto<strong>)</strong>;—<br><strong>Qal</strong>  Impf. 3 fs. <span dir=\"rtl\">וַתִּצְנַח מֵעַל הַחֲמוֹר</span> <a data-ref=\"Judges 1:14\" href=\"/Judges.1.14\">Ju 1:14</a> = <a data-ref=\"Joshua 15:18\" href=\"/Joshua.15.18\">Jos 15:18</a> <em>e ela desceu</em> (apeou) <em>do jumento;</em> <span dir=\"rtl\">וַתּ׳ בָּאָרֶץ</span> <a data-ref=\"Judges 4:21\" href=\"/Judges.4.21\">Ju 4:21</a> <em>e ela</em> (a estaca da tenda) <em>penetrou no solo</em>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ צָנַח ] v. descer ( sentido inferido do contexto ) ;— Qal Impf. 3 fs. וַתִּצְנַח מֵעַל הַחֲמוֹר Ju 1:14 = Jos 15:18 e ela desceu (apeou) do jumento; וַתּ׳ בָּאָרֶץ Ju 4:21 e ela (a estaca da tenda) penetrou no solo .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08455-08460-admissao.json"
     }
   ]
 };
