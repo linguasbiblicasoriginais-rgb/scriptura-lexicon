@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 495,
+  "registered_translation_drafts": 496,
   "fully_collated": 7968,
   "validated": 0,
   "validated_published": 0,
@@ -39,19 +39,19 @@
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
-  "last_round_status": "ADMISSAO_PARCIAL",
+  "last_round_status": "RETENCAO_DOCUMENTAL_PARCIAL",
   "registered_translation_records": 7968,
   "editorially_collated": 7968,
   "validated_statically": 7968,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "40d897ca4ac86d40949acdf78443a4544575672a",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json",
-  "last_completed_ordinal": 8672,
-  "last_completed_ref": "BDB, קדשׁ",
-  "last_round_translated_count": 3,
+  "last_round_parent_head": "8c308ea72a04406a990fb4b89f4240697e8944d0",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-decisao.json",
+  "last_completed_ordinal": 8673,
+  "last_completed_ref": "BDB, קֹ֫דֶשׁ",
+  "last_round_translated_count": 0,
   "last_round_verified_scope": [
-    8676,
-    8680
+    8673,
+    8673
   ],
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
@@ -62,7 +62,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8673,
+  "next_actionable_ordinal": 8674,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5702,6 +5702,14 @@
       "reason": "Lv 16:23 não contém מִקְדַּשׁ; Lv 16:33 contém. Dn 8:11: fonte מְבוֹן מ׳, UXLC מְכ֥וֹן מִקְדָּשֽׁוֹ; Ex 15:17 apresenta divergência de vocalização/daguesh. Preservar sem corrigir.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 8673,
+      "ref": "BDB, קֹ֫דֶשׁ",
+      "status": "BLOQUEADO_DIVERGENCIA_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:65 é o rótulo da fonte, mas data-ref Nehemiah 7:64 não contém קֹדֶשׁ; o UXLC 7:65 contém מִקֹּדֶשׁ הַקֳּדָשִׁים. Correção Nehemiah 7:64 → 7:65 não autorizada. Ez 28:14: discrepância consonantal הַר קם אלהים/בְּהַר קֹדֶשׁ אֱלֹהִים; Dt 12:26, Ez 22:8 e Sl 93:5: diferenças de vocalização/grafia; Is 2:3 é paralelo temático sem o lema. Preservar a fonte e a tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-decisao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08673-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5712,7 +5720,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7915
   },
-  "next_actionable_ref": "BDB, קֹ֫דֶשׁ",
+  "next_actionable_ref": "BDB, קָדוֹשׁ",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -29089,9 +29097,9 @@
     "status": "ADMISSAO_PARCIAL",
     "identified": 100,
     "admitted": 53,
-    "held": 24,
-    "pending_decisions": 23,
-    "next_actionable_ordinal": 8673,
+    "held": 25,
+    "pending_decisions": 22,
+    "next_actionable_ordinal": 8674,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
     "biblical": 1848,
@@ -29213,12 +29221,13 @@
       8660,
       8662,
       8665,
+      8673,
       8676,
       8679
     ],
     "partial_overlay_blob": "18d61c85671b106c4bbacec4aeabcfaf4ac3ac45",
-    "next_actionable_ref": "BDB, קֹ֫דֶשׁ",
-    "last_processed_ordinal": 8672,
+    "next_actionable_ref": "BDB, קָדוֹשׁ",
+    "last_processed_ordinal": 8673,
     "second_sublot": {
       "range": [
         8621,
@@ -29266,8 +29275,8 @@
     "inventory_classification_review": {
       "path": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
       "blob": "9250cea24a4f2615c2fd511345ac16dadd88d901",
-      "examined": 1017,
-      "pending": 872,
+      "examined": 1266,
+      "pending": 623,
       "supplement": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
       "supplement_blob": "2cadcc222a91ac90bf7d38533bab7333079611b9",
       "second_supplement": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-decisoes.json",
@@ -29289,7 +29298,9 @@
       "tenth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json",
       "tenth_supplement_blob": "7a8cf4d6ea465653163140c277dc8e4f7bf68ede",
       "eleventh_supplement": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json",
-      "eleventh_supplement_blob": "1251559a3bcdc8cae69274da1582323b12701d21"
+      "eleventh_supplement_blob": "1251559a3bcdc8cae69274da1582323b12701d21",
+      "twelfth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08673-decisao.json",
+      "twelfth_supplement_blob": "ced191009a908d41d3756dfaa4e23f377dae260b"
     },
     "third_sublot": {
       "range": [
@@ -29571,8 +29582,8 @@
       ],
       "status": "ADMISSAO_PARCIAL",
       "admitted": 13,
-      "held": 4,
-      "census_certified": 177,
+      "held": 5,
+      "census_certified": 426,
       "admitted_ordinals": [
         8661,
         8663,
@@ -29591,11 +29602,11 @@
       "held_ordinals": [
         8662,
         8665,
+        8673,
         8676,
         8679
       ],
       "pending_ordinals": [
-        8673,
         8674,
         8675
       ],
@@ -29882,12 +29893,12 @@
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       },
       "ordinal_8673_partial_census": {
-        "status": "CENSO_CONTEXTUAL_PARCIAL_SEM_DECISAO",
-        "examined": 165,
+        "status": "CENSO_CONTEXTUAL_CONCLUIDO_RETIDO",
+        "examined": 249,
         "total": 249,
-        "next_occurrence": 166,
-        "evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-censo-fonte-parte3.json",
-        "evidence_blob": "789a5ad6adba41e224528259b9ddbc7eef18313d",
+        "next_occurrence": null,
+        "evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-decisao.json",
+        "evidence_blob": "ced191009a908d41d3756dfaa4e23f377dae260b",
         "previous_evidence": "relatorios/bdbh-pt-2026-12-16-087-08673-censo-fonte-parte2.json",
         "previous_evidence_blob": "9a69f0297dc11277c53b184e7f4aca3a5b8d6b97",
         "evidence_history": [
@@ -29898,6 +29909,10 @@
           {
             "path": "relatorios/bdbh-pt-2026-12-16-087-08673-censo-fonte-parte2.json",
             "blob": "9a69f0297dc11277c53b184e7f4aca3a5b8d6b97"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-16-087-08673-censo-fonte-parte3.json",
+            "blob": "789a5ad6adba41e224528259b9ddbc7eef18313d"
           }
         ]
       },
@@ -29906,6 +29921,14 @@
         "collation_status": "COLACAO_TEXTUAL_PRELIMINAR",
         "path": "relatorios/bdbh-pt-2026-12-16-087-08673-rascunho-preliminar.json",
         "blob": "57e6c1bf26f84b0a5cb6fe1e4789306fe9a3df29"
+      },
+      "ordinal_8673_decision": {
+        "status": "RETIDO",
+        "report": "relatorios/bdbh-pt-2026-12-16-087-08673-decisao.json",
+        "report_blob": "ced191009a908d41d3756dfaa4e23f377dae260b",
+        "draft": "relatorios/bdbh-pt-2026-12-16-087-08673-rascunho-retido.json",
+        "draft_blob": "a70cf39bb32c72c7510eabdd17abe7cfd67b3a33",
+        "census": 249
       }
     }
   }
