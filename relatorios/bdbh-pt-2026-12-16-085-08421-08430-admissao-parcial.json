@@ -1,0 +1,869 @@
+{
+  "module": "085",
+  "range": [
+    8421,
+    8430
+  ],
+  "parent_head": "9649e093dbbeebc2a6c746793c753a264a798cc0",
+  "source_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+  "inventory_blob": "6781d3e79b0b21d4b5e81af95bd856b3b2dc295f",
+  "overlay_blob": "7007d0c60ea8d39a9668b9079d0951563637b31b",
+  "admitted_ordinals": [
+    8422,
+    8423,
+    8425,
+    8426,
+    8427,
+    8428,
+    8429,
+    8430
+  ],
+  "held": [
+    {
+      "ordinal": 8421,
+      "ref": "BDB, צֵלָע",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "1Rs 6.3, rótulo 3 associado a I Kings 6:3 após צְלָעוֹת, não contém a forma; צלעות ocorre em 6.5, 6.15 e 6.16. A remissão 6.6 é conjectura explicitamente enunciada pelo BDB e não é tratada como ocorrência do texto massorético. Tabela protegida intacta.",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08421-08424-rascunhos.json",
+      "draft_blob": "644a90f669e1f8ee13594c542ae700ad2ec38846"
+    },
+    {
+      "ordinal": 8424,
+      "ref": "BDB, צֶ֫לַע",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "A expressão אֵיד נָכוֹן לְצַלְעוֹ pertence a Jó 18.12; a fonte divide Jb 18;12 em dois links a capítulos Job 18 e Job 12. O segundo capítulo não contém a expressão. Não reconstruir links nem alterar tabela.",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08421-08424-rascunhos.json",
+      "draft_blob": "644a90f669e1f8ee13594c542ae700ad2ec38846"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8421,
+      "tags": 168,
+      "identical": true
+    },
+    {
+      "ordinal": 8422,
+      "tags": 20,
+      "identical": true
+    },
+    {
+      "ordinal": 8423,
+      "tags": 31,
+      "identical": true
+    },
+    {
+      "ordinal": 8424,
+      "tags": 42,
+      "identical": true
+    },
+    {
+      "ordinal": 8425,
+      "tags": 12,
+      "identical": true
+    },
+    {
+      "ordinal": 8426,
+      "tags": 28,
+      "identical": true
+    },
+    {
+      "ordinal": 8427,
+      "tags": 12,
+      "identical": true
+    },
+    {
+      "ordinal": 8428,
+      "tags": 10,
+      "identical": true
+    },
+    {
+      "ordinal": 8429,
+      "tags": 10,
+      "identical": true
+    },
+    {
+      "ordinal": 8430,
+      "tags": 6,
+      "identical": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "I Kings 6:34",
+      "label": "1 K 6:34",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צלעים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Exodus 26:26",
+      "label": "Ex 26:26",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "צלע־המשכן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Genesis 2:22",
+      "label": "Gn 2:22",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "observed": "הצלע",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Exodus 26:26",
+      "label": "Ex 26:26",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "צלע־המשכן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "II Samuel 16:13",
+      "label": "2 S 16:13",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+      "observed": "בצלע ההר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Exodus 25:12",
+      "label": "Ex 25:12",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "observed": "צלעו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "I Kings 6:34",
+      "label": "1 K 6:34",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צלעים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "I Kings 6:3",
+      "label": "3",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "sem צלעות; 6:5 contém צלעות",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Ezekiel 41:26",
+      "label": "Ez 41:26",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "4ad64753146f293762c334420ef64f3dce68c124",
+      "observed": "צלעות הבית",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Genesis 2:21",
+      "label": "Gn 2:21",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "observed": "מצלעתיו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Genesis 2:21",
+      "label": "Gn 2:21",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "observed": "מצלעתיו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Genesis 2:22",
+      "label": "22",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "observed": "הצלע",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "II Samuel 16:13",
+      "label": "2 S 16:13",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+      "observed": "בצלע ההר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "I Kings 6:5",
+      "label": "1 K 6:5",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צלעות",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "I Kings 6:6",
+      "label": "6",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "היציע; BDB propõe הצ׳",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "BDB, יָצִיעַ",
+      "label": "יָצִיעַ",
+      "kind": "LEXICAL",
+      "ordinal": 8421,
+      "blob": "ba593cc80ac248bb86846c8473781853b78d033e",
+      "observed": "BDB, יָצִיעַ — ordinal 4110",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "I Kings 7:3",
+      "label": "7:3",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+      "observed": "הצלעת",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Ezekiel 41:5",
+      "label": "Ez 41:5",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "4ad64753146f293762c334420ef64f3dce68c124",
+      "observed": "הצלע; demais ocorrências em 6,7,8,9,11,26",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "I Kings 6:15",
+      "label": "1 K 6:15",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צלעות ארזים / צלעות ברושים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "I Kings 6:16",
+      "label": "16",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צלעות ארזים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "I Kings 6:15",
+      "label": "15",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צלעות ארזים / צלעות ברושים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 22,
+      "ref": "I Kings 6:34",
+      "label": "34",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צלעים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 23,
+      "ref": "Exodus 25:12",
+      "label": "Ex 25:12",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "observed": "צלעו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 24,
+      "ref": "Exodus 25:14",
+      "label": "14",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "observed": "צלעת הארן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 25,
+      "ref": "Exodus 37:3",
+      "label": "37:3",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "observed": "צלעו (duas vezes)",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 26,
+      "ref": "Exodus 37:5",
+      "label": "5",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "observed": "צלעת הארן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 27,
+      "ref": "Exodus 26:20",
+      "label": "26:20",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "ולצלע המשכן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 28,
+      "ref": "Exodus 26:18",
+      "label": "18",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "לפאת נגבה (termo paralelo)",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 29,
+      "ref": "Exodus 26:26",
+      "label": "26",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "צלע־המשכן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 30,
+      "ref": "Exodus 26:27",
+      "label": "27",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "צלע־המשכן / צלע המשכן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 31,
+      "ref": "Exodus 36:25",
+      "label": "36:25",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "observed": "ולצלע המשכן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 32,
+      "ref": "Exodus 36:23",
+      "label": "23",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "observed": "לפאת נגב (termo paralelo)",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 33,
+      "ref": "Exodus 36:31",
+      "label": "31",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "observed": "צלע־המשכן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 34,
+      "ref": "Exodus 36:32",
+      "label": "32",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+      "observed": "צלע־המשכן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 35,
+      "ref": "Exodus 26:35",
+      "label": "26:35",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "צלע המשכן / צלע צפון",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 36,
+      "ref": "Exodus 27:7",
+      "label": "27:7",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "efe589d9e7464376aa4f2e0106beacd28d9b9d17",
+      "observed": "צלעת המזבח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 37,
+      "ref": "Exodus 38:7",
+      "label": "38:7",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "3dffe457ec8cab4187eedca6038d9076f8b1de72",
+      "observed": "צלעת המזבח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 38,
+      "ref": "Exodus 30:4",
+      "label": "30:4",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "caaab219b2cf854607619882e330323fcfc6da5a",
+      "observed": "צלעתיו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 39,
+      "ref": "Exodus 37:27",
+      "label": "37:27",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "observed": "צלעתיו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 40,
+      "ref": "Jeremiah 20:10",
+      "label": "Je 20:10",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "a156e4be584c1f6f9ea13cbc6b1ceea3d4a4aac0",
+      "observed": "שמרי צלעי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 41,
+      "ref": "Job 18:12",
+      "label": "Jb 18:12",
+      "kind": "UXLC",
+      "ordinal": 8421,
+      "blob": "35beb6a1734c98cdae5358b1a90953514fc95681",
+      "observed": "איד נכון לצלעו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 42,
+      "ref": "BDB, צֶ֫לַע",
+      "label": "צֶלַע",
+      "kind": "LEXICAL",
+      "ordinal": 8421,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "observed": "BDB, צֶ֫לַע — ordinal 8424",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 43,
+      "ref": "BDB, צָלַע",
+      "label": "II. צלע",
+      "kind": "LEXICAL",
+      "ordinal": 8421,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "observed": "BDB, צָלַע — ordinal 8423",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Joshua 18:28",
+      "label": "Jos 18:28",
+      "kind": "UXLC",
+      "ordinal": 8422,
+      "blob": "0d5484e02c34a4bcba42586e574f95aebead3043",
+      "observed": "וצלע",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "II Samuel 21:14",
+      "label": "2 S 21:14",
+      "kind": "UXLC",
+      "ordinal": 8422,
+      "blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+      "observed": "בצלע",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 32:32",
+      "label": "Gn 32:32",
+      "kind": "UXLC",
+      "ordinal": 8423,
+      "blob": "be4653f63da4696c5d132b9ff73b95dc0271a24e",
+      "observed": "צלע על־ירכו",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Micah 4:6",
+      "label": "Mi 4:6",
+      "kind": "UXLC",
+      "ordinal": 8423,
+      "blob": "b39355c3c985c1b9c1a63f0f023b6bb5ad704d18",
+      "observed": "הצלעה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Micah 4:7",
+      "label": "7",
+      "kind": "UXLC",
+      "ordinal": 8423,
+      "blob": "b39355c3c985c1b9c1a63f0f023b6bb5ad704d18",
+      "observed": "הצלעה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Zephaniah 3:19",
+      "label": "Zp 3:19",
+      "kind": "UXLC",
+      "ordinal": 8423,
+      "blob": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+      "observed": "הצלעה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Psalms 38:18",
+      "label": "ψ 38:18",
+      "kind": "UXLC",
+      "ordinal": 8424,
+      "blob": "855673c1ce052914a727c3ae25806596a8ddde2a",
+      "observed": "לצלע נכון",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Psalms 35:15",
+      "label": "ψ 35:15",
+      "kind": "UXLC",
+      "ordinal": 8424,
+      "blob": "4656e0564ee9dc1401ba6a74b7399862543ec157",
+      "observed": "ובצלעי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Jeremiah 20:10",
+      "label": "Je 20:10",
+      "kind": "UXLC",
+      "ordinal": 8424,
+      "blob": "a156e4be584c1f6f9ea13cbc6b1ceea3d4a4aac0",
+      "observed": "שמרי צלעי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Job 18",
+      "label": "Jb 18",
+      "kind": "UXLC",
+      "ordinal": 8424,
+      "blob": "35beb6a1734c98cdae5358b1a90953514fc95681",
+      "observed": "18:12 contém איד נכון לצלעו; destino incompleto",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Job 12",
+      "label": "12",
+      "kind": "UXLC",
+      "ordinal": 8424,
+      "blob": "7ff3a0d4c29a7f083c7a275131bb45932706eec9",
+      "observed": "12:22 contém צלמות, não לצלעו; referência indevida",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 6,
+      "ref": "BDB, צֵלַע",
+      "label": "צֵלָׄע",
+      "kind": "LEXICAL",
+      "ordinal": 8424,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "observed": "BDB, צֵלַע — ordinal 8422",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Nehemiah 3:30",
+      "label": "Ne 3:30",
+      "kind": "UXLC",
+      "ordinal": 8425,
+      "blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+      "observed": "בן־צלף",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Numbers 26:33",
+      "label": "Nu 26:33",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "97869910315ef1967584a9162998cf0b4c8bae43",
+      "observed": "צלפחד (duas vezes)",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Numbers 27:1",
+      "label": "27:1",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "65f7db705c346d737b576c54d851e957b2d89bf8",
+      "observed": "בנות צלפחד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Numbers 27:7",
+      "label": "7",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "65f7db705c346d737b576c54d851e957b2d89bf8",
+      "observed": "בנות צלפחד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Numbers 36:2",
+      "label": "36:2",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "observed": "נחלת צלפחד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Numbers 36:6",
+      "label": "6",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "observed": "בנות צלפחד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Numbers 36:10",
+      "label": "10",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "observed": "בנות צלפחד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Numbers 36:11",
+      "label": "11",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "cb3500689abe2bd30f0647e4abd56371a96f7113",
+      "observed": "בנות צלפחד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Joshua 17:3",
+      "label": "Jos 17:3",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "cbbdb600f5d41f0d04e693aa00860dcbcef88fc7",
+      "observed": "ולצלפחד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "I Chronicles 7:15",
+      "label": "1 Ch 7:15",
+      "kind": "UXLC",
+      "ordinal": 8426,
+      "blob": "e6496f6039f0fc3b61d29598d3598b77b9fc294b",
+      "observed": "צלפחד (duas vezes)",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "I Samuel 10:2",
+      "label": "1 S 10:2",
+      "kind": "UXLC",
+      "ordinal": 8427,
+      "blob": "c1bb357b6ada689e6f0061f6c5769e684187ce20",
+      "observed": "בצלצח",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "II Samuel 21:14",
+      "label": "2 S 21:14",
+      "kind": "UXLC",
+      "ordinal": 8427,
+      "blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+      "observed": "בצלע",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, צָלַל",
+      "label": "I. צלל",
+      "kind": "LEXICAL",
+      "ordinal": 8428,
+      "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "observed": "BDB, צָלַל — ordinal 8396",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "II Samuel 23:37",
+      "label": "2 S 23:37",
+      "kind": "UXLC",
+      "ordinal": 8429,
+      "blob": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+      "observed": "צלק העמני",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "I Chronicles 11:39",
+      "label": "1 Ch 11:39",
+      "kind": "UXLC",
+      "ordinal": 8429,
+      "blob": "a987422b89cfbf68221daf59384dfd3d68131eed",
+      "observed": "צלק העמוני",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, צָלַל³",
+      "label": "III. צלל",
+      "kind": "LEXICAL",
+      "ordinal": 8430,
+      "blob": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "observed": "BDB, צָלַל³ — ordinal 8404",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 23,
+    "internalLinks": 114,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "changed": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430
+    ],
+    "changedRows": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430
+    ],
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "previousRecordsPreserved": true
+  },
+  "limits": "DOM, fac-símile integral, auditoria atômica e novas reinvestigações históricas não executados; integração do módulo pendente.",
+  "next_actionable_ordinal": 8431
+}
