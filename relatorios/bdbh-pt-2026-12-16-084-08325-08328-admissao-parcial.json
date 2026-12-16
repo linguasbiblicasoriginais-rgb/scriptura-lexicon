@@ -1,0 +1,1049 @@
+{
+  "module": "084",
+  "range": [
+    8325,
+    8328
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "4208ef9c9e98718026b0e25810d4ed8b18b5ebd4",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted_ordinals": [
+    8326,
+    8328
+  ],
+  "held_ordinals": [
+    8325,
+    8327
+  ],
+  "biblical": {
+    "examined": 83,
+    "compatible": 81,
+    "divergent": 2
+  },
+  "lexical": {
+    "examined": 1,
+    "compatible": 1,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8325,
+      "headword": "צוּר",
+      "ref": "BDB, צוּר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Deuteronomy 14:25",
+          "label": "Dt 14:25",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-14",
+          "uxlc_blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+          "text_excerpt": "וְצַרְתָּ֤ הַכֶּ֙סֶף֙ בְּיָ֣דְךָ֔",
+          "reason": "Perfeito 2ms; prender o dinheiro na mão."
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Kings 20:1",
+          "label": "1 K 20:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-20",
+          "uxlc_blob": "7db2a833f50073d5f57c39416384550136df3874",
+          "text_excerpt": "וַיָּ֙צַר֙ עַל־שֹׁ֣מְר֔וֹן",
+          "reason": "Forma de imperfeito consecutivo; cerco de Samaria."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Deuteronomy 20:19",
+          "label": "Dt 20:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-20",
+          "uxlc_blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+          "text_excerpt": "כִּֽי־תָצ֣וּר אֶל־עִיר֩",
+          "reason": "Imperf. 2ms; regência אֶל de cidade."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 21:2",
+          "label": "Is 21:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-21",
+          "uxlc_blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+          "text_excerpt": "עֲלִ֤י עֵילָם֙ צוּרִ֣י מָדַ֔י",
+          "reason": "Imperativo feminino e uso absoluto."
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Samuel 23:8",
+          "label": "1 S 23:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-23",
+          "uxlc_blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+          "text_excerpt": "לָצ֥וּר אֶל־דָּוִ֖ד",
+          "reason": "Infinitivo construto; אֶל de pessoa."
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Kings 15:27",
+          "label": "1 K 15:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-15",
+          "uxlc_blob": "dd3e3c924d71edb52a62066136cea76ea7796424",
+          "text_excerpt": "צָרִ֖ים עַֽל־גִּבְּתֽוֹן",
+          "reason": "Particípio plural; cerco de Gibetom."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Deuteronomy 14:25",
+          "label": "Dt 14:25",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-14",
+          "uxlc_blob": "74ef36be1194c86ca50e487cdc6d867cd166673d",
+          "text_excerpt": "וְצַרְתָּ֤ הַכֶּ֙סֶף֙ בְּיָ֣דְךָ֔",
+          "reason": "Perfeito 2ms; prender o dinheiro na mão."
+        },
+        {
+          "occurrence": 8,
+          "ref": "II Kings 5:23",
+          "label": "2 K 5:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-5",
+          "uxlc_blob": "d3213cad739bc895d3b1aa4e27410007722c652e",
+          "text_excerpt": "וַיָּצַר֩ כִּכְּרַ֨יִם כֶּ֜סֶף בִּשְׁנֵ֣י חֲרִטִ֗ים",
+          "reason": "Atar dinheiro em bolsas, acusativo de coisa e ב de recipiente."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Ezekiel 5:3",
+          "label": "Ez 5:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-5",
+          "uxlc_blob": "15858a39c4cb64b831e57ec7894e212bbffb9592",
+          "text_excerpt": "וְצַרְתָּ֥ אוֹתָ֖ם בִּכְנָפֶֽיךָ",
+          "reason": "Prender os cabelos nas abas."
+        },
+        {
+          "occurrence": 10,
+          "ref": "II Kings 12:11",
+          "label": "2 K 12:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-12",
+          "uxlc_blob": "10824a34c1d24308851ba20b9c43beb1a136e348",
+          "text_excerpt": "וַיָּצֻ֙רוּ֙ וַיִּמְנ֔וּ אֶת־הַכֶּ֖סֶף",
+          "reason": "Atar e contar dinheiro; complemento omitido no primeiro verbo."
+        },
+        {
+          "occurrence": 11,
+          "ref": "II Samuel 11:1",
+          "label": "2 S 11:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-11",
+          "uxlc_blob": "d28fa4d738aa2c59c7d52e0e621821d05c3fc5a6",
+          "text_excerpt": "וַיָּצֻ֖רוּ עַל־רַבָּ֑ה",
+          "reason": "Cerco de Rabá; paralelo de 1Cr 20.1."
+        },
+        {
+          "occurrence": 12,
+          "ref": "I Kings 15:27",
+          "label": "1 K 15:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-15",
+          "uxlc_blob": "dd3e3c924d71edb52a62066136cea76ea7796424",
+          "text_excerpt": "צָרִ֖ים עַֽל־גִּבְּתֽוֹן",
+          "reason": "Particípio plural; cerco de Gibetom."
+        },
+        {
+          "occurrence": 13,
+          "ref": "I Kings 16:17",
+          "label": "16:17",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-16",
+          "uxlc_blob": "4f749a6e44c893483fe9f873f02fc477eb9a2e35",
+          "text_excerpt": "וַיָּצֻ֖רוּ עַל־תִּרְצָֽה",
+          "reason": "Cerco de Tirza."
+        },
+        {
+          "occurrence": 14,
+          "ref": "I Kings 20:1",
+          "label": "20:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-20",
+          "uxlc_blob": "7db2a833f50073d5f57c39416384550136df3874",
+          "text_excerpt": "וַיָּ֙צַר֙ עַל־שֹׁ֣מְר֔וֹן",
+          "reason": "Forma de imperfeito consecutivo; cerco de Samaria."
+        },
+        {
+          "occurrence": 15,
+          "ref": "II Kings 6:24",
+          "label": "2 K 6:24",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-6",
+          "uxlc_blob": "6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86",
+          "text_excerpt": "וַיָּ֖צַר עַל־שֹׁמְרֽוֹן",
+          "reason": "Cerco de Samaria."
+        },
+        {
+          "occurrence": 16,
+          "ref": "II Kings 6:25",
+          "label": "25",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-6",
+          "uxlc_blob": "6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86",
+          "text_excerpt": "וְהִנֵּ֖ה צָרִ֣ים עָלֶ֑יהָ",
+          "reason": "Particípio; cerco de Samaria."
+        },
+        {
+          "occurrence": 17,
+          "ref": "II Kings 17:5",
+          "label": "17:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-17",
+          "uxlc_blob": "0364b8b8e4e6fb96a5c6e9909471bbc387083619",
+          "text_excerpt": "וַיָּ֥צַר עָלֶ֖יהָ שָׁלֹ֥שׁ שָׁנִֽים",
+          "reason": "Cerco de Samaria por três anos."
+        },
+        {
+          "occurrence": 18,
+          "ref": "II Kings 18:9",
+          "label": "18:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-18",
+          "uxlc_blob": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+          "text_excerpt": "וַיָּ֥צַר עָלֶֽיהָ",
+          "reason": "Cerco de Samaria."
+        },
+        {
+          "occurrence": 19,
+          "ref": "II Kings 24:11",
+          "label": "24:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-24",
+          "uxlc_blob": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+          "text_excerpt": "וַעֲבָדָ֖יו צָרִ֥ים עָלֶֽיהָ",
+          "reason": "Servos sitiando a cidade."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Isaiah 29:3",
+          "label": "Is 29:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וְצַרְתִּ֤י עָלַ֙יִךְ֙ מֻצָּ֔ב",
+          "reason": "Regência על e acusativo de obra de cerco."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Jeremiah 32:2",
+          "label": "Je 32:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-32",
+          "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+          "text_excerpt": "צָרִ֖ים עַל־יְרוּשָׁלָ֑͏ִם",
+          "reason": "Cerco de Jerusalém."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Jeremiah 37:5",
+          "label": "37:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-37",
+          "uxlc_blob": "b2a0f166e594800fda7eb1a3ab7bd6b69defb782",
+          "text_excerpt": "הַצָּרִ֤ים עַל־יְרוּשָׁלִַ֙ם֙",
+          "reason": "Caldeus sitiando Jerusalém."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Jeremiah 39:9",
+          "label": "39:9",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "jeremiah-39",
+          "uxlc_blob": "146e898fce254f5a5579923eb6cca4d30f6721de",
+          "text_excerpt": "הֶגְלָ֛ה נְבֽוּזַר־אֲדָ֥ן",
+          "reason": "DIVERGENTE: deportação, sem צוּר; Jr 39.1 contém וַיָּצֻרוּ עָלֶֽיהָ, no mesmo blob. Destino alternativo não autorizado."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Deuteronomy 20:12",
+          "label": "Dt 20:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-20",
+          "uxlc_blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+          "text_excerpt": "וְצַרְתָּ֖ עָלֶֽיהָ",
+          "reason": "Regência על de cidade."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Ezekiel 4:3",
+          "label": "Ez 4:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "וְהָיְתָ֤ה בַמָּצוֹר֙ וְצַרְתָּ֣ עָלֶ֔יהָ",
+          "reason": "Cerco figurado."
+        },
+        {
+          "occurrence": 26,
+          "ref": "Daniel 1:1",
+          "label": "Dn 1:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-1",
+          "uxlc_blob": "8a1ac523694427b6bfbf07e0b6a2f6d2a1ce7328",
+          "text_excerpt": "וַיָּ֥צַר עָלֶֽיהָ",
+          "reason": "Cerco de Jerusalém."
+        },
+        {
+          "occurrence": 27,
+          "ref": "II Samuel 20:15",
+          "label": "2 S 20:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-20",
+          "uxlc_blob": "f659640bbaea54366a0de13ef9e5cccce5fc0887",
+          "text_excerpt": "וַיָּצֻ֣רוּ עָלָ֗יו",
+          "reason": "Regência על de pessoa dentro da cidade."
+        },
+        {
+          "occurrence": 28,
+          "ref": "II Kings 16:5",
+          "label": "2 K 16:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-16",
+          "uxlc_blob": "44ed4b1a0bde5436daa1ad002a2e06e0fef1f5f5",
+          "text_excerpt": "וַיָּצֻ֙רוּ֙ עַל־אָחָ֔ז",
+          "reason": "Regência על de pessoa (Acaz)."
+        },
+        {
+          "occurrence": 29,
+          "ref": "Jeremiah 21:4",
+          "label": "Je 21:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-21",
+          "uxlc_blob": "68c9c5ddd9a0a3efc6bf5812655ab898abb72078",
+          "text_excerpt": "הַצָּרִ֣ים עֲלֵיכֶ֔ם",
+          "reason": "Regência sobre pessoas sitiadas."
+        },
+        {
+          "occurrence": 30,
+          "ref": "Jeremiah 21:9",
+          "label": "9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-21",
+          "uxlc_blob": "68c9c5ddd9a0a3efc6bf5812655ab898abb72078",
+          "text_excerpt": "הַצָּרִ֤ים עֲלֵיכֶם֙",
+          "reason": "Regência sobre pessoas sitiadas."
+        },
+        {
+          "occurrence": 31,
+          "ref": "Deuteronomy 20:19",
+          "label": "Dt 20:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-20",
+          "uxlc_blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+          "text_excerpt": "כִּֽי־תָצ֣וּר אֶל־עִיר֩",
+          "reason": "Imperf. 2ms; regência אֶל de cidade."
+        },
+        {
+          "occurrence": 32,
+          "ref": "I Samuel 23:8",
+          "label": "1 S 23:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-23",
+          "uxlc_blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+          "text_excerpt": "לָצ֥וּר אֶל־דָּוִ֖ד",
+          "reason": "Infinitivo construto; אֶל de pessoa."
+        },
+        {
+          "occurrence": 33,
+          "ref": "I Chronicles 20:1",
+          "label": "1 Ch 20:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-20",
+          "uxlc_blob": "de46a12cb259d9d6590c4ebeb4fc2babf6884eb5",
+          "text_excerpt": "וַיָּ֣צַר אֶת־רַבָּ֔ה",
+          "reason": "Acusativo com אֶת; paralelo de 2Sm 11.1."
+        },
+        {
+          "occurrence": 34,
+          "ref": "II Samuel 11:1",
+          "label": "2 S 11:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-samuel-11",
+          "uxlc_blob": "d28fa4d738aa2c59c7d52e0e621821d05c3fc5a6",
+          "text_excerpt": "וַיָּצֻ֖רוּ עַל־רַבָּ֑ה",
+          "reason": "Cerco de Rabá; paralelo de 1Cr 20.1."
+        },
+        {
+          "occurrence": 35,
+          "ref": "Isaiah 21:2",
+          "label": "Is 21:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-21",
+          "uxlc_blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+          "text_excerpt": "עֲלִ֤י עֵילָם֙ צוּרִ֣י מָדַ֔י",
+          "reason": "Imperativo feminino e uso absoluto."
+        },
+        {
+          "occurrence": 36,
+          "ref": "Judges 9:31",
+          "label": "Ju 9:31",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-9",
+          "uxlc_blob": "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+          "text_excerpt": "וְהִנָּ֛ם צָרִ֥ים אֶת־הָעִ֖יר עָלֶֽיךָ",
+          "reason": "Texto massorético citado; conjectura de emenda preservada."
+        },
+        {
+          "occurrence": 37,
+          "ref": "Song of Songs 8:9",
+          "label": "Ct 8:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-8",
+          "uxlc_blob": "c044f41dbe3f068eeb9e32ff9e9940b33e4da389",
+          "text_excerpt": "נָצ֥וּר עָלֶ֖יהָ ל֥וּחַ אָֽרֶז",
+          "reason": "Fechar com tábua de cedro; על e acusativo de matéria."
+        },
+        {
+          "occurrence": 38,
+          "ref": "Isaiah 29:3",
+          "label": "Is 29:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וְצַרְתִּ֤י עָלַ֙יִךְ֙ מֻצָּ֔ב",
+          "reason": "Regência על e acusativo de obra de cerco."
+        },
+        {
+          "occurrence": 39,
+          "ref": "Psalms 139:5",
+          "label": "ψ 139:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-139",
+          "uxlc_blob": "41befa65a7249adc1d19bc0b1ed34a40bf72689b",
+          "text_excerpt": "אָח֣וֹר וָקֶ֣דֶם צַרְתָּ֑נִי",
+          "reason": "Sufixo pessoal; Deus como sujeito."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 157,
+        "protected_blocks": 60,
+        "anchors": 39,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8326,
+      "headword": "מָצוֹר⁴",
+      "ref": "BDB, מָצוֹר⁴",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 4:7",
+          "label": "Ez 4:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "וְאֶל־מְצ֤וֹר יְרוּשָׁלִַ֙ם֙",
+          "reason": "Construto e cerco de Jerusalém."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 4:8",
+          "label": "8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "יְמֵ֥י מְצוּרֶֽךָ",
+          "reason": "Forma sufixada; duração do cerco."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Micah 4:14",
+          "label": "Mi 4:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "micah-4",
+          "uxlc_blob": "b39355c3c985c1b9c1a63f0f023b6bb5ad704d18",
+          "text_excerpt": "מָצ֖וֹר שָׂ֣ם עָלֵ֑ינוּ",
+          "reason": "Sitiar; locução citada."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Ezekiel 4:2",
+          "label": "Ez 4:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "וְנָתַתָּ֨ה עָלֶ֜יהָ מָצ֗וֹר",
+          "reason": "Pôr cerco."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Deuteronomy 20:19",
+          "label": "Dt 20:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-20",
+          "uxlc_blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+          "text_excerpt": "לָבֹ֥א מִפָּנֶ֖יךָ בַּמָּצֽוֹר",
+          "reason": "Entrar em estado de cerco."
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Kings 24:10",
+          "label": "2 K 24:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-24",
+          "uxlc_blob": "14ec68912544a9183f6fdee011f1bb0a8ac404b4",
+          "text_excerpt": "וַתָּבֹ֥א הָעִ֖יר בַּמָּצֽוֹר",
+          "reason": "Cidade em estado de cerco."
+        },
+        {
+          "occurrence": 7,
+          "ref": "II Kings 25:2",
+          "label": "25:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-25",
+          "uxlc_blob": "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+          "text_excerpt": "וַתָּבֹ֥א הָעִ֖יר בַּמָּצ֑וֹר",
+          "reason": "Cidade sitiada."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Jeremiah 52:5",
+          "label": "Je 52:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-52",
+          "uxlc_blob": "57abf023b2cea7720b589ae561fba05e749de235",
+          "text_excerpt": "וַתָּבֹ֥א הָעִ֖יר בַּמָּצ֑וֹר",
+          "reason": "Cidade sitiada."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Ezekiel 4:3",
+          "label": "Ez 4:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "וְהָיְתָ֤ה בַמָּצוֹר֙",
+          "reason": "Estado de cerco."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Jeremiah 10:17",
+          "label": "Je 10:17",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-10",
+          "uxlc_blob": "d16cd808a53b110681b49700a09b11d6dc52077d",
+          "text_excerpt": "יֹשֶׁ֖בֶת בַּמָּצֽוֹר",
+          "reason": "Habitar em estado de cerco; grafia do BDB preservada."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Ezekiel 4:7",
+          "label": "Ez 4:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "וְאֶל־מְצ֤וֹר יְרוּשָׁלִַ֙ם֙",
+          "reason": "Construto e cerco de Jerusalém."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Zechariah 12:2",
+          "label": "Zc 12:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-12",
+          "uxlc_blob": "4d57a0a86fa335608f9b24c5e73ed23a19a88464",
+          "text_excerpt": "בַמָּצ֖וֹר עַל־יְרוּשָׁלָֽ͏ִם",
+          "reason": "Cerco contra Jerusalém."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Ezekiel 4:8",
+          "label": "Ez 4:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-4",
+          "uxlc_blob": "08d52d4dec1d0ff0d87038ef51f8a30de5b2eeca",
+          "text_excerpt": "יְמֵ֥י מְצוּרֶֽךָ",
+          "reason": "Forma sufixada; duração do cerco."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Ezekiel 5:2",
+          "label": "5:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-5",
+          "uxlc_blob": "15858a39c4cb64b831e57ec7894e212bbffb9592",
+          "text_excerpt": "כִּמְלֹ֖את יְמֵ֣י הַמָּצ֑וֹר",
+          "reason": "Duração do cerco."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Nahum 3:14",
+          "label": "Na 3:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nahum-3",
+          "uxlc_blob": "dc27da6b1b1251eb132090208666476d9b8f5a47",
+          "text_excerpt": "מֵ֤י מָצוֹר֙ שַֽׁאֲבִי־לָ֔ךְ",
+          "reason": "Água para o cerco."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Deuteronomy 28:53",
+          "label": "Dt 28:53",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק",
+          "reason": "Expressão cerco e aflição."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Deuteronomy 28:55",
+          "label": "55",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק",
+          "reason": "Expressão cerco e aflição."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Deuteronomy 28:57",
+          "label": "57",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק",
+          "reason": "Expressão cerco e aflição."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Jeremiah 19:9",
+          "label": "Je 19:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-19",
+          "uxlc_blob": "a7f75bc4427c01e6e188f2ce47a7303615a452d6",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק",
+          "reason": "Expressão cerco e aflição."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Deuteronomy 20:20",
+          "label": "Dt 20:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-20",
+          "uxlc_blob": "e0fb7355b671546da3612dc5b915a56894eacbdf",
+          "text_excerpt": "וּבָנִ֣יתָ מָצ֗וֹר עַל־הָעִיר֙",
+          "reason": "Construção de obras de cerco."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Zechariah 9:3",
+          "label": "Zc 9:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zechariah-9",
+          "uxlc_blob": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+          "text_excerpt": "וַתִּ֥בֶן צֹ֛ר מָצ֖וֹר לָ֑הּ",
+          "reason": "Tiro constrói baluarte."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Psalms 31:22",
+          "label": "ψ 31:22",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-31",
+          "uxlc_blob": "836a7849096b1c793548d214d650dcef197614d8",
+          "text_excerpt": "בְּעִ֣יר מָצֽוֹר",
+          "reason": "Cidade entrincheirada ou sitiada."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Psalms 60:11",
+          "label": "60:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-60",
+          "uxlc_blob": "bb54f19e6e690e70c37989630d8868eea52cec89",
+          "text_excerpt": "עִ֣יר מָצ֑וֹר",
+          "reason": "Cidade entrincheirada."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Psalms 108:11",
+          "label": "108:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-108",
+          "uxlc_blob": "ca7da3dcd1a2a23660a52f5ff40a079c813b3f6e",
+          "text_excerpt": "עִ֣יר מִבְצָ֑ר",
+          "reason": "Paralelo explícito com מִבְצָר; não se exige ocorrência de מָצוֹר."
+        },
+        {
+          "occurrence": 25,
+          "ref": "II Chronicles 8:5",
+          "label": "2 Ch 8:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-8",
+          "uxlc_blob": "241b0a544495fdc029fc6bffa74fb3bc60451e71",
+          "text_excerpt": "עָרֵ֣י מָצ֔וֹר חוֹמ֖וֹת",
+          "reason": "Cidades fortificadas."
+        },
+        {
+          "occurrence": 26,
+          "ref": "II Chronicles 11:5",
+          "label": "11:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-11",
+          "uxlc_blob": "8f1616e9fe60794d48899304c6ae1681e52bfae6",
+          "text_excerpt": "וַיִּ֧בֶן עָרִ֛ים לְמָצ֖וֹר",
+          "reason": "Cidades para fortificação."
+        },
+        {
+          "occurrence": 27,
+          "ref": "II Chronicles 32:10",
+          "label": "32:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-32",
+          "uxlc_blob": "00445897b1e99f263a0623b0544fcfd474aa3f58",
+          "text_excerpt": "וְיֹשְׁבִ֥ים בְּמָצ֖וֹר בִּירוּשָׁלָֽ͏ִם",
+          "reason": "Estar sitiado em Jerusalém."
+        },
+        {
+          "occurrence": 28,
+          "ref": "Habakkuk 2:1",
+          "label": "Hb 2:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "habakkuk-2",
+          "uxlc_blob": "13992e07799a8183fc381f04b3ba7cf2e5e007ca",
+          "text_excerpt": "וְאֶֽתְיַצְּבָ֖ה עַל־מָצ֑וֹר וַאֲצַפֶּ֗ה",
+          "reason": "Leitura massorética e contexto das conjecturas preservados."
+        },
+        {
+          "occurrence": 29,
+          "ref": "BDB, מִצְפֶּה",
+          "label": "וַאֲצַפֶּה",
+          "kind": "LEXICAL",
+          "status": "COMPATIVEL",
+          "target_ordinal": 5715,
+          "target_blob": "bd012d8dc97f0a9e114e9cba1d0b41f25e08d690",
+          "indirect_target_ordinal": 8510,
+          "indirect_target_blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+          "reason": "מִצְפֶּה é a conjectura imediatamente anterior e remete explicitamente a צָפָה³, cujo Pi. contém Hc 2.1; cadeia documental efetivamente consultada."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 144,
+        "protected_blocks": 52,
+        "anchors": 29,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8327,
+      "headword": "מְצוּרָה",
+      "ref": "BDB, מְצוּרָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Nahum 2:2",
+          "label": "Na 2:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nahum-2",
+          "uxlc_blob": "2cfa8adde1b8cd4be6853fc3c298b2e0bcd740d5",
+          "text_excerpt": "נָצ֣וֹר מְצֻרָ֑ה צַפֵּה־דֶ֙רֶךְ֙",
+          "reason": "Guardar o baluarte; grafia absoluta defectiva."
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Chronicles 14:5",
+          "label": "2 Ch 14:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-14",
+          "uxlc_blob": "44f712de7896680ed5ed8d59d31542c4d1511483",
+          "text_excerpt": "עָרֵ֥י מְצוּרָ֖ה",
+          "reason": "Cidades fortificadas."
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Chronicles 11:11",
+          "label": "2 Ch 11:11",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "2-chronicles-11",
+          "uxlc_blob": "8f1616e9fe60794d48899304c6ae1681e52bfae6",
+          "text_excerpt": "וַיְחַזֵּ֖ק אֶת־הַמְּצֻר֑וֹת",
+          "reason": "Forma específica do paradigma מְצוּרוֹת não corresponde à grafia/vocalização הַמְּצֻרוֹת no UXLC; referência semântica válida, discrepância documental retida."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 29:3",
+          "label": "Is 29:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וַהֲקֽ͏ִימֹתִ֥י עָלַ֖יִךְ מְצֻרֹֽת",
+          "reason": "Plural defectivo; obras de cerco."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Isaiah 29:3",
+          "label": "Is 29:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וַהֲקֽ͏ִימֹתִ֥י עָלַ֖יִךְ מְצֻרֹֽת",
+          "reason": "Plural defectivo; obras de cerco."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Nahum 2:2",
+          "label": "Na 2:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nahum-2",
+          "uxlc_blob": "2cfa8adde1b8cd4be6853fc3c298b2e0bcd740d5",
+          "text_excerpt": "נָצ֣וֹר מְצֻרָ֑ה צַפֵּה־דֶ֙רֶךְ֙",
+          "reason": "Guardar o baluarte; grafia absoluta defectiva."
+        },
+        {
+          "occurrence": 7,
+          "ref": "II Chronicles 11:11",
+          "label": "2 Ch 11:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-11",
+          "uxlc_blob": "8f1616e9fe60794d48899304c6ae1681e52bfae6",
+          "text_excerpt": "וַיְחַזֵּ֖ק אֶת־הַמְּצֻר֑וֹת",
+          "reason": "Fortificações reforçadas."
+        },
+        {
+          "occurrence": 8,
+          "ref": "II Chronicles 14:5",
+          "label": "14:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-14",
+          "uxlc_blob": "44f712de7896680ed5ed8d59d31542c4d1511483",
+          "text_excerpt": "עָרֵ֥י מְצוּרָ֖ה",
+          "reason": "Cidades fortificadas."
+        },
+        {
+          "occurrence": 9,
+          "ref": "II Chronicles 11:10",
+          "label": "11:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-11",
+          "uxlc_blob": "8f1616e9fe60794d48899304c6ae1681e52bfae6",
+          "text_excerpt": "עָרֵ֖י מְצֻרֽוֹת",
+          "reason": "Cidades fortificadas."
+        },
+        {
+          "occurrence": 10,
+          "ref": "II Chronicles 11:23",
+          "label": "23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-11",
+          "uxlc_blob": "8f1616e9fe60794d48899304c6ae1681e52bfae6",
+          "text_excerpt": "עָרֵ֣י הַמְּצֻר֔וֹת",
+          "reason": "Cidades fortificadas."
+        },
+        {
+          "occurrence": 11,
+          "ref": "II Chronicles 12:4",
+          "label": "12:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-12",
+          "uxlc_blob": "ba94aa63858496971933ad55c862ed462e321145",
+          "text_excerpt": "עָרֵ֥י הַמְּצֻר֖וֹת",
+          "reason": "Cidades fortificadas."
+        },
+        {
+          "occurrence": 12,
+          "ref": "II Chronicles 21:3",
+          "label": "21:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-21",
+          "uxlc_blob": "bdc88d1b07f9c4dbc18ae86feb9206f5e12483f8",
+          "text_excerpt": "עָרֵ֥י מְצֻר֖וֹת",
+          "reason": "Cidades fortificadas."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 62,
+        "protected_blocks": 21,
+        "anchors": 12,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8328,
+      "headword": "צוּר²",
+      "ref": "BDB, צוּר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Exodus 23:22",
+          "label": "Ex 23:22",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-23",
+          "uxlc_blob": "f19d883b4b8f4c0fed4a227ffe15e6df655e9124",
+          "text_excerpt": "וְצַרְתִּ֖י אֶת־צֹרְרֶֽיךָ",
+          "reason": "Perfeito 1s; hostilidade; sujeito YHWH."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Deuteronomy 2:9",
+          "label": "Dt 2:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-2",
+          "uxlc_blob": "85a271df74b699ac7526a731a5280bb2b5a58799",
+          "text_excerpt": "אֶל־תָּ֙צַר֙ אֶת־מוֹאָ֔ב",
+          "reason": "Imperfeito 2ms; proibição de hostilidade a Moabe. Partícula אֶל no UXLC versus אַל na fonte BDB; forma do lema e destino compatíveis, divergência periférica registrada sem emenda."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Deuteronomy 2:19",
+          "label": "19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-2",
+          "uxlc_blob": "85a271df74b699ac7526a731a5280bb2b5a58799",
+          "text_excerpt": "אַל־תְּצֻרֵ֖ם",
+          "reason": "Forma verbal sufixada; não hostilizar os amonitas."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Esther 8:11",
+          "label": "Est 8:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "esther-8",
+          "uxlc_blob": "b195ec90dfb86eab8c519f6eed3dc8392634289c",
+          "text_excerpt": "הַצָּרִ֥ים אֹתָ֖ם",
+          "reason": "Particípio; pessoas hostis."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 47,
+        "protected_blocks": 14,
+        "anchors": 4,
+        "structural_identity": true
+      }
+    }
+  ],
+  "drafts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08325-rascunho.json",
+      "blob": "21eebfdbcfac1a47345312eb06923b6945b44afb"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08327-rascunho.json",
+      "blob": "0cdb878c5f8504b4e445fd3d21f5294a1e0e9897"
+    }
+  ],
+  "overlay_blob": "2df9416fd596c90fcc0ef8003a2e65ba01e30dbe",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 22,
+    "internalLinks": 148,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8326,
+      8328
+    ],
+    "newRows": [
+      8326,
+      8328
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8329
+}
