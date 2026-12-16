@@ -753,6 +753,51 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08661-08672-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8677,
+      "headword": "קֶ֫דֶשׁ",
+      "ref": "BDB, קֶ֫דֶשׁ",
+      "html": "† <big><span dir=\"rtl\">קֶ֫דֶשׁ</span></big>  <strong>n.pr.loc. (</strong><em>santuário</em><strong>)</strong> Καδης:<br><strong>1.</strong>  na Galileia <a data-ref=\"Joshua 20:7\" href=\"/Joshua.20.7\">Jos 20:7</a>; <a data-ref=\"Joshua 21:32\" href=\"/Joshua.21.32\">21:32</a> (P), <a data-ref=\"I Chronicles 6:61\" href=\"/I_Chronicles.6.61\">1 Ch 6:61</a>; Naftali <a data-ref=\"Joshua 19:37\" href=\"/Joshua.19.37\">Jos 19:37</a> (P), <span dir=\"rtl\">ק׳ נַפְתָּלִי</span> <a data-ref=\"Judges 4:6\" href=\"/Judges.4.6\">Ju 4:6</a>; = <span dir=\"rtl\">קֶדֶשׁ</span> isoladamente <a data-ref=\"Joshua 12:22\" href=\"/Joshua.12.22\">Jos 12:22</a> (D; com rei); <a data-ref=\"Judges 4:9\" href=\"/Judges.4.9\">Ju 4:9</a>, <a data-ref=\"Judges 4:10\" href=\"/Judges.4.10\">10</a> + v <a data-ref=\"Judges 4:11\" href=\"/Judges.4.11\">11</a> (onde possivelmente se trata de lugar distinto junto ao mar da Galileia, v. GFM <sup>Ju 117:119</sup>), também <a data-ref=\"II Kings 15:29\" href=\"/II_Kings.15.29\">2 K 15:29</a>; TelAm. <em>Ḳidši;</em> egípcio <em>Ḳdšë</em> WMM<sup>As. u. Eur. 173, 217</sup>; mod. <em>Kades</em>, a noroeste do lago Hulé; v. Rob<sup>BR iii. 366 ff.</sup> Survey<sup>WP i. 226 ff.</sup> Buhl<sup>Geogr. 235 f.</sup>.<br><strong>2.</strong>  Κεδες: cidade de refúgio em Issacar <a data-ref=\"I Chronicles 6:57\" href=\"/I_Chronicles.6.57\">1 Ch 6:57</a> = <span dir=\"rtl\">קִשְׁיוֹן</span> <a data-ref=\"Joshua 21:28\" href=\"/Joshua.21.28\">Jos 21:28</a>; possivelmente <em>Tel Abu Kudies</em> [Survey<sup>WP i. 69</sup>], c. 2 milhas a sudeste de <em>Lejjun</em> (<em>Megiddo</em>): cf. Buhl<sup>Geogr. 209</sup>.<br><strong>3.</strong>  Καδης: no sul de Judá; <a data-ref=\"Joshua 15:23\" href=\"/Joshua.15.23\">Jos 15:23</a> (P) (= ii. <span dir=\"rtl\">קָדֵשׁ</span> <strong>1</strong>? se assim for, a distinção massorética em relação a <span dir=\"rtl\">קֶדֶשׁ</span> no norte foi aqui desconsiderada).",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קֶ֫דֶשׁ n.pr.loc. ( santuário ) Καδης: 1. na Galileia Jos 20:7 ; 21:32 (P), 1 Ch 6:61 ; Naftali Jos 19:37 (P), ק׳ נַפְתָּלִי Ju 4:6 ; = קֶדֶשׁ isoladamente Jos 12:22 (D; com rei); Ju 4:9 , 10 + v 11 (onde possivelmente",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8678,
+      "headword": "קָדֵשׁ²",
+      "ref": "BDB, קָדֵשׁ²",
+      "html": "† II. <big><span dir=\"rtl\">קָדֵשׁ</span></big>  <strong>n.pr.loc. (</strong><em>sagrado;</em> mas talvez originariamente <span dir=\"rtl\">קֶדֶשׁ</span>, e vocalização artificial para distinguir de <span dir=\"rtl\">ק׳</span> no norte<strong>)</strong>;—<br><strong>1.</strong>  Καδης: no sul de Judá <a data-ref=\"Genesis 16:14\" href=\"/Genesis.16.14\">Gn 16:14</a> (J), <a data-ref=\"Genesis 20:1\" href=\"/Genesis.20.1\">20:1</a> (E), em <span dir=\"rtl\">מִדְבַּר פָּארָן</span> <a data-ref=\"Numbers 13:26\" href=\"/Numbers.13.26\">Nu 13:26</a> (P), especificamente <span dir=\"rtl\">מ׳ צִן</span> <a data-ref=\"Numbers 20:1\" href=\"/Numbers.20.1\">20:1</a>; <a data-ref=\"Numbers 33:36\" href=\"/Numbers.33.36\">33:36</a>, cf. <span dir=\"rtl\">מ׳ קָדֵשׁ</span> <a data-ref=\"Psalms 29:8\" href=\"/Psalms.29.8\">ψ 29:8</a>; na fronteira ocidental de Edom <a data-ref=\"Numbers 20:16\" href=\"/Numbers.20.16\">Nu 20:16</a> (E), <a data-ref=\"Numbers 33:37\" href=\"/Numbers.33.37\">33:37</a> (P), cf. <a data-ref=\"Numbers 20:14\" href=\"/Numbers.20.14\">20:14</a> (E), v <a data-ref=\"Numbers 20:22\" href=\"/Numbers.20.22\">22</a> (P), <a data-ref=\"Judges 11:16\" href=\"/Judges.11.16\">Ju 11:16</a>, <a data-ref=\"Judges 11:17\" href=\"/Judges.11.17\">17</a> (por isso Rob<sup>BR ii, 175, 194</sup> procurou-o em <em>ʿAin Weibeh</em>, no oeste da Arabá); longa permanência de Israel durante o Êxodo <a data-ref=\"Deuteronomy 1:46\" href=\"/Deuteronomy.1.46\">Dt 1:46</a>; <span dir=\"rtl\">מֵי מְרִיבַת ק׳</span> <a data-ref=\"Numbers 27:14\" href=\"/Numbers.27.14\">Nu 27:14</a> (cf. <a data-ref=\"Numbers 20:1-13\" href=\"/Numbers.20.1-13\">20:1–13</a>), <a data-ref=\"Deuteronomy 32:51\" href=\"/Deuteronomy.32.51\">Dt 32:51</a> (P); <a data-ref=\"Ezekiel 47:19\" href=\"/Ezekiel.47.19\">Ez 47:19</a> (leia-se <span dir=\"rtl\">מְרִיבַת</span>), <a data-ref=\"Ezekiel 48:28\" href=\"/Ezekiel.48.28\">48:28</a>, cf. <a data-ref=\"Deuteronomy 33:2\" href=\"/Deuteronomy.33.2\">Dt 33:2</a> (v. <a data-ref=\"BDB, קֹ֫דֶשׁ\" href=\"/BDB,_קֹ֫דֶשׁ\", dir=\"rtl\">קֹדֶשׁ</a> no final); cf. <a ,=\"\" data-ref=\"BDB, עֵין מִשְׁפָּט\" dir=\"rtl\" href=\"/BDB,_עֵין מִשְׁפָּט\">עֵין מִשְׁפָּט</a> <a data-ref=\"Genesis 14:7\" href=\"/Genesis.14.7\">Gn 14:7</a>; = <span dir=\"rtl\">ק׳ בַּרְנֵעַ</span> <strong>(</strong>significado de <span dir=\"rtl\">ב׳</span> desconhecido; 𝔊 K. (τοῦ) βαρνη<strong>)</strong>;—<a data-ref=\"Numbers 32:8\" href=\"/Numbers.32.8\">Nu 32:8</a> (J); <a data-ref=\"Deuteronomy 1:2\" href=\"/Deuteronomy.1.2\">Dt 1:2</a>, <a data-ref=\"Deuteronomy 1:19\" href=\"/Deuteronomy.1.19\">19</a>; <a data-ref=\"Deuteronomy 2:14\" href=\"/Deuteronomy.2.14\">2:14</a>; <a data-ref=\"Deuteronomy 9:23\" href=\"/Deuteronomy.9.23\">9:23</a>; <a data-ref=\"Joshua 10:41\" href=\"/Joshua.10.41\">Jos 10:41</a>; <a data-ref=\"Joshua 14:6\" href=\"/Joshua.14.6\">14:6</a>, <a data-ref=\"Joshua 14:7\" href=\"/Joshua.14.7\">7</a> (D); <a data-ref=\"Numbers 34:4\" href=\"/Numbers.34.4\">Nu 34:4</a>; <a data-ref=\"Joshua 15:3\" href=\"/Joshua.15.3\">Jos 15:3</a> (P);—mod. <em>ʿAin Ḳadîs</em>), c. 50 milhas ao sul de Berseba, JRowlands (1842) v. GWilliams<sup>Holy City, 464 f.</sup>, e especialmente HCTrumbull (1881) <sup>kadesh Barnea, 238–321</sup>.<br><strong>2.</strong>  capital hitita junto ao Orontes, ao norte de Damasco, na direção de Hamate <strong>(</strong>egípcio <em>Ḳdš, Ḳdšụ, Ḳdšë̥</em>, WMM<sup>As. u. Eur. 213 ff.</sup><strong>)</strong>;—<a data-ref=\"II Samuel 24:6\" href=\"/II_Samuel.24.6\">2 S 24:6</a> 𝔊L We Dr Kit Bu Löhr, lendo <span dir=\"rtl\">אֶרֶץ הַחִתִּים קָדֵ֫שָׁה</span> em vez do TM <span dir=\"rtl\">א׳ תַּחְתִּים חָדְשִׁי</span> (<span dir=\"rtl\">הַחִתִּים</span> já em Hi<sup>Gesch. Isr. i. 29</sup>; <span dir=\"rtl\">קָדֵ֫שָׁה</span> Th, <span dir=\"rtl\">קֶ֫דְשָׁה</span> Klo, de <span dir=\"rtl\">קֶדֶשׁ</span> em Naftali); HPS manifesta dúvida.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† II. קָדֵשׁ n.pr.loc. ( sagrado; mas talvez originariamente קֶדֶשׁ , e vocalização artificial para distinguir de ק׳ no norte ) ;— 1. Καδης: no sul de Judá Gn 16:14 (J), 20:1 (E), em מִדְבַּר פָּארָן Nu 13:26 (P), especi",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8680,
+      "headword": "קָהָה",
+      "ref": "BDB, קָהָה",
+      "html": "† <big><big>[<span dir=\"rtl\">קָהָה</span>]</big></big>  <strong>vb. estar embotado, sem fio (</strong>NH id.<em>;</em> aramaico <span dir=\"rtl\">קְהָא</span>, <span dir=\"rtl\">ܩܗܳܐ</span> <strong>)</strong>;—<br><strong>Qal</strong>  Impf. 3 fpl. <span dir=\"rtl\">תִּקְהֶינָה</span> <a data-ref=\"Jeremiah 31:29\" href=\"/Jeremiah.31.29\">Je 31:29</a>, <a data-ref=\"Jeremiah 31:30\" href=\"/Jeremiah.31.30\">30</a> <a data-ref=\"Ezekiel 18:2\" href=\"/Ezekiel.18.2\">Ez 18:2</a> (todas as ocorrências referem-se a dentes).<br><strong>Pi.</strong>  no sentido de <strong>Qal</strong>: Pf. 3 ms. <span dir=\"rtl\">קֵהָה</span> <a data-ref=\"Ecclesiastes 10:10\" href=\"/Ecclesiastes.10.10\">Ec 10:10</a> <em>se o ferro estiver embotado</em>.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ קָהָה ] vb. estar embotado, sem fio ( NH id. ; aramaico קְהָא , ܩܗܳܐ ) ;— Qal Impf. 3 fpl. תִּקְהֶינָה Je 31:29 , 30 Ez 18:2 (todas as ocorrências referem-se a dentes). Pi. no sentido de Qal : Pf. 3 ms. קֵהָה Ec 10:1",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json"
     }
   ]
 };
