@@ -44,8 +44,8 @@
   "editorially_collated": 7943,
   "validated_statically": 7943,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "3e9fad12e8fd219c776c34314a3e1153cc13e9af",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json",
+  "last_round_parent_head": "cce4f454621ace82e05700a41c6fcb2a4c180b98",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
   "last_completed_ordinal": 8620,
   "last_completed_ref": "BDB, ק",
   "last_round_translated_count": 3,
@@ -28955,7 +28955,7 @@
     "next_actionable_ordinal": 8628,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
-    "biblical": 1850,
+    "biblical": 1848,
     "lexical": 39,
     "limits": {
       "first": "צַר²",
@@ -29060,6 +29060,13 @@
       "additional_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json",
       "additional_evidence_blob": "62d678d8c39bc4a1415190d47bd1313c18f39eed",
       "additional_retained_draft_blob": "0a1f6d85a726c483d8e0b53bf1012c663ab971be"
+    },
+    "extracanonical": 2,
+    "inventory_classification_review": {
+      "path": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
+      "blob": "9250cea24a4f2615c2fd511345ac16dadd88d901",
+      "examined": 260,
+      "pending": 1629
     }
   }
 }

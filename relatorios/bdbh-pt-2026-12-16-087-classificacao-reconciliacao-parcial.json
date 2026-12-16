@@ -1,0 +1,87 @@
+{
+  "module": "087",
+  "status": "RECONCILIACAO_PARCIAL_CERTIFICADA_SEM_EMENDA_DA_FONTE",
+  "parent_head": "cce4f454621ace82e05700a41c6fcb2a4c180b98",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+  "formatter_blob": "db77a69e071ac47e7703f5589b362827690589fb",
+  "classification": {
+    "total": 1889,
+    "uxlc_destinations": 1848,
+    "extracanonical": 2,
+    "lexical": 39,
+    "corrections": [
+      {
+        "occurrence": 1,
+        "ref": "Ben Sira 41:7",
+        "label": "Ecclus 41:7",
+        "kind": "UXLC",
+        "ordinal": 8628,
+        "correct_kind": "EXTRACANONICAL",
+        "status": "DESTINO_NAO_MAPEADO_NO_FORMATADOR_PROTEGIDO"
+      },
+      {
+        "occurrence": 1,
+        "ref": "Ben Sira 12:5",
+        "label": "Ecclus 12:5",
+        "kind": "UXLC",
+        "ordinal": 8632,
+        "correct_kind": "EXTRACANONICAL",
+        "status": "DESTINO_NAO_MAPEADO_NO_FORMATADOR_PROTEGIDO"
+      }
+    ],
+    "note": "A contagem UXLC refere-se ao destino digital declarado, não à compatibilidade textual. Inclui o destino incorreto de Ecclus 37:11 em 8609, previamente retido."
+  },
+  "census": {
+    "examined": 260,
+    "total": 1889,
+    "missing_for_decided": 0,
+    "duplicates": 0,
+    "reference_mismatches": 0,
+    "extraneous": 0,
+    "pending": 1629,
+    "reports": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json",
+        "blob": "d21ce9bacc530aee7fd500fa54282cda7dec1980",
+        "occurrences": 17
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+        "blob": "c49788145887a35f856d8433a508ab0c818bb69c",
+        "occurrences": 16
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08602-08605-08613-decisoes.json",
+        "blob": "af676b6b13c0eabedd9886070eccc65f453f17b9",
+        "occurrences": 56
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08603-decisao.json",
+        "blob": "d60bf4346a0ebc71b66ad2aeca9a15aaeef96d12",
+        "occurrences": 63
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08607-08608-fechamento-sublote1.json",
+        "blob": "502504791efe703bac5322bae3e7a6563225ecbd",
+        "occurrences": 78
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+        "blob": "fac380f5d2eec918e916637a385c51a7845e2315",
+        "occurrences": 21
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json",
+        "blob": "62d678d8c39bc4a1415190d47bd1313c18f39eed",
+        "occurrences": 9
+      }
+    ]
+  },
+  "decisions": {
+    "admitted": 28,
+    "held": 7,
+    "pending": 65
+  },
+  "limitations": "Não substitui a colação contextual pendente. Ben Sira permanece sem certificação de destino; nenhuma alteração no formatador, fonte, inventário histórico ou overlay."
+}
