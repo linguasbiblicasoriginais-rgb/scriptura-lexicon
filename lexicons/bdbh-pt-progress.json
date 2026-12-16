@@ -34,22 +34,22 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": true,
-  "publication_note": "7915 traduções editoriais, 7832 certificadas em produção; 685 impedimentos, 471 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "unintegrated": false,
+  "publication_note": "7915 traduções editoriais e certificadas em produção; 685 impedimentos, 471 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
-  "last_round_status": "MODULO_086_INTEGRADO_PRODUCAO_PENDENTE",
+  "last_round_status": "MODULO_086_INTEGRADO_PRODUCAO_CONFIRMADA",
   "registered_translation_records": 7915,
   "editorially_collated": 7915,
   "validated_statically": 7915,
   "last_round_source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
-  "last_round_parent_head": "2b7eee3d697613273d6c1902d52cbe7a241cc67e",
+  "last_round_parent_head": "c8b61ad62d306a63e30f0bd79842c0d64e5e2f42",
   "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-integracao-086.md",
   "last_completed_ordinal": 8600,
   "last_completed_ref": "BDB, צָרַר",
   "last_round_translated_count": 0,
-  "last_round_verified_scope": "PR 654 merged=true; integração seletiva e regressão JS confirmadas; deployment BUILDING, produção pendente.",
+  "last_round_verified_scope": "PR 654 merged=true; deployment READY, production, SHA exato e alias independente confirmados; regressão anterior recuperada; auditoria atômica pendente.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -5510,12 +5510,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "980374a25e66eff484cfe494078aaf205ca51f81",
-    "integrated_sha": "429581a201b4b8c687a77c1fed4c9bf834269238",
-    "pr": 653,
-    "deployment": "dpl_389e2ephrSwpf7TzJrZJBtUbQ9nN",
+    "editorial_sha": "2b7eee3d697613273d6c1902d52cbe7a241cc67e",
+    "integrated_sha": "0073c8a24f2cbf318589bcfe6c1d094dc1b59cf4",
+    "pr": 654,
+    "deployment": "dpl_DFeEysZKUF75He6QcbWyhpmwYfkU",
     "deployment_state": "READY",
-    "registered_translation_records": 7832
+    "registered_translation_records": 7915
   },
   "next_actionable_ref": "BDB, צַר²",
   "resolved_deferred_ordinals": [
@@ -5629,7 +5629,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-16-085-certificacao-producao.json",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-16-086-certificacao-producao.json",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -27888,7 +27888,7 @@
     ],
     "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
     "parent_head": "03e5d66ea9e973906740660f88a73bc488c81605",
-    "status": "MODULO_086_INTEGRADO_PRODUCAO_PENDENTE",
+    "status": "INTEGRADO_PRODUCAO_CONFIRMADA",
     "identified": 100,
     "admitted": 83,
     "held": 17,
@@ -28873,9 +28873,14 @@
       "manifest_blob": "de06506a150fccdf54cb6a706a8e5122f52b6b85",
       "manifest_count": 2415,
       "deployment": "dpl_DFeEysZKUF75He6QcbWyhpmwYfkU",
-      "deployment_state": "BUILDING",
+      "deployment_state": "READY",
       "evidence": "relatorios/bdbh-pt-2026-12-16-integracao-086.md",
-      "evidence_blob": "25550ecb7987f7d5c43eb322b515d8df4282ecf6"
+      "evidence_blob": "25550ecb7987f7d5c43eb322b515d8df4282ecf6",
+      "integrated_tree": "c0eb886c072a243ff5e561150a60a4bab2a96363",
+      "certification_report": "relatorios/bdbh-pt-2026-12-16-086-certificacao-producao.json",
+      "certification_report_blob": "b073d6c73643e9bf776c39b5b99cd6cc0237422a",
+      "alias": "scriptura-lexicon.vercel.app",
+      "alias_deployment": "dpl_DFeEysZKUF75He6QcbWyhpmwYfkU"
     }
   }
 }
