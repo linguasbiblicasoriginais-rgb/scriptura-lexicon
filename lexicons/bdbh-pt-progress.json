@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 425,
-  "fully_collated": 7689,
+  "fully_collated": 7693,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7689 traduções editoriais, 7667 certificadas em produção; 639 impedimentos, 425 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7693 traduções editoriais, 7667 certificadas em produção; 639 impedimentos, 425 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
   "last_round_status": "MODULO_084_SUBLOTE_02_EM_EXECUCAO",
-  "registered_translation_records": 7689,
-  "editorially_collated": 7689,
-  "validated_statically": 7689,
+  "registered_translation_records": 7693,
+  "editorially_collated": 7693,
+  "validated_statically": 7693,
   "last_round_source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
-  "last_round_parent_head": "4208ef9c9e98718026b0e25810d4ed8b18b5ebd4",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08325-08328-admissao-parcial.json",
-  "last_completed_ordinal": 8328,
-  "last_completed_ref": "BDB, צוּר²",
-  "last_round_translated_count": 2,
-  "last_round_verified_scope": "8325–8328: 2 admitidos, 2 retidos, 83 ocorrências UXLC e 1 remissão lexical examinadas; segundo sublote em execução.",
+  "last_round_parent_head": "a5e49a04aed38242d83f6b2a8184a9bb77d216d8",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json",
+  "last_completed_ordinal": 8332,
+  "last_completed_ref": "BDB, צור²",
+  "last_round_translated_count": 4,
+  "last_round_verified_scope": "8329–8332 admitidos; 12 ocorrências UXLC, 2 remissões lexicais; segundo sublote em execução.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8329,
+  "next_actionable_ordinal": 8333,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5148,7 +5148,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7667
   },
-  "next_actionable_ref": "BDB, צוּר³",
+  "next_actionable_ref": "BDB, צוּר⁴",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -23355,26 +23355,26 @@
     "parent_head": "9e279f642b1b2e1c401e1c90b9d7da82ab739367",
     "status": "MODULO_084_SUBLOTE_02_EM_EXECUCAO",
     "identified": 100,
-    "admitted": 22,
+    "admitted": 26,
     "held": 6,
-    "pending_decisions": 72,
-    "next_actionable_ordinal": 8329,
+    "pending_decisions": 68,
+    "next_actionable_ordinal": 8333,
     "inventory": "relatorios/bdbh-pt-2026-12-16-084-inventario.json",
     "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
     "biblical": {
       "total": 715,
       "UXLC": 714,
       "extracanonical": 1,
-      "recovered": 223,
-      "compatible": 218,
+      "recovered": 235,
+      "compatible": 230,
       "divergent": 5,
-      "awaiting_collation": 492
+      "awaiting_collation": 480
     },
     "lexical": {
       "total": 42,
-      "compatible": 4,
+      "compatible": 6,
       "divergent": 1,
-      "pending": 37
+      "pending": 35
     },
     "admitted_ordinals": [
       8301,
@@ -23398,7 +23398,11 @@
       8323,
       8324,
       8326,
-      8328
+      8328,
+      8329,
+      8330,
+      8331,
+      8332
     ],
     "held_ordinals": [
       8313,
@@ -23408,7 +23412,7 @@
       8325,
       8327
     ],
-    "last_processed_ordinal": 8328,
+    "last_processed_ordinal": 8332,
     "first_sublot": {
       "range": [
         8301,
@@ -23585,17 +23589,17 @@
         8323,
         8324,
         8326,
-        8328
+        8328,
+        8329,
+        8330,
+        8331,
+        8332
       ],
       "held": [
         8325,
         8327
       ],
       "pending_ordinals": [
-        8329,
-        8330,
-        8331,
-        8332,
         8333,
         8334,
         8335,
@@ -23724,6 +23728,49 @@
           "newRows": [
             8326,
             8328
+          ],
+          "previousRecordsPreserved": true,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      },
+      "group_8329_8332": {
+        "range": [
+          8329,
+          8332
+        ],
+        "admitted_ordinals": [
+          8329,
+          8330,
+          8331,
+          8332
+        ],
+        "held": [],
+        "report": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json",
+        "report_blob": "b331b7f46780b28666cfef1193ecf1807a6bb788",
+        "overlay_blob": "2cac45c14c72c2dc93581433b8e289a23d23c5f2",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "cards": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 26,
+          "internalLinks": 162,
+          "relativeLinks": 0,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "newChanged": [
+            8329,
+            8330,
+            8331,
+            8332
+          ],
+          "newRows": [
+            8329,
+            8330,
+            8331,
+            8332
           ],
           "previousRecordsPreserved": true,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"

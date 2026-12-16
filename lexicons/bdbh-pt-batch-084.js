@@ -333,6 +333,66 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08325-08328-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8329,
+      "headword": "צוּר³",
+      "ref": "BDB, צוּר³",
+      "html": "† IV. <big><big>[<span dir=\"rtl\">צוּר</span>]</big></big>  <strong>v. moldar, delinear (</strong>hebr. pós-bíblico id.<em>;</em> assim aramaico <span dir=\"rtl\">צוּר</span>, <span dir=\"rtl\">ܨܘܪ</span>, <span dir=\"rtl\">ܨܳܪ</span>; <span dir=\"rtl\">ܨܽܘܪܬܳܐ</span> <em>imagem</em>, sabeu <span dir=\"rtl\">צור</span>, pl. <span dir=\"rtl\">צורת</span> Hom<sup>Chrest. 125</sup> Mordtm<sup>Him. Inschr. 14, 15</sup>; árabe <span dir=\"rtl\">صُورَةٌ</span> é palavra emprestada segundo Fra<sup>272</sup><strong>)</strong>;—<br><strong>Qal</strong>  Perf. 2 m. sing. <span dir=\"rtl\">וְצַרְתָּ֫</span> <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">Ez 43:11</a> (em lugar do TM <span dir=\"rtl\">צוּרַת</span>) segundo 𝔊 We Sm Co Toy Berthol Krae, <em>e delinearás</em> a casa (cf. <span dir=\"rtl\">הַגֵּד</span> v <a data-ref=\"Ezekiel 43:10\" href=\"/Ezekiel.43.10\">10</a>, <span dir=\"rtl\">הוֹדַע וּכְתֹב</span> v <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">11</a>); Imperf. 3 m. sing. <span dir=\"rtl\">וַיָּ֫צַר אֹתוֹ בַּחֶרֶט</span> <a data-ref=\"Exodus 32:4\" href=\"/Exodus.32.4\">Ex 32:4</a> (E) <em>e moldou-o</em> [o ouro] <em>com instrumento de gravação;</em> <span dir=\"rtl\">וַיָּ֫צַר אֶת־שְׁנֵי הָעַמּוּדִים</span> <a data-ref=\"I Kings 7:15\" href=\"/I_Kings.7.15\">1 K 7:15</a> (+ acus. da matéria), leia-se <span dir=\"rtl\">וַיִּצֹּק (יצק)</span>, assim 𝔊 SS Kit Benz cf. Th; 1 sing. suf. <span dir=\"rtl\">אצורך</span> <a data-ref=\"Jeremiah 1:5\" href=\"/Jeremiah.1.5\">Je 1:5</a> Kt, v. <a ,=\"\" data-ref=\"BDB, יָצַר\" dir=\"rtl\" href=\"/BDB,_יָצַר\">יצר</a>.",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† IV. [ צוּר ] v. moldar, delinear ( hebr. pós-bíblico id. ; assim aramaico צוּר , ܨܘܪ , ܨܳܪ ; ܨܽܘܪܬܳܐ imagem , sabeu צור , pl. צורת Hom Chrest. 125 Mordtm Him. Inschr. 14, 15 ; árabe صُورَةٌ é palavra emprestada segundo Fra 272 ) ;— Qal Perf. 2 m. sing. וְצַרְתָּ֫ Ez 43:11 (em lugar do TM צוּרַת ) segundo 𝔊 We Sm Co Toy Berthol Krae, e delinearás a casa (cf. הַגֵּד v 10 , הוֹדַע וּכְתֹב v 11 ); Imperf. 3 m. sing. וַיָּ֫צַר אֹתוֹ בַּחֶרֶט Ex 32:4 (E) e moldou-o [o ouro] com instrumento de gravação; וַיָּ֫צַר אֶת־שְׁנֵי הָעַמּוּדִים 1 K 7:15 (+ acus. da matéria), leia-se וַיִּצֹּק (יצק) , assim 𝔊 SS Kit Benz cf. Th; 1 sing. suf. אצורך Je 1:5 Kt, v. יצר .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8330,
+      "headword": "צוּרָה",
+      "ref": "BDB, צוּרָה",
+      "html": "† <big>[<span dir=\"rtl\">צוּרָה</span>]</big>  <strong>s.f. forma, configuração</strong>;—constr. <span dir=\"rtl\">צוּרַת</span> <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">Ez 43:11</a> v. anterior; suf. <span dir=\"rtl\">צוּרָתוֹ</span> v <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">11</a> (𝔊 <span dir=\"rtl\">מִצְוֹתָיו</span>, assim Co, ou <span dir=\"rtl\">תּוֹרֹתָיו</span>, assim Berthol Krae; Toy como o TM); assim também Kt v <a data-ref=\"Ezekiel 43:11\" href=\"/Ezekiel.43.11\">11</a><sup>(×2)</sup> (Qr pl. suf. <span dir=\"rtl\">צוּרֹתָיו</span>) a segunda destas, suprimida como ditografia por todos os modernos; a primeira, lida como Kt por Co Berthol, como Qr por Toy; sg. suf. <span dir=\"rtl\">צוּרָם</span> (Ges<sup>§ 91e</sup> Kö <sup>ii. 1, 440</sup>) <a data-ref=\"Psalms 49:15\" href=\"/Psalms.49.15\">ψ 49:15</a> Qr (Kt <span dir=\"rtl\">צירם</span>) <em>sua forma</em> (dos mortos).",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ צוּרָה ] s.f. forma, configuração ;—constr. צוּרַת Ez 43:11 v. anterior; suf. צוּרָתוֹ v 11 (𝔊 מִצְוֹתָיו , assim Co, ou תּוֹרֹתָיו , assim Berthol Krae; Toy como o TM); assim também Kt v 11 (×2) (Qr pl. suf. צוּרֹתָיו ) a segunda destas, suprimida como ditografia por todos os modernos; a primeira, lida como Kt por Co Berthol, como Qr por Toy; sg. suf. צוּרָם (Ges § 91e Kö ii. 1, 440 ) ψ 49:15 Qr (Kt צירם ) sua forma (dos mortos).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8331,
+      "headword": "צִיר",
+      "ref": "BDB, צִיר",
+      "html": "† I. <big>[<span dir=\"rtl\">צִיר</span>]</big>  <strong>s.m. imagem</strong>;—pl. <span dir=\"rtl\">צִירִים</span> <a data-ref=\"Isaiah 45:16\" href=\"/Isaiah.45.16\">Is 45:16</a> = <em>ídolos;</em> sg. suf. <span dir=\"rtl\">צירם</span> <a data-ref=\"Psalms 49:15\" href=\"/Psalms.49.15\">ψ 49:15</a> Kt <em>sua forma</em> (v. <a data-ref=\"BDB, צוּרָה\" href=\"/BDB,_צוּרָה\", dir=\"rtl\">צוּרָה</a>).",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† I. [ צִיר ] s.m. imagem ;—pl. צִירִים Is 45:16 = ídolos; sg. suf. צירם ψ 49:15 Kt sua forma (v. צוּרָה ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8332,
+      "headword": "צור²",
+      "ref": "BDB, צור²",
+      "html": "V. <big><big><span dir=\"rtl\">צור</span></big></big>  <strong>(</strong>√ dos seguintes; ‖ III. <span dir=\"rtl\">צרר</span>; cf. SI <sup>3, 6</sup> <span dir=\"rtl\">צר</span>, <em>rocha</em>, aramaico <span dir=\"rtl\">טוּרָא</span>, <span dir=\"rtl\">ܛܰܘܪܳܐ</span> <em>colina</em>, assim palmireno pl. <span dir=\"rtl\">טוריא</span><strong>)</strong>.",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "V. צור ( √ dos seguintes; ‖ III. צרר ; cf. SI 3, 6 צר , rocha , aramaico טוּרָא , ܛܰܘܪܳܐ colina , assim palmireno pl. טוריא ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08329-08332-admissao-parcial.json"
     }
   ]
 };
