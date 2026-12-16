@@ -1203,6 +1203,51 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08491-08496-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8498,
+      "headword": "צְעָקָה",
+      "ref": "BDB, צְעָקָה",
+      "html": "† <big><span dir=\"rtl\">צְעָקָה</span></big>  <strong>s.f. clamor, grito (</strong>forma mais antiga de <span dir=\"rtl\">זְעָקָה</span><strong>)</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Genesis 27:34\" href=\"/Genesis.27.34\">Gn 27:34</a> +; cstr. <span dir=\"rtl\">צַעֲקַת</span> <a data-ref=\"Exodus 3:9\" href=\"/Exodus.3.9\">Ex 3:9</a> +; sf. <span dir=\"rtl\">צַעֲקָתוֹ</span> <a data-ref=\"I Samuel 9:16\" href=\"/I_Samuel.9.16\">1 S 9:16</a> +, etc.;—<br><strong>1.</strong>  <em>clamor</em> contra (Sodoma) <a data-ref=\"Genesis 18:21\" href=\"/Genesis.18.21\">Gn 18:21</a>; <a data-ref=\"Genesis 19:13\" href=\"/Genesis.19.13\">19:13</a> (ambos J).<br><strong>2.</strong>  <em>clamor de aflição</em>, especialmente quando <em>ouvido</em> por <span dir=\"rtl\">י׳</span> <a data-ref=\"Exodus 3:7\" href=\"/Exodus.3.7\">Ex 3:7</a> (J), <a data-ref=\"Exodus 22:22\" href=\"/Exodus.22.22\">22:22</a> (E), cf. <a data-ref=\"Isaiah 5:7\" href=\"/Isaiah.5.7\">Is 5:7</a>; <a data-ref=\"Job 27:9\" href=\"/Job.27.9\">Jb 27:9</a>; <a data-ref=\"Job 34:28\" href=\"/Job.34.28\">34:28</a> <a data-ref=\"Psalms 9:13\" href=\"/Psalms.9.13\">ψ 9:13</a>; <span dir=\"rtl\">צ׳ בָּאָה אֵלַי</span> <a data-ref=\"Exodus 3:9\" href=\"/Exodus.3.9\">Ex 3:9</a> (E), <a data-ref=\"I Samuel 9:16\" href=\"/I_Samuel.9.16\">1 S 9:16</a>, cf. <a data-ref=\"Job 34:28\" href=\"/Job.34.28\">Jb 34:28</a>; <span dir=\"rtl\">צ׳ גְּדֹלָה</span> <a data-ref=\"Exodus 11:6\" href=\"/Exodus.11.6\">Ex 11:6</a>; <a data-ref=\"Exodus 12:30\" href=\"/Exodus.12.30\">12:30</a> (ambos J), <a data-ref=\"Nehemiah 5:1\" href=\"/Nehemiah.5.1\">Ne 5:1</a>; como acus. cogn. <a data-ref=\"Genesis 27:34\" href=\"/Genesis.27.34\">Gn 27:34</a> (J); <span dir=\"rtl\">קוֹל צ׳</span> <a data-ref=\"I Samuel 4:14\" href=\"/I_Samuel.4.14\">1 S 4:14</a>; <a data-ref=\"Jeremiah 25:36\" href=\"/Jeremiah.25.36\">Je 25:36</a> (‖ <span dir=\"rtl\">יְלָלָה</span>), <a data-ref=\"Zephaniah 1:10\" href=\"/Zephaniah.1.10\">Zp 1:10</a> (‖ id., + <span dir=\"rtl\">שֶׁבֶר גדול</span>), <a data-ref=\"Jeremiah 48:3\" href=\"/Jeremiah.48.3\">Je 48:3</a> (‖ <span dir=\"rtl\">שֹׁד וָשֶׁבֶר גדול</span>), cf. <a data-ref=\"Jeremiah 49:21\" href=\"/Jeremiah.49.21\">49:21</a>; <span dir=\"rtl\">צעֲקַת שֶׁבֶר</span> <a data-ref=\"Jeremiah 48:5\" href=\"/Jeremiah.48.5\">48:5</a> (‖ <span dir=\"rtl\">בְּכִי</span>).",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צְעָקָה s.f. clamor, grito ( forma mais antiga de זְעָקָה ) ;—abs. צ׳ Gn 27:34 +; cstr. צַעֲקַת Ex 3:9 +; sf. צַעֲקָתוֹ 1 S 9:16 +, etc.;— 1. clamor contra (Sodoma) Gn 18:21 ; 19:13 (ambos J). 2. clamor de aflição , especialmente quando ouvido por י׳ Ex 3:7 (J), 22:22 (E), cf. Is 5:7 ; Jb 27:9 ; 34:28 ψ 9:13 ; צ׳ בָּאָה אֵלַי Ex 3:9 (E), 1 S 9:16 , cf. Jb 34:28 ; צ׳ גְּדֹלָה Ex 11:6 ; 12:30 (ambos J), Ne 5:1 ; como acus. cogn. Gn 27:34 (J); קוֹל צ׳ 1 S 4:14 ; Je 25:36 (‖ יְלָלָה ), Zp 1:10 (‖ id., + שֶׁבֶר גדול ), Je 48:3 (‖ שֹׁד וָשֶׁבֶר גדול ), cf. 49:21 ; צעֲקַת שֶׁבֶר 48:5 (‖ בְּכִי ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08497-08500-admissao.json"
+    },
+    {
+      "ordinal": 8499,
+      "headword": "צָעַר",
+      "ref": "BDB, צָעַר",
+      "html": "† <big><big>[<span dir=\"rtl\">צָעַר</span>]</big></big>  <strong>v. ser</strong>, ou <strong>tornar-se insignificante (</strong>‖ <span dir=\"rtl\">זער</span>; hebr. pós-bíblico id., assírio <em>ṣeḫêru</em>, <em>ser pequeno</em>, árabe <span dir=\"rtl\">صَغُرَ</span> id.<em>;</em> siríaco <span dir=\"rtl\">ܨܥܰܪ</span> <em>ser insignificante, desprezível;</em> 𝔗 <span dir=\"rtl\">צְעַר</span> trans. <em>desprezar, menosprezar</em><strong>)</strong>;—<br><strong>Qal</strong>  Imperf. (oposto a <span dir=\"rtl\">כָּבֵד</span>), 3ª m.pl. <span dir=\"rtl\">יִצְעֲרוּ</span> <a data-ref=\"Job 14:21\" href=\"/Job.14.21\">Jb 14:21</a>, <span dir=\"rtl\">יִצְעָ֑רוּ</span> <a data-ref=\"Jeremiah 30:19\" href=\"/Jeremiah.30.19\">Je 30:19</a>; Part. como subst. <span dir=\"rtl\">הַצֹּעֲרִים</span> <a data-ref=\"Zechariah 13:7\" href=\"/Zechariah.13.7\">Zc 13:7</a> (isto é, ovelhas, em fig., cf. Now).",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ צָעַר ] v. ser , ou tornar-se insignificante ( ‖ זער ; hebr. pós-bíblico id., assírio ṣeḫêru , ser pequeno , árabe صَغُرَ id. ; siríaco ܨܥܰܪ ser insignificante, desprezível; 𝔗 צְעַר trans. desprezar, menosprezar ) ;— Qal Imperf. (oposto a כָּבֵד ), 3ª m.pl. יִצְעֲרוּ Jb 14:21 , יִצְעָ֑רוּ Je 30:19 ; Part. como subst. הַצֹּעֲרִים Zc 13:7 (isto é, ovelhas, em fig., cf. Now).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08497-08500-admissao.json"
+    },
+    {
+      "ordinal": 8500,
+      "headword": "צֹ֫עַר",
+      "ref": "BDB, צֹ֫עַר",
+      "html": "† <big><span dir=\"rtl\">צֹ֫עַר</span>, <span dir=\"rtl\">צ֫וֹעַר</span></big>  <strong>n.pr.loc. Zoar (</strong>entendido como <em>insignificância</em>, cf. <a data-ref=\"Genesis 19:20\" href=\"/Genesis.19.20\">Gn 19:20</a><strong>)</strong>;—Σηγωρ, 𝔊L Σιγωρ, mas <a data-ref=\"Genesis 13:10\" href=\"/Genesis.13.10\">Gn 13:10</a> <a data-ref=\"Jeremiah 48:34\" href=\"/Jeremiah.48.34\">Je 48:34</a> Ζογορ(α); sobre 𝔊 cf. ainda Lag<sup>BN 54 f.</sup>: cidade no extremo sudeste do mar Morto, <span dir=\"rtl\">צֹעַר</span> <a data-ref=\"Genesis 13:10\" href=\"/Genesis.13.10\">Gn 13:10</a>; <a data-ref=\"Genesis 14:2\" href=\"/Genesis.14.2\">14:2</a>, <a data-ref=\"Genesis 14:8\" href=\"/Genesis.14.8\">8</a> (ambos = <span dir=\"rtl\">בֶּלַע</span>), <a data-ref=\"Deuteronomy 34:3\" href=\"/Deuteronomy.34.3\">Dt 34:3</a>; <a data-ref=\"Isaiah 15:5\" href=\"/Isaiah.15.5\">Is 15:5</a>; <a data-ref=\"Jeremiah 48:34\" href=\"/Jeremiah.48.34\">Je 48:34</a>; <span dir=\"rtl\">צוֹעַר</span> <a data-ref=\"Genesis 19:22\" href=\"/Genesis.19.22\">Gn 19:22</a>, <a data-ref=\"Genesis 19:30\" href=\"/Genesis.19.30\">30</a><sup>(×2)</sup>; c. ה loc., <span dir=\"rtl\">צֹ֫עֲרָה</span> v <a data-ref=\"Genesis 19:23\" href=\"/Genesis.19.23\">23</a> + <a data-ref=\"Jeremiah 48:4\" href=\"/Jeremiah.48.4\">Je 48:4</a> (em lugar do TM <span dir=\"rtl\">צעוריה</span>), 𝔊 Ζογορα, JDMich Ew Gf Gie e outros—cf. Buhl<sup>Geogr. 271. 274</sup> GASm<sup>Geogr. 506 f. 678 (App.)</sup>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צֹ֫עַר , צ֫וֹעַר n.pr.loc. Zoar ( entendido como insignificância , cf. Gn 19:20 ) ;—Σηγωρ, 𝔊L Σιγωρ, mas Gn 13:10 Je 48:34 Ζογορ(α); sobre 𝔊 cf. ainda Lag BN 54 f. : cidade no extremo sudeste do mar Morto, צֹעַר Gn 13:10 ; 14:2 , 8 (ambos = בֶּלַע ), Dt 34:3 ; Is 15:5 ; Je 48:34 ; צוֹעַר Gn 19:22 , 30 (×2) ; c. ה loc., צֹ֫עֲרָה v 23 + Je 48:4 (em lugar do TM צעוריה ), 𝔊 Ζογορα, JDMich Ew Gf Gie e outros—cf. Buhl Geogr. 271. 274 GASm Geogr. 506 f. 678 (App.) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08497-08500-admissao.json"
     }
   ]
 };
