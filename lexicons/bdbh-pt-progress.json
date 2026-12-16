@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 478,
+  "registered_translation_drafts": 479,
   "fully_collated": 7943,
   "validated": 0,
   "validated_published": 0,
@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7943 traduções editoriais, 7915 certificadas em produção; 692 impedimentos, 478 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7943 traduções editoriais, 7915 certificadas em produção; 693 impedimentos, 479 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
@@ -44,12 +44,12 @@
   "editorially_collated": 7943,
   "validated_statically": 7943,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "cce4f454621ace82e05700a41c6fcb2a4c180b98",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
+  "last_round_parent_head": "45a0238e1b663fa6348e97875df0dc7b097ac7cd",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
   "last_completed_ordinal": 8620,
   "last_completed_ref": "BDB, ק",
-  "last_round_translated_count": 3,
-  "last_round_verified_scope": "Segundo sublote parcial: mais três admissões, retenção 8638, nove ocorrências, regressão JS real.",
+  "last_round_translated_count": 0,
+  "last_round_verified_scope": "Ordinal 8628 retido: rascunho integral preliminar, colação, 20 ocorrências UXLC e 1 extracânon sem mapeamento; regressão JS real do overlay preservado.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8628,
+  "next_actionable_ordinal": 8631,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5563,6 +5563,14 @@
       "reason": "Fonte digital apresenta a sequência inglesa 'gathering of Ēl, of Ēl gathereth', sintaticamente anômala; possível of por or, não emendada sem confirmação documental. Quatro destinos UXLC compatíveis; rascunho conserva a anomalia explicitamente.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-087-08638-rascunho-retido.json"
+    },
+    {
+      "ordinal": 8628,
+      "ref": "BDB, קָבַב",
+      "status": "BLOQUEADO_DESTINO_EXTRACANONICO_SEM_MAPEAMENTO",
+      "reason": "Ben Sira 41:7 sem mapeamento protegido no formatador; 20 ocorrências UXLC conferidas, incluindo paralelos de emenda em Jó 5:3. Não alterar fonte nem tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08628-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5573,7 +5581,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7915
   },
-  "next_actionable_ref": "BDB, קָבַב",
+  "next_actionable_ref": "BDB, קָבַל",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -28950,9 +28958,9 @@
     "status": "ADMISSAO_PARCIAL",
     "identified": 100,
     "admitted": 28,
-    "held": 7,
-    "pending_decisions": 65,
-    "next_actionable_ordinal": 8628,
+    "held": 8,
+    "pending_decisions": 64,
+    "next_actionable_ordinal": 8631,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
     "biblical": 1848,
@@ -29032,11 +29040,12 @@
       8607,
       8609,
       8613,
+      8628,
       8633,
       8638
     ],
     "partial_overlay_blob": "ca2c4af486880a2693260aff3fb2880ff2d3e6d7",
-    "next_actionable_ref": "BDB, קָבַב",
+    "next_actionable_ref": "BDB, קָבַל",
     "last_processed_ordinal": 8620,
     "second_sublot": {
       "range": [
@@ -29045,13 +29054,12 @@
       ],
       "status": "ADMISSAO_PARCIAL",
       "admitted": 13,
-      "held": 2,
-      "census_certified": 30,
+      "held": 3,
+      "census_certified": 51,
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
       "evidence_blob": "fac380f5d2eec918e916637a385c51a7845e2315",
       "retained_draft_blob": "241ae4121fbcdb1644baa80f438c4ef028bfb0c2",
       "pending_ordinals": [
-        8628,
         8631,
         8632,
         8635,
@@ -29059,14 +29067,26 @@
       ],
       "additional_evidence": "relatorios/bdbh-pt-2026-12-16-087-08636-08639-decisoes.json",
       "additional_evidence_blob": "62d678d8c39bc4a1415190d47bd1313c18f39eed",
-      "additional_retained_draft_blob": "0a1f6d85a726c483d8e0b53bf1012c663ab971be"
+      "additional_retained_draft_blob": "0a1f6d85a726c483d8e0b53bf1012c663ab971be",
+      "ordinal_8628": {
+        "status": "RETIDO",
+        "report": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
+        "report_blob": "2cadcc222a91ac90bf7d38533bab7333079611b9",
+        "draft": "relatorios/bdbh-pt-2026-12-16-087-08628-rascunho-retido.json",
+        "draft_blob": "0d118ac0138477e19040fe6fe479e0decf59d99f",
+        "census": 21,
+        "UXLC": 20,
+        "extracanonical_unmapped": 1
+      }
     },
     "extracanonical": 2,
     "inventory_classification_review": {
       "path": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
       "blob": "9250cea24a4f2615c2fd511345ac16dadd88d901",
-      "examined": 260,
-      "pending": 1629
+      "examined": 281,
+      "pending": 1608,
+      "supplement": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
+      "supplement_blob": "2cadcc222a91ac90bf7d38533bab7333079611b9"
     }
   }
 }
