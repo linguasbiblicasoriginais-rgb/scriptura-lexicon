@@ -1,0 +1,417 @@
+{
+  "module": "084",
+  "range": [
+    8391,
+    8400
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "176e8e68245aed92964e27da822087e6d61bcdbb",
+  "admitted_ordinals": [
+    8391,
+    8392,
+    8393,
+    8394,
+    8395,
+    8396,
+    8397,
+    8398,
+    8399,
+    8400
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 20,
+    "compatible": 20,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 2,
+    "compatible": 2,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8391,
+      "ref": "BDB, צלח",
+      "anchors": [],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8392,
+      "ref": "BDB, צֵלָחָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Chronicles 35:13",
+          "label": "2 Ch 35:13",
+          "kind": "UXLC",
+          "ordinal": 8392,
+          "verse": "13",
+          "uxlc_file": "scriptures/texts/uxlc-2-chronicles-35.js",
+          "uxlc_blob": "896ca1ada8637685673217248ab655df0dfdc1bd",
+          "text": "וַֽיְבַשְּׁל֥וּ הַפֶּ֛סַח בָּאֵ֖שׁ כַּמִּשְׁפָּ֑ט וְהַקֳּדָשִׁ֣ים בִּשְּׁל֗וּ בַּסִּיר֤וֹת וּבַדְּוָדִים֙ וּבַצֵּ֣לָח֔וֹת וַיָּרִ֖יצוּ לְכָל־בְּנֵ֥י הָעָֽם׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8393,
+      "ref": "BDB, צַלַּ֫חַת",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Kings 21:13",
+          "label": "2 K 21:13",
+          "kind": "UXLC",
+          "ordinal": 8393,
+          "verse": "13",
+          "uxlc_file": "scriptures/texts/uxlc-2-kings-21.js",
+          "uxlc_blob": "c7f88e3c99fdd1bcaf079659db6cf3174874c057",
+          "text": "וְנָטִ֣יתִי עַל־יְרוּשָׁלִַ֗ם אֵ֚ת קָ֣ו שֹֽׁמְר֔וֹן וְאֶת־מִשְׁקֹ֖לֶת בֵּ֣ית אַחְאָ֑ב וּמָחִ֨יתִי אֶת־יְרוּשָׁלִַ֜ם כַּֽאֲשֶׁר־יִמְחֶ֤ה אֶת־הַצַּלַּ֙חַת֙ מָחָ֔ה וְהָפַ֖ךְ עַל־פָּנֶֽיהָ׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Proverbs 19:24",
+          "label": "Pr 19:24",
+          "kind": "UXLC",
+          "ordinal": 8393,
+          "verse": "24",
+          "uxlc_file": "scriptures/texts/uxlc-proverbs-19.js",
+          "uxlc_blob": "5601ed62583b9fe650b294607583f2a83a459ff9",
+          "text": "טָ֘מַ֤ן עָצֵ֣ל יָ֭דוֹ בַּצַּלָּ֑חַת גַּם־אֶל־פִּ֝֗יהוּ לֹ֣א יְשִׁיבֶֽנָּה׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Proverbs 26:15",
+          "label": "26:15",
+          "kind": "UXLC",
+          "ordinal": 8393,
+          "verse": "15",
+          "uxlc_file": "scriptures/texts/uxlc-proverbs-26.js",
+          "uxlc_blob": "fa289832bb5132c2a23883ad6321d64eb2f6a6d2",
+          "text": "טָ֘מַ֤ן עָצֵ֣ל יָ֭דוֹ בַּצַּלָּ֑חַת נִ֝לְאָ֗ה לַֽהֲשִׁיבָ֥הּ אֶל־פִּֽיו׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "BDB, טָמַן",
+          "label": "טמן",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 3710,
+            "blob": "1d45f964b01eee8cde64b55cd287219d53e53a56",
+            "excerpt": "†    טָמַן      vb. hide, conceal , especially in  earth   ( NH  id.;  whence perhaps Aramaic  טְמַן   keep, preserve;  cf. Arabic  طَمَرَ   bury, hide  (loan-word Frä  137 ); Aramaic  ܛܡܰܪ ,  טְמַר   id.  ) ;—  Qal   Pf.  טָמַן   ψ 35:8  + 2 times etc.; Impf.  וַיִּטְמֹן   Gn 35:4 , etc.; Imv. sf.  טָמְנֵהוּ   Je 13:4 ;  טָמְנֵם   Jb 40:13 ; Inf. cstr.  לִטְמוֹן   Jb 31:33   ψ 64:6 ; Pt. pass.  טָמוּן   Jb 3:16  + 3 times;  טְמוּנָה   Jos 7:22 ; pl.  טְמֻנִים   Jos 7:21 ; cstr.  טְמוּנֵי   Dt 33:19 ;—  1.    hide , c. acc.  Gn 35:4  (E),  Ex 2:12  (E; dead body in sand),  Jos 2:6  (JE; spies under flax-stalks),  Jos 7:21 ,  22  (JE; Achan’s theft),  Je 13:4 ,  5 ,  6 ,  7  (Jer.’s girdle),  43:9 ,  10  (stones at Tahpanhes);  hide, bury  hand in dish  (צַלָּ֑חַת)   Pr 19:24 ;  26:15  (of  עָצֵל  the sluggard);  נֵפֶל טָמוּן   Jb 3:16   hidden abortion , i.e. a lifeless child at once buried;  שְׂפֻנֵי טְמוּנֵי חול   Dt 33:19  (poem); of hiding iniquity  עון   Jb 31:33 ; hiding the wicked in the dust  עפר   Jb 40:13 .  2.   often of  hiding, concealing, secretly laying  a snare  רֶשֶׁת   ψ 9:16 ;  35:8 , sq.  לִי   31:5 ;  שַׁחַת רִשְׁתָּם   35:7 ;  פַּח  sq.  לִי   140:6 ;  142:4 ;"
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8394,
+      "ref": "BDB, צְלֹחִית",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Kings 2:20",
+          "label": "2 K 2:20",
+          "kind": "UXLC",
+          "ordinal": 8394,
+          "verse": "20",
+          "uxlc_file": "scriptures/texts/uxlc-2-kings-2.js",
+          "uxlc_blob": "64454d2eb004f1ae33320bbb898147abb18613b6",
+          "text": "וַיֹּ֗אמֶר קְחוּ־לִי֙ צְלֹחִ֣ית חֲדָשָׁ֔ה וְשִׂ֥ימוּ שָׁ֖ם מֶ֑לַח וַיִּקְח֖וּ אֵלָֽיו׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8395,
+      "ref": "BDB, צָלִי²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צָלָה",
+          "label": "צלה",
+          "kind": "LEXICAL",
+          "target": {
+            "ordinal": 8387,
+            "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+            "excerpt": "†   [ צָלָה ]     vb. roast  flesh  ( NH id. ;  so Arabic  صَلَا (ى) , Ethiopic ጸለወ:  ) ;—  Qal   Impf. 3 ms.  יִצְלֶה צָלִי   Is 44:16   he roasteth a roast;  1 s.  אֶצְלֶה בָשָׂר  v  19 ; Inf. cstr.  לִצְלוֹת   1 S 2:15  give flesh  (בָּשָׂר)   to roast ."
+          },
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8396,
+      "ref": "BDB, צָלַל",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Habakkuk 3:16",
+          "label": "Hb 3:16",
+          "kind": "UXLC",
+          "ordinal": 8396,
+          "verse": "16",
+          "uxlc_file": "scriptures/texts/uxlc-habakkuk-3.js",
+          "uxlc_blob": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+          "text": "שָׁמַ֣עְתִּי ׀ וַתִּרְגַּ֣ז בִּטְנִ֗י לְקוֹל֙ צָלֲל֣וּ שְׂפָתַ֔י יָב֥וֹא רָקָ֛ב בַּעֲצָמַ֖י וְתַחְתַּ֣י אֶרְגָּ֑ז אֲשֶׁ֤ר אָנ֙וּחַ֙ לְי֣וֹם צָרָ֔ה לַעֲל֖וֹת לְעַ֥ם יְגוּדֶֽנּוּ׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Samuel 3:11",
+          "label": "1 S 3:11",
+          "kind": "UXLC",
+          "ordinal": 8396,
+          "verse": "11",
+          "uxlc_file": "scriptures/texts/uxlc-1-samuel-3.js",
+          "uxlc_blob": "f3420f1ea097e1911f8b63e423966a4b591ab6b2",
+          "text": "וַיֹּ֤אמֶר יְהוָה֙ אֶל־שְׁמוּאֵ֔ל הִנֵּ֧ה אָנֹכִ֛י עֹשֶׂ֥ה דָבָ֖ר בְּיִשְׂרָאֵ֑ל אֲשֶׁר֙ כָּל־שֹׁ֣מְע֔וֹ תְּצִלֶּ֖ינָה שְׁתֵּ֥י אָזְנָֽיו׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Kings 21:12",
+          "label": "2 K 21:12",
+          "kind": "UXLC",
+          "ordinal": 8396,
+          "verse": "12",
+          "uxlc_file": "scriptures/texts/uxlc-2-kings-21.js",
+          "uxlc_blob": "c7f88e3c99fdd1bcaf079659db6cf3174874c057",
+          "text": "לָכֵ֗ן כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל הִנְנִי֙ מֵבִ֣יא רָעָ֔ה עַל־יְרוּשָׁלַ֖͏ִם וִֽיהוּדָ֑ה אֲשֶׁר֙ כָּל־שֹׁ֣מְעָ֔הּ תִּצַּ֖לְנָה שְׁתֵּ֥י אָזְנָֽיו׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Jeremiah 19:3",
+          "label": "Je 19:3",
+          "kind": "UXLC",
+          "ordinal": 8396,
+          "verse": "3",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-19.js",
+          "uxlc_blob": "a7f75bc4427c01e6e188f2ce47a7303615a452d6",
+          "text": "וְאָֽמַרְתָּ֙ שִׁמְע֣וּ דְבַר־יְהוָ֔ה מַלְכֵ֣י יְהוּדָ֔ה וְיֹשְׁבֵ֖י יְרֽוּשָׁלָ֑͏ִם כֹּֽה־אָמַר֩ יְהוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל הִנְנִ֨י מֵבִ֤יא רָעָה֙ עַל־הַמָּק֣וֹם הַזֶּ֔ה אֲשֶׁ֥ר כָּל־שֹׁמְעָ֖הּ תִּצַּ֥לְנָה אָזְנָֽיו׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Samuel 3:11",
+          "label": "1 S 3:11",
+          "kind": "UXLC",
+          "ordinal": 8396,
+          "verse": "11",
+          "uxlc_file": "scriptures/texts/uxlc-1-samuel-3.js",
+          "uxlc_blob": "f3420f1ea097e1911f8b63e423966a4b591ab6b2",
+          "text": "וַיֹּ֤אמֶר יְהוָה֙ אֶל־שְׁמוּאֵ֔ל הִנֵּ֧ה אָנֹכִ֛י עֹשֶׂ֥ה דָבָ֖ר בְּיִשְׂרָאֵ֑ל אֲשֶׁר֙ כָּל־שֹׁ֣מְע֔וֹ תְּצִלֶּ֖ינָה שְׁתֵּ֥י אָזְנָֽיו׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "II Kings 21:12",
+          "label": "2 K 21:12",
+          "kind": "UXLC",
+          "ordinal": 8396,
+          "verse": "12",
+          "uxlc_file": "scriptures/texts/uxlc-2-kings-21.js",
+          "uxlc_blob": "c7f88e3c99fdd1bcaf079659db6cf3174874c057",
+          "text": "לָכֵ֗ן כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל הִנְנִי֙ מֵבִ֣יא רָעָ֔ה עַל־יְרוּשָׁלַ֖͏ִם וִֽיהוּדָ֑ה אֲשֶׁר֙ כָּל־שֹׁ֣מְעָ֔הּ תִּצַּ֖לְנָה שְׁתֵּ֥י אָזְנָֽיו׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Jeremiah 19:3",
+          "label": "Je 19:3",
+          "kind": "UXLC",
+          "ordinal": 8396,
+          "verse": "3",
+          "uxlc_file": "scriptures/texts/uxlc-jeremiah-19.js",
+          "uxlc_blob": "a7f75bc4427c01e6e188f2ce47a7303615a452d6",
+          "text": "וְאָֽמַרְתָּ֙ שִׁמְע֣וּ דְבַר־יְהוָ֔ה מַלְכֵ֣י יְהוּדָ֔ה וְיֹשְׁבֵ֖י יְרֽוּשָׁלָ֑͏ִם כֹּֽה־אָמַר֩ יְהוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל הִנְנִ֨י מֵבִ֤יא רָעָה֙ עַל־הַמָּק֣וֹם הַזֶּ֔ה אֲשֶׁ֥ר כָּל־שֹׁמְעָ֖הּ תִּצַּ֥לְנָה אָזְנָֽיו׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Habakkuk 3:16",
+          "label": "Hb 3:16",
+          "kind": "UXLC",
+          "ordinal": 8396,
+          "verse": "16",
+          "uxlc_file": "scriptures/texts/uxlc-habakkuk-3.js",
+          "uxlc_blob": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+          "text": "שָׁמַ֣עְתִּי ׀ וַתִּרְגַּ֣ז בִּטְנִ֗י לְקוֹל֙ צָלֲל֣וּ שְׂפָתַ֔י יָב֥וֹא רָקָ֛ב בַּעֲצָמַ֖י וְתַחְתַּ֣י אֶרְגָּ֑ז אֲשֶׁ֤ר אָנ֙וּחַ֙ לְי֣וֹם צָרָ֔ה לַעֲל֖וֹת לְעַ֥ם יְגוּדֶֽנּוּ׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8397,
+      "ref": "BDB, צִלְצָל",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 18:1",
+          "label": "Is 18:1",
+          "kind": "UXLC",
+          "ordinal": 8397,
+          "verse": "1",
+          "uxlc_file": "scriptures/texts/uxlc-isaiah-18.js",
+          "uxlc_blob": "d48e84c6d374e50d95e5236f437ae70aa6c9a075",
+          "text": "ה֥וֹי אֶ֖רֶץ צִלְצַ֣ל כְּנָפָ֑יִם אֲשֶׁ֥ר מֵעֵ֖בֶר לְנַֽהֲרֵי־כֽוּשׁ׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8398,
+      "ref": "BDB, צִלְצָל²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Job 40:31",
+          "label": "Jb 40:31",
+          "kind": "UXLC",
+          "ordinal": 8398,
+          "verse": "31",
+          "uxlc_file": "scriptures/texts/uxlc-job-40.js",
+          "uxlc_blob": "9b89b229c4d3fc1169e62d9da4eb3882bc677957",
+          "text": "הַֽתְמַלֵּ֣א בְשֻׂכּ֣וֹת עוֹר֑וֹ וּבְצִלְצַ֖ל דָּגִ֣ים רֹאשֽׁוֹ׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8399,
+      "ref": "BDB, צְלָצַ֑ל",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Deuteronomy 28:42",
+          "label": "Dt 28:42",
+          "kind": "UXLC",
+          "ordinal": 8399,
+          "verse": "42",
+          "uxlc_file": "scriptures/texts/uxlc-deuteronomy-28.js",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text": "כָּל־עֵצְךָ֖ וּפְרִ֣י אַדְמָתֶ֑ךָ יְיָרֵ֖שׁ הַצְּלָצַֽל׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8400,
+      "ref": "BDB, צֶלְצְלִים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Samuel 6:5",
+          "label": "2 S 6:5",
+          "kind": "UXLC",
+          "ordinal": 8400,
+          "verse": "5",
+          "uxlc_file": "scriptures/texts/uxlc-2-samuel-6.js",
+          "uxlc_blob": "0d84fd3faf1439f3b01d185ab936deb4d60db405",
+          "text": "וְדָוִ֣ד ׀ וְכָל־בֵּ֣ית יִשְׂרָאֵ֗ל מְשַֽׂחֲקִים֙ לִפְנֵ֣י יְהוָ֔ה בְּכֹ֖ל עֲצֵ֣י בְרוֹשִׁ֑ים וּבְכִנֹּר֤וֹת וּבִנְבָלִים֙ וּבְתֻפִּ֔ים וּבִמְנַֽעַנְעִ֖ים וּֽבְצֶלְצֶלִֽים׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 13:8",
+          "label": "1 Ch 13:8",
+          "kind": "UXLC",
+          "ordinal": 8400,
+          "verse": "8",
+          "uxlc_file": "scriptures/texts/uxlc-1-chronicles-13.js",
+          "uxlc_blob": "af030ce98116774e22b137c5473602f1660bd405",
+          "text": "וְדָוִ֣יד וְכָל־יִשְׂרָאֵ֗ל מְשַׂחֲקִ֛ים לִפְנֵ֥י הָאֱלֹהִ֖ים בְּכָל־עֹ֑ז וּבְשִׁירִ֤ים וּבְכִנֹּרוֹת֙ וּבִנְבָלִ֣ים וּבְתֻפִּ֔ים וּבִמְצִלְתַּ֖יִם וּבַחֲצֹצְרֽוֹת׃",
+          "status": "COMPATIVEL",
+          "note": "Paralelo contextual com מְצִלְתַּיִם, explicitamente indicado na fonte."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Psalms 150:5",
+          "label": "ψ 150:5",
+          "kind": "UXLC",
+          "ordinal": 8400,
+          "verse": "5",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-150.js",
+          "uxlc_blob": "9e2504a01809317c02e8923d37ce582c3a9d39b3",
+          "text": "הַֽלְל֥וּהוּ בְצִלְצְלֵי־שָׁ֑מַע הַֽ֝לְל֗וּהוּ בְּֽצִלְצְלֵ֥י תְרוּעָֽה׃",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Psalms 150:5",
+          "label": "5",
+          "kind": "UXLC",
+          "ordinal": 8400,
+          "verse": "5",
+          "uxlc_file": "scriptures/texts/uxlc-psalms-150.js",
+          "uxlc_blob": "9e2504a01809317c02e8923d37ce582c3a9d39b3",
+          "text": "הַֽלְל֥וּהוּ בְצִלְצְלֵי־שָׁ֑מַע הַֽ֝לְל֗וּהוּ בְּֽצִלְצְלֵ֥י תְרוּעָֽה׃",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural_identity": true,
+      "decision": "ADMITIDO"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 82,
+    "internalLinks": 339,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8391,
+      8392,
+      8393,
+      8394,
+      8395,
+      8396,
+      8397,
+      8398,
+      8399,
+      8400
+    ],
+    "newRows": [
+      8391,
+      8392,
+      8393,
+      8394,
+      8395,
+      8396,
+      8397,
+      8398,
+      8399,
+      8400
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  }
+}
