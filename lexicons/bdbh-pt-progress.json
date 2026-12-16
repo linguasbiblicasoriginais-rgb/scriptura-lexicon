@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 471,
-  "fully_collated": 7918,
+  "registered_translation_drafts": 472,
+  "fully_collated": 7928,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7918 traduções editoriais, 7915 certificadas em produção; 685 impedimentos, 471 rascunhos históricos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7928 traduções editoriais, 7915 certificadas em produção; 686 impedimentos, 472 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "MODULO_087_ADMISSAO_PARCIAL",
-  "registered_translation_records": 7918,
-  "editorially_collated": 7918,
-  "validated_statically": 7918,
+  "registered_translation_records": 7928,
+  "editorially_collated": 7928,
+  "validated_statically": 7928,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "ad871df9ab3b78330020f76f6185075914fe1204",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json",
+  "last_round_parent_head": "c704e01298ccb92161eee4b2b5040df0d837cf11",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
   "last_completed_ordinal": 8600,
   "last_completed_ref": "BDB, צָרַר",
-  "last_round_translated_count": 3,
-  "last_round_verified_scope": "Três admissões 8601, 8604, 8606; censo 17/17, regressão JS real, três rascunhos revisados pendentes.",
+  "last_round_translated_count": 10,
+  "last_round_verified_scope": "Admissões parciais independentes e retenção 8609; censo e regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -5507,6 +5507,14 @@
       "reason": "COT 1 K 17, 9: âncora I Kings 9 sem ocorrência de צרפת; provável 17.9, não emendar sem colação documental e autorização da tabela protegida.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-086-08596-08600-admissao.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-086-08598-rascunho.json"
+    },
+    {
+      "ordinal": 8609,
+      "ref": "BDB, צָרָה³",
+      "status": "BLOQUEADO_DIVERGENCIA_DESTINO_DOCUMENTAL",
+      "reason": "Fonte cita Ecclus 37:11 (Eclesiástico), porém data-ref Ezekiel 37:11 e href /Ezekiel.37.11. UXLC Ez 37:11 não atesta o termo. Não alterar tabela protegida nem substituir destino sem autorização.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08609-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -28893,9 +28901,9 @@
     "parent_head": "fed86b309257eda704c454b819464e20674e6425",
     "status": "ADMISSAO_PARCIAL",
     "identified": 100,
-    "admitted": 3,
-    "held": 0,
-    "pending_decisions": 97,
+    "admitted": 13,
+    "held": 1,
+    "pending_decisions": 86,
     "next_actionable_ordinal": 8602,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
@@ -28919,20 +28927,43 @@
       "drafts_preliminary": 6,
       "draft_path": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-rascunhos.json",
       "draft_blob": "37a799fc9ea50f3daa68fbae9534b9b70634e1f1",
-      "census_certified": 17,
-      "admitted": 3,
-      "held": 0,
+      "census_certified": 33,
+      "admitted": 13,
+      "held": 1,
       "reviewed_draft_path": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-revisao-rascunhos.json",
       "reviewed_draft_blob": "9889facb56da5f68a16a4bcd03465aee04965096",
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json",
-      "evidence_blob": "d21ce9bacc530aee7fd500fa54282cda7dec1980"
+      "evidence_blob": "d21ce9bacc530aee7fd500fa54282cda7dec1980",
+      "additional_evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "additional_evidence_blob": "c49788145887a35f856d8433a508ab0c818bb69c",
+      "retained_draft_blob": "563ab2c39ce32d220ff7c1f0daca9e70e2029952",
+      "pending_ordinals": [
+        8602,
+        8603,
+        8605,
+        8607,
+        8608,
+        8613
+      ]
     },
     "admitted_ordinals": [
       8601,
       8604,
-      8606
+      8606,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620
     ],
-    "held_ordinals": [],
-    "partial_overlay_blob": "0430f0bcfb7f83dd5257ad3d74d06e97d579b447"
+    "held_ordinals": [
+      8609
+    ],
+    "partial_overlay_blob": "c1ed565bd97edec9689f6263ac7770106cc37339"
   }
 }
