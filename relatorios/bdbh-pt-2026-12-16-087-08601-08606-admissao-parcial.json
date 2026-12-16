@@ -1,0 +1,353 @@
+{
+  "module": "087",
+  "range": [
+    8601,
+    8606
+  ],
+  "parent_head": "ad871df9ab3b78330020f76f6185075914fe1204",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "admitted_ordinals": [
+    8601,
+    8604,
+    8606
+  ],
+  "held": [],
+  "pending_ordinals": [
+    8602,
+    8603,
+    8605,
+    8607,
+    8608,
+    8609,
+    8610,
+    8611,
+    8612,
+    8613,
+    8614,
+    8615,
+    8616,
+    8617,
+    8618,
+    8619,
+    8620,
+    8621,
+    8622,
+    8623,
+    8624,
+    8625,
+    8626,
+    8627,
+    8628,
+    8629,
+    8630,
+    8631,
+    8632,
+    8633,
+    8634,
+    8635,
+    8636,
+    8637,
+    8638,
+    8639,
+    8640,
+    8641,
+    8642,
+    8643,
+    8644,
+    8645,
+    8646,
+    8647,
+    8648,
+    8649,
+    8650,
+    8651,
+    8652,
+    8653,
+    8654,
+    8655,
+    8656,
+    8657,
+    8658,
+    8659,
+    8660,
+    8661,
+    8662,
+    8663,
+    8664,
+    8665,
+    8666,
+    8667,
+    8668,
+    8669,
+    8670,
+    8671,
+    8672,
+    8673,
+    8674,
+    8675,
+    8676,
+    8677,
+    8678,
+    8679,
+    8680,
+    8681,
+    8682,
+    8683,
+    8684,
+    8685,
+    8686,
+    8687,
+    8688,
+    8689,
+    8690,
+    8691,
+    8692,
+    8693,
+    8694,
+    8695,
+    8696,
+    8697,
+    8698,
+    8699,
+    8700
+  ],
+  "parity": [
+    {
+      "ordinal": 8601,
+      "tags": 74,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8602,
+      "tags": 138,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8603,
+      "tags": 194,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8604,
+      "tags": 21,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8605,
+      "tags": 58,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8606,
+      "tags": 28,
+      "identical": true,
+      "protectedIdentical": true
+    }
+  ],
+  "census": [
+    {
+      "ordinal": 8601,
+      "occurrence": 1,
+      "ref": "II Kings 6:1",
+      "blob": "6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86",
+      "observed": "צַ֥ר מִמֶּֽנּוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 2,
+      "ref": "Numbers 22:26",
+      "blob": "bfdd5c40850ab75f0d0ddabf20f0cb1422d4e54c",
+      "observed": "בְּמָק֣וֹם צָ֔ר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 3,
+      "ref": "Proverbs 23:27",
+      "blob": "af48245771c7cce835f6be802ad940a7a69296d9",
+      "observed": "וּבְאֵ֥ר צָ֝רָ֗ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 4,
+      "ref": "Numbers 22:26",
+      "blob": "bfdd5c40850ab75f0d0ddabf20f0cb1422d4e54c",
+      "observed": "בְּמָק֣וֹם צָ֔ר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 5,
+      "ref": "II Kings 6:1",
+      "blob": "6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86",
+      "observed": "צַ֥ר מִמֶּֽנּוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 6,
+      "ref": "Isaiah 49:20",
+      "blob": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+      "observed": "צַר־לִ֥י הַמָּק֖וֹם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 7,
+      "ref": "Proverbs 23:27",
+      "blob": "af48245771c7cce835f6be802ad940a7a69296d9",
+      "observed": "כִּֽי־שׁוּחָ֣ה עֲמֻקָּ֣ה זוֹנָ֑ה וּבְאֵ֥ר צָ֝רָ֗ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 8,
+      "ref": "Isaiah 59:19",
+      "blob": "64aeeb28fdfc7346acf157115e27233373b29210",
+      "observed": "כַנָּהָר֙ צָ֔ר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 9,
+      "ref": "Job 41:7",
+      "blob": "f6c2a29a13248e8355c4403c2f418b34f5fffb8a",
+      "observed": "סָ֝ג֗וּר חוֹתָ֥ם צָֽר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8601,
+      "occurrence": 10,
+      "ref": "Proverbs 24:10",
+      "blob": "678f14585665f96831caab7c1204098a62443f57",
+      "observed": "בְּי֥וֹם צָרָ֗ה צַ֣ר כֹּחֶֽכָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8604,
+      "occurrence": 1,
+      "ref": "Jeremiah 4:31",
+      "blob": "044a3520aa8a01da69cf3e654283dee3aa0e07f4",
+      "observed": "צָרָה֙ כְּמַבְכִּירָ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8604,
+      "occurrence": 2,
+      "ref": "Jeremiah 49:24",
+      "blob": "e49930aee967db6074704f10e51163517d7bf2c8",
+      "observed": "צָרָ֧ה וַחֲבָלִ֛ים אֲחָזַ֖תָּה כַּיּוֹלֵדָֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8604,
+      "occurrence": 3,
+      "ref": "Jeremiah 48:41",
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+      "observed": "כְּלֵ֖ב אִשָּׁ֥ה מְצֵרָֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8604,
+      "occurrence": 4,
+      "ref": "Jeremiah 49:22",
+      "blob": "e49930aee967db6074704f10e51163517d7bf2c8",
+      "observed": "כְּלֵ֖ב אִשָּׁ֥ה מְצֵרָֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8606,
+      "occurrence": 1,
+      "ref": "Psalms 118:5",
+      "blob": "5c16690a3d570896fe7a1ed25b43d1786ab62d6d",
+      "observed": "מִֽן־הַ֭מֵּצַ֥ר קָרָ֣אתִי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8606,
+      "occurrence": 2,
+      "ref": "Lamentations 1:3",
+      "blob": "c470b4db93e5307130cb4ec00c643e58a0d6b752",
+      "observed": "בֵּ֥ין הַמְּצָרִֽים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8606,
+      "occurrence": 3,
+      "ref": "Psalms 116:3",
+      "blob": "ec63f50012fca63e4e6e52f436ce95666c3da999",
+      "observed": "וּמְצָרֵ֣י שְׁא֣וֹל",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "changed": [
+      8601,
+      8604,
+      8606
+    ],
+    "changedRows": [
+      8601,
+      8604,
+      8606
+    ],
+    "portugueseSections": 3,
+    "internalLinks": 17,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "revisions": {
+    "8601": [
+      [
+        "difícil escapar",
+        "difícil o resgate"
+      ],
+      [
+        "como um estreito",
+        "como um estreitado"
+      ],
+      [
+        "geralmente, unidos estreitamente",
+        "geralmente, estreitamente unidos"
+      ],
+      [
+        "com selo apertado",
+        "com selo bem ajustado"
+      ]
+    ],
+    "8602": [
+      [
+        "</span>, or <span",
+        "</span>, ou <span"
+      ]
+    ],
+    "8603": [
+      [
+        "(v. <a data-ref=\"BDB",
+        "(veja <a data-ref=\"BDB"
+      ]
+    ],
+    "8604": [],
+    "8605": [
+      [
+        "propõe <em>uma atadura</em>",
+        "propõe <em>uma ligação</em>"
+      ]
+    ],
+    "8606": []
+  },
+  "limitations": "Censo contextual completo apenas nos três admitidos; três rascunhos revisados ainda sem decisão. Sem DOM, auditoria atômica, integração ou certificação de produção do 087. Regex do primeiro ensaio confundia data-bdbh-source-href com href; corrigida exclusivamente no verificador, sem alterar formatador."
+}
