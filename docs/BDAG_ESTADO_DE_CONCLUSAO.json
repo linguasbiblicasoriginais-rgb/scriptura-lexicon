@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L98 proposto após autorização expressa: R02 ordinais 721–960; F04 global aberta.",
+      "next": "F04-L99 proposto após autorização expressa: R02 ordinais 961–1200; F04 global aberta.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,12 +1956,12 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L98",
+    "cycle": "F04-L99",
     "control": "F04-R02",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "F04-R02 ordinais 721–960: cotejo individual de relações não bijetivas, linhas duplas, homógrafos, agrupamentos e multiplicidades; preservar 438–439, 574 e 601 e todas as exceções, sem decisão censitária nem mutação lexical.",
-    "firstOrdinal": 721,
-    "lastOrdinal": 960,
+    "scope": "F04-R02 ordinais 961–1200: quinto ciclo; examinar individualmente relações não bijetivas, linhas duplas, homógrafos, agrupamentos e multiplicidades; preservar exceções, sem decisão censitária nem mutação lexical.",
+    "firstOrdinal": 961,
+    "lastOrdinal": 1200,
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2322,7 +2322,12 @@
       "docs/BDAG_F04_L97_RELACOES_B_20261216.json",
       "docs/BDAG_F04_L97_RELACOES_C_20261216.json",
       "docs/BDAG_F04_L97_RELACOES_D_20261216.json",
-      "docs/BDAG_F04_CHECKPOINT_L97_20261216.json"
+      "docs/BDAG_F04_CHECKPOINT_L97_20261216.json",
+      "docs/BDAG_F04_L98_RELACOES_A_20261216.json",
+      "docs/BDAG_F04_L98_RELACOES_B_20261216.json",
+      "docs/BDAG_F04_L98_RELACOES_C_20261216.json",
+      "docs/BDAG_F04_L98_RELACOES_D_20261216.json",
+      "docs/BDAG_F04_CHECKPOINT_L98_20261216.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6258,12 +6263,12 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L98",
+      "cycle": "F04-L99",
       "control": "F04-R02",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "F04-R02 ordinais 721–960: cotejo individual de relações não bijetivas, linhas duplas, homógrafos, agrupamentos e multiplicidades; preservar 438–439, 574 e 601 e todas as exceções, sem decisão censitária nem mutação lexical.",
-      "firstOrdinal": 721,
-      "lastOrdinal": 960,
+      "scope": "F04-R02 ordinais 961–1200: quinto ciclo; examinar individualmente relações não bijetivas, linhas duplas, homógrafos, agrupamentos e multiplicidades; preservar exceções, sem decisão censitária nem mutação lexical.",
+      "firstOrdinal": 961,
+      "lastOrdinal": 1200,
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -9777,11 +9782,11 @@
     "residualControlR02": {
       "status": "EM_EXECUCAO_COM_PENDENCIAS",
       "unit": "posições documentais examinadas nesta série R02",
-      "completed": 720,
+      "completed": 960,
       "targetDocumentaryPositions": 8110,
-      "doubleLinesExamined": 24,
+      "doubleLinesExamined": 35,
       "doubleLinesTarget": 177,
-      "nextOrdinal": 721,
+      "nextOrdinal": 961,
       "globalCertification": false,
       "batches": [
         {
@@ -9968,6 +9973,66 @@
             "ad3daa982598066389a477efc7bf31f21c013cff"
           ],
           "globalCertification": false
+        },
+        {
+          "cycle": "F04-L98",
+          "status": "CONCLUIDA_COM_PENDENCIAS",
+          "control": "F04-R02",
+          "firstOrdinal": 721,
+          "lastOrdinal": 960,
+          "sourceFnv": "dcce1489",
+          "individualDigest": "4fec7222",
+          "deltaByUnit": {
+            "positionsExamined": 240,
+            "sourceLines": 240,
+            "c71": 251,
+            "c72Referenced": 1048,
+            "c10": 6,
+            "c22": 240,
+            "c25": 239,
+            "positionsWithC25": 64,
+            "singleMarkerLines": 229,
+            "doubleMarkerLines": 11,
+            "moreThanTwoMarkers": 0,
+            "physicalPairs": 240,
+            "distinctIds": 240,
+            "sharedPhysicalPairsWithinRange": 0,
+            "duplicateIdsDistinctPhysicalPairs": 0,
+            "groupedHeaders": 2,
+            "splitMorphologicalHeaders": 9,
+            "homographGroups": 2,
+            "homographPositions": 4,
+            "sourceSuffixStatuses": {
+              "EXACT_METADATA": 69,
+              "NOT_APPLICABLE": 145,
+              "EXACT_CARD_TEXT": 18,
+              "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX": 7,
+              "HISTORICAL_C72_GENITIVE_AND_HEADER_FLEXION_IN_BODY": 1
+            },
+            "documentaryTargets": 41,
+            "targetLiteralStatuses": {
+              "EXACT_TEXT_PRESENT": 40,
+              "NOT_LOCATED_LITERAL": 1
+            },
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0
+          },
+          "evidencePaths": [
+            "docs/BDAG_F04_L98_RELACOES_A_20261216.json",
+            "docs/BDAG_F04_L98_RELACOES_B_20261216.json",
+            "docs/BDAG_F04_L98_RELACOES_C_20261216.json",
+            "docs/BDAG_F04_L98_RELACOES_D_20261216.json"
+          ],
+          "evidenceBlobs": [
+            "5cfaf2d96c0f628611576f1e16b54cb52e9bf781",
+            "d2b62fe88e202b8f54ff613c226e1a574b3c16b0",
+            "6ba051ba1b4c0a5030db572e1c0f55239e9a84a6",
+            "55dc29b43975e2c2a8c0104dbe2c230493081986"
+          ],
+          "globalCertification": false
         }
       ],
       "limitations": [
@@ -9987,24 +10052,30 @@
         "c25 é classe tipográfica de indentação; c22/c25 contados no intervalo entre linhas consecutivas c71, não denominador.",
         "Cinco cabeçalhos agrupados verificados fisicamente; 574 sufixo não localizado e 601 alvo literal divergente preservados, sem resolução; 543,575,576 diferença de escopo/posição física revalidada.",
         "Remissões documentais não constituem teste funcional nem auditoria semântica A–J. R03–R05 abertos. Rbdag e demais normas recuperadas, exame dirigido, sem releitura manual exaustiva dos apêndices.",
-        "L96 revalidado por REST, árvores, recontagem de quatro evidências, FNV Python/Node; digest individual e projeção c22/c25 Python confirmados. Cinco interseções L97 com L95 e L96 vazias. Recotejo 0273 e relação 438–439 não repetidos fisicamente fora da faixa."
+        "L96 revalidado por REST, árvores, recontagem de quatro evidências, FNV Python/Node; digest individual e projeção c22/c25 Python confirmados. Cinco interseções L97 com L95 e L96 vazias. Recotejo 0273 e relação 438–439 não repetidos fisicamente fora da faixa.",
+        "Cotejo individual de 240 arrays fonte e índice R01, Python BS4 e Node.js regex independente, reconstrução histórica JS; releitura física das 240 linhas/cartões em nove componentes, com verificação de data-target, ID, lemas, metadados e tags BDAG. Não é auditoria semântica A–J.",
+        "c25 é classe tipográfica, não unidade semântica nem censitária; c22/c25 por intervalo entre linhas c71.",
+        "Sete ausências de sufixo literal preservadas: 819 pontuação, 821 diacrítico, 923/924/932/933/936 genitivo e gênero expressos no corpo por formulação portuguesa; 886 flexão e genitivo no corpo, não sufixo contíguo. 921 alvo literal ἀποθνπῄσκω. versus ἀποθνῄσκω. no cartão; nenhuma correção ou resolução definitiva.",
+        "Alvos documentais selecionados: 40 presentes, um ausente literalmente. R03–R05 e testes funcionais permanecem abertos.",
+        "L97 revalidado por REST e comparação integral de árvores, releitura dos quatro blobs, contagens, assinaturas fonte Python/Node e projeção. Quinze interseções L98 com L95–L97 vazias. 438–439, 0273 e ponte 0356 preservados sem recotejo físico fora da faixa.",
+        "Rbdag, Rauditoria e plano mestre recuperados integralmente como texto; exame dirigido das disposições pertinentes, não releitura manual exaustiva dos apêndices históricos. R01 global não repetido."
       ],
       "cumulative": {
-        "positionsExamined": 720,
-        "doubleLinesExamined": 24,
-        "c71": 744,
-        "c72Referenced": 3044,
-        "c10": 2,
-        "c22": 720,
-        "c25": 714,
-        "positionsWithC25": 181,
-        "physicalPairs": 719,
-        "distinctIds": 719,
+        "positionsExamined": 960,
+        "doubleLinesExamined": 35,
+        "c71": 995,
+        "c72Referenced": 4092,
+        "c10": 8,
+        "c22": 960,
+        "c25": 953,
+        "positionsWithC25": 245,
+        "physicalPairs": 959,
+        "distinctIds": 959,
         "sharedPhysicalPairs": 1,
         "definitiveDenominator": null
       },
-      "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L97_20261216.json",
-      "latestCheckpointBlob": "c0b029c2df81f93c66bd4e7452837a2de82205ac"
+      "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L98_20261216.json",
+      "latestCheckpointBlob": "5806fd98fe7581913794c135ff33e2fc9c2dc7ac"
     }
   }
 }

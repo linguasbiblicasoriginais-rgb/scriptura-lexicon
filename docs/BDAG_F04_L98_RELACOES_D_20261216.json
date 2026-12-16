@@ -1,0 +1,4532 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L98",
+  "control": "F04-R02",
+  "part": "D",
+  "range": [
+    892,
+    960
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "c1982103d9e7d7eda442b2af106bd2d3e0af9d3d",
+  "sourceFnv": "907863d1",
+  "records": [
+    {
+      "ordinal": 892,
+      "line": 18675,
+      "sourceFnv": "4606d8e5",
+      "markers": [
+        {
+          "index": 923,
+          "inLine": 1,
+          "text": "ἀπό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 1,
+      "id": "entry-apo-bdag",
+      "rowId": "entry-apo-bdag",
+      "cardId": "entry-apo-bdag",
+      "rowLemma": "ἀπό",
+      "cardLemma": "ἀπό",
+      "cardMeta": "⟦apó⟧·preposição com genitivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 34,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apo-bdag",
+        "cardId": "entry-apo-bdag",
+        "rowLemma": "ἀπό",
+        "cardLemma": "ἀπό",
+        "meta": "⟦apó⟧·preposição com genitivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 34,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 893,
+      "line": 18783,
+      "sourceFnv": "b0ddf5d3",
+      "markers": [
+        {
+          "index": 924,
+          "inLine": 1,
+          "text": "ἀποβαίνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 2,
+      "id": "entry-apobaino-bdag",
+      "rowId": "entry-apobaino-bdag",
+      "cardId": "entry-apobaino-bdag",
+      "rowLemma": "ἀποβαίνω",
+      "cardLemma": "ἀποβαίνω",
+      "cardMeta": "⟦apobaínō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apobaino-bdag",
+        "cardId": "entry-apobaino-bdag",
+        "rowLemma": "ἀποβαίνω",
+        "cardLemma": "ἀποβαίνω",
+        "meta": "⟦apobaínō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 894,
+      "line": 18795,
+      "sourceFnv": "c6a935e3",
+      "markers": [
+        {
+          "index": 925,
+          "inLine": 1,
+          "text": "ἀποβάλλω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 3,
+      "id": "entry-apoballo-bdag",
+      "rowId": "entry-apoballo-bdag",
+      "cardId": "entry-apoballo-bdag",
+      "rowLemma": "ἀποβάλλω",
+      "cardLemma": "ἀποβάλλω",
+      "cardMeta": "⟦apobállō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 8,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apoballo-bdag",
+        "cardId": "entry-apoballo-bdag",
+        "rowLemma": "ἀποβάλλω",
+        "cardLemma": "ἀποβάλλω",
+        "meta": "⟦apobállō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 8,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 895,
+      "line": 18824,
+      "sourceFnv": "be60d66a",
+      "markers": [
+        {
+          "index": 926,
+          "inLine": 1,
+          "text": "ἀποβλέπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 4,
+      "id": "entry-apoblepo-bdag",
+      "rowId": "entry-apoblepo-bdag",
+      "cardId": "entry-apoblepo-bdag",
+      "rowLemma": "ἀποβλέπω",
+      "cardLemma": "ἀποβλέπω",
+      "cardMeta": "⟦apoblépō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apoblepo-bdag",
+        "cardId": "entry-apoblepo-bdag",
+        "rowLemma": "ἀποβλέπω",
+        "cardLemma": "ἀποβλέπω",
+        "meta": "⟦apoblépō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 896,
+      "line": 18828,
+      "sourceFnv": "360a2faf",
+      "markers": [
+        {
+          "index": 927,
+          "inLine": 1,
+          "text": "ἀπόβλητος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 5,
+      "id": "entry-apobletos-bdag",
+      "rowId": "entry-apobletos-bdag",
+      "cardId": "entry-apobletos-bdag",
+      "rowLemma": "ἀπόβλητος",
+      "cardLemma": "ἀπόβλητος",
+      "cardMeta": "⟦apóblētos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apobletos-bdag",
+        "cardId": "entry-apobletos-bdag",
+        "rowLemma": "ἀπόβλητος",
+        "cardLemma": "ἀπόβλητος",
+        "meta": "⟦apóblētos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 897,
+      "line": 18833,
+      "sourceFnv": "96eab87a",
+      "markers": [
+        {
+          "index": 928,
+          "inLine": 1,
+          "text": "ἀποβολή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 6,
+      "id": "entry-apobole-bdag",
+      "rowId": "entry-apobole-bdag",
+      "cardId": "entry-apobole-bdag",
+      "rowLemma": "ἀποβολή",
+      "cardLemma": "ἀποβολή",
+      "cardMeta": "⟦apobolḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ῆς, ἡ",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apobole-bdag",
+        "cardId": "entry-apobole-bdag",
+        "rowLemma": "ἀποβολή",
+        "cardLemma": "ἀποβολή",
+        "meta": "⟦apobolḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ῆς, ἡ",
+          "status": "EXACT_CARD_TEXT"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 898,
+      "line": 18844,
+      "sourceFnv": "0ee38c48",
+      "markers": [
+        {
+          "index": 929,
+          "inLine": 1,
+          "text": "ἀπογίνομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 7,
+      "id": "entry-apoginomai-bdag",
+      "rowId": "entry-apoginomai-bdag",
+      "cardId": "entry-apoginomai-bdag",
+      "rowLemma": "ἀπογίνομαι",
+      "cardLemma": "ἀπογίνομαι",
+      "cardMeta": "⟦apogínomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apoginomai-bdag",
+        "cardId": "entry-apoginomai-bdag",
+        "rowLemma": "ἀπογίνομαι",
+        "cardLemma": "ἀπογίνομαι",
+        "meta": "⟦apogínomai⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 899,
+      "line": 18848,
+      "sourceFnv": "9ccd8217",
+      "markers": [
+        {
+          "index": 930,
+          "inLine": 1,
+          "text": "ἀπογινώσκω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 8,
+      "id": "entry-apoginosko-bdag",
+      "rowId": "entry-apoginosko-bdag",
+      "cardId": "entry-apoginosko-bdag",
+      "rowLemma": "ἀπογινώσκω",
+      "cardLemma": "ἀπογινώσκω",
+      "cardMeta": "⟦apoginṓskō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apoginosko-bdag",
+        "cardId": "entry-apoginosko-bdag",
+        "rowLemma": "ἀπογινώσκω",
+        "cardLemma": "ἀπογινώσκω",
+        "meta": "⟦apoginṓskō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 900,
+      "line": 18852,
+      "sourceFnv": "a1c3b844",
+      "markers": [
+        {
+          "index": 931,
+          "inLine": 1,
+          "text": "ἀπογνωρίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 9,
+      "id": "entry-apognorizo-bdag",
+      "rowId": "entry-apognorizo-bdag",
+      "cardId": "entry-apognorizo-bdag",
+      "rowLemma": "ἀπογνωρίζω",
+      "cardLemma": "ἀπογνωρίζω",
+      "cardMeta": "⟦apognōrízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apognorizo-bdag",
+        "cardId": "entry-apognorizo-bdag",
+        "rowLemma": "ἀπογνωρίζω",
+        "cardLemma": "ἀπογνωρίζω",
+        "meta": "⟦apognōrízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 901,
+      "line": 18856,
+      "sourceFnv": "77c0f2ea",
+      "markers": [
+        {
+          "index": 932,
+          "inLine": 1,
+          "text": "ἀπογραφή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 10,
+      "id": "entry-apographe-bdag",
+      "rowId": "entry-apographe-bdag",
+      "cardId": "entry-apographe-bdag",
+      "rowLemma": "ἀπογραφή",
+      "cardLemma": "ἀπογραφή",
+      "cardMeta": "⟦apographḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ῆς, ἡ",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apographe-bdag",
+        "cardId": "entry-apographe-bdag",
+        "rowLemma": "ἀπογραφή",
+        "cardLemma": "ἀπογραφή",
+        "meta": "⟦apographḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ῆς, ἡ",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 902,
+      "line": 18861,
+      "sourceFnv": "33cae062",
+      "markers": [
+        {
+          "index": 933,
+          "inLine": 1,
+          "text": "ἀπογράφω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 11,
+      "id": "entry-apographo-bdag",
+      "rowId": "entry-apographo-bdag",
+      "cardId": "entry-apographo-bdag",
+      "rowLemma": "ἀπογράφω",
+      "cardLemma": "ἀπογράφω",
+      "cardMeta": "⟦apográphō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apographo-bdag",
+        "cardId": "entry-apographo-bdag",
+        "rowLemma": "ἀπογράφω",
+        "cardLemma": "ἀπογράφω",
+        "meta": "⟦apográphō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 903,
+      "line": 18873,
+      "sourceFnv": "93db357c",
+      "markers": [
+        {
+          "index": 934,
+          "inLine": 1,
+          "text": "ἀποδείκνυμι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 12,
+      "id": "entry-apodeiknumi-bdag",
+      "rowId": "entry-apodeiknumi-bdag",
+      "cardId": "entry-apodeiknumi-bdag",
+      "rowLemma": "ἀποδείκνυμι",
+      "cardLemma": "ἀποδείκνυμι",
+      "cardMeta": "⟦apodeíknumi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodeiknumi-bdag",
+        "cardId": "entry-apodeiknumi-bdag",
+        "rowLemma": "ἀποδείκνυμι",
+        "cardLemma": "ἀποδείκνυμι",
+        "meta": "⟦apodeíknumi⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 904,
+      "line": 18890,
+      "sourceFnv": "ea02144d",
+      "markers": [
+        {
+          "index": 935,
+          "inLine": 1,
+          "text": "ἀπόδειξις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0042.js",
+      "blob": "da9cf389dbef3a1e62856521f90715bed4226a8c",
+      "component": 42,
+      "position": 13,
+      "id": "entry-apodeixis-bdag",
+      "rowId": "entry-apodeixis-bdag",
+      "cardId": "entry-apodeixis-bdag",
+      "rowLemma": "ἀπόδειξις",
+      "cardLemma": "ἀπόδειξις",
+      "cardMeta": "⟦apódeixis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodeixis-bdag",
+        "cardId": "entry-apodeixis-bdag",
+        "rowLemma": "ἀπόδειξις",
+        "cardLemma": "ἀπόδειξις",
+        "meta": "⟦apódeixis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "εως, ἡ",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 905,
+      "line": 18894,
+      "sourceFnv": "3eec11e9",
+      "markers": [
+        {
+          "index": 936,
+          "inLine": 1,
+          "text": "ἀποδεκατεύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 1,
+      "id": "entry-apodekateuo-bdag",
+      "rowId": "entry-apodekateuo-bdag",
+      "cardId": "entry-apodekateuo-bdag",
+      "rowLemma": "ἀποδεκατεύω",
+      "cardLemma": "ἀποδεκατεύω",
+      "cardMeta": "⟦apodekateúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodekateuo-bdag",
+        "cardId": "entry-apodekateuo-bdag",
+        "rowLemma": "ἀποδεκατεύω",
+        "cardLemma": "ἀποδεκατεύω",
+        "meta": "⟦apodekateúō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 906,
+      "line": 18899,
+      "sourceFnv": "7eaac845",
+      "markers": [
+        {
+          "index": 937,
+          "inLine": 1,
+          "text": "ἀποδεκατόω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 2,
+      "id": "entry-apodekatoo-bdag",
+      "rowId": "entry-apodekatoo-bdag",
+      "cardId": "entry-apodekatoo-bdag",
+      "rowLemma": "ἀποδεκατόω",
+      "cardLemma": "ἀποδεκατόω",
+      "cardMeta": "⟦apodekatóō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodekatoo-bdag",
+        "cardId": "entry-apodekatoo-bdag",
+        "rowLemma": "ἀποδεκατόω",
+        "cardLemma": "ἀποδεκατόω",
+        "meta": "⟦apodekatóō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 907,
+      "line": 18910,
+      "sourceFnv": "ba4a0784",
+      "markers": [
+        {
+          "index": 938,
+          "inLine": 1,
+          "text": "ἀπόδεκτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 3,
+      "id": "entry-apodektos-bdag",
+      "rowId": "entry-apodektos-bdag",
+      "cardId": "entry-apodektos-bdag",
+      "rowLemma": "ἀπόδεκτος",
+      "cardLemma": "ἀπόδεκτος",
+      "cardMeta": "⟦apódektos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodektos-bdag",
+        "cardId": "entry-apodektos-bdag",
+        "rowLemma": "ἀπόδεκτος",
+        "cardLemma": "ἀπόδεκτος",
+        "meta": "⟦apódektos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 908,
+      "line": 18915,
+      "sourceFnv": "10208017",
+      "markers": [
+        {
+          "index": 939,
+          "inLine": 1,
+          "text": "ἀποδέχομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 4,
+      "id": "entry-apodechomai-bdag",
+      "rowId": "entry-apodechomai-bdag",
+      "cardId": "entry-apodechomai-bdag",
+      "rowLemma": "ἀποδέχομαι",
+      "cardLemma": "ἀποδέχομαι",
+      "cardMeta": "⟦apodéchomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodechomai-bdag",
+        "cardId": "entry-apodechomai-bdag",
+        "rowLemma": "ἀποδέχομαι",
+        "cardLemma": "ἀποδέχομαι",
+        "meta": "⟦apodéchomai⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 909,
+      "line": 18930,
+      "sourceFnv": "70711599",
+      "markers": [
+        {
+          "index": 940,
+          "inLine": 1,
+          "text": "ἀποδημέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 5,
+      "id": "entry-apodemeo-bdag",
+      "rowId": "entry-apodemeo-bdag",
+      "cardId": "entry-apodemeo-bdag",
+      "rowLemma": "ἀποδημέω",
+      "cardLemma": "ἀποδημέω",
+      "cardMeta": "⟦apodēméō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodemeo-bdag",
+        "cardId": "entry-apodemeo-bdag",
+        "rowLemma": "ἀποδημέω",
+        "cardLemma": "ἀποδημέω",
+        "meta": "⟦apodēméō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 910,
+      "line": 18941,
+      "sourceFnv": "9a145f0e",
+      "markers": [
+        {
+          "index": 941,
+          "inLine": 1,
+          "text": "ἀποδημία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 6,
+      "id": "entry-apodemia-bdag",
+      "rowId": "entry-apodemia-bdag",
+      "cardId": "entry-apodemia-bdag",
+      "rowLemma": "ἀποδημία",
+      "cardLemma": "ἀποδημία",
+      "cardMeta": "⟦apodēmía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodemia-bdag",
+        "cardId": "entry-apodemia-bdag",
+        "rowLemma": "ἀποδημία",
+        "cardLemma": "ἀποδημία",
+        "meta": "⟦apodēmía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ας, ἡ",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 911,
+      "line": 18945,
+      "sourceFnv": "10155385",
+      "markers": [
+        {
+          "index": 942,
+          "inLine": 1,
+          "text": "ἀπόδημος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 7,
+      "id": "entry-apodemos-bdag",
+      "rowId": "entry-apodemos-bdag",
+      "cardId": "entry-apodemos-bdag",
+      "rowLemma": "ἀπόδημος",
+      "cardLemma": "ἀπόδημος",
+      "cardMeta": "⟦apódēmos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodemos-bdag",
+        "cardId": "entry-apodemos-bdag",
+        "rowLemma": "ἀπόδημος",
+        "cardLemma": "ἀπόδημος",
+        "meta": "⟦apódēmos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 912,
+      "line": 18949,
+      "sourceFnv": "2cef47ed",
+      "markers": [
+        {
+          "index": 943,
+          "inLine": 1,
+          "text": "ἀποδιδράσκω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 8,
+      "id": "entry-apodidrasko-bdag",
+      "rowId": "entry-apodidrasko-bdag",
+      "cardId": "entry-apodidrasko-bdag",
+      "rowLemma": "ἀποδιδράσκω",
+      "cardLemma": "ἀποδιδράσκω",
+      "cardMeta": "⟦apodidráskō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodidrasko-bdag",
+        "cardId": "entry-apodidrasko-bdag",
+        "rowLemma": "ἀποδιδράσκω",
+        "cardLemma": "ἀποδιδράσκω",
+        "meta": "⟦apodidráskō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 913,
+      "line": 18954,
+      "sourceFnv": "b87bd28d",
+      "markers": [
+        {
+          "index": 944,
+          "inLine": 1,
+          "text": "ἀποδίδωμι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 9,
+      "id": "entry-apodidomi-bdag",
+      "rowId": "entry-apodidomi-bdag",
+      "cardId": "entry-apodidomi-bdag",
+      "rowLemma": "ἀποδίδωμι",
+      "cardLemma": "ἀποδίδωμι",
+      "cardMeta": "⟦apodídōmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 17,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 12,
+      "sourceC72Count": 17,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodidomi-bdag",
+        "cardId": "entry-apodidomi-bdag",
+        "rowLemma": "ἀποδίδωμι",
+        "cardLemma": "ἀποδίδωμι",
+        "meta": "⟦apodídōmi⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 12,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 914,
+      "line": 18995,
+      "sourceFnv": "79130920",
+      "markers": [
+        {
+          "index": 945,
+          "inLine": 1,
+          "text": "ἀποδιορίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 10,
+      "id": "entry-apodiorizo-bdag",
+      "rowId": "entry-apodiorizo-bdag",
+      "cardId": "entry-apodiorizo-bdag",
+      "rowLemma": "ἀποδιορίζω",
+      "cardLemma": "ἀποδιορίζω",
+      "cardMeta": "⟦apodiorízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodiorizo-bdag",
+        "cardId": "entry-apodiorizo-bdag",
+        "rowLemma": "ἀποδιορίζω",
+        "cardLemma": "ἀποδιορίζω",
+        "meta": "⟦apodiorízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 915,
+      "line": 18999,
+      "sourceFnv": "6f4ea519",
+      "markers": [
+        {
+          "index": 946,
+          "inLine": 1,
+          "text": "ἀποδιϋλίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 11,
+      "id": "entry-apodiulizo-bdag",
+      "rowId": "entry-apodiulizo-bdag",
+      "cardId": "entry-apodiulizo-bdag",
+      "rowLemma": "ἀποδιϋλίζω",
+      "cardLemma": "ἀποδιϋλίζω",
+      "cardMeta": "⟦apodiülízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodiulizo-bdag",
+        "cardId": "entry-apodiulizo-bdag",
+        "rowLemma": "ἀποδιϋλίζω",
+        "cardLemma": "ἀποδιϋλίζω",
+        "meta": "⟦apodiülízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 916,
+      "line": 19003,
+      "sourceFnv": "8fe07adc",
+      "markers": [
+        {
+          "index": 947,
+          "inLine": 1,
+          "text": "ἀποδιϋλισμός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 12,
+      "id": "entry-apodiulismos-bdag",
+      "rowId": "entry-apodiulismos-bdag",
+      "cardId": "entry-apodiulismos-bdag",
+      "rowLemma": "ἀποδιϋλισμός",
+      "cardLemma": "ἀποδιϋλισμός",
+      "cardMeta": "⟦apodiülismós⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "οῦ, ὁ",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodiulismos-bdag",
+        "cardId": "entry-apodiulismos-bdag",
+        "rowLemma": "ἀποδιϋλισμός",
+        "cardLemma": "ἀποδιϋλισμός",
+        "meta": "⟦apodiülismós⟧·substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "οῦ, ὁ",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 917,
+      "line": 19008,
+      "sourceFnv": "da778f19",
+      "markers": [
+        {
+          "index": 948,
+          "inLine": 1,
+          "text": "ἀποδοκιμάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 13,
+      "id": "entry-apodokimazo-bdag",
+      "rowId": "entry-apodokimazo-bdag",
+      "cardId": "entry-apodokimazo-bdag",
+      "rowLemma": "ἀποδοκιμάζω",
+      "cardLemma": "ἀποδοκιμάζω",
+      "cardMeta": "⟦apodokimázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodokimazo-bdag",
+        "cardId": "entry-apodokimazo-bdag",
+        "rowLemma": "ἀποδοκιμάζω",
+        "cardLemma": "ἀποδοκιμάζω",
+        "meta": "⟦apodokimázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 918,
+      "line": 19019,
+      "sourceFnv": "fe3b915f",
+      "markers": [
+        {
+          "index": 949,
+          "inLine": 1,
+          "text": "ἀποδοχή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 14,
+      "id": "entry-apodoche-bdag",
+      "rowId": "entry-apodoche-bdag",
+      "cardId": "entry-apodoche-bdag",
+      "rowLemma": "ἀποδοχή",
+      "cardLemma": "ἀποδοχή",
+      "cardMeta": "⟦apodochḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ῆς, ἡ",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apodoche-bdag",
+        "cardId": "entry-apodoche-bdag",
+        "rowLemma": "ἀποδοχή",
+        "cardLemma": "ἀποδοχή",
+        "meta": "⟦apodochḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ῆς, ἡ",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 919,
+      "line": 19023,
+      "sourceFnv": "14de1e73",
+      "markers": [
+        {
+          "index": 950,
+          "inLine": 1,
+          "text": "ἀποδύομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 15,
+      "id": "entry-apoduomai-bdag",
+      "rowId": "entry-apoduomai-bdag",
+      "cardId": "entry-apoduomai-bdag",
+      "rowLemma": "ἀποδύομαι",
+      "cardLemma": "ἀποδύομαι",
+      "cardMeta": "⟦apodúomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apoduomai-bdag",
+        "cardId": "entry-apoduomai-bdag",
+        "rowLemma": "ἀποδύομαι",
+        "cardLemma": "ἀποδύομαι",
+        "meta": "⟦apodúomai⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 920,
+      "line": 19027,
+      "sourceFnv": "fa45a4ef",
+      "markers": [
+        {
+          "index": 951,
+          "inLine": 1,
+          "text": "ἀποδῴη, ἀποδῷς"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 16,
+      "id": "entry-apodoe-apodois-bdag",
+      "rowId": "entry-apodoe-apodois-bdag",
+      "cardId": "entry-apodoe-apodois-bdag",
+      "rowLemma": "ἀποδῴη, ἀποδῷς",
+      "cardLemma": "ἀποδῴη, ἀποδῷς",
+      "cardMeta": "⟦apodṓē⟧·formas verbais remissivas",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἀποδίδωμι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "physical": {
+        "rowId": "entry-apodoe-apodois-bdag",
+        "cardId": "entry-apodoe-apodois-bdag",
+        "rowLemma": "ἀποδῴη, ἀποδῷς",
+        "cardLemma": "ἀποδῴη, ἀποδῷς",
+        "meta": "⟦apodṓē⟧·formas verbais remissivas",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": true
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET",
+          "target": "ἀποδίδωμι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 921,
+      "line": 19031,
+      "sourceFnv": "744a63c7",
+      "markers": [
+        {
+          "index": 952,
+          "inLine": 1,
+          "text": "ἀποθανοῦμαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 17,
+      "id": "entry-apothanoumai-bdag",
+      "rowId": "entry-apothanoumai-bdag",
+      "cardId": "entry-apothanoumai-bdag",
+      "rowLemma": "ἀποθανοῦμαι",
+      "cardLemma": "ἀποθανοῦμαι",
+      "cardMeta": "⟦apothanoûmai⟧·forma verbal remissiva",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἀποθνπῄσκω.",
+      "targetLiteralStatus": "NOT_LOCATED_LITERAL",
+      "physical": {
+        "rowId": "entry-apothanoumai-bdag",
+        "cardId": "entry-apothanoumai-bdag",
+        "rowLemma": "ἀποθανοῦμαι",
+        "cardLemma": "ἀποθανοῦμαι",
+        "meta": "⟦apothanoûmai⟧·forma verbal remissiva",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": false
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET",
+          "target": "ἀποθνπῄσκω.",
+          "status": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 922,
+      "line": 19035,
+      "sourceFnv": "d3a6ae18",
+      "markers": [
+        {
+          "index": 953,
+          "inLine": 1,
+          "text": "ἀποθαυμάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 18,
+      "id": "entry-apothaumazo-bdag",
+      "rowId": "entry-apothaumazo-bdag",
+      "cardId": "entry-apothaumazo-bdag",
+      "rowLemma": "ἀποθαυμάζω",
+      "cardLemma": "ἀποθαυμάζω",
+      "cardMeta": "⟦apothaumázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apothaumazo-bdag",
+        "cardId": "entry-apothaumazo-bdag",
+        "rowLemma": "ἀποθαυμάζω",
+        "cardLemma": "ἀποθαυμάζω",
+        "meta": "⟦apothaumázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 923,
+      "line": 19039,
+      "sourceFnv": "312a6a6d",
+      "markers": [
+        {
+          "index": 954,
+          "inLine": 1,
+          "text": "ἀπόθεσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 19,
+      "id": "entry-apothesis-bdag",
+      "rowId": "entry-apothesis-bdag",
+      "cardId": "entry-apothesis-bdag",
+      "rowLemma": "ἀπόθεσις",
+      "cardLemma": "ἀπόθεσις",
+      "cardMeta": "⟦apóthesis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apothesis-bdag",
+        "cardId": "entry-apothesis-bdag",
+        "rowLemma": "ἀπόθεσις",
+        "cardLemma": "ἀπόθεσις",
+        "meta": "⟦apóthesis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": false,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "εως, ἡ",
+          "status": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 924,
+      "line": 19043,
+      "sourceFnv": "85602808",
+      "markers": [
+        {
+          "index": 955,
+          "inLine": 1,
+          "text": "ἀποθήκη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 20,
+      "id": "entry-apotheke-bdag",
+      "rowId": "entry-apotheke-bdag",
+      "cardId": "entry-apotheke-bdag",
+      "rowLemma": "ἀποθήκη",
+      "cardLemma": "ἀποθήκη",
+      "cardMeta": "⟦apothḗkē⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ης, ἡ",
+      "sourceSuffixStatus": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apotheke-bdag",
+        "cardId": "entry-apotheke-bdag",
+        "rowLemma": "ἀποθήκη",
+        "cardLemma": "ἀποθήκη",
+        "meta": "⟦apothḗkē⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": false,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ης, ἡ",
+          "status": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 925,
+      "line": 19047,
+      "sourceFnv": "5acc1d10",
+      "markers": [
+        {
+          "index": 956,
+          "inLine": 1,
+          "text": "ἀποθησαυρίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 21,
+      "id": "entry-apothesaurizo-bdag",
+      "rowId": "entry-apothesaurizo-bdag",
+      "cardId": "entry-apothesaurizo-bdag",
+      "rowLemma": "ἀποθησαυρίζω",
+      "cardLemma": "ἀποθησαυρίζω",
+      "cardMeta": "⟦apothēsaurízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apothesaurizo-bdag",
+        "cardId": "entry-apothesaurizo-bdag",
+        "rowLemma": "ἀποθησαυρίζω",
+        "cardLemma": "ἀποθησαυρίζω",
+        "meta": "⟦apothēsaurízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 926,
+      "line": 19051,
+      "sourceFnv": "3f0b7701",
+      "markers": [
+        {
+          "index": 957,
+          "inLine": 1,
+          "text": "ἀποθλίβω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 22,
+      "id": "entry-apothlibo-bdag",
+      "rowId": "entry-apothlibo-bdag",
+      "cardId": "entry-apothlibo-bdag",
+      "rowLemma": "ἀποθλίβω",
+      "cardLemma": "ἀποθλίβω",
+      "cardMeta": "⟦apothlíbō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apothlibo-bdag",
+        "cardId": "entry-apothlibo-bdag",
+        "rowLemma": "ἀποθλίβω",
+        "cardLemma": "ἀποθλίβω",
+        "meta": "⟦apothlíbō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 927,
+      "line": 19056,
+      "sourceFnv": "c6fa01cd",
+      "markers": [
+        {
+          "index": 958,
+          "inLine": 1,
+          "text": "ἀποθνῄσκω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 23,
+      "id": "entry-apothnesko-bdag",
+      "rowId": "entry-apothnesko-bdag",
+      "cardId": "entry-apothnesko-bdag",
+      "rowLemma": "ἀποθνῄσκω",
+      "cardLemma": "ἀποθνῄσκω",
+      "cardMeta": "⟦apothnḗskō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 9,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apothnesko-bdag",
+        "cardId": "entry-apothnesko-bdag",
+        "rowLemma": "ἀποθνῄσκω",
+        "cardLemma": "ἀποθνῄσκω",
+        "meta": "⟦apothnḗskō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 9,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 928,
+      "line": 19088,
+      "sourceFnv": "4a66d5d9",
+      "markers": [
+        {
+          "index": 959,
+          "inLine": 1,
+          "text": "ἀποίητος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 24,
+      "id": "entry-apoietos-bdag",
+      "rowId": "entry-apoietos-bdag",
+      "cardId": "entry-apoietos-bdag",
+      "rowLemma": "ἀποίητος",
+      "cardLemma": "ἀποίητος",
+      "cardMeta": "⟦apoíētos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apoietos-bdag",
+        "cardId": "entry-apoietos-bdag",
+        "rowLemma": "ἀποίητος",
+        "cardLemma": "ἀποίητος",
+        "meta": "⟦apoíētos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 929,
+      "line": 19092,
+      "sourceFnv": "bd6762b0",
+      "markers": [
+        {
+          "index": 960,
+          "inLine": 1,
+          "text": "ἀποκαθιστάνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 25,
+      "id": "entry-apokathistano-bdag",
+      "rowId": "entry-apokathistano-bdag",
+      "cardId": "entry-apokathistano-bdag",
+      "rowLemma": "ἀποκαθιστάνω",
+      "cardLemma": "ἀποκαθιστάνω",
+      "cardMeta": "⟦apokathistánō⟧·forma verbal remissiva",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokathistano-bdag",
+        "cardId": "entry-apokathistano-bdag",
+        "rowLemma": "ἀποκαθιστάνω",
+        "cardLemma": "ἀποκαθιστάνω",
+        "meta": "⟦apokathistánō⟧·forma verbal remissiva",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 930,
+      "line": 19097,
+      "sourceFnv": "4e00ea66",
+      "markers": [
+        {
+          "index": 961,
+          "inLine": 1,
+          "text": "ἀποκαθίστημι"
+        },
+        {
+          "index": 962,
+          "inLine": 2,
+          "text": "ἀποκαθιστάνω"
+        }
+      ],
+      "c10": [
+        "/"
+      ],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 26,
+      "id": "entry-apokathistemi-apokathistano-bdag",
+      "rowId": "entry-apokathistemi-apokathistano-bdag",
+      "cardId": "entry-apokathistemi-apokathistano-bdag",
+      "rowLemma": "ἀποκαθίστημι/ἀποκαθιστάνω",
+      "cardLemma": "ἀποκαθίστημι/ἀποκαθιστάνω",
+      "cardMeta": "⟦apokathístēmi/apokathistánō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 13,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 13,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokathistemi-apokathistano-bdag",
+        "cardId": "entry-apokathistemi-apokathistano-bdag",
+        "rowLemma": "ἀποκαθίστημι/ἀποκαθιστάνω",
+        "cardLemma": "ἀποκαθίστημι/ἀποκαθιστάνω",
+        "meta": "⟦apokathístēmi/apokathistánō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "GROUPED_VARIANTS",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 931,
+      "line": 19109,
+      "sourceFnv": "07bdce24",
+      "markers": [
+        {
+          "index": 963,
+          "inLine": 1,
+          "text": "ἀποκαλύπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 27,
+      "id": "entry-apokalupto-bdag",
+      "rowId": "entry-apokalupto-bdag",
+      "cardId": "entry-apokalupto-bdag",
+      "rowLemma": "ἀποκαλύπτω",
+      "cardLemma": "ἀποκαλύπτω",
+      "cardMeta": "⟦apokalúptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 9,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokalupto-bdag",
+        "cardId": "entry-apokalupto-bdag",
+        "rowLemma": "ἀποκαλύπτω",
+        "cardLemma": "ἀποκαλύπτω",
+        "meta": "⟦apokalúptō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 932,
+      "line": 19127,
+      "sourceFnv": "c2559f69",
+      "markers": [
+        {
+          "index": 964,
+          "inLine": 1,
+          "text": "ἀποκάλυψις"
+        },
+        {
+          "index": 965,
+          "inLine": 2,
+          "text": ", εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 28,
+      "id": "entry-apokalupsis-bdag",
+      "rowId": "entry-apokalupsis-bdag",
+      "cardId": "entry-apokalupsis-bdag",
+      "rowLemma": "ἀποκάλυψις",
+      "cardLemma": "ἀποκάλυψις",
+      "cardMeta": "⟦apokálupsis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokalupsis-bdag",
+        "cardId": "entry-apokalupsis-bdag",
+        "rowLemma": "ἀποκάλυψις",
+        "cardLemma": "ἀποκάλυψις",
+        "meta": "⟦apokálupsis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": false,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "SPLIT_HEADER_MORPHOLOGY",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "εως, ἡ",
+          "status": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX"
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 5,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 933,
+      "line": 19147,
+      "sourceFnv": "cc4ff70f",
+      "markers": [
+        {
+          "index": 966,
+          "inLine": 1,
+          "text": "ἀποκαραδοκία"
+        },
+        {
+          "index": 967,
+          "inLine": 2,
+          "text": ", ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 29,
+      "id": "entry-apokaradokia-bdag",
+      "rowId": "entry-apokaradokia-bdag",
+      "cardId": "entry-apokaradokia-bdag",
+      "rowLemma": "ἀποκαραδοκία",
+      "cardLemma": "ἀποκαραδοκία",
+      "cardMeta": "⟦apokaradokía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ας, ἡ",
+      "sourceSuffixStatus": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokaradokia-bdag",
+        "cardId": "entry-apokaradokia-bdag",
+        "rowLemma": "ἀποκαραδοκία",
+        "cardLemma": "ἀποκαραδοκία",
+        "meta": "⟦apokaradokía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": false,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "SPLIT_HEADER_MORPHOLOGY",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ας, ἡ",
+          "status": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 934,
+      "line": 19151,
+      "sourceFnv": "f051debe",
+      "markers": [
+        {
+          "index": 968,
+          "inLine": 1,
+          "text": "ἀποκαταλλάσσω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 30,
+      "id": "entry-apokatallasso-bdag",
+      "rowId": "entry-apokatallasso-bdag",
+      "cardId": "entry-apokatallasso-bdag",
+      "rowLemma": "ἀποκαταλλάσσω",
+      "cardLemma": "ἀποκαταλλάσσω",
+      "cardMeta": "⟦apokatallássō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokatallasso-bdag",
+        "cardId": "entry-apokatallasso-bdag",
+        "rowLemma": "ἀποκαταλλάσσω",
+        "cardLemma": "ἀποκαταλλάσσω",
+        "meta": "⟦apokatallássō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 935,
+      "line": 19155,
+      "sourceFnv": "198dba23",
+      "markers": [
+        {
+          "index": 969,
+          "inLine": 1,
+          "text": "ἀποκαταστάνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 31,
+      "id": "entry-apokatastano-bdag",
+      "rowId": "entry-apokatastano-bdag",
+      "cardId": "entry-apokatastano-bdag",
+      "rowLemma": "ἀποκαταστάνω",
+      "cardLemma": "ἀποκαταστάνω",
+      "cardMeta": "⟦apokatastánō⟧·forma verbal remissiva",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokatastano-bdag",
+        "cardId": "entry-apokatastano-bdag",
+        "rowLemma": "ἀποκαταστάνω",
+        "cardLemma": "ἀποκαταστάνω",
+        "meta": "⟦apokatastánō⟧·forma verbal remissiva",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 936,
+      "line": 19159,
+      "sourceFnv": "c60e92dd",
+      "markers": [
+        {
+          "index": 970,
+          "inLine": 1,
+          "text": "ἀποκατάστασις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0043.js",
+      "blob": "f6cbeb3e532215e634e0401e8820d4783f8d8b5c",
+      "component": 43,
+      "position": 32,
+      "id": "entry-apokatastasis-bdag",
+      "rowId": "entry-apokatastasis-bdag",
+      "cardId": "entry-apokatastasis-bdag",
+      "rowLemma": "ἀποκατάστασις",
+      "cardLemma": "ἀποκατάστασις",
+      "cardMeta": "⟦apokatástasis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "εως, ἡ",
+      "sourceSuffixStatus": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokatastasis-bdag",
+        "cardId": "entry-apokatastasis-bdag",
+        "rowLemma": "ἀποκατάστασις",
+        "cardLemma": "ἀποκατάστασις",
+        "meta": "⟦apokatástasis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": false,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "εως, ἡ",
+          "status": "NOT_LOCATED_AS_CONTIGUOUS_SUFFIX"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 937,
+      "line": 19164,
+      "sourceFnv": "9890b674",
+      "markers": [
+        {
+          "index": 971,
+          "inLine": 1,
+          "text": "ἀπόκειμαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 1,
+      "id": "entry-apokeimai-bdag",
+      "rowId": "entry-apokeimai-bdag",
+      "cardId": "entry-apokeimai-bdag",
+      "rowLemma": "ἀπόκειμαι",
+      "cardLemma": "ἀπόκειμαι",
+      "cardMeta": "⟦apókeimai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokeimai-bdag",
+        "cardId": "entry-apokeimai-bdag",
+        "rowLemma": "ἀπόκειμαι",
+        "cardLemma": "ἀπόκειμαι",
+        "meta": "⟦apókeimai⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 3,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 938,
+      "line": 19178,
+      "sourceFnv": "788d8fb4",
+      "markers": [
+        {
+          "index": 972,
+          "inLine": 1,
+          "text": "ἀπόκενος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 2,
+      "id": "entry-apokenos-bdag",
+      "rowId": "entry-apokenos-bdag",
+      "cardId": "entry-apokenos-bdag",
+      "rowLemma": "ἀπόκενος",
+      "cardLemma": "ἀπόκενος",
+      "cardMeta": "⟦apókenos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_LEMMA",
+      "historicalComparison": "EXACT_LEMMA",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": "ον",
+      "sourceSuffixStatus": "EXACT_CARD_TEXT",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokenos-bdag",
+        "cardId": "entry-apokenos-bdag",
+        "rowLemma": "ἀπόκενος",
+        "cardLemma": "ἀπόκενος",
+        "meta": "⟦apókenos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": true,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "HISTORICAL_SUFFIX_CHECK",
+          "suffix": "ον",
+          "status": "EXACT_CARD_TEXT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 939,
+      "line": 19182,
+      "sourceFnv": "7d3d8461",
+      "markers": [
+        {
+          "index": 973,
+          "inLine": 1,
+          "text": "ἀποκεφαλίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 3,
+      "id": "entry-apokephalizo-bdag",
+      "rowId": "entry-apokephalizo-bdag",
+      "cardId": "entry-apokephalizo-bdag",
+      "rowLemma": "ἀποκεφαλίζω",
+      "cardLemma": "ἀποκεφαλίζω",
+      "cardMeta": "⟦apokephalízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokephalizo-bdag",
+        "cardId": "entry-apokephalizo-bdag",
+        "rowLemma": "ἀποκεφαλίζω",
+        "cardLemma": "ἀποκεφαλίζω",
+        "meta": "⟦apokephalízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 940,
+      "line": 19186,
+      "sourceFnv": "d148ed7c",
+      "markers": [
+        {
+          "index": 974,
+          "inLine": 1,
+          "text": "ἀποκλείω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 4,
+      "id": "entry-apokleio-bdag",
+      "rowId": "entry-apokleio-bdag",
+      "cardId": "entry-apokleio-bdag",
+      "rowLemma": "ἀποκλείω",
+      "cardLemma": "ἀποκλείω",
+      "cardMeta": "⟦apokleíō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 11,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 11,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokleio-bdag",
+        "cardId": "entry-apokleio-bdag",
+        "rowLemma": "ἀποκλείω",
+        "cardLemma": "ἀποκλείω",
+        "meta": "⟦apokleíō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 941,
+      "line": 19190,
+      "sourceFnv": "a163d18d",
+      "markers": [
+        {
+          "index": 975,
+          "inLine": 1,
+          "text": "ἀποκνέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 5,
+      "id": "entry-apokneo-bdag",
+      "rowId": "entry-apokneo-bdag",
+      "cardId": "entry-apokneo-bdag",
+      "rowLemma": "ἀποκνέω",
+      "cardLemma": "ἀποκνέω",
+      "cardMeta": "⟦apoknéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokneo-bdag",
+        "cardId": "entry-apokneo-bdag",
+        "rowLemma": "ἀποκνέω",
+        "cardLemma": "ἀποκνέω",
+        "meta": "⟦apoknéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 942,
+      "line": 19194,
+      "sourceFnv": "1fee54f4",
+      "markers": [
+        {
+          "index": 976,
+          "inLine": 1,
+          "text": "ἀποκομίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 6,
+      "id": "entry-apokomizo-bdag",
+      "rowId": "entry-apokomizo-bdag",
+      "cardId": "entry-apokomizo-bdag",
+      "rowLemma": "ἀποκομίζω",
+      "cardLemma": "ἀποκομίζω",
+      "cardMeta": "⟦apokomízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokomizo-bdag",
+        "cardId": "entry-apokomizo-bdag",
+        "rowLemma": "ἀποκομίζω",
+        "cardLemma": "ἀποκομίζω",
+        "meta": "⟦apokomízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 943,
+      "line": 19199,
+      "sourceFnv": "8c86bef0",
+      "markers": [
+        {
+          "index": 977,
+          "inLine": 1,
+          "text": "ἀποκόπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 7,
+      "id": "entry-apokopto-bdag",
+      "rowId": "entry-apokopto-bdag",
+      "cardId": "entry-apokopto-bdag",
+      "rowLemma": "ἀποκόπτω",
+      "cardLemma": "ἀποκόπτω",
+      "cardMeta": "⟦apokóptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 5,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokopto-bdag",
+        "cardId": "entry-apokopto-bdag",
+        "rowLemma": "ἀποκόπτω",
+        "cardLemma": "ἀποκόπτω",
+        "meta": "⟦apokóptō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 944,
+      "line": 19210,
+      "sourceFnv": "dc96d32d",
+      "markers": [
+        {
+          "index": 978,
+          "inLine": 1,
+          "text": "ἀπόκριμα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 8,
+      "id": "entry-apokrima-bdag",
+      "rowId": "entry-apokrima-bdag",
+      "cardId": "entry-apokrima-bdag",
+      "rowLemma": "ἀπόκριμα, ατος, τό",
+      "cardLemma": "ἀπόκριμα, ατος, τό",
+      "cardMeta": "⟦apókrima⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokrima-bdag",
+        "cardId": "entry-apokrima-bdag",
+        "rowLemma": "ἀπόκριμα, ατος, τό",
+        "cardLemma": "ἀπόκριμα, ατος, τό",
+        "meta": "⟦apókrima⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 945,
+      "line": 19215,
+      "sourceFnv": "b90d62eb",
+      "markers": [
+        {
+          "index": 979,
+          "inLine": 1,
+          "text": "ἀποκρίνομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 9,
+      "id": "entry-apokrinomai-bdag",
+      "rowId": "entry-apokrinomai-bdag",
+      "cardId": "entry-apokrinomai-bdag",
+      "rowLemma": "ἀποκρίνομαι",
+      "cardLemma": "ἀποκρίνομαι",
+      "cardMeta": "⟦apokrínomai⟧·verbo médio/passivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokrinomai-bdag",
+        "cardId": "entry-apokrinomai-bdag",
+        "rowLemma": "ἀποκρίνομαι",
+        "cardLemma": "ἀποκρίνομαι",
+        "meta": "⟦apokrínomai⟧·verbo médio/passivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 946,
+      "line": 19226,
+      "sourceFnv": "b9039de9",
+      "markers": [
+        {
+          "index": 980,
+          "inLine": 1,
+          "text": "ἀπόκρισις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 10,
+      "id": "entry-apokrisis-bdag",
+      "rowId": "entry-apokrisis-bdag",
+      "cardId": "entry-apokrisis-bdag",
+      "rowLemma": "ἀπόκρισις, εως, ἡ",
+      "cardLemma": "ἀπόκρισις, εως, ἡ",
+      "cardMeta": "⟦apókrisis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokrisis-bdag",
+        "cardId": "entry-apokrisis-bdag",
+        "rowLemma": "ἀπόκρισις, εως, ἡ",
+        "cardLemma": "ἀπόκρισις, εως, ἡ",
+        "meta": "⟦apókrisis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 947,
+      "line": 19231,
+      "sourceFnv": "e239be85",
+      "markers": [
+        {
+          "index": 981,
+          "inLine": 1,
+          "text": "ἀποκρύπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 11,
+      "id": "entry-apokrypto-bdag",
+      "rowId": "entry-apokrypto-bdag",
+      "cardId": "entry-apokrypto-bdag",
+      "rowLemma": "ἀποκρύπτω",
+      "cardLemma": "ἀποκρύπτω",
+      "cardMeta": "⟦apokrúptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokrypto-bdag",
+        "cardId": "entry-apokrypto-bdag",
+        "rowLemma": "ἀποκρύπτω",
+        "cardLemma": "ἀποκρύπτω",
+        "meta": "⟦apokrúptō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 948,
+      "line": 19242,
+      "sourceFnv": "970484fd",
+      "markers": [
+        {
+          "index": 982,
+          "inLine": 1,
+          "text": "ἀπόκρυφος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 12,
+      "id": "entry-apokryphos-bdag",
+      "rowId": "entry-apokryphos-bdag",
+      "cardId": "entry-apokryphos-bdag",
+      "rowLemma": "ἀπόκρυφος, ον",
+      "cardLemma": "ἀπόκρυφος, ον",
+      "cardMeta": "⟦apókruphos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokryphos-bdag",
+        "cardId": "entry-apokryphos-bdag",
+        "rowLemma": "ἀπόκρυφος, ον",
+        "cardLemma": "ἀπόκρυφος, ον",
+        "meta": "⟦apókruphos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 949,
+      "line": 19247,
+      "sourceFnv": "13ec8a2f",
+      "markers": [
+        {
+          "index": 983,
+          "inLine": 1,
+          "text": "ἀποκτείνω"
+        },
+        {
+          "index": 984,
+          "inLine": 2,
+          "text": "ἀποκτέννω"
+        }
+      ],
+      "c10": [
+        ","
+      ],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 13,
+      "id": "entry-apokteino-bdag",
+      "rowId": "entry-apokteino-bdag",
+      "cardId": "entry-apokteino-bdag",
+      "rowLemma": "ἀποκτείνω, ἀποκτέννω",
+      "cardLemma": "ἀποκτείνω, ἀποκτέννω",
+      "cardMeta": "⟦apokteínō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "MULTIPLE_MARKERS_ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 8,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokteino-bdag",
+        "cardId": "entry-apokteino-bdag",
+        "rowLemma": "ἀποκτείνω, ἀποκτέννω",
+        "cardLemma": "ἀποκτείνω, ἀποκτέννω",
+        "meta": "⟦apokteínō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "GROUPED_VARIANTS",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 950,
+      "line": 19265,
+      "sourceFnv": "36544bda",
+      "markers": [
+        {
+          "index": 985,
+          "inLine": 1,
+          "text": "ἀποκυέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 14,
+      "id": "entry-apokyeo-bdag",
+      "rowId": "entry-apokyeo-bdag",
+      "cardId": "entry-apokyeo-bdag",
+      "rowLemma": "ἀποκυέω",
+      "cardLemma": "ἀποκυέω",
+      "cardMeta": "⟦apokuéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokyeo-bdag",
+        "cardId": "entry-apokyeo-bdag",
+        "rowLemma": "ἀποκυέω",
+        "cardLemma": "ἀποκυέω",
+        "meta": "⟦apokuéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 2,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 951,
+      "line": 19276,
+      "sourceFnv": "1cd8152a",
+      "markers": [
+        {
+          "index": 986,
+          "inLine": 1,
+          "text": "ἀποκυλίω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 15,
+      "id": "entry-apokylio-bdag",
+      "rowId": "entry-apokylio-bdag",
+      "cardId": "entry-apokylio-bdag",
+      "rowLemma": "ἀποκυλίω",
+      "cardLemma": "ἀποκυλίω",
+      "cardMeta": "⟦apokulíō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 12,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 12,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apokylio-bdag",
+        "cardId": "entry-apokylio-bdag",
+        "rowLemma": "ἀποκυλίω",
+        "cardLemma": "ἀποκυλίω",
+        "meta": "⟦apokulíō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 952,
+      "line": 19280,
+      "sourceFnv": "c579044a",
+      "markers": [
+        {
+          "index": 987,
+          "inLine": 1,
+          "text": "ἀποκύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 16,
+      "id": "entry-apokyo-bdag",
+      "rowId": "entry-apokyo-bdag",
+      "cardId": "entry-apokyo-bdag",
+      "rowLemma": "ἀποκύω",
+      "cardLemma": "ἀποκύω",
+      "cardMeta": "⟦apokúō⟧·verbo — remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἀποκυέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "physical": {
+        "rowId": "entry-apokyo-bdag",
+        "cardId": "entry-apokyo-bdag",
+        "rowLemma": "ἀποκύω",
+        "cardLemma": "ἀποκύω",
+        "meta": "⟦apokúō⟧·verbo — remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": true
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET",
+          "target": "ἀποκυέω",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 953,
+      "line": 19284,
+      "sourceFnv": "723f47a7",
+      "markers": [
+        {
+          "index": 988,
+          "inLine": 1,
+          "text": "ἀπολακτίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 17,
+      "id": "entry-apolaktizo-bdag",
+      "rowId": "entry-apolaktizo-bdag",
+      "cardId": "entry-apolaktizo-bdag",
+      "rowLemma": "ἀπολακτίζω",
+      "cardLemma": "ἀπολακτίζω",
+      "cardMeta": "⟦apolaktízō⟧·verbo intransitivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apolaktizo-bdag",
+        "cardId": "entry-apolaktizo-bdag",
+        "rowLemma": "ἀπολακτίζω",
+        "cardLemma": "ἀπολακτίζω",
+        "meta": "⟦apolaktízō⟧·verbo intransitivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 954,
+      "line": 19288,
+      "sourceFnv": "22fdc64f",
+      "markers": [
+        {
+          "index": 989,
+          "inLine": 1,
+          "text": "ἀπολαλέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 18,
+      "id": "entry-apolaleo-bdag",
+      "rowId": "entry-apolaleo-bdag",
+      "cardId": "entry-apolaleo-bdag",
+      "rowLemma": "ἀπολαλέω",
+      "cardLemma": "ἀπολαλέω",
+      "cardMeta": "⟦apolaléō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apolaleo-bdag",
+        "cardId": "entry-apolaleo-bdag",
+        "rowLemma": "ἀπολαλέω",
+        "cardLemma": "ἀπολαλέω",
+        "meta": "⟦apolaléō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 955,
+      "line": 19293,
+      "sourceFnv": "347015dd",
+      "markers": [
+        {
+          "index": 990,
+          "inLine": 1,
+          "text": "ἀπολαμβάνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 19,
+      "id": "entry-apolambano-bdag",
+      "rowId": "entry-apolambano-bdag",
+      "cardId": "entry-apolambano-bdag",
+      "rowLemma": "ἀπολαμβάνω",
+      "cardLemma": "ἀπολαμβάνω",
+      "cardMeta": "⟦apolambánō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apolambano-bdag",
+        "cardId": "entry-apolambano-bdag",
+        "rowLemma": "ἀπολαμβάνω",
+        "cardLemma": "ἀπολαμβάνω",
+        "meta": "⟦apolambánō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 956,
+      "line": 19310,
+      "sourceFnv": "969ec13e",
+      "markers": [
+        {
+          "index": 991,
+          "inLine": 1,
+          "text": "ἀπόλαυσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 20,
+      "id": "entry-apolausis-bdag",
+      "rowId": "entry-apolausis-bdag",
+      "cardId": "entry-apolausis-bdag",
+      "rowLemma": "ἀπόλαυσις, εως, ἡ",
+      "cardLemma": "ἀπόλαυσις, εως, ἡ",
+      "cardMeta": "⟦apólausis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 12,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 12,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apolausis-bdag",
+        "cardId": "entry-apolausis-bdag",
+        "rowLemma": "ἀπόλαυσις, εως, ἡ",
+        "cardLemma": "ἀπόλαυσις, εως, ἡ",
+        "meta": "⟦apólausis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 957,
+      "line": 19315,
+      "sourceFnv": "11a916ed",
+      "markers": [
+        {
+          "index": 992,
+          "inLine": 1,
+          "text": "ἀπολείπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 21,
+      "id": "entry-apoleipo-bdag",
+      "rowId": "entry-apoleipo-bdag",
+      "cardId": "entry-apoleipo-bdag",
+      "rowLemma": "ἀπολείπω",
+      "cardLemma": "ἀπολείπω",
+      "cardMeta": "⟦apoleípō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 6,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apoleipo-bdag",
+        "cardId": "entry-apoleipo-bdag",
+        "rowLemma": "ἀπολείπω",
+        "cardLemma": "ἀπολείπω",
+        "meta": "⟦apoleípō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "INTERNAL_C25_BLOCKS",
+          "count": 4,
+          "detail": "Classe tipográfica, não unidade censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 958,
+      "line": 19332,
+      "sourceFnv": "cceb52c1",
+      "markers": [
+        {
+          "index": 993,
+          "inLine": 1,
+          "text": "ἀπολεῖται, -ολέσαι, -ολέσῃ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 22,
+      "id": "entry-apoleitai-olesai-olesai-bdag",
+      "rowId": "entry-apoleitai-olesai-olesai-bdag",
+      "cardId": "entry-apoleitai-olesai-olesai-bdag",
+      "rowLemma": "ἀπολεῖται, -ολέσαι, -ολέσῃ",
+      "cardLemma": "ἀπολεῖται, -ολέσαι, -ολέσῃ",
+      "cardMeta": "⟦apoleîtai⟧·formas verbais — remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἀπόλλυμι.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "physical": {
+        "rowId": "entry-apoleitai-olesai-olesai-bdag",
+        "cardId": "entry-apoleitai-olesai-olesai-bdag",
+        "rowLemma": "ἀπολεῖται, -ολέσαι, -ολέσῃ",
+        "cardLemma": "ἀπολεῖται, -ολέσαι, -ολέσῃ",
+        "meta": "⟦apoleîtai⟧·formas verbais — remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": true
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET",
+          "target": "ἀπόλλυμι.",
+          "status": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 959,
+      "line": 19336,
+      "sourceFnv": "9af1278a",
+      "markers": [
+        {
+          "index": 994,
+          "inLine": 1,
+          "text": "ἀπολείχω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 23,
+      "id": "entry-apoleicho-bdag",
+      "rowId": "entry-apoleicho-bdag",
+      "cardId": "entry-apoleicho-bdag",
+      "rowLemma": "ἀπολείχω",
+      "cardLemma": "ἀπολείχω",
+      "cardMeta": "⟦apoleíchō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apoleicho-bdag",
+        "cardId": "entry-apoleicho-bdag",
+        "rowLemma": "ἀπολείχω",
+        "cardLemma": "ἀπολείχω",
+        "meta": "⟦apoleíchō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 960,
+      "line": 19340,
+      "sourceFnv": "354e8b8d",
+      "markers": [
+        {
+          "index": 995,
+          "inLine": 1,
+          "text": "ἀπολιμπάνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0044.js",
+      "blob": "c2cfd9fda6a5395af354187feec5f57a1e2c77d8",
+      "component": 44,
+      "position": 24,
+      "id": "entry-apolimpano-bdag",
+      "rowId": "entry-apolimpano-bdag",
+      "cardId": "entry-apolimpano-bdag",
+      "rowLemma": "ἀπολιμπάνω",
+      "cardLemma": "ἀπολιμπάνω",
+      "cardMeta": "⟦apolimpánō⟧·verbo — variante",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "8aef011e0ea73ffe9d7c902722068b6bdacccbee",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-apolimpano-bdag",
+        "cardId": "entry-apolimpano-bdag",
+        "rowLemma": "ἀπολιμπάνω",
+        "cardLemma": "ἀπολιμπάνω",
+        "meta": "⟦apolimpánō⟧·verbo — variante",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "suffixLiteral": null,
+        "targetLiteral": null
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR",
+          "detail": "Par físico individual relido; sem decisão censitária."
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ]
+}
