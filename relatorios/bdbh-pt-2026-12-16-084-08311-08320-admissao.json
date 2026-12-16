@@ -1,0 +1,1003 @@
+{
+  "module": "084",
+  "range": [
+    8311,
+    8320
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "e4129e83c7695e3f035bd6851b76d42fbf623fc3",
+  "status": "CONCLUIDO_COM_RETENCOES",
+  "admitted_ordinals": [
+    8311,
+    8312,
+    8316,
+    8318,
+    8319,
+    8320
+  ],
+  "held_ordinals": [
+    8313,
+    8314,
+    8315,
+    8317
+  ],
+  "biblical": {
+    "examined": 68,
+    "compatible": 65,
+    "divergent": 3
+  },
+  "lexical": {
+    "examined": 3,
+    "compatible": 2,
+    "divergent": 1
+  },
+  "articles": [
+    {
+      "ordinal": 8311,
+      "headword": "צִיץ",
+      "ref": "BDB, צִיץ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 28:1",
+          "label": "Is 28:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "וְצִ֥יץ נֹבֵ֖ל צְבִ֣י תִפְאַרְתּ֑וֹ",
+          "reason": "Flor murcha figurada de Samaria."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 40:7",
+          "label": "Is 40:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-40",
+          "uxlc_blob": "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+          "text_excerpt": "יָבֵ֤שׁ חָצִיר֙ נָ֣בֵֽל צִ֔יץ",
+          "reason": "Singular absoluto; flor murcha, paralelo à erva."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Isaiah 40:6",
+          "label": "6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-40",
+          "uxlc_blob": "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+          "text_excerpt": "כְּצִ֥יץ הַשָּׂדֶֽה",
+          "reason": "Construto; carne humana comparada à flor do campo."
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Kings 6:18",
+          "label": "1 K 6:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-6",
+          "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+          "text_excerpt": "וּפְטוּרֵ֖י צִצִּ֑ים",
+          "reason": "Plural; ornamentos florais do templo."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Numbers 17:23",
+          "label": "Nu 17:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-17",
+          "uxlc_blob": "16eebddd81b99ea8bd048354a2407a6fcfdd6d9a",
+          "text_excerpt": "וַיָּ֣צֵֽץ צִ֔יץ",
+          "reason": "Flor da vara de Arão."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Isaiah 40:7",
+          "label": "Is 40:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-40",
+          "uxlc_blob": "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+          "text_excerpt": "יָבֵ֤שׁ חָצִיר֙ נָ֣בֵֽל צִ֔יץ",
+          "reason": "Singular absoluto; flor murcha, paralelo à erva."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Isaiah 40:8",
+          "label": "8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-40",
+          "uxlc_blob": "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+          "text_excerpt": "יָבֵ֥שׁ חָצִ֖יר נָ֣בֵֽל צִ֑יץ",
+          "reason": "Flor murcha, paralelo à erva."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Isaiah 40:6",
+          "label": "6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-40",
+          "uxlc_blob": "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+          "text_excerpt": "כְּצִ֥יץ הַשָּׂדֶֽה",
+          "reason": "Construto; carne humana comparada à flor do campo."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Psalms 103:15",
+          "label": "ψ 103:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-103",
+          "uxlc_blob": "b7c87a166f7bc48e6ffaa14786def901384c410d",
+          "text_excerpt": "כְּצִ֥יץ הַ֝שָּׂדֶ֗ה כֵּ֣ן יָצִֽיץ",
+          "reason": "Flor do campo; figura do homem."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Job 14:2",
+          "label": "Jb 14:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-14",
+          "uxlc_blob": "137d58e452e7d547c6fdcb6d188d6cf68c11d1f9",
+          "text_excerpt": "כְּצִ֣יץ יָ֭צָא וַיִּמָּ֑ל",
+          "reason": "Homem como flor que murcha."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Isaiah 28:1",
+          "label": "Is 28:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "וְצִ֥יץ נֹבֵ֖ל צְבִ֣י תִפְאַרְתּ֑וֹ",
+          "reason": "Flor murcha figurada de Samaria."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Isaiah 28:4",
+          "label": "4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "צִיצַ֤ת נֹבֵל֙",
+          "reason": "Construto ציצת; em 8311 substituição explicitamente proposta, em 8312 forma atestada."
+        },
+        {
+          "occurrence": 13,
+          "ref": "I Kings 6:18",
+          "label": "1 K 6:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-6",
+          "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+          "text_excerpt": "וּפְטוּרֵ֖י צִצִּ֑ים",
+          "reason": "Plural; ornamentos florais do templo."
+        },
+        {
+          "occurrence": 14,
+          "ref": "I Kings 6:29",
+          "label": "29",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-6",
+          "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+          "text_excerpt": "וּפְטוּרֵ֖י צִצִּ֑ים",
+          "reason": "Ornamentos florais do templo."
+        },
+        {
+          "occurrence": 15,
+          "ref": "I Kings 6:32",
+          "label": "32",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-6",
+          "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+          "text_excerpt": "וּפְטוּרֵ֥י צִצִּ֖ים",
+          "reason": "Ornamentos florais das portas."
+        },
+        {
+          "occurrence": 16,
+          "ref": "I Kings 6:35",
+          "label": "35",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-6",
+          "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+          "text_excerpt": "וּפְטֻרֵ֖י צִצִּ֑ים",
+          "reason": "Ornamentos florais; grafia defectiva no primeiro termo."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Leviticus 8:9",
+          "label": "Lv 8:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "leviticus-8",
+          "uxlc_blob": "590e188a0792089504f51627a8447561f8a0a83d",
+          "text_excerpt": "צִ֤יץ הַזָּהָב֙ נֵ֣זֶר הַקֹּ֔דֶשׁ",
+          "reason": "Lâmina de ouro na mitra."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Exodus 28:36",
+          "label": "Ex 28:36",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-28",
+          "uxlc_blob": "f886e067453403ad95d8a114c19ace7ee97b42fd",
+          "text_excerpt": "צִּ֖יץ זָהָ֣ב טָה֑וֹר",
+          "reason": "Lâmina de ouro puro."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Exodus 39:30",
+          "label": "39:30",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-39",
+          "uxlc_blob": "b03bee7400163a9ae23c0d17e856663c5656b801",
+          "text_excerpt": "צִ֥יץ נֵֽזֶר־הַקֹּ֖דֶשׁ זָהָ֣ב טָה֑וֹר",
+          "reason": "Diadema sagrado de ouro."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 82,
+        "protected_blocks": 31,
+        "anchors": 19,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8312,
+      "headword": "צִיצָה",
+      "ref": "BDB, צִיצָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 28:4",
+          "label": "Is 28:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-28",
+          "uxlc_blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+          "text_excerpt": "צִיצַ֤ת נֹבֵל֙",
+          "reason": "Construto ציצת; em 8311 substituição explicitamente proposta, em 8312 forma atestada."
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, צִיץ",
+          "label": "צִיץ",
+          "kind": "LEXICAL",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8311,
+          "target_source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+          "reason": "Alvo I ציץ; artigo imediatamente anterior, sentido de flor."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 8,
+        "protected_blocks": 3,
+        "anchors": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8313,
+      "headword": "צוּץ²",
+      "ref": "BDB, צוּץ²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Song of Songs 2:9",
+          "label": "Ct 2:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-2",
+          "uxlc_blob": "f8463d6082e62900fa9b20ea63d56e5760b1809e",
+          "text_excerpt": "מֵצִ֖יץ מִן־הֽ͏ַחֲרַכִּֽים",
+          "reason": "Particípio Hiphil; espreitar pelas aberturas."
+        },
+        {
+          "occurrence": 2,
+          "ref": "BDB, חרל",
+          "label": "ח׳",
+          "kind": "LEXICAL",
+          "status": "DIVERGENTE",
+          "target_ordinal": 3467,
+          "target_source_sha": "2474c913375764373d2e245b771b94daea04da26",
+          "reason": "Alvo חרל (raiz de חָרוּל, planta); contexto Ct 2.9 pertence a חֲרַכִּים (3466), precedido de חרך (3465). Não emendar."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 27,
+        "protected_blocks": 5,
+        "anchors": 2,
+        "structural_identity": true
+      },
+      "draft_path": "relatorios/bdbh-pt-2026-12-16-08313-rascunho.json",
+      "draft_blob": "33b6d061bb141a2410d02074fd67b12d0dc384b1",
+      "reason": "BDB, חרל: Alvo חרל (raiz de חָרוּל, planta); contexto Ct 2.9 pertence a חֲרַכִּים (3466), precedido de חרך (3465). Não emendar."
+    },
+    {
+      "ordinal": 8314,
+      "headword": "צוּק",
+      "ref": "BDB, צוּק",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Judges 16:16",
+          "label": "Ju 16:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-16",
+          "uxlc_blob": "0a7d05157a21c8b79340c478bb699d61566a2be3",
+          "text_excerpt": "הֵצִ֨יקָה לּ֧וֹ בִדְבָרֶ֛יהָ",
+          "reason": "Perfeito feminino; importunação com ל."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Judges 14:17",
+          "label": "14:17",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-14",
+          "uxlc_blob": "8b774cf26726296ec1819603cfeb67cbb49b9f82",
+          "text_excerpt": "כִּ֣י הֱצִיקַ֔תְהוּ",
+          "reason": "Perfeito feminino com sufixo de pessoa."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Job 32:18",
+          "label": "Jb 32:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-32",
+          "uxlc_blob": "e186846e3db861e0024eec0a2bd42cd0787f26fa",
+          "text_excerpt": "הֱ֝צִיקַ֗תְנִי ר֣וּחַ בִּטְנִֽי",
+          "reason": "Sufixo 1ª pessoa, constrangimento a falar."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Job 32:19",
+          "label": "19",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "job-32",
+          "uxlc_blob": "e186846e3db861e0024eec0a2bd42cd0787f26fa",
+          "text_excerpt": "הִנֵּֽה־בִטְנִ֗י כְּיַ֥יִן לֹא־יִפָּתֵ֑חַ",
+          "reason": "DIVERGENTE: numeração alternativa Gi; v.19 UXLC não contém a forma, presente em 18. Não emendar."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Isaiah 29:2",
+          "label": "Is 29:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וַהֲצִיק֖וֹתִי לַֽאֲרִיאֵ֑ל",
+          "reason": "Perfeito consecutivo 1ª pessoa; afligir Ariel."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Deuteronomy 28:53",
+          "label": "Dt 28:53",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁר־יָצִ֥יק לְךָ֖",
+          "reason": "Imperf. singular; fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Jeremiah 19:9",
+          "label": "Je 19:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-19",
+          "uxlc_blob": "a7f75bc4427c01e6e188f2ce47a7303615a452d6",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֧יקוּ לָהֶ֛ם",
+          "reason": "Imperf. plural; fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Isaiah 51:13",
+          "label": "Is 51:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-51",
+          "uxlc_blob": "010d4f09ba3af9a42fc6258bdc1cb3c4de642a1a",
+          "text_excerpt": "חֲמַ֣ת הַמֵּצִ֔יק ... חֲמַ֥ת הַמֵּצִֽיק",
+          "reason": "Duas ocorrências do particípio substantivado, opressor."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Isaiah 29:7",
+          "label": "29:7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וְהַמְּצִיקִ֖ים לָֽהּ",
+          "reason": "Particípio plural; constranger cidade."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Judges 16:16",
+          "label": "Ju 16:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-16",
+          "uxlc_blob": "0a7d05157a21c8b79340c478bb699d61566a2be3",
+          "text_excerpt": "הֵצִ֨יקָה לּ֧וֹ בִדְבָרֶ֛יהָ",
+          "reason": "Perfeito feminino; importunação com ל."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Judges 14:17",
+          "label": "14:17",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-14",
+          "uxlc_blob": "8b774cf26726296ec1819603cfeb67cbb49b9f82",
+          "text_excerpt": "כִּ֣י הֱצִיקַ֔תְהוּ",
+          "reason": "Perfeito feminino com sufixo de pessoa."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Job 32:18",
+          "label": "Jb 32:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-32",
+          "uxlc_blob": "e186846e3db861e0024eec0a2bd42cd0787f26fa",
+          "text_excerpt": "הֱ֝צִיקַ֗תְנִי ר֣וּחַ בִּטְנִֽי",
+          "reason": "Sufixo 1ª pessoa, constrangimento a falar."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Isaiah 29:2",
+          "label": "Is 29:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וַהֲצִיק֖וֹתִי לַֽאֲרִיאֵ֑ל",
+          "reason": "Perfeito consecutivo 1ª pessoa; afligir Ariel."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Isaiah 29:7",
+          "label": "7",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-29",
+          "uxlc_blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+          "text_excerpt": "וְהַמְּצִיקִ֖ים לָֽהּ",
+          "reason": "Particípio plural; constranger cidade."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Isaiah 7:6",
+          "label": "7:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-7",
+          "uxlc_blob": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+          "text_excerpt": "וּנְקִיצֶ֔נָּה וְנַבְקִעֶ֖נָּה",
+          "reason": "TM explicitamente citado; leitura alternativa conjectural preservada."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Deuteronomy 28:53",
+          "label": "Dt 28:53",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁר־יָצִ֥יק לְךָ֖",
+          "reason": "Imperf. singular; fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Deuteronomy 28:55",
+          "label": "55",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֥יק לְךָ֛",
+          "reason": "Fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Deuteronomy 28:57",
+          "label": "57",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֥יק לְךָ֛",
+          "reason": "Fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Jeremiah 19:9",
+          "label": "Je 19:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-19",
+          "uxlc_blob": "a7f75bc4427c01e6e188f2ce47a7303615a452d6",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֧יקוּ לָהֶ֛ם",
+          "reason": "Imperf. plural; fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Isaiah 51:13",
+          "label": "Is 51:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-51",
+          "uxlc_blob": "010d4f09ba3af9a42fc6258bdc1cb3c4de642a1a",
+          "text_excerpt": "חֲמַ֣ת הַמֵּצִ֔יק ... חֲמַ֥ת הַמֵּצִֽיק",
+          "reason": "Duas ocorrências do particípio substantivado, opressor."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 105,
+        "protected_blocks": 40,
+        "anchors": 20,
+        "structural_identity": true
+      },
+      "draft_path": "relatorios/bdbh-pt-2026-12-16-08314-rascunho.json",
+      "draft_blob": "1a8b90c62352ac3730e0f527d8b77e1ee1376c2b",
+      "reason": "Job 32:19: DIVERGENTE: numeração alternativa Gi; v.19 UXLC não contém a forma, presente em 18. Não emendar."
+    },
+    {
+      "ordinal": 8315,
+      "headword": "צוֹק",
+      "ref": "BDB, צוֹק",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Daniel 9:25",
+          "label": "Dn 9:25",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-9",
+          "uxlc_blob": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+          "text_excerpt": "וּבְצ֖וֹק הָעִתִּֽים",
+          "reason": "Em tempos de angústia; leitura qualificada."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Daniel 9:27",
+          "label": "27",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "daniel-9",
+          "uxlc_blob": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+          "text_excerpt": "וְהִגְבִּ֥יר בְּרִ֛ית לָרַבִּ֖ים",
+          "reason": "DIVERGENTE: referência expressa à versão grega, href UXLC; LXX Brenton instalada (f0b0029d0123863cba94191e1745e84de5effb87) apresenta καὶ ἕως τῆς συντελείας καιροῦ no fim, não comprova exatamente a leitura/versificação citada por Gr. Não alterar destino."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Daniel 9:26",
+          "label": "26",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "daniel-9",
+          "uxlc_blob": "8d6484b4ba00a491be4bbe65072b15c0ef2402fa",
+          "text_excerpt": "וְאַחֲרֵ֤י הַשָּׁבֻעִים֙",
+          "reason": "Início do versículo no TM; proposta de transposição e omissão de waw, explicitamente conjectural."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 26,
+        "protected_blocks": 8,
+        "anchors": 3,
+        "structural_identity": true
+      },
+      "draft_path": "relatorios/bdbh-pt-2026-12-16-08315-rascunho.json",
+      "draft_blob": "cb8c986d3f426c78ee3a1f381971551b1d3806c5",
+      "reason": "Daniel 9:27: DIVERGENTE: referência expressa à versão grega, href UXLC; LXX Brenton instalada (f0b0029d0123863cba94191e1745e84de5effb87) apresenta καὶ ἕως τῆς συντελείας καιροῦ no fim, não comprova exatamente a leitura/versificação citada por Gr. Não alterar destino."
+    },
+    {
+      "ordinal": 8316,
+      "headword": "צוּקָה",
+      "ref": "BDB, צוּקָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 8:22",
+          "label": "Is 8:22",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-8",
+          "uxlc_blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+          "text_excerpt": "צָרָ֤ה וַחֲשֵׁכָה֙ מְע֣וּף צוּקָ֔ה",
+          "reason": "Angústia nacional; paralelo a צרה."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 30:6",
+          "label": "30:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-30",
+          "uxlc_blob": "53685278b6624b723d5632f335fbbd8c4601fa59",
+          "text_excerpt": "בְּאֶרֶץ֩ צָרָ֨ה וְצוּקָ֜ה",
+          "reason": "Terra de angústia."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Proverbs 1:27",
+          "label": "Pr 1:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "proverbs-1",
+          "uxlc_blob": "08029b88d3cd80cd0caf10c3b88638e48498de41",
+          "text_excerpt": "צָרָ֥ה וְצוּקָֽה",
+          "reason": "Angústia pessoal."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 18,
+        "protected_blocks": 7,
+        "anchors": 3,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8317,
+      "headword": "מוּצָק⁴",
+      "ref": "BDB, מוּצָק⁴",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 8:23",
+          "label": "Is 8:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-8",
+          "uxlc_blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+          "text_excerpt": "לַאֲשֶׁ֣ר מוּצָ֣ק לָהּ",
+          "reason": "Forma absoluta; angústia."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Job 36:16",
+          "label": "Jb 36:16",
+          "kind": "UXLC",
+          "status": "DIVERGENTE",
+          "uxlc_file": "job-36",
+          "uxlc_blob": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+          "text_excerpt": "רַ֭חַב לֹא־מוּצָ֣ק תַּחְתֶּ֑יהָ",
+          "reason": "DIVERGENTE: fonte atribui מוּצַק, UXLC tem מוּצָק. Sentido e antítese רחב compatíveis; vocalização específica divergente, não emendar."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Job 37:10",
+          "label": "37:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-37",
+          "uxlc_blob": "e21ff34d9755dc116999612860988a9714cb6d8b",
+          "text_excerpt": "וְרֹ֖חַב מַ֣יִם בְּמוּצָֽק",
+          "reason": "Água constrangida pelo gelo; fonte digital forzen, erro gráfico traduzido como congelada pelo contexto de קרח."
+        },
+        {
+          "occurrence": 4,
+          "ref": "BDB, יָצַק",
+          "label": "יצק",
+          "kind": "LEXICAL",
+          "status": "COMPATIVEL",
+          "target_ordinal": 4112,
+          "target_source_sha": "ba593cc80ac248bb86846c8473781853b78d033e",
+          "reason": "Alvo יצק, seção Hofal e formas מוצק, metal fundido, primeiro homônimo."
+        }
+      ],
+      "decision": "RETIDO",
+      "structural": {
+        "tags": 36,
+        "protected_blocks": 11,
+        "anchors": 4,
+        "structural_identity": true
+      },
+      "editorial_note": "forzen traduzido como congelada, erro gráfico evidente no inglês; fonte original preservada.",
+      "draft_path": "relatorios/bdbh-pt-2026-12-16-08317-rascunho.json",
+      "draft_blob": "a3ab33e519924a44b3b1b4512aab1f20432ff931",
+      "reason": "Job 36:16: DIVERGENTE: fonte atribui מוּצַק, UXLC tem מוּצָק. Sentido e antítese רחב compatíveis; vocalização específica divergente, não emendar."
+    },
+    {
+      "ordinal": 8318,
+      "headword": "מָצוֹק²",
+      "ref": "BDB, מָצוֹק²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Samuel 22:2",
+          "label": "1 S 22:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-22",
+          "uxlc_blob": "c4c637ca3bb97abd2cc07bcb8d005787d61d67b1",
+          "text_excerpt": "כָּל־אִ֨ישׁ מָצ֜וֹק",
+          "reason": "Homem em apertos."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Deuteronomy 28:53",
+          "label": "Dt 28:53",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁר־יָצִ֥יק לְךָ֖",
+          "reason": "Imperf. singular; fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Deuteronomy 28:55",
+          "label": "55",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֥יק לְךָ֛",
+          "reason": "Fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Deuteronomy 28:57",
+          "label": "57",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֥יק לְךָ֛",
+          "reason": "Fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 19:9",
+          "label": "Je 19:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-19",
+          "uxlc_blob": "a7f75bc4427c01e6e188f2ce47a7303615a452d6",
+          "text_excerpt": "בְּמָצוֹר֙ וּבְמָצ֔וֹק אֲשֶׁ֨ר יָצִ֧יקוּ לָהֶ֛ם",
+          "reason": "Imperf. plural; fórmula de cerco e aperto."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Psalms 119:143",
+          "label": "ψ 119:143",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-119",
+          "uxlc_blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+          "text_excerpt": "צַר־וּמָצ֥וֹק מְצָא֑וּנִי",
+          "reason": "Angústia e aperto."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Psalms 32:6",
+          "label": "32:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-32",
+          "uxlc_blob": "b2ac1f80481049f3c5899fadd30e57ff80be8b9b",
+          "text_excerpt": "לְעֵ֢ת מְ֫צֹ֥א רַ֗ק",
+          "reason": "TM citado; מצוק proposta de leitura explicitamente conjectural."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 40,
+        "protected_blocks": 14,
+        "anchors": 7,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8319,
+      "headword": "מְצוּקָה",
+      "ref": "BDB, מְצוּקָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Job 15:24",
+          "label": "Jb 15:24",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-15",
+          "uxlc_blob": "7ce8b6451a7a4750ecbe97a7b1e3fa58f2a47581",
+          "text_excerpt": "צַ֣ר וּמְצוּקָ֑ה",
+          "reason": "Angústia e aperto."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Zephaniah 1:15",
+          "label": "Zp 1:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "zephaniah-1",
+          "uxlc_blob": "5ffa4fe5ce99902093916cafa14b178ed16af6a8",
+          "text_excerpt": "י֧וֹם צָרָ֣ה וּמְצוּקָ֗ה",
+          "reason": "Dia de angústia e aperto."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Psalms 25:17",
+          "label": "ψ 25:17",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-25",
+          "uxlc_blob": "4d874d28f04750ed70b79427e94fe8bd087bcf1c",
+          "text_excerpt": "מִ֝מְּצֽוּקוֹתַ֗י הוֹצִיאֵֽנִי",
+          "reason": "Plural sufixado, livrar de angústias."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Psalms 107:6",
+          "label": "107:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-107",
+          "uxlc_blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+          "text_excerpt": "מִ֝מְּצֽוּקוֹתֵיהֶ֗ם יַצִּילֵֽם",
+          "reason": "Livrar de angústias, plural sufixado."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Psalms 107:13",
+          "label": "13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-107",
+          "uxlc_blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+          "text_excerpt": "מִ֝מְּצֻֽקוֹתֵיהֶ֗ם יוֹשִׁיעֵֽם",
+          "reason": "Livrar de angústias, grafia defectiva."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Psalms 107:19",
+          "label": "19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-107",
+          "uxlc_blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+          "text_excerpt": "מִ֝מְּצֻֽקוֹתֵיהֶ֗ם יוֹשִׁיעֵֽם",
+          "reason": "Livrar de angústias, grafia defectiva."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Psalms 107:28",
+          "label": "28",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-107",
+          "uxlc_blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+          "text_excerpt": "וּֽ֝מִמְּצֽוּקֹתֵיהֶ֗ם יוֹצִיאֵֽם",
+          "reason": "Livrar de angústias, grafia defectiva."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 30,
+        "protected_blocks": 13,
+        "anchors": 7,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8320,
+      "headword": "צוּק²",
+      "ref": "BDB, צוּק²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 26:16",
+          "label": "Is 26:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-26",
+          "uxlc_blob": "17582ab2caf0cec3c4bf486f1eac56d2eb216ad0",
+          "text_excerpt": "צָק֣וּן לַ֔חַשׁ",
+          "reason": "Perfeito plural segundo Thes, forma duvidosa; propostas preservadas."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Job 28:2",
+          "label": "Jb 28:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-28",
+          "uxlc_blob": "84b1fbf388272c5b18875f1c8a83a85d35881f3d",
+          "text_excerpt": "וְ֝אֶ֗בֶן יָצ֥וּק נְחוּשָֽׁה",
+          "reason": "Imperf. singular; fundir minério em cobre, conjectura plural preservada."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Job 29:6",
+          "label": "Jb 29:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-29",
+          "uxlc_blob": "9359081b4f55eccda8a69be4b520de5b3f955928",
+          "text_excerpt": "וְצ֥וּר יָצ֥וּק עִ֝מָּדִ֗י פַּלְגֵי־שָֽׁמֶן",
+          "reason": "Rocha derrama torrentes de óleo."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 26:16",
+          "label": "Is 26:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-26",
+          "uxlc_blob": "17582ab2caf0cec3c4bf486f1eac56d2eb216ad0",
+          "text_excerpt": "צָק֣וּן לַ֔חַשׁ",
+          "reason": "Perfeito plural segundo Thes, forma duvidosa; propostas preservadas."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 59,
+        "protected_blocks": 17,
+        "anchors": 4,
+        "structural_identity": true
+      }
+    }
+  ],
+  "overlay_blob": "7e0bf3afa5ade0dc5b1998bae7f47909afc8630f",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 16,
+    "internalLinks": 63,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8311,
+      8312,
+      8316,
+      8318,
+      8319,
+      8320
+    ],
+    "newRows": [
+      8311,
+      8312,
+      8316,
+      8318,
+      8319,
+      8320
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8321
+}
