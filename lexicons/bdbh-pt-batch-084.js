@@ -1068,6 +1068,21 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08381-08388-admissao.json"
+    },
+    {
+      "ordinal": 8389,
+      "headword": "צָלַח",
+      "ref": "BDB, צָלַח",
+      "html": "† I. <big><big>[<span dir=\"rtl\">צָלַח</span>]</big></big>  <strong>v. precipitar-se</strong>;—<strong>(</strong>Thes al. comparam 𝔗 <span dir=\"rtl\">צְלַח</span>, siríaco <span dir=\"rtl\">ܨܠܰܚ</span>, <em>fender, penetrar</em>, depois <em>avançar</em>, v. seguinte<strong>)</strong>;—<br><strong>Qal</strong>  Pf. 3 fs. <span dir=\"rtl\">וְצָֽלְחָה</span> consec. <a data-ref=\"I Samuel 10:6\" href=\"/I_Samuel.10.6\">1 S 10:6</a>; 3 pl. <span dir=\"rtl\">וְצָֽלְחוּ</span> <a data-ref=\"II Samuel 19:18\" href=\"/II_Samuel.19.18\">2 S 19:18</a>; Impf. 3 ms. <span dir=\"rtl\">יִצְלַח</span> <a data-ref=\"Amos 5:6\" href=\"/Amos.5.6\">Am 5:6</a> (v. infr.), 3 fs. <span dir=\"rtl\">וַתִּצְלַח</span> <a data-ref=\"Judges 14:6\" href=\"/Judges.14.6\">Ju 14:6</a> +;—<em>precipitar-se</em>, <span dir=\"rtl\">וְצ׳ הַיַּרְדֵּן</span> <a data-ref=\"II Samuel 19:18\" href=\"/II_Samuel.19.18\">2 S 19:18</a> <em>precipitaram-se no Jordão</em> (duvidoso, v. Dr HPS), <span dir=\"rtl\">יִצ׳ כָּאֵשׁ בֵּית יוֹסֵף</span> <a data-ref=\"Amos 5:6\" href=\"/Amos.5.6\">Am 5:6</a> para que <em>ele não se precipite como fogo sobre a casa de José</em> (ou <em>ó casa</em>, etc. GASm; Now conj. <span dir=\"rtl\">יַצִּית בָּאֵשׁ</span>); especialmente de possessão súbita por <span dir=\"rtl\">(אֱלֹהִים) רוּחַ י׳</span>, c. <span dir=\"rtl\">עַל</span> pers. <a data-ref=\"Judges 14:6\" href=\"/Judges.14.6\">Ju 14:6</a> o Espírito … <em>precipitou-se sobre</em> ele, assim v <a data-ref=\"Judges 14:19\" href=\"/Judges.14.19\">19</a>; <a data-ref=\"Judges 15:14\" href=\"/Judges.15.14\">15:14</a> <a data-ref=\"I Samuel 10:6\" href=\"/I_Samuel.10.6\">1 S 10:6</a>, <a data-ref=\"I Samuel 10:10\" href=\"/I_Samuel.10.10\">10</a>; <a data-ref=\"I Samuel 11:6\" href=\"/I_Samuel.11.6\">11:6</a>; c. <span dir=\"rtl\">אֶל</span> pers. <a data-ref=\"I Samuel 16:13\" href=\"/I_Samuel.16.13\">16:13</a> e (de <span dir=\"rtl\">רוּחַ א׳ רָעָה</span>) <a data-ref=\"I Samuel 18:10\" href=\"/I_Samuel.18.10\">18:10</a>.",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† I. [ צָלַח ] v. precipitar-se ;— ( Thes al. comparam 𝔗 צְלַח , siríaco ܨܠܰܚ , fender, penetrar , depois avançar , v. seguinte ) ;— Qal Pf. 3 fs. וְצָֽלְחָה consec. 1 S 10:6 ; 3 pl. וְצָֽלְחוּ 2 S 19:18 ; Impf. 3 ms. יִצְלַח Am 5:6 (v. infr.), 3 fs. וַתִּצְלַח Ju 14:6 +;— precipitar-se , וְצ׳ הַיַּרְדֵּן 2 S 19:18 precipitaram-se no Jordão (duvidoso, v. Dr HPS), יִצ׳ כָּאֵשׁ בֵּית יוֹסֵף Am 5:6 para que ele não se precipite como fogo sobre a casa de José (ou ó casa , etc. GASm; Now conj. יַצִּ",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08389-admissao.json"
     }
   ]
 };
