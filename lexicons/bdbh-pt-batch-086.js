@@ -348,6 +348,21 @@ window.ScripturaBDBHpt.batch086={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08521-08528-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8530,
+      "headword": "צָפִין",
+      "ref": "BDB, צָפִין",
+      "html": "† <big>[<span dir=\"rtl\">צָפִין</span>]</big>  <strong>s.</strong>[<strong>m.</strong>] <strong>tesouro</strong>;—sf. <span dir=\"rtl\">צְפִינְךָ</span> <a data-ref=\"Psalms 17:14\" href=\"/Psalms.17.14\">ψ 17:14</a> Kt < <span dir=\"rtl\">צְפוּנְךָ</span> Qr, veja <a data-ref=\"BDB, צָפַן\" href=\"/BDB,_צָפַן\", dir=\"rtl\">צפן</a> part. passivo",
+      "source_blob_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ צָפִין ] s. [ m. ] tesouro ;—sf. צְפִינְךָ ψ 17:14 Kt < צְפוּנְךָ Qr, veja צפן part. passivo",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-086-08529-08530-admissao-parcial.json"
     }
   ]
 };
