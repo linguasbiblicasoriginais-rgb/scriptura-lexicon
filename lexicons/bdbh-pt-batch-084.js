@@ -243,6 +243,36 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json"
+    },
+    {
+      "ordinal": 8321,
+      "headword": "מָצוּק²",
+      "ref": "BDB, מָצוּק²",
+      "html": "† <big>[<span dir=\"rtl\">מָצוּק</span>]</big>  <strong>s. m. suporte fundido, pilar</strong>;—pl. constr. <span dir=\"rtl\">מְצֻקֵי אֶרֶץ</span> <a data-ref=\"I Samuel 2:8\" href=\"/I_Samuel.2.8\">1 S 2:8</a> <em>os suportes da terra</em> são de <span dir=\"rtl\">י׳</span>;—<span dir=\"rtl\">מָצוּק</span> <a data-ref=\"I Samuel 14:5\" href=\"/I_Samuel.14.5\">14:5</a> ('como um pilar', 'íngreme', etc.) é difícil (cf. HPS); suprimir com 𝔊 Th Dr Bu.",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ מָצוּק ] s. m. suporte fundido, pilar ;—pl. constr. מְצֻקֵי אֶרֶץ 1 S 2:8 os suportes da terra são de י׳ ;— מָצוּק 14:5 ('como um pilar', 'íngreme', etc.) é difícil (cf. HPS); suprimir com 𝔊 Th Dr Bu.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08321-08322-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8322,
+      "headword": "צור",
+      "ref": "BDB, צור",
+      "html": "I. <big><big><span dir=\"rtl\">צור</span></big></big>  <strong>(</strong>√ dos seguintes; cf. possivelmente árabe <span dir=\"rtl\">صَارَ (و)</span> <em>fazer inclinar, inclinar-se;</em> hebr. pós-bíblico = hebr. bíblico (raro), assim aramaico <span dir=\"rtl\">ܨܰܘܪܳܐ</span> (cf. Kö<sup>ii. 1, 90</sup>), <span dir=\"rtl\">צַוְּרָא</span><strong>)</strong>.",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I. צור ( √ dos seguintes; cf. possivelmente árabe صَارَ (و) fazer inclinar, inclinar-se; hebr. pós-bíblico = hebr. bíblico (raro), assim aramaico ܨܰܘܪܳܐ (cf. Kö ii. 1, 90 ), צַוְּרָא ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08321-08322-admissao-parcial.json"
     }
   ]
 };

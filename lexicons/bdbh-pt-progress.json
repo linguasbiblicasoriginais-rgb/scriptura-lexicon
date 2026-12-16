@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 423,
-  "fully_collated": 7683,
+  "fully_collated": 7685,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7683 traduções editoriais, 7667 certificadas em produção; 637 impedimentos, 423 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7685 traduções editoriais, 7667 certificadas em produção; 637 impedimentos, 423 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_084_SUBLOTE_01_CONCLUIDO_COM_RETENCOES",
-  "registered_translation_records": 7683,
-  "editorially_collated": 7683,
-  "validated_statically": 7683,
+  "last_round_status": "MODULO_084_SUBLOTE_02_EM_EXECUCAO",
+  "registered_translation_records": 7685,
+  "editorially_collated": 7685,
+  "validated_statically": 7685,
   "last_round_source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
-  "last_round_parent_head": "e4129e83c7695e3f035bd6851b76d42fbf623fc3",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08311-08320-admissao.json",
-  "last_completed_ordinal": 8320,
-  "last_completed_ref": "BDB, צוּק²",
-  "last_round_translated_count": 6,
-  "last_round_verified_scope": "8301–8320: primeiro sublote concluído com retenções; censo contextual e regressão JS.",
+  "last_round_parent_head": "630f918a304181d198a1d928499e428817f86bee",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08321-08322-admissao-parcial.json",
+  "last_completed_ordinal": 8322,
+  "last_completed_ref": "BDB, צור",
+  "last_round_translated_count": 2,
+  "last_round_verified_scope": "8321–8322 admitidos; segundo sublote em execução; reinvestigações auxiliares 3640/3826 sem regularização.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8321,
+  "next_actionable_ordinal": 8323,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5132,7 +5132,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7667
   },
-  "next_actionable_ref": "BDB, מָצוּק²",
+  "next_actionable_ref": "BDB, צַוָּאר²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -23337,22 +23337,22 @@
     ],
     "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
     "parent_head": "9e279f642b1b2e1c401e1c90b9d7da82ab739367",
-    "status": "MODULO_084_SUBLOTE_01_CONCLUIDO_COM_RETENCOES",
+    "status": "MODULO_084_SUBLOTE_02_EM_EXECUCAO",
     "identified": 100,
-    "admitted": 16,
+    "admitted": 18,
     "held": 4,
-    "pending_decisions": 80,
-    "next_actionable_ordinal": 8321,
+    "pending_decisions": 78,
+    "next_actionable_ordinal": 8323,
     "inventory": "relatorios/bdbh-pt-2026-12-16-084-inventario.json",
     "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
     "biblical": {
       "total": 715,
       "UXLC": 714,
       "extracanonical": 1,
-      "recovered": 88,
-      "compatible": 85,
+      "recovered": 90,
+      "compatible": 87,
       "divergent": 3,
-      "awaiting_collation": 627
+      "awaiting_collation": 625
     },
     "lexical": {
       "total": 42,
@@ -23376,7 +23376,9 @@
       8316,
       8318,
       8319,
-      8320
+      8320,
+      8321,
+      8322
     ],
     "held_ordinals": [
       8313,
@@ -23384,7 +23386,7 @@
       8315,
       8317
     ],
-    "last_processed_ordinal": 8320,
+    "last_processed_ordinal": 8322,
     "first_sublot": {
       "range": [
         8301,
@@ -23548,6 +23550,85 @@
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
         }
       }
+    },
+    "second_sublot": {
+      "range": [
+        8321,
+        8340
+      ],
+      "status": "EM_EXECUCAO",
+      "admitted_ordinals": [
+        8321,
+        8322
+      ],
+      "held": [],
+      "pending_ordinals": [
+        8323,
+        8324,
+        8325,
+        8326,
+        8327,
+        8328,
+        8329,
+        8330,
+        8331,
+        8332,
+        8333,
+        8334,
+        8335,
+        8336,
+        8337,
+        8338,
+        8339,
+        8340
+      ],
+      "group_8321_8322": {
+        "range": [
+          8321,
+          8322
+        ],
+        "admitted_ordinals": [
+          8321,
+          8322
+        ],
+        "held": [],
+        "report": "relatorios/bdbh-pt-2026-12-16-084-08321-08322-admissao-parcial.json",
+        "report_blob": "4f822fcf5e961548e4e21405c0ee9da0eec444d9",
+        "overlay_blob": "9801579b5203508f948f65381039601d1e2797ad",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "cards": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 18,
+          "internalLinks": 65,
+          "relativeLinks": 0,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "newChanged": [
+            8321,
+            8322
+          ],
+          "newRows": [
+            8321,
+            8322
+          ],
+          "previousRecordsPreserved": true,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    },
+    "historical_reinvestigation": {
+      "ordinals": [
+        3640,
+        3826
+      ],
+      "report": "relatorios/bdbh-pt-2026-12-16-084-reinvestigacao-03640-03826.json",
+      "report_blob": "965bc4c32445dc8e29cd4f3a1115852804b66d38",
+      "status": "REINVESTIGACAO_AUXILIAR_SEM_REGULARIZACAO",
+      "regularizations": 0
     }
   }
 }

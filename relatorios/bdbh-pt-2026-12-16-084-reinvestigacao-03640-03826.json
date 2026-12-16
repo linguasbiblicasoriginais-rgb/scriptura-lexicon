@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-16",
+  "module": "084",
+  "parent": "630f918a304181d198a1d928499e428817f86bee",
+  "previous_report": "cdcb4817847ee5a9b8b45d332459855510935905",
+  "status": "REINVESTIGACAO_AUXILIAR_SEM_REGULARIZACAO",
+  "records": [
+    {
+      "ordinal": 3640,
+      "lemma": "טבל",
+      "sources": [
+        {
+          "url": "https://www.knowing-jesus.com/strongs/h2881",
+          "type": "testemunho eletrônico derivado",
+          "observation": "Distingue Qal BDB e Nifal de Js 3.15 atestado em Gesenius; leitura passiva corroborada, mas não demonstra posição da adição BDB impressa."
+        },
+        {
+          "url": "https://en.wikisource.org/wiki/Page:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu/395",
+          "observation": "Consulta inacessível nesta execução."
+        }
+      ],
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 3826,
+      "lemma": "ידה",
+      "sources": [
+        {
+          "url": "https://www.knowing-jesus.com/strongs/h3034",
+          "type": "transcrição eletrônica auxiliar KJ 2026 derivada; não fac-símile",
+          "observation": "Linhas 483–486 recuperam Qal imperativo יְדוּ אֶל־, Jr 50.14 e conjectura יְרוּ; não certificam extensão diplomática da lacuna."
+        }
+      ],
+      "decision": "RETIDO"
+    }
+  ],
+  "regularizations": 0,
+  "source_changed": false,
+  "correction_table_changed": false,
+  "counts_changed": false
+}
