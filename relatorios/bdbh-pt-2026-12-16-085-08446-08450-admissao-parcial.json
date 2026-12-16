@@ -1,0 +1,319 @@
+{
+  "module": "085",
+  "range": [
+    8446,
+    8450
+  ],
+  "parent_head": "78bf1d83ef9fb3d2f771fc15a5e4ec73b299d1ef",
+  "source_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+  "inventory_blob": "6781d3e79b0b21d4b5e81af95bd856b3b2dc295f",
+  "overlay_blob": "3c5dc246eed614dfc1a5098b380b69afa3ea13dd",
+  "admitted_ordinals": [
+    8446,
+    8447,
+    8448,
+    8450
+  ],
+  "held": [
+    {
+      "ordinal": 8449,
+      "ref": "BDB, צִמּוּק",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "O BDB registra explicitamente a numeração alternativa de van d. H., 1Cr 12.40. UXLC 12.40 não contém צמוקים; a ocorrência está em 12.41. O link digital abre o versículo anterior. Preservar numeração histórica e rascunho; não alterar tabela protegida.",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08449-rascunho.json",
+      "draft_blob": "a3daf65810a0de2cff6ba96c06bd98b6e4eb78f6"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8446,
+      "tags": 16,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    },
+    {
+      "ordinal": 8447,
+      "tags": 40,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    },
+    {
+      "ordinal": 8448,
+      "tags": 31,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    },
+    {
+      "ordinal": 8449,
+      "tags": 30,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    },
+    {
+      "ordinal": 8450,
+      "tags": 18,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 47:2",
+      "label": "Is 47:2",
+      "kind": "UXLC",
+      "ordinal": 8446,
+      "blob": "47cac8c1bc07d117ba77cf0385476e44fb78abf7",
+      "observed": "גלי צמתך",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Song of Songs 4:1",
+      "label": "Ct 4:1",
+      "kind": "UXLC",
+      "ordinal": 8446,
+      "blob": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+      "observed": "מבעד לצמתך",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Song of Songs 4:3",
+      "label": "3",
+      "kind": "UXLC",
+      "ordinal": 8446,
+      "blob": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+      "observed": "מבעד לצמתך",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Song of Songs 6:7",
+      "label": "6:7",
+      "kind": "UXLC",
+      "ordinal": 8446,
+      "blob": "f9b1f88a29607766051236b024cb5ac00e05f24d",
+      "observed": "מבעד לצמתך",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Job 18:9",
+      "label": "Jb 18:9",
+      "kind": "UXLC",
+      "ordinal": 8447,
+      "blob": "35beb6a1734c98cdae5358b1a90953514fc95681",
+      "observed": "פח ... צמים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Job 5:5",
+      "label": "Jb 5:5",
+      "kind": "UXLC",
+      "ordinal": 8447,
+      "blob": "32888daec32e896dfa45f533e7ffe075bc3ad311",
+      "observed": "ושאף צמים חילם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Job 18:9",
+      "label": "18:9",
+      "kind": "UXLC",
+      "ordinal": 8447,
+      "blob": "35beb6a1734c98cdae5358b1a90953514fc95681",
+      "observed": "פח ... צמים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Isaiah 13:8",
+      "label": "Is 13:8",
+      "kind": "UXLC",
+      "ordinal": 8447,
+      "blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+      "observed": "צירים וחבלים (paralelo da conjectura)",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Numbers 6:3",
+      "label": "Nu 6:3",
+      "kind": "UXLC",
+      "ordinal": 8448,
+      "blob": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc8afa4",
+      "observed": "וענבים לחים ויבשים (base hebraica da comparação targúmica, não o Targum)",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Hosea 9:14",
+      "label": "Ho 9:14",
+      "kind": "UXLC",
+      "ordinal": 8448,
+      "blob": "e7e6cd0f3a9136b56523859812107740242a5a59",
+      "observed": "ושדים צמקים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "I Samuel 30:12",
+      "label": "1 S 30:12",
+      "kind": "UXLC",
+      "ordinal": 8449,
+      "blob": "a7bccd49a86464814613cf94c586aa1ecef6b234",
+      "observed": "ושני צמקים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "I Samuel 25:18",
+      "label": "1 S 25:18",
+      "kind": "UXLC",
+      "ordinal": 8449,
+      "blob": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "observed": "ומאה צמקים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "I Samuel 30:12",
+      "label": "30:12",
+      "kind": "UXLC",
+      "ordinal": 8449,
+      "blob": "a7bccd49a86464814613cf94c586aa1ecef6b234",
+      "observed": "ושני צמקים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "II Samuel 16:1",
+      "label": "2 S 16:1",
+      "kind": "UXLC",
+      "ordinal": 8449,
+      "blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+      "observed": "ומאה צמוקים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "I Chronicles 12:41",
+      "label": "1 Ch 12:41",
+      "kind": "UXLC",
+      "ordinal": 8449,
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "observed": "דבלים וצמוקים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "I Chronicles 12:40",
+      "label": "40",
+      "kind": "UXLC",
+      "ordinal": 8449,
+      "blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "observed": "אכלים ושתים; sem צמוקים; variante de numeração explicitada pelo BDB",
+      "status": "DIVERGENTE"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 39,
+    "internalLinks": 212,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "changed": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440,
+      8442,
+      8443,
+      8444,
+      8445,
+      8446,
+      8447,
+      8448,
+      8450
+    ],
+    "changedRows": [
+      8401,
+      8402,
+      8403,
+      8405,
+      8406,
+      8409,
+      8410,
+      8411,
+      8412,
+      8413,
+      8416,
+      8417,
+      8418,
+      8419,
+      8420,
+      8422,
+      8423,
+      8425,
+      8426,
+      8427,
+      8428,
+      8429,
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440,
+      8442,
+      8443,
+      8444,
+      8445,
+      8446,
+      8447,
+      8448,
+      8450
+    ],
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "previousRecordsPreserved": true
+  },
+  "limits": "DOM, navegador, fac-símile e testemunho targúmico direto não certificados. Censo contextual UXLC; auditoria atômica pendente.",
+  "next_actionable_ordinal": 8451
+}

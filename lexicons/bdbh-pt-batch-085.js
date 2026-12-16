@@ -528,6 +528,66 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08441-08445-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8446,
+      "headword": "צַמָּה²",
+      "ref": "BDB, צַמָּה²",
+      "html": "† <big><span dir=\"rtl\">צַמָּה</span></big>  <strong>s.f. véu de mulher</strong>; suf. <span dir=\"rtl\">צַמָּתֵךְ</span>;—<a data-ref=\"Isaiah 47:2\" href=\"/Isaiah.47.2\">Is 47:2</a> <a data-ref=\"Song of Songs 4:1\" href=\"/Song_of_Songs.4.1\">Ct 4:1</a>, <a data-ref=\"Song of Songs 4:3\" href=\"/Song_of_Songs.4.3\">3</a>; <a data-ref=\"Song of Songs 6:7\" href=\"/Song_of_Songs.6.7\">6:7</a>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צַמָּה s.f. véu de mulher ; suf. צַמָּתֵךְ ;— Is 47:2 Ct 4:1 , 3 ; 6:7 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08446-08450-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8447,
+      "headword": "צַמִּים²",
+      "ref": "BDB, צַמִּים²",
+      "html": "† <big><span dir=\"rtl\">צַמִּים</span></big>  <strong>s.m.</strong> palavra duvidosa, geralmente <strong>laço, armadilha</strong> (por ‖ <span dir=\"rtl\">פַּח</span> <a data-ref=\"Job 18:9\" href=\"/Job.18.9\">Jb 18:9</a>);—<span dir=\"rtl\">וְשָׁאַף צ׳ חֵילָם</span> <a data-ref=\"Job 5:5\" href=\"/Job.5.5\">Jb 5:5</a> <em>e um laço arrebata seus bens</em> (assim Bu Bev<sup>JPhil. xxvi, 304 f.</sup>; versões Di Du e a maioria dos modernos <span dir=\"rtl\">צְמֵאִים</span>, ou <span dir=\"rtl\">צָמֵא</span>, <em>os sedentos</em>, às vezes com alteração de <span dir=\"rtl\">וְשָׁאַף</span>); <a data-ref=\"Job 18:9\" href=\"/Job.18.9\">18:9</a> (‖ <span dir=\"rtl\">פַּח</span>; Che<sup>JQ ix (1897), 578</sup> <span dir=\"rtl\">צִירִים</span> <em>dores</em>, cf. <a data-ref=\"Isaiah 13:8\" href=\"/Isaiah.13.8\">Is 13:8</a>).",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צַמִּים s.m. palavra duvidosa, geralmente laço, armadilha (por ‖ פַּח Jb 18:9 );— וְשָׁאַף צ׳ חֵילָם Jb 5:5 e um laço arrebata seus bens (assim Bu Bev JPhil. xxvi, 304 f. ; versões Di Du e a maioria dos modernos צְמֵאִים , ou צָמֵא , os sedentos , às vezes com alteração de וְשָׁאַף ); 18:9 (‖ פַּח ; Che JQ ix (1897), 578 צִירִים dores , cf. Is 13:8 ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08446-08450-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8448,
+      "headword": "צָמַק",
+      "ref": "BDB, צָמַק",
+      "html": "† <big><big>[<span dir=\"rtl\">צָמַק</span>]</big></big>  <strong>v. secar, mirrar (</strong>hebr. pós-bíblico id.<em>;</em> 𝔗<sup>J</sup> <a data-ref=\"Numbers 6:3\" href=\"/Numbers.6.3\">Nu 6:3</a> <span dir=\"rtl\">צְמִיקִין</span>, por <span dir=\"rtl\">יְבֵשִׁיּם</span><strong>)</strong>;—<br><strong>Qal</strong>  Part. ativo pl. <span dir=\"rtl\">שָׁדַיִם צֹמְקִים</span> <a data-ref=\"Hosea 9:14\" href=\"/Hosea.9.14\">Ho 9:14</a> <em>seios mirrados</em> (de mulheres; ‖ <span dir=\"rtl\">רֶחֶם מַשְׁכִּיל</span>).",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ צָמַק ] v. secar, mirrar ( hebr. pós-bíblico id. ; 𝔗 J Nu 6:3 צְמִיקִין , por יְבֵשִׁיּם ) ;— Qal Part. ativo pl. שָׁדַיִם צֹמְקִים Ho 9:14 seios mirrados (de mulheres; ‖ רֶחֶם מַשְׁכִּיל ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08446-08450-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8450,
+      "headword": "צמר",
+      "ref": "BDB, צמר",
+      "html": "<big><big><span dir=\"rtl\">צמר</span></big></big>  <strong>(</strong>√ do que segue; hebr. pós-bíblico <span dir=\"rtl\">צֶמֶר</span> = hebr. bíblico; etiópico ፀምር: aramaico <span dir=\"rtl\">עַמְרָא</span>, <span dir=\"rtl\">ܥܶܡܪܳܐ</span>; palmireno <span dir=\"rtl\">עמרא</span><strong>)</strong>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "צמר ( √ do que segue; hebr. pós-bíblico צֶמֶר = hebr. bíblico; etiópico ፀምር: aramaico עַמְרָא , ܥܶܡܪܳܐ ; palmireno עמרא ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08446-08450-admissao-parcial.json"
     }
   ]
 };
