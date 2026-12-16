@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 487,
-  "fully_collated": 7954,
+  "fully_collated": 7955,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7954 traduções editoriais, 7915 certificadas em produção; 701 impedimentos, 487 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7955 traduções editoriais, 7915 certificadas em produção; 701 impedimentos, 487 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "MODULO_087_ADMISSAO_PARCIAL",
-  "registered_translation_records": 7954,
-  "editorially_collated": 7954,
-  "validated_statically": 7954,
+  "registered_translation_records": 7955,
+  "editorially_collated": 7955,
+  "validated_statically": 7955,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "1115407b5934a1e41a05344edb05756dd17cd14b",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json",
-  "last_completed_ordinal": 8640,
-  "last_completed_ref": "BDB, קָבַר",
-  "last_round_translated_count": 2,
-  "last_round_verified_scope": "Terceiro sublote parcial: 4 novas decisões, 2 admissões e 2 retenções; 58 ocorrências contextuais, regressão JS real.",
+  "last_round_parent_head": "22b67423be5ca79a87b7c3d44d23cfd106ae1f10",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08641-decisao.json",
+  "last_completed_ordinal": 8652,
+  "last_completed_ref": "BDB, קדם",
+  "last_round_translated_count": 1,
+  "last_round_verified_scope": "Terceiro sublote parcial: ordinal 8641 admitido; 46 ocorrências contextuais e regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8641,
+  "next_actionable_ordinal": 8653,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5645,7 +5645,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7915
   },
-  "next_actionable_ref": "BDB, קֶ֫בֶר",
+  "next_actionable_ref": "BDB, קֶ֫דֶם",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -29021,10 +29021,10 @@
     "parent_head": "fed86b309257eda704c454b819464e20674e6425",
     "status": "ADMISSAO_PARCIAL",
     "identified": 100,
-    "admitted": 39,
+    "admitted": 40,
     "held": 16,
-    "pending_decisions": 45,
-    "next_actionable_ordinal": 8641,
+    "pending_decisions": 44,
+    "next_actionable_ordinal": 8653,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
     "biblical": 1848,
@@ -29097,6 +29097,7 @@
       8636,
       8637,
       8639,
+      8641,
       8643,
       8644,
       8646,
@@ -29127,9 +29128,9 @@
       8647,
       8660
     ],
-    "partial_overlay_blob": "42c47c8a1a6f21a83c2ce9d01166f79d95fc9812",
-    "next_actionable_ref": "BDB, קֶ֫בֶר",
-    "last_processed_ordinal": 8640,
+    "partial_overlay_blob": "87cea5ce14377638c09c8f0c78edac7316036fc5",
+    "next_actionable_ref": "BDB, קֶ֫דֶם",
+    "last_processed_ordinal": 8652,
     "second_sublot": {
       "range": [
         8621,
@@ -29177,8 +29178,8 @@
     "inventory_classification_review": {
       "path": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
       "blob": "9250cea24a4f2615c2fd511345ac16dadd88d901",
-      "examined": 611,
-      "pending": 1278,
+      "examined": 657,
+      "pending": 1232,
       "supplement": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
       "supplement_blob": "2cadcc222a91ac90bf7d38533bab7333079611b9",
       "second_supplement": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-decisoes.json",
@@ -29188,7 +29189,9 @@
       "fourth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
       "fourth_supplement_blob": "c1d3d31e26bccdf180f7497fb27c7f3629305089",
       "fifth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json",
-      "fifth_supplement_blob": "a9aa585ad1371d047507652b04a840e71336f866"
+      "fifth_supplement_blob": "a9aa585ad1371d047507652b04a840e71336f866",
+      "sixth_supplement": "relatorios/bdbh-pt-2026-12-16-087-08641-decisao.json",
+      "sixth_supplement_blob": "df1f2514c725481875b4a8bd02ea5b929c35fa33"
     },
     "third_sublot": {
       "range": [
@@ -29196,10 +29199,11 @@
         8660
       ],
       "status": "ADMISSAO_PARCIAL",
-      "admitted": 11,
+      "admitted": 12,
       "held": 4,
-      "census_certified": 83,
+      "census_certified": 129,
       "admitted_ordinals": [
+        8641,
         8643,
         8644,
         8646,
@@ -29219,7 +29223,6 @@
         8660
       ],
       "pending_ordinals": [
-        8641,
         8653,
         8654,
         8655,
@@ -29345,7 +29348,7 @@
       "additional_evidence": "relatorios/bdbh-pt-2026-12-16-087-08643-08649-decisoes.json",
       "additional_evidence_blob": "a9aa585ad1371d047507652b04a840e71336f866",
       "additional_retained_draft_blob": "fe8dc29948d6978cb5a69eebbb973a83234211a0",
-      "latest_overlay_blob": "42c47c8a1a6f21a83c2ce9d01166f79d95fc9812",
+      "latest_overlay_blob": "87cea5ce14377638c09c8f0c78edac7316036fc5",
       "latest_regression": {
         "pairs": 100,
         "rows": 100,
@@ -29381,6 +29384,7 @@
           8636,
           8637,
           8639,
+          8641,
           8643,
           8644,
           8646,
@@ -29422,6 +29426,7 @@
           8636,
           8637,
           8639,
+          8641,
           8643,
           8644,
           8646,
@@ -29435,20 +29440,20 @@
           8658
         ],
         "delta": [
-          8643,
-          8649
+          8641
         ],
         "deltaRows": [
-          8643,
-          8649
+          8641
         ],
         "previousRecordsPreserved": true,
-        "portugueseSections": 39,
-        "internalLinks": 146,
+        "portugueseSections": 40,
+        "internalLinks": 192,
         "relativeLinks": 0,
         "englishDuplications": 0,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
-      }
+      },
+      "final_partial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08641-decisao.json",
+      "final_partial_evidence_blob": "df1f2514c725481875b4a8bd02ea5b929c35fa33"
     }
   }
 }
