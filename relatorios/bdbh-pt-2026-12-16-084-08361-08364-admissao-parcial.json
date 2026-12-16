@@ -1,0 +1,769 @@
+{
+  "module": "084",
+  "range": [
+    8361,
+    8364
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "0dd81ea8c9d31fe7787251e9f1af4e6ca0d32262",
+  "status": "PARCIAL_COM_RETENCOES",
+  "admitted_ordinals": [
+    8363,
+    8364
+  ],
+  "held_ordinals": [
+    8361,
+    8362
+  ],
+  "biblical": {
+    "examined": 59,
+    "compatible": 56,
+    "divergent": 3
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8361,
+      "headword": "צִיבָא",
+      "ref": "BDB, צִיבָא",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Samuel 16:4",
+          "label": "2 S 16:4",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-16",
+          "uxlc_blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+          "text_excerpt": "וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ לְצִבָ֔א הִנֵּ֣ה לְךָ֔ כֹּ֖ל אֲשֶׁ֣ר לִמְפִי־בֹ֑שֶׁת וַיֹּ֤אמֶר צִיבָא֙ הִֽשְׁתַּחֲוֵ֔יתִי אֶמְצָא־חֵ֥ן בְּעֵינֶ֖יךָ אֲדֹנִ֥י הַמֶּֽלֶךְ׃",
+          "reason": "Grafia defectiva צִבָא e plena צִיבָא no mesmo versículo.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "II Samuel 9:2",
+          "label": "2 S 9:2",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-9",
+          "uxlc_blob": "a65d0210d16018b0fea521fb2eb4377097deebe9",
+          "text_excerpt": "וּלְבֵ֨ית שָׁא֥וּל עֶ֙בֶד֙ וּשְׁמ֣וֹ צִיבָ֔א וַיִּקְרְאוּ־ל֖וֹ אֶל־דָּוִ֑ד וַיֹּ֨אמֶר הַמֶּ֧לֶךְ אֵלָ֛יו הַאַתָּ֥ה צִיבָ֖א וַיֹּ֥אמֶר עַבְדֶּֽךָ׃",
+          "reason": "Servo da casa de Saul; duas ocorrências do nome.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Samuel 9:9",
+          "label": "9",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-9",
+          "uxlc_blob": "a65d0210d16018b0fea521fb2eb4377097deebe9",
+          "text_excerpt": "וַיִּקְרָ֣א הַמֶּ֗לֶךְ אֶל־צִיבָ֛א נַ֥עַר שָׁא֖וּל וַיֹּ֣אמֶר אֵלָ֑יו כֹּל֩ אֲשֶׁ֨ר הָיָ֤ה לְשָׁאוּל֙ וּלְכָל־בֵּית֔וֹ נָתַ֖תִּי לְבֶן־אֲדֹנֶֽיךָ׃",
+          "reason": "Ziba, servo de Saul, convocado por Davi.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "II Samuel 9:10",
+          "label": "16",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-9",
+          "uxlc_blob": "a65d0210d16018b0fea521fb2eb4377097deebe9",
+          "text_excerpt": "וְעָבַ֣דְתָּ לּ֣וֹ אֶֽת־הָאֲדָמָ֡ה אַתָּה֩ וּבָנֶ֨יךָ וַעֲבָדֶ֜יךָ וְהֵבֵ֗אתָ וְהָיָ֨ה לְבֶן־אֲדֹנֶ֤יךָ לֶּ֙חֶם֙ וַאֲכָל֔וֹ וּמְפִיבֹ֙שֶׁת֙ בֶּן־אֲדֹנֶ֔יךָ יֹאכַ֥ל תָּמִ֛יד לֶ֖חֶם עַל־שֻׁלְחָנִ֑י וּלְצִיבָ֗א חֲמִשָּׁ֥ה עָשָׂ֛ר בָּנִ֖ים וְעֶשְׂרִ֥ים עֲבָדִֽים׃",
+          "reason": "Rótulo 16 da sequência de capítulo 9; data-ref 2Sm9.10. O versículo contém Ziba, mas não corresponde ao rótulo; investigar provável 2Sm16.",
+          "status": "DIVERGENTE"
+        },
+        {
+          "occurrence": 5,
+          "ref": "II Samuel 9:11",
+          "label": "19",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-9",
+          "uxlc_blob": "a65d0210d16018b0fea521fb2eb4377097deebe9",
+          "text_excerpt": "וַיֹּ֤אמֶר צִיבָא֙ אֶל־הַמֶּ֔לֶךְ כְּכֹל֩ אֲשֶׁ֨ר יְצַוֶּ֜ה אֲדֹנִ֤י הַמֶּ֙לֶךְ֙ אֶת־עַבְדּ֔וֹ כֵּ֖ן יַעֲשֶׂ֣ה עַבְדֶּ֑ךָ וּמְפִיבֹ֗שֶׁת אֹכֵל֙ עַל־שֻׁלְחָנִ֔י כְּאַחַ֖ד מִבְּנֵ֥י הַמֶּֽלֶךְ׃",
+          "reason": "Rótulo 19 da sequência; data-ref 2Sm9.11. O versículo contém Ziba, mas não corresponde ao rótulo; investigar provável 2Sm19.",
+          "status": "DIVERGENTE"
+        }
+      ],
+      "structural": {
+        "tags": 22,
+        "protected_blocks": 9,
+        "anchors": 5,
+        "structural_identity": true
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8362,
+      "headword": "צִידוֹן",
+      "ref": "BDB, צִידוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 10:15",
+          "label": "Gn 10:15",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-10",
+          "uxlc_blob": "81ed6e066f854cb5d0aba082774e88bb8823f13a",
+          "text_excerpt": "וּכְנַ֗עַן יָלַ֛ד אֶת־צִידֹ֥ן בְּכֹר֖וֹ וְאֶת־חֵֽת׃",
+          "reason": "Grafia defectiva צִידֹן, conforme seção de variantes.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 10:19",
+          "label": "19",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-10",
+          "uxlc_blob": "81ed6e066f854cb5d0aba082774e88bb8823f13a",
+          "text_excerpt": "וֽ͏ַיְהִ֞י גְּב֤וּל הֽ͏ַכְּנַעֲנִי֙ מִצִּידֹ֔ן בֹּאֲכָ֥ה גְרָ֖רָה עַד־עַזָּ֑ה בֹּאֲכָ֞ה סְדֹ֧מָה וַעֲמֹרָ֛ה וְאַדְמָ֥ה וּצְבֹיִ֖ם עַד־לָֽשַׁע׃",
+          "reason": "Grafia defectiva צִידֹן, conforme seção de variantes.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Genesis 49:3",
+          "label": "49:3",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-49",
+          "uxlc_blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+          "text_excerpt": "רְאוּבֵן֙ בְּכֹ֣רִי אַ֔תָּה כֹּחִ֖י וְרֵאשִׁ֣ית אוֹנִ֑י יֶ֥תֶר שְׂאֵ֖ת וְיֶ֥תֶר עָֽז׃",
+          "reason": "Gn49.3 trata de Rúben, sem Sidom; Gn49.13 contém צִידֹן. Sem correção autorizada.",
+          "status": "DIVERGENTE"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Genesis 10:15",
+          "label": "Gn 10:15",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-10",
+          "uxlc_blob": "81ed6e066f854cb5d0aba082774e88bb8823f13a",
+          "text_excerpt": "וּכְנַ֗עַן יָלַ֛ד אֶת־צִידֹ֥ן בְּכֹר֖וֹ וְאֶת־חֵֽת׃",
+          "reason": "Primogênito de Canaã na genealogia.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Chronicles 1:13",
+          "label": "1 Ch 1:13",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-1",
+          "uxlc_blob": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+          "text_excerpt": "וּכְנַ֗עַן יָלַ֛ד אֶת־צִיד֥וֹן בְּכֹר֖וֹ וְאֶת־חֵֽת׃",
+          "reason": "Primogênito de Canaã na genealogia.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Genesis 10:19",
+          "label": "Gn 10:19",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-10",
+          "uxlc_blob": "81ed6e066f854cb5d0aba082774e88bb8823f13a",
+          "text_excerpt": "וֽ͏ַיְהִ֞י גְּב֤וּל הֽ͏ַכְּנַעֲנִי֙ מִצִּידֹ֔ן בֹּאֲכָ֥ה גְרָ֖רָה עַד־עַזָּ֑ה בֹּאֲכָ֞ה סְדֹ֧מָה וַעֲמֹרָ֛ה וְאַדְמָ֥ה וּצְבֹיִ֖ם עַד־לָֽשַׁע׃",
+          "reason": "Limite de Canaã.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Genesis 49:13",
+          "label": "49:13",
+          "kind": "UXLC",
+          "uxlc_file": "genesis-49",
+          "uxlc_blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+          "text_excerpt": "זְבוּלֻ֕ן לְח֥וֹף יַמִּ֖ים יִשְׁכֹּ֑ן וְהוּא֙ לְח֣וֹף אֳנִיּ֔וֹת וְיַרְכָת֖וֹ עַל־צִידֹֽן׃",
+          "reason": "Grafia defectiva צִידֹן, conforme seção de variantes.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Joshua 11:8",
+          "label": "Jos 11:8",
+          "kind": "UXLC",
+          "uxlc_file": "joshua-11",
+          "uxlc_blob": "666fc2dbe6b4225f781c230d6886040899c7402c",
+          "text_excerpt": "וַיִּתְּנֵ֨ם יְהוָ֥ה בְּיַֽד־יִשְׂרָאֵל֮ וַיַּכּוּם֒ וַֽיִּרְדְּפ֞וּם עַד־צִיד֣וֹן רַבָּ֗ה וְעַד֙ מִשְׂרְפ֣וֹת מַ֔יִם וְעַד־בִּקְעַ֥ת מִצְפֶּ֖ה מִזְרָ֑חָה וַיַּכֻּ֕ם עַד־בִּלְתִּ֥י הִשְׁאִֽיר־לָהֶ֖ם שָׂרִֽיד׃",
+          "reason": "Sidom, a grande, no contexto geográfico.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Joshua 19:28",
+          "label": "19:28",
+          "kind": "UXLC",
+          "uxlc_file": "joshua-19",
+          "uxlc_blob": "0cba74b34b0353957c36f834fc73cab94d27764b",
+          "text_excerpt": "וְעֶבְרֹ֥ן וּרְחֹ֖ב וְחַמּ֣וֹן וְקָנָ֑ה עַ֖ד צִיד֥וֹן רַבָּֽה׃",
+          "reason": "Sidom, a grande, no contexto geográfico.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Judges 1:31",
+          "label": "Ju 1:31",
+          "kind": "UXLC",
+          "uxlc_file": "judges-1",
+          "uxlc_blob": "27bcc50e601a92763eff1edc4c6263670abea329",
+          "text_excerpt": "אָשֵׁ֗ר לֹ֤א הוֹרִישׁ֙ אֶת־יֹשְׁבֵ֣י עַכּ֔וֹ וְאֶת־יוֹשְׁבֵ֖י צִיד֑וֹן וְאֶת־אַחְלָ֤ב וְאֶת־אַכְזִיב֙ וְאֶת־חֶלְבָּ֔ה וְאֶת־אֲפִ֖יק וְאֶת־רְחֹֽב׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Judges 10:6",
+          "label": "10:6",
+          "kind": "UXLC",
+          "uxlc_file": "judges-10",
+          "uxlc_blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+          "text_excerpt": "וַיֹּסִ֣פוּ ׀ בְּנֵ֣י יִשְׂרָאֵ֗ל לַעֲשׂ֣וֹת הָרַע֮ בְּעֵינֵ֣י יְהוָה֒ וַיַּעַבְד֣וּ אֶת־הַבְּעָלִ֣ים וְאֶת־הָעַשְׁתָּר֡וֹת וְאֶת־אֱלֹהֵ֣י אֲרָם֩ וְאֶת־אֱלֹהֵ֨י צִיד֜וֹן וְאֵ֣ת ׀ אֱלֹהֵ֣י מוֹאָ֗ב וְאֵת֙ אֱלֹהֵ֣י בְנֵי־עַמּ֔וֹן וְאֵ֖ת אֱלֹהֵ֣י פְלִשְׁתִּ֑ים וַיַּעַזְב֥וּ אֶת־יְהוָ֖ה וְלֹ֥א עֲבָדֽוּהוּ׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Judges 18:28",
+          "label": "18:28",
+          "kind": "UXLC",
+          "uxlc_file": "judges-18",
+          "uxlc_blob": "9aad7ea1ad1d2a88f15eacd5a94e69455c931084",
+          "text_excerpt": "וְאֵ֨ין מַצִ֜יל כִּ֧י רְֽחוֹקָה־הִ֣יא מִצִּיד֗וֹן וְדָבָ֤ר אֵין־לָהֶם֙ עִם־אָדָ֔ם וְהִ֕יא בָּעֵ֖מֶק אֲשֶׁ֣ר לְבֵית־רְח֑וֹב וַיִּבְנ֥וּ אֶת־הָעִ֖יר וַיֵּ֥שְׁבוּ בָֽהּ׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 13,
+          "ref": "I Kings 17:9",
+          "label": "1 K 17:9",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-17",
+          "uxlc_blob": "021ca7c8428789526ea7a57f02e4bfa3d19e57b6",
+          "text_excerpt": "ק֣וּם לֵ֤ךְ צָרְפַ֙תָה֙ אֲשֶׁ֣ר לְצִיד֔וֹן וְיָשַׁבְתָּ֖ שָׁ֑ם הִנֵּ֨ה צִוִּ֥יתִי שָׁ֛ם אִשָּׁ֥ה אַלְמָנָ֖ה לְכַלְכְּלֶֽךָ׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Joshua 19:28",
+          "label": "Jos 19:28",
+          "kind": "UXLC",
+          "uxlc_file": "joshua-19",
+          "uxlc_blob": "0cba74b34b0353957c36f834fc73cab94d27764b",
+          "text_excerpt": "וְעֶבְרֹ֥ן וּרְחֹ֖ב וְחַמּ֣וֹן וְקָנָ֑ה עַ֖ד צִיד֥וֹן רַבָּֽה׃",
+          "reason": "Sidom, a grande, no contexto geográfico.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Joshua 19:29",
+          "label": "29",
+          "kind": "UXLC",
+          "uxlc_file": "joshua-19",
+          "uxlc_blob": "0cba74b34b0353957c36f834fc73cab94d27764b",
+          "text_excerpt": "וְשָׁ֤ב הַגְּבוּל֙ הָֽרָמָ֔ה וְעַד־עִ֖יר מִבְצַר־צֹ֑ר וְשָׁ֤ב הַגְּבוּל֙ חֹסָ֔ה וְהָי֧וּ תֹצְאֹתָ֛יו הַיָּ֖מָּה מֵחֶ֥בֶל אַכְזִֽיבָה׃",
+          "reason": "Remissão comparativa a Tiro, no contexto de Sidom.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 16,
+          "ref": "II Samuel 24:6",
+          "label": "2 S 24:6",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-24",
+          "uxlc_blob": "e31c8cada383c8e56b1194a2cd91ea246dc07ed2",
+          "text_excerpt": "וַיָּבֹ֙אוּ֙ הַגִּלְעָ֔דָה וְאֶל־אֶ֥רֶץ תַּחְתִּ֖ים חָדְשִׁ֑י וַיָּבֹ֙אוּ֙ דָּ֣נָה יַּ֔עַן וְסָבִ֖יב אֶל־צִידֽוֹן׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 17,
+          "ref": "II Samuel 24:7",
+          "label": "7",
+          "kind": "UXLC",
+          "uxlc_file": "2-samuel-24",
+          "uxlc_blob": "e31c8cada383c8e56b1194a2cd91ea246dc07ed2",
+          "text_excerpt": "וַיָּבֹ֙אוּ֙ מִבְצַר־צֹ֔ר וְכָל־עָרֵ֥י הַחִוִּ֖י וְהַֽכְּנַעֲנִ֑י וַיֵּֽצְא֛וּ אֶל־נֶ֥גֶב יְהוּדָ֖ה בְּאֵ֥ר שָֽׁבַע׃",
+          "reason": "Remissão comparativa a Tiro, no contexto de Sidom.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Isaiah 23:2",
+          "label": "Is 23:2",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-23",
+          "uxlc_blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+          "text_excerpt": "דֹּ֖מּוּ יֹ֣שְׁבֵי אִ֑י סֹחֵ֥ר צִיד֛וֹן עֹבֵ֥ר יָ֖ם מִלְאֽוּךְ׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 19,
+          "ref": "Isaiah 23:4",
+          "label": "4",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-23",
+          "uxlc_blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+          "text_excerpt": "בּ֣וֹשִׁי צִיד֔וֹן כִּֽי־אָמַ֣ר יָ֔ם מָע֥וֹז הַיָּ֖ם לֵאמֹ֑ר לֹֽא־חַ֣לְתִּי וְלֹֽא־יָלַ֗דְתִּי וְלֹ֥א גִדַּ֛לְתִּי בַּחוּרִ֖ים רוֹמַ֥מְתִּי בְתוּלֽוֹת׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 20,
+          "ref": "Isaiah 23:12",
+          "label": "12",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-23",
+          "uxlc_blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+          "text_excerpt": "וַיֹּ֕אמֶר לֹֽא־תוֹסִ֥יפִי ע֖וֹד לַעְל֑וֹז הַֽמְעֻשָּׁקָ֞ה בְּתוּלַ֣ת בַּת־צִיד֗וֹן כִּתִּים֙ ק֣וּמִי עֲבֹ֔רִי גַּם־שָׁ֖ם לֹא־יָנ֥וּחַֽ לָֽךְ׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 21,
+          "ref": "Isaiah 23:5",
+          "label": "5",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-23",
+          "uxlc_blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+          "text_excerpt": "כַּֽאֲשֶׁר־שֵׁ֖מַע לְמִצְרָ֑יִם יָחִ֖ילוּ כְּשֵׁ֥מַע צֹֽר׃",
+          "reason": "Remissão comparativa a Tiro, no contexto de Sidom.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 22,
+          "ref": "Jeremiah 25:22",
+          "label": "Je 25:22",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-25",
+          "uxlc_blob": "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
+          "text_excerpt": "וְאֵת֙ כָּל־מַלְכֵי־צֹ֔ר וְאֵ֖ת כָּל־מַלְכֵ֣י צִיד֑וֹן וְאֵת֙ מַלְכֵ֣י הָאִ֔י אֲשֶׁ֖ר בְּעֵ֥בֶר הַיָּֽם׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Jeremiah 27:3",
+          "label": "27:3",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-27",
+          "uxlc_blob": "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+          "text_excerpt": "וְשִׁלַּחְתָּם֩ אֶל־מֶ֨לֶךְ אֱד֜וֹם וְאֶל־מֶ֣לֶךְ מוֹאָ֗ב וְאֶל־מֶ֙לֶךְ֙ בְּנֵ֣י עַמּ֔וֹן וְאֶל־מֶ֥לֶךְ צֹ֖ר וְאֶל־מֶ֣לֶךְ צִיד֑וֹן בְּיַ֤ד מַלְאָכִים֙ הַבָּאִ֣ים יְרוּשָׁלִַ֔ם אֶל־צִדְקִיָּ֖הוּ מֶ֥לֶךְ יְהוּדָֽה׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 24,
+          "ref": "Jeremiah 47:4",
+          "label": "47:4",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-47",
+          "uxlc_blob": "58eca8032fd6e8cb75715dfb855f4db6281aa461",
+          "text_excerpt": "עַל־הַיּ֗וֹם הַבָּא֙ לִשְׁד֣וֹד אֶת־כָּל־פְּלִשְׁתִּ֔ים לְהַכְרִ֤ית לְצֹר֙ וּלְצִיד֔וֹן כֹּ֖ל שָׂרִ֣יד עֹזֵ֑ר כִּֽי־שֹׁדֵ֤ד יְהוָה֙ אֶת־פְּלִשְׁתִּ֔ים שְׁאֵרִ֖ית אִ֥י כַפְתּֽוֹר׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 25,
+          "ref": "Ezekiel 27:8",
+          "label": "Ez 27:8",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-27",
+          "uxlc_blob": "5e8f0269d5f96a3c0525985f6e390c8ec9fa2c43",
+          "text_excerpt": "יֹשְׁבֵ֤י צִידוֹן֙ וְאַרְוַ֔ד הָי֥וּ שָׁטִ֖ים לָ֑ךְ חֲכָמַ֤יִךְ צוֹר֙ הָ֣יוּ בָ֔ךְ הֵ֖מָּה חֹבְלָֽיִךְ׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 26,
+          "ref": "Ezekiel 28:21",
+          "label": "28:21",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-28",
+          "uxlc_blob": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+          "text_excerpt": "בֶּן־אָדָ֕ם שִׂ֥ים פָּנֶ֖יךָ אֶל־צִיד֑וֹן וְהִנָּבֵ֖א עָלֶֽיהָ׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 27,
+          "ref": "Ezekiel 28:22",
+          "label": "22",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-28",
+          "uxlc_blob": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+          "text_excerpt": "וְאָמַרְתָּ֗ כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה הִנְנִ֤י עָלַ֙יִךְ֙ צִיד֔וֹן וְנִכְבַּדְתִּ֖י בְּתוֹכֵ֑ךְ וְֽיָדְע֞וּ כִּֽי־אֲנִ֣י יְהוָ֗ה בַּעֲשׂ֥וֹתִי בָ֛הּ שְׁפָטִ֖ים וְנִקְדַּ֥שְׁתִּי בָֽהּ׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 28,
+          "ref": "Ezekiel 28:2",
+          "label": "2",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-28",
+          "uxlc_blob": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+          "text_excerpt": "בֶּן־אָדָ֡ם אֱמֹר֩ לִנְגִ֨יד צֹ֜ר כֹּֽה־אָמַ֣ר ׀ אֲדֹנָ֣י יְהֹוִ֗ה יַ֣עַן גָּבַ֤הּ לִבְּךָ֙ וַתֹּ֙אמֶר֙ אֵ֣ל אָ֔נִי מוֹשַׁ֧ב אֱלֹהִ֛ים יָשַׁ֖בְתִּי בְּלֵ֣ב יַמִּ֑ים וְאַתָּ֤ה אָדָם֙ וְֽלֹא־אֵ֔ל וַתִּתֵּ֥ן לִבְּךָ֖ כְּלֵ֥ב אֱלֹהִֽים׃",
+          "reason": "Remissão comparativa a Tiro, no contexto de Sidom.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 29,
+          "ref": "Ezekiel 28:12",
+          "label": "12",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-28",
+          "uxlc_blob": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+          "text_excerpt": "בֶּן־אָדָ֕ם שָׂ֥א קִינָ֖ה עַל־מֶ֣לֶךְ צ֑וֹר וְאָמַ֣רְתָּ לּ֗וֹ כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה אַתָּה֙ חוֹתֵ֣ם תָּכְנִ֔ית מָלֵ֥א חָכְמָ֖ה וּכְלִ֥יל יֹֽפִי׃",
+          "reason": "Remissão comparativa a Tiro, no contexto de Sidom.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 30,
+          "ref": "Zechariah 9:2",
+          "label": "Zc 9:2",
+          "kind": "UXLC",
+          "uxlc_file": "zechariah-9",
+          "uxlc_blob": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+          "text_excerpt": "וְגַם־חֲמָ֖ת תִּגְבָּל־בָּ֑הּ צֹ֣ר וְצִיד֔וֹן כִּ֥י חָֽכְמָ֖ה מְאֹֽד׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 31,
+          "ref": "Joel 4:4",
+          "label": "Jo 4:4",
+          "kind": "UXLC",
+          "uxlc_file": "joel-4",
+          "uxlc_blob": "5e12f190e5a8ea77e50dbf1f357f78f741e3ef58",
+          "text_excerpt": "וְ֠גַם מָה־אַתֶּ֥ם לִי֙ צֹ֣ר וְצִיד֔וֹן וְכֹ֖ל גְּלִיל֣וֹת פְּלָ֑שֶׁת הַגְּמ֗וּל אַתֶּם֙ מְשַׁלְּמִ֣ים עָלָ֔י וְאִם־גֹּמְלִ֤ים אַתֶּם֙ עָלַ֔י קַ֣ל מְהֵרָ֔ה אָשִׁ֥יב גְּמֻלְכֶ֖ם בְּרֹאשְׁכֶֽם׃",
+          "reason": "Topônimo Sidom no contexto histórico/geográfico indicado.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 104,
+        "protected_blocks": 45,
+        "anchors": 31,
+        "structural_identity": true
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8363,
+      "headword": "צִידֹנִי",
+      "ref": "BDB, צִידֹנִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Judges 3:3",
+          "label": "Ju 3:3",
+          "kind": "UXLC",
+          "uxlc_file": "judges-3",
+          "uxlc_blob": "8b9300beb9f077ad4c89307707646df096b8d482",
+          "text_excerpt": "חֲמֵ֣שֶׁת ׀ סַרְנֵ֣י פְלִשְׁתִּ֗ים וְכָל־הַֽכְּנַעֲנִי֙ וְהַצִּ֣ידֹנִ֔י וְהַ֣חִוִּ֔י יֹשֵׁ֖ב הַ֣ר הַלְּבָנ֑וֹן מֵהַר֙ בַּ֣עַל חֶרְמ֔וֹן עַ֖ד לְב֥וֹא חֲמָֽת׃",
+          "reason": "Gentílico singular/coletivo; Ez32.30 apresenta grafia defectiva צִדֹנִי.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 32:30",
+          "label": "Ez 32:30",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-32",
+          "uxlc_blob": "12279a8fa5d1b0caa6463bdb73bedb716e352b3d",
+          "text_excerpt": "שָׁ֣מָּה נְסִיכֵ֥י צָפ֛וֹן כֻּלָּ֖ם וְכָל־צִֽדֹנִ֑י אֲשֶׁר־יָרְד֣וּ אֶת־חֲלָלִ֗ים בְּחִתִּיתָ֤ם מִגְבֽוּרָתָם֙ בּוֹשִׁ֔ים וַיִּשְׁכְּב֤וּ עֲרֵלִים֙ אֶת־חַלְלֵי־חֶ֔רֶב וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר׃",
+          "reason": "Gentílico singular/coletivo; Ez32.30 apresenta grafia defectiva צִדֹנִי.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Deuteronomy 3:9",
+          "label": "Dt 3:9",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-3",
+          "uxlc_blob": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+          "text_excerpt": "צִידֹנִ֛ים יִקְרְא֥וּ לְחֶרְמ֖וֹן שִׂרְיֹ֑ן וְהָ֣אֱמֹרִ֔י יִקְרְאוּ־ל֖וֹ שְׂנִֽיר׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Judges 10:12",
+          "label": "Ju 10:12",
+          "kind": "UXLC",
+          "uxlc_file": "judges-10",
+          "uxlc_blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+          "text_excerpt": "וְצִידוֹנִ֤ים וַֽעֲמָלֵק֙ וּמָע֔וֹן לָחֲצ֖וּ אֶתְכֶ֑ם וַתִּצְעֲק֣וּ אֵלַ֔י וָאוֹשִׁ֥יעָה אֶתְכֶ֖ם מִיָּדָֽם׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Judges 18:7",
+          "label": "18:7",
+          "kind": "UXLC",
+          "uxlc_file": "judges-18",
+          "uxlc_blob": "9aad7ea1ad1d2a88f15eacd5a94e69455c931084",
+          "text_excerpt": "וַיֵּלְכוּ֙ חֲמֵ֣שֶׁת הָאֲנָשִׁ֔ים וַיָּבֹ֖אוּ לָ֑יְשָׁה וַיִּרְא֣וּ אֶת־הָעָ֣ם אֲשֶׁר־בְּקִרְבָּ֣הּ יוֹשֶֽׁבֶת־לָ֠בֶטַח כְּמִשְׁפַּ֨ט צִדֹנִ֜ים שֹׁקֵ֣ט ׀ וּבֹטֵ֗חַ וְאֵין־מַכְלִ֨ים דָּבָ֤ר בָּאָ֙רֶץ֙ יוֹרֵ֣שׁ עֶ֔צֶר וּרְחֹקִ֥ים הֵ֙מָּה֙ מִצִּ֣דֹנִ֔ים וְדָבָ֥ר אֵין־לָהֶ֖ם עִם־אָדָֽם׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "I Kings 11:1",
+          "label": "1 K 11:1",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-11",
+          "uxlc_blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+          "text_excerpt": "וְהַמֶּ֣לֶךְ שְׁלֹמֹ֗ה אָהַ֞ב נָשִׁ֧ים נָכְרִיּ֛וֹת רַבּ֖וֹת וְאֶת־בַּת־פַּרְעֹ֑ה מוֹאֲבִיּ֤וֹת עַמֳּנִיּוֹת֙ אֲדֹ֣מִיֹּ֔ת צֵדְנִיֹּ֖ת חִתִּיֹּֽת׃",
+          "reason": "Plural feminino צֵדְנִיֹּת.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Ezekiel 32:30",
+          "label": "Ez 32:30",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-32",
+          "uxlc_blob": "12279a8fa5d1b0caa6463bdb73bedb716e352b3d",
+          "text_excerpt": "שָׁ֣מָּה נְסִיכֵ֥י צָפ֛וֹן כֻּלָּ֖ם וְכָל־צִֽדֹנִ֑י אֲשֶׁר־יָרְד֣וּ אֶת־חֲלָלִ֗ים בְּחִתִּיתָ֤ם מִגְבֽוּרָתָם֙ בּוֹשִׁ֔ים וַיִּשְׁכְּב֤וּ עֲרֵלִים֙ אֶת־חַלְלֵי־חֶ֔רֶב וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר׃",
+          "reason": "Gentílico singular/coletivo; Ez32.30 apresenta grafia defectiva צִדֹנִי.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Judges 3:3",
+          "label": "Ju 3:3",
+          "kind": "UXLC",
+          "uxlc_file": "judges-3",
+          "uxlc_blob": "8b9300beb9f077ad4c89307707646df096b8d482",
+          "text_excerpt": "חֲמֵ֣שֶׁת ׀ סַרְנֵ֣י פְלִשְׁתִּ֗ים וְכָל־הַֽכְּנַעֲנִי֙ וְהַצִּ֣ידֹנִ֔י וְהַ֣חִוִּ֔י יֹשֵׁ֖ב הַ֣ר הַלְּבָנ֑וֹן מֵהַר֙ בַּ֣עַל חֶרְמ֔וֹן עַ֖ד לְב֥וֹא חֲמָֽת׃",
+          "reason": "Gentílico singular/coletivo; Ez32.30 apresenta grafia defectiva צִדֹנִי.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Deuteronomy 3:9",
+          "label": "Dt 3:9",
+          "kind": "UXLC",
+          "uxlc_file": "deuteronomy-3",
+          "uxlc_blob": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+          "text_excerpt": "צִידֹנִ֛ים יִקְרְא֥וּ לְחֶרְמ֖וֹן שִׂרְיֹ֑ן וְהָ֣אֱמֹרִ֔י יִקְרְאוּ־ל֖וֹ שְׂנִֽיר׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Joshua 13:4",
+          "label": "Jos 13:4",
+          "kind": "UXLC",
+          "uxlc_file": "joshua-13",
+          "uxlc_blob": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+          "text_excerpt": "מִתֵּימָ֞ן כָּל־אֶ֣רֶץ הַֽכְּנַעֲנִ֗י וּמְעָרָ֛ה אֲשֶׁ֥ר לַצִּידֹנִ֖ים עַד־אֲפֵ֑קָה עַ֖ד גְּב֥וּל הָאֱמֹרִֽי׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Joshua 13:6",
+          "label": "6",
+          "kind": "UXLC",
+          "uxlc_file": "joshua-13",
+          "uxlc_blob": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+          "text_excerpt": "כָּל־יֹשְׁבֵ֣י הָ֠הָר מִֽן־הַלְּבָנ֞וֹן עַד־מִשְׂרְפֹ֥ת מַ֙יִם֙ כָּל־צִ֣ידֹנִ֔ים אָֽנֹכִי֙ אוֹרִישֵׁ֔ם מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל רַ֠ק הַפִּלֶ֤הָ לְיִשְׂרָאֵל֙ בְּֽנַחֲלָ֔ה כַּאֲשֶׁ֖ר צִוִּיתִֽיךָ׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Judges 3:3",
+          "label": "Ju 3:3",
+          "kind": "UXLC",
+          "uxlc_file": "judges-3",
+          "uxlc_blob": "8b9300beb9f077ad4c89307707646df096b8d482",
+          "text_excerpt": "חֲמֵ֣שֶׁת ׀ סַרְנֵ֣י פְלִשְׁתִּ֗ים וְכָל־הַֽכְּנַעֲנִי֙ וְהַצִּ֣ידֹנִ֔י וְהַ֣חִוִּ֔י יֹשֵׁ֖ב הַ֣ר הַלְּבָנ֑וֹן מֵהַר֙ בַּ֣עַל חֶרְמ֔וֹן עַ֖ד לְב֥וֹא חֲמָֽת׃",
+          "reason": "Gentílico singular/coletivo; Ez32.30 apresenta grafia defectiva צִדֹנִי.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Judges 10:12",
+          "label": "10:12",
+          "kind": "UXLC",
+          "uxlc_file": "judges-10",
+          "uxlc_blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+          "text_excerpt": "וְצִידוֹנִ֤ים וַֽעֲמָלֵק֙ וּמָע֔וֹן לָחֲצ֖וּ אֶתְכֶ֑ם וַתִּצְעֲק֣וּ אֵלַ֔י וָאוֹשִׁ֥יעָה אֶתְכֶ֖ם מִיָּדָֽם׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Judges 18:7",
+          "label": "18:7",
+          "kind": "UXLC",
+          "uxlc_file": "judges-18",
+          "uxlc_blob": "9aad7ea1ad1d2a88f15eacd5a94e69455c931084",
+          "text_excerpt": "וַיֵּלְכוּ֙ חֲמֵ֣שֶׁת הָאֲנָשִׁ֔ים וַיָּבֹ֖אוּ לָ֑יְשָׁה וַיִּרְא֣וּ אֶת־הָעָ֣ם אֲשֶׁר־בְּקִרְבָּ֣הּ יוֹשֶֽׁבֶת־לָ֠בֶטַח כְּמִשְׁפַּ֨ט צִדֹנִ֜ים שֹׁקֵ֣ט ׀ וּבֹטֵ֗חַ וְאֵין־מַכְלִ֨ים דָּבָ֤ר בָּאָ֙רֶץ֙ יוֹרֵ֣שׁ עֶ֔צֶר וּרְחֹקִ֥ים הֵ֙מָּה֙ מִצִּ֣דֹנִ֔ים וְדָבָ֥ר אֵין־לָהֶ֖ם עִם־אָדָֽם׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 15,
+          "ref": "I Kings 5:20",
+          "label": "1 K 5:20",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-5",
+          "uxlc_blob": "388c89759003c4993a6a155f2ec364deb3a6e983",
+          "text_excerpt": "וְעַתָּ֡ה צַוֵּה֩ וְיִכְרְתוּ־לִ֨י אֲרָזִ֜ים מִן־הַלְּבָנ֗וֹן וַֽעֲבָדַי֙ יִהְי֣וּ עִם־עֲבָדֶ֔יךָ וּשְׂכַ֤ר עֲבָדֶ֙יךָ֙ אֶתֵּ֣ן לְךָ֔ כְּכֹ֖ל אֲשֶׁ֣ר תֹּאמֵ֑ר כִּ֣י ׀ אַתָּ֣ה יָדַ֗עְתָּ כִּ֣י אֵ֥ין בָּ֛נוּ אִ֛ישׁ יֹדֵ֥עַ לִכְרָת־עֵצִ֖ים כַּצִּדֹנִֽים׃",
+          "reason": "Gentílico plural no contexto indicado; variantes ortográficas preservadas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 16,
+          "ref": "I Kings 5:15",
+          "label": "15",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-5",
+          "uxlc_blob": "388c89759003c4993a6a155f2ec364deb3a6e983",
+          "text_excerpt": "וַ֠יִּשְׁלַח חִירָ֨ם מֶֽלֶךְ־צ֤וֹר אֶת־עֲבָדָיו֙ אֶל־שְׁלֹמֹ֔ה כִּ֣י שָׁמַ֔ע כִּ֥י אֹת֛וֹ מָשְׁח֥וּ לְמֶ֖לֶךְ תַּ֣חַת אָבִ֑יהוּ כִּ֣י אֹהֵ֗ב הָיָ֥ה חִירָ֛ם לְדָוִ֖ד כָּל־הַיָּמִֽים׃",
+          "reason": "Hirão, rei de Tiro, referência comparativa.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 17,
+          "ref": "I Kings 16:31",
+          "label": "16:31",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-16",
+          "uxlc_blob": "4f749a6e44c893483fe9f873f02fc477eb9a2e35",
+          "text_excerpt": "וַיְהִי֙ הֲנָקֵ֣ל לֶכְתּ֔וֹ בְּחַטֹּ֖אות יָרָבְעָ֣ם בֶּן־נְבָ֑ט וַיִּקַּ֨ח אִשָּׁ֜ה אֶת־אִיזֶ֗בֶל בַּת־אֶתְבַּ֙עַל֙ מֶ֣לֶךְ צִידֹנִ֔ים וַיֵּ֙לֶךְ֙ וַֽיַּעֲבֹ֣ד אֶת־הַבַּ֔עַל וַיִּשְׁתַּ֖חוּ לֽוֹ׃",
+          "reason": "Etbaal, rei dos sidônios; hipótese histórica do BDB preservada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Ezekiel 32:30",
+          "label": "Ez 32:30",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-32",
+          "uxlc_blob": "12279a8fa5d1b0caa6463bdb73bedb716e352b3d",
+          "text_excerpt": "שָׁ֣מָּה נְסִיכֵ֥י צָפ֛וֹן כֻּלָּ֖ם וְכָל־צִֽדֹנִ֑י אֲשֶׁר־יָרְד֣וּ אֶת־חֲלָלִ֗ים בְּחִתִּיתָ֤ם מִגְבֽוּרָתָם֙ בּוֹשִׁ֔ים וַיִּשְׁכְּב֤וּ עֲרֵלִים֙ אֶת־חַלְלֵי־חֶ֔רֶב וַיִּשְׂא֥וּ כְלִמָּתָ֖ם אֶת־י֥וֹרְדֵי בֽוֹר׃",
+          "reason": "Gentílico singular/coletivo; Ez32.30 apresenta grafia defectiva צִדֹנִי.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 19,
+          "ref": "I Kings 11:5",
+          "label": "1 K 11:5",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-11",
+          "uxlc_blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+          "text_excerpt": "וַיֵּ֣לֶךְ שְׁלֹמֹ֔ה אַחֲרֵ֣י עַשְׁתֹּ֔רֶת אֱלֹהֵ֖י צִדֹנִ֑ים וְאַחֲרֵ֣י מִלְכֹּ֔ם שִׁקֻּ֖ץ עַמֹּנִֽים׃",
+          "reason": "Astarote, divindade dos sidônios; 1Rs11.33 apresenta plural em -ין.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 20,
+          "ref": "I Kings 11:33",
+          "label": "33",
+          "kind": "UXLC",
+          "uxlc_file": "1-kings-11",
+          "uxlc_blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+          "text_excerpt": "יַ֣עַן ׀ אֲשֶׁ֣ר עֲזָב֗וּנִי וַיִּֽשְׁתַּחֲווּ֮ לְעַשְׁתֹּרֶת֮ אֱלֹהֵ֣י צִֽדֹנִין֒ לִכְמוֹשׁ֙ אֱלֹהֵ֣י מוֹאָ֔ב וּלְמִלְכֹּ֖ם אֱלֹהֵ֣י בְנֵֽי־עַמּ֑וֹן וְלֹֽא־הָלְכ֣וּ בִדְרָכַ֗י לַעֲשׂ֨וֹת הַיָּשָׁ֧ר בְּעֵינַ֛י וְחֻקֹּתַ֥י וּמִשְׁפָּטַ֖י כְּדָוִ֥ד אָבִֽיו׃",
+          "reason": "Astarote, divindade dos sidônios; 1Rs11.33 apresenta plural em -ין.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 21,
+          "ref": "II Kings 23:13",
+          "label": "2 K 23:13",
+          "kind": "UXLC",
+          "uxlc_file": "2-kings-23",
+          "uxlc_blob": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+          "text_excerpt": "וְֽאֶת־הַבָּמ֞וֹת אֲשֶׁ֣ר ׀ עַל־פְּנֵ֣י יְרוּשָׁלִַ֗ם אֲשֶׁר֮ מִימִ֣ין לְהַר־הַמַּשְׁחִית֒ אֲשֶׁ֣ר בָּ֠נָה שְׁלֹמֹ֨ה מֶֽלֶךְ־יִשְׂרָאֵ֜ל לְעַשְׁתֹּ֣רֶת ׀ שִׁקֻּ֣ץ צִידֹנִ֗ים וְלִכְמוֹשׁ֙ שִׁקֻּ֣ץ מוֹאָ֔ב וּלְמִלְכֹּ֖ם תּוֹעֲבַ֣ת בְּנֵֽי־עַמּ֑וֹן טִמֵּ֖א הַמֶּֽלֶךְ׃",
+          "reason": "Astarote, divindade dos sidônios; 1Rs11.33 apresenta plural em -ין.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 22,
+          "ref": "I Chronicles 22:4",
+          "label": "1 Ch 22:4",
+          "kind": "UXLC",
+          "uxlc_file": "1-chronicles-22",
+          "uxlc_blob": "bd447ee6a065abd4e77d166c1de589f4d191abac",
+          "text_excerpt": "וַעֲצֵ֥י אֲרָזִ֖ים לְאֵ֣ין מִסְפָּ֑ר כִּֽי־הֵ֠בִיאוּ הַצִּֽידֹנִ֨ים וְהַצֹּרִ֜ים עֲצֵ֧י אֲרָזִ֛ים לָרֹ֖ב לְדָוִֽיד׃",
+          "reason": "Sidônios e tírios mencionados conjuntamente.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 23,
+          "ref": "Ezra 3:7",
+          "label": "Ezr 3:7",
+          "kind": "UXLC",
+          "uxlc_file": "ezra-3",
+          "uxlc_blob": "a237a41ca378a1d4bea3fd0527ff7e84ab6fd641",
+          "text_excerpt": "וַיִּ֨תְּנוּ־כֶ֔סֶף לַחֹצְבִ֖ים וְלֶחָרָשִׁ֑ים וּמַאֲכָ֨ל וּמִשְׁתֶּ֜ה וָשֶׁ֗מֶן לַצִּֽדֹנִים֙ וְלַצֹּרִ֔ים לְהָבִיא֩ עֲצֵ֨י אֲרָזִ֤ים מִן־הַלְּבָנוֹן֙ אֶל־יָ֣ם יָפ֔וֹא כְּרִשְׁי֛וֹן כּ֥וֹרֶשׁ מֶֽלֶךְ־פָּרַ֖ס עֲלֵיהֶֽם׃",
+          "reason": "Sidônios e tírios mencionados conjuntamente.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 72,
+        "protected_blocks": 32,
+        "anchors": 23,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8364,
+      "headword": "ציה",
+      "ref": "BDB, ציה",
+      "anchors": [],
+      "structural": {
+        "tags": 22,
+        "protected_blocks": 6,
+        "anchors": 0,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 49,
+    "internalLinks": 230,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8363,
+      8364
+    ],
+    "newRows": [
+      8363,
+      8364
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "drafts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08361-rascunho.json",
+      "blob": "e849f42c53278ad1bf0a76b621238d89af8b159f"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08362-rascunho.json",
+      "blob": "2f34c8acb5ff651dff8685038fd5948b84ade190"
+    }
+  ],
+  "limits": "Sem certificação de DOM, fac-símile integral ou auditoria atômica. Nenhuma alteração de destino documental."
+}

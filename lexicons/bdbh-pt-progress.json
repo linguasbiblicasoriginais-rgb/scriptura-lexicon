@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 432,
-  "fully_collated": 7714,
+  "registered_translation_drafts": 434,
+  "fully_collated": 7716,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7714 traduções editoriais, 7667 certificadas em produção; 646 impedimentos, 432 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7716 traduções editoriais, 7667 certificadas em produção; 648 impedimentos, 434 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_084_SUBLOTE_03_CONCLUIDO_COM_RETENCOES",
-  "registered_translation_records": 7714,
-  "editorially_collated": 7714,
-  "validated_statically": 7714,
+  "last_round_status": "MODULO_084_SUBLOTE_04_PARCIAL",
+  "registered_translation_records": 7716,
+  "editorially_collated": 7716,
+  "validated_statically": 7716,
   "last_round_source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
-  "last_round_parent_head": "809e28ac54755bb81aa247a50a56f8e982ada598",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
-  "last_completed_ordinal": 8360,
-  "last_completed_ref": "BDB, צִי²",
-  "last_round_translated_count": 8,
-  "last_round_verified_scope": "8350–8360: 8 admitidos, 3 retidos; 75 ocorrências bíblicas/extracanônicas, 1 remissão lexical.",
+  "last_round_parent_head": "0dd81ea8c9d31fe7787251e9f1af4e6ca0d32262",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json",
+  "last_completed_ordinal": 8364,
+  "last_completed_ref": "BDB, ציה",
+  "last_round_translated_count": 2,
+  "last_round_verified_scope": "8361–8364: 2 admitidos, 2 retidos; 59 ocorrências bíblicas.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8361,
+  "next_actionable_ordinal": 8365,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5194,6 +5194,22 @@
       "reason": "Forma יִצְּחָק com dagesh na fonte, יִצְחָק no UXLC; a série Gn21.3–5 apresenta a segunda forma. 2Cr13.23 relata morte de Abias e sucessão de Asa, não Isaque.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-08353-rascunho.json"
+    },
+    {
+      "ordinal": 8361,
+      "ref": "BDB, צִיבָא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Rótulo 16 da sequência de capítulo 9; data-ref 2Sm9.10. O versículo contém Ziba, mas não corresponde ao rótulo; investigar provável 2Sm16. Rótulo 19 da sequência; data-ref 2Sm9.11. O versículo contém Ziba, mas não corresponde ao rótulo; investigar provável 2Sm19.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-08361-rascunho.json"
+    },
+    {
+      "ordinal": 8362,
+      "ref": "BDB, צִידוֹן",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Gn49.3 trata de Rúben, sem Sidom; Gn49.13 contém צִידֹן. Sem correção autorizada.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-08362-rascunho.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5204,7 +5220,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7667
   },
-  "next_actionable_ref": "BDB, צִיבָא",
+  "next_actionable_ref": "BDB, צִיָּה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -23409,22 +23425,22 @@
     ],
     "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
     "parent_head": "9e279f642b1b2e1c401e1c90b9d7da82ab739367",
-    "status": "MODULO_084_SUBLOTE_03_CONCLUIDO_COM_RETENCOES",
+    "status": "MODULO_084_SUBLOTE_04_PARCIAL",
     "identified": 100,
-    "admitted": 47,
-    "held": 13,
-    "pending_decisions": 40,
-    "next_actionable_ordinal": 8361,
+    "admitted": 49,
+    "held": 15,
+    "pending_decisions": 36,
+    "next_actionable_ordinal": 8365,
     "inventory": "relatorios/bdbh-pt-2026-12-16-084-inventario.json",
     "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
     "biblical": {
       "total": 715,
       "UXLC": 714,
       "extracanonical": 1,
-      "recovered": 424,
-      "compatible": 409,
-      "divergent": 15,
-      "awaiting_collation": 291
+      "recovered": 483,
+      "compatible": 465,
+      "divergent": 18,
+      "awaiting_collation": 232
     },
     "lexical": {
       "total": 42,
@@ -23479,7 +23495,9 @@
       8357,
       8358,
       8359,
-      8360
+      8360,
+      8363,
+      8364
     ],
     "held_ordinals": [
       8313,
@@ -23494,9 +23512,11 @@
       8345,
       8350,
       8351,
-      8353
+      8353,
+      8361,
+      8362
     ],
-    "last_processed_ordinal": 8360,
+    "last_processed_ordinal": 8364,
     "first_sublot": {
       "range": [
         8301,
@@ -24120,6 +24140,89 @@
             8358,
             8359,
             8360
+          ],
+          "previousRecordsPreserved": true,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
+      }
+    },
+    "fourth_sublot": {
+      "range": [
+        8361,
+        8380
+      ],
+      "status": "PARCIAL",
+      "admitted_ordinals": [
+        8363,
+        8364
+      ],
+      "held": [
+        8361,
+        8362
+      ],
+      "pending_ordinals": [
+        8365,
+        8366,
+        8367,
+        8368,
+        8369,
+        8370,
+        8371,
+        8372,
+        8373,
+        8374,
+        8375,
+        8376,
+        8377,
+        8378,
+        8379,
+        8380
+      ],
+      "group_8361_8364": {
+        "range": [
+          8361,
+          8364
+        ],
+        "admitted_ordinals": [
+          8363,
+          8364
+        ],
+        "held": [
+          8361,
+          8362
+        ],
+        "report": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json",
+        "report_blob": "0e8f4222e7a5d1227191afdfb501584836a9984b",
+        "overlay_blob": "0969838f32206863231b4efe5db8d6642ee249cd",
+        "drafts": [
+          {
+            "path": "relatorios/bdbh-pt-2026-12-16-08361-rascunho.json",
+            "blob": "e849f42c53278ad1bf0a76b621238d89af8b159f"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-16-08362-rascunho.json",
+            "blob": "2f34c8acb5ff651dff8685038fd5948b84ade190"
+          }
+        ],
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "cards": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 49,
+          "internalLinks": 230,
+          "relativeLinks": 0,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "newChanged": [
+            8363,
+            8364
+          ],
+          "newRows": [
+            8363,
+            8364
           ],
           "previousRecordsPreserved": true,
           "formatter": "db77a69e071ac47e7703f5589b362827690589fb"

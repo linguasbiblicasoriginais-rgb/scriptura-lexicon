@@ -708,6 +708,36 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08350-08360-admissao.json"
+    },
+    {
+      "ordinal": 8363,
+      "headword": "צִידֹנִי",
+      "ref": "BDB, צִידֹנִי",
+      "html": "† <big><span dir=\"rtl\">צִידֹנִי</span></big>  <strong>adj. gentílico</strong> do anterior;—<span dir=\"rtl\">צ׳</span> <a data-ref=\"Judges 3:3\" href=\"/Judges.3.3\">Ju 3:3</a>; <a data-ref=\"Ezekiel 32:30\" href=\"/Ezekiel.32.30\">Ez 32:30</a>; alhures pl. <span dir=\"rtl\">צִידֹנִים</span> <a data-ref=\"Deuteronomy 3:9\" href=\"/Deuteronomy.3.9\">Dt 3:9</a> +, <span dir=\"rtl\">צִידוֹנִים</span> <a data-ref=\"Judges 10:12\" href=\"/Judges.10.12\">Ju 10:12</a>, <span dir=\"rtl\">צִדֹנִים</span> <a data-ref=\"Judges 18:7\" href=\"/Judges.18.7\">18:7</a> + 3 vezes; f. pl. <span dir=\"rtl\">צֵדְנִיֹּת</span> <a data-ref=\"I Kings 11:1\" href=\"/I_Kings.11.1\">1 K 11:1</a>;—como subst. = <em>sidônios</em>, coletivo com art. <a data-ref=\"Ezekiel 32:30\" href=\"/Ezekiel.32.30\">Ez 32:30</a>; <a data-ref=\"Judges 3:3\" href=\"/Judges.3.3\">Ju 3:3</a>; na literatura mais antiga, aparentemente = <em>fenícios</em> <a data-ref=\"Deuteronomy 3:9\" href=\"/Deuteronomy.3.9\">Dt 3:9</a>; <a data-ref=\"Joshua 13:4\" href=\"/Joshua.13.4\">Jos 13:4</a>, <a data-ref=\"Joshua 13:6\" href=\"/Joshua.13.6\">6</a>; <a data-ref=\"Judges 3:3\" href=\"/Judges.3.3\">Ju 3:3</a>; <a data-ref=\"Judges 10:12\" href=\"/Judges.10.12\">10:12</a>; <a data-ref=\"Judges 18:7\" href=\"/Judges.18.7\">18:7</a><sup>(×2)</sup> <a data-ref=\"I Kings 5:20\" href=\"/I_Kings.5.20\">1 K 5:20</a> (= Tiro v <a data-ref=\"I Kings 5:15\" href=\"/I_Kings.5.15\">15</a>), <a data-ref=\"I Kings 16:31\" href=\"/I_Kings.16.31\">16:31</a> (se, [Jos<sup>Ant. viii, 13:1</sup>] Etbaal era também rei de Tiro), <a data-ref=\"Ezekiel 32:30\" href=\"/Ezekiel.32.30\">Ez 32:30</a>; também <span dir=\"rtl\">עַשְׁתֹּרֶת אֱלֹהֵי צ׳</span> <a data-ref=\"I Kings 11:5\" href=\"/I_Kings.11.5\">1 K 11:5</a>, <a data-ref=\"I Kings 11:33\" href=\"/I_Kings.11.33\">33</a>, cf. <a data-ref=\"II Kings 23:13\" href=\"/II_Kings.23.13\">2 K 23:13</a>; mencionados juntamente com os tírios <a data-ref=\"I Chronicles 22:4\" href=\"/I_Chronicles.22.4\">1 Ch 22:4</a> <a data-ref=\"Ezra 3:7\" href=\"/Ezra.3.7\">Ezr 3:7</a>.",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צִידֹנִי adj. gentílico do anterior;— צ׳ Ju 3:3 ; Ez 32:30 ; alhures pl. צִידֹנִים Dt 3:9 +, צִידוֹנִים Ju 10:12 , צִדֹנִים 18:7 + 3 vezes; f. pl. צֵדְנִיֹּת 1 K 11:1 ;—como subst. = sidônios , coletivo com art. Ez 32:30 ; Ju 3:3 ; na literatura mais antiga, aparentemente = fenícios Dt 3:9 ; Jos 13:4 , 6 ; Ju 3:3 ; 10:12 ; 18:7 (×2) 1 K 5:20 (= Tiro v 15 ), 16:31 (se, [Jos Ant. viii, 13:1 ] Etbaal era também rei de Tiro), Ez 32:30 ; também עַשְ",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8364,
+      "headword": "ציה",
+      "ref": "BDB, ציה",
+      "html": "<big><big><span dir=\"rtl\">ציה</span>, <span dir=\"rtl\">צוה</span></big></big>  <strong>(</strong>√ dos seguintes; árabe <span dir=\"rtl\">صَوَا</span> <em>estar ressequido</em>, assim em aramaico <span dir=\"rtl\">צְוָא</span>, <span dir=\"rtl\">צְוִי</span> (não 𝔗), <span dir=\"rtl\">ܨܘܳܐ</span> (principalmente nos léxicos)<strong>)</strong>.",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "ציה , צוה ( √ dos seguintes; árabe صَوَا estar ressequido , assim em aramaico צְוָא , צְוִי (não 𝔗), ܨܘܳܐ (principalmente nos léxicos) ) .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json"
     }
   ]
 };
