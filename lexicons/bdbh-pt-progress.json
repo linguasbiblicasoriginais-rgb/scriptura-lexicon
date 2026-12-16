@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 444,
-  "fully_collated": 7772,
+  "registered_translation_drafts": 446,
+  "fully_collated": 7780,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7772 traduções editoriais, 7749 certificadas em produção; 658 impedimentos, 444 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7780 traduções editoriais, 7749 certificadas em produção; 660 impedimentos, 446 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_085_SUBLOTE_2_PARCIAL_PUBLICADO_ORIGEM",
-  "registered_translation_records": 7772,
-  "editorially_collated": 7772,
-  "validated_statically": 7772,
+  "last_round_status": "MODULO_085_SUBLOTE_2_CONCLUIDO_PUBLICADO_ORIGEM",
+  "registered_translation_records": 7780,
+  "editorially_collated": 7780,
+  "validated_statically": 7780,
   "last_round_source_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
-  "last_round_parent_head": "9649e093dbbeebc2a6c746793c753a264a798cc0",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
-  "last_completed_ordinal": 8430,
-  "last_completed_ref": "BDB, צִלְּתַי²",
+  "last_round_parent_head": "354bcee8e0066b4d519604494e08a9c14aeb3101",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+  "last_completed_ordinal": 8440,
+  "last_completed_ref": "BDB, צַמָּה",
   "last_round_translated_count": 8,
-  "last_round_verified_scope": "8421–8430: 8 admissões, 2 retenções; 65 referências bíblicas, 6 lexicais; regressão JS real.",
+  "last_round_verified_scope": "8431–8440: 8 admissões, 2 retenções; 95 referências bíblicas, 1 lexicais; regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8431,
+  "next_actionable_ordinal": 8441,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5289,6 +5289,22 @@
       "reason": "A expressão אֵיד נָכוֹן לְצַלְעוֹ pertence a Jó 18.12; a fonte divide Jb 18;12 em dois links a capítulos Job 18 e Job 12. O segundo capítulo não contém a expressão. Não reconstruir links nem alterar tabela.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-085-08421-08424-rascunhos.json"
+    },
+    {
+      "ordinal": 8431,
+      "ref": "BDB, צָמֵא",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Is 28.21 não contém צמאו; UXLC Is 48.21 contém ולא צמאו, também citado corretamente no próprio artigo. Não corrigir destino sem autorização da tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08431-08436-rascunhos.json"
+    },
+    {
+      "ordinal": 8436,
+      "ref": "BDB, צָמַד",
+      "status": "BLOQUEADO_FONTE_DOCUMENTAL",
+      "reason": "Fonte inglesa contém 'his lions' no contexto de espada atada; UXLC 2Sm 20.8 lê על־מתניו (sobre seus lombos). Preservado literalmente no rascunho, sem emenda conjectural para 'loins'.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-085-08431-08436-rascunhos.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5299,7 +5315,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7749
   },
-  "next_actionable_ref": "BDB, צָמֵא",
+  "next_actionable_ref": "BDB, צָמַח",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -24745,28 +24761,28 @@
     ],
     "source_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
     "parent_head": "493985b0dbc09c0c26e4e2889bab7d5f5f65e1ec",
-    "status": "MODULO_085_SUBLOTE_2_PARCIAL_PUBLICADO_ORIGEM",
+    "status": "MODULO_085_SUBLOTE_2_CONCLUIDO_PUBLICADO_ORIGEM",
     "identified": 100,
-    "admitted": 23,
-    "held": 7,
-    "pending_decisions": 70,
-    "next_actionable_ordinal": 8431,
+    "admitted": 31,
+    "held": 9,
+    "pending_decisions": 60,
+    "next_actionable_ordinal": 8441,
     "inventory": "relatorios/bdbh-pt-2026-12-16-085-inventario.json",
     "inventory_blob": "6781d3e79b0b21d4b5e81af95bd856b3b2dc295f",
     "biblical": {
       "total": 678,
       "UXLC": 677,
       "extracanonical": 1,
-      "recovered": 204,
-      "compatible": 198,
-      "divergent": 6,
-      "awaiting_collation": 474
+      "recovered": 299,
+      "compatible": 292,
+      "divergent": 7,
+      "awaiting_collation": 379
     },
     "lexical": {
       "total": 25,
-      "compatible": 11,
+      "compatible": 12,
       "divergent": 0,
-      "pending": 14
+      "pending": 13
     },
     "admitted_ordinals": [
       8401,
@@ -24791,7 +24807,15 @@
       8427,
       8428,
       8429,
-      8430
+      8430,
+      8432,
+      8433,
+      8434,
+      8435,
+      8437,
+      8438,
+      8439,
+      8440
     ],
     "held_ordinals": [
       8404,
@@ -24800,9 +24824,11 @@
       8414,
       8415,
       8421,
-      8424
+      8424,
+      8431,
+      8436
     ],
-    "last_processed_ordinal": 8430,
+    "last_processed_ordinal": 8440,
     "first_sublot": {
       "range": [
         8401,
@@ -25026,7 +25052,7 @@
         8421,
         8440
       ],
-      "status": "PARCIAL_PUBLICADO_ORIGEM",
+      "status": "CONCLUIDO_COM_RETENCOES",
       "admitted_ordinals": [
         8422,
         8423,
@@ -25035,27 +25061,26 @@
         8427,
         8428,
         8429,
-        8430
-      ],
-      "held": [
-        8421,
-        8424
-      ],
-      "pending_ordinals": [
-        8431,
+        8430,
         8432,
         8433,
         8434,
         8435,
-        8436,
         8437,
         8438,
         8439,
         8440
       ],
+      "held": [
+        8421,
+        8424,
+        8431,
+        8436
+      ],
+      "pending_ordinals": [],
       "report": "relatorios/bdbh-pt-2026-12-16-085-08421-08430-admissao-parcial.json",
       "report_blob": "a7ab1a01677ba2461cd3641fdf51b55b3f23760a",
-      "overlay_blob": "7007d0c60ea8d39a9668b9079d0951563637b31b",
+      "overlay_blob": "95fbf0a384a446fbfd60631ac7f57fcb2cc54b8a",
       "draft": "relatorios/bdbh-pt-2026-12-16-085-08421-08424-rascunhos.json",
       "draft_blob": "644a90f669e1f8ee13594c542ae700ad2ec38846",
       "regression": {
@@ -25064,8 +25089,8 @@
         "uniqueIds": 100,
         "pairIds": true,
         "sourceRecordsIdentical": true,
-        "portugueseSections": 23,
-        "internalLinks": 114,
+        "portugueseSections": 31,
+        "internalLinks": 182,
         "relativeLinks": 0,
         "missingHref": 0,
         "englishDuplications": 0,
@@ -25092,7 +25117,15 @@
           8427,
           8428,
           8429,
-          8430
+          8430,
+          8432,
+          8433,
+          8434,
+          8435,
+          8437,
+          8438,
+          8439,
+          8440
         ],
         "changedRows": [
           8401,
@@ -25117,10 +25150,123 @@
           8427,
           8428,
           8429,
-          8430
+          8430,
+          8432,
+          8433,
+          8434,
+          8435,
+          8437,
+          8438,
+          8439,
+          8440
         ],
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
         "previousRecordsPreserved": true
+      },
+      "group_8431_8440": {
+        "range": [
+          8431,
+          8440
+        ],
+        "admitted_ordinals": [
+          8432,
+          8433,
+          8434,
+          8435,
+          8437,
+          8438,
+          8439,
+          8440
+        ],
+        "held": [
+          8431,
+          8436
+        ],
+        "report": "relatorios/bdbh-pt-2026-12-16-085-08431-08440-admissao.json",
+        "report_blob": "16d7f1c0ce6bbaef8132df1083cc2994140a9709",
+        "overlay_blob": "95fbf0a384a446fbfd60631ac7f57fcb2cc54b8a",
+        "draft": "relatorios/bdbh-pt-2026-12-16-085-08431-08436-rascunhos.json",
+        "draft_blob": "350e97a773be512fb9ff65947807f0015f76de7f",
+        "regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "portugueseSections": 31,
+          "internalLinks": 182,
+          "relativeLinks": 0,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "changed": [
+            8401,
+            8402,
+            8403,
+            8405,
+            8406,
+            8409,
+            8410,
+            8411,
+            8412,
+            8413,
+            8416,
+            8417,
+            8418,
+            8419,
+            8420,
+            8422,
+            8423,
+            8425,
+            8426,
+            8427,
+            8428,
+            8429,
+            8430,
+            8432,
+            8433,
+            8434,
+            8435,
+            8437,
+            8438,
+            8439,
+            8440
+          ],
+          "changedRows": [
+            8401,
+            8402,
+            8403,
+            8405,
+            8406,
+            8409,
+            8410,
+            8411,
+            8412,
+            8413,
+            8416,
+            8417,
+            8418,
+            8419,
+            8420,
+            8422,
+            8423,
+            8425,
+            8426,
+            8427,
+            8428,
+            8429,
+            8430,
+            8432,
+            8433,
+            8434,
+            8435,
+            8437,
+            8438,
+            8439,
+            8440
+          ],
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+          "previousRecordsPreserved": true
+        }
       }
     }
   }
