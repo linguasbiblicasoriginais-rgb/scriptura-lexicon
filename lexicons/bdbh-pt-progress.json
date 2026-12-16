@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 476,
-  "fully_collated": 7930,
+  "registered_translation_drafts": 477,
+  "fully_collated": 7940,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "7930 traduções editoriais, 7915 certificadas em produção; 690 impedimentos, 476 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7940 traduções editoriais, 7915 certificadas em produção; 691 impedimentos, 477 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "MODULO_087_ADMISSAO_PARCIAL",
-  "registered_translation_records": 7930,
-  "editorially_collated": 7930,
-  "validated_statically": 7930,
+  "registered_translation_records": 7940,
+  "editorially_collated": 7940,
+  "validated_statically": 7940,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "6b06c37551947a1bbeb270b3f9e2d50ff04f0b13",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08607-08608-fechamento-sublote1.json",
+  "last_round_parent_head": "5f574197c421eb6daec5763de25e25b45a16b2ec",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
   "last_completed_ordinal": 8620,
   "last_completed_ref": "BDB, ק",
-  "last_round_translated_count": 1,
-  "last_round_verified_scope": "Primeiro sublote 087 encerrado: 15 admissões, 5 retenções, 230/230 referências, regressão JS real.",
+  "last_round_translated_count": 10,
+  "last_round_verified_scope": "Segundo sublote parcial: 10 admissões, uma retenção, 21 ocorrências, regressão JS real.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -59,7 +59,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8621,
+  "next_actionable_ordinal": 8628,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5547,6 +5547,14 @@
       "reason": "Lv 18:18 remissão explícita a [צָרַר] sob II. צָרָה, infra; âncora digital aponta a I. צָרַר (8600), não IV. צָרַר (8610), que contém Lv 18:18. Preservar fonte e tabela. Além disso, Sl 31:12 traz vocalização divergente no BDB; registrada sem emenda.",
       "evidence": "relatorios/bdbh-pt-2026-12-16-087-08607-08608-fechamento-sublote1.json",
       "draft": "relatorios/bdbh-pt-2026-12-16-087-08607-rascunho-retido.json"
+    },
+    {
+      "ordinal": 8633,
+      "ref": "BDB, קָבַע",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL_FORMA_PARALELA",
+      "reason": "Pr 22:23: fonte cita וְקָבֵע (Pf. 3 ms. consec.), UXLC וְקָבַ֖ע. Divergência vocálica na forma paradigmática; retenção cautelar até confronto com impresso, sem alteração da fonte.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08633-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5557,7 +5565,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7915
   },
-  "next_actionable_ref": "BDB, קֵא",
+  "next_actionable_ref": "BDB, קָבַב",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -28933,10 +28941,10 @@
     "parent_head": "fed86b309257eda704c454b819464e20674e6425",
     "status": "ADMISSAO_PARCIAL",
     "identified": 100,
-    "admitted": 15,
-    "held": 5,
-    "pending_decisions": 80,
-    "next_actionable_ordinal": 8621,
+    "admitted": 25,
+    "held": 6,
+    "pending_decisions": 69,
+    "next_actionable_ordinal": 8628,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
     "biblical": 1850,
@@ -28995,17 +29003,52 @@
       8617,
       8618,
       8619,
-      8620
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634
     ],
     "held_ordinals": [
       8602,
       8603,
       8607,
       8609,
-      8613
+      8613,
+      8633
     ],
-    "partial_overlay_blob": "4bc3362502292f1d55000b379e9008c3fa512a72",
-    "next_actionable_ref": "BDB, קֵא",
-    "last_processed_ordinal": 8620
+    "partial_overlay_blob": "bd4b79204cdfddd37bfafac205ea22afce23e6c0",
+    "next_actionable_ref": "BDB, קָבַב",
+    "last_processed_ordinal": 8620,
+    "second_sublot": {
+      "range": [
+        8621,
+        8640
+      ],
+      "status": "ADMISSAO_PARCIAL",
+      "admitted": 10,
+      "held": 1,
+      "census_certified": 21,
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08621-08634-admissao-parcial.json",
+      "evidence_blob": "fac380f5d2eec918e916637a385c51a7845e2315",
+      "retained_draft_blob": "241ae4121fbcdb1644baa80f438c4ef028bfb0c2",
+      "pending_ordinals": [
+        8628,
+        8631,
+        8632,
+        8635,
+        8636,
+        8637,
+        8638,
+        8639,
+        8640
+      ]
+    }
   }
 }
