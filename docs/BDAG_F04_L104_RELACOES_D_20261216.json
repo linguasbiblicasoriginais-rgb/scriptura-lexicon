@@ -1,0 +1,5683 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L104",
+  "control": "F04-R02",
+  "part": "D",
+  "range": [
+    2346,
+    2400
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "a0c406c4cd87af10250352efc364320e6d3419c6",
+  "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+  "sourceFnv": "de0b40f9",
+  "sourceIndividualDigest": "4a524671",
+  "sourceProjectionDigest": "fe519df5",
+  "records": [
+    {
+      "ordinal": 2346,
+      "line": 30322,
+      "sourceFnv": "36f17042",
+      "markers": [
+        {
+          "index": 2486,
+          "inLine": 1,
+          "text": "ἐκδίδωμι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 1,
+      "id": "entry-ekdidomi-bdag",
+      "rowId": "entry-ekdidomi-bdag",
+      "cardId": "entry-ekdidomi-bdag",
+      "rowLemma": "ἐκδίδωμι",
+      "cardLemma": "ἐκδίδωμι",
+      "cardMeta": "⟦ekdídōmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "δίδωμι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekdidomi-bdag",
+        "cardId": "entry-ekdidomi-bdag",
+        "rowLemma": "ἐκδίδωμι",
+        "cardLemma": "ἐκδίδωμι",
+        "meta": "⟦ekdídōmi⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "δίδωμι",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2347,
+      "line": 30326,
+      "sourceFnv": "88f69961",
+      "markers": [
+        {
+          "index": 2487,
+          "inLine": 1,
+          "text": "ἐκδιηγέομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 2,
+      "id": "entry-ekdiegeomai-bdag",
+      "rowId": "entry-ekdiegeomai-bdag",
+      "cardId": "entry-ekdiegeomai-bdag",
+      "rowLemma": "ἐκδιηγέομαι",
+      "cardLemma": "ἐκδιηγέομαι",
+      "cardMeta": "⟦ekdiēgéomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekdiegeomai-bdag",
+        "cardId": "entry-ekdiegeomai-bdag",
+        "rowLemma": "ἐκδιηγέομαι",
+        "cardLemma": "ἐκδιηγέομαι",
+        "meta": "⟦ekdiēgéomai⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2348,
+      "line": 30331,
+      "sourceFnv": "0348d730",
+      "markers": [
+        {
+          "index": 2488,
+          "inLine": 1,
+          "text": "ἐκδικέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 3,
+      "id": "entry-ekdikeo-bdag",
+      "rowId": "entry-ekdikeo-bdag",
+      "cardId": "entry-ekdikeo-bdag",
+      "rowLemma": "ἐκδικέω",
+      "cardLemma": "ἐκδικέω",
+      "cardMeta": "⟦ekdikéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 8,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἐκδίκησις",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekdikeo-bdag",
+        "cardId": "entry-ekdikeo-bdag",
+        "rowLemma": "ἐκδικέω",
+        "cardLemma": "ἐκδικέω",
+        "meta": "⟦ekdikéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐκδίκησις",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2349,
+      "line": 30346,
+      "sourceFnv": "1d809087",
+      "markers": [
+        {
+          "index": 2489,
+          "inLine": 1,
+          "text": "ἐκδίκησις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 4,
+      "id": "entry-ekdikesis-bdag",
+      "rowId": "entry-ekdikesis-bdag",
+      "cardId": "entry-ekdikesis-bdag",
+      "rowLemma": "ἐκδίκησις, εως, ἡ",
+      "cardLemma": "ἐκδίκησις, εως, ἡ",
+      "cardMeta": "⟦ekdíkēsis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2349,
+          "line": 30346,
+          "id": "entry-ekdikesis-bdag",
+          "expected": "ἐκδίκησις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekdikesis-bdag",
+        "cardId": "entry-ekdikesis-bdag",
+        "rowLemma": "ἐκδίκησις, εως, ἡ",
+        "cardLemma": "ἐκδίκησις, εως, ἡ",
+        "meta": "⟦ekdíkēsis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2350,
+      "line": 30360,
+      "sourceFnv": "e39ae232",
+      "markers": [
+        {
+          "index": 2490,
+          "inLine": 1,
+          "text": "ἔκδικος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 5,
+      "id": "entry-ekdikos-bdag",
+      "rowId": "entry-ekdikos-bdag",
+      "cardId": "entry-ekdikos-bdag",
+      "rowLemma": "ἔκδικος, ον",
+      "cardLemma": "ἔκδικος, ον",
+      "cardMeta": "⟦ékdikos⟧·adjetivo; substantivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2350,
+          "line": 30360,
+          "id": "entry-ekdikos-bdag",
+          "expected": "ἔκδικος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekdikos-bdag",
+        "cardId": "entry-ekdikos-bdag",
+        "rowLemma": "ἔκδικος, ον",
+        "cardLemma": "ἔκδικος, ον",
+        "meta": "⟦ékdikos⟧·adjetivo; substantivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2351,
+      "line": 30365,
+      "sourceFnv": "fdc8ab0f",
+      "markers": [
+        {
+          "index": 2491,
+          "inLine": 1,
+          "text": "ἐκδιώκω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 6,
+      "id": "entry-ekdioko-bdag",
+      "rowId": "entry-ekdioko-bdag",
+      "cardId": "entry-ekdioko-bdag",
+      "rowLemma": "ἐκδιώκω",
+      "cardLemma": "ἐκδιώκω",
+      "cardMeta": "⟦ekdiṓkō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekdioko-bdag",
+        "cardId": "entry-ekdioko-bdag",
+        "rowLemma": "ἐκδιώκω",
+        "cardLemma": "ἐκδιώκω",
+        "meta": "⟦ekdiṓkō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2352,
+      "line": 30376,
+      "sourceFnv": "729e8395",
+      "markers": [
+        {
+          "index": 2492,
+          "inLine": 1,
+          "text": "ἔκδοτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 7,
+      "id": "entry-ekdotos-bdag",
+      "rowId": "entry-ekdotos-bdag",
+      "cardId": "entry-ekdotos-bdag",
+      "rowLemma": "ἔκδοτος, ον",
+      "cardLemma": "ἔκδοτος, ον",
+      "cardMeta": "⟦ékdotos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἐκδίδωμι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2352,
+          "line": 30376,
+          "id": "entry-ekdotos-bdag",
+          "expected": "ἔκδοτος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekdotos-bdag",
+        "cardId": "entry-ekdotos-bdag",
+        "rowLemma": "ἔκδοτος, ον",
+        "cardLemma": "ἔκδοτος, ον",
+        "meta": "⟦ékdotos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐκδίδωμι",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2353,
+      "line": 30380,
+      "sourceFnv": "d90b42cc",
+      "markers": [
+        {
+          "index": 2493,
+          "inLine": 1,
+          "text": "ἐκδοχή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 8,
+      "id": "entry-ekdoche-bdag",
+      "rowId": "entry-ekdoche-bdag",
+      "cardId": "entry-ekdoche-bdag",
+      "rowLemma": "ἐκδοχή, ῆς, ἡ",
+      "cardLemma": "ἐκδοχή, ῆς, ἡ",
+      "cardMeta": "⟦ekdochḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2353,
+          "line": 30380,
+          "id": "entry-ekdoche-bdag",
+          "expected": "ἐκδοχή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekdoche-bdag",
+        "cardId": "entry-ekdoche-bdag",
+        "rowLemma": "ἐκδοχή, ῆς, ἡ",
+        "cardLemma": "ἐκδοχή, ῆς, ἡ",
+        "meta": "⟦ekdochḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2354,
+      "line": 30385,
+      "sourceFnv": "c806bb19",
+      "markers": [
+        {
+          "index": 2494,
+          "inLine": 1,
+          "text": "ἐκδύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 9,
+      "id": "entry-ekduo-bdag",
+      "rowId": "entry-ekduo-bdag",
+      "cardId": "entry-ekduo-bdag",
+      "rowLemma": "ἐκδύω",
+      "cardLemma": "ἐκδύω",
+      "cardMeta": "⟦ekdýō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekduo-bdag",
+        "cardId": "entry-ekduo-bdag",
+        "rowLemma": "ἐκδύω",
+        "cardLemma": "ἐκδύω",
+        "meta": "⟦ekdýō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2355,
+      "line": 30397,
+      "sourceFnv": "84fc4a33",
+      "markers": [
+        {
+          "index": 2495,
+          "inLine": 1,
+          "text": "ἐκεῖ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 10,
+      "id": "entry-ekei-bdag",
+      "rowId": "entry-ekei-bdag",
+      "cardId": "entry-ekei-bdag",
+      "rowLemma": "ἐκεῖ",
+      "cardLemma": "ἐκεῖ",
+      "cardMeta": "⟦ekeî⟧·advérbio de lugar",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekei-bdag",
+        "cardId": "entry-ekei-bdag",
+        "rowLemma": "ἐκεῖ",
+        "cardLemma": "ἐκεῖ",
+        "meta": "⟦ekeî⟧·advérbio de lugar",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2356,
+      "line": 30408,
+      "sourceFnv": "691cc2e7",
+      "markers": [
+        {
+          "index": 2496,
+          "inLine": 1,
+          "text": "ἐκεῖθεν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 11,
+      "id": "entry-ekeithen-bdag",
+      "rowId": "entry-ekeithen-bdag",
+      "cardId": "entry-ekeithen-bdag",
+      "rowLemma": "ἐκεῖθεν",
+      "cardLemma": "ἐκεῖθεν",
+      "cardMeta": "⟦ekeîthen⟧·advérbio de lugar",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekeithen-bdag",
+        "cardId": "entry-ekeithen-bdag",
+        "rowLemma": "ἐκεῖθεν",
+        "cardLemma": "ἐκεῖθεν",
+        "meta": "⟦ekeîthen⟧·advérbio de lugar",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2357,
+      "line": 30412,
+      "sourceFnv": "d76162cd",
+      "markers": [
+        {
+          "index": 2497,
+          "inLine": 1,
+          "text": "ἐκείνης"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 12,
+      "id": "entry-ekeines-bdag",
+      "rowId": "entry-ekeines-bdag",
+      "cardId": "entry-ekeines-bdag",
+      "rowLemma": "ἐκείνης",
+      "cardLemma": "ἐκείνης",
+      "cardMeta": "⟦ekeínēs⟧·genitivo adverbial; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekeines-bdag",
+        "cardId": "entry-ekeines-bdag",
+        "rowLemma": "ἐκείνης",
+        "cardLemma": "ἐκείνης",
+        "meta": "⟦ekeínēs⟧·genitivo adverbial; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2358,
+      "line": 30417,
+      "sourceFnv": "d53397c2",
+      "markers": [
+        {
+          "index": 2498,
+          "inLine": 1,
+          "text": "ἐκεῖνος, η, ο"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 13,
+      "id": "entry-ekeinos-bdag",
+      "rowId": "entry-ekeinos-bdag",
+      "cardId": "entry-ekeinos-bdag",
+      "rowLemma": "ἐκεῖνος, η, ο",
+      "cardLemma": "ἐκεῖνος, η, ο",
+      "cardMeta": "⟦ekeînos⟧·pronome demonstrativo; adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 12,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2358,
+          "line": 30417,
+          "id": "entry-ekeinos-bdag",
+          "expected": "ἐκεῖνος, η, ο",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekeinos-bdag",
+        "cardId": "entry-ekeinos-bdag",
+        "rowLemma": "ἐκεῖνος, η, ο",
+        "cardLemma": "ἐκεῖνος, η, ο",
+        "meta": "⟦ekeînos⟧·pronome demonstrativo; adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2359,
+      "line": 30459,
+      "sourceFnv": "9b89c9b0",
+      "markers": [
+        {
+          "index": 2499,
+          "inLine": 1,
+          "text": "ἐκεῖσε"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 14,
+      "id": "entry-ekeise-bdag",
+      "rowId": "entry-ekeise-bdag",
+      "cardId": "entry-ekeise-bdag",
+      "rowLemma": "ἐκεῖσε",
+      "cardLemma": "ἐκεῖσε",
+      "cardMeta": "⟦ekeîse⟧·advérbio de lugar",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekeise-bdag",
+        "cardId": "entry-ekeise-bdag",
+        "rowLemma": "ἐκεῖσε",
+        "cardLemma": "ἐκεῖσε",
+        "meta": "⟦ekeîse⟧·advérbio de lugar",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2360,
+      "line": 30470,
+      "sourceFnv": "0663f996",
+      "markers": [
+        {
+          "index": 2500,
+          "inLine": 1,
+          "text": "ἐκέκραξα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 15,
+      "id": "entry-ekekraxa-bdag",
+      "rowId": "entry-ekekraxa-bdag",
+      "cardId": "entry-ekekraxa-bdag",
+      "rowLemma": "ἐκέκραξα",
+      "cardLemma": "ἐκέκραξα",
+      "cardMeta": "⟦ekékraxa⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "κράζω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekekraxa-bdag",
+        "cardId": "entry-ekekraxa-bdag",
+        "rowLemma": "ἐκέκραξα",
+        "cardLemma": "ἐκέκραξα",
+        "meta": "⟦ekékraxa⟧·forma verbal; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "κράζω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2361,
+      "line": 30474,
+      "sourceFnv": "45ca89fc",
+      "markers": [
+        {
+          "index": 2501,
+          "inLine": 1,
+          "text": "ἐκέρασα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 16,
+      "id": "entry-ekerasa-bdag",
+      "rowId": "entry-ekerasa-bdag",
+      "cardId": "entry-ekerasa-bdag",
+      "rowLemma": "ἐκέρασα",
+      "cardLemma": "ἐκέρασα",
+      "cardMeta": "⟦ekérasa⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "κεράννυμι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekerasa-bdag",
+        "cardId": "entry-ekerasa-bdag",
+        "rowLemma": "ἐκέρασα",
+        "cardLemma": "ἐκέρασα",
+        "meta": "⟦ekérasa⟧·forma verbal; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "κεράννυμι",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2362,
+      "line": 30478,
+      "sourceFnv": "d5c22e3b",
+      "markers": [
+        {
+          "index": 2502,
+          "inLine": 1,
+          "text": "ἐκέρδησα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 17,
+      "id": "entry-ekerdesa-bdag",
+      "rowId": "entry-ekerdesa-bdag",
+      "cardId": "entry-ekerdesa-bdag",
+      "rowLemma": "ἐκέρδησα",
+      "cardLemma": "ἐκέρδησα",
+      "cardMeta": "⟦ekérdēsa⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "κράζω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [
+        {
+          "ordinal": 2362,
+          "line": 30478,
+          "id": "entry-ekerdesa-bdag",
+          "kind": "SOURCE_REMISSION_ANOMALY_PRESERVED",
+          "source": "κράζω",
+          "corpus": "κράζω",
+          "note": "fonte efetivamente remete a κράζω; cartão preserva e contém observação editorial sobre κερδαίνω. Não emendar nem certificar correção filológica do destino"
+        }
+      ],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekerdesa-bdag",
+        "cardId": "entry-ekerdesa-bdag",
+        "rowLemma": "ἐκέρδησα",
+        "cardLemma": "ἐκέρδησα",
+        "meta": "⟦ekérdēsa⟧·forma verbal; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "κράζω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal",
+        "Observação editorial"
+      ],
+      "physicalSections": [
+        "Tradução literal",
+        "Observação editorial"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2363,
+      "line": 30483,
+      "sourceFnv": "3eef6941",
+      "markers": [
+        {
+          "index": 2503,
+          "inLine": 1,
+          "text": "ἐκζητέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 18,
+      "id": "entry-ekzeteo-bdag",
+      "rowId": "entry-ekzeteo-bdag",
+      "cardId": "entry-ekzeteo-bdag",
+      "rowLemma": "ἐκζητέω",
+      "cardLemma": "ἐκζητέω",
+      "cardMeta": "⟦ekzētéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekzeteo-bdag",
+        "cardId": "entry-ekzeteo-bdag",
+        "rowLemma": "ἐκζητέω",
+        "cardLemma": "ἐκζητέω",
+        "meta": "⟦ekzētéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2364,
+      "line": 30500,
+      "sourceFnv": "b1705a8c",
+      "markers": [
+        {
+          "index": 2504,
+          "inLine": 1,
+          "text": "ἐκζήτησις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 19,
+      "id": "entry-ekzetesis-bdag",
+      "rowId": "entry-ekzetesis-bdag",
+      "cardId": "entry-ekzetesis-bdag",
+      "rowLemma": "ἐκζήτησις, εως, ἡ",
+      "cardLemma": "ἐκζήτησις, εως, ἡ",
+      "cardMeta": "⟦ekzḗtēsis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2364,
+          "line": 30500,
+          "id": "entry-ekzetesis-bdag",
+          "expected": "ἐκζήτησις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekzetesis-bdag",
+        "cardId": "entry-ekzetesis-bdag",
+        "rowLemma": "ἐκζήτησις, εως, ἡ",
+        "cardLemma": "ἐκζήτησις, εως, ἡ",
+        "meta": "⟦ekzḗtēsis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2365,
+      "line": 30504,
+      "sourceFnv": "4588d6d9",
+      "markers": [
+        {
+          "index": 2505,
+          "inLine": 1,
+          "text": "ἐκθαμβέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "component": 107,
+      "position": 20,
+      "id": "entry-ekthambeo-bdag",
+      "rowId": "entry-ekthambeo-bdag",
+      "cardId": "entry-ekthambeo-bdag",
+      "rowLemma": "ἐκθαμβέω",
+      "cardLemma": "ἐκθαμβέω",
+      "cardMeta": "⟦ekthambéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἔκθαμβος",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekthambeo-bdag",
+        "cardId": "entry-ekthambeo-bdag",
+        "rowLemma": "ἐκθαμβέω",
+        "cardLemma": "ἐκθαμβέω",
+        "meta": "⟦ekthambéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἔκθαμβος",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2366,
+      "line": 30508,
+      "sourceFnv": "bef3e8b5",
+      "markers": [
+        {
+          "index": 2506,
+          "inLine": 1,
+          "text": "ἔκθαμβος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 1,
+      "id": "entry-ekthambos-bdag",
+      "rowId": "entry-ekthambos-bdag",
+      "cardId": "entry-ekthambos-bdag",
+      "rowLemma": "ἔκθαμβος, ον",
+      "cardLemma": "ἔκθαμβος, ον",
+      "cardMeta": "⟦ékthambos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἐκθαμβέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2366,
+          "line": 30508,
+          "id": "entry-ekthambos-bdag",
+          "expected": "ἔκθαμβος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekthambos-bdag",
+        "cardId": "entry-ekthambos-bdag",
+        "rowLemma": "ἔκθαμβος, ον",
+        "cardLemma": "ἔκθαμβος, ον",
+        "meta": "⟦ékthambos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐκθαμβέω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2367,
+      "line": 30512,
+      "sourceFnv": "d4870f07",
+      "markers": [
+        {
+          "index": 2507,
+          "inLine": 1,
+          "text": "ἐκθαυμάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 2,
+      "id": "entry-ekthaumazo-bdag",
+      "rowId": "entry-ekthaumazo-bdag",
+      "cardId": "entry-ekthaumazo-bdag",
+      "rowLemma": "ἐκθαυμάζω",
+      "cardLemma": "ἐκθαυμάζω",
+      "cardMeta": "⟦ekthaumázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekthaumazo-bdag",
+        "cardId": "entry-ekthaumazo-bdag",
+        "rowLemma": "ἐκθαυμάζω",
+        "cardLemma": "ἐκθαυμάζω",
+        "meta": "⟦ekthaumázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2368,
+      "line": 30516,
+      "sourceFnv": "13f620f4",
+      "markers": [
+        {
+          "index": 2508,
+          "inLine": 1,
+          "text": "ἔκθετος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 3,
+      "id": "entry-ekthetos-bdag",
+      "rowId": "entry-ekthetos-bdag",
+      "cardId": "entry-ekthetos-bdag",
+      "rowLemma": "ἔκθετος, ον",
+      "cardLemma": "ἔκθετος, ον",
+      "cardMeta": "⟦ékthetos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2368,
+          "line": 30516,
+          "id": "entry-ekthetos-bdag",
+          "expected": "ἔκθετος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekthetos-bdag",
+        "cardId": "entry-ekthetos-bdag",
+        "rowLemma": "ἔκθετος, ον",
+        "cardLemma": "ἔκθετος, ον",
+        "meta": "⟦ékthetos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2369,
+      "line": 30521,
+      "sourceFnv": "52727b8c",
+      "markers": [
+        {
+          "index": 2509,
+          "inLine": 1,
+          "text": "ἐκκαθαίρω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 4,
+      "id": "entry-ekkathairo-bdag",
+      "rowId": "entry-ekkathairo-bdag",
+      "cardId": "entry-ekkathairo-bdag",
+      "rowLemma": "ἐκκαθαίρω",
+      "cardLemma": "ἐκκαθαίρω",
+      "cardMeta": "⟦ekkathaírō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkathairo-bdag",
+        "cardId": "entry-ekkathairo-bdag",
+        "rowLemma": "ἐκκαθαίρω",
+        "cardLemma": "ἐκκαθαίρω",
+        "meta": "⟦ekkathaírō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2370,
+      "line": 30533,
+      "sourceFnv": "51e26214",
+      "markers": [
+        {
+          "index": 2510,
+          "inLine": 1,
+          "text": "ἐκκαίω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 5,
+      "id": "entry-ekkaio-bdag",
+      "rowId": "entry-ekkaio-bdag",
+      "cardId": "entry-ekkaio-bdag",
+      "rowLemma": "ἐκκαίω",
+      "cardLemma": "ἐκκαίω",
+      "cardMeta": "⟦ekkaíō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkaio-bdag",
+        "cardId": "entry-ekkaio-bdag",
+        "rowLemma": "ἐκκαίω",
+        "cardLemma": "ἐκκαίω",
+        "meta": "⟦ekkaíō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2371,
+      "line": 30544,
+      "sourceFnv": "bef2ec37",
+      "markers": [
+        {
+          "index": 2511,
+          "inLine": 1,
+          "text": "ἐκκακέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 6,
+      "id": "entry-ekkakeo-bdag",
+      "rowId": "entry-ekkakeo-bdag",
+      "cardId": "entry-ekkakeo-bdag",
+      "rowLemma": "ἐκκακέω",
+      "cardLemma": "ἐκκακέω",
+      "cardMeta": "⟦ekkakéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkakeo-bdag",
+        "cardId": "entry-ekkakeo-bdag",
+        "rowLemma": "ἐκκακέω",
+        "cardLemma": "ἐκκακέω",
+        "meta": "⟦ekkakéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2372,
+      "line": 30548,
+      "sourceFnv": "7defeaeb",
+      "markers": [
+        {
+          "index": 2512,
+          "inLine": 1,
+          "text": "ἐκκεντέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 7,
+      "id": "entry-ekkenteo-bdag",
+      "rowId": "entry-ekkenteo-bdag",
+      "cardId": "entry-ekkenteo-bdag",
+      "rowLemma": "ἐκκεντέω",
+      "cardLemma": "ἐκκεντέω",
+      "cardMeta": "⟦ekkentéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkenteo-bdag",
+        "cardId": "entry-ekkenteo-bdag",
+        "rowLemma": "ἐκκεντέω",
+        "cardLemma": "ἐκκεντέω",
+        "meta": "⟦ekkentéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2373,
+      "line": 30552,
+      "sourceFnv": "4de1caea",
+      "markers": [
+        {
+          "index": 2513,
+          "inLine": 1,
+          "text": "ἐκκλάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 8,
+      "id": "entry-ekklao-bdag",
+      "rowId": "entry-ekklao-bdag",
+      "cardId": "entry-ekklao-bdag",
+      "rowLemma": "ἐκκλάω",
+      "cardLemma": "ἐκκλάω",
+      "cardMeta": "⟦ekkláō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekklao-bdag",
+        "cardId": "entry-ekklao-bdag",
+        "rowLemma": "ἐκκλάω",
+        "cardLemma": "ἐκκλάω",
+        "meta": "⟦ekkláō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2374,
+      "line": 30557,
+      "sourceFnv": "8cad17e7",
+      "markers": [
+        {
+          "index": 2514,
+          "inLine": 1,
+          "text": "ἐκκλείω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 9,
+      "id": "entry-ekkleio-bdag",
+      "rowId": "entry-ekkleio-bdag",
+      "cardId": "entry-ekkleio-bdag",
+      "rowLemma": "ἐκκλείω",
+      "cardLemma": "ἐκκλείω",
+      "cardMeta": "⟦ekkleíō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkleio-bdag",
+        "cardId": "entry-ekkleio-bdag",
+        "rowLemma": "ἐκκλείω",
+        "cardLemma": "ἐκκλείω",
+        "meta": "⟦ekkleíō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2375,
+      "line": 30569,
+      "sourceFnv": "0dbfe308",
+      "markers": [
+        {
+          "index": 2515,
+          "inLine": 1,
+          "text": "ἐκκλησία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 10,
+      "id": "entry-ekklesia-bdag",
+      "rowId": "entry-ekklesia-bdag",
+      "cardId": "entry-ekklesia-bdag",
+      "rowLemma": "ἐκκλησία, ας, ἡ",
+      "cardLemma": "ἐκκλησία, ας, ἡ",
+      "cardMeta": "⟦ekklēsía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 12,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2375,
+          "line": 30569,
+          "id": "entry-ekklesia-bdag",
+          "expected": "ἐκκλησία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekklesia-bdag",
+        "cardId": "entry-ekklesia-bdag",
+        "rowLemma": "ἐκκλησία, ας, ἡ",
+        "cardLemma": "ἐκκλησία, ας, ἡ",
+        "meta": "⟦ekklēsía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2376,
+      "line": 30610,
+      "sourceFnv": "c342f9df",
+      "markers": [
+        {
+          "index": 2516,
+          "inLine": 1,
+          "text": "ἐκκλησιάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 11,
+      "id": "entry-ekklesiazo-bdag",
+      "rowId": "entry-ekklesiazo-bdag",
+      "cardId": "entry-ekklesiazo-bdag",
+      "rowLemma": "ἐκκλησιάζω",
+      "cardLemma": "ἐκκλησιάζω",
+      "cardMeta": "⟦ekklēsiázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἐκκλησία",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekklesiazo-bdag",
+        "cardId": "entry-ekklesiazo-bdag",
+        "rowLemma": "ἐκκλησιάζω",
+        "cardLemma": "ἐκκλησιάζω",
+        "meta": "⟦ekklēsiázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐκκλησία",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2377,
+      "line": 30614,
+      "sourceFnv": "1bb601d3",
+      "markers": [
+        {
+          "index": 2517,
+          "inLine": 1,
+          "text": "ἐκκλησιαστικός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 12,
+      "id": "entry-ekklesiastikos-bdag",
+      "rowId": "entry-ekklesiastikos-bdag",
+      "cardId": "entry-ekklesiastikos-bdag",
+      "rowLemma": "ἐκκλησιαστικός, ή, όν",
+      "cardLemma": "ἐκκλησιαστικός, ή, όν",
+      "cardMeta": "⟦ekklēsiastikós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2377,
+          "line": 30614,
+          "id": "entry-ekklesiastikos-bdag",
+          "expected": "ἐκκλησιαστικός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekklesiastikos-bdag",
+        "cardId": "entry-ekklesiastikos-bdag",
+        "rowLemma": "ἐκκλησιαστικός, ή, όν",
+        "cardLemma": "ἐκκλησιαστικός, ή, όν",
+        "meta": "⟦ekklēsiastikós⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2378,
+      "line": 30619,
+      "sourceFnv": "cbc130ef",
+      "markers": [
+        {
+          "index": 2518,
+          "inLine": 1,
+          "text": "ἐκκλίνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 13,
+      "id": "entry-ekklino-bdag",
+      "rowId": "entry-ekklino-bdag",
+      "cardId": "entry-ekklino-bdag",
+      "rowLemma": "ἐκκλίνω",
+      "cardLemma": "ἐκκλίνω",
+      "cardMeta": "⟦ekklínō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekklino-bdag",
+        "cardId": "entry-ekklino-bdag",
+        "rowLemma": "ἐκκλίνω",
+        "cardLemma": "ἐκκλίνω",
+        "meta": "⟦ekklínō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2379,
+      "line": 30636,
+      "sourceFnv": "a7ff6f91",
+      "markers": [
+        {
+          "index": 2519,
+          "inLine": 1,
+          "text": "ἐκκολάπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 14,
+      "id": "entry-ekkolapto-bdag",
+      "rowId": "entry-ekkolapto-bdag",
+      "cardId": "entry-ekkolapto-bdag",
+      "rowLemma": "ἐκκολάπτω",
+      "cardLemma": "ἐκκολάπτω",
+      "cardMeta": "⟦ekkoláptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkolapto-bdag",
+        "cardId": "entry-ekkolapto-bdag",
+        "rowLemma": "ἐκκολάπτω",
+        "cardLemma": "ἐκκολάπτω",
+        "meta": "⟦ekkoláptō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2380,
+      "line": 30640,
+      "sourceFnv": "9870fb5c",
+      "markers": [
+        {
+          "index": 2520,
+          "inLine": 1,
+          "text": "ἐκκόλαψις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 15,
+      "id": "entry-ekkolapsis-bdag",
+      "rowId": "entry-ekkolapsis-bdag",
+      "cardId": "entry-ekkolapsis-bdag",
+      "rowLemma": "ἐκκόλαψις, εως, ἡ",
+      "cardLemma": "ἐκκόλαψις, εως, ἡ",
+      "cardMeta": "⟦ekkólapsis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἐκκολάπτω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2380,
+          "line": 30640,
+          "id": "entry-ekkolapsis-bdag",
+          "expected": "ἐκκόλαψις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkolapsis-bdag",
+        "cardId": "entry-ekkolapsis-bdag",
+        "rowLemma": "ἐκκόλαψις, εως, ἡ",
+        "cardLemma": "ἐκκόλαψις, εως, ἡ",
+        "meta": "⟦ekkólapsis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐκκολάπτω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2381,
+      "line": 30644,
+      "sourceFnv": "37760e38",
+      "markers": [
+        {
+          "index": 2521,
+          "inLine": 1,
+          "text": "ἐκκολυμβάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 16,
+      "id": "entry-ekkolymbao-bdag",
+      "rowId": "entry-ekkolymbao-bdag",
+      "cardId": "entry-ekkolymbao-bdag",
+      "rowLemma": "ἐκκολυμβάω",
+      "cardLemma": "ἐκκολυμβάω",
+      "cardMeta": "⟦ekkolymbáō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkolymbao-bdag",
+        "cardId": "entry-ekkolymbao-bdag",
+        "rowLemma": "ἐκκολυμβάω",
+        "cardLemma": "ἐκκολυμβάω",
+        "meta": "⟦ekkolymbáō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2382,
+      "line": 30648,
+      "sourceFnv": "8b02d274",
+      "markers": [
+        {
+          "index": 2522,
+          "inLine": 1,
+          "text": "ἐκκομίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 17,
+      "id": "entry-ekkomizo-bdag",
+      "rowId": "entry-ekkomizo-bdag",
+      "cardId": "entry-ekkomizo-bdag",
+      "rowLemma": "ἐκκομίζω",
+      "cardLemma": "ἐκκομίζω",
+      "cardMeta": "⟦ekkomízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkomizo-bdag",
+        "cardId": "entry-ekkomizo-bdag",
+        "rowLemma": "ἐκκομίζω",
+        "cardLemma": "ἐκκομίζω",
+        "meta": "⟦ekkomízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2383,
+      "line": 30652,
+      "sourceFnv": "7a61ab0b",
+      "markers": [
+        {
+          "index": 2523,
+          "inLine": 1,
+          "text": "ἐκκοπή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 18,
+      "id": "entry-ekkope-bdag",
+      "rowId": "entry-ekkope-bdag",
+      "cardId": "entry-ekkope-bdag",
+      "rowLemma": "ἐκκοπή, ῆς, ἡ",
+      "cardLemma": "ἐκκοπή, ῆς, ἡ",
+      "cardMeta": "⟦ekkopḗ⟧·substantivo feminino; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἐγκοπή.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkope-bdag",
+        "cardId": "entry-ekkope-bdag",
+        "rowLemma": "ἐκκοπή, ῆς, ἡ",
+        "cardLemma": "ἐκκοπή, ῆς, ἡ",
+        "meta": "⟦ekkopḗ⟧·substantivo feminino; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐγκοπή.",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2384,
+      "line": 30657,
+      "sourceFnv": "d24c8af7",
+      "markers": [
+        {
+          "index": 2524,
+          "inLine": 1,
+          "text": "ἐκκόπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 19,
+      "id": "entry-ekkopto-bdag",
+      "rowId": "entry-ekkopto-bdag",
+      "cardId": "entry-ekkopto-bdag",
+      "rowLemma": "ἐκκόπτω",
+      "cardLemma": "ἐκκόπτω",
+      "cardMeta": "⟦ekkóptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkopto-bdag",
+        "cardId": "entry-ekkopto-bdag",
+        "rowLemma": "ἐκκόπτω",
+        "cardLemma": "ἐκκόπτω",
+        "meta": "⟦ekkóptō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2385,
+      "line": 30669,
+      "sourceFnv": "3829b2c7",
+      "markers": [
+        {
+          "index": 2525,
+          "inLine": 1,
+          "text": "ἐκκρεμάννυμι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "component": 108,
+      "position": 20,
+      "id": "entry-ekkremannymi-bdag",
+      "rowId": "entry-ekkremannymi-bdag",
+      "cardId": "entry-ekkremannymi-bdag",
+      "rowLemma": "ἐκκρεμάννυμι",
+      "cardLemma": "ἐκκρεμάννυμι",
+      "cardMeta": "⟦ekkremánnymi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekkremannymi-bdag",
+        "cardId": "entry-ekkremannymi-bdag",
+        "rowLemma": "ἐκκρεμάννυμι",
+        "cardLemma": "ἐκκρεμάννυμι",
+        "meta": "⟦ekkremánnymi⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2386,
+      "line": 30680,
+      "sourceFnv": "55cd05bd",
+      "markers": [
+        {
+          "index": 2526,
+          "inLine": 1,
+          "text": "ἐκλαλέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 1,
+      "id": "entry-eklaleo-bdag",
+      "rowId": "entry-eklaleo-bdag",
+      "cardId": "entry-eklaleo-bdag",
+      "rowLemma": "ἐκλαλέω",
+      "cardLemma": "ἐκλαλέω",
+      "cardMeta": "⟦eklaléō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklaleo-bdag",
+        "cardId": "entry-eklaleo-bdag",
+        "rowLemma": "ἐκλαλέω",
+        "cardLemma": "ἐκλαλέω",
+        "meta": "⟦eklaléō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2387,
+      "line": 30684,
+      "sourceFnv": "6edcbbad",
+      "markers": [
+        {
+          "index": 2527,
+          "inLine": 1,
+          "text": "ἐκλάμπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 2,
+      "id": "entry-eklampo-bdag",
+      "rowId": "entry-eklampo-bdag",
+      "cardId": "entry-eklampo-bdag",
+      "rowLemma": "ἐκλάμπω",
+      "cardLemma": "ἐκλάμπω",
+      "cardMeta": "⟦eklámpō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklampo-bdag",
+        "cardId": "entry-eklampo-bdag",
+        "rowLemma": "ἐκλάμπω",
+        "cardLemma": "ἐκλάμπω",
+        "meta": "⟦eklámpō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2388,
+      "line": 30688,
+      "sourceFnv": "528792bb",
+      "markers": [
+        {
+          "index": 2528,
+          "inLine": 1,
+          "text": "ἐκλανθάνομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 3,
+      "id": "entry-eklanthanomai-bdag",
+      "rowId": "entry-eklanthanomai-bdag",
+      "cardId": "entry-eklanthanomai-bdag",
+      "rowLemma": "ἐκλανθάνομαι",
+      "cardLemma": "ἐκλανθάνομαι",
+      "cardMeta": "⟦eklanthánomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklanthanomai-bdag",
+        "cardId": "entry-eklanthanomai-bdag",
+        "rowLemma": "ἐκλανθάνομαι",
+        "cardLemma": "ἐκλανθάνομαι",
+        "meta": "⟦eklanthánomai⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2389,
+      "line": 30693,
+      "sourceFnv": "8fa91175",
+      "markers": [
+        {
+          "index": 2529,
+          "inLine": 1,
+          "text": "ἐκλέγομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 4,
+      "id": "entry-eklegomai-bdag",
+      "rowId": "entry-eklegomai-bdag",
+      "cardId": "entry-eklegomai-bdag",
+      "rowLemma": "ἐκλέγομαι",
+      "cardLemma": "ἐκλέγομαι",
+      "cardMeta": "⟦eklégomai⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 10,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklegomai-bdag",
+        "cardId": "entry-eklegomai-bdag",
+        "rowLemma": "ἐκλέγομαι",
+        "cardLemma": "ἐκλέγομαι",
+        "meta": "⟦eklégomai⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2390,
+      "line": 30729,
+      "sourceFnv": "c7e4f74f",
+      "markers": [
+        {
+          "index": 2530,
+          "inLine": 1,
+          "text": "ἐκλείπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 5,
+      "id": "entry-ekleipo-bdag",
+      "rowId": "entry-ekleipo-bdag",
+      "cardId": "entry-ekleipo-bdag",
+      "rowLemma": "ἐκλείπω",
+      "cardLemma": "ἐκλείπω",
+      "cardMeta": "⟦ekleípō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekleipo-bdag",
+        "cardId": "entry-ekleipo-bdag",
+        "rowLemma": "ἐκλείπω",
+        "cardLemma": "ἐκλείπω",
+        "meta": "⟦ekleípō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2391,
+      "line": 30747,
+      "sourceFnv": "bbb2aeec",
+      "markers": [
+        {
+          "index": 2531,
+          "inLine": 1,
+          "text": "ἐκλεκτός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 6,
+      "id": "entry-eklektos-bdag",
+      "rowId": "entry-eklektos-bdag",
+      "cardId": "entry-eklektos-bdag",
+      "rowLemma": "ἐκλεκτός, ή, όν",
+      "cardLemma": "ἐκλεκτός, ή, όν",
+      "cardMeta": "⟦eklektós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 6,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2391,
+          "line": 30747,
+          "id": "entry-eklektos-bdag",
+          "expected": "ἐκλεκτός, ή, όν",
+          "actual": "ἐκλεκτός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklektos-bdag",
+        "cardId": "entry-eklektos-bdag",
+        "rowLemma": "ἐκλεκτός, ή, όν",
+        "cardLemma": "ἐκλεκτός, ή, όν",
+        "meta": "⟦eklektós⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2392,
+      "line": 30770,
+      "sourceFnv": "0206172e",
+      "markers": [
+        {
+          "index": 2532,
+          "inLine": 1,
+          "text": "ἐκλελεγμένος"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 7,
+      "id": "entry-eklelegmenos-bdag",
+      "rowId": "entry-eklelegmenos-bdag",
+      "cardId": "entry-eklelegmenos-bdag",
+      "rowLemma": "ἐκλελεγμένος",
+      "cardLemma": "ἐκλελεγμένος",
+      "cardMeta": "⟦eklelegménos⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἐκλέγομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklelegmenos-bdag",
+        "cardId": "entry-eklelegmenos-bdag",
+        "rowLemma": "ἐκλελεγμένος",
+        "cardLemma": "ἐκλελεγμένος",
+        "meta": "⟦eklelegménos⟧·forma verbal; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐκλέγομαι",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2393,
+      "line": 30774,
+      "sourceFnv": "53301487",
+      "markers": [
+        {
+          "index": 2533,
+          "inLine": 1,
+          "text": "ἐκλέλησμαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 8,
+      "id": "entry-eklelesmai-bdag",
+      "rowId": "entry-eklelesmai-bdag",
+      "cardId": "entry-eklelesmai-bdag",
+      "rowLemma": "ἐκλέλησμαι",
+      "cardLemma": "ἐκλέλησμαι",
+      "cardMeta": "⟦eklélēsmai⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "ἐκλανθάνομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklelesmai-bdag",
+        "cardId": "entry-eklelesmai-bdag",
+        "rowLemma": "ἐκλέλησμαι",
+        "cardLemma": "ἐκλέλησμαι",
+        "meta": "⟦eklélēsmai⟧·forma verbal; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐκλανθάνομαι",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2394,
+      "line": 30778,
+      "sourceFnv": "2a973e85",
+      "markers": [
+        {
+          "index": 2534,
+          "inLine": 1,
+          "text": "ἐκλήθην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 9,
+      "id": "entry-eklethen-bdag",
+      "rowId": "entry-eklethen-bdag",
+      "cardId": "entry-eklethen-bdag",
+      "rowLemma": "ἐκλήθην",
+      "cardLemma": "ἐκλήθην",
+      "cardMeta": "⟦eklḗthēn⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": "καλέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklethen-bdag",
+        "cardId": "entry-eklethen-bdag",
+        "rowLemma": "ἐκλήθην",
+        "cardLemma": "ἐκλήθην",
+        "meta": "⟦eklḗthēn⟧·forma verbal; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "καλέω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2395,
+      "line": 30782,
+      "sourceFnv": "1eabe239",
+      "markers": [
+        {
+          "index": 2535,
+          "inLine": 1,
+          "text": "ἐκλιπαρέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 10,
+      "id": "entry-eklipareo-bdag",
+      "rowId": "entry-eklipareo-bdag",
+      "cardId": "entry-eklipareo-bdag",
+      "rowLemma": "ἐκλιπαρέω",
+      "cardLemma": "ἐκλιπαρέω",
+      "cardMeta": "⟦ekliparéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklipareo-bdag",
+        "cardId": "entry-eklipareo-bdag",
+        "rowLemma": "ἐκλιπαρέω",
+        "cardLemma": "ἐκλιπαρέω",
+        "meta": "⟦ekliparéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2396,
+      "line": 30787,
+      "sourceFnv": "1e720f1e",
+      "markers": [
+        {
+          "index": 2536,
+          "inLine": 1,
+          "text": "ἐκλογή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 11,
+      "id": "entry-ekloge-bdag",
+      "rowId": "entry-ekloge-bdag",
+      "cardId": "entry-ekloge-bdag",
+      "rowLemma": "ἐκλογή, ῆς, ἡ",
+      "cardLemma": "ἐκλογή, ῆς, ἡ",
+      "cardMeta": "⟦eklogḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2396,
+          "line": 30787,
+          "id": "entry-ekloge-bdag",
+          "expected": "ἐκλογή, ῆς, ἡ",
+          "actual": "ἐκλογή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekloge-bdag",
+        "cardId": "entry-ekloge-bdag",
+        "rowLemma": "ἐκλογή, ῆς, ἡ",
+        "cardLemma": "ἐκλογή, ῆς, ἡ",
+        "meta": "⟦eklogḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2397,
+      "line": 30798,
+      "sourceFnv": "ccc775aa",
+      "markers": [
+        {
+          "index": 2537,
+          "inLine": 1,
+          "text": "ἐκλύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 12,
+      "id": "entry-eklyo-bdag",
+      "rowId": "entry-eklyo-bdag",
+      "cardId": "entry-eklyo-bdag",
+      "rowLemma": "ἐκλύω",
+      "cardLemma": "ἐκλύω",
+      "cardMeta": "⟦eklýō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 11,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 11,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eklyo-bdag",
+        "cardId": "entry-eklyo-bdag",
+        "rowLemma": "ἐκλύω",
+        "cardLemma": "ἐκλύω",
+        "meta": "⟦eklýō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2398,
+      "line": 30802,
+      "sourceFnv": "ece8b6d9",
+      "markers": [
+        {
+          "index": 2538,
+          "inLine": 1,
+          "text": "ἐκμάσσω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 13,
+      "id": "entry-ekmasso-bdag",
+      "rowId": "entry-ekmasso-bdag",
+      "cardId": "entry-ekmasso-bdag",
+      "rowLemma": "ἐκμάσσω",
+      "cardLemma": "ἐκμάσσω",
+      "cardMeta": "⟦ekmássō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekmasso-bdag",
+        "cardId": "entry-ekmasso-bdag",
+        "rowLemma": "ἐκμάσσω",
+        "cardLemma": "ἐκμάσσω",
+        "meta": "⟦ekmássō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2399,
+      "line": 30806,
+      "sourceFnv": "1f702a39",
+      "markers": [
+        {
+          "index": 2539,
+          "inLine": 1,
+          "text": "ἐκμυκτηρίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 14,
+      "id": "entry-ekmykterizo-bdag",
+      "rowId": "entry-ekmykterizo-bdag",
+      "cardId": "entry-ekmykterizo-bdag",
+      "rowLemma": "ἐκμυκτηρίζω",
+      "cardLemma": "ἐκμυκτηρίζω",
+      "cardMeta": "⟦ekmyktērízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekmykterizo-bdag",
+        "cardId": "entry-ekmykterizo-bdag",
+        "rowLemma": "ἐκμυκτηρίζω",
+        "cardLemma": "ἐκμυκτηρίζω",
+        "meta": "⟦ekmyktērízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    },
+    {
+      "ordinal": 2400,
+      "line": 30810,
+      "sourceFnv": "9a84aafe",
+      "markers": [
+        {
+          "index": 2540,
+          "inLine": 1,
+          "text": "ἐκνεύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "component": 109,
+      "position": 15,
+      "id": "entry-ekneuo-bdag",
+      "rowId": "entry-ekneuo-bdag",
+      "cardId": "entry-ekneuo-bdag",
+      "rowLemma": "ἐκνεύω",
+      "cardLemma": "ἐκνεύω",
+      "cardMeta": "⟦ekneúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e5a4fc3bcff51ee1267f68c10453ed299eed8781",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": null,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-ekneuo-bdag",
+        "cardId": "entry-ekneuo-bdag",
+        "rowLemma": "ἐκνεύω",
+        "cardLemma": "ἐκνεύω",
+        "meta": "⟦ekneúō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L104: source tuples independently extracted Python and Node.js; JS historical evidence and physical modules pinned at L103; literal checks, not functional or contextual certification."
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0107.js",
+      "blob": "ef1cb46ab2db0708376bcf9e94a4bd1cf46e1dae",
+      "registryPosition": 107,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        2346,
+        2365
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    },
+    {
+      "path": "lexicons/bdag-part-0108.js",
+      "blob": "da8c955bc3553cb180598633d2a7fb91d8d82c4e",
+      "registryPosition": 108,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        2366,
+        2385
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    },
+    {
+      "path": "lexicons/bdag-part-0109.js",
+      "blob": "a40ef9637acb0bd57f948634946ca692abde3e36",
+      "registryPosition": 109,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        2386,
+        2400
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "scopeRows": 15,
+      "scopeCards": 15,
+      "outsideScopeRows": 5,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
