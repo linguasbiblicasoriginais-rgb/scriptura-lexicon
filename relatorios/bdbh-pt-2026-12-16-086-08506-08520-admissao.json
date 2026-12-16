@@ -1,0 +1,1698 @@
+{
+  "module": "086",
+  "range": [
+    8506,
+    8520
+  ],
+  "sublot": [
+    8501,
+    8520
+  ],
+  "parent_head": "a4c58a97858d7d12c2d287faa5d30c92930ec475",
+  "source_sha": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+  "inventory": "relatorios/bdbh-pt-2026-12-16-086-inventario.json",
+  "inventory_blob": "ba912ecf902b0bc9ba1525f0b42558d8146a4369",
+  "previous_evidence": "relatorios/bdbh-pt-2026-12-16-086-08501-08505-admissao-parcial.json",
+  "admitted_ordinals": [
+    8506,
+    8507,
+    8508,
+    8509,
+    8511,
+    8512,
+    8513,
+    8514,
+    8515,
+    8516,
+    8517,
+    8518,
+    8520
+  ],
+  "held": [
+    {
+      "ordinal": 8510,
+      "ref": "BDB, צָפָה³",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Ct 7:5: fonte inglesa town; UXLC מִגְדַּל (torre). Destino compatível; texto inglês traduzido literalmente no rascunho, requer confronto com impresso.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08510-08519-rascunhos.json"
+    },
+    {
+      "ordinal": 8519,
+      "ref": "BDB, צָפָה⁴",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL",
+      "reason": "Is 21:5: fonte הַצָּפִית צָפֹה, UXLC צָפֹה הַצָּפִית. A contagem histórica +24 em Êx 25–38 não foi confirmada pela extração de candidatos Pi. Preservados ordem e números originais, sem emenda; confronto documental necessário.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-086-08506-08520-admissao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-086-08510-08519-rascunhos.json"
+    }
+  ],
+  "pending_ordinals": [
+    8521,
+    8522,
+    8523,
+    8524,
+    8525,
+    8526,
+    8527,
+    8528,
+    8529,
+    8530,
+    8531,
+    8532,
+    8533,
+    8534,
+    8535,
+    8536,
+    8537,
+    8538,
+    8539,
+    8540,
+    8541,
+    8542,
+    8543,
+    8544,
+    8545,
+    8546,
+    8547,
+    8548,
+    8549,
+    8550,
+    8551,
+    8552,
+    8553,
+    8554,
+    8555,
+    8556,
+    8557,
+    8558,
+    8559,
+    8560,
+    8561,
+    8562,
+    8563,
+    8564,
+    8565,
+    8566,
+    8567,
+    8568,
+    8569,
+    8570,
+    8571,
+    8572,
+    8573,
+    8574,
+    8575,
+    8576,
+    8577,
+    8578,
+    8579,
+    8580,
+    8581,
+    8582,
+    8583,
+    8584,
+    8585,
+    8586,
+    8587,
+    8588,
+    8589,
+    8590,
+    8591,
+    8592,
+    8593,
+    8594,
+    8595,
+    8596,
+    8597,
+    8598,
+    8599,
+    8600
+  ],
+  "parity": [
+    {
+      "ordinal": 8506,
+      "tags": 50,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8507,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8508,
+      "tags": 31,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8509,
+      "tags": 8,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8510,
+      "tags": 204,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8511,
+      "tags": 32,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8512,
+      "tags": 8,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8513,
+      "tags": 14,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8514,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8515,
+      "tags": 14,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8516,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8517,
+      "tags": 47,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8518,
+      "tags": 116,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8519,
+      "tags": 123,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8520,
+      "tags": 20,
+      "identical": true,
+      "protectedSpansAndAnchorsIdentical": true,
+      "identity": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Genesis 19:20",
+      "label": "Gn 19:20",
+      "kind": "UXLC",
+      "ordinal": 8506,
+      "blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+      "observed": "וְהִ֣יא מִצְעָ֑ר ... הֲלֹ֥א מִצְעָ֛ר הִ֖וא",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Job 8:7",
+      "label": "Jb 8:7",
+      "kind": "UXLC",
+      "ordinal": 8506,
+      "blob": "e7c8c8f0bc98aee80e7f2ef77c4809e730a8ee91",
+      "observed": "רֵאשִׁיתְךָ֣ מִצְעָ֑ר ... יִשְׂגֶּ֥ה מְאֹֽד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "II Chronicles 24:24",
+      "label": "2 Ch 24:24",
+      "kind": "UXLC",
+      "ordinal": 8506,
+      "blob": "fa9bd1512af21c6604443a7909061c03e9a6e0a8",
+      "observed": "בְמִצְעַ֨ר אֲנָשִׁ֜ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Isaiah 63:18",
+      "label": "Is 63:18",
+      "kind": "UXLC",
+      "ordinal": 8506,
+      "blob": "71b35985c06b946cb03584589605bcce70fc7f2a",
+      "observed": "לַמִּצְעָ֕ר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Psalms 42:7",
+      "label": "ψ 42:7",
+      "kind": "UXLC",
+      "ordinal": 8506,
+      "blob": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "observed": "וְ֝חֶרְמוֹנִ֗ים מֵהַ֥ר מִצְעָֽר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "BDB, מִצְעָר³",
+      "label": "מ׳",
+      "kind": "LEXICAL",
+      "ordinal": 8506,
+      "blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "observed": "Registro documental BDB, מִצְעָר³; ordinal 8507",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Psalms 42:7",
+      "label": "ψ 42:7",
+      "kind": "UXLC",
+      "ordinal": 8507,
+      "blob": "d8ac062cae164705ffb760cb6a03c396d2305756",
+      "observed": "וְ֝חֶרְמוֹנִ֗ים מֵהַ֥ר מִצְעָֽר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Lamentations 4:8",
+      "label": "La 4:8",
+      "kind": "UXLC",
+      "ordinal": 8508,
+      "blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+      "observed": "צָפַ֤ד עוֹרָם֙ עַל־עַצְמָ֔ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Ezekiel 32:6",
+      "label": "Ez 32:6",
+      "kind": "UXLC",
+      "ordinal": 8509,
+      "blob": "12279a8fa5d1b0caa6463bdb73bedb716e352b3d",
+      "observed": "אֶ֧רֶץ צָפָתְךָ֛",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "BDB, צוּף",
+      "label": "צוף",
+      "kind": "LEXICAL",
+      "ordinal": 8509,
+      "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "observed": "Registro documental BDB, צוּף; ordinal 8303",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 31:49",
+      "label": "Gn 31:49",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+      "observed": "וְהַמִּצְפָּה֙ ... יִ֥צֶף יְהוָ֖ה בֵּינִ֣י וּבֵינֶ֑ךָ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Genesis 31:50",
+      "label": "50",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+      "observed": "אֱלֹהִ֥ים עֵ֖ד בֵּינִ֥י וּבֵינֶֽךָ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Psalms 66:7",
+      "label": "ψ 66:7",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "4e2da7d1cd953e46e2b58d1dd41c728e0615e5aa",
+      "observed": "עֵ֭ינָיו בַּגּוֹיִ֣ם תִּצְפֶּ֑ינָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Psalms 37:32",
+      "label": "ψ 37:32",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "321239343e2ecb681dcfd58396f87d4f1c193967",
+      "observed": "צוֹפֶ֣ה רָ֭שָׁע לַצַּדִּ֑יק",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Song of Songs 7:5",
+      "label": "Ct 7:5",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "273669ce93a6b18a95102372b75f22d94a3b537f",
+      "observed": "מִגְדַּ֣ל הַלְּבָנ֔וֹן צוֹפֶ֖ה פְּנֵ֥י דַמָּֽשֶׂק",
+      "status": "DESTINO_COMPATIVEL_TEXTO_INGLES_DIVERGENTE",
+      "note": "Fonte town, UXLC מִגְדַּל; retenção sem emenda."
+    },
+    {
+      "occurrence": 6,
+      "ref": "Proverbs 31:27",
+      "label": "Pr 31:27",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "14909a89bda6e215851b0d63363d91ce67de5b7d",
+      "observed": "צ֭וֹפִיָּה הֲלִיכ֣וֹת בֵּיתָ֑הּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Proverbs 15:3",
+      "label": "Pr 15:3",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "a8336e7d16fb4c728ffc85189029258ac1e2396a",
+      "observed": "עֵינֵ֣י יְהוָ֑ה צֹ֝פ֗וֹת רָעִ֥ים וטוֹבִֽים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "II Samuel 13:34",
+      "label": "2 S 13:34",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+      "observed": "הַנַּ֤עַר הַצֹּפֶה֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "I Samuel 14:16",
+      "label": "1 S 14:16",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "observed": "הַצֹּפִים֙ לְשָׁא֔וּל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Isaiah 56:10",
+      "label": "Is 56:10",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "e01e24c122f320498c1a2977be6ee0eae67d51d7",
+      "observed": "צֹפָ֞יו עִוְרִ֤ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Isaiah 52:8",
+      "label": "Is 52:8",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+      "observed": "ק֥וֹל צֹפַ֛יִךְ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "I Samuel 14:16",
+      "label": "1 S 14:16",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "observed": "הַצֹּפִים֙ לְשָׁא֔וּל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "II Samuel 13:34",
+      "label": "2 S 13:34",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "7ab399a57435dc09d972f2a69bb5a55f3fcad089",
+      "observed": "הַנַּ֤עַר הַצֹּפֶה֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Ezekiel 33:2",
+      "label": "Ez 33:2",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "observed": "לָהֶ֖ם לְצֹפֶֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Ezekiel 33:6",
+      "label": "6",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "observed": "וְ֠הַצֹּפֶה ... מִיַּֽד־הַצֹּפֶ֥ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Isaiah 52:8",
+      "label": "Is 52:8",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+      "observed": "ק֥וֹל צֹפַ֛יִךְ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Numbers 23:14",
+      "label": "Nu 23:14",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "שְׂדֵ֣ה צֹפִ֔ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Hosea 9:8",
+      "label": "Ho 9:8",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "e7e6cd0f3a9136b56523859812107740242a5a59",
+      "observed": "צֹפֶ֥ה אֶפְרַ֖יִם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Jeremiah 6:17",
+      "label": "Je 6:17",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "e76baaf027f8a197e648c83a281da08721152367",
+      "observed": "עֲלֵיכֶם֙ צֹפִ֔ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Ezekiel 3:17",
+      "label": "Ez 3:17",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "8b820eb181f5629710fe4085438d13f07344dfcc",
+      "observed": "צֹפֶ֥ה נְתַתִּ֖יךָ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "Ezekiel 33:7",
+      "label": "33:7",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "5a31318b83d213dc98fa0e53c5053a68f4012b68",
+      "observed": "צֹפֶ֥ה נְתַתִּ֖יךָ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 22,
+      "ref": "Isaiah 56:10",
+      "label": "Is 56:10",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "e01e24c122f320498c1a2977be6ee0eae67d51d7",
+      "observed": "צֹפָ֞יו עִוְרִ֤ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 23,
+      "ref": "I Samuel 1:1",
+      "label": "1 S 1:1",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+      "observed": "הָרָמָתַ֛יִם צוֹפִ֖ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 24,
+      "ref": "BDB, צוּפִי",
+      "label": "צוּפִי",
+      "kind": "LEXICAL",
+      "ordinal": 8510,
+      "blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "observed": "Registro documental BDB, צוּפִי; ordinal 8306",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 25,
+      "ref": "Job 15:22",
+      "label": "Jb 15:22",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "7ce8b6451a7a4750ecbe97a7b1e3fa58f2a47581",
+      "observed": "וְצָפ֖וּי ה֣וּא אֱלֵי־חָֽרֶב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 26,
+      "ref": "Lamentations 4:17",
+      "label": "La 4:17",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+      "observed": "בְּצִפִּיָּתֵ֣נוּ צִפִּ֔ינוּ אֶל־גּ֖וֹי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 27,
+      "ref": "Micah 7:7",
+      "label": "Mi 7:7",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+      "observed": "בַּיהוָ֣ה אֲצַפֶּ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 28,
+      "ref": "Nahum 2:2",
+      "label": "Na 2:2",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "2cfa8adde1b8cd4be6853fc3c298b2e0bcd740d5",
+      "observed": "צַפֵּה־דֶ֙רֶךְ֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 29,
+      "ref": "Jeremiah 48:19",
+      "label": "Je 48:19",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+      "observed": "אֶל־דֶּ֛רֶךְ עִמְדִ֥י וְצַפִּ֖י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 30,
+      "ref": "I Samuel 4:13",
+      "label": "1 S 4:13",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "a5d6a63fb662c937946711098e7df5dd9b15946d",
+      "observed": "יַ֥ד דֶּ֙רֶךְ֙ מְצַפֶּ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 31,
+      "ref": "Isaiah 21:6",
+      "label": "Is 21:6",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+      "observed": "הַֽמְצַפֶּ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 32,
+      "ref": "Micah 7:4",
+      "label": "Mi 7:4",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+      "observed": "י֤וֹם מְצַפֶּ֙יךָ֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 33,
+      "ref": "Jeremiah 48:19",
+      "label": "Je 48:19",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "d2ed7319dc19f344e6dc6792089f6465c6a73fcb",
+      "observed": "אֶל־דֶּ֛רֶךְ עִמְדִ֥י וְצַפִּ֖י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 34,
+      "ref": "Nahum 2:2",
+      "label": "Na 2:2",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "2cfa8adde1b8cd4be6853fc3c298b2e0bcd740d5",
+      "observed": "צַפֵּה־דֶ֙רֶךְ֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 35,
+      "ref": "Lamentations 4:17",
+      "label": "La 4:17",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+      "observed": "בְּצִפִּיָּתֵ֣נוּ צִפִּ֔ינוּ אֶל־גּ֖וֹי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 36,
+      "ref": "Micah 7:7",
+      "label": "Mi 7:7",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+      "observed": "בַּיהוָ֣ה אֲצַפֶּ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 37,
+      "ref": "I Samuel 4:13",
+      "label": "1 S 4:13",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "a5d6a63fb662c937946711098e7df5dd9b15946d",
+      "observed": "יַ֥ד דֶּ֙רֶךְ֙ מְצַפֶּ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 38,
+      "ref": "Habakkuk 2:1",
+      "label": "Hb 2:1",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "13992e07799a8183fc381f04b3ba7cf2e5e007ca",
+      "observed": "וַאֲצַפֶּ֗ה לִרְאוֹת֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 39,
+      "ref": "Psalms 5:4",
+      "label": "ψ 5:4",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "831a8a0a39b62c2ec6e02f8e94055aaa62305fa4",
+      "observed": "וַאֲצַפֶּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 40,
+      "ref": "Isaiah 21:6",
+      "label": "Is 21:6",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+      "observed": "הַֽמְצַפֶּ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 41,
+      "ref": "Micah 7:4",
+      "label": "Mi 7:4",
+      "kind": "UXLC",
+      "ordinal": 8510,
+      "blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+      "observed": "י֤וֹם מְצַפֶּ֙יךָ֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 36:11",
+      "label": "Gn 36:11",
+      "kind": "UXLC",
+      "ordinal": 8511,
+      "blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+      "observed": "צְפ֥וֹ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Genesis 36:15",
+      "label": "15",
+      "kind": "UXLC",
+      "ordinal": 8511,
+      "blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+      "observed": "אַלּ֥וּף צְפ֖וֹ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Genesis 36:43",
+      "label": "43",
+      "kind": "UXLC",
+      "ordinal": 8511,
+      "blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+      "observed": "אַלּ֣וּף עִירָ֑ם",
+      "status": "COMPATIVEL_CONJECTURA_EXPLICITA",
+      "note": "עִירָם consta; צְפוֹ é inserção conjectural explicitada, não presente no UXLC."
+    },
+    {
+      "occurrence": 4,
+      "ref": "I Chronicles 1:36",
+      "label": "1 Ch 1:36",
+      "kind": "UXLC",
+      "ordinal": 8511,
+      "blob": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+      "observed": "צְפִ֣י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "BDB, צִפְיוֹן",
+      "label": "צִפְיוֹן",
+      "kind": "LEXICAL",
+      "ordinal": 8512,
+      "blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "observed": "Registro documental BDB, צִפְיוֹן; ordinal 8514",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Lamentations 4:17",
+      "label": "La 4:17",
+      "kind": "UXLC",
+      "ordinal": 8513,
+      "blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+      "observed": "בְּצִפִּיָּתֵ֣נוּ צִפִּ֔ינוּ אֶל־גּ֖וֹי",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 46:16",
+      "label": "Gn 46:16",
+      "kind": "UXLC",
+      "ordinal": 8514,
+      "blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+      "observed": "צִפְי֥וֹן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Numbers 26:15",
+      "label": "Nu 26:15",
+      "kind": "UXLC",
+      "ordinal": 8514,
+      "blob": "97869910315ef1967584a9162998cf0b4c8bae43",
+      "observed": "לִצְפ֗וֹן מִשְׁפַּ֙חַת֙ הַצְּפוֹנִ֔י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Numbers 26:15",
+      "label": "Nu 26:15",
+      "kind": "UXLC",
+      "ordinal": 8515,
+      "blob": "97869910315ef1967584a9162998cf0b4c8bae43",
+      "observed": "לִצְפ֗וֹן מִשְׁפַּ֙חַת֙ הַצְּפוֹנִ֔י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "BDB, צָפַן",
+      "label": "צפן",
+      "kind": "LEXICAL",
+      "ordinal": 8515,
+      "blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "observed": "Registro documental BDB, צָפַן; ordinal 8529",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 21:8",
+      "label": "Is 21:8",
+      "kind": "UXLC",
+      "ordinal": 8516,
+      "blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+      "observed": "עַל־מִצְפֶּ֣ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "II Chronicles 20:24",
+      "label": "2 Ch 20:24",
+      "kind": "UXLC",
+      "ordinal": 8516,
+      "blob": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+      "observed": "עַל־הַמִּצְפֶּ֖ה לַמִּדְבָּ֑ר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Joshua 15:38",
+      "label": "Jos 15:38",
+      "kind": "UXLC",
+      "ordinal": 8517,
+      "blob": "b97c892adfc9af363191f33c16ed6b2054634454",
+      "observed": "וְהַמִּצְפֶּ֖ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "I Samuel 22:3",
+      "label": "1 S 22:3",
+      "kind": "UXLC",
+      "ordinal": 8517,
+      "blob": "c4c637ca3bb97abd2cc07bcb8d005787d61d67b1",
+      "observed": "מִצְפֵּ֣ה מוֹאָ֑ב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Judges 11:29",
+      "label": "Ju 11:29",
+      "kind": "UXLC",
+      "ordinal": 8517,
+      "blob": "d4d6b0d8c16909b030c400763aad14fba606d926",
+      "observed": "מִצְפֵּ֣ה גִלְעָ֔ד וּמִמִּצְפֵּ֣ה גִלְעָ֔ד",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Joshua 13:26",
+      "label": "Jos 13:26",
+      "kind": "UXLC",
+      "ordinal": 8517,
+      "blob": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+      "observed": "רָמַ֥ת הַמִּצְפֶּ֖ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Joshua 11:8",
+      "label": "Jos 11:8",
+      "kind": "UXLC",
+      "ordinal": 8517,
+      "blob": "666fc2dbe6b4225f781c230d6886040899c7402c",
+      "observed": "בִּקְעַ֥ת מִצְפֶּ֖ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Joshua 18:26",
+      "label": "18:26",
+      "kind": "UXLC",
+      "ordinal": 8517,
+      "blob": "0d5484e02c34a4bcba42586e574f95aebead3043",
+      "observed": "וְהַמִּצְפֶּ֥ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "BDB, מִצְפָּה",
+      "label": "מִצְפָּה",
+      "kind": "LEXICAL",
+      "ordinal": 8517,
+      "blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "observed": "Registro documental BDB, מִצְפָּה; ordinal 8518",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Hosea 5:1",
+      "label": "Ho 5:1",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "250f1301846854f8bae82f99c3314a5eec091b49",
+      "observed": "לְמִצְפָּ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Genesis 31:49",
+      "label": "Gn 31:49",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+      "observed": "וְהַמִּצְפָּה֙ ... יִ֥צֶף יְהוָ֖ה בֵּינִ֣י וּבֵינֶ֑ךָ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Judges 10:17",
+      "label": "Ju 10:17",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+      "observed": "בַּמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Judges 11:11",
+      "label": "11:11",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "d4d6b0d8c16909b030c400763aad14fba606d926",
+      "observed": "בַּמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Judges 11:34",
+      "label": "34",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "d4d6b0d8c16909b030c400763aad14fba606d926",
+      "observed": "הַמִּצְפָּה֮",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Judges 10:17",
+      "label": "10:17",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+      "observed": "בַּמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Hosea 5:1",
+      "label": "Ho 5:1",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "250f1301846854f8bae82f99c3314a5eec091b49",
+      "observed": "לְמִצְפָּ֔ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Joshua 11:3",
+      "label": "Jos 11:3",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "666fc2dbe6b4225f781c230d6886040899c7402c",
+      "observed": "בְּאֶ֖רֶץ הַמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Joshua 11:8",
+      "label": "8",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "666fc2dbe6b4225f781c230d6886040899c7402c",
+      "observed": "בִּקְעַ֥ת מִצְפֶּ֖ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Judges 20:1",
+      "label": "Ju 20:1",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "observed": "הַמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "I Samuel 7:5",
+      "label": "1 S 7:5",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+      "observed": "הַמִּצְפָּ֑תָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Judges 20:1",
+      "label": "Ju 20:1",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "observed": "הַמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Judges 20:3",
+      "label": "3",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "observed": "הַמִּצְפָּ֑ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Judges 21:1",
+      "label": "21:1",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "observed": "בַּמִּצְפָּ֖ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Judges 21:5",
+      "label": "5",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "observed": "הַמִּצְפָּ֛ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Judges 21:8",
+      "label": "8",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "observed": "הַמִּצְפָּ֑ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "I Samuel 7:5",
+      "label": "1 S 7:5",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+      "observed": "הַמִּצְפָּ֑תָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "I Samuel 7",
+      "label": "1 S 7",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+      "observed": "5, 6 (2), 7, 11, 12, 16: 7 ocorrências de מצפה / מצפתה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "I Samuel 10",
+      "label": "10",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "c1bb357b6ada689e6f0061f6c5769e684187ce20",
+      "observed": "17: הַמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "I Kings 15:22",
+      "label": "1 K 15:22",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "dd3e3c924d71edb52a62066136cea76ea7796424",
+      "observed": "וְאֶת־הַמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "II Chronicles 16:6",
+      "label": "2 Ch 16:6",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "ca687f5a8aa911a452417fee9c570c5ecf5f38cc",
+      "observed": "וְאֶת־הַמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 22,
+      "ref": "II Kings 25:23",
+      "label": "2 K 25:23",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+      "observed": "הַמִּצְפָּ֑ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 23,
+      "ref": "II Kings 25:25",
+      "label": "25",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "fb5858ff8525f32dfc2d300e9086c853aaafe98e",
+      "observed": "בַּמִּצְפָּֽה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 24,
+      "ref": "Jeremiah 40:6",
+      "label": "Je 40:6",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "ea24cc21646d1e6ff91e747d623213d67ec1a88d",
+      "observed": "הַמִּצְפָּ֑תָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 25,
+      "ref": "Jeremiah 40",
+      "label": "40",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "ea24cc21646d1e6ff91e747d623213d67ec1a88d",
+      "observed": "6, 8, 10, 12, 13, 15: seis ocorrências de מצפה / מצפתה",
+      "status": "COMPATIVEL",
+      "note": "14 formas nos dois capítulos incluindo 40:6; diferença de contagem histórica (+12) não emendada; destino confirmado."
+    },
+    {
+      "occurrence": 26,
+      "ref": "Jeremiah 41",
+      "label": "41",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "7e6cbb713d0b06e838839ae5493a5981aad79956",
+      "observed": "1 (2), 3, 6, 10 (2), 14, 16: oito ocorrências de מצפה / מצפתה",
+      "status": "COMPATIVEL",
+      "note": "14 formas nos dois capítulos incluindo 40:6; diferença de contagem histórica (+12) não emendada; destino confirmado."
+    },
+    {
+      "occurrence": 27,
+      "ref": "Nehemiah 3:7",
+      "label": "Ne 3:7",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+      "observed": "וְהַמִּצְפָּ֑ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 28,
+      "ref": "Nehemiah 3:15",
+      "label": "15",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+      "observed": "פֶּ֣לֶךְ הַמִּצְפָּה֒",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 29,
+      "ref": "Nehemiah 3:19",
+      "label": "19",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+      "observed": "שַׂ֥ר הַמִּצְפָּ֖ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 30,
+      "ref": "Joshua 18:26",
+      "label": "Jos 18:26",
+      "kind": "UXLC",
+      "ordinal": 8518,
+      "blob": "0d5484e02c34a4bcba42586e574f95aebead3043",
+      "observed": "וְהַמִּצְפֶּ֥ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 21:5",
+      "label": "Is 21:5",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "c3b6c64f7fc34fa626d080d275301665e4bc8c9b",
+      "observed": "צָפֹ֥ה הַצָּפִ֖ית",
+      "status": "DESTINO_COMPATIVEL_ORDEM_DIVERGENTE",
+      "note": "Fonte הַצָּפִית צָפֹה; UXLC צָפֹה הַצָּפִית; não corrigido."
+    },
+    {
+      "occurrence": 2,
+      "ref": "BDB, צָפִית²",
+      "label": "צָפִית",
+      "kind": "LEXICAL",
+      "ordinal": 8519,
+      "blob": "ea942a42fcafdd01babd4f4eb929db411ed5d19e",
+      "observed": "Registro documental BDB, צָפִית²; ordinal 8528",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "I Kings 6:15",
+      "label": "1 K 6:15",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צִפָּ֥ה עֵ֖ץ ... וַיְצַ֛ף אֶת־קַרְקַ֥ע הַבַּ֖יִת בְּצַלְע֥וֹת בְּרוֹשִֽׁים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Exodus 25:11",
+      "label": "Ex 25:11",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "observed": "וְצִפִּיתָ֤ ... תְּצַפֶּ֑נּוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "I Kings 6:20",
+      "label": "1 K 6:20",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "וַיְצַפֵּ֖הוּ זָהָ֣ב סָג֑וּר וַיְצַ֥ף מִזְבֵּ֖חַ אָֽרֶז",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "I Kings 6:20",
+      "label": "20",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "וַיְצַפֵּ֖הוּ זָהָ֣ב סָג֑וּר וַיְצַ֥ף מִזְבֵּ֖חַ אָֽרֶז",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Exodus 26:29",
+      "label": "Ex 26:29",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "תְּצַפֶּ֣ה ... וְצִפִּיתָ֥",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "II Chronicles 3:10",
+      "label": "2 Ch 3:10",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "observed": "וַיְצַפּ֥וּ אֹתָ֖ם זָהָֽב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "I Kings 6:20",
+      "label": "1 K 6:20",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "וַיְצַפֵּ֖הוּ זָהָ֣ב סָג֑וּר וַיְצַ֥ף מִזְבֵּ֖חַ אָֽרֶז",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "I Kings 6",
+      "label": "1 K 6",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "15 (2), 20 (2), 21 (2), 22 (2), 30, 32, 35: formas do Pi. de צפה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "I Kings 10:18",
+      "label": "10:18",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "1e4225445c59741667b9137139c7b43c020ee813",
+      "observed": "וַיְצַפֵּ֖הוּ זָהָ֥ב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "II Chronicles 3:4",
+      "label": "2 Ch 3:4",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "observed": "וַיְצַפֵּ֥הוּ ... זָהָ֥ב טָהֽוֹר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "II Chronicles 3:10",
+      "label": "10",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "observed": "וַיְצַפּ֥וּ אֹתָ֖ם זָהָֽב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "II Chronicles 4:9",
+      "label": "4:9",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "2f2c0195789fa6a75c4ffb1c0ee8bf41280a078e",
+      "observed": "צִפָּ֥ה נְחֹֽשֶׁת",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "II Chronicles 9:17",
+      "label": "9:17",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "06c0bbc9f52f23b699fe6c15a2bbaa6e8bf3cae5",
+      "observed": "וַיְצַפֵּ֖הוּ זָהָ֥ב טָהֽוֹר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Exodus 25:11",
+      "label": "Ex 25:11",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "observed": "וְצִפִּיתָ֤ ... תְּצַפֶּ֑נּוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Exodus 25:13",
+      "label": "13",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "observed": "וְצִפִּיתָ֥ אֹתָ֖ם זָהָֽב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Exodus 25-38",
+      "label": "Ex 25–38",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "observed": "Intervalo integralmente recuperado; formas Pi. em 25, 26, 27, 30, 36, 37 e 38. Ver capítulos e candidatos.",
+      "chapters": [
+        {
+          "chapter": 25,
+          "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+          "observed": "11 (2), 13, 24, 28"
+        },
+        {
+          "chapter": 26,
+          "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+          "observed": "29 (2), 37; Pu. 32"
+        },
+        {
+          "chapter": 27,
+          "blob": "efe589d9e7464376aa4f2e0106beacd28d9b9d17",
+          "observed": "2, 6"
+        },
+        {
+          "chapter": 28,
+          "blob": "f886e067453403ad95d8a114c19ace7ee97b42fd",
+          "observed": "sem candidatos"
+        },
+        {
+          "chapter": 29,
+          "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+          "observed": "sem candidatos"
+        },
+        {
+          "chapter": 30,
+          "blob": "caaab219b2cf854607619882e330323fcfc6da5a",
+          "observed": "3, 5"
+        },
+        {
+          "chapter": 31,
+          "blob": "daf534b29750a22ea51568e90a1cd0f03e1ef03b",
+          "observed": "sem candidatos"
+        },
+        {
+          "chapter": 32,
+          "blob": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "observed": "sem candidatos"
+        },
+        {
+          "chapter": 33,
+          "blob": "013d320f0859049f1d86b2ef41d730004c6f5827",
+          "observed": "sem candidatos"
+        },
+        {
+          "chapter": 34,
+          "blob": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+          "observed": "sem candidatos"
+        },
+        {
+          "chapter": 35,
+          "blob": "04c0d82125e7d997bc63554e4765f5932c104847",
+          "observed": "sem candidatos"
+        },
+        {
+          "chapter": 36,
+          "blob": "654ee9934f8cf70e50deb438f5c95f4b9eb19f14",
+          "observed": "34, 36, 38"
+        },
+        {
+          "chapter": 37,
+          "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+          "observed": "2"
+        },
+        {
+          "chapter": 38,
+          "blob": "3dffe457ec8cab4187eedca6038d9076f8b1de72",
+          "observed": "28; substantivo 17, 19"
+        }
+      ],
+      "status": "COMPATIVEL",
+      "note": "A extração de candidatos do Pi. identificou 17 formas no intervalo, não confirma +24 da fonte. Retido também por ordem de Is 21:5."
+    },
+    {
+      "occurrence": 19,
+      "ref": "II Chronicles 3:6",
+      "label": "2 Ch 3:6",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "observed": "וַיְצַ֧ף אֶת־הַבַּ֛יִת אֶ֥בֶן יְקָרָ֖ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "I Kings 6:15",
+      "label": "1 K 6:15",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צִפָּ֥ה עֵ֖ץ ... וַיְצַ֛ף אֶת־קַרְקַ֥ע הַבַּ֖יִת בְּצַלְע֥וֹת בְּרוֹשִֽׁים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "II Kings 18:16",
+      "label": "2 K 18:16",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "observed": "אֲשֶׁ֣ר צִפָּ֔ה חִזְקִיָּ֖ה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 22,
+      "ref": "Exodus 25:11",
+      "label": "Ex 25:11",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "observed": "וְצִפִּיתָ֤ ... תְּצַפֶּ֑נּוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 23,
+      "ref": "Exodus 38:28",
+      "label": "38:28",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "3dffe457ec8cab4187eedca6038d9076f8b1de72",
+      "observed": "וְצִפָּ֥ה רָאשֵׁיהֶ֖ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 24,
+      "ref": "I Kings 6:32",
+      "label": "1 K 6:32",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "וְצִפָּ֣ה זָהָ֑ב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 25,
+      "ref": "I Kings 6:35",
+      "label": "35",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "וְצִפָּ֣ה זָהָ֔ב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 26,
+      "ref": "I Kings 6:15",
+      "label": "15",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "observed": "צִפָּ֥ה עֵ֖ץ ... וַיְצַ֛ף אֶת־קַרְקַ֥ע הַבַּ֖יִת בְּצַלְע֥וֹת בְּרוֹשִֽׁים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 27,
+      "ref": "Proverbs 26:23",
+      "label": "Pr 26:23",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "fa289832bb5132c2a23883ad6321d64eb2f6a6d2",
+      "observed": "כֶּ֣סֶף סִ֭יגִים מְצֻפֶּ֣ה עַל־חָ֑רֶשׂ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 28,
+      "ref": "Exodus 26:32",
+      "label": "Ex 26:32",
+      "kind": "UXLC",
+      "ordinal": 8519,
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "observed": "מְצֻפִּ֣ים זָהָ֔ב",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 30:22",
+      "label": "Is 30:22",
+      "kind": "UXLC",
+      "ordinal": 8520,
+      "blob": "53685278b6624b723d5632f335fbbd8c4601fa59",
+      "observed": "צִפּוּי֙ פְּסִילֵ֣י כַסְפֶּ֔ךָ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Exodus 38:17",
+      "label": "Ex 38:17",
+      "kind": "UXLC",
+      "ordinal": 8520,
+      "blob": "3dffe457ec8cab4187eedca6038d9076f8b1de72",
+      "observed": "וְצִפּ֥וּי רָאשֵׁיהֶ֖ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Exodus 38:19",
+      "label": "19",
+      "kind": "UXLC",
+      "ordinal": 8520,
+      "blob": "3dffe457ec8cab4187eedca6038d9076f8b1de72",
+      "observed": "וְצִפּ֧וּי רָאשֵׁיהֶ֛ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Numbers 17:3",
+      "label": "Nu 17:3",
+      "kind": "UXLC",
+      "ordinal": 8520,
+      "blob": "16eebddd81b99ea8bd048354a2407a6fcfdd6d9a",
+      "observed": "צִפּ֣וּי לַמִּזְבֵּ֔חַ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Numbers 17:4",
+      "label": "4",
+      "kind": "UXLC",
+      "ordinal": 8520,
+      "blob": "16eebddd81b99ea8bd048354a2407a6fcfdd6d9a",
+      "observed": "צִפּ֥וּי לַמִּזְבֵּֽחַ",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "regression": {
+    "engine": "JavaScript V8, execução real dos arquivos-fonte, formatador e overlay",
+    "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+    "source_records_identical": true,
+    "rows": 100,
+    "cards": 100,
+    "changed_rows": [
+      8502,
+      8503,
+      8504,
+      8505,
+      8506,
+      8507,
+      8508,
+      8509,
+      8511,
+      8512,
+      8513,
+      8514,
+      8515,
+      8516,
+      8517,
+      8518,
+      8520
+    ],
+    "changed_cards": [
+      8502,
+      8503,
+      8504,
+      8505,
+      8506,
+      8507,
+      8508,
+      8509,
+      8511,
+      8512,
+      8513,
+      8514,
+      8515,
+      8516,
+      8517,
+      8518,
+      8520
+    ],
+    "preserved_rows": 83,
+    "preserved_cards": 83,
+    "dom": "NÃO TESTADO"
+  },
+  "historical_count_note": "8518: discrepância de contagem histórica em Jr 40–41 registrada sem alterar a tradução; destinos contextualmente confirmados. Contagens declaradas pelo BDB não equivalem ao total de âncoras.",
+  "limits": "Fac-símile, DOM, auditoria atômica, integração e produção não certificados para 086. Reinvestigações 3640/3826 preservadas, não repetidas nesta execução parcial."
+}
