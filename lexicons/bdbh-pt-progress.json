@@ -35,11 +35,11 @@
     "pending_ordinals": []
   },
   "unintegrated": false,
-  "publication_note": "7749 traduções editoriais, 7667 certificadas em produção; 651 impedimentos, 437 rascunhos, 12 regularizações; zero auditorias atômicas.",
+  "publication_note": "7749 traduções editoriais, 7749 certificadas em produção; 651 impedimentos, 437 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_084_INTEGRADO_CERTIFICACAO_VERCEL_PENDENTE",
+  "last_round_status": "MODULO_084_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
   "registered_translation_records": 7749,
   "editorially_collated": 7749,
   "validated_statically": 7749,
@@ -5236,12 +5236,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "fb0b5b288f011790cada8f997d44f1eb81be11d9",
-    "integrated_sha": "6af33ac715cd3e0fd081fd07a233c1d377e0764c",
-    "pr": 651,
-    "deployment": "dpl_GNfXCN3fLzjSgL1xN91A5jhabHvL",
+    "editorial_sha": "3edcda9af57304acd7a45209faa95681083b3776",
+    "integrated_sha": "a82872d5a1e32218d0ddff5ff6b54e34a77ca761",
+    "pr": 652,
+    "deployment": "dpl_5PDPAqZxqtDsV4d9qA7VUjyAtku2",
     "deployment_state": "READY",
-    "registered_translation_records": 7667
+    "registered_translation_records": 7749
   },
   "next_actionable_ref": "BDB, מְצִלָּה²",
   "resolved_deferred_ordinals": [
@@ -5355,7 +5355,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-16-integracao-084.md",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-16-certificacao-vercel-084.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -23448,7 +23448,7 @@
     ],
     "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
     "parent_head": "9e279f642b1b2e1c401e1c90b9d7da82ab739367",
-    "status": "MODULO_084_INTEGRADO_CERTIFICACAO_VERCEL_PENDENTE",
+    "status": "MODULO_084_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
     "identified": 100,
     "admitted": 82,
     "held": 18,
@@ -24665,7 +24665,7 @@
       "integrated_sha": "a82872d5a1e32218d0ddff5ff6b54e34a77ca761",
       "pr": 652,
       "deployment": "dpl_5PDPAqZxqtDsV4d9qA7VUjyAtku2",
-      "deployment_state": "BUILDING",
+      "deployment_state": "READY",
       "registered_translation_records": 7749,
       "integrated_tree": "f7d0e577e5c648d55cf9d213ce4483f88f38529d",
       "manifest_blob": "13b172e3d9e8f0aa5a57d3d217c716272832616b",
@@ -24675,7 +24675,10 @@
       "report_blob": "401ab136a399a14dc5f3275cff9b233d682abdc8",
       "target": "production",
       "alias": "scriptura-lexicon.vercel.app",
-      "observed_alias_deployment": "dpl_GNfXCN3fLzjSgL1xN91A5jhabHvL"
+      "observed_alias_deployment": "dpl_5PDPAqZxqtDsV4d9qA7VUjyAtku2",
+      "aliasError": null,
+      "certification_report": "relatorios/bdbh-pt-2026-12-16-certificacao-vercel-084.md",
+      "certification_report_blob": "836aa613db85b06c105fb3032a020410ed0e9647"
     }
   }
 }
