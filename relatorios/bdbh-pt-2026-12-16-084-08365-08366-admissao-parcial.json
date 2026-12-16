@@ -1,0 +1,301 @@
+{
+  "module": "084",
+  "range": [
+    8365,
+    8366
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "6a83fb2bc42bc2e440fa3fe4db3ff1c2bc8355d4",
+  "status": "PARCIAL",
+  "admitted_ordinals": [
+    8365,
+    8366
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 20,
+    "compatible": 20,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8365,
+      "headword": "צִיָּה",
+      "ref": "BDB, צִיָּה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Hosea 2:5",
+          "label": "Ho 2:5",
+          "kind": "UXLC",
+          "uxlc_file": "hosea-2",
+          "uxlc_blob": "353a7df09a7557ca0e09f5613eac72a1a0f8120c",
+          "text_excerpt": "פֶּן־אַפְשִׁיטֶ֣נָּה עֲרֻמָּ֔ה וְהִ֨צַּגְתִּ֔יהָ כְּי֖וֹם הִוָּֽלְדָ֑הּ וְשַׂמְתִּ֣יהָ כַמִּדְבָּ֗ר וְשַׁתִּ֙הָ֙ כְּאֶ֣רֶץ צִיָּ֔ה וַהֲמִתִּ֖יהָ בַּצָּמָֽא׃",
+          "reason": "Terra árida em comparação com deserto e sede.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Psalms 105:41",
+          "label": "ψ 105:41",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-105",
+          "uxlc_blob": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+          "text_excerpt": "פָּ֣תַח צ֭וּר וַיָּז֣וּבוּ מָ֑יִם הָ֝לְכ֗וּ בַּצִּיּ֥וֹת נָהָֽר׃",
+          "reason": "Plural צִיּוֹת; água flui por regiões áridas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Job 24:19",
+          "label": "Jb 24:19",
+          "kind": "UXLC",
+          "uxlc_file": "job-24",
+          "uxlc_blob": "fa9e96ba871e0565d6c1917762dff0159134e74c",
+          "text_excerpt": "צִיָּ֤ה גַם־חֹ֗ם יִגְזְל֥וּ מֵֽימֵי־שֶׁ֗לֶג שְׁא֣וֹל חָטָֽאוּ׃",
+          "reason": "Seca e calor consomem águas da neve.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Hosea 2:5",
+          "label": "Ho 2:5",
+          "kind": "UXLC",
+          "uxlc_file": "hosea-2",
+          "uxlc_blob": "353a7df09a7557ca0e09f5613eac72a1a0f8120c",
+          "text_excerpt": "פֶּן־אַפְשִׁיטֶ֣נָּה עֲרֻמָּ֔ה וְהִ֨צַּגְתִּ֔יהָ כְּי֖וֹם הִוָּֽלְדָ֑הּ וְשַׂמְתִּ֣יהָ כַמִּדְבָּ֗ר וְשַׁתִּ֙הָ֙ כְּאֶ֣רֶץ צִיָּ֔ה וַהֲמִתִּ֖יהָ בַּצָּמָֽא׃",
+          "reason": "Comparação explícita com terra árida.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Jeremiah 2:6",
+          "label": "Je 2:6",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-2",
+          "uxlc_blob": "6e87e462ca4ec32cc5fa0c79ef6dd051f8b84400",
+          "text_excerpt": "וְלֹ֣א אָמְר֔וּ אַיֵּ֣ה יְהוָ֔ה הַמַּעֲלֶ֥ה אֹתָ֖נוּ מֵאֶ֣רֶץ מִצְרָ֑יִם הַמּוֹלִ֨יךְ אֹתָ֜נוּ בַּמִּדְבָּ֗ר בְּאֶ֨רֶץ עֲרָבָ֤ה וְשׁוּחָה֙ בְּאֶ֙רֶץ֙ צִיָּ֣ה וְצַלְמָ֔וֶת בְּאֶ֗רֶץ לֹֽא־עָ֤בַר בָּהּ֙ אִ֔ישׁ וְלֹֽא־יָשַׁ֥ב אָדָ֖ם שָֽׁם׃",
+          "reason": "אֶרֶץ צִיָּה em paralelo com עֲרָבָה.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 6,
+          "ref": "Jeremiah 50:12",
+          "label": "50:12",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-50",
+          "uxlc_blob": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+          "text_excerpt": "בּ֤וֹשָׁה אִמְּכֶם֙ מְאֹ֔ד חָפְרָ֖ה יֽוֹלַדְתְּכֶ֑ם הִנֵּה֙ אַחֲרִ֣ית גּוֹיִ֔ם מִדְבָּ֖ר צִיָּ֥ה וַעֲרָבָֽה׃",
+          "reason": "Desolação figurada de Babilônia: מִדְבָּר צִיָּה וַעֲרָבָה; a construção com אֶרֶץ é elíptica no agrupamento do BDB.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 7,
+          "ref": "Jeremiah 51:43",
+          "label": "51:43",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-51",
+          "uxlc_blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+          "text_excerpt": "הָי֤וּ עָרֶ֙יהָ֙ לְשַׁמָּ֔ה אֶ֖רֶץ צִיָּ֣ה וַעֲרָבָ֑ה אֶ֗רֶץ לֹֽא־יֵשֵׁ֤ב בָּהֵן֙ כָּל־אִ֔ישׁ וְלֹֽא־יַעֲבֹ֥ר בָּהֵ֖ן בֶּן־אָדָֽם׃",
+          "reason": "אֶרֶץ צִיָּה וַעֲרָבָה, cidades desoladas.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 8,
+          "ref": "Isaiah 41:18",
+          "label": "Is 41:18",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-41",
+          "uxlc_blob": "1469c1c17821150bfe271242fea4df8ceb711bed",
+          "text_excerpt": "אֶפְתַּ֤ח עַל־שְׁפָיִים֙ נְהָר֔וֹת וּבְת֥וֹךְ בְּקָע֖וֹת מַעְיָנ֑וֹת אָשִׂ֤ים מִדְבָּר֙ לַאֲגַם־מַ֔יִם וְאֶ֥רֶץ צִיָּ֖ה לְמוֹצָ֥אֵי מָֽיִם׃",
+          "reason": "Terra árida transformada em nascentes.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 9,
+          "ref": "Isaiah 53:2",
+          "label": "53:2",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-53",
+          "uxlc_blob": "d952fd9f127b3cc7d0078c4bf4ccb6eb498d1e31",
+          "text_excerpt": "וַיַּ֨עַל כַּיּוֹנֵ֜ק לְפָנָ֗יו וְכַשֹּׁ֙רֶשׁ֙ מֵאֶ֣רֶץ צִיָּ֔ה לֹא־תֹ֥אַר ל֖וֹ וְלֹ֣א הָדָ֑ר וְנִרְאֵ֥הוּ וְלֹֽא־מַרְאֶ֖ה וְנֶחְמְדֵֽהוּ׃",
+          "reason": "Comparação com raiz que brota de terra árida.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 10,
+          "ref": "Psalms 107:35",
+          "label": "ψ 107:35",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-107",
+          "uxlc_blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+          "text_excerpt": "יָשֵׂ֣ם מִ֭דְבָּר לַֽאֲגַם־מַ֑יִם וְאֶ֥רֶץ צִ֝יָּ֗ה לְמֹצָ֥אֵי מָֽיִם׃",
+          "reason": "Terra árida convertida em fontes.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 11,
+          "ref": "Ezekiel 19:13",
+          "label": "Ez 19:13",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-19",
+          "uxlc_blob": "0dcdf5813e060cd3deb640c404b01a3d5a81a98d",
+          "text_excerpt": "וְעַתָּ֖ה שְׁתוּלָ֣ה בַמִּדְבָּ֑ר בְּאֶ֖רֶץ צִיָּ֥ה וְצָמָֽא׃",
+          "reason": "Terra árida e sedenta, junto de deserto; figura da videira.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 12,
+          "ref": "Joel 2:20",
+          "label": "Jo 2:20",
+          "kind": "UXLC",
+          "uxlc_file": "joel-2",
+          "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+          "text_excerpt": "וְֽאֶת־הַצְּפוֹנִ֞י אַרְחִ֣יק מֵעֲלֵיכֶ֗ם וְהִדַּחְתִּיו֮ אֶל־אֶ֣רֶץ צִיָּ֣ה וּשְׁמָמָה֒ אֶת־פָּנָ֗יו אֶל־הַיָּם֙ הַקַּדְמֹנִ֔י וְסֹפ֖וֹ אֶל־הַיָּ֣ם הָאַֽחֲר֑וֹן וְעָלָ֣ה בָאְשׁ֗וֹ וְתַ֙עַל֙ צַחֲנָת֔וֹ כִּ֥י הִגְדִּ֖יל לַעֲשֽׂוֹת׃",
+          "reason": "Terra árida e desolada.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 13,
+          "ref": "Psalms 63:2",
+          "label": "ψ 63:2",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-63",
+          "uxlc_blob": "9c5e3a77466be9835022d139366081729969be50",
+          "text_excerpt": "אֱלֹהִ֤ים ׀ אֵלִ֥י אַתָּ֗ה אֲ‍ֽשַׁחֲ֫רֶ֥ךָּ צָמְאָ֬ה לְךָ֨ ׀ נַפְשִׁ֗י כָּמַ֣הּ לְךָ֣ בְשָׂרִ֑י בְּאֶֽרֶץ־צִיָּ֖ה וְעָיֵ֣ף בְּלִי־מָֽיִם׃",
+          "reason": "Terra árida e exausta, sem água; imagem da sede.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 14,
+          "ref": "Isaiah 35:1",
+          "label": "Is 35:1",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-35",
+          "uxlc_blob": "d88b1a5a965ce56b1c6cd4d57baff8e5c7ed1a40",
+          "text_excerpt": "יְשֻׂשׂ֥וּם מִדְבָּ֖ר וְצִיָּ֑ה וְתָגֵ֧ל עֲרָבָ֛ה וְתִפְרַ֖ח כַּחֲבַצָּֽלֶת׃",
+          "reason": "Deserto e terra árida em paralelo.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 15,
+          "ref": "Zephaniah 2:13",
+          "label": "Zp 2:13",
+          "kind": "UXLC",
+          "uxlc_file": "zephaniah-2",
+          "uxlc_blob": "c86fa2779123238aeee1c7e396e99fdd5122a5d1",
+          "text_excerpt": "וְיֵ֤ט יָדוֹ֙ עַל־צָפ֔וֹן וִֽיאַבֵּ֖ד אֶת־אַשּׁ֑וּר וְיָשֵׂ֤ם אֶת־נִֽינְוֵה֙ לִשְׁמָמָ֔ה צִיָּ֖ה כַּמִּדְבָּֽר׃",
+          "reason": "Nínive reduzida a desolação e aridez como deserto.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 16,
+          "ref": "Job 30:3",
+          "label": "Jb 30:3",
+          "kind": "UXLC",
+          "uxlc_file": "job-30",
+          "uxlc_blob": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+          "text_excerpt": "בְּחֶ֥סֶר וּבְכָפָ֗ן גַּ֫לְמ֥וּד הַֽעֹרְקִ֥ים צִיָּ֑ה אֶ֝֗מֶשׁ שׁוֹאָ֥ה וּמְשֹׁאָֽה׃",
+          "reason": "Os necessitados fogem para região árida.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 17,
+          "ref": "Psalms 78:17",
+          "label": "ψ 78:17",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-78",
+          "uxlc_blob": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+          "text_excerpt": "וַיּוֹסִ֣יפוּ ע֖וֹד לַחֲטֹא־ל֑וֹ לַֽמְר֥וֹת עֶ֝לְי֗וֹן בַּצִּיָּֽה׃",
+          "reason": "Rebelião no deserto, בַּצִּיָּה.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 18,
+          "ref": "Psalms 105:41",
+          "label": "105:41",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-105",
+          "uxlc_blob": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+          "text_excerpt": "פָּ֣תַח צ֭וּר וַיָּז֣וּבוּ מָ֑יִם הָ֝לְכ֗וּ בַּצִּיּ֥וֹת נָהָֽר׃",
+          "reason": "Plural צִיּוֹת confirmado.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 68,
+        "protected_blocks": 29,
+        "anchors": 18,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8366,
+      "headword": "צָיוֹן",
+      "ref": "BDB, צָיוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 25:5",
+          "label": "Is 25:5",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-25",
+          "uxlc_blob": "8cccaee780d49b3a92e5305482d5b1f7bae62337",
+          "text_excerpt": "כְּחֹ֣רֶב בְּצָי֔וֹן שְׁא֥וֹן זָרִ֖ים תַּכְנִ֑יעַ חֹ֚רֶב בְּצֵ֣ל עָ֔ב זְמִ֥יר עָֽרִיצִ֖ים יַעֲנֶֽה׃",
+          "reason": "כְּחֹרֶב בְּצָיוֹן; comparação de calor em terra seca.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 32:2",
+          "label": "32:2",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-32",
+          "uxlc_blob": "dc5da1ca4f012f072d712511f5be0939e52df84c",
+          "text_excerpt": "וְהָיָה־אִ֥ישׁ כְּמַֽחֲבֵא־ר֖וּחַ וְסֵ֣תֶר זָ֑רֶם כְּפַלְגֵי־מַ֣יִם בְּצָי֔וֹן כְּצֵ֥ל סֶֽלַע־כָּבֵ֖ד בְּאֶ֥רֶץ עֲיֵפָֽה׃",
+          "reason": "כְּפַלְגֵי־מַיִם בְּצָיוֹן, paralelo com sombra de rocha em terra exausta.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 24,
+        "protected_blocks": 7,
+        "anchors": 2,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 51,
+    "internalLinks": 250,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8365,
+      8366
+    ],
+    "newRows": [
+      8365,
+      8366
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "drafts": [],
+  "limits": "Sem certificação de DOM, fac-símile integral ou auditoria atômica."
+}

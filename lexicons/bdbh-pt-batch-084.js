@@ -738,6 +738,36 @@ window.ScripturaBDBHpt.batch084={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08361-08364-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8365,
+      "headword": "צִיָּה",
+      "ref": "BDB, צִיָּה",
+      "html": "† <big><span dir=\"rtl\">צִיָּה</span></big>  <strong>s.f. aridez, seca</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Hosea 2:5\" href=\"/Hosea.2.5\">Ho 2:5</a> +; pl. <span dir=\"rtl\">צִיּוֹת</span> <a data-ref=\"Psalms 105:41\" href=\"/Psalms.105.41\">ψ 105:41</a>;—<em>seca</em> <a data-ref=\"Job 24:19\" href=\"/Job.24.19\">Jb 24:19</a> (‖ <span dir=\"rtl\">חֹם</span>); alhures, de terra (frequentemente ‖ <span dir=\"rtl\">מִדְבָּר</span>, <span dir=\"rtl\">עֲרָבָה</span>, etc.): <span dir=\"rtl\">אֶרֶץ צ׳</span> <em>terra de seca, deserto</em> <a data-ref=\"Hosea 2:5\" href=\"/Hosea.2.5\">Ho 2:5</a> (comparação), <a data-ref=\"Jeremiah 2:6\" href=\"/Jeremiah.2.6\">Je 2:6</a>; <a data-ref=\"Jeremiah 50:12\" href=\"/Jeremiah.50.12\">50:12</a> (fig.), <a data-ref=\"Jeremiah 51:43\" href=\"/Jeremiah.51.43\">51:43</a>; <a data-ref=\"Isaiah 41:18\" href=\"/Isaiah.41.18\">Is 41:18</a>; <a data-ref=\"Isaiah 53:2\" href=\"/Isaiah.53.2\">53:2</a> (em comparação), <a data-ref=\"Psalms 107:35\" href=\"/Psalms.107.35\">ψ 107:35</a>; + <span dir=\"rtl\">צָמָא</span> <a data-ref=\"Ezekiel 19:13\" href=\"/Ezekiel.19.13\">Ez 19:13</a> (fig.), + <span dir=\"rtl\">שְׁמָמָה</span> <a data-ref=\"Joel 2:20\" href=\"/Joel.2.20\">Jo 2:20</a>, + <span dir=\"rtl\">עָיֵף</span> <a data-ref=\"Psalms 63:2\" href=\"/Psalms.63.2\">ψ 63:2</a> (fig.); <span dir=\"rtl\">צ׳</span> = <em>deserto</em> <a data-ref=\"Isaiah 35:1\" href=\"/Isaiah.35.1\">Is 35:1</a>; <a data-ref=\"Zephaniah 2:13\" href=\"/Zephaniah.2.13\">Zp 2:13</a>; <a data-ref=\"Job 30:3\" href=\"/Job.30.3\">Jb 30:3</a> <a data-ref=\"Psalms 78:17\" href=\"/Psalms.78.17\">ψ 78:17</a>; pl. <a data-ref=\"Psalms 105:41\" href=\"/Psalms.105.41\">105:41</a>.",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צִיָּה s.f. aridez, seca ;—abs. צ׳ Ho 2:5 +; pl. צִיּוֹת ψ 105:41 ;— seca Jb 24:19 (‖ חֹם ); alhures, de terra (frequentemente ‖ מִדְבָּר , עֲרָבָה , etc.): אֶרֶץ צ׳ terra de seca, deserto Ho 2:5 (comparação), Je 2:6 ; 50:12 (fig.), 51:43 ; Is 41:18 ; 53:2 (em comparação), ψ 107:35 ; + צָמָא Ez 19:13 (fig.), + שְׁמָמָה Jo 2:20 , + עָיֵף ψ 63:2 (fig.); צ׳ = deserto Is 35:1 ; Zp 2:13 ; Jb 30:3 ψ 78:17 ; pl. 105:41 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08365-08366-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8366,
+      "headword": "צָיוֹן",
+      "ref": "BDB, צָיוֹן",
+      "html": "† <big><span dir=\"rtl\">צָיוֹן</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>aridez, terreno ressequido (</strong>sobre a formação, v. Lag<sup>BN 204</sup><strong>)</strong>;—<span dir=\"rtl\">כְּחֹרֶב בְּצ׳</span> <a data-ref=\"Isaiah 25:5\" href=\"/Isaiah.25.5\">Is 25:5</a>, <span dir=\"rtl\">בְּצ׳</span> <a data-ref=\"Isaiah 32:2\" href=\"/Isaiah.32.2\">32:2</a> (‖ <span dir=\"rtl\">אֶרֶץ עֲיֵפָה</span>; ambos em comparações).",
+      "source_blob_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צָיוֹן s. [ m. ] aridez, terreno ressequido ( sobre a formação, v. Lag BN 204 ) ;— כְּחֹרֶב בְּצ׳ Is 25:5 , בְּצ׳ 32:2 (‖ אֶרֶץ עֲיֵפָה ; ambos em comparações).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-084-08365-08366-admissao-parcial.json"
     }
   ]
 };
