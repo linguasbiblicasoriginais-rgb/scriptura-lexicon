@@ -35,21 +35,21 @@
     "pending_ordinals": []
   },
   "unintegrated": false,
-  "publication_note": "83 admissões integradas; produção ainda não certificada.",
+  "publication_note": "7667 traduções editoriais e certificadas em produção; 633 impedimentos, 419 rascunhos, 12 regularizações; zero auditorias atômicas.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "72ead8562790d8b9f50b9de877929e8e29507795",
-  "last_round_status": "MODULO_083_INTEGRADO_AGUARDANDO_CERTIFICACAO_VERCEL",
+  "last_round_status": "MODULO_083_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
   "registered_translation_records": 7667,
   "editorially_collated": 7667,
   "validated_statically": 7667,
   "last_round_source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
-  "last_round_parent_head": "fb0b5b288f011790cada8f997d44f1eb81be11d9",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-15-integracao-083.md",
+  "last_round_parent_head": "df8b1f9711712a20a4dadfd2343d96390e0626ed",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-16-certificacao-vercel-083.md",
   "last_completed_ordinal": 8300,
   "last_completed_ref": "BDB, צוֹם",
   "last_round_translated_count": 9,
-  "last_round_verified_scope": "Módulo 083 integrado; certificação Vercel pendente.",
+  "last_round_verified_scope": "Módulo 083: READY e alias oficial confirmados; auditoria atômica pendente.",
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
   "last_fix_status": "BDBH_PT_04152_04154_RETENCAO_DESTINO_DOCUMENTAL",
@@ -5093,12 +5093,12 @@
     }
   ],
   "last_confirmed_integration": {
-    "editorial_sha": "227fde1b8a085b96312c6f9fe53c64429c2e2a8e",
-    "integrated_sha": "e6d077255e30bae5221d243214771a91f775785c",
-    "pr": 650,
-    "deployment": "dpl_FcazNtWEAPeetRXAWc4kP25M7JZA",
+    "editorial_sha": "fb0b5b288f011790cada8f997d44f1eb81be11d9",
+    "integrated_sha": "6af33ac715cd3e0fd081fd07a233c1d377e0764c",
+    "pr": 651,
+    "deployment": "dpl_GNfXCN3fLzjSgL1xN91A5jhabHvL",
     "deployment_state": "READY",
-    "registered_translation_records": 7584
+    "registered_translation_records": 7667
   },
   "next_actionable_ref": "BDB, צוע",
   "resolved_deferred_ordinals": [
@@ -21640,7 +21640,7 @@
     ],
     "source_sha": "729cf7ab428c55b8bb9df6e0f1f2a560447b8410",
     "parent_head": "4fc86a048e37705b497c3f8f2aafc8c18735a50c",
-    "status": "MODULO_083_INTEGRADO_AGUARDANDO_CERTIFICACAO_VERCEL",
+    "status": "MODULO_083_INTEGRADO_CERTIFICADO_VERCEL_COM_RETENCOES",
     "identified": 100,
     "admitted": 83,
     "held": 17,
@@ -23281,7 +23281,7 @@
       "integrated_sha": "6af33ac715cd3e0fd081fd07a233c1d377e0764c",
       "pr": 651,
       "deployment": "dpl_GNfXCN3fLzjSgL1xN91A5jhabHvL",
-      "deployment_state": "BUILDING",
+      "deployment_state": "READY",
       "registered_translation_records": 7667,
       "integrated_tree": "4f1c22333d02320aae1898ea937c451667e7c1e3",
       "manifest_blob": "e421ea5acff38d4d6eefff856f64dd008820e8f4",
@@ -23292,7 +23292,9 @@
       "target": "production",
       "alias": "scriptura-lexicon.vercel.app",
       "aliasError": null,
-      "observed_alias_deployment": "dpl_FcazNtWEAPeetRXAWc4kP25M7JZA"
+      "observed_alias_deployment": "dpl_GNfXCN3fLzjSgL1xN91A5jhabHvL",
+      "certification_report": "relatorios/bdbh-pt-2026-12-16-certificacao-vercel-083.md",
+      "certification_report_blob": "a4df2810f8aec013c6ae0b3e9efeb5b152275eba"
     }
   }
 }
