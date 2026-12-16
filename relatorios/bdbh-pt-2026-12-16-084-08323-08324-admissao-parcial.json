@@ -1,0 +1,634 @@
+{
+  "module": "084",
+  "range": [
+    8323,
+    8324
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "62356c76a7412e52b68851ad59c0310699e04809",
+  "status": "ADMITIDO",
+  "admitted_ordinals": [
+    8323,
+    8324
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 50,
+    "compatible": 50,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8323,
+      "headword": "צַוָּאר²",
+      "ref": "BDB, צַוָּאר²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Psalms 75:6",
+          "label": "ψ 75:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-75",
+          "uxlc_blob": "1fd8ecc8eae066304b9f6ee052d54e0710f18ace",
+          "text_excerpt": "בְצַוָּ֣אר עָתָֽק",
+          "reason": "Pescoço arrogante; leitura massorética presente, conjectura distinta preservada."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Isaiah 8:8",
+          "label": "Is 8:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-8",
+          "uxlc_blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+          "text_excerpt": "עַד־צַוָּ֖אר יַגִּ֑יעַ",
+          "reason": "Forma absoluta; limite de altura/profundidade."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Jeremiah 28:10",
+          "label": "Je 28:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-28",
+          "uxlc_blob": "b97919fe794ad0943f37ed1f1328dd3325a87232",
+          "text_excerpt": "מֵעַ֕ל צַוַּ֖אר יִרְמְיָ֣ה",
+          "reason": "Construto; retirada do jugo."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Lamentations 1:14",
+          "label": "La 1:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "lamentations-1",
+          "uxlc_blob": "c470b4db93e5307130cb4ec00c643e58a0d6b752",
+          "text_excerpt": "עָל֥וּ עַל־צַוָּארִ֖י",
+          "reason": "Sufixo de primeira pessoa; jugo das transgressões."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Nehemiah 3:5",
+          "label": "Ne 3:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nehemiah-3",
+          "uxlc_blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+          "text_excerpt": "לֹא־הֵבִ֣יאוּ צַוָּרָ֔ם בַּעֲבֹדַ֖ת",
+          "reason": "Sufixo de terceira pessoa plural; trabalho figurado."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Judges 8:21",
+          "label": "Ju 8:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-8",
+          "uxlc_blob": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+          "text_excerpt": "בְּצַוְּארֵ֥י גְמַלֵּיהֶֽם",
+          "reason": "Plural construto; adornos dos camelos."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Genesis 27:16",
+          "label": "Gn 27:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "חֶלְקַ֥ת צַוָּארָֽיו",
+          "reason": "Parte lisa do pescoço; forma plural sufixada."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Jeremiah 27:12",
+          "label": "Je 27:12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-27",
+          "uxlc_blob": "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+          "text_excerpt": "צַוְּארֵיכֶ֜ם בְּעֹ֣ל",
+          "reason": "Plural sufixado; jugo."
+        },
+        {
+          "occurrence": 9,
+          "ref": "Micah 2:3",
+          "label": "Mi 2:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "micah-2",
+          "uxlc_blob": "72292a388b666cd30a889befb79cd9c94aab166a",
+          "text_excerpt": "מִשָּׁ֜ם צַוְּארֹֽתֵיכֶ֗ם",
+          "reason": "Forma plural feminina sufixada; calamidade figurada."
+        },
+        {
+          "occurrence": 10,
+          "ref": "Genesis 41:42",
+          "label": "Gn 41:42",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-41",
+          "uxlc_blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+          "text_excerpt": "רְבִ֥ד הַזָּהָ֖ב עַל־צַוָּארֽוֹ",
+          "reason": "Colar de ouro sobre o pescoço de José."
+        },
+        {
+          "occurrence": 11,
+          "ref": "Song of Songs 1:10",
+          "label": "Ct 1:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-1",
+          "uxlc_blob": "715adf1b9bd312c1510504e3caf34d69c78e3763",
+          "text_excerpt": "צַוָּארֵ֖ךְ בַּחֲרוּזִֽים",
+          "reason": "Pescoço feminino adornado."
+        },
+        {
+          "occurrence": 12,
+          "ref": "Judges 5:30",
+          "label": "Ju 5:30",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-5",
+          "uxlc_blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+          "text_excerpt": "לְצַוְּארֵ֥י שָׁלָֽל",
+          "reason": "Leitura massorética citada; conjectura do BDB preservada."
+        },
+        {
+          "occurrence": 13,
+          "ref": "Genesis 45:14",
+          "label": "45:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-45",
+          "uxlc_blob": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+          "text_excerpt": "וַיִּפֹּ֛ל עַל־צַוְּארֵ֥י בִנְיָמִֽן־אָחִ֖יו וַיֵּ֑בְךְּ וּבִנְיָמִ֔ן בָּכָ֖ה עַל־צַוָּארָֽיו",
+          "reason": "Duas construções distintas no mesmo versículo: cair e chorar sobre o pescoço."
+        },
+        {
+          "occurrence": 14,
+          "ref": "Genesis 46:29",
+          "label": "46:29",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-46",
+          "uxlc_blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+          "text_excerpt": "וַיִּפֹּל֙ עַל־צַוָּארָ֔יו וַיֵּ֥בְךְּ עַל־צַוָּארָ֖יו",
+          "reason": "Cair e chorar; duas ocorrências."
+        },
+        {
+          "occurrence": 15,
+          "ref": "Genesis 33:4",
+          "label": "33:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-33",
+          "uxlc_blob": "e5b742e3abf9dd476abf1924a0392099dd991024",
+          "text_excerpt": "וַיִּפֹּ֥ל עַל־צַוָּארָ֖ו",
+          "reason": "UXLC conserva grafia sem yod; distinção Qr/Kt do BDB preservada."
+        },
+        {
+          "occurrence": 16,
+          "ref": "Genesis 45:14",
+          "label": "45:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-45",
+          "uxlc_blob": "ad8fec07bc477448f554fcdf8106956f6e4af3fb",
+          "text_excerpt": "וַיִּפֹּ֛ל עַל־צַוְּארֵ֥י בִנְיָמִֽן־אָחִ֖יו וַיֵּ֑בְךְּ וּבִנְיָמִ֔ן בָּכָ֖ה עַל־צַוָּארָֽיו",
+          "reason": "Duas construções distintas no mesmo versículo: cair e chorar sobre o pescoço."
+        },
+        {
+          "occurrence": 17,
+          "ref": "Genesis 46:29",
+          "label": "46:29",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-46",
+          "uxlc_blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+          "text_excerpt": "וַיִּפֹּל֙ עַל־צַוָּארָ֔יו וַיֵּ֥בְךְּ עַל־צַוָּארָ֖יו",
+          "reason": "Cair e chorar; duas ocorrências."
+        },
+        {
+          "occurrence": 18,
+          "ref": "Genesis 27:16",
+          "label": "27:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "חֶלְקַ֥ת צַוָּארָֽיו",
+          "reason": "Parte lisa do pescoço; forma plural sufixada."
+        },
+        {
+          "occurrence": 19,
+          "ref": "Song of Songs 4:4",
+          "label": "Ct 4:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-4",
+          "uxlc_blob": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+          "text_excerpt": "כְּמִגְדַּ֤ל דָּוִיד֙ צַוָּארֵ֔ךְ",
+          "reason": "Pescoço feminino comparado a torre."
+        },
+        {
+          "occurrence": 20,
+          "ref": "Song of Songs 7:5",
+          "label": "7:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-7",
+          "uxlc_blob": "273669ce93a6b18a95102372b75f22d94a3b537f",
+          "text_excerpt": "צַוָּארֵ֖ךְ כְּמִגְדַּ֣ל הַשֵּׁ֑ן",
+          "reason": "Pescoço feminino como torre de marfim."
+        },
+        {
+          "occurrence": 21,
+          "ref": "Joshua 10:24",
+          "label": "Jos 10:24",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "joshua-10",
+          "uxlc_blob": "b3746bcd22fffc8dbd6b38f4b4a75f5f4a399c88",
+          "text_excerpt": "עַֽל־צַוְּארֵ֖י הַמְּלָכִ֣ים הָאֵ֑לֶּה",
+          "reason": "Pés sobre pescoços dos reis; duas ocorrências verificadas."
+        },
+        {
+          "occurrence": 22,
+          "ref": "Genesis 27:40",
+          "label": "Gn 27:40",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "genesis-27",
+          "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+          "text_excerpt": "וּפָרַקְתָּ֥ עֻלּ֖וֹ מֵעַ֥ל צַוָּארֶֽךָ",
+          "reason": "Jugo removido do pescoço."
+        },
+        {
+          "occurrence": 23,
+          "ref": "Deuteronomy 28:48",
+          "label": "Dt 28:48",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-28",
+          "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+          "text_excerpt": "עֹ֤ל בַּרְזֶל֙ עַל־צַוָּארֶ֔ךָ",
+          "reason": "Jugo de ferro."
+        },
+        {
+          "occurrence": 24,
+          "ref": "Isaiah 10:27",
+          "label": "Is 10:27",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-10",
+          "uxlc_blob": "95b3bdd93e848072594007a2559f2dc747accfe9",
+          "text_excerpt": "וְעֻלּ֖וֹ מֵעַ֣ל צַוָּארֶ֑ךָ",
+          "reason": "Jugo sobre o pescoço."
+        },
+        {
+          "occurrence": 25,
+          "ref": "Jeremiah 27:2",
+          "label": "Je 27:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-27",
+          "uxlc_blob": "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+          "text_excerpt": "וּנְתַתָּ֖ם עַל־צַוָּארֶֽךָ",
+          "reason": "Ataduras e jugos sobre o pescoço."
+        },
+        {
+          "occurrence": 26,
+          "ref": "Jeremiah 27:8",
+          "label": "8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-27",
+          "uxlc_blob": "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+          "text_excerpt": "צַוָּאר֔וֹ בְּעֹ֖ל",
+          "reason": "Submissão ao jugo."
+        },
+        {
+          "occurrence": 27,
+          "ref": "Jeremiah 27:11",
+          "label": "11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-27",
+          "uxlc_blob": "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+          "text_excerpt": "צַוָּאר֛וֹ בְּעֹ֥ל",
+          "reason": "Submissão ao jugo."
+        },
+        {
+          "occurrence": 28,
+          "ref": "Jeremiah 27:12",
+          "label": "12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-27",
+          "uxlc_blob": "33e1462ad7362deea0549cda6c2e38b1d31a320c",
+          "text_excerpt": "צַוְּארֵיכֶ֜ם בְּעֹ֣ל",
+          "reason": "Plural sufixado; jugo."
+        },
+        {
+          "occurrence": 29,
+          "ref": "Jeremiah 28:10",
+          "label": "28:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-28",
+          "uxlc_blob": "b97919fe794ad0943f37ed1f1328dd3325a87232",
+          "text_excerpt": "מֵעַ֕ל צַוַּ֖אר יִרְמְיָ֣ה",
+          "reason": "Construto; retirada do jugo."
+        },
+        {
+          "occurrence": 30,
+          "ref": "Jeremiah 28:11",
+          "label": "11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-28",
+          "uxlc_blob": "b97919fe794ad0943f37ed1f1328dd3325a87232",
+          "text_excerpt": "מֵעַ֕ל צַוַּ֖אר כָּל־הַגּוֹיִ֑ם",
+          "reason": "Jugo das nações."
+        },
+        {
+          "occurrence": 31,
+          "ref": "Jeremiah 28:12",
+          "label": "12",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-28",
+          "uxlc_blob": "b97919fe794ad0943f37ed1f1328dd3325a87232",
+          "text_excerpt": "מֵעַ֗ל צַוַּ֛אר יִרְמְיָ֥ה",
+          "reason": "Jugo removido de Jeremias."
+        },
+        {
+          "occurrence": 32,
+          "ref": "Jeremiah 28:14",
+          "label": "14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-28",
+          "uxlc_blob": "b97919fe794ad0943f37ed1f1328dd3325a87232",
+          "text_excerpt": "עַל־צַוַּ֣אר ׀ כָּל־הַגּוֹיִ֣ם",
+          "reason": "Jugo das nações."
+        },
+        {
+          "occurrence": 33,
+          "ref": "Jeremiah 30:8",
+          "label": "30:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-30",
+          "uxlc_blob": "48f9c91097acca702c973a8eda04ffe2c4bade5c",
+          "text_excerpt": "עֻלּוֹ֙ מֵעַ֣ל צַוָּארֶ֔ךָ",
+          "reason": "Jugo quebrado."
+        },
+        {
+          "occurrence": 34,
+          "ref": "Lamentations 1:14",
+          "label": "La 1:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "lamentations-1",
+          "uxlc_blob": "c470b4db93e5307130cb4ec00c643e58a0d6b752",
+          "text_excerpt": "עָל֥וּ עַל־צַוָּארִ֖י",
+          "reason": "Sufixo de primeira pessoa; jugo das transgressões."
+        },
+        {
+          "occurrence": 35,
+          "ref": "Isaiah 52:2",
+          "label": "Is 52:2",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-52",
+          "uxlc_blob": "b2bb2487291fc0a4c1943ffa40fce0d1e0800181",
+          "text_excerpt": "מוֹסרֵ֣י צַוָּארֵ֔ךְ",
+          "reason": "Ataduras do pescoço."
+        },
+        {
+          "occurrence": 36,
+          "ref": "Nehemiah 3:5",
+          "label": "Ne 3:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "nehemiah-3",
+          "uxlc_blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+          "text_excerpt": "לֹא־הֵבִ֣יאוּ צַוָּרָ֔ם בַּעֲבֹדַ֖ת",
+          "reason": "Sufixo de terceira pessoa plural; trabalho figurado."
+        },
+        {
+          "occurrence": 37,
+          "ref": "Micah 2:3",
+          "label": "Mi 2:3",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "micah-2",
+          "uxlc_blob": "72292a388b666cd30a889befb79cd9c94aab166a",
+          "text_excerpt": "מִשָּׁ֜ם צַוְּארֹֽתֵיכֶ֗ם",
+          "reason": "Forma plural feminina sufixada; calamidade figurada."
+        },
+        {
+          "occurrence": 38,
+          "ref": "Ezekiel 21:34",
+          "label": "Ez 21:34",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-21",
+          "uxlc_blob": "22c9c6da449ae9edeee1628fe02f5f4991e50c70",
+          "text_excerpt": "אֶֽל־צַוְּארֵי֙ חַֽלְלֵ֣י רְשָׁעִ֔ים",
+          "reason": "Pescoços dos mortos no contexto da espada."
+        },
+        {
+          "occurrence": 39,
+          "ref": "Isaiah 8:8",
+          "label": "Is 8:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-8",
+          "uxlc_blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+          "text_excerpt": "עַד־צַוָּ֖אר יַגִּ֑יעַ",
+          "reason": "Forma absoluta; limite de altura/profundidade."
+        },
+        {
+          "occurrence": 40,
+          "ref": "Isaiah 30:28",
+          "label": "30:28",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-30",
+          "uxlc_blob": "53685278b6624b723d5632f335fbbd8c4601fa59",
+          "text_excerpt": "עַד־צַוָּ֣אר יֶֽחֱצֶ֔ה",
+          "reason": "Limite da inundação figurada."
+        },
+        {
+          "occurrence": 41,
+          "ref": "Habakkuk 3:13",
+          "label": "Hb 3:13",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "habakkuk-3",
+          "uxlc_blob": "e0bc082caa1525250b8d27a13f1e5ff11978d1f4",
+          "text_excerpt": "יְס֥וֹד עַד־צַוָּ֖אר",
+          "reason": "Limite figurado."
+        },
+        {
+          "occurrence": 42,
+          "ref": "Psalms 75:6",
+          "label": "ψ 75:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-75",
+          "uxlc_blob": "1fd8ecc8eae066304b9f6ee052d54e0710f18ace",
+          "text_excerpt": "בְצַוָּ֣אר עָתָֽק",
+          "reason": "Pescoço arrogante; leitura massorética presente, conjectura distinta preservada."
+        },
+        {
+          "occurrence": 43,
+          "ref": "Job 15:26",
+          "label": "Jb 15:26",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-15",
+          "uxlc_blob": "7ce8b6451a7a4750ecbe97a7b1e3fa58f2a47581",
+          "text_excerpt": "יָר֣וּץ אֵלָ֣יו בְּצַוָּ֑אר",
+          "reason": "Ímpio investindo contra Deus."
+        },
+        {
+          "occurrence": 44,
+          "ref": "Lamentations 5:5",
+          "label": "La 5:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "lamentations-5",
+          "uxlc_blob": "0da606c0ce05b0e5bb3f9b8e1d1690713a95f095",
+          "text_excerpt": "עַ֤ל צַוָּארֵ֙נוּ֙ נִרְדָּ֔פְנוּ",
+          "reason": "Texto citado presente; dúvida e emendas mantidas como hipóteses."
+        },
+        {
+          "occurrence": 45,
+          "ref": "Judges 8:21",
+          "label": "Ju 8:21",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-8",
+          "uxlc_blob": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+          "text_excerpt": "בְּצַוְּארֵ֥י גְמַלֵּיהֶֽם",
+          "reason": "Plural construto; adornos dos camelos."
+        },
+        {
+          "occurrence": 46,
+          "ref": "Judges 8:26",
+          "label": "26",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "judges-8",
+          "uxlc_blob": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+          "text_excerpt": "בְּצַוְּארֵ֥י גְמַלֵּיהֶֽם",
+          "reason": "Adornos dos camelos."
+        },
+        {
+          "occurrence": 47,
+          "ref": "Hosea 10:11",
+          "label": "Ho 10:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "hosea-10",
+          "uxlc_blob": "4cb50ad1388573a53e2124916c83d5c76502bbb2",
+          "text_excerpt": "עַל־ט֖וּב צַוָּארָ֑הּ",
+          "reason": "Pescoço da novilha, figura de Efraim."
+        },
+        {
+          "occurrence": 48,
+          "ref": "Job 39:19",
+          "label": "Jb 39:19",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-39",
+          "uxlc_blob": "2831b597a2d2b650d37b3659eba82bc9986a2323",
+          "text_excerpt": "תַלְבִּ֖ישׁ צַוָּאר֣וֹ רַעְמָֽה",
+          "reason": "Pescoço do cavalo."
+        },
+        {
+          "occurrence": 49,
+          "ref": "Job 41:14",
+          "label": "41:14",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "job-41",
+          "uxlc_blob": "f6c2a29a13248e8355c4403c2f418b34f5fffb8a",
+          "text_excerpt": "בְּֽ֭צַוָּארוֹ יָלִ֣ין עֹ֑ז",
+          "reason": "Pescoço do animal descrito no artigo como crocodilo."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 172,
+        "protected_blocks": 72,
+        "anchors": 49,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8324,
+      "headword": "צַוָּרוֹן",
+      "ref": "BDB, צַוָּרוֹן",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Song of Songs 4:9",
+          "label": "Ct 4:9",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "song-of-songs-4",
+          "uxlc_blob": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+          "text_excerpt": "בְּאַחַ֥ד עֲנָ֖ק מִצַּוְּרֹנָֽיִךְ",
+          "reason": "Plural sufixado; ornamento do pescoço."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 14,
+        "protected_blocks": 3,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    }
+  ],
+  "overlay_blob": "5d54800415d2c81584110ec107556bd2a4766692",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 20,
+    "internalLinks": 115,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8323,
+      8324
+    ],
+    "newRows": [
+      8323,
+      8324
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "regression_method": "Execução JavaScript efetiva do módulo, formatador e overlays em objetos window isolados; comparação de cartões, linhas e fontes. Detector de href corrigido para distinguir atributo de proveniência data-bdbh-source-href.",
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8325
+}
