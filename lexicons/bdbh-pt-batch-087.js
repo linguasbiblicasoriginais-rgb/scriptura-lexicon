@@ -35,6 +35,21 @@ window.ScripturaBDBHpt.batch087={
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08601-08606-admissao-parcial.json"
     },
     {
+      "ordinal": 8605,
+      "headword": "צְרוֹר",
+      "ref": "BDB, צְרוֹר",
+      "html": "† I. <big><span dir=\"rtl\">צְרוֹר</span></big>  <strong>s.m.</strong> <sup><a data-ref=\"Haggai 1:6\" href=\"/Haggai.1.6\">Hg 1:6</a></sup> <strong>feixe, embrulho, bolsa, saco (</strong>propõe <em>uma ligação</em>, isto é, algo atado<strong>)</strong>;—<span dir=\"rtl\">צ׳</span> abs. <a data-ref=\"Amos 9:9\" href=\"/Amos.9.9\">Am 9:9</a> +, cstr. <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">Gn 42:35</a> +; pl. cstr. <span dir=\"rtl\">צְרֹרוֹת</span> v <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">35</a>;—<em>feixe</em> ou <em>bolsa</em> (porta-moedas) de dinheiro <a data-ref=\"Genesis 42:35\" href=\"/Genesis.42.35\">42:35</a><sup>(×2)</sup> (E), <a data-ref=\"Proverbs 7:20\" href=\"/Proverbs.7.20\">Pr 7:20</a>; <span dir=\"rtl\">צ׳ הַמֹּר</span> <a data-ref=\"Song of Songs 1:13\" href=\"/Song_of_Songs.1.13\">Ct 1:13</a> (fig. do amado); <span dir=\"rtl\">צְרוּרָה בִּצ׳ הַחַיִּים</span> <a data-ref=\"I Samuel 25:29\" href=\"/I_Samuel.25.29\">1 S 25:29</a> (fig.; veja <a data-ref=\"BDB, צָרַר\" href=\"/BDB,_צָרַר\", dir=\"rtl\">I. צרר</a>); <span dir=\"rtl\">חָתֻם בִּצ׳ פִּשְׁעִי</span> <a data-ref=\"Job 14:17\" href=\"/Job.14.17\">Jb 14:17</a> (isto é, oculto, esquecido Hi Bu al.; > al. <em>entesourado</em>), <span dir=\"rtl\">צ׳ נָקוּב</span> <a data-ref=\"Haggai 1:6\" href=\"/Haggai.1.6\">Hg 1:6</a> (veja <a data-ref=\"BDB, נָקַב\" href=\"/BDB,_נָקַב\", dir=\"rtl\">I. נקב</a>).",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† I. צְרוֹר s.m. Hg 1:6 feixe, embrulho, bolsa, saco ( propõe uma ligação , isto é, algo atado ) ;— צ׳ abs. Am 9:9 +, cstr. Gn 42:35 +; pl. cstr. צְרֹרוֹת v 35 ;— feixe ou bolsa (porta-moedas) de dinheiro 42:35 (×2) (E),",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08602-08605-08613-decisoes.json"
+    },
+    {
       "ordinal": 8606,
       "headword": "מֵצַר²",
       "ref": "BDB, מֵצַר²",
