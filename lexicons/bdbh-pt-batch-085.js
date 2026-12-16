@@ -588,6 +588,66 @@ window.ScripturaBDBHpt.batch085={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08446-08450-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8451,
+      "headword": "צֶ֫מֶר",
+      "ref": "BDB, צֶ֫מֶר",
+      "html": "† <big><span dir=\"rtl\">צֶ֫מֶר</span></big>  <strong>s.m.</strong> <a data-ref=\"Ezekiel 44:17\" href=\"/Ezekiel.44.17\">Ez 44:17</a> <strong>lã</strong>;—abs. <span dir=\"rtl\">צ׳</span> <a data-ref=\"Isaiah 1:18\" href=\"/Isaiah.1.18\">Is 1:18</a>, <span dir=\"rtl\">צָ֑מֶר</span> <a data-ref=\"Leviticus 13:48\" href=\"/Leviticus.13.48\">Lv 13:48</a>; cstr. <span dir=\"rtl\">צֶ֫מֶר</span> <a data-ref=\"Ezekiel 27:18\" href=\"/Ezekiel.27.18\">Ez 27:18</a> (veja abaixo); suf. <span dir=\"rtl\">צַמְרִי</span> <a data-ref=\"Hosea 2:7\" href=\"/Hosea.2.7\">Ho 2:7</a>, <a data-ref=\"Hosea 2:11\" href=\"/Hosea.2.11\">11</a>;—<em>lã</em> (geralmente com <span dir=\"rtl\">פִּשְׁתִּי(ם)</span> <em>linho, tecido de linho</em>): em estado natural <span dir=\"rtl\">גִּזַּת הַצּ׳</span> <a data-ref=\"Judges 6:37\" href=\"/Judges.6.37\">Ju 6:37</a>, <span dir=\"rtl\">אֵילִים צ׳</span> <a data-ref=\"II Kings 3:4\" href=\"/II_Kings.3.4\">2 K 3:4</a> (mas construção difícil, e <span dir=\"rtl\">צ׳</span> talvez glosa); <a data-ref=\"Hosea 2:7\" href=\"/Hosea.2.7\">Ho 2:7</a>, <a data-ref=\"Hosea 2:11\" href=\"/Hosea.2.11\">11</a> (como dádiva de valor); branca <a data-ref=\"Isaiah 1:18\" href=\"/Isaiah.1.18\">Is 1:18</a> (sím.; ‖ <span dir=\"rtl\">שֶׁלֶג</span>), símile da neve <a data-ref=\"Psalms 147:16\" href=\"/Psalms.147.16\">ψ 147:16</a> (pelos flocos brancos); <em>branca</em> (?) <em>lã</em> como mercadoria <a data-ref=\"Ezekiel 27:18\" href=\"/Ezekiel.27.18\">Ez 27:18</a> (<span dir=\"rtl\">צ׳ צָ֑חַר</span>, mas quanto ao texto veja <a data-ref=\"BDB, צַ֫חַר\" href=\"/BDB,_צַ֫חַר\", dir=\"rtl\">צַּ֫חַר</a>), <a data-ref=\"Proverbs 31:13\" href=\"/Proverbs.31.13\">Pr 31:13</a>; presa da traça <a data-ref=\"Isaiah 51:8\" href=\"/Isaiah.51.8\">Is 51:8</a> (sím.); confeccionada em vestes <a data-ref=\"Deuteronomy 22:11\" href=\"/Deuteronomy.22.11\">Dt 22:11</a>, <span dir=\"rtl\">בֶּגֶד צ׳</span> <a data-ref=\"Leviticus 13:47\" href=\"/Leviticus.13.47\">Lv 13:47</a>, <a data-ref=\"Leviticus 13:59\" href=\"/Leviticus.13.59\">59</a> cf. v. <a data-ref=\"Leviticus 13:48\" href=\"/Leviticus.13.48\">48</a>, <a data-ref=\"Leviticus 13:52\" href=\"/Leviticus.13.52\">52</a>; <span dir=\"rtl\">בֶּגֶד</span> omitido <a data-ref=\"Ezekiel 34:3\" href=\"/Ezekiel.34.3\">Ez 34:3</a>; <a data-ref=\"Ezekiel 44:17\" href=\"/Ezekiel.44.17\">44:17</a>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צֶ֫מֶר s.m. Ez 44:17 lã ;—abs. צ׳ Is 1:18 , צָ֑מֶר Lv 13:48 ; cstr. צֶ֫מֶר Ez 27:18 (veja abaixo); suf. צַמְרִי Ho 2:7 , 11 ;— lã (geralmente com פִּשְׁתִּי(ם) linho, tecido de linho ): em estado natural גִּזַּת הַצּ׳ Ju 6:37 , אֵילִים צ׳ 2 K 3:4 (mas construção difícil, e צ׳ talvez glosa); Ho 2:7 , 11 (como dádiva de valor); branca Is 1:18 (sím.; ‖ שֶׁלֶג ), símile da neve ψ 147:16 (pelos flocos brancos); branca (?) lã como mercadoria Ez 27:18 ( צ׳ צָ֑חַר , mas quanto ao texto veja צַּ֫חַר ),",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08451-08454-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8452,
+      "headword": "צַמֶּ֫רֶת",
+      "ref": "BDB, צַמֶּ֫רֶת",
+      "html": "† <big><span dir=\"rtl\">צַמֶּ֫רֶת</span></big>  <strong>s.f. copa de árvore (</strong>possivelmente pela aparência <em>lanosa</em>, semelhante a penas<strong>)</strong>;—<span dir=\"rtl\">צ׳</span> cstr., de cedro (em fig.) <a data-ref=\"Ezekiel 17:3\" href=\"/Ezekiel.17.3\">Ez 17:3</a>, <a data-ref=\"Ezekiel 17:22\" href=\"/Ezekiel.17.22\">22</a>, assim com suf. <span dir=\"rtl\">צַמַּרְתּוֹ</span> <a data-ref=\"Ezekiel 31:3\" href=\"/Ezekiel.31.3\">31:3</a>, <a data-ref=\"Ezekiel 31:10\" href=\"/Ezekiel.31.10\">10</a>; de árvores altas em geral, <span dir=\"rtl\">צַמַּרְתָּם</span> v. <a data-ref=\"Ezekiel 31:14\" href=\"/Ezekiel.31.14\">14</a>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צַמֶּ֫רֶת s.f. copa de árvore ( possivelmente pela aparência lanosa , semelhante a penas ) ;— צ׳ cstr., de cedro (em fig.) Ez 17:3 , 22 , assim com suf. צַמַּרְתּוֹ 31:3 , 10 ; de árvores altas em geral, צַמַּרְתָּם v. 14 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08451-08454-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8453,
+      "headword": "צְמָרִי",
+      "ref": "BDB, צְמָרִי",
+      "html": "† <big><span dir=\"rtl\">צְמָרִי</span></big>  <strong>adj. gent.</strong> com art. como subst. colet. <strong>(</strong>povo da cidade chamada <em>Ṣimirra</em> em assírio, COT<sup>Gn</sup> Dl<sup>Pa 281 f.</sup>, egípcio <em>Ḏa-(m)-ma-rḁ</em> WMM<sup>As. u. Eur. 187</sup>; TelAm. <em>Ṣumur</em> segundo Zim<sup>ZPV xiii (1890), 145</sup> Jastr<sup>JBL xii (1893), 63</sup>; gr. τὰ Σίμυρα, etc., p. ex. Strabo<sup>xvi, 2, 12</sup>, > Wkl<sup>MVG 1896, 203 f., cf. TelAm. 40</sup> pensa que <span dir=\"rtl\">צ׳</span>, Σίμυρα, = assírio <em>Zimarra</em>, distinto de <em>Ṣimirra-Ṣumur</em><strong>)</strong>;—<span dir=\"rtl\">הַצּ׳</span> <a data-ref=\"Genesis 10:18\" href=\"/Genesis.10.18\">Gn 10:18</a> = <a data-ref=\"I Chronicles 1:16\" href=\"/I_Chronicles.1.16\">1 Ch 1:16</a>, 𝔊 τὸν Σαμαραῖον; <a data-ref=\"Ezekiel 27:11\" href=\"/Ezekiel.27.11\">Ez 27:11</a> Co lê <span dir=\"rtl\">וּצְמָרִים</span> por <span dir=\"rtl\">וְגַמָּדִים</span> (veja); Toy Krae conservam <span dir=\"rtl\">וְג׳</span>;—cf. moderno <em>Ṣumra</em>, ao norte de Trípoli e ao sul de Ruad (Arvad), veja Pietschm<sup>Phön. 39</sup> Bäd<sup>Pal. 3 (1898), 407</sup>.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צְמָרִי adj. gent. com art. como subst. colet. ( povo da cidade chamada Ṣimirra em assírio, COT Gn Dl Pa 281 f. , egípcio Ḏa-(m)-ma-rḁ WMM As. u. Eur. 187 ; TelAm. Ṣumur segundo Zim ZPV xiii (1890), 145 Jastr JBL xii (1893), 63 ; gr. τὰ Σίμυρα, etc., p. ex. Strabo xvi, 2, 12 , > Wkl MVG 1896, 203 f., cf. TelAm. 40 pensa que צ׳ , Σίμυρα, = assírio Zimarra , distinto de Ṣimirra-Ṣumur ) ;— הַצּ׳ Gn 10:18 = 1 Ch 1:16 , 𝔊 τὸν Σαμαραῖον; Ez 27:11 Co lê וּצְמָרִים por וְגַמָּדִים (veja); Toy Krae co",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08451-08454-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8454,
+      "headword": "צְמָרַיִם",
+      "ref": "BDB, צְמָרַיִם",
+      "html": "† <big><span dir=\"rtl\">צְמָרַיִם</span></big>  <strong>n. pr. loc. </strong><br><strong>1.</strong>  em Benjamim <a data-ref=\"Joshua 18:22\" href=\"/Joshua.18.22\">Jos 18:22</a>, Σαρα, A Σεμριμ, 𝔊L Σαμαρειμ, talvez <em>Es-samra</em>, ao norte de Jericó Buhl<sup>Geogr. 180</sup>.<br><strong>2.</strong>  <span dir=\"rtl\">הַר־צ׳</span> monte em Efraim <a data-ref=\"II Chronicles 13:4\" href=\"/II_Chronicles.13.4\">2 Ch 13:4</a>, Σομορων, desconhecido.",
+      "source_blob_sha": "ab84e117d99088bcf62b575015705e9724a59d95",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† צְמָרַיִם n. pr. loc. 1. em Benjamim Jos 18:22 , Σαρα, A Σεμριμ, 𝔊L Σαμαρειμ, talvez Es-samra , ao norte de Jericó Buhl Geogr. 180 . 2. הַר־צ׳ monte em Efraim 2 Ch 13:4 , Σομορων, desconhecido.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-085-08451-08454-admissao-parcial.json"
     }
   ]
 };
