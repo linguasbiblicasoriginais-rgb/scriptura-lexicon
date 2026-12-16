@@ -1,0 +1,104 @@
+{
+  "module": "084",
+  "range": [
+    8321,
+    8322
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "630f918a304181d198a1d928499e428817f86bee",
+  "status": "ADMITIDO",
+  "admitted_ordinals": [
+    8321,
+    8322
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 2,
+    "compatible": 2,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 0,
+    "compatible": 0,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8321,
+      "headword": "מָצוּק²",
+      "ref": "BDB, מָצוּק²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Samuel 2:8",
+          "label": "1 S 2:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-2",
+          "uxlc_blob": "27cd05827205b7097e0ada3caca73ca2072733b1",
+          "text_excerpt": "כִּ֤י לַֽיהוָה֙ מְצֻ֣קֵי אֶ֔רֶץ",
+          "reason": "Plural construto; suportes da terra pertencem a YHWH."
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Samuel 14:5",
+          "label": "14:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-14",
+          "uxlc_blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+          "text_excerpt": "הַשֵּׁ֧ן הָאֶחָ֛ד מָצ֥וּק מִצָּפ֖וֹן",
+          "reason": "Forma massorética atestada; significado difícil e proposta de supressão preservados."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 18,
+        "protected_blocks": 6,
+        "anchors": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8322,
+      "headword": "צור",
+      "ref": "BDB, צור",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 20,
+        "protected_blocks": 5,
+        "anchors": 0,
+        "structural_identity": true
+      }
+    }
+  ],
+  "overlay_blob": "9801579b5203508f948f65381039601d1e2797ad",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 18,
+    "internalLinks": 65,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8321,
+      8322
+    ],
+    "newRows": [
+      8321,
+      8322
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8323
+}

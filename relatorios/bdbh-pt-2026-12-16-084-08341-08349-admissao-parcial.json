@@ -1,0 +1,381 @@
+{
+  "module": "084",
+  "range": [
+    8341,
+    8349
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "9ef3a6ace1aff166abae36aa40ef681c1650f952",
+  "status": "PARCIAL_COM_RETENCOES",
+  "admitted_ordinals": [
+    8342,
+    8343,
+    8344,
+    8346,
+    8347,
+    8348,
+    8349
+  ],
+  "held_ordinals": [
+    8341,
+    8345
+  ],
+  "biblical": {
+    "examined": 14,
+    "compatible": 12,
+    "divergent": 2
+  },
+  "lexical": {
+    "examined": 1,
+    "compatible": 0,
+    "divergent": 1
+  },
+  "articles": [
+    {
+      "ordinal": 8341,
+      "headword": "צִחָא",
+      "ref": "BDB, צִחָא",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צִיּוּן²",
+          "label": "צִיחָא",
+          "kind": "LEXICAL",
+          "target_ordinal": 8369,
+          "target_blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+          "reason": "Alvo documental צִיּוּן² remete a צוה; a remissão visível צִיחָא corresponde ao artigo 8370 (mesmo módulo), que cita explicitamente בְּנֵי צִחָא. Não alterar destino sem autorização.",
+          "status": "DIVERGENTE"
+        }
+      ],
+      "structural": {
+        "tags": 6,
+        "protected_blocks": 2,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8342,
+      "headword": "צחה",
+      "ref": "BDB, צחה",
+      "anchors": [],
+      "structural": {
+        "tags": 20,
+        "protected_blocks": 4,
+        "anchors": 0,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8343,
+      "headword": "צִחֶה",
+      "ref": "BDB, צִחֶה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 5:13",
+          "label": "Is 5:13",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-5",
+          "uxlc_blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+          "text_excerpt": "וַהֲמוֹנ֖וֹ צִחֵ֥ה צָמָֽא׃",
+          "reason": "Estado construto; multidão sedenta.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 16,
+        "protected_blocks": 4,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8344,
+      "headword": "צָחַח",
+      "ref": "BDB, צָחַח",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Lamentations 4:7",
+          "label": "La 4:7",
+          "kind": "UXLC",
+          "uxlc_file": "lamentations-4",
+          "uxlc_blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+          "text_excerpt": "זַכּ֤וּ נְזִירֶ֙יהָ֙ מִשֶּׁ֔לֶג צַח֖וּ מֵחָלָ֑ב",
+          "reason": "Comparação de brancura, paralelo com neve.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 45,
+        "protected_blocks": 9,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8345,
+      "headword": "צַח²",
+      "ref": "BDB, צַח²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 18:4",
+          "label": "Is 18:4",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-18",
+          "uxlc_blob": "d48e84c6d374e50d95e5236f437ae70aa6c9a075",
+          "text_excerpt": "כְּחֹ֥ם צַח֙ עֲלֵי־א֔וֹר",
+          "reason": "Fonte חֹם צַת versus UXLC כְּחֹם צַח; divergência consonantal ת/ח; sem emenda autorizada.",
+          "status": "DIVERGENTE"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Jeremiah 4:11",
+          "label": "Je 4:11",
+          "kind": "UXLC",
+          "uxlc_file": "jeremiah-4",
+          "uxlc_blob": "044a3520aa8a01da69cf3e654283dee3aa0e07f4",
+          "text_excerpt": "ר֣וּחַ צַ֤ח שְׁפָיִים֙ בַּמִּדְבָּ֔ר",
+          "reason": "Vento do deserto.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Song of Songs 5:10",
+          "label": "Ct 5:10",
+          "kind": "UXLC",
+          "uxlc_file": "song-of-songs-5",
+          "uxlc_blob": "5c4b0cd74bb56a7f176d36d8e481cefc7cd48dda",
+          "text_excerpt": "דּוֹדִ֥י צַח֙ וְאָד֔וֹם",
+          "reason": "Descrição do amado.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Lamentations 4:7",
+          "label": "La 4:7",
+          "kind": "UXLC",
+          "uxlc_file": "lamentations-4",
+          "uxlc_blob": "9547052645409c269634c0308640f8e8c1f8e7fe",
+          "text_excerpt": "זַכּ֤וּ נְזִירֶ֙יהָ֙ מִשֶּׁ֔לֶג צַח֖וּ מֵחָלָ֑ב",
+          "reason": "Comparação de brancura, paralelo com neve.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Isaiah 32:4",
+          "label": "Is 32:4",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-32",
+          "uxlc_blob": "dc5da1ca4f012f072d712511f5be0939e52df84c",
+          "text_excerpt": "לְדַבֵּ֥ר צָחֽוֹת׃",
+          "reason": "Fonte לְדַבֵּר צַחוֹת, UXLC לְדַבֵּר צָחוֹת; divergência de vocalização.",
+          "status": "DIVERGENTE"
+        }
+      ],
+      "structural": {
+        "tags": 38,
+        "protected_blocks": 10,
+        "anchors": 5,
+        "structural_identity": true
+      },
+      "decision": "RETIDO"
+    },
+    {
+      "ordinal": 8346,
+      "headword": "צָחִיחַ",
+      "ref": "BDB, צָחִיחַ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 24:7",
+          "label": "Ez 24:7",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-24",
+          "uxlc_blob": "5ca2f13cbd7d733bd16adf8bdbb18d3df4aec86d",
+          "text_excerpt": "עַל־צְחִ֥יחַ סֶ֖לַע שָׂמָ֑תְהוּ",
+          "reason": "Sangue exposto sobre rocha.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 24:8",
+          "label": "8",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-24",
+          "uxlc_blob": "5ca2f13cbd7d733bd16adf8bdbb18d3df4aec86d",
+          "text_excerpt": "עַל־צְחִ֣יחַ סָ֑לַע לְבִלְתִּ֖י הִכָּסֽוֹת׃",
+          "reason": "Sangue não coberto.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Ezekiel 26:4",
+          "label": "26:4",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-26",
+          "uxlc_blob": "d86f8b9b03abe8bc25761c3efa076034339532d3",
+          "text_excerpt": "וְנָתַתִּ֥י אוֹתָ֖הּ לִצְחִ֥יחַ סָֽלַע׃",
+          "reason": "Tiro reduzida a rocha nua.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 4,
+          "ref": "Ezekiel 26:14",
+          "label": "14",
+          "kind": "UXLC",
+          "uxlc_file": "ezekiel-26",
+          "uxlc_blob": "d86f8b9b03abe8bc25761c3efa076034339532d3",
+          "text_excerpt": "וּנְתַתִּ֞יךְ לִצְחִ֣יחַ סֶ֗לַע מִשְׁטַ֤ח חֲרָמִים֙",
+          "reason": "Lugar de estender redes.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 5,
+          "ref": "Nehemiah 4:7",
+          "label": "Ne 4:7",
+          "kind": "UXLC",
+          "uxlc_file": "nehemiah-4",
+          "uxlc_blob": "dbe56008916b228387cfad57381928ca7cc2d91d",
+          "text_excerpt": "מֵאַחֲרֵ֥י לַחוֹמָ֖ה בַּצְּחִיחִ֑ים",
+          "reason": "Qere בַּצְּחִיחִים; Ketiv בצחחיים confirmado pelo aparato UXLC; hipótese preservada.",
+          "status": "COMPATIVEL",
+          "variants": [
+            {
+              "kind": "k",
+              "text": "בצחחיים"
+            },
+            {
+              "kind": "q",
+              "text": "בַּצְּחִיחִ֑ים"
+            }
+          ]
+        }
+      ],
+      "structural": {
+        "tags": 28,
+        "protected_blocks": 9,
+        "anchors": 5,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8347,
+      "headword": "צְחִיחָה",
+      "ref": "BDB, צְחִיחָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Psalms 68:7",
+          "label": "ψ 68:7",
+          "kind": "UXLC",
+          "uxlc_file": "psalms-68",
+          "uxlc_blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+          "text_excerpt": "אַ֥ךְ ס֝וֹרֲרִ֗ים שָׁכְנ֥וּ צְחִיחָֽה׃",
+          "reason": "Terra árida dos rebeldes.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 10,
+        "protected_blocks": 3,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8348,
+      "headword": "צַחְצָחָה",
+      "ref": "BDB, צַחְצָחָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 58:11",
+          "label": "Is 58:11",
+          "kind": "UXLC",
+          "uxlc_file": "isaiah-58",
+          "uxlc_blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+          "text_excerpt": "וְהִשְׂבִּ֤יעַ בְּצַחְצָחוֹת֙ נַפְשֶׁ֔ךָ",
+          "reason": "Regiões áridas em contraste com jardim regado.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structural": {
+        "tags": 14,
+        "protected_blocks": 3,
+        "anchors": 1,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    },
+    {
+      "ordinal": 8349,
+      "headword": "צחן",
+      "ref": "BDB, צחן",
+      "anchors": [],
+      "structural": {
+        "tags": 22,
+        "protected_blocks": 5,
+        "anchors": 0,
+        "structural_identity": true
+      },
+      "decision": "ADMITIDO"
+    }
+  ],
+  "drafts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08341-rascunho.json",
+      "blob": "785567fdaeba93f25728a7549a11c01ade30457c"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-08345-rascunho.json",
+      "blob": "2b30f24712cdb9ca35041c7875dd4c72a3da126f"
+    }
+  ],
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8350,
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 39,
+    "internalLinks": 185,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8342,
+      8343,
+      8344,
+      8346,
+      8347,
+      8348,
+      8349
+    ],
+    "newRows": [
+      8342,
+      8343,
+      8344,
+      8346,
+      8347,
+      8348,
+      8349
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "overlay_blob": "685ca349d65331afc31d9e9216deb4dcfa48143f"
+}

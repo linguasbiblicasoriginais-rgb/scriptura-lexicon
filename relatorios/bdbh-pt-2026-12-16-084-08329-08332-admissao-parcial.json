@@ -1,0 +1,269 @@
+{
+  "module": "084",
+  "range": [
+    8329,
+    8332
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "a5e49a04aed38242d83f6b2a8184a9bb77d216d8",
+  "status": "ADMITIDO",
+  "admitted_ordinals": [
+    8329,
+    8330,
+    8331,
+    8332
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 12,
+    "compatible": 12,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 2,
+    "compatible": 2,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8329,
+      "headword": "צוּר³",
+      "ref": "BDB, צוּר³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 43:11",
+          "label": "Ez 43:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-43",
+          "uxlc_blob": "8a9742f5d28be53047cfef6292fbf28e703431d7",
+          "text_excerpt": "צוּרַ֣ת הַבַּ֡יִת ... וְכָל־צ֨וּרֹתָ֤יו ... הוֹדַ֣ע אוֹתָ֔ם וּכְתֹ֖ב ... אֶת־כָּל־צוּרָת֛וֹ",
+          "reason": "Forma nominal e contexto da emenda, plurais e sufixos; conjecturas e distinções Kt/Qr da fonte preservadas. UXLC exibido não certifica separadamente o aparato Kt/Qr."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 43:10",
+          "label": "10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-43",
+          "uxlc_blob": "8a9742f5d28be53047cfef6292fbf28e703431d7",
+          "text_excerpt": "הַגֵּ֤ד אֶת־בֵּֽית־יִשְׂרָאֵל֙",
+          "reason": "Paralelo contextual explícito do verbo informar/mostrar, sem afirmar presença de צור."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Ezekiel 43:11",
+          "label": "11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-43",
+          "uxlc_blob": "8a9742f5d28be53047cfef6292fbf28e703431d7",
+          "text_excerpt": "צוּרַ֣ת הַבַּ֡יִת ... וְכָל־צ֨וּרֹתָ֤יו ... הוֹדַ֣ע אוֹתָ֔ם וּכְתֹ֖ב ... אֶת־כָּל־צוּרָת֛וֹ",
+          "reason": "Forma nominal e contexto da emenda, plurais e sufixos; conjecturas e distinções Kt/Qr da fonte preservadas. UXLC exibido não certifica separadamente o aparato Kt/Qr."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Exodus 32:4",
+          "label": "Ex 32:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "exodus-32",
+          "uxlc_blob": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+          "text_excerpt": "וַיָּ֤צַר אֹתוֹ֙ בַּחֶ֔רֶט",
+          "reason": "Moldar com instrumento de gravação; verbo atestado."
+        },
+        {
+          "occurrence": 5,
+          "ref": "I Kings 7:15",
+          "label": "1 K 7:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-kings-7",
+          "uxlc_blob": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+          "text_excerpt": "וַיָּ֛צַר אֶת־שְׁנֵ֥י הָעַמּוּדִ֖ים נְחֹ֑שֶׁת",
+          "reason": "Forma massorética citada, acusativo da matéria; proposta וַיִּצֹּק preservada."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Jeremiah 1:5",
+          "label": "Je 1:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "jeremiah-1",
+          "uxlc_blob": "1ed8c9b5ee479f1f8ecf2e6d38e97c8a7568506d",
+          "text_excerpt": "בְּטֶ֨רֶם אֶצָּרְךָ֤ בַבֶּ֙טֶן֙",
+          "reason": "Formar no ventre; remissão explícita a יָצַר. UXLC exibido não certifica separadamente a grafia Kt da fonte."
+        },
+        {
+          "occurrence": 7,
+          "ref": "BDB, יָצַר",
+          "label": "יצר",
+          "kind": "LEXICAL",
+          "status": "COMPATIVEL",
+          "target_ordinal": 4116,
+          "target_blob": "ba593cc80ac248bb86846c8473781853b78d033e",
+          "reason": "Artigo יָצַר contém remissão explícita a Jr 1.5 no paradigma; consultado."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 73,
+        "protected_blocks": 23,
+        "anchors": 7,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8330,
+      "headword": "צוּרָה",
+      "ref": "BDB, צוּרָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 43:11",
+          "label": "Ez 43:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-43",
+          "uxlc_blob": "8a9742f5d28be53047cfef6292fbf28e703431d7",
+          "text_excerpt": "צוּרַ֣ת הַבַּ֡יִת ... וְכָל־צ֨וּרֹתָ֤יו ... הוֹדַ֣ע אוֹתָ֔ם וּכְתֹ֖ב ... אֶת־כָּל־צוּרָת֛וֹ",
+          "reason": "Forma nominal e contexto da emenda, plurais e sufixos; conjecturas e distinções Kt/Qr da fonte preservadas. UXLC exibido não certifica separadamente o aparato Kt/Qr."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Ezekiel 43:11",
+          "label": "11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-43",
+          "uxlc_blob": "8a9742f5d28be53047cfef6292fbf28e703431d7",
+          "text_excerpt": "צוּרַ֣ת הַבַּ֡יִת ... וְכָל־צ֨וּרֹתָ֤יו ... הוֹדַ֣ע אוֹתָ֔ם וּכְתֹ֖ב ... אֶת־כָּל־צוּרָת֛וֹ",
+          "reason": "Forma nominal e contexto da emenda, plurais e sufixos; conjecturas e distinções Kt/Qr da fonte preservadas. UXLC exibido não certifica separadamente o aparato Kt/Qr."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Ezekiel 43:11",
+          "label": "11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-43",
+          "uxlc_blob": "8a9742f5d28be53047cfef6292fbf28e703431d7",
+          "text_excerpt": "צוּרַ֣ת הַבַּ֡יִת ... וְכָל־צ֨וּרֹתָ֤יו ... הוֹדַ֣ע אוֹתָ֔ם וּכְתֹ֖ב ... אֶת־כָּל־צוּרָת֛וֹ",
+          "reason": "Forma nominal e contexto da emenda, plurais e sufixos; conjecturas e distinções Kt/Qr da fonte preservadas. UXLC exibido não certifica separadamente o aparato Kt/Qr."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Psalms 49:15",
+          "label": "ψ 49:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-49",
+          "uxlc_blob": "95b8a845e6f77c5cacff41557cacba35c6f469d4",
+          "text_excerpt": "וְ֭צוּרָם לְבַלּ֥וֹת שְׁא֗וֹל",
+          "reason": "Qere/forma de leitura visível compatível; Kt צירם conforme BDB, não demonstrado separadamente pelo leitor UXLC."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 36,
+        "protected_blocks": 12,
+        "anchors": 4,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8331,
+      "headword": "צִיר",
+      "ref": "BDB, צִיר",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Isaiah 45:16",
+          "label": "Is 45:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-45",
+          "uxlc_blob": "2b05d017e9f74776758553a530ed1408944b7eb7",
+          "text_excerpt": "חָרָשֵׁ֖י צִירִֽים",
+          "reason": "Fabricantes de imagens; plural confirmado."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Psalms 49:15",
+          "label": "ψ 49:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-49",
+          "uxlc_blob": "95b8a845e6f77c5cacff41557cacba35c6f469d4",
+          "text_excerpt": "וְ֭צוּרָם לְבַלּ֥וֹת שְׁא֗וֹל",
+          "reason": "Qere/forma de leitura visível compatível; Kt צירם conforme BDB, não demonstrado separadamente pelo leitor UXLC."
+        },
+        {
+          "occurrence": 3,
+          "ref": "BDB, צוּרָה",
+          "label": "צוּרָה",
+          "kind": "LEXICAL",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8330,
+          "target_blob": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+          "reason": "Artigo צוּרָה contém Sl 49.15 Qr e Kt צירם; remissão correspondente."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 20,
+        "protected_blocks": 6,
+        "anchors": 3,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8332,
+      "headword": "צור²",
+      "ref": "BDB, צור²",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 26,
+        "protected_blocks": 6,
+        "anchors": 0,
+        "structural_identity": true
+      }
+    }
+  ],
+  "overlay_blob": "2cac45c14c72c2dc93581433b8e289a23d23c5f2",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 26,
+    "internalLinks": 162,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8329,
+      8330,
+      8331,
+      8332
+    ],
+    "newRows": [
+      8329,
+      8330,
+      8331,
+      8332
+    ],
+    "previousRecordsPreserved": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "limits": "Compatibilidade do destino contextual não equivale a certificação independente do aparato Kt/Qr ou variantes das versões antigas; preservadas as atribuições da fonte.",
+  "next_actionable_ordinal": 8333
+}

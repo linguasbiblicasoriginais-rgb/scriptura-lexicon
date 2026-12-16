@@ -1,0 +1,447 @@
+{
+  "module": "084",
+  "range": [
+    8301,
+    8310
+  ],
+  "source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+  "inventory_blob": "f33c4280f30788ead8bf636f106bc296805dbef2",
+  "parent_head": "9e279f642b1b2e1c401e1c90b9d7da82ab739367",
+  "status": "ADMITIDO",
+  "admitted_ordinals": [
+    8301,
+    8302,
+    8303,
+    8304,
+    8305,
+    8306,
+    8307,
+    8308,
+    8309,
+    8310
+  ],
+  "held_ordinals": [],
+  "biblical": {
+    "examined": 20,
+    "compatible": 20,
+    "divergent": 0
+  },
+  "lexical": {
+    "examined": 1,
+    "compatible": 1,
+    "divergent": 0
+  },
+  "articles": [
+    {
+      "ordinal": 8301,
+      "headword": "צוע",
+      "ref": "BDB, צוע",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 14,
+        "protected_blocks": 2,
+        "anchors": 0,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8302,
+      "headword": "צַעֲצֻעִים",
+      "ref": "BDB, צַעֲצֻעִים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "II Chronicles 3:10",
+          "label": "2 Ch 3:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-chronicles-3",
+          "uxlc_blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+          "text_excerpt": "מַעֲשֵׂ֖ה צַעֲצֻעִ֑ים",
+          "reason": "Trabalho de imagens; dois querubins."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 16,
+        "protected_blocks": 3,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8303,
+      "headword": "צוּף",
+      "ref": "BDB, צוּף",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Lamentations 3:54",
+          "label": "La 3:54",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "lamentations-3",
+          "uxlc_blob": "cf76cf0e3441f85ea214b36a81d73af580be6507",
+          "text_excerpt": "צָֽפוּ־מַ֥יִם עַל־רֹאשִׁ֖י",
+          "reason": "Qal perfeito plural, água sobre a cabeça, figurado."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Deuteronomy 11:4",
+          "label": "Dt 11:4",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "deuteronomy-11",
+          "uxlc_blob": "328965b21f859ec2e4c253e504f718cdf8cdeb05",
+          "text_excerpt": "הֵצִ֜יף אֶת־מֵ֤י יַם־סוּף֙ עַל־פְּנֵיהֶ֔ם",
+          "reason": "Hiphil, inundar."
+        },
+        {
+          "occurrence": 3,
+          "ref": "II Kings 6:6",
+          "label": "2 K 6:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "2-kings-6",
+          "uxlc_blob": "6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86",
+          "text_excerpt": "וַיָּ֖צֶף הַבַּרְזֶֽל",
+          "reason": "Hiphil, fazer flutuar o ferro."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 48,
+        "protected_blocks": 11,
+        "anchors": 3,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8304,
+      "headword": "צוּף²",
+      "ref": "BDB, צוּף²",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Proverbs 16:24",
+          "label": "Pr 16:24",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "proverbs-16",
+          "uxlc_blob": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+          "text_excerpt": "צוּף־דְּ֭בַשׁ אִמְרֵי־נֹ֑עַם",
+          "reason": "Construto; palavras agradáveis como favo."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Psalms 19:11",
+          "label": "ψ 19:11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-19",
+          "uxlc_blob": "31a13aeb28f85b5b3a384e10d7e21c8a89c58032",
+          "text_excerpt": "מִ֝דְּבַ֗שׁ וְנֹ֣פֶת צוּפִֽים",
+          "reason": "Plural; comparação figurada com mel."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 24,
+        "protected_blocks": 6,
+        "anchors": 2,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8305,
+      "headword": "צוּף³",
+      "ref": "BDB, צוּף³",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Samuel 1:1",
+          "label": "1 S 1:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-1",
+          "uxlc_blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+          "text_excerpt": "מִן־הָרָמָתַ֛יִם צוֹפִ֖ים ... בֶן־צ֖וּף אֶפְרָתִֽי",
+          "reason": "Gentílico proposto conjectural; genealogia também contém ben Ṣuph."
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 6:20",
+          "label": "1 Ch 6:20",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-6",
+          "uxlc_blob": "b6973c0d812eecdaa32a89988924796cda5580ad",
+          "text_excerpt": "בֶּן־צוּף֙",
+          "reason": "Qr e variantes UXLC confirmados: k ציף, q צוּף֙."
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Chronicles 6:11",
+          "label": "11",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-chronicles-6",
+          "uxlc_blob": "b6973c0d812eecdaa32a89988924796cda5580ad",
+          "text_excerpt": "צוֹפַ֥י בְּנ֖וֹ",
+          "reason": "Nome do levita; identidade qualificada no BDB."
+        },
+        {
+          "occurrence": 4,
+          "ref": "I Samuel 9:5",
+          "label": "1 S 9:5",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-9",
+          "uxlc_blob": "76d541de07de1a1b09a191cece7032c6fd4af512",
+          "text_excerpt": "בְּאֶ֣רֶץ צ֔וּף",
+          "reason": "Terra de Ṣuph."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 24,
+        "protected_blocks": 9,
+        "anchors": 4,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8306,
+      "headword": "צוּפִי",
+      "ref": "BDB, צוּפִי",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "I Samuel 1:1",
+          "label": "1 S 1:1",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "1-samuel-1",
+          "uxlc_blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+          "text_excerpt": "מִן־הָרָמָתַ֛יִם צוֹפִ֖ים ... בֶן־צ֖וּף אֶפְרָתִֽי",
+          "reason": "Gentílico proposto conjectural; genealogia também contém ben Ṣuph."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 10,
+        "protected_blocks": 3,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8307,
+      "headword": "צָפָה",
+      "ref": "BDB, צָפָה",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 32:6",
+          "label": "Ez 32:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-32",
+          "uxlc_blob": "12279a8fa5d1b0caa6463bdb73bedb716e352b3d",
+          "text_excerpt": "אֶ֧רֶץ צָפָתְךָ֛ מִדָּמְךָ֖",
+          "reason": "Forma sufixada; sangue."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 12,
+        "protected_blocks": 3,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8308,
+      "headword": "צוֹפַי",
+      "ref": "BDB, צוֹפַי",
+      "anchors": [],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 6,
+        "protected_blocks": 2,
+        "anchors": 0,
+        "structural_identity": true
+      },
+      "unlinked_reference": "ii. צוּף = ordinal 8305, confirmado no mesmo módulo."
+    },
+    {
+      "ordinal": 8309,
+      "headword": "צוֹפִים",
+      "ref": "BDB, צוֹפִים",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "BDB, צוּפִי",
+          "label": "צוּפִי",
+          "kind": "LEXICAL",
+          "status": "COMPATIVEL",
+          "target_ordinal": 8306,
+          "target_source_sha": "3faaee607fea86fbdff18e65bc3acf4cd580164a",
+          "reason": "Alvo único no módulo, gentílico com leitura proposta."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 6,
+        "protected_blocks": 2,
+        "anchors": 1,
+        "structural_identity": true
+      }
+    },
+    {
+      "ordinal": 8310,
+      "headword": "צוּץ",
+      "ref": "BDB, צוּץ",
+      "anchors": [
+        {
+          "occurrence": 1,
+          "ref": "Ezekiel 7:10",
+          "label": "Ez 7:10",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "ezekiel-7",
+          "uxlc_blob": "86d5fd1cebb02057838c4f33a7181d2846397ef6",
+          "text_excerpt": "צָ֚ץ הַמַּטֶּ֔ה פָּרַ֖ח הַזָּדֽוֹן",
+          "reason": "Qal perfeito; vara floresce, figurado."
+        },
+        {
+          "occurrence": 2,
+          "ref": "Psalms 90:6",
+          "label": "ψ 90:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-90",
+          "uxlc_blob": "938166ab98a3da65684c02cc4c06285a6a515a3e",
+          "text_excerpt": "בַּ֭בֹּקֶר יָצִ֣יץ וְחָלָ֑ף",
+          "reason": "Imperf. singular; erva no contexto."
+        },
+        {
+          "occurrence": 3,
+          "ref": "Psalms 103:15",
+          "label": "103:15",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-103",
+          "uxlc_blob": "b7c87a166f7bc48e6ffaa14786def901384c410d",
+          "text_excerpt": "אֱ֭נוֹשׁ כֶּחָצִ֣יר יָמָ֑יו כְּצִ֥יץ הַ֝שָּׂדֶ֗ה כֵּ֣ן יָצִֽיץ",
+          "reason": "Homem comparado à flor."
+        },
+        {
+          "occurrence": 4,
+          "ref": "Isaiah 27:6",
+          "label": "Is 27:6",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "isaiah-27",
+          "uxlc_blob": "732580c3d7be7cedca02e2f2a2f5f16209dff1fb",
+          "text_excerpt": "יָצִ֥יץ וּפָרַ֖ח יִשְׂרָאֵ֑ל",
+          "reason": "Florescimento figurado de Israel."
+        },
+        {
+          "occurrence": 5,
+          "ref": "Psalms 72:16",
+          "label": "ψ 72:16",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-72",
+          "uxlc_blob": "d0141f253610aa61bdd74747fab12ba3123e71da",
+          "text_excerpt": "וְיָצִ֥יצוּ מֵ֝עִ֗יר כְּעֵ֣שֶׂב הָאָֽרֶץ",
+          "reason": "Imperf. plural com waw; florescimento."
+        },
+        {
+          "occurrence": 6,
+          "ref": "Psalms 92:8",
+          "label": "92:8",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-92",
+          "uxlc_blob": "ef10096564e5c00d0bc9519791f2d4f95e35c61d",
+          "text_excerpt": "וַ֭יָּצִיצוּ כָּל־פֹּ֣עֲלֵי אָ֑וֶן",
+          "reason": "Plural; prosperar, paralelo a פרח."
+        },
+        {
+          "occurrence": 7,
+          "ref": "Psalms 132:18",
+          "label": "ψ 132:18",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "psalms-132",
+          "uxlc_blob": "e541485ef7ac9219cc32f95ecef2e0a3830ae9f2",
+          "text_excerpt": "וְ֝עָלָ֗יו יָצִ֥יץ נִזְרֽוֹ",
+          "reason": "Brilho/florescimento da coroa."
+        },
+        {
+          "occurrence": 8,
+          "ref": "Numbers 17:23",
+          "label": "Nu 17:23",
+          "kind": "UXLC",
+          "status": "COMPATIVEL",
+          "uxlc_file": "numbers-17",
+          "uxlc_blob": "16eebddd81b99ea8bd048354a2407a6fcfdd6d9a",
+          "text_excerpt": "וַיֹּ֤צֵֽא פֶ֙רַח֙ וַיָּ֣צֵֽץ צִ֔יץ",
+          "reason": "Hiphil, vara de Arão produz flores."
+        }
+      ],
+      "decision": "ADMITIDO",
+      "structural": {
+        "tags": 81,
+        "protected_blocks": 22,
+        "anchors": 8,
+        "structural_identity": true
+      }
+    }
+  ],
+  "overlay_blob": "89537a5718405ad4eb5a118dd6da7f9c1fd82c6a",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "cards": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 10,
+    "internalLinks": 21,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "newChanged": [
+      8301,
+      8302,
+      8303,
+      8304,
+      8305,
+      8306,
+      8307,
+      8308,
+      8309,
+      8310
+    ],
+    "newRows": [
+      8301,
+      8302,
+      8303,
+      8304,
+      8305,
+      8306,
+      8307,
+      8308,
+      8309,
+      8310
+    ],
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "browser": "NÃO TESTADO",
+  "audit": "BLOQUEADA",
+  "next_actionable_ordinal": 8311
+}
