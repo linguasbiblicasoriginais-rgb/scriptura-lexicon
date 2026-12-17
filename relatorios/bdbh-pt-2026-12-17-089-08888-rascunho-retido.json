@@ -1,0 +1,48 @@
+{
+  "module": "089",
+  "source_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+  "ordinal": 8888,
+  "headword": "קְפָדָה",
+  "ref": "BDB, קְפָדָה",
+  "html": "† <big>[<span dir=\"rtl\">קְפָדָה</span>]</big>  <strong>s.</strong>[<strong>f.</strong>, Albr<sup>ZAW xvi (1896), 116</sup> cf. Sta<sup>§ 308a</sup>] <strong>estremecimento (</strong>cf. <span dir=\"rtl\">ܩܦܰܕ</span>, da pele, = <span dir=\"rtl\">סָמַר</span> <a data-ref=\"Psalms 119:20\" href=\"/Psalms.119.20\">ψ 119:20</a>, veja-se Thes<strong>)</strong>;—abs. <span dir=\"rtl\">קְפָ֫דָה־בָא</span> <a data-ref=\"Ezekiel 7:25\" href=\"/Ezekiel.7.25\">Ez 7:25</a> (leia-se <span dir=\"rtl\">בָּאָה</span> Co Krae, e, sobre o acento, veja-se Ges<sup>§ 29 e</sup>).",
+  "original": [
+    "† <big>[<span dir=\"rtl\">קְפָדָה</span>]</big>  <strong>n.</strong>[<strong>f.</strong>, Albr<sup>ZAW xvi (1896), 116</sup> cf. Sta<sup>§ 308a</sup>] <strong>shuddering (</strong>cf. <span dir=\"rtl\">ܩܦܰܕ</span>, of skin, = <span dir=\"rtl\">סָמַר</span> <a data-ref=\"Psalms 119:20\" href=\"/Psalms.119.20\">ψ 119:20</a>, v. Thes<strong>)</strong>;—abs. <span dir=\"rtl\">קְפָ֫דָה־בָא</span> <a data-ref=\"Ezekiel 7:25\" href=\"/Ezekiel.7.25\">Ez 7:25</a> (read <span dir=\"rtl\">בָּאָה</span> Co Krae, and on tone v. Ges<sup>§ 29 e</sup>)."
+  ],
+  "translation_status": "TRADUCAO_INTEGRAL_DO_TEXTO_DISPONIVEL_RASCUNHO",
+  "publication_status": "RETIDO",
+  "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+  "reason": "Sl 119:20 não contém סמר; Sl 119:120 contém סָמַר. Âncora comparativa inadequada preservada.",
+  "census": [
+    {
+      "ordinal": 8888,
+      "occurrence": 1,
+      "ref": "Psalms 119:20",
+      "label": "ψ 119:20",
+      "href": "/Psalms.119.20",
+      "kind": "UXLC",
+      "uxlc_file": "scriptures/texts/uxlc-psalms-119.js",
+      "uxlc_blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "verse": "גָּרְסָ֣ה נַפְשִׁ֣י לְתַאֲבָ֑ה אֶֽל־מִשְׁפָּטֶ֥יךָ בְכָל־עֵֽת׃",
+      "variants": [],
+      "status": "DESTINO_OU_GRAFIA_DIVERGENTE",
+      "form": "קפדה, paralelo comparativo סמר",
+      "note": "Sl 119:20 não contém סמר; Sl 119:120 contém סָמַר. Âncora comparativa inadequada preservada."
+    },
+    {
+      "ordinal": 8888,
+      "occurrence": 2,
+      "ref": "Ezekiel 7:25",
+      "label": "Ez 7:25",
+      "href": "/Ezekiel.7.25",
+      "kind": "UXLC",
+      "uxlc_file": "scriptures/texts/uxlc-ezekiel-7.js",
+      "uxlc_blob": "86d5fd1cebb02057838c4f33a7181d2846397ef6",
+      "verse": "קְפָ֖דָה־בָ֑א וּבִקְשׁ֥וּ שָׁל֖וֹם וָאָֽיִן׃",
+      "variants": [],
+      "status": "DESTINO_CONFIRMADO_CONTEXTUALMENTE",
+      "form": "קפדה, paralelo comparativo סמר",
+      "note": ""
+    }
+  ],
+  "source_preserved": true
+}
