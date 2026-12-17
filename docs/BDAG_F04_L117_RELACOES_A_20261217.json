@@ -1,0 +1,484 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L117",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    5281,
+    5285
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "7550b096c269a710504e82b40a8c16006c01140f",
+  "historicalEvidence": [
+    "8bfb868ddd03161c684d76e3c31337f4e6a35954"
+  ],
+  "sourceFnv": "4aaf28f6",
+  "sourceIndividualDigest": "7a5a473f",
+  "sourceProjectionDigest": "4977e7f8",
+  "sourceOrdinalProjectionDigest": "f66e3386",
+  "records": [
+    {
+      "ordinal": 5281,
+      "line": 54978,
+      "sourceFnv": "44e80636",
+      "markers": [
+        {
+          "index": 5436,
+          "inLine": 1,
+          "text": "ὁλοκληρία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0253.js",
+      "blob": "e00f88e4c4f4cd7563e9cf6f89e989c7fda72f99",
+      "component": 253,
+      "position": 16,
+      "id": "entry-bdag-0253-16",
+      "rowId": "entry-bdag-0253-16",
+      "cardId": "entry-bdag-0253-16",
+      "rowLemma": "ὁλοκληρία, ας, ἡ",
+      "cardLemma": "ὁλοκληρία, ας, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "8bfb868ddd03161c684d76e3c31337f4e6a35954",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0253-16",
+        "cardId": "entry-bdag-0253-16",
+        "rowLemma": "ὁλοκληρία, ας, ἡ",
+        "cardLemma": "ὁλοκληρία, ας, ἡ",
+        "meta": "substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "structuralProblems": []
+      },
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5282,
+      "line": 54982,
+      "sourceFnv": "0449ea7e",
+      "markers": [
+        {
+          "index": 5437,
+          "inLine": 1,
+          "text": "ὁλόκληρος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0253.js",
+      "blob": "e00f88e4c4f4cd7563e9cf6f89e989c7fda72f99",
+      "component": 253,
+      "position": 17,
+      "id": "entry-bdag-0253-17",
+      "rowId": "entry-bdag-0253-17",
+      "cardId": "entry-bdag-0253-17",
+      "rowLemma": "ὁλόκληρος, ον",
+      "cardLemma": "ὁλόκληρος, ον",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "8bfb868ddd03161c684d76e3c31337f4e6a35954",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0253-17",
+        "cardId": "entry-bdag-0253-17",
+        "rowLemma": "ὁλόκληρος, ον",
+        "cardLemma": "ὁλόκληρος, ον",
+        "meta": "adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "structuralProblems": []
+      },
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5283,
+      "line": 54986,
+      "sourceFnv": "4c38c7d8",
+      "markers": [
+        {
+          "index": 5438,
+          "inLine": 1,
+          "text": "ὀλολύζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0253.js",
+      "blob": "e00f88e4c4f4cd7563e9cf6f89e989c7fda72f99",
+      "component": 253,
+      "position": 18,
+      "id": "entry-bdag-0253-18",
+      "rowId": "entry-bdag-0253-18",
+      "cardId": "entry-bdag-0253-18",
+      "rowLemma": "ὀλολύζω",
+      "cardLemma": "ὀλολύζω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "8bfb868ddd03161c684d76e3c31337f4e6a35954",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0253-18",
+        "cardId": "entry-bdag-0253-18",
+        "rowLemma": "ὀλολύζω",
+        "cardLemma": "ὀλολύζω",
+        "meta": "verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "structuralProblems": []
+      },
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5284,
+      "line": 54991,
+      "sourceFnv": "bbc9e189",
+      "markers": [
+        {
+          "index": 5439,
+          "inLine": 1,
+          "text": "ὅλος, η, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0253.js",
+      "blob": "e00f88e4c4f4cd7563e9cf6f89e989c7fda72f99",
+      "component": 253,
+      "position": 19,
+      "id": "entry-bdag-0253-19",
+      "rowId": "entry-bdag-0253-19",
+      "cardId": "entry-bdag-0253-19",
+      "rowLemma": "ὅλος, η, ον",
+      "cardLemma": "ὅλος, η, ον",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "8bfb868ddd03161c684d76e3c31337f4e6a35954",
+      "sourceC22": 1,
+      "sourceC25": 8,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0253-19",
+        "cardId": "entry-bdag-0253-19",
+        "rowLemma": "ὅλος, η, ον",
+        "cardLemma": "ὅλος, η, ον",
+        "meta": "adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "structuralProblems": []
+      },
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5285,
+      "line": 55020,
+      "sourceFnv": "ec373c97",
+      "markers": [
+        {
+          "index": 5440,
+          "inLine": 1,
+          "text": "ὁλοτελής, ές"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0253.js",
+      "blob": "e00f88e4c4f4cd7563e9cf6f89e989c7fda72f99",
+      "component": 253,
+      "position": 20,
+      "id": "entry-bdag-0253-20",
+      "rowId": "entry-bdag-0253-20",
+      "cardId": "entry-bdag-0253-20",
+      "rowLemma": "ὁλοτελής, ές",
+      "cardLemma": "ὁλοτελής, ές",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "8bfb868ddd03161c684d76e3c31337f4e6a35954",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0253-20",
+        "cardId": "entry-bdag-0253-20",
+        "rowLemma": "ὁλοτελής, ές",
+        "cardLemma": "ὁλοτελής, ές",
+        "meta": "adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "structuralProblems": []
+      },
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0253.js",
+      "blob": "e00f88e4c4f4cd7563e9cf6f89e989c7fda72f99",
+      "registryPosition": 253,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        5281,
+        5285
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ],
+  "collisionProof": []
+}
