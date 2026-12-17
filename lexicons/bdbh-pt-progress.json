@@ -35,11 +35,11 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 088: 100 decisões, 84 admissões, 16 retenções, revisão complementar concluída; integração/produção pendentes.",
+  "publication_note": "Módulo 088 integrado via PR #656; produção aguardando READY e alias independente.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
-  "last_round_status": "MODULO_088_REVISTO_AGUARDANDO_INTEGRACAO",
+  "last_round_status": "MODULO_088_INTEGRADO_AGUARDANDO_CONFIRMACAO_PRODUCAO",
   "registered_translation_records": 8068,
   "editorially_collated": 8068,
   "validated_statically": 8068,
@@ -6010,7 +6010,7 @@
     }
   ],
   "last_round_regularized_count": 0,
-  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-17-087-certificacao-producao.json",
+  "last_integration_evidence": "relatorios/bdbh-pt-2026-12-17-integracao-088.md",
   "partial_module_066": {
     "status": "MODULO_066_INTEGRADO_PUBLICADO_COM_RETENCOES",
     "source_sha": "3c7841b37a1686cfb7e0fa010a6703f979874c7e",
@@ -30973,7 +30973,7 @@
     ],
     "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
     "parent_head": "57f3736d3376c6aaba579fa2e4dff388aa93ba17",
-    "status": "REVISAO_COMPLEMENTAR_CONCLUIDA_INTEGRACAO_PENDENTE",
+    "status": "INTEGRADO_AGUARDANDO_CONFIRMACAO_PRODUCAO",
     "identified": 100,
     "admitted": 84,
     "held": 16,
@@ -32435,6 +32435,19 @@
           "sha": "b92f39e04a536de96fbdfaebc4c981b13362a0a3"
         }
       ]
+    },
+    "integration": {
+      "editorial_sha": "67f15b0fd2426e964be5e1e10f8a42adf94b8724",
+      "integrated_sha": "b8edeeb007dc54a66e12cec645e4e59299e80967",
+      "pr": 656,
+      "merged": true,
+      "manifest_blob": "8ce2407e73d97a27b0c6c52408daaa3c4414c27c",
+      "manifest_count": 2417,
+      "deployment": "dpl_Hvfz6eRDkD21UvHLRQ5synT6M8Tx",
+      "deployment_state": "BUILDING",
+      "evidence": "relatorios/bdbh-pt-2026-12-17-integracao-088.md",
+      "evidence_blob": "8c3329944b6fbd7f1aa5816c2fda6cf10926222d",
+      "integrated_tree": "fc861517aab4f08cd5816dcc004338dbb994217e"
     }
   }
 }
