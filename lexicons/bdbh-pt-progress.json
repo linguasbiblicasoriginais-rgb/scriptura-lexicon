@@ -39,7 +39,7 @@
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
-  "last_round_status": "CONCLUIDO_EDITORIALMENTE_AGUARDANDO_INTEGRACAO",
+  "last_round_status": "INTEGRADO_AGUARDANDO_CERTIFICACAO_PRODUCAO",
   "registered_translation_records": 7984,
   "editorially_collated": 7984,
   "validated_statically": 7984,
@@ -30805,6 +30805,17 @@
         3826
       ],
       "facsimile_verified": false
+    },
+    "integration_pending_production": {
+      "report": "relatorios/bdbh-pt-2026-12-17-integracao-087.md",
+      "report_blob": "1eea397a239359ad24e5ff4b449b008cd88966c5",
+      "editorial_sha": "be32a8f4cff3c20d5eec3a8a42705550d58f802a",
+      "integrated_sha": "59837b875758a7894a1bc7d64e976fe89f0990df",
+      "pr": 655,
+      "deployment": "dpl_Aryh91j1eNF5Zgb9Nivg4ifvE9xn",
+      "state": "BUILDING",
+      "target": "production",
+      "manifest_blob": "a63d7a04b8aa60433e9c0a601cc59c397f388f90"
     }
   }
 }

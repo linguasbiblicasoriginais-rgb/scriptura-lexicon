@@ -1,0 +1,10 @@
+# Integração seletiva — BDB-H/PT 087
+
+- Ordinais 8601–8700: 69 admissões, 31 retenções, zero decisões pendentes. Censo 1889/1889 reconciliado com fonte, inventário e relatórios anteriores; 33 registros antigos sem rótulo explícito, rótulo confirmado pela fonte e pelo inventário. Retificação 8655 preservada sem dupla contagem.
+- Revisão integral complementar publicada em fb8068d8dbf162254b45b78afabb2ced84870086; relatório b9401c149483405b456153f22f6887c5770acf6e. Reinvestigação 3640/3826 em eb571c0f02616c3f15de5d96e0a17913c1e4e536; ambos retidos, fac-símile não obtido.
+- HEAD editorial integrado be32a8f4cff3c20d5eec3a8a42705550d58f802a; overlay e0afa2dddb262d11e53d95e20199e5cd1b5871ad; fonte a71fdf75abb87a309e9c3635c8bc43e9b50ff101; formatador db77a69e071ac47e7703f5589b362827690589fb.
+- PR #655 closed/merged=true confirmado por REST; commit integrado 59837b875758a7894a1bc7d64e976fe89f0990df; pais 0073c8a24f2cbf318589bcfe6c1d094dc1b59cf4 e be32a8f4cff3c20d5eec3a8a42705550d58f802a. Árvore 1803f434b2fdc27db196765b12e06505b4aed214, 12066 objetos sem truncamento, 85 arquivos selecionados, 83 novos, dois modificados, 11945 blobs preservados, zero removidos. Main 4c8102f8dea4e47f84fde003d14e004869ee70c1 inalterada.
+- Manifesto a63d7a04b8aa60433e9c0a601cc59c397f388f90, 2416 referências, inserção única imediatamente após a fonte 087.
+- Regressão JS executada sobre blobs integrados: 100 pares, 100 IDs únicos, 69 modificados, 31 preservados, sourceRecords idênticos, 407 links internos, zero relativos, zero sem href, zero duplicações inglesas.
+- Deployment Vercel dpl_Aryh91j1eNF5Zgb9Nivg4ifvE9xn, production, SHA exato 59837b875758a7894a1bc7d64e976fe89f0990df. Última consulta BUILDING; alias ainda dpl_DFeEysZKUF75He6QcbWyhpmwYfkU. A certificação de produção exige nova consulta READY e alias independente.
+- Global editorial e integrado 7984; produção certificada anterior 7915; 716 impedimentos, 502 rascunhos, 12 regularizações, zero auditorias atômicas. DOM e fac-símile não certificados. Não avançar 088 antes da certificação de produção.
