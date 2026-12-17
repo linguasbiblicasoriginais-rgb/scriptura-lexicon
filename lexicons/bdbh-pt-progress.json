@@ -29967,13 +29967,23 @@
       },
       "ordinal_8675_partial_census": {
         "status": "CENSO_CONTEXTUAL_PARCIAL",
-        "examined": 40,
+        "examined": 73,
         "total": 204,
-        "next_occurrence": 41,
-        "evidence": "relatorios/bdbh-pt-2026-12-16-087-08675-censo-fonte-parte2.json",
-        "evidence_blob": "1db7e46899fa2226b8374270f459e397d7994528",
-        "previous_evidence": "relatorios/bdbh-pt-2026-12-16-087-08675-censo-fonte-parte1.json",
-        "previous_evidence_blob": "5565d6ddb3fc2781887373aa2797fa8bcc871d66"
+        "next_occurrence": 74,
+        "evidence": "relatorios/bdbh-pt-2026-12-17-087-08675-censo-fonte-parte3.json",
+        "evidence_blob": "821736a28d1c5b43eb47a96a79cb54e2ebb13263",
+        "previous_evidence": "relatorios/bdbh-pt-2026-12-16-087-08675-censo-fonte-parte2.json",
+        "previous_evidence_blob": "1db7e46899fa2226b8374270f459e397d7994528",
+        "evidence_history": [
+          {
+            "path": "relatorios/bdbh-pt-2026-12-16-087-08675-censo-fonte-parte1.json",
+            "blob": "5565d6ddb3fc2781887373aa2797fa8bcc871d66"
+          },
+          {
+            "path": "relatorios/bdbh-pt-2026-12-16-087-08675-censo-fonte-parte2.json",
+            "blob": "1db7e46899fa2226b8374270f459e397d7994528"
+          }
+        ]
       }
     }
   }
