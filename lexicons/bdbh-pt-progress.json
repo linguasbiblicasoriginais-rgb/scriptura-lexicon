@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 507,
-  "fully_collated": 8013,
+  "registered_translation_drafts": 508,
+  "fully_collated": 8018,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,23 +35,23 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 088: 29 admissões, 5 retenções; segundo sublote parcial.",
+  "publication_note": "Módulo 088: 34 admissões, 6 retenções; segundo sublote concluído.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "MODULO_088_EM_EXECUCAO",
-  "registered_translation_records": 8013,
-  "editorially_collated": 8013,
-  "validated_statically": 8013,
+  "registered_translation_records": 8018,
+  "editorially_collated": 8018,
+  "validated_statically": 8018,
   "last_round_source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
-  "last_round_parent_head": "f6295ef2a960bbf7e7dfc6bdc96b989a19efee56",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-08727-08734-admissao-parcial.json",
-  "last_completed_ordinal": 8734,
-  "last_completed_ref": "BDB, תְּקוּפָה",
-  "last_round_translated_count": 7,
+  "last_round_parent_head": "97e2f283d0ec6c699e81cd06b1585ef2939fcac4",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-08735-08740-fechamento-sublote2.json",
+  "last_completed_ordinal": 8740,
+  "last_completed_ref": "BDB, קוּר",
+  "last_round_translated_count": 5,
   "last_round_verified_scope": [
-    8727,
-    8734
+    8735,
+    8740
   ],
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
@@ -62,7 +62,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8735,
+  "next_actionable_ordinal": 8741,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5798,6 +5798,14 @@
       "reason": "Formatador rejeita Ben Sira 43:7. LXX instalada confirma contexto lunar, não o hebraico בתקופתו; nenhum mapeamento certificado. Tabela protegida.",
       "evidence": "relatorios/bdbh-pt-2026-12-17-088-08727-08734-admissao-parcial.json",
       "draft": "relatorios/bdbh-pt-2026-12-17-088-08734-rascunho-retido.json"
+    },
+    {
+      "ordinal": 8738,
+      "ref": "BDB, קוֹץ²",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+      "reason": "Ne 7:62 sem הקוץ; UXLC 7:63 contém הקוץ, formatador mantém 7:62. Tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-17-088-08735-08740-fechamento-sublote2.json",
+      "draft": "relatorios/bdbh-pt-2026-12-17-088-08738-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5808,7 +5816,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7984
   },
-  "next_actionable_ref": "BDB, קוּץ",
+  "next_actionable_ref": "BDB, מָקוֹר²",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -30885,11 +30893,11 @@
     "parent_head": "57f3736d3376c6aaba579fa2e4dff388aa93ba17",
     "status": "EM_EXECUCAO",
     "identified": 100,
-    "admitted": 29,
-    "held": 5,
-    "pending_decisions": 66,
-    "next_actionable_ordinal": 8735,
-    "next_actionable_ref": "BDB, קוּץ",
+    "admitted": 34,
+    "held": 6,
+    "pending_decisions": 60,
+    "next_actionable_ordinal": 8741,
+    "next_actionable_ref": "BDB, מָקוֹר²",
     "inventory": "relatorios/bdbh-pt-2026-12-17-088-inventario.json",
     "inventory_blob": "129dd91744b0b8c3e827b1bfd422af06563e7698",
     "biblical": 1516,
@@ -30930,17 +30938,23 @@
       8730,
       8731,
       8732,
-      8733
+      8733,
+      8735,
+      8736,
+      8737,
+      8739,
+      8740
     ],
     "held_ordinals": [
       8712,
       8714,
       8723,
       8726,
-      8734
+      8734,
+      8738
     ],
-    "last_processed_ordinal": 8734,
-    "partial_overlay_blob": "f10fa79fa7c061b8adcbabeff35ab20515ad9b7f",
+    "last_processed_ordinal": 8740,
+    "partial_overlay_blob": "d8364ee42b0a6cf00da82ef8f1d7ae116423801b",
     "first_sublot": {
       "range": [
         8701,
@@ -31161,59 +31175,74 @@
       ],
       "facsimile_verified": false
     },
-    "latest_overlay_blob": "f10fa79fa7c061b8adcbabeff35ab20515ad9b7f",
+    "latest_overlay_blob": "d8364ee42b0a6cf00da82ef8f1d7ae116423801b",
     "latest_regression": {
       "pairs": 100,
       "rows": 100,
       "uniqueIds": 100,
-      "pairIds": true,
       "sourceRecordsIdentical": true,
       "delta": [
-        8727,
-        8728,
-        8729,
-        8730,
-        8731,
-        8732,
-        8733
+        8735,
+        8736,
+        8737,
+        8739,
+        8740
       ],
       "deltaRows": [
-        8727,
-        8728,
-        8729,
-        8730,
-        8731,
-        8732,
-        8733
+        8735,
+        8736,
+        8737,
+        8739,
+        8740
       ],
-      "portugueseSections": 29,
+      "portugueseSections": 34,
       "relativeLinks": 0,
       "englishDuplications": 0,
       "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-      "method": "Execução real V8 da fonte, formatador, overlay anterior e novo; comparação dos 100 pares."
+      "method": "Execução V8 real, comparação dos 100 pares, overlay anterior e novo."
     },
     "second_sublot": {
       "range": [
         8721,
         8740
       ],
-      "status": "EM_EXECUCAO",
-      "admitted": 11,
-      "held": 3,
-      "pending_ordinals": [
-        8735,
-        8736,
-        8737,
-        8738,
-        8739,
-        8740
-      ],
+      "status": "CONCLUIDO_COM_RETENCOES",
+      "admitted": 16,
+      "held": 4,
+      "pending_ordinals": [],
       "evidence": "relatorios/bdbh-pt-2026-12-17-088-08721-08725-admissao-parcial.json",
       "evidence_blob": "f52dfa0ce82e4e3df3d9986e4e6fa94968ad0b48",
       "additional_evidence": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-final-decisao.json",
       "additional_evidence_blob": "f0137a18e7fb11abf68fa2b12531787c85d5c6cf",
       "latest_evidence": "relatorios/bdbh-pt-2026-12-17-088-08727-08734-admissao-parcial.json",
-      "latest_evidence_blob": "1bccbb31f10d8e0d5c13256f11cf8695d4a2d007"
+      "latest_evidence_blob": "1bccbb31f10d8e0d5c13256f11cf8695d4a2d007",
+      "closing_evidence": "relatorios/bdbh-pt-2026-12-17-088-08735-08740-fechamento-sublote2.json",
+      "closing_evidence_blob": "73b5a0f30171c601ba76213f2b77783bc2a88a18",
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "sourceRecordsIdentical": true,
+        "delta": [
+          8735,
+          8736,
+          8737,
+          8739,
+          8740
+        ],
+        "deltaRows": [
+          8735,
+          8736,
+          8737,
+          8739,
+          8740
+        ],
+        "portugueseSections": 34,
+        "relativeLinks": 0,
+        "englishDuplications": 0,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+        "method": "Execução V8 real, comparação dos 100 pares, overlay anterior e novo."
+      }
     },
     "ordinal_8726_partial_draft": {
       "status": "PRESERVADO_HISTORICO_RETIDO",

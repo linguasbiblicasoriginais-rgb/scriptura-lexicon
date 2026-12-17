@@ -1,0 +1,83 @@
+{
+  "module": "088",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "record": {
+    "ordinal": 8738,
+    "headword": "קוֹץ²",
+    "ref": "BDB, קוֹץ²",
+    "source_html": "† II. <big><span dir=\"rtl\">קוֹץ</span></big>  <strong>n.pr.m. </strong><br><strong>1.</strong>  name in Judah <a data-ref=\"I Chronicles 4:8\" href=\"/I_Chronicles.4.8\">1 Ch 4:8</a>, Κωε, Κως.<br><strong>2.</strong>  <span dir=\"rtl\">הַקּ׳</span>: priest <a data-ref=\"I Chronicles 24:10\" href=\"/I_Chronicles.24.10\">1 Ch 24:10</a>, Κως, A 𝔊L Ακκως; <a data-ref=\"Ezra 2:61\" href=\"/Ezra.2.61\">Ezr 2:61</a> = <a data-ref=\"Nehemiah 7:62\" href=\"/Nehemiah.7.62\">Ne 7:63</a>; <a data-ref=\"Nehemiah 3:4\" href=\"/Nehemiah.3.4\">Ne 3:4</a>, <a data-ref=\"Nehemiah 3:21\" href=\"/Nehemiah.3.21\">21</a>, Ακ(κ)ους, -ως.",
+    "translation_html": "† II. <big><span dir=\"rtl\">קוֹץ</span></big>  <strong>n. pr. m. </strong><br><strong>1.</strong>  nome em Judá <a data-ref=\"I Chronicles 4:8\" href=\"/I_Chronicles.4.8\">1 Ch 4:8</a>, Κωε, Κως.<br><strong>2.</strong>  <span dir=\"rtl\">הַקּ׳</span>: sacerdote <a data-ref=\"I Chronicles 24:10\" href=\"/I_Chronicles.24.10\">1 Ch 24:10</a>, Κως, A 𝔊L Ακκως; <a data-ref=\"Ezra 2:61\" href=\"/Ezra.2.61\">Ezr 2:61</a> = <a data-ref=\"Nehemiah 7:62\" href=\"/Nehemiah.7.62\">Ne 7:63</a>; <a data-ref=\"Nehemiah 3:4\" href=\"/Nehemiah.3.4\">Ne 3:4</a>, <a data-ref=\"Nehemiah 3:21\" href=\"/Nehemiah.3.21\">21</a>, Ακ(κ)ους, -ως.",
+    "census": [
+      {
+        "occurrence": 1,
+        "ref": "I Chronicles 4:8",
+        "label": "1 Ch 4:8",
+        "kind": "UXLC",
+        "blob": "6adc23bcd911fc86447f65e434d41b26ba9cb2d1",
+        "quotation": "וְק֣וֹץ הוֹלִ֔יד",
+        "note": "Nome em Judá.",
+        "status": "COMPATIVEL"
+      },
+      {
+        "occurrence": 2,
+        "ref": "I Chronicles 24:10",
+        "label": "1 Ch 24:10",
+        "kind": "UXLC",
+        "blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+        "quotation": "לְהַקּוֹץ֙ הַשְּׁבִעִ֔י",
+        "note": "Sacerdote.",
+        "status": "COMPATIVEL"
+      },
+      {
+        "occurrence": 3,
+        "ref": "Ezra 2:61",
+        "label": "Ezr 2:61",
+        "kind": "UXLC",
+        "blob": "c13c63b9b3e9fc4414c4da0acfe25390e1d94a41",
+        "quotation": "בְּנֵ֣י הַקּ֑וֹץ",
+        "note": "Família sacerdotal.",
+        "status": "COMPATIVEL"
+      },
+      {
+        "occurrence": 4,
+        "ref": "Nehemiah 7:62",
+        "label": "Ne 7:63",
+        "kind": "UXLC",
+        "blob": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+        "quotation": "בְּנֵי־דְלָיָ֥ה בְנֵֽי־טוֹבִיָּ֖ה בְּנֵ֣י נְקוֹדָ֑א",
+        "note": "UXLC 7:62 sem הקוץ; em 7:63 בְּנֵ֣י הַקּ֑וֹץ. Formatador mantém NEH.7.62; tabela protegida.",
+        "status": "BLOQUEADO"
+      },
+      {
+        "occurrence": 5,
+        "ref": "Nehemiah 3:4",
+        "label": "Ne 3:4",
+        "kind": "UXLC",
+        "blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+        "quotation": "בֶּן־הַקּ֔וֹץ",
+        "note": "Nome.",
+        "status": "COMPATIVEL"
+      },
+      {
+        "occurrence": 6,
+        "ref": "Nehemiah 3:21",
+        "label": "21",
+        "kind": "UXLC",
+        "blob": "20d5c99b9d893c2e2931e156b6ae59350bd42b48",
+        "quotation": "בֶּן־הַקּ֖וֹץ",
+        "note": "Nome.",
+        "status": "COMPATIVEL"
+      }
+    ],
+    "structure": {
+      "tags": 26,
+      "tag_sequence_equal": true,
+      "anchors": 6,
+      "anchors_equal": true,
+      "protected_equal": true
+    },
+    "status": "RETIDO",
+    "format_error": null
+  },
+  "reason": "Ne 7:62 versus 7:63; destino real inadequado; nenhuma alteração da tabela."
+}
