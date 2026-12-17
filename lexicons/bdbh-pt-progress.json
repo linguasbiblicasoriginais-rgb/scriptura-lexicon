@@ -30954,7 +30954,7 @@
       8738
     ],
     "last_processed_ordinal": 8740,
-    "partial_overlay_blob": "d8364ee42b0a6cf00da82ef8f1d7ae116423801b",
+    "partial_overlay_blob": "6bd26dfa3c55e6c82fbb1d0b9bb2dc56c0f65bfc",
     "first_sublot": {
       "range": [
         8701,
@@ -31175,31 +31175,23 @@
       ],
       "facsimile_verified": false
     },
-    "latest_overlay_blob": "d8364ee42b0a6cf00da82ef8f1d7ae116423801b",
+    "latest_overlay_blob": "6bd26dfa3c55e6c82fbb1d0b9bb2dc56c0f65bfc",
     "latest_regression": {
       "pairs": 100,
       "rows": 100,
       "uniqueIds": 100,
+      "pairIds": true,
       "sourceRecordsIdentical": true,
       "delta": [
-        8735,
-        8736,
-        8737,
-        8739,
-        8740
+        8735
       ],
       "deltaRows": [
-        8735,
-        8736,
-        8737,
-        8739,
-        8740
+        8735
       ],
       "portugueseSections": 34,
       "relativeLinks": 0,
       "englishDuplications": 0,
-      "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-      "method": "Execução V8 real, comparação dos 100 pares, overlay anterior e novo."
+      "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
     },
     "second_sublot": {
       "range": [
@@ -31242,6 +31234,25 @@
         "englishDuplications": 0,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
         "method": "Execução V8 real, comparação dos 100 pares, overlay anterior e novo."
+      },
+      "complementary_evidence": "relatorios/bdbh-pt-2026-12-17-088-08735-revisao-complementar.json",
+      "complementary_evidence_blob": "cf447b833118f2c1e1bf941d1d48765cd2761151",
+      "complementary_regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "pairIds": true,
+        "sourceRecordsIdentical": true,
+        "delta": [
+          8735
+        ],
+        "deltaRows": [
+          8735
+        ],
+        "portugueseSections": 34,
+        "relativeLinks": 0,
+        "englishDuplications": 0,
+        "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       }
     },
     "ordinal_8726_partial_draft": {
