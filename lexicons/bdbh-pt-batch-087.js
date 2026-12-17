@@ -1008,6 +1008,36 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8699,
+      "headword": "קוה",
+      "ref": "BDB, קוה",
+      "html": "† <big><span dir=\"rtl\">קוה</span></big>  <strong>n.m.</strong> Kt = ii. <span dir=\"rtl\">קַו</span> Qr; abs. (<span dir=\"rtl\">קֶ֫וֶה</span>, ou <span dir=\"rtl\">קָוֶה</span>) <a data-ref=\"Zechariah 1:16\" href=\"/Zechariah.1.16\">Zc 1:16</a>; constr. (<span dir=\"rtl\">קֶ֫וֶה</span>, ou <span dir=\"rtl\">קְוֵה</span>) <a data-ref=\"I Kings 7:23\" href=\"/I_Kings.7.23\">1 K 7:23</a> <a data-ref=\"Jeremiah 31:39\" href=\"/Jeremiah.31.39\">Je 31:39</a>.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קוה n.m. Kt = ii. קַו Qr; abs. ( קֶ֫וֶה , ou קָוֶה ) Zc 1:16 ; constr. ( קֶ֫וֶה , ou קְוֵה ) 1 K 7:23 Je 31:39 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08697-08700-fechamento-sublote5.json"
+    },
+    {
+      "ordinal": 8700,
+      "headword": "קַוְקָו",
+      "ref": "BDB, קַוְקָו",
+      "html": "† <big><span dir=\"rtl\">קַוְקָו</span></big>  (ou <span dir=\"rtl\">קַוְקַו</span>, <span dir=\"rtl\">קָוְקָו</span>) <strong>n.</strong>[<strong>m.</strong>] <strong>força</strong> (?);—assim se leia (segundo a maioria) em lugar de <span dir=\"rtl\">קַו־קָו</span>, na expressão <span dir=\"rtl\">גּוֹי ק׳</span> <a data-ref=\"Isaiah 18:2\" href=\"/Isaiah.18.2\">Is 18:2</a>, <a data-ref=\"Isaiah 18:7\" href=\"/Isaiah.18.7\">7</a> isto é, <em>uma nação poderosa</em> <strong>(</strong>cf. árabe <span dir=\"rtl\">قُوَّةٌ</span> <em>força;</em> ver (sobre redupl.) Ges<sup>§ 123 e</sup><strong>)</strong>; > RV ‘<em>medindo</em>’ terras conquistadas, lit. ‘de cordel, cordel’ (II. <span dir=\"rtl\">קַו</span>).",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קַוְקָו (ou קַוְקַו , קָוְקָו ) n. [ m. ] força (?);—assim se leia (segundo a maioria) em lugar de קַו־קָו , na expressão גּוֹי ק׳ Is 18:2 , 7 isto é, uma nação poderosa ( cf. árabe قُوَّةٌ força; ver (sobre redupl.) Ges § 123 e ) ; > RV ",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08697-08700-fechamento-sublote5.json"
     }
   ]
 };
