@@ -1,0 +1,210 @@
+{
+  "module": "088",
+  "range": [
+    8721,
+    8725
+  ],
+  "parent_head": "2ab52702d8bea8c6446389d014eb10749aa5b979",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "admitted": 4,
+  "held": 1,
+  "anchors": 8,
+  "compatible": 7,
+  "divergent": 1,
+  "tags": 74,
+  "records": [
+    {
+      "ordinal": 8721,
+      "headword": "אַלְקוּם³",
+      "ref": "BDB, אַלְקוּם³",
+      "source_html": "<big><span dir=\"rtl\">אַלְקוּם</span></big>  v. supr. p. 39.",
+      "translation_html": "<big><span dir=\"rtl\">אַלְקוּם</span></big>  v. acima, p. 39.",
+      "census": [],
+      "structure": {
+        "tags": 4,
+        "tag_sequence_equal": true,
+        "anchors": 0,
+        "anchors_equal": true,
+        "protected_equal": true
+      },
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "note": "Remissão impressa p.39 preservada, não inspecionada."
+    },
+    {
+      "ordinal": 8722,
+      "headword": "יְקוּם",
+      "ref": "BDB, יְקוּם",
+      "source_html": "† <big><span dir=\"rtl\">יְקוּם</span></big>  <strong>n.</strong>[<strong>m.</strong>] <strong>substance, existence</strong> <span dir=\"rtl\">כָּל־הַיְקוּם</span> = <em>all that subsists</em> <a data-ref=\"Genesis 7:4\" href=\"/Genesis.7.4\">Gn 7:4</a>, <a data-ref=\"Genesis 7:23\" href=\"/Genesis.7.23\">23</a> (man and animal), in more limited sense <a data-ref=\"Deuteronomy 11:6\" href=\"/Deuteronomy.11.6\">Dt 11:6</a>.",
+      "translation_html": "† <big><span dir=\"rtl\">יְקוּם</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>substância, existência</strong> <span dir=\"rtl\">כָּל־הַיְקוּם</span> = <em>tudo o que subsiste</em> <a data-ref=\"Genesis 7:4\" href=\"/Genesis.7.4\">Gn 7:4</a>, <a data-ref=\"Genesis 7:23\" href=\"/Genesis.7.23\">23</a> (homem e animal), em sentido mais restrito <a data-ref=\"Deuteronomy 11:6\" href=\"/Deuteronomy.11.6\">Dt 11:6</a>.",
+      "census": [
+        {
+          "occurrence": 1,
+          "ref": "Genesis 7:4",
+          "label": "Gn 7:4",
+          "kind": "UXLC",
+          "blob": "a052e67153ff3460697ccfe255511f1c1340fb52",
+          "quotation": "כִּי֩ לְיָמִ֨ים ע֜וֹד שִׁבְעָ֗ה אָֽנֹכִי֙ מַמְטִ֣יר עַל־הָאָ֔רֶץ אַרְבָּעִ֣ים י֔וֹם וְאַרְבָּעִ֖ים לָ֑יְלָה וּמָחִ֗יתִי אֶֽת־כָּל־הַיְקוּם֙ אֲשֶׁ֣ר עָשִׂ֔יתִי מֵעַ֖ל פְּנֵ֥י הֽ͏ָאֲדָמָֽה׃",
+          "note": "Tudo o que subsiste.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 2,
+          "ref": "Genesis 7:23",
+          "label": "23",
+          "kind": "UXLC",
+          "blob": "a052e67153ff3460697ccfe255511f1c1340fb52",
+          "quotation": "וַיִּ֜מַח אֶֽת־כָּל־הַיְק֣וּם ׀ אֲשֶׁ֣ר ׀ עַל־פְּנֵ֣י הֽ͏ָאֲדָמָ֗ה מֵאָדָ֤ם עַד־בְּהֵמָה֙ עַד־רֶ֙מֶשׂ֙ וְעַד־ע֣וֹף הַשָּׁמַ֔יִם וַיִּמָּח֖וּ מִן־הָאָ֑רֶץ וַיִשָּׁ֧אֶר אַךְ־נֹ֛חַ וֽ͏ַאֲשֶׁ֥ר אִתּ֖וֹ בַּתֵּבָֽה׃",
+          "note": "Homem e animal.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "Deuteronomy 11:6",
+          "label": "Dt 11:6",
+          "kind": "UXLC",
+          "blob": "328965b21f859ec2e4c253e504f718cdf8cdeb05",
+          "quotation": "וַאֲשֶׁ֨ר עָשָׂ֜ה לְדָתָ֣ן וְלַאֲבִירָ֗ם בְּנֵ֣י אֱלִיאָב֮ בֶּן־רְאוּבֵן֒ אֲשֶׁ֨ר פָּצְתָ֤ה הָאָ֙רֶץ֙ אֶת־פִּ֔יהָ וַתִּבְלָעֵ֥ם וְאֶת־בָּתֵּיהֶ֖ם וְאֶת־אָהֳלֵיהֶ֑ם וְאֵ֤ת כָּל־הַיְקוּם֙ אֲשֶׁ֣ר בְּרַגְלֵיהֶ֔ם בְּקֶ֖רֶב כָּל־יִשְׂרָאֵֽל׃",
+          "note": "Uso restrito em relação a Datã e Abirão.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structure": {
+        "tags": 20,
+        "tag_sequence_equal": true,
+        "anchors": 3,
+        "anchors_equal": true,
+        "protected_equal": true
+      },
+      "status": "ADMITIDO_EDITORIALMENTE"
+    },
+    {
+      "ordinal": 8723,
+      "headword": "יָקִים",
+      "ref": "BDB, יָקִים",
+      "source_html": "† <big><span dir=\"rtl\">יָקִים</span></big>  <strong>n.pr.m. (</strong><em>he lifteth up;</em> cf. Sab. n.pr. <span dir=\"rtl\">יהקם</span> Hal <sup>151</sup><strong>)</strong>;—Ιακειμ, A (<a data-ref=\"Deuteronomy 24:12\" href=\"/Deuteronomy.24.12\">24:12</a>) Ελιακειμ:<br><strong>1.</strong>  Benjamite <a data-ref=\"I Chronicles 8:19\" href=\"/I_Chronicles.8.19\">1 Ch 8:19</a>.<br><strong>2.</strong>  Levite <a data-ref=\"I Chronicles 24:12\" href=\"/I_Chronicles.24.12\">24:12</a>.",
+      "translation_html": "† <big><span dir=\"rtl\">יָקִים</span></big>  <strong>n. pr. m. (</strong><em>ele ergue;</em> cf. sab. n. pr. <span dir=\"rtl\">יהקם</span> Hal <sup>151</sup><strong>)</strong>;—Ιακειμ, A (<a data-ref=\"Deuteronomy 24:12\" href=\"/Deuteronomy.24.12\">24:12</a>) Ελιακειμ:<br><strong>1.</strong>  benjamita <a data-ref=\"I Chronicles 8:19\" href=\"/I_Chronicles.8.19\">1 Ch 8:19</a>.<br><strong>2.</strong>  levita <a data-ref=\"I Chronicles 24:12\" href=\"/I_Chronicles.24.12\">24:12</a>.",
+      "census": [
+        {
+          "occurrence": 1,
+          "ref": "Deuteronomy 24:12",
+          "label": "24:12",
+          "kind": "UXLC",
+          "blob": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+          "quotation": "וְאִם־אִ֥ישׁ עָנִ֖י ה֑וּא לֹ֥א תִשְׁכַּ֖ב בַּעֲבֹטֽוֹ׃",
+          "note": "Penhor do pobre; ausência do antropônimo. Candidato contextual 1Cr 24:12, não autorizado.",
+          "status": "DIVERGENCIA_DESTINO"
+        },
+        {
+          "occurrence": 2,
+          "ref": "I Chronicles 8:19",
+          "label": "1 Ch 8:19",
+          "kind": "UXLC",
+          "blob": "a02f090218e76794730b59852da772c1a3e7ac80",
+          "quotation": "וְיָקִ֥ים וְזִכְרִ֖י וְזַבְדִּֽי׃",
+          "note": "Antropônimo benjamita.",
+          "status": "COMPATIVEL"
+        },
+        {
+          "occurrence": 3,
+          "ref": "I Chronicles 24:12",
+          "label": "24:12",
+          "kind": "UXLC",
+          "blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+          "quotation": "לְאֶלְיָשִׁיב֙ עַשְׁתֵּ֣י עָשָׂ֔ר לְיָקִ֖ים שְׁנֵ֥ים עָשָֽׂר׃",
+          "note": "Antropônimo no turno sacerdotal; classificação original mantida.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structure": {
+        "tags": 26,
+        "tag_sequence_equal": true,
+        "anchors": 3,
+        "anchors_equal": true,
+        "protected_equal": true
+      },
+      "status": "RETIDO_DESTINO_DOCUMENTAL"
+    },
+    {
+      "ordinal": 8724,
+      "headword": "תְּקוּמָה",
+      "ref": "BDB, תְּקוּמָה",
+      "source_html": "† <big><span dir=\"rtl\">תְּקוּמָה</span></big>  <strong>n.f. standing, power to stand (</strong>cf. √ <strong>Qal 7 a)</strong>;—abs. <span dir=\"rtl\">ת׳</span> <a data-ref=\"Leviticus 26:37\" href=\"/Leviticus.26.37\">Lv 26:37</a> (c. <span dir=\"rtl\">לִפְנֵי</span> pers.).",
+      "translation_html": "† <big><span dir=\"rtl\">תְּקוּמָה</span></big>  <strong>s.f. posição ereta, capacidade de permanecer de pé (</strong>cf. √ <strong>Qal 7 a)</strong>;—abs. <span dir=\"rtl\">ת׳</span> <a data-ref=\"Leviticus 26:37\" href=\"/Leviticus.26.37\">Lv 26:37</a> (com <span dir=\"rtl\">לִפְנֵי</span> + pessoa).",
+      "census": [
+        {
+          "occurrence": 1,
+          "ref": "Leviticus 26:37",
+          "label": "Lv 26:37",
+          "kind": "UXLC",
+          "blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+          "quotation": "וְכָשְׁל֧וּ אִישׁ־בְּאָחִ֛יו כְּמִפְּנֵי־חֶ֖רֶב וְרֹדֵ֣ף אָ֑יִן וְלֹא־תִֽהְיֶ֤ה לָכֶם֙ תְּקוּמָ֔ה לִפְנֵ֖י אֹֽיְבֵיכֶֽם׃",
+          "note": "Absoluto, seguido de לִפְנֵי diante dos inimigos.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structure": {
+        "tags": 14,
+        "tag_sequence_equal": true,
+        "anchors": 1,
+        "anchors_equal": true,
+        "protected_equal": true
+      },
+      "status": "ADMITIDO_EDITORIALMENTE"
+    },
+    {
+      "ordinal": 8725,
+      "headword": "תְּקוֹמֵם",
+      "ref": "BDB, תְּקוֹמֵם",
+      "source_html": "† <big>[<span dir=\"rtl\">תְּקוֹמֵם</span>], <span dir=\"rtl\">וּבִתְקוֹמְמֶיךָ</span></big>  <a data-ref=\"Psalms 139:21\" href=\"/Psalms.139.21\">ψ 139:21</a>, v. √, <strong>Hithpōʿl</strong>.",
+      "translation_html": "† <big>[<span dir=\"rtl\">תְּקוֹמֵם</span>], <span dir=\"rtl\">וּבִתְקוֹמְמֶיךָ</span></big>  <a data-ref=\"Psalms 139:21\" href=\"/Psalms.139.21\">ψ 139:21</a>, v. √, <strong>Hithpōʿl</strong>.",
+      "census": [
+        {
+          "occurrence": 1,
+          "ref": "Psalms 139:21",
+          "label": "ψ 139:21",
+          "kind": "UXLC",
+          "blob": "41befa65a7249adc1d19bc0b1ed34a40bf72689b",
+          "quotation": "הֲלֽוֹא־מְשַׂנְאֶ֖יךָ יְהוָ֥ה ׀ אֶשְׂנָ֑א וּ֝בִתְקוֹמְמֶ֗יךָ אֶתְקוֹטָֽט׃",
+          "note": "Forma citada; remissão à raiz e ao Hithpōʿl.",
+          "status": "COMPATIVEL"
+        }
+      ],
+      "structure": {
+        "tags": 10,
+        "tag_sequence_equal": true,
+        "anchors": 1,
+        "anchors_equal": true,
+        "protected_equal": true
+      },
+      "status": "ADMITIDO_EDITORIALMENTE",
+      "note": "Remissão à raiz preservada sem link artificial."
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "delta": [
+      8721,
+      8722,
+      8724,
+      8725
+    ],
+    "deltaRows": [
+      8721,
+      8722,
+      8724,
+      8725
+    ],
+    "portugueseSections": 22,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução real V8 de fonte, formatador, overlays anterior e novo, comparação dos 100 pares. Não equivale a navegador."
+  },
+  "overlay_blob": "c0a0edab39b6762b8c1c377e14f668b22203ee59",
+  "draft_blob": "ce99b8db853d2e8858b078636393c6114eac547e",
+  "limits": "Sem inspeção de p.39 ou variante grega no impresso; remissões não vinculadas preservadas. Nenhuma auditoria atômica."
+}

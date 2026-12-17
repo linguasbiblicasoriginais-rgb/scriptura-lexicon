@@ -273,6 +273,66 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08715-08720-fechamento-sublote1.json"
+    },
+    {
+      "ordinal": 8721,
+      "headword": "אַלְקוּם³",
+      "ref": "BDB, אַלְקוּם³",
+      "html": "<big><span dir=\"rtl\">אַלְקוּם</span></big>  v. acima, p. 39.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "אַלְקוּם v. acima, p. 39.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08721-08725-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8722,
+      "headword": "יְקוּם",
+      "ref": "BDB, יְקוּם",
+      "html": "† <big><span dir=\"rtl\">יְקוּם</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>substância, existência</strong> <span dir=\"rtl\">כָּל־הַיְקוּם</span> = <em>tudo o que subsiste</em> <a data-ref=\"Genesis 7:4\" href=\"/Genesis.7.4\">Gn 7:4</a>, <a data-ref=\"Genesis 7:23\" href=\"/Genesis.7.23\">23</a> (homem e animal), em sentido mais restrito <a data-ref=\"Deuteronomy 11:6\" href=\"/Deuteronomy.11.6\">Dt 11:6</a>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† יְקוּם s. [ m. ] substância, existência כָּל־הַיְקוּם = tudo o que subsiste Gn 7:4 , 23 (homem e animal), em sentido mais restrito Dt 11:6 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08721-08725-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8724,
+      "headword": "תְּקוּמָה",
+      "ref": "BDB, תְּקוּמָה",
+      "html": "† <big><span dir=\"rtl\">תְּקוּמָה</span></big>  <strong>s.f. posição ereta, capacidade de permanecer de pé (</strong>cf. √ <strong>Qal 7 a)</strong>;—abs. <span dir=\"rtl\">ת׳</span> <a data-ref=\"Leviticus 26:37\" href=\"/Leviticus.26.37\">Lv 26:37</a> (com <span dir=\"rtl\">לִפְנֵי</span> + pessoa).",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† תְּקוּמָה s.f. posição ereta, capacidade de permanecer de pé ( cf. √ Qal 7 a) ;—abs. ת׳ Lv 26:37 (com לִפְנֵי + pessoa).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08721-08725-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8725,
+      "headword": "תְּקוֹמֵם",
+      "ref": "BDB, תְּקוֹמֵם",
+      "html": "† <big>[<span dir=\"rtl\">תְּקוֹמֵם</span>], <span dir=\"rtl\">וּבִתְקוֹמְמֶיךָ</span></big>  <a data-ref=\"Psalms 139:21\" href=\"/Psalms.139.21\">ψ 139:21</a>, v. √, <strong>Hithpōʿl</strong>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ תְּקוֹמֵם ], וּבִתְקוֹמְמֶיךָ ψ 139:21 , v. √, Hithpōʿl .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08721-08725-admissao-parcial.json"
     }
   ]
 };
