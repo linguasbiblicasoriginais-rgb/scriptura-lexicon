@@ -1,0 +1,358 @@
+{
+  "module": "087",
+  "ordinal": 8683,
+  "headword": "קָהָל",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "parent_head": "02b42b8b25d9ab532ced205b3c6d41fe37033e11",
+  "inventory_sha": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+  "status": "CENSO_CONTEXTUAL_PARCIAL",
+  "scope": [
+    1,
+    30
+  ],
+  "examined_in_report": 30,
+  "accumulated": 30,
+  "remaining": 54,
+  "source_total": 84,
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Jeremiah 31:8",
+      "label": "Je 31:8",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-jeremiah-31.js",
+      "blob": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+      "context": "Absoluto קָהָל, grande grupo dos exilados que retornam.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Exodus 12:6",
+      "label": "Ex 12:6",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-exodus-12.js",
+      "blob": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "context": "Construto קְהַל, assembleia da congregação de Israel no rito pascal.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Ezekiel 38:13",
+      "label": "Ez 38:13",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "Sufixo 2 ms. קְהָלֶךָ, tropa reunida para despojo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Ezekiel 38:7",
+      "label": "Ez 38:7",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "Forma sufixada קְהָלֶךָ; BDB apresenta קְהָלֶיךָ como plural, grafia divergente; preservar e investigar.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Genesis 49:6",
+      "label": "Gn 49:6",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-genesis-49.js",
+      "blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "context": "בִּקְהָלָם, assembleia de Simeão e Levi, paralelo בְּסֹדָם.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Psalms 26:5",
+      "label": "ψ 26:5",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-psalms-26.js",
+      "blob": "8858410d71dc30dd6d4392a7771bf6d70df9b14d",
+      "context": "קְהַל מְרֵעִים, assembleia dos malfeitores.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 7,
+      "ref": "I Kings 12:3",
+      "label": "1 K 12:3",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-kings-12.js",
+      "blob": "6571fa69e70f747025dc08dddd2805fa0626813e",
+      "context": "כָל־קְהַל יִשְׂרָאֵל, assembleia diante de Roboão.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Proverbs 5:14",
+      "label": "Pr 5:14",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-proverbs-5.js",
+      "blob": "6c3960e92888bab1b9607653ad77dce08bf21c10",
+      "context": "בְּתוֹךְ קָהָל וְעֵדָה, exposição pública da desgraça.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Proverbs 26:26",
+      "label": "26:26",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-proverbs-26.js",
+      "blob": "fa289832bb5132c2a23883ad6321d64eb2f6a6d2",
+      "context": "בְקָהָל, maldade revelada na assembleia.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Job 30:28",
+      "label": "Jb 30:28",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-job-30.js",
+      "blob": "997fc381baa49a7db0ab06a80b03fe377cf543be",
+      "context": "בַקָּהָל, Jó clama publicamente; glosa latina publice preservada.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Numbers 22:4",
+      "label": "Nu 22:4",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-numbers-22.js",
+      "blob": "bfdd5c40850ab75f0d0ddabf20f0cb1422d4e54c",
+      "context": "הַקָּהָל, multidão de Israel temida por Moabe.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Judges 20:2",
+      "label": "Ju 20:2",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-judges-20.js",
+      "blob": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "context": "בִּקְהַל עַם הָאֱלֹהִים, reunião armada de Israel.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Judges 21:5",
+      "label": "21:5",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-judges-21.js",
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "context": "בַקָּהָל, reunião em Mispá, voto contra ausentes.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Judges 21:8",
+      "label": "8",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-judges-21.js",
+      "blob": "fffcbe3b1102621d169ea11e0e205f568624abcb",
+      "context": "אֶל־הַקָּהָל, ausência dos habitantes de Jabes-Gileade na reunião.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 15,
+      "ref": "I Samuel 17:47",
+      "label": "1 S 17:47",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-samuel-17.js",
+      "blob": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "context": "כָל־הַקָּהָל הַזֶּה, assembleia diante do confronto.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Ezekiel 16:40",
+      "label": "Ez 16:40",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-16.js",
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "context": "קָהָל, grupo convocado contra Jerusalém na figura profética.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Ezekiel 38:7",
+      "label": "38:7",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "קְהָלֶךָ, grupos reunidos em torno de Gogue; grafia defectiva comparada à fonte, sem emenda.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Ezekiel 38:15",
+      "label": "Ez 38:15",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "קָהָל גָּדוֹל paralelo a חַיִל רָב, exército numeroso.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Ezekiel 17:17",
+      "label": "17:17",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-17.js",
+      "blob": "47ac2ab7d4435025fe8f404839b891df2c33d1aa",
+      "context": "בְקָהָל רָב paralelo a בְחַיִל גָּדוֹל, força militar do faraó.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Ezekiel 38:4",
+      "label": "38:4",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "קָהָל רָב, tropa reunida de Gogue.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 21,
+      "ref": "Jeremiah 50:9",
+      "label": "Je 50:9",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-jeremiah-50.js",
+      "blob": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+      "context": "קְהַל־גּוֹיִם, nações contra Babilônia; fonte traz ק׳ נוים, discrepância consonantal registrada, sem emenda.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 22,
+      "ref": "Ezekiel 23:24",
+      "label": "Ez 23:24",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-23.js",
+      "blob": "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+      "context": "בִקְהַל עַמִּים, povos convocados contra Oolibá.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 23,
+      "ref": "Ezekiel 32:3",
+      "label": "32:3",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezekiel-32.js",
+      "blob": "12279a8fa5d1b0caa6463bdb73bedb716e352b3d",
+      "context": "בִּקְהַל עַמִּים רַבִּים, multidão de povos na figura da rede.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 24,
+      "ref": "Jeremiah 31:8",
+      "label": "Je 31:8",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-jeremiah-31.js",
+      "blob": "39eca83e5227ec855ae6b9e7cb05bd33b3311fe0",
+      "context": "קָהָל גָּדוֹל, grupo dos exilados que retornam.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 25,
+      "ref": "Ezra 2:64",
+      "label": "Ezr 2:64",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezra-2.js",
+      "blob": "c13c63b9b3e9fc4414c4da0acfe25390e1d94a41",
+      "context": "כָּל־הַקָּהָל כְּאֶחָד, total da comunidade retornada.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 26,
+      "ref": "Nehemiah 7:65",
+      "label": "Ne 7:66",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-nehemiah-7.js",
+      "blob": "ba7001714cf25ad801949b6f8d00136ec2dd60a8",
+      "context": "Divergência: Ne 7.65 trata dos alimentos sagrados; 7.66 contém כָּל־הַקָּהָל כְּאֶחָד, paralelo a Ed 2.64; rótulo Ne 7:66, destino não autorizado.",
+      "status": "DIVERGENCIA_DOCUMENTAL"
+    },
+    {
+      "occurrence": 27,
+      "ref": "Deuteronomy 5:17",
+      "label": "Dt 5:19",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-5.js",
+      "blob": "db613c1e78e3022005327b55b1e691835e795f57",
+      "context": "Divergência: Dt 5.17 proíbe matar; 5.19 proíbe furtar; 5.22 contém אֶל־כָּל־קְהַלְכֶם, palavras divinas no monte. Destino alternativo não autorizado.",
+      "status": "DIVERGENCIA_DOCUMENTAL"
+    },
+    {
+      "occurrence": 28,
+      "ref": "Deuteronomy 9:10",
+      "label": "Dt 9:10",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-9.js",
+      "blob": "105e375b70d57e1965702dde1df17ef16e9e1226",
+      "context": "בְּיוֹם הַקָּהָל, palavras de YHWH no monte.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 29,
+      "ref": "Deuteronomy 10:4",
+      "label": "10:4",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-10.js",
+      "blob": "b91e5e2902cc64c84e6710990efacb78e69bb262",
+      "context": "בְּיוֹם הַקָּהָל, redação do Decálogo; preservar nota BDB sobre ausência da glosa em 𝔊.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 30,
+      "ref": "Deuteronomy 18:16",
+      "label": "18:16",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-18.js",
+      "blob": "32cad88ca6d53d71686338e751567b3fa9aecfcc",
+      "context": "בְּיוֹם הַקָּהָל, pedido do povo em Horebe.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    }
+  ],
+  "parity": {
+    "tags": 290,
+    "anchors": 84,
+    "tag_parity": true,
+    "protected_equal": true
+  },
+  "limitations": [
+    "Colação complementar e censo restante pendentes. Fac-símile não inspecionado. Sem admissão ou retenção final."
+  ]
+}
