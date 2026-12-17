@@ -1,0 +1,64 @@
+{
+  "module": "089",
+  "original_inventory_blob": "c6635862ccb033f9462b8ffc59f9b3fc7dfb1e7a",
+  "reason": "Reclassificação por confronto de cada referência com inventário integral dos caminhos de capítulos UXLC instalados. Ben Sira não integra UXLC. Mantém-se relatório original imutável.",
+  "before": {
+    "uxlc": 877,
+    "bdb": 34,
+    "extracanonical": 0,
+    "total": 911
+  },
+  "after": {
+    "uxlc": 873,
+    "bdb": 34,
+    "extracanonical": 4,
+    "total": 911
+  },
+  "occurrences": [
+    {
+      "ordinal": 8826,
+      "occurrence": 1,
+      "ref": "Ben Sira 11:4",
+      "label": "Ecclus 11:4",
+      "href": "/Ben_Sira.11.4",
+      "kind": "EXTRACANONICO",
+      "path": "scriptures/texts/uxlc-ben-sira-11.js",
+      "verseNo": "4",
+      "original_kind": "UXLC"
+    },
+    {
+      "ordinal": 8879,
+      "occurrence": 1,
+      "ref": "Ben Sira 10:15",
+      "label": "Ecclus 10:15",
+      "href": "/Ben_Sira.10.15",
+      "kind": "EXTRACANONICO",
+      "path": "scriptures/texts/uxlc-ben-sira-10.js",
+      "verseNo": "15",
+      "original_kind": "UXLC"
+    },
+    {
+      "ordinal": 8894,
+      "occurrence": 5,
+      "ref": "Ben Sira 16:19",
+      "label": "Ecclus 16:19",
+      "href": "/Ben_Sira.16.19",
+      "kind": "EXTRACANONICO",
+      "path": "scriptures/texts/uxlc-ben-sira-16.js",
+      "verseNo": "19",
+      "original_kind": "UXLC"
+    },
+    {
+      "ordinal": 8897,
+      "occurrence": 40,
+      "ref": "Ben Sira 16:17",
+      "label": "Ecclus 16:17",
+      "href": "/Ben_Sira.16.17",
+      "kind": "EXTRACANONICO",
+      "path": "scriptures/texts/uxlc-ben-sira-16.js",
+      "verseNo": "17",
+      "original_kind": "UXLC"
+    }
+  ],
+  "source_unchanged": true
+}

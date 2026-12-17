@@ -1,0 +1,63 @@
+{
+  "module": "089",
+  "source_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+  "ordinal": 8821,
+  "headword": "קָלָל",
+  "ref": "BDB, קָלָל",
+  "html": "† <big><span dir=\"rtl\">קָלָל</span></big>  <strong>adj. polido (</strong>de <em>leve, rápido</em> movimento de fricção?<strong>)</strong>;—<span dir=\"rtl\">נְחשֶׁת ק׳</span> <em>bronze polido</em> <a data-ref=\"Ezekiel 1:7\" href=\"/Ezekiel.1.7\">Ez 1:7</a>; <a data-ref=\"Daniel 10:6\" href=\"/Daniel.10.6\">Dn 10:6</a> (assim a maioria; Co, Ez, <span dir=\"rtl\">קַלּוֹת</span>, ao antepor <span dir=\"rtl\">כַּנְפֵיהֶם</span> do v. <a data-ref=\"Daniel 10:8\" href=\"/Daniel.10.8\">8</a>; Dn segue, então, o texto corrompido de Ez.",
+  "original": [
+    "† <big><span dir=\"rtl\">קָלָל</span></big>  <strong>adj. burnished (</strong>from <em>light, quick</em> movement of rubbing?<strong>)</strong>;—<span dir=\"rtl\">נְחשֶׁת ק׳</span> <em>burnished brass</em> <a data-ref=\"Ezekiel 1:7\" href=\"/Ezekiel.1.7\">Ez 1:7</a>; <a data-ref=\"Daniel 10:6\" href=\"/Daniel.10.6\">Dn 10:6</a> (so most; Co, Ez, <span dir=\"rtl\">קַלּוֹת</span>, in prefixing <span dir=\"rtl\">כַּנְפֵיהֶם</span> from v <a data-ref=\"Daniel 10:8\" href=\"/Daniel.10.8\">8</a>; Dn then follows crpt. Ez."
+  ],
+  "translation_status": "TRADUCAO_INTEGRAL_RASCUNHO",
+  "publication_status": "RETIDO",
+  "reason": "A fonte discute Ez e a leitura כַּנְפֵיהֶם do v. 8; âncora Dn 10:8 não contém a forma e Ez 1:8 a contém. Destino divergente preservado sem remapeamento.",
+  "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+  "census": [
+    {
+      "ordinal": 8821,
+      "occurrence": 1,
+      "ref": "Ezekiel 1:7",
+      "label": "Ez 1:7",
+      "href": "/Ezekiel.1.7",
+      "kind": "UXLC",
+      "uxlc_file": "scriptures/texts/uxlc-ezekiel-1.js",
+      "uxlc_blob": "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
+      "verse": "וְרַגְלֵיהֶ֖ם רֶ֣גֶל יְשָׁרָ֑ה וְכַ֣ף רַגְלֵיהֶ֗ם כְּכַף֙ רֶ֣גֶל עֵ֔גֶל וְנֹ֣צְצִ֔ים כְּעֵ֖ין נְחֹ֥שֶׁת קָלָֽל׃",
+      "variants": [],
+      "status": "DESTINO_CONFIRMADO_CONTEXTUALMENTE",
+      "form": "נחשת קלל",
+      "note": ""
+    },
+    {
+      "ordinal": 8821,
+      "occurrence": 2,
+      "ref": "Daniel 10:6",
+      "label": "Dn 10:6",
+      "href": "/Daniel.10.6",
+      "kind": "UXLC",
+      "uxlc_file": "scriptures/texts/uxlc-daniel-10.js",
+      "uxlc_blob": "249a54c3081124298b9d39ddcee0b664eeeefddc",
+      "verse": "וּגְוִיָּת֣וֹ כְתַרְשִׁ֗ישׁ וּפָנָ֞יו כְּמַרְאֵ֤ה בָרָק֙ וְעֵינָיו֙ כְּלַפִּ֣ידֵי אֵ֔שׁ וּזְרֹֽעֹתָיו֙ וּמַרְגְּלֹתָ֔יו כְּעֵ֖ין נְחֹ֣שֶׁת קָלָ֑ל וְק֥וֹל דְּבָרָ֖יו כְּק֥וֹל הָמֽוֹן׃",
+      "variants": [],
+      "status": "DESTINO_CONFIRMADO_CONTEXTUALMENTE",
+      "form": "נחשת קלל",
+      "note": ""
+    },
+    {
+      "ordinal": 8821,
+      "occurrence": 3,
+      "ref": "Daniel 10:8",
+      "label": "8",
+      "href": "/Daniel.10.8",
+      "kind": "UXLC",
+      "uxlc_file": "scriptures/texts/uxlc-daniel-10.js",
+      "uxlc_blob": "249a54c3081124298b9d39ddcee0b664eeeefddc",
+      "verse": "וַאֲנִי֙ נִשְׁאַ֣רְתִּי לְבַדִּ֔י וָֽאֶרְאֶ֗ה אֶת־הַמַּרְאָ֤ה הַגְּדֹלָה֙ הַזֹּ֔את וְלֹ֥א נִשְׁאַר־בִּ֖י כֹּ֑ח וְהוֹדִ֗י נֶהְפַּ֤ךְ עָלַי֙ לְמַשְׁחִ֔ית וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ׃",
+      "variants": [],
+      "status": "DESTINO_DIVERGENTE",
+      "form": "נחשת קלל",
+      "note": "A fonte discute Ez e a leitura כַּנְפֵיהֶם do v. 8; a âncora aponta Dn 10:8, que não contém כנפיהם; Ez 1:8 contém כנפיהם. Destino inadequado, não corrigido."
+    }
+  ],
+  "source_preserved": true
+}
