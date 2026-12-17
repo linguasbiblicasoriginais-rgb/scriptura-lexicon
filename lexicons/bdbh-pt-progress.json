@@ -31050,26 +31050,26 @@
       },
       "ordinal_8714_partial_census": {
         "status": "CENSO_CONTEXTUAL_PARCIAL",
-        "examined": 199,
+        "examined": 265,
         "total": 364,
-        "compatible": 189,
-        "divergent": 4,
-        "requires_review": 6,
-        "remaining": 165,
+        "compatible": 253,
+        "divergent": 5,
+        "requires_review": 7,
+        "remaining": 99,
         "examined_range": null,
         "next_occurrences": [
-          200
+          266
         ],
-        "evidence": "relatorios/bdbh-pt-2026-12-17-088-08714-censo-parcial-uxlc-04.json",
-        "evidence_blob": "cf8ad8e5bd209257b994a414fa40a47566fc236b",
+        "evidence": "relatorios/bdbh-pt-2026-12-17-088-08714-censo-parcial-uxlc-05.json",
+        "evidence_blob": "33582c3bacbb1907095814cb95065fe70484ac94",
         "examined_ranges": [
           [
             1,
-            199
+            265
           ]
         ],
-        "previous_evidence": "relatorios/bdbh-pt-2026-12-17-088-08714-censo-parcial-uxlc-03.json",
-        "previous_evidence_blob": "456461f9dc343752baa3328702ff0b1d240a6bb0"
+        "previous_evidence": "relatorios/bdbh-pt-2026-12-17-088-08714-censo-parcial-uxlc-04.json",
+        "previous_evidence_blob": "cf8ad8e5bd209257b994a414fa40a47566fc236b"
       },
       "ordinal_8714_partial_draft": {
         "status": "RASCUNHO_INTEGRAL_PRELIMINAR",
