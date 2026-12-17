@@ -1,0 +1,496 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L115",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    4801,
+    4805
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "8c17274281196e066ffd173aa9c6ffcc1f07e543",
+  "historicalEvidence": [
+    "b7e1819c4f6ca917f6f8d151c25978a76bd8e178"
+  ],
+  "sourceFnv": "76bba1e6",
+  "sourceIndividualDigest": "7a62237d",
+  "sourceProjectionDigest": "b710d6b7",
+  "sourceOrdinalProjectionDigest": "736ebbdc",
+  "sourceProjectionMethod": "FNV-1a UTF-16 JSON [c22,c25] em ordem ordinal",
+  "records": [
+    {
+      "ordinal": 4801,
+      "line": 50555,
+      "sourceFnv": "596da212",
+      "markers": [
+        {
+          "index": 4954,
+          "inLine": 1,
+          "text": "Μελεά, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0229.js",
+      "blob": "eb56045d9cc59767d5ee35ad7d29e1a59cbdc21c",
+      "component": 229,
+      "position": 16,
+      "id": "entry-bdag-0229-16",
+      "rowId": "entry-bdag-0229-16",
+      "cardId": "entry-bdag-0229-16",
+      "rowLemma": "Μελεά, ὁ",
+      "cardLemma": "Μελεά, ὁ",
+      "cardMeta": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "b7e1819c4f6ca917f6f8d151c25978a76bd8e178",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4801,
+          "line": 50555,
+          "id": "entry-bdag-0229-16",
+          "expected": "Μελεά, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0229-16",
+        "cardId": "entry-bdag-0229-16",
+        "rowLemma": "Μελεά, ὁ",
+        "cardLemma": "Μελεά, ὁ",
+        "meta": "nome próprio masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "Python BS4/Node regex independentes; reconstrução histórica JS; conferência física direta do HEAD."
+    },
+    {
+      "ordinal": 4802,
+      "line": 50560,
+      "sourceFnv": "37357423",
+      "markers": [
+        {
+          "index": 4955,
+          "inLine": 1,
+          "text": "μέλει"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0229.js",
+      "blob": "eb56045d9cc59767d5ee35ad7d29e1a59cbdc21c",
+      "component": 229,
+      "position": 17,
+      "id": "entry-bdag-0229-17",
+      "rowId": "entry-bdag-0229-17",
+      "cardId": "entry-bdag-0229-17",
+      "rowLemma": "μέλει",
+      "cardLemma": "μέλει",
+      "cardMeta": "verbo impessoal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "b7e1819c4f6ca917f6f8d151c25978a76bd8e178",
+      "sourceC22": 1,
+      "sourceC25": 6,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0229-17",
+        "cardId": "entry-bdag-0229-17",
+        "rowLemma": "μέλει",
+        "cardLemma": "μέλει",
+        "meta": "verbo impessoal",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "Python BS4/Node regex independentes; reconstrução histórica JS; conferência física direta do HEAD."
+    },
+    {
+      "ordinal": 4803,
+      "line": 50583,
+      "sourceFnv": "35701a91",
+      "markers": [
+        {
+          "index": 4956,
+          "inLine": 1,
+          "text": "Μελελεήλ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0229.js",
+      "blob": "eb56045d9cc59767d5ee35ad7d29e1a59cbdc21c",
+      "component": 229,
+      "position": 18,
+      "id": "entry-bdag-0229-18",
+      "rowId": "entry-bdag-0229-18",
+      "cardId": "entry-bdag-0229-18",
+      "rowLemma": "Μελελεήλ",
+      "cardLemma": "Μελελεήλ",
+      "cardMeta": "remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "b7e1819c4f6ca917f6f8d151c25978a76bd8e178",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "Μαλελεήλ",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0229-18",
+        "cardId": "entry-bdag-0229-18",
+        "rowLemma": "Μελελεήλ",
+        "cardLemma": "Μελελεήλ",
+        "meta": "remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "Μαλελεήλ",
+            "literal": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "Python BS4/Node regex independentes; reconstrução histórica JS; conferência física direta do HEAD."
+    },
+    {
+      "ordinal": 4804,
+      "line": 50588,
+      "sourceFnv": "0d2e03be",
+      "markers": [
+        {
+          "index": 4957,
+          "inLine": 1,
+          "text": "μελετάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0229.js",
+      "blob": "eb56045d9cc59767d5ee35ad7d29e1a59cbdc21c",
+      "component": 229,
+      "position": 19,
+      "id": "entry-bdag-0229-19",
+      "rowId": "entry-bdag-0229-19",
+      "cardId": "entry-bdag-0229-19",
+      "rowLemma": "μελετάω",
+      "cardLemma": "μελετάω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "b7e1819c4f6ca917f6f8d151c25978a76bd8e178",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 3,
+      "documentaryTarget": "μελέτη",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0229-19",
+        "cardId": "entry-bdag-0229-19",
+        "rowLemma": "μελετάω",
+        "cardLemma": "μελετάω",
+        "meta": "verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "μελέτη",
+            "literal": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "Python BS4/Node regex independentes; reconstrução histórica JS; conferência física direta do HEAD."
+    },
+    {
+      "ordinal": 4805,
+      "line": 50602,
+      "sourceFnv": "ed5e5228",
+      "markers": [
+        {
+          "index": 4958,
+          "inLine": 1,
+          "text": "μελέτη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0229.js",
+      "blob": "eb56045d9cc59767d5ee35ad7d29e1a59cbdc21c",
+      "component": 229,
+      "position": 20,
+      "id": "entry-bdag-0229-20",
+      "rowId": "entry-bdag-0229-20",
+      "cardId": "entry-bdag-0229-20",
+      "rowLemma": "μελέτη, ης, ἡ",
+      "cardLemma": "μελέτη, ης, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "b7e1819c4f6ca917f6f8d151c25978a76bd8e178",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4805,
+          "line": 50602,
+          "id": "entry-bdag-0229-20",
+          "expected": "μελέτη, ης, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0229-20",
+        "cardId": "entry-bdag-0229-20",
+        "rowLemma": "μελέτη, ης, ἡ",
+        "cardLemma": "μελέτη, ης, ἡ",
+        "meta": "substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "Python BS4/Node regex independentes; reconstrução histórica JS; conferência física direta do HEAD."
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0229.js",
+      "blob": "eb56045d9cc59767d5ee35ad7d29e1a59cbdc21c",
+      "registryPosition": 229,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        4801,
+        4805
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ],
+  "collisionProof": []
+}
