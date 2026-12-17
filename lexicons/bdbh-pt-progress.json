@@ -31049,27 +31049,25 @@
         "method": "Execução real V8; regex de href ancorada em espaço para não confundir atributo de proveniência data-bdbh-source-href com href navegável."
       },
       "ordinal_8714_partial_census": {
-        "status": "CENSO_CONTEXTUAL_PARCIAL",
-        "examined": 265,
+        "status": "CENSO_CONTEXTUAL_COMPLETO_REVISAO_PENDENTE",
+        "examined": 364,
         "total": 364,
-        "compatible": 253,
-        "divergent": 5,
-        "requires_review": 7,
-        "remaining": 99,
+        "compatible": 349,
+        "divergent": 6,
+        "requires_review": 9,
+        "remaining": 0,
         "examined_range": null,
-        "next_occurrences": [
-          266
-        ],
-        "evidence": "relatorios/bdbh-pt-2026-12-17-088-08714-censo-parcial-uxlc-05.json",
-        "evidence_blob": "33582c3bacbb1907095814cb95065fe70484ac94",
+        "next_occurrences": [],
+        "evidence": "relatorios/bdbh-pt-2026-12-17-088-08714-censo-parcial-uxlc-06.json",
+        "evidence_blob": "29bb64c9d09d8a56d3ad03fd9172bc4cd2d42db8",
         "examined_ranges": [
           [
             1,
-            265
+            364
           ]
         ],
-        "previous_evidence": "relatorios/bdbh-pt-2026-12-17-088-08714-censo-parcial-uxlc-04.json",
-        "previous_evidence_blob": "cf8ad8e5bd209257b994a414fa40a47566fc236b"
+        "previous_evidence": "relatorios/bdbh-pt-2026-12-17-088-08714-censo-parcial-uxlc-05.json",
+        "previous_evidence_blob": "33582c3bacbb1907095814cb95065fe70484ac94"
       },
       "ordinal_8714_partial_draft": {
         "status": "RASCUNHO_INTEGRAL_PRELIMINAR",
