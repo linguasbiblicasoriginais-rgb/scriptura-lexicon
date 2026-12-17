@@ -35,7 +35,7 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 088: 22 admissões, 3 retenções; ordinal 8726 com rascunho preliminar e censo parcial 20/205, sem decisão.",
+  "publication_note": "Módulo 088: 22 admissões, 3 retenções; ordinal 8726 com rascunho preliminar e censo parcial 63/205, sem decisão.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
@@ -31203,24 +31203,26 @@
     },
     "ordinal_8726_partial_census": {
       "status": "CENSO_PARCIAL",
-      "examined": 20,
+      "examined": 63,
       "total": 205,
-      "compatible": 16,
-      "contextual_remarks": 4,
+      "compatible": 57,
+      "contextual_remarks": 6,
       "divergent": 0,
-      "remaining": 185,
+      "remaining": 142,
       "examined_ranges": [
         [
           1,
-          20
+          63
         ]
       ],
-      "evidence": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-01.json",
-      "evidence_blob": "daebff9e8205d49e237e22ae2f8d5816be9fa49b",
+      "evidence": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-02.json",
+      "evidence_blob": "f48839b0d3d0a0eea73aa8e2d32c6fb1daf2c2d8",
       "next_occurrences": [
-        21,
-        40
-      ]
+        64,
+        80
+      ],
+      "previous_evidence": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-01.json",
+      "previous_evidence_blob": "daebff9e8205d49e237e22ae2f8d5816be9fa49b"
     }
   }
 }
