@@ -1,0 +1,828 @@
+{
+  "module": "087",
+  "range": [
+    8601,
+    8700
+  ],
+  "parent_head": "f4927a21180e0ed783b66e54cf8dbaebdb6012c3",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+  "overlay_blob": "3db14e244cadbdac20efdec541cc81fa423519a6",
+  "admitted_ordinals": [
+    8601,
+    8604,
+    8605,
+    8606,
+    8608,
+    8610,
+    8611,
+    8612,
+    8614,
+    8615,
+    8616,
+    8617,
+    8618,
+    8619,
+    8620,
+    8621,
+    8622,
+    8623,
+    8624,
+    8625,
+    8626,
+    8627,
+    8629,
+    8630,
+    8634,
+    8636,
+    8637,
+    8639,
+    8641,
+    8643,
+    8644,
+    8646,
+    8648,
+    8649,
+    8650,
+    8651,
+    8652,
+    8656,
+    8657,
+    8658,
+    8661,
+    8663,
+    8664,
+    8666,
+    8667,
+    8668,
+    8669,
+    8670,
+    8671,
+    8672,
+    8677,
+    8678,
+    8680,
+    8681,
+    8682,
+    8684,
+    8685,
+    8687,
+    8688,
+    8689,
+    8690,
+    8691,
+    8692,
+    8693,
+    8694,
+    8695,
+    8696,
+    8699,
+    8700
+  ],
+  "held_ordinals": [
+    8602,
+    8603,
+    8607,
+    8609,
+    8613,
+    8628,
+    8631,
+    8632,
+    8633,
+    8635,
+    8638,
+    8640,
+    8642,
+    8645,
+    8647,
+    8653,
+    8654,
+    8655,
+    8659,
+    8660,
+    8662,
+    8665,
+    8673,
+    8674,
+    8675,
+    8676,
+    8679,
+    8683,
+    8686,
+    8697,
+    8698
+  ],
+  "pending_ordinals": [],
+  "parity": [
+    {
+      "ordinal": 8601,
+      "tags": 74,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8604,
+      "tags": 21,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8605,
+      "tags": 58,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8606,
+      "tags": 28,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8608,
+      "tags": 138,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8610,
+      "tags": 23,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8611,
+      "tags": 30,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8612,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8614,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8615,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8616,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8617,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8618,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8619,
+      "tags": 28,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8620,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8621,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8622,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8623,
+      "tags": 46,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8624,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8625,
+      "tags": 48,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8626,
+      "tags": 36,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8627,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8629,
+      "tags": 32,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8630,
+      "tags": 30,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8634,
+      "tags": 26,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8636,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8637,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8639,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8641,
+      "tags": 162,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8643,
+      "tags": 66,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8644,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8646,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8648,
+      "tags": 22,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8649,
+      "tags": 63,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8650,
+      "tags": 10,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8651,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8652,
+      "tags": 64,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8656,
+      "tags": 45,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8657,
+      "tags": 30,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8658,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8661,
+      "tags": 12,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8663,
+      "tags": 18,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8664,
+      "tags": 28,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8666,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8667,
+      "tags": 121,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8668,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8669,
+      "tags": 8,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8670,
+      "tags": 64,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8671,
+      "tags": 44,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8672,
+      "tags": 68,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8677,
+      "tags": 83,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8678,
+      "tags": 136,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8680,
+      "tags": 38,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8681,
+      "tags": 22,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8682,
+      "tags": 40,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8684,
+      "tags": 218,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8685,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8687,
+      "tags": 14,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8688,
+      "tags": 20,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8689,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8690,
+      "tags": 54,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8691,
+      "tags": 36,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8692,
+      "tags": 16,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8693,
+      "tags": 6,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8694,
+      "tags": 30,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8695,
+      "tags": 10,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8696,
+      "tags": 38,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8699,
+      "tags": 22,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    },
+    {
+      "ordinal": 8700,
+      "tags": 38,
+      "tagMatch": true,
+      "protected": true,
+      "identity": true
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 69,
+    "changed": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639,
+      8641,
+      8643,
+      8644,
+      8646,
+      8648,
+      8649,
+      8650,
+      8651,
+      8652,
+      8656,
+      8657,
+      8658,
+      8661,
+      8663,
+      8664,
+      8666,
+      8667,
+      8668,
+      8669,
+      8670,
+      8671,
+      8672,
+      8677,
+      8678,
+      8680,
+      8681,
+      8682,
+      8684,
+      8685,
+      8687,
+      8688,
+      8689,
+      8690,
+      8691,
+      8692,
+      8693,
+      8694,
+      8695,
+      8696,
+      8699,
+      8700
+    ],
+    "changedRows": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639,
+      8641,
+      8643,
+      8644,
+      8646,
+      8648,
+      8649,
+      8650,
+      8651,
+      8652,
+      8656,
+      8657,
+      8658,
+      8661,
+      8663,
+      8664,
+      8666,
+      8667,
+      8668,
+      8669,
+      8670,
+      8671,
+      8672,
+      8677,
+      8678,
+      8680,
+      8681,
+      8682,
+      8684,
+      8685,
+      8687,
+      8688,
+      8689,
+      8690,
+      8691,
+      8692,
+      8693,
+      8694,
+      8695,
+      8696,
+      8699,
+      8700
+    ],
+    "heldPairsPreserved": true,
+    "internalLinks": 407,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "census": {
+    "inventory_counts": {
+      "UXLC": 1850,
+      "LEXICAL": 39
+    },
+    "total": 1889,
+    "sublots": [
+      {
+        "range": [
+          8601,
+          8620
+        ],
+        "admitted": 15,
+        "held": 5,
+        "census": 230,
+        "expected": 230
+      },
+      {
+        "range": [
+          8621,
+          8640
+        ],
+        "admitted": 13,
+        "held": 7,
+        "census": 298,
+        "expected": 298
+      },
+      {
+        "range": [
+          8641,
+          8660
+        ],
+        "admitted": 12,
+        "held": 8,
+        "census": 312,
+        "expected": 312
+      },
+      {
+        "range": [
+          8661,
+          8680
+        ],
+        "admitted": 13,
+        "held": 7,
+        "census": 758,
+        "expected": 758
+      },
+      {
+        "range": [
+          8681,
+          8700
+        ],
+        "admitted": 16,
+        "held": 4,
+        "census": 291,
+        "expected": 291
+      }
+    ],
+    "checkpoint_examined": 1889,
+    "exact_per_occurrence_reconciliation_pending": true
+  },
+  "review": "Revisão estrutural consolidada: execução real de fonte, formatador e overlay em JavaScript; paridade de todos os 69 artigos admitidos; pares retidos idênticos; confronto dos subtotais com inventário. Exame complementar da prosa por amostragem.",
+  "limitations": "Releitura integral da prosa, reconciliação consolidada ocorrência a ocorrência dos relatórios históricos, reinvestigações 3640/3826, fac-símile, DOM, auditoria atômica, integração e produção pendentes.",
+  "global": {
+    "editorial": 7984,
+    "production": 7915,
+    "deferred": 716,
+    "drafts": 502,
+    "regularized": 12,
+    "audited": 0
+  }
+}
