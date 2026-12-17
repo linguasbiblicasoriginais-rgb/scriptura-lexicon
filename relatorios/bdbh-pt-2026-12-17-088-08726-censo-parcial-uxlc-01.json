@@ -1,0 +1,221 @@
+{
+  "module": "088",
+  "ordinal": 8726,
+  "headword": "מָקוֹם²",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "parent_head": "e987bf1949a4fa7f47def3de23ba66a4a07b1ecf",
+  "range": [
+    1,
+    20
+  ],
+  "total": 205,
+  "examined": 20,
+  "compatible": 16,
+  "contextual_remarks": 4,
+  "divergent": 0,
+  "remaining": 185,
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Exodus 29:31",
+      "label": "Ex 29:31",
+      "kind": "UXLC",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "quotation": "בְּמָקֹ֥ם קָדֹֽשׁ",
+      "note": "Forma defectiva, lugar santo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Genesis 19:13",
+      "label": "Gn 19:13",
+      "kind": "UXLC",
+      "blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+      "quotation": "אֶת־הַמָּק֖וֹם הַזֶּ֑ה",
+      "note": "Forma plena, lugar da destruição.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Exodus 21:13",
+      "label": "Ex 21:13",
+      "kind": "UXLC",
+      "blob": "87d61ad1b87b758add5287cda2285f73a4657ed3",
+      "quotation": "מָק֔וֹם אֲשֶׁ֥ר יָנ֖וּס שָֽׁמָּה",
+      "note": "Absoluto, lugar de refúgio.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Genesis 12:6",
+      "label": "Gn 12:6",
+      "kind": "UXLC",
+      "blob": "5c9cba964ae5c2d22b2e42da8f569c4aec95bf6b",
+      "quotation": "מְק֣וֹם שְׁכֶ֔ם",
+      "note": "Construto, lugar de Siquém.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Genesis 39:20",
+      "label": "39:20",
+      "kind": "UXLC",
+      "blob": "71c5ec0a1e8f83c49322e5a918eb436e495154bd",
+      "quotation": "מְק֕וֹם אֲשֶׁר־אֲסִירֵ֥י הַמֶּ֖לֶךְ",
+      "note": "Antes de אֲשֶׁר.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "I Samuel 3:2",
+      "label": "1 S 3:2",
+      "kind": "UXLC",
+      "blob": "f3420f1ea097e1911f8b63e423966a4b591ab6b2",
+      "quotation": "בִּמְקֹמ֑וֹ",
+      "note": "Forma sufixada pertinente; grafia defectiva no UXLC, plena no exemplo da fonte. Não emendar.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Genesis 18:33",
+      "label": "Gn 18:33",
+      "kind": "UXLC",
+      "blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+      "quotation": "לִמְקֹמֽוֹ",
+      "note": "Forma sufixada defectiva.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Judges 19:13",
+      "label": "Ju 19:13",
+      "kind": "UXLC",
+      "blob": "8add5d90bed88ea8d97d4983f74599f90963eafa",
+      "quotation": "בְּאַחַ֣ד הַמְּקֹמ֑וֹת",
+      "note": "Plural.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "I Samuel 7:16",
+      "label": "1 S 7:16",
+      "kind": "UXLC",
+      "blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+      "quotation": "כָּל־הַמְּקוֹמ֖וֹת הָאֵֽלֶּה",
+      "note": "Plural com grafia plena.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Jeremiah 29:14",
+      "label": "Je 29:14",
+      "kind": "UXLC",
+      "blob": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+      "quotation": "וּמִכָּל־הַמְּקוֹמ֗וֹת",
+      "note": "Plural.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "II Samuel 17:9",
+      "label": "2 S 17:9",
+      "kind": "UXLC",
+      "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "quotation": "בְּאַחַ֣ד הַמְּקוֹמֹ֑ת",
+      "note": "Plural com terminação defectiva.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Amos 4:6",
+      "label": "Am 4:6",
+      "kind": "UXLC",
+      "blob": "a5cba399a3447e54cb70a30167060a2b869fd822",
+      "quotation": "בְּכֹ֖ל מְקוֹמֹֽתֵיכֶ֑ם",
+      "note": "Plural sufixado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Genesis 18:24",
+      "label": "Gn 18:24",
+      "kind": "UXLC",
+      "blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+      "quotation": "לַמָּק֔וֹם",
+      "note": "Contexto inclui הָעִיר e sufixo feminino בְּקִרְבָּהּ; BDB exclui como prova direta de gênero feminino.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Job 20:9",
+      "label": "Jb 20:9",
+      "kind": "UXLC",
+      "blob": "dfc4c09d7bb949ba3319afa56a8afacc4423bb56",
+      "quotation": "וְלֹא־ע֝֗וֹד תְּשׁוּרֶ֥נּוּ מְקוֹמֽוֹ",
+      "note": "Forma sufixada, verbo feminino; BDB exclui como prova de gênero pela análise locativa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Judges 19:13",
+      "label": "Ju 19:13",
+      "kind": "UXLC",
+      "blob": "8add5d90bed88ea8d97d4983f74599f90963eafa",
+      "quotation": "בְּאַחַ֣ד הַמְּקֹמ֑וֹת",
+      "note": "UXLC tem numeral masculino; fonte cita códices Kt/Qr para feminino aparente, não demonstrados por este texto.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "II Samuel 17:9",
+      "label": "2 S 17:9",
+      "kind": "UXLC",
+      "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "quotation": "בְּאַחַ֣ד הַמְּקוֹמֹ֑ת",
+      "note": "UXLC tem numeral masculino; testemunhos dos códices mencionados pelo BDB não verificados independentemente.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "II Samuel 17:12",
+      "label": "12",
+      "kind": "UXLC",
+      "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "quotation": "בְּאַחַ֤ד הַמְּקוֹמֹת֙",
+      "note": "UXLC tem numeral masculino; mesma ressalva documental.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Exodus 3:5",
+      "label": "Ex 3:5",
+      "kind": "UXLC",
+      "blob": "ad00e88ab6d138cad4caac8e7b66fe1efe2a9139",
+      "quotation": "הַמָּק֗וֹם אֲשֶׁ֤ר אַתָּה֙ עוֹמֵ֣ד עָלָ֔יו",
+      "note": "Lugar onde se está de pé.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Joshua 5:15",
+      "label": "Jos 5:15",
+      "kind": "UXLC",
+      "blob": "3a0b80e6c15cab43911c289584ae21be87caf0fd",
+      "quotation": "הַמָּק֗וֹם אֲשֶׁ֥ר אַתָּ֛ה עֹמֵ֥ד עָלָ֖יו",
+      "note": "Lugar onde se está de pé.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Exodus 33:21",
+      "label": "Ex 33:21",
+      "kind": "UXLC",
+      "blob": "013d320f0859049f1d86b2ef41d730004c6f5827",
+      "quotation": "הִנֵּ֥ה מָק֖וֹם אִתִּ֑י וְנִצַּבְתָּ֖ עַל־הַצּֽוּר",
+      "note": "Lugar junto de Deus onde Moisés se põe sobre a rocha.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "method": "Consulta efetiva dos 16 blobs capitulares UXLC da árvore editorial, extração dos versículos e cotejo individual. Ressalvas não são divergências de destino.",
+  "status": "CENSO_PARCIAL"
+}
