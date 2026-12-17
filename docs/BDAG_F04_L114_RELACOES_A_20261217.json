@@ -1,0 +1,582 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L114",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    4561,
+    4565
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "7caf4c163ff5e685b3df045c9f0f89e0be6d5b41",
+  "historicalEvidence": [
+    "6b6098f500a3c0d2f518d743a42d3175dadb5c39"
+  ],
+  "sourceFnv": "80e50470",
+  "sourceIndividualDigest": "c0550ff3",
+  "sourceProjectionDigest": "e9a25009",
+  "sourceOrdinalProjectionDigest": "7acc62eb",
+  "sourceProjectionMethod": "FNV-1a UTF-16 JSON [c22,c25] em ordem ordinal",
+  "records": [
+    {
+      "ordinal": 4561,
+      "line": 48628,
+      "sourceFnv": "fe5cb014",
+      "markers": [
+        {
+          "index": 4713,
+          "inLine": 1,
+          "text": "λεπτός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0217.js",
+      "blob": "9ec30c00bb877366df22979a0b51d9f7911edd6e",
+      "component": 217,
+      "position": 16,
+      "id": "entry-bdag-0217-16",
+      "rowId": "entry-bdag-0217-16",
+      "cardId": "entry-bdag-0217-16",
+      "rowLemma": "λεπτός, ή, όν",
+      "cardLemma": "λεπτός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "6b6098f500a3c0d2f518d743a42d3175dadb5c39",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4561,
+          "line": 48628,
+          "id": "entry-bdag-0217-16",
+          "expected": "λεπτός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0217-16",
+        "cardId": "entry-bdag-0217-16",
+        "rowLemma": "λεπτός, ή, όν",
+        "cardLemma": "λεπτός, ή, όν",
+        "meta": "adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L114 Python BS4/Node regex independentes; reconstrução histórica JS; módulos físicos confrontados integralmente."
+    },
+    {
+      "ordinal": 4562,
+      "line": 48640,
+      "sourceFnv": "aa3f7b15",
+      "markers": [
+        {
+          "index": 4714,
+          "inLine": 1,
+          "text": "Λευί, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0217.js",
+      "blob": "9ec30c00bb877366df22979a0b51d9f7911edd6e",
+      "component": 217,
+      "position": 17,
+      "id": "entry-bdag-0217-17",
+      "rowId": "entry-bdag-0217-17",
+      "cardId": "entry-bdag-0217-17",
+      "rowLemma": "Λευί, ὁ",
+      "cardLemma": "Λευί, ὁ",
+      "cardMeta": "nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 11,
+      "historicalEvidence": "6b6098f500a3c0d2f518d743a42d3175dadb5c39",
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 11,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4562,
+          "line": 48640,
+          "id": "entry-bdag-0217-17",
+          "expected": "Λευί, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0217-17",
+        "cardId": "entry-bdag-0217-17",
+        "rowLemma": "Λευί, ὁ",
+        "cardLemma": "Λευί, ὁ",
+        "meta": "nome próprio masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L114 Python BS4/Node regex independentes; reconstrução histórica JS; módulos físicos confrontados integralmente."
+    },
+    {
+      "ordinal": 4563,
+      "line": 48660,
+      "sourceFnv": "96c371dd",
+      "markers": [
+        {
+          "index": 4715,
+          "inLine": 1,
+          "text": "Λευίτης, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0217.js",
+      "blob": "9ec30c00bb877366df22979a0b51d9f7911edd6e",
+      "component": 217,
+      "position": 18,
+      "id": "entry-bdag-0217-18",
+      "rowId": "entry-bdag-0217-18",
+      "cardId": "entry-bdag-0217-18",
+      "rowLemma": "Λευίτης, ου, ὁ",
+      "cardLemma": "Λευίτης, ου, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "6b6098f500a3c0d2f518d743a42d3175dadb5c39",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4563,
+          "line": 48660,
+          "id": "entry-bdag-0217-18",
+          "expected": "Λευίτης, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0217-18",
+        "cardId": "entry-bdag-0217-18",
+        "rowLemma": "Λευίτης, ου, ὁ",
+        "cardLemma": "Λευίτης, ου, ὁ",
+        "meta": "substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L114 Python BS4/Node regex independentes; reconstrução histórica JS; módulos físicos confrontados integralmente."
+    },
+    {
+      "ordinal": 4564,
+      "line": 48664,
+      "sourceFnv": "8c76b24b",
+      "markers": [
+        {
+          "index": 4716,
+          "inLine": 1,
+          "text": "Λευιτικός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0217.js",
+      "blob": "9ec30c00bb877366df22979a0b51d9f7911edd6e",
+      "component": 217,
+      "position": 19,
+      "id": "entry-bdag-0217-19",
+      "rowId": "entry-bdag-0217-19",
+      "cardId": "entry-bdag-0217-19",
+      "rowLemma": "Λευιτικός, ή, όν",
+      "cardLemma": "Λευιτικός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "6b6098f500a3c0d2f518d743a42d3175dadb5c39",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 4564,
+          "line": 48664,
+          "id": "entry-bdag-0217-19",
+          "expected": "Λευιτικός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0217-19",
+        "cardId": "entry-bdag-0217-19",
+        "rowLemma": "Λευιτικός, ή, όν",
+        "cardLemma": "Λευιτικός, ή, όν",
+        "meta": "adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L114 Python BS4/Node regex independentes; reconstrução histórica JS; módulos físicos confrontados integralmente."
+    },
+    {
+      "ordinal": 4565,
+      "line": 48668,
+      "sourceFnv": "18192af9",
+      "markers": [
+        {
+          "index": 4717,
+          "inLine": 1,
+          "text": "λευκαίνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0217.js",
+      "blob": "9ec30c00bb877366df22979a0b51d9f7911edd6e",
+      "component": 217,
+      "position": 20,
+      "id": "entry-bdag-0217-20",
+      "rowId": "entry-bdag-0217-20",
+      "cardId": "entry-bdag-0217-20",
+      "rowLemma": "λευκαίνω",
+      "cardLemma": "λευκαίνω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "6b6098f500a3c0d2f518d743a42d3175dadb5c39",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "physical": {
+        "rowId": "entry-bdag-0217-20",
+        "cardId": "entry-bdag-0217-20",
+        "rowLemma": "λευκαίνω",
+        "cardLemma": "λευκαίνω",
+        "meta": "verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L114 Python BS4/Node regex independentes; reconstrução histórica JS; módulos físicos confrontados integralmente."
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0217.js",
+      "blob": "9ec30c00bb877366df22979a0b51d9f7911edd6e",
+      "registryPosition": 217,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        4561,
+        4565
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ],
+  "collisionProof": []
+}
