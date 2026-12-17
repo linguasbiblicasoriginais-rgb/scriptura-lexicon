@@ -738,6 +738,51 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08754-08756-decisoes.json"
+    },
+    {
+      "ordinal": 8758,
+      "headword": "קְטֹן",
+      "ref": "BDB, קְטֹן",
+      "html": "† <big>[<span dir=\"rtl\">קְטֹן</span>]</big>  <strong>s.m. (dedo) mínimo</strong>;—suf. <span dir=\"rtl\">קָטֳנִּי</span> (= <span dir=\"rtl\">קָטָנִּי</span> van d. H. em Cr; cf. Kö<sup>ii. 69</sup> Ges<sup>§ 93 q</sup>), <a data-ref=\"I Kings 12:10\" href=\"/I_Kings.12.10\">1 K 12:10</a> = <a data-ref=\"II Chronicles 10:10\" href=\"/II_Chronicles.10.10\">2 Ch 10:10</a>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ קְטֹן ] s.m. (dedo) mínimo ;—suf. קָטֳנִּי (= קָטָנִּי van d. H. em Cr; cf. Kö ii. 69 Ges § 93 q ), 1 K 12:10 = 2 Ch 10:10 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08757-08760-fechamento-sublote3.json"
+    },
+    {
+      "ordinal": 8759,
+      "headword": "קָטַף",
+      "ref": "BDB, קָטַף",
+      "html": "<big><big>[<span dir=\"rtl\">קָטַף</span>]</big></big>  <strong>v. arrancar</strong> (ramos, etc.), ou extrair <strong>(</strong>hebr. tardio = hebr. bíblico; árabe <span dir=\"rtl\">قَطَفَ</span> <em>colher</em> uvas; 𝔗 <span dir=\"rtl\">קְטַף</span>, siríaco <span dir=\"rtl\">ܩܛܰܦ</span>; cf. assírio <em>ḳatâpu</em>, aparentemente <em>arrancar</em><strong>)</strong>;—<br><strong>Qal</strong>  perf. 3 m. sg. <span dir=\"rtl\">קָטָ֑ף</span> <a data-ref=\"Ezekiel 17:4\" href=\"/Ezekiel.17.4\">Ez 17:4</a> <em>ele</em> [isto é, a águia, em fig.] <em>arrancou</em> ramos; 2 m. sg. <span dir=\"rtl\">וְקָטַפְתָּ֫</span> <a data-ref=\"Deuteronomy 23:26\" href=\"/Deuteronomy.23.26\">Dt 23:26</a> (espigas, <span dir=\"rtl\">בְּיָדֶ֑ךָ</span>); imperf. 1 sg. <span dir=\"rtl\">אֶקְטֹף</span> <a data-ref=\"Ezekiel 17:22\" href=\"/Ezekiel.17.22\">Ez 17:22</a> (suj. <span dir=\"rtl\">י׳</span>; acc. + <span dir=\"rtl\">מִן</span> <em>de</em>); part. m. pl. <span dir=\"rtl\">הַקֹּטְפִים</span> <a data-ref=\"Job 30:4\" href=\"/Job.30.4\">Jb 30:4</a> <em>os que arrancam</em> a malva.<br><strong>Niph.</strong>  imperf. 3 m. sg. <span dir=\"rtl\">יִקָּטֵ֑ף</span> <a data-ref=\"Job 8:12\" href=\"/Job.8.12\">Jb 8:12</a> <em>não é</em> <em>arrancado</em>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "[ קָטַף ] v. arrancar (ramos, etc.), ou extrair ( hebr. tardio = hebr. bíblico; árabe قَطَفَ colher uvas; 𝔗 קְטַף , siríaco ܩܛܰܦ ; cf. assírio ḳatâpu , aparentemente arrancar ) ;— Qal perf. 3 m. sg. קָטָ֑ף Ez 17:4 ele [isto é, a águia, em fig.] arrancou ramos; 2 m. sg. וְקָטַפְתָּ֫ Dt 23:26 (espigas, בְּיָדֶ֑ךָ ); imperf. 1 sg. אֶקְטֹף Ez 17:22 (s",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08757-08760-fechamento-sublote3.json"
+    },
+    {
+      "ordinal": 8760,
+      "headword": "קטר",
+      "ref": "BDB, קטר",
+      "html": "I. <big><big><span dir=\"rtl\">קטר</span></big></big>  <strong>(</strong>√ do que segue; cf. assírio <em>ḳutru</em> (com <span dir=\"rtl\">ת</span>) <em>fumaça;</em> Talm. 𝔗 <span dir=\"rtl\">קִיטְרָא</span>, <span dir=\"rtl\">קוטְרָא</span> (espessa) <em>fumaça;</em> árabe <span dir=\"rtl\">قَتَرَ</span> <em>fumegar</em> (dito do fogo); geralmente <em>exalar odor</em> (especialmente de carne assada); assírio <em>ḳutrinnu</em>, <em>oferta de incenso;</em> sabeu <span dir=\"rtl\">מקטר</span> <em>incensário</em> CIS <sup>iv. nos. 26, 1. 6; 30, 1. 4</sup>; etíope ቅታሬ <em>incenso;</em> egípcio <em>ḳatalƟa</em> Bondi<sup>74 ff.</sup>, <em>kataruti̥</em> WMM<sup>As. u. Eur. 97</sup> = <span dir=\"rtl\">קְטֹרֶת</span>, <span dir=\"rtl\">קְטָרוֹת</span>; hebr. tardio <span dir=\"rtl\">[קָטַר]</span> <em>fumegar</em> (dito do incenso)<strong>)</strong>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "I. קטר ( √ do que segue; cf. assírio ḳutru (com ת ) fumaça; Talm. 𝔗 קִיטְרָא , קוטְרָא (espessa) fumaça; árabe قَتَرَ fumegar (dito do fogo); geralmente exalar odor (especialmente de carne assada); assírio ḳutrinnu , oferta de incenso; sabeu מקטר incensário CIS iv. nos. 26, 1. 6; 30, 1. 4 ; etíope ቅታሬ incenso; egípcio ḳatalƟa Bondi 74 ff. , kataru",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08757-08760-fechamento-sublote3.json"
     }
   ]
 };
