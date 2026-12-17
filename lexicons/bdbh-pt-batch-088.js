@@ -1233,6 +1233,36 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08791-08796-decisoes.json"
+    },
+    {
+      "ordinal": 8799,
+      "headword": "קִיר³",
+      "ref": "BDB, קִיר³",
+      "html": "† III. <big><span dir=\"rtl\">קִיר</span></big>  <strong>n. pr. de território e povo</strong> <span dir=\"rtl\">ק׳</span> pátria original de Arã <a data-ref=\"Amos 9:7\" href=\"/Amos.9.7\">Am 9:7</a>; <span dir=\"rtl\">קִ֫ירָה</span> como lugar de exílio <a data-ref=\"Amos 1:5\" href=\"/Amos.1.5\">Am 1:5</a>; <a data-ref=\"II Kings 16:9\" href=\"/II_Kings.16.9\">2 K 16:9</a> (𝔊 τὴν πόλιν); <span dir=\"rtl\">קִיר</span> como povo no exército assírio <a data-ref=\"Isaiah 22:6\" href=\"/Isaiah.22.6\">Is 22:6</a> (v <a data-ref=\"Isaiah 22:5\" href=\"/Isaiah.22.5\">5</a> veja-se i. <a data-ref=\"BDB, קִיר\" href=\"/BDB,_קִיר\", dir=\"rtl\">קִיר</a> ad fin.).—Localização duvidosa, veja-se o resumo das opiniões anteriores Dr <a data-ref=\"Amos 1:5\" href=\"/Amos.1.5\">Am 1:5</a>; é plausível alguma tribo no sul da Babilônia, a leste do Tigre Wkl<sup>AT Unters. 178</sup>, cf. Hal<sup>RÉJ; xi. 60</sup>;—WMM<sup>Hast. DB kir</sup> suprime em toda parte, ou emenda para <span dir=\"rtl\">קוֹעַ</span>, mas veja-se i. <span dir=\"rtl\">קִיר</span> <strong>3</strong>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† III. קִיר n. pr. de território e povo ק׳ pátria original de Arã Am 9:7 ; קִ֫ירָה como lugar de exílio Am 1:5 ; 2 K 16:9 (𝔊 τὴν πόλιν); קִיר como povo no exército assírio Is 22:6 (v 5 veja-se i. קִיר ad fin.).—Localização duvidosa, veja-s",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08797-08800-decisoes.json"
+    },
+    {
+      "ordinal": 8800,
+      "headword": "קֵירֹס",
+      "ref": "BDB, קֵירֹס",
+      "html": "<big><span dir=\"rtl\">קֵירֹס</span></big>  = <span dir=\"rtl\">קֵרֹס</span>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קֵירֹס = קֵרֹס .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08797-08800-decisoes.json"
     }
   ]
 };
