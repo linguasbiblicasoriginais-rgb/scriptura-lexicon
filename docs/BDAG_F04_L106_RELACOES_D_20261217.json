@@ -1,0 +1,6016 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L106",
+  "control": "F04-R02",
+  "part": "D",
+  "range": [
+    2826,
+    2880
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "c83f78a8c4d3882cc3db1b08a9b6a12cc16e93ed",
+  "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+  "sourceFnv": "3213ed0e",
+  "sourceIndividualDigest": "43381bb3",
+  "sourceProjectionDigest": "41947b2c",
+  "records": [
+    {
+      "ordinal": 2826,
+      "line": 33989,
+      "sourceFnv": "49b7d504",
+      "markers": [
+        {
+          "index": 2968,
+          "inLine": 1,
+          "text": "ἐξουσιάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 1,
+      "id": "entry-exousiazo-bdag",
+      "rowId": "entry-exousiazo-bdag",
+      "cardId": "entry-exousiazo-bdag",
+      "rowLemma": "ἐξουσιάζω",
+      "cardLemma": "ἐξουσιάζω",
+      "cardMeta": "⟦exousiázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exousiazo-bdag",
+        "cardId": "entry-exousiazo-bdag",
+        "rowLemma": "ἐξουσιάζω",
+        "cardLemma": "ἐξουσιάζω",
+        "meta": "⟦exousiázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2827,
+      "line": 33993,
+      "sourceFnv": "da6d7549",
+      "markers": [
+        {
+          "index": 2969,
+          "inLine": 1,
+          "text": "ἐξουσιαστικός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 2,
+      "id": "entry-exousiastikos-bdag",
+      "rowId": "entry-exousiastikos-bdag",
+      "cardId": "entry-exousiastikos-bdag",
+      "rowLemma": "ἐξουσιαστικός, ή, όν",
+      "cardLemma": "ἐξουσιαστικός, ή, όν",
+      "cardMeta": "⟦exousiastikós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2827,
+          "line": 33993,
+          "id": "entry-exousiastikos-bdag",
+          "expected": "ἐξουσιαστικός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exousiastikos-bdag",
+        "cardId": "entry-exousiastikos-bdag",
+        "rowLemma": "ἐξουσιαστικός, ή, όν",
+        "cardLemma": "ἐξουσιαστικός, ή, όν",
+        "meta": "⟦exousiastikós⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2828,
+      "line": 33997,
+      "sourceFnv": "29bd45ed",
+      "markers": [
+        {
+          "index": 2970,
+          "inLine": 1,
+          "text": "ἐξοχή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 3,
+      "id": "entry-exoche-bdag",
+      "rowId": "entry-exoche-bdag",
+      "cardId": "entry-exoche-bdag",
+      "rowLemma": "ἐξοχή, ῆς, ἡ",
+      "cardLemma": "ἐξοχή, ῆς, ἡ",
+      "cardMeta": "⟦exochḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2828,
+          "line": 33997,
+          "id": "entry-exoche-bdag",
+          "expected": "ἐξοχή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exoche-bdag",
+        "cardId": "entry-exoche-bdag",
+        "rowLemma": "ἐξοχή, ῆς, ἡ",
+        "cardLemma": "ἐξοχή, ῆς, ἡ",
+        "meta": "⟦exochḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2829,
+      "line": 34001,
+      "sourceFnv": "397a1cf2",
+      "markers": [
+        {
+          "index": 2971,
+          "inLine": 1,
+          "text": "ἔξοχος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 4,
+      "id": "entry-exochos-bdag",
+      "rowId": "entry-exochos-bdag",
+      "cardId": "entry-exochos-bdag",
+      "rowLemma": "ἔξοχος, ον",
+      "cardLemma": "ἔξοχος, ον",
+      "cardMeta": "⟦éxochos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2829,
+          "line": 34001,
+          "id": "entry-exochos-bdag",
+          "expected": "ἔξοχος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exochos-bdag",
+        "cardId": "entry-exochos-bdag",
+        "rowLemma": "ἔξοχος, ον",
+        "cardLemma": "ἔξοχος, ον",
+        "meta": "⟦éxochos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2830,
+      "line": 34005,
+      "sourceFnv": "4fba16fc",
+      "markers": [
+        {
+          "index": 2972,
+          "inLine": 1,
+          "text": "ἐξυπνίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 5,
+      "id": "entry-exypnizo-bdag",
+      "rowId": "entry-exypnizo-bdag",
+      "cardId": "entry-exypnizo-bdag",
+      "rowLemma": "ἐξυπνίζω",
+      "cardLemma": "ἐξυπνίζω",
+      "cardMeta": "⟦exypnízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exypnizo-bdag",
+        "cardId": "entry-exypnizo-bdag",
+        "rowLemma": "ἐξυπνίζω",
+        "cardLemma": "ἐξυπνίζω",
+        "meta": "⟦exypnízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2831,
+      "line": 34009,
+      "sourceFnv": "e3796940",
+      "markers": [
+        {
+          "index": 2973,
+          "inLine": 1,
+          "text": "ἔξυπνος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 6,
+      "id": "entry-exypnos-bdag",
+      "rowId": "entry-exypnos-bdag",
+      "cardId": "entry-exypnos-bdag",
+      "rowLemma": "ἔξυπνος, ον",
+      "cardLemma": "ἔξυπνος, ον",
+      "cardMeta": "⟦éxypnos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2831,
+          "line": 34009,
+          "id": "entry-exypnos-bdag",
+          "expected": "ἔξυπνος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exypnos-bdag",
+        "cardId": "entry-exypnos-bdag",
+        "rowLemma": "ἔξυπνος, ον",
+        "cardLemma": "ἔξυπνος, ον",
+        "meta": "⟦éxypnos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2832,
+      "line": 34014,
+      "sourceFnv": "264398b0",
+      "markers": [
+        {
+          "index": 2974,
+          "inLine": 1,
+          "text": "ἔξω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 7,
+      "id": "entry-exo-bdag",
+      "rowId": "entry-exo-bdag",
+      "cardId": "entry-exo-bdag",
+      "rowLemma": "ἔξω",
+      "cardLemma": "ἔξω",
+      "cardMeta": "⟦éxō⟧·advérbio de lugar; preposição com genitivo; substantivado",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 9,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exo-bdag",
+        "cardId": "entry-exo-bdag",
+        "rowLemma": "ἔξω",
+        "cardLemma": "ἔξω",
+        "meta": "⟦éxō⟧·advérbio de lugar; preposição com genitivo; substantivado",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2833,
+      "line": 34047,
+      "sourceFnv": "8ef76212",
+      "markers": [
+        {
+          "index": 2975,
+          "inLine": 1,
+          "text": "ἔξωθεν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 8,
+      "id": "entry-exothen-bdag",
+      "rowId": "entry-exothen-bdag",
+      "cardId": "entry-exothen-bdag",
+      "rowLemma": "ἔξωθεν",
+      "cardLemma": "ἔξωθεν",
+      "cardMeta": "⟦éxōthen⟧·advérbio de lugar; preposição com genitivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 9,
+      "sourceC72Count": 0,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exothen-bdag",
+        "cardId": "entry-exothen-bdag",
+        "rowLemma": "ἔξωθεν",
+        "cardLemma": "ἔξωθεν",
+        "meta": "⟦éxōthen⟧·advérbio de lugar; preposição com genitivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2834,
+      "line": 34080,
+      "sourceFnv": "985df7d7",
+      "markers": [
+        {
+          "index": 2976,
+          "inLine": 1,
+          "text": "ἐξωθέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 9,
+      "id": "entry-exotheo-bdag",
+      "rowId": "entry-exotheo-bdag",
+      "cardId": "entry-exotheo-bdag",
+      "rowLemma": "ἐξωθέω",
+      "cardLemma": "ἐξωθέω",
+      "cardMeta": "⟦exōthéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 10,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ὠθέω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exotheo-bdag",
+        "cardId": "entry-exotheo-bdag",
+        "rowLemma": "ἐξωθέω",
+        "cardLemma": "ἐξωθέω",
+        "meta": "⟦exōthéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ὠθέω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2835,
+      "line": 34092,
+      "sourceFnv": "8651e4e6",
+      "markers": [
+        {
+          "index": 2977,
+          "inLine": 1,
+          "text": "ἐξώτερος, α, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 10,
+      "id": "entry-exoteros-bdag",
+      "rowId": "entry-exoteros-bdag",
+      "cardId": "entry-exoteros-bdag",
+      "rowLemma": "ἐξώτερος, α, ον",
+      "cardLemma": "ἐξώτερος, α, ον",
+      "cardMeta": "⟦exṓteros⟧·adjetivo comparativo; uso superlativo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2835,
+          "line": 34092,
+          "id": "entry-exoteros-bdag",
+          "expected": "ἐξώτερος, α, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-exoteros-bdag",
+        "cardId": "entry-exoteros-bdag",
+        "rowLemma": "ἐξώτερος, α, ον",
+        "cardLemma": "ἐξώτερος, α, ον",
+        "meta": "⟦exṓteros⟧·adjetivo comparativo; uso superlativo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2836,
+      "line": 34103,
+      "sourceFnv": "da4d0396",
+      "markers": [
+        {
+          "index": 2978,
+          "inLine": 1,
+          "text": "ἔοικα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 11,
+      "id": "entry-eoika-bdag",
+      "rowId": "entry-eoika-bdag",
+      "cardId": "entry-eoika-bdag",
+      "rowLemma": "ἔοικα",
+      "cardLemma": "ἔοικα",
+      "cardMeta": "⟦éoika⟧·verbo; perfeito antigo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eoika-bdag",
+        "cardId": "entry-eoika-bdag",
+        "rowLemma": "ἔοικα",
+        "cardLemma": "ἔοικα",
+        "meta": "⟦éoika⟧·verbo; perfeito antigo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2837,
+      "line": 34107,
+      "sourceFnv": "bd6a4652",
+      "markers": [
+        {
+          "index": 2979,
+          "inLine": 1,
+          "text": "ἑορτάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 12,
+      "id": "entry-heortazo-bdag",
+      "rowId": "entry-heortazo-bdag",
+      "cardId": "entry-heortazo-bdag",
+      "rowLemma": "ἑορτάζω",
+      "cardLemma": "ἑορτάζω",
+      "cardMeta": "⟦heortázō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-heortazo-bdag",
+        "cardId": "entry-heortazo-bdag",
+        "rowLemma": "ἑορτάζω",
+        "cardLemma": "ἑορτάζω",
+        "meta": "⟦heortázō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2838,
+      "line": 34111,
+      "sourceFnv": "5ed37dc2",
+      "markers": [
+        {
+          "index": 2980,
+          "inLine": 1,
+          "text": "ἑορτή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 13,
+      "id": "entry-heorte-bdag",
+      "rowId": "entry-heorte-bdag",
+      "cardId": "entry-heorte-bdag",
+      "rowLemma": "ἑορτή, ῆς, ἡ",
+      "cardLemma": "ἑορτή, ῆς, ἡ",
+      "cardMeta": "⟦heortḗ⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 27,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 27,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2838,
+          "line": 34111,
+          "id": "entry-heorte-bdag",
+          "expected": "ἑορτή, ῆς, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-heorte-bdag",
+        "cardId": "entry-heorte-bdag",
+        "rowLemma": "ἑορτή, ῆς, ἡ",
+        "cardLemma": "ἑορτή, ῆς, ἡ",
+        "meta": "⟦heortḗ⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 25,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 26,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 27,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2839,
+      "line": 34116,
+      "sourceFnv": "c5f3ab01",
+      "markers": [
+        {
+          "index": 2981,
+          "inLine": 1,
+          "text": "ἐπαγγελία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 14,
+      "id": "entry-epangelia-bdag",
+      "rowId": "entry-epangelia-bdag",
+      "cardId": "entry-epangelia-bdag",
+      "rowLemma": "ἐπαγγελία, ας, ἡ",
+      "cardLemma": "ἐπαγγελία, ας, ἡ",
+      "cardMeta": "⟦epangelía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 7,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ἀγγέλλω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2839,
+          "line": 34116,
+          "id": "entry-epangelia-bdag",
+          "expected": "ἐπαγγελία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epangelia-bdag",
+        "cardId": "entry-epangelia-bdag",
+        "rowLemma": "ἐπαγγελία, ας, ἡ",
+        "cardLemma": "ἐπαγγελία, ας, ἡ",
+        "meta": "⟦epangelía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἀγγέλλω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2840,
+      "line": 34143,
+      "sourceFnv": "85f42d1f",
+      "markers": [
+        {
+          "index": 2982,
+          "inLine": 1,
+          "text": "ἐπαγγέλλομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 15,
+      "id": "entry-epangellomai-bdag",
+      "rowId": "entry-epangellomai-bdag",
+      "cardId": "entry-epangellomai-bdag",
+      "rowLemma": "ἐπαγγέλλομαι",
+      "cardLemma": "ἐπαγγέλλομαι",
+      "cardMeta": "⟦epangéllomai⟧·verbo médio depoente",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epangellomai-bdag",
+        "cardId": "entry-epangellomai-bdag",
+        "rowLemma": "ἐπαγγέλλομαι",
+        "cardLemma": "ἐπαγγέλλομαι",
+        "meta": "⟦epangéllomai⟧·verbo médio depoente",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2841,
+      "line": 34161,
+      "sourceFnv": "7c29434a",
+      "markers": [
+        {
+          "index": 2983,
+          "inLine": 1,
+          "text": "ἐπάγγελμα, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 16,
+      "id": "entry-epangelma-bdag",
+      "rowId": "entry-epangelma-bdag",
+      "cardId": "entry-epangelma-bdag",
+      "rowLemma": "ἐπάγγελμα, ατος, τό",
+      "cardLemma": "ἐπάγγελμα, ατος, τό",
+      "cardMeta": "⟦epángelma⟧·substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2841,
+          "line": 34161,
+          "id": "entry-epangelma-bdag",
+          "expected": "ἐπάγγελμα, ατος, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epangelma-bdag",
+        "cardId": "entry-epangelma-bdag",
+        "rowLemma": "ἐπάγγελμα, ατος, τό",
+        "cardLemma": "ἐπάγγελμα, ατος, τό",
+        "meta": "⟦epángelma⟧·substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2842,
+      "line": 34172,
+      "sourceFnv": "e6ada480",
+      "markers": [
+        {
+          "index": 2984,
+          "inLine": 1,
+          "text": "ἐπάγω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 17,
+      "id": "entry-epago-bdag",
+      "rowId": "entry-epago-bdag",
+      "cardId": "entry-epago-bdag",
+      "rowLemma": "ἐπάγω",
+      "cardLemma": "ἐπάγω",
+      "cardMeta": "⟦epágō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 25,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 25,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ἄγω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epago-bdag",
+        "cardId": "entry-epago-bdag",
+        "rowLemma": "ἐπάγω",
+        "cardLemma": "ἐπάγω",
+        "meta": "⟦epágō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἄγω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 17,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 18,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 19,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 20,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 21,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 22,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 23,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 24,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 25,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2843,
+      "line": 34176,
+      "sourceFnv": "f56e32d7",
+      "markers": [
+        {
+          "index": 2985,
+          "inLine": 1,
+          "text": "ἐπαγωνίζομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 18,
+      "id": "entry-epagonizomai-bdag",
+      "rowId": "entry-epagonizomai-bdag",
+      "cardId": "entry-epagonizomai-bdag",
+      "rowLemma": "ἐπαγωνίζομαι",
+      "cardLemma": "ἐπαγωνίζομαι",
+      "cardMeta": "⟦epagōnízomai⟧·verbo médio depoente",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epagonizomai-bdag",
+        "cardId": "entry-epagonizomai-bdag",
+        "rowLemma": "ἐπαγωνίζομαι",
+        "cardLemma": "ἐπαγωνίζομαι",
+        "meta": "⟦epagōnízomai⟧·verbo médio depoente",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2844,
+      "line": 34180,
+      "sourceFnv": "5a3c80e8",
+      "markers": [
+        {
+          "index": 2986,
+          "inLine": 1,
+          "text": "ἐπαθροίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 19,
+      "id": "entry-epathroizo-bdag",
+      "rowId": "entry-epathroizo-bdag",
+      "cardId": "entry-epathroizo-bdag",
+      "rowLemma": "ἐπαθροίζω",
+      "cardLemma": "ἐπαθροίζω",
+      "cardMeta": "⟦epathroízō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epathroizo-bdag",
+        "cardId": "entry-epathroizo-bdag",
+        "rowLemma": "ἐπαθροίζω",
+        "cardLemma": "ἐπαθροίζω",
+        "meta": "⟦epathroízō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2845,
+      "line": 34184,
+      "sourceFnv": "33e8fbc0",
+      "markers": [
+        {
+          "index": 2987,
+          "inLine": 1,
+          "text": "Ἐπαίνετος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "component": 131,
+      "position": 20,
+      "id": "entry-epainetos-bdag",
+      "rowId": "entry-epainetos-bdag",
+      "cardId": "entry-epainetos-bdag",
+      "rowLemma": "Ἐπαίνετος, ου, ὁ",
+      "cardLemma": "Ἐπαίνετος, ου, ὁ",
+      "cardMeta": "⟦Epaínetos⟧·nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2845,
+          "line": 34184,
+          "id": "entry-epainetos-bdag",
+          "expected": "Ἐπαίνετος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epainetos-bdag",
+        "cardId": "entry-epainetos-bdag",
+        "rowLemma": "Ἐπαίνετος, ου, ὁ",
+        "cardLemma": "Ἐπαίνετος, ου, ὁ",
+        "meta": "⟦Epaínetos⟧·nome próprio masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2846,
+      "line": 34188,
+      "sourceFnv": "c77faa1b",
+      "markers": [
+        {
+          "index": 2988,
+          "inLine": 1,
+          "text": "ἐπαινέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 1,
+      "id": "entry-epaineo-bdag",
+      "rowId": "entry-epaineo-bdag",
+      "cardId": "entry-epaineo-bdag",
+      "rowLemma": "ἐπαινέω",
+      "cardLemma": "ἐπαινέω",
+      "cardMeta": "⟦epainéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 16,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 16,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaineo-bdag",
+        "cardId": "entry-epaineo-bdag",
+        "rowLemma": "ἐπαινέω",
+        "cardLemma": "ἐπαινέω",
+        "meta": "⟦epainéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 16,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2847,
+      "line": 34193,
+      "sourceFnv": "9a899775",
+      "markers": [
+        {
+          "index": 2989,
+          "inLine": 1,
+          "text": "ἔπαινος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 2,
+      "id": "entry-epainos-bdag",
+      "rowId": "entry-epainos-bdag",
+      "cardId": "entry-epainos-bdag",
+      "rowLemma": "ἔπαινος, ου, ὁ",
+      "cardLemma": "ἔπαινος, ου, ὁ",
+      "cardMeta": "⟦épainos⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 6,
+      "sourceC72Count": 0,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2847,
+          "line": 34193,
+          "id": "entry-epainos-bdag",
+          "expected": "ἔπαινος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epainos-bdag",
+        "cardId": "entry-epainos-bdag",
+        "rowLemma": "ἔπαινος, ου, ὁ",
+        "cardLemma": "ἔπαινος, ου, ὁ",
+        "meta": "⟦épainos⟧·substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2848,
+      "line": 34217,
+      "sourceFnv": "79866aee",
+      "markers": [
+        {
+          "index": 2990,
+          "inLine": 1,
+          "text": "ἐπαίρω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 3,
+      "id": "entry-epairo-bdag",
+      "rowId": "entry-epairo-bdag",
+      "cardId": "entry-epairo-bdag",
+      "rowLemma": "ἐπαίρω",
+      "cardLemma": "ἐπαίρω",
+      "cardMeta": "⟦epaírō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "αἴρω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epairo-bdag",
+        "cardId": "entry-epairo-bdag",
+        "rowLemma": "ἐπαίρω",
+        "cardLemma": "ἐπαίρω",
+        "meta": "⟦epaírō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "αἴρω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2849,
+      "line": 34232,
+      "sourceFnv": "d68e0941",
+      "markers": [
+        {
+          "index": 2991,
+          "inLine": 1,
+          "text": "ἐπαισχύνομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 4,
+      "id": "entry-epaischynomai-bdag",
+      "rowId": "entry-epaischynomai-bdag",
+      "cardId": "entry-epaischynomai-bdag",
+      "rowLemma": "ἐπαισχύνομαι",
+      "cardLemma": "ἐπαισχύνομαι",
+      "cardMeta": "⟦epaischýnomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaischynomai-bdag",
+        "cardId": "entry-epaischynomai-bdag",
+        "rowLemma": "ἐπαισχύνομαι",
+        "cardLemma": "ἐπαισχύνομαι",
+        "meta": "⟦epaischýnomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2850,
+      "line": 34249,
+      "sourceFnv": "5e8a7ff4",
+      "markers": [
+        {
+          "index": 2992,
+          "inLine": 1,
+          "text": "ἐπαιτέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 5,
+      "id": "entry-epaiteo-bdag",
+      "rowId": "entry-epaiteo-bdag",
+      "cardId": "entry-epaiteo-bdag",
+      "rowLemma": "ἐπαιτέω",
+      "cardLemma": "ἐπαιτέω",
+      "cardMeta": "⟦epaitéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaiteo-bdag",
+        "cardId": "entry-epaiteo-bdag",
+        "rowLemma": "ἐπαιτέω",
+        "cardLemma": "ἐπαιτέω",
+        "meta": "⟦epaitéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2851,
+      "line": 34254,
+      "sourceFnv": "9fa0dcc5",
+      "markers": [
+        {
+          "index": 2993,
+          "inLine": 1,
+          "text": "ἐπακολουθέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 6,
+      "id": "entry-epakoloutheo-bdag",
+      "rowId": "entry-epakoloutheo-bdag",
+      "cardId": "entry-epakoloutheo-bdag",
+      "rowLemma": "ἐπακολουθέω",
+      "cardLemma": "ἐπακολουθέω",
+      "cardMeta": "⟦epakolouthéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epakoloutheo-bdag",
+        "cardId": "entry-epakoloutheo-bdag",
+        "rowLemma": "ἐπακολουθέω",
+        "cardLemma": "ἐπακολουθέω",
+        "meta": "⟦epakolouthéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2852,
+      "line": 34269,
+      "sourceFnv": "6df1c8b3",
+      "markers": [
+        {
+          "index": 2994,
+          "inLine": 1,
+          "text": "ἐπακούω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 7,
+      "id": "entry-epakouo-bdag",
+      "rowId": "entry-epakouo-bdag",
+      "cardId": "entry-epakouo-bdag",
+      "rowLemma": "ἐπακούω",
+      "cardLemma": "ἐπακούω",
+      "cardMeta": "⟦epakoúō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epakouo-bdag",
+        "cardId": "entry-epakouo-bdag",
+        "rowLemma": "ἐπακούω",
+        "cardLemma": "ἐπακούω",
+        "meta": "⟦epakoúō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2853,
+      "line": 34280,
+      "sourceFnv": "6e79ffc2",
+      "markers": [
+        {
+          "index": 2995,
+          "inLine": 1,
+          "text": "ἐπακροάομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 8,
+      "id": "entry-epakroaomai-bdag",
+      "rowId": "entry-epakroaomai-bdag",
+      "cardId": "entry-epakroaomai-bdag",
+      "rowLemma": "ἐπακροάομαι",
+      "cardLemma": "ἐπακροάομαι",
+      "cardMeta": "⟦epakroáomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epakroaomai-bdag",
+        "cardId": "entry-epakroaomai-bdag",
+        "rowLemma": "ἐπακροάομαι",
+        "cardLemma": "ἐπακροάομαι",
+        "meta": "⟦epakroáomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2854,
+      "line": 34284,
+      "sourceFnv": "2f88b728",
+      "markers": [
+        {
+          "index": 2996,
+          "inLine": 1,
+          "text": "ἐπάλληλος"
+        },
+        {
+          "index": 2997,
+          "inLine": 2,
+          "text": ", ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 9,
+      "id": "entry-epallelos-bdag",
+      "rowId": "entry-epallelos-bdag",
+      "cardId": "entry-epallelos-bdag",
+      "rowLemma": "ἐπάλληλος, ον",
+      "cardLemma": "ἐπάλληλος, ον",
+      "cardMeta": "⟦epállēlos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": ", ον",
+      "sourceSuffixStatus": "EXACT_IN_HEADER",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2854,
+          "line": 34284,
+          "id": "entry-epallelos-bdag",
+          "expected": "ἐπάλληλος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [
+        {
+          "ordinal": 2854,
+          "line": 34284,
+          "sourceParts": [
+            "ἐπάλληλος",
+            ", ον"
+          ],
+          "separators": [
+            ""
+          ],
+          "roman": null,
+          "sourceHeader": "ἐπάλληλος, ον",
+          "c72Count": 3,
+          "id": "entry-epallelos-bdag",
+          "path": "lexicons/bdag-part-0132.js",
+          "sha": "f9adeb506c282114d92481627afbeaf61c78b237",
+          "rowLemma": "ἐπάλληλος, ον",
+          "cardLemma": "ἐπάλληλος, ον",
+          "cardId": "entry-epallelos-bdag",
+          "meta": "⟦epállēlos⟧·adjetivo",
+          "sections": [
+            "Tradução literal"
+          ],
+          "status": "EXACT_FULL_HEADER",
+          "rowCard": true
+        }
+      ],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epallelos-bdag",
+        "cardId": "entry-epallelos-bdag",
+        "rowLemma": "ἐπάλληλος, ον",
+        "cardLemma": "ἐπάλληλος, ον",
+        "meta": "⟦epállēlos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "MULTIPLE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "SPLIT_MORPHOLOGICAL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2855,
+      "line": 34288,
+      "sourceFnv": "ff3df7b9",
+      "markers": [
+        {
+          "index": 2998,
+          "inLine": 1,
+          "text": "ἐπάν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 10,
+      "id": "entry-epan-bdag",
+      "rowId": "entry-epan-bdag",
+      "cardId": "entry-epan-bdag",
+      "rowLemma": "ἐπάν",
+      "cardLemma": "ἐπάν",
+      "cardMeta": "⟦epán⟧·conjunção temporal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epan-bdag",
+        "cardId": "entry-epan-bdag",
+        "rowLemma": "ἐπάν",
+        "cardLemma": "ἐπάν",
+        "meta": "⟦epán⟧·conjunção temporal",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2856,
+      "line": 34292,
+      "sourceFnv": "8a7f15ea",
+      "markers": [
+        {
+          "index": 2999,
+          "inLine": 1,
+          "text": "ἐπάναγκες"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 11,
+      "id": "entry-epanankes-bdag",
+      "rowId": "entry-epanankes-bdag",
+      "cardId": "entry-epanankes-bdag",
+      "rowLemma": "ἐπάναγκες",
+      "cardLemma": "ἐπάναγκες",
+      "cardMeta": "⟦epánankes⟧·advérbio; neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ἀνάγκη",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanankes-bdag",
+        "cardId": "entry-epanankes-bdag",
+        "rowLemma": "ἐπάναγκες",
+        "cardLemma": "ἐπάναγκες",
+        "meta": "⟦epánankes⟧·advérbio; neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἀνάγκη",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2857,
+      "line": 34297,
+      "sourceFnv": "0a085565",
+      "markers": [
+        {
+          "index": 3000,
+          "inLine": 1,
+          "text": "ἐπανάγω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 12,
+      "id": "entry-epanago-bdag",
+      "rowId": "entry-epanago-bdag",
+      "cardId": "entry-epanago-bdag",
+      "rowLemma": "ἐπανάγω",
+      "cardLemma": "ἐπανάγω",
+      "cardMeta": "⟦epanágō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ἀνάγω",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanago-bdag",
+        "cardId": "entry-epanago-bdag",
+        "rowLemma": "ἐπανάγω",
+        "cardLemma": "ἐπανάγω",
+        "meta": "⟦epanágō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἀνάγω",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2858,
+      "line": 34308,
+      "sourceFnv": "b1c5b03f",
+      "markers": [
+        {
+          "index": 3001,
+          "inLine": 1,
+          "text": "ἐπανακάμπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 13,
+      "id": "entry-epanakampto-bdag",
+      "rowId": "entry-epanakampto-bdag",
+      "cardId": "entry-epanakampto-bdag",
+      "rowLemma": "ἐπανακάμπτω",
+      "cardLemma": "ἐπανακάμπτω",
+      "cardMeta": "⟦epanakámptō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanakampto-bdag",
+        "cardId": "entry-epanakampto-bdag",
+        "rowLemma": "ἐπανακάμπτω",
+        "cardLemma": "ἐπανακάμπτω",
+        "meta": "⟦epanakámptō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2859,
+      "line": 34312,
+      "sourceFnv": "a2a3289e",
+      "markers": [
+        {
+          "index": 3002,
+          "inLine": 1,
+          "text": "ἐπαναμιμνῄσκω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 14,
+      "id": "entry-epanamimnesko-bdag",
+      "rowId": "entry-epanamimnesko-bdag",
+      "cardId": "entry-epanamimnesko-bdag",
+      "rowLemma": "ἐπαναμιμνῄσκω",
+      "cardLemma": "ἐπαναμιμνῄσκω",
+      "cardMeta": "⟦epanamimnḗskō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanamimnesko-bdag",
+        "cardId": "entry-epanamimnesko-bdag",
+        "rowLemma": "ἐπαναμιμνῄσκω",
+        "cardLemma": "ἐπαναμιμνῄσκω",
+        "meta": "⟦epanamimnḗskō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2860,
+      "line": 34317,
+      "sourceFnv": "678665eb",
+      "markers": [
+        {
+          "index": 3003,
+          "inLine": 1,
+          "text": "ἐπαναπαύομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 15,
+      "id": "entry-epanapauomai-bdag",
+      "rowId": "entry-epanapauomai-bdag",
+      "cardId": "entry-epanapauomai-bdag",
+      "rowLemma": "ἐπαναπαύομαι",
+      "cardLemma": "ἐπαναπαύομαι",
+      "cardMeta": "⟦epanapaúomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanapauomai-bdag",
+        "cardId": "entry-epanapauomai-bdag",
+        "rowLemma": "ἐπαναπαύομαι",
+        "cardLemma": "ἐπαναπαύομαι",
+        "meta": "⟦epanapaúomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2861,
+      "line": 34328,
+      "sourceFnv": "6e03cda2",
+      "markers": [
+        {
+          "index": 3004,
+          "inLine": 1,
+          "text": "ἐπανατρέχω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 16,
+      "id": "entry-epanatrecho-bdag",
+      "rowId": "entry-epanatrecho-bdag",
+      "cardId": "entry-epanatrecho-bdag",
+      "rowLemma": "ἐπανατρέχω",
+      "cardLemma": "ἐπανατρέχω",
+      "cardMeta": "⟦epanatréchō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanatrecho-bdag",
+        "cardId": "entry-epanatrecho-bdag",
+        "rowLemma": "ἐπανατρέχω",
+        "cardLemma": "ἐπανατρέχω",
+        "meta": "⟦epanatréchō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2862,
+      "line": 34332,
+      "sourceFnv": "b2058cb8",
+      "markers": [
+        {
+          "index": 3005,
+          "inLine": 1,
+          "text": "ἐπανέρχομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 17,
+      "id": "entry-epanerchomai-bdag",
+      "rowId": "entry-epanerchomai-bdag",
+      "cardId": "entry-epanerchomai-bdag",
+      "rowLemma": "ἐπανέρχομαι",
+      "cardLemma": "ἐπανέρχομαι",
+      "cardMeta": "⟦epanérchomai⟧·verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ἀνέρχομαι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanerchomai-bdag",
+        "cardId": "entry-epanerchomai-bdag",
+        "rowLemma": "ἐπανέρχομαι",
+        "cardLemma": "ἐπανέρχομαι",
+        "meta": "⟦epanérchomai⟧·verbo médio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἀνέρχομαι",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2863,
+      "line": 34336,
+      "sourceFnv": "3f2fc693",
+      "markers": [
+        {
+          "index": 3006,
+          "inLine": 1,
+          "text": "ἐπανήκω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 18,
+      "id": "entry-epaneko-bdag",
+      "rowId": "entry-epaneko-bdag",
+      "cardId": "entry-epaneko-bdag",
+      "rowLemma": "ἐπανήκω",
+      "cardLemma": "ἐπανήκω",
+      "cardMeta": "⟦epanḗkō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaneko-bdag",
+        "cardId": "entry-epaneko-bdag",
+        "rowLemma": "ἐπανήκω",
+        "cardLemma": "ἐπανήκω",
+        "meta": "⟦epanḗkō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2864,
+      "line": 34340,
+      "sourceFnv": "0dffdb5b",
+      "markers": [
+        {
+          "index": 3007,
+          "inLine": 1,
+          "text": "ἐπανίστημι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 19,
+      "id": "entry-epanistemi-bdag",
+      "rowId": "entry-epanistemi-bdag",
+      "cardId": "entry-epanistemi-bdag",
+      "rowLemma": "ἐπανίστημι",
+      "cardLemma": "ἐπανίστημι",
+      "cardMeta": "⟦epanístēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 8,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ἀνίστημι",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanistemi-bdag",
+        "cardId": "entry-epanistemi-bdag",
+        "rowLemma": "ἐπανίστημι",
+        "cardLemma": "ἐπανίστημι",
+        "meta": "⟦epanístēmi⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἀνίστημι",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2865,
+      "line": 34344,
+      "sourceFnv": "622ddf77",
+      "markers": [
+        {
+          "index": 3008,
+          "inLine": 1,
+          "text": "ἐπανόρθωσις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "component": 132,
+      "position": 20,
+      "id": "entry-epanorthosis-bdag",
+      "rowId": "entry-epanorthosis-bdag",
+      "cardId": "entry-epanorthosis-bdag",
+      "rowLemma": "ἐπανόρθωσις, εως, ἡ",
+      "cardLemma": "ἐπανόρθωσις, εως, ἡ",
+      "cardMeta": "⟦epanórthōsis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2865,
+          "line": 34344,
+          "id": "entry-epanorthosis-bdag",
+          "expected": "ἐπανόρθωσις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanorthosis-bdag",
+        "cardId": "entry-epanorthosis-bdag",
+        "rowLemma": "ἐπανόρθωσις, εως, ἡ",
+        "cardLemma": "ἐπανόρθωσις, εως, ἡ",
+        "meta": "⟦epanórthōsis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2866,
+      "line": 34349,
+      "sourceFnv": "6b821cc8",
+      "markers": [
+        {
+          "index": 3009,
+          "inLine": 1,
+          "text": "ἐπάνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 1,
+      "id": "entry-epano-bdag",
+      "rowId": "entry-epano-bdag",
+      "cardId": "entry-epano-bdag",
+      "rowLemma": "ἐπάνω",
+      "cardLemma": "ἐπάνω",
+      "cardMeta": "⟦epánō⟧·advérbio; preposição com genitivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epano-bdag",
+        "cardId": "entry-epano-bdag",
+        "rowLemma": "ἐπάνω",
+        "cardLemma": "ἐπάνω",
+        "meta": "⟦epánō⟧·advérbio; preposição com genitivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2867,
+      "line": 34369,
+      "sourceFnv": "355a87cb",
+      "markers": [
+        {
+          "index": 3010,
+          "inLine": 1,
+          "text": "ἐπάνωθεν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 2,
+      "id": "entry-epanothen-bdag",
+      "rowId": "entry-epanothen-bdag",
+      "cardId": "entry-epanothen-bdag",
+      "rowLemma": "ἐπάνωθεν",
+      "cardLemma": "ἐπάνωθεν",
+      "cardMeta": "⟦epánōthen⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epanothen-bdag",
+        "cardId": "entry-epanothen-bdag",
+        "rowLemma": "ἐπάνωθεν",
+        "cardLemma": "ἐπάνωθεν",
+        "meta": "⟦epánōthen⟧·advérbio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2868,
+      "line": 34373,
+      "sourceFnv": "b46f96b2",
+      "markers": [
+        {
+          "index": 3011,
+          "inLine": 1,
+          "text": "ἐπάξας"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 3,
+      "id": "entry-epaxas-bdag",
+      "rowId": "entry-epaxas-bdag",
+      "cardId": "entry-epaxas-bdag",
+      "rowLemma": "ἐπάξας",
+      "cardLemma": "ἐπάξας",
+      "cardMeta": "⟦epáxas⟧·forma verbal; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ἐπάγω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaxas-bdag",
+        "cardId": "entry-epaxas-bdag",
+        "rowLemma": "ἐπάξας",
+        "cardLemma": "ἐπάξας",
+        "meta": "⟦epáxas⟧·forma verbal; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐπάγω.",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2869,
+      "line": 34377,
+      "sourceFnv": "9aa90ad5",
+      "markers": [
+        {
+          "index": 3012,
+          "inLine": 1,
+          "text": "ἐπαοιδός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 4,
+      "id": "entry-epaoidos-bdag",
+      "rowId": "entry-epaoidos-bdag",
+      "cardId": "entry-epaoidos-bdag",
+      "rowLemma": "ἐπαοιδός, οῦ, ὁ",
+      "cardLemma": "ἐπαοιδός, οῦ, ὁ",
+      "cardMeta": "⟦epaoidós⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2869,
+          "line": 34377,
+          "id": "entry-epaoidos-bdag",
+          "expected": "ἐπαοιδός, οῦ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaoidos-bdag",
+        "cardId": "entry-epaoidos-bdag",
+        "rowLemma": "ἐπαοιδός, οῦ, ὁ",
+        "cardLemma": "ἐπαοιδός, οῦ, ὁ",
+        "meta": "⟦epaoidós⟧·substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2870,
+      "line": 34381,
+      "sourceFnv": "71727520",
+      "markers": [
+        {
+          "index": 3013,
+          "inLine": 1,
+          "text": "ἐπᾶραι, ἔπαρον, ἐπάρας"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 5,
+      "id": "entry-eparai-eparon-eparas-bdag",
+      "rowId": "entry-eparai-eparon-eparas-bdag",
+      "cardId": "entry-eparai-eparon-eparas-bdag",
+      "rowLemma": "ἐπᾶραι, ἔπαρον, ἐπάρας",
+      "cardLemma": "ἐπᾶραι, ἔπαρον, ἐπάρας",
+      "cardMeta": "⟦epârai, éparon, epáras⟧·formas verbais; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "ἐπαίρω.",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": {
+        "ordinal": 2870,
+        "line": 34381,
+        "id": "entry-eparai-eparon-eparas-bdag",
+        "header": "ἐπᾶραι, ἔπαρον, ἐπάρας",
+        "sourceTarget": "ἐπαίρω",
+        "cardTarget": "ἐπαίρω",
+        "sourceTargetPresent": true,
+        "cardTargetPresent": true,
+        "grouped": true,
+        "kind": "AUTONOMOUS_REMISSION",
+        "href": false,
+        "functionalTest": false,
+        "sourceTargetsRechecked": [
+          {
+            "target": "ἐπαίρω",
+            "literal": true,
+            "nfc": true
+          }
+        ],
+        "targetsRechecked": [
+          {
+            "target": "ἐπαίρω",
+            "literal": true
+          }
+        ]
+      },
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2870,
+          "line": 34381,
+          "id": "entry-eparai-eparon-eparas-bdag",
+          "expected": "ἐπᾶραι, ἔπαρον, ἐπάρας",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eparai-eparon-eparas-bdag",
+        "cardId": "entry-eparai-eparon-eparas-bdag",
+        "rowLemma": "ἐπᾶραι, ἔπαρον, ἐπάρας",
+        "cardLemma": "ἐπᾶραι, ἔπαρον, ἐπάρας",
+        "meta": "⟦epârai, éparon, epáras⟧·formas verbais; remissão",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "ἐπαίρω.",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "HISTORICAL_GROUPED_REMISSION_PRESERVED"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        },
+        {
+          "kind": "SOURCE_GROUPED_SINGLE_MARKER_REMISSION",
+          "syntax": "s.",
+          "target": "ἐπαίρω."
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais.",
+      "sourceGroupedForms": [
+        "ἐπᾶραι",
+        "ἔπαρον",
+        "ἐπάρας"
+      ],
+      "sourceGroupedRemission": {
+        "target": "ἐπαίρω.",
+        "syntax": "s.",
+        "sourceLine": 34381,
+        "physicalTargetLiteral": true,
+        "historicalGroupedFlag": true,
+        "denominatorDecision": false
+      }
+    },
+    {
+      "ordinal": 2871,
+      "line": 34385,
+      "sourceFnv": "9bfd9fd1",
+      "markers": [
+        {
+          "index": 3014,
+          "inLine": 1,
+          "text": "ἐπάρατος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 6,
+      "id": "entry-eparatos-bdag",
+      "rowId": "entry-eparatos-bdag",
+      "cardId": "entry-eparatos-bdag",
+      "rowLemma": "ἐπάρατος, ον",
+      "cardLemma": "ἐπάρατος, ον",
+      "cardMeta": "⟦epáratos⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2871,
+          "line": 34385,
+          "id": "entry-eparatos-bdag",
+          "expected": "ἐπάρατος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eparatos-bdag",
+        "cardId": "entry-eparatos-bdag",
+        "rowLemma": "ἐπάρατος, ον",
+        "cardLemma": "ἐπάρατος, ον",
+        "meta": "⟦epáratos⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2872,
+      "line": 34389,
+      "sourceFnv": "0c2a2886",
+      "markers": [
+        {
+          "index": 3015,
+          "inLine": 1,
+          "text": "ἐπαρκέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 7,
+      "id": "entry-eparkeo-bdag",
+      "rowId": "entry-eparkeo-bdag",
+      "cardId": "entry-eparkeo-bdag",
+      "rowLemma": "ἐπαρκέω",
+      "cardLemma": "ἐπαρκέω",
+      "cardMeta": "⟦eparkéō⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eparkeo-bdag",
+        "cardId": "entry-eparkeo-bdag",
+        "rowLemma": "ἐπαρκέω",
+        "cardLemma": "ἐπαρκέω",
+        "meta": "⟦eparkéō⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2873,
+      "line": 34393,
+      "sourceFnv": "321b4586",
+      "markers": [
+        {
+          "index": 3016,
+          "inLine": 1,
+          "text": "ἐπαρχεία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 8,
+      "id": "entry-eparcheia-bdag",
+      "rowId": "entry-eparcheia-bdag",
+      "cardId": "entry-eparcheia-bdag",
+      "rowLemma": "ἐπαρχεία, ας, ἡ",
+      "cardLemma": "ἐπαρχεία, ας, ἡ",
+      "cardMeta": "⟦eparcheía⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2873,
+          "line": 34393,
+          "id": "entry-eparcheia-bdag",
+          "expected": "ἐπαρχεία, ας, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eparcheia-bdag",
+        "cardId": "entry-eparcheia-bdag",
+        "rowLemma": "ἐπαρχεία, ας, ἡ",
+        "cardLemma": "ἐπαρχεία, ας, ἡ",
+        "meta": "⟦eparcheía⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2874,
+      "line": 34397,
+      "sourceFnv": "b5003430",
+      "markers": [
+        {
+          "index": 3017,
+          "inLine": 1,
+          "text": "ἐπάρχειος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 9,
+      "id": "entry-eparcheios-bdag",
+      "rowId": "entry-eparcheios-bdag",
+      "cardId": "entry-eparcheios-bdag",
+      "rowLemma": "ἐπάρχειος, ον",
+      "cardLemma": "ἐπάρχειος, ον",
+      "cardMeta": "⟦epárcheios⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2874,
+          "line": 34397,
+          "id": "entry-eparcheios-bdag",
+          "expected": "ἐπάρχειος, ον",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eparcheios-bdag",
+        "cardId": "entry-eparcheios-bdag",
+        "rowLemma": "ἐπάρχειος, ον",
+        "cardLemma": "ἐπάρχειος, ον",
+        "meta": "⟦epárcheios⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2875,
+      "line": 34401,
+      "sourceFnv": "edd0fc95",
+      "markers": [
+        {
+          "index": 3018,
+          "inLine": 1,
+          "text": "ἐπαρχικός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 10,
+      "id": "entry-eparchikos-bdag",
+      "rowId": "entry-eparchikos-bdag",
+      "cardId": "entry-eparchikos-bdag",
+      "rowLemma": "ἐπαρχικός, ή, όν",
+      "cardLemma": "ἐπαρχικός, ή, όν",
+      "cardMeta": "⟦eparchikós⟧·adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2875,
+          "line": 34401,
+          "id": "entry-eparchikos-bdag",
+          "expected": "ἐπαρχικός, ή, όν",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eparchikos-bdag",
+        "cardId": "entry-eparchikos-bdag",
+        "rowLemma": "ἐπαρχικός, ή, όν",
+        "cardLemma": "ἐπαρχικός, ή, όν",
+        "meta": "⟦eparchikós⟧·adjetivo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2876,
+      "line": 34405,
+      "sourceFnv": "05486de3",
+      "markers": [
+        {
+          "index": 3019,
+          "inLine": 1,
+          "text": "ἔπαρχος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 11,
+      "id": "entry-eparchos-bdag",
+      "rowId": "entry-eparchos-bdag",
+      "cardId": "entry-eparchos-bdag",
+      "rowLemma": "ἔπαρχος, ου, ὁ",
+      "cardLemma": "ἔπαρχος, ου, ὁ",
+      "cardMeta": "⟦éparchos⟧·substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2876,
+          "line": 34405,
+          "id": "entry-eparchos-bdag",
+          "expected": "ἔπαρχος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-eparchos-bdag",
+        "cardId": "entry-eparchos-bdag",
+        "rowLemma": "ἔπαρχος, ου, ὁ",
+        "cardLemma": "ἔπαρχος, ου, ὁ",
+        "meta": "⟦éparchos⟧·substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2877,
+      "line": 34409,
+      "sourceFnv": "149001a0",
+      "markers": [
+        {
+          "index": 3020,
+          "inLine": 1,
+          "text": "ἔπαυλις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 12,
+      "id": "entry-epaulis-bdag",
+      "rowId": "entry-epaulis-bdag",
+      "cardId": "entry-epaulis-bdag",
+      "rowLemma": "ἔπαυλις, εως, ἡ",
+      "cardLemma": "ἔπαυλις, εως, ἡ",
+      "cardMeta": "⟦épaulis⟧·substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "αὐλή",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2877,
+          "line": 34409,
+          "id": "entry-epaulis-bdag",
+          "expected": "ἔπαυλις, εως, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaulis-bdag",
+        "cardId": "entry-epaulis-bdag",
+        "rowLemma": "ἔπαυλις, εως, ἡ",
+        "cardLemma": "ἔπαυλις, εως, ἡ",
+        "meta": "⟦épaulis⟧·substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "αὐλή",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2878,
+      "line": 34413,
+      "sourceFnv": "73de19b6",
+      "markers": [
+        {
+          "index": 3021,
+          "inLine": 1,
+          "text": "ἐπαύριον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 13,
+      "id": "entry-epaurion-bdag",
+      "rowId": "entry-epaurion-bdag",
+      "cardId": "entry-epaurion-bdag",
+      "rowLemma": "ἐπαύριον",
+      "cardLemma": "ἐπαύριον",
+      "cardMeta": "⟦epaúrion⟧·advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": "αὔριον",
+      "targetLiteralStatus": "EXACT_TEXT_PRESENT",
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaurion-bdag",
+        "cardId": "entry-epaurion-bdag",
+        "rowLemma": "ἐπαύριον",
+        "cardLemma": "ἐπαύριον",
+        "meta": "⟦epaúrion⟧·advérbio",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": true,
+        "targetChecks": [
+          {
+            "target": "αὔριον",
+            "literal": true
+          }
+        ]
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        },
+        {
+          "kind": "DOCUMENTARY_TARGET_LITERAL_PRESENT"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2879,
+      "line": 34417,
+      "sourceFnv": "7113b2ef",
+      "markers": [
+        {
+          "index": 3022,
+          "inLine": 1,
+          "text": "ἐπαφίημι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 14,
+      "id": "entry-epaphiemi-bdag",
+      "rowId": "entry-epaphiemi-bdag",
+      "cardId": "entry-epaphiemi-bdag",
+      "rowLemma": "ἐπαφίημι",
+      "cardLemma": "ἐπαφίημι",
+      "cardMeta": "⟦epaphíēmi⟧·verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaphiemi-bdag",
+        "cardId": "entry-epaphiemi-bdag",
+        "rowLemma": "ἐπαφίημι",
+        "cardLemma": "ἐπαφίημι",
+        "meta": "⟦epaphíēmi⟧·verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "NOT_LOCATED",
+          "currentStatus": "NOT_LOCATED_LITERAL"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    },
+    {
+      "ordinal": 2880,
+      "line": 34421,
+      "sourceFnv": "7367fab2",
+      "markers": [
+        {
+          "index": 3023,
+          "inLine": 1,
+          "text": "Ἐπαφρᾶς, ᾶ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "component": 133,
+      "position": 15,
+      "id": "entry-epaphras-bdag",
+      "rowId": "entry-epaphras-bdag",
+      "cardId": "entry-epaphras-bdag",
+      "rowLemma": "Ἐπαφρᾶς, ᾶ, ὁ",
+      "cardLemma": "Ἐπαφρᾶς, ᾶ, ὁ",
+      "cardMeta": "⟦Epaphrâs⟧·nome próprio masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "518c55b268db51cced9b970a17ced1d15f854884",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "sourceSuffix": null,
+      "sourceSuffixStatus": "NOT_APPLICABLE",
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 2880,
+          "line": 34421,
+          "id": "entry-epaphras-bdag",
+          "expected": "Ἐπαφρᾶς, ᾶ, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "roman": null,
+      "romanMetadataMatch": null,
+      "physical": {
+        "rowId": "entry-epaphras-bdag",
+        "cardId": "entry-epaphras-bdag",
+        "rowLemma": "Ἐπαφρᾶς, ᾶ, ὁ",
+        "cardLemma": "Ἐπαφρᾶς, ᾶ, ὁ",
+        "meta": "⟦Epaphrâs⟧·nome próprio masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": []
+      },
+      "classification": [
+        {
+          "kind": "ONE_C71_ONE_LINE_ONE_PAIR"
+        },
+        {
+          "kind": "EXACT_FULL_HEADER"
+        }
+      ],
+      "sourceSectionsInHistoricalCard": [
+        "Tradução literal"
+      ],
+      "physicalSections": [
+        "Tradução literal"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L106: fonte física Python BS4 e Node regex independentes; tuplas históricas reconstruídas em JS; módulos físicos no HEAD L105; controles literais/estruturais."
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0131.js",
+      "blob": "ab3b6e200cb29acd9024334092d3416b6013686d",
+      "registryPosition": 131,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        2826,
+        2845
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    },
+    {
+      "path": "lexicons/bdag-part-0132.js",
+      "blob": "f9adeb506c282114d92481627afbeaf61c78b237",
+      "registryPosition": 132,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        2846,
+        2865
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    },
+    {
+      "path": "lexicons/bdag-part-0133.js",
+      "blob": "8dcc325fc0ff35e185a84d4673b1c27752145909",
+      "registryPosition": 133,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        2866,
+        2880
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "scopeRows": 15,
+      "scopeCards": 15,
+      "outsideScopeRows": 5,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ]
+}
