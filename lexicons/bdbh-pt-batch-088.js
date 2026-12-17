@@ -993,6 +993,51 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08766-08777-decisoes.json"
+    },
+    {
+      "ordinal": 8778,
+      "headword": "קִיטוֹר²",
+      "ref": "BDB, קִיטוֹר²",
+      "html": "<big><span dir=\"rtl\">קִיטוֹר</span></big>  veja-se <a data-ref=\"BDB, קִיטוֹר\" href=\"/BDB,_קִיטוֹר\", dir=\"rtl\">קטר</a>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קִיטוֹר veja-se קטר .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08778-08780-fechamento-sublote4.json"
+    },
+    {
+      "ordinal": 8779,
+      "headword": "קִים²",
+      "ref": "BDB, קִים²",
+      "html": "<big><span dir=\"rtl\">קִים</span>, <span dir=\"rtl\">קִימָה</span></big>  veja-se <a data-ref=\"BDB, קוּם\" href=\"/BDB,_קוּם\", dir=\"rtl\">קום</a>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קִים , קִימָה veja-se קום .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08778-08780-fechamento-sublote4.json"
+    },
+    {
+      "ordinal": 8780,
+      "headword": "קִימוֹשׁ",
+      "ref": "BDB, קִימוֹשׁ",
+      "html": "<big><span dir=\"rtl\">קִימוֹשׁ</span></big>  veja-se <a data-ref=\"BDB, קִמּוֹשׂ\" href=\"/BDB,_קִמּוֹשׂ\", dir=\"rtl\">קִמּוֹשׂ</a>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קִימוֹשׁ veja-se קִמּוֹשׂ .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08778-08780-fechamento-sublote4.json"
     }
   ]
 };

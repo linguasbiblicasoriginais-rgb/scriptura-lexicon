@@ -1,0 +1,56 @@
+{
+  "range": [
+    8778,
+    8780
+  ],
+  "decisions": [
+    {
+      "ordinal": 8778,
+      "ref": "BDB, קִיטוֹר",
+      "target": 8761,
+      "blob": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "note": "Rótulo קטר, destino documental קִיטוֹר (substantivo da raiz); preservado.",
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8779,
+      "ref": "BDB, קוּם",
+      "target": 8714,
+      "blob": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "note": "Fonte existente, artigo português retido; remissão documental preservada.",
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8780,
+      "ref": "BDB, קִמּוֹשׂ",
+      "target": 8847,
+      "blob": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "status": "ADMITIDO"
+    }
+  ],
+  "tags": 20,
+  "census_certified": 3,
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "delta": [
+      8778,
+      8779,
+      8780
+    ],
+    "deltaRows": [
+      8778,
+      8779,
+      8780
+    ],
+    "portugueseSections": 69,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução V8 real; fonte, formatador e overlays."
+  },
+  "overlay_blob": "456955651ca48846583c6fd47c938f6dc08d5ada"
+}
