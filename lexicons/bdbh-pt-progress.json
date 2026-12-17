@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 500,
-  "fully_collated": 7975,
+  "fully_collated": 7982,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -40,18 +40,18 @@
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "ADMISSAO_PARCIAL",
-  "registered_translation_records": 7975,
-  "editorially_collated": 7975,
-  "validated_statically": 7975,
+  "registered_translation_records": 7982,
+  "editorially_collated": 7982,
+  "validated_statically": 7982,
   "last_round_source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
-  "last_round_parent_head": "a3f9b36c4cd777e48d91daafef6bc2b851010eb7",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json",
-  "last_completed_ordinal": 8689,
-  "last_completed_ref": "BDB, מַקְהֵלֹת",
-  "last_round_translated_count": 4,
+  "last_round_parent_head": "5db4f2bd3e0ad47dcce3c1a4e7cf0425d5116152",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+  "last_completed_ordinal": 8696,
+  "last_completed_ref": "BDB, קֹוֶה",
+  "last_round_translated_count": 7,
   "last_round_verified_scope": [
-    8685,
-    8689
+    8690,
+    8696
   ],
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
@@ -62,7 +62,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8690,
+  "next_actionable_ordinal": 8697,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5752,7 +5752,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7915
   },
-  "next_actionable_ref": "BDB, קְהָת",
+  "next_actionable_ref": "BDB, קָוָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -29128,10 +29128,10 @@
     "parent_head": "fed86b309257eda704c454b819464e20674e6425",
     "status": "ADMISSAO_PARCIAL",
     "identified": 100,
-    "admitted": 60,
+    "admitted": 67,
     "held": 29,
-    "pending_decisions": 11,
-    "next_actionable_ordinal": 8690,
+    "pending_decisions": 4,
+    "next_actionable_ordinal": 8697,
     "inventory": "relatorios/bdbh-pt-2026-12-16-087-inventario.json",
     "inventory_blob": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
     "biblical": 1848,
@@ -29235,7 +29235,14 @@
       8685,
       8687,
       8688,
-      8689
+      8689,
+      8690,
+      8691,
+      8692,
+      8693,
+      8694,
+      8695,
+      8696
     ],
     "held_ordinals": [
       8602,
@@ -29268,9 +29275,9 @@
       8683,
       8686
     ],
-    "partial_overlay_blob": "c82826af06a42b3891aba5e779d210440c3a3b4f",
-    "next_actionable_ref": "BDB, קְהָת",
-    "last_processed_ordinal": 8689,
+    "partial_overlay_blob": "b940d66c9215abca65aafba8eded2aa19d6b92f5",
+    "next_actionable_ref": "BDB, קָוָה",
+    "last_processed_ordinal": 8696,
     "second_sublot": {
       "range": [
         8621,
@@ -29318,8 +29325,8 @@
     "inventory_classification_review": {
       "path": "relatorios/bdbh-pt-2026-12-16-087-classificacao-reconciliacao-parcial.json",
       "blob": "9250cea24a4f2615c2fd511345ac16dadd88d901",
-      "examined": 1761,
-      "pending": 128,
+      "examined": 1799,
+      "pending": 90,
       "supplement": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
       "supplement_blob": "2cadcc222a91ac90bf7d38533bab7333079611b9",
       "second_supplement": "relatorios/bdbh-pt-2026-12-16-087-08631-08632-decisoes.json",
@@ -29355,7 +29362,9 @@
       "seventeenth_supplement": "relatorios/bdbh-pt-2026-12-17-087-08684-admissao.json",
       "seventeenth_supplement_blob": "9d8101c9b733d574a9e8ffec239928a7769fd769",
       "eighteenth_supplement": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json",
-      "eighteenth_supplement_blob": "483f8c4db17d1031997971e7e07a8381bee80a50"
+      "eighteenth_supplement_blob": "483f8c4db17d1031997971e7e07a8381bee80a50",
+      "nineteenth_supplement": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "nineteenth_supplement_blob": "83a24ac063402478ffc5e1b9562e14865b91cd79"
     },
     "third_sublot": {
       "range": [
@@ -30057,9 +30066,9 @@
         8700
       ],
       "status": "ADMISSAO_PARCIAL",
-      "admitted": 7,
+      "admitted": 14,
       "held": 2,
-      "census_certified": 163,
+      "census_certified": 201,
       "admitted_ordinals": [
         8681,
         8682,
@@ -30067,20 +30076,20 @@
         8685,
         8687,
         8688,
-        8689
-      ],
-      "held_ordinals": [
-        8683,
-        8686
-      ],
-      "pending_ordinals": [
+        8689,
         8690,
         8691,
         8692,
         8693,
         8694,
         8695,
-        8696,
+        8696
+      ],
+      "held_ordinals": [
+        8683,
+        8686
+      ],
+      "pending_ordinals": [
         8697,
         8698,
         8699,
@@ -30249,7 +30258,7 @@
       },
       "additional_evidence": "relatorios/bdbh-pt-2026-12-17-087-08684-admissao.json",
       "additional_evidence_blob": "9d8101c9b733d574a9e8ffec239928a7769fd769",
-      "latest_overlay_blob": "c82826af06a42b3891aba5e779d210440c3a3b4f",
+      "latest_overlay_blob": "b940d66c9215abca65aafba8eded2aa19d6b92f5",
       "latest_regression": {
         "pairs": 100,
         "rows": 100,
@@ -30316,7 +30325,14 @@
           8685,
           8687,
           8688,
-          8689
+          8689,
+          8690,
+          8691,
+          8692,
+          8693,
+          8694,
+          8695,
+          8696
         ],
         "changedRows": [
           8601,
@@ -30378,30 +30394,45 @@
           8685,
           8687,
           8688,
-          8689
+          8689,
+          8690,
+          8691,
+          8692,
+          8693,
+          8694,
+          8695,
+          8696
         ],
         "delta": [
-          8685,
-          8687,
-          8688,
-          8689
+          8690,
+          8691,
+          8692,
+          8693,
+          8694,
+          8695,
+          8696
         ],
         "deltaRows": [
-          8685,
-          8687,
-          8688,
-          8689
+          8690,
+          8691,
+          8692,
+          8693,
+          8694,
+          8695,
+          8696
         ],
         "previousRecordsPreserved": true,
-        "portugueseSections": 60,
-        "internalLinks": 364,
+        "portugueseSections": 67,
+        "internalLinks": 402,
         "relativeLinks": 0,
         "englishDuplications": 0,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
       },
       "third_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json",
       "third_evidence_blob": "483f8c4db17d1031997971e7e07a8381bee80a50",
-      "retained_8686_blob": "1af480e24ff4d02ecbeab6a56361386724c97e36"
+      "retained_8686_blob": "1af480e24ff4d02ecbeab6a56361386724c97e36",
+      "fourth_evidence": "relatorios/bdbh-pt-2026-12-17-087-08690-08696-admissao-parcial.json",
+      "fourth_evidence_blob": "83a24ac063402478ffc5e1b9562e14865b91cd79"
     }
   }
 }
