@@ -798,6 +798,36 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-16-087-08676-08680-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8681,
+      "headword": "קֵהָיוֹן",
+      "ref": "BDB, קֵהָיוֹן",
+      "html": "† <big>[<span dir=\"rtl\">קֵהָיוֹן</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>embotamento (</strong>Lag<sup>BN 201</sup><strong>)</strong>;—leia-se talvez constr. <span dir=\"rtl\">קִהְיוֹן</span> <a data-ref=\"Amos 4:6\" href=\"/Amos.4.6\">Am 4:6</a> (em vez de <span dir=\"rtl\">נִקְיוֹן</span>; ver <a data-ref=\"BDB, נִקָּיוֹן\" href=\"/BDB,_נִקָּיוֹן\", dir=\"rtl\">נִקָּיוֹן</a>).",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ קֵהָיוֹן ] n. [ m. ] embotamento ( Lag BN 201 ) ;—leia-se talvez constr. קִהְיוֹן Am 4:6 (em vez de נִקְיוֹן ; ver נִקָּיוֹן ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08681-08682-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8682,
+      "headword": "קהל",
+      "ref": "BDB, קהל",
+      "html": "<big><big><span dir=\"rtl\">קהל</span></big></big>  <strong>(</strong>√ dos seguintes; cf. sabeu <span dir=\"rtl\">קהל</span>, <span dir=\"rtl\">קהלת</span> <em>assembleia, congregação</em> DHM<sup>ZMG xxx (1876), 685</sup> Hom<sup>Chrest. 127</sup>; saho <em>kahal</em>, <em>reunir-se, congregar-se</em> Reinisch<sup>SahoSpr 210</sup>; siríaco <span dir=\"rtl\">ܩܗܰܠ</span> <em>reunir</em>, cristão-palestinense <span dir=\"rtl\">ܩܗܠܐ</span>, λαός; hebraico novo Hiph. = hebraico bíblico; Lag<sup>BN 51</sup> cf. árabe <span dir=\"rtl\">قَهَلَ</span> <em>repreender</em>, e conjectura <span dir=\"rtl\">קָהָל</span> = ‘Rügegericht’<strong>)</strong>.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קהל ( √ dos seguintes; cf. sabeu קהל , קהלת assembleia, congregação DHM ZMG xxx (1876), 685 Hom Chrest. 127 ; saho kahal , reunir-se, congregar-se Reinisch SahoSpr 210 ; siríaco ܩܗܰܠ reunir , cristão-palestinense ܩܗܠܐ , λαός; hebraico novo ",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08681-08682-admissao-parcial.json"
     }
   ]
 };
