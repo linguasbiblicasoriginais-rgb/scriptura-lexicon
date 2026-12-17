@@ -1,0 +1,85 @@
+{
+  "range": [
+    8788,
+    8790
+  ],
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "decisions": [
+    {
+      "ordinal": 8788,
+      "ref": "BDB, קִינָה²",
+      "headword": "קִינָה²",
+      "tags": 104,
+      "anchors": 29,
+      "status": "RETIDO",
+      "reason": "Fonte digital 'but look La' diverge da transcrição auxiliar 'but book La'; sintaxe corrompida. Fac-símile não comprovado; preservar leitura e rascunho sem emenda."
+    },
+    {
+      "ordinal": 8789,
+      "ref": "BDB, קוֹנֵן²",
+      "headword": "קוֹנֵן²",
+      "tags": 46,
+      "anchors": 9,
+      "status": "RETIDO",
+      "reason": "Âncora 6 2Sm 3:3 captura o numeral gramatical de 3 fpl.; texto bíblico não corresponde. Tabela protegida não ampliada."
+    },
+    {
+      "ordinal": 8790,
+      "ref": "BDB, קִיץ",
+      "headword": "קִיץ",
+      "tags": 131,
+      "anchors": 32,
+      "status": "ADMITIDO"
+    }
+  ],
+  "census": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08788-08790-censo-8788-8789.json",
+      "sha": "482e2ed378b4f146eb917eae5fe867ca036002e2"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08788-08790-censo-8790-1-17.json",
+      "sha": "df5aca830ed6e794fe5b964cb383ac292c8de675"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08788-08790-censo-8790-18-32.json",
+      "sha": "5e0eb80819b6a3a018720e03f6ae8c44f5d9a875"
+    }
+  ],
+  "census_certified": 70,
+  "contextual_notes": [
+    "8788 âncoras 22–29 referem trechos métricos, não ocorrência literal; Ez 2:10 grafia defectiva קִנִים. Transcrição auxiliar Knowing Jesus H7015 'but book La' versus Sefaria 'but look La'.",
+    "8790 referências e formas presentes; divergências interpretativas explicitadas pelo BDB."
+  ],
+  "drafts": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08788-08790-8788-rascunho.json",
+      "sha": "a691451d216cd538244063b0cc0f35a6dfa16d78",
+      "ordinal": 8788
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08788-08790-8789-rascunho.json",
+      "sha": "055ebabbfc5aa4a40cdcec8445e70f2376cb4215",
+      "ordinal": 8789
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "delta": [
+      8790
+    ],
+    "deltaRows": [
+      8790
+    ],
+    "portugueseSections": 76,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução V8 real"
+  },
+  "overlay_blob": "8a5eea7d4981dfb15dc71bd9b582227d13e65b7d"
+}
