@@ -843,6 +843,66 @@ window.ScripturaBDBHpt.batch087={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08684-admissao.json"
+    },
+    {
+      "ordinal": 8685,
+      "headword": "קְהִלָּה",
+      "ref": "BDB, קְהִלָּה",
+      "html": "† <big><span dir=\"rtl\">קְהִלָּה</span></big>  <strong>n.f. assembleia, congregação</strong>;—abs. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Nehemiah 5:7\" href=\"/Nehemiah.5.7\">Ne 5:7</a>; cstr. <span dir=\"rtl\">קְהִלַּת</span> <a data-ref=\"Deuteronomy 33:4\" href=\"/Deuteronomy.33.4\">Dt 33:4</a> (poema).",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קְהִלָּה n.f. assembleia, congregação ;—abs. ק׳ Ne 5:7 ; cstr. קְהִלַּת Dt 33:4 (poema).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json"
+    },
+    {
+      "ordinal": 8687,
+      "headword": "קְהֵלָ֫תָה",
+      "ref": "BDB, קְהֵלָ֫תָה",
+      "html": "† <big><span dir=\"rtl\">קְהֵלָ֫תָה</span></big>  <strong>n.pr. (</strong><em>assembleia</em><strong>)</strong> estação de Israel no deserto <a data-ref=\"Numbers 33:22\" href=\"/Numbers.33.22\">Nu 33:22</a>, <a data-ref=\"Numbers 33:23\" href=\"/Numbers.33.23\">23</a> (P); 𝔊 Μακελλαθ.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קְהֵלָ֫תָה n.pr. ( assembleia ) estação de Israel no deserto Nu 33:22 , 23 (P); 𝔊 Μακελλαθ.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json"
+    },
+    {
+      "ordinal": 8688,
+      "headword": "מַקְהֵל²",
+      "ref": "BDB, מַקְהֵל²",
+      "html": "† <big>[<span dir=\"rtl\">מַקְהֵל</span>]</big>  <strong>n.</strong>[<strong>m.</strong>] <strong>assembleia</strong>, para culto, pl.: possivelmente <strong>coros</strong>, <span dir=\"rtl\">מַקְהֵלִים</span> <a data-ref=\"Psalms 26:12\" href=\"/Psalms.26.12\">ψ 26:12</a>, <span dir=\"rtl\">מַקְהֵלוֹת</span> <a data-ref=\"Psalms 68:27\" href=\"/Psalms.68.27\">68:27</a>.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ מַקְהֵל ] n. [ m. ] assembleia , para culto, pl.: possivelmente coros , מַקְהֵלִים ψ 26:12 , מַקְהֵלוֹת 68:27 .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json"
+    },
+    {
+      "ordinal": 8689,
+      "headword": "מַקְהֵלֹת",
+      "ref": "BDB, מַקְהֵלֹת",
+      "html": "† <big><span dir=\"rtl\">מַקְהֵלֹת</span></big>  <strong>n.pr.loc. (</strong><em>lugar</em> de <em>assembleia</em><strong>)</strong>;—estação de Israel no Êxodo <a data-ref=\"Numbers 33:25\" href=\"/Numbers.33.25\">Nu 33:25</a>, <a data-ref=\"Numbers 33:26\" href=\"/Numbers.33.26\">26</a> (P); 𝔊 Μακηλωθ.",
+      "source_blob_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† מַקְהֵלֹת n.pr.loc. ( lugar de assembleia ) ;—estação de Israel no Êxodo Nu 33:25 , 26 (P); 𝔊 Μακηλωθ.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-087-08685-08689-decisoes.json"
     }
   ]
 };
