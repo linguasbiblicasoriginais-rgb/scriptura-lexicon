@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L110 — F04-R02, ordinais 3601–3840, aguardando autorização expressa.",
+      "next": "F04-L111 — F04-R02, ordinais 3841–4080, aguardando autorização expressa.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,12 +1956,12 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L110",
+    "cycle": "F04-L111",
     "control": "F04-R02",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "F04-R02 ordinais 3601–3840: décimo sexto ciclo; confronto físico integral, assinaturas independentes, digest c22/c25, homógrafos, agrupamentos, multiplicidades e contraprovas interlotes; preservar exceções e séries; sem decisão censitária ou mutação lexical.",
-    "firstOrdinal": 3601,
-    "lastOrdinal": 3840,
+    "scope": "F04-R02 ordinais 3841–4080: décimo sétimo ciclo; confronto físico integral, assinaturas independentes, digest c22/c25, homógrafos, agrupamentos, multiplicidades e contraprovas interlotes; preservar exceções e séries; sem decisão censitária ou mutação lexical.",
+    "firstOrdinal": 3841,
+    "lastOrdinal": 4080,
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2372,7 +2372,12 @@
       "docs/BDAG_F04_L109_RELACOES_B_20261217.json",
       "docs/BDAG_F04_L109_RELACOES_C_20261217.json",
       "docs/BDAG_F04_L109_RELACOES_D_20261217.json",
-      "docs/BDAG_F04_CHECKPOINT_L109_20261217.json"
+      "docs/BDAG_F04_CHECKPOINT_L109_20261217.json",
+      "docs/BDAG_F04_L110_RELACOES_A_20261217.json",
+      "docs/BDAG_F04_L110_RELACOES_B_20261217.json",
+      "docs/BDAG_F04_L110_RELACOES_C_20261217.json",
+      "docs/BDAG_F04_L110_RELACOES_D_20261217.json",
+      "docs/BDAG_F04_CHECKPOINT_L110_20261217.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6308,12 +6313,12 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L110",
+      "cycle": "F04-L111",
       "control": "F04-R02",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "F04-R02 ordinais 3601–3840: décimo sexto ciclo; confronto físico integral, assinaturas independentes, digest c22/c25, homógrafos, agrupamentos, multiplicidades e contraprovas interlotes; preservar exceções e séries; sem decisão censitária ou mutação lexical.",
-      "firstOrdinal": 3601,
-      "lastOrdinal": 3840,
+      "scope": "F04-R02 ordinais 3841–4080: décimo sétimo ciclo; confronto físico integral, assinaturas independentes, digest c22/c25, homógrafos, agrupamentos, multiplicidades e contraprovas interlotes; preservar exceções e séries; sem decisão censitária ou mutação lexical.",
+      "firstOrdinal": 3841,
+      "lastOrdinal": 4080,
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -9827,11 +9832,11 @@
     "residualControlR02": {
       "status": "EM_EXECUCAO_COM_PENDENCIAS",
       "unit": "posições documentais examinadas nesta série R02",
-      "completed": 3600,
+      "completed": 3840,
       "targetDocumentaryPositions": 8110,
       "doubleLinesExamined": 146,
       "doubleLinesTarget": 177,
-      "nextOrdinal": 3601,
+      "nextOrdinal": 3841,
       "globalCertification": false,
       "batches": [
         {
@@ -10807,6 +10812,81 @@
             "4880aded6377124216a21fbb5b043d9178a7d185"
           ],
           "globalCertification": false
+        },
+        {
+          "cycle": "F04-L110",
+          "status": "CONCLUIDA_COM_PENDENCIAS",
+          "control": "F04-R02",
+          "firstOrdinal": 3601,
+          "lastOrdinal": 3840,
+          "sourceFnv": "e1e153ec",
+          "individualDigest": "97a012f2",
+          "projectionDigest": "c3907135",
+          "deltaByUnit": {
+            "positionsExamined": 240,
+            "sourceLines": 240,
+            "c71": 240,
+            "c72Referenced": 849,
+            "c10": 0,
+            "c22": 240,
+            "c25": 360,
+            "positionsWithC25": 70,
+            "singleMarkerLines": 240,
+            "doubleMarkerLines": 0,
+            "moreThanTwoMarkers": 0,
+            "physicalPairs": 240,
+            "distinctIds": 240,
+            "sharedPhysicalPairsWithinRange": 0,
+            "duplicateIdsDistinctPhysicalPairs": 0,
+            "historicalIdCollisionGroupsReconfirmed": 0,
+            "historicalIdCollisionPositionsReconfirmed": 0,
+            "historicalCollisionEndpointOutsideScope": 0,
+            "groupedHeaders": 1,
+            "groupedSingleMarkerRemissions": 1,
+            "groupedHeadersWithoutExplicitDocumentaryTarget": 0,
+            "groupedVariantHeaders": 0,
+            "splitMorphologicalHeaders": 0,
+            "homographGroups": 0,
+            "homographPositions": 0,
+            "sourceSuffixStatuses": {
+              "NOT_APPLICABLE": 240
+            },
+            "historicalHeaderVariations": 0,
+            "romanNumeralsNotLocatedInTitleOrBody": 0,
+            "romanNumeralsInMetadataInsteadOfHeader": 0,
+            "documentaryTargets": 42,
+            "targetLiteralStatuses": {
+              "EXACT_TEXT_PRESENT": 41,
+              "NOT_LOCATED_LITERAL": 1
+            },
+            "primaryDocumentaryTargets": 35,
+            "primaryDocumentaryTargetsLiteral": 35,
+            "supplementaryGroupedSourceTargets": 0,
+            "supplementaryGroupedSourceTargetsLiteral": 0,
+            "historicalGroupedRemissions": 1,
+            "c72LiteralRecheck": {
+              "EXACT_TEXT_PRESENT -> EXACT_TEXT_PRESENT": 846,
+              "NOT_LOCATED_LITERAL -> NOT_LOCATED_LITERAL": 3
+            },
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0
+          },
+          "evidencePaths": [
+            "docs/BDAG_F04_L110_RELACOES_A_20261217.json",
+            "docs/BDAG_F04_L110_RELACOES_B_20261217.json",
+            "docs/BDAG_F04_L110_RELACOES_C_20261217.json",
+            "docs/BDAG_F04_L110_RELACOES_D_20261217.json"
+          ],
+          "evidenceBlobs": [
+            "d4fe538a04843f8eb8b775a5329b505358f1fa12",
+            "8523c3697b261066a9b5aa73d1ed909206f5407a",
+            "b531e5476865ef7bb90d59b590dc61956ef5add4",
+            "6719024f7edec89ac280759a86eb9b3fc40a6f71"
+          ],
+          "globalCertification": false
         }
       ],
       "limitations": [
@@ -10860,21 +10940,21 @@
         "L108: 240 pares em 13 módulos, 239 IDs; colisão histórica entry-euodia-bdag 3274/3336 reconfirmada em dois pares físicos distintos, endpoint entry-eremos-bdag 3126 conferido e 3461 fora do escopo; preservadas quatro colisões históricas. Uma linha dupla 3238 (εὐθίνη / , ής), flexão preservada no corpo, nota editorial pendente A–J. Cinco remissões agrupadas em c71 único, 65 alvos documentais históricos literais, nenhum suplementar; nove ausências c72 mantidas. 65 interseções interlotes vazias. Sem auditoria semântica/funcional ou certificação global; C012 prospectivo; 438–439, ponte 0356, recotejo 0273, bloqueio 025 e discrepância de proveniência preservados sem novo recotejo fora do intervalo. Normas recuperadas, consulta dirigida das disposições pertinentes, sem releitura manual exaustiva dos apêndices históricos."
       ],
       "cumulative": {
-        "positionsExamined": 3600,
+        "positionsExamined": 3840,
         "doubleLinesExamined": 146,
-        "c71": 3746,
-        "c72Referenced": 14980,
+        "c71": 3986,
+        "c72Referenced": 15829,
         "c10": 22,
-        "c22": 3600,
-        "c25": 4019,
-        "positionsWithC25": 901,
-        "physicalPairs": 3599,
-        "distinctIds": 3595,
+        "c22": 3840,
+        "c25": 4379,
+        "positionsWithC25": 971,
+        "physicalPairs": 3839,
+        "distinctIds": 3835,
         "sharedPhysicalPairs": 1,
         "definitiveDenominator": null
       },
-      "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L109_20261217.json",
-      "latestCheckpointBlob": "819af3345235b7e47040eaa270798b763e431bf0"
+      "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L110_20261217.json",
+      "latestCheckpointBlob": "85b803887dec90ce9c11a8057f98ff4e91b8af0e"
     }
   }
 }

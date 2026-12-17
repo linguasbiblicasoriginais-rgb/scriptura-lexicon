@@ -1,0 +1,498 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L110",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    3601,
+    3605
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "604895622f9a02bec132d2158f33e634306fd5c0",
+  "historicalEvidence": [
+    "66554e3064dd04a3dd423f32a9b2426381c231d6"
+  ],
+  "sourceFnv": "e8d6dd49",
+  "sourceIndividualDigest": "47f137de",
+  "sourceProjectionDigest": "cef969f5",
+  "sourceOrdinalProjectionDigest": "d2be0485",
+  "sourceProjectionMethod": "FNV-1a UTF-16 JSON de pares [c22,c25] em ordem ordinal",
+  "records": [
+    {
+      "ordinal": 3601,
+      "line": 40446,
+      "sourceFnv": "2ce7129b",
+      "markers": [
+        {
+          "index": 3747,
+          "inLine": 1,
+          "text": "θορυβάζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 16,
+      "id": "entry-bdag-0169-16",
+      "rowId": "entry-bdag-0169-16",
+      "cardId": "entry-bdag-0169-16",
+      "rowLemma": "θορυβάζω",
+      "cardLemma": "θορυβάζω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "physical": {
+        "rowId": "entry-bdag-0169-16",
+        "cardId": "entry-bdag-0169-16",
+        "rowLemma": "θορυβάζω",
+        "cardLemma": "θορυβάζω",
+        "meta": "verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L110 Python BS4 e Node regex independentes; tuplas históricas reconstruídas JS; módulos físicos HEAD L109"
+    },
+    {
+      "ordinal": 3602,
+      "line": 40451,
+      "sourceFnv": "8666457b",
+      "markers": [
+        {
+          "index": 3748,
+          "inLine": 1,
+          "text": "θορυβέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 17,
+      "id": "entry-bdag-0169-17",
+      "rowId": "entry-bdag-0169-17",
+      "cardId": "entry-bdag-0169-17",
+      "rowLemma": "θορυβέω",
+      "cardLemma": "θορυβέω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 7,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "physical": {
+        "rowId": "entry-bdag-0169-17",
+        "cardId": "entry-bdag-0169-17",
+        "rowLemma": "θορυβέω",
+        "cardLemma": "θορυβέω",
+        "meta": "verbo",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L110 Python BS4 e Node regex independentes; tuplas históricas reconstruídas JS; módulos físicos HEAD L109"
+    },
+    {
+      "ordinal": 3603,
+      "line": 40463,
+      "sourceFnv": "8ac229ee",
+      "markers": [
+        {
+          "index": 3749,
+          "inLine": 1,
+          "text": "θόρυβος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 18,
+      "id": "entry-bdag-0169-18",
+      "rowId": "entry-bdag-0169-18",
+      "cardId": "entry-bdag-0169-18",
+      "rowLemma": "θόρυβος, ου, ὁ",
+      "cardLemma": "θόρυβος, ου, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6",
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 0,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3603,
+          "line": 40463,
+          "id": "entry-bdag-0169-18",
+          "expected": "θόρυβος, ου, ὁ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "physical": {
+        "rowId": "entry-bdag-0169-18",
+        "cardId": "entry-bdag-0169-18",
+        "rowLemma": "θόρυβος, ου, ὁ",
+        "cardLemma": "θόρυβος, ου, ὁ",
+        "meta": "substantivo masculino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L110 Python BS4 e Node regex independentes; tuplas históricas reconstruídas JS; módulos físicos HEAD L109"
+    },
+    {
+      "ordinal": 3604,
+      "line": 40483,
+      "sourceFnv": "b04eaaa8",
+      "markers": [
+        {
+          "index": 3750,
+          "inLine": 1,
+          "text": "θράσος, ους, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 19,
+      "id": "entry-bdag-0169-19",
+      "rowId": "entry-bdag-0169-19",
+      "cardId": "entry-bdag-0169-19",
+      "rowLemma": "θράσος, ους, τό",
+      "cardLemma": "θράσος, ους, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3604,
+          "line": 40483,
+          "id": "entry-bdag-0169-19",
+          "expected": "θράσος, ους, τό",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "physical": {
+        "rowId": "entry-bdag-0169-19",
+        "cardId": "entry-bdag-0169-19",
+        "rowLemma": "θράσος, ους, τό",
+        "cardLemma": "θράσος, ους, τό",
+        "meta": "substantivo neutro",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L110 Python BS4 e Node regex independentes; tuplas históricas reconstruídas JS; módulos físicos HEAD L109"
+    },
+    {
+      "ordinal": 3605,
+      "line": 40487,
+      "sourceFnv": "3d9e0a47",
+      "markers": [
+        {
+          "index": 3751,
+          "inLine": 1,
+          "text": "θρασύτης, ητος, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "component": 169,
+      "position": 20,
+      "id": "entry-bdag-0169-20",
+      "rowId": "entry-bdag-0169-20",
+      "cardId": "entry-bdag-0169-20",
+      "rowLemma": "θρασύτης, ητος, ἡ",
+      "cardLemma": "θρασύτης, ητος, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "66554e3064dd04a3dd423f32a9b2426381c231d6",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "historicalGroupedRemission": null,
+      "historicalFinding": [],
+      "historicalMetadataEvidence": [
+        {
+          "ordinal": 3605,
+          "line": 40487,
+          "id": "entry-bdag-0169-20",
+          "expected": "θρασύτης, ητος, ἡ",
+          "status": "EXACT_FULL_HEADER"
+        }
+      ],
+      "historicalGroupedEvidence": [],
+      "historicalStructuralAlerts": [],
+      "physical": {
+        "rowId": "entry-bdag-0169-20",
+        "cardId": "entry-bdag-0169-20",
+        "rowLemma": "θρασύτης, ητος, ἡ",
+        "cardLemma": "θρασύτης, ητος, ἡ",
+        "meta": "substantivo feminino",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sourceTag": "BDAG",
+        "targetLiteral": null,
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "groupedSourceTarget": null,
+        "groupedSourceTargetLiteral": null,
+        "structuralProblems": []
+      },
+      "sourceSectionsInHistoricalCard": [
+        "Tradução integral"
+      ],
+      "physicalSections": [
+        "Tradução integral"
+      ],
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false,
+      "verificationProvenance": "L110 Python BS4 e Node regex independentes; tuplas históricas reconstruídas JS; módulos físicos HEAD L109"
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0169.js",
+      "blob": "3599b6b323851a964386cbfbef95bf88df0bc304",
+      "registryPosition": 169,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        3601,
+        3605
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ],
+  "collisionProof": []
+}
