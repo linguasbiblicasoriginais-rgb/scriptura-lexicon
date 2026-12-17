@@ -45,7 +45,7 @@
   "validated_statically": 7995,
   "last_round_source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
   "last_round_parent_head": "ba7d870b3bfc4899fce425b601551720d6c0f4e5",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-08703-08711-admissao-parcial.json",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-08709-revisao-08712-censo-preliminar.json",
   "last_completed_ordinal": 8711,
   "last_completed_ref": "BDB, קול",
   "last_round_translated_count": 9,
@@ -30876,7 +30876,7 @@
     ],
     "held_ordinals": [],
     "last_processed_ordinal": 8711,
-    "partial_overlay_blob": "88595141c0739558243009363b2f3eb64484c43f",
+    "partial_overlay_blob": "0cf4e21fe85bf14c3408b3a48868a1c1bba7fd97",
     "first_sublot": {
       "range": [
         8701,
@@ -30960,10 +30960,63 @@
         "englishDuplications": 0,
         "tags": 439,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-        "method": "Execução V8 de fonte, formatador, overlay anterior e novo; comparação de 100 pares."
+        "method": "Execução V8 de fonte, formatador, overlay anterior e novo; comparação de 100 pares.",
+        "complementary_regression": {
+          "pairs": 100,
+          "rows": 100,
+          "uniqueIds": 100,
+          "pairIds": true,
+          "sourceRecordsIdentical": true,
+          "changed": [
+            8701,
+            8702,
+            8703,
+            8704,
+            8705,
+            8706,
+            8707,
+            8708,
+            8709,
+            8710,
+            8711
+          ],
+          "delta": [
+            8709
+          ],
+          "deltaRows": [
+            8709
+          ],
+          "portugueseSections": 11,
+          "internalLinks": 69,
+          "relativeLinks": 0,
+          "missingHref": 0,
+          "englishDuplications": 0,
+          "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+        }
       },
       "previous_evidence": "relatorios/bdbh-pt-2026-12-17-088-08701-08702-admissao-parcial.json",
-      "previous_evidence_blob": "3144c28e24f1f097f7002975a0c534db619254e8"
+      "previous_evidence_blob": "3144c28e24f1f097f7002975a0c534db619254e8",
+      "pending_draft": {
+        "ordinal": 8712,
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08712-rascunho-preliminar.json",
+        "blob": "994b23516f9de48da74237cd8967dd970a9c7d66",
+        "status": "RASCUNHO_INTEGRAL_PRELIMINAR_NAO_ADMITIDO",
+        "preliminary_census_report": "relatorios/bdbh-pt-2026-12-17-088-08709-revisao-08712-censo-preliminar.json",
+        "preliminary_census_blob": "fe69f8ad7975894f1339fec802fa3f2cb1708001",
+        "occurrences": 240,
+        "preliminary_divergences": 10,
+        "certified": 0
+      }
+    },
+    "historical_reinvestigation": {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08709-revisao-08712-censo-preliminar.json",
+      "blob": "fe69f8ad7975894f1339fec802fa3f2cb1708001",
+      "status": "MANTIDOS_RETIDOS_SEM_NOVA_PROVA_VISUAL",
+      "ordinals": [
+        3640,
+        3826
+      ],
+      "facsimile_verified": false
     }
   }
 }

@@ -1,0 +1,254 @@
+{
+  "module": "088",
+  "parent_head": "f545551da4d983017bfc0e930bcb00743538c2c2",
+  "adjustment": {
+    "ordinal": 8709,
+    "before": "senti repugnância por a geração",
+    "after": "senti repugnância pela geração",
+    "reason": "Contração preposicional em português; nenhuma alteração semântica ou de marcadores.",
+    "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b"
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "changed": [
+      8701,
+      8702,
+      8703,
+      8704,
+      8705,
+      8706,
+      8707,
+      8708,
+      8709,
+      8710,
+      8711
+    ],
+    "delta": [
+      8709
+    ],
+    "deltaRows": [
+      8709
+    ],
+    "portugueseSections": 11,
+    "internalLinks": 69,
+    "relativeLinks": 0,
+    "missingHref": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "ordinal_8712": {
+    "status": "PENDENTE_DECISAO",
+    "draft": "relatorios/bdbh-pt-2026-12-17-088-08712-rascunho-preliminar.json",
+    "total_occurrences": 240,
+    "preliminary_divergences": [
+      {
+        "occurrence": 13,
+        "ref": "Exodus 20:15",
+        "label": "20:18",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Rótulo Ex 20:18: o UXLC 20:18 contém הקולת e קול השפר; o destino 20:15 não contém קול. Par não autorizado.",
+        "evidence": [
+          {
+            "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+            "verses": {
+              "15": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+              "18": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת וְאֶת־הַלַּפִּידִ֗ם וְאֵת֙ ק֣וֹל הַשֹּׁפָ֔ר וְאֶת־הָהָ֖ר עָשֵׁ֑ן וַיַּ֤רְא הָעָם֙ וַיָּנֻ֔עוּ וַיּֽ͏ַעַמְד֖וּ מֵֽרָחֹֽק׃"
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 14,
+        "ref": "Exodus 9:15",
+        "label": "15",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Gi v. 15 é indicação de numeração de Ginsburg no contexto de Ex 20:18. O data-ref não conduz à passagem contextual; não fixar sem confronto documental.",
+        "evidence": [
+          {
+            "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+            "verses": {
+              "13": "לֹ֥֖א תִּֿרְצָ֖͏ֽח׃",
+              "15": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+              "18": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת וְאֶת־הַלַּפִּידִ֗ם וְאֵת֙ ק֣וֹל הַשֹּׁפָ֔ר וְאֶת־הָהָ֖ר עָשֵׁ֑ן וַיַּ֤רְא הָעָם֙ וַיָּנֻ֔עוּ וַיּֽ͏ַעַמְד֖וּ מֵֽרָחֹֽק׃"
+            }
+          },
+          {
+            "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+            "verses": {
+              "15": "כִּ֤י עַתָּה֙ שָׁלַ֣חְתִּי אֶת־יָדִ֔י וָאַ֥ךְ אוֹתְךָ֛ וְאֶֽת־עַמְּךָ֖ בַּדָּ֑בֶר וַתִּכָּחֵ֖ד מִן־הָאָֽרֶץ׃"
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 70,
+        "ref": "BDB, עָרוּם",
+        "label": "רום",
+        "kind": "lexical",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Rótulo רום, data-ref BDB, עָרוּם; divergência lexical a investigar no índice original, sem emenda.",
+        "evidence": []
+      },
+      {
+        "occurrence": 81,
+        "ref": "Deuteronomy 5:17",
+        "label": "Dt 5:19",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Rótulo Dt 5:19, no contexto de voz divina alta: UXLC 5:22 contém קול גדול; 5:17 não contém a forma; 5:23 não contém גדול. A correção protegida 5:17→5:23 não é pertinente neste contexto.",
+        "evidence": [
+          {
+            "blob": "db613c1e78e3022005327b55b1e691835e795f57",
+            "verses": {
+              "17": "לֹ֥֖א תִּֿרְצָ֖ח׃",
+              "22": "אֶֽת־הַדְּבָרִ֣ים הָאֵ֡לֶּה דִּבֶּר֩ יְהוָ֨ה אֶל־כָּל־קְהַלְכֶ֜ם בָּהָ֗ר מִתּ֤וֹךְ הָאֵשׁ֙ הֶֽעָנָ֣ן וְהָֽעֲרָפֶ֔ל ק֥וֹל גָּד֖וֹל וְלֹ֣א יָסָ֑ף וַֽיִּכְתְּבֵ֗ם עַל־שְׁנֵי֙ לֻחֹ֣ת אֲבָנִ֔ים וַֽיִּתְּנֵ֖ם אֵלָֽי׃",
+              "23": "וַיְהִ֗י כְּשָׁמְעֲכֶ֤ם אֶת־הַקּוֹל֙ מִתּ֣וֹךְ הַחֹ֔שֶׁךְ וְהָהָ֖ר בֹּעֵ֣ר בָּאֵ֑שׁ וַתִּקְרְב֣וּן אֵלַ֔י כָּל־רָאשֵׁ֥י שִׁבְטֵיכֶ֖ם וְזִקְנֵיכֶֽם׃"
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 109,
+        "ref": "Exodus 9:16",
+        "label": "Ex 9:16",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Ex 9:16 não contém קול nem שופר; possível erro de referência documental, destino correto não confirmado.",
+        "evidence": [
+          {
+            "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+            "verses": {
+              "16": "וְאוּלָ֗ם בַּעֲב֥וּר זֹאת֙ הֶעֱמַדְתִּ֔יךָ בַּעֲב֖וּר הַרְאֹתְךָ֣ אֶת־כֹּחִ֑י וּלְמַ֛עַן סַפֵּ֥ר שְׁמִ֖י בְּכָל־הָאָֽרֶץ׃"
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 110,
+        "ref": "Exodus 20:15",
+        "label": "20:18",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Rótulo Ex 20:18: o UXLC 20:18 contém הקולת e קול השפר; o destino 20:15 não contém קול. Par não autorizado.",
+        "evidence": [
+          {
+            "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+            "verses": {
+              "15": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+              "18": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת וְאֶת־הַלַּפִּידִ֗ם וְאֵת֙ ק֣וֹל הַשֹּׁפָ֔ר וְאֶת־הָהָ֖ר עָשֵׁ֑ן וַיַּ֤רְא הָעָם֙ וַיָּנֻ֔עוּ וַיּֽ͏ַעַמְד֖וּ מֵֽרָחֹֽק׃"
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 111,
+        "ref": "Exodus 20:13",
+        "label": "15",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Gi v. 15 é indicação de numeração de Ginsburg no contexto de Ex 20:18. O data-ref não conduz à passagem contextual; não fixar sem confronto documental.",
+        "evidence": [
+          {
+            "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+            "verses": {
+              "13": "לֹ֥֖א תִּֿרְצָ֖͏ֽח׃",
+              "15": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+              "18": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת וְאֶת־הַלַּפִּידִ֗ם וְאֵת֙ ק֣וֹל הַשֹּׁפָ֔ר וְאֶת־הָהָ֖ר עָשֵׁ֑ן וַיַּ֤רְא הָעָם֙ וַיָּנֻ֔עוּ וַיּֽ͏ַעַמְד֖וּ מֵֽרָחֹֽק׃"
+            }
+          },
+          {
+            "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+            "verses": {
+              "15": "כִּ֤י עַתָּה֙ שָׁלַ֣חְתִּי אֶת־יָדִ֔י וָאַ֥ךְ אוֹתְךָ֛ וְאֶֽת־עַמְּךָ֖ בַּדָּ֑בֶר וַתִּכָּחֵ֖ד מִן־הָאָֽרֶץ׃"
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 142,
+        "ref": "Exodus 20:15",
+        "label": "20:18",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Rótulo Ex 20:18: o UXLC 20:18 contém הקולת e קול השפר; o destino 20:15 não contém קול. Par não autorizado.",
+        "evidence": [
+          {
+            "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+            "verses": {
+              "15": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+              "18": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת וְאֶת־הַלַּפִּידִ֗ם וְאֵת֙ ק֣וֹל הַשֹּׁפָ֔ר וְאֶת־הָהָ֖ר עָשֵׁ֑ן וַיַּ֤רְא הָעָם֙ וַיָּנֻ֔עוּ וַיּֽ͏ַעַמְד֖וּ מֵֽרָחֹֽק׃"
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 143,
+        "ref": "Exodus 20:13",
+        "label": "15",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Gi v. 15 é indicação de numeração de Ginsburg no contexto de Ex 20:18. O data-ref não conduz à passagem contextual; não fixar sem confronto documental.",
+        "evidence": [
+          {
+            "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+            "verses": {
+              "13": "לֹ֥֖א תִּֿרְצָ֖͏ֽח׃",
+              "15": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+              "18": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת וְאֶת־הַלַּפִּידִ֗ם וְאֵת֙ ק֣וֹל הַשֹּׁפָ֔ר וְאֶת־הָהָ֖ר עָשֵׁ֑ן וַיַּ֤רְא הָעָם֙ וַיָּנֻ֔עוּ וַיּֽ͏ַעַמְד֖וּ מֵֽרָחֹֽק׃"
+            }
+          },
+          {
+            "blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+            "verses": {
+              "15": "כִּ֤י עַתָּה֙ שָׁלַ֣חְתִּי אֶת־יָדִ֔י וָאַ֥ךְ אוֹתְךָ֛ וְאֶֽת־עַמְּךָ֖ בַּדָּ֑בֶר וַתִּכָּחֵ֖ד מִן־הָאָֽרֶץ׃"
+            }
+          }
+        ]
+      },
+      {
+        "occurrence": 203,
+        "ref": "Deuteronomy 5:22",
+        "label": "5:25",
+        "kind": "UXLC",
+        "status": "DIVERGENCIA_PRELIMINAR",
+        "note": "Rótulo Dt 5:25, contexto קול דבריכם: UXLC 5:28 contém a expressão; 5:22 não contém דבריכם. Par não autorizado.",
+        "evidence": [
+          {
+            "blob": "db613c1e78e3022005327b55b1e691835e795f57",
+            "verses": {
+              "22": "אֶֽת־הַדְּבָרִ֣ים הָאֵ֡לֶּה דִּבֶּר֩ יְהוָ֨ה אֶל־כָּל־קְהַלְכֶ֜ם בָּהָ֗ר מִתּ֤וֹךְ הָאֵשׁ֙ הֶֽעָנָ֣ן וְהָֽעֲרָפֶ֔ל ק֥וֹל גָּד֖וֹל וְלֹ֣א יָסָ֑ף וַֽיִּכְתְּבֵ֗ם עַל־שְׁנֵי֙ לֻחֹ֣ת אֲבָנִ֔ים וַֽיִּתְּנֵ֖ם אֵלָֽי׃",
+              "25": "וְעַתָּה֙ לָ֣מָּה נָמ֔וּת כִּ֣י תֹֽאכְלֵ֔נוּ הָאֵ֥שׁ הַגְּדֹלָ֖ה הַזֹּ֑את אִם־יֹסְפִ֣ים ׀ אֲנַ֗חְנוּ לִ֠שְׁמֹעַ אֶת־ק֨וֹל יְהוָ֧ה אֱלֹהֵ֛ינוּ ע֖וֹד וָמָֽתְנוּ׃",
+              "28": "וַיִּשְׁמַ֤ע יְהוָה֙ אֶת־ק֣וֹל דִּבְרֵיכֶ֔ם בְּדַבֶּרְכֶ֖ם אֵלָ֑י וַיֹּ֨אמֶר יְהוָ֜ה אֵלַ֗י שָׁ֠מַעְתִּי אֶת־ק֨וֹל דִּבְרֵ֜י הָעָ֤ם הַזֶּה֙ אֲשֶׁ֣ר דִּבְּר֣וּ אֵלֶ֔יךָ הֵיטִ֖יבוּ כָּל־אֲשֶׁ֥ר דִּבֵּֽרוּ׃"
+            }
+          }
+        ]
+      }
+    ],
+    "contextual_census_certified": 0
+  },
+  "historical_reinvestigation": {
+    "ordinals": [
+      3640,
+      3826
+    ],
+    "attempts": [
+      {
+        "url": "https://en.wikisource.org/wiki/Index:A_Hebrew_and_English_Lexicon_(Brown-Driver-Briggs).djvu",
+        "result": "Índice recuperado; não constitui inspeção visual das páginas."
+      },
+      {
+        "url": "https://hbionline.org/research/images/brown-driver-briggs.pdf",
+        "result": "URL encontrada em busca pública; abertura retornou Internal Error / URL not accessible."
+      }
+    ],
+    "status": "MANTIDOS_RETIDOS_SEM_NOVA_PROVA_VISUAL",
+    "prior_report": "relatorios/bdbh-pt-2026-12-17-087-reinvestigacao-3640-3826.md",
+    "prior_blob": "eb571c0f02616c3f15de5d96e0a17913c1e4e536"
+  }
+}
