@@ -1,0 +1,432 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L118",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    5521,
+    5525
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "16ecbcac6a710f9f1835c290bc02a144b6af36cf",
+  "historicalEvidence": [
+    "62cd3ef217326dd6ff60ba3b5041ad3d06a5babb"
+  ],
+  "sourceFnv": "f33fd90a",
+  "sourceIndividualDigest": "392d9ed2",
+  "sourceProjectionDigest": "a23e515d",
+  "sourceOrdinalProjectionDigest": "e513d42a",
+  "records": [
+    {
+      "ordinal": 5521,
+      "line": 57571,
+      "sourceFnv": "a069c080",
+      "markers": [
+        {
+          "index": 5679,
+          "inLine": 1,
+          "text": "παλιγγενεσία, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0265.js",
+      "blob": "ae1f3f77e38ddedc86895b98d7977212472b8e3c",
+      "component": 265,
+      "position": 16,
+      "id": "entry-bdag-0265-16",
+      "rowId": "entry-bdag-0265-16",
+      "cardId": "entry-bdag-0265-16",
+      "rowLemma": "παλιγγενεσία, ας, ἡ",
+      "cardLemma": "παλιγγενεσία, ας, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "62cd3ef217326dd6ff60ba3b5041ad3d06a5babb",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0265-16",
+        "cardId": "entry-bdag-0265-16",
+        "rowLemma": "παλιγγενεσία, ας, ἡ",
+        "cardLemma": "παλιγγενεσία, ας, ἡ",
+        "meta": "substantivo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5522,
+      "line": 57589,
+      "sourceFnv": "bf519544",
+      "markers": [
+        {
+          "index": 5680,
+          "inLine": 1,
+          "text": "πάλιν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0265.js",
+      "blob": "ae1f3f77e38ddedc86895b98d7977212472b8e3c",
+      "component": 265,
+      "position": 17,
+      "id": "entry-bdag-0265-17",
+      "rowId": "entry-bdag-0265-17",
+      "cardId": "entry-bdag-0265-17",
+      "rowLemma": "πάλιν",
+      "cardLemma": "πάλιν",
+      "cardMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "62cd3ef217326dd6ff60ba3b5041ad3d06a5babb",
+      "sourceC22": 1,
+      "sourceC25": 7,
+      "sourceC72Count": 0,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0265-17",
+        "cardId": "entry-bdag-0265-17",
+        "rowLemma": "πάλιν",
+        "cardLemma": "πάλιν",
+        "meta": "advérbio",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5523,
+      "line": 57615,
+      "sourceFnv": "a08b6a2a",
+      "markers": [
+        {
+          "index": 5681,
+          "inLine": 1,
+          "text": "παλινγενεσία"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0265.js",
+      "blob": "ae1f3f77e38ddedc86895b98d7977212472b8e3c",
+      "component": 265,
+      "position": 18,
+      "id": "entry-bdag-0265-18",
+      "rowId": "entry-bdag-0265-18",
+      "cardId": "entry-bdag-0265-18",
+      "rowLemma": "παλινγενεσία",
+      "cardLemma": "παλινγενεσία",
+      "cardMeta": "remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "62cd3ef217326dd6ff60ba3b5041ad3d06a5babb",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "παλιγγενεσία.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0265-18",
+        "cardId": "entry-bdag-0265-18",
+        "rowLemma": "παλινγενεσία",
+        "cardLemma": "παλινγενεσία",
+        "meta": "remissão",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "παλιγγενεσία",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5524,
+      "line": 57619,
+      "sourceFnv": "3dd9ea29",
+      "markers": [
+        {
+          "index": 5682,
+          "inLine": 1,
+          "text": "παλίουρος"
+        },
+        {
+          "index": 5683,
+          "inLine": 2,
+          "text": ", οὐ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0265.js",
+      "blob": "ae1f3f77e38ddedc86895b98d7977212472b8e3c",
+      "component": 265,
+      "position": 19,
+      "id": "entry-bdag-0265-19",
+      "rowId": "entry-bdag-0265-19",
+      "cardId": "entry-bdag-0265-19",
+      "rowLemma": "παλίουρος",
+      "cardLemma": "παλίουρος",
+      "cardMeta": "substantivo masculino/feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "HEADER_SCOPE_C71_INFLECTION_IN_BODY",
+      "historicalComparison": "HEADER_SCOPE_C71_INFLECTION_IN_BODY",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "62cd3ef217326dd6ff60ba3b5041ad3d06a5babb",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0265-19",
+        "cardId": "entry-bdag-0265-19",
+        "rowLemma": "παλίουρος",
+        "cardLemma": "παλίουρος",
+        "meta": "substantivo masculino/feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": {
+          "classification": "SPLIT_MORPHOLOGY_DOUBLE_C71",
+          "header": "παλίουρος, οὐ, ὁ",
+          "bodyLiteral": true,
+          "titleLiteral": false,
+          "prior": [
+            {
+              "ordinal": 5524,
+              "line": 57619,
+              "parts": [
+                "παλίουρος",
+                ", οὐ, ὁ"
+              ],
+              "separators": [
+                " "
+              ],
+              "prefix": "",
+              "c72": [
+                "ἡ"
+              ],
+              "c10": [],
+              "roman": null,
+              "c72Count": 1,
+              "sourceHeader": "παλίουρος , οὐ, ὁ",
+              "id": "entry-bdag-0265-19",
+              "path": "lexicons/bdag-part-0265.js",
+              "sha": "ae1f3f77e38ddedc86895b98d7977212472b8e3c",
+              "rowLemma": "παλίουρος",
+              "cardLemma": "παλίουρος",
+              "cardId": "entry-bdag-0265-19",
+              "meta": "substantivo masculino/feminino",
+              "sections": [
+                "Tradução integral"
+              ],
+              "status": "HEADER_SCOPE_C71_INFLECTION_IN_BODY",
+              "rowCard": true
+            }
+          ]
+        }
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5525,
+      "line": 57623,
+      "sourceFnv": "32de7b83",
+      "markers": [
+        {
+          "index": 5684,
+          "inLine": 1,
+          "text": "παμβότανον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0265.js",
+      "blob": "ae1f3f77e38ddedc86895b98d7977212472b8e3c",
+      "component": 265,
+      "position": 20,
+      "id": "entry-bdag-0265-20",
+      "rowId": "entry-bdag-0265-20",
+      "cardId": "entry-bdag-0265-20",
+      "rowLemma": "παμβότανον, ου, τό",
+      "cardLemma": "παμβότανον, ου, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "62cd3ef217326dd6ff60ba3b5041ad3d06a5babb",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0265-20",
+        "cardId": "entry-bdag-0265-20",
+        "rowLemma": "παμβότανον, ου, τό",
+        "cardLemma": "παμβότανον, ου, τό",
+        "meta": "substantivo neutro",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0265.js",
+      "blob": "ae1f3f77e38ddedc86895b98d7977212472b8e3c",
+      "registryPosition": 265,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        5521,
+        5525
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ],
+  "collisionProof": []
+}
