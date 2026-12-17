@@ -1,0 +1,452 @@
+{
+  "module": "088",
+  "ordinal": 8726,
+  "headword": "מָקוֹם²",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "parent_head": "dc110ebfc68392ad555523e472eda8843174a858",
+  "range": [
+    21,
+    63
+  ],
+  "total": 205,
+  "examined": 43,
+  "compatible": 41,
+  "contextual_remarks": 2,
+  "divergent": 0,
+  "cumulative_examined": 63,
+  "remaining": 142,
+  "census": [
+    {
+      "occurrence": 21,
+      "ref": "Numbers 23:13",
+      "label": "Nu 23:13",
+      "kind": "UXLC",
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "quotation": "אֶל־מָק֤וֹם אַחֵר֙",
+      "note": "Outro local de observação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 22,
+      "ref": "Numbers 23:27",
+      "label": "27",
+      "kind": "UXLC",
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "quotation": "אֶל־מָק֖וֹם אַחֵ֑ר",
+      "note": "Outro local escolhido.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 23,
+      "ref": "Genesis 19:27",
+      "label": "Gn 19:27",
+      "kind": "UXLC",
+      "blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+      "quotation": "אֶל־הַ֨מָּק֔וֹם אֲשֶׁר־עָ֥מַד שָׁ֖ם",
+      "note": "Lugar onde Abraão estivera de pé.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 24,
+      "ref": "Joshua 3:3",
+      "label": "Jos 3:3",
+      "kind": "UXLC",
+      "blob": "68ae8eb98b3d088286843b3673ef08d653f86551",
+      "quotation": "תִּסְעוּ֙ מִמְּק֣וֹמְכֶ֔ם",
+      "note": "Lugar de partida.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 25,
+      "ref": "II Kings 23:14",
+      "label": "2 K 23:14",
+      "kind": "UXLC",
+      "blob": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+      "quotation": "אֶת־מְקוֹמָ֖ם",
+      "note": "Lugar dos monumentos destruídos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 26,
+      "ref": "I Kings 8:7",
+      "label": "1 K 8:7",
+      "kind": "UXLC",
+      "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "quotation": "אֶל־מְק֖וֹם הָֽאָר֑וֹן",
+      "note": "Lugar da arca.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 27,
+      "ref": "II Chronicles 5:8",
+      "label": "2 Ch 5:8",
+      "kind": "UXLC",
+      "blob": "d9b1b91ec6a232cd698bb7fc1376f9bd697d7aed",
+      "quotation": "עַל־מְק֖וֹם הָאָר֑וֹן",
+      "note": "Paralelo da arca.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 28,
+      "ref": "Isaiah 13:13",
+      "label": "Is 13:13",
+      "kind": "UXLC",
+      "blob": "1c6af539600a8c4c1f6899d34e40411b81e831d0",
+      "quotation": "וְתִרְעַ֥שׁ הָאָ֖רֶץ מִמְּקוֹמָ֑הּ",
+      "note": "Lugar da terra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 29,
+      "ref": "Job 9:6",
+      "label": "Jb 9:6",
+      "kind": "UXLC",
+      "blob": "e8a07e2d168b838cbf9e13350a9a47fdc266ac66",
+      "quotation": "הַמַּרְגִּ֣יז אֶ֭רֶץ מִמְּקוֹמָ֑הּ",
+      "note": "Lugar da terra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 30,
+      "ref": "Job 14:18",
+      "label": "Jb 14:18",
+      "kind": "UXLC",
+      "blob": "137d58e452e7d547c6fdcb6d188d6cf68c11d1f9",
+      "quotation": "וְ֝צ֗וּר יֶעְתַּ֥ק מִמְּקֹמֽוֹ",
+      "note": "Lugar da rocha.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 31,
+      "ref": "Job 18:4",
+      "label": "18:4",
+      "kind": "UXLC",
+      "blob": "35beb6a1734c98cdae5358b1a90953514fc95681",
+      "quotation": "וְיֶעְתַּק־צ֝֗וּר מִמְּקֹמֽוֹ",
+      "note": "Lugar da rocha.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 32,
+      "ref": "Job 38:12",
+      "label": "38:12",
+      "kind": "UXLC",
+      "blob": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+      "quotation": "יִדַּ֖עְתָּה הַשַּׁ֣חַר מְקֹמֽוֹ",
+      "note": "Lugar da aurora, comparação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 33,
+      "ref": "Job 38:19",
+      "label": "19",
+      "kind": "UXLC",
+      "blob": "e03fe2bdf4165ff255a5f01b771013117b697d79",
+      "quotation": "וְ֝חֹ֗שֶׁךְ אֵי־זֶ֥ה מְקֹמֽוֹ",
+      "note": "Lugar das trevas, comparação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 34,
+      "ref": "Joshua 8:19",
+      "label": "Jos 8:19",
+      "kind": "UXLC",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "quotation": "וְהָאוֹרֵ֡ב קָם֩ מְהֵרָ֨ה מִמְּקוֹמ֤וֹ",
+      "note": "Posição da emboscada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 35,
+      "ref": "Judges 20:33",
+      "label": "Ju 20:33",
+      "kind": "UXLC",
+      "blob": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "quotation": "מִמְּקוֹמ֔וֹ … מִמְּקֹמ֖וֹ",
+      "note": "Duas formas, como indica a fonte.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 36,
+      "ref": "II Samuel 11:16",
+      "label": "2 S 11:16",
+      "kind": "UXLC",
+      "blob": "d28fa4d738aa2c59c7d52e0e621821d05c3fc5a6",
+      "quotation": "אֶל־הַמָּקוֹם֙ אֲשֶׁ֣ר יָדַ֔ע",
+      "note": "Posto de Urias.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 37,
+      "ref": "Genesis 40:13",
+      "label": "Gn 40:13",
+      "kind": "UXLC",
+      "blob": "cd86c69b99cc6b081b7105c473cec001e7b0f2c1",
+      "quotation": "וַהֲשִֽׁיבְךָ֖ עַל־כַּנֶּ֑ךָ",
+      "note": "Contexto de restituição ao cargo, mas o TM emprega כַּן, não מקום; falta confirmação de razão da citação no impresso.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 38,
+      "ref": "Genesis 41:13",
+      "label": "41:13",
+      "kind": "UXLC",
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "quotation": "אֹתִ֛י הֵשִׁ֥יב עַל־כַּנִּ֖י",
+      "note": "Contexto de restituição ao cargo, mas כַּן no TM; não inferir identidade lexical.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 39,
+      "ref": "I Kings 20:24",
+      "label": "1 K 20:24",
+      "kind": "UXLC",
+      "blob": "7db2a833f50073d5f57c39416384550136df3874",
+      "quotation": "הָסֵ֤ר הַמְּלָכִים֙ אִ֣ישׁ מִמְּקֹמ֔וֹ",
+      "note": "Cargo dos reis.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 40,
+      "ref": "Ecclesiastes 10:4",
+      "label": "Ec 10:4",
+      "kind": "UXLC",
+      "blob": "9e80b7db16672ca03d3e70aebe37f81b41f8aae7",
+      "quotation": "מְקוֹמְךָ֖ אַל־תַּנַּ֑ח",
+      "note": "Não abandonar o posto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 41,
+      "ref": "Genesis 29:3",
+      "label": "Gn 29:3",
+      "kind": "UXLC",
+      "blob": "577ff39f32db5f92373c2b673f589815280da406",
+      "quotation": "לִמְקֹמָֽהּ",
+      "note": "Lugar da pedra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 42,
+      "ref": "Joshua 4:18",
+      "label": "Jos 4:18",
+      "kind": "UXLC",
+      "blob": "f143df02e7b86b51d3cf21b7180a34efccd4ed4f",
+      "quotation": "וַיָּשֻׁ֤בוּ מֵֽי־הַיַּרְדֵּן֙ לִמְקוֹמָ֔ם",
+      "note": "Lugar das águas do Jordão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 43,
+      "ref": "I Samuel 5:3",
+      "label": "1 S 5:3",
+      "kind": "UXLC",
+      "blob": "a477e41e153fe42fb5fe73ac72797c0d2824f4de",
+      "quotation": "וַיָּשִׁ֥בוּ אֹת֖וֹ לִמְקוֹמֽוֹ",
+      "note": "Lugar de Dagom.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 44,
+      "ref": "Isaiah 46:7",
+      "label": "Is 46:7",
+      "kind": "UXLC",
+      "blob": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+      "quotation": "מִמְּקוֹמ֖וֹ לֹ֣א יָמִ֑ישׁ",
+      "note": "Lugar da imagem.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 45,
+      "ref": "Job 6:17",
+      "label": "Jb 6:17",
+      "kind": "UXLC",
+      "blob": "4228cc653eb012f53b6d1ea27fd6bf91462b2aae",
+      "quotation": "נִדְעֲכ֥וּ מִמְּקוֹמָֽם",
+      "note": "Lugar dos cursos d'água.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 46,
+      "ref": "Job 37:1",
+      "label": "37:1",
+      "kind": "UXLC",
+      "blob": "e21ff34d9755dc116999612860988a9714cb6d8b",
+      "quotation": "וְ֝יִתַּ֗ר מִמְּקוֹמֽוֹ",
+      "note": "Lugar do coração.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 47,
+      "ref": "Ecclesiastes 1:5",
+      "label": "Ec 1:5",
+      "kind": "UXLC",
+      "blob": "10305cb8618501bb82b4f81a139c5ced0750560f",
+      "quotation": "וְאֶ֨ל־מְקוֹמ֔וֹ שׁוֹאֵ֛ף",
+      "note": "Lugar do sol.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 48,
+      "ref": "I Samuel 5:11",
+      "label": "1 S 5:11",
+      "kind": "UXLC",
+      "blob": "a477e41e153fe42fb5fe73ac72797c0d2824f4de",
+      "quotation": "וְיָשֹׁ֣ב לִמְקֹמ֔וֹ",
+      "note": "Lugar da arca.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 49,
+      "ref": "Judges 11:19",
+      "label": "Ju 11:19",
+      "kind": "UXLC",
+      "blob": "d4d6b0d8c16909b030c400763aad14fba606d926",
+      "quotation": "עַד־מְקוֹמִֽי",
+      "note": "Destino.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 50,
+      "ref": "Genesis 13:14",
+      "label": "Gn 13:14",
+      "kind": "UXLC",
+      "blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+      "quotation": "מִן־הַמָּק֖וֹם אֲשֶׁר־אַתָּ֣ה שָׁ֑ם",
+      "note": "Local de permanência de Abraão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 51,
+      "ref": "Genesis 20:13",
+      "label": "20:13",
+      "kind": "UXLC",
+      "blob": "f77b54eb7139cca926507995ee6de36c01a9dec7",
+      "quotation": "אֶ֤ל כָּל־הַמָּקוֹם֙ אֲשֶׁ֣ר נָב֣וֹא שָׁ֔מָּה",
+      "note": "Lugar de permanência.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 52,
+      "ref": "Judges 7:7",
+      "label": "Ju 7:7",
+      "kind": "UXLC",
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "quotation": "אִ֥ישׁ לִמְקֹמֽוֹ",
+      "note": "Lugar de cada pessoa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 53,
+      "ref": "I Samuel 2:20",
+      "label": "1 S 2:20",
+      "kind": "UXLC",
+      "blob": "27cd05827205b7097e0ada3caca73ca2072733b1",
+      "quotation": "וְהָלְכ֖וּ לִמְקֹמֽוֹ",
+      "note": "Lugar de habitação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 54,
+      "ref": "Isaiah 54:2",
+      "label": "Is 54:2",
+      "kind": "UXLC",
+      "blob": "69926613e17766df1597e2614e1e0b4681525498",
+      "quotation": "הַרְחִ֣יבִי ׀ מְק֣וֹם אָהֳלֵ֗ךְ",
+      "note": "Lugar da tenda.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 55,
+      "ref": "Hosea 5:15",
+      "label": "Ho 5:15",
+      "kind": "UXLC",
+      "blob": "250f1301846854f8bae82f99c3314a5eec091b49",
+      "quotation": "אֵלֵ֤ךְ אָשׁ֙וּבָה֙ אֶל־מְקוֹמִ֔י",
+      "note": "Habitação de Deus.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 56,
+      "ref": "Micah 1:3",
+      "label": "Mi 1:3",
+      "kind": "UXLC",
+      "blob": "7e6c7dc43f9fe413f827ae1bdca476b152256457",
+      "quotation": "יְהוָ֖ה יֹצֵ֣א מִמְּקוֹמ֑וֹ",
+      "note": "Lugar de Deus.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 57,
+      "ref": "Isaiah 26:21",
+      "label": "Is 26:21",
+      "kind": "UXLC",
+      "blob": "17582ab2caf0cec3c4bf486f1eac56d2eb216ad0",
+      "quotation": "יְהוָה֙ יֹצֵ֣א מִמְּקוֹמ֔וֹ",
+      "note": "Lugar de Deus.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 58,
+      "ref": "I Kings 8:30",
+      "label": "1 K 8:30",
+      "kind": "UXLC",
+      "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "quotation": "אֶל־מְק֤וֹם שִׁבְתְּךָ֙ אֶל־הַשָּׁמַ֔יִם",
+      "note": "Habitação celeste.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 59,
+      "ref": "II Chronicles 6:21",
+      "label": "2 Ch 6:21",
+      "kind": "UXLC",
+      "blob": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "quotation": "מִמְּק֤וֹם שִׁבְתְּךָ֙ מִן־הַשָּׁמַ֔יִם",
+      "note": "Paralelo da habitação celeste.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 60,
+      "ref": "Jeremiah 4:7",
+      "label": "Je 4:7",
+      "kind": "UXLC",
+      "blob": "044a3520aa8a01da69cf3e654283dee3aa0e07f4",
+      "quotation": "יָצָ֣א מִמְּקֹמ֑וֹ",
+      "note": "Covil em figura do leão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 61,
+      "ref": "Genesis 18:24",
+      "label": "Gn 18:24",
+      "kind": "UXLC",
+      "blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+      "quotation": "לַמָּק֔וֹם",
+      "note": "Lugar no contexto da cidade.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 62,
+      "ref": "Genesis 18:26",
+      "label": "26",
+      "kind": "UXLC",
+      "blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+      "quotation": "לְכָל־הַמָּק֖וֹם",
+      "note": "Lugar no contexto de Sodoma.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 63,
+      "ref": "Genesis 20:11",
+      "label": "20:11",
+      "kind": "UXLC",
+      "blob": "f77b54eb7139cca926507995ee6de36c01a9dec7",
+      "quotation": "בַּמָּק֖וֹם הַזֶּ֑ה",
+      "note": "Lugar no contexto da cidade.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "method": "Recuperação dos capítulos UXLC da árvore editorial em três grupos, cotejo individual das ocorrências. Ressalvas Gn40:13 e 41:13 exigem revisão antes da decisão.",
+  "status": "CENSO_PARCIAL"
+}

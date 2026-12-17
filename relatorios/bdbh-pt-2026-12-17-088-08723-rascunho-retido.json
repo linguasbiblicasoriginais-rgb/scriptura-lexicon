@@ -1,0 +1,49 @@
+{
+  "ordinal": 8723,
+  "headword": "יָקִים",
+  "ref": "BDB, יָקִים",
+  "source_html": "† <big><span dir=\"rtl\">יָקִים</span></big>  <strong>n.pr.m. (</strong><em>he lifteth up;</em> cf. Sab. n.pr. <span dir=\"rtl\">יהקם</span> Hal <sup>151</sup><strong>)</strong>;—Ιακειμ, A (<a data-ref=\"Deuteronomy 24:12\" href=\"/Deuteronomy.24.12\">24:12</a>) Ελιακειμ:<br><strong>1.</strong>  Benjamite <a data-ref=\"I Chronicles 8:19\" href=\"/I_Chronicles.8.19\">1 Ch 8:19</a>.<br><strong>2.</strong>  Levite <a data-ref=\"I Chronicles 24:12\" href=\"/I_Chronicles.24.12\">24:12</a>.",
+  "translation_html": "† <big><span dir=\"rtl\">יָקִים</span></big>  <strong>n. pr. m. (</strong><em>ele ergue;</em> cf. sab. n. pr. <span dir=\"rtl\">יהקם</span> Hal <sup>151</sup><strong>)</strong>;—Ιακειμ, A (<a data-ref=\"Deuteronomy 24:12\" href=\"/Deuteronomy.24.12\">24:12</a>) Ελιακειμ:<br><strong>1.</strong>  benjamita <a data-ref=\"I Chronicles 8:19\" href=\"/I_Chronicles.8.19\">1 Ch 8:19</a>.<br><strong>2.</strong>  levita <a data-ref=\"I Chronicles 24:12\" href=\"/I_Chronicles.24.12\">24:12</a>.",
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Deuteronomy 24:12",
+      "label": "24:12",
+      "kind": "UXLC",
+      "blob": "d0a83c560565eb7d98378ade19d22a967e333e1b",
+      "quotation": "וְאִם־אִ֥ישׁ עָנִ֖י ה֑וּא לֹ֥א תִשְׁכַּ֖ב בַּעֲבֹטֽוֹ׃",
+      "note": "Penhor do pobre; ausência do antropônimo. Candidato contextual 1Cr 24:12, não autorizado.",
+      "status": "DIVERGENCIA_DESTINO"
+    },
+    {
+      "occurrence": 2,
+      "ref": "I Chronicles 8:19",
+      "label": "1 Ch 8:19",
+      "kind": "UXLC",
+      "blob": "a02f090218e76794730b59852da772c1a3e7ac80",
+      "quotation": "וְיָקִ֥ים וְזִכְרִ֖י וְזַבְדִּֽי׃",
+      "note": "Antropônimo benjamita.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "I Chronicles 24:12",
+      "label": "24:12",
+      "kind": "UXLC",
+      "blob": "a7e3c644e9296ba34baa17c48da9a33ca61f06a9",
+      "quotation": "לְאֶלְיָשִׁיב֙ עַשְׁתֵּ֣י עָשָׂ֔ר לְיָקִ֖ים שְׁנֵ֥ים עָשָֽׂר׃",
+      "note": "Antropônimo no turno sacerdotal; classificação original mantida.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "structure": {
+    "tags": 26,
+    "tag_sequence_equal": true,
+    "anchors": 3,
+    "anchors_equal": true,
+    "protected_equal": true
+  },
+  "status": "RASCUNHO_INTEGRAL_RETIDO",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "admitted": false
+}

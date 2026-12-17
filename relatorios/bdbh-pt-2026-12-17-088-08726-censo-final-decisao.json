@@ -1,0 +1,287 @@
+{
+  "module": "088",
+  "ordinal": 8726,
+  "headword": "מָקוֹם²",
+  "ref": "BDB, מָקוֹם²",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "parent_head": "6550b0a649d1d918f01e0ff1da02f3f0bdff7ef4",
+  "status": "RETIDO_DESTINO_DOCUMENTAL",
+  "census": {
+    "examined": 205,
+    "compatible": 187,
+    "contextual_remarks": 15,
+    "divergent": 3,
+    "remaining": 0,
+    "evidence": [
+      {
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-01.json",
+        "blob": "daebff9e8205d49e237e22ae2f8d5816be9fa49b",
+        "range": [
+          1,
+          20
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-02.json",
+        "blob": "f48839b0d3d0a0eea73aa8e2d32c6fb1daf2c2d8",
+        "range": [
+          21,
+          63
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-03.json",
+        "blob": "46c847c54ac355e98f21a1d5d8cebc8b85172b49",
+        "range": [
+          64,
+          100
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-04.json",
+        "blob": "f342e6bcc5d48fad0078312af36c5935d563044c",
+        "range": [
+          101,
+          140
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-05.json",
+        "blob": "d02201acf38d8bd52610521f8fc401f95d7afb6e",
+        "range": [
+          141,
+          180
+        ]
+      },
+      {
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08726-censo-parcial-uxlc-06.json",
+        "blob": "24d59e585ac6caec16b7d69185da95112724eec4",
+        "range": [
+          181,
+          205
+        ]
+      }
+    ],
+    "divergences": [
+      {
+        "occurrence": 92,
+        "ref": "Exodus 20:21",
+        "label": "Ex 20:24",
+        "kind": "UXLC",
+        "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+        "quotation": "וַיַּעֲמֹ֥ד הָעָ֖ם מֵרָחֹ֑ק",
+        "note": "Rótulo Ex20:24, data-ref Ex20:21, formatador mantém EXO.20.21. UXLC 20:24 contém בְּכָל־הַמָּקוֹם֙ אֲשֶׁ֣ר; par não autorizado.",
+        "status": "DIVERGENCIA_DESTINO"
+      },
+      {
+        "occurrence": 93,
+        "ref": "Exodus 20:18",
+        "label": "21",
+        "kind": "UXLC",
+        "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+        "quotation": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת",
+        "note": "Rótulo 21, com indicação Gi v; data-ref Ex20:18 e rota efetiva EXO.20.18. A passagem da locução é UXLC 20:24; provável numeração alternativa, sem correção autorizada.",
+        "status": "DIVERGENCIA_DESTINO"
+      },
+      {
+        "occurrence": 165,
+        "ref": "Leviticus 14:30",
+        "label": "14:30",
+        "kind": "UXLC",
+        "blob": "9168eea02defd161f8fbf2bbe47c1195ecc04009",
+        "quotation": "וְעָשָׂ֤ה אֶת־הָֽאֶחָד֙ מִן־הַתֹּרִ֔ים",
+        "note": "Lv14:30 não contém a expressão; Lv14:13 contém בִּמְק֣וֹם הַקֹּ֑דֶשׁ. Formatador mantém LEV.14.30; candidato documentado, sem emenda.",
+        "status": "DIVERGENCIA_DESTINO"
+      }
+    ],
+    "remarks": [
+      {
+        "occurrence": 6,
+        "ref": "I Samuel 3:2",
+        "label": "1 S 3:2",
+        "kind": "UXLC",
+        "blob": "f3420f1ea097e1911f8b63e423966a4b591ab6b2",
+        "quotation": "בִּמְקֹמ֑וֹ",
+        "note": "Forma sufixada pertinente; grafia defectiva no UXLC, plena no exemplo da fonte. Não emendar.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 15,
+        "ref": "Judges 19:13",
+        "label": "Ju 19:13",
+        "kind": "UXLC",
+        "blob": "8add5d90bed88ea8d97d4983f74599f90963eafa",
+        "quotation": "בְּאַחַ֣ד הַמְּקֹמ֑וֹת",
+        "note": "UXLC tem numeral masculino; fonte cita códices Kt/Qr para feminino aparente, não demonstrados por este texto.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 16,
+        "ref": "II Samuel 17:9",
+        "label": "2 S 17:9",
+        "kind": "UXLC",
+        "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+        "quotation": "בְּאַחַ֣ד הַמְּקוֹמֹ֑ת",
+        "note": "UXLC tem numeral masculino; testemunhos dos códices mencionados pelo BDB não verificados independentemente.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 17,
+        "ref": "II Samuel 17:12",
+        "label": "12",
+        "kind": "UXLC",
+        "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+        "quotation": "בְּאַחַ֤ד הַמְּקוֹמֹת֙",
+        "note": "UXLC tem numeral masculino; mesma ressalva documental.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 37,
+        "ref": "Genesis 40:13",
+        "label": "Gn 40:13",
+        "kind": "UXLC",
+        "blob": "cd86c69b99cc6b081b7105c473cec001e7b0f2c1",
+        "quotation": "וַהֲשִֽׁיבְךָ֖ עַל־כַּנֶּ֑ךָ",
+        "note": "Contexto de restituição ao cargo, mas o TM emprega כַּן, não מקום; falta confirmação de razão da citação no impresso.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 38,
+        "ref": "Genesis 41:13",
+        "label": "41:13",
+        "kind": "UXLC",
+        "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+        "quotation": "אֹתִ֛י הֵשִׁ֥יב עַל־כַּנִּ֖י",
+        "note": "Contexto de restituição ao cargo, mas כַּן no TM; não inferir identidade lexical.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 66,
+        "ref": "I Samuel 7:16",
+        "label": "1 S 7:16",
+        "kind": "UXLC",
+        "blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+        "quotation": "כָּל־הַמְּקוֹמ֖וֹת הָאֵֽלֶּה",
+        "note": "Plural no TM; BDB registra variante grega, não conferida independentemente.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 81,
+        "ref": "Psalms 84:7",
+        "label": "ψ 84:7",
+        "kind": "UXLC",
+        "blob": "2aa390213ecd280d14c0e5ded48a2440e22abe22",
+        "quotation": "בְּעֵ֣מֶק הַ֭בָּכָא",
+        "note": "TM pertinente à proposta conjectural de Che, não testemunha a forma proposta.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 82,
+        "ref": "Isaiah 41:18",
+        "label": "Is 41:18",
+        "kind": "UXLC",
+        "blob": "1469c1c17821150bfe271242fea4df8ceb711bed",
+        "quotation": "וּבְת֥וֹךְ בְּקָע֖וֹת מַעְיָנ֑וֹת",
+        "note": "Comparação para בְּקָעוֹת, não ocorrência de מָקוֹם.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 106,
+        "ref": "Ruth 4:10",
+        "label": "Ru 4:10",
+        "kind": "UXLC",
+        "blob": "51739205444102097de7d93443b9bed370f1990a",
+        "quotation": "וּמִשַּׁ֣עַר מְקוֹמ֑וֹ",
+        "note": "Forma atestada; contexto de porta da localidade, não leito; conservar separação por ponto e vírgula da fonte.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 116,
+        "ref": "Genesis 1:9",
+        "label": "Gn 1:9",
+        "kind": "UXLC",
+        "blob": "f92af8755ce50b61869424deb991029ee93b2409",
+        "quotation": "אֶל־מָק֣וֹם אֶחָ֔ד",
+        "note": "Lugar único da reunião das águas; variante grega e Ball citados, não confirmados independentemente.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 118,
+        "ref": "Ecclesiastes 3:20",
+        "label": "Ec 3:30",
+        "kind": "UXLC",
+        "blob": "5d3293859d7a17c0e23e95a79287a1e4dae3b2b8",
+        "quotation": "הַכֹּ֥ל הוֹלֵ֖ךְ אֶל־מָק֣וֹם אֶחָ֑ד",
+        "note": "Rótulo Ec 3:30 anômalo; data-ref 3:20 e conteúdo UXLC pertinentes. Não alterar fonte.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 126,
+        "ref": "I Samuel 7:16",
+        "label": "1 S 7:16",
+        "kind": "UXLC",
+        "blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+        "quotation": "כָּל־הַמְּקוֹמ֖וֹת הָאֵֽלֶּה",
+        "note": "Comparação We sobre santuários; variante antiga não verificada.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 177,
+        "ref": "Ecclesiastes 3:16",
+        "label": "3:16",
+        "kind": "UXLC",
+        "blob": "5d3293859d7a17c0e23e95a79287a1e4dae3b2b8",
+        "quotation": "מְק֤וֹם הַמִּשְׁפָּט֙ שָׁ֣מָּה הָרֶ֔שַׁע וּמְק֥וֹם הַצֶּ֖דֶק",
+        "note": "Formas presentes; שָׁמָּה não é relativo שֶׁ. Fonte aproxima de Ec1:7, ressalva de análise sintática.",
+        "status": "RESSALVA_CONTEXTUAL"
+      },
+      {
+        "occurrence": 205,
+        "ref": "Nahum 1:8",
+        "label": "Na 1:8",
+        "kind": "UXLC",
+        "blob": "fef60a7c180bc97ba1b7369acbabafed57882e66",
+        "quotation": "מְקוֹמָ֑הּ וְאֹיְבָ֖יו",
+        "note": "TM atestado; propostas conjecturais de Buhl, We e Now preservadas, não verificadas independentemente.",
+        "status": "RESSALVA_CONTEXTUAL"
+      }
+    ]
+  },
+  "structure": {
+    "segments": 153,
+    "tags": 677,
+    "anchors": 205,
+    "tag_sequence_equal": true,
+    "protected_equal": true
+  },
+  "reason": "Três divergências de destino: Exodus 20:21 (rótulo Ex20:24) e Exodus 20:18 (rótulo 21, Gi) apontam para versículos sem a locução, presente em UXLC Ex20:24; Leviticus 14:30 não contém a expressão, atestada em Lv14:13. Formato mantém as três rotas; tabela protegida não alterada.",
+  "actual_formatter_routes": [
+    {
+      "ref": "Exodus 20:21",
+      "href": "#escrituras/UXLC/EXO.20.21"
+    },
+    {
+      "ref": "Exodus 20:18",
+      "href": "#escrituras/UXLC/EXO.20.18"
+    },
+    {
+      "ref": "Leviticus 14:30",
+      "href": "#escrituras/UXLC/LEV.14.30"
+    }
+  ],
+  "draft": "relatorios/bdbh-pt-2026-12-17-088-08726-rascunho-retido.json",
+  "draft_blob": "045c4fa6a5fca246155dcad772467051b9a95ea4",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "portugueseSections": 22,
+    "retainedCardUnchanged": true,
+    "overlayUnchanged": true,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução real V8 fonte + formatador + overlay vigente; comparativo do artigo retido e 100 pares."
+  },
+  "limits": "Censo das âncoras explícitas, não das ocorrências implícitas indicadas por +. Sem auditoria atômica, fac-símile ou navegador."
+}

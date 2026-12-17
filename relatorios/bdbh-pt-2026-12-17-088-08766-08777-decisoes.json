@@ -1,0 +1,155 @@
+{
+  "range": [
+    8766,
+    8777
+  ],
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "decisions": [
+    {
+      "ordinal": 8766,
+      "ref": "BDB, קִטֵּר",
+      "headword": "קִטֵּר",
+      "tags": 20,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8767,
+      "ref": "BDB, מַקְטֵר²",
+      "headword": "מַקְטֵר²",
+      "tags": 18,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8768,
+      "ref": "BDB, מֻקְטָר",
+      "headword": "מֻקְטָר",
+      "tags": 14,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8769,
+      "ref": "BDB, מִקְטֶ֫רֶת",
+      "headword": "מִקְטֶ֫רֶת",
+      "tags": 14,
+      "anchors": 2,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8770,
+      "ref": "BDB, מְקַטֵּרָה",
+      "headword": "מְקַטֵּרָה",
+      "tags": 10,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8771,
+      "ref": "BDB, קָטַר²",
+      "headword": "קָטַר²",
+      "tags": 41,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8772,
+      "ref": "BDB, קִטְרוֹן",
+      "headword": "קִטְרוֹן",
+      "tags": 12,
+      "anchors": 2,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8773,
+      "ref": "BDB, קַטָּת",
+      "headword": "קַטָּת",
+      "tags": 10,
+      "anchors": 2,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8774,
+      "ref": "BDB, קִיא",
+      "headword": "קִיא",
+      "tags": 24,
+      "anchors": 0,
+      "status": "RETIDO",
+      "reason": "Fonte termina abruptamente em 'Ethiopic [[ቀይአ', sem fechamento textual, com spans vazios; nenhuma reconstrução conjectural."
+    },
+    {
+      "ordinal": 8775,
+      "ref": "BDB, קֵא²",
+      "headword": "קֵא²",
+      "tags": 18,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8776,
+      "ref": "BDB, קִיא²",
+      "headword": "קִיא²",
+      "tags": 20,
+      "anchors": 3,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8777,
+      "ref": "BDB, קָיָה",
+      "headword": "קָיָה",
+      "tags": 29,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    }
+  ],
+  "census": "relatorios/bdbh-pt-2026-12-17-088-08766-08777-censo.json",
+  "census_blob": "bbae06aa75a9599de9f74b9110fb17a0d9f6cb88",
+  "census_certified": 16,
+  "contextual_notes": [
+    "8766 gênero e emenda אֹתָהּ expressamente propostos na fonte; UXLC אֹתָם.",
+    "8771 leitura alternativa קְטַנּוֹת expressamente proposta; UXLC קְטֻרוֹת.",
+    "8777 UXLC Qr וּקְיוּ; Kt e conjectura distinguidos pelo BDB."
+  ],
+  "fragment": "relatorios/bdbh-pt-2026-12-17-088-08766-08777-08774-fragmento.json",
+  "fragment_blob": "a9026452b49d5ded8ce96ac042f37ecec49c5646",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "delta": [
+      8766,
+      8767,
+      8768,
+      8769,
+      8770,
+      8771,
+      8772,
+      8773,
+      8775,
+      8776,
+      8777
+    ],
+    "deltaRows": [
+      8766,
+      8767,
+      8768,
+      8769,
+      8770,
+      8771,
+      8772,
+      8773,
+      8775,
+      8776,
+      8777
+    ],
+    "portugueseSections": 66,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução V8 real; fonte, formatador, overlay anterior e novo."
+  },
+  "overlay_blob": "21bdd339a06c1f372baaef382dc5078ce84bb35a"
+}

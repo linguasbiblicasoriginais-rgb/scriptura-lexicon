@@ -1,0 +1,696 @@
+{
+  "module": "088",
+  "ordinal": 8714,
+  "headword": "קוּם",
+  "date": "2026-12-17",
+  "parent_head": "ea3842ca896f8fdefc24833266b2ef6d0d47a15c",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "inventory_blob": "129dd91744b0b8c3e827b1bfd422af06563e7698",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "previous_report": "cf8ad8e5bd209257b994a414fa40a47566fc236b",
+  "status": "CENSO_CONTEXTUAL_PARCIAL",
+  "total": 364,
+  "examined": 66,
+  "compatible": 64,
+  "divergent": 1,
+  "requires_review": 1,
+  "examined_ranges": [
+    [
+      200,
+      265
+    ]
+  ],
+  "cumulative": {
+    "examined": 265,
+    "compatible": 253,
+    "divergent": 5,
+    "requires_review": 7,
+    "remaining": 99,
+    "next_occurrences": [
+      266
+    ]
+  },
+  "records": [
+    {
+      "occurrence": 200,
+      "ref": "Job 22:28",
+      "label": "Jb 22:28",
+      "kind": "UXLC",
+      "blob": "6834d32fb16d4d95a4ae179f13b9463a8290a00e",
+      "quotation": "וְֽתִגְזַר־א֖וֹמֶר וְיָ֣קָם לָ֑ךְ",
+      "note": "Palavra decretada se cumpre para a pessoa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 201,
+      "ref": "Jeremiah 51:29",
+      "label": "Je 51:29",
+      "kind": "UXLC",
+      "blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+      "quotation": "קָ֤מָה עַל־בָּבֶל֙ מַחְשְׁב֣וֹת יְהוָ֔ה",
+      "note": "Propósitos divinos se cumprem contra Babilônia.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 202,
+      "ref": "Isaiah 14:24",
+      "label": "Is 14:24",
+      "kind": "UXLC",
+      "blob": "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+      "quotation": "וְכַאֲשֶׁ֥ר יָעַ֖צְתִּי הִ֥יא תָקֽוּם",
+      "note": "Propósito divino se cumpre.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 203,
+      "ref": "Proverbs 19:21",
+      "label": "Pr 19:21",
+      "kind": "UXLC",
+      "blob": "5601ed62583b9fe650b294607583f2a83a459ff9",
+      "quotation": "וַעֲצַ֥ת יְ֝הוָ֗ה הִ֣יא תָקֽוּם",
+      "note": "Conselho divino permanece.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 204,
+      "ref": "Jeremiah 44:28",
+      "label": "Je 44:28",
+      "kind": "UXLC",
+      "blob": "29e48ba9d1fac6e756ad513e7ee0ab81fdefa1ee",
+      "quotation": "דְּבַר־מִ֥י יָק֖וּם מִמֶּ֥נִּי וּמֵהֶֽם",
+      "note": "Palavra de quem se cumprirá.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 205,
+      "ref": "Isaiah 40:8",
+      "label": "Is 40:8",
+      "kind": "UXLC",
+      "blob": "aa0e5dad16624f2f88a3d227ffbadcda87cf1c3c",
+      "quotation": "וּדְבַר־אֱלֹהֵ֖ינוּ יָק֥וּם לְעוֹלָֽם",
+      "note": "Palavra divina permanece para sempre.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 206,
+      "ref": "Isaiah 46:10",
+      "label": "46:10",
+      "kind": "UXLC",
+      "blob": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+      "quotation": "עֲצָתִ֣י תָק֔וּם",
+      "note": "Conselho divino se cumpre.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 207,
+      "ref": "Isaiah 7:7",
+      "label": "Is 7:7",
+      "kind": "UXLC",
+      "blob": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+      "quotation": "לֹ֥א תָק֖וּם וְלֹ֥א תִֽהְיֶֽה",
+      "note": "Plano humano não se realiza.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 208,
+      "ref": "Isaiah 8:10",
+      "label": "8:10",
+      "kind": "UXLC",
+      "blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+      "quotation": "דַּבְּר֤וּ דָבָר֙ וְלֹ֣א יָק֔וּם",
+      "note": "Palavra humana não terá êxito.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 209,
+      "ref": "Isaiah 28:18",
+      "label": "28:18",
+      "kind": "UXLC",
+      "blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+      "quotation": "וְחָזוּתְכֶ֥ם אֶת־שְׁא֖וֹל לֹ֣א תָק֑וּם",
+      "note": "Acordo não subsiste.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 210,
+      "ref": "Proverbs 15:22",
+      "label": "Pr 15:22",
+      "kind": "UXLC",
+      "blob": "a8336e7d16fb4c728ffc85189029258ac1e2396a",
+      "quotation": "וּבְרֹ֖ב יוֹעֲצִ֣ים תָּקֽוּם",
+      "note": "Planos têm êxito com conselheiros.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 211,
+      "ref": "Isaiah 32:8",
+      "label": "Is 32:8",
+      "kind": "UXLC",
+      "blob": "dc5da1ca4f012f072d712511f5be0939e52df84c",
+      "quotation": "וְה֖וּא עַל־נְדִיב֥וֹת יָקֽוּם",
+      "note": "Perseverar em coisas nobres.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 212,
+      "ref": "Deuteronomy 25:6",
+      "label": "Dt 25:6",
+      "kind": "UXLC",
+      "blob": "5badf46cdd7ec94d9d3158344b1ee61929d613e7",
+      "quotation": "יָק֕וּם עַל־שֵׁ֥ם אָחִ֖יו הַמֵּ֑ת",
+      "note": "Subsistir sobre o nome do irmão falecido.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 213,
+      "ref": "I Samuel 4:15",
+      "label": "1 S 4:15",
+      "kind": "UXLC",
+      "blob": "a5d6a63fb662c937946711098e7df5dd9b15946d",
+      "quotation": "וְעֵינָ֣יו קָ֔מָה וְלֹ֥א יָכ֖וֹל לִרְאֽוֹת",
+      "note": "Olhos fixos, sem visão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 214,
+      "ref": "I Kings 14:4",
+      "label": "1 K 14:4",
+      "kind": "UXLC",
+      "blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+      "quotation": "כִּ֛י קָ֥מוּ עֵינָ֖יו מִשֵּׂיבֽוֹ",
+      "note": "Olhos fixos pela velhice; distinta de ותּקם no início.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 215,
+      "ref": "Esther 9:31",
+      "label": "Est 9:31",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "כַּאֲשֶׁר֩ קִיַּ֨ם עֲלֵיהֶ֜ם",
+      "note": "Piel perfeito 3ms.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 216,
+      "ref": "Esther 9:32",
+      "label": "32",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "קִיַּ֕ם דִּבְרֵ֥י הַפֻּרִ֖ים",
+      "note": "Piel perfeito 3ms.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 217,
+      "ref": "Esther 9:27",
+      "label": "27",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "קִיְּמ֣וּ וְקִבְּלֻ֣ו",
+      "note": "Piel perfeito plural; preservada grafia instalada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 218,
+      "ref": "Esther 9:31",
+      "label": "31",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "כַּאֲשֶׁ֛ר קִיְּמ֥וּ עַל־נַפְשָׁ֖ם",
+      "note": "Piel perfeito plural.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 219,
+      "ref": "Psalms 119:106",
+      "label": "ψ 119:106",
+      "kind": "UXLC",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "quotation": "וָאֲקַיֵּ֑מָה",
+      "note": "Piel forma prefixal 1s, com sufixo volitivo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 220,
+      "ref": "Esther 9:28",
+      "label": "28",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "וְהַיָּמִ֣ים הָ֠אֵלֶּה נִזְכָּרִ֨ים וְנַעֲשִׂ֜ים … וְזִכְרָ֖ם לֹא־יָס֥וּף מִזַּרְעָֽם",
+      "note": "Destino Et 9.28 não contém קַיְּמֵנִי; Sl 119.28 contém קַ֝יְּמֵ֗נִי (ocorrência 225, blob 18d6b2c26ab6b8a8b57835a823b7b466319e72f8). O rótulo v.28 segue Sl119.106. Não emendar destino.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 221,
+      "ref": "Ezekiel 13:6",
+      "label": "Ez 13:6",
+      "kind": "UXLC",
+      "blob": "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+      "quotation": "לְקַיֵּ֥ם דָּבָֽר",
+      "note": "Piel infinitivo construto; fonte לְקַיִּם, UXLC לְקַיֵּם, diferença de vocalização da mesma forma.",
+      "status": "REVISAR_CONTEXTO"
+    },
+    {
+      "occurrence": 222,
+      "ref": "Ezekiel 13:6",
+      "label": "Ez 13:6",
+      "kind": "UXLC",
+      "blob": "dbfb3098558b3bc3a62ccb49ea468191d5975bd5",
+      "quotation": "לְקַיֵּ֥ם דָּבָֽר",
+      "note": "Cumprir a palavra, mesma referência em acepção 1.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 223,
+      "ref": "Psalms 119:106",
+      "label": "ψ 119:106",
+      "kind": "UXLC",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "quotation": "נִשְׁבַּ֥עְתִּי וָאֲקַיֵּ֑מָה",
+      "note": "Cumprir o juramento.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 224,
+      "ref": "Ruth 4:7",
+      "label": "Ru 4:7",
+      "kind": "UXLC",
+      "blob": "51739205444102097de7d93443b9bed370f1990a",
+      "quotation": "לְקַיֵּ֣ם כָּל־דָּבָ֔ר",
+      "note": "Ratificar negócio.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 225,
+      "ref": "Psalms 119:28",
+      "label": "ψ 119:28",
+      "kind": "UXLC",
+      "blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "quotation": "קַ֝יְּמֵ֗נִי כִּדְבָרֶֽךָ",
+      "note": "Confirmar/fortalecer a pessoa; imperativo sufixado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 226,
+      "ref": "Esther 9:21",
+      "label": "Est 9:21",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "לְקַיֵּם֮ עֲלֵיהֶם֒",
+      "note": "Impor obrigação sobre pessoas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 227,
+      "ref": "Esther 9:31",
+      "label": "31b",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "קִיַּ֨ם עֲלֵיהֶ֜ם",
+      "note": "Et 9.31b: impor obrigação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 228,
+      "ref": "Esther 9:27",
+      "label": "27",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "קִיְּמ֣וּ וְקִבְּלֻ֣ו הַיְּהוּדִים֩ ׀ עֲלֵיהֶ֨ם",
+      "note": "Obrigação assumida sobre si.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 229,
+      "ref": "Esther 9:31",
+      "label": "31",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "קִיְּמ֥וּ עַל־נַפְשָׁ֖ם",
+      "note": "Et 9.31c: obrigação sobre si.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 230,
+      "ref": "Esther 9:29",
+      "label": "29",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "לְקַיֵּ֗ם אֵ֣ת אִגֶּ֧רֶת הַפּוּרִ֛ים",
+      "note": "Acusativo de coisa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 231,
+      "ref": "Esther 9:31",
+      "label": "31",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "לְקַיֵּ֡ם אֶת־יְמֵי֩ הַפֻּרִ֨ים",
+      "note": "Et 9.31a: acusativo de coisa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 232,
+      "ref": "Esther 9:32",
+      "label": "32",
+      "kind": "UXLC",
+      "blob": "736f60f9c86f1e6d97a8a87fd7f442549dc46ccf",
+      "quotation": "קִיַּ֕ם דִּבְרֵ֥י הַפֻּרִ֖ים",
+      "note": "Acusativo de coisa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 233,
+      "ref": "Isaiah 58:12",
+      "label": "Is 58:12",
+      "kind": "UXLC",
+      "blob": "c3e92b7857d7c9168dd836a26ec68abc69313f57",
+      "quotation": "מוֹסְדֵ֥י דוֹר־וָד֖וֹר תְּקוֹמֵ֑ם",
+      "note": "Polel 2ms, reconstruir fundamentos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 234,
+      "ref": "Isaiah 44:26",
+      "label": "44:26",
+      "kind": "UXLC",
+      "blob": "b4b07332c763597a7c9ad6df955744d21140af2b",
+      "quotation": "וְחָרְבוֹתֶ֖יהָ אֲקוֹמֵֽם",
+      "note": "Polel 1s, reconstruir ruínas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 235,
+      "ref": "Isaiah 61:4",
+      "label": "61:4",
+      "kind": "UXLC",
+      "blob": "4e49924f307984315d2c07328ef24c5a03ef8198",
+      "quotation": "שֹׁמְמ֥וֹת רִֽאשֹׁנִ֖ים יְקוֹמֵ֑מוּ",
+      "note": "Polel plural, reconstruir ruínas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 236,
+      "ref": "Micah 2:8",
+      "label": "Mi 2:8",
+      "kind": "UXLC",
+      "blob": "72292a388b666cd30a889befb79cd9c94aab166a",
+      "quotation": "לְאוֹיֵ֣ב יְקוֹמֵ֔ם",
+      "note": "Forma do TM confirmada; emendas propostas explicitamente no BDB.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 237,
+      "ref": "Job 20:27",
+      "label": "Jb 20:27",
+      "kind": "UXLC",
+      "blob": "dfc4c09d7bb949ba3319afa56a8afacc4423bb56",
+      "quotation": "וְ֝אֶ֗רֶץ מִתְקוֹמָ֘מָ֥ה לֽוֹ",
+      "note": "Hitpolel particípio fs, contra a pessoa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 238,
+      "ref": "Job 27:7",
+      "label": "27:7",
+      "kind": "UXLC",
+      "blob": "a3428eff1f5fab5b48f9529827e8201cb191e991",
+      "quotation": "וּמִתְקוֹמְמִ֥י כְעַוָּֽל",
+      "note": "Particípio sufixado, em paralelo com inimigo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 239,
+      "ref": "Psalms 17:7",
+      "label": "ψ 17:7",
+      "kind": "UXLC",
+      "blob": "07ed8fef581d61a317a0d6f1861aeaabaa2f6d15",
+      "quotation": "מִ֝מִּתְקוֹמְמִ֗ים",
+      "note": "Particípio plural absoluto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 240,
+      "ref": "Psalms 59:2",
+      "label": "59:2",
+      "kind": "UXLC",
+      "blob": "9e380fcd664b7ac0b2118dcddd8ed498f3e4e1e5",
+      "quotation": "מִּֽמִתְקוֹמְמַ֥י",
+      "note": "Particípio plural sufixado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 241,
+      "ref": "Psalms 139:21",
+      "label": "139:21",
+      "kind": "UXLC",
+      "blob": "41befa65a7249adc1d19bc0b1ed34a40bf72689b",
+      "quotation": "וּ֝בִתְקוֹמְמֶ֗יךָ אֶתְקוֹטָֽט",
+      "note": "TM confirmado; BDB explicita emenda וּבְמִתְקוֹמְמֶיךָ.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 242,
+      "ref": "Joshua 4:9",
+      "label": "Jos 4:9",
+      "kind": "UXLC",
+      "blob": "f143df02e7b86b51d3cf21b7180a34efccd4ed4f",
+      "quotation": "הֵקִ֣ים יְהוֹשֻׁעַ֮",
+      "note": "Hiphil perfeito 3ms.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 243,
+      "ref": "Exodus 26:30",
+      "label": "Ex 26:30",
+      "kind": "UXLC",
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "quotation": "וַהֲקֵמֹתָ֖ אֶת־הַמִּשְׁכָּ֑ן",
+      "note": "Hiphil perfeito 2ms.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 244,
+      "ref": "Deuteronomy 27:2",
+      "label": "Dt 27:2",
+      "kind": "UXLC",
+      "blob": "d58f983d5afab3f862d679362d5d27ae14ba2c6e",
+      "quotation": "וַהֲקֵמֹתָ֤ לְךָ֙ אֲבָנִ֣ים",
+      "note": "Hiphil perfeito 2ms.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 245,
+      "ref": "I Samuel 15:13",
+      "label": "1 S 15:13",
+      "kind": "UXLC",
+      "blob": "c96d5b90fbb62e38d8465073f232c0c9f43cf767",
+      "quotation": "הֲקִימֹ֖תִי אֶת־דְּבַ֥ר יְהוָֽה",
+      "note": "Hiphil perfeito 1s, grafia plena.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 246,
+      "ref": "Genesis 9:17",
+      "label": "Gn 9:17",
+      "kind": "UXLC",
+      "blob": "7cb673bd5d6a35eb1f7a00c15df7ef0e372ed505",
+      "quotation": "הֲקִמֹ֔תִי",
+      "note": "Hiphil perfeito 1s, grafia defectiva.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 247,
+      "ref": "Deuteronomy 18:15",
+      "label": "Dt 18:15",
+      "kind": "UXLC",
+      "blob": "32cad88ca6d53d71686338e751567b3fa9aecfcc",
+      "quotation": "יָקִ֥ים לְךָ֖ יְהוָ֣ה",
+      "note": "Hiphil imperfeito 3ms.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 248,
+      "ref": "I Samuel 1:23",
+      "label": "1 S 1:23",
+      "kind": "UXLC",
+      "blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+      "quotation": "יָקֵ֥ם יְהוָ֖ה אֶת־דְּבָר֑וֹ",
+      "note": "Hiphil jussivo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 249,
+      "ref": "Judges 2:16",
+      "label": "Ju 2:16",
+      "kind": "UXLC",
+      "blob": "27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52",
+      "quotation": "וַיָּ֥קֶם יְהוָ֖ה שֹֽׁפְטִ֑ים",
+      "note": "Hiphil wayyiqtol 3ms.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 250,
+      "ref": "Jeremiah 44:25",
+      "label": "Je 44:25",
+      "kind": "UXLC",
+      "blob": "29e48ba9d1fac6e756ad513e7ee0ab81fdefa1ee",
+      "quotation": "תָּקִ֙ימְנָה֙ אֶת־נִדְרֵיכֶ֔ם",
+      "note": "Hiphil imperfeito 2fpl.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 251,
+      "ref": "II Samuel 7:25",
+      "label": "2 S 7:25",
+      "kind": "UXLC",
+      "blob": "5c0f95ac3b1e228c1b3a9be9fb5e948bd0787dba",
+      "quotation": "הָקֵ֖ם עַד־עוֹלָ֑ם",
+      "note": "Hiphil imperativo ms.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 252,
+      "ref": "Jeremiah 44:25",
+      "label": "Je 44:25",
+      "kind": "UXLC",
+      "blob": "29e48ba9d1fac6e756ad513e7ee0ab81fdefa1ee",
+      "quotation": "הָקֵ֤ים תָּקִ֙ימְנָה֙",
+      "note": "Hiphil infinitivo absoluto grafia plena.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 253,
+      "ref": "Deuteronomy 22:4",
+      "label": "Dt 22:4",
+      "kind": "UXLC",
+      "blob": "2107f8de531f80ff75787b3055c422d03f4651ab",
+      "quotation": "הָקֵ֥ם תָּקִ֖ים",
+      "note": "Hiphil infinitivo absoluto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 254,
+      "ref": "Judges 7:19",
+      "label": "Ju 7:19",
+      "kind": "UXLC",
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "quotation": "הָקֵ֥ם הֵקִ֖ימוּ",
+      "note": "Hiphil infinitivo absoluto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 255,
+      "ref": "II Samuel 3:10",
+      "label": "2 S 3:10",
+      "kind": "UXLC",
+      "blob": "6e67d69a78c32c6a13a405c55c839ef04b2e3cbc",
+      "quotation": "וּלְהָקִ֞ים אֶת־כִּסֵּ֣א דָוִ֗ד",
+      "note": "Hiphil infinitivo construto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 256,
+      "ref": "Amos 6:14",
+      "label": "Am 6:14",
+      "kind": "UXLC",
+      "blob": "5bd9c227cac9afa1eb8651286ab6e05e4aca2837",
+      "quotation": "הִנְנִי֩ מֵקִ֨ים עֲלֵיכֶ֜ם",
+      "note": "Hiphil particípio.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 257,
+      "ref": "II Samuel 12:17",
+      "label": "2 S 12:17",
+      "kind": "UXLC",
+      "blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+      "quotation": "לַהֲקִימ֖וֹ מִן־הָאָ֑רֶץ",
+      "note": "Fazer levantar-se do chão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 258,
+      "ref": "Deuteronomy 22:4",
+      "label": "Dt 22:4",
+      "kind": "UXLC",
+      "blob": "2107f8de531f80ff75787b3055c422d03f4651ab",
+      "quotation": "הָקֵ֥ם תָּקִ֖ים עִמּֽוֹ",
+      "note": "Levantar animal caído.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 259,
+      "ref": "Psalms 41:11",
+      "label": "ψ 41:11",
+      "kind": "UXLC",
+      "blob": "48e0861ebfe25590053664284288d6012e827a95",
+      "quotation": "וַהֲקִימֵ֑נִי",
+      "note": "Pedido para ser levantado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 260,
+      "ref": "Ecclesiastes 4:10",
+      "label": "Ec 4:10",
+      "kind": "UXLC",
+      "blob": "a6f1ef4d8505d833ad6ec400ed174d30a8b68cdd",
+      "quotation": "יָקִ֣ים אֶת־חֲבֵר֑וֹ … לַהֲקִימֽוֹ",
+      "note": "Duas formas Hiphil, levantar companheiro caído.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 261,
+      "ref": "Amos 5:2",
+      "label": "Am 5:2",
+      "kind": "UXLC",
+      "blob": "37849efaceed89083a04720f4038c186852fcdc2",
+      "quotation": "אֵ֥ין מְקִימָֽהּ",
+      "note": "Levantar figuradamente Israel; testemunho do censo 01.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 262,
+      "ref": "Amos 9:11",
+      "label": "9:11",
+      "kind": "UXLC",
+      "blob": "7f7dc103a91150d7fa7843526c11fcc52c09c81b",
+      "quotation": "אָקִ֛ים אֶת־סֻכַּ֥ת דָּוִ֖יד הַנֹּפֶ֑לֶת … וַהֲרִֽסֹתָיו֙ אָקִ֔ים",
+      "note": "Duas formas Hiphil; restauração figurada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 263,
+      "ref": "Hosea 6:2",
+      "label": "Ho 6:2",
+      "kind": "UXLC",
+      "blob": "a3393d062df153c10f529a8051da108cb80f9d66",
+      "quotation": "בַּיּוֹם֙ הַשְּׁלִישִׁ֔י יְקִמֵ֖נוּ",
+      "note": "Levantar/restaurar o povo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 264,
+      "ref": "Isaiah 49:8",
+      "label": "Is 49:8",
+      "kind": "UXLC",
+      "blob": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+      "quotation": "לְהָקִ֣ים אֶ֔רֶץ",
+      "note": "Restaurar a terra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 265,
+      "ref": "I Samuel 2:8",
+      "label": "1 S 2:8",
+      "kind": "UXLC",
+      "blob": "27cd05827205b7097e0ada3caca73ca2072733b1",
+      "quotation": "מֵקִ֨ים מֵעָפָ֜ר דָּ֗ל מֵֽאַשְׁפֹּת֙ יָרִ֣ים אֶבְי֔וֹן",
+      "note": "Levantar pobre do pó; paralelo com הרים.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "limits": "Censo parcial. Reticências indicam excertos descontínuos; nenhuma emenda de destino ou de fonte aplicada. Sem decisão definitiva, regressão ou auditoria atômica."
+}

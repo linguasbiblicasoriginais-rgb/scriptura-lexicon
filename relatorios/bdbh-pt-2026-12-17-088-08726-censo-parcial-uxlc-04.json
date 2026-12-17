@@ -1,0 +1,422 @@
+{
+  "module": "088",
+  "ordinal": 8726,
+  "headword": "מָקוֹם²",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "parent_head": "6550b0a649d1d918f01e0ff1da02f3f0bdff7ef4",
+  "range": [
+    101,
+    140
+  ],
+  "total": 205,
+  "examined": 40,
+  "compatible": 36,
+  "contextual_remarks": 4,
+  "divergent": 0,
+  "cumulative_examined": 140,
+  "remaining": 65,
+  "census": [
+    {
+      "occurrence": 101,
+      "ref": "I Samuel 9:22",
+      "label": "1 S 9:22",
+      "kind": "UXLC",
+      "blob": "76d541de07de1a1b09a191cece7032c6fd4af512",
+      "quotation": "מָקוֹם֙ בְּרֹ֣אשׁ הַקְּרוּאִ֔ים",
+      "note": "Lugar de honra no banquete.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 102,
+      "ref": "I Samuel 20:25",
+      "label": "20:25",
+      "kind": "UXLC",
+      "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+      "quotation": "וַיִּפָּקֵ֖ד מְק֥וֹם דָּוִֽד",
+      "note": "Lugar de Davi à mesa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 103,
+      "ref": "I Samuel 20:27",
+      "label": "27",
+      "kind": "UXLC",
+      "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+      "quotation": "וַיִּפָּקֵ֖ד מְק֣וֹם דָּוִ֑ד",
+      "note": "Lugar à mesa, repetição narrativa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 104,
+      "ref": "I Samuel 3:2",
+      "label": "1 S 3:2",
+      "kind": "UXLC",
+      "blob": "f3420f1ea097e1911f8b63e423966a4b591ab6b2",
+      "quotation": "וְעֵלִ֖י שֹׁכֵ֣ב בִּמְקֹמ֑וֹ",
+      "note": "Lugar de dormir de Eli.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 105,
+      "ref": "I Samuel 3:9",
+      "label": "9",
+      "kind": "UXLC",
+      "blob": "f3420f1ea097e1911f8b63e423966a4b591ab6b2",
+      "quotation": "וַיִּשְׁכַּ֖ב בִּמְקוֹמֽוֹ",
+      "note": "Lugar de dormir de Samuel.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 106,
+      "ref": "Ruth 4:10",
+      "label": "Ru 4:10",
+      "kind": "UXLC",
+      "blob": "51739205444102097de7d93443b9bed370f1990a",
+      "quotation": "וּמִשַּׁ֣עַר מְקוֹמ֑וֹ",
+      "note": "Forma atestada; contexto de porta da localidade, não leito; conservar separação por ponto e vírgula da fonte.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 107,
+      "ref": "I Samuel 20:37",
+      "label": "1 S 20:37",
+      "kind": "UXLC",
+      "blob": "b673225d072021eee5ae4d851c8190300e2798bd",
+      "quotation": "עַד־מְק֣וֹם הַחֵ֔צִי",
+      "note": "Lugar da flecha.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 108,
+      "ref": "I Samuel 23:22",
+      "label": "1 S 23:22",
+      "kind": "UXLC",
+      "blob": "e8ee7f5531ddd98417686bfa9116a241c66e2980",
+      "quotation": "אֶת־מְקוֹמוֹ֙ אֲשֶׁ֣ר תִּֽהְיֶ֣ה רַגְל֔וֹ",
+      "note": "Paradeiro.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 109,
+      "ref": "II Samuel 17:9",
+      "label": "2 S 17:9",
+      "kind": "UXLC",
+      "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "quotation": "בְּאַחַ֣ד הַמְּקוֹמֹ֑ת",
+      "note": "Esconderijo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 110,
+      "ref": "II Samuel 17:12",
+      "label": "12",
+      "kind": "UXLC",
+      "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "quotation": "בְּאַחַ֤ד הַמְּקוֹמֹת֙",
+      "note": "Paradeiro.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 111,
+      "ref": "Psalms 44:20",
+      "label": "ψ 44:20",
+      "kind": "UXLC",
+      "blob": "14e3078d499788190f4f677a24e6eb25ceda13a5",
+      "quotation": "בִּמְק֣וֹם תַּנִּ֑ים",
+      "note": "Lugar dos chacais.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 112,
+      "ref": "Ezekiel 41:11",
+      "label": "Ez 41:11b",
+      "kind": "UXLC",
+      "blob": "4ad64753146f293762c334420ef64f3dce68c124",
+      "quotation": "מְק֣וֹם הַמֻּנָּ֔ח",
+      "note": "Segunda metade do versículo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 113,
+      "ref": "Ezekiel 41:11",
+      "label": "11a",
+      "kind": "UXLC",
+      "blob": "4ad64753146f293762c334420ef64f3dce68c124",
+      "quotation": "וּפֶ֤תַח הַצֵּלָע֙ לַמֻּנָּ֔ח",
+      "note": "Primeira metade, comparação explícita do termo isolado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 114,
+      "ref": "I Kings 10:19",
+      "label": "1 K 10:19",
+      "kind": "UXLC",
+      "blob": "1e4225445c59741667b9137139c7b43c020ee813",
+      "quotation": "אֶל־מְק֣וֹם הַשָּׁ֑בֶת",
+      "note": "Lugar do assento do trono.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 115,
+      "ref": "II Chronicles 9:18",
+      "label": "2 Ch 9:18",
+      "kind": "UXLC",
+      "blob": "06c0bbc9f52f23b699fe6c15a2bbaa6e8bf3cae5",
+      "quotation": "עַל־מְק֣וֹם הַשָּׁ֑בֶת",
+      "note": "Paralelo do trono.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 116,
+      "ref": "Genesis 1:9",
+      "label": "Gn 1:9",
+      "kind": "UXLC",
+      "blob": "f92af8755ce50b61869424deb991029ee93b2409",
+      "quotation": "אֶל־מָק֣וֹם אֶחָ֔ד",
+      "note": "Lugar único da reunião das águas; variante grega e Ball citados, não confirmados independentemente.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 117,
+      "ref": "Psalms 104:8",
+      "label": "ψ 104:8",
+      "kind": "UXLC",
+      "blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "quotation": "אֶל־מְ֝ק֗וֹם זֶ֤ה ׀ יָסַ֬דְתָּ לָהֶֽם",
+      "note": "Lugar estabelecido para as águas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 118,
+      "ref": "Ecclesiastes 3:20",
+      "label": "Ec 3:30",
+      "kind": "UXLC",
+      "blob": "5d3293859d7a17c0e23e95a79287a1e4dae3b2b8",
+      "quotation": "הַכֹּ֥ל הוֹלֵ֖ךְ אֶל־מָק֣וֹם אֶחָ֑ד",
+      "note": "Rótulo Ec 3:30 anômalo; data-ref 3:20 e conteúdo UXLC pertinentes. Não alterar fonte.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 119,
+      "ref": "Ecclesiastes 6:6",
+      "label": "6:6",
+      "kind": "UXLC",
+      "blob": "3cfb876c276f0b3dd965914399a3ed45640dbd0e",
+      "quotation": "אֶל־מָק֥וֹם אֶחָ֖ד הַכֹּ֥ל הוֹלֵֽךְ",
+      "note": "Destino comum.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 120,
+      "ref": "Job 16:18",
+      "label": "Jb 16:18",
+      "kind": "UXLC",
+      "blob": "88b146a0829f5074f451fe5fb112cc80ce15bc02",
+      "quotation": "וְֽאַל־יְהִ֥י מָ֝ק֗וֹם לְזַעֲקָתִֽי",
+      "note": "Lugar de repouso do clamor, interpretação BDB.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 121,
+      "ref": "Isaiah 22:23",
+      "label": "Is 22:23",
+      "kind": "UXLC",
+      "blob": "77df8cc969080365b12933e904a14c9606945008",
+      "quotation": "יָתֵ֖ד בְּמָק֣וֹם נֶאֱמָ֑ן",
+      "note": "Lugar firme da estaca.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 122,
+      "ref": "Isaiah 22:25",
+      "label": "25",
+      "kind": "UXLC",
+      "blob": "77df8cc969080365b12933e904a14c9606945008",
+      "quotation": "הַיָּתֵ֔ד הַתְּקוּעָ֖ה בְּמָק֣וֹם נֶאֱמָ֑ן",
+      "note": "Lugar firme da estaca, figura.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 123,
+      "ref": "Ezra 9:8",
+      "label": "Ezr 9:8",
+      "kind": "UXLC",
+      "blob": "0247f125f3edf2c39efe569514e0b90ad11eafe9",
+      "quotation": "יָתֵ֖ד בִּמְק֣וֹם קָדְשׁ֑וֹ",
+      "note": "Comparação da estaca em lugar santo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 124,
+      "ref": "II Kings 5:11",
+      "label": "2 K 5:11",
+      "kind": "UXLC",
+      "blob": "d3213cad739bc895d3b1aa4e27410007722c652e",
+      "quotation": "וְהֵנִ֥יף יָד֛וֹ אֶל־הַמָּק֖וֹם",
+      "note": "Lugar afetado pela lepra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 125,
+      "ref": "Leviticus 13:19",
+      "label": "Lv 13:19",
+      "kind": "UXLC",
+      "blob": "cadc8fb2cbb2b074ca706835ef41b2501876640c",
+      "quotation": "בִּמְק֤וֹם הַשְּׁחִין֙",
+      "note": "Lugar do furúnculo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 126,
+      "ref": "I Samuel 7:16",
+      "label": "1 S 7:16",
+      "kind": "UXLC",
+      "blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+      "quotation": "כָּל־הַמְּקוֹמ֖וֹת הָאֵֽלֶּה",
+      "note": "Comparação We sobre santuários; variante antiga não verificada.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 127,
+      "ref": "Genesis 12:6",
+      "label": "Gn 12:6",
+      "kind": "UXLC",
+      "blob": "5c9cba964ae5c2d22b2e42da8f569c4aec95bf6b",
+      "quotation": "מְק֣וֹם שְׁכֶ֔ם",
+      "note": "Lugar de Siquém.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 128,
+      "ref": "Genesis 13:3",
+      "label": "Gn 13:3",
+      "kind": "UXLC",
+      "blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+      "quotation": "עַד־הַמָּק֗וֹם אֲשֶׁר־הָ֨יָה שָׁ֤ם אֽ͏ָהֳלוֹ֙",
+      "note": "Lugar da tenda nas proximidades de Betel.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 129,
+      "ref": "Genesis 13:4",
+      "label": "4",
+      "kind": "UXLC",
+      "blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+      "quotation": "אֶל־מְקוֹם֙ הַמִּזְבֵּ֔חַ",
+      "note": "Lugar do altar.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 130,
+      "ref": "Genesis 28:19",
+      "label": "28:19",
+      "kind": "UXLC",
+      "blob": "b69f210eed61b24dc4604e7d48cee368500012ae",
+      "quotation": "שֵֽׁם־הַמָּק֥וֹם הַה֖וּא בֵּֽית־אֵ֑ל",
+      "note": "Lugar denominado Betel.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 131,
+      "ref": "Genesis 28:11",
+      "label": "11",
+      "kind": "UXLC",
+      "blob": "b69f210eed61b24dc4604e7d48cee368500012ae",
+      "quotation": "בַּמָּק֜וֹם … הַמָּק֔וֹם … בַּמָּק֥וֹם",
+      "note": "Três ocorrências, como indica a fonte.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 132,
+      "ref": "Genesis 22:3",
+      "label": "22:3",
+      "kind": "UXLC",
+      "blob": "30eecc5a9a8963e09334ac5e784a14b47850df61",
+      "quotation": "אֶל־הַמָּק֖וֹם אֲשֶׁר־אָֽמַר־ל֥וֹ הָאֱלֹהִֽים",
+      "note": "Lugar indicado por Deus.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 133,
+      "ref": "Genesis 22:4",
+      "label": "4",
+      "kind": "UXLC",
+      "blob": "30eecc5a9a8963e09334ac5e784a14b47850df61",
+      "quotation": "אֶת־הַמָּק֖וֹם מֵרָחֹֽק",
+      "note": "Lugar avistado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 134,
+      "ref": "Genesis 22:9",
+      "label": "9",
+      "kind": "UXLC",
+      "blob": "30eecc5a9a8963e09334ac5e784a14b47850df61",
+      "quotation": "אֶֽל־הַמָּקוֹם֮ אֲשֶׁ֣ר אָֽמַר־ל֣וֹ הָאֱלֹהִים֒",
+      "note": "Lugar do altar de Abraão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 135,
+      "ref": "Genesis 22:14",
+      "label": "14",
+      "kind": "UXLC",
+      "blob": "30eecc5a9a8963e09334ac5e784a14b47850df61",
+      "quotation": "שֵֽׁם־הַמָּק֥וֹם הַה֖וּא",
+      "note": "Lugar denominado por Abraão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 136,
+      "ref": "Deuteronomy 12:2",
+      "label": "Dt 12:2",
+      "kind": "UXLC",
+      "blob": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+      "quotation": "אֶֽת־כָּל־הַמְּקֹמ֞וֹת אֲשֶׁ֧ר עָֽבְדוּ־שָׁ֣ם הַגּוֹיִ֗ם",
+      "note": "Santuários idolátricos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 137,
+      "ref": "Deuteronomy 12:3",
+      "label": "3",
+      "kind": "UXLC",
+      "blob": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+      "quotation": "מִן־הַמָּק֖וֹם הַהֽוּא",
+      "note": "Lugar do culto idolátrico.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 138,
+      "ref": "Ezekiel 6:13",
+      "label": "Ez 6:13",
+      "kind": "UXLC",
+      "blob": "042af5d162c3025670b655e0da0d2d9c3aec77aa",
+      "quotation": "מְק֗וֹם אֲשֶׁ֤ר נָֽתְנוּ־שָׁם֙ רֵ֣יחַ נִיחֹ֔חַ",
+      "note": "Lugar do culto idolátrico.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 139,
+      "ref": "II Chronicles 33:19",
+      "label": "2 Ch 33:19",
+      "kind": "UXLC",
+      "blob": "5ee1ef1b99c4c42aca8868ef02fb65d8486c79a2",
+      "quotation": "וְהַמְּקֹמ֗וֹת אֲשֶׁר֩ בָּנָ֨ה בָהֶ֤ם בָּמוֹת֙",
+      "note": "Lugares dos altos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 140,
+      "ref": "Deuteronomy 12:5",
+      "label": "Dt 12:5",
+      "kind": "UXLC",
+      "blob": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+      "quotation": "אֶל־הַמָּק֞וֹם אֲשֶׁר־יִבְחַ֨ר יְהוָ֤ה",
+      "note": "Lugar escolhido por Deus.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "method": "Capítulos UXLC recuperados em dois grupos e cotejados individualmente, inclusive subversículos e contagens de formas.",
+  "status": "CENSO_PARCIAL"
+}

@@ -1,0 +1,198 @@
+{
+  "module": "088",
+  "ordinal": 8712,
+  "headword": "קוֹל",
+  "date": "2026-12-17",
+  "parent_head": "fe24f091ed84c6812e469ad58dd0925e158d9304",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "draft_sha": "994b23516f9de48da74237cd8967dd970a9c7d66",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "prior_evidence": "fe69f8ad7975894f1339fec802fa3f2cb1708001",
+  "status": "CENSO_CONTEXTUAL_PARCIAL_SEM_DECISAO_EDITORIAL",
+  "structure": {
+    "source_html_found_in_module": true,
+    "source_tags": 677,
+    "translation_tags": 677,
+    "tag_sequence_equal": true,
+    "anchors": 240,
+    "anchors_equal": true,
+    "rtl_spans": 44,
+    "rtl_equal": true
+  },
+  "census": {
+    "total": 240,
+    "checked": 15,
+    "compatible": 6,
+    "divergent": 9,
+    "pending": 225,
+    "chapters": {
+      "Exodus 20": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+      "Deuteronomy 5": "db613c1e78e3022005327b55b1e691835e795f57",
+      "Exodus 9": "773b66f34e2f008064d91b1a59e4149dacdeced2"
+    },
+    "occurrences": [
+      {
+        "occurrence": 12,
+        "ref": "Exodus 9:23",
+        "label": "Ex 9:23",
+        "chapter_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+        "verse": "וַיֵּ֨ט מֹשֶׁ֣ה אֶת־מַטֵּהוּ֮ עַל־הַשָּׁמַיִם֒ וַֽיהוָ֗ה נָתַ֤ן קֹלֹת֙ וּבָרָ֔ד וַתִּ֥הֲלַךְ אֵ֖שׁ אָ֑רְצָה וַיַּמְטֵ֧ר יְהוָ֛ה בָּרָ֖ד עַל־אֶ֥רֶץ מִצְרָֽיִם׃",
+        "context": ":8(×2)); sf. קוֹלִי 1 S 26:17 +, קוֹלְךָ Ju 18:25 +, etc. (קֹלִי Gn 22:18, קֹלֶ֑ךָ Ex 3:18, etc.); pl. (usually of thunder) קֹלֹת  [Ex 9:23]  + 4 times, קוֹלֹת 20:18 (Gi v 15), קֹלוֹת 1 S 2:17 + 5 times;—1.  sound: especially a.  of human vo",
+        "status": "CONTEXTUALMENTE_COMPATIVEL",
+        "note": "Plural קֹלֹת no contexto de trovões."
+      },
+      {
+        "occurrence": 13,
+        "ref": "Exodus 20:15",
+        "label": "20:18",
+        "chapter_blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+        "verse": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+        "context": ":17 +, קוֹלְךָ Ju 18:25 +, etc. (קֹלִי Gn 22:18, קֹלֶ֑ךָ Ex 3:18, etc.); pl. (usually of thunder) קֹלֹת Ex 9:23 + 4 times, קוֹלֹת  [20:18]  (Gi v 15), קֹלוֹת 1 S 2:17 + 5 times;—1.  sound: especially a.  of human voice Jos 6:10; 2 K 7:10; ",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "Rótulo 20:18; 20:15 é proibição de furtar. Em 20:18 constam הקולת e קול השפר; correção não autorizada."
+      },
+      {
+        "occurrence": 14,
+        "ref": "Exodus 9:15",
+        "label": "15",
+        "chapter_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+        "verse": "כִּ֤י עַתָּה֙ שָׁלַ֣חְתִּי אֶת־יָדִ֔י וָאַ֥ךְ אוֹתְךָ֛ וְאֶֽת־עַמְּךָ֖ בַּדָּ֑בֶר וַתִּכָּחֵ֖ד מִן־הָאָֽרֶץ׃",
+        "context": "ךָ Ju 18:25 +, etc. (קֹלִי Gn 22:18, קֹלֶ֑ךָ Ex 3:18, etc.); pl. (usually of thunder) קֹלֹת Ex 9:23 + 4 times, קוֹלֹת 20:18 (Gi v  [15] ), קֹלוֹת 1 S 2:17 + 5 times;—1.  sound: especially a.  of human voice Jos 6:10; 2 K 7:10; in speech",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "Gi v 15: numeração alternativa no contexto de Êx 20:18; Êx 9:15 não corresponde. Destino alternativo exato não certificado."
+      },
+      {
+        "occurrence": 81,
+        "ref": "Deuteronomy 5:17",
+        "label": "Dt 5:19",
+        "chapter_blob": "db613c1e78e3022005327b55b1e691835e795f57",
+        "verse": "לֹ֥֖א תִּֿרְצָ֖ח׃",
+        "context": "; 27:7; 142:2 v. Ges§ 144 m. b.  of י׳ Gn 3:8; 10; Is 6:8; Ex 19:19; 1 K 19:13; Mi 6:9; Ez 10:5 (cf. also 2 b) +; adv. ק׳ גָּדוֹל  [Dt 5:19] ; Ez 9:1; ק׳ דְּמָמָה דַקָּה 1 K 19:12. c.  of seraph Is 6:4. d.  of angel Dn 8:16 (ק׳ אָדָם) i.e. i",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "קול גדול ocorre em Dt 5:22, não 5:17. O formatador contém 5:17→5:23, mas 5:23 não contém גדול; correção contextual não autorizada."
+      },
+      {
+        "occurrence": 109,
+        "ref": "Exodus 9:16",
+        "label": "Ex 9:16",
+        "chapter_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+        "verse": "וְאוּלָ֗ם בַּעֲב֥וּר זֹאת֙ הֶעֱמַדְתִּ֔יךָ בַּעֲב֖וּר הַרְאֹתְךָ֣ אֶת־כֹּחִ֑י וּלְמַ֛עַן סַפֵּ֥ר שְׁמִ֖י בְּכָל־הָאָֽרֶץ׃",
+        "context": ":10; Is 13:4; 40:3; 52:8; Je 4:15; 10:22; 50:28; Ct 2:8; 5:2 (Ges§ 146 b).2.  sound: a.  of instrument, especially ק׳ (הַ)שֹּׁפָר  [Ex 9:16] ; 20:18 (Gi v 15) Am 2:2; 1 K 1:41 +, חֲצֹצְרוֹת וגו׳ 2 Ch 5:13; כִּנּוֹר Ez 26:13; עוּגָב Jb 21:12;",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "Êx 9:16 não contém קול nem שופר; a referência a instrumento permanece divergente, sem emenda conjectural."
+      },
+      {
+        "occurrence": 110,
+        "ref": "Exodus 20:15",
+        "label": "20:18",
+        "chapter_blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+        "verse": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+        "context": "3:4; 40:3; 52:8; Je 4:15; 10:22; 50:28; Ct 2:8; 5:2 (Ges§ 146 b).2.  sound: a.  of instrument, especially ק׳ (הַ)שֹּׁפָר Ex 9:16;  [20:18]  (Gi v 15) Am 2:2; 1 K 1:41 +, חֲצֹצְרוֹת וגו׳ 2 Ch 5:13; כִּנּוֹר Ez 26:13; עוּגָב Jb 21:12; of פַּ",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "Êx 20:15 não contém קול השפר; Êx 20:18 contém a expressão. Par não autorizado."
+      },
+      {
+        "occurrence": 111,
+        "ref": "Exodus 20:13",
+        "label": "15",
+        "chapter_blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+        "verse": "לֹ֥֖א תִּֿרְצָ֖͏ֽח׃",
+        "context": "2:8; Je 4:15; 10:22; 50:28; Ct 2:8; 5:2 (Ges§ 146 b).2.  sound: a.  of instrument, especially ק׳ (הַ)שֹּׁפָר Ex 9:16; 20:18 (Gi v  [15] ) Am 2:2; 1 K 1:41 +, חֲצֹצְרוֹת וגו׳ 2 Ch 5:13; כִּנּוֹר Ez 26:13; עוּגָב Jb 21:12; of פַּעֲמֹנִים ",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "Gi v 15: contexto de Êx 20:18; Êx 20:13 é proibição de matar; numeração alternativa não certificada."
+      },
+      {
+        "occurrence": 136,
+        "ref": "Exodus 9:23",
+        "label": "Ex 9:23",
+        "chapter_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+        "verse": "וַיֵּ֨ט מֹשֶׁ֣ה אֶת־מַטֵּהוּ֮ עַל־הַשָּׁמַיִם֒ וַֽיהוָ֗ה נָתַ֤ן קֹלֹת֙ וּבָרָ֔ד וַתִּ֥הֲלַךְ אֵ֖שׁ אָ֑רְצָה וַיַּמְטֵ֧ר יְהוָ֛ה בָּרָ֖ד עַל־אֶ֥רֶץ מִצְרָֽיִם׃",
+        "context": "2:11; 4:16 ψ 18:14 = 2 S 22:14, ψ 29:3–5, 7–9; 46:7 Jb 37:4 (cf. 1 S 7:10 ψ 77:18, 19; 104:7), so especially pl. abs. (v. supr.) † [Ex 9:23] , 28, 29, 33, 34; 19:16; 20:18 (Gi v 15), 1 S 7:10; 12:17, 18 Jb 28:26 = 38:25. c.  קוֹל רַגְלֶיהָ 1",
+        "status": "CONTEXTUALMENTE_COMPATIVEL",
+        "note": "Plural קֹלֹת no contexto de trovões."
+      },
+      {
+        "occurrence": 137,
+        "ref": "Exodus 9:28",
+        "label": "28",
+        "chapter_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+        "verse": "הַעְתִּ֙ירוּ֙ אֶל־יְהוָ֔ה וְרַ֕ב מִֽהְיֹ֛ת קֹלֹ֥ת אֱלֹהִ֖ים וּבָרָ֑ד וַאֲשַׁלְּחָ֣ה אֶתְכֶ֔ם וְלֹ֥א תֹסִפ֖וּן לַעֲמֹֽד׃",
+        "context": "6 ψ 18:14 = 2 S 22:14, ψ 29:3–5, 7–9; 46:7 Jb 37:4 (cf. 1 S 7:10 ψ 77:18, 19; 104:7), so especially pl. abs. (v. supr.) †Ex 9:23,  [28] , 29, 33, 34; 19:16; 20:18 (Gi v 15), 1 S 7:10; 12:17, 18 Jb 28:26 = 38:25. c.  קוֹל רַגְלֶיהָ 1 K 1",
+        "status": "CONTEXTUALMENTE_COMPATIVEL",
+        "note": "קֹלֹת אֱלֹהִים, no contexto de trovões."
+      },
+      {
+        "occurrence": 138,
+        "ref": "Exodus 9:29",
+        "label": "29",
+        "chapter_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+        "verse": "וַיֹּ֤אמֶר אֵלָיו֙ מֹשֶׁ֔ה כְּצֵאתִי֙ אֶת־הָעִ֔יר אֶפְרֹ֥שׂ אֶת־כַּפַּ֖י אֶל־יְהוָ֑ה הַקֹּל֣וֹת יֶחְדָּל֗וּן וְהַבָּרָד֙ לֹ֣א יִֽהְיֶה־ע֔וֹד לְמַ֣עַן תֵּדַ֔ע כִּ֥י לַיהוָ֖ה הָאָֽרֶץ׃",
+        "context": "18:14 = 2 S 22:14, ψ 29:3–5, 7–9; 46:7 Jb 37:4 (cf. 1 S 7:10 ψ 77:18, 19; 104:7), so especially pl. abs. (v. supr.) †Ex 9:23, 28,  [29] , 33, 34; 19:16; 20:18 (Gi v 15), 1 S 7:10; 12:17, 18 Jb 28:26 = 38:25. c.  קוֹל רַגְלֶיהָ 1 K 14:6 ",
+        "status": "CONTEXTUALMENTE_COMPATIVEL",
+        "note": "הַקּוֹלוֹת, cessação dos trovões."
+      },
+      {
+        "occurrence": 139,
+        "ref": "Exodus 9:33",
+        "label": "33",
+        "chapter_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+        "verse": "וַיֵּצֵ֨א מֹשֶׁ֜ה מֵעִ֤ם פַּרְעֹה֙ אֶת־הָעִ֔יר וַיִּפְרֹ֥שׂ כַּפָּ֖יו אֶל־יְהוָ֑ה וַֽיַּחְדְּל֤וּ הַקֹּלוֹת֙ וְהַבָּרָ֔ד וּמָטָ֖ר לֹא־נִתַּ֥ךְ אָֽרְצָה׃",
+        "context": "4 = 2 S 22:14, ψ 29:3–5, 7–9; 46:7 Jb 37:4 (cf. 1 S 7:10 ψ 77:18, 19; 104:7), so especially pl. abs. (v. supr.) †Ex 9:23, 28, 29,  [33] , 34; 19:16; 20:18 (Gi v 15), 1 S 7:10; 12:17, 18 Jb 28:26 = 38:25. c.  קוֹל רַגְלֶיהָ 1 K 14:6 cf. ",
+        "status": "CONTEXTUALMENTE_COMPATIVEL",
+        "note": "הַקֹּלוֹת, cessação dos trovões."
+      },
+      {
+        "occurrence": 140,
+        "ref": "Exodus 9:34",
+        "label": "34",
+        "chapter_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+        "verse": "וַיַּ֣רְא פַּרְעֹ֗ה כִּֽי־חָדַ֨ל הַמָּטָ֧ר וְהַבָּרָ֛ד וְהַקֹּלֹ֖ת וַיֹּ֣סֶף לַחֲטֹ֑א וַיַּכְבֵּ֥ד לִבּ֖וֹ ה֥וּא וַעֲבָדָֽיו׃",
+        "context": "2 S 22:14, ψ 29:3–5, 7–9; 46:7 Jb 37:4 (cf. 1 S 7:10 ψ 77:18, 19; 104:7), so especially pl. abs. (v. supr.) †Ex 9:23, 28, 29, 33,  [34] ; 19:16; 20:18 (Gi v 15), 1 S 7:10; 12:17, 18 Jb 28:26 = 38:25. c.  קוֹל רַגְלֶיהָ 1 K 14:6 cf. 2 K ",
+        "status": "CONTEXTUALMENTE_COMPATIVEL",
+        "note": "הַקֹּלֹת, cessação dos trovões."
+      },
+      {
+        "occurrence": 142,
+        "ref": "Exodus 20:15",
+        "label": "20:18",
+        "chapter_blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+        "verse": "לֹ֣֖א תִּֿגְנֹֽ֔ב׃",
+        "context": "ψ 29:3–5, 7–9; 46:7 Jb 37:4 (cf. 1 S 7:10 ψ 77:18, 19; 104:7), so especially pl. abs. (v. supr.) †Ex 9:23, 28, 29, 33, 34; 19:16;  [20:18]  (Gi v 15), 1 S 7:10; 12:17, 18 Jb 28:26 = 38:25. c.  קוֹל רַגְלֶיהָ 1 K 14:6 cf. 2 K 6:32, and (pro",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "Êx 20:18 contém הַקּוֹלֹת; Êx 20:15 não. Par não autorizado."
+      },
+      {
+        "occurrence": 143,
+        "ref": "Exodus 20:13",
+        "label": "15",
+        "chapter_blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+        "verse": "לֹ֥֖א תִּֿרְצָ֖͏ֽח׃",
+        "context": "9; 46:7 Jb 37:4 (cf. 1 S 7:10 ψ 77:18, 19; 104:7), so especially pl. abs. (v. supr.) †Ex 9:23, 28, 29, 33, 34; 19:16; 20:18 (Gi v  [15] ), 1 S 7:10; 12:17, 18 Jb 28:26 = 38:25. c.  קוֹל רַגְלֶיהָ 1 K 14:6 cf. 2 K 6:32, and (prob.) Gn 3:",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "Gi v 15 no contexto de Êx 20:18; Êx 20:13 não corresponde. Destino alternativo não certificado."
+      },
+      {
+        "occurrence": 203,
+        "ref": "Deuteronomy 5:22",
+        "label": "5:25",
+        "chapter_blob": "db613c1e78e3022005327b55b1e691835e795f57",
+        "verse": "אֶֽת־הַדְּבָרִ֣ים הָאֵ֡לֶּה דִּבֶּר֩ יְהוָ֨ה אֶל־כָּל־קְהַלְכֶ֜ם בָּהָ֗ר מִתּ֤וֹךְ הָאֵשׁ֙ הֶֽעָנָ֣ן וְהָֽעֲרָפֶ֔ל ק֥וֹל גָּד֖וֹל וְלֹ֣א יָסָ֑ף וַֽיִּכְתְּבֵ֗ם עַל־שְׁנֵי֙ לֻחֹ֣ת אֲבָנִ֔ים וַֽיִּתְּנֵ֖ם אֵלָֽי׃",
+        "context": "dvice, command, entreaty Gn 3:17; 4:23 Ex 3:18; 4:1, 9 Dt 1:45; 21:18(×2), 20 1 S 2:25; 8:7, 9 2 S 12:18; ק׳ דִּבְרֵיכֶם Dt 1:34;  [5:25] ; even of written words 2 K 10:6; so also ק׳ הָאֹת Ex 4:8(×2) voice (teaching) of the sign. (2) of a",
+        "status": "DIVERGENCIA_DOCUMENTAL_REVALIDADA",
+        "note": "Dt 5:28 contém קוֹל דִּבְרֵיכֶם; o destino 5:22 não contém דבריכם. Não alterar tabela."
+      }
+    ],
+    "alternatives": {
+      "Exodus 20:18": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת וְאֶת־הַלַּפִּידִ֗ם וְאֵת֙ ק֣וֹל הַשֹּׁפָ֔ר וְאֶת־הָהָ֖ר עָשֵׁ֑ן וַיַּ֤רְא הָעָם֙ וַיָּנֻ֔עוּ וַיּֽ͏ַעַמְד֖וּ מֵֽרָחֹֽק׃",
+      "Deuteronomy 5:22": "אֶֽת־הַדְּבָרִ֣ים הָאֵ֡לֶּה דִּבֶּר֩ יְהוָ֨ה אֶל־כָּל־קְהַלְכֶ֜ם בָּהָ֗ר מִתּ֤וֹךְ הָאֵשׁ֙ הֶֽעָנָ֣ן וְהָֽעֲרָפֶ֔ל ק֥וֹל גָּד֖וֹל וְלֹ֣א יָסָ֑ף וַֽיִּכְתְּבֵ֗ם עַל־שְׁנֵי֙ לֻחֹ֣ת אֲבָנִ֔ים וַֽיִּתְּנֵ֖ם אֵלָֽי׃",
+      "Deuteronomy 5:23": "וַיְהִ֗י כְּשָׁמְעֲכֶ֤ם אֶת־הַקּוֹל֙ מִתּ֣וֹךְ הַחֹ֔שֶׁךְ וְהָהָ֖ר בֹּעֵ֣ר בָּאֵ֑שׁ וַתִּקְרְב֣וּן אֵלַ֔י כָּל־רָאשֵׁ֥י שִׁבְטֵיכֶ֖ם וְזִקְנֵיכֶֽם׃",
+      "Deuteronomy 5:28": "וַיִּשְׁמַ֤ע יְהוָה֙ אֶת־ק֣וֹל דִּבְרֵיכֶ֔ם בְּדַבֶּרְכֶ֖ם אֵלָ֑י וַיֹּ֨אמֶר יְהוָ֜ה אֵלַ֗י שָׁ֠מַעְתִּי אֶת־ק֨וֹל דִּבְרֵ֜י הָעָ֤ם הַזֶּה֙ אֲשֶׁ֣ר דִּבְּר֣וּ אֵלֶ֔יךָ הֵיטִ֖יבוּ כָּל־אֲשֶׁ֥ר דִּבֵּֽרוּ׃"
+    },
+    "formatter_relevant_lines": [
+      "        \"Deuteronomy 5:25\":\"Deuteronomy 5:31\",",
+      "        \"Exodus 20:22\":\"Exodus 20:25\",",
+      "        \"Deuteronomy 5:17\":\"Deuteronomy 5:23\","
+    ]
+  },
+  "limits": "Não certifica censo integral, revisão filológica integral, regressão V8 nova, admissão/retenção final, integração ou auditoria. O ordinal 8712 permanece pendente; contadores e checkpoint canônico inalterados. Remissão 70 e demais ocorrências ainda a examinar."
+}

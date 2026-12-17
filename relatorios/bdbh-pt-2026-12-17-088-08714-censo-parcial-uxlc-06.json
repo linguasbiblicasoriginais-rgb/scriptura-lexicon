@@ -1,0 +1,1024 @@
+{
+  "module": "088",
+  "ordinal": 8714,
+  "headword": "קוּם",
+  "date": "2026-12-17",
+  "parent_head": "01246fc870e05e2ba1f3fd41b78430d648c253d5",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "inventory_blob": "129dd91744b0b8c3e827b1bfd422af06563e7698",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "previous_report": "33582c3bacbb1907095814cb95065fe70484ac94",
+  "status": "CENSO_CONTEXTUAL_COMPLETO_REVISAO_PENDENTE",
+  "total": 364,
+  "examined": 99,
+  "compatible": 96,
+  "divergent": 1,
+  "requires_review": 2,
+  "examined_ranges": [
+    [
+      266,
+      364
+    ]
+  ],
+  "cumulative": {
+    "examined": 364,
+    "compatible": 349,
+    "divergent": 6,
+    "requires_review": 9,
+    "remaining": 0,
+    "next_occurrences": []
+  },
+  "records": [
+    {
+      "occurrence": 266,
+      "ref": "Psalms 113:7",
+      "label": "ψ 113:7",
+      "kind": "UXLC",
+      "blob": "c0a116d8e7b1647b89a5b2d20656cc01ab92376b",
+      "quotation": "מְקִֽימִ֣י מֵעָפָ֣ר דָּ֑ל",
+      "note": "Elevar o pobre; paralelo 1Sm2.8.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 267,
+      "ref": "Job 4:4",
+      "label": "Jb 4:4",
+      "kind": "UXLC",
+      "blob": "9b487409fe8c5afffbc9f3359f0303f9aad52e49",
+      "quotation": "כּ֭וֹשֵׁל יְקִימ֣וּן מִלֶּ֑יךָ",
+      "note": "Palavras levantam o vacilante.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 268,
+      "ref": "Jeremiah 50:32",
+      "label": "Je 50:32",
+      "kind": "UXLC",
+      "blob": "d2e0fc1a3ce91b44f44157831a68cf739a9bb8c9",
+      "quotation": "וְנָפַ֔ל וְאֵ֥ין ל֖וֹ מֵקִ֑ים",
+      "note": "Não há quem levante o caído.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 269,
+      "ref": "Isaiah 14:9",
+      "label": "Is 14:9",
+      "kind": "UXLC",
+      "blob": "47af3d4e88584f881a71df7558e8fd11dd5ac026",
+      "quotation": "הֵקִים֙ מִכִּסְאוֹתָ֔ם",
+      "note": "Levantar reis dos tronos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 270,
+      "ref": "Ezekiel 26:8",
+      "label": "Ez 26:8",
+      "kind": "UXLC",
+      "blob": "d86f8b9b03abe8bc25761c3efa076034339532d3",
+      "quotation": "וְהֵקִ֥ים עָלַ֖יִךְ צִנָּֽה",
+      "note": "Erguer escudo contra alguém.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 271,
+      "ref": "Isaiah 49:6",
+      "label": "Is 49:6",
+      "kind": "UXLC",
+      "blob": "5743ceb470bce2efa331fd17810b8a7fc590dad1",
+      "quotation": "לְהָקִים֙ אֶת־שִׁבְטֵ֣י יַעֲקֹ֔ב",
+      "note": "Restaurar tribos, elevação figurada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 272,
+      "ref": "Joshua 4:9",
+      "label": "Jos 4:9",
+      "kind": "UXLC",
+      "blob": "f143df02e7b86b51d3cf21b7180a34efccd4ed4f",
+      "quotation": "אֲבָנִ֗ים הֵקִ֣ים יְהוֹשֻׁעַ֮ בְּת֣וֹךְ הַיַּרְדֵּן֒",
+      "note": "Erigir pedras no Jordão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 273,
+      "ref": "Joshua 4:20",
+      "label": "20",
+      "kind": "UXLC",
+      "blob": "f143df02e7b86b51d3cf21b7180a34efccd4ed4f",
+      "quotation": "הֵקִ֥ים יְהוֹשֻׁ֖עַ בַּגִּלְגָּֽל",
+      "note": "Erigir pedras em Gilgal.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 274,
+      "ref": "Joshua 24:26",
+      "label": "24:26",
+      "kind": "UXLC",
+      "blob": "6d5c12ed21f56c64754fb71cee78480325da3639",
+      "quotation": "וַיְקִימֶ֣הָ שָּׁ֔ם תַּ֚חַת הָֽאַלָּ֔ה",
+      "note": "Erigir pedra sob árvore.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 275,
+      "ref": "Deuteronomy 27:2",
+      "label": "Dt 27:2",
+      "kind": "UXLC",
+      "blob": "d58f983d5afab3f862d679362d5d27ae14ba2c6e",
+      "quotation": "וַהֲקֵמֹתָ֤ לְךָ֙ אֲבָנִ֣ים גְּדֹל֔וֹת",
+      "note": "Erigir pedras grandes.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 276,
+      "ref": "I Kings 7:21",
+      "label": "1 K 7:21",
+      "kind": "UXLC",
+      "blob": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+      "quotation": "וַיָּ֙קֶם֙ אֶת־הָֽעַמֻּדִ֔ים … וַיָּ֜קֶם אֶת־הָעַמּ֣וּד הַיְמָנִ֗י … וַיָּ֙קֶם֙ אֶת־הָעַמּ֣וּד הַשְּׂמָאלִ֔י",
+      "note": "Três formas, conforme ×3.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 277,
+      "ref": "II Chronicles 3:17",
+      "label": "2 Ch 3:17",
+      "kind": "UXLC",
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "quotation": "וַיָּ֤קֶם אֶת־הָֽעַמּוּדִים֙",
+      "note": "Erigir colunas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 278,
+      "ref": "Exodus 40:18",
+      "label": "Ex 40:18",
+      "kind": "UXLC",
+      "blob": "84d2b062ff1ce7a105e2528b841c39202ee990bb",
+      "quotation": "וַיָּ֖קֶם אֶת־עַמּוּדָֽיו",
+      "note": "Erigir colunas, distinta da forma inicial.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 279,
+      "ref": "Judges 18:30",
+      "label": "Ju 18:30",
+      "kind": "UXLC",
+      "blob": "9aad7ea1ad1d2a88f15eacd5a94e69455c931084",
+      "quotation": "וַיָּקִ֧ימוּ לָהֶ֛ם בְּנֵי־דָ֖ן אֶת־הַפָּ֑סֶל",
+      "note": "Erigir imagem para si.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 280,
+      "ref": "Leviticus 26:1",
+      "label": "Lv 26:1",
+      "kind": "UXLC",
+      "blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+      "quotation": "וּפֶ֤סֶל וּמַצֵּבָה֙ לֹֽא־תָקִ֣ימוּ לָכֶ֔ם",
+      "note": "Proibição de erigir imagem/estela.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 281,
+      "ref": "Deuteronomy 16:22",
+      "label": "Dt 16:22",
+      "kind": "UXLC",
+      "blob": "95d61c5c319631fef94ec7db9d994ffb508b20d6",
+      "quotation": "וְלֹֽא־תָקִ֥ים לְךָ֖ מַצֵּבָ֑ה",
+      "note": "Proibição de erigir estela.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 282,
+      "ref": "II Samuel 3:10",
+      "label": "2 S 3:10",
+      "kind": "UXLC",
+      "blob": "6e67d69a78c32c6a13a405c55c839ef04b2e3cbc",
+      "quotation": "וּלְהָקִ֞ים אֶת־כִּסֵּ֣א דָוִ֗ד עַל־יִשְׂרָאֵל֙",
+      "note": "Estabelecer trono sobre Israel.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 283,
+      "ref": "Deuteronomy 28:36",
+      "label": "Dt 28:36",
+      "kind": "UXLC",
+      "blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "quotation": "מַלְכְּךָ֙ אֲשֶׁ֣ר תָּקִ֣ים עָלֶ֔יךָ",
+      "note": "Constituir rei sobre si.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 284,
+      "ref": "Isaiah 23:13",
+      "label": "Is 23:13",
+      "kind": "UXLC",
+      "blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+      "quotation": "הֵקִ֣ימוּ בַחוּנָ֗יו",
+      "note": "Erigir estruturas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 285,
+      "ref": "Exodus 26:30",
+      "label": "Ex 26:30",
+      "kind": "UXLC",
+      "blob": "98481a3e1d7e563461e2ebe78edc03465fa0d836",
+      "quotation": "וַהֲקֵמֹתָ֖ אֶת־הַמִּשְׁכָּ֑ן",
+      "note": "Erigir tabernáculo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 286,
+      "ref": "Joshua 7:26",
+      "label": "Jos 7:26",
+      "kind": "UXLC",
+      "blob": "e2dd35f4034c75b8834f445b5bc3c4c0b091af1d",
+      "quotation": "וַיָּקִ֨ימוּ עָלָ֜יו גַּל־אֲבָנִ֣ים",
+      "note": "Erigir montão de pedras; testemunho recuperado do censo04.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 287,
+      "ref": "Joshua 8:29",
+      "label": "8:29",
+      "kind": "UXLC",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "quotation": "וַיָּקִ֤ימוּ עָלָיו֙ גַּל־אֲבָנִ֣ים",
+      "note": "Erigir montão de pedras.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 288,
+      "ref": "II Samuel 24:18",
+      "label": "2 S 24:18",
+      "kind": "UXLC",
+      "blob": "e31c8cada383c8e56b1194a2cd91ea246dc07ed2",
+      "quotation": "הָקֵ֤ם לַֽיהוָה֙ מִזְבֵּ֔חַ",
+      "note": "Erigir altar.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 289,
+      "ref": "I Chronicles 21:18",
+      "label": "1 Ch 21:18",
+      "kind": "UXLC",
+      "blob": "128885848c38ec1a9c13be7776ecdada157da0da",
+      "quotation": "לְהָקִ֤ים מִזְבֵּ֙חַ֙ לַיהוָ֔ה",
+      "note": "Paralelo de 2Sm24.18.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 290,
+      "ref": "I Kings 16:32",
+      "label": "1 K 16:32",
+      "kind": "UXLC",
+      "blob": "4f749a6e44c893483fe9f873f02fc477eb9a2e35",
+      "quotation": "וַיָּ֥קֶם מִזְבֵּ֖חַ לַבָּ֑עַל",
+      "note": "Erigir altar a Baal.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 291,
+      "ref": "II Kings 21:3",
+      "label": "2 K 21:3",
+      "kind": "UXLC",
+      "blob": "c7f88e3c99fdd1bcaf079659db6cf3174874c057",
+      "quotation": "וַיָּ֨קֶם מִזְבְּחֹ֜ת לַבַּ֗עַל",
+      "note": "Erigir altares.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 292,
+      "ref": "II Chronicles 33:3",
+      "label": "2 Ch 33:3",
+      "kind": "UXLC",
+      "blob": "5ee1ef1b99c4c42aca8868ef02fb65d8486c79a2",
+      "quotation": "וַיָּ֨קֶם מִזְבְּח֤וֹת לַבְּעָלִים֙",
+      "note": "Paralelo de 2Rs21.3.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 293,
+      "ref": "Jeremiah 10:20",
+      "label": "Je 10:20",
+      "kind": "UXLC",
+      "blob": "d16cd808a53b110681b49700a09b11d6dc52077d",
+      "quotation": "וּמֵקִ֖ים יְרִיעוֹתָֽי",
+      "note": "Erigir cortinas da tenda, figura.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 294,
+      "ref": "Exodus 40:2",
+      "label": "Ex 40:2",
+      "kind": "UXLC",
+      "blob": "84d2b062ff1ce7a105e2528b841c39202ee990bb",
+      "quotation": "תָּקִ֕ים אֶת־מִשְׁכַּ֖ן אֹ֥הֶל מוֹעֵֽד",
+      "note": "Erigir tabernáculo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 295,
+      "ref": "Exodus 40:18",
+      "label": "18",
+      "kind": "UXLC",
+      "blob": "84d2b062ff1ce7a105e2528b841c39202ee990bb",
+      "quotation": "וַיָּ֨קֶם מֹשֶׁ֜ה אֶת־הַמִּשְׁכָּ֗ן",
+      "note": "Erigir tabernáculo; distinta de 278.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 296,
+      "ref": "Exodus 40:33",
+      "label": "33",
+      "kind": "UXLC",
+      "blob": "84d2b062ff1ce7a105e2528b841c39202ee990bb",
+      "quotation": "וַיָּ֣קֶם אֶת־הֶחָצֵ֗ר",
+      "note": "Erigir pátio.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 297,
+      "ref": "Isaiah 29:3",
+      "label": "Is 29:3",
+      "kind": "UXLC",
+      "blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+      "quotation": "וַהֲקֽ͏ִימֹתִ֥י עָלַ֖יִךְ מְצֻרֹֽת",
+      "note": "Erigir fortificações contra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 298,
+      "ref": "Psalms 78:5",
+      "label": "ψ 78:5",
+      "kind": "UXLC",
+      "blob": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+      "quotation": "וַיָּ֤קֶם עֵד֨וּת … וְתוֹרָה֮ שָׂ֤ם",
+      "note": "Estabelecer testemunho; paralelo com שים.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 299,
+      "ref": "Joshua 5:7",
+      "label": "Jos 5:7",
+      "kind": "UXLC",
+      "blob": "3a0b80e6c15cab43911c289584ae21be87caf0fd",
+      "quotation": "וְאֶת־בְּנֵיהֶם֙ הֵקִ֣ים תַּחְתָּ֔ם",
+      "note": "Suscitar filhos em lugar dos pais.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 300,
+      "ref": "II Samuel 7:12",
+      "label": "2 S 7:12",
+      "kind": "UXLC",
+      "blob": "5c0f95ac3b1e228c1b3a9be9fb5e948bd0787dba",
+      "quotation": "וַהֲקִימֹתִ֤י אֶֽת־זַרְעֲךָ֙ אַחֲרֶ֔יךָ",
+      "note": "Suscitar descendência após Davi.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 301,
+      "ref": "I Chronicles 17:11",
+      "label": "1 Ch 17:11",
+      "kind": "UXLC",
+      "blob": "040f8e11c049153437353705aad17b86638e8c85",
+      "quotation": "וַהֲקִֽימוֹתִ֤י אֶֽת־זַרְעֲךָ֙ אַחֲרֶ֔יךָ",
+      "note": "Paralelo de 2Sm7.12.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 302,
+      "ref": "I Kings 15:4",
+      "label": "1 K 15:4",
+      "kind": "UXLC",
+      "blob": "dd3e3c924d71edb52a62066136cea76ea7796424",
+      "quotation": "לְהָקִ֤ים אֶת־בְּנוֹ֙ אַחֲרָ֔יו",
+      "note": "Suscitar filho após o pai.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 303,
+      "ref": "Genesis 38:8",
+      "label": "Gn 38:8",
+      "kind": "UXLC",
+      "blob": "87c4235e620785b00c86dc32926c37638f4c1c4c",
+      "quotation": "וְהָקֵ֥ם זֶ֖רַע לְאָחִֽיךָ",
+      "note": "Suscitar descendência ao irmão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 304,
+      "ref": "Judges 2:16",
+      "label": "Ju 2:16",
+      "kind": "UXLC",
+      "blob": "27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52",
+      "quotation": "וַיָּ֥קֶם יְהוָ֖ה שֹֽׁפְטִ֑ים",
+      "note": "Suscitar juízes.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 305,
+      "ref": "Judges 2:18",
+      "label": "18",
+      "kind": "UXLC",
+      "blob": "27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52",
+      "quotation": "וְכִֽי־הֵקִ֨ים יְהוָ֥ה ׀ לָהֶם֮ שֹֽׁפְטִים֒",
+      "note": "Suscitar juízes para eles.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 306,
+      "ref": "Judges 3:9",
+      "label": "3:9",
+      "kind": "UXLC",
+      "blob": "8b9300beb9f077ad4c89307707646df096b8d482",
+      "quotation": "וַיָּ֨קֶם יְהוָ֥ה מוֹשִׁ֛יעַ לִבְנֵ֥י יִשְׂרָאֵ֖ל",
+      "note": "Suscitar libertador para Israel.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 307,
+      "ref": "Judges 3:15",
+      "label": "15",
+      "kind": "UXLC",
+      "blob": "8b9300beb9f077ad4c89307707646df096b8d482",
+      "quotation": "וַיָּקֶם֩ יְהוָ֨ה לָהֶ֜ם מוֹשִׁ֗יעַ",
+      "note": "Suscitar libertador para eles.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 308,
+      "ref": "Jeremiah 30:9",
+      "label": "Je 30:9",
+      "kind": "UXLC",
+      "blob": "48f9c91097acca702c973a8eda04ffe2c4bade5c",
+      "quotation": "דָּוִ֣ד מַלְכָּ֔ם אֲשֶׁ֥ר אָקִ֖ים לָהֶֽם",
+      "note": "Suscitar rei.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 309,
+      "ref": "Jeremiah 23:5",
+      "label": "23:5",
+      "kind": "UXLC",
+      "blob": "9527477128bd97c281451370856424ce511a41a9",
+      "quotation": "וַהֲקִמֹתִ֥י לְדָוִ֖ד צֶ֣מַח צַדִּ֑יק",
+      "note": "Suscitar renovo justo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 310,
+      "ref": "Jeremiah 29:15",
+      "label": "Je 29:15",
+      "kind": "UXLC",
+      "blob": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+      "quotation": "הֵקִ֨ים לָ֧נוּ יְהוָ֛ה נְבִאִ֖ים",
+      "note": "Suscitar profetas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 311,
+      "ref": "Deuteronomy 18:15",
+      "label": "Dt 18:15",
+      "kind": "UXLC",
+      "blob": "32cad88ca6d53d71686338e751567b3fa9aecfcc",
+      "quotation": "נָבִ֨יא … יָקִ֥ים לְךָ֖ יְהוָ֣ה",
+      "note": "Suscitar profeta.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 312,
+      "ref": "Deuteronomy 18:18",
+      "label": "18",
+      "kind": "UXLC",
+      "blob": "32cad88ca6d53d71686338e751567b3fa9aecfcc",
+      "quotation": "נָבִ֨יא אָקִ֥ים לָהֶ֛ם",
+      "note": "Suscitar profeta.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 313,
+      "ref": "I Samuel 2:35",
+      "label": "1 S 2:35",
+      "kind": "UXLC",
+      "blob": "27cd05827205b7097e0ada3caca73ca2072733b1",
+      "quotation": "וַהֲקִימֹתִ֥י לִי֙ כֹּהֵ֣ן נֶאֱמָ֔ן",
+      "note": "Suscitar sacerdote fiel.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 314,
+      "ref": "Micah 5:5",
+      "label": "Mi 5:5",
+      "kind": "UXLC",
+      "blob": "6752bda43ce5439d878a79113930e99e1811bfb0",
+      "quotation": "וְרָע֞וּ אֶת־אֶ֤רֶץ אַשּׁוּר֙ בַּחֶ֔רֶב … וְהִצִּיל֙ מֵֽאַשּׁ֔וּר",
+      "note": "Mq5.5 não contém קום; Mq5.4 do mesmo blob contém וַהֲקֵמֹ֤נוּ עָלָיו֙ שִׁבְעָ֣ה רֹעִ֔ים. Divergência de versificação, sem alteração.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 315,
+      "ref": "Zechariah 11:16",
+      "label": "Zc 11:16",
+      "kind": "UXLC",
+      "blob": "1e9cbd52083c46db2ecf9e48d3822e58cc79daf8",
+      "quotation": "הִנֵּֽה־אָנֹכִי֩ מֵקִ֨ים רֹעֶ֜ה בָּאָ֗רֶץ",
+      "note": "Suscitar pastor.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 316,
+      "ref": "Deuteronomy 25:7",
+      "label": "Dt 25:7",
+      "kind": "UXLC",
+      "blob": "5badf46cdd7ec94d9d3158344b1ee61929d613e7",
+      "quotation": "לְהָקִ֨ים לְאָחִ֥יו שֵׁם֙ בְּיִשְׂרָאֵ֔ל",
+      "note": "Estabelecer nome do irmão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 317,
+      "ref": "Ezekiel 34:29",
+      "label": "Ez 34:29",
+      "kind": "UXLC",
+      "blob": "0b0864ce67e5865d9de9725945291c1fb27bcbb7",
+      "quotation": "וַהֲקִמֹתִ֥י לָהֶ֛ם מַטָּ֖ע לְשֵׁ֑ם",
+      "note": "Suscitar plantação de renome.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 318,
+      "ref": "II Samuel 12:11",
+      "label": "2 S 12:11",
+      "kind": "UXLC",
+      "blob": "d3f1b977790d35d27b053bdc6bacae03b7c11337",
+      "quotation": "הִנְנִי֩ מֵקִ֨ים עָלֶ֤יךָ רָעָה֙",
+      "note": "Suscitar mal contra pessoa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 319,
+      "ref": "Genesis 49:9",
+      "label": "Gn 49:9",
+      "kind": "UXLC",
+      "blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "quotation": "כְּאַרְיֵ֛ה וּכְלָבִ֖יא מִ֥י יְקִימֶֽנּוּ",
+      "note": "Despertar leão figurado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 320,
+      "ref": "Numbers 24:9",
+      "label": "Nu 24:9",
+      "kind": "UXLC",
+      "blob": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+      "quotation": "כַּאֲרִ֛י וּכְלָבִ֖יא מִ֣י יְקִימֶ֑נּוּ",
+      "note": "Paralelo de Gn49.9.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 321,
+      "ref": "Amos 6:14",
+      "label": "Am 6:14",
+      "kind": "UXLC",
+      "blob": "5bd9c227cac9afa1eb8651286ab6e05e4aca2837",
+      "quotation": "מֵקִ֨ים עֲלֵיכֶ֜ם … גּ֑וֹי",
+      "note": "Instigar nação contra Israel.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 322,
+      "ref": "I Samuel 22:8",
+      "label": "1 S 22:8",
+      "kind": "UXLC",
+      "blob": "c4c637ca3bb97abd2cc07bcb8d005787d61d67b1",
+      "quotation": "הֵקִים֩ בְּנִ֨י אֶת־עַבְדִּ֥י עָלַ֛י",
+      "note": "Instigar servo contra pessoa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 323,
+      "ref": "I Kings 11:14",
+      "label": "1 K 11:14",
+      "kind": "UXLC",
+      "blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+      "quotation": "וַיָּ֨קֶם יְהוָ֤ה שָׂטָן֙ לִשְׁלֹמֹ֔ה",
+      "note": "Suscitar adversário a Salomão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 324,
+      "ref": "I Kings 11:23",
+      "label": "23",
+      "kind": "UXLC",
+      "blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+      "quotation": "וַיָּ֨קֶם אֱלֹהִ֥ים לוֹ֙ שָׂטָ֔ן",
+      "note": "Suscitar adversário.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 325,
+      "ref": "Habakkuk 1:6",
+      "label": "Hb 1:6",
+      "kind": "UXLC",
+      "blob": "c4c9ce0f1989076696c7c30f8decd5f29a9d67f1",
+      "quotation": "מֵקִים֙ אֶת־הַכַּשְׂדִּ֔ים",
+      "note": "Instigar caldeus; acusativo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 326,
+      "ref": "Deuteronomy 29:12",
+      "label": "Dt 29:12",
+      "kind": "UXLC",
+      "blob": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+      "quotation": "הָקִֽים־אֹתְךָ֩ … ל֜וֹ לְעָ֗ם",
+      "note": "Fonte הָקִיס, UXLC הָקִים; forma e destino pertinentes, diferença consonantal no texto citado.",
+      "status": "REVISAR_CONTEXTO"
+    },
+    {
+      "occurrence": 327,
+      "ref": "Deuteronomy 28:9",
+      "label": "28:9",
+      "kind": "UXLC",
+      "blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "quotation": "יְקֽ͏ִימְךָ֨ יְהוָ֥ה לוֹ֙ לְעַ֣ם קָד֔וֹשׁ",
+      "note": "Constituir povo santo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 328,
+      "ref": "Job 16:12",
+      "label": "Jb 16:12",
+      "kind": "UXLC",
+      "blob": "88b146a0829f5074f451fe5fb112cc80ce15bc02",
+      "quotation": "וַיְקִימֵ֥נִי ל֝֗וֹ לְמַטָּרָֽה",
+      "note": "Constituir alguém como alvo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 329,
+      "ref": "Amos 2:11",
+      "label": "Am 2:11",
+      "kind": "UXLC",
+      "blob": "3efc96093d6db10be795731a7d6864b3c6d13ecb",
+      "quotation": "וָאָקִ֤ים מִבְּנֵיכֶם֙ לִנְבִיאִ֔ים",
+      "note": "Constituir profetas dentre filhos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 330,
+      "ref": "Psalms 107:29",
+      "label": "ψ 107:29",
+      "kind": "UXLC",
+      "blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+      "quotation": "יָקֵ֣ם סְ֭עָרָה לִדְמָמָ֑ה",
+      "note": "Transformar tempestade em calmaria.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 331,
+      "ref": "Judges 7:19",
+      "label": "Ju 7:19",
+      "kind": "UXLC",
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "quotation": "הָקֵ֥ם הֵקִ֖ימוּ אֶת־הַשֹּֽׁמְרִ֑ים",
+      "note": "Postar sentinelas; fonte cita forma singular הֵקִים, UXLC plural הֵקִימוּ.",
+      "status": "REVISAR_CONTEXTO"
+    },
+    {
+      "occurrence": 332,
+      "ref": "Jeremiah 51:12",
+      "label": "Je 51:12",
+      "kind": "UXLC",
+      "blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+      "quotation": "הָקִ֙ימוּ֙ שֹֽׁמְרִ֔ים",
+      "note": "Postar guardas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 333,
+      "ref": "Jeremiah 6:17",
+      "label": "6:17",
+      "kind": "UXLC",
+      "blob": "e76baaf027f8a197e648c83a281da08721152367",
+      "quotation": "וַהֲקִמֹתִ֤י עֲלֵיכֶם֙ צֹפִ֔ים",
+      "note": "Postar vigias sobre pessoas.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 334,
+      "ref": "Jeremiah 23:4",
+      "label": "23:4",
+      "kind": "UXLC",
+      "blob": "9527477128bd97c281451370856424ce511a41a9",
+      "quotation": "וַהֲקִמֹתִ֧י עֲלֵיהֶ֛ם רֹעִ֖ים",
+      "note": "Designar pastores.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 335,
+      "ref": "Ezekiel 34:23",
+      "label": "Ez 34:23",
+      "kind": "UXLC",
+      "blob": "0b0864ce67e5865d9de9725945291c1fb27bcbb7",
+      "quotation": "וַהֲקִמֹתִ֨י עֲלֵיהֶ֜ם רֹעֶ֤ה אֶחָד֙",
+      "note": "Designar pastor.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 336,
+      "ref": "Psalms 40:3",
+      "label": "ψ 40:3",
+      "kind": "UXLC",
+      "blob": "7629be3677b9cfb6ef6fcd6f0014c37c5840d926",
+      "quotation": "וַיָּ֖קֶם עַל־סֶ֥לַע רַגְלַ֗י",
+      "note": "Firmar pés sobre rocha.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 337,
+      "ref": "Psalms 89:44",
+      "label": "ψ 89:44",
+      "kind": "UXLC",
+      "blob": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+      "quotation": "וְלֹ֥א הֲ֝קֵימֹת֗וֹ בַּמִּלְחָמָֽה",
+      "note": "Não fazer subsistir na batalha.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 338,
+      "ref": "II Chronicles 7:18",
+      "label": "2 Ch 7:18",
+      "kind": "UXLC",
+      "blob": "3177d5db09215a2c1ac6f5e34a013bc2e7ec32b5",
+      "quotation": "וַהֲקִ֣ימוֹתִ֔י אֵ֖ת כִּסֵּ֣א מַלְכוּתֶ֑ךָ",
+      "note": "Estabelecer trono.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 339,
+      "ref": "Proverbs 30:4",
+      "label": "Pr 30:4",
+      "kind": "UXLC",
+      "blob": "1469c412915c3bd26f6aef363f93e3a9f520013d",
+      "quotation": "מִ֭י הֵקִ֣ים כָּל־אַפְסֵי־אָ֑רֶץ",
+      "note": "Estabelecer extremidades da terra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 340,
+      "ref": "Genesis 6:18",
+      "label": "Gn 6:18",
+      "kind": "UXLC",
+      "blob": "fc243bc1fee2dae72541304f33b260d048c63063",
+      "quotation": "וַהֲקִמֹתִ֥י אֶת־בְּרִיתִ֖י אִתָּ֑ךְ",
+      "note": "Estabelecer aliança com pessoa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 341,
+      "ref": "Genesis 9:9",
+      "label": "9:9",
+      "kind": "UXLC",
+      "blob": "7cb673bd5d6a35eb1f7a00c15df7ef0e372ed505",
+      "quotation": "מֵקִ֛ים אֶת־בְּרִיתִ֖י אִתְּכֶ֑ם",
+      "note": "Estabelecer aliança.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 342,
+      "ref": "Genesis 9:11",
+      "label": "11",
+      "kind": "UXLC",
+      "blob": "7cb673bd5d6a35eb1f7a00c15df7ef0e372ed505",
+      "quotation": "וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם",
+      "note": "Estabelecer aliança.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 343,
+      "ref": "Genesis 17:19",
+      "label": "17:19",
+      "kind": "UXLC",
+      "blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+      "quotation": "וַהֲקִמֹתִ֨י אֶת־בְּרִיתִ֥י אִתּ֛וֹ",
+      "note": "Estabelecer aliança com Isaque.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 344,
+      "ref": "Genesis 17:21",
+      "label": "21",
+      "kind": "UXLC",
+      "blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+      "quotation": "וְאֶת־בְּרִיתִ֖י אָקִ֣ים אֶת־יִצְחָ֑ק",
+      "note": "Estabelecer aliança com Isaque.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 345,
+      "ref": "Exodus 6:4",
+      "label": "Ex 6:4",
+      "kind": "UXLC",
+      "blob": "b3500d3741ab94b23882ea619f3a4c1b358533d6",
+      "quotation": "הֲקִמֹ֤תִי אֶת־בְּרִיתִי֙ אִתָּ֔ם",
+      "note": "Estabelecer aliança.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 346,
+      "ref": "Ezekiel 16:62",
+      "label": "Ez 16:62",
+      "kind": "UXLC",
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "quotation": "וַהֲקִימוֹתִ֥י אֲנִ֛י אֶת־בְּרִיתִ֖י אִתָּ֑ךְ",
+      "note": "Estabelecer aliança.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 347,
+      "ref": "Genesis 9:17",
+      "label": "Gn 9:17",
+      "kind": "UXLC",
+      "blob": "7cb673bd5d6a35eb1f7a00c15df7ef0e372ed505",
+      "quotation": "הֲקִמֹ֔תִי בֵּינִ֕י וּבֵ֥ין כָּל־בָּשָׂ֖ר",
+      "note": "Aliança entre partes.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 348,
+      "ref": "Genesis 17:7",
+      "label": "17:7",
+      "kind": "UXLC",
+      "blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+      "quotation": "וַהֲקִמֹתִ֨י אֶת־בְּרִיתִ֜י בֵּינִ֣י וּבֵינֶ֗ךָ",
+      "note": "Aliança entre partes.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 349,
+      "ref": "Ezekiel 16:60",
+      "label": "Ez 16:60",
+      "kind": "UXLC",
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "quotation": "וַהֲקִמוֹתִ֥י לָ֖ךְ בְּרִ֥ית עוֹלָֽם",
+      "note": "Estabelecer aliança para pessoa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 350,
+      "ref": "Numbers 30:14",
+      "label": "Nu 30:14",
+      "kind": "UXLC",
+      "blob": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "quotation": "אִישָׁ֥הּ יְקִימֶ֖נּוּ",
+      "note": "Ratificar voto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 351,
+      "ref": "Numbers 30:15",
+      "label": "15",
+      "kind": "UXLC",
+      "blob": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "quotation": "וְהֵקִים֙ אֶת־כָּל־נְדָרֶ֔יהָ … הֵקִ֣ים אֹתָ֔ם",
+      "note": "Duas formas Hiphil, tornar votos vinculantes.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 352,
+      "ref": "I Samuel 15:11",
+      "label": "1 S 15:11",
+      "kind": "UXLC",
+      "blob": "c96d5b90fbb62e38d8465073f232c0c9f43cf767",
+      "quotation": "וְאֶת־דְּבָרַ֖י לֹ֣א הֵקִ֑ים",
+      "note": "Não cumprir palavra divina.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 353,
+      "ref": "I Samuel 15:13",
+      "label": "13",
+      "kind": "UXLC",
+      "blob": "c96d5b90fbb62e38d8465073f232c0c9f43cf767",
+      "quotation": "הֲקִימֹ֖תִי אֶת־דְּבַ֥ר יְהוָֽה",
+      "note": "Cumprir palavra divina.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 354,
+      "ref": "Genesis 26:3",
+      "label": "Gn 26:3",
+      "kind": "UXLC",
+      "blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+      "quotation": "וַהֲקִֽמֹתִי֙ אֶת־הַשְּׁבֻעָ֔ה",
+      "note": "Cumprir juramento.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 355,
+      "ref": "Leviticus 26:9",
+      "label": "Lv 26:9",
+      "kind": "UXLC",
+      "blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+      "quotation": "וַהֲקִימֹתִ֥י אֶת־בְּרִיתִ֖י אִתְּכֶֽם",
+      "note": "Dar efeito à aliança.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 356,
+      "ref": "I Samuel 1:23",
+      "label": "1 S 1:23",
+      "kind": "UXLC",
+      "blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+      "quotation": "יָקֵ֥ם יְהוָ֖ה אֶת־דְּבָר֑וֹ",
+      "note": "Cumprir palavra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 357,
+      "ref": "I Kings 6:12",
+      "label": "1 K 6:12",
+      "kind": "UXLC",
+      "blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "quotation": "וַהֲקִמֹתִ֤י אֶת־דְּבָרִי֙ אִתָּ֔ךְ",
+      "note": "Cumprir palavra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 358,
+      "ref": "Deuteronomy 8:18",
+      "label": "Dt 8:18",
+      "kind": "UXLC",
+      "blob": "cae63630361302f8eb5f1079f72f777861dc12ad",
+      "quotation": "הָקִ֧ים אֶת־בְּרִית֛וֹ",
+      "note": "Cumprir aliança.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 359,
+      "ref": "Jeremiah 23:20",
+      "label": "Je 23:20",
+      "kind": "UXLC",
+      "blob": "9527477128bd97c281451370856424ce511a41a9",
+      "quotation": "וְעַד־הֲקִימ֖וֹ מְזִמּ֣וֹת לִבּ֑וֹ",
+      "note": "Executar propósitos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 360,
+      "ref": "Ruth 4:5",
+      "label": "Ru 4:5",
+      "kind": "UXLC",
+      "blob": "51739205444102097de7d93443b9bed370f1990a",
+      "quotation": "לְהָקִ֥ים שֵׁם־הַמֵּ֖ת עַל־נַחֲלָתֽוֹ",
+      "note": "Fazer subsistir nome do morto sobre herança.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 361,
+      "ref": "Ruth 4:10",
+      "label": "10",
+      "kind": "UXLC",
+      "blob": "51739205444102097de7d93443b9bed370f1990a",
+      "quotation": "לְהָקִ֤ים שֵׁם־הַמֵּת֙ עַל־נַ֣חֲלָת֔וֹ",
+      "note": "Fazer subsistir nome do morto sobre herança.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 362,
+      "ref": "II Samuel 23:1",
+      "label": "2 S 23:1",
+      "kind": "UXLC",
+      "blob": "530d2777c3c064157a6bd2008a3b8a882a893df2",
+      "quotation": "הֻ֣קַם עָ֔ל",
+      "note": "Hophal perfeito 3ms; nota de variante preservada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 363,
+      "ref": "Exodus 40:17",
+      "label": "Ex 40:17",
+      "kind": "UXLC",
+      "blob": "84d2b062ff1ce7a105e2528b841c39202ee990bb",
+      "quotation": "הוּקַ֖ם הַמִּשְׁכָּֽן",
+      "note": "Hophal: tabernáculo erigido.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 364,
+      "ref": "Jeremiah 35:14",
+      "label": "Je 35:14",
+      "kind": "UXLC",
+      "blob": "48839d7c7063cc04e26271ef260f9e2a85116c0a",
+      "quotation": "הוּקַ֡ם אֶת־דִּבְרֵ֣י יְהוֹנָדָ֣ב",
+      "note": "Hophal, palavras observadas; construção com את.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "limits": "Censo integral das âncoras documentais, não censo de todos os tokens do lema no corpus. Excertos com reticências. Revisões contextuais e colação final pendentes. Nenhuma emenda de destino ou de fonte aplicada."
+}

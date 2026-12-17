@@ -1,0 +1,57 @@
+{
+  "range": [
+    8761,
+    8780
+  ],
+  "expected": 167,
+  "matched": 167,
+  "missing": [],
+  "wrong": [],
+  "observations": 167,
+  "evidence": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08761-08764-decisoes.json",
+      "sha": "374537dc7dcbecc0ed911a2c9335b9b4a49e6bdf"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08764-censo-01.json",
+      "sha": "ae8cb381fdaef7a40cff22f6ee9fdb237e480edc"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08764-censo-02.json",
+      "sha": "4f9025bdc81db3510f43acacf939661062572d24"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-1-25.json",
+      "sha": "305a9c4dbaa4612d2a9a0853056cfd2a4b620192"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-26-40.json",
+      "sha": "0713ec79065cc27793e9590c6a38ca73db778a42"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-41-60.json",
+      "sha": "8a09bd77f1dd916157b47338a562199a3bc838f2"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-61-80.json",
+      "sha": "f7f5c394479c5568f3f8cb5d8d15c9395a48797f"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-81-95.json",
+      "sha": "4c6cb77605a1c8d2f39cbecdd44249bd6bbbb639"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-96-101.json",
+      "sha": "54393b447c70a8b2b8783251be39378a52569856"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08766-08777-censo.json",
+      "sha": "bbae06aa75a9599de9f74b9110fb17a0d9f6cb88"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08778-08780-fechamento-sublote4.json",
+      "sha": "c50c6c18f9c0112fb5dc502b83f20ffa3b9449c2"
+    }
+  ]
+}

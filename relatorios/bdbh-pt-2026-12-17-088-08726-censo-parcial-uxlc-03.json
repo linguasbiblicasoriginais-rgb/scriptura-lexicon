@@ -1,0 +1,393 @@
+{
+  "module": "088",
+  "ordinal": 8726,
+  "headword": "מָקוֹם²",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "parent_head": "5c776086fcefece7eab98232d43d009c1a2be66d",
+  "range": [
+    64,
+    100
+  ],
+  "total": 205,
+  "examined": 37,
+  "compatible": 32,
+  "contextual_remarks": 3,
+  "divergent": 2,
+  "cumulative_examined": 100,
+  "remaining": 105,
+  "census": [
+    {
+      "occurrence": 64,
+      "ref": "Deuteronomy 21:19",
+      "label": "Dt 21:19",
+      "kind": "UXLC",
+      "blob": "c092720b73cf7c9ebe7a00341b57b852b07b23bc",
+      "quotation": "אֶל־שַׁ֥עַר מְקֹמֽוֹ",
+      "note": "Porta do lugar, paralelo a עִיר.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 65,
+      "ref": "II Kings 18:25",
+      "label": "2 K 18:25",
+      "kind": "UXLC",
+      "blob": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "quotation": "עַל־הַמָּק֥וֹם הַזֶּ֖ה",
+      "note": "Lugar a destruir, cidade.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 66,
+      "ref": "I Samuel 7:16",
+      "label": "1 S 7:16",
+      "kind": "UXLC",
+      "blob": "e67a7cc8e18640fac76d7e4bab705412abc6d488",
+      "quotation": "כָּל־הַמְּקוֹמ֖וֹת הָאֵֽלֶּה",
+      "note": "Plural no TM; BDB registra variante grega, não conferida independentemente.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 67,
+      "ref": "Exodus 23:20",
+      "label": "Ex 23:20",
+      "kind": "UXLC",
+      "blob": "f19d883b4b8f4c0fed4a227ffe15e6df655e9124",
+      "quotation": "אֶל־הַמָּק֖וֹם אֲשֶׁ֥ר הֲכִנֹֽתִי",
+      "note": "Terra de Canaã, destino.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 68,
+      "ref": "I Samuel 12:8",
+      "label": "1 S 12:8",
+      "kind": "UXLC",
+      "blob": "2273db01acb0eb13103411ef5593a1dadc027175",
+      "quotation": "וַיֹּשִׁב֖וּם בַּמָּק֥וֹם הַזֶּֽה",
+      "note": "Terra de Canaã.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 69,
+      "ref": "Jeremiah 16:2",
+      "label": "Je 16:2",
+      "kind": "UXLC",
+      "blob": "45974e343516549f2dc777a57f40ff7655b99e16",
+      "quotation": "בַּמָּק֖וֹם הַזֶּֽה",
+      "note": "Lugar/terra.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 70,
+      "ref": "Jeremiah 16:3",
+      "label": "3",
+      "kind": "UXLC",
+      "blob": "45974e343516549f2dc777a57f40ff7655b99e16",
+      "quotation": "בַּמָּק֣וֹם הַזֶּ֑ה",
+      "note": "Paralelo explícito a בָּאָרֶץ הַזֹּאת.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 71,
+      "ref": "I Samuel 14:46",
+      "label": "1 S 14:46",
+      "kind": "UXLC",
+      "blob": "160d4962e12680f98f4142713bb6879e2fc9bd3a",
+      "quotation": "וּפְלִשְׁתִּ֖ים הָלְכ֥וּ לִמְקוֹמָֽם",
+      "note": "Terra dos filisteus.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 72,
+      "ref": "Jeremiah 44:29",
+      "label": "Je 44:29",
+      "kind": "UXLC",
+      "blob": "29e48ba9d1fac6e756ad513e7ee0ab81fdefa1ee",
+      "quotation": "בַּמָּק֣וֹם הַזֶּ֑ה",
+      "note": "Egito, contexto do capítulo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 73,
+      "ref": "Esther 4:3",
+      "label": "Est 4:3",
+      "kind": "UXLC",
+      "blob": "70d73493a1cdc12c60f49878f85e283c5246ee41",
+      "quotation": "וּבְכָל־מְדִינָ֣ה וּמְדִינָ֗ה מְקוֹם֙",
+      "note": "Em aposição a província.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 74,
+      "ref": "Esther 8:17",
+      "label": "8:17",
+      "kind": "UXLC",
+      "blob": "b195ec90dfb86eab8c519f6eed3dc8392634289c",
+      "quotation": "וּבְכָל־עִ֣יר וָעִ֗יר מְקוֹם֙",
+      "note": "Em aposição a província e cidade.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 75,
+      "ref": "Isaiah 7:23",
+      "label": "Is 7:23",
+      "kind": "UXLC",
+      "blob": "75125d093dc4897c9dca7bb55ea11fb889b2d188",
+      "quotation": "כָל־מָק֗וֹם אֲשֶׁ֧ר יִֽהְיֶה־שָּׁ֛ם",
+      "note": "Parcela de terreno cultivado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 76,
+      "ref": "I Chronicles 21:22",
+      "label": "1 Ch 21:22",
+      "kind": "UXLC",
+      "blob": "128885848c38ec1a9c13be7776ecdada157da0da",
+      "quotation": "מְק֣וֹם הַגֹּ֔רֶן",
+      "note": "Lugar da eira.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 77,
+      "ref": "I Chronicles 21:25",
+      "label": "25",
+      "kind": "UXLC",
+      "blob": "128885848c38ec1a9c13be7776ecdada157da0da",
+      "quotation": "בַּמָּק֑וֹם",
+      "note": "Parcela adquirida, comparação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 78,
+      "ref": "II Chronicles 3:1",
+      "label": "2 Ch 3:1",
+      "kind": "UXLC",
+      "blob": "a1d48beb3987abf427e36d1256939a46ddada037",
+      "quotation": "בִּמְק֣וֹם דָּוִ֔יד בְּגֹ֖רֶן אָרְנָ֥ן",
+      "note": "Local do templo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 79,
+      "ref": "Numbers 20:5",
+      "label": "Nu 20:5",
+      "kind": "UXLC",
+      "blob": "27372498104ead68531be07d4e68d825d77d02bb",
+      "quotation": "אֶל־הַמָּק֥וֹם הָרָ֖ע הַזֶּ֑ה לֹ֣א ׀ מְק֣וֹם זֶ֗רַע",
+      "note": "Duas formas, região.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 80,
+      "ref": "Numbers 32:1",
+      "label": "32:1",
+      "kind": "UXLC",
+      "blob": "c78e628d859375c7158428f57e913b8530555949",
+      "quotation": "הַמָּק֖וֹם מְק֥וֹם מִקְנֶֽה",
+      "note": "Região própria para gado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 81,
+      "ref": "Psalms 84:7",
+      "label": "ψ 84:7",
+      "kind": "UXLC",
+      "blob": "2aa390213ecd280d14c0e5ded48a2440e22abe22",
+      "quotation": "בְּעֵ֣מֶק הַ֭בָּכָא",
+      "note": "TM pertinente à proposta conjectural de Che, não testemunha a forma proposta.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 82,
+      "ref": "Isaiah 41:18",
+      "label": "Is 41:18",
+      "kind": "UXLC",
+      "blob": "1469c1c17821150bfe271242fea4df8ceb711bed",
+      "quotation": "וּבְת֥וֹךְ בְּקָע֖וֹת מַעְיָנ֑וֹת",
+      "note": "Comparação para בְּקָעוֹת, não ocorrência de מָקוֹם.",
+      "status": "RESSALVA_CONTEXTUAL"
+    },
+    {
+      "occurrence": 83,
+      "ref": "Genesis 28:16",
+      "label": "Gn 28:16",
+      "kind": "UXLC",
+      "blob": "b69f210eed61b24dc4604e7d48cee368500012ae",
+      "quotation": "בַּמָּק֖וֹם הַזֶּ֑ה",
+      "note": "Lugar da manifestação divina.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 84,
+      "ref": "Genesis 28:17",
+      "label": "17",
+      "kind": "UXLC",
+      "blob": "b69f210eed61b24dc4604e7d48cee368500012ae",
+      "quotation": "מַה־נּוֹרָ֖א הַמָּק֣וֹם הַזֶּ֑ה",
+      "note": "Lugar temível.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 85,
+      "ref": "Judges 2:5",
+      "label": "Ju 2:5",
+      "kind": "UXLC",
+      "blob": "27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52",
+      "quotation": "שֵֽׁם־הַמָּק֥וֹם הַה֖וּא",
+      "note": "Local denominado Boquim.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 86,
+      "ref": "Amos 4:6",
+      "label": "Am 4:6",
+      "kind": "UXLC",
+      "blob": "a5cba399a3447e54cb70a30167060a2b869fd822",
+      "quotation": "בְּכֹ֖ל מְקוֹמֹֽתֵיכֶ֑ם",
+      "note": "Lugares em geral.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 87,
+      "ref": "Nehemiah 4:6",
+      "label": "Ne 4:6",
+      "kind": "UXLC",
+      "blob": "dbe56008916b228387cfad57381928ca7cc2d91d",
+      "quotation": "מִכָּל־הַמְּקֹמ֖וֹת",
+      "note": "Lugares em geral.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 88,
+      "ref": "Nehemiah 4:7",
+      "label": "7",
+      "kind": "UXLC",
+      "blob": "dbe56008916b228387cfad57381928ca7cc2d91d",
+      "quotation": "לַמָּק֛וֹם מֵאַחֲרֵ֥י לַחוֹמָ֖ה",
+      "note": "Lugar atrás da muralha.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 89,
+      "ref": "Nehemiah 4:14",
+      "label": "14",
+      "kind": "UXLC",
+      "blob": "dbe56008916b228387cfad57381928ca7cc2d91d",
+      "quotation": "בִּמְק֗וֹם אֲשֶׁ֤ר תִּשְׁמְעוּ֙",
+      "note": "Lugar de reunião.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 90,
+      "ref": "I Samuel 21:3",
+      "label": "1 S 21:3",
+      "kind": "UXLC",
+      "blob": "cb62eb39c1f66a2e42affceb25982cf598ea0173",
+      "quotation": "אֶל־מְק֥וֹם פְּלֹנִ֖י אַלְמוֹנִֽי",
+      "note": "Lugar indeterminado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 91,
+      "ref": "II Kings 6:8",
+      "label": "2 K 6:8",
+      "kind": "UXLC",
+      "blob": "6dab520b2ba50c2a83ec80c2a5a0def54cf3ef86",
+      "quotation": "אֶל־מְק֛וֹם פְּלֹנִ֥י אַלְמֹנִ֖י",
+      "note": "Lugar indeterminado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 92,
+      "ref": "Exodus 20:21",
+      "label": "Ex 20:24",
+      "kind": "UXLC",
+      "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+      "quotation": "וַיַּעֲמֹ֥ד הָעָ֖ם מֵרָחֹ֑ק",
+      "note": "Rótulo Ex20:24, data-ref Ex20:21, formatador mantém EXO.20.21. UXLC 20:24 contém בְּכָל־הַמָּקוֹם֙ אֲשֶׁ֣ר; par não autorizado.",
+      "status": "DIVERGENCIA_DESTINO"
+    },
+    {
+      "occurrence": 93,
+      "ref": "Exodus 20:18",
+      "label": "21",
+      "kind": "UXLC",
+      "blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+      "quotation": "וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת",
+      "note": "Rótulo 21, com indicação Gi v; data-ref Ex20:18 e rota efetiva EXO.20.18. A passagem da locução é UXLC 20:24; provável numeração alternativa, sem correção autorizada.",
+      "status": "DIVERGENCIA_DESTINO"
+    },
+    {
+      "occurrence": 94,
+      "ref": "Numbers 18:31",
+      "label": "Nu 18:31",
+      "kind": "UXLC",
+      "blob": "26d383b5b7fe6a3e38b14c5f0efc40dea8aafe93",
+      "quotation": "בְּכָל־מָק֔וֹם",
+      "note": "Em qualquer lugar.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 95,
+      "ref": "Deuteronomy 12:13",
+      "label": "Dt 12:13",
+      "kind": "UXLC",
+      "blob": "d450146e2e4113ad88214ce3a07be3f6fcb70b97",
+      "quotation": "בְּכָל־מָק֖וֹם אֲשֶׁ֥ר תִּרְאֶֽה",
+      "note": "Em qualquer lugar, comparação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 96,
+      "ref": "Proverbs 15:3",
+      "label": "Pr 15:3",
+      "kind": "UXLC",
+      "blob": "a8336e7d16fb4c728ffc85189029258ac1e2396a",
+      "quotation": "בְּֽכָל־מָ֭קוֹם",
+      "note": "Em toda parte.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 97,
+      "ref": "Malachi 1:11",
+      "label": "Mal 1:11",
+      "kind": "UXLC",
+      "blob": "9945ab23e01f63e8884470c3e4750d49d8cdf9be",
+      "quotation": "וּבְכָל־מָק֗וֹם",
+      "note": "Em toda parte.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 98,
+      "ref": "Amos 8:3",
+      "label": "Am 8:3",
+      "kind": "UXLC",
+      "blob": "b0d14786c956c1b3939a60958d66e2cddf330f5b",
+      "quotation": "בְּכָל־מָק֖וֹם",
+      "note": "Em toda parte, comparação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 99,
+      "ref": "Numbers 22:26",
+      "label": "Nu 22:26",
+      "kind": "UXLC",
+      "blob": "bfdd5c40850ab75f0d0ddabf20f0cb1422d4e54c",
+      "quotation": "בְּמָק֣וֹם צָ֔ר",
+      "note": "Lugar estreito.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 100,
+      "ref": "Nehemiah 2:14",
+      "label": "Ne 2:14",
+      "kind": "UXLC",
+      "blob": "3bc8d0e933aeca73d6683d02e9bc5efd79c27a60",
+      "quotation": "וְאֵין־מָק֥וֹם לַבְּהֵמָ֖ה לַעֲבֹ֥ר",
+      "note": "Espaço para passagem da montaria.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+  "method": "Capítulos UXLC recuperados e cotejados individualmente. Execução real do formatador para confirmar duas rotas incorretas de Êxodo 20.",
+  "status": "CENSO_PARCIAL"
+}

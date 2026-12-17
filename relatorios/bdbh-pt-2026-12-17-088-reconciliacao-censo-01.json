@@ -1,0 +1,57 @@
+{
+  "range": [
+    8701,
+    8713
+  ],
+  "expected": 312,
+  "matched": 312,
+  "missing": [],
+  "wrong": [],
+  "observations": 322,
+  "evidence": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08701-08702-admissao-parcial.json",
+      "sha": "3144c28e24f1f097f7002975a0c534db619254e8"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08703-08711-admissao-parcial.json",
+      "sha": "30489b5e9825a1b1f92d8fe8722972c581d9f7c2"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08709-revisao-08712-censo-preliminar.json",
+      "sha": "fe69f8ad7975894f1339fec802fa3f2cb1708001"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-final-decisao.json",
+      "sha": "ddfc5fdb068f2925bea2ceaaed83915f66fd712f"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-parcial-uxlc-01.json",
+      "sha": "f1e2ceee7a916d880d4e6219691a66fd738b3803"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-parcial-uxlc-02.json",
+      "sha": "77faddf7155b5e68c442b93c2090cec0c8d984c8"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-parcial-uxlc-03.json",
+      "sha": "512094a7438196333caaee9b1bcb1408d708d197"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-parcial-uxlc-04.json",
+      "sha": "2a59d4ba398278426c0e70520e9f92a34a1a20d9"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-parcial-uxlc-05.json",
+      "sha": "a7c8ab575d1af574a60b30b91e39a8b3c029ec04"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-parcial-uxlc-06.json",
+      "sha": "1ebdb4257f55512637b52b504e730d1e5f7d4699"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08713-admissao.json",
+      "sha": "eb2a7e6e1cf40f90157a654778d3f13b56906662"
+    }
+  ]
+}

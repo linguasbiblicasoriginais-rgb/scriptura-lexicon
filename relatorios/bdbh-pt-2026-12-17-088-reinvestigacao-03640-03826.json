@@ -1,0 +1,37 @@
+{
+  "module": "088",
+  "ordinals": [
+    3640,
+    3826
+  ],
+  "previous": {
+    "path": "relatorios/bdbh-pt-2026-12-17-088-08709-revisao-08712-censo-preliminar.json",
+    "blob": "fe69f8ad7975894f1339fec802fa3f2cb1708001",
+    "status": "MANTIDOS_RETIDOS_SEM_NOVA_PROVA_VISUAL",
+    "ordinals": [
+      3640,
+      3826
+    ],
+    "facsimile_verified": false
+  },
+  "auxiliary": [
+    {
+      "ordinal": 3640,
+      "source": "https://biblehub.com/bdb/2881.htm",
+      "finding": "Qal precede Niph., Niph. contém Js 3:15; corrobora anomalia de ordem da fonte digital."
+    },
+    {
+      "ordinal": 3826,
+      "source": "https://biblehub.com/bdb/3034.htm",
+      "finding": "Transcrição auxiliar apresenta Qal imperativo יְדוּ אֶל e Jr 50:14, entre etimologia e Pi.; corrobora possível lacuna."
+    }
+  ],
+  "facsimile_attempt": {
+    "url": "https://hbionline.org/research/images/brown-driver-briggs.pdf",
+    "result": "PDF indexado, tentativas de renderização de páginas falharam: URL inacessível à ferramenta de screenshot. Índice Wikisource identificado; não houve comprovação visual."
+  },
+  "decision": "MANTIDOS_RETIDOS_SEM_PROVA_VISUAL",
+  "facsimile_verified": false,
+  "regularizations": 0,
+  "source_preserved": true
+}

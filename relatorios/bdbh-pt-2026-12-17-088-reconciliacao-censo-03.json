@@ -1,0 +1,65 @@
+{
+  "range": [
+    8727,
+    8760
+  ],
+  "expected": 226,
+  "matched": 226,
+  "missing": [],
+  "wrong": [],
+  "observations": 226,
+  "evidence": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08727-08734-admissao-parcial.json",
+      "sha": "1bccbb31f10d8e0d5c13256f11cf8695d4a2d007"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08735-08740-fechamento-sublote2.json",
+      "sha": "73b5a0f30171c601ba76213f2b77783bc2a88a18"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08741-08746-censo.json",
+      "sha": "de2e586d1a9e7424acc4ef6b9915914f19c158ae"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08747-08753-censo.json",
+      "sha": "9263f6e7bfdaa53182c97f2683be34f922b75d67"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08754-08756-decisoes.json",
+      "sha": "3f4d4c6ec59307c2fa3225564c6658ba0de609d8"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08755-censo-01.json",
+      "sha": "5a092ed74c8326434e7edbe694c38880573f58cd"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08755-censo-02.json",
+      "sha": "7b6f9a8738ccb53af307531e84546977a16c3249"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08755-censo-03.json",
+      "sha": "fb4933c6a6749e8aaff1aec6c1f58d144dfb1250"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08755-censo-04.json",
+      "sha": "5c63effb9af54d99a6cf7ee5f032d0258634c2b7"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08757-08760-fechamento-sublote3.json",
+      "sha": "bd4de8faa4cb4fd37ed764919ac6d6ae2733a895"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08757-censo-01.json",
+      "sha": "43fdf894b0d8fc781bdb0cfce83b5d2de9177a81"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08757-censo-02.json",
+      "sha": "39e3a9b6c105dd73b99f134034e6db920700be8e"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-088-08757-censo-03.json",
+      "sha": "d8f697ef5407c38abbcfc4d9a948e4af667361fa"
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "module": "088",
+  "ordinal": 8714,
+  "headword": "קוּם",
+  "date": "2026-12-17",
+  "parent_head": "fb762211cb43546cf67b569f5080d0e8f517c949",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "inventory_blob": "129dd91744b0b8c3e827b1bfd422af06563e7698",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "previous_report": "32341f82564c0b22918b3372216a18171e874c05",
+  "status": "CENSO_CONTEXTUAL_PARCIAL",
+  "total": 364,
+  "examined": 35,
+  "compatible": 33,
+  "divergent": 1,
+  "requires_review": 1,
+  "examined_ranges": [
+    [
+      1,
+      1
+    ],
+    [
+      43,
+      43
+    ],
+    [
+      103,
+      135
+    ]
+  ],
+  "cumulative": {
+    "examined": 135,
+    "compatible": 130,
+    "divergent": 3,
+    "requires_review": 2,
+    "remaining": 229,
+    "next_occurrences": [
+      136
+    ]
+  },
+  "records": [
+    {
+      "occurrence": 1,
+      "ref": "BDB, כִּיּוּן",
+      "label": "כִּיּוּן",
+      "kind": "lexical",
+      "blob": "e6aff6b9f0fa9093eb68774a54203244a976402e",
+      "quotation": "כִּיּוּן",
+      "note": "Remissão ao ordinal 4469, fonte 045, registro source_ref exato; entrada discute formas assírias kaivânu, kaimâ̆nu, kaiânu.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 43,
+      "ref": "BDB, קָדַם",
+      "label": "קָדַם",
+      "kind": "lexical",
+      "blob": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "quotation": "קָדַם",
+      "note": "Remissão ao ordinal 8654, fonte 087, registro source_ref exato; acepção Pi. 2b cita 1Sm 20.25 e propõe וַיְקַדֵּם em lugar de וַיָּקָם.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 103,
+      "ref": "Genesis 4:8",
+      "label": "Gn 4:8",
+      "kind": "UXLC",
+      "blob": "30edf61d1ac16b182b303ba554cab6ecbdf6e924",
+      "quotation": "וַיָּ֥קָם קַ֛יִן אֶל־הֶ֥בֶל אָחִ֖יו",
+      "note": "Caim levanta-se contra Abel; regência אל. Testemunho recuperado do censo 01, ocorrência 8, agora aplicado à acepção Qal 2.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 104,
+      "ref": "I Samuel 22:13",
+      "label": "1 S 22:13",
+      "kind": "UXLC",
+      "blob": "c4c637ca3bb97abd2cc07bcb8d005787d61d67b1",
+      "quotation": "לָק֥וּם אֵלַ֛י לְאֹרֵ֖ב",
+      "note": "Levantar-se contra Saul, regência אל.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 105,
+      "ref": "I Samuel 24:8",
+      "label": "24:8",
+      "kind": "UXLC",
+      "blob": "11ecd48669ab18930d8faaad66160b6b1c52e951",
+      "quotation": "לָק֣וּם אֶל־שָׁא֑וּל",
+      "note": "Davi impede que os seus homens se levantem contra Saul.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 106,
+      "ref": "I Samuel 24:7",
+      "label": "7",
+      "kind": "UXLC",
+      "blob": "11ecd48669ab18930d8faaad66160b6b1c52e951",
+      "quotation": "וַיֹּ֨אמֶר לַאֲנָשָׁ֜יו חָלִ֧ילָה לִּ֣י מֵֽיהוָ֗ה אִם־אֶעֱשֶׂה֩ אֶת־הַדָּבָ֨ר הַזֶּ֤ה לַֽאדֹנִי֙ לִמְשִׁ֣יחַ יְהוָ֔ה לִשְׁלֹ֥חַ יָדִ֖י בּ֑וֹ כִּֽי־מְשִׁ֥יחַ יְהוָ֖ה הֽוּא׃",
+      "note": "O BDB identifica explicitamente a numeração alternativa de Gi (v.7). O versículo 7 do UXLC não contém קום; a forma citada consta de 24.8 (ocorrência 105). Divergência do destino clicável, não erro atribuído à numeração histórica.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 107,
+      "ref": "Micah 7:6",
+      "label": "Mi 7:6",
+      "kind": "UXLC",
+      "blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+      "quotation": "בַּ֚ת קָמָ֣ה בְאִמָּ֔הּ",
+      "note": "Filha contra a mãe, regência ב; testemunho recuperado do censo 01.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 108,
+      "ref": "Psalms 27:12",
+      "label": "ψ 27:12",
+      "kind": "UXLC",
+      "blob": "390a4c31f4c83749cf40c496965dd38cefacad61",
+      "quotation": "קָֽמוּ־בִ֥י עֵֽדֵי־שֶׁ֝֗קֶר",
+      "note": "Regência ב com falsas testemunhas; testemunho recuperado da ocorrência 80.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 109,
+      "ref": "Micah 7:6",
+      "label": "Mi 7:6",
+      "kind": "UXLC",
+      "blob": "e9dc98c02b1f5f7c4d95fe094dd8530e93a23517",
+      "quotation": "בַּ֚ת קָמָ֣ה בְאִמָּ֔הּ",
+      "note": "Repetição documental autônoma de Mq 7.6, mesmo testemunho e regência.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 110,
+      "ref": "Psalms 94:16",
+      "label": "ψ 94:16",
+      "kind": "UXLC",
+      "blob": "209765d26667bff6434830413f66dcc663c196c0",
+      "quotation": "מִֽי־יָק֣וּם לִ֭י עִם־מְרֵעִ֑ים מִֽי־יִתְיַצֵּ֥ב",
+      "note": "Regência עם e paralelo com יצב.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 111,
+      "ref": "Exodus 15:7",
+      "label": "Ex 15:7",
+      "kind": "UXLC",
+      "blob": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+      "quotation": "תַּהֲרֹ֣ס קָמֶ֑יךָ",
+      "note": "Particípio com sufixo da segunda pessoa: os que se levantam contra ti.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 112,
+      "ref": "Exodus 32:25",
+      "label": "32:25",
+      "kind": "UXLC",
+      "blob": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+      "quotation": "בְּקָמֵיהֶֽם",
+      "note": "Particípio com sufixo de terceira pessoa plural, adversários.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 113,
+      "ref": "Deuteronomy 33:11",
+      "label": "Dt 33:11",
+      "kind": "UXLC",
+      "blob": "989fd519e49d7326938028407ec0c265a320b5a5",
+      "quotation": "קָמָ֛יו וּמְשַׂנְאָ֖יו מִן־יְקוּמֽוּן",
+      "note": "Particípio sufixado, em paralelo com os que o odeiam; outra forma finita no mesmo versículo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 114,
+      "ref": "Psalms 109:28",
+      "label": "ψ 109:28",
+      "kind": "UXLC",
+      "blob": "6ee6fd4c96506f2a5fe83f81808274111c82cf95",
+      "quotation": "קָ֤מוּ ׀ וַיֵּבֹ֗שׁוּ",
+      "note": "TM preserva a forma finita; o BDB assinala explicitamente leitura alternativa קָמַי יֵבשׁוּ. Destino compatível com o aparato.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 115,
+      "ref": "Joshua 8:7",
+      "label": "Jos 8:7",
+      "kind": "UXLC",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "quotation": "תָּקֻ֙מוּ֙ מֵהָ֣אוֹרֵ֔ב",
+      "note": "Levantar-se da emboscada; מן.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 116,
+      "ref": "Joshua 8:19",
+      "label": "19",
+      "kind": "UXLC",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "quotation": "וְהָאוֹרֵ֡ב קָם֩ מְהֵרָ֨ה מִמְּקוֹמ֤וֹ",
+      "note": "Levantar-se rapidamente do lugar; מן.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 117,
+      "ref": "Judges 9:35",
+      "label": "Ju 9:35",
+      "kind": "UXLC",
+      "blob": "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+      "quotation": "וַיָּ֧קָם אֲבִימֶ֛לֶךְ וְהָעָ֥ם אֲשֶׁר־אִתּ֖וֹ מִן־הַמַּאְרָֽב",
+      "note": "Levantar-se da emboscada; מן.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 118,
+      "ref": "Judges 9:43",
+      "label": "43",
+      "kind": "UXLC",
+      "blob": "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+      "quotation": "הָעָם֙ יֹצֵ֣א מִן־הָעִ֔יר וַיָּ֥קָם עֲלֵיהֶ֖ם",
+      "note": "Forma verbal presente com על; מן rege יצא, não קום. Contexto de emboscada explícito no início do versículo. Rever inclusão sob regência מן, sem presumir erro de destino.",
+      "status": "REVISAR_CONTEXTO"
+    },
+    {
+      "occurrence": 119,
+      "ref": "Judges 20:33",
+      "label": "20:33",
+      "kind": "UXLC",
+      "blob": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "quotation": "אִ֣ישׁ יִשְׂרָאֵ֗ל קָ֚מוּ מִמְּקוֹמ֔וֹ",
+      "note": "Levantar-se do lugar; מן.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 120,
+      "ref": "Numbers 16:2",
+      "label": "Nu 16:2",
+      "kind": "UXLC",
+      "blob": "154086b39f966970d6a22ad5757f9c06cd259fd9",
+      "quotation": "וַיָּקֻ֙מוּ֙ לִפְנֵ֣י מֹשֶׁ֔ה",
+      "note": "Levantar-se diante de Moisés, no contexto de revolta.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 121,
+      "ref": "II Kings 12:21",
+      "label": "2 K 12:21",
+      "kind": "UXLC",
+      "blob": "10824a34c1d24308851ba20b9c43beb1a136e348",
+      "quotation": "וַיָּקֻ֥מוּ עֲבָדָ֖יו וַיִּקְשְׁרֽוּ־קָ֑שֶׁר",
+      "note": "Servos levantam-se e conspiram.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 122,
+      "ref": "II Chronicles 13:6",
+      "label": "2 Ch 13:6",
+      "kind": "UXLC",
+      "blob": "acfacc5e85ab3aac2356fa4672b902930182f433",
+      "quotation": "וַיָּ֙קָם֙ יָרָבְעָ֣ם … וַיִּמְרֹ֖ד עַל־אֲדֹנָֽיו",
+      "note": "Jeroboão levanta-se e rebela-se contra seu senhor.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 123,
+      "ref": "Habakkuk 2:7",
+      "label": "Hb 2:7",
+      "kind": "UXLC",
+      "blob": "13992e07799a8183fc381f04b3ba7cf2e5e007ca",
+      "quotation": "הֲל֣וֹא פֶ֗תַע יָק֙וּמוּ֙ נֹשְׁכֶ֔יךָ",
+      "note": "Levantar-se subitamente, comparação contextual com revolta.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 124,
+      "ref": "Proverbs 28:12",
+      "label": "Pr 28:12",
+      "kind": "UXLC",
+      "blob": "2d7aeb447bbfd8b48c8134a8e9e838c0d78f2a91",
+      "quotation": "וּבְק֥וּם רְ֝שָׁעִ֗ים",
+      "note": "Ascensão dos ímpios ao poder, infinitivo construto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 125,
+      "ref": "Proverbs 28:28",
+      "label": "28",
+      "kind": "UXLC",
+      "blob": "2d7aeb447bbfd8b48c8134a8e9e838c0d78f2a91",
+      "quotation": "בְּק֣וּם רְ֭שָׁעִים יִסָּתֵ֣ר אָדָ֑ם",
+      "note": "Ascensão dos ímpios ao poder, homens se escondem.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 126,
+      "ref": "Judges 5:7",
+      "label": "Ju 5:7",
+      "kind": "UXLC",
+      "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "quotation": "עַ֤ד שַׁקַּ֙מְתִּי֙ דְּבוֹרָ֔ה שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל",
+      "note": "Duas formas no mesmo versículo, conforme ×2; aparecimento da liderança de Débora.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 127,
+      "ref": "Judges 10:1",
+      "label": "10:1",
+      "kind": "UXLC",
+      "blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+      "quotation": "וַיָּקָם֩ אַחֲרֵ֨י אֲבִימֶ֜לֶךְ לְהוֹשִׁ֣יעַ אֶת־יִשְׂרָאֵ֗ל תּוֹלָ֧ע",
+      "note": "Tola surge como líder após Abimeleque.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 128,
+      "ref": "Judges 10:3",
+      "label": "3",
+      "kind": "UXLC",
+      "blob": "7f95d5f76b0114228d08c9b1361229a7d4725efa",
+      "quotation": "וַיָּ֣קָם אַחֲרָ֔יו יָאִ֖יר הַגִּלְעָדִ֑י",
+      "note": "Jair surge após Tola.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 129,
+      "ref": "Deuteronomy 13:2",
+      "label": "Dt 13:2",
+      "kind": "UXLC",
+      "blob": "fd8af0047bf75eb1eab32c93147bacc1bf3f33b5",
+      "quotation": "כִּֽי־יָק֤וּם בְּקִרְבְּךָ֙ נָבִ֔יא",
+      "note": "Surgimento de profeta.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 130,
+      "ref": "Deuteronomy 34:10",
+      "label": "34:10",
+      "kind": "UXLC",
+      "blob": "c45e19af9110cf6bbe86353c9dd8b8969a869f32",
+      "quotation": "וְלֹֽא־קָ֨ם נָבִ֥יא ע֛וֹד בְּיִשְׂרָאֵ֖ל כְּמֹשֶׁ֑ה",
+      "note": "Não surgiu outro profeta como Moisés.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 131,
+      "ref": "Exodus 1:8",
+      "label": "Ex 1:8",
+      "kind": "UXLC",
+      "blob": "a3e03d5d79568ca34ab5279065ec31f1ac3da558",
+      "quotation": "וַיָּ֥קָם מֶֽלֶךְ־חָדָ֖שׁ עַל־מִצְרָ֑יִם",
+      "note": "Surgimento de novo rei.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 132,
+      "ref": "II Kings 23:25",
+      "label": "2 K 23:25",
+      "kind": "UXLC",
+      "blob": "0b889e2d479cf053d9b36d473c4ae989d60e1b54",
+      "quotation": "וְאַחֲרָ֖יו לֹֽא־קָ֥ם כָּמֹֽהוּ",
+      "note": "Não surgiu outro rei como Josias.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 133,
+      "ref": "Genesis 41:30",
+      "label": "Gn 41:30",
+      "kind": "UXLC",
+      "blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "quotation": "וְ֠קָמוּ שֶׁ֜בַע שְׁנֵ֤י רָעָב֙ אַחֲרֵיהֶ֔ן",
+      "note": "Sobrevêm sete anos de fome.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 134,
+      "ref": "Deuteronomy 29:21",
+      "label": "Dt 29:21",
+      "kind": "UXLC",
+      "blob": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+      "quotation": "אֲשֶׁ֤ר יָק֙וּמוּ֙ מֵאַ֣חֲרֵיכֶ֔ם",
+      "note": "Geração posterior, regência מאחרי.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 135,
+      "ref": "Judges 2:10",
+      "label": "Ju 2:10",
+      "kind": "UXLC",
+      "blob": "27cdc83e4f09b6f6d4ee7b2ccccac812cd4b9b52",
+      "quotation": "וַיָּקָם֩ דּ֨וֹר אַחֵ֜ר אַחֲרֵיהֶ֗ם",
+      "note": "Surgimento de outra geração após a anterior.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "limits": "As duas remissões lexicais foram conferidas nos registros-fonte, não em navegação real. As ocorrências repetidas 103,107,108,109 usam testemunhos recuperados dos censos anteriores, examinados nas respectivas subdivisões atuais. A divergência 106 concerne ao destino UXLC da numeração alternativa Gi explicitamente citada. Nenhuma alteração da tabela protegida. Sem decisão definitiva, regressão ou auditoria atômica."
+}
