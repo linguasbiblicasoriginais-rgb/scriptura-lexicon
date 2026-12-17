@@ -1,0 +1,676 @@
+{
+  "module": "088",
+  "ordinal": 8714,
+  "headword": "קוּם",
+  "date": "2026-12-17",
+  "parent_head": "e14380133abd9169cfe25e7b94d5724952f60f78",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "inventory_blob": "129dd91744b0b8c3e827b1bfd422af06563e7698",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "previous_report": "456461f9dc343752baa3328702ff0b1d240a6bb0",
+  "status": "CENSO_CONTEXTUAL_PARCIAL",
+  "total": 364,
+  "examined": 64,
+  "compatible": 59,
+  "divergent": 1,
+  "requires_review": 4,
+  "examined_ranges": [
+    [
+      136,
+      199
+    ]
+  ],
+  "cumulative": {
+    "examined": 199,
+    "compatible": 189,
+    "divergent": 4,
+    "requires_review": 6,
+    "remaining": 165,
+    "next_occurrences": [
+      200
+    ]
+  },
+  "records": [
+    {
+      "occurrence": 136,
+      "ref": "I Kings 3:12",
+      "label": "1 K 3:12",
+      "kind": "UXLC",
+      "blob": "df2dfdbef5f8b17612f6788e825a3b9467323ed4",
+      "quotation": "וְאַחֲרֶ֖יךָ לֹא־יָק֥וּם כָּמֽוֹךָ",
+      "note": "Surgir após Salomão, regência אחרי.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 137,
+      "ref": "I Kings 8:20",
+      "label": "1 K 8:20",
+      "kind": "UXLC",
+      "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "quotation": "וָאָקֻ֡ם תַּחַת֩ דָּוִ֨ד אָבִ֜י",
+      "note": "Qal com תחת; sucessão. Hiphil anterior distinto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 138,
+      "ref": "II Chronicles 6:10",
+      "label": "2 Ch 6:10",
+      "kind": "UXLC",
+      "blob": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "quotation": "וָאָק֡וּם תַּחַת֩ דָּוִ֨יד אָבִ֜י",
+      "note": "Paralelo de 1Rs 8.20.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 139,
+      "ref": "Numbers 32:14",
+      "label": "Nu 32:14",
+      "kind": "UXLC",
+      "blob": "c78e628d859375c7158428f57e913b8530555949",
+      "quotation": "קַמְתֶּ֗ם תַּ֚חַת אֲבֹ֣תֵיכֶ֔ם",
+      "note": "Surgir em lugar dos pais.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 140,
+      "ref": "II Chronicles 21:4",
+      "label": "2 Ch 21:4",
+      "kind": "UXLC",
+      "blob": "bdc88d1b07f9c4dbc18ae86feb9206f5e12483f8",
+      "quotation": "וַיָּ֨קָם יְהוֹרָ֜ם עַל־מַמְלֶ֤כַת אָבִיו֙",
+      "note": "Ascender ao reino paterno.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 141,
+      "ref": "Numbers 24:17",
+      "label": "Nu 24:17",
+      "kind": "UXLC",
+      "blob": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+      "quotation": "וְקָ֥ם שֵׁ֙בֶט֙ מִיִּשְׂרָאֵ֔ל",
+      "note": "Cetro surge de Israel.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 142,
+      "ref": "Nahum 1:9",
+      "label": "Na 1:9",
+      "kind": "UXLC",
+      "blob": "fef60a7c180bc97ba1b7369acbabafed57882e66",
+      "quotation": "לֹֽא־תָק֥וּם פַּעֲמַ֖יִם צָרָֽה",
+      "note": "Calamidade não surge duas vezes.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 143,
+      "ref": "Proverbs 24:22",
+      "label": "Pr 24:22",
+      "kind": "UXLC",
+      "blob": "678f14585665f96831caab7c1204098a62443f57",
+      "quotation": "כִּֽי־פִ֭תְאֹם יָק֣וּם אֵידָ֑ם",
+      "note": "Calamidade sobrevém subitamente.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 144,
+      "ref": "Job 11:17",
+      "label": "Jb 11:17",
+      "kind": "UXLC",
+      "blob": "aa9f0d798d8a5de74fcab872fa0f52345f9bfde6",
+      "quotation": "וּֽ֭מִצָּהֳרַיִם יָק֣וּם חָ֑לֶד",
+      "note": "Verbo e destino confirmados; fonte cita הָ֑לֶד, UXLC חָ֑לֶד e waw inicial. Não emendar a fonte; revisar discrepância de citação.",
+      "status": "REVISAR_CONTEXTO"
+    },
+    {
+      "occurrence": 145,
+      "ref": "Zephaniah 3:8",
+      "label": "Zp 3:8",
+      "kind": "UXLC",
+      "blob": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+      "quotation": "לְי֖וֹם קוּמִ֣י לְעַ֑ד",
+      "note": "Fonte cita בְּיוֹם, UXLC לְיוֹם; forma verbal e complemento confirmados. Leitura לְעֵד explicitamente conjectural no BDB. Revisar diferença da preposição inicial.",
+      "status": "REVISAR_CONTEXTO"
+    },
+    {
+      "occurrence": 146,
+      "ref": "Ezekiel 7:11",
+      "label": "Ez 7:11",
+      "kind": "UXLC",
+      "blob": "86d5fd1cebb02057838c4f33a7181d2846397ef6",
+      "quotation": "הֶחָמָ֥ס ׀ קָ֖ם לְמַטֵּה־רֶ֑שַׁע",
+      "note": "Verbo e complemento confirmados; BDB explicita dúvida e emenda קָמֵל.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 147,
+      "ref": "Isaiah 2:19",
+      "label": "Is 2:19",
+      "kind": "UXLC",
+      "blob": "908f619bbb451855c80fd7554eae55d55e6dce1d",
+      "quotation": "בְּקוּמ֖וֹ לַעֲרֹ֥ץ הָאָֽרֶץ",
+      "note": "Infinitivo sufixado seguido de infinitivo de finalidade.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 148,
+      "ref": "Isaiah 2:21",
+      "label": "21",
+      "kind": "UXLC",
+      "blob": "908f619bbb451855c80fd7554eae55d55e6dce1d",
+      "quotation": "בְּקוּמ֖וֹ לַעֲרֹ֥ץ הָאָֽרֶץ",
+      "note": "Repetição da construção em Is 2.21.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 149,
+      "ref": "Psalms 76:10",
+      "label": "ψ 76:10",
+      "kind": "UXLC",
+      "blob": "a7125c39fa3bfc42e1880e9fe71fa6e503722325",
+      "quotation": "בְּקוּם־לַמִּשְׁפָּ֥ט אֱלֹהִ֑ים",
+      "note": "Deus se levanta para juízo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 150,
+      "ref": "Job 31:14",
+      "label": "Jb 31:14",
+      "kind": "UXLC",
+      "blob": "7188be07e5d818464daea30e30ace9c094e959b4",
+      "quotation": "כִּֽי־יָק֣וּם אֵ֑ל וְכִֽי־יִ֝פְקֹ֗ד",
+      "note": "Deus se levanta para investigar/julgar.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 151,
+      "ref": "Numbers 10:35",
+      "label": "Nu 10:35",
+      "kind": "UXLC",
+      "blob": "e7d6398452b9230fffbb8d4ba0945893f7c2231f",
+      "quotation": "קוּמָ֣ה ׀ יְהוָ֗ה",
+      "note": "Imperativo dirigido a Deus.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 152,
+      "ref": "Jeremiah 2:27",
+      "label": "Je 2:27",
+      "kind": "UXLC",
+      "blob": "6e87e462ca4ec32cc5fa0c79ef6dd051f8b84400",
+      "quotation": "ק֖וּמָה וְהוֹשִׁיעֵֽנוּ",
+      "note": "Imperativo dirigido a Deus em situação de aflição.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 153,
+      "ref": "Psalms 3:8",
+      "label": "ψ 3:8",
+      "kind": "UXLC",
+      "blob": "d096cd4bf0e5d8c796bcbb93b6d75b63c005699d",
+      "quotation": "ק֘וּמָ֤ה יְהוָ֨ה ׀ הוֹשִׁ֘יעֵ֤נִי",
+      "note": "Imperativo seguido de pedido de salvação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 154,
+      "ref": "II Chronicles 6:41",
+      "label": "2 Ch 6:41",
+      "kind": "UXLC",
+      "blob": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "quotation": "קוּמָ֞ה יְהוָ֤ה אֱלֹהִים֙ לְֽנוּחֶ֔ךָ",
+      "note": "Imperativo com complemento de repouso.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 155,
+      "ref": "Psalms 132:8",
+      "label": "ψ 132:8",
+      "kind": "UXLC",
+      "blob": "e541485ef7ac9219cc32f95ecef2e0a3830ae9f2",
+      "quotation": "קוּמָ֣ה יְ֭הוָה לִמְנוּחָתֶ֑ךָ",
+      "note": "Imperativo com complemento de repouso.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 156,
+      "ref": "Isaiah 28:21",
+      "label": "Is 28:21",
+      "kind": "UXLC",
+      "blob": "c5dbc1588f54e726cf943e14bd97c052e79fac46",
+      "quotation": "יָק֣וּם יְהוָ֔ה",
+      "note": "Imperfeito Qal, Deus se levanta para agir.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 157,
+      "ref": "Judges 4:14",
+      "label": "Ju 4:14",
+      "kind": "UXLC",
+      "blob": "681d01dcf703973b9bd8f4980b2a20c93ccc6080",
+      "quotation": "ק֗וּם כִּ֣י זֶ֤ה הַיּוֹם֙",
+      "note": "Imperativo a Baraque para agir.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 158,
+      "ref": "Ezra 10:4",
+      "label": "Ezr 10:4",
+      "kind": "UXLC",
+      "blob": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "quotation": "ק֛וּם כִּֽי־עָלֶ֥יךָ הַדָּבָ֖ר",
+      "note": "Imperativo a Esdras para agir.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 159,
+      "ref": "Jeremiah 2:28",
+      "label": "Je 2:28",
+      "kind": "UXLC",
+      "blob": "6e87e462ca4ec32cc5fa0c79ef6dd051f8b84400",
+      "quotation": "יָק֕וּמוּ אִם־יוֹשִׁיע֖וּךָ",
+      "note": "Forma prefixal plural, não imperativo morfológico. Contexto de provocação aos ídolos; revisar a posição após Imv. sem alterar a classificação histórica.",
+      "status": "REVISAR_CONTEXTO"
+    },
+    {
+      "occurrence": 160,
+      "ref": "Isaiah 54:17",
+      "label": "Is 54:17",
+      "kind": "UXLC",
+      "blob": "69926613e17766df1597e2614e1e0b4681525498",
+      "quotation": "וְכָל־לָשׁ֛וֹן תָּֽקוּם־אִתָּ֥ךְ לַמִּשְׁפָּ֖ט",
+      "note": "Imperfeito de língua personificada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 161,
+      "ref": "Genesis 21:18",
+      "label": "Gn 21:18",
+      "kind": "UXLC",
+      "blob": "41242d2aae528cfb5febd399ea76e80df450dab9",
+      "quotation": "ק֚וּמִי שְׂאִ֣י אֶת־הַנַּ֔עַר",
+      "note": "Imperativo introduz ação específica.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 162,
+      "ref": "Exodus 32:1",
+      "label": "Ex 32:1",
+      "kind": "UXLC",
+      "blob": "892e9e45be59f41746828c8a1b7b2abd613b851f",
+      "quotation": "ק֣וּם ׀ עֲשֵׂה־לָ֣נוּ אֱלֹהִ֗ים",
+      "note": "Imperativo seguido de ação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 163,
+      "ref": "Judges 5:12",
+      "label": "Ju 5:12",
+      "kind": "UXLC",
+      "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "quotation": "ק֥וּם בָּרָ֛ק וּֽשֲׁבֵ֥ה שֶׁבְיְךָ֖",
+      "note": "Imperativo seguido de ação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 164,
+      "ref": "Judges 8:20",
+      "label": "8:20",
+      "kind": "UXLC",
+      "blob": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+      "quotation": "ק֖וּם הֲרֹ֣ג אוֹתָ֑ם",
+      "note": "Imperativo seguido de ação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 165,
+      "ref": "Judges 8:21",
+      "label": "21",
+      "kind": "UXLC",
+      "blob": "b70f07758c7bbfef92bd4f5bba0da7637e20288d",
+      "quotation": "ק֤וּם אַתָּה֙ וּפְגַע־בָּ֔נוּ",
+      "note": "Imperativo seguido de ação; também forma narrativa וַיָּקָם.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 166,
+      "ref": "Jeremiah 49:14",
+      "label": "Je 49:14",
+      "kind": "UXLC",
+      "blob": "e49930aee967db6074704f10e51163517d7bf2c8",
+      "quotation": "וְק֖וּמוּ לַמִּלְחָמָֽה",
+      "note": "Imperativo plural para ação bélica.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 167,
+      "ref": "Obadiah 1:1",
+      "label": "Ob 1",
+      "kind": "UXLC",
+      "blob": "5124023d0775e385a5608345f26d9bde17c6d6d1",
+      "quotation": "ק֛וּמוּ וְנָק֥וּמָה עָלֶיהָ לַמִּלְחָמָֽה",
+      "note": "Imperativo/coortativo; testemunho recuperado da ocorrência 98, aqui em Qal 6b.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 168,
+      "ref": "Genesis 13:17",
+      "label": "Gn 13:17",
+      "kind": "UXLC",
+      "blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+      "quotation": "ק֚וּם הִתְהַלֵּ֣ךְ בָּאָ֔רֶץ",
+      "note": "Imperativo para deslocamento; testemunho recuperado da ocorrência 9.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 169,
+      "ref": "Genesis 19:14",
+      "label": "19:14",
+      "kind": "UXLC",
+      "blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+      "quotation": "ק֤וּמוּ צְּאוּ֙ מִן־הַמָּק֣וֹם הַזֶּ֔ה",
+      "note": "Imperativo seguido de saída.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 170,
+      "ref": "Genesis 19:15",
+      "label": "15",
+      "kind": "UXLC",
+      "blob": "007fa23ea5d90612b66ccbc30396f506af709850",
+      "quotation": "קוּם֩ קַ֨ח אֶֽת־אִשְׁתְּךָ֜",
+      "note": "Imperativo no contexto de partida.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 171,
+      "ref": "I Samuel 9:3",
+      "label": "1 S 9:3",
+      "kind": "UXLC",
+      "blob": "76d541de07de1a1b09a191cece7032c6fd4af512",
+      "quotation": "וְק֣וּם לֵ֔ךְ בַּקֵּ֖שׁ",
+      "note": "Imperativo seguido de movimento.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 172,
+      "ref": "Jonah 1:3",
+      "label": "Jon 1:3",
+      "kind": "UXLC",
+      "blob": "4fca64e01a907270ea8cb3e20429ceaca08441f6",
+      "quotation": "וַיָּ֤קָם יוֹנָה֙ לִבְרֹ֣חַ תַּרְשִׁ֔ישָׁה",
+      "note": "Partida em fuga.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 173,
+      "ref": "Jonah 3:3",
+      "label": "3:3",
+      "kind": "UXLC",
+      "blob": "e1b3e778da8541fff64b0357029b256897338c64",
+      "quotation": "וַיָּ֣קָם יוֹנָ֗ה וַיֵּ֛לֶךְ אֶל־נִֽינְוֵ֖ה",
+      "note": "Partida para Nínive.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 174,
+      "ref": "Joshua 7:12",
+      "label": "Jos 7:12",
+      "kind": "UXLC",
+      "blob": "e2dd35f4034c75b8834f445b5bc3c4c0b091af1d",
+      "quotation": "לָקוּם֙ לִפְנֵ֣י אֹיְבֵיהֶ֔ם",
+      "note": "Manter-se diante dos inimigos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 175,
+      "ref": "Joshua 7:13",
+      "label": "13",
+      "kind": "UXLC",
+      "blob": "e2dd35f4034c75b8834f445b5bc3c4c0b091af1d",
+      "quotation": "לֹ֣א תוּכַ֗ל לָקוּם֙ לִפְנֵ֣י אֹיְבֶ֔יךָ",
+      "note": "Manter-se diante dos inimigos; distinta do imperativo inicial.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 176,
+      "ref": "Amos 7:2",
+      "label": "Am 7:2",
+      "kind": "UXLC",
+      "blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+      "quotation": "מִ֥י יָק֖וּם יַֽעֲקֹ֑ב כִּ֥י קָטֹ֖ן הֽוּא",
+      "note": "Como Jacó subsistirá?",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 177,
+      "ref": "Amos 7:5",
+      "label": "5",
+      "kind": "UXLC",
+      "blob": "a8dd8c83d887e3c07b866b0d5b9d5e9a07df5ce7",
+      "quotation": "מִ֥י יָק֖וּם יַֽעֲקֹ֑ב כִּ֥י קָטֹ֖ן הֽוּא",
+      "note": "Repetição em Am 7.5.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 178,
+      "ref": "Nahum 1:6",
+      "label": "Na 1:6",
+      "kind": "UXLC",
+      "blob": "fef60a7c180bc97ba1b7369acbabafed57882e66",
+      "quotation": "וּמִ֥י יָק֖וּם בַּחֲר֣וֹן אַפּ֑וֹ",
+      "note": "Subsistir perante a ira; paralelo com עמד.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 179,
+      "ref": "Lamentations 1:14",
+      "label": "La 1:14",
+      "kind": "UXLC",
+      "blob": "c470b4db93e5307130cb4ec00c643e58a0d6b752",
+      "quotation": "לֹא־אוּכַ֥ל קֽוּם",
+      "note": "Incapacidade de manter-se/levantar-se.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 180,
+      "ref": "Psalms 1:5",
+      "label": "ψ 1:5",
+      "kind": "UXLC",
+      "blob": "a15e40c7f37328d1babc16977d963799b01be007",
+      "quotation": "לֹא־יָקֻ֣מוּ רְ֭שָׁעִים בַּמִּשְׁפָּ֑ט",
+      "note": "Ímpios não subsistem no juízo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 181,
+      "ref": "Psalms 24:3",
+      "label": "24:3",
+      "kind": "UXLC",
+      "blob": "12e97e51d102209ea8716615fb79bb7522eb29cc",
+      "quotation": "וּמִי־יָ֝קוּם בִּמְק֥וֹם קָדְשֽׁוֹ",
+      "note": "Permanecer no lugar santo.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 182,
+      "ref": "Job 41:18",
+      "label": "Jb 41:18",
+      "kind": "UXLC",
+      "blob": "f6c2a29a13248e8355c4403c2f418b34f5fffb8a",
+      "quotation": "מַשִּׂיגֵ֣הוּ חֶ֭רֶב בְּלִ֣י תָק֑וּם",
+      "note": "Espada não se mantém/é ineficaz.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 183,
+      "ref": "Joshua 2:11",
+      "label": "Jos 2:11",
+      "kind": "UXLC",
+      "blob": "5f55c8f4ada02c66e6661eb765f14c45cac389bb",
+      "quotation": "וְלֹא־קָ֨מָה ע֥וֹד ר֛וּחַ בְּאִ֖ישׁ מִפְּנֵיכֶ֑ם",
+      "note": "Coragem não subsiste em pessoa; fonte menciona לִפְנֵי, UXLC traz מִפְּנֵיכֶם. Rever regência sem corrigir fonte.",
+      "status": "REVISAR_CONTEXTO"
+    },
+    {
+      "occurrence": 184,
+      "ref": "I Samuel 24:21",
+      "label": "1 S 24:21",
+      "kind": "UXLC",
+      "blob": "11ecd48669ab18930d8faaad66160b6b1c52e951",
+      "quotation": "וְקָ֙מָה֙ בְּיָ֣דְךָ֔ מַמְלֶ֖כֶת יִשְׂרָאֵֽל",
+      "note": "Reino se estabelece na mão de Davi.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 185,
+      "ref": "I Samuel 24:20",
+      "label": "20",
+      "kind": "UXLC",
+      "blob": "11ecd48669ab18930d8faaad66160b6b1c52e951",
+      "quotation": "וְכִֽי־יִמְצָ֥א אִישׁ֙ אֶת־אֹ֣יְב֔וֹ וְשִׁלְּח֖וֹ בְּדֶ֣רֶךְ טוֹבָ֑ה וַֽיהוָה֙ יְשַׁלֶּמְךָ֣ טוֹבָ֔ה תַּ֚חַת הַיּ֣וֹם הַזֶּ֔ה אֲשֶׁ֥ר עָשִׂ֖יתָה לִֽי",
+      "note": "Gi v.20 explicitamente numeração alternativa; UXLC 24.20 não contém קום; 24.21 contém. Divergência do destino, não da numeração histórica.",
+      "status": "DIVERGENTE"
+    },
+    {
+      "occurrence": 186,
+      "ref": "Leviticus 27:19",
+      "label": "Lv 27:19",
+      "kind": "UXLC",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "quotation": "וְקָ֥ם לֽוֹ",
+      "note": "Bem resgatado fica assegurado ao adquirente.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 187,
+      "ref": "Leviticus 25:30",
+      "label": "25:30",
+      "kind": "UXLC",
+      "blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "quotation": "וְ֠קָם הַבַּ֨יִת … לַקֹּנֶ֥ה אֹת֖וֹ",
+      "note": "Casa assegurada ao comprador.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 188,
+      "ref": "Genesis 23:17",
+      "label": "Gn 23:17",
+      "kind": "UXLC",
+      "blob": "b7b546244a15a1831bba1c4b642744e552662585",
+      "quotation": "וַיָּ֣קָם ׀ שְׂדֵ֣ה עֶפְר֗וֹן",
+      "note": "Campo de Efrom fica confirmado como aquisição.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 189,
+      "ref": "Genesis 23:20",
+      "label": "20",
+      "kind": "UXLC",
+      "blob": "b7b546244a15a1831bba1c4b642744e552662585",
+      "quotation": "וַיָּ֨קָם הַשָּׂדֶ֜ה וְהַמְּעָרָ֧ה אֲשֶׁר־בּ֛וֹ לְאַבְרָהָ֖ם",
+      "note": "Aquisição confirmada a Abraão.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 190,
+      "ref": "I Samuel 13:14",
+      "label": "1 S 13:14",
+      "kind": "UXLC",
+      "blob": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+      "quotation": "מַמְלַכְתְּךָ֣ לֹא־תָק֑וּם",
+      "note": "Reino não perdurará.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 191,
+      "ref": "Job 8:15",
+      "label": "Jb 8:15",
+      "kind": "UXLC",
+      "blob": "e7c8c8f0bc98aee80e7f2ef77c4809e730a8ee91",
+      "quotation": "וְלֹ֣א יַעֲמֹ֑ד יַחֲזִ֥יק בּ֝֗וֹ וְלֹ֣א יָקֽוּם",
+      "note": "Paralelo explícito com עמד.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 192,
+      "ref": "Job 15:29",
+      "label": "15:29",
+      "kind": "UXLC",
+      "blob": "7ce8b6451a7a4750ecbe97a7b1e3fa58f2a47581",
+      "quotation": "וְלֹא־יָק֣וּם חֵיל֑וֹ",
+      "note": "Riqueza não perdura.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 193,
+      "ref": "Leviticus 27:14",
+      "label": "Lv 27:14",
+      "kind": "UXLC",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "quotation": "כַּאֲשֶׁ֨ר יַעֲרִ֥יךְ אֹת֛וֹ הַכֹּהֵ֖ן כֵּ֥ן יָקֽוּם",
+      "note": "Avaliação do sacerdote permanece fixada.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 194,
+      "ref": "Leviticus 27:17",
+      "label": "17",
+      "kind": "UXLC",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "quotation": "כְּעֶרְכְּךָ֖ יָקֽוּם",
+      "note": "Preço fixado conforme avaliação.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 195,
+      "ref": "Numbers 30:5",
+      "label": "Nu 30:5",
+      "kind": "UXLC",
+      "blob": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "quotation": "וְקָ֙מוּ֙ כָּל־נְדָרֶ֔יהָ … יָקֽוּם",
+      "note": "Dois Qal no versículo, conforme ×2, validade dos votos.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 196,
+      "ref": "Numbers 30",
+      "label": "Nu 30",
+      "kind": "UXLC",
+      "blob": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "quotation": "6: לֹ֣א יָק֑וּם; 8: וְקָ֣מוּ … יָקֻֽמוּ; 12: וְקָ֙מוּ֙ … יָקֽוּם; 13: לֹ֣א יָק֑וּם",
+      "note": "Referência ao capítulo; seis formas Qal adicionais, excluídos v.5 e v.10 explicitamente citados. Hiphil nos vv.14–15 não incluído.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 197,
+      "ref": "Numbers 30:10",
+      "label": "10",
+      "kind": "UXLC",
+      "blob": "a2c06cef2d8df04c74ea82215d82bea2c262415f",
+      "quotation": "יָק֥וּם עָלֶֽיהָ",
+      "note": "Voto permanece vinculante sobre a pessoa.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 198,
+      "ref": "Deuteronomy 19:15",
+      "label": "Dt 19:15",
+      "kind": "UXLC",
+      "blob": "ad2310ca2682244f563c85b269009c6a58d9ad13",
+      "quotation": "עַל־פִּ֥י שְׁלֹשָֽׁה־עֵדִ֖ים יָק֥וּם דָּבָֽר",
+      "note": "Questão se estabelece mediante testemunhas; distinta da primeira forma no v.15.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 199,
+      "ref": "Jeremiah 44:29",
+      "label": "Je 44:29",
+      "kind": "UXLC",
+      "blob": "29e48ba9d1fac6e756ad513e7ee0ab81fdefa1ee",
+      "quotation": "ק֨וֹם יָק֧וּמוּ דְבָרַ֛י עֲלֵיכֶ֖ם",
+      "note": "Infinitivo absoluto mais imperfeito; cumprimento da palavra contra os destinatários.",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "limits": "Censo documental contextual parcial. A referência ao capítulo Nm30 foi conferida integralmente quanto às seis formas Qal adicionais. As revisões de formulações da fonte não equivalem a erro de destino. Nenhuma emenda autorizada nova, nenhuma decisão definitiva ou regressão."
+}
