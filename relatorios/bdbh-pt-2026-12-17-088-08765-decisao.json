@@ -1,0 +1,88 @@
+{
+  "ordinal": 8765,
+  "ref": "BDB, קָטַר",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "status": "RETIDO",
+  "census": {
+    "total": 101,
+    "recovered": 101,
+    "UXLC": 100,
+    "lexical": 1,
+    "parts": [
+      {
+        "range": [
+          1,
+          25
+        ],
+        "blob": "305a9c4dbaa4612d2a9a0853056cfd2a4b620192",
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-1-25.json"
+      },
+      {
+        "range": [
+          26,
+          40
+        ],
+        "blob": "0713ec79065cc27793e9590c6a38ca73db778a42",
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-26-40.json"
+      },
+      {
+        "range": [
+          41,
+          60
+        ],
+        "blob": "8a09bd77f1dd916157b47338a562199a3bc838f2",
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-41-60.json"
+      },
+      {
+        "range": [
+          61,
+          80
+        ],
+        "blob": "f7f5c394479c5568f3f8cb5d8d15c9395a48797f",
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-61-80.json"
+      },
+      {
+        "range": [
+          81,
+          95
+        ],
+        "blob": "4c6cb77605a1c8d2f39cbecdd44249bd6bbbb639",
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-81-95.json"
+      },
+      {
+        "range": [
+          96,
+          101
+        ],
+        "blob": "54393b447c70a8b2b8783251be39378a52569856",
+        "path": "relatorios/bdbh-pt-2026-12-17-088-08765-censo-96-101.json"
+      }
+    ],
+    "divergences": [
+      90,
+      100
+    ],
+    "contextual_notes": [
+      {
+        "occurrences": [
+          9,
+          10
+        ],
+        "note": "Emenda Pi proposta expressamente pelo BDB; UXLC tem Hiph."
+      },
+      {
+        "occurrences": [
+          38,
+          82
+        ],
+        "note": "Qr/Kt expressos pela fonte; UXLC apresenta Qr."
+      }
+    ]
+  },
+  "draft": "relatorios/bdbh-pt-2026-12-17-088-08765-rascunho-retido.json",
+  "draft_blob": "171c53d1a8a660a40faf2f70902efedaa9243f04",
+  "tags": 384,
+  "reason": "Âncora 90 Ex 40:8 não contém a forma; Ex 30:8 (âncora 94) contém יַקְטִירֶנָּה. Âncora 100 fonte מֻקְמָר versus UXLC מֻקְטָר. Nenhuma emenda não autorizada; retenção integral.",
+  "overlay_unchanged": "afb7cae9205884ac429f981a34b304fad307624a",
+  "regression": "Nenhuma alteração do overlay; regressão anterior preservada, não nova execução."
+}
