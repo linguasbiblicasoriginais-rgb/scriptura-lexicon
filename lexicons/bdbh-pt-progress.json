@@ -6,8 +6,8 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 517,
-  "fully_collated": 8068,
+  "registered_translation_drafts": 518,
+  "fully_collated": 8084,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -34,24 +34,24 @@
     ],
     "pending_ordinals": []
   },
-  "unintegrated": false,
-  "publication_note": "Módulo 088: 100 decisões, 84 admissões, 16 retenções, revisão complementar e produção confirmadas; auditoria atômica independente, zero concluídas.",
+  "unintegrated": true,
+  "publication_note": "Módulo 089 em andamento: 17 decisões, 16 admissões editoriais, 1 retenção; produção permanece no módulo 088; auditoria atômica independente.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
-  "last_round_status": "MODULO_088_PUBLICADO_PRODUCAO_CONFIRMADO",
-  "registered_translation_records": 8068,
-  "editorially_collated": 8068,
-  "validated_statically": 8068,
-  "last_round_source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
-  "last_round_parent_head": "e30a6c257987f583217c3fe5609cf7acbc92bc1a",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-revisao-complementar-final.json",
-  "last_completed_ordinal": 8800,
-  "last_completed_ref": "BDB, קֵירֹס",
-  "last_round_translated_count": 2,
+  "last_round_status": "MODULO_089_PARCIAL_08801_08817",
+  "registered_translation_records": 8084,
+  "editorially_collated": 8084,
+  "validated_statically": 8084,
+  "last_round_source_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+  "last_round_parent_head": "3949ce3106ce982341a698ded3a07bd9d196d090",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+  "last_completed_ordinal": 8817,
+  "last_completed_ref": "BDB, קֵלָיָה",
+  "last_round_translated_count": 16,
   "last_round_verified_scope": [
-    8797,
-    8800
+    8801,
+    8817
   ],
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
@@ -62,7 +62,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8801,
+  "next_actionable_ordinal": 8818,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5888,6 +5888,15 @@
       "draft": "relatorios/bdbh-pt-2026-12-17-088-08797-08800-8798-rascunho-retido.json",
       "draft_blob": "6e568f9e8bcb465a4a0d9b3c5af83de7441f56c6",
       "status": "BLOQUEADO_DESTINO_DOCUMENTAL"
+    },
+    {
+      "ordinal": 8812,
+      "ref": "BDB, מִקְלָט²",
+      "reason": "Js 21:36 é citado como numeração alternativa van der Hooght/Baer para a passagem referente a Ramote; UXLC 21.36 contém Bezer e Jaza, sem מקלט; 21.38 contém Ramote e עיר מקלט הרצח. Sem autorização para remapear e sem comprovação da edição referida; retenção conservadora.",
+      "evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "draft": "relatorios/bdbh-pt-2026-12-17-089-08812-rascunho-retido.json",
+      "draft_blob": "54fdf3f791f54ae630a6382169433b25447893ab",
+      "status": "BLOQUEADO_DESTINO_DOCUMENTAL"
     }
   ],
   "last_confirmed_integration": {
@@ -5898,7 +5907,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 8068
   },
-  "next_actionable_ref": "BDB, קִישׁ",
+  "next_actionable_ref": "BDB, קָלַל",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -32452,6 +32461,253 @@
       "certification_report_blob": "0fe9b8d228bbfecbad4985e9c00251a96dcce52b",
       "alias": "scriptura-lexicon.vercel.app",
       "alias_deployment": "dpl_Hvfz6eRDkD21UvHLRQ5synT6M8Tx"
+    }
+  },
+  "partial_module_089": {
+    "module": "089",
+    "range": [
+      8801,
+      8900
+    ],
+    "source_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+    "parent_head": "3949ce3106ce982341a698ded3a07bd9d196d090",
+    "status": "EM_EXECUCAO_SUBLOTE_1",
+    "identified": 100,
+    "admitted": 16,
+    "held": 1,
+    "pending_decisions": 83,
+    "next_actionable_ordinal": 8818,
+    "next_actionable_ref": "BDB, קָלַל",
+    "inventory": "relatorios/bdbh-pt-2026-12-17-089-inventario.json",
+    "inventory_blob": "c6635862ccb033f9462b8ffc59f9b3fc7dfb1e7a",
+    "biblical": 877,
+    "lexical": 34,
+    "extracanonical": 0,
+    "unclassified": 0,
+    "limits": {
+      "first": "קִישׁ",
+      "last": "קְצָת",
+      "next_ref": "BDB, קצה"
+    },
+    "admitted_ordinals": [
+      8801,
+      8802,
+      8803,
+      8804,
+      8805,
+      8806,
+      8807,
+      8808,
+      8809,
+      8810,
+      8811,
+      8813,
+      8814,
+      8815,
+      8816,
+      8817
+    ],
+    "held_ordinals": [
+      8812
+    ],
+    "last_processed_ordinal": 8817,
+    "partial_overlay_blob": "9dbe9412c75889d332e4e446a14c4dcf7270850b",
+    "first_sublot": {
+      "range": [
+        8801,
+        8820
+      ],
+      "status": "PARCIAL",
+      "admitted": 16,
+      "held": 1,
+      "census_examined": 107,
+      "census_compatible": 106,
+      "evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json",
+      "evidence_blob": "5f28463eed531b864b19e608272d06d811eb1902",
+      "pending_ordinals": [
+        8818,
+        8819,
+        8820
+      ],
+      "regression": {
+        "pairs": 100,
+        "rows": 100,
+        "uniqueIds": 100,
+        "pairIds": true,
+        "sourceRecordsIdentical": true,
+        "changed": [
+          8801,
+          8802,
+          8803,
+          8804,
+          8805,
+          8806,
+          8807,
+          8808,
+          8809,
+          8810,
+          8811,
+          8813,
+          8814,
+          8815,
+          8816,
+          8817
+        ],
+        "changedRows": [
+          8801,
+          8802,
+          8803,
+          8804,
+          8805,
+          8806,
+          8807,
+          8808,
+          8809,
+          8810,
+          8811,
+          8813,
+          8814,
+          8815,
+          8816,
+          8817
+        ],
+        "portugueseSections": 16,
+        "internalLinks": 84,
+        "relativeLinks": 0,
+        "englishDuplications": 0,
+        "tags": 524,
+        "controls": [
+          {
+            "ordinal": 8801,
+            "tags": 77,
+            "anchors": 19,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8802,
+            "tags": 36,
+            "anchors": 5,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8803,
+            "tags": 8,
+            "anchors": 2,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8804,
+            "tags": 14,
+            "anchors": 2,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8805,
+            "tags": 8,
+            "anchors": 2,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8806,
+            "tags": 74,
+            "anchors": 6,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8807,
+            "tags": 36,
+            "anchors": 7,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8808,
+            "tags": 68,
+            "anchors": 9,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8809,
+            "tags": 82,
+            "anchors": 21,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8810,
+            "tags": 36,
+            "anchors": 2,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8811,
+            "tags": 24,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8813,
+            "tags": 27,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8814,
+            "tags": 16,
+            "anchors": 4,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8815,
+            "tags": 6,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8816,
+            "tags": 6,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          },
+          {
+            "ordinal": 8817,
+            "tags": 6,
+            "anchors": 1,
+            "protected_spans_identical": true,
+            "anchors_identical": true,
+            "tags_identical": true
+          }
+        ],
+        "method": "Node.js V8 vm: execução real da fonte, formatador protegido e overlay; comparação 100 pares."
+      }
     }
   }
 }
