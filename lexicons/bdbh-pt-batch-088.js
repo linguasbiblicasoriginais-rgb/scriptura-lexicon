@@ -168,6 +168,21 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08703-08711-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8713,
+      "headword": "קוֹלָיָה",
+      "ref": "BDB, קוֹלָיָה",
+      "html": "† <big><span dir=\"rtl\">קוֹלָיָה</span></big>  <strong>n. pr. m. (</strong><em>voz de</em> <span dir=\"rtl\">י׳</span><strong>)</strong>;—<br><strong>1.</strong>  pai do profeta Acabe <a data-ref=\"Jeremiah 29:21\" href=\"/Jeremiah.29.21\">Je 29:21</a>.<br><strong>2.</strong>  benjamita <a data-ref=\"Nehemiah 11:7\" href=\"/Nehemiah.11.7\">Ne 11:7</a>; Κοδια, A Κωλεια, 𝔊L Κολεια. Prov. também<br><strong>3.</strong>  levita <a data-ref=\"Ezra 10:23\" href=\"/Ezra.10.23\">Ezr 10:23</a>, TM <span dir=\"rtl\">קֵלָיָה</span> mas 𝔊 Κωλεια, A Κωλαα (cf. Gray<sup>Prop. N. 297</sup>).",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קוֹלָיָה n. pr. m. ( voz de י׳ ) ;— 1. pai do profeta Acabe Je 29:21 . 2. benjamita Ne 11:7 ; Κοδια, A Κωλεια, 𝔊L Κολεια. Prov. também 3. levita Ezr 10:23 , TM קֵלָיָה mas 𝔊 Κωλεια, A Κωλαα (cf. Gray Prop. N. 297 ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08713-admissao.json"
     }
   ]
 };

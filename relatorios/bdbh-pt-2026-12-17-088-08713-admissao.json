@@ -1,0 +1,60 @@
+{
+  "module": "088",
+  "ordinal": 8713,
+  "headword": "קוֹלָיָה",
+  "ref": "BDB, קוֹלָיָה",
+  "date": "2026-12-17",
+  "parent_head": "897e53e2f65e87ea32da6d6c5828380e03644a6e",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "formatter_sha": "db77a69e071ac47e7703f5589b362827690589fb",
+  "source_html": "† <big><span dir=\"rtl\">קוֹלָיָה</span></big>  <strong>n.pr.m. (</strong><em>voice of</em> <span dir=\"rtl\">י׳</span><strong>)</strong>;—<br><strong>1.</strong>  father of proph. Ahab <a data-ref=\"Jeremiah 29:21\" href=\"/Jeremiah.29.21\">Je 29:21</a>.<br><strong>2.</strong>  Benjamite <a data-ref=\"Nehemiah 11:7\" href=\"/Nehemiah.11.7\">Ne 11:7</a>; Κοδια, A Κωλεια, 𝔊L Κολεια. Prob. also<br><strong>3.</strong>  Levite <a data-ref=\"Ezra 10:23\" href=\"/Ezra.10.23\">Ezr 10:23</a>, MT <span dir=\"rtl\">קֵלָיָה</span> but 𝔊 Κωλεια, A Κωλαα (cf. Gray<sup>Prop. N. 297</sup>).",
+  "translation_html": "† <big><span dir=\"rtl\">קוֹלָיָה</span></big>  <strong>n. pr. m. (</strong><em>voz de</em> <span dir=\"rtl\">י׳</span><strong>)</strong>;—<br><strong>1.</strong>  pai do profeta Acabe <a data-ref=\"Jeremiah 29:21\" href=\"/Jeremiah.29.21\">Je 29:21</a>.<br><strong>2.</strong>  benjamita <a data-ref=\"Nehemiah 11:7\" href=\"/Nehemiah.11.7\">Ne 11:7</a>; Κοδια, A Κωλεια, 𝔊L Κολεια. Prov. também<br><strong>3.</strong>  levita <a data-ref=\"Ezra 10:23\" href=\"/Ezra.10.23\">Ezr 10:23</a>, TM <span dir=\"rtl\">קֵלָיָה</span> mas 𝔊 Κωλεια, A Κωλαα (cf. Gray<sup>Prop. N. 297</sup>).",
+  "status": "ADMITIDO_EDITORIALMENTE",
+  "census": [
+    {
+      "n": 1,
+      "ref": "Jeremiah 29:21",
+      "blob": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+      "note": "אַחְאָב בֶּן־קוֹלָיָה: pai de Acabe, qualificado no contexto como falso profeta."
+    },
+    {
+      "n": 2,
+      "ref": "Nehemiah 11:7",
+      "blob": "6aa9958ec1eb355bcd3a236b62e7437af5f06e61",
+      "note": "קוֹלָיָה na genealogia dos benjamitas."
+    },
+    {
+      "n": 3,
+      "ref": "Ezra 10:23",
+      "blob": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "note": "קֵלָיָה listado entre levitas; variante explicitamente assinalada pelo BDB, identificação apenas provável; testemunhos gregos preservados conforme fonte, não colacionados com fac-símile."
+    }
+  ],
+  "structure": {
+    "tags": 31,
+    "tag_sequence_equal": true,
+    "anchors": 3,
+    "anchors_equal": true
+  },
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "delta": [
+      8713
+    ],
+    "deltaRows": [
+      8713
+    ],
+    "portugueseSections": 12,
+    "relativeLinks": 0,
+    "internalLinks": 3,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução real V8; regex de href ancorada em espaço para não confundir atributo de proveniência data-bdbh-source-href com href navegável."
+  },
+  "overlay_blob": "419bc071ead2d9317e3ef3e4534087073010474e",
+  "limits": "Revisão e colação com fonte canônica digital; sem auditoria atômica ou produção."
+}
