@@ -1,0 +1,105 @@
+{
+  "range": [
+    8781,
+    8787
+  ],
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "decisions": [
+    {
+      "ordinal": 8781,
+      "ref": "BDB, קין",
+      "headword": "קין",
+      "tags": 56,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8782,
+      "ref": "BDB, קַ֫יִן",
+      "headword": "קַ֫יִן",
+      "tags": 18,
+      "anchors": 2,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8783,
+      "ref": "BDB, קַ֫יִן²",
+      "headword": "קַ֫יִן²",
+      "tags": 62,
+      "anchors": 9,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8784,
+      "ref": "BDB, קִינָה",
+      "headword": "קִינָה",
+      "tags": 12,
+      "anchors": 1,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8785,
+      "ref": "BDB, קַ֫יִן³",
+      "headword": "קַ֫יִן³",
+      "tags": 68,
+      "anchors": 15,
+      "status": "RETIDO",
+      "reason": "Âncora 2 Gn 50 f. inserida após Holz na série bibliográfica; capítulo 50 do UXLC não corresponde à citação. Preservado sem emenda da tabela protegida."
+    },
+    {
+      "ordinal": 8786,
+      "ref": "BDB, קֵינִי",
+      "headword": "קֵינִי",
+      "tags": 66,
+      "anchors": 13,
+      "status": "ADMITIDO"
+    },
+    {
+      "ordinal": 8787,
+      "ref": "BDB, קֵינָן",
+      "headword": "קֵינָן",
+      "tags": 26,
+      "anchors": 6,
+      "status": "ADMITIDO"
+    }
+  ],
+  "census": "relatorios/bdbh-pt-2026-12-17-088-08781-08787-censo.json",
+  "census_blob": "1376710bac89185344839e4295dd04bae32e395d",
+  "census_certified": 47,
+  "contextual_notes": [
+    "8782 símbolo < é sinal comparativo textual, leitura alternativa expressa; 1Sm 17:38 contém קוֹבַע.",
+    "8783 Nm 10:29 referência contextual ao parentesco com Midiã, não ocorrência literal do lema.",
+    "8786 variantes e conjecturas explicitadas pela fonte."
+  ],
+  "draft": "relatorios/bdbh-pt-2026-12-17-088-08781-08787-08785-rascunho-retido.json",
+  "draft_blob": "06d3731832518b888224e8fdd7eb0896e9b49bb3",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "delta": [
+      8781,
+      8782,
+      8783,
+      8784,
+      8786,
+      8787
+    ],
+    "deltaRows": [
+      8781,
+      8782,
+      8783,
+      8784,
+      8786,
+      8787
+    ],
+    "portugueseSections": 75,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "method": "Execução V8 real"
+  },
+  "overlay_blob": "ad63834a95b54c9b8f339963372412c7458be423"
+}
