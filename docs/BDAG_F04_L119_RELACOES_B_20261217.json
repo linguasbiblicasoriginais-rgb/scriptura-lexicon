@@ -1,0 +1,6508 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L119",
+  "control": "F04-R02",
+  "part": "B",
+  "range": [
+    5766,
+    5845
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "4e9fb3cd6a0ae361f158f61e90f54051c68e7de9",
+  "historicalEvidence": [
+    "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+    "e351c5d98846a9d63ba6dae98ac1e3fde821455e"
+  ],
+  "sourceFnv": "8f35237e",
+  "sourceIndividualDigest": "54236e28",
+  "sourceProjectionDigest": "4361ec06",
+  "sourceOrdinalProjectionDigest": "411039bc",
+  "records": [
+    {
+      "ordinal": 5766,
+      "line": 59784,
+      "sourceFnv": "251d0a54",
+      "markers": [
+        {
+          "index": 5928,
+          "inLine": 1,
+          "text": "πεζός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 1,
+      "id": "entry-bdag-0278-01",
+      "rowId": "entry-bdag-0278-01",
+      "cardId": "entry-bdag-0278-01",
+      "rowLemma": "πεζός, ή, όν",
+      "cardLemma": "πεζός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": "πεζεύω",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0278-01",
+        "cardId": "entry-bdag-0278-01",
+        "rowLemma": "πεζός, ή, όν",
+        "cardLemma": "πεζός, ή, όν",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πεζεύω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5767,
+      "line": 59788,
+      "sourceFnv": "b5447cfa",
+      "markers": [
+        {
+          "index": 5929,
+          "inLine": 1,
+          "text": "πειθαρχέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 2,
+      "id": "entry-bdag-0278-02",
+      "rowId": "entry-bdag-0278-02",
+      "cardId": "entry-bdag-0278-02",
+      "rowLemma": "πειθαρχέω",
+      "cardLemma": "πειθαρχέω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 15,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 15,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-02",
+        "cardId": "entry-bdag-0278-02",
+        "rowLemma": "πειθαρχέω",
+        "cardLemma": "πειθαρχέω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 15,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5768,
+      "line": 59792,
+      "sourceFnv": "4491bf07",
+      "markers": [
+        {
+          "index": 5930,
+          "inLine": 1,
+          "text": "πειθός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 3,
+      "id": "entry-bdag-0278-03",
+      "rowId": "entry-bdag-0278-03",
+      "cardId": "entry-bdag-0278-03",
+      "rowLemma": "πειθός, ή, όν",
+      "cardLemma": "πειθός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 11,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 11,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-03",
+        "cardId": "entry-bdag-0278-03",
+        "rowLemma": "πειθός, ή, όν",
+        "cardLemma": "πειθός, ή, όν",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5769,
+      "line": 59796,
+      "sourceFnv": "0d20dfe4",
+      "markers": [
+        {
+          "index": 5931,
+          "inLine": 1,
+          "text": "πειθώ, οῦς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 4,
+      "id": "entry-bdag-0278-04",
+      "rowId": "entry-bdag-0278-04",
+      "cardId": "entry-bdag-0278-04",
+      "rowLemma": "πειθώ, οῦς, ἡ",
+      "cardLemma": "πειθώ, οῦς, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 10,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 10,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-04",
+        "cardId": "entry-bdag-0278-04",
+        "rowLemma": "πειθώ, οῦς, ἡ",
+        "cardLemma": "πειθώ, οῦς, ἡ",
+        "meta": "substantivo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5770,
+      "line": 59801,
+      "sourceFnv": "942ca5b3",
+      "markers": [
+        {
+          "index": 5932,
+          "inLine": 1,
+          "text": "πείθω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 5,
+      "id": "entry-bdag-0278-05",
+      "rowId": "entry-bdag-0278-05",
+      "cardId": "entry-bdag-0278-05",
+      "rowLemma": "πείθω",
+      "cardLemma": "πείθω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 14,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 13,
+      "sourceC72Count": 14,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-05",
+        "cardId": "entry-bdag-0278-05",
+        "rowLemma": "πείθω",
+        "cardLemma": "πείθω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5771,
+      "line": 59845,
+      "sourceFnv": "5114252b",
+      "markers": [
+        {
+          "index": 5933,
+          "inLine": 1,
+          "text": "Πειλᾶτος"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 6,
+      "id": "entry-bdag-0278-06",
+      "rowId": "entry-bdag-0278-06",
+      "cardId": "entry-bdag-0278-06",
+      "rowLemma": "Πειλᾶτος",
+      "cardLemma": "Πειλᾶτος",
+      "cardMeta": "remissão de nome próprio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "Πιλᾶτος.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0278-06",
+        "cardId": "entry-bdag-0278-06",
+        "rowLemma": "Πειλᾶτος",
+        "cardLemma": "Πειλᾶτος",
+        "meta": "remissão de nome próprio",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "Πιλᾶτος",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5772,
+      "line": 59849,
+      "sourceFnv": "d62c1920",
+      "markers": [
+        {
+          "index": 5934,
+          "inLine": 1,
+          "text": "πεῖν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 7,
+      "id": "entry-bdag-0278-07",
+      "rowId": "entry-bdag-0278-07",
+      "cardId": "entry-bdag-0278-07",
+      "rowLemma": "πεῖν",
+      "cardLemma": "πεῖν",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πίνω",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0278-07",
+        "cardId": "entry-bdag-0278-07",
+        "rowLemma": "πεῖν",
+        "cardLemma": "πεῖν",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πίνω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5773,
+      "line": 59854,
+      "sourceFnv": "c47aeb65",
+      "markers": [
+        {
+          "index": 5935,
+          "inLine": 1,
+          "text": "πεινάω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 8,
+      "id": "entry-bdag-0278-08",
+      "rowId": "entry-bdag-0278-08",
+      "cardId": "entry-bdag-0278-08",
+      "rowLemma": "πεινάω",
+      "cardLemma": "πεινάω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-08",
+        "cardId": "entry-bdag-0278-08",
+        "rowLemma": "πεινάω",
+        "cardLemma": "πεινάω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5774,
+      "line": 59866,
+      "sourceFnv": "4fa91487",
+      "markers": [
+        {
+          "index": 5936,
+          "inLine": 1,
+          "text": "πεῖρα, ας, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 9,
+      "id": "entry-bdag-0278-09",
+      "rowId": "entry-bdag-0278-09",
+      "cardId": "entry-bdag-0278-09",
+      "rowLemma": "πεῖρα, ας, ἡ",
+      "cardLemma": "πεῖρα, ας, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πειράζω",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0278-09",
+        "cardId": "entry-bdag-0278-09",
+        "rowLemma": "πεῖρα, ας, ἡ",
+        "cardLemma": "πεῖρα, ας, ἡ",
+        "meta": "substantivo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πειράζω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5775,
+      "line": 59878,
+      "sourceFnv": "7e8ed36b",
+      "markers": [
+        {
+          "index": 5937,
+          "inLine": 1,
+          "text": "πειράζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 10,
+      "id": "entry-bdag-0278-10",
+      "rowId": "entry-bdag-0278-10",
+      "cardId": "entry-bdag-0278-10",
+      "rowLemma": "πειράζω",
+      "cardLemma": "πειράζω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 7,
+      "sourceC72Count": 7,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-10",
+        "cardId": "entry-bdag-0278-10",
+        "rowLemma": "πειράζω",
+        "cardLemma": "πειράζω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5776,
+      "line": 59905,
+      "sourceFnv": "6ec83487",
+      "markers": [
+        {
+          "index": 5938,
+          "inLine": 1,
+          "text": "πειρασμός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 11,
+      "id": "entry-bdag-0278-11",
+      "rowId": "entry-bdag-0278-11",
+      "cardId": "entry-bdag-0278-11",
+      "rowLemma": "πειρασμός, οῦ, ὁ",
+      "cardLemma": "πειρασμός, οῦ, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-11",
+        "cardId": "entry-bdag-0278-11",
+        "rowLemma": "πειρασμός, οῦ, ὁ",
+        "cardLemma": "πειρασμός, οῦ, ὁ",
+        "meta": "substantivo masculino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5777,
+      "line": 59923,
+      "sourceFnv": "66b0a197",
+      "markers": [
+        {
+          "index": 5939,
+          "inLine": 1,
+          "text": "πειράω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 12,
+      "id": "entry-bdag-0278-12",
+      "rowId": "entry-bdag-0278-12",
+      "cardId": "entry-bdag-0278-12",
+      "rowLemma": "πειράω",
+      "cardLemma": "πειράω",
+      "cardMeta": "verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-12",
+        "cardId": "entry-bdag-0278-12",
+        "rowLemma": "πειράω",
+        "cardLemma": "πειράω",
+        "meta": "verbo médio",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5778,
+      "line": 59934,
+      "sourceFnv": "95f8ce7a",
+      "markers": [
+        {
+          "index": 5940,
+          "inLine": 1,
+          "text": "πεισμονή, ῆς ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 13,
+      "id": "entry-bdag-0278-13",
+      "rowId": "entry-bdag-0278-13",
+      "cardId": "entry-bdag-0278-13",
+      "rowLemma": "πεισμονή, ῆς ἡ",
+      "cardLemma": "πεισμονή, ῆς ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-13",
+        "cardId": "entry-bdag-0278-13",
+        "rowLemma": "πεισμονή, ῆς ἡ",
+        "cardLemma": "πεισμονή, ῆς ἡ",
+        "meta": "substantivo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5779,
+      "line": 59939,
+      "sourceFnv": "8293572f",
+      "markers": [
+        {
+          "index": 5941,
+          "inLine": 1,
+          "text": "πέλαγος, ους, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 14,
+      "id": "entry-bdag-0278-14",
+      "rowId": "entry-bdag-0278-14",
+      "cardId": "entry-bdag-0278-14",
+      "rowLemma": "πέλαγος, ους, τό",
+      "cardLemma": "πέλαγος, ους, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-14",
+        "cardId": "entry-bdag-0278-14",
+        "rowLemma": "πέλαγος, ους, τό",
+        "cardLemma": "πέλαγος, ους, τό",
+        "meta": "substantivo neutro",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5780,
+      "line": 59950,
+      "sourceFnv": "80aaeebb",
+      "markers": [
+        {
+          "index": 5942,
+          "inLine": 1,
+          "text": "πέλας"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 15,
+      "id": "entry-bdag-0278-15",
+      "rowId": "entry-bdag-0278-15",
+      "cardId": "entry-bdag-0278-15",
+      "rowLemma": "πέλας",
+      "cardLemma": "πέλας",
+      "cardMeta": "advérbio substantivado",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-15",
+        "cardId": "entry-bdag-0278-15",
+        "rowLemma": "πέλας",
+        "cardLemma": "πέλας",
+        "meta": "advérbio substantivado",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5781,
+      "line": 59954,
+      "sourceFnv": "093b5610",
+      "markers": [
+        {
+          "index": 5943,
+          "inLine": 1,
+          "text": "πελεκίζω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 16,
+      "id": "entry-bdag-0278-16",
+      "rowId": "entry-bdag-0278-16",
+      "cardId": "entry-bdag-0278-16",
+      "rowLemma": "πελεκίζω",
+      "cardLemma": "πελεκίζω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-16",
+        "cardId": "entry-bdag-0278-16",
+        "rowLemma": "πελεκίζω",
+        "cardLemma": "πελεκίζω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5782,
+      "line": 59958,
+      "sourceFnv": "debf920c",
+      "markers": [
+        {
+          "index": 5944,
+          "inLine": 1,
+          "text": "πεμπταῖος, α, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 17,
+      "id": "entry-bdag-0278-17",
+      "rowId": "entry-bdag-0278-17",
+      "cardId": "entry-bdag-0278-17",
+      "rowLemma": "πεμπταῖος, α, ον",
+      "cardLemma": "πεμπταῖος, α, ον",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-17",
+        "cardId": "entry-bdag-0278-17",
+        "rowLemma": "πεμπταῖος, α, ον",
+        "cardLemma": "πεμπταῖος, α, ον",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5783,
+      "line": 59962,
+      "sourceFnv": "69daa961",
+      "markers": [
+        {
+          "index": 5945,
+          "inLine": 1,
+          "text": "πέμπτος, η, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 18,
+      "id": "entry-bdag-0278-18",
+      "rowId": "entry-bdag-0278-18",
+      "cardId": "entry-bdag-0278-18",
+      "rowLemma": "πέμπτος, η, ον",
+      "cardLemma": "πέμπτος, η, ον",
+      "cardMeta": "adjetivo numeral ordinal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-18",
+        "cardId": "entry-bdag-0278-18",
+        "rowLemma": "πέμπτος, η, ον",
+        "cardLemma": "πέμπτος, η, ον",
+        "meta": "adjetivo numeral ordinal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5784,
+      "line": 59967,
+      "sourceFnv": "0d03209a",
+      "markers": [
+        {
+          "index": 5946,
+          "inLine": 1,
+          "text": "πέμπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 19,
+      "id": "entry-bdag-0278-19",
+      "rowId": "entry-bdag-0278-19",
+      "cardId": "entry-bdag-0278-19",
+      "rowLemma": "πέμπω",
+      "cardLemma": "πέμπω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 7,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-19",
+        "cardId": "entry-bdag-0278-19",
+        "rowLemma": "πέμπω",
+        "cardLemma": "πέμπω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5785,
+      "line": 59978,
+      "sourceFnv": "76ef2175",
+      "markers": [
+        {
+          "index": 5947,
+          "inLine": 1,
+          "text": "πένης, ητος"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "component": 278,
+      "position": 20,
+      "id": "entry-bdag-0278-20",
+      "rowId": "entry-bdag-0278-20",
+      "cardId": "entry-bdag-0278-20",
+      "rowLemma": "πένης, ητος",
+      "cardLemma": "πένης, ητος",
+      "cardMeta": "substantivo e adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 14,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 14,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0278-20",
+        "cardId": "entry-bdag-0278-20",
+        "rowLemma": "πένης, ητος",
+        "cardLemma": "πένης, ητος",
+        "meta": "substantivo e adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 14,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5786,
+      "line": 59982,
+      "sourceFnv": "a74505cc",
+      "markers": [
+        {
+          "index": 5948,
+          "inLine": 1,
+          "text": "πενθερά, ᾶς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 1,
+      "id": "entry-bdag-0279-01",
+      "rowId": "entry-bdag-0279-01",
+      "cardId": "entry-bdag-0279-01",
+      "rowLemma": "πενθερά, ᾶς, ἡ",
+      "cardLemma": "πενθερά, ᾶς, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-01",
+        "cardId": "entry-bdag-0279-01",
+        "rowLemma": "πενθερά, ᾶς, ἡ",
+        "cardLemma": "πενθερά, ᾶς, ἡ",
+        "meta": "substantivo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5787,
+      "line": 59986,
+      "sourceFnv": "7ef80a7b",
+      "markers": [
+        {
+          "index": 5949,
+          "inLine": 1,
+          "text": "πενθερός, οῦ, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 2,
+      "id": "entry-bdag-0279-02",
+      "rowId": "entry-bdag-0279-02",
+      "cardId": "entry-bdag-0279-02",
+      "rowLemma": "πενθερός, οῦ, ὁ",
+      "cardLemma": "πενθερός, οῦ, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-02",
+        "cardId": "entry-bdag-0279-02",
+        "rowLemma": "πενθερός, οῦ, ὁ",
+        "cardLemma": "πενθερός, οῦ, ὁ",
+        "meta": "substantivo masculino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5788,
+      "line": 59991,
+      "sourceFnv": "793fa458",
+      "markers": [
+        {
+          "index": 5950,
+          "inLine": 1,
+          "text": "πενθέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 3,
+      "id": "entry-bdag-0279-03",
+      "rowId": "entry-bdag-0279-03",
+      "cardId": "entry-bdag-0279-03",
+      "rowLemma": "πενθέω",
+      "cardLemma": "πενθέω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-03",
+        "cardId": "entry-bdag-0279-03",
+        "rowLemma": "πενθέω",
+        "cardLemma": "πενθέω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": {
+          "classification": "CONTEXTUAL_RELATIVE_REFERENCE",
+          "sourceConstruction": "s. two next entries",
+          "targets": [
+            {
+              "ordinal": 5789,
+              "id": "entry-bdag-0279-04",
+              "lemma": "πενθικός, ή, όν",
+              "literal": false,
+              "physicalTargetIdentified": true
+            },
+            {
+              "ordinal": 5790,
+              "id": "entry-bdag-0279-05",
+              "lemma": "πένθος, ους, τό",
+              "literal": false,
+              "physicalTargetIdentified": true
+            }
+          ],
+          "functionalTest": false
+        },
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5789,
+      "line": 60002,
+      "sourceFnv": "6feb9e87",
+      "markers": [
+        {
+          "index": 5951,
+          "inLine": 1,
+          "text": "πενθικός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 4,
+      "id": "entry-bdag-0279-04",
+      "rowId": "entry-bdag-0279-04",
+      "cardId": "entry-bdag-0279-04",
+      "rowLemma": "πενθικός, ή, όν",
+      "cardLemma": "πενθικός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-04",
+        "cardId": "entry-bdag-0279-04",
+        "rowLemma": "πενθικός, ή, όν",
+        "cardLemma": "πενθικός, ή, όν",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5790,
+      "line": 60006,
+      "sourceFnv": "dffd9b45",
+      "markers": [
+        {
+          "index": 5952,
+          "inLine": 1,
+          "text": "πένθος, ους, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 5,
+      "id": "entry-bdag-0279-05",
+      "rowId": "entry-bdag-0279-05",
+      "cardId": "entry-bdag-0279-05",
+      "rowLemma": "πένθος, ους, τό",
+      "cardLemma": "πένθος, ους, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 9,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-05",
+        "cardId": "entry-bdag-0279-05",
+        "rowLemma": "πένθος, ους, τό",
+        "cardLemma": "πένθος, ους, τό",
+        "meta": "substantivo neutro",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": {
+          "classification": "RELATIVE_INITIAL_REFERENCE_WITHIN_ARTICLE",
+          "sourceConstruction": "s. prec. two entries",
+          "targets": [
+            {
+              "ordinal": 5788,
+              "id": "entry-bdag-0279-03",
+              "lemma": "πενθέω",
+              "literal": false,
+              "physicalTargetIdentified": true
+            },
+            {
+              "ordinal": 5789,
+              "id": "entry-bdag-0279-04",
+              "lemma": "πενθικός, ή, όν",
+              "literal": false,
+              "physicalTargetIdentified": true
+            }
+          ],
+          "functionalTest": false
+        },
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5791,
+      "line": 60010,
+      "sourceFnv": "5299f56e",
+      "markers": [
+        {
+          "index": 5953,
+          "inLine": 1,
+          "text": "πενιχρός, ἄ, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 6,
+      "id": "entry-bdag-0279-06",
+      "rowId": "entry-bdag-0279-06",
+      "cardId": "entry-bdag-0279-06",
+      "rowLemma": "πενιχρός, ἄ, όν",
+      "cardLemma": "πενιχρός, ἄ, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-06",
+        "cardId": "entry-bdag-0279-06",
+        "rowLemma": "πενιχρός, ἄ, όν",
+        "cardLemma": "πενιχρός, ἄ, όν",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5792,
+      "line": 60014,
+      "sourceFnv": "529ebbbd",
+      "markers": [
+        {
+          "index": 5954,
+          "inLine": 1,
+          "text": "πεντάκις"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 7,
+      "id": "entry-bdag-0279-07",
+      "rowId": "entry-bdag-0279-07",
+      "cardId": "entry-bdag-0279-07",
+      "rowLemma": "πεντάκις",
+      "cardLemma": "πεντάκις",
+      "cardMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-07",
+        "cardId": "entry-bdag-0279-07",
+        "rowLemma": "πεντάκις",
+        "cardLemma": "πεντάκις",
+        "meta": "advérbio",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5793,
+      "line": 60018,
+      "sourceFnv": "042c1cc2",
+      "markers": [
+        {
+          "index": 5955,
+          "inLine": 1,
+          "text": "πεντακισχίλιοι, αι, α"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 8,
+      "id": "entry-bdag-0279-08",
+      "rowId": "entry-bdag-0279-08",
+      "cardId": "entry-bdag-0279-08",
+      "rowLemma": "πεντακισχίλιοι, αι, α",
+      "cardLemma": "πεντακισχίλιοι, αι, α",
+      "cardMeta": "numeral cardinal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-08",
+        "cardId": "entry-bdag-0279-08",
+        "rowLemma": "πεντακισχίλιοι, αι, α",
+        "cardLemma": "πεντακισχίλιοι, αι, α",
+        "meta": "numeral cardinal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5794,
+      "line": 60022,
+      "sourceFnv": "c0d05a3b",
+      "markers": [
+        {
+          "index": 5956,
+          "inLine": 1,
+          "text": "πεντακόσιοι, αι, α"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 9,
+      "id": "entry-bdag-0279-09",
+      "rowId": "entry-bdag-0279-09",
+      "cardId": "entry-bdag-0279-09",
+      "rowLemma": "πεντακόσιοι, αι, α",
+      "cardLemma": "πεντακόσιοι, αι, α",
+      "cardMeta": "numeral cardinal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-09",
+        "cardId": "entry-bdag-0279-09",
+        "rowLemma": "πεντακόσιοι, αι, α",
+        "cardLemma": "πεντακόσιοι, αι, α",
+        "meta": "numeral cardinal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5795,
+      "line": 60026,
+      "sourceFnv": "c95b21aa",
+      "markers": [
+        {
+          "index": 5957,
+          "inLine": 1,
+          "text": "πεντακοσιοστός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 10,
+      "id": "entry-bdag-0279-10",
+      "rowId": "entry-bdag-0279-10",
+      "cardId": "entry-bdag-0279-10",
+      "rowLemma": "πεντακοσιοστός, ή, όν",
+      "cardLemma": "πεντακοσιοστός, ή, όν",
+      "cardMeta": "numeral ordinal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-10",
+        "cardId": "entry-bdag-0279-10",
+        "rowLemma": "πεντακοσιοστός, ή, όν",
+        "cardLemma": "πεντακοσιοστός, ή, όν",
+        "meta": "numeral ordinal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5796,
+      "line": 60030,
+      "sourceFnv": "9ff915ae",
+      "markers": [
+        {
+          "index": 5958,
+          "inLine": 1,
+          "text": "πέντε"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 11,
+      "id": "entry-bdag-0279-11",
+      "rowId": "entry-bdag-0279-11",
+      "cardId": "entry-bdag-0279-11",
+      "rowLemma": "πέντε",
+      "cardLemma": "πέντε",
+      "cardMeta": "numeral cardinal indeclinável",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-11",
+        "cardId": "entry-bdag-0279-11",
+        "rowLemma": "πέντε",
+        "cardLemma": "πέντε",
+        "meta": "numeral cardinal indeclinável",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5797,
+      "line": 60034,
+      "sourceFnv": "80286fcd",
+      "markers": [
+        {
+          "index": 5959,
+          "inLine": 1,
+          "text": "πεντεκαιδέκατος, η, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 12,
+      "id": "entry-bdag-0279-12",
+      "rowId": "entry-bdag-0279-12",
+      "cardId": "entry-bdag-0279-12",
+      "rowLemma": "πεντεκαιδέκατος, η, ον",
+      "cardLemma": "πεντεκαιδέκατος, η, ον",
+      "cardMeta": "numeral ordinal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 0,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-12",
+        "cardId": "entry-bdag-0279-12",
+        "rowLemma": "πεντεκαιδέκατος, η, ον",
+        "cardLemma": "πεντεκαιδέκατος, η, ον",
+        "meta": "numeral ordinal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5798,
+      "line": 60038,
+      "sourceFnv": "53c0b8cb",
+      "markers": [
+        {
+          "index": 5960,
+          "inLine": 1,
+          "text": "πεντήκοντα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 13,
+      "id": "entry-bdag-0279-13",
+      "rowId": "entry-bdag-0279-13",
+      "cardId": "entry-bdag-0279-13",
+      "rowLemma": "πεντήκοντα",
+      "cardLemma": "πεντήκοντα",
+      "cardMeta": "numeral cardinal indeclinável",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-13",
+        "cardId": "entry-bdag-0279-13",
+        "rowLemma": "πεντήκοντα",
+        "cardLemma": "πεντήκοντα",
+        "meta": "numeral cardinal indeclinável",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5799,
+      "line": 60042,
+      "sourceFnv": "fbb02ff2",
+      "markers": [
+        {
+          "index": 5961,
+          "inLine": 1,
+          "text": "πεντηκόνταρχος, ου, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 14,
+      "id": "entry-bdag-0279-14",
+      "rowId": "entry-bdag-0279-14",
+      "cardId": "entry-bdag-0279-14",
+      "rowLemma": "πεντηκόνταρχος, ου, ὁ",
+      "cardLemma": "πεντηκόνταρχος, ου, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-14",
+        "cardId": "entry-bdag-0279-14",
+        "rowLemma": "πεντηκόνταρχος, ου, ὁ",
+        "cardLemma": "πεντηκόνταρχος, ου, ὁ",
+        "meta": "substantivo masculino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5800,
+      "line": 60046,
+      "sourceFnv": "6e4119cd",
+      "markers": [
+        {
+          "index": 5962,
+          "inLine": 1,
+          "text": "πεντηκοστή, ῆς, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 15,
+      "id": "entry-bdag-0279-15",
+      "rowId": "entry-bdag-0279-15",
+      "cardId": "entry-bdag-0279-15",
+      "rowLemma": "πεντηκοστή, ῆς, ἡ",
+      "cardLemma": "πεντηκοστή, ῆς, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-15",
+        "cardId": "entry-bdag-0279-15",
+        "rowLemma": "πεντηκοστή, ῆς, ἡ",
+        "cardLemma": "πεντηκοστή, ῆς, ἡ",
+        "meta": "substantivo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5801,
+      "line": 60050,
+      "sourceFnv": "3b3c52c0",
+      "markers": [
+        {
+          "index": 5963,
+          "inLine": 1,
+          "text": "πέπειρος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 16,
+      "id": "entry-bdag-0279-16",
+      "rowId": "entry-bdag-0279-16",
+      "cardId": "entry-bdag-0279-16",
+      "rowLemma": "πέπειρος, ον",
+      "cardLemma": "πέπειρος, ον",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-16",
+        "cardId": "entry-bdag-0279-16",
+        "rowLemma": "πέπειρος, ον",
+        "cardLemma": "πέπειρος, ον",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5802,
+      "line": 60054,
+      "sourceFnv": "30b4f9ae",
+      "markers": [
+        {
+          "index": 5964,
+          "inLine": 1,
+          "text": "πέποιθα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 17,
+      "id": "entry-bdag-0279-17",
+      "rowId": "entry-bdag-0279-17",
+      "cardId": "entry-bdag-0279-17",
+      "rowLemma": "πέποιθα",
+      "cardLemma": "πέποιθα",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πείθω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0279-17",
+        "cardId": "entry-bdag-0279-17",
+        "rowLemma": "πέποιθα",
+        "cardLemma": "πέποιθα",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πείθω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5803,
+      "line": 60059,
+      "sourceFnv": "fa47aa09",
+      "markers": [
+        {
+          "index": 5965,
+          "inLine": 1,
+          "text": "πεποίθησις, εως, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 18,
+      "id": "entry-bdag-0279-18",
+      "rowId": "entry-bdag-0279-18",
+      "cardId": "entry-bdag-0279-18",
+      "rowLemma": "πεποίθησις, εως, ἡ",
+      "cardLemma": "πεποίθησις, εως, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 4,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0279-18",
+        "cardId": "entry-bdag-0279-18",
+        "rowLemma": "πεποίθησις, εως, ἡ",
+        "cardLemma": "πεποίθησις, εως, ἡ",
+        "meta": "substantivo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5804,
+      "line": 60076,
+      "sourceFnv": "82b2d5f2",
+      "markers": [
+        {
+          "index": 5966,
+          "inLine": 1,
+          "text": "πέπονθα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 19,
+      "id": "entry-bdag-0279-19",
+      "rowId": "entry-bdag-0279-19",
+      "cardId": "entry-bdag-0279-19",
+      "rowLemma": "πέπονθα",
+      "cardLemma": "πέπονθα",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πάσχω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0279-19",
+        "cardId": "entry-bdag-0279-19",
+        "rowLemma": "πέπονθα",
+        "cardLemma": "πέπονθα",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πάσχω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5805,
+      "line": 60080,
+      "sourceFnv": "2f6797ff",
+      "markers": [
+        {
+          "index": 5967,
+          "inLine": 1,
+          "text": "πέπραγμαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "component": 279,
+      "position": 20,
+      "id": "entry-bdag-0279-20",
+      "rowId": "entry-bdag-0279-20",
+      "cardId": "entry-bdag-0279-20",
+      "rowLemma": "πέπραγμαι",
+      "cardLemma": "πέπραγμαι",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πράσσω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0279-20",
+        "cardId": "entry-bdag-0279-20",
+        "rowLemma": "πέπραγμαι",
+        "cardLemma": "πέπραγμαι",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πράσσω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5806,
+      "line": 60084,
+      "sourceFnv": "eb717de0",
+      "markers": [
+        {
+          "index": 5968,
+          "inLine": 1,
+          "text": "πέπρακα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 1,
+      "id": "entry-bdag-0280-01",
+      "rowId": "entry-bdag-0280-01",
+      "cardId": "entry-bdag-0280-01",
+      "rowLemma": "πέπρακα",
+      "cardLemma": "πέπρακα",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πιπράσκω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0280-01",
+        "cardId": "entry-bdag-0280-01",
+        "rowLemma": "πέπρακα",
+        "cardLemma": "πέπρακα",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πιπράσκω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5807,
+      "line": 60088,
+      "sourceFnv": "9532c6bc",
+      "markers": [
+        {
+          "index": 5969,
+          "inLine": 1,
+          "text": "πέπραμαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 2,
+      "id": "entry-bdag-0280-02",
+      "rowId": "entry-bdag-0280-02",
+      "cardId": "entry-bdag-0280-02",
+      "rowLemma": "πέπραμαι",
+      "cardLemma": "πέπραμαι",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πιπράσκω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0280-02",
+        "cardId": "entry-bdag-0280-02",
+        "rowLemma": "πέπραμαι",
+        "cardLemma": "πέπραμαι",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πιπράσκω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5808,
+      "line": 60092,
+      "sourceFnv": "bd19fa36",
+      "markers": [
+        {
+          "index": 5970,
+          "inLine": 1,
+          "text": "πέπραχα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 3,
+      "id": "entry-bdag-0280-03",
+      "rowId": "entry-bdag-0280-03",
+      "cardId": "entry-bdag-0280-03",
+      "rowLemma": "πέπραχα",
+      "cardLemma": "πέπραχα",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πράσσω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0280-03",
+        "cardId": "entry-bdag-0280-03",
+        "rowLemma": "πέπραχα",
+        "cardLemma": "πέπραχα",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πράσσω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5809,
+      "line": 60096,
+      "sourceFnv": "965858a5",
+      "markers": [
+        {
+          "index": 5971,
+          "inLine": 1,
+          "text": "πέπτωκα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 4,
+      "id": "entry-bdag-0280-04",
+      "rowId": "entry-bdag-0280-04",
+      "cardId": "entry-bdag-0280-04",
+      "rowLemma": "πέπτωκα",
+      "cardLemma": "πέπτωκα",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πίπτω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0280-04",
+        "cardId": "entry-bdag-0280-04",
+        "rowLemma": "πέπτωκα",
+        "cardLemma": "πέπτωκα",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πίπτω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5810,
+      "line": 60100,
+      "sourceFnv": "bbdbd1da",
+      "markers": [
+        {
+          "index": 5972,
+          "inLine": 1,
+          "text": "πέπωκα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 5,
+      "id": "entry-bdag-0280-05",
+      "rowId": "entry-bdag-0280-05",
+      "cardId": "entry-bdag-0280-05",
+      "rowLemma": "πέπωκα",
+      "cardLemma": "πέπωκα",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "πίνω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0280-05",
+        "cardId": "entry-bdag-0280-05",
+        "rowLemma": "πέπωκα",
+        "cardLemma": "πέπωκα",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πίνω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5811,
+      "line": 60104,
+      "sourceFnv": "dcc01fde",
+      "markers": [
+        {
+          "index": 5973,
+          "inLine": 1,
+          "text": "περ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 6,
+      "id": "entry-bdag-0280-06",
+      "rowId": "entry-bdag-0280-06",
+      "cardId": "entry-bdag-0280-06",
+      "rowLemma": "περ",
+      "cardLemma": "περ",
+      "cardMeta": "partícula enclítica",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 13,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 13,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-06",
+        "cardId": "entry-bdag-0280-06",
+        "rowLemma": "περ",
+        "cardLemma": "περ",
+        "meta": "partícula enclítica",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 10,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 11,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 12,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 13,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5812,
+      "line": 60108,
+      "sourceFnv": "d31c9c05",
+      "markers": [
+        {
+          "index": 5974,
+          "inLine": 1,
+          "text": "Περαία, ας,"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 7,
+      "id": "entry-bdag-0280-07",
+      "rowId": "entry-bdag-0280-07",
+      "cardId": "entry-bdag-0280-07",
+      "rowLemma": "Περαία, ας,",
+      "cardLemma": "Περαία, ας,",
+      "cardMeta": "nome geográfico; remissão",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": "πέραν",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0280-07",
+        "cardId": "entry-bdag-0280-07",
+        "rowLemma": "Περαία, ας,",
+        "cardLemma": "Περαία, ας,",
+        "meta": "nome geográfico; remissão",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πέραν",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5813,
+      "line": 60112,
+      "sourceFnv": "73b5f709",
+      "markers": [
+        {
+          "index": 5975,
+          "inLine": 1,
+          "text": "περαιτέρω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 8,
+      "id": "entry-bdag-0280-08",
+      "rowId": "entry-bdag-0280-08",
+      "cardId": "entry-bdag-0280-08",
+      "rowLemma": "περαιτέρω",
+      "cardLemma": "περαιτέρω",
+      "cardMeta": "advérbio comparativo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-08",
+        "cardId": "entry-bdag-0280-08",
+        "rowLemma": "περαιτέρω",
+        "cardLemma": "περαιτέρω",
+        "meta": "advérbio comparativo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5814,
+      "line": 60117,
+      "sourceFnv": "7e8ee5c2",
+      "markers": [
+        {
+          "index": 5976,
+          "inLine": 1,
+          "text": "πέραν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 9,
+      "id": "entry-bdag-0280-09",
+      "rowId": "entry-bdag-0280-09",
+      "cardId": "entry-bdag-0280-09",
+      "rowLemma": "πέραν",
+      "cardLemma": "πέραν",
+      "cardMeta": "advérbio e preposição",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 5,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-09",
+        "cardId": "entry-bdag-0280-09",
+        "rowLemma": "πέραν",
+        "cardLemma": "πέραν",
+        "meta": "advérbio e preposição",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5815,
+      "line": 60138,
+      "sourceFnv": "d91b8a1f",
+      "markers": [
+        {
+          "index": 5977,
+          "inLine": 1,
+          "text": "πέρας, ατος, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 10,
+      "id": "entry-bdag-0280-10",
+      "rowId": "entry-bdag-0280-10",
+      "cardId": "entry-bdag-0280-10",
+      "rowLemma": "πέρας, ατος, τό",
+      "cardLemma": "πέρας, ατος, τό",
+      "cardMeta": "substantivo neutro; uso adverbial",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 3,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-10",
+        "cardId": "entry-bdag-0280-10",
+        "rowLemma": "πέρας, ατος, τό",
+        "cardLemma": "πέρας, ατος, τό",
+        "meta": "substantivo neutro; uso adverbial",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5816,
+      "line": 60152,
+      "sourceFnv": "70dff819",
+      "markers": [
+        {
+          "index": 5978,
+          "inLine": 1,
+          "text": "Πέργαμος, ου, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 11,
+      "id": "entry-bdag-0280-11",
+      "rowId": "entry-bdag-0280-11",
+      "cardId": "entry-bdag-0280-11",
+      "rowLemma": "Πέργαμος, ου, ἡ",
+      "cardLemma": "Πέργαμος, ου, ἡ",
+      "cardMeta": "topônimo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-11",
+        "cardId": "entry-bdag-0280-11",
+        "rowLemma": "Πέργαμος, ου, ἡ",
+        "cardLemma": "Πέργαμος, ου, ἡ",
+        "meta": "topônimo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5817,
+      "line": 60156,
+      "sourceFnv": "5eafd169",
+      "markers": [
+        {
+          "index": 5979,
+          "inLine": 1,
+          "text": "Πέργη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 12,
+      "id": "entry-bdag-0280-12",
+      "rowId": "entry-bdag-0280-12",
+      "cardId": "entry-bdag-0280-12",
+      "rowLemma": "Πέργη, ης, ἡ",
+      "cardLemma": "Πέργη, ης, ἡ",
+      "cardMeta": "topônimo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-12",
+        "cardId": "entry-bdag-0280-12",
+        "rowLemma": "Πέργη, ης, ἡ",
+        "cardLemma": "Πέργη, ης, ἡ",
+        "meta": "topônimo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5818,
+      "line": 60161,
+      "sourceFnv": "12df60d1",
+      "markers": [
+        {
+          "index": 5980,
+          "inLine": 1,
+          "text": "περί"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 13,
+      "id": "entry-bdag-0280-13",
+      "rowId": "entry-bdag-0280-13",
+      "cardId": "entry-bdag-0280-13",
+      "rowLemma": "περί",
+      "cardLemma": "περί",
+      "cardMeta": "preposição",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 19,
+      "sourceC72Count": 1,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-13",
+        "cardId": "entry-bdag-0280-13",
+        "rowLemma": "περί",
+        "cardLemma": "περί",
+        "meta": "preposição",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5819,
+      "line": 60224,
+      "sourceFnv": "d6f1b396",
+      "markers": [
+        {
+          "index": 5981,
+          "inLine": 1,
+          "text": "περιάγω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 14,
+      "id": "entry-bdag-0280-14",
+      "rowId": "entry-bdag-0280-14",
+      "cardId": "entry-bdag-0280-14",
+      "rowLemma": "περιάγω",
+      "cardLemma": "περιάγω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-14",
+        "cardId": "entry-bdag-0280-14",
+        "rowLemma": "περιάγω",
+        "cardLemma": "περιάγω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5820,
+      "line": 60236,
+      "sourceFnv": "43952d0f",
+      "markers": [
+        {
+          "index": 5982,
+          "inLine": 1,
+          "text": "περιαιρέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 15,
+      "id": "entry-bdag-0280-15",
+      "rowId": "entry-bdag-0280-15",
+      "cardId": "entry-bdag-0280-15",
+      "rowLemma": "περιαιρέω",
+      "cardLemma": "περιαιρέω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 9,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 9,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-15",
+        "cardId": "entry-bdag-0280-15",
+        "rowLemma": "περιαιρέω",
+        "cardLemma": "περιαιρέω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 9,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5821,
+      "line": 60247,
+      "sourceFnv": "582ffef3",
+      "markers": [
+        {
+          "index": 5983,
+          "inLine": 1,
+          "text": "περιάπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 16,
+      "id": "entry-bdag-0280-16",
+      "rowId": "entry-bdag-0280-16",
+      "cardId": "entry-bdag-0280-16",
+      "rowLemma": "περιάπτω",
+      "cardLemma": "περιάπτω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-16",
+        "cardId": "entry-bdag-0280-16",
+        "rowLemma": "περιάπτω",
+        "cardLemma": "περιάπτω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5822,
+      "line": 60252,
+      "sourceFnv": "46a1b2ce",
+      "markers": [
+        {
+          "index": 5984,
+          "inLine": 1,
+          "text": "περιαστράπτω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 17,
+      "id": "entry-bdag-0280-17",
+      "rowId": "entry-bdag-0280-17",
+      "cardId": "entry-bdag-0280-17",
+      "rowLemma": "περιαστράπτω",
+      "cardLemma": "περιαστράπτω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-17",
+        "cardId": "entry-bdag-0280-17",
+        "rowLemma": "περιαστράπτω",
+        "cardLemma": "περιαστράπτω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5823,
+      "line": 60264,
+      "sourceFnv": "3b862304",
+      "markers": [
+        {
+          "index": 5985,
+          "inLine": 1,
+          "text": "περιβάλλω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 18,
+      "id": "entry-bdag-0280-18",
+      "rowId": "entry-bdag-0280-18",
+      "cardId": "entry-bdag-0280-18",
+      "rowLemma": "περιβάλλω",
+      "cardLemma": "περιβάλλω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 8,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 8,
+      "sourceC72Count": 8,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-18",
+        "cardId": "entry-bdag-0280-18",
+        "rowLemma": "περιβάλλω",
+        "cardLemma": "περιβάλλω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 8,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5824,
+      "line": 60294,
+      "sourceFnv": "e3170eea",
+      "markers": [
+        {
+          "index": 5986,
+          "inLine": 1,
+          "text": "περιβλέπω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 19,
+      "id": "entry-bdag-0280-19",
+      "rowId": "entry-bdag-0280-19",
+      "cardId": "entry-bdag-0280-19",
+      "rowLemma": "περιβλέπω",
+      "cardLemma": "περιβλέπω",
+      "cardMeta": "verbo médio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 6,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-19",
+        "cardId": "entry-bdag-0280-19",
+        "rowLemma": "περιβλέπω",
+        "cardLemma": "περιβλέπω",
+        "meta": "verbo médio",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5825,
+      "line": 60305,
+      "sourceFnv": "9421ca62",
+      "markers": [
+        {
+          "index": 5987,
+          "inLine": 1,
+          "text": "περιβόητος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "component": 280,
+      "position": 20,
+      "id": "entry-bdag-0280-20",
+      "rowId": "entry-bdag-0280-20",
+      "cardId": "entry-bdag-0280-20",
+      "rowLemma": "περιβόητος, ον",
+      "cardLemma": "περιβόητος, ον",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0280-20",
+        "cardId": "entry-bdag-0280-20",
+        "rowLemma": "περιβόητος, ον",
+        "cardLemma": "περιβόητος, ον",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5826,
+      "line": 60309,
+      "sourceFnv": "5ebeb08f",
+      "markers": [
+        {
+          "index": 5988,
+          "inLine": 1,
+          "text": "περιβόλαιον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 1,
+      "id": "entry-bdag-0281-01",
+      "rowId": "entry-bdag-0281-01",
+      "cardId": "entry-bdag-0281-01",
+      "rowLemma": "περιβόλαιον, ου, τό",
+      "cardLemma": "περιβόλαιον, ου, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-01",
+        "cardId": "entry-bdag-0281-01",
+        "rowLemma": "περιβόλαιον, ου, τό",
+        "cardLemma": "περιβόλαιον, ου, τό",
+        "meta": "substantivo neutro",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5827,
+      "line": 60313,
+      "sourceFnv": "523de4a5",
+      "markers": [
+        {
+          "index": 5989,
+          "inLine": 1,
+          "text": "περιγέλως, ωτος, ὁ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 2,
+      "id": "entry-bdag-0281-02",
+      "rowId": "entry-bdag-0281-02",
+      "cardId": "entry-bdag-0281-02",
+      "rowLemma": "περιγέλως, ωτος, ὁ",
+      "cardLemma": "περιγέλως, ωτος, ὁ",
+      "cardMeta": "substantivo masculino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-02",
+        "cardId": "entry-bdag-0281-02",
+        "rowLemma": "περιγέλως, ωτος, ὁ",
+        "cardLemma": "περιγέλως, ωτος, ὁ",
+        "meta": "substantivo masculino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5828,
+      "line": 60317,
+      "sourceFnv": "fee2597f",
+      "markers": [
+        {
+          "index": 5990,
+          "inLine": 1,
+          "text": "περιγίνομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 3,
+      "id": "entry-bdag-0281-03",
+      "rowId": "entry-bdag-0281-03",
+      "cardId": "entry-bdag-0281-03",
+      "rowLemma": "περιγίνομαι",
+      "cardLemma": "περιγίνομαι",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-03",
+        "cardId": "entry-bdag-0281-03",
+        "rowLemma": "περιγίνομαι",
+        "cardLemma": "περιγίνομαι",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5829,
+      "line": 60321,
+      "sourceFnv": "88df80ee",
+      "markers": [
+        {
+          "index": 5991,
+          "inLine": 1,
+          "text": "περιδάκρυτος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 4,
+      "id": "entry-bdag-0281-04",
+      "rowId": "entry-bdag-0281-04",
+      "cardId": "entry-bdag-0281-04",
+      "rowLemma": "περιδάκρυτος, ον",
+      "cardLemma": "περιδάκρυτος, ον",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-04",
+        "cardId": "entry-bdag-0281-04",
+        "rowLemma": "περιδάκρυτος, ον",
+        "cardLemma": "περιδάκρυτος, ον",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5830,
+      "line": 60325,
+      "sourceFnv": "ac6d42c2",
+      "markers": [
+        {
+          "index": 5992,
+          "inLine": 1,
+          "text": "περιδέω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 5,
+      "id": "entry-bdag-0281-05",
+      "rowId": "entry-bdag-0281-05",
+      "cardId": "entry-bdag-0281-05",
+      "rowLemma": "περιδέω",
+      "cardLemma": "περιδέω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 6,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 6,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-05",
+        "cardId": "entry-bdag-0281-05",
+        "rowLemma": "περιδέω",
+        "cardLemma": "περιδέω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5831,
+      "line": 60329,
+      "sourceFnv": "09db3c99",
+      "markers": [
+        {
+          "index": 5993,
+          "inLine": 1,
+          "text": "περιέδραμον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 6,
+      "id": "entry-bdag-0281-06",
+      "rowId": "entry-bdag-0281-06",
+      "cardId": "entry-bdag-0281-06",
+      "rowLemma": "περιέδραμον",
+      "cardLemma": "περιέδραμον",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιτρέχω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-06",
+        "cardId": "entry-bdag-0281-06",
+        "rowLemma": "περιέδραμον",
+        "cardLemma": "περιέδραμον",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιτρέχω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5832,
+      "line": 60333,
+      "sourceFnv": "1432f3ae",
+      "markers": [
+        {
+          "index": 5994,
+          "inLine": 1,
+          "text": "περιεζωσμένος"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 7,
+      "id": "entry-bdag-0281-07",
+      "rowId": "entry-bdag-0281-07",
+      "cardId": "entry-bdag-0281-07",
+      "rowLemma": "περιεζωσμένος",
+      "cardLemma": "περιεζωσμένος",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιζώννυμι.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-07",
+        "cardId": "entry-bdag-0281-07",
+        "rowLemma": "περιεζωσμένος",
+        "cardLemma": "περιεζωσμένος",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιζώννυμι",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5833,
+      "line": 60337,
+      "sourceFnv": "c14cc337",
+      "markers": [
+        {
+          "index": 5995,
+          "inLine": 1,
+          "text": "περιέθηκα"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 8,
+      "id": "entry-bdag-0281-08",
+      "rowId": "entry-bdag-0281-08",
+      "cardId": "entry-bdag-0281-08",
+      "rowLemma": "περιέθηκα",
+      "cardLemma": "περιέθηκα",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιτίθημι.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-08",
+        "cardId": "entry-bdag-0281-08",
+        "rowLemma": "περιέθηκα",
+        "cardLemma": "περιέθηκα",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιτίθημι",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5834,
+      "line": 60341,
+      "sourceFnv": "e5ec79f7",
+      "markers": [
+        {
+          "index": 5996,
+          "inLine": 1,
+          "text": "περιελαύνω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 9,
+      "id": "entry-bdag-0281-09",
+      "rowId": "entry-bdag-0281-09",
+      "cardId": "entry-bdag-0281-09",
+      "rowLemma": "περιελαύνω",
+      "cardLemma": "περιελαύνω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 5,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 5,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-09",
+        "cardId": "entry-bdag-0281-09",
+        "rowLemma": "περιελαύνω",
+        "cardLemma": "περιελαύνω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5835,
+      "line": 60345,
+      "sourceFnv": "79d42aed",
+      "markers": [
+        {
+          "index": 5997,
+          "inLine": 1,
+          "text": "περιελεῖν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 10,
+      "id": "entry-bdag-0281-10",
+      "rowId": "entry-bdag-0281-10",
+      "cardId": "entry-bdag-0281-10",
+      "rowLemma": "περιελεῖν",
+      "cardLemma": "περιελεῖν",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιαιρέω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-10",
+        "cardId": "entry-bdag-0281-10",
+        "rowLemma": "περιελεῖν",
+        "cardLemma": "περιελεῖν",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιαιρέω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5836,
+      "line": 60349,
+      "sourceFnv": "63550aa8",
+      "markers": [
+        {
+          "index": 5998,
+          "inLine": 1,
+          "text": "περιελθών"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 11,
+      "id": "entry-bdag-0281-11",
+      "rowId": "entry-bdag-0281-11",
+      "cardId": "entry-bdag-0281-11",
+      "rowLemma": "περιελθών",
+      "cardLemma": "περιελθών",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιέρχομαι.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-11",
+        "cardId": "entry-bdag-0281-11",
+        "rowLemma": "περιελθών",
+        "cardLemma": "περιελθών",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιέρχομαι",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5837,
+      "line": 60353,
+      "sourceFnv": "2c6c6093",
+      "markers": [
+        {
+          "index": 5999,
+          "inLine": 1,
+          "text": "περιελών"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 12,
+      "id": "entry-bdag-0281-12",
+      "rowId": "entry-bdag-0281-12",
+      "cardId": "entry-bdag-0281-12",
+      "rowLemma": "περιελών",
+      "cardLemma": "περιελών",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιαιρέω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-12",
+        "cardId": "entry-bdag-0281-12",
+        "rowLemma": "περιελών",
+        "cardLemma": "περιελών",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιαιρέω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5838,
+      "line": 60357,
+      "sourceFnv": "aa21ebc3",
+      "markers": [
+        {
+          "index": 6000,
+          "inLine": 1,
+          "text": "περιέπεσον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 13,
+      "id": "entry-bdag-0281-13",
+      "rowId": "entry-bdag-0281-13",
+      "cardId": "entry-bdag-0281-13",
+      "rowLemma": "περιέπεσον",
+      "cardLemma": "περιέπεσον",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιπίπτω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-13",
+        "cardId": "entry-bdag-0281-13",
+        "rowLemma": "περιέπεσον",
+        "cardLemma": "περιέπεσον",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιπίπτω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5839,
+      "line": 60361,
+      "sourceFnv": "6df1469a",
+      "markers": [
+        {
+          "index": 6001,
+          "inLine": 1,
+          "text": "περιεργάζομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 14,
+      "id": "entry-bdag-0281-14",
+      "rowId": "entry-bdag-0281-14",
+      "cardId": "entry-bdag-0281-14",
+      "rowLemma": "περιεργάζομαι",
+      "cardLemma": "περιεργάζομαι",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 7,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 7,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-14",
+        "cardId": "entry-bdag-0281-14",
+        "rowLemma": "περιεργάζομαι",
+        "cardLemma": "περιεργάζομαι",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 5,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 6,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 7,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5840,
+      "line": 60366,
+      "sourceFnv": "907070a0",
+      "markers": [
+        {
+          "index": 6002,
+          "inLine": 1,
+          "text": "περίεργος, ον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 15,
+      "id": "entry-bdag-0281-15",
+      "rowId": "entry-bdag-0281-15",
+      "cardId": "entry-bdag-0281-15",
+      "rowLemma": "περίεργος, ον",
+      "cardLemma": "περίεργος, ον",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 0,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 0,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-15",
+        "cardId": "entry-bdag-0281-15",
+        "rowLemma": "περίεργος, ον",
+        "cardLemma": "περίεργος, ον",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": {
+          "classification": "RELATIVE_INITIAL_REFERENCE_WITHIN_ARTICLE",
+          "sourceConstruction": "s. prec. entry",
+          "targets": [
+            {
+              "ordinal": 5839,
+              "id": "entry-bdag-0281-14",
+              "lemma": "περιεργάζομαι",
+              "literal": false,
+              "physicalTargetIdentified": true
+            }
+          ],
+          "functionalTest": false
+        },
+        "groupedEvidence": null
+      },
+      "c72Checks": [],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5841,
+      "line": 60378,
+      "sourceFnv": "30a7529f",
+      "markers": [
+        {
+          "index": 6003,
+          "inLine": 1,
+          "text": "περιέρχομαι"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 16,
+      "id": "entry-bdag-0281-16",
+      "rowId": "entry-bdag-0281-16",
+      "cardId": "entry-bdag-0281-16",
+      "rowLemma": "περιέρχομαι",
+      "cardLemma": "περιέρχομαι",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 2,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0281-16",
+        "cardId": "entry-bdag-0281-16",
+        "rowLemma": "περιέρχομαι",
+        "cardLemma": "περιέρχομαι",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5842,
+      "line": 60389,
+      "sourceFnv": "11595178",
+      "markers": [
+        {
+          "index": 6004,
+          "inLine": 1,
+          "text": "περιέστησαν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 17,
+      "id": "entry-bdag-0281-17",
+      "rowId": "entry-bdag-0281-17",
+      "cardId": "entry-bdag-0281-17",
+      "rowLemma": "περιέστησαν",
+      "cardLemma": "περιέστησαν",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιίστημι.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-17",
+        "cardId": "entry-bdag-0281-17",
+        "rowLemma": "περιέστησαν",
+        "cardLemma": "περιέστησαν",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιίστημι",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5843,
+      "line": 60393,
+      "sourceFnv": "d14be75c",
+      "markers": [
+        {
+          "index": 6005,
+          "inLine": 1,
+          "text": "περιεστώς"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 18,
+      "id": "entry-bdag-0281-18",
+      "rowId": "entry-bdag-0281-18",
+      "cardId": "entry-bdag-0281-18",
+      "rowLemma": "περιεστώς",
+      "cardLemma": "περιεστώς",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιίστημι.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-18",
+        "cardId": "entry-bdag-0281-18",
+        "rowLemma": "περιεστώς",
+        "cardLemma": "περιεστώς",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιίστημι",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5844,
+      "line": 60397,
+      "sourceFnv": "0cab8c2e",
+      "markers": [
+        {
+          "index": 6006,
+          "inLine": 1,
+          "text": "περιέτεμον"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 19,
+      "id": "entry-bdag-0281-19",
+      "rowId": "entry-bdag-0281-19",
+      "cardId": "entry-bdag-0281-19",
+      "rowLemma": "περιέτεμον",
+      "cardLemma": "περιέτεμον",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιτέμνω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-19",
+        "cardId": "entry-bdag-0281-19",
+        "rowLemma": "περιέτεμον",
+        "cardLemma": "περιέτεμον",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιτέμνω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5845,
+      "line": 60401,
+      "sourceFnv": "0954f626",
+      "markers": [
+        {
+          "index": 6007,
+          "inLine": 1,
+          "text": "περιετμήθην"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "component": 281,
+      "position": 20,
+      "id": "entry-bdag-0281-20",
+      "rowId": "entry-bdag-0281-20",
+      "cardId": "entry-bdag-0281-20",
+      "rowLemma": "περιετμήθην",
+      "cardLemma": "περιετμήθην",
+      "cardMeta": "remissão verbal",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 1,
+      "historicalEvidence": "e351c5d98846a9d63ba6dae98ac1e3fde821455e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 1,
+      "documentaryTarget": "περιτέμνω.",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0281-20",
+        "cardId": "entry-bdag-0281-20",
+        "rowLemma": "περιετμήθην",
+        "cardLemma": "περιετμήθην",
+        "meta": "remissão verbal",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "περιτέμνω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0278.js",
+      "blob": "993e67459bf89937be60b9d27598d60b6a4804d1",
+      "registryPosition": 278,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        5766,
+        5785
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    },
+    {
+      "path": "lexicons/bdag-part-0279.js",
+      "blob": "e03f63fd6008733531b2f4b506624ad39a7b9706",
+      "registryPosition": 279,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        5786,
+        5805
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    },
+    {
+      "path": "lexicons/bdag-part-0280.js",
+      "blob": "118e28d306b6114bc5cb336f5c715de4c1cc63fb",
+      "registryPosition": 280,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        5806,
+        5825
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    },
+    {
+      "path": "lexicons/bdag-part-0281.js",
+      "blob": "815c77ba8e684636301cdfeb842bd35d809d1b26",
+      "registryPosition": 281,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        5826,
+        5845
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 20,
+      "scopeCards": 20,
+      "outsideScopeRows": 0,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": false
+    }
+  ],
+  "collisionProof": []
+}

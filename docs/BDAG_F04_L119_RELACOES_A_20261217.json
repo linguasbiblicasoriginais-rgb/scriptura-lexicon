@@ -1,0 +1,438 @@
+{
+  "schema": "scriptura-lexicon/bdag-f04-r02-relations-v1",
+  "cycle": "F04-L119",
+  "control": "F04-R02",
+  "part": "A",
+  "range": [
+    5761,
+    5765
+  ],
+  "sourceSha256": "c6fa29903e89691ed4b50d6a0e04f18011de1c4a354b5bb794839351cffac1f2",
+  "r01Index": "449279cacceaec8ad81184142d7b5ceb4e7793d5",
+  "historicalEvidence": [
+    "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e"
+  ],
+  "sourceFnv": "2e9b7144",
+  "sourceIndividualDigest": "fb8c8887",
+  "sourceProjectionDigest": "e8018b00",
+  "sourceOrdinalProjectionDigest": "d184087f",
+  "records": [
+    {
+      "ordinal": 5761,
+      "line": 59764,
+      "sourceFnv": "8aa7ea14",
+      "markers": [
+        {
+          "index": 5923,
+          "inLine": 1,
+          "text": "πέδη, ης, ἡ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0277.js",
+      "blob": "017a8b0473b6247b45e4af05edba7cc261d6eb6f",
+      "component": 277,
+      "position": 16,
+      "id": "entry-bdag-0277-16",
+      "rowId": "entry-bdag-0277-16",
+      "cardId": "entry-bdag-0277-16",
+      "rowLemma": "πέδη, ης, ἡ",
+      "cardLemma": "πέδη, ης, ἡ",
+      "cardMeta": "substantivo feminino",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": "πεδάω",
+      "targetLiteralStatus": true,
+      "physical": {
+        "rowId": "entry-bdag-0277-16",
+        "cardId": "entry-bdag-0277-16",
+        "rowLemma": "πέδη, ης, ἡ",
+        "cardLemma": "πέδη, ης, ἡ",
+        "meta": "substantivo feminino",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [
+          {
+            "target": "πεδάω",
+            "literal": true,
+            "historical": true
+          }
+        ],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5762,
+      "line": 59768,
+      "sourceFnv": "ddb4f58a",
+      "markers": [
+        {
+          "index": 5924,
+          "inLine": 1,
+          "text": "πεδινός, ή, όν"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0277.js",
+      "blob": "017a8b0473b6247b45e4af05edba7cc261d6eb6f",
+      "component": 277,
+      "position": 17,
+      "id": "entry-bdag-0277-17",
+      "rowId": "entry-bdag-0277-17",
+      "cardId": "entry-bdag-0277-17",
+      "rowLemma": "πεδινός, ή, όν",
+      "cardLemma": "πεδινός, ή, όν",
+      "cardMeta": "adjetivo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0277-17",
+        "cardId": "entry-bdag-0277-17",
+        "rowLemma": "πεδινός, ή, όν",
+        "cardLemma": "πεδινός, ή, όν",
+        "meta": "adjetivo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5763,
+      "line": 59772,
+      "sourceFnv": "b1016412",
+      "markers": [
+        {
+          "index": 5925,
+          "inLine": 1,
+          "text": "πεδίον, ου, τό"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0277.js",
+      "blob": "017a8b0473b6247b45e4af05edba7cc261d6eb6f",
+      "component": 277,
+      "position": 18,
+      "id": "entry-bdag-0277-18",
+      "rowId": "entry-bdag-0277-18",
+      "cardId": "entry-bdag-0277-18",
+      "rowLemma": "πεδίον, ου, τό",
+      "cardLemma": "πεδίον, ου, τό",
+      "cardMeta": "substantivo neutro",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 4,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 4,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0277-18",
+        "cardId": "entry-bdag-0277-18",
+        "rowLemma": "πεδίον, ου, τό",
+        "cardLemma": "πεδίον, ου, τό",
+        "meta": "substantivo neutro",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": {
+          "classification": "RELATIVE_INITIAL_REFERENCE_WITHIN_ARTICLE",
+          "sourceConstruction": "s. prec. entry",
+          "targets": [
+            {
+              "ordinal": 5762,
+              "id": "entry-bdag-0277-17",
+              "lemma": "πεδινός, ή, όν",
+              "literal": false,
+              "physicalTargetIdentified": true
+            }
+          ],
+          "functionalTest": false
+        },
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 4,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5764,
+      "line": 59776,
+      "sourceFnv": "ba93d107",
+      "markers": [
+        {
+          "index": 5926,
+          "inLine": 1,
+          "text": "πεζεύω"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0277.js",
+      "blob": "017a8b0473b6247b45e4af05edba7cc261d6eb6f",
+      "component": 277,
+      "position": 19,
+      "id": "entry-bdag-0277-19",
+      "rowId": "entry-bdag-0277-19",
+      "cardId": "entry-bdag-0277-19",
+      "rowLemma": "πεζεύω",
+      "cardLemma": "πεζεύω",
+      "cardMeta": "verbo",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 3,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 3,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0277-19",
+        "cardId": "entry-bdag-0277-19",
+        "rowLemma": "πεζεύω",
+        "cardLemma": "πεζεύω",
+        "meta": "verbo",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 3,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    },
+    {
+      "ordinal": 5765,
+      "line": 59780,
+      "sourceFnv": "7bb6c565",
+      "markers": [
+        {
+          "index": 5927,
+          "inLine": 1,
+          "text": "πεζῇ"
+        }
+      ],
+      "c10": [],
+      "path": "lexicons/bdag-part-0277.js",
+      "blob": "017a8b0473b6247b45e4af05edba7cc261d6eb6f",
+      "component": 277,
+      "position": 20,
+      "id": "entry-bdag-0277-20",
+      "rowId": "entry-bdag-0277-20",
+      "cardId": "entry-bdag-0277-20",
+      "rowLemma": "πεζῇ",
+      "cardLemma": "πεζῇ",
+      "cardMeta": "advérbio",
+      "sourceTag": "BDAG",
+      "headerStatus": "EXACT_FULL_HEADER",
+      "historicalComparison": "EXACT_FULL_HEADER",
+      "relation": "ONE_LINE_ONE_PAIR",
+      "sharedCardWith": null,
+      "metadataMatches": true,
+      "identityMatches": true,
+      "c72Count": 2,
+      "historicalEvidence": "ffcc9ad3305ea8af38458cfa3b4432636a9daa9e",
+      "sourceC22": 1,
+      "sourceC25": 0,
+      "sourceC72Count": 2,
+      "documentaryTarget": null,
+      "targetLiteralStatus": null,
+      "physical": {
+        "rowId": "entry-bdag-0277-20",
+        "cardId": "entry-bdag-0277-20",
+        "rowLemma": "πεζῇ",
+        "cardLemma": "πεζῇ",
+        "meta": "advérbio",
+        "sourceTag": "BDAG",
+        "rowSource": "BDAG",
+        "cardSource": "BDAG",
+        "sections": [
+          "Tradução integral"
+        ],
+        "targetChecks": [],
+        "supplementaryTargetChecks": [],
+        "relativeEvidence": null,
+        "groupedEvidence": null
+      },
+      "c72Checks": [
+        {
+          "index": 1,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        },
+        {
+          "index": 2,
+          "priorStatus": "EXACT_TEXT_PRESENT",
+          "currentStatus": "EXACT_TEXT_PRESENT"
+        }
+      ],
+      "corpusMutation": false,
+      "denominatorDecision": false
+    }
+  ],
+  "components": [
+    {
+      "path": "lexicons/bdag-part-0277.js",
+      "blob": "017a8b0473b6247b45e4af05edba7cc261d6eb6f",
+      "registryPosition": 277,
+      "fullRows": 20,
+      "fullCards": 20,
+      "scope": [
+        5761,
+        5765
+      ],
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scopeRows": 5,
+      "scopeCards": 5,
+      "outsideScopeRows": 15,
+      "joins": {
+        "mappingWithoutRow": [],
+        "rowWithoutMapping": [],
+        "mappingWithoutCard": [],
+        "cardWithoutMapping": [],
+        "rowWithoutCard": [],
+        "cardWithoutRow": []
+      },
+      "partial": true
+    }
+  ],
+  "collisionProof": []
+}
