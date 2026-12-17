@@ -1,0 +1,287 @@
+{
+  "module": "087",
+  "ordinal": 8675,
+  "headword": "קָדַשׁ",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "inventory_sha": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+  "parent_head": "c236dfd57844b4ffec11ea858734f9022886d8d4",
+  "status": "CENSO_CONTEXTUAL_PARCIAL",
+  "scope": [
+    17,
+    40
+  ],
+  "examined_in_report": 24,
+  "accumulated": 40,
+  "remaining": 164,
+  "source_total": 204,
+  "census": [
+    {
+      "occurrence": 17,
+      "ref": "Isaiah 5:16",
+      "label": "Is 5:16",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-5.js",
+      "blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "context": "Nifal perfeito 3 ms. נִקְדָּשׁ, Deus santo manifesta santidade mediante justiça.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Exodus 29:43",
+      "label": "Ex 29:43",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-29.js",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "context": "Nifal perfeito 3 ms. וְנִקְדַּשׁ, consagração pela glória divina.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Numbers 20:13",
+      "label": "Nu 20:13",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-20.js",
+      "blob": "27372498104ead68531be07d4e68d825d77d02bb",
+      "context": "Nifal imperfeito consecutivo וַיִּקָּדֵשׁ, águas de Meribá.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Leviticus 10:3",
+      "label": "Lv 10:3",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-10.js",
+      "blob": "44e035b45a412e66c28553a307e5ecaf233a4def",
+      "context": "Nifal imperfeito 1 s. אֶקָּדֵשׁ, naqueles que se aproximam de YHWH.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 21,
+      "ref": "Ezekiel 36:23",
+      "label": "Ez 36:23",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-36.js",
+      "blob": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "context": "Nifal infinitivo construto com sufixo בְּהִקָּדְשִׁי; manifestação da santidade diante das nações.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 22,
+      "ref": "Ezekiel 38:16",
+      "label": "38:16",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "Nifal infinitivo construto com sufixo בְּהִקָּדְשִׁי; manifestação perante as nações no episódio de Gogue.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 23,
+      "ref": "Ezekiel 20:41",
+      "label": "Ez 20:41",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-20.js",
+      "blob": "677007d3a0fb5f93189111886cea14f90d5507ce",
+      "context": "Nifal 1: וְנִקְדַּשְׁתִּי בָכֶם לְעֵינֵי הַגּוֹיִם, reunião dos dispersos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 24,
+      "ref": "Ezekiel 28:25",
+      "label": "28:25",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-28.js",
+      "blob": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+      "context": "Nifal 1: וְנִקְדַּשְׁתִּי בָם לְעֵינֵי הַגּוֹיִם, restauração de Israel.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 25,
+      "ref": "Ezekiel 36:23",
+      "label": "36:23",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-36.js",
+      "blob": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "context": "Nifal 1: בְּהִקָּדְשִׁי בָכֶם לְעֵינֵיהֶם, conservar distinção do Pi. וְקִדַּשְׁתִּי no mesmo versículo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 26,
+      "ref": "Ezekiel 38:16",
+      "label": "38:16",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "Nifal 1: בְּהִקָּדְשִׁי בְךָ לְעֵינֵיהֶם, manifestação divina em Gogue.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 27,
+      "ref": "Ezekiel 39:27",
+      "label": "39:27",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-39.js",
+      "blob": "07c4e3527810fcd0272bcb86df4aae3a7b49027f",
+      "context": "Nifal 1: וְנִקְדַּשְׁתִּי בָם לְעֵינֵי הַגּוֹיִם רַבִּים, retorno dos povos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 28,
+      "ref": "Isaiah 5:16",
+      "label": "Is 5:16",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-5.js",
+      "blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "context": "Nifal 1: נִקְדָּשׁ בִּצְדָקָה, mediante justiça.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 29,
+      "ref": "Ezekiel 28:22",
+      "label": "Ez 28:22",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-28.js",
+      "blob": "e4502dfd90c716ebf1ef4daeed2885915eb9fa2d",
+      "context": "Nifal 1: וְנִקְדַּשְׁתִּי בָהּ, juízo sobre Sidom; também וְנִכְבַּדְתִּי.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 30,
+      "ref": "Numbers 20:13",
+      "label": "Nu 20:13",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-20.js",
+      "blob": "27372498104ead68531be07d4e68d825d77d02bb",
+      "context": "Nifal 1: וַיִּקָּדֵשׁ בָּם, Meribá.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 31,
+      "ref": "Leviticus 10:3",
+      "label": "Lv 10:3",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-10.js",
+      "blob": "44e035b45a412e66c28553a307e5ecaf233a4def",
+      "context": "Nifal 2: אֶקָּדֵשׁ em paralelo com אֶכָּבֵד.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 32,
+      "ref": "Leviticus 22:32",
+      "label": "Lv 22:32",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-22.js",
+      "blob": "50469a59c14d18a671ee6127ca54adc45181c0a6",
+      "context": "Nifal 2: וְנִקְדַּשְׁתִּי contraposto a תְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי; também particípio Pi. מְקַדִּשְׁכֶם.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 33,
+      "ref": "Exodus 29:43",
+      "label": "Ex 29:43",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-29.js",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "context": "Nifal 3: וְנִקְדַּשׁ בִּכְבֹדִי, pela glória divina.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 34,
+      "ref": "Numbers 6:11",
+      "label": "Nu 6:11",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-6.js",
+      "blob": "58d2cec6f5de1a873a2a2ef54dd7e7bfacc9afa4",
+      "context": "Pi. perfeito 3 ms. וְקִדַּשׁ, consagração da cabeça do nazireu após expiação.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 35,
+      "ref": "I Kings 8:64",
+      "label": "1 K 8:64",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "context": "Pi. perfeito 3 ms. קִדַּשׁ, rei consagra o centro do pátio para sacrifícios.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 36,
+      "ref": "Genesis 2:3",
+      "label": "Gn 2:3",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-genesis-2.js",
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "context": "Pi. imperfeito consecutivo 3 ms. וַיְקַדֵּשׁ, Deus santifica o sétimo dia.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 37,
+      "ref": "Joshua 7:13",
+      "label": "Jos 7:13",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-joshua-7.js",
+      "blob": "e2dd35f4034c75b8834f445b5bc3c4c0b091af1d",
+      "context": "Pi. imperativo ms. קַדֵּשׁ אֶת־הָעָם, ao lado do Hitpael הִתְקַדְּשׁוּ.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 38,
+      "ref": "Exodus 13:2",
+      "label": "Ex 13:2",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-13.js",
+      "blob": "996293b68c2859a74c8300c75e7efdfa8b1b30c7",
+      "context": "Pi. imperativo ms. קַדֶּשׁ־לִי, consagração dos primogênitos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 39,
+      "ref": "Exodus 29:1",
+      "label": "Ex 29:1",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-29.js",
+      "blob": "d77f979e347ffd15d02e7b4beb7a3e7a2b24082e",
+      "context": "Pi. infinitivo construto לְקַדֵּשׁ אֹתָם, consagração sacerdotal.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 40,
+      "ref": "Exodus 37:28",
+      "label": "Ex 37:28",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-37.js",
+      "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "context": "Divergência documental: versículo descreve fabricação e revestimento dos varais, sem מְקַדֵּשׁ. Contraprova em Ez 37.28, não autoriza emenda; manter referência documental e artigo fora do overlay.",
+      "status": "DIVERGENCIA_DOCUMENTAL"
+    }
+  ],
+  "limitations": [
+    "Censo sequencial parcial; ocorrência 115 anteriormente examinada como contraprova, ainda não somada à contagem sequencial.",
+    "Decisão final e colação complementar pendentes."
+  ]
+}

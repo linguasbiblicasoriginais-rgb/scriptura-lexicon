@@ -1,0 +1,651 @@
+{
+  "module": "087",
+  "ordinal": 8683,
+  "headword": "קָהָל",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "inventory_sha": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+  "parent_head": "296a6cbc0ee87bc954d5ab7ab348b8b097c227a4",
+  "status": "RETIDO_CENSO_CONCLUIDO",
+  "scope": [
+    31,
+    84
+  ],
+  "examined_in_report": 54,
+  "accumulated": 84,
+  "remaining": 0,
+  "source_total": 84,
+  "previous_reports": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-087-08683-censo-fonte-parte1.json",
+      "blob": "df8dcdedf827a16540fd9aff317d533a3a00e17e"
+    }
+  ],
+  "parity": {
+    "tags": 290,
+    "anchors": 84,
+    "tag_parity": true,
+    "protected_equal": true
+  },
+  "corrections": [
+    [
+      "palavra de Jeremias",
+      "para ouvir a palavra de Jeremias"
+    ],
+    [
+      "mais tarde, a melhor parte dela",
+      "posteriormente, a melhor parte dela"
+    ],
+    [
+      "mais geralmente:",
+      "em sentido mais geral:"
+    ]
+  ],
+  "census": [
+    {
+      "occurrence": 31,
+      "ref": "Jeremiah 26:17",
+      "label": "Je 26:17",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-jeremiah-26.js",
+      "blob": "7514d4034886701ed0ed2f2c926b05e4f5bd07dc",
+      "context": "כָּל־קְהַל הָעָם, anciãos dirigem-se à assembleia no episódio do julgamento de Jeremias.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 32,
+      "ref": "Jeremiah 44:15",
+      "label": "44:15",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-jeremiah-44.js",
+      "blob": "29e48ba9d1fac6e756ad513e7ee0ab81fdefa1ee",
+      "context": "קָהָל גָּדוֹל, mulheres e homens respondem a Jeremias no Egito.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 33,
+      "ref": "II Chronicles 20:5",
+      "label": "2 Ch 20:5",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-2-chronicles-20.js",
+      "blob": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+      "context": "בִּקְהַל יְהוּדָה וִירוּשָׁלַיִם, Josafá diante da assembleia no templo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 34,
+      "ref": "II Chronicles 30:25",
+      "label": "30:25",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "Duas formas כָּל־קְהַל יְהוּדָה e כָּל־הַקָּהָל, participantes da Páscoa.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 35,
+      "ref": "Nehemiah 5:13",
+      "label": "Ne 5:13",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-nehemiah-5.js",
+      "blob": "d0e5aa668418419bc24b8b58e98eb65a8489be32",
+      "context": "כָּל־הַקָּהָל, assembleia responde amém e louva YHWH.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 36,
+      "ref": "Joel 2:16",
+      "label": "Jo 2:16",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-joel-2.js",
+      "blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+      "context": "קַדְּשׁוּ קָהָל, convocação e consagração da assembleia para jejum.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 37,
+      "ref": "Psalms 107:32",
+      "label": "ψ 107:32",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-psalms-107.js",
+      "blob": "9b800d7903c6ea7036f07889975f1ee98babe046",
+      "context": "בִּקְהַל־עָם, louvor público, paralelo à sessão dos anciãos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 38,
+      "ref": "Psalms 22:26",
+      "label": "22:26",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-psalms-22.js",
+      "blob": "f95dd3f0d5d404e046b4d622e146b55ca38900c7",
+      "context": "בְּקָהָל רָב, louvor e cumprimento de votos diante dos tementes.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 39,
+      "ref": "II Chronicles 30:13",
+      "label": "2 Ch 30:13",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "קָהָל לָרֹב מְאֹד, grande assembleia em Jerusalém para festa dos pães asmos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 40,
+      "ref": "I Kings 8:65",
+      "label": "1 K 8:65",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "context": "קָהָל גָּדוֹל, Israel celebra festa com Salomão.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 41,
+      "ref": "II Chronicles 7:8",
+      "label": "2 Ch 7:8",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-2-chronicles-7.js",
+      "blob": "3177d5db09215a2c1ac6f5e34a013bc2e7ec32b5",
+      "context": "קָהָל גָּדוֹל מְאֹד, paralelo à festa de 1Rs 8.65.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 42,
+      "ref": "II Chronicles 20:14",
+      "label": "2 Ch 20:14",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-2-chronicles-20.js",
+      "blob": "d29c52aa874183dfc51258fa35e7f829e9bee1d5",
+      "context": "בְּתוֹךְ הַקָּהָל, Espírito de YHWH sobre Jaaziel.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 43,
+      "ref": "Psalms 22:23",
+      "label": "ψ 22:23",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-psalms-22.js",
+      "blob": "f95dd3f0d5d404e046b4d622e146b55ca38900c7",
+      "context": "בְּתוֹךְ קָהָל, louvor e proclamação do nome divino.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 44,
+      "ref": "Micah 2:5",
+      "label": "Mi 2:5",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-micah-2.js",
+      "blob": "72292a388b666cd30a889befb79cd9c94aab166a",
+      "context": "בִּקְהַל יְהוָה, repartição da terra por sorte.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 45,
+      "ref": "Numbers 16:3",
+      "label": "Nu 16:3",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-numbers-16.js",
+      "blob": "154086b39f966970d6a22ad5757f9c06cd259fd9",
+      "context": "קְהַל יְהוָה, assembleia de YHWH, contraste com עֵדָה e verbo וַיִּקָּהֲלוּ.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 46,
+      "ref": "Numbers 20:4",
+      "label": "20:4",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-numbers-20.js",
+      "blob": "27372498104ead68531be07d4e68d825d77d02bb",
+      "context": "קְהַל יְהוָה, povo no deserto.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 47,
+      "ref": "I Chronicles 28:8",
+      "label": "1 Ch 28:8",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-chronicles-28.js",
+      "blob": "e38b9253083b8b884c0dfb8aaecbb666817e1b20",
+      "context": "קְהַל־יְהוָה, todo Israel diante de Deus.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 48,
+      "ref": "Deuteronomy 23:2",
+      "label": "Dt 23:2",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-23.js",
+      "blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+      "context": "בִּקְהַל יְהוָה, restrição de ingresso.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 49,
+      "ref": "Deuteronomy 23:3",
+      "label": "3",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-23.js",
+      "blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+      "context": "Duas ocorrências בִּקְהַל יְהוָה, restrição referente a מַמְזֵר.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 50,
+      "ref": "Deuteronomy 23:4",
+      "label": "4",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-23.js",
+      "blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+      "context": "Duas ocorrências בִּקְהַל יְהוָה, amonitas e moabitas.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 51,
+      "ref": "Deuteronomy 23:9",
+      "label": "9",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-23.js",
+      "blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+      "context": "בִּקְהַל יְהוָה, ingresso da terceira geração.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 52,
+      "ref": "Nehemiah 13:1",
+      "label": "Ne 13:1",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-nehemiah-13.js",
+      "blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+      "context": "בִּקְהַל הָאֱלֹהִים, leitura da lei relativa a amonitas e moabitas.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 53,
+      "ref": "Lamentations 1:10",
+      "label": "La 1:10",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-lamentations-1.js",
+      "blob": "c470b4db93e5307130cb4ec00c643e58a0d6b752",
+      "context": "בַקָּהָל לָךְ, nações cuja entrada na congregação era proibida.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 54,
+      "ref": "Deuteronomy 31:30",
+      "label": "Dt 31:30",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-deuteronomy-31.js",
+      "blob": "3cb090316feed488130b12409edbf08379baa397",
+      "context": "כָּל־קְהַל יִשְׂרָאֵל, Moisés recita o cântico.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 55,
+      "ref": "Joshua 8:35",
+      "label": "Jos 8:35",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-joshua-8.js",
+      "blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "context": "כָּל־קְהַל יִשְׂרָאֵל, Josué lê a lei diante de todo o povo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 56,
+      "ref": "Leviticus 16:17",
+      "label": "Lv 16:17",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-leviticus-16.js",
+      "blob": "330c0b0a8dac154fb42e5a2627e3c74b363b98e0",
+      "context": "כָּל־קְהַל יִשְׂרָאֵל, expiação pelo povo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 57,
+      "ref": "I Kings 8:14",
+      "label": "1 K 8:14",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "context": "Duas ocorrências כָּל־קְהַל יִשְׂרָאֵל, bênção do rei e assembleia em pé.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 58,
+      "ref": "I Kings 8:22",
+      "label": "22",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "context": "כָּל־קְהַל יִשְׂרָאֵל, Salomão diante do altar.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 59,
+      "ref": "I Kings 8:55",
+      "label": "55",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-kings-8.js",
+      "blob": "1cda77c33af9338818dd3de0864adeac462a4b2f",
+      "context": "כָּל־קְהַל יִשְׂרָאֵל, bênção pública.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 60,
+      "ref": "II Chronicles 6:3",
+      "label": "2 Ch 6:3",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-2-chronicles-6.js",
+      "blob": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "context": "Duas ocorrências כָּל־קְהַל יִשְׂרָאֵל, paralelo de 1Rs 8.14.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 61,
+      "ref": "II Chronicles 6:12",
+      "label": "12",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-2-chronicles-6.js",
+      "blob": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "context": "כָּל־קְהַל יִשְׂרָאֵל, Salomão diante do altar, paralelo de 1Rs 8.22.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 62,
+      "ref": "II Chronicles 6:13",
+      "label": "13",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-2-chronicles-6.js",
+      "blob": "b9c658439e4f04d8c93eea751a076311dc7f0219",
+      "context": "כָּל־קְהַל יִשְׂרָאֵל, Salomão ajoelha-se diante da assembleia.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 63,
+      "ref": "I Kings 12:3",
+      "label": "1 K 12:3",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-kings-12.js",
+      "blob": "6571fa69e70f747025dc08dddd2805fa0626813e",
+      "context": "כָּל־קְהַל יִשְׂרָאֵל, reunião diante de Roboão.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 64,
+      "ref": "I Chronicles 13:2",
+      "label": "1 Ch 13:2",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-chronicles-13.js",
+      "blob": "af030ce98116774e22b137c5473602f1660bd405",
+      "context": "לְכֹל קְהַל יִשְׂרָאֵל, Davi consulta a assembleia sobre reunião dos irmãos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 65,
+      "ref": "Exodus 12:6",
+      "label": "Ex 12:6",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-exodus-12.js",
+      "blob": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "context": "כֹּל קְהַל עֲדַת־יִשְׂרָאֵל, abate pascal; proposta textual sobre בני preservada sem alteração.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 66,
+      "ref": "Numbers 14:5",
+      "label": "Nu 14:5",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-numbers-14.js",
+      "blob": "1f198474317acd4f7a30122a071c098b6a92dc3f",
+      "context": "כָּל־קְהַל עֲדַת בְּנֵי יִשְׂרָאֵל, Moisés e Aarão prostram-se; conservar observação sobre 𝔊 e hipótese de fusão.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 67,
+      "ref": "Leviticus 16:33",
+      "label": "Lv 16:33",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-leviticus-16.js",
+      "blob": "330c0b0a8dac154fb42e5a2627e3c74b363b98e0",
+      "context": "כָּל־עַם הַקָּהָל, expiação pelo povo e sacerdotes.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 68,
+      "ref": "Exodus 16:3",
+      "label": "Ex 16:3",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-exodus-16.js",
+      "blob": "6c4f22b8c5c9fdedfd5cb2c1746a114ac3d2bde0",
+      "context": "כָּל־הַקָּהָל הַזֶּה, murmuração por fome no deserto.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 69,
+      "ref": "I Chronicles 13:4",
+      "label": "1 Ch 13:4",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-1-chronicles-13.js",
+      "blob": "af030ce98116774e22b137c5473602f1660bd405",
+      "context": "כָל־הַקָּהָל, concordância da assembleia com proposta de Davi.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 70,
+      "ref": "Leviticus 4:13",
+      "label": "Lv 4:13",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "context": "הַקָּהָל, transgressão inadvertida oculta aos olhos da congregação.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 71,
+      "ref": "Leviticus 4:14",
+      "label": "14",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "context": "הַקָּהָל, oferta pelo pecado da congregação.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 72,
+      "ref": "Leviticus 4:21",
+      "label": "21",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-leviticus-4.js",
+      "blob": "e8a7456f383fb3a898c244b8edebf94a16799c69",
+      "context": "חַטַּאת הַקָּהָל, oferta pelo pecado do corpo comunitário.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 73,
+      "ref": "Ezra 10:12",
+      "label": "Ezr 10:12",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezra-10.js",
+      "blob": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "context": "כָל־הַקָּהָל, resposta pública ao discurso de Esdras.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 74,
+      "ref": "Ezra 10:14",
+      "label": "14",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezra-10.js",
+      "blob": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "context": "לְכָל־הַקָּהָל, chefes representam a comunidade no julgamento dos casamentos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 75,
+      "ref": "Nehemiah 8:2",
+      "label": "Ne 8:2",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-nehemiah-8.js",
+      "blob": "40067b06c202ca8d6cbb1d011640452972001d39",
+      "context": "לִפְנֵי הַקָּהָל, leitura da Torá perante homens, mulheres e ouvintes capazes de entender.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 76,
+      "ref": "Nehemiah 8:17",
+      "label": "17",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-nehemiah-8.js",
+      "blob": "40067b06c202ca8d6cbb1d011640452972001d39",
+      "context": "כָל־הַקָּהָל הַשָּׁבִים מִן־הַשְּׁבִי, retornados celebram festa das tendas.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 77,
+      "ref": "Ezra 10:8",
+      "label": "Ezr 10:8",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-ezra-10.js",
+      "blob": "cacdd6836f49769f6c2425de8d588da034d943f9",
+      "context": "מִקְּהַל הַגּוֹלָה, exclusão da comunidade dos exilados.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 78,
+      "ref": "Psalms 149:1",
+      "label": "ψ 149:1",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-psalms-149.js",
+      "blob": "e72c4e161e9a4e173175b0a911f5cd2c1144df0c",
+      "context": "בִּקְהַל חֲסִידִים, louvor na congregação dos fiéis.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 79,
+      "ref": "Psalms 89:6",
+      "label": "ψ 89:6",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-psalms-89.js",
+      "blob": "cac37de2493c96efdb6aff0af54db1786f12a2a2",
+      "context": "בִּקְהַל קְדֹשִׁים, assembleia celestial; conservar sinal extraordinário da grafia documental.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 80,
+      "ref": "Genesis 35:11",
+      "label": "Gn 35:11",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-genesis-35.js",
+      "blob": "a08ebf56e957c904a09ae21bbcfa30813a323e59",
+      "context": "קְהַל גּוֹיִם, promessa de descendência e nações a Jacó.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 81,
+      "ref": "Genesis 28:3",
+      "label": "Gn 28:3",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-genesis-28.js",
+      "blob": "b69f210eed61b24dc4604e7d48cee368500012ae",
+      "context": "לִקְהַל עַמִּים, bênção de multiplicação a Jacó.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 82,
+      "ref": "Genesis 48:4",
+      "label": "48:4",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-genesis-48.js",
+      "blob": "c4827686d4e953ee20b49eba296e0740c7ac7a21",
+      "context": "לִקְהַל עַמִּים, recordação da promessa divina.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 83,
+      "ref": "Numbers 22:4",
+      "label": "Nu 22:4",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-numbers-22.js",
+      "blob": "bfdd5c40850ab75f0d0ddabf20f0cb1422d4e54c",
+      "context": "הַקָּהָל, multidão de Israel temida por Moabe, também citada em 1b.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 84,
+      "ref": "Proverbs 21:16",
+      "label": "Pr 21:16",
+      "kind": "UXLC",
+      "ordinal": 8683,
+      "path": "scriptures/texts/uxlc-proverbs-21.js",
+      "blob": "877bc351bf7ba926e222443b727e4464c0b8e582",
+      "context": "בִּקְהַל רְפָאִים, grupo dos mortos, consequência do desvio da prudência.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    }
+  ],
+  "held": [
+    {
+      "ordinal": 8683,
+      "ref": "BDB, קָהָל",
+      "reason": "Ne 7:66 no rótulo aponta a Nehemiah 7:65 (sem קהל); UXLC 7:66 contém כָּל־הַקָּהָל, paralelo a Ed 2.64. Dt 5:19 no rótulo aponta a Deuteronomy 5:17, sem o substantivo; UXLC 5:22 contém כָּל־קְהַלְכֶם. Nenhuma emenda autorizada. Ez 38:7 grafia defectiva frente ao BDB, Jr 50:9 נוים/גוים e Sl 89:6 sinal documental preservados.",
+      "draft": "relatorios/bdbh-pt-2026-12-17-087-08683-rascunho-retido.json",
+      "draft_blob": "4b62bf0152a68e5a174ca2004ac445e4daf376fb"
+    }
+  ],
+  "limitations": [
+    "Censo das 84 âncoras completo; contagens agregadas da fonte e referências bibliográficas preservadas, sem alegar enumeração de todas as ocorrências não vinculadas. Fac-símile não inspecionado. Overlay não alterado."
+  ]
+}

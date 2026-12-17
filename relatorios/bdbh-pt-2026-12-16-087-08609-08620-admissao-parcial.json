@@ -1,0 +1,374 @@
+{
+  "module": "087",
+  "parent_head": "c704e01298ccb92161eee4b2b5040df0d837cf11",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "scope": [
+    8609,
+    8610,
+    8611,
+    8612,
+    8614,
+    8615,
+    8616,
+    8617,
+    8618,
+    8619,
+    8620
+  ],
+  "admitted_ordinals": [
+    8610,
+    8611,
+    8612,
+    8614,
+    8615,
+    8616,
+    8617,
+    8618,
+    8619,
+    8620
+  ],
+  "held": [
+    {
+      "ordinal": 8609,
+      "ref": "BDB, צָרָה³",
+      "status": "BLOQUEADO_DIVERGENCIA_DESTINO_DOCUMENTAL",
+      "reason": "Fonte cita Ecclus 37:11 (Eclesiástico), porém data-ref Ezekiel 37:11 e href /Ezekiel.37.11. UXLC Ez 37:11 não atesta o termo. Não alterar tabela protegida nem substituir destino sem autorização.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08609-08620-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08609-rascunho-retido.json"
+    }
+  ],
+  "pending_ordinals": [
+    8602,
+    8603,
+    8605,
+    8607,
+    8608,
+    8613,
+    8621,
+    8622,
+    8623,
+    8624,
+    8625,
+    8626,
+    8627,
+    8628,
+    8629,
+    8630,
+    8631,
+    8632,
+    8633,
+    8634,
+    8635,
+    8636,
+    8637,
+    8638,
+    8639,
+    8640,
+    8641,
+    8642,
+    8643,
+    8644,
+    8645,
+    8646,
+    8647,
+    8648,
+    8649,
+    8650,
+    8651,
+    8652,
+    8653,
+    8654,
+    8655,
+    8656,
+    8657,
+    8658,
+    8659,
+    8660,
+    8661,
+    8662,
+    8663,
+    8664,
+    8665,
+    8666,
+    8667,
+    8668,
+    8669,
+    8670,
+    8671,
+    8672,
+    8673,
+    8674,
+    8675,
+    8676,
+    8677,
+    8678,
+    8679,
+    8680,
+    8681,
+    8682,
+    8683,
+    8684,
+    8685,
+    8686,
+    8687,
+    8688,
+    8689,
+    8690,
+    8691,
+    8692,
+    8693,
+    8694,
+    8695,
+    8696,
+    8697,
+    8698,
+    8699,
+    8700
+  ],
+  "parity": [
+    {
+      "ordinal": 8609,
+      "tags": 14,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8610,
+      "tags": 23,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8611,
+      "tags": 30,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8612,
+      "tags": 16,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8614,
+      "tags": 16,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8615,
+      "tags": 8,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8616,
+      "tags": 14,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8617,
+      "tags": 8,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8618,
+      "tags": 14,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8619,
+      "tags": 28,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8620,
+      "tags": 6,
+      "identical": true,
+      "protectedIdentical": true
+    }
+  ],
+  "census": [
+    {
+      "ordinal": 8609,
+      "occurrence": 1,
+      "ref": "Ezekiel 37:11",
+      "blob": "c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e",
+      "observed": "יָבְשׁ֧וּ עַצְמוֹתֵ֛ינוּ וְאָבְדָ֥ה תִקְוָתֵ֖נוּ",
+      "status": "DIVERGENCIA_LIVRO_ECLESIASTICO_EZEQUIEL"
+    },
+    {
+      "ordinal": 8609,
+      "occurrence": 2,
+      "ref": "I Samuel 1:6",
+      "blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+      "observed": "וְכִֽעֲסַ֤תָּה צָֽרָתָהּ֙ גַּם־כַּ֔עַס",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8610,
+      "occurrence": 1,
+      "ref": "Leviticus 18:18",
+      "blob": "e69330ec64f9f59ad4e0f4a31bc8d3b61f1d2c97",
+      "observed": "לִצְרֹ֗ר לְגַלּ֧וֹת עֶרְוָתָ֛הּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8612,
+      "occurrence": 1,
+      "ref": "Isaiah 5:28",
+      "blob": "fd16df89072013af1f61a4f863507f6a4c25ba57",
+      "observed": "פַּרְס֤וֹת סוּסָיו֙ כַּצַּ֣ר נֶחְשָׁ֔בוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8614,
+      "occurrence": 1,
+      "ref": "II Samuel 17:13",
+      "blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "observed": "לֹא־נִמְצָ֥א שָׁ֖ם גַּם־צְרֽוֹר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8614,
+      "occurrence": 2,
+      "ref": "Amos 9:9",
+      "blob": "7f7dc103a91150d7fa7843526c11fcc52c09c81b",
+      "observed": "בַּכְּבָרָ֔ה וְלֹֽא־יִפֹּ֥ול צְר֖וֹר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8615,
+      "occurrence": 1,
+      "ref": "I Samuel 9:1",
+      "blob": "76d541de07de1a1b09a191cece7032c6fd4af512",
+      "observed": "קִ֣ישׁ בֶּן־אֲבִיאֵ֞ל בֶּן־צְר֧וֹר",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8616,
+      "occurrence": 1,
+      "ref": "Judges 7:22",
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "observed": "בֵּ֤ית הַשִּׁטָּה֙ צְֽרֵרָ֔תָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8617,
+      "occurrence": 1,
+      "ref": "I Chronicles 4:7",
+      "blob": "6adc23bcd911fc86447f65e434d41b26ba9cb2d1",
+      "observed": "וּבְנֵ֖י חֶלְאָ֑ה צֶ֥רֶת",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8618,
+      "occurrence": 1,
+      "ref": "Joshua 13:19",
+      "blob": "f8a0e6346a918a4f9471dd8ed8a4f05287f0631b",
+      "observed": "וְצֶ֥רֶת הַשַּׁ֖חַר בְּהַ֥ר הָעֵֽמֶק",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8619,
+      "occurrence": 1,
+      "ref": "Joshua 3:16",
+      "blob": "68ae8eb98b3d088286843b3673ef08d653f86551",
+      "observed": "מִצַּ֣ד צָֽרְתָ֔ן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8619,
+      "occurrence": 2,
+      "ref": "I Kings 7:46",
+      "blob": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+      "observed": "בֵּ֥ין סֻכּ֖וֹת וּבֵ֥ין צָרְתָֽן",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8619,
+      "occurrence": 3,
+      "ref": "II Chronicles 4:17",
+      "blob": "2f2c0195789fa6a75c4ffb1c0ee8bf41280a078e",
+      "observed": "בֵּ֥ין סֻכּ֖וֹת וּבֵ֥ין צְרֵדָֽתָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8619,
+      "occurrence": 4,
+      "ref": "I Kings 4:12",
+      "blob": "3ffd935ccde28385aca7571ab72ba505aab424e2",
+      "observed": "אֵ֨צֶל צָרְתַ֜נָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8619,
+      "occurrence": 5,
+      "ref": "Judges 7:22",
+      "blob": "e36932ce1308d06ee02c1c354581773bc2bb2040",
+      "observed": "בֵּ֤ית הַשִּׁטָּה֙ צְֽרֵרָ֔תָה",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8619,
+      "occurrence": 6,
+      "ref": "I Kings 11:26",
+      "blob": "a6d88fc9119030a80ae406ecc755ad8597f361dd",
+      "observed": "מִן־הַצְּרֵדָ֗ה",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "changed": [
+      8601,
+      8604,
+      8606,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620
+    ],
+    "changedRows": [
+      8601,
+      8604,
+      8606,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620
+    ],
+    "portugueseSections": 13,
+    "internalLinks": 31,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "notes": [
+    "8611 e 8620 não contêm âncoras; conferência documental sem censo bíblico.",
+    "8619 conserva o parêntese de fechamento sem abertura antes da variante grega como na fonte; não emendado.",
+    "8616 remissão q.v. preservada sem criar destino não documentado."
+  ],
+  "limitations": "Censo completo apenas nos artigos decididos, DOM e auditoria atômica pendentes. Não houve integração nem deployment 087."
+}

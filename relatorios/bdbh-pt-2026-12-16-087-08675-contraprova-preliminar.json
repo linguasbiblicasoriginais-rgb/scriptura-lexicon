@@ -1,0 +1,45 @@
+{
+  "module": "087",
+  "ordinal": 8675,
+  "headword": "קָדַשׁ",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "inventory_sha": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+  "parent_head": "5e971b6cf0b98a9d576d44ca8aea46fa65f7e157",
+  "status": "CONTRAPROVA_PRELIMINAR_SEM_DECISAO_FINAL",
+  "draft_blob": "331ffef6ba9a5cb7ce2a30469c98e78077c1469d",
+  "parity": {
+    "tags": 674,
+    "anchors": 204,
+    "translated_segments": 131,
+    "tag_parity": true,
+    "anchor_parity": true,
+    "protected_equal": true
+  },
+  "findings": [
+    {
+      "occurrence": 40,
+      "ref": "Exodus 37:28",
+      "label": "Ex 37:28",
+      "path": "scriptures/texts/uxlc-exodus-37.js",
+      "blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "verse": "וַיַּ֥עַשׂ אֶת־הַבַּדִּ֖ים עֲצֵ֣י שִׁטִּ֑ים וַיְצַ֥ף אֹתָ֖ם זָהָֽב׃",
+      "context": "Fabricação e revestimento de varais; não contém o particípio מְקַדֵּשׁ indicado no paradigma Pi.",
+      "status": "DIVERGENCIA_DOCUMENTAL"
+    },
+    {
+      "occurrence": 115,
+      "ref": "Ezekiel 37:28",
+      "label": "37:28",
+      "path": "scriptures/texts/uxlc-ezekiel-37.js",
+      "blob": "c0f5ee3d4a20d454ed8aa64cae7d3136e3a4e98e",
+      "verse": "וְיָֽדְעוּ֙ הַגּוֹיִ֔ם כִּ֚י אֲנִ֣י יְהוָ֔ה מְקַדֵּ֖שׁ אֶת־יִשְׂרָאֵ֑ל בִּהְי֧וֹת מִקְדָּשִׁ֛י בְּתוֹכָ֖ם לְעוֹלָֽם׃",
+      "context": "מְקַדֵּשׁ אֶת־יִשְׂרָאֵל, particípio Pi. de קָדַשׁ, Deus como agente; possível destino do paradigma, não emenda autorizada.",
+      "status": "CONTRAPROVA_DOCUMENTAL"
+    }
+  ],
+  "limitations": [
+    "Censo integral de 204 âncoras não concluído; não incrementa contagem certificada.",
+    "Fac-símile não inspecionado; não se corrige a fonte nem o formatador.",
+    "Regressão JS do overlay não reexecutada, overlay inalterado."
+  ]
+}

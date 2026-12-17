@@ -1,0 +1,510 @@
+{
+  "module": "087",
+  "parent_head": "a699001ccfe353fa4bf8ea70ee9724f64a9d5103",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "scope": [
+    8642,
+    8644,
+    8646,
+    8648,
+    8650,
+    8651,
+    8652,
+    8656,
+    8657,
+    8658,
+    8660
+  ],
+  "admitted_ordinals": [
+    8644,
+    8646,
+    8648,
+    8650,
+    8651,
+    8652,
+    8656,
+    8657,
+    8658
+  ],
+  "held": [
+    {
+      "ordinal": 8642,
+      "ref": "BDB, קִבְרוֹת הַתַּאֲוָה",
+      "status": "BLOQUEADO_DIVERGENCIA_DESTINO_DOCUMENTAL",
+      "reason": "A âncora abreviada 17 depois de Nm 33:16 aponta a Nm 11:17, que não contém o topônimo. Nm 33:17 no UXLC contém מִקִּבְרֹ֣ת הַֽתַּאֲוָ֑ה. Não alterar data-ref ou tabela protegida.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 8660,
+      "ref": "BDB, קְרוּמִים",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL_FORMA_PARALELA",
+      "reason": "O lema digital קְרוּמִים e sua abreviação divergem de קְדוּמִ֖ים em Jz 5:21. Retenção até confronto com impresso, sem correção conjectural.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-admissao-parcial.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08642-08660-rascunhos-retidos.json"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8642,
+      "tags": 28,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8644,
+      "tags": 6,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8646,
+      "tags": 16,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8648,
+      "tags": 22,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8650,
+      "tags": 10,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8651,
+      "tags": 16,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8652,
+      "tags": 64,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8656,
+      "tags": 45,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8657,
+      "tags": 30,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8658,
+      "tags": 14,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8660,
+      "tags": 30,
+      "identical": true,
+      "protectedIdentical": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Numbers 11:34",
+      "label": "Nu 11:34",
+      "kind": "UXLC",
+      "ordinal": 8642,
+      "verse": "וַיִּקְרָ֛א אֶת־שֵֽׁם־הַמָּק֥וֹם הַה֖וּא קִבְר֣וֹת הַֽתַּאֲוָ֑ה כִּי־שָׁם֙ קָֽבְר֔וּ אֶת־הָעָ֖ם הַמִּתְאַוִּֽים׃",
+      "blob": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "path": "scriptures/texts/uxlc-numbers-11.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Numbers 11:34",
+      "label": "Nu 11:34",
+      "kind": "UXLC",
+      "ordinal": 8642,
+      "verse": "וַיִּקְרָ֛א אֶת־שֵֽׁם־הַמָּק֥וֹם הַה֖וּא קִבְר֣וֹת הַֽתַּאֲוָ֑ה כִּי־שָׁם֙ קָֽבְר֔וּ אֶת־הָעָ֖ם הַמִּתְאַוִּֽים׃",
+      "blob": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "path": "scriptures/texts/uxlc-numbers-11.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Numbers 11:35",
+      "label": "35",
+      "kind": "UXLC",
+      "ordinal": 8642,
+      "verse": "מִקִּבְר֧וֹת הַֽתַּאֲוָ֛ה נָסְע֥וּ הָעָ֖ם חֲצֵר֑וֹת וַיִּהְי֖וּ בַּחֲצֵרֽוֹת׃",
+      "blob": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "path": "scriptures/texts/uxlc-numbers-11.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Numbers 33:16",
+      "label": "33:16",
+      "kind": "UXLC",
+      "ordinal": 8642,
+      "verse": "וַיִּסְע֖וּ מִמִּדְבַּ֣ר סִינָ֑י וַֽיַּחֲנ֖וּ בְּקִבְרֹ֥ת הַֽתַּאֲוָֽה׃",
+      "blob": "435f8d8a061427bcd849219c325bb9898df83216",
+      "path": "scriptures/texts/uxlc-numbers-33.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Numbers 11:17",
+      "label": "17",
+      "kind": "UXLC",
+      "ordinal": 8642,
+      "verse": "וְיָרַדְתִּ֗י וְדִבַּרְתִּ֣י עִמְּךָ֮ שָׁם֒ וְאָצַלְתִּ֗י מִן־הָר֛וּחַ אֲשֶׁ֥ר עָלֶ֖יךָ וְשַׂמְתִּ֣י עֲלֵיהֶ֑ם וְנָשְׂא֤וּ אִתְּךָ֙ בְּמַשָּׂ֣א הָעָ֔ם וְלֹא־תִשָּׂ֥א אַתָּ֖ה לְבַדֶּֽךָ׃",
+      "blob": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "path": "scriptures/texts/uxlc-numbers-11.js",
+      "status": "DIVERGENTE_DESTINO_DOCUMENTAL",
+      "alternative": {
+        "ref": "Numbers 33:17",
+        "blob": "435f8d8a061427bcd849219c325bb9898df83216",
+        "verse": "וַיִּסְע֖וּ מִקִּבְרֹ֣ת הַֽתַּאֲוָ֑ה וַֽיַּחֲנ֖וּ בַּחֲצֵרֹֽת׃"
+      }
+    },
+    {
+      "occurrence": 6,
+      "ref": "Deuteronomy 9:22",
+      "label": "Dt 9:22",
+      "kind": "UXLC",
+      "ordinal": 8642,
+      "verse": "וּבְתַבְעֵרָה֙ וּבְמַסָּ֔ה וּבְקִבְרֹ֖ת הַֽתַּאֲוָ֑ה מַקְצִפִ֥ים הֱיִיתֶ֖ם אֶת־יְהוָֽה׃",
+      "blob": "105e375b70d57e1965702dde1df17ef16e9e1226",
+      "path": "scriptures/texts/uxlc-deuteronomy-9.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8644,
+      "occurrence": 1,
+      "ref": "BDB, קֵבָה",
+      "label": "קֵבָה",
+      "kind": "LEXICAL",
+      "blob": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "observed": "ordinal 8630; artigo contém explicitamente forma sufixada קֳבָתָהּ.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Ezekiel 27:19",
+      "label": "Ez 27:19",
+      "kind": "UXLC",
+      "ordinal": 8648,
+      "verse": "וְדָ֤ן וְיָוָן֙ מְאוּזָּ֔ל בְּעִזְבוֹנַ֖יִךְ נָתָ֑נּוּ בַּרְזֶ֤ל עָשׁוֹת֙ קִדָּ֣ה וְקָנֶ֔ה בְּמַעֲרָבֵ֖ךְ הָיָֽה׃",
+      "blob": "5e8f0269d5f96a3c0525985f6e390c8ec9fa2c43",
+      "path": "scriptures/texts/uxlc-ezekiel-27.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Exodus 30:24",
+      "label": "Ex 30:24",
+      "kind": "UXLC",
+      "ordinal": 8648,
+      "verse": "וְקִדָּ֕ה חֲמֵ֥שׁ מֵא֖וֹת בְּשֶׁ֣קֶל הַקֹּ֑דֶשׁ וְשֶׁ֥מֶן זַ֖יִת הִֽין׃",
+      "blob": "caaab219b2cf854607619882e330323fcfc6da5a",
+      "path": "scriptures/texts/uxlc-exodus-30.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Deuteronomy 28:22",
+      "label": "Dt 28:22",
+      "kind": "UXLC",
+      "ordinal": 8650,
+      "verse": "יַכְּכָ֣ה יְ֠הוָה בַּשַּׁחֶ֨פֶת וּבַקַּדַּ֜חַת וּבַדַּלֶּ֗קֶת וּבַֽחַרְחֻר֙ וּבַחֶ֔רֶב וּבַשִּׁדָּפ֖וֹן וּבַיֵּרָק֑וֹן וּרְדָפ֖וּךָ עַ֥ד אָבְדֶֽךָ׃",
+      "blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "path": "scriptures/texts/uxlc-deuteronomy-28.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Leviticus 26:16",
+      "label": "Lv 26:16",
+      "kind": "UXLC",
+      "ordinal": 8650,
+      "verse": "אַף־אֲנִ֞י אֽ͏ֶעֱשֶׂה־זֹּ֣את לָכֶ֗ם וְהִפְקַדְתִּ֨י עֲלֵיכֶ֤ם בֶּֽהָלָה֙ אֶת־הַשַּׁחֶ֣פֶת וְאֶת־הַקַּדַּ֔חַת מְכַלּ֥וֹת עֵינַ֖יִם וּמְדִיבֹ֣ת נָ֑פֶשׁ וּזְרַעְתֶּ֤ם לָרִיק֙ זַרְעֲכֶ֔ם וַאֲכָלֻ֖הוּ אֹיְבֵיכֶֽם׃",
+      "blob": "8e110d93b71a7f934ee145be2227ceeb88b15a32",
+      "path": "scriptures/texts/uxlc-leviticus-26.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 54:12",
+      "label": "Is 54:12",
+      "kind": "UXLC",
+      "ordinal": 8651,
+      "verse": "וְשַׂמְתִּ֤י כַּֽדְכֹד֙ שִׁמְשֹׁתַ֔יִךְ וּשְׁעָרַ֖יִךְ לְאַבְנֵ֣י אֶקְדָּ֑ח וְכָל־גְּבוּלֵ֖ךְ לְאַבְנֵי־חֵֽפֶץ׃",
+      "blob": "69926613e17766df1597e2614e1e0b4681525498",
+      "path": "scriptures/texts/uxlc-isaiah-54.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Isaiah 23:7",
+      "label": "Is 23:7",
+      "kind": "UXLC",
+      "ordinal": 8656,
+      "verse": "הֲזֹ֥את לָכֶ֖ם עַלִּיזָ֑ה מִֽימֵי־קֶ֤דֶם קַדְמָתָהּ֙ יֹבִל֣וּהָ רַגְלֶ֔יהָ מֵֽרָח֖וֹק לָגֽוּר׃",
+      "blob": "2b20624fffd313d01a2135dfc574183fbce13b49",
+      "path": "scriptures/texts/uxlc-isaiah-23.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Ezekiel 16:55",
+      "label": "Ez 16:55",
+      "kind": "UXLC",
+      "ordinal": 8656,
+      "verse": "וַאֲחוֹתַ֗יִךְ סְדֹ֤ם וּבְנוֹתֶ֙יהָ֙ תָּשֹׁ֣בְןָ לְקַדְמָתָ֔ן וְשֹֽׁמְרוֹן֙ וּבְנוֹתֶ֔יהָ תָּשֹׁ֖בְןָ לְקַדְמָתָ֑ן וְאַתְּ֙ וּבְנוֹתַ֔יִךְ תְּשֻׁבֶ֖ינָה לְקַדְמַתְכֶֽן׃",
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "path": "scriptures/texts/uxlc-ezekiel-16.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Ezekiel 16:55",
+      "label": "55",
+      "kind": "UXLC",
+      "ordinal": 8656,
+      "verse": "וַאֲחוֹתַ֗יִךְ סְדֹ֤ם וּבְנוֹתֶ֙יהָ֙ תָּשֹׁ֣בְןָ לְקַדְמָתָ֔ן וְשֹֽׁמְרוֹן֙ וּבְנוֹתֶ֔יהָ תָּשֹׁ֖בְןָ לְקַדְמָתָ֑ן וְאַתְּ֙ וּבְנוֹתַ֔יִךְ תְּשֻׁבֶ֖ינָה לְקַדְמַתְכֶֽן׃",
+      "blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "path": "scriptures/texts/uxlc-ezekiel-16.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Ezekiel 36:11",
+      "label": "36:11",
+      "kind": "UXLC",
+      "ordinal": 8656,
+      "verse": "וְהִרְבֵּיתִ֧י עֲלֵיכֶ֛ם אָדָ֥ם וּבְהֵמָ֖ה וְרָב֣וּ וּפָר֑וּ וְהוֹשַׁבְתִּ֨י אֶתְכֶ֜ם כְּקַדְמֽוֹתֵיכֶ֗ם וְהֵטִֽבֹתִי֙ מֵרִאשֹׁ֣תֵיכֶ֔ם וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃",
+      "blob": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "path": "scriptures/texts/uxlc-ezekiel-36.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Psalms 129:6",
+      "label": "ψ 129:6",
+      "kind": "UXLC",
+      "ordinal": 8656,
+      "verse": "יִ֭הְיוּ כַּחֲצִ֣יר גַּגּ֑וֹת שֶׁקַּדְמַ֖ת שָׁלַ֣ף יָבֵֽשׁ׃",
+      "blob": "8cec5e6fb16f9dee3f96a1af5fa02ea238f623e4",
+      "path": "scriptures/texts/uxlc-psalms-129.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 2:14",
+      "label": "Gn 2:14",
+      "kind": "UXLC",
+      "ordinal": 8657,
+      "verse": "וְשֵׁ֨ם הַנָּהָ֤ר הַשְּׁלִישִׁי֙ חִדֶּ֔קֶל ה֥וּא הַֽהֹלֵ֖ךְ קִדְמַ֣ת אַשּׁ֑וּר וְהַנָּהָ֥ר הָֽרְבִיעִ֖י ה֥וּא פְרָֽת׃",
+      "blob": "71ba85bb1f32e935646d884da3b581d4a30c90dc",
+      "path": "scriptures/texts/uxlc-genesis-2.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Genesis 4:16",
+      "label": "4:16",
+      "kind": "UXLC",
+      "ordinal": 8657,
+      "verse": "וַיֵּ֥צֵא קַ֖יִן מִלִּפְנֵ֣י יְהוָ֑ה וַיֵּ֥שֶׁב בְּאֶֽרֶץ־נ֖וֹד קִדְמַת־עֵֽדֶן׃",
+      "blob": "30edf61d1ac16b182b303ba554cab6ecbdf6e924",
+      "path": "scriptures/texts/uxlc-genesis-4.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Ezekiel 39:11",
+      "label": "Ez 39:11",
+      "kind": "UXLC",
+      "ordinal": 8657,
+      "verse": "וְהָיָ֣ה בַיּ֣וֹם הַה֡וּא אֶתֵּ֣ן לְגוֹג֩ ׀ מְקֽוֹם־שָׁ֨ם קֶ֜בֶר בְּיִשְׂרָאֵ֗ל גֵּ֤י הָעֹֽבְרִים֙ קִדְמַ֣ת הַיָּ֔ם וְחֹסֶ֥מֶת הִ֖יא אֶת־הָעֹֽבְרִ֑ים וְקָ֣בְרוּ שָׁ֗ם אֶת־גּוֹג֙ וְאֶת־כָּל־הֲמוֹנֹ֔ה וְקָ֣רְא֔וּ גֵּ֖יא הֲמ֥וֹן גּֽוֹג׃",
+      "blob": "07c4e3527810fcd0272bcb86df4aae3a7b49027f",
+      "path": "scriptures/texts/uxlc-ezekiel-39.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "I Samuel 13:5",
+      "label": "1 S 13:5",
+      "kind": "UXLC",
+      "ordinal": 8657,
+      "verse": "וּפְלִשְׁתִּ֞ים נֶאֶסְפ֣וּ ׀ לְהִלָּחֵ֣ם עִם־יִשְׂרָאֵ֗ל שְׁלֹשִׁ֨ים אֶ֤לֶף רֶ֙כֶב֙ וְשֵׁ֤שֶׁת אֲלָפִים֙ פָּרָשִׁ֔ים וְעָ֕ם כַּח֛וֹל אֲשֶׁ֥ר עַל־שְׂפַֽת־הַיָּ֖ם לָרֹ֑ב וַֽיַּעֲלוּ֙ וַיַּחֲנ֣וּ בְמִכְמָ֔שׂ קִדְמַ֖ת בֵּ֥ית אָֽוֶן׃",
+      "blob": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+      "path": "scriptures/texts/uxlc-1-samuel-13.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Genesis 25:15",
+      "label": "Gn 25:15",
+      "kind": "UXLC",
+      "ordinal": 8658,
+      "verse": "חֲדַ֣ד וְתֵימָ֔א יְט֥וּר נָפִ֖ישׁ וָקֵֽדְמָה׃",
+      "blob": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+      "path": "scriptures/texts/uxlc-genesis-25.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "I Chronicles 1:31",
+      "label": "1 Ch 1:31",
+      "kind": "UXLC",
+      "ordinal": 8658,
+      "verse": "יְט֥וּר נָפִ֖ישׁ וָקֵ֑דְמָה אֵ֥לֶּה הֵ֖ם בְּנֵ֥י יִשְׁמָעֵֽאל׃",
+      "blob": "eb4be5f60e9b508bd36f0f5f7e86b8c43d456497",
+      "path": "scriptures/texts/uxlc-1-chronicles-1.js",
+      "status": "COMPATIVEL"
+    },
+    {
+      "ordinal": 8658,
+      "occurrence": 3,
+      "ref": "BDB, קֵ֫דֶם",
+      "label": "קֵדֶם",
+      "kind": "LEXICAL",
+      "blob": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+      "observed": "ordinal 8655, i. forma direcional קִ֫דְמָה, em oposição ao nome próprio II.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 1,
+      "ref": "Judges 5:21",
+      "label": "Ju 5:21",
+      "kind": "UXLC",
+      "ordinal": 8660,
+      "verse": "נַ֤חַל קִישׁוֹן֙ גְּרָפָ֔ם נַ֥חַל קְדוּמִ֖ים נַ֣חַל קִישׁ֑וֹן תִּדְרְכִ֥י נַפְשִׁ֖י עֹֽז׃",
+      "blob": "b28e6b1e893b73fb2121ce52a31a3a1cb920ec48",
+      "path": "scriptures/texts/uxlc-judges-5.js",
+      "status": "DIVERGENTE_FORMA_DOCUMENTAL",
+      "note": "O lema digital קְרוּמִים e sua abreviação divergem de קְדוּמִ֖ים em Jz 5:21. Retenção até confronto com impresso, sem correção conjectural."
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "changed": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639,
+      8644,
+      8646,
+      8648,
+      8650,
+      8651,
+      8652,
+      8656,
+      8657,
+      8658
+    ],
+    "changedRows": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639,
+      8644,
+      8646,
+      8648,
+      8650,
+      8651,
+      8652,
+      8656,
+      8657,
+      8658
+    ],
+    "delta": [
+      8644,
+      8646,
+      8648,
+      8650,
+      8651,
+      8652,
+      8656,
+      8657,
+      8658
+    ],
+    "deltaRows": [
+      8644,
+      8646,
+      8648,
+      8650,
+      8651,
+      8652,
+      8656,
+      8657,
+      8658
+    ],
+    "previousRecordsPreserved": true,
+    "portugueseSections": 37,
+    "internalLinks": 123,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb"
+  },
+  "limitations": "Censo integral dos 11 artigos independentes do terceiro sublote. DOM, fac-símile, auditoria atômica e integração pendentes."
+}

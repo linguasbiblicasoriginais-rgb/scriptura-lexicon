@@ -1,0 +1,143 @@
+{
+  "module": "087",
+  "parent_head": "c8c1d77b392cc3d8b11d87ab5ba1637fd2883283",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "scope": [
+    8635,
+    8640
+  ],
+  "admitted_ordinals": [],
+  "held": [
+    {
+      "ordinal": 8635,
+      "ref": "BDB, קָבַץ",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL_FORMA_PARALELA",
+      "reason": "Sl 41:7: a citação abreviada לִבּוֹ וִק׳־אָוֶן לוֹ diverge de לִבּוֹ יִקְבָּץ־אָוֶן לוֹ no UXLC. Ez 29:5: a emenda impressa na fonte digital תִּקָּכֵר apresenta anomalia de radical em confronto com a remissão interna a קָבַר (8640), cuja seção Niph. documenta a proposta de leitura; não reconstruir sem testemunho impresso. Destinos bíblicos e remissões localizados; retenção documental, sem alteração de fonte ou tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08635-08640-fechamento-sublote2.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08635-08640-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 8640,
+      "ref": "BDB, קָבַר",
+      "status": "BLOQUEADO_DIVERGENCIA_DOCUMENTAL_FORMA_PARALELA",
+      "reason": "Gn 47:30: forma paradigmática documental וּקְבַרִתַּנְי diverge de וּקְבַרְתַּנִי no UXLC. Retenção cautelar até confronto com impresso. A citação de 1Rs 2:34 no Qal é paralelo locativo (בְּבֵיתוֹ) em Niph., não corrigida. Ez 29:5 é emenda conjectural expressa, não erro de destino.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08635-08640-fechamento-sublote2.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08635-08640-rascunhos-retidos.json"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8635,
+      "tags": 577,
+      "identical": true,
+      "protectedIdentical": true
+    },
+    {
+      "ordinal": 8640,
+      "tags": 294,
+      "identical": true,
+      "protectedIdentical": true
+    }
+  ],
+  "formatChecks": [
+    {
+      "ordinal": 8635,
+      "mechanical": "PASS",
+      "links": 152,
+      "contextualBlock": "Sl 41:7: a citação abreviada לִבּוֹ וִק׳־אָוֶן לוֹ diverge de לִבּוֹ יִקְבָּץ־אָוֶן לוֹ no UXLC. Ez 29:5: a emenda impressa na fonte digital תִּקָּכֵר apresenta anomalia de radical em confronto com a remissão interna a קָבַר (8640), cuja seção Niph. documenta a proposta de leitura; não reconstruir sem testemunho impresso. Destinos bíblicos e remissões localizados; retenção documental, sem alteração de fonte ou tabela."
+    },
+    {
+      "ordinal": 8640,
+      "mechanical": "PASS",
+      "links": 68,
+      "contextualBlock": "Gn 47:30: forma paradigmática documental וּקְבַרִתַּנְי diverge de וּקְבַרְתַּנִי no UXLC. Retenção cautelar até confronto com impresso. A citação de 1Rs 2:34 no Qal é paralelo locativo (בְּבֵיתוֹ) em Niph., não corrigida. Ez 29:5 é emenda conjectural expressa, não erro de destino."
+    }
+  ],
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "changed": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639
+    ],
+    "changedRows": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639
+    ],
+    "portugueseSections": 28,
+    "internalLinks": 105,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "overlay": "ca2c4af486880a2693260aff3fb2880ff2d3e6d7"
+  },
+  "census": "relatorios/bdbh-pt-2026-12-16-087-08635-08640-censo-contextual.json",
+  "census_blob": "f402706dc72050cba6f7fed45c8a5d69b01a6960",
+  "census_count": 220,
+  "second_sublot": {
+    "range": [
+      8621,
+      8640
+    ],
+    "admitted": 13,
+    "held": 7,
+    "pending": 0,
+    "census": 298
+  },
+  "limitations": "Rascunhos integrais colacionados contra fonte digital. Retenção por divergências documentais; fac-símile, DOM, integração, auditoria atômica e reinvestigações históricas não certificados."
+}

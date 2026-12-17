@@ -1,0 +1,314 @@
+{
+  "module": "087",
+  "parent_head": "45a0238e1b663fa6348e97875df0dc7b097ac7cd",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "scope": [
+    8628
+  ],
+  "admitted_ordinals": [],
+  "held": [
+    {
+      "ordinal": 8628,
+      "ref": "BDB, קָבַב",
+      "status": "BLOQUEADO_DESTINO_EXTRACANONICO_SEM_MAPEAMENTO",
+      "reason": "Ben Sira 41:7 sem mapeamento protegido no formatador; 20 ocorrências UXLC conferidas, incluindo paralelos de emenda em Jó 5:3. Não alterar fonte nem tabela.",
+      "evidence": "relatorios/bdbh-pt-2026-12-16-087-08628-decisao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-16-087-08628-rascunho-retido.json"
+    }
+  ],
+  "parity": [
+    {
+      "ordinal": 8628,
+      "tags": 107,
+      "identical": true,
+      "protectedIdentical": true
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Ben Sira 41:7",
+      "label": "Ecclus 41:7",
+      "kind": "EXTRACANONICAL",
+      "ordinal": 8628,
+      "blob": null,
+      "observed": "Sem mapeamento protegido; texto extracânon não colacionado.",
+      "status": "BLOQUEADO_SEM_MAPEAMENTO"
+    },
+    {
+      "occurrence": 2,
+      "ref": "Numbers 23:8",
+      "label": "Nu 23:8",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "מָ֣ה אֶקֹּ֔ב לֹ֥א קַבֹּ֖ה אֵ֑ל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "Numbers 23:27",
+      "label": "27",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "וְקַבֹּ֥תוֹ לִ֖י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Leviticus 24:11",
+      "label": "Lv 24:11",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "50195adc133ff4e95bd69f2a964dbfe19f7bc7f8",
+      "observed": "וַ֠יִּקֹּב ... אֶת־הַשֵּׁם֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Numbers 23:25",
+      "label": "Nu 23:25",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "גַּם־קֹ֖ב לֹ֣א תִקֳּבֶ֑נּוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 6,
+      "ref": "Numbers 23:8",
+      "label": "8",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "מָ֣ה אֶקֹּ֔ב לֹ֥א קַבֹּ֖ה אֵ֑ל",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 7,
+      "ref": "Job 5:3",
+      "label": "Jb 5:3",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "32888daec32e896dfa45f533e7ffe075bc3ad311",
+      "observed": "וָאֶקּ֖וֹב נָוֵ֣הוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 8,
+      "ref": "Isaiah 24:1",
+      "label": "Is 24:1",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+      "observed": "בּוֹקֵ֥ק הָאָ֖רֶץ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 9,
+      "ref": "Isaiah 24:3",
+      "label": "3",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+      "observed": "הִבּ֧וֹק ׀ תִּבּ֛וֹק",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 10,
+      "ref": "Jeremiah 51:2",
+      "label": "Je 51:2",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "99028183b8df6bc353ba50f8820589a6b08ff856",
+      "observed": "וִיבֹקְק֖וּ אֶת־אַרְצָ֑הּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 11,
+      "ref": "Nahum 2:3",
+      "label": "Na 2:3",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "2cfa8adde1b8cd4be6853fc3c298b2e0bcd740d5",
+      "observed": "בְקָקוּם֙ בֹּֽקְקִ֔ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 12,
+      "ref": "Job 3:8",
+      "label": "Jb 3:8",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "23546a7705a370fd8137dd9a0740e3f97b245820",
+      "observed": "יִקְּבֻ֥הוּ אֹרְרֵי־י֑וֹם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 13,
+      "ref": "Proverbs 11:26",
+      "label": "Pr 11:26",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "e2da3e0b399ce9f9b0514f2fee464eccd20b1e6e",
+      "observed": "יִקְּבֻ֣הוּ לְא֑וֹם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 14,
+      "ref": "Proverbs 24:24",
+      "label": "24:24",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "678f14585665f96831caab7c1204098a62443f57",
+      "observed": "יִקְּבֻ֥הוּ עַמִּ֑ים",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 15,
+      "ref": "Numbers 22:11",
+      "label": "Nu 22:11",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "bfdd5c40850ab75f0d0ddabf20f0cb1422d4e54c",
+      "observed": "קָֽבָה־לִּי֙ אֹת֔וֹ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 16,
+      "ref": "Numbers 22:17",
+      "label": "17",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "bfdd5c40850ab75f0d0ddabf20f0cb1422d4e54c",
+      "observed": "קָֽבָה־לִּ֔י אֵ֖ת הָעָ֥ם",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 17,
+      "ref": "Numbers 23:13",
+      "label": "23:13",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "וְקָבְנוֹ־לִ֖י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 18,
+      "ref": "Numbers 23:27",
+      "label": "27",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "וְקַבֹּ֥תוֹ לִ֖י",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 19,
+      "ref": "Numbers 23:25",
+      "label": "25",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "גַּם־קֹ֖ב לֹ֣א תִקֳּבֶ֑נּוּ",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 20,
+      "ref": "Numbers 23:11",
+      "label": "11",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "f8fd111078c92113cc941ba597643acded03ac5e",
+      "observed": "לָקֹ֤ב אֹיְבַי֙",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 21,
+      "ref": "Numbers 24:10",
+      "label": "24:10",
+      "kind": "UXLC",
+      "ordinal": 8628,
+      "blob": "eb7a05c09d91d1ef66e174692bd5075c83af9036",
+      "observed": "לָקֹ֤ב אֹֽיְבַי֙",
+      "status": "COMPATIVEL"
+    }
+  ],
+  "formatError": "Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 41:7",
+  "regression": {
+    "pairs": 100,
+    "rows": 100,
+    "uniqueIds": 100,
+    "pairIds": true,
+    "sourceRecordsIdentical": true,
+    "changed": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639
+    ],
+    "changedRows": [
+      8601,
+      8604,
+      8605,
+      8606,
+      8608,
+      8610,
+      8611,
+      8612,
+      8614,
+      8615,
+      8616,
+      8617,
+      8618,
+      8619,
+      8620,
+      8621,
+      8622,
+      8623,
+      8624,
+      8625,
+      8626,
+      8627,
+      8629,
+      8630,
+      8634,
+      8636,
+      8637,
+      8639
+    ],
+    "portugueseSections": 28,
+    "internalLinks": 105,
+    "relativeLinks": 0,
+    "englishDuplications": 0,
+    "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
+    "overlay": "ca2c4af486880a2693260aff3fb2880ff2d3e6d7"
+  },
+  "limitations": "20 ocorrências UXLC consultadas, 1 extracânon classificada sem mapeamento e sem colação do texto de Ben Sira. Nenhuma nova admissão. DOM, integração, auditoria atômica e reinvestigações históricas não executados."
+}

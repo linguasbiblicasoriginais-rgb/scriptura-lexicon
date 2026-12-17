@@ -1,0 +1,686 @@
+{
+  "module": "087",
+  "ordinal": 8675,
+  "headword": "קָדַשׁ",
+  "source_sha": "a71fdf75abb87a309e9c3635c8bc43e9b50ff101",
+  "inventory_sha": "a7a5f5c6186d152428a426bc86e62e6965a66cb8",
+  "parent_head": "01c56c8059e12b064e2af89aa3ec8b547779ddca",
+  "status": "RETIDO_CENSO_CONCLUIDO",
+  "scope": [
+    150,
+    204
+  ],
+  "examined_in_report": 55,
+  "accumulated": 204,
+  "remaining": 0,
+  "source_total": 204,
+  "previous_reports": [
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-087-08675-censo-fonte-parte1.json",
+      "blob": "5565d6ddb3fc2781887373aa2797fa8bcc871d66"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-16-087-08675-censo-fonte-parte2.json",
+      "blob": "1db7e46899fa2226b8374270f459e397d7994528"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-087-08675-censo-fonte-parte3.json",
+      "blob": "821736a28d1c5b43eb47a96a79cb54e2ebb13263"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-087-08675-censo-fonte-parte4.json",
+      "blob": "d41bbd811dc2ac8c74bd28f66958c75129031b45"
+    },
+    {
+      "path": "relatorios/bdbh-pt-2026-12-17-087-08675-censo-fonte-parte5.json",
+      "blob": "08a1c8bac20146ddb6719bfe26dc15a5d5c1ccaf"
+    }
+  ],
+  "parity": {
+    "tags": 674,
+    "anchors": 204,
+    "tag_parity": true,
+    "protected_equal": true
+  },
+  "corrections": [
+    [
+      "vb. denom.",
+      "v. denom."
+    ],
+    [
+      "santificado, dos pães da proposição",
+      "santificado, a respeito dos pães da proposição"
+    ],
+    [
+      "fazer-se santificar",
+      "fazer-se reconhecer como santo"
+    ],
+    [
+      "tendo-se ela (acabado de) purificar",
+      "tendo ela (acabado de) se purificar"
+    ]
+  ],
+  "held": [
+    {
+      "ordinal": 8675,
+      "ref": "BDB, קָדַשׁ",
+      "reason": "Ocorrência 40: Êx 37.28 não contém מְקַדֵּשׁ; Ez 37.28 contém. Ocorrência 159: Nm 3.18 não contém o verbo; Nm 3.13 contém הִקְדַּשְׁתִּי. Destinos alternativos não autorizados na tabela protegida. Hitpael paradigma 3 ms. frente a formas plurais preservado; fac-símile não inspecionado.",
+      "draft": "relatorios/bdbh-pt-2026-12-17-087-08675-rascunho-retido.json",
+      "draft_blob": "9a97adff3d92daadd7cf1da9fb4b1280803c5bc0"
+    }
+  ],
+  "census": [
+    {
+      "occurrence": 150,
+      "ref": "Deuteronomy 15:19",
+      "label": "Dt 15:19",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-deuteronomy-15.js",
+      "blob": "ee7dd4f0f7d0771dedf24aa4ce55ad27a7de3dce",
+      "context": "Hifil תַּקְדִּישׁ, consagrar primogênitos machos dos rebanhos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 151,
+      "ref": "Leviticus 27:26",
+      "label": "Lv 27:26",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-27.js",
+      "blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "context": "Hifil negado לֹא־יַקְדִּישׁ, primogênito já pertence a YHWH.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 152,
+      "ref": "I Kings 9:3",
+      "label": "1 K 9:3",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-1-kings-9.js",
+      "blob": "d72cee99cad81b73dac62bf803ba2cd3d7f7c8dc",
+      "context": "Hifil הִקְדַּשְׁתִּי, Deus consagra o templo para seu nome.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 153,
+      "ref": "I Kings 9:7",
+      "label": "7",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-1-kings-9.js",
+      "blob": "d72cee99cad81b73dac62bf803ba2cd3d7f7c8dc",
+      "context": "Hifil הִקְדַּשְׁתִּי, templo consagrado que poderá ser rejeitado.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 154,
+      "ref": "II Chronicles 7:16",
+      "label": "2 Ch 7:16",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-7.js",
+      "blob": "3177d5db09215a2c1ac6f5e34a013bc2e7ec32b5",
+      "context": "Hifil וְהִקְדַּשְׁתִּי, Deus escolhe e consagra o templo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 155,
+      "ref": "II Chronicles 7:20",
+      "label": "20",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-7.js",
+      "blob": "3177d5db09215a2c1ac6f5e34a013bc2e7ec32b5",
+      "context": "Hifil הִקְדַּשְׁתִּי, templo consagrado; paralelo de 1Rs 9.7.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 156,
+      "ref": "II Chronicles 30:8",
+      "label": "2 Ch 30:8",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "Hifil הִקְדִּישׁ, santuário consagrado para sempre.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 157,
+      "ref": "II Chronicles 36:14",
+      "label": "36:14",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-36.js",
+      "blob": "bacea82ce490a7c1546cb74de9a72ee473dd9eeb",
+      "context": "Hifil הִקְדִּישׁ, casa em Jerusalém profanada pelo povo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 158,
+      "ref": "Jeremiah 1:5",
+      "label": "Je 1:5",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-jeremiah-1.js",
+      "blob": "1ed8c9b5ee479f1f8ecf2e6d38e97c8a7568506d",
+      "context": "Hifil הִקְדַּשְׁתִּיךָ, Jeremias separado antes do nascimento.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 159,
+      "ref": "Numbers 3:18",
+      "label": "Nu 3:18",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-3.js",
+      "blob": "a9ce69b4c598c6eb71af7cce199b87bab3e244ba",
+      "context": "Divergência: Nm 3.18 enumera filhos de Gérson, sem o verbo; Nm 3.13 contém הִקְדַּשְׁתִּי לִי כָל־בְּכוֹר. Contraprova no mesmo blob; emenda não autorizada.",
+      "status": "DIVERGENCIA_DOCUMENTAL"
+    },
+    {
+      "occurrence": 160,
+      "ref": "Numbers 8:17",
+      "label": "8:17",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-8.js",
+      "blob": "fa2bcbb964ff3fdddc6dd51db2ae67b6c4f1efd8",
+      "context": "Hifil הִקְדַּשְׁתִּי, primogênitos de Israel, humanos e animais.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 161,
+      "ref": "Jeremiah 12:3",
+      "label": "Je 12:3",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-jeremiah-12.js",
+      "blob": "f2184e3727277e715b5109e4531c5b54fdec6d36",
+      "context": "Hifil הַקְדִּשֵׁם, ímpios destinados ao dia da matança como ovelhas.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 162,
+      "ref": "Isaiah 8:13",
+      "label": "Is 8:13",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-8.js",
+      "blob": "5974330d2dbc971ff710ee82ae2362cff8c338f1",
+      "context": "Hifil תַקְדִּישׁוּ, reconhecer YHWH dos Exércitos como santo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 163,
+      "ref": "Isaiah 29:23",
+      "label": "29:23",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-29.js",
+      "blob": "08dc9fd0d99dd58892eb2322885f3e0adc2f78bb",
+      "context": "Duas formas Hifil יַקְדִּישׁוּ e וְהִקְדִּישׁוּ, nome e Santo de Jacó.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 164,
+      "ref": "Numbers 20:12",
+      "label": "Nu 20:12",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-20.js",
+      "blob": "27372498104ead68531be07d4e68d825d77d02bb",
+      "context": "Hifil inf. לְהַקְדִּישֵׁנִי לְעֵינֵי, Moisés e Aarão não santificam Deus diante de Israel.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 165,
+      "ref": "Numbers 27:14",
+      "label": "27:14",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-27.js",
+      "blob": "65f7db705c346d737b576c54d851e957b2d89bf8",
+      "context": "Hifil inf. לְהַקְדִּישֵׁנִי, águas de Meribá diante da congregação.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 166,
+      "ref": "II Chronicles 29:19",
+      "label": "2 Ch 29:19",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-29.js",
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "context": "Hifil וְהִקְדָּשְׁנוּ, utensílios abandonados por Acaz restaurados e consagrados.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 167,
+      "ref": "II Chronicles 30:17",
+      "label": "30:17",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "Hifil inf. לְהַקְדִּישׁ, levitas abatem vítimas pascais pelos impuros; distinguir Hitpael.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 168,
+      "ref": "Zephaniah 1:7",
+      "label": "Zp 1:7",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-zephaniah-1.js",
+      "blob": "5ffa4fe5ce99902093916cafa14b178ed16af6a8",
+      "context": "Hifil הִקְדִּישׁ, YHWH prepara os convidados do sacrifício.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 169,
+      "ref": "Ezekiel 38:23",
+      "label": "Ez 38:23",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "Hitpael perfeito 1 s. וְהִתְקַדִּשְׁתִּי, Deus manifesta sua santidade.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 170,
+      "ref": "Leviticus 11:44",
+      "label": "Lv 11:44",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "context": "Hitpael perfeito 2 mpl. consecutivo וְהִתְקַדִּשְׁתֶּם, santificar-se e não contaminar-se.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 171,
+      "ref": "Leviticus 20:7",
+      "label": "20:7",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-20.js",
+      "blob": "1f2c35f5e58f22a5be8db15864ee5a250ee3bdd4",
+      "context": "Hitpael perfeito 2 mpl. וְהִתְקַדִּשְׁתֶּם, ser santo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 172,
+      "ref": "II Chronicles 5:11",
+      "label": "2 Ch 5:11",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-5.js",
+      "blob": "d9b1b91ec6a232cd698bb7fc1376f9bd697d7aed",
+      "context": "Hitpael perfeito 3 pl. הִתְקַדָּשׁוּ, sacerdotes presentes santificados.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 173,
+      "ref": "II Chronicles 30:17",
+      "label": "30:17",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "Hitpael perfeito 3 pl. negado לֹא־הִתְקַדָּשׁוּ, parte da congregação não purificada.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 174,
+      "ref": "II Chronicles 29:34",
+      "label": "2 Ch 29:34",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-29.js",
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "context": "Hitpael imperfeito יִתְקַדְּשׁוּ, sacerdotes; plural, embora fonte indique 3 ms.; preservar e registrar discrepância.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 175,
+      "ref": "Exodus 19:22",
+      "label": "Ex 19:22",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "context": "Hitpael imperfeito plural יִתְקַדָּשׁוּ, sacerdotes que se aproximam de YHWH.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 176,
+      "ref": "Numbers 11:18",
+      "label": "Nu 11:18",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-11.js",
+      "blob": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "context": "Hitpael imperativo mpl. הִתְקַדְּשׁוּ, povo deve preparar-se para amanhã.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 177,
+      "ref": "Joshua 3:5",
+      "label": "Jos 3:5",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-joshua-3.js",
+      "blob": "68ae8eb98b3d088286843b3673ef08d653f86551",
+      "context": "Hitpael imperativo mpl. הִתְקַדָּשׁוּ, preparação para maravilhas de YHWH.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 178,
+      "ref": "II Chronicles 29:34",
+      "label": "2 Ch 29:34",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-29.js",
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "context": "Hitpael inf. constr. לְהִתְקַדֵּשׁ, levitas mais diligentes que sacerdotes.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 179,
+      "ref": "Isaiah 30:29",
+      "label": "Is 30:29",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-30.js",
+      "blob": "53685278b6624b723d5632f335fbbd8c4601fa59",
+      "context": "Hitpael inf. constr. הִתְקַדֶּשׁ־חָג, noite de santificação da festa.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 180,
+      "ref": "II Samuel 11:4",
+      "label": "2 S 11:4",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-samuel-11.js",
+      "blob": "d28fa4d738aa2c59c7d52e0e621821d05c3fc5a6",
+      "context": "Hitpael particípio fs. מִתְקַדֶּשֶׁת, mulher purificando-se de sua impureza.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 181,
+      "ref": "Isaiah 66:17",
+      "label": "Is 66:17",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-66.js",
+      "blob": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+      "context": "Hitpael particípio plural הַמִּתְקַדְּשִׁים, ritos nos jardins; paralelo com purificação.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 182,
+      "ref": "Leviticus 11:44",
+      "label": "Lv 11:44",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-11.js",
+      "blob": "9bc1b9c0225cf5e4746307ab856aac1ebeaf65aa",
+      "context": "Hitpael וְהִתְקַדִּשְׁתֶּם, afastamento de coisas impuras.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 183,
+      "ref": "Leviticus 20:7",
+      "label": "20:7",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-leviticus-20.js",
+      "blob": "1f2c35f5e58f22a5be8db15864ee5a250ee3bdd4",
+      "context": "Hitpael וְהִתְקַדִּשְׁתֶּם, santificar-se e ser santo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 184,
+      "ref": "Ezekiel 38:23",
+      "label": "Ez 38:23",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-ezekiel-38.js",
+      "blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "context": "Hitpael וְהִתְקַדִּשְׁתִּי, Deus manifesta sua santidade diante de muitas nações.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 185,
+      "ref": "Isaiah 30:29",
+      "label": "Is 30:29",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-30.js",
+      "blob": "53685278b6624b723d5632f335fbbd8c4601fa59",
+      "context": "Hitpael inf. הִתְקַדֶּשׁ־חָג, observância santa da festa.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 186,
+      "ref": "Exodus 19:22",
+      "label": "Ex 19:22",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-exodus-19.js",
+      "blob": "5d9ff5219e7fac26b123baeeb7d26711ac7fdc18",
+      "context": "Hitpael יִתְקַדָּשׁוּ, sacerdotes devem santificar-se.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 187,
+      "ref": "I Chronicles 15:12",
+      "label": "1 Ch 15:12",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-1-chronicles-15.js",
+      "blob": "2e06942503575d9e99ca912bddc197deecaa448f",
+      "context": "Hitpael imperativo הִתְקַדְּשׁוּ, levitas e irmãos antes de transportar a arca.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 188,
+      "ref": "I Chronicles 15:14",
+      "label": "14",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-1-chronicles-15.js",
+      "blob": "2e06942503575d9e99ca912bddc197deecaa448f",
+      "context": "Hitpael וַיִּתְקַדְּשׁוּ, sacerdotes e levitas preparam transporte da arca.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 189,
+      "ref": "II Chronicles 5:11",
+      "label": "2 Ch 5:11",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-5.js",
+      "blob": "d9b1b91ec6a232cd698bb7fc1376f9bd697d7aed",
+      "context": "Hitpael הִתְקַדָּשׁוּ, sacerdotes presentes sem divisão de turnos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 190,
+      "ref": "II Chronicles 29:5",
+      "label": "29:5",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-29.js",
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "context": "Hitpael imperativo הִתְקַדְּשׁוּ, levitas; distinguir Pi. וְקַדְּשׁוּ da casa.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 191,
+      "ref": "II Chronicles 29:15",
+      "label": "15",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-29.js",
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "context": "Hitpael וַיִּתְקַדְּשׁוּ, levitas reúnem-se para purificar templo.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 192,
+      "ref": "II Chronicles 29:34",
+      "label": "34",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-29.js",
+      "blob": "9c442f82c5021d03b374d4e42b8130cf0f641439",
+      "context": "Duas formas Hitpael יִתְקַדְּשׁוּ e לְהִתְקַדֵּשׁ, preparação de sacerdotes e levitas.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 193,
+      "ref": "II Chronicles 30:3",
+      "label": "30:3",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "Hitpael לֹא־הִתְקַדְּשׁוּ, sacerdotes insuficientemente preparados para Páscoa.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 194,
+      "ref": "II Chronicles 30:15",
+      "label": "15",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "Hitpael וַיִּתְקַדְּשׁוּ, sacerdotes e levitas oferecem holocaustos.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 195,
+      "ref": "II Chronicles 30:24",
+      "label": "24",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "Hitpael וַיִּתְקַדְּשׁוּ, muitos sacerdotes consagrados na Páscoa.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 196,
+      "ref": "II Chronicles 31:18",
+      "label": "31:18",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-31.js",
+      "blob": "166d7f298fa32b042ff6fdb463fcd031c9bbdb33",
+      "context": "Hitpael יִתְקַדְּשׁוּ־קֹדֶשׁ, santificação no serviço fiel.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 197,
+      "ref": "II Chronicles 35:6",
+      "label": "35:6",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-35.js",
+      "blob": "896ca1ada8637685673217248ab655df0dfdc1bd",
+      "context": "Hitpael וְהִתְקַדְּשׁוּ, levitas devem preparar-se para Páscoa.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 198,
+      "ref": "Numbers 11:18",
+      "label": "Nu 11:18",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-numbers-11.js",
+      "blob": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "context": "Hitpael imperativo הִתְקַדְּשׁוּ, povo prepara-se para receber carne.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 199,
+      "ref": "Joshua 3:5",
+      "label": "Jos 3:5",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-joshua-3.js",
+      "blob": "68ae8eb98b3d088286843b3673ef08d653f86551",
+      "context": "Hitpael imperativo הִתְקַדָּשׁוּ, povo prepara-se para maravilhas.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 200,
+      "ref": "Joshua 7:13",
+      "label": "7:13",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-joshua-7.js",
+      "blob": "e2dd35f4034c75b8834f445b5bc3c4c0b091af1d",
+      "context": "Hitpael imperativo הִתְקַדְּשׁוּ, povo antes da remoção do interdito.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 201,
+      "ref": "I Samuel 16:5",
+      "label": "1 S 16:5",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-1-samuel-16.js",
+      "blob": "c2651a2adda92ca57b1bbc8fbfbad64cfef1587c",
+      "context": "Hitpael imperativo הִתְקַדְּשׁוּ, convidados ao sacrifício; distinguir Pi. sobre Jessé.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 202,
+      "ref": "II Chronicles 30:17",
+      "label": "2 Ch 30:17",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-chronicles-30.js",
+      "blob": "14255244572e13765a41803b8482c86ec6e9202e",
+      "context": "Hitpael negado לֹא־הִתְקַדָּשׁוּ, congregação impura na Páscoa.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 203,
+      "ref": "Isaiah 66:17",
+      "label": "Is 66:17",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-isaiah-66.js",
+      "blob": "21ec3e5c6a7b20ce7098194935729397bbf1157b",
+      "context": "Hitpael הַמִּתְקַדְּשִׁים, participantes de ritos nos jardins.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    },
+    {
+      "occurrence": 204,
+      "ref": "II Samuel 11:4",
+      "label": "2 S 11:4",
+      "kind": "UXLC",
+      "ordinal": 8675,
+      "path": "scriptures/texts/uxlc-2-samuel-11.js",
+      "blob": "d28fa4d738aa2c59c7d52e0e621821d05c3fc5a6",
+      "context": "Hitpael מִתְקַדֶּשֶׁת מִטֻּמְאָתָהּ, mulher purificando-se de impureza; conservar interpretação temporal do BDB.",
+      "status": "EXAMINADO_CONTEXTUALMENTE"
+    }
+  ],
+  "regression": {
+    "overlay_unchanged": "18d61c85671b106c4bbacec4aeabcfaf4ac3ac45",
+    "prior_real_regression": "1251559a3bcdc8cae69274da1582323b12701d21"
+  },
+  "limitations": [
+    "Censo sequencial consolidado por 6 relatórios; nenhum destino emendado; auditoria atômica e regressão consolidada do módulo pendentes."
+  ]
+}
