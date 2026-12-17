@@ -708,6 +708,36 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08747-08753-admissao-parcial.json"
+    },
+    {
+      "ordinal": 8754,
+      "headword": "קָטֹן",
+      "ref": "BDB, קָטֹן",
+      "html": "† <big><big>[<span dir=\"rtl\">קָטֹן</span>, <span dir=\"rtl\"></span>Lag<sup>BN <span dir=\"rtl\"></span>26, <span dir=\"rtl\"></span>31</sup>]</big></big>  <strong>v. ser pequeno, insignificante (</strong>hebr. tardio Hiph. e derivados; aram. judaico nos derivados, siríaco <span dir=\"rtl\">ܩܛܰܢ</span>; aramaico antigo <span dir=\"rtl\">קטין</span> <em>insignificante;</em> árabe <span dir=\"rtl\">قَطِىن</span> <em>que come pouco;</em> etíope ቀጠነ <em>ser delgado</em>, principalmente nos derivados; provavelmente também assírio <em>kuṭṭinnu</em>, <em>pequeno, mais jovem</em>, Zehnpf<sup>BAS i. 505</sup> (de outro modo, Dl<sup>HWB 323</sup>); Meissn<sup>Suppl.</sup> <em>ḳatânu</em>, <em>ser curto</em> (de cabelo), cf. Bez<sup>ZA viii, 141 f.</sup><strong>)</strong>;—<br><strong>Qal</strong>  perf. 1 sg. <span dir=\"rtl\">קָטֹנְתִּי</span> <a data-ref=\"Genesis 32:11\" href=\"/Genesis.32.11\">Gn 32:11</a>, com <span dir=\"rtl\">מִן</span> comparativo, <em>sou insignificante demais para</em> todas as benevolências; imperf. 3 f. sg. <span dir=\"rtl\">וַתִּקְטַן זֹאת בְּעֵינֶיךָ</span> <a data-ref=\"II Samuel 7:19\" href=\"/II_Samuel.7.19\">2 S 7:19</a> = <a data-ref=\"I Chronicles 17:17\" href=\"/I_Chronicles.17.17\">1 Ch 17:17</a>.<br><strong>Hiph.</strong>  lit. inf. constr. <span dir=\"rtl\">לְהַקְטִין</span> <a data-ref=\"Amos 8:5\" href=\"/Amos.8.5\">Am 8:5</a> <em>tornar</em> o efa <em>pequeno</em>.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† [ קָטֹן , Lag BN 26, 31 ] v. ser pequeno, insignificante ( hebr. tardio Hiph. e derivados; aram. judaico nos derivados, siríaco ܩܛܰܢ ; aramaico antigo קטין insignificante; árabe قَطِىن que come pouco; etíope ቀጠነ ser delgado , principalmente nos derivados; provavelmente também assírio kuṭṭinnu , pequeno, mais jovem , Zehnpf BAS i. 505 (de outro mo",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08754-08756-decisoes.json"
+    },
+    {
+      "ordinal": 8756,
+      "headword": "קָטָן²",
+      "ref": "BDB, קָטָן²",
+      "html": "† II. <big><span dir=\"rtl\">קָטָן</span></big>  <strong>n. pr. m. (</strong><em>o pequeno</em><strong>)</strong>;—<span dir=\"rtl\">הַקּ׳</span>, nome pós-exílico <a data-ref=\"Ezra 8:12\" href=\"/Ezra.8.12\">Ezr 8:12</a>, Ακ(κ)αταν.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† II. קָטָן n. pr. m. ( o pequeno ) ;— הַקּ׳ , nome pós-exílico Ezr 8:12 , Ακ(κ)αταν.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08754-08756-decisoes.json"
     }
   ]
 };
