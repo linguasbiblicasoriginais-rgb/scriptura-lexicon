@@ -32739,6 +32739,17 @@
       "census_divergent": 3,
       "closing_evidence": "relatorios/bdbh-pt-2026-12-17-089-08818-08820-fechamento-sublote1.json",
       "closing_evidence_blob": "a4d44b4c0ea1ef8d9eb210bf16543e0082a203e6"
+    },
+    "historical_reinvestigation": {
+      "path": "relatorios/bdbh-pt-2026-12-17-089-reinvestigacao-03640-03826.json",
+      "blob": "beb6ffb51c71290bf04906d123e31d04fc40edc0",
+      "ordinals": [
+        3640,
+        3826
+      ],
+      "decision": "MANTIDOS_RETIDOS_SEM_PROVA_VISUAL",
+      "facsimile_verified": false,
+      "regularizations": 0
     }
   }
 }
