@@ -783,6 +783,51 @@ window.ScripturaBDBHpt.batch088={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08757-08760-fechamento-sublote3.json"
+    },
+    {
+      "ordinal": 8761,
+      "headword": "קִיטוֹר",
+      "ref": "BDB, קִיטוֹר",
+      "html": "† <big><span dir=\"rtl\">קִיטוֹר</span></big>  (Lag<sup>BN 182</sup>) <strong>s.m. fumaça espessa</strong>;—<span dir=\"rtl\">קִיטֹר</span> <a data-ref=\"Genesis 19:28\" href=\"/Genesis.19.28\">Gn 19:28</a><sup>(×2)</sup> (J), -<span dir=\"rtl\">טוֹר</span> <a data-ref=\"Psalms 119:83\" href=\"/Psalms.119.83\">ψ 119:83</a>; <a data-ref=\"Psalms 148:8\" href=\"/Psalms.148.8\">148:8</a> (fig. de nuvens em tempestade; versões aparentemente <span dir=\"rtl\">קֶרַח</span>, cf. Du).",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קִיטוֹר (Lag BN 182 ) s.m. fumaça espessa ;— קִיטֹר Gn 19:28 (×2) (J), - טוֹר ψ 119:83 ; 148:8 (fig. de nuvens em tempestade; versões aparentemente קֶרַח , cf. Du).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08761-08764-decisoes.json"
+    },
+    {
+      "ordinal": 8762,
+      "headword": "קְטוֹרָה",
+      "ref": "BDB, קְטוֹרָה",
+      "html": "† <big><span dir=\"rtl\">קְטוֹרָה</span></big>  <strong>s.m. fumaça de sacrifício</strong>;—abs. <a data-ref=\"Deuteronomy 33:10\" href=\"/Deuteronomy.33.10\">Dt 33:10</a> (E; Di e outros, de <em>incenso</em>).",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קְטוֹרָה s.m. fumaça de sacrifício ;—abs. Dt 33:10 (E; Di e outros, de incenso ).",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08761-08764-decisoes.json"
+    },
+    {
+      "ordinal": 8763,
+      "headword": "קְטוּרָה",
+      "ref": "BDB, קְטוּרָה",
+      "html": "† <big><span dir=\"rtl\">קְטוּרָה</span></big>  <strong>n. pr. f.</strong> uma esposa de Abraão, após a morte de Sara, <a data-ref=\"Genesis 25:1\" href=\"/Genesis.25.1\">Gn 25:1</a>, <a data-ref=\"Genesis 25:4\" href=\"/Genesis.25.4\">4</a>; <a data-ref=\"I Chronicles 1:32\" href=\"/I_Chronicles.1.32\">1 Ch 1:32</a>, <a data-ref=\"I Chronicles 1:33\" href=\"/I_Chronicles.1.33\">33</a>; Χεττουρα.",
+      "source_blob_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קְטוּרָה n. pr. f. uma esposa de Abraão, após a morte de Sara, Gn 25:1 , 4 ; 1 Ch 1:32 , 33 ; Χεττουρα.",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-088-08761-08764-decisoes.json"
     }
   ]
 };
