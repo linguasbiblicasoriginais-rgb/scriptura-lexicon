@@ -1,0 +1,70 @@
+{
+  "ordinal": 8734,
+  "headword": "תְּקוּפָה",
+  "ref": "BDB, תְּקוּפָה",
+  "source_html": "† <big>[<span dir=\"rtl\">תְּקוּפָה</span>]</big>  <strong>n.f. coming round, circuit</strong>;—cstr. <span dir=\"rtl\">תְּקוּפַת הַשָּׁנָה</span> <a data-ref=\"Exodus 34:22\" href=\"/Exodus.34.22\">Ex 34:22</a> (JE), adv., <em>at the circuit</em> (completion) <em>of the year</em>, so <span dir=\"rtl\">לִת׳ הַשָּׁנָה</span> <a data-ref=\"II Chronicles 24:23\" href=\"/II_Chronicles.24.23\">2 Ch 24:23</a>; = pl. cstr. <span dir=\"rtl\">לִתְקֻפוֹת הַיָּמִים</span> <a data-ref=\"I Samuel 1:20\" href=\"/I_Samuel.1.20\">1 S 1:20</a>; sg. sf. of finished <em>circuit</em> of sun <a data-ref=\"Psalms 19:7\" href=\"/Psalms.19.7\">ψ 19:7</a> (opp. <span dir=\"rtl\">מוֹצָאוֹ</span>; cf. of moon, <span dir=\"rtl\">בתקופתו</span> <a data-ref=\"Ben Sira 43:7\" href=\"/Ben_Sira.43.7\">Ecclus 43:7</a>).",
+  "translation_html": "† <big>[<span dir=\"rtl\">תְּקוּפָה</span>]</big>  <strong>s.f. retorno cíclico, circuito</strong>;—constr. <span dir=\"rtl\">תְּקוּפַת הַשָּׁנָה</span> <a data-ref=\"Exodus 34:22\" href=\"/Exodus.34.22\">Ex 34:22</a> (JE), adv., <em>no circuito</em> (completion) <em>do ano</em>, assim <span dir=\"rtl\">לִת׳ הַשָּׁנָה</span> <a data-ref=\"II Chronicles 24:23\" href=\"/II_Chronicles.24.23\">2 Ch 24:23</a>; = pl. constr. <span dir=\"rtl\">לִתְקֻפוֹת הַיָּמִים</span> <a data-ref=\"I Samuel 1:20\" href=\"/I_Samuel.1.20\">1 S 1:20</a>; sing. suf. do <em>circuito</em> completado do sol <a data-ref=\"Psalms 19:7\" href=\"/Psalms.19.7\">ψ 19:7</a> (op. a <span dir=\"rtl\">מוֹצָאוֹ</span>; cf. o da lua, <span dir=\"rtl\">בתקופתו</span> <a data-ref=\"Ben Sira 43:7\" href=\"/Ben_Sira.43.7\">Ecclus 43:7</a>).",
+  "census": [
+    {
+      "occurrence": 1,
+      "ref": "Exodus 34:22",
+      "label": "Ex 34:22",
+      "kind": "UXLC",
+      "blob": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "quotation": "תְּקוּפַ֖ת הַשָּׁנָֽה",
+      "note": "Construto, circuito do ano.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 2,
+      "ref": "II Chronicles 24:23",
+      "label": "2 Ch 24:23",
+      "kind": "UXLC",
+      "blob": "fa9bd1512af21c6604443a7909061c03e9a6e0a8",
+      "quotation": "לִתְקוּפַ֣ת הַשָּׁנָ֗ה",
+      "note": "Retorno do ano.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 3,
+      "ref": "I Samuel 1:20",
+      "label": "1 S 1:20",
+      "kind": "UXLC",
+      "blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+      "quotation": "לִתְקֻפ֣וֹת הַיָּמִ֔ים",
+      "note": "Plural construto.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 4,
+      "ref": "Psalms 19:7",
+      "label": "ψ 19:7",
+      "kind": "UXLC",
+      "blob": "31a13aeb28f85b5b3a384e10d7e21c8a89c58032",
+      "quotation": "מֽוֹצָא֗וֹ וּתְקוּפָת֥וֹ",
+      "note": "Circuito solar, sufixado.",
+      "status": "COMPATIVEL"
+    },
+    {
+      "occurrence": 5,
+      "ref": "Ben Sira 43:7",
+      "label": "Ecclus 43:7",
+      "kind": "LXX_AUXILIAR",
+      "blob": "f30e8c380f84632a17264a08e26fd966ae673e4d",
+      "quotation": "Ἀπὸ σελήνης σημεῖον ἑορτῆς, φωστὴρ μειούμενος ἐπὶ συντελείας.",
+      "note": "LXX Brenton instalada confirma contexto lunar, não a forma hebraica בתקופתו; formatador rejeita Ben Sira 43:7. Sem destino autorizado nem confirmação independente do hebraico.",
+      "status": "BLOQUEADO_MAPEAMENTO"
+    }
+  ],
+  "structure": {
+    "tags": 32,
+    "tag_sequence_equal": true,
+    "anchors": 5,
+    "anchors_equal": true,
+    "protected_equal": true
+  },
+  "status": "RASCUNHO_INTEGRAL_RETIDO",
+  "format_error": "Error: BDB-H/PT: referência sem mapeamento certificado: Ben Sira 43:7",
+  "source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
+  "admitted": false
+}
