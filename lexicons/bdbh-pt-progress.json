@@ -7,7 +7,7 @@
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
   "registered_translation_drafts": 502,
-  "fully_collated": 7986,
+  "fully_collated": 7995,
   "validated": 0,
   "validated_published": 0,
   "audit_completed": 0,
@@ -35,23 +35,23 @@
     "pending_ordinals": []
   },
   "unintegrated": true,
-  "publication_note": "Módulo 088 iniciado: inventário documental e 2 artigos admitidos na origem; integração futura após fechamento.",
+  "publication_note": "Módulo 088: 11 admissões editoriais; integração futura após fechamento.",
   "untouched_original": true,
   "last_source_blob_verified": "d8adfcd7decea7afcf3edfb48e6347d244958b0c",
   "last_working_commit_parent": "dd5506df9c938d2c4ae4836b106a150e7d960c49",
   "last_round_status": "MODULO_088_EM_EXECUCAO",
-  "registered_translation_records": 7986,
-  "editorially_collated": 7986,
-  "validated_statically": 7986,
+  "registered_translation_records": 7995,
+  "editorially_collated": 7995,
+  "validated_statically": 7995,
   "last_round_source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
-  "last_round_parent_head": "57f3736d3376c6aaba579fa2e4dff388aa93ba17",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-08701-08702-admissao-parcial.json",
-  "last_completed_ordinal": 8702,
-  "last_completed_ref": "BDB, תִּקְוָה",
-  "last_round_translated_count": 2,
+  "last_round_parent_head": "ba7d870b3bfc4899fce425b601551720d6c0f4e5",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-08703-08711-admissao-parcial.json",
+  "last_completed_ordinal": 8711,
+  "last_completed_ref": "BDB, קול",
+  "last_round_translated_count": 9,
   "last_round_verified_scope": [
-    8701,
-    8702
+    8703,
+    8711
   ],
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
@@ -62,7 +62,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8703,
+  "next_actionable_ordinal": 8712,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5768,7 +5768,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7984
   },
-  "next_actionable_ref": "BDB, תִּקְוָה²",
+  "next_actionable_ref": "BDB, קוֹל",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -30845,11 +30845,11 @@
     "parent_head": "57f3736d3376c6aaba579fa2e4dff388aa93ba17",
     "status": "EM_EXECUCAO",
     "identified": 100,
-    "admitted": 2,
+    "admitted": 11,
     "held": 0,
-    "pending_decisions": 98,
-    "next_actionable_ordinal": 8703,
-    "next_actionable_ref": "BDB, תִּקְוָה²",
+    "pending_decisions": 89,
+    "next_actionable_ordinal": 8712,
+    "next_actionable_ref": "BDB, קוֹל",
     "inventory": "relatorios/bdbh-pt-2026-12-17-088-inventario.json",
     "inventory_blob": "129dd91744b0b8c3e827b1bfd422af06563e7698",
     "biblical": 1516,
@@ -30863,32 +30863,32 @@
     },
     "admitted_ordinals": [
       8701,
-      8702
+      8702,
+      8703,
+      8704,
+      8705,
+      8706,
+      8707,
+      8708,
+      8709,
+      8710,
+      8711
     ],
     "held_ordinals": [],
-    "last_processed_ordinal": 8702,
-    "partial_overlay_blob": "e1977c2c3d91af19b6f3e5e795d61e699eac99c3",
+    "last_processed_ordinal": 8711,
+    "partial_overlay_blob": "88595141c0739558243009363b2f3eb64484c43f",
     "first_sublot": {
       "range": [
         8701,
         8720
       ],
       "status": "PARCIAL",
-      "admitted": 2,
+      "admitted": 11,
       "held": 0,
-      "census_certified": 7,
-      "evidence": "relatorios/bdbh-pt-2026-12-17-088-08701-08702-admissao-parcial.json",
-      "evidence_blob": "3144c28e24f1f097f7002975a0c534db619254e8",
+      "census_certified": 69,
+      "evidence": "relatorios/bdbh-pt-2026-12-17-088-08703-08711-admissao-parcial.json",
+      "evidence_blob": "30489b5e9825a1b1f92d8fe8722972c581d9f7c2",
       "pending_ordinals": [
-        8703,
-        8704,
-        8705,
-        8706,
-        8707,
-        8708,
-        8709,
-        8710,
-        8711,
         8712,
         8713,
         8714,
@@ -30907,21 +30907,63 @@
         "sourceRecordsIdentical": true,
         "changed": [
           8701,
-          8702
+          8702,
+          8703,
+          8704,
+          8705,
+          8706,
+          8707,
+          8708,
+          8709,
+          8710,
+          8711
         ],
         "changedRows": [
           8701,
-          8702
+          8702,
+          8703,
+          8704,
+          8705,
+          8706,
+          8707,
+          8708,
+          8709,
+          8710,
+          8711
         ],
-        "portugueseSections": 2,
-        "internalLinks": 7,
+        "delta": [
+          8703,
+          8704,
+          8705,
+          8706,
+          8707,
+          8708,
+          8709,
+          8710,
+          8711
+        ],
+        "deltaRows": [
+          8703,
+          8704,
+          8705,
+          8706,
+          8707,
+          8708,
+          8709,
+          8710,
+          8711
+        ],
+        "portugueseSections": 11,
+        "internalLinks": 69,
         "relativeLinks": 0,
         "missingHref": 0,
         "englishDuplications": 0,
-        "tags": 42,
+        "tags": 439,
         "formatter": "db77a69e071ac47e7703f5589b362827690589fb",
-        "method": "Execução efetiva em V8 dos blobs fonte, formatador e overlay; comparação de 100 pares antes/depois."
-      }
+        "method": "Execução V8 de fonte, formatador, overlay anterior e novo; comparação de 100 pares."
+      },
+      "previous_evidence": "relatorios/bdbh-pt-2026-12-17-088-08701-08702-admissao-parcial.json",
+      "previous_evidence_blob": "3144c28e24f1f097f7002975a0c534db619254e8"
     }
   }
 }
