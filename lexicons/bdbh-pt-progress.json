@@ -6,7 +6,7 @@
   "translation_branch": "chat-gpt-bdbh-pt",
   "source_module": "lexicons/bdbh-batch-001.js",
   "source_module_blob_sha": "02bfca678ac8b6f778306aaabd3f88fe0addd926",
-  "registered_translation_drafts": 502,
+  "registered_translation_drafts": 503,
   "fully_collated": 7995,
   "validated": 0,
   "validated_published": 0,
@@ -44,14 +44,14 @@
   "editorially_collated": 7995,
   "validated_statically": 7995,
   "last_round_source_sha": "f1e4458c9c67a5af05da4b3ac1d5d1e031c9f70b",
-  "last_round_parent_head": "ba7d870b3bfc4899fce425b601551720d6c0f4e5",
-  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-08709-revisao-08712-censo-preliminar.json",
+  "last_round_parent_head": "2c598ad4546a4aa83638653db52c2771af51dd42",
+  "last_round_evidence": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-final-decisao.json",
   "last_completed_ordinal": 8711,
   "last_completed_ref": "BDB, קול",
-  "last_round_translated_count": 9,
+  "last_round_translated_count": 0,
   "last_round_verified_scope": [
-    8703,
-    8711
+    8712,
+    8712
   ],
   "presentation_canonical_version": "2026-11-15-bdbh-pt-02",
   "presentation_canonical_rule": "regras/Rbdbh-pt.txt",
@@ -62,7 +62,7 @@
   "last_failed_deployment_error": "BDB-H/PT: módulo 064 indisponível; overlay precedia fonte no manifesto. Corrigido no SHA fda755c1c978302152c9ac4df101320cf08c6ad6",
   "last_fix_source_ref": "BDB, יָרֵא; BDB, יִרְאָה",
   "last_fix_scope": "Somente 4152 e 4154 retirados do overlay editorial; rascunhos integrais preservados; 58 registros restantes e sourceRecords idênticos; tabela protegida intacta.",
-  "next_actionable_ordinal": 8712,
+  "next_actionable_ordinal": 8713,
   "first_unresolved_ordinal": 1422,
   "last_contiguous_translation_ordinal": 1421,
   "deferred_source_ordinals": [
@@ -5758,6 +5758,14 @@
       "reason": "A âncora 25, com indicação I. קַו, aponta para o próprio artigo 8698 (II. קַו³), em vez do ordinal 8692 (I. קַו), que trata Is 28.10,13. Não corrigir fonte ou tabela protegida sem autorização documental.",
       "evidence": "relatorios/bdbh-pt-2026-12-17-087-08697-08700-fechamento-sublote5.json",
       "draft": "relatorios/bdbh-pt-2026-12-17-087-08697-08698-rascunhos-retidos.json"
+    },
+    {
+      "ordinal": 8712,
+      "ref": "BDB, קוֹל",
+      "status": "BLOQUEADO_DIVERGENCIA_DESTINO_DOCUMENTAL",
+      "reason": "13 divergências documentais em 240 âncoras (12 bíblicas e a remissão 70 רום → עָרוּם). O destino correto רוּם Hiph. b está documentado no ordinal 9208. Tradução integral preservada; fonte e tradução têm 677 tags idênticas e 240 âncoras idênticas, fonte conferida integralmente com o registro canônico. Revisão do texto corrido realizada; sem regularização de destinos nem admissão, sem certificar auditoria atômica. Fac-símile não inspecionado.",
+      "evidence": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-final-decisao.json",
+      "draft": "relatorios/bdbh-pt-2026-12-17-088-08712-rascunho-retido.json"
     }
   ],
   "last_confirmed_integration": {
@@ -5768,7 +5776,7 @@
     "deployment_state": "READY",
     "registered_translation_records": 7984
   },
-  "next_actionable_ref": "BDB, קוֹל",
+  "next_actionable_ref": "BDB, קוֹלָיָה",
   "resolved_deferred_ordinals": [
     {
       "ordinal": 3408,
@@ -30846,10 +30854,10 @@
     "status": "EM_EXECUCAO",
     "identified": 100,
     "admitted": 11,
-    "held": 0,
-    "pending_decisions": 89,
-    "next_actionable_ordinal": 8712,
-    "next_actionable_ref": "BDB, קוֹל",
+    "held": 1,
+    "pending_decisions": 88,
+    "next_actionable_ordinal": 8713,
+    "next_actionable_ref": "BDB, קוֹלָיָה",
     "inventory": "relatorios/bdbh-pt-2026-12-17-088-inventario.json",
     "inventory_blob": "129dd91744b0b8c3e827b1bfd422af06563e7698",
     "biblical": 1516,
@@ -30874,8 +30882,10 @@
       8710,
       8711
     ],
-    "held_ordinals": [],
-    "last_processed_ordinal": 8711,
+    "held_ordinals": [
+      8712
+    ],
+    "last_processed_ordinal": 8712,
     "partial_overlay_blob": "0cf4e21fe85bf14c3408b3a48868a1c1bba7fd97",
     "first_sublot": {
       "range": [
@@ -30884,12 +30894,11 @@
       ],
       "status": "PARCIAL",
       "admitted": 11,
-      "held": 0,
-      "census_certified": 69,
+      "held": 1,
+      "census_certified": 309,
       "evidence": "relatorios/bdbh-pt-2026-12-17-088-08703-08711-admissao-parcial.json",
       "evidence_blob": "30489b5e9825a1b1f92d8fe8722972c581d9f7c2",
       "pending_ordinals": [
-        8712,
         8713,
         8714,
         8715,
@@ -31000,12 +31009,22 @@
         "ordinal": 8712,
         "path": "relatorios/bdbh-pt-2026-12-17-088-08712-rascunho-preliminar.json",
         "blob": "994b23516f9de48da74237cd8967dd970a9c7d66",
-        "status": "RASCUNHO_INTEGRAL_PRELIMINAR_NAO_ADMITIDO",
+        "status": "PRESERVADO_HISTORICO_RETIDO",
         "preliminary_census_report": "relatorios/bdbh-pt-2026-12-17-088-08709-revisao-08712-censo-preliminar.json",
         "preliminary_census_blob": "fe69f8ad7975894f1339fec802fa3f2cb1708001",
         "occurrences": 240,
         "preliminary_divergences": 10,
         "certified": 0
+      },
+      "ordinal_8712_decision": {
+        "status": "RETIDO",
+        "report": "relatorios/bdbh-pt-2026-12-17-088-08712-censo-final-decisao.json",
+        "report_blob": "ddfc5fdb068f2925bea2ceaaed83915f66fd712f",
+        "draft": "relatorios/bdbh-pt-2026-12-17-088-08712-rascunho-retido.json",
+        "draft_blob": "4bbb1c05759aad420f62dfaf6160ed5a84baa58b",
+        "census": 240,
+        "compatible": 227,
+        "divergent": 13
       }
     },
     "historical_reinvestigation": {
