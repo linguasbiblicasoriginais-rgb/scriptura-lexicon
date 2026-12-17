@@ -243,6 +243,36 @@ window.ScripturaBDBHpt.batch089={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08801-08817-decisoes-parciais.json"
+    },
+    {
+      "ordinal": 8819,
+      "headword": "קַל²",
+      "ref": "BDB, קַל²",
+      "html": "<big><span dir=\"rtl\">קַל</span></big>  <strong>adj. leve, veloz, ágil</strong>;—ms. <span dir=\"rtl\">ק׳</span> <a data-ref=\"Amos 2:15\" href=\"/Amos.2.15\">Am 2:15</a> +, <span dir=\"rtl\">קָ֑ל</span> v <a data-ref=\"Amos 2:14\" href=\"/Amos.2.14\">14</a>; fs. <span dir=\"rtl\">קַלָּה</span> <a data-ref=\"Jeremiah 2:23\" href=\"/Jeremiah.2.23\">Je 2:23</a>; pl. <span dir=\"rtl\">קַלִּים</span> <a data-ref=\"Isaiah 18:2\" href=\"/Isaiah.18.2\">Is 18:2</a> +;—<span dir=\"rtl\">קַל בְּרַגְלָיו</span> <em>leve de pés</em> <a data-ref=\"Amos 2:15\" href=\"/Amos.2.15\">Am 2:15</a> <a data-ref=\"II Samuel 2:18\" href=\"/II_Samuel.2.18\">2 S 2:18</a>; <span dir=\"rtl\">ק׳</span> isoladamente, <em>veloz</em>, mensageiros <a data-ref=\"Isaiah 18:2\" href=\"/Isaiah.18.2\">Is 18:2</a>, perseguidores <a data-ref=\"Lamentations 4:19\" href=\"/Lamentations.4.19\">La 4:19</a> (<span dir=\"rtl\">מִן</span> comparativo), camelo <a data-ref=\"Jeremiah 2:23\" href=\"/Jeremiah.2.23\">Je 2:23</a>, nuvem <a data-ref=\"Isaiah 19:1\" href=\"/Isaiah.19.1\">Is 19:1</a>; do rápido desaparecimento dos ímpios <a data-ref=\"Job 24:18\" href=\"/Job.24.18\">Jb 24:18</a> (Bu <span dir=\"rtl\">קַלּוּ</span> em lugar de <span dir=\"rtl\">קַל הוּא</span>); como subst. <a data-ref=\"Amos 2:14\" href=\"/Amos.2.14\">Am 2:14</a>; <a data-ref=\"Jeremiah 46:6\" href=\"/Jeremiah.46.6\">Je 46:6</a>; <a data-ref=\"Ecclesiastes 9:11\" href=\"/Ecclesiastes.9.11\">Ec 9:11</a>, = <em>veloz</em> (cavalo) <a data-ref=\"Isaiah 30:16\" href=\"/Isaiah.30.16\">Is 30:16</a>; <span dir=\"rtl\">קַל</span> como adv., <em>velozmente</em> (+ <span dir=\"rtl\">מְהֵרָה</span>) <a data-ref=\"Isaiah 5:26\" href=\"/Isaiah.5.26\">Is 5:26</a>; <a data-ref=\"Joel 4:4\" href=\"/Joel.4.4\">Jo 4:4</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "קַל adj. leve, veloz, ágil ;—ms. ק׳ Am 2:15 +, קָ֑ל v 14 ; fs. קַלָּה Je 2:23 ; pl. קַלִּים Is 18:2 +;— קַל בְּרַגְלָיו leve de pés Am 2:15 2 S 2:18 ; ק׳ isoladamente, veloz , mensageiros Is 18:2 , perseguidores La 4:19 ( מִן comparativo), camelo Je 2:23 , nuvem Is 19:1 ; do rápi",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08818-08820-fechamento-sublote1.json"
+    },
+    {
+      "ordinal": 8820,
+      "headword": "קֹל",
+      "ref": "BDB, קֹל",
+      "html": "† <big><span dir=\"rtl\">קֹל</span></big>  <strong>s.</strong>[<strong>m.</strong>] <strong>leviandade, frivolidade (</strong>assim Vrss Ki Gie; Gf julga = <span dir=\"rtl\">קָלוֹן</span>; > = <em>voz</em><strong>)</strong>;—<span dir=\"rtl\">מִקֹּל זְנוּתָהּ</span> <a data-ref=\"Jeremiah 3:9\" href=\"/Jeremiah.3.9\">Je 3:9</a>.—<span dir=\"rtl\">קֹל</span> <em>voz</em>, veja-se <a data-ref=\"BDB, קוֹל\" href=\"/BDB,_קוֹל\", dir=\"rtl\">קוֹל</a>.",
+      "source_blob_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+      "translation_status": "TRADUCAO_INTEGRAL",
+      "collation_status": "COLACIONADO",
+      "preview": "† קֹל s. [ m. ] leviandade, frivolidade ( assim Vrss Ki Gie; Gf julga = קָלוֹן ; > = voz ) ;— מִקֹּל זְנוּתָהּ Je 3:9 .— קֹל voz , veja-se קוֹל .",
+      "validation_status": "VALIDADO_ESTATICAMENTE",
+      "audit_status": "BLOQUEADA",
+      "publication_status": "PUBLICADO_ORIGEM",
+      "integration_status": "NAO_INTEGRADO",
+      "editorial_evidence": "relatorios/bdbh-pt-2026-12-17-089-08818-08820-fechamento-sublote1.json"
     }
   ]
 };
