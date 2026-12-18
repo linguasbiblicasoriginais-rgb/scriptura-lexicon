@@ -1,7 +1,7 @@
 {
   "schema": "BDAG_ESTADO_DE_CONCLUSAO_v1",
   "version": "1.0.0",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "repository": "linguasbiblicasoriginais-rgb/scriptura-lexicon",
   "branch": "chat-gpt-bdag",
   "baseline": {
@@ -1117,7 +1117,7 @@
         "Completar módulo 0356 somente com evidência posterior ao ordinal 7330; prosseguir até 0395, verificar também base monolítica e manifesto sem alterar contagem de módulos por inferência",
         "Confrontar todos os módulos e todas as linhas duplas; documentar divergências, IDs duplicados, ordem, metadados, remissões e fronteiras; provar ausência de lacunas/duplicações compensatórias ou bloquear"
       ],
-      "next": "F04-L120 — F04-R02, ordinais 6001–6240, aguardando autorização expressa.",
+      "next": "F04-L121 — F04-R02, ordinais 6241–6480, aguardando autorização expressa.",
       "f04Series": {
         "unit": "módulos integralmente confrontados nesta nova série",
         "completed": 40,
@@ -1956,12 +1956,12 @@
   ],
   "nextAuthorized": {
     "phase": "F04",
-    "cycle": "F04-L120",
+    "cycle": "F04-L121",
     "control": "F04-R02",
     "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-    "scope": "F04-R02 ordinais 6001–6240: vigésimo sexto ciclo; confronto físico integral, assinaturas independentes, digest c22/c25, homógrafos, agrupamentos, multiplicidades e contraprovas interlotes; preservar exceções e séries; sem decisão censitária ou mutação lexical.",
-    "firstOrdinal": 6001,
-    "lastOrdinal": 6240,
+    "scope": "F04-R02 ordinais 6241–6480: vigésimo sétimo ciclo; confronto físico integral, assinaturas independentes, digest c22/c25, homógrafos, agrupamentos, multiplicidades e contraprovas interlotes; preservar exceções e séries; sem decisão censitária ou mutação lexical.",
+    "firstOrdinal": 6241,
+    "lastOrdinal": 6480,
     "sourcePrefixC71": 7500,
     "indirectLot032": false,
     "corpusMutation": false,
@@ -2402,7 +2402,12 @@
       "docs/BDAG_F04_L119_RELACOES_B_20261217.json",
       "docs/BDAG_F04_L119_RELACOES_C_20261217.json",
       "docs/BDAG_F04_L119_RELACOES_D_20261217.json",
-      "docs/BDAG_F04_CHECKPOINT_L119_20261217.json"
+      "docs/BDAG_F04_CHECKPOINT_L119_20261217.json",
+      "docs/BDAG_F04_L120_RELACOES_A_20261218.json",
+      "docs/BDAG_F04_L120_RELACOES_B_20261218.json",
+      "docs/BDAG_F04_L120_RELACOES_C_20261218.json",
+      "docs/BDAG_F04_L120_RELACOES_D_20261218.json",
+      "docs/BDAG_F04_CHECKPOINT_L120_20261218.json"
     ],
     "integration": "Exclusivamente integrador habilitado em procedimento separado; nenhuma autorização nova de PR/merge/deploy."
   },
@@ -6338,12 +6343,12 @@
     ],
     "nextAuthorized": {
       "phase": "F04",
-      "cycle": "F04-L120",
+      "cycle": "F04-L121",
       "control": "F04-R02",
       "status": "AGUARDANDO_AUTORIZACAO_EXPRESSA",
-      "scope": "F04-R02 ordinais 6001–6240: vigésimo sexto ciclo; confronto físico integral, assinaturas independentes, digest c22/c25, homógrafos, agrupamentos, multiplicidades e contraprovas interlotes; preservar exceções e séries; sem decisão censitária ou mutação lexical.",
-      "firstOrdinal": 6001,
-      "lastOrdinal": 6240,
+      "scope": "F04-R02 ordinais 6241–6480: vigésimo sétimo ciclo; confronto físico integral, assinaturas independentes, digest c22/c25, homógrafos, agrupamentos, multiplicidades e contraprovas interlotes; preservar exceções e séries; sem decisão censitária ou mutação lexical.",
+      "firstOrdinal": 6241,
+      "lastOrdinal": 6480,
       "sourcePrefixC71": 7500,
       "indirectLot032": false,
       "corpusMutation": false,
@@ -9857,11 +9862,11 @@
     "residualControlR02": {
       "status": "EM_EXECUCAO_COM_PENDENCIAS",
       "unit": "posições documentais examinadas nesta série R02",
-      "completed": 6000,
+      "completed": 6240,
       "targetDocumentaryPositions": 8110,
-      "doubleLinesExamined": 162,
+      "doubleLinesExamined": 163,
       "doubleLinesTarget": 177,
-      "nextOrdinal": 6001,
+      "nextOrdinal": 6241,
       "globalCertification": false,
       "batches": [
         {
@@ -11635,6 +11640,96 @@
             "2619bab645c91120ef09229eee4c15e694e61399"
           ],
           "globalCertification": false
+        },
+        {
+          "cycle": "F04-L120",
+          "status": "CONCLUIDA_COM_PENDENCIAS",
+          "control": "F04-R02",
+          "firstOrdinal": 6001,
+          "lastOrdinal": 6240,
+          "sourceFnv": "3a4854a6",
+          "individualDigest": "4c4eb7f9",
+          "projectionDigest": "4cec39ea",
+          "deltaByUnit": {
+            "positionsExamined": 240,
+            "sourceLines": 240,
+            "c71": 241,
+            "c72Referenced": 1038,
+            "c10": 1,
+            "c22": 240,
+            "c25": 371,
+            "positionsWithC25": 73,
+            "singleMarkerLines": 239,
+            "doubleMarkerLines": 1,
+            "moreThanTwoMarkers": 0,
+            "physicalPairs": 240,
+            "distinctIds": 240,
+            "sharedPhysicalPairsWithinRange": 0,
+            "duplicateIdsDistinctPhysicalPairs": 0,
+            "historicalIdCollisionGroupsReconfirmed": 0,
+            "historicalIdCollisionPositionsReconfirmed": 0,
+            "historicalCollisionEndpointOutsideScope": 0,
+            "groupedHeaders": 2,
+            "groupedSingleMarkerRemissions": 1,
+            "groupedDoubleMarkerRemissions": 1,
+            "groupedHeadersWithoutExplicitDocumentaryTarget": 0,
+            "groupedVariantHeaders": 0,
+            "splitMorphologicalHeaders": 0,
+            "homographGroups": 0,
+            "homographPositions": 0,
+            "repeatedMarkerTextGroups": 0,
+            "repeatedMarkerTextPositions": 0,
+            "sourceSuffixStatuses": {
+              "NOT_APPLICABLE": 240
+            },
+            "historicalHeaderVariations": 0,
+            "romanNumeralsNotLocatedInTitleOrBody": 0,
+            "romanNumeralsInMetadataInsteadOfHeader": 0,
+            "romanNumeralsInBodyInsteadOfHeader": 0,
+            "documentaryTargets": 23,
+            "targetLiteralStatuses": {
+              "EXACT_TEXT_PRESENT": 23,
+              "NOT_LOCATED_LITERAL": 0
+            },
+            "primaryDocumentaryTargets": 22,
+            "primaryDocumentaryTargetsLiteral": 22,
+            "additionalHistoricalRemissionTargets": 1,
+            "additionalHistoricalNamedTargets": 0,
+            "historicalDocumentaryTokensIncludingQualifiers": 25,
+            "historicalRawTargetChecksIncludingPunctuationAndQualifiers": 35,
+            "historicalQualifiersNotIndependentTargets": 2,
+            "historicalRawTargetChecksLiteral": 35,
+            "supplementaryGroupedSourceTargets": 0,
+            "supplementaryGroupedSourceTargetsLiteral": 0,
+            "groupedSingleMarkerRemissionsWithHistoricalTargets": 1,
+            "relativeTargetsPhysicallyIdentified": 16,
+            "relativeAutonomousReferenceRecords": 0,
+            "relativeContextualReferenceRecords": 10,
+            "relativeContextualTargetLiterals": 1,
+            "relativeContextualTargetNotLiteral": 15,
+            "relativeInternalReferenceExamples": 0,
+            "c72LiteralRecheck": {
+              "EXACT_TEXT_PRESENT -> EXACT_TEXT_PRESENT": 1038
+            },
+            "newDocumentaryPositions": 0,
+            "newCompleteModules": 0,
+            "articlesAdded": 0,
+            "atomicAuditsCompleted": 0,
+            "exceptionsCleared": 0
+          },
+          "evidencePaths": [
+            "docs/BDAG_F04_L120_RELACOES_A_20261218.json",
+            "docs/BDAG_F04_L120_RELACOES_B_20261218.json",
+            "docs/BDAG_F04_L120_RELACOES_C_20261218.json",
+            "docs/BDAG_F04_L120_RELACOES_D_20261218.json"
+          ],
+          "evidenceBlobs": [
+            "66c32da21b32459306544bc29378de61132d2508",
+            "909fa91ed8cec97c940c3493a3b995031e92e314",
+            "c4305cce92551c9530adce3310048bdf0c4bbcfe",
+            "370a77c64828bc19af393793bd6766398c289baa"
+          ],
+          "globalCertification": false
         }
       ],
       "limitations": [
@@ -11692,24 +11787,25 @@
         "L114: 240 pares físicos em 13 módulos; 241 c71, 970 c72, dois c10, 240 c22, 278 c25 em 65 posições. 4766: flexão no título, espaço pré-vírgula omitido. 4623/4624 λοιμός I/II numerais no início do corpo, pares/IDs distintos. Fronteira Μ linha 49394, ordinal 4655 μ´ linha 49398. 4791 μείγνυμι, μειγνύω: agrupamento em c71 único reconhecido no recotejo atual, flag histórico false preservado, alvo histórico μίγνυμι literal, zero suplementares. 4592 dois destinos históricos. 85 alvos históricos, 84 literais; 66 primários literais; 4782 μεθιστάνω: remissão relativa ao ordinal 4783 μεθίστημι, ID entry-bdag-0228-18, literalmente ausente no cartão remissivo, referência relativa preservada, destino físico identificado, sem teste funcional. 970 c72 literais. 95 interseções vazias por cinco chaves; 75 evidências L95–L113 relidas; linhas por intervalo conservador 48628–50538. Normas e L60 recuperados integralmente; exame dirigido, sem releitura manual exaustiva dos apêndices históricos. C012 prospectivo, quatro colisões históricas, 438–439, ponte0356, recotejo0273, discrepância de proveniência, bloqueio025, 168 anotações e 170 pendências preservados, sem recotejo fora da faixa; offset histórico 7500 e séries independentes. Sem decisão censitária, alteração lexical, auditoria A–J, F05, lote032, PR, merge ou deploy.",
         "L115: 240 pares físicos/IDs em 13 módulos; 241 c71, 1031 c72, um c10, 240 c22, 399 c25 em 69 posições. 4936: μίγνυμι/μιγνύω, dois c71 e c10 /; variante conservada no início do corpo, título reduzido, flag histórico de agrupamento preservado, não remissão autônoma. Nenhum agrupamento remissivo em c71 único identificado, zero suplementares de agrupamentos. 36 alvos históricos distintos por posição, 28 primários, todos literais; quatro referências relativas contextuais com seis destinos físicos (um literal, cinco não literais), separadas dos alvos históricos; exemplo interno 4990. 1031 c72 literais. 100 interseções vazias por cinco chaves, 79 evidências L95–L114 relidas, linhas exatas. Normas e L60 recuperados integralmente; exame dirigido das disposições pertinentes, sem releitura manual exaustiva dos apêndices históricos. C012 prospectivo, quatro colisões históricas, relação 438–439, ponte0356, recotejo0273, discrepância de proveniência, bloqueio025, 168 anotações e 170 pendências preservados sem novo recotejo fora da faixa; offset histórico 7500 e séries independentes. Sem decisão censitária, alteração lexical, auditoria A–J, F05, lote032, PR, merge ou deploy.",
         "L116: 240 pares físicos/IDs em 13 módulos; 241 c71, 1020 c72, zero c10, 240 c22, 344 c25 em 62 posições. 5068 νεᾶνις / , ιδος, ἡ: flexão no título e espaço pré-vírgula omitido; flag histórico de agrupamento preservado sem classificar como remissão. 5265 ὀλεθρευτής, ὀλεθρεύω: dois lemas num único c71, dois alvos históricos literais ὀλοθρευτής e ὀλοθρεύω; flag histórico do registro false e agrupamento da remissão true preservados; zero alvos suplementares. 21 alvos históricos, 20 literais, 12 primários todos literais; 5110 νηφαλέος remissão relativa a 5111 νηφάλιος, ία, ον, ID entry-bdag-0245-06, alvo não literal. 13 referências relativas interverbete selecionadas, 16 destinos físicos não literais (um histórico autônomo, 15 contextuais separados dos alvos históricos); 5075 referência interna. 1020 c72 literais; 105 interseções vazias, 83 evidências L95–L115 relidas, linhas exatas. Fronteiras Ν, Ξ, Ο. Normas e L60 recuperados integralmente; exame dirigido das disposições pertinentes, sem releitura manual exaustiva dos apêndices históricos. C012 prospectivo; quatro colisões históricas, relação 438–439, ponte0356, recotejo0273, discrepância de proveniência, bloqueio025, 168 anotações e 170 pendências preservados sem novo recotejo fora da faixa; offset histórico 7500 e séries independentes. Sem decisão censitária, alteração lexical, auditoria A–J, F05, lote032, PR, merge ou deploy.",
-        "L119: 240 pares/IDs físicos em 13 módulos; 240 c71, 1107 c72 literais, zero c10 e linhas duplas, 240 c22 e 374 c25 em 75 posições. Agrupamentos em c71 único 5907, 5932, 5977, 5998, quatro alvos históricos literais, zero suplementares. 34 alvos históricos selecionados: 32 primários, uma remissão adicional (5936), uma referência nomeada sem c72 (5895), todos literais. Dezoito registros relativos contextuais, 36 destinos físicos não literais, separados dos alvos nomeados. 120 interseções interlotes vazias, 65 documentos históricos (55 relações integrais, 10 chaves compactas) relidos. HTML Caminho C autenticado Python/Node; Python HTMLParser e Node regex coincidentes; reconstrução histórica JS, confrontos físicos regex e árvores REST. Normas e L60 recuperados integralmente; exame dirigido das disposições pertinentes, sem releitura manual exaustiva dos apêndices históricos. C012 prospectivo, quatro colisões, relação 438–439, ponte 0356, recotejo 0273, discrepância de proveniência, bloqueio 025, 168 anotações e 170 pendências preservados, sem novo recotejo fora da faixa. Offset histórico 7500, séries independentes, R03–R05 abertos; sem decisão censitária, alteração lexical, auditoria A–J, F05, lote032, PR, merge ou deploy."
+        "L119: 240 pares/IDs físicos em 13 módulos; 240 c71, 1107 c72 literais, zero c10 e linhas duplas, 240 c22 e 374 c25 em 75 posições. Agrupamentos em c71 único 5907, 5932, 5977, 5998, quatro alvos históricos literais, zero suplementares. 34 alvos históricos selecionados: 32 primários, uma remissão adicional (5936), uma referência nomeada sem c72 (5895), todos literais. Dezoito registros relativos contextuais, 36 destinos físicos não literais, separados dos alvos nomeados. 120 interseções interlotes vazias, 65 documentos históricos (55 relações integrais, 10 chaves compactas) relidos. HTML Caminho C autenticado Python/Node; Python HTMLParser e Node regex coincidentes; reconstrução histórica JS, confrontos físicos regex e árvores REST. Normas e L60 recuperados integralmente; exame dirigido das disposições pertinentes, sem releitura manual exaustiva dos apêndices históricos. C012 prospectivo, quatro colisões, relação 438–439, ponte 0356, recotejo 0273, discrepância de proveniência, bloqueio 025, 168 anotações e 170 pendências preservados, sem novo recotejo fora da faixa. Offset histórico 7500, séries independentes, R03–R05 abertos; sem decisão censitária, alteração lexical, auditoria A–J, F05, lote032, PR, merge ou deploy.",
+        "L120: 240 pares/IDs físicos em 13 módulos; 241 c71, 1038 c72 literais, um c10 / não romano, 240 c22 e 371 c25 em 73 posições. Linha dupla 6110: πορρώτερον/πορρωτέρω, agrupamento remissivo de dois c71, título e formas literais, destino histórico πόρρω, literal. Agrupamento c71 único 6137: πραθείς, πραθῆναι, destino histórico πιπράσκω literal, zero suplementares nos dois agrupamentos. 23 destinos lexicais históricos distintos por posição, 22 primários e um adicional (6142 πραΰς); preservados dois tokens históricos não independentes (6053 β, qualificador 1aβב; 6142 ι subscrito). 25 tokens históricos distintos por posição após colapsar somente ponto final; 35 verificações brutas literais, preservadas as formas de pontuação. Dez referências relativas contextuais, 16 destinos físicos (um cabeçalho literal, 15 não literais), sem validação funcional; 6104 indica seção 2 de 6105. 125 interseções vazias, 66 documentos históricos interlotes relidos (55 relações e 11 chaves compactas). HTML Caminho C autenticado independentemente em Python/Node, HTMLParser/regex coincidentes e reconstrução histórica JS; confronto físico regex, metadados e árvore REST. Normas e L60 recuperados integralmente; exame dirigido das disposições pertinentes, sem releitura manual exaustiva dos apêndices históricos. C012 prospectivo, quatro colisões históricas, 438–439, ponte0356, recotejo0273, discrepância de proveniência, bloqueio025, 168 anotações e 170 pendências preservados sem recotejo fora da faixa; offset histórico7500 e séries independentes. Sem decisão censitária, alteração lexical, auditoria A–J, F05, lote032, PR, merge ou deploy."
       ],
       "cumulative": {
-        "positionsExamined": 6000,
-        "doubleLinesExamined": 162,
-        "c71": 6162,
-        "c72Referenced": 25323,
-        "c10": 32,
-        "c22": 6000,
-        "c25": 7541,
-        "positionsWithC25": 1577,
-        "physicalPairs": 5999,
-        "distinctIds": 5995,
+        "positionsExamined": 6240,
+        "doubleLinesExamined": 163,
+        "c71": 6403,
+        "c72Referenced": 26361,
+        "c10": 33,
+        "c22": 6240,
+        "c25": 7912,
+        "positionsWithC25": 1650,
+        "physicalPairs": 6239,
+        "distinctIds": 6235,
         "sharedPhysicalPairs": 1,
         "definitiveDenominator": null
       },
-      "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L119_20261217.json",
-      "latestCheckpointBlob": "305432b9fbaae9a6436f0cb269f3ebfc78fa579e"
+      "latestCheckpoint": "docs/BDAG_F04_CHECKPOINT_L120_20261218.json",
+      "latestCheckpointBlob": "65fe7c0e9844b816d34d7a00ecf7dc97da4769d1"
     }
   }
 }
