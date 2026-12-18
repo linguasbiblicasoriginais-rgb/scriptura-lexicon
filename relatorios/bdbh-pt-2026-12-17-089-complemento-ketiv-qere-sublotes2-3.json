@@ -1,0 +1,3124 @@
+{
+  "module": "089",
+  "scope": [
+    8821,
+    8860
+  ],
+  "reason": "Correção do extrator anterior: as variantes não são declaradas em const variants, mas em atribuição à propriedade ScripturaScriptureUXLCVariants. Reextração dos dados de capítulos pela mesma hash de fonte instalada. Preservam-se relatórios prévios; este os complementa.",
+  "uxlc_occurrences": 371,
+  "occurrences_with_variants": 15,
+  "all": [
+    {
+      "ordinal": 8821,
+      "occurrence": 1,
+      "ref": "Ezekiel 1:7",
+      "uxlc_blob": "139d47d2ad0b8e34c49060f693ea51e728b8ecc9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8821,
+      "occurrence": 2,
+      "ref": "Daniel 10:6",
+      "uxlc_blob": "249a54c3081124298b9d39ddcee0b664eeeefddc",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8821,
+      "occurrence": 3,
+      "ref": "Daniel 10:8",
+      "uxlc_blob": "249a54c3081124298b9d39ddcee0b664eeeefddc",
+      "variants": [],
+      "status_before": "DESTINO_DIVERGENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 1,
+      "ref": "Genesis 27:12",
+      "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 2,
+      "ref": "Judges 9:57",
+      "uxlc_blob": "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 3,
+      "ref": "Genesis 27:13",
+      "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 4,
+      "ref": "II Samuel 16:12",
+      "uxlc_blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "בעוני"
+        },
+        {
+          "kind": "q",
+          "text": "בְּעֵינִ֑י"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 5,
+      "ref": "Deuteronomy 28:15",
+      "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 6,
+      "ref": "Deuteronomy 28:45",
+      "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 7,
+      "ref": "Genesis 27:12",
+      "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 8,
+      "ref": "Genesis 27:13",
+      "uxlc_blob": "de4146d394d31079fd38ce57ea3e273d3ccddf4f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 9,
+      "ref": "Deuteronomy 11:26",
+      "uxlc_blob": "328965b21f859ec2e4c253e504f718cdf8cdeb05",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 10,
+      "ref": "Deuteronomy 11:28",
+      "uxlc_blob": "328965b21f859ec2e4c253e504f718cdf8cdeb05",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 11,
+      "ref": "Deuteronomy 23:6",
+      "uxlc_blob": "c98e9c13466601d423fa223bf5b0e36ef61d2cd7",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 12,
+      "ref": "Nehemiah 13:2",
+      "uxlc_blob": "9397481ea5c474423bd86d7bdbb6e3e4c39de179",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 13,
+      "ref": "Joshua 8:34",
+      "uxlc_blob": "cc8554fa159570e10a521e5d3e7e1adef3bdd555",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 14,
+      "ref": "Judges 9:57",
+      "uxlc_blob": "3745c29fc89c5d449bc1bf9e4b879d8281b50b21",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 15,
+      "ref": "Psalms 109:17",
+      "uxlc_blob": "6ee6fd4c96506f2a5fe83f81808274111c82cf95",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 16,
+      "ref": "Psalms 109:18",
+      "uxlc_blob": "6ee6fd4c96506f2a5fe83f81808274111c82cf95",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 17,
+      "ref": "Proverbs 27:14",
+      "uxlc_blob": "74f7ad61c860a870e8e6d5e45c6194131e2a5916",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 18,
+      "ref": "Proverbs 26:2",
+      "uxlc_blob": "fa289832bb5132c2a23883ad6321d64eb2f6a6d2",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "לא"
+        },
+        {
+          "kind": "q",
+          "text": "ל֣וֹ"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 19,
+      "ref": "II Samuel 16:12",
+      "uxlc_blob": "6cce8f759eec61ee43b2bbe2d42fbd22b0697121",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "בעוני"
+        },
+        {
+          "kind": "q",
+          "text": "בְּעֵינִ֑י"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 20,
+      "ref": "I Kings 2:8",
+      "uxlc_blob": "5dce837315e5cef4d438bbe019426178bf537637",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 21,
+      "ref": "Jeremiah 29:22",
+      "uxlc_blob": "96db2f59fcb1099d702d6c5f8e75e3216628947b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 22,
+      "ref": "Deuteronomy 21:23",
+      "uxlc_blob": "c092720b73cf7c9ebe7a00341b57b852b07b23bc",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 23,
+      "ref": "II Kings 22:19",
+      "uxlc_blob": "0e8e60cf1178512a872b943c94c6f3b5f0717ae9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 24,
+      "ref": "Jeremiah 24:9",
+      "uxlc_blob": "c3524ea0070453da75e7f45521be7b32a59b3b0b",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "לזועה"
+        },
+        {
+          "kind": "q",
+          "text": "לְזַעֲוָ֣ה"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 25,
+      "ref": "Jeremiah 25:18",
+      "uxlc_blob": "b88b95b3124845ffb4b10f21f90353f7a15b3b17",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8822,
+      "occurrence": 26,
+      "ref": "Zechariah 8:13",
+      "uxlc_blob": "7b54a50236c5be61331365a613020c290daf9440",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8823,
+      "occurrence": 1,
+      "ref": "Nehemiah 12:20",
+      "uxlc_blob": "70faab550a45c10cbbb235443258bffc4247b9d0",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8824,
+      "occurrence": 1,
+      "ref": "Numbers 21:5",
+      "uxlc_blob": "774eec41a9542ca5cc21af22c7fc819dd3d8ab7a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8825,
+      "occurrence": 1,
+      "ref": "Habakkuk 2:16",
+      "uxlc_blob": "13992e07799a8183fc381f04b3ba7cf2e5e007ca",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8826,
+      "occurrence": 2,
+      "ref": "Ezekiel 16:31",
+      "uxlc_blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "עשיתי"
+        },
+        {
+          "kind": "q",
+          "text": "עָשִׂ֖ית"
+        },
+        {
+          "kind": "k",
+          "text": "הייתי"
+        },
+        {
+          "kind": "q",
+          "text": "הָיִ֥ית"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8826,
+      "occurrence": 3,
+      "ref": "Habakkuk 1:10",
+      "uxlc_blob": "c4c9ce0f1989076696c7c30f8decd5f29a9d67f1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8826,
+      "occurrence": 4,
+      "ref": "Ezekiel 22:5",
+      "uxlc_blob": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8826,
+      "occurrence": 5,
+      "ref": "II Kings 2:23",
+      "uxlc_blob": "64454d2eb004f1ae33320bbb898147abb18613b6",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8827,
+      "occurrence": 1,
+      "ref": "Jeremiah 20:8",
+      "uxlc_blob": "a156e4be584c1f6f9ea13cbc6b1ceea3d4a4aac0",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8827,
+      "occurrence": 2,
+      "ref": "Psalms 44:14",
+      "uxlc_blob": "14e3078d499788190f4f677a24e6eb25ceda13a5",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8827,
+      "occurrence": 3,
+      "ref": "Psalms 79:4",
+      "uxlc_blob": "b9db45372a07aa61a1faa6c2a51d799313813483",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8828,
+      "occurrence": 1,
+      "ref": "Ezekiel 22:4",
+      "uxlc_blob": "785747f826f79b54b9fa1453f4403a27b3f7c809",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8829,
+      "occurrence": 1,
+      "ref": "Judges 20:16",
+      "uxlc_blob": "ee9ac0ce135a8b4e06e43e03be7d5cafe838c7e2",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8829,
+      "occurrence": 2,
+      "ref": "Jeremiah 10:18",
+      "uxlc_blob": "d16cd808a53b110681b49700a09b11d6dc52077d",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8829,
+      "occurrence": 3,
+      "ref": "I Samuel 17:49",
+      "uxlc_blob": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "variants": [],
+      "status_before": "DIVERGENCIA_GRAFICA_NAO_SANADA"
+    },
+    {
+      "ordinal": 8830,
+      "occurrence": 1,
+      "ref": "I Samuel 17:50",
+      "uxlc_blob": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8830,
+      "occurrence": 2,
+      "ref": "I Samuel 25:29",
+      "uxlc_blob": "1ab4c4daf20e1b7c15794b0335d0b953ab66b497",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8830,
+      "occurrence": 3,
+      "ref": "I Samuel 17:40",
+      "uxlc_blob": "69ae525dd2aec5dc1b3efd530cb7c25fe186a26c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8830,
+      "occurrence": 4,
+      "ref": "Job 41:20",
+      "uxlc_blob": "f6c2a29a13248e8355c4403c2f418b34f5fffb8a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8830,
+      "occurrence": 5,
+      "ref": "II Chronicles 26:14",
+      "uxlc_blob": "18c88fbc328f3d848c86a19dd8d8387468e7ff44",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8830,
+      "occurrence": 6,
+      "ref": "Zechariah 9:15",
+      "uxlc_blob": "73eef729f4b6e8538f2563f687895b030f67d0e1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8831,
+      "occurrence": 1,
+      "ref": "II Kings 3:25",
+      "uxlc_blob": "d59dafdd325c86aaf3fdfaaf6658395760de3ecb",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8832,
+      "occurrence": 1,
+      "ref": "Exodus 27:9",
+      "uxlc_blob": "efe589d9e7464376aa4f2e0106beacd28d9b9d17",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8832,
+      "occurrence": 2,
+      "ref": "Exodus 35:17",
+      "uxlc_blob": "04c0d82125e7d997bc63554e4765f5932c104847",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8832,
+      "occurrence": 3,
+      "ref": "Numbers 3:26",
+      "uxlc_blob": "a9ce69b4c598c6eb71af7cce199b87bab3e244ba",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8832,
+      "occurrence": 4,
+      "ref": "Numbers 4:26",
+      "uxlc_blob": "53c0d3feac0850a364f34bca25620f22f2ff2a55",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8832,
+      "occurrence": 5,
+      "ref": "I Kings 6:34",
+      "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8833,
+      "occurrence": 1,
+      "ref": "I Kings 6:29",
+      "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8833,
+      "occurrence": 2,
+      "ref": "I Kings 6:32",
+      "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8833,
+      "occurrence": 3,
+      "ref": "I Kings 6:35",
+      "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8834,
+      "occurrence": 1,
+      "ref": "I Kings 6:18",
+      "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8834,
+      "occurrence": 2,
+      "ref": "I Kings 7:31",
+      "uxlc_blob": "4948ffd24237a6040686249e8d3176cb8fc9d66f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8834,
+      "occurrence": 3,
+      "ref": "I Kings 6:29",
+      "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8834,
+      "occurrence": 4,
+      "ref": "I Kings 6:32",
+      "uxlc_blob": "e0c70a73c90b002cc3cc973fb896841ed4800e78",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8836,
+      "occurrence": 1,
+      "ref": "I Samuel 13:21",
+      "uxlc_blob": "46ca2b374bf02f6d50c0afeddc4644f847827b15",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8838,
+      "occurrence": 1,
+      "ref": "Genesis 22:21",
+      "uxlc_blob": "30eecc5a9a8963e09334ac5e784a14b47850df61",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8838,
+      "occurrence": 2,
+      "ref": "Numbers 34:24",
+      "uxlc_blob": "d276bc5ac35b98ecbc8b0c3b4ca236c5ecf4facb",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8838,
+      "occurrence": 3,
+      "ref": "I Chronicles 27:17",
+      "uxlc_blob": "30c8eb15cdb3ee1053f87d37c8a9d4a21ecc6c03",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 1,
+      "ref": "I Samuel 1:24",
+      "uxlc_blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 2,
+      "ref": "Isaiah 47:2",
+      "uxlc_blob": "47cac8c1bc07d117ba77cf0385476e44fb78abf7",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 3,
+      "ref": "Numbers 5:15",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 4,
+      "ref": "Judges 6:19",
+      "uxlc_blob": "80822e4957f54b18ce08d33f418f021420ffafed",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 5,
+      "ref": "I Samuel 1:24",
+      "uxlc_blob": "dfda1c0f00424652e0b9edab4d69bd6dfb78aa86",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 6,
+      "ref": "I Samuel 28:24",
+      "uxlc_blob": "1d375778dfe1c6a8a76525fcd3229c2f9e1c0580",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 7,
+      "ref": "II Kings 4:41",
+      "uxlc_blob": "ad00bbf346fb21d06b9aede9c1ab1af947d74a59",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 8,
+      "ref": "Genesis 18:6",
+      "uxlc_blob": "a4c66c6f19701b3f144d8874aa9d9b23787c6883",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 9,
+      "ref": "I Kings 5:2",
+      "uxlc_blob": "388c89759003c4993a6a155f2ec364deb3a6e983",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 10,
+      "ref": "Numbers 5:15",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 11,
+      "ref": "II Samuel 17:28",
+      "uxlc_blob": "17da13b8974f3bae3923c33348314fdf5c2414a3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 12,
+      "ref": "I Chronicles 12:41",
+      "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 13,
+      "ref": "I Chronicles 12:40",
+      "uxlc_blob": "2c24d2935d15298614cc83532604dd91ee7b0de4",
+      "variants": [],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 14,
+      "ref": "I Kings 17:12",
+      "uxlc_blob": "021ca7c8428789526ea7a57f02e4bfa3d19e57b6",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 15,
+      "ref": "I Kings 17:14",
+      "uxlc_blob": "021ca7c8428789526ea7a57f02e4bfa3d19e57b6",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "תתן־"
+        },
+        {
+          "kind": "q",
+          "text": "תֵּת־"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 16,
+      "ref": "I Kings 17:16",
+      "uxlc_blob": "021ca7c8428789526ea7a57f02e4bfa3d19e57b6",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 17,
+      "ref": "Isaiah 47:2",
+      "uxlc_blob": "47cac8c1bc07d117ba77cf0385476e44fb78abf7",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8841,
+      "occurrence": 18,
+      "ref": "Hosea 8:7",
+      "uxlc_blob": "bdf18403fdf6a1797cf12764ca9a2c6fb5047708",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8842,
+      "occurrence": 1,
+      "ref": "Job 16:8",
+      "uxlc_blob": "88b146a0829f5074f451fe5fb112cc80ce15bc02",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8842,
+      "occurrence": 2,
+      "ref": "Job 22:16",
+      "uxlc_blob": "6834d32fb16d4d95a4ae179f13b9463a8290a00e",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8843,
+      "occurrence": 1,
+      "ref": "Isaiah 33:9",
+      "uxlc_blob": "15593ad933ce6dc93e71f514f423904f1c015eab",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8843,
+      "occurrence": 2,
+      "ref": "Isaiah 19:6",
+      "uxlc_blob": "a0ba7aec0b97714b5c13b502bf3850a7381a320e",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8844,
+      "occurrence": 1,
+      "ref": "Leviticus 2:2",
+      "uxlc_blob": "14197b9772a79f8cf181800e966f77bf15937035",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8844,
+      "occurrence": 2,
+      "ref": "Leviticus 5:12",
+      "uxlc_blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8844,
+      "occurrence": 3,
+      "ref": "Numbers 5:26",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8845,
+      "occurrence": 1,
+      "ref": "Leviticus 2:2",
+      "uxlc_blob": "14197b9772a79f8cf181800e966f77bf15937035",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8845,
+      "occurrence": 2,
+      "ref": "Leviticus 5:12",
+      "uxlc_blob": "a0950e1cf289a01d4fff0a6407349a20cf5911b3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8845,
+      "occurrence": 3,
+      "ref": "Leviticus 6:8",
+      "uxlc_blob": "0e988f5ba04412b73fde2b3dfa0d9a8eeeaebc8d",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8845,
+      "occurrence": 4,
+      "ref": "Genesis 41:47",
+      "uxlc_blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8847,
+      "occurrence": 1,
+      "ref": "Hosea 9:6",
+      "uxlc_blob": "e7e6cd0f3a9136b56523859812107740242a5a59",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8847,
+      "occurrence": 2,
+      "ref": "Hosea 9:6",
+      "uxlc_blob": "e7e6cd0f3a9136b56523859812107740242a5a59",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8847,
+      "occurrence": 3,
+      "ref": "Isaiah 34:13",
+      "uxlc_blob": "43746cc4d23325d6561d8ad74d8d29770aed111a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8847,
+      "occurrence": 4,
+      "ref": "Proverbs 24:31",
+      "uxlc_blob": "678f14585665f96831caab7c1204098a62443f57",
+      "variants": [],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 1,
+      "ref": "Numbers 5:14",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 2,
+      "ref": "Isaiah 9:6",
+      "uxlc_blob": "b86606317b147081d869c56c51e4b2973050ef95",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "לםרבה"
+        },
+        {
+          "kind": "q",
+          "text": "לְמַרְבֵּ֨ה"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 3,
+      "ref": "Numbers 25:11",
+      "uxlc_blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 4,
+      "ref": "Numbers 5:15",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 5,
+      "ref": "Numbers 5:18",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 6,
+      "ref": "Numbers 5:25",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 7,
+      "ref": "Numbers 5:29",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 8,
+      "ref": "Proverbs 6:34",
+      "uxlc_blob": "0d68ac7ac68a28fb05b005ea9789c44f26d66489",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 9,
+      "ref": "Proverbs 27:4",
+      "uxlc_blob": "74f7ad61c860a870e8e6d5e45c6194131e2a5916",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 10,
+      "ref": "Numbers 5:14",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 11,
+      "ref": "Numbers 5:30",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 12,
+      "ref": "Numbers 5:15",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 13,
+      "ref": "Numbers 5:18",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 14,
+      "ref": "Numbers 5:25",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 15,
+      "ref": "Numbers 5:29",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 16,
+      "ref": "Ecclesiastes 4:4",
+      "uxlc_blob": "a6f1ef4d8505d833ad6ec400ed174d30a8b68cdd",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 17,
+      "ref": "Ecclesiastes 9:6",
+      "uxlc_blob": "f68ca98366e8ffcf218431fc7b32834783db99a3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 18,
+      "ref": "Isaiah 11:13",
+      "uxlc_blob": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 19,
+      "ref": "Song of Songs 8:6",
+      "uxlc_blob": "c044f41dbe3f068eeb9e32ff9e9940b33e4da389",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 20,
+      "ref": "Numbers 25:11",
+      "uxlc_blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 21,
+      "ref": "II Kings 10:16",
+      "uxlc_blob": "c2828bcdc389f919a8f8e6edee82d8e1872fa1a2",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 22,
+      "ref": "Psalms 69:10",
+      "uxlc_blob": "61efc245cc1d42f42cefd12abadebb85f9923f6b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 23,
+      "ref": "Isaiah 42:13",
+      "uxlc_blob": "e677b6e821685b7e909d05c15041293feb6f3af7",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 24,
+      "ref": "Isaiah 63:15",
+      "uxlc_blob": "71b35985c06b946cb03584589605bcce70fc7f2a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 25,
+      "ref": "Zechariah 1:14",
+      "uxlc_blob": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 26,
+      "ref": "Zechariah 8:2",
+      "uxlc_blob": "7b54a50236c5be61331365a613020c290daf9440",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 27,
+      "ref": "Isaiah 59:17",
+      "uxlc_blob": "64aeeb28fdfc7346acf157115e27233373b29210",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 28,
+      "ref": "Isaiah 9:6",
+      "uxlc_blob": "b86606317b147081d869c56c51e4b2973050ef95",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "לםרבה"
+        },
+        {
+          "kind": "q",
+          "text": "לְמַרְבֵּ֨ה"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 29,
+      "ref": "Isaiah 37:32",
+      "uxlc_blob": "6cdf92b3681b79f50720da762cd93ef90977c42d",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 30,
+      "ref": "II Kings 19:31",
+      "uxlc_blob": "8becb8788521d8f0fc115f3c325fa8444a5efbb6",
+      "variants": [
+        {
+          "kind": "q",
+          "text": "צְבָא֖וֹת"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 31,
+      "ref": "Ezekiel 35:11",
+      "uxlc_blob": "459099332b9af2bd5c76f44d8ce047ceff67f09b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 32,
+      "ref": "Psalms 119:139",
+      "uxlc_blob": "18d6b2c26ab6b8a8b57835a823b7b466319e72f8",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 33,
+      "ref": "Job 5:2",
+      "uxlc_blob": "32888daec32e896dfa45f533e7ffe075bc3ad311",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 34,
+      "ref": "Proverbs 14:30",
+      "uxlc_blob": "1d423f019f8d0228fbb910d47f40c9d1598471f9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 35,
+      "ref": "Ezekiel 5:13",
+      "uxlc_blob": "15858a39c4cb64b831e57ec7894e212bbffb9592",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 36,
+      "ref": "Ezekiel 16:38",
+      "uxlc_blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 37,
+      "ref": "Ezekiel 16:42",
+      "uxlc_blob": "8c759f84df5048b91a92e47180c518a689881999",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 38,
+      "ref": "Ezekiel 23:25",
+      "uxlc_blob": "f71879c2cb5bdcf8eb65f7afba21400420ecc9f4",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 39,
+      "ref": "Ezekiel 36:6",
+      "uxlc_blob": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 40,
+      "ref": "Ezekiel 38:19",
+      "uxlc_blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 41,
+      "ref": "Deuteronomy 29:19",
+      "uxlc_blob": "2101405c619ea3a7c13c378bd7d327dc5bbbc472",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 42,
+      "ref": "Isaiah 26:11",
+      "uxlc_blob": "17582ab2caf0cec3c4bf486f1eac56d2eb216ad0",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 43,
+      "ref": "Ezekiel 36:5",
+      "uxlc_blob": "f6beb75bccffc5f8de373ea2aa41e360934b13d9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 44,
+      "ref": "Zephaniah 1:18",
+      "uxlc_blob": "5ffa4fe5ce99902093916cafa14b178ed16af6a8",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 45,
+      "ref": "Zephaniah 3:8",
+      "uxlc_blob": "d2151825fc82d16b0c07eba1e8ceb1d7806c2e03",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 46,
+      "ref": "Psalms 79:5",
+      "uxlc_blob": "b9db45372a07aa61a1faa6c2a51d799313813483",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 47,
+      "ref": "Ezekiel 8:3",
+      "uxlc_blob": "03c6c8787aecce9a4d79ec097f745a3c42f8fea5",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8850,
+      "occurrence": 48,
+      "ref": "Ezekiel 8:5",
+      "uxlc_blob": "03c6c8787aecce9a4d79ec097f745a3c42f8fea5",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 1,
+      "ref": "Numbers 25:13",
+      "uxlc_blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 2,
+      "ref": "Zechariah 1:14",
+      "uxlc_blob": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 3,
+      "ref": "Isaiah 11:13",
+      "uxlc_blob": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 4,
+      "ref": "Proverbs 23:17",
+      "uxlc_blob": "af48245771c7cce835f6be802ad940a7a69296d9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 5,
+      "ref": "I Kings 19:10",
+      "uxlc_blob": "b5b08dd79a3f30cdddf37f1500d81cdf65e9cb5a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 6,
+      "ref": "I Kings 19:14",
+      "uxlc_blob": "b5b08dd79a3f30cdddf37f1500d81cdf65e9cb5a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 7,
+      "ref": "Numbers 25:11",
+      "uxlc_blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 8,
+      "ref": "II Samuel 21:2",
+      "uxlc_blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 9,
+      "ref": "Numbers 11:29",
+      "uxlc_blob": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 10,
+      "ref": "Numbers 5:14",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 11,
+      "ref": "Numbers 5:30",
+      "uxlc_blob": "5d32c8b79b612c99a6bc24aaf78548bd638ebad9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 12,
+      "ref": "Isaiah 11:13",
+      "uxlc_blob": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 13,
+      "ref": "Genesis 30:1",
+      "uxlc_blob": "15bd64f2d253c3be5ff4f5495991a14440f76402",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 14,
+      "ref": "Genesis 37:11",
+      "uxlc_blob": "b8bbd194acedc532de0a160dde973f927bc45b12",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 15,
+      "ref": "Psalms 37:1",
+      "uxlc_blob": "321239343e2ecb681dcfd58396f87d4f1c193967",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 16,
+      "ref": "Psalms 73:3",
+      "uxlc_blob": "a9052e041988069a1c49069ed38f0dc67b944ec0",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 17,
+      "ref": "Proverbs 3:31",
+      "uxlc_blob": "e5807bfcb640b41c09625266e1b485400a029cf1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 18,
+      "ref": "Proverbs 23:17",
+      "uxlc_blob": "af48245771c7cce835f6be802ad940a7a69296d9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 19,
+      "ref": "Proverbs 24:1",
+      "uxlc_blob": "678f14585665f96831caab7c1204098a62443f57",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "תתאו"
+        },
+        {
+          "kind": "q",
+          "text": "תִּ֝תְאָ֗יו"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 20,
+      "ref": "Proverbs 24:19",
+      "uxlc_blob": "678f14585665f96831caab7c1204098a62443f57",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 21,
+      "ref": "Genesis 26:14",
+      "uxlc_blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 22,
+      "ref": "Ezekiel 31:9",
+      "uxlc_blob": "dcbf3b0c35e25ee905cae498414041444595affc",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 23,
+      "ref": "Psalms 106:16",
+      "uxlc_blob": "45efa209cb4ca442d59d4539d059ef97b14f0ca9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 24,
+      "ref": "Numbers 11:29",
+      "uxlc_blob": "1098d780a006c05154e55dc85d59b12ee23be57f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 25,
+      "ref": "II Samuel 21:2",
+      "uxlc_blob": "aacfbb65eb00277892778da99beeeb0a5d9e4dd1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 26,
+      "ref": "Numbers 25:13",
+      "uxlc_blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 27,
+      "ref": "I Kings 19:10",
+      "uxlc_blob": "b5b08dd79a3f30cdddf37f1500d81cdf65e9cb5a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 28,
+      "ref": "I Kings 19:14",
+      "uxlc_blob": "b5b08dd79a3f30cdddf37f1500d81cdf65e9cb5a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 29,
+      "ref": "Numbers 25:11",
+      "uxlc_blob": "f57e7cac3167004430f2e34442983c3bd51b6800",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 30,
+      "ref": "Ezekiel 39:25",
+      "uxlc_blob": "07c4e3527810fcd0272bcb86df4aae3a7b49027f",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "שבית"
+        },
+        {
+          "kind": "q",
+          "text": "שְׁב֣וּת"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 31,
+      "ref": "Joel 2:18",
+      "uxlc_blob": "bb74f23131dd7afa5402e762f32468b3894d45d2",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 32,
+      "ref": "Zechariah 1:14",
+      "uxlc_blob": "d1e45b02759096f221a8d8c551174c64c21bb3a1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 33,
+      "ref": "Zechariah 8:2",
+      "uxlc_blob": "7b54a50236c5be61331365a613020c290daf9440",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 34,
+      "ref": "Deuteronomy 32:21",
+      "uxlc_blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 35,
+      "ref": "Deuteronomy 32:16",
+      "uxlc_blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 36,
+      "ref": "Deuteronomy 32:21",
+      "uxlc_blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 37,
+      "ref": "I Kings 14:22",
+      "uxlc_blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 38,
+      "ref": "Deuteronomy 32:16",
+      "uxlc_blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 39,
+      "ref": "Psalms 78:58",
+      "uxlc_blob": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 40,
+      "ref": "Deuteronomy 32:21",
+      "uxlc_blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8851,
+      "occurrence": 41,
+      "ref": "Ezekiel 8:3",
+      "uxlc_blob": "03c6c8787aecce9a4d79ec097f745a3c42f8fea5",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8852,
+      "occurrence": 1,
+      "ref": "Exodus 20:5",
+      "uxlc_blob": "5d43cca9ee94e291b0210d5b08800c3f6b9730f9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8852,
+      "occurrence": 2,
+      "ref": "Deuteronomy 5:9",
+      "uxlc_blob": "db613c1e78e3022005327b55b1e691835e795f57",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8852,
+      "occurrence": 3,
+      "ref": "Exodus 34:14",
+      "uxlc_blob": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8852,
+      "occurrence": 4,
+      "ref": "Deuteronomy 4:24",
+      "uxlc_blob": "439c8f46714b072b8a2c2b4ab4077e29195d4cb7",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8852,
+      "occurrence": 5,
+      "ref": "Deuteronomy 6:15",
+      "uxlc_blob": "96f1d1d2579fd5ac297340fbf92aecb268a0d3d3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8852,
+      "occurrence": 6,
+      "ref": "Exodus 34:14",
+      "uxlc_blob": "efe71bae3a89d30afde97f7e5b75ed7acbab0156",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8853,
+      "occurrence": 1,
+      "ref": "Joshua 24:19",
+      "uxlc_blob": "6d5c12ed21f56c64754fb71cee78480325da3639",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8853,
+      "occurrence": 2,
+      "ref": "Deuteronomy 6:15",
+      "uxlc_blob": "96f1d1d2579fd5ac297340fbf92aecb268a0d3d3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8853,
+      "occurrence": 3,
+      "ref": "Nahum 1:2",
+      "uxlc_blob": "fef60a7c180bc97ba1b7369acbabafed57882e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 1,
+      "ref": "Genesis 25:10",
+      "uxlc_blob": "4f60c3ca4ff4cb74280cb4fe9fd7626d65fafd8f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 2,
+      "ref": "Deuteronomy 32:6",
+      "uxlc_blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 3,
+      "ref": "Leviticus 27:24",
+      "uxlc_blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 4,
+      "ref": "Psalms 78:54",
+      "uxlc_blob": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 5,
+      "ref": "Exodus 15:16",
+      "uxlc_blob": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 6,
+      "ref": "Leviticus 22:11",
+      "uxlc_blob": "50469a59c14d18a671ee6127ca54adc45181c0a6",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 7,
+      "ref": "Genesis 33:19",
+      "uxlc_blob": "e5b742e3abf9dd476abf1924a0392099dd991024",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 8,
+      "ref": "Genesis 47:19",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 9,
+      "ref": "Leviticus 25:14",
+      "uxlc_blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 10,
+      "ref": "I Chronicles 21:24",
+      "uxlc_blob": "128885848c38ec1a9c13be7776ecdada157da0da",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 11,
+      "ref": "II Samuel 24:24",
+      "uxlc_blob": "e31c8cada383c8e56b1194a2cd91ea246dc07ed2",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 12,
+      "ref": "Proverbs 16:16",
+      "uxlc_blob": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 13,
+      "ref": "Proverbs 16:16",
+      "uxlc_blob": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 14,
+      "ref": "Deuteronomy 28:68",
+      "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 15,
+      "ref": "Proverbs 15:32",
+      "uxlc_blob": "a8336e7d16fb4c728ffc85189029258ac1e2396a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 16,
+      "ref": "Genesis 14:19",
+      "uxlc_blob": "42d68bbc6b219e986a6787f033846664f2e683fd",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 17,
+      "ref": "Genesis 14:22",
+      "uxlc_blob": "42d68bbc6b219e986a6787f033846664f2e683fd",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 18,
+      "ref": "Deuteronomy 32:6",
+      "uxlc_blob": "1fcbdd04b5763b62e94bcd97d2e53c044c92ee7b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 19,
+      "ref": "Psalms 139:13",
+      "uxlc_blob": "41befa65a7249adc1d19bc0b1ed34a40bf72689b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 20,
+      "ref": "Proverbs 8:22",
+      "uxlc_blob": "1d54d156c20a7bc7c05c2c8628b259073bdf09e7",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 21,
+      "ref": "Exodus 15:16",
+      "uxlc_blob": "7928168e7a545921350b6bd3fadcfef87d4502d4",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 22,
+      "ref": "Isaiah 11:11",
+      "uxlc_blob": "e468bbff3530efc68f6c2f90bab72c09746b762f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 23,
+      "ref": "Psalms 74:2",
+      "uxlc_blob": "ec5926ba96e7b37c11f73da8f50270a383c4d20d",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 24,
+      "ref": "Psalms 78:54",
+      "uxlc_blob": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 25,
+      "ref": "Genesis 4:1",
+      "uxlc_blob": "30edf61d1ac16b182b303ba554cab6ecbdf6e924",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 26,
+      "ref": "Proverbs 1:5",
+      "uxlc_blob": "08029b88d3cd80cd0caf10c3b88638e48498de41",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 27,
+      "ref": "Proverbs 4:5",
+      "uxlc_blob": "281614bc4043f3fd9d5d63f4912857edaf0eccbe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 28,
+      "ref": "Proverbs 4:7",
+      "uxlc_blob": "281614bc4043f3fd9d5d63f4912857edaf0eccbe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 29,
+      "ref": "Proverbs 15:32",
+      "uxlc_blob": "a8336e7d16fb4c728ffc85189029258ac1e2396a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 30,
+      "ref": "Proverbs 16:16",
+      "uxlc_blob": "bf8a6aefc1cc8d4af759706f39d296503fd3a670",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 31,
+      "ref": "Proverbs 17:16",
+      "uxlc_blob": "cc8ab27faf54bc079ad84f5d2012390c1531d590",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 32,
+      "ref": "Proverbs 18:15",
+      "uxlc_blob": "cadd52472c2d1e8e47e114ddb788c06960a2816b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 33,
+      "ref": "Proverbs 19:8",
+      "uxlc_blob": "5601ed62583b9fe650b294607583f2a83a459ff9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 34,
+      "ref": "Proverbs 23:23",
+      "uxlc_blob": "af48245771c7cce835f6be802ad940a7a69296d9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 35,
+      "ref": "Exodus 21:2",
+      "uxlc_blob": "87d61ad1b87b758add5287cda2285f73a4657ed3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 36,
+      "ref": "Genesis 47:20",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 37,
+      "ref": "Genesis 47:22",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 38,
+      "ref": "Genesis 50:13",
+      "uxlc_blob": "9e8ec5a13bd7777d36f632b70864fccc57227a2e",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 39,
+      "ref": "Leviticus 27:24",
+      "uxlc_blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 40,
+      "ref": "Deuteronomy 28:68",
+      "uxlc_blob": "f9d6d1ddecf7a6a7cc6933f0bdc18d604d2c3977",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 41,
+      "ref": "Isaiah 24:2",
+      "uxlc_blob": "855fcd295b5ed688af04c3a44d1b2f3c4752733c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 42,
+      "ref": "Jeremiah 13:1",
+      "uxlc_blob": "d74edf2745002bcde260ae69ceaf6a2df006132b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 43,
+      "ref": "Ezekiel 7:12",
+      "uxlc_blob": "86d5fd1cebb02057838c4f33a7181d2846397ef6",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 44,
+      "ref": "Proverbs 20:14",
+      "uxlc_blob": "44edd0829107c45768c55ee7b4d74017a9986582",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 45,
+      "ref": "Leviticus 25:30",
+      "uxlc_blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "לא"
+        },
+        {
+          "kind": "q",
+          "text": "ל֣וֹ"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 46,
+      "ref": "Isaiah 1:3",
+      "uxlc_blob": "33881a922c98f18f7f343e332a0dd4f62063823f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 47,
+      "ref": "Zechariah 11:5",
+      "uxlc_blob": "1e9cbd52083c46db2ecf9e48d3822e58cc79daf8",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 48,
+      "ref": "Jeremiah 32:43",
+      "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 49,
+      "ref": "Jeremiah 32:15",
+      "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8854,
+      "occurrence": 50,
+      "ref": "Zechariah 13:5",
+      "uxlc_blob": "7b34f41188a7098918943231fcde944a989d6306",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 1,
+      "ref": "Ezekiel 38:12",
+      "uxlc_blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 2,
+      "ref": "Ezekiel 38:13",
+      "uxlc_blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 3,
+      "ref": "Leviticus 22:11",
+      "uxlc_blob": "50469a59c14d18a671ee6127ca54adc45181c0a6",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 4,
+      "ref": "Proverbs 4:7",
+      "uxlc_blob": "281614bc4043f3fd9d5d63f4912857edaf0eccbe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 5,
+      "ref": "Leviticus 22:11",
+      "uxlc_blob": "50469a59c14d18a671ee6127ca54adc45181c0a6",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 7,
+      "ref": "Genesis 34:23",
+      "uxlc_blob": "0ed2351735f311cd97fd1fe50285e6755403867c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 8,
+      "ref": "Genesis 36:6",
+      "uxlc_blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 9,
+      "ref": "Joshua 14:4",
+      "uxlc_blob": "15cb90b65746ed2eded731b702494039b3d944e3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 10,
+      "ref": "Ezekiel 38:12",
+      "uxlc_blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 11,
+      "ref": "Ezekiel 38:13",
+      "uxlc_blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 12,
+      "ref": "Psalms 105:21",
+      "uxlc_blob": "28307ea7514507e9c79d7346a42f6113fd78c39f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 13,
+      "ref": "Genesis 31:18",
+      "uxlc_blob": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 14,
+      "ref": "Proverbs 4:7",
+      "uxlc_blob": "281614bc4043f3fd9d5d63f4912857edaf0eccbe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8855,
+      "occurrence": 15,
+      "ref": "Psalms 104:24",
+      "uxlc_blob": "954b33c8f1b053079f74d28097c2565ead0711fb",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 1,
+      "ref": "Exodus 10:26",
+      "uxlc_blob": "16a84105a8335e1e8e1a31ed58eb67af4a408c05",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 2,
+      "ref": "Genesis 46:32",
+      "uxlc_blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 3,
+      "ref": "Genesis 13:7",
+      "uxlc_blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 4,
+      "ref": "Genesis 3:18",
+      "uxlc_blob": "0fcf5255086f8ad4a7c51a35a58e20abf8406a8e",
+      "variants": [],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 5,
+      "ref": "Isaiah 30:23",
+      "uxlc_blob": "53685278b6624b723d5632f335fbbd8c4601fa59",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 6,
+      "ref": "Exodus 17:3",
+      "uxlc_blob": "b758ad4bdf254e8475959e3a4c2e9a57f4bcb383",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 7,
+      "ref": "Genesis 47:16",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 8,
+      "ref": "Genesis 47:16",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 9,
+      "ref": "Genesis 47:17",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 10,
+      "ref": "Exodus 9:3",
+      "uxlc_blob": "773b66f34e2f008064d91b1a59e4149dacdeced2",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 11,
+      "ref": "Exodus 10:26",
+      "uxlc_blob": "16a84105a8335e1e8e1a31ed58eb67af4a408c05",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 12,
+      "ref": "Deuteronomy 3:19",
+      "uxlc_blob": "c30706fffd44e6ed2a4211d87c0e151589578c6f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 13,
+      "ref": "Job 1:3",
+      "uxlc_blob": "5f32b8493689ea90a5624782d5a12934e086ce6a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 14,
+      "ref": "Psalms 78:48",
+      "uxlc_blob": "b516b47080edf7ff61e53987d4df2461f9860cbe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 15,
+      "ref": "Jeremiah 9:9",
+      "uxlc_blob": "fbab66e4c0bf56e9d6fada4cde7a91e71a9ce134",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 16,
+      "ref": "I Chronicles 5:12",
+      "uxlc_blob": "19a23b190e1d1371db577ed4cf12dff161714af7",
+      "variants": [],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 17,
+      "ref": "Genesis 4:20",
+      "uxlc_blob": "30edf61d1ac16b182b303ba554cab6ecbdf6e924",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 18,
+      "ref": "Genesis 47:18",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 19,
+      "ref": "Genesis 13:2",
+      "uxlc_blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 20,
+      "ref": "Genesis 31:9",
+      "uxlc_blob": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 21,
+      "ref": "Genesis 31:18",
+      "uxlc_blob": "5592a033d1b5c10aa202181a95cc88dddb22aad2",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 22,
+      "ref": "Genesis 36:7",
+      "uxlc_blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 23,
+      "ref": "Genesis 46:6",
+      "uxlc_blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 24,
+      "ref": "Numbers 32:1",
+      "uxlc_blob": "c78e628d859375c7158428f57e913b8530555949",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 25,
+      "ref": "Isaiah 30:23",
+      "uxlc_blob": "53685278b6624b723d5632f335fbbd8c4601fa59",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 26,
+      "ref": "Genesis 46:32",
+      "uxlc_blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 27,
+      "ref": "Genesis 46:34",
+      "uxlc_blob": "3f8de1ca8848c60fa7703d55c0d1bf825c97c4b1",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 28,
+      "ref": "Genesis 47:6",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 29,
+      "ref": "I Chronicles 28:1",
+      "uxlc_blob": "e38b9253083b8b884c0dfb8aaecbb666817e1b20",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 30,
+      "ref": "Genesis 13:7",
+      "uxlc_blob": "9404aa27e59bda38438d306c63ad3990d5655b9d",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 31,
+      "ref": "Numbers 31:9",
+      "uxlc_blob": "d00ec4d73f961dd2c1ba7e39435d34748178c581",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 32,
+      "ref": "Numbers 32:26",
+      "uxlc_blob": "c78e628d859375c7158428f57e913b8530555949",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 33,
+      "ref": "II Kings 3:17",
+      "uxlc_blob": "d59dafdd325c86aaf3fdfaaf6658395760de3ecb",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 34,
+      "ref": "Joshua 14:4",
+      "uxlc_blob": "15cb90b65746ed2eded731b702494039b3d944e3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 35,
+      "ref": "Ezekiel 38:12",
+      "uxlc_blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 36,
+      "ref": "Ezekiel 38:13",
+      "uxlc_blob": "b5a99cdf64bd3792010827ac13843026e5855318",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 37,
+      "ref": "Genesis 34:23",
+      "uxlc_blob": "0ed2351735f311cd97fd1fe50285e6755403867c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 38,
+      "ref": "Genesis 36:6",
+      "uxlc_blob": "2710813b6e8d3cf71b2837fcccd07ab3dc30b3b9",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 39,
+      "ref": "II Chronicles 32:29",
+      "uxlc_blob": "00445897b1e99f263a0623b0544fcfd474aa3f58",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 40,
+      "ref": "Ecclesiastes 2:7",
+      "uxlc_blob": "259380062ffcdc80e230c3bb9424c3193e76c041",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 41,
+      "ref": "Genesis 26:14",
+      "uxlc_blob": "06856606228f4e0254b71ab3905b03eb54ccb714",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 42,
+      "ref": "Genesis 47:17",
+      "uxlc_blob": "7fd057639a19f99da2ae5b49d412d9868d820e66",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 43,
+      "ref": "Genesis 29:7",
+      "uxlc_blob": "577ff39f32db5f92373c2b673f589815280da406",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 44,
+      "ref": "Numbers 32:16",
+      "uxlc_blob": "c78e628d859375c7158428f57e913b8530555949",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 45,
+      "ref": "Genesis 49:32",
+      "uxlc_blob": "0e772d542d77667b52d745cce6c7fb8b1cf9b635",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 46,
+      "ref": "Job 36:33",
+      "uxlc_blob": "8d5b4b89c6f81344c6c4126d3657659a38a92bfe",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8856,
+      "occurrence": 47,
+      "ref": "I Samuel 30:20",
+      "uxlc_blob": "a7bccd49a86464814613cf94c586aa1ecef6b234",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 1,
+      "ref": "Genesis 23:18",
+      "uxlc_blob": "b7b546244a15a1831bba1c4b642744e552662585",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 2,
+      "ref": "Genesis 17:12",
+      "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 3,
+      "ref": "Leviticus 25:16",
+      "uxlc_blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 4,
+      "ref": "Genesis 17:12",
+      "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 5,
+      "ref": "Genesis 17:13",
+      "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 6,
+      "ref": "Genesis 17:23",
+      "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 7,
+      "ref": "Genesis 17:27",
+      "uxlc_blob": "0522dcfa9ced5a8304576c0005afd1df5e694255",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 8,
+      "ref": "Exodus 12:44",
+      "uxlc_blob": "b2bc45a030c3e28716a674acad4a1295b055cf94",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 9,
+      "ref": "Jeremiah 32:11",
+      "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 10,
+      "ref": "Jeremiah 32:12",
+      "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 11,
+      "ref": "Jeremiah 32:14",
+      "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 12,
+      "ref": "Jeremiah 32:16",
+      "uxlc_blob": "066aec75fbeb3cc1ba1646d410e575dc9fc1a643",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 13,
+      "ref": "Leviticus 25:16",
+      "uxlc_blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 14,
+      "ref": "Leviticus 25:51",
+      "uxlc_blob": "17172bcb2bc321a50a384c1a7bf84bc517acf234",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 15,
+      "ref": "Leviticus 27:22",
+      "uxlc_blob": "66723426d091833ca531b8529b24150e3b6ec102",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8857,
+      "occurrence": 16,
+      "ref": "Genesis 23:18",
+      "uxlc_blob": "b7b546244a15a1831bba1c4b642744e552662585",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8858,
+      "occurrence": 1,
+      "ref": "I Chronicles 15:18",
+      "uxlc_blob": "2e06942503575d9e99ca912bddc197deecaa448f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8858,
+      "occurrence": 2,
+      "ref": "I Chronicles 15:21",
+      "uxlc_blob": "2e06942503575d9e99ca912bddc197deecaa448f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 1,
+      "ref": "Genesis 41:5",
+      "uxlc_blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 2,
+      "ref": "I Kings 14:15",
+      "uxlc_blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 3,
+      "ref": "Ezekiel 40:3",
+      "uxlc_blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 4,
+      "ref": "Exodus 25:31",
+      "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 5,
+      "ref": "Exodus 37:17",
+      "uxlc_blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 6,
+      "ref": "Job 31:22",
+      "uxlc_blob": "7188be07e5d818464daea30e30ace9c094e959b4",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 7,
+      "ref": "Exodus 25:32",
+      "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 8,
+      "ref": "Exodus 37:18",
+      "uxlc_blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 9,
+      "ref": "Exodus 25:36",
+      "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 10,
+      "ref": "Exodus 37:22",
+      "uxlc_blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 11,
+      "ref": "Genesis 41:5",
+      "uxlc_blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 12,
+      "ref": "Genesis 41:22",
+      "uxlc_blob": "17220c6b9e4cd30c5d356ef1a2edad5a9b8235f3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 13,
+      "ref": "I Kings 14:15",
+      "uxlc_blob": "21c84949f5b5d75bab609ce313e8c99640d1bf9c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 14,
+      "ref": "Isaiah 19:6",
+      "uxlc_blob": "a0ba7aec0b97714b5c13b502bf3850a7381a320e",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 15,
+      "ref": "Isaiah 35:7",
+      "uxlc_blob": "d88b1a5a965ce56b1c6cd4d57baff8e5c7ed1a40",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 16,
+      "ref": "Psalms 68:31",
+      "uxlc_blob": "1bb21ad04ba13f4db3cd4ed3eb6741f0fefe2bba",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 17,
+      "ref": "Job 40:21",
+      "uxlc_blob": "9b89b229c4d3fc1169e62d9da4eb3882bc677957",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 18,
+      "ref": "II Kings 18:21",
+      "uxlc_blob": "62c096abded7b3e98e9ee9b08ee1b5c4671c086b",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 19,
+      "ref": "Isaiah 36:6",
+      "uxlc_blob": "195cfbf91b5a5837e17824e9e378de0e18fa2417",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 20,
+      "ref": "Ezekiel 29:6",
+      "uxlc_blob": "7e7f33badaae873d74e22cc3d6a5770283d2c40d",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 21,
+      "ref": "Isaiah 42:3",
+      "uxlc_blob": "e677b6e821685b7e909d05c15041293feb6f3af7",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 22,
+      "ref": "Jeremiah 6:20",
+      "uxlc_blob": "e76baaf027f8a197e648c83a281da08721152367",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 23,
+      "ref": "Exodus 30:23",
+      "uxlc_blob": "caaab219b2cf854607619882e330323fcfc6da5a",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 24,
+      "ref": "Ezekiel 27:19",
+      "uxlc_blob": "5e8f0269d5f96a3c0525985f6e390c8ec9fa2c43",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 25,
+      "ref": "Isaiah 43:24",
+      "uxlc_blob": "7e0105a2f561fd5caf982a651a42cc8089b5aa7c",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 26,
+      "ref": "Song of Songs 4:14",
+      "uxlc_blob": "591bc717095df8c13fa9f23d8e6dfc7e2a5c8093",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 27,
+      "ref": "Ezekiel 40:3",
+      "uxlc_blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 28,
+      "ref": "Ezekiel 40:5",
+      "uxlc_blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 29,
+      "ref": "Ezekiel 40:6",
+      "uxlc_blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "במעלותו"
+        },
+        {
+          "kind": "q",
+          "text": "בְּמַֽעֲלוֹתָ֑יו"
+        }
+      ],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 31,
+      "ref": "Ezekiel 42:16",
+      "uxlc_blob": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "אמות"
+        },
+        {
+          "kind": "q",
+          "text": "מֵא֥וֹת"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 32,
+      "ref": "Ezekiel 42:17",
+      "uxlc_blob": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 33,
+      "ref": "Ezekiel 42:18",
+      "uxlc_blob": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 34,
+      "ref": "Ezekiel 42:19",
+      "uxlc_blob": "9c37ccdffcab0d641a54323195e6e5b5d9c7c69f",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 35,
+      "ref": "Ezekiel 40:5",
+      "uxlc_blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 36,
+      "ref": "Ezekiel 40:40",
+      "uxlc_blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+      "variants": [],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 37,
+      "ref": "Ezekiel 40:42",
+      "uxlc_blob": "bf431de7b4b2944a66824ae595972e4fec652691",
+      "variants": [],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 38,
+      "ref": "Ezekiel 41:8",
+      "uxlc_blob": "4ad64753146f293762c334420ef64f3dce68c124",
+      "variants": [
+        {
+          "kind": "k",
+          "text": "מיסדות"
+        },
+        {
+          "kind": "q",
+          "text": "מוּסְד֤וֹת"
+        }
+      ],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 39,
+      "ref": "Isaiah 46:6",
+      "uxlc_blob": "cde2228f2f27fd1d61ac1e624f9e24da0db4d878",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 40,
+      "ref": "Exodus 25:31",
+      "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 41,
+      "ref": "Exodus 37:17",
+      "uxlc_blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 42,
+      "ref": "Exodus 25:32",
+      "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 43,
+      "ref": "Exodus 37:18",
+      "uxlc_blob": "84c03807fc40f136db150c4e1a8dca21c4b20405",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 44,
+      "ref": "Exodus 25:25",
+      "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "variants": [],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 45,
+      "ref": "Exodus 25:37",
+      "uxlc_blob": "ce6a69804f81fcf3d398d805689c9750c2bf02c3",
+      "variants": [],
+      "status_before": "DESTINO_OU_GRAFIA_DIVERGENTE"
+    },
+    {
+      "ordinal": 8860,
+      "occurrence": 46,
+      "ref": "Job 31:22",
+      "uxlc_blob": "7188be07e5d818464daea30e30ace9c094e959b4",
+      "variants": [],
+      "status_before": "DESTINO_CONFIRMADO_CONTEXTUALMENTE"
+    }
+  ],
+  "decision": "Nenhuma mudança de decisão; as variantes não removem os impedimentos de destinos ou lacunas identificados.",
+  "reports": [
+    "de8c109cf290c260b36364baca1a73c7a8bbeef5",
+    "c7bcd7d0b36763769859f9c9bf58426e19031755"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "module": "089",
+  "source_sha": "ca000b0c7fa6020347f72286508f4a6c75d150cc",
+  "ordinal": 8879,
+  "headword": "קעקע",
+  "ref": "BDB, קעקע",
+  "html": "<big><big><span dir=\"rtl\">קעקע</span></big></big>  <strong>(</strong>√ do seguinte; NH <span dir=\"rtl\">קִעְקַע</span> geralmente <em>puxar, arrancar</em> (ou <em>cortar</em>) <em>para baixo, fora</em>, Levy<sup>NHWB</sup> <a data-ref=\"Ben Sira 10:15\" href=\"/Ben_Sira.10.15\">Ecclus 10:15</a> (cf. Frä<sup>ZAW xxi (1901), 192</sup>); também, quanto a <a data-ref=\"Leviticus 19:28\" href=\"/Leviticus.19.28\">Lv 19:28</a>, <em>incisar</em>, apar. reduplicado de uma √ <span dir=\"rtl\">קוע</span> (Thes) ou <span dir=\"rtl\">קעע</span><strong>)</strong>.",
+  "original": [
+    "<big><big><span dir=\"rtl\">קעקע</span></big></big>  <strong>(</strong>√ of foll.; NH <span dir=\"rtl\">קִעְקַע</span> usually <em>pull, tear</em> (or <em>cut</em>) <em>down, off</em>, Levy<sup>NHWB</sup> <a data-ref=\"Ben Sira 10:15\" href=\"/Ben_Sira.10.15\">Ecclus 10:15</a> (cf. Frä<sup>ZAW xxi (1901), 192</sup>); also, as to <a data-ref=\"Leviticus 19:28\" href=\"/Leviticus.19.28\">Lv 19:28</a>, <em>incise</em>, appar. reduplicated from a √ <span dir=\"rtl\">קוע</span> (Thes) or <span dir=\"rtl\">קעע</span><strong>)</strong>."
+  ],
+  "translation_status": "TRADUCAO_INTEGRAL_DO_TEXTO_DISPONIVEL_RASCUNHO",
+  "publication_status": "RETIDO",
+  "status": "BLOQUEADO_DESTINO_DOCUMENTAL",
+  "reason": "Ben Sira 10:15 é testemunho extracanônico não instalado em UXLC; destino interno ainda não confirmado. Preservar fonte, sem alterar tabela.",
+  "census": [
+    {
+      "ordinal": 8879,
+      "occurrence": 1,
+      "ref": "Ben Sira 10:15",
+      "label": "Ecclus 10:15",
+      "href": "/Ben_Sira.10.15",
+      "kind": "EXTRACANONICO",
+      "status": "DESTINO_EXTRACANONICO_NAO_INSTALADO",
+      "note": "Ben Sira 10:15 é testemunho extracanônico não instalado em UXLC; destino interno ainda não confirmado. Preservar fonte, sem alterar tabela."
+    },
+    {
+      "ordinal": 8879,
+      "occurrence": 2,
+      "ref": "Leviticus 19:28",
+      "label": "Lv 19:28",
+      "href": "/Leviticus.19.28",
+      "kind": "UXLC",
+      "uxlc_file": "scriptures/texts/uxlc-leviticus-19.js",
+      "uxlc_blob": "26b0f1c38ecbfa447c127036e75b8bdc39c46d06",
+      "verse": "וְשֶׂ֣רֶט לָנֶ֗פֶשׁ לֹ֤א תִתְּנוּ֙ בִּבְשַׂרְכֶ֔ם וּכְתֹ֣בֶת קֽ͏ַעֲקַ֔ע לֹ֥א תִתְּנ֖וּ בָּכֶ֑ם אֲנִ֖י יְהוָֽה׃",
+      "variants": [],
+      "status": "DESTINO_CONFIRMADO_CONTEXTUALMENTE",
+      "form": "קעקע",
+      "note": ""
+    }
+  ],
+  "source_preserved": true
+}
