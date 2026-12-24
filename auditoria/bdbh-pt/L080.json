@@ -1,0 +1,523 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L080",
+   "quando": "2026-12-24T23:57:47+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 32
+   },
+   "artigos": [
+    {
+     "o": 3226,
+     "r": "C",
+     "nota": "link 83 é Js 14:10; barra invertida residual retirada",
+     "edicoes": [
+      {
+       "de": "‹31› + 5 vezes; \\ ‹32›",
+       "para": "‹31› + 5 vezes; ‹32›",
+       "por": "barra invertida é resíduo da edição digital"
+      }
+     ],
+     "refs": [
+      {
+       "n": 83,
+       "alvo": "Joshua 14:10",
+       "tipo": "emenda",
+       "por": "Jz 14:10 não tem numeral; Js 14:10 traz ארבעים וחמש שנה: numeral maior, חמש e substantivo, em duração"
+      }
+     ],
+     "fonte": [
+      "«Ju 14:10» por Jos 14:10",
+      "«חֲמִשִּׂים» com sin, por חֲמִשִּׁים",
+      "2d «חֲמֵשֶׁת עָשָׂר, without n.»: 1Cr 24:14 traz חֲמִשָּׁה עָשָׂר",
+      "«חֲמֵשֶׁת חַמְּלָכִים» parece ter perdido o he do artigo (הַמְּלָכִים)",
+      "barra invertida antes de Ju 18:7"
+     ],
+     "impresso": "Acepção 2d: a forma impressa é חֲמִשָּׁה עָשָׂר ou חֲמֵשֶׁת עָשָׂר?",
+     "fonte_sha": "2afc275abf093279",
+     "pt_antes": "b67dccca87ecf1d4",
+     "pt_depois": "044c0f1f3a1b91ba",
+     "links": 94
+    },
+    {
+     "o": 3227,
+     "r": "A",
+     "nota": "crítica textual de Gn 47:26 e formas הַחֹמֶשׁ/לְחַמֵּשׁ conferem",
+     "fonte_sha": "879e70541506a82e",
+     "pt_antes": "1b94205300c9980d",
+     "pt_depois": "1b94205300c9980d",
+     "links": 1
+    },
+    {
+     "o": 3228,
+     "r": "A",
+     "nota": "Piel denominativo, árabe e etiópico conferem; glosa latina explicada",
+     "fonte_sha": "4dc72adfafc59feb",
+     "pt_antes": "2b637a78aed74814",
+     "pt_depois": "2b637a78aed74814",
+     "links": 1
+    },
+    {
+     "o": 3229,
+     "r": "C",
+     "nota": "Ez 27:18, Lv 15:10-11 e 1Cr 12:33 redirecionados",
+     "refs": [
+      {
+       "n": 20,
+       "alvo": "Exodus 27:18",
+       "tipo": "emenda",
+       "por": "Ez 27:18 não tem o numeral; Êx 27:18 traz חמשים בחמשים, duas vezes e sem substantivo"
+      },
+      {
+       "n": 24,
+       "alvo": "I Chronicles 12:34",
+       "tipo": "versificacao",
+       "por": "o v. 33 de van d. H. é o 12:34 do UXLC: חמשים אלף"
+      },
+      {
+       "n": 40,
+       "alvo": "Leviticus 25:10",
+       "tipo": "emenda",
+       "por": "Lv 15:10 não tem o numeral; 25:10 traz שנת החמשים שנה"
+      },
+      {
+       "n": 41,
+       "alvo": "Leviticus 25:11",
+       "tipo": "emenda",
+       "por": "continuação do anterior; 25:11 traz שנת החמשים שנה"
+      }
+     ],
+     "fonte": [
+      "«Ez 27:18» por Ex 27:18",
+      "«Lv 15:10, 11» por Lv 25:10, 11"
+     ],
+     "fonte_sha": "02cd36c8b14a6d75",
+     "pt_antes": "32f61b96361c3f52",
+     "pt_depois": "32f61b96361c3f52",
+     "links": 45
+    },
+    {
+     "o": 3230,
+     "r": "C",
+     "nota": "algarismo solto antes do link 17 (1Rs 6:31) retirado",
+     "edicoes": [
+      {
+       "de": "feminino ‹16›; 1 ‹17›; ‹18›",
+       "para": "feminino ‹16›; ‹17›; ‹18›",
+       "por": "o «1» é parte de «1 K 6:31», já contido no link"
+      }
+     ],
+     "fonte": [
+      "«1 6:31» por 1 K 6:31"
+     ],
+     "fonte_sha": "e60dcaa04485e06b",
+     "pt_antes": "c84ecdb67929e1fb",
+     "pt_depois": "00b96c3caf32626e",
+     "links": 60
+    },
+    {
+     "o": 3231,
+     "r": "A",
+     "nota": "raiz de חֹמֶשׁ «ventre», sentido duvidoso, confere",
+     "fonte_sha": "0417410babe0158b",
+     "pt_antes": "080e616b65610e6c",
+     "pt_depois": "080e616b65610e6c",
+     "links": 0
+    },
+    {
+     "o": 3232,
+     "r": "A",
+     "nota": "emenda de 2Sm 4:6 e inserção de אל־ em 3:27 conferem",
+     "fonte_sha": "314afe87d79283a6",
+     "pt_antes": "f1cb6e681afce600",
+     "pt_depois": "f1cb6e681afce600",
+     "links": 5
+    },
+    {
+     "o": 3233,
+     "r": "A",
+     "nota": "comparações árabes e sinal > diante de Thes MV conferem",
+     "fonte_sha": "f1da94e7f66d49fc",
+     "pt_antes": "789d1306e339fd7b",
+     "pt_depois": "789d1306e339fd7b",
+     "links": 0
+    },
+    {
+     "o": 3234,
+     "r": "A",
+     "nota": "Nm 32:17 legítimo: o BDB propõe a forma no lugar de חשים",
+     "fonte_sha": "aedc879780d01c59",
+     "pt_antes": "ee6dbd14db32c387",
+     "pt_depois": "ee6dbd14db32c387",
+     "links": 6
+    },
+    {
+     "o": 3235,
+     "r": "A",
+     "nota": "etimologia árabe rejeitada e Lag BN 154 conferem",
+     "fonte_sha": "637137df34784906",
+     "pt_antes": "9bf307e0f2626dbe",
+     "pt_depois": "9bf307e0f2626dbe",
+     "links": 0
+    },
+    {
+     "o": 3236,
+     "r": "A",
+     "nota": "três formas de Gn 21 e remissão de Hc 2:15 conferem",
+     "fonte_sha": "f159a0c746d95b7d",
+     "pt_antes": "ab286dd5d5ae5cb1",
+     "pt_depois": "ab286dd5d5ae5cb1",
+     "links": 5
+    },
+    {
+     "o": 3237,
+     "r": "C",
+     "nota": "Nm 24:8 passa a Nm 34:8; distâncias e siglas conferem",
+     "refs": [
+      {
+       "n": 26,
+       "alvo": "Numbers 34:8",
+       "tipo": "emenda",
+       "por": "24:8 não menciona Hamate; 34:8 traz לבא חמת como limite norte"
+      }
+     ],
+     "fonte": [
+      "«24:8» por 34:8"
+     ],
+     "fonte_sha": "9b63084274b739cc",
+     "pt_antes": "1e0e47b2fbe9b237",
+     "pt_depois": "1e0e47b2fbe9b237",
+     "links": 42
+    },
+    {
+     "o": 3238,
+     "r": "A",
+     "nota": "gentílico com artigo em Gn 10:18 e 1Cr 1:16 confere",
+     "fonte_sha": "3611646da534f72f",
+     "pt_antes": "c6552e1579888548",
+     "pt_depois": "c6552e1579888548",
+     "links": 2
+    },
+    {
+     "o": 3239,
+     "r": "A",
+     "nota": "remissão a חמם confere",
+     "fonte_sha": "397ef47d8334116b",
+     "pt_antes": "0ae02f09f23d85f4",
+     "pt_depois": "0ae02f09f23d85f4",
+     "links": 1
+    },
+    {
+     "o": 3240,
+     "r": "A",
+     "nota": "três lemas remetidos a חנן conferem",
+     "fonte_sha": "1be95ed914588422",
+     "pt_antes": "3de4782f01cf1ed2",
+     "pt_depois": "3de4782f01cf1ed2",
+     "links": 1
+    },
+    {
+     "o": 3241,
+     "r": "C",
+     "nota": "prop. = propriamente; 2Sm 23:13 no lugar de 23:23",
+     "edicoes": [
+      {
+       "de": "(propõe-se <i>tender para, inclinar-se para, instalar-se em</i>",
+       "para": "(propriamente <i>tender para, inclinar-se para, instalar-se em</i>",
+       "por": "«prop.» mal expandido: dá o sentido próprio do verbo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 50,
+       "alvo": "II Samuel 23:13",
+       "tipo": "emenda",
+       "por": "23:23 não traz חנה; 23:13 traz os filisteus acampados (חנה)"
+      }
+     ],
+     "fonte": [
+      "«proposes» por prop. (= propriamente)",
+      "«2 S 23:23» por 23:13"
+     ],
+     "fonte_sha": "d611b3a784f86fbb",
+     "pt_antes": "2fa483053e375cd7",
+     "pt_depois": "0dae4b23a8d88a2b",
+     "links": 108
+    },
+    {
+     "o": 3242,
+     "r": "A",
+     "nota": "teto abobadado, siríaco e paralelo בֵּית הַבּוֹר conferem",
+     "fonte": [
+      "«vauled» por vaulted"
+     ],
+     "fonte_sha": "0b14e8b789fbb016",
+     "pt_antes": "a127d1812f9b29b7",
+     "pt_depois": "a127d1812f9b29b7",
+     "links": 1
+    },
+    {
+     "o": 3243,
+     "r": "C",
+     "nota": "2Sm 13:19 passa a 1Sm 13:19; partes da lança conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Samuel 13:19",
+       "tipo": "emenda",
+       "por": "2Sm 13:19 trata de Tamar; 1Sm 13:19 traz חרב או חנית, como no link 32"
+      }
+     ],
+     "fonte": [
+      "«2 S 13:19» por 1 S 13:19"
+     ],
+     "fonte_sha": "bb23e8694d939b9e",
+     "pt_antes": "6b37c0ea8638da76",
+     "pt_depois": "6b37c0ea8638da76",
+     "links": 53
+    },
+    {
+     "o": 3244,
+     "r": "C",
+     "nota": "Js 10:4 e 1Cr 11:5 corrigidos para 10:5 e 11:15",
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "Joshua 10:5",
+       "tipo": "emenda",
+       "por": "10:4 não traz a forma; 10:5 traz וכל מחניהם"
+      },
+      {
+       "n": 50,
+       "alvo": "I Chronicles 11:15",
+       "tipo": "emenda",
+       "por": "11:5 não traz מחנה; 11:15 traz מחנה com o verbo חנה, como o artigo exige"
+      }
+     ],
+     "fonte": [
+      "«Jos 10:4» por 10:5",
+      "«1 Ch 11:5» por 11:15"
+     ],
+     "fonte_sha": "0abd428d319dc171",
+     "pt_antes": "569b6cb8a2783fc7",
+     "pt_depois": "569b6cb8a2783fc7",
+     "links": 77
+    },
+    {
+     "o": 3245,
+     "r": "A",
+     "nota": "nome e as duas citações de Juízes conferem",
+     "fonte_sha": "acd57309b59702d8",
+     "pt_antes": "543fa300709df6c3",
+     "pt_depois": "543fa300709df6c3",
+     "links": 2
+    },
+    {
+     "o": 3246,
+     "r": "A",
+     "nota": "Js 21:38 do UXLC contém Maanaim; formas pausais conferem",
+     "fonte": [
+      "«מַהֲנָ֑יִם» por מַחֲנָ֑יִם (2 S 2:8)",
+      "«Ex Hi Öt»: a sigla «Ex» parece ser Ew"
+     ],
+     "impresso": "Autores antes de «Hi Öt» em Ct 7:1: a sigla é Ew ou outra?",
+     "fonte_sha": "35a526c42f35f213",
+     "pt_antes": "90904b6b11fcd41b",
+     "pt_depois": "90904b6b11fcd41b",
+     "links": 14
+    },
+    {
+     "o": 3247,
+     "r": "A",
+     "nota": "formas gregas Ταναχ, Θαεν, Θααν conferem",
+     "fonte_sha": "3f1d2b2d816ef1be",
+     "pt_antes": "40332d02853dbcd8",
+     "pt_depois": "40332d02853dbcd8",
+     "links": 2
+    },
+    {
+     "o": 3248,
+     "r": "A",
+     "nota": "gentílico coletivo com artigo confere",
+     "fonte_sha": "513e58b1f99adb53",
+     "pt_antes": "40f30eecc7e4d66b",
+     "pt_depois": "40f30eecc7e4d66b",
+     "links": 1
+    },
+    {
+     "o": 3249,
+     "r": "A",
+     "nota": "si vera l. e leitura proposta תֵּחָֽבְאוּ conferem",
+     "fonte_sha": "34cca15aed35e20f",
+     "pt_antes": "bba9cd51d092cb07",
+     "pt_depois": "bba9cd51d092cb07",
+     "links": 1
+    },
+    {
+     "o": 3250,
+     "r": "A",
+     "nota": "glosas de Ct 2:13 e cognatos árabes conferem",
+     "fonte": [
+      "«הָֽנְטָה» por חָֽנְטָה (Ct 2:13)"
+     ],
+     "fonte_sha": "b247aa0c8f37c7e7",
+     "pt_antes": "e93cfcff6ba31b74",
+     "pt_depois": "e93cfcff6ba31b74",
+     "links": 7
+    },
+    {
+     "o": 3251,
+     "r": "A",
+     "nota": "plural abstrato e quarenta dias de Gn 50:3 conferem",
+     "fonte_sha": "f2bf19085405a47c",
+     "pt_antes": "01e83121312ebf66",
+     "pt_depois": "01e83121312ebf66",
+     "links": 1
+    },
+    {
+     "o": 3252,
+     "r": "C",
+     "nota": "remissão interna do salmo 81 aponta para 81:17",
+     "refs": [
+      {
+       "n": 34,
+       "alvo": "Psalms 81:17",
+       "tipo": "emenda",
+       "por": "81:14 não traz trigo; «supr.» remete ao link 12, 81:17, חלב חטה"
+      }
+     ],
+     "fonte": [
+      "«81:14» por 81:17"
+     ],
+     "fonte_sha": "fda3f6cded8961f2",
+     "pt_antes": "c7d3516a5fb14c3a",
+     "pt_depois": "c7d3516a5fb14c3a",
+     "links": 37
+    },
+    {
+     "o": 3253,
+     "r": "A",
+     "nota": "dois nomes remetidos a חנן conferem",
+     "fonte_sha": "1857908d46424b9d",
+     "pt_antes": "ca4431c63520fa79",
+     "pt_depois": "ca4431c63520fa79",
+     "links": 1
+    },
+    {
+     "o": 3254,
+     "r": "A",
+     "nota": "remissão a חנה confere",
+     "fonte_sha": "f7b4ab2bafa57fe6",
+     "pt_antes": "114fdfbaea610bc4",
+     "pt_depois": "114fdfbaea610bc4",
+     "links": 1
+    },
+    {
+     "o": 3255,
+     "r": "A",
+     "nota": "raiz com menção a árabe e siríaco confere",
+     "fonte_sha": "e0832d092d87cc25",
+     "pt_antes": "29e970df3e70b804",
+     "pt_depois": "29e970df3e70b804",
+     "links": 0
+    },
+    {
+     "o": 3256,
+     "r": "A",
+     "nota": "leitura חִכִּי em Sl 22:16 e sinal > em Jó 6:30 conferem",
+     "fonte": [
+      "«לְחִבִּי» por לְחִכִּי (Ct 2:3)"
+     ],
+     "fonte_sha": "709eae1577a7e78f",
+     "pt_antes": "79c80816d8bd907a",
+     "pt_depois": "79c80816d8bd907a",
+     "links": 29
+    },
+    {
+     "o": 3257,
+     "r": "A",
+     "nota": "denominativo árabe, empréstimo etiópico e formas do Qal conferem",
+     "fonte_sha": "acaa625c9c2e5fe9",
+     "pt_antes": "ec08272dd8b8d4fe",
+     "pt_depois": "ec08272dd8b8d4fe",
+     "links": 9
+    },
+    {
+     "o": 3258,
+     "r": "A",
+     "nota": "quatro homônimos e formas gregas conferem",
+     "fonte_sha": "e1c8c094302d241f",
+     "pt_antes": "fd166e513bd153ff",
+     "pt_depois": "fd166e513bd153ff",
+     "links": 15
+    },
+    {
+     "o": 3259,
+     "r": "A",
+     "nota": "remissão ao sentido 4 de חֲנוֹךְ confere",
+     "fonte_sha": "b501852217e5673f",
+     "pt_antes": "d8216803e25fd1cd",
+     "pt_depois": "d8216803e25fd1cd",
+     "links": 1
+    },
+    {
+     "o": 3260,
+     "r": "A",
+     "nota": "particularidade de Gn 14:14 e sufixo conferem",
+     "fonte_sha": "2851598459ff3595",
+     "pt_antes": "86a7aecb326d6a4e",
+     "pt_depois": "86a7aecb326d6a4e",
+     "links": 1
+    },
+    {
+     "o": 3261,
+     "r": "A",
+     "nota": "Nm 7:20 é remissão ao comentário de Di; restante confere",
+     "impresso": "Última citação, «v Di Nu 7:20»: o número é 7:20 ou 7:10?",
+     "fonte_sha": "30f7db7094cf0da6",
+     "pt_antes": "68c03e7ebb8d101a",
+     "pt_depois": "68c03e7ebb8d101a",
+     "links": 11
+    },
+    {
+     "o": 3262,
+     "r": "A",
+     "nota": "sujeito אדם e versículo 14 de Habacuque conferem",
+     "fonte_sha": "97433dda8a444f62",
+     "pt_antes": "0024081c9c615d60",
+     "pt_depois": "0024081c9c615d60",
+     "links": 5
+    },
+    {
+     "o": 3263,
+     "r": "A",
+     "nota": "remissão a I. חנן confere",
+     "fonte_sha": "dcbfb881892bb144",
+     "pt_antes": "43771669c7ec1d74",
+     "pt_depois": "43771669c7ec1d74",
+     "links": 1
+    },
+    {
+     "o": 3264,
+     "r": "A",
+     "nota": "parentesco com Jeremias e forma grega conferem",
+     "fonte_sha": "99c855fb10edfad6",
+     "pt_antes": "f303929a0117e6c7",
+     "pt_depois": "f303929a0117e6c7",
+     "links": 4
+    },
+    {
+     "o": 3265,
+     "r": "A",
+     "nota": "sentido conjectural e geada em 𝔊 𝔙 conferem",
+     "fonte_sha": "2c9fd9ae71e39fd0",
+     "pt_antes": "276d834ccbbaea12",
+     "pt_depois": "276d834ccbbaea12",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

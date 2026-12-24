@@ -1416,8 +1416,8 @@ window.ScripturaBDBHpt.batch028={
       "source_blob_sha": "fea9d6c4f7616865cff3fd0d4f17d2e54246353b",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02746-02800.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Citação sobrescrita após n.m.: 'Jos 2:14' ou Jos 17:14 (חבל אחד)?",
-      "review_status": "PENDENCIA_DOCUMENTADA"
+      "printed_check_note": "ver a citação sobrescrita após n.m. (Jos 2:14 ou 17:14)",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2790,
@@ -1545,7 +1545,7 @@ window.ScripturaBDBHpt.batch028={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "fea9d6c4f7616865cff3fd0d4f17d2e54246353b",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-27-ordinais-02746-02800.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 2798,

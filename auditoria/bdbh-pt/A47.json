@@ -1,0 +1,139 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A47",
+   "quando": "2026-12-24T23:57:46+00:00",
+   "resultado": {
+    "A": 10,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 3021,
+     "r": "A",
+     "nota": "troncos, contagens e acepções 1–3 conferem; Ez 13:18-19 provado pelo texto",
+     "fonte": [
+      "formas com ת por ח, mantidas: תָיוּ (Nu 14:38, UXLC חָיוּ), וִיתִי (ψ 49:10, UXLC וִיחִי) e a emenda וְתִיּוּ (Zc 10:9, Piel esperado וְחִיּוּ)",
+      "Ex 13:18, 19 por Ez 13:18, 19",
+      "Ges § 761 provavelmente por § 76 com subdivisão"
+     ],
+     "fonte_sha": "00f597fee27eb4f1",
+     "pt_antes": "850cdc7987f78274",
+     "pt_depois": "850cdc7987f78274",
+     "links": 220
+    },
+    {
+     "o": 3022,
+     "r": "A",
+     "nota": "fórmulas de juramento חַי/חֵי, expressões e siglas conferem; Dt 5:26 é o versículo",
+     "fonte": [
+      "Dt 5:23 por 5:26 na numeração do UXLC (אלהים חיים)"
+     ],
+     "fonte_sha": "aebaa4eee365dee5",
+     "pt_antes": "1b307319c54d36ac",
+     "pt_depois": "1b307319c54d36ac",
+     "links": 231
+    },
+    {
+     "o": 3023,
+     "r": "A",
+     "nota": "emenda חַיִּי, glosa משׁפחת אבי e leitura de Klo conferem",
+     "fonte_sha": "d0e98537180e34b0",
+     "pt_antes": "baedc905d75be2f2",
+     "pt_depois": "baedc905d75be2f2",
+     "links": 1
+    },
+    {
+     "o": 3024,
+     "r": "A",
+     "nota": "desinência חַיְתוֹ, expressões com ח׳ e acepções 2–4 conferem",
+     "fonte_sha": "0b5e30d2a6eead78",
+     "pt_antes": "7b5b015945f0692b",
+     "pt_depois": "7b5b015945f0692b",
+     "links": 112
+    },
+    {
+     "o": 3027,
+     "r": "P",
+     "nota": "Ec 7:13 não traz חיים; UXLC não prova outro destino; restante confere",
+     "fonte": [
+      "Ec 7:13 citado para vida física, mas o versículo não contém חיים nem forma de חיה"
+     ],
+     "impresso": "Na acepção 1 de חַיִּים, ver o número da citação de Eclesiastes entre 6:12 e 9:9 (digital: 7:13).",
+     "fonte_sha": "b798b3464e064195",
+     "pt_antes": "17a75df1cb17c990",
+     "pt_depois": "17a75df1cb17c990",
+     "links": 150
+    },
+    {
+     "o": 3031,
+     "r": "A",
+     "nota": "oito portadores do nome e variantes gregas conferem; Ed 10:26 traz יחיאל",
+     "fonte": [
+      "Ezr 10:6 por 10:26"
+     ],
+     "fonte_sha": "7d5dc123c285ff2c",
+     "pt_antes": "8cdac914afa85c1f",
+     "pt_depois": "8cdac914afa85c1f",
+     "links": 14
+    },
+    {
+     "o": 3049,
+     "r": "A",
+     "nota": "troncos Qal a Hitpael, Ketib de Pr 13:20 e cognatos conferem",
+     "fonte": [
+      "הָכַמְתָּ em Pr 9:12 por חָכַמְתָּ (UXLC), com ה por ח; mantido"
+     ],
+     "fonte_sha": "ee8d3c374cfab19c",
+     "pt_antes": "f6169436f45b8da3",
+     "pt_depois": "f6169436f45b8da3",
+     "links": 42
+    },
+    {
+     "o": 3050,
+     "r": "A",
+     "nota": "seis acepções e subdivisões (1)–(4) do sábio conferem frase a frase",
+     "fonte_sha": "667af0695cd16b24",
+     "pt_antes": "fb1dde8c6d7c3e11",
+     "pt_depois": "fb1dde8c6d7c3e11",
+     "links": 146
+    },
+    {
+     "o": 3051,
+     "r": "A",
+     "nota": "atributo divino, personificação e sabedoria humana conferem; Je 9:22 provado",
+     "fonte": [
+      "GK § 861 provavelmente por § 86 l (letra lida como algarismo)"
+     ],
+     "fonte_sha": "f190f9f13a646f2b",
+     "pt_antes": "920b64da5ece81da",
+     "pt_depois": "920b64da5ece81da",
+     "links": 164
+    },
+    {
+     "o": 3064,
+     "r": "A",
+     "nota": "citações traduzidas, distinção חָלָב/חֶמְאָה e emenda de Ez 34:3 conferem",
+     "fonte": [
+      "Gn 18:18 por 18:8",
+      "Ct 4:12 por 4:11"
+     ],
+     "fonte_sha": "81f99596933c8e6e",
+     "pt_antes": "48d22d0097a45e92",
+     "pt_depois": "48d22d0097a45e92",
+     "links": 51
+    },
+    {
+     "o": 3066,
+     "r": "A",
+     "nota": "emenda de ψ 73:7, formas sufixadas e gordura sacrificial conferem",
+     "fonte_sha": "b83ca32596583716",
+     "pt_antes": "fb98a9c8c599e906",
+     "pt_depois": "fb98a9c8c599e906",
+     "links": 67
+    }
+   ]
+  }
+ ]
+}
