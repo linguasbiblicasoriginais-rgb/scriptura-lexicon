@@ -250,7 +250,7 @@ window.ScripturaBDBHpt.batch004={
       "headword": "חַד",
       "ref": "BDB, חַד",
       "preview": "חַד: adjetivo relacionado a אֶחָד; proposta de exclusão textual.",
-      "html": "† <big><span dir=\"rtl\">חַד</span></big>  <strong>adjetivo</strong> = <span dir=\"rtl\">אֶחָד</span> <a data-ref=\"Ezekiel 33:30\" href=\"/Ezekiel.33.30\"> Co propõe eliminar; cf. 𝔊.</a> Co propõe eliminar; cf. 𝔊.",
+      "html": "† <big><span dir=\"rtl\">חַד</span></big>  <strong>adjetivo</strong> = <span dir=\"rtl\">אֶחָד</span> <a data-ref=\"Ezekiel 33:30\" href=\"/Ezekiel.33.30\">Ez 33:30</a> Co propõe eliminar; cf. 𝔊.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
