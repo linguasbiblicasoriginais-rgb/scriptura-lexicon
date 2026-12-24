@@ -1,0 +1,93 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A37",
+   "quando": "2026-12-24T19:15:11+00:00",
+   "resultado": {
+    "A": 4,
+    "C": 1,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 2457,
+     "r": "A",
+     "nota": "sufixos, alíneas a–d e fut. instans conferem; Is 6:8 e 1 Rs 20:36 corretos",
+     "fonte_sha": "1c487797e6e8afa4",
+     "pt_antes": "503cfdfba7ef0c96",
+     "pt_depois": "503cfdfba7ef0c96",
+     "links": 178
+    },
+    {
+     "o": 2458,
+     "r": "A",
+     "nota": "prop. bem resolvido como propriamente; 1 Rs 20:40 e formas tardias de Ec 4 conferem",
+     "fonte": [
+      "'proposes lo hitherwards!' é expansão errada de prop. (propriamente)"
+     ],
+     "fonte_sha": "c827540c59b9d928",
+     "pt_antes": "b6ef9c039e43d6bf",
+     "pt_depois": "b6ef9c039e43d6bf",
+     "links": 37
+    },
+    {
+     "o": 2466,
+     "r": "C",
+     "nota": "glosa do Hofal em Jó 30:15; 'versículo b' remete à segunda metade de Jó 20:14",
+     "edicoes": [
+      {
+       "de": "<i>terrores foram lançados sobre mim</i>",
+       "para": "<i>terrores foram voltados contra mim</i>",
+       "por": "'have been turned upon me': o verbo é voltar, não lançar"
+      }
+     ],
+     "fonte_sha": "f8a74d9948631b62",
+     "pt_antes": "1149f895e108b9e4",
+     "pt_depois": "f4a8475fb680a2b0",
+     "links": 149
+    },
+    {
+     "o": 2481,
+     "r": "P",
+     "nota": "Jz 9:26 não traz הרג e nada prova o destino; demais remissões corrigidas conferem",
+     "fonte": [
+      "cf. Ju 9:26: o versículo não traz הרג",
+      "רִצֵּתַ em Sl 94:6, provável erro por רִצֵּחַ (o texto traz ירצחו)",
+      "בֶּחָהרֵגּ הֶרֶג em Ez 26:15, corrompido; o texto traz בֵּהָרֵג הֶרֶג",
+      "כְּעֹאן em Sl 44:23, erro por כְּצֹאן"
+     ],
+     "impresso": "citação de Juízes após Ez 26:8, 11 (Qal 1 b), a forma paralela em Sl 94:6 e a forma do Nifal em Ez 26:15",
+     "fonte_sha": "dc7b48a8d9f1965f",
+     "pt_antes": "7c66a5cc33de1422",
+     "pt_depois": "7c66a5cc33de1422",
+     "links": 220
+    },
+    {
+     "o": 2484,
+     "r": "A",
+     "nota": "Qal, Pual e Poel, sequência J/E e leitura הָרוֹ em Is 59 conferem",
+     "fonte": [
+      "'i s.' por '1 s.' antes de הָרִיתִי"
+     ],
+     "fonte_sha": "848eb5de1c03ac62",
+     "pt_antes": "5431d0f0ce39e960",
+     "pt_depois": "5431d0f0ce39e960",
+     "links": 62
+    },
+    {
+     "o": 2496,
+     "r": "A",
+     "nota": "objetos do Qal, Nifal e Piel enfático de Ex 23:24 conferem",
+     "fonte": [
+      "אֶהֱרֹם em Jr 24:6, erro por אֶהֱרֹס"
+     ],
+     "fonte_sha": "f077083306eb3698",
+     "pt_antes": "183e9dc2c63a3613",
+     "pt_depois": "183e9dc2c63a3613",
+     "links": 88
+    }
+   ]
+  }
+ ]
+}

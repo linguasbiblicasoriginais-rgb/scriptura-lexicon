@@ -46,7 +46,7 @@ for o in ORD:
         if d or (t and k and not tem(k, t)):
             L.append(f'REF {n} «{lab}» {alvo}{" [tabela]" if d else ""}: {re.sub(" +"," ",cons(t or "")).strip()[:230]}')
     pt = re.sub('<[^>]*>', '', r['html'] + ' ' + r['preview'])
-    sinais = set(re.findall(r'fonte digital|remissão suspensa|destino (?:digital|não)[^.;)]*|[àa] época d\w+ \w+|acadian\w+|ocorrências? textuais?|\[sic[^\]]*\]|\b(?:the|and|with|times|knot|but)\b', pt))
+    sinais = set(re.findall(r'fonte digital|remissão suspensa|destino (?:digital|não)[^.;)]*|[àa] época d\w+ \w+|acadian\w+|ocorrências? textuais?|suprim(?:a|am)-se|nos demais lugares de|\[sic[^\]]*\]|\b(?:the|and|with|times|knot|but)\b', pt))
     if 'proposes' in s['html'] and 'propõe' in pt: sinais.add('propõe (EN proposes)')
     if sinais: L.append('SINAL no PT: ' + ' | '.join(sorted(sinais)))
     out.append('\n'.join(L))

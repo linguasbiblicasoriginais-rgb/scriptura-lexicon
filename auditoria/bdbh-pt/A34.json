@@ -1,0 +1,26 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A34",
+   "quando": "2026-12-24T19:15:10+00:00",
+   "resultado": {
+    "A": 1
+   },
+   "artigos": [
+    {
+     "o": 2402,
+     "r": "A",
+     "nota": "frações de him/efa, ordem das palavras e Ez 46.7 (não 46.6) conferem",
+     "fonte": [
+      "\"46:5, 6\": o him de azeite está em Ez 46:7; destino já emendado"
+     ],
+     "fonte_sha": "99c3bcb8b039a155",
+     "pt_antes": "e9e915a2ac8fc2dc",
+     "pt_depois": "e9e915a2ac8fc2dc",
+     "links": 43
+    }
+   ]
+  }
+ ]
+}
