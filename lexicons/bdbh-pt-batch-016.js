@@ -227,7 +227,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01501-01518.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1515,
@@ -307,7 +307,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01519-01533.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1520,
@@ -355,7 +355,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01519-01533.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1523,
@@ -435,7 +435,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01519-01533.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1528,
@@ -483,7 +483,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01519-01533.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1531,
@@ -531,7 +531,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01519-01533.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1534,
@@ -643,7 +643,9 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01534-01553.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver as formas e as línguas nomeadas depois de NH (בְּתוּלָא, ܒܬܽܘܠܴܐ)."
     },
     {
       "ordinal": 1541,
@@ -755,7 +757,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01534-01553.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1548,
@@ -836,8 +838,8 @@ window.ScripturaBDBHpt.batch016={
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01534-01553.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Forma siríaca após אֶתְגָּאֵי: ܐܶܬܓܰܠܻܝ (com lâmade) ou com álafe?",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Ver a forma siríaca dada como ܐܶܬܓܰܠܻܝ: lâmed ou álef?",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1553,
@@ -917,7 +919,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01554-01573.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1558,
@@ -1030,7 +1032,7 @@ window.ScripturaBDBHpt.batch016={
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01554-01573.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Sentido 1.c, resgate de campo: versículo após Lv 25.26 (23, 25 ou 33?).",
+      "printed_check_note": "Ver o número após Lv 25:26 em 1.c (redeeming a field): 23, 25 ou 33?",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1255,7 +1257,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01574-01600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1579,
@@ -1303,7 +1305,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01574-01600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1582,
@@ -1383,7 +1385,9 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01574-01600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE",
+      "printed_check_status": "CONFERIR_NO_IMPRESSO",
+      "printed_check_note": "Ver a abreviação antes de יִגְבְּהוּ (Ez 31:14): sf. ou pl.?"
     },
     {
       "ordinal": 1587,
@@ -1399,7 +1403,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01574-01600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1588,
@@ -1591,7 +1595,7 @@ window.ScripturaBDBHpt.batch016={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "c0ded4bb730f554595d5bc792885bcfd56ce2d3f",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01574-01600.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1600,

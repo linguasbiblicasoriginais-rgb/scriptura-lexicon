@@ -1,0 +1,32 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A25",
+   "quando": "2026-12-24T19:01:42+00:00",
+   "resultado": {
+    "A": 2
+   },
+   "artigos": [
+    {
+     "o": 1960,
+     "r": "A",
+     "nota": "sujeitos e objetos de cada expulsão e formas verbais conferem; 2 Sm 7:23 é emenda citada",
+     "fonte_sha": "5cb0c90e95242883",
+     "pt_antes": "fcdc0ed53ad5ca90",
+     "pt_depois": "fcdc0ed53ad5ca90",
+     "links": 85
+    },
+    {
+     "o": 1970,
+     "r": "A",
+     "nota": "formas, paralelos e usos figurados de bênção e destruição conferem",
+     "fonte_sha": "2aaee9fc2a61b71b",
+     "pt_antes": "c93457a3970258d9",
+     "pt_depois": "c93457a3970258d9",
+     "links": 43
+    }
+   ]
+  }
+ ]
+}

@@ -989,7 +989,7 @@ window.ScripturaBDBHpt.batch015={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01462-01469.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1463,
@@ -1021,7 +1021,7 @@ window.ScripturaBDBHpt.batch015={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01462-01469.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1465,
@@ -1071,7 +1071,7 @@ window.ScripturaBDBHpt.batch015={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01462-01469.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1468,
@@ -1087,7 +1087,7 @@ window.ScripturaBDBHpt.batch015={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01462-01469.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1469,
@@ -1217,7 +1217,7 @@ window.ScripturaBDBHpt.batch015={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01470-01476.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Formas Piel de Gn 27:19 e Sl 145:10, com ב no lugar de כ e ר.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1477,
@@ -1253,7 +1253,7 @@ window.ScripturaBDBHpt.batch015={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01477-01487.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Vocalização do lema I: בְּרָכָה?",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1479,
@@ -1495,7 +1495,7 @@ window.ScripturaBDBHpt.batch015={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "90ec37d3bf449ce5f34054a9de4a588fc65ba3a6",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01488-01500.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1494,

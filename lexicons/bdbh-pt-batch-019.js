@@ -228,8 +228,8 @@ window.ScripturaBDBHpt.batch019={
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01801-01815.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir a palavra etíope, digitalizada como ገlለደ, com letra latina no meio.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Ver a grafia da palavra etíope, corrompida na fonte digital como 'ገlለደ'.",
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1815,
@@ -262,8 +262,8 @@ window.ScripturaBDBHpt.batch019={
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinal-01816.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Conferir se antes do etíope ገለየ está \"II\" e não \"11\".",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "printed_check_note": "Ver o que precede o etíope ገለየ na etimologia, lido '& 11:' na fonte digital.",
+      "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
       "ordinal": 1817,
@@ -279,7 +279,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01817-01827.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1818,
@@ -295,7 +295,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01817-01827.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1819,
@@ -440,7 +440,7 @@ window.ScripturaBDBHpt.batch019={
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01817-01827.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a abreviação entre o siríaco ܓܰܠ e 'Ethpalp.' no cabeçalho de II. גלל (Ethpe. ou outra).",
+      "printed_check_note": "Ver a abreviação do tronco entre ܓܰܠ e 'Ethpalp.' na etimologia: Ethpe. ou Ethpa.",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -457,7 +457,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01828-01840.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1829,
@@ -537,7 +537,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01828-01840.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1834,
@@ -649,7 +649,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01828-01840.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1841,
@@ -667,7 +667,7 @@ window.ScripturaBDBHpt.batch019={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01841-01852.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Ver, após Ez 6:5 (+ 14 vezes), as siglas em 'del BA al Co'.",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1842,
@@ -715,7 +715,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01841-01852.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1845,
@@ -859,7 +859,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinal-01853.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1854,
@@ -1019,7 +1019,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01854-01868.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1864,
@@ -1115,7 +1115,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01869-01879.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1870,
@@ -1163,7 +1163,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01869-01879.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1873,
@@ -1179,7 +1179,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01869-01879.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1874,
@@ -1291,7 +1291,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01880-01900.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1881,
@@ -1307,7 +1307,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01880-01900.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1882,
@@ -1356,7 +1356,7 @@ window.ScripturaBDBHpt.batch019={
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01880-01900.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a abreviação entre o siríaco ܓܢܙ e 'be hidden': Ethpe., Ethpa. ou outra.",
+      "printed_check_note": "Ver a abreviação logo após o siríaco ܓܢܰܙ: Ethpe. ou Ethpa. (antes de 'be hidden').",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1421,7 +1421,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01880-01900.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1889,
@@ -1501,7 +1501,7 @@ window.ScripturaBDBHpt.batch019={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "7783537b7319b487339c28fe0d3233df54b57c3a",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-25-ordinais-01880-01900.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1894,
