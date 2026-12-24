@@ -1,0 +1,679 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L023",
+   "quando": "2026-12-24T15:35:39+00:00",
+   "resultado": {
+    "C": 9,
+    "A": 40,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 997,
+     "r": "C",
+     "nota": "«v» lido como «ver», loins, itálico vazio e grafia de Sheol",
+     "edicoes": [
+      {
+       "de": "veja-se o versículo ‹31›",
+       "para": "v. ‹31›",
+       "por": "«v» é «versículo», não «veja-se»"
+      },
+      {
+       "de": "veja-se o versículo ‹41›",
+       "para": "v. ‹41›",
+       "por": "«v» é «versículo», não «veja-se»"
+      },
+      {
+       "de": "veja-se o versículo ‹55›",
+       "para": "v. ‹55›",
+       "por": "«v» é «versículo», não «veja-se»"
+      },
+      {
+       "de": "veja-se o versículo ‹84› em paralelo",
+       "para": "v. ‹84› em paralelo",
+       "por": "«v» é «versículo», não «veja-se»"
+      },
+      {
+       "de": "veja-se o versículo ‹85›",
+       "para": "v. ‹85›",
+       "por": "«v» é «versículo», não «veja-se»"
+      },
+      {
+       "de": "do She^{e}ʾôl",
+       "para": "do Sh^{e}ʾôl",
+       "por": "vogal duplicada na transliteração Sh^{e}ʾôl"
+      },
+      {
+       "de": "<i>extremidades de</i>",
+       "para": "<i>flancos de</i>",
+       "por": "a fonte glosa «loins of»; o sentido «cova mais profunda» vem no isto é"
+      },
+      {
+       "de": "<i>os que descem à</i> (<i></i>) <i>cova</i>",
+       "para": "<i>os que descem a</i> (<i>a</i>) <i>cova</i>",
+       "por": "parênteses vazios; a fonte traz o artigo entre parênteses"
+      }
+     ],
+     "fonte_sha": "dbb728793ba8b555",
+     "pt_antes": "77efdd9e9f09ec79",
+     "pt_depois": "7ad58e9f0dbdda34",
+     "links": 85
+    },
+    {
+     "o": 998,
+     "r": "A",
+     "nota": "glosa latina de Thes e «of the pot» de MV vertidas; 2 S 3:26 certo",
+     "fonte_sha": "6691f12cc83ff52a",
+     "pt_antes": "5a4a4fa0a48de623",
+     "pt_depois": "5a4a4fa0a48de623",
+     "links": 2
+    },
+    {
+     "o": 999,
+     "r": "A",
+     "nota": "leitura בור por כור, 1 S 30:30 e siglas BD 𝔊 𝔖 conferem",
+     "fonte_sha": "1dc3843614e40264",
+     "pt_antes": "728082738c75e302",
+     "pt_depois": "728082738c75e302",
+     "links": 1
+    },
+    {
+     "o": 1000,
+     "r": "A",
+     "nota": "Qerê de Jr 6:7 e remissão a בּוֹר conferem",
+     "fonte_sha": "d9be7e6e13285625",
+     "pt_antes": "f79903f0a3be5094",
+     "pt_depois": "f79903f0a3be5094",
+     "links": 2
+    },
+    {
+     "o": 1001,
+     "r": "A",
+     "nota": "Aser, 1 Cr 7:36 e o «talvez» de בְּאֵרִי mantidos",
+     "fonte_sha": "667efe98c1c62742",
+     "pt_antes": "4ead4d43b68b2725",
+     "pt_depois": "4ead4d43b68b2725",
+     "links": 1
+    },
+    {
+     "o": 1002,
+     "r": "A",
+     "nota": "negação da identidade com Berito e sugestão Bereitān preservadas",
+     "fonte_sha": "e98ef261f53b17b3",
+     "pt_antes": "46b0f696a445c263",
+     "pt_depois": "46b0f696a445c263",
+     "links": 1
+    },
+    {
+     "o": 1003,
+     "r": "A",
+     "nota": "Hadadezer corresponde a 2 Sm 8:8",
+     "fonte": [
+      "«Hadabezer» por «Hadadezer»"
+     ],
+     "fonte_sha": "9df613e07e9d93ae",
+     "pt_antes": "913eb5399fe2843f",
+     "pt_depois": "913eb5399fe2843f",
+     "links": 1
+    },
+    {
+     "o": 1004,
+     "r": "A",
+     "nota": "gentílico de 1 Cr 11:39 e remissão a הַבְּאֵרֹתִי conferem",
+     "fonte_sha": "272746ce4c74599e",
+     "pt_antes": "d0a2c0ad6bafe5c1",
+     "pt_depois": "d0a2c0ad6bafe5c1",
+     "links": 2
+    },
+    {
+     "o": 1005,
+     "r": "C",
+     "nota": "«or» inglês na fonte de Êx 16:20; quatro troncos conferem",
+     "edicoes": [
+      {
+       "de": "(P? or R)",
+       "para": "(P? ou R)",
+       "por": "inglês não traduzido"
+      }
+     ],
+     "fonte_sha": "ac1b1ede195fef19",
+     "pt_antes": "60328fdf19d7ea71",
+     "pt_depois": "64262b53a49973f6",
+     "links": 34
+    },
+    {
+     "o": 1006,
+     "r": "C",
+     "nota": "«also» inglês; três citações conferem",
+     "edicoes": [
+      {
+       "de": "also ‹5›",
+       "para": "também ‹5›",
+       "por": "inglês não traduzido"
+      }
+     ],
+     "fonte_sha": "a55cf2047baad76a",
+     "pt_antes": "e6f7d9e92b3e1509",
+     "pt_depois": "02f313fca1d6a5d3",
+     "links": 6
+    },
+    {
+     "o": 1007,
+     "r": "A",
+     "nota": "citação de Jó 31:40 e assírio bîšu Zehnpfund conferem",
+     "fonte_sha": "a47ecc67226ef1d0",
+     "pt_antes": "03e753fed83a9830",
+     "pt_depois": "03e753fed83a9830",
+     "links": 1
+    },
+    {
+     "o": 1008,
+     "r": "A",
+     "nota": "n. unit. בְּאוּשָׁה, omissão de עֲנָבִים e labruscae conferem",
+     "fonte_sha": "439b7d1213dc4fe7",
+     "pt_antes": "4f91f211e52655cf",
+     "pt_depois": "4f91f211e52655cf",
+     "links": 2
+    },
+    {
+     "o": 1009,
+     "r": "P",
+     "nota": "árabe بَنَّةٌ não condiz com a glosa babe; conferir no impresso",
+     "edicoes": [
+      {
+       "de": "Fl in ChWB",
+       "para": "Fl em ChWB",
+       "por": "preposição não traduzida"
+      }
+     ],
+     "fonte": [
+      "«بَنَّةٌ Dozy babe, baby, bébé»: a glosa e a derivação da fala infantil pedem provavelmente بَبَّةٌ"
+     ],
+     "impresso": "a palavra árabe antes de «Dozy 49»: بَنَّةٌ ou بَبَّةٌ",
+     "fonte_sha": "beb009722e773dcb",
+     "pt_antes": "51d051726f652138",
+     "pt_depois": "2dbbd95c03868104",
+     "links": 3
+    },
+    {
+     "o": 1010,
+     "r": "A",
+     "nota": "seis citações em Esdras e Neemias, com formas pausais, conferem",
+     "fonte_sha": "9a449d00d203a7c3",
+     "pt_antes": "3aa43a98392701c6",
+     "pt_depois": "3aa43a98392701c6",
+     "links": 6
+    },
+    {
+     "o": 1011,
+     "r": "C",
+     "nota": "Is² e Is³ não são capítulos; Is 13:9 é 13:19",
+     "refs": [
+      {
+       "n": 11,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías; Isaías 2 não traz בבל e «viz.» introduz as citações reais"
+      },
+      {
+       "n": 12,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is³ = camada do livro de Isaías; Isaías 3 não traz בבל"
+      },
+      {
+       "n": 14,
+       "alvo": "Isaiah 13:19",
+       "tipo": "emenda",
+       "por": "Is 13:9 não traz בבל; as únicas ocorrências do capítulo são 13:1 e 13:19"
+      }
+     ],
+     "fonte": [
+      "«מִכָּבֶ֫לָה» por מִבָּבֶ֫לָה, como em Jr 27:16",
+      "«Is 2, 3» por Is², Is³ (sobrescritos perdidos)",
+      "«9» por «19» em Is 13"
+     ],
+     "fonte_sha": "9f367580ab4109e3",
+     "pt_antes": "3b5819c449625e27",
+     "pt_depois": "3b5819c449625e27",
+     "links": 47
+    },
+    {
+     "o": 1012,
+     "r": "A",
+     "nota": "leitura בַּז por בַּג; Ez 25:7 mostra só o Qerê no UXLC",
+     "fonte_sha": "57b9fb969d092a57",
+     "pt_antes": "cd73cd8dc842607b",
+     "pt_depois": "cd73cd8dc842607b",
+     "links": 2
+    },
+    {
+     "o": 1013,
+     "r": "A",
+     "nota": "quatro regências (abs., בְּ, acusativo, מִן) e 47 links conferem",
+     "fonte_sha": "bd90202988373065",
+     "pt_antes": "7bf09b2c51e56d29",
+     "pt_depois": "7bf09b2c51e56d29",
+     "links": 47
+    },
+    {
+     "o": 1014,
+     "r": "A",
+     "nota": "Is 24:16 e Jr 12:1 trazem o substantivo; gênero entre colchetes mantido",
+     "fonte_sha": "d51f73f513177ddb",
+     "pt_antes": "84500a58fbf69d2c",
+     "pt_depois": "84500a58fbf69d2c",
+     "links": 2
+    },
+    {
+     "o": 1015,
+     "r": "A",
+     "nota": "plural abstrato e Sf 3:4 conferem",
+     "fonte_sha": "50df22132b3549ba",
+     "pt_antes": "e1263775987e35fe",
+     "pt_depois": "e1263775987e35fe",
+     "links": 1
+    },
+    {
+     "o": 1016,
+     "r": "A",
+     "nota": "feminino בָּֽגוֹדָה, Ew e Nö, Jr 3:7.10 conferem",
+     "fonte_sha": "05ba862f3e2268b4",
+     "pt_antes": "f850f00d430dfd1b",
+     "pt_depois": "f850f00d430dfd1b",
+     "links": 2
+    },
+    {
+     "o": 1017,
+     "r": "C",
+     "nota": "três números errados e Is²/Is³ religados; forma בִּגְדוֹ duvidosa",
+     "refs": [
+      {
+       "n": 4,
+       "alvo": "Genesis 28:20",
+       "tipo": "emenda",
+       "por": "Gn 28:2 não traz בגד; 28:20 traz ובגד ללבש e é citado adiante"
+      },
+      {
+       "n": 5,
+       "alvo": "Ezra 9:3",
+       "tipo": "emenda",
+       "por": "Ez 9:3 não traz בגד; Ed 9:3 traz את בגדי com sufixo"
+      },
+      {
+       "n": 8,
+       "alvo": "I Kings 22:30",
+       "tipo": "emenda",
+       "por": "1 Rs 22:20 não traz בגד; 22:30 traz לבש בגדיך"
+      },
+      {
+       "n": 32,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías; Isaías 2 não traz בגד e seguem 24:16, 36:22, 37:1"
+      },
+      {
+       "n": 36,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is³ = camada de Isaías; Isaías 3 só traz שמלה e segue 50:9"
+      }
+     ],
+     "fonte": [
+      "«Gn 28:2» por 28:20",
+      "«sf. בִּגְדוֹ Ez 9:3»: provavelmente בִּגְדִי Ezr 9:3",
+      "«1 K 22:20» por 22:30",
+      "«Is 2», «Is 3» por Is², Is³ (sobrescritos perdidos)"
+     ],
+     "impresso": "em «sf.», a forma e a citação: בִּגְדוֹ Ez 9:3 ou בִּגְדִי Ezr 9:3",
+     "fonte_sha": "f81d757d4b2f9ca1",
+     "pt_antes": "e4da444f84822323",
+     "pt_depois": "e4da444f84822323",
+     "links": 49
+    },
+    {
+     "o": 1018,
+     "r": "A",
+     "nota": "dois homônimos, igualdades Esdras–Neemias e sânscrito com «?» conferem",
+     "fonte_sha": "e132ba1a5f84efb8",
+     "pt_antes": "5725067a1b20af58",
+     "pt_depois": "5725067a1b20af58",
+     "links": 6
+    },
+    {
+     "o": 1019,
+     "r": "A",
+     "nota": "remissão única a גלל confere",
+     "fonte_sha": "14b3abdf32917ab0",
+     "pt_antes": "e81686d84aa50958",
+     "pt_depois": "e81686d84aa50958",
+     "links": 1
+    },
+    {
+     "o": 1020,
+     "r": "A",
+     "nota": "persa com remissão a אֲבַגְתָא; Et 1:10 confere",
+     "fonte_sha": "6993aeeaad71298a",
+     "pt_antes": "0202922ce51c1c13",
+     "pt_depois": "0202922ce51c1c13",
+     "links": 2
+    },
+    {
+     "o": 1021,
+     "r": "A",
+     "nota": "bagadâna «dom de Deus?» e Et 2:21 = 6:2 conferem",
+     "fonte_sha": "3561aead4490d878",
+     "pt_antes": "af7f6c3d8905d004",
+     "pt_depois": "af7f6c3d8905d004",
+     "links": 2
+    },
+    {
+     "o": 1022,
+     "r": "A",
+     "nota": "remissão ao verbete precedente confere",
+     "fonte_sha": "ffb5623d4ae8334d",
+     "pt_antes": "eba622c073df917a",
+     "pt_depois": "eba622c073df917a",
+     "links": 0
+    },
+    {
+     "o": 1023,
+     "r": "A",
+     "nota": "éfode de Samuel, Nobe e Davi; anjo em Ezequiel e Daniel conferem",
+     "fonte_sha": "54c49357bb793063",
+     "pt_antes": "d74a913232bd04fa",
+     "pt_depois": "d74a913232bd04fa",
+     "links": 19
+    },
+    {
+     "o": 1024,
+     "r": "A",
+     "nota": "remissões a I e II בדד conferem",
+     "fonte_sha": "1a8a99fc2f1fcc8c",
+     "pt_antes": "629300da3b8575be",
+     "pt_depois": "629300da3b8575be",
+     "links": 2
+    },
+    {
+     "o": 1025,
+     "r": "A",
+     "nota": "בּוֹדָאם por בּוֹדְאָם confere com Ne 6:8",
+     "fonte_sha": "204a4d3ef1861b99",
+     "pt_antes": "e0f8c82aad838291",
+     "pt_depois": "e0f8c82aad838291",
+     "links": 4
+    },
+    {
+     "o": 1026,
+     "r": "A",
+     "nota": "formas árabes II, IV e X e os três particípios conferem",
+     "fonte_sha": "e556d5eb669a801d",
+     "pt_antes": "5fb02a2c0e6c284a",
+     "pt_depois": "5fb02a2c0e6c284a",
+     "links": 5
+    },
+    {
+     "o": 1027,
+     "r": "C",
+     "nota": "prop. lido como «pressupõe»; Ex 7:29 é Ec 7:29",
+     "edicoes": [
+      {
+       "de": "לְבַד pressupõe <i>em estado de</i>",
+       "para": "לְבַד propriamente <i>em estado de</i>",
+       "por": "prop. = propriamente"
+      },
+      {
+       "de": "(pressupõe <i>em sua, tua, minha separação</i>",
+       "para": "(propriamente <i>em sua, tua, minha separação</i>",
+       "por": "prop. = propriamente"
+      },
+      {
+       "de": "veja-se ‹2› לְבַדָּ֫נָה",
+       "para": "v. ‹2› לְבַדָּ֫נָה",
+       "por": "«v» é «versículo», não «veja-se»"
+      },
+      {
+       "de": "mencionarei צִדְקָֽתְךָ לְבַדֶּֽךָ׃ <i>somente</i> a tua justiça",
+       "para": "mencionarei צִדְקָֽתְךָ לְבַדֶּֽךָ׃ a justiça de ti <i>somente</i>",
+       "por": "o exemplo é do genitivo: «somente» qualifica «de ti», não a justiça"
+      }
+     ],
+     "refs": [
+      {
+       "n": 31,
+       "alvo": "Ecclesiastes 7:29",
+       "tipo": "emenda",
+       "por": "Êx 7:29 não traz לבד; Ec 7:29 começa com לבד ראה זה, uso adverbial restritivo"
+      }
+     ],
+     "fonte": [
+      "«proposes» por prop. (duas vezes)",
+      "«Ex 7:29» por Ec 7:29"
+     ],
+     "fonte_sha": "227c16d6bae8be6c",
+     "pt_antes": "aae5b4a04aa8c7ec",
+     "pt_depois": "282224a683825923",
+     "links": 100
+    },
+    {
+     "o": 1028,
+     "r": "C",
+     "nota": "predicado substantivo de Is 27:10 estava desfeito",
+     "edicoes": [
+      {
+       "de": "a cidade fortificada está em <i>isolamento</i>",
+       "para": "a cidade fortificada é <i>isolamento</i>",
+       "por": "a nota «substantivo em lugar de adjetivo» exige «é isolamento»"
+      }
+     ],
+     "fonte_sha": "85a3529095486ba7",
+     "pt_antes": "601b955055d77b50",
+     "pt_depois": "fd6b080d2245b608",
+     "links": 12
+    },
+    {
+     "o": 1029,
+     "r": "A",
+     "nota": "i.q. e q.v. bem desenvolvidos; glosa «falar coisas vãs» confere",
+     "fonte_sha": "806160f92bc160ab",
+     "pt_antes": "59e9aba0ff74dd17",
+     "pt_depois": "59e9aba0ff74dd17",
+     "links": 0
+    },
+    {
+     "o": 1030,
+     "r": "A",
+     "nota": "fenício בדנם, duas acepções e siríaco «mentiroso» conferem",
+     "fonte_sha": "5ae7acfa51d65313",
+     "pt_antes": "3c7c58a3220c169e",
+     "pt_depois": "3c7c58a3220c169e",
+     "links": 5
+    },
+    {
+     "o": 1031,
+     "r": "A",
+     "nota": "pai de Hadade; Gn 36:35 = 1 Cr 1:46 confere",
+     "fonte_sha": "9c1c5c298372960d",
+     "pt_antes": "68fe08546e4e6e97",
+     "pt_depois": "68fe08546e4e6e97",
+     "links": 2
+    },
+    {
+     "o": 1032,
+     "r": "A",
+     "nota": "remissão a דַּי confere",
+     "fonte_sha": "7ad8eed3735f6428",
+     "pt_antes": "a6d1e989f2ce5823",
+     "pt_depois": "a6d1e989f2ce5823",
+     "links": 1
+    },
+    {
+     "o": 1033,
+     "r": "A",
+     "nota": "interrogação da etimologia e formas gregas Βαραια/Βαδαια conferem",
+     "fonte_sha": "11137a8a41958f90",
+     "pt_antes": "928f17075aca1864",
+     "pt_depois": "928f17075aca1864",
+     "links": 1
+    },
+    {
+     "o": 1034,
+     "r": "C",
+     "nota": "«even sq. ptcp.» mal vertido; 1 Cr 12:8 é 12:9 no hebraico",
+     "edicoes": [
+      {
+       "de": "até mesmo com regência indicada; particípio ‹38›",
+       "para": "até mesmo seguido de particípio ‹38›",
+       "por": "sq. ptcp. = seguido de particípio, como עֹבְרִים em Ez 39:14"
+      }
+     ],
+     "refs": [
+      {
+       "n": 49,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "נבדלו אל דויד está em 12:9 no UXLC"
+      },
+      {
+       "n": 65,
+       "alvo": "I Chronicles 12:9",
+       "tipo": "versificacao",
+       "por": "נבדלו אל דויד está em 12:9 no UXLC"
+      }
+     ],
+     "fonte": [
+      "«even sq.; ptcp.»: ponto e vírgula intruso"
+     ],
+     "fonte_sha": "cc1ef8f82a398a8b",
+     "pt_antes": "2af8deb61d5e8500",
+     "pt_depois": "3b06c7473c3236fd",
+     "links": 68
+    },
+    {
+     "o": 1035,
+     "r": "A",
+     "nota": "construto בְּדַל־אֹזֶן de Am 3:12 confere",
+     "fonte_sha": "ae8168799c3be9c6",
+     "pt_antes": "1471252473da160a",
+     "pt_depois": "1471252473da160a",
+     "links": 1
+    },
+    {
+     "o": 1036,
+     "r": "A",
+     "nota": "duas leituras alternativas, Hoph. e Niph., mantidas com «provavelmente»",
+     "fonte_sha": "d1c446d8e828d3c1",
+     "pt_antes": "f351985dc93d3329",
+     "pt_depois": "f351985dc93d3329",
+     "links": 1
+    },
+    {
+     "o": 1037,
+     "r": "A",
+     "nota": "três acepções, listas de metais e Zc 4:10 em aposição conferem",
+     "fonte": [
+      "«Tarashish» por «Tarshish»"
+     ],
+     "fonte_sha": "91640f1bb92fdebe",
+     "pt_antes": "f68f25765e09b361",
+     "pt_depois": "f68f25765e09b361",
+     "links": 8
+    },
+    {
+     "o": 1038,
+     "r": "A",
+     "nota": "pérolas ou bdélio; ἄνθραξ e κρύσταλλος nos versículos certos",
+     "fonte_sha": "e7fd22f7742020c2",
+     "pt_antes": "6428f35030beecec",
+     "pt_depois": "6428f35030beecec",
+     "links": 4
+    },
+    {
+     "o": 1039,
+     "r": "A",
+     "nota": "leitura בָּרָק com 𝔊 𝔖 We; Jz 4:6 nomeia Baraque",
+     "fonte_sha": "8eb45713a3eed11e",
+     "pt_antes": "227dd7660747755c",
+     "pt_depois": "227dd7660747755c",
+     "links": 3
+    },
+    {
+     "o": 1040,
+     "r": "A",
+     "nota": "dúvida da glosa e «talvez denominais» mantidas",
+     "fonte_sha": "f73e0c3d2dfaa889",
+     "pt_antes": "81792b57fab2a529",
+     "pt_depois": "81792b57fab2a529",
+     "links": 0
+    },
+    {
+     "o": 1041,
+     "r": "C",
+     "nota": "«law. c.» é alw. c., «sempre com»; «v» é versículo",
+     "edicoes": [
+      {
+       "de": "veja-se ‹11› abs.; law. c. חִזֵּק",
+       "para": "v. ‹11› em uso absoluto; sempre com חִזֵּק",
+       "por": "v = versículo; law. é erro por alw. = always"
+      }
+     ],
+     "fonte": [
+      "«law. c.» por «alw. c.»",
+      "«in as building» por «in a building»"
+     ],
+     "fonte_sha": "bbce53364d3c556d",
+     "pt_antes": "7698ffb4c1ae1daa",
+     "pt_depois": "665879a0965d208c",
+     "links": 13
+    },
+    {
+     "o": 1042,
+     "r": "A",
+     "nota": "infinitivo de 2 Cr 34:10 confere",
+     "fonte_sha": "83066d6278b2eff3",
+     "pt_antes": "d54083218077078e",
+     "pt_depois": "d54083218077078e",
+     "links": 1
+    },
+    {
+     "o": 1043,
+     "r": "A",
+     "nota": "oficial em 2 Rs 9:25 e remissão a בֵּן conferem",
+     "fonte_sha": "430606d34fc1812f",
+     "pt_antes": "4775ebce7b7069c5",
+     "pt_depois": "4775ebce7b7069c5",
+     "links": 2
+    },
+    {
+     "o": 1044,
+     "r": "A",
+     "nota": "árabe «estar vazio» e possível conexão assíria conferem",
+     "fonte_sha": "4f136578b6a95130",
+     "pt_antes": "d166799418001933",
+     "pt_depois": "d166799418001933",
+     "links": 0
+    },
+    {
+     "o": 1045,
+     "r": "A",
+     "nota": "prumos para destruir, não construir; três citações conferem",
+     "fonte_sha": "fee03c9cc632eac9",
+     "pt_antes": "761e2ab9e6890483",
+     "pt_depois": "761e2ab9e6890483",
+     "links": 3
+    },
+    {
+     "o": 1046,
+     "r": "A",
+     "nota": "egípcio, σμαραγδίτης e Et 1:6 conferem",
+     "fonte_sha": "4b44c8c5b5825292",
+     "pt_antes": "6a4798ef44f1eedc",
+     "pt_depois": "6a4798ef44f1eedc",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}
