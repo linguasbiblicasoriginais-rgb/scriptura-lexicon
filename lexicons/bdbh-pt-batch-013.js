@@ -227,7 +227,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01201-01215.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1215,
@@ -323,7 +323,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01216-01230.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1221,
@@ -355,7 +355,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01216-01230.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1223,
@@ -405,7 +405,7 @@ window.ScripturaBDBHpt.batch013={
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01216-01230.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
       "printed_check_note": "Ver se a citação grega de Jz 2:1 traz ἐπὶ Βαιθηλ em vez de ἐμὶ",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1226,
@@ -437,7 +437,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01216-01230.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1228,
@@ -693,7 +693,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01231-01245.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1244,
@@ -821,7 +821,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01246-01260.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1252,
@@ -837,7 +837,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01246-01260.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1253,
@@ -901,7 +901,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01246-01260.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1257,
@@ -1014,7 +1014,7 @@ window.ScripturaBDBHpt.batch013={
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01261-01275.md",
       "printed_check_status": "CONFERIR_NO_IMPRESSO",
-      "printed_check_note": "Ver a ordem das palavras hebraicas na conjectura de Hoffm (בלט שׁ[ר] אצר?)",
+      "printed_check_note": "ordem das três palavras hebraicas na conjectura de Hoffmann (ZA 1887, 56), antes de Balaṭ",
       "review_status": "PENDENCIA_DOCUMENTADA"
     },
     {
@@ -1047,7 +1047,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01261-01275.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1266,
@@ -1191,7 +1191,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01261-01275.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1275,
@@ -1294,7 +1294,7 @@ window.ScripturaBDBHpt.batch013={
       "headword": "בִּלְעָם²",
       "ref": "BDB, בִּלְעָם²",
       "preview": "בִּלְעָם²: nome próprio de lugar: povoado em Manassés.",
-      "html": "† II. <big><span dir=\"rtl\">בִּלְעָם</span></big>  <strong>nome próprio de lugar</strong> povoado em Manassés <a data-ref=\"I Chronicles 6:55\" href=\"/I_Chronicles.6.55\">1Cr 6.55</a>; A Ιβλααμ, 𝔊L Ιεβλααμ = <span dir=\"rtl\">יִבְלְעָם</span> (veja-se esse verbete) <a data-ref=\"Joshua 17:11\" href=\"/Joshua.17.11\">Js 17.11</a> + 2 vezes moderna <em>Belʿame</em>, 6 horas ao norte de Nâblus, Bd<sup>Pal. 228</sup>, assim Survey<sup>ii. 47</sup>.",
+      "html": "† II. <big><span dir=\"rtl\">בִּלְעָם</span></big>  <strong>nome próprio de lugar</strong> povoado em Manassés <a data-ref=\"I Chronicles 6:55\" href=\"/I_Chronicles.6.55\">1Cr 6.55</a>; A Ιβλααμ, 𝔊L Ιεβλααμ = <span dir=\"rtl\">יִבְלְעָם</span> (veja-se esse verbete) <a data-ref=\"Joshua 17:11\" href=\"/Joshua.17.11\">Js 17.11</a> + 2 vezes; moderna <em>Belʿame</em>, 6 horas ao norte de Nâblus, Bd<sup>Pal. 228</sup>, assim Survey<sup>ii. 47</sup>.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -1303,7 +1303,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01276-01290.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1282,
@@ -1319,7 +1319,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01276-01290.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1283,
@@ -1399,7 +1399,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01276-01290.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1288,
@@ -1479,7 +1479,7 @@ window.ScripturaBDBHpt.batch013={
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "30a6ce07340552d3848f217036ca6cc29fcff90d",
       "editorial_evidence": "relatorios/bdbh-pt-2026-11-24-ordinais-01291-01300.md",
-      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
+      "review_status": "AUDITORIA_INDEPENDENTE"
     },
     {
       "ordinal": 1293,

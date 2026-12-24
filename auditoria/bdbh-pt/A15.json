@@ -1,0 +1,213 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A15",
+   "quando": "2026-12-24T18:58:20+00:00",
+   "resultado": {
+    "A": 12,
+    "C": 2,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 1047,
+     "r": "A",
+     "nota": "Nifal a Hifil, sujeitos, Kt/Qr de Pr 20.21 e Ec 5.1/7.9 conferem",
+     "fonte": [
+      "לִכְעוֹם em Ec 7.9: o texto bíblico traz לִכְעוֹס (ס/ם trocados)"
+     ],
+     "fonte_sha": "58cbe275d3594a11",
+     "pt_antes": "d8ef8f2e9cc5688e",
+     "pt_depois": "d8ef8f2e9cc5688e",
+     "links": 71
+    },
+    {
+     "o": 1050,
+     "r": "A",
+     "nota": "três acepções, contagens, multiplicadores e oposições a aves e peixes conferem",
+     "fonte": [
+      "בּ׳ הַשָּׂרֶה em 1Sm 17.44: o texto bíblico traz הַשָּׂדֶה (ר/ד trocados)"
+     ],
+     "fonte_sha": "8e033a92a1ad8172",
+     "pt_antes": "e0bde530d468ce36",
+     "pt_depois": "e0bde530d468ce36",
+     "links": 83
+    },
+    {
+     "o": 1051,
+     "r": "A",
+     "nota": "etimologia egípcia, Sl 73.22 e leitura alternativa de Is 30.6 conferem",
+     "fonte_sha": "3a43854eb0083192",
+     "pt_antes": "632908a7a7b25c78",
+     "pt_depois": "632908a7a7b25c78",
+     "links": 5
+    },
+    {
+     "o": 1060,
+     "r": "C",
+     "nota": "516 links e paradigmas conferidos; corrigidos לְ final e 'connexion'",
+     "edicoes": [
+      {
+       "de": "(seguido de לְ <i>por</i>)",
+       "para": "(seguido de לְ <i>para</i>)",
+       "por": "for = לְ de finalidade: ofertas trazidas para a obra (Êx 35.21, 29), não 'por'"
+      },
+      {
+       "de": "(em construção diferente לָבוֹא אפרתה",
+       "para": "(em contexto diferente לָבוֹא אפרתה",
+       "por": "in a different connexion = em outro contexto, não 'construção'"
+      }
+     ],
+     "fonte_sha": "87d443a3a4ebffb1",
+     "pt_antes": "a744688e0aa91e12",
+     "pt_depois": "3b97520c1b25f0c1",
+     "links": 516
+    },
+    {
+     "o": 1064,
+     "r": "C",
+     "nota": "abs. do paradigma é estado absoluto; demais usos, partitivo e Pr 3.14 conferem",
+     "edicoes": [
+      {
+       "de": "תּ׳ em uso absoluto ‹1›",
+       "para": "תּ׳ estado absoluto ‹1›",
+       "por": "abs. opõe-se a cstr. no paradigma do substantivo: estado, não uso absoluto"
+      }
+     ],
+     "fonte": [
+      "תּ׳ תָכְמָה por חָכְמָה (ח/ת trocados)"
+     ],
+     "fonte_sha": "a01eb4c15eba8233",
+     "pt_antes": "742c041c4b4a1fad",
+     "pt_depois": "09d249e44de0895f",
+     "links": 57
+    },
+    {
+     "o": 1071,
+     "r": "A",
+     "nota": "relação entre Ne 3.18 e 3.24 e as formas gregas conferem",
+     "fonte_sha": "72a8cf738762356f",
+     "pt_antes": "e17fcdb99128d592",
+     "pt_depois": "e17fcdb99128d592",
+     "links": 3
+    },
+    {
+     "o": 1074,
+     "r": "A",
+     "nota": "mês, deuses palmirenos e atribuições a DHM e Bae conferem",
+     "fonte": [
+      "'Ber. Wien. Akkadian' é expansão errada de Ak. (Akademie); a tradução traz Ak."
+     ],
+     "fonte_sha": "f32f2a8b5c2a0d35",
+     "pt_antes": "914757ce4e7b7c2e",
+     "pt_depois": "914757ce4e7b7c2e",
+     "links": 1
+    },
+    {
+     "o": 1080,
+     "r": "A",
+     "nota": "fontes J, E, D, P, Hexateuco e designações de Jerusalém conferem",
+     "fonte_sha": "64d453867b7894a0",
+     "pt_antes": "4eb32e5c39042a38",
+     "pt_depois": "4eb32e5c39042a38",
+     "links": 41
+    },
+    {
+     "o": 1084,
+     "r": "A",
+     "nota": "cognatos do targum, hebraico posterior e siríaco junto das línguas certas",
+     "fonte_sha": "ca9e87ea5bedf9ed",
+     "pt_antes": "28afcb6d4072556f",
+     "pt_depois": "28afcb6d4072556f",
+     "links": 2
+    },
+    {
+     "o": 1093,
+     "r": "A",
+     "nota": "si vera lectio, ressalvas e leituras alternativas de Ec 9.1 conferem",
+     "fonte_sha": "ba18c2a13c8a7273",
+     "pt_antes": "73abf9cdc85b6d9e",
+     "pt_depois": "73abf9cdc85b6d9e",
+     "links": 4
+    },
+    {
+     "o": 1094,
+     "r": "P",
+     "nota": "Ez 9.6 é Ed 9.6 pelo texto; Is 2 é Is²; forma sabaica בום segue duvidosa",
+     "refs": [
+      {
+       "n": 16,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² (Deuteroisaías) antes de 45.16; Isaías 2 não tem בושׁ"
+      }
+     ],
+     "fonte": [
+      "'Is 2 45:16' = Is² 45.16",
+      "Ez 9:6 (duas vezes) por Ezr 9:6: בֹּשְׁתִּי וְנִכְלַמְתִּי está em Esdras",
+      "Sab. בום, forma suspeita",
+      "Pf. sem a forma hebraica antes de Je 48:39"
+     ],
+     "impresso": "Conferir a forma sabaica בום (e מהבאס) no início e a forma hebraica do perfeito Qal antes de Jr 48.39.",
+     "fonte_sha": "77e4c9b5099d4907",
+     "pt_antes": "ea5458b91e6e36f2",
+     "pt_depois": "ea5458b91e6e36f2",
+     "links": 104
+    },
+    {
+     "o": 1101,
+     "r": "A",
+     "nota": "objetos do Qal, remissão a בּוּז, Is 49.7 e Hifil causativo conferem",
+     "fonte_sha": "4d2e8f14f985b635",
+     "pt_antes": "6aac08932df4c4bf",
+     "pt_depois": "6aac08932df4c4bf",
+     "links": 68
+    },
+    {
+     "o": 1104,
+     "r": "A",
+     "nota": "acusativos de coisa, cognato, pessoa e lugar; amárico e etíope conferem",
+     "fonte_sha": "0b1c4c36d43b6899",
+     "pt_antes": "0bc29ef6ce05e057",
+     "pt_depois": "0bc29ef6ce05e057",
+     "links": 65
+    },
+    {
+     "o": 1111,
+     "r": "P",
+     "nota": "17.º marco miliário confere; trecho 'Stu. error' e Jz 1.4 repetido seguem corrompidos",
+     "fonte": [
+      "'see also Stu. error in Ju 1:4, 5 (v. GFM). Ju 1:4; 17th (mile-)stone': trecho truncado ou deslocado"
+     ],
+     "impresso": "Conferir a redação entre a citação de Lagarde e '17th (mile-)stone': Stu., GFM e a repetição de Jz 1.4.",
+     "fonte_sha": "5bf3c099adec4bfe",
+     "pt_antes": "bc064dcf2240eaa5",
+     "pt_depois": "bc064dcf2240eaa5",
+     "links": 7
+    },
+    {
+     "o": 1113,
+     "r": "A",
+     "nota": "comparação persa e latim ligatus/spado conferem; 'isto é' cabe ao contexto",
+     "fonte": [
+      "'e.g. spado': o contexto pede i.e. (membro ligado, isto é, castrado); a tradução traz 'isto é'"
+     ],
+     "fonte_sha": "80ec2847f5df3fe1",
+     "pt_antes": "f64f10a9a756e274",
+     "pt_depois": "f64f10a9a756e274",
+     "links": 1
+    },
+    {
+     "o": 1117,
+     "r": "A",
+     "nota": "Is 28.16 e remissão ao fim do artigo anterior conferem",
+     "fonte_sha": "99c4279b27bbdca1",
+     "pt_antes": "b907e686a724981a",
+     "pt_depois": "b907e686a724981a",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

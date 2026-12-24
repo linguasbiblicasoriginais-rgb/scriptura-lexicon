@@ -1,0 +1,490 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L040",
+   "quando": "2026-12-24T18:58:26+00:00",
+   "resultado": {
+    "P": 1,
+    "A": 37,
+    "C": 4
+   },
+   "artigos": [
+    {
+     "o": 1827,
+     "r": "P",
+     "nota": "'etíope' após ܓܰܠ deve ser tronco siríaco (Etpeel?); falta confirmar qual",
+     "fonte": [
+      "'cf. ܓܰܠ Ethiopic, Ethpalp.': 'Ethiopic' é provável expansão errada de abreviação de tronco siríaco (Ethpe.?)"
+     ],
+     "impresso": "Ver a abreviação entre o siríaco ܓܰܠ e 'Ethpalp.' no cabeçalho de II. גלל (Ethpe. ou outra).",
+     "fonte_sha": "3e35fbb1e3b67e06",
+     "pt_antes": "b6c68b42c75d197b",
+     "pt_depois": "b6c68b42c75d197b",
+     "links": 33
+    },
+    {
+     "o": 1828,
+     "r": "A",
+     "nota": "três acepções, repetições e conjectura de Bev em Zc 10:11 conferidas",
+     "fonte_sha": "822c879f44024bbf",
+     "pt_antes": "ea694a9b98d9dab9",
+     "pt_depois": "ea694a9b98d9dab9",
+     "links": 47
+    },
+    {
+     "o": 1829,
+     "r": "A",
+     "nota": "glosa 'montes' e personificação em Is 10:30 conferem",
+     "fonte_sha": "d4009146e5b45009",
+     "pt_antes": "52c5b57c3495a6f3",
+     "pt_depois": "52c5b57c3495a6f3",
+     "links": 2
+    },
+    {
+     "o": 1830,
+     "r": "A",
+     "nota": "Kit contra We Di e conjectura de Di em Jos 22:34 conferem",
+     "fonte_sha": "23b80bc8a58b6a7d",
+     "pt_antes": "d23d8c2feebd9760",
+     "pt_depois": "d23d8c2feebd9760",
+     "links": 3
+    },
+    {
+     "o": 1831,
+     "r": "A",
+     "nota": "dúvida sobre Jb 20:7, posições de Di e De mantidas",
+     "fonte_sha": "f480f60fa4302892",
+     "pt_antes": "d9b448cec4c62ac0",
+     "pt_depois": "d9b448cec4c62ac0",
+     "links": 7
+    },
+    {
+     "o": 1832,
+     "r": "A",
+     "nota": "remissão dupla a גֻּלָּה intacta",
+     "fonte_sha": "18dea0478ada10aa",
+     "pt_antes": "db6bfa179c30a001",
+     "pt_depois": "db6bfa179c30a001",
+     "links": 1
+    },
+    {
+     "o": 1833,
+     "r": "C",
+     "nota": "'v' como versículo em três pontos; 'om.' descreve omissão",
+     "edicoes": [
+      {
+       "de": "+ veja-se ‹2›",
+       "para": "+ versículo ‹2›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "veja-se ‹8›",
+       "para": "versículo ‹8›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "veja-se também ‹14›",
+       "para": "também versículo ‹14›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "omita-se מ׳",
+       "para": "omite-se מ׳",
+       "por": "'om.' descreve a ausência de מַיִם no texto; não é instrução"
+      }
+     ],
+     "fonte_sha": "6a55cbf339769ecc",
+     "pt_antes": "ce719135e272e056",
+     "pt_depois": "25ea45094f2bf0e7",
+     "links": 20
+    },
+    {
+     "o": 1834,
+     "r": "A",
+     "nota": "árabe, duas formas e remissão a גֵּל conferem",
+     "fonte_sha": "dc53a9f867567f4b",
+     "pt_antes": "7a349c3c23a8b373",
+     "pt_depois": "7a349c3c23a8b373",
+     "links": 3
+    },
+    {
+     "o": 1835,
+     "r": "A",
+     "nota": "dois levitas distintos, três citações conferem",
+     "fonte_sha": "3708be7c9199f828",
+     "pt_antes": "599a5de73de6f6de",
+     "pt_depois": "599a5de73de6f6de",
+     "links": 3
+    },
+    {
+     "o": 1836,
+     "r": "A",
+     "nota": "músico levítico de Ne 12:36 confere",
+     "fonte_sha": "87e0c92548fd462b",
+     "pt_antes": "61de5d30a4a26a8c",
+     "pt_depois": "61de5d30a4a26a8c",
+     "links": 1
+    },
+    {
+     "o": 1837,
+     "r": "A",
+     "nota": "folhas das portas, 1 K 6:34 duas vezes, confere",
+     "fonte_sha": "c1018b9155d9f254",
+     "pt_antes": "bc3eb9fc69baab8f",
+     "pt_depois": "bc3eb9fc69baab8f",
+     "links": 1
+    },
+    {
+     "o": 1838,
+     "r": "A",
+     "nota": "cilindro e distrito; leitura 𝔊 em Jos 12:23 confere",
+     "fonte_sha": "15b58960f2efa6d2",
+     "pt_antes": "f6454dba6d498b2c",
+     "pt_depois": "f6454dba6d498b2c",
+     "links": 9
+    },
+    {
+     "o": 1839,
+     "r": "A",
+     "nota": "construtos, uso absoluto em Ez 47:8 e Galileia conferem",
+     "fonte_sha": "9766e681a241df30",
+     "pt_antes": "a789234c16af7368",
+     "pt_depois": "a789234c16af7368",
+     "links": 12
+    },
+    {
+     "o": 1840,
+     "r": "C",
+     "nota": "'v 11' é versículo de Jos 22; demais leituras gregas conferem",
+     "edicoes": [
+      {
+       "de": "veja-se ‹4›",
+       "para": "versículo ‹4›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      }
+     ],
+     "fonte_sha": "71248746d7fa12a3",
+     "pt_antes": "aa9170bb7ff16041",
+     "pt_depois": "a1c8e08c28059724",
+     "links": 5
+    },
+    {
+     "o": 1841,
+     "r": "C",
+     "nota": "nota editorial intrusa retirada; 'del' e 'v' corrigidos",
+     "edicoes": [
+      {
+       "de": "(suprima-se B Co)",
+       "para": "(suprimido por B Co)",
+       "por": "'del' indica supressão por Co/B, não ordem de suprimir essas siglas"
+      },
+      {
+       "de": "(suprima-se, aramaico bíblico, outros e Co [leitura digital: del Biblical Aramaic al Co])",
+       "para": "(suprimido por B A e outros, Co)",
+       "por": "nota editorial intrusa; 'Biblical Aramaic' é expansão errada das siglas B A (códices gregos)"
+      },
+      {
+       "de": "‹18› (suprima-se Co) veja-se ‹19›",
+       "para": "‹18› (suprimido por Co) versículo ‹19›",
+       "por": "'del' indica supressão por Co/B, não ordem de suprimir essas siglas; 'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "veja-se ‹38›",
+       "para": "versículo ‹38›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "‹63› (suprima-se Co)",
+       "para": "‹63› (suprimido por Co)",
+       "por": "'del' indica supressão por Co/B, não ordem de suprimir essas siglas"
+      }
+     ],
+     "fonte": [
+      "'del Biblical Aramaic al Co' (Ez 6:5): expansão errada de 'BA', códices B e A da Septuaginta",
+      "'Je 50:27' no cabeçalho: o lema está em Je 50:2"
+     ],
+     "impresso": "Ver, após Ez 6:5 (+ 14 vezes), as siglas em 'del BA al Co'.",
+     "fonte_sha": "49868b653da12176",
+     "pt_antes": "2a47569d304aeddf",
+     "pt_depois": "bfd659f02bd9d4ed",
+     "links": 65
+    },
+    {
+     "o": 1842,
+     "r": "A",
+     "nota": "visão de Ezequiel nas duas acepções e remissões cruzadas conferem",
+     "fonte_sha": "8f6a873072d81d3c",
+     "pt_antes": "0725840f4f73be5f",
+     "pt_depois": "0725840f4f73be5f",
+     "links": 19
+    },
+    {
+     "o": 1843,
+     "r": "A",
+     "nota": "roda de carro em Is 28:28 confere",
+     "fonte_sha": "4835c1c129dc15ab",
+     "pt_antes": "1fc39ceca64cc5f9",
+     "pt_depois": "1fc39ceca64cc5f9",
+     "links": 1
+    },
+    {
+     "o": 1844,
+     "r": "A",
+     "nota": "cinco lugares, direções e leituras gregas conferem",
+     "fonte_sha": "f495ccbb600247de",
+     "pt_antes": "b658bc557609a01e",
+     "pt_depois": "b658bc557609a01e",
+     "links": 45
+    },
+    {
+     "o": 1845,
+     "r": "A",
+     "nota": "crânio e contagem por cabeça, restrição a P e tardio conferem",
+     "fonte_sha": "f0a50385cc4514fb",
+     "pt_antes": "30abafdc437cd754",
+     "pt_depois": "30abafdc437cd754",
+     "links": 16
+    },
+    {
+     "o": 1846,
+     "r": "A",
+     "nota": "construto com סֵפֶר e uso isolado separados corretamente",
+     "fonte_sha": "fdb0fb220cf43fda",
+     "pt_antes": "806f3c8d0b9f2036",
+     "pt_depois": "806f3c8d0b9f2036",
+     "links": 21
+    },
+    {
+     "o": 1847,
+     "r": "A",
+     "nota": "Qal único em 2 K 2:8 e glosas conferem",
+     "fonte_sha": "12f5cea907d4205c",
+     "pt_antes": "68f6c66be49416f8",
+     "pt_depois": "68f6c66be49416f8",
+     "links": 1
+    },
+    {
+     "o": 1848,
+     "r": "A",
+     "nota": "aramaico, siríaco e persa junto dos termos certos",
+     "fonte_sha": "5881801494a776c6",
+     "pt_antes": "16e025634d770076",
+     "pt_depois": "16e025634d770076",
+     "links": 1
+    },
+    {
+     "o": 1849,
+     "r": "A",
+     "nota": "glosa RV de ψ 139:16 e vaso inacabado conferem",
+     "fonte_sha": "fa4068e621fea0da",
+     "pt_antes": "c94f20fb000cf5b2",
+     "pt_depois": "c94f20fb000cf5b2",
+     "links": 1
+    },
+    {
+     "o": 1850,
+     "r": "A",
+     "nota": "duas glosas árabes e sentido figurado em Jó conferem",
+     "fonte_sha": "60a6f760902f0cb9",
+     "pt_antes": "24c2a6486cbcaf0e",
+     "pt_depois": "24c2a6486cbcaf0e",
+     "links": 6
+    },
+    {
+     "o": 1851,
+     "r": "A",
+     "nota": "árabe a/b, glosas latinas e emendas de Gr; 'propõe' é legítimo",
+     "fonte_sha": "535df46cde774549",
+     "pt_antes": "9eb7f1b6d0658bfa",
+     "pt_depois": "9eb7f1b6d0658bfa",
+     "links": 7
+    },
+    {
+     "o": 1852,
+     "r": "A",
+     "nota": "remissão a II. גלל intacta",
+     "fonte_sha": "80e7adb2ea8c08c1",
+     "pt_antes": "32d17d2869304613",
+     "pt_depois": "32d17d2869304613",
+     "links": 1
+    },
+    {
+     "o": 1853,
+     "r": "C",
+     "nota": "cinco 'v' eram versículo; demais siglas e seções conferem",
+     "edicoes": [
+      {
+       "de": "veja-se ‹9›",
+       "para": "versículo ‹9›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "veja-se ‹17›",
+       "para": "versículo ‹17›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "veja-se ‹19›",
+       "para": "versículo ‹19›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "veja-se ‹23›",
+       "para": "versículo ‹23›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      },
+      {
+       "de": "veja-se ‹129›",
+       "para": "versículo ‹129›",
+       "por": "'v' é 'versículo' (abreviação), não 'veja-se'"
+      }
+     ],
+     "fonte": [
+      "'הִגְּלְעָ֫דָה' (2 S 24:6): vogais trocadas; mais adiante o artigo traz הַגִּלְעָ֫דָה",
+      "seção 4 remete a '1 a.' para Ju 10:17, que está em 1 b"
+     ],
+     "fonte_sha": "cc3a1c5a782540de",
+     "pt_antes": "e6e3551e099f0f40",
+     "pt_depois": "fcab5203aaa6bca3",
+     "links": 145
+    },
+    {
+     "o": 1854,
+     "r": "A",
+     "nota": "três usos ligados às seções de גִּלְעָד conferem",
+     "fonte_sha": "a155bab12f96d46d",
+     "pt_antes": "e2ececa40886160d",
+     "pt_depois": "e2ececa40886160d",
+     "links": 12
+    },
+    {
+     "o": 1855,
+     "r": "A",
+     "nota": "ressalva de Ew e sentido difícil preservados",
+     "fonte_sha": "c9c2537deb84a7d7",
+     "pt_antes": "01efe632b6a9a07b",
+     "pt_depois": "01efe632b6a9a07b",
+     "links": 2
+    },
+    {
+     "o": 1856,
+     "r": "A",
+     "nota": "remissão a גמם intacta",
+     "fonte_sha": "caad7ce6e547a8e5",
+     "pt_antes": "38c23f2754fcfc41",
+     "pt_depois": "38c23f2754fcfc41",
+     "links": 1
+    },
+    {
+     "o": 1857,
+     "r": "A",
+     "nota": "hipótese denominativa de cova e Hifil conferem",
+     "fonte_sha": "6436f991512b2b40",
+     "pt_antes": "d6cd3d213400c24e",
+     "pt_depois": "d6cd3d213400c24e",
+     "links": 2
+    },
+    {
+     "o": 1858,
+     "r": "A",
+     "nota": "etíope, copta e parêntese aberto como na fonte",
+     "fonte_sha": "30589bb9321a94cf",
+     "pt_antes": "9198f184c1a10791",
+     "pt_depois": "9198f184c1a10791",
+     "links": 8
+    },
+    {
+     "o": 1859,
+     "r": "A",
+     "nota": "raiz árabe e Afel aramaico conferem",
+     "fonte_sha": "bab2479b4dbfa3cf",
+     "pt_antes": "57d1e2aef55623df",
+     "pt_depois": "57d1e2aef55623df",
+     "links": 0
+    },
+    {
+     "o": 1860,
+     "r": "A",
+     "nota": "côvado do cotovelo aos nós dos dedos; GFM confere",
+     "fonte_sha": "1bed4e4f7ddd64c4",
+     "pt_antes": "653a5ebc819e0005",
+     "pt_depois": "653a5ebc819e0005",
+     "links": 2
+    },
+    {
+     "o": 1861,
+     "r": "A",
+     "nota": "propostas de Lag e Co e sinal < mantidos",
+     "fonte_sha": "48a30d3c0eb0ddb3",
+     "pt_antes": "c47be1f399b98114",
+     "pt_depois": "c47be1f399b98114",
+     "links": 3
+    },
+    {
+     "o": 1862,
+     "r": "A",
+     "nota": "empréstimo árabe e topônimo assírio conferem",
+     "fonte_sha": "3a8cf5ae0a52fbf0",
+     "pt_antes": "92c85b40d9336bba",
+     "pt_depois": "92c85b40d9336bba",
+     "links": 1
+    },
+    {
+     "o": 1863,
+     "r": "A",
+     "nota": "regências com acusativo, לְ e עַל; Nifal confere",
+     "fonte_sha": "82ef2848541e6af1",
+     "pt_antes": "e283cd6f3c4944ae",
+     "pt_depois": "e283cd6f3c4944ae",
+     "links": 41
+    },
+    {
+     "o": 1864,
+     "r": "A",
+     "nota": "três acepções e verbos regentes conferem",
+     "fonte_sha": "0d38625fd987bd8d",
+     "pt_antes": "0b9e8871515dab79",
+     "pt_depois": "0b9e8871515dab79",
+     "links": 21
+    },
+    {
+     "o": 1865,
+     "r": "A",
+     "nota": "chefe levita e remissão a בֵּית גָּמוּל conferem",
+     "fonte_sha": "b1d107c59ddd186b",
+     "pt_antes": "d729ca85765aeebc",
+     "pt_depois": "d729ca85765aeebc",
+     "links": 3
+    },
+    {
+     "o": 1866,
+     "r": "A",
+     "nota": "plural e título divino em Je 51:56 conferem",
+     "fonte_sha": "0653023b21b89e15",
+     "pt_antes": "017854f68a0c8257",
+     "pt_depois": "017854f68a0c8257",
+     "links": 5
+    },
+    {
+     "o": 1867,
+     "r": "A",
+     "nota": "sufixo aramaico em ψ 116:12 confere",
+     "fonte_sha": "4407a8ef8c6460bc",
+     "pt_antes": "a3f0781731e1ac79",
+     "pt_depois": "a3f0781731e1ac79",
+     "links": 1
+    },
+    {
+     "o": 1868,
+     "r": "A",
+     "nota": "príncipe de Manassés, cinco citações e grego de Atos conferem",
+     "fonte_sha": "bd4d1328a93cc0b8",
+     "pt_antes": "85f520e935397390",
+     "pt_depois": "85f520e935397390",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}
