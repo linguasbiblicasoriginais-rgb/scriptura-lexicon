@@ -1,0 +1,744 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L002",
+   "quando": "2026-12-24T15:25:29+00:00",
+   "resultado": {
+    "C": 8,
+    "A": 61
+   },
+   "artigos": [
+    {
+     "o": 61,
+     "r": "C",
+     "nota": "separadas Ez 31.15 e Lm 2.8; formas verbais e links conferem",
+     "edicoes": [
+      {
+       "de": "<i>fez o abismo prantear por</i> ‹48› objeto",
+       "para": "<i>fez o abismo prantear por;</i> ‹48› objeto",
+       "por": "faltava o ponto e vírgula; Lm 2.8 parecia complemento da glosa"
+      }
+     ],
+     "fonte_sha": "b98319631458b367",
+     "pt_antes": "f3dcba0439c2db3a",
+     "pt_depois": "2b7abf7d5a847bb6",
+     "links": 48
+    },
+    {
+     "o": 62,
+     "r": "C",
+     "nota": "v em Ec 7.4 é versículo; parêntese a mais retirado",
+     "edicoes": [
+      {
+       "de": "(‖ בּ׳ מִשְׁתֶּה (ver ‹27›",
+       "para": "(‖ בּ׳ מִשְׁתֶּה, versículo ‹27›",
+       "por": "'v' é versículo, não 'ver'; parêntese acrescentado"
+      }
+     ],
+     "fonte": [
+      "Parêntese aberto em '(‖ בּ׳ מִשְׁתֶּה, v' não se fecha"
+     ],
+     "fonte_sha": "4736553238bf17d3",
+     "pt_antes": "47dea1c9c039c547",
+     "pt_depois": "c0ba7715aaaaf155",
+     "links": 28
+    },
+    {
+     "o": 63,
+     "r": "A",
+     "nota": "remissão dupla a אָבֵל מ׳ sob II. אבל confere",
+     "fonte_sha": "4b8e60d164766745",
+     "pt_antes": "863f6c945ec4c955",
+     "pt_depois": "863f6c945ec4c955",
+     "links": 2
+    },
+    {
+     "o": 64,
+     "r": "C",
+     "nota": "plural de Jó 29.25 não pertence ao paralelismo com קדר",
+     "edicoes": [
+      {
+       "de": "‹11› estado absoluto); por calamidade",
+       "para": "‹11› estado absoluto; por calamidade",
+       "por": "parêntese fechado em lugar errado, ausente na fonte"
+      }
+     ],
+     "fonte": [
+      "Falta fechar o parêntese depois de '(‖ קדר'"
+     ],
+     "fonte_sha": "7c20a461eeae37de",
+     "pt_antes": "87db815284305e29",
+     "pt_depois": "cab1666580c200b4",
+     "links": 14
+    },
+    {
+     "o": 65,
+     "r": "A",
+     "nota": "formas árabes, siríacas, talmúdica e púnica conferem; reservas de Lag e GFM mantidas",
+     "fonte": [
+      "Siríaco ܝܰܒܠܴܐ repetido em 'ܝܺܒܶܠ, ܝܰܒܠܴܐ, ܝܰܒܠܴܐ'; provável vocalização distinta no impresso"
+     ],
+     "fonte_sha": "4f704acd91e4d693",
+     "pt_antes": "812f9ff6a1f3f1e4",
+     "pt_depois": "812f9ff6a1f3f1e4",
+     "links": 0
+    },
+    {
+     "o": 66,
+     "r": "A",
+     "nota": "seis acepções; 1Sm 6 e 2Sm 20 conferem com o UXLC",
+     "fonte_sha": "b4b66af494fb84c5",
+     "pt_antes": "cd170f2f94d99ce9",
+     "pt_depois": "cd170f2f94d99ce9",
+     "links": 18
+    },
+    {
+     "o": 67,
+     "r": "A",
+     "nota": "valores asseverativo e adversativo separados; lista do Alcorão completa",
+     "fonte_sha": "5f7d7d7ca4e33699",
+     "pt_antes": "c81dcff51971121d",
+     "pt_depois": "c81dcff51971121d",
+     "links": 11
+    },
+    {
+     "o": 68,
+     "r": "A",
+     "nota": "árabe e sabeu sobre camelos; DHM conservado",
+     "fonte_sha": "ee7de05b64ea1415",
+     "pt_antes": "58354a6c0dd592ee",
+     "pt_depois": "58354a6c0dd592ee",
+     "links": 0
+    },
+    {
+     "o": 69,
+     "r": "A",
+     "nota": "dúvida de GFM, erro por אַדְבְּאֵל e afel de יבל conferem",
+     "fonte_sha": "9510f0b0e1d7898f",
+     "pt_antes": "a964adbea5db9f45",
+     "pt_depois": "a964adbea5db9f45",
+     "links": 1
+    },
+    {
+     "o": 70,
+     "r": "A",
+     "nota": "duas variantes remetem a יבל",
+     "fonte_sha": "512582f57a15513e",
+     "pt_antes": "2148743bde4a35c6",
+     "pt_depois": "2148743bde4a35c6",
+     "links": 1
+    },
+    {
+     "o": 71,
+     "r": "C",
+     "nota": "nove acepções; restituído ver Di; 14 libras não é citação",
+     "edicoes": [
+      {
+       "de": "(plural); ver versículo ‹88›",
+       "para": "(plural), versículo ‹88›",
+       "por": "'v' é versículo; 'ver' foi acrescentado"
+      },
+      {
+       "de": "em paralelismo com עצים); de ídolos",
+       "para": "em paralelismo com עצים), ver Di; de ídolos",
+       "por": "'v. Di' omitido"
+      },
+      {
+       "de": "חָרַשׁ א׳gravador de pedras‹166›",
+       "para": "חָרַשׁ א׳ gravador de pedras ‹166›",
+       "por": "espaços ausentes"
+      }
+     ],
+     "refs": [
+      {
+       "n": 173,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "14 é o número de libras da unidade inglesa stone, não versículo"
+      }
+     ],
+     "fonte": [
+      "'objectslike' por 'objects like'",
+      "'גְּדֹלוֹת אֲבָנִים' com ordem invertida; Js 10.11 traz אבנים גדלות"
+     ],
+     "fonte_sha": "e86afd8b89894a9e",
+     "pt_antes": "ac3ba6e3aac4e407",
+     "pt_depois": "6394f62eaa185269",
+     "links": 219
+    },
+    {
+     "o": 72,
+     "r": "A",
+     "nota": "dual, sella parturientis, Ploss, Cesnola e אַבְנַיִם conferem",
+     "fonte_sha": "9716079a4edb3305",
+     "pt_antes": "033ff07ff7c5cdb3",
+     "pt_depois": "033ff07ff7c5cdb3",
+     "links": 2
+    },
+    {
+     "o": 73,
+     "r": "A",
+     "nota": "Kt em 2Rs 5.12; o UXLC mostra o Qr אמנה",
+     "fonte_sha": "216a1eecc56d2f1a",
+     "pt_antes": "72392e7422ca9463",
+     "pt_depois": "72392e7422ca9463",
+     "links": 2
+    },
+    {
+     "o": 74,
+     "r": "A",
+     "nota": "remissão a בנט",
+     "fonte_sha": "0eb4b52eef7986d7",
+     "pt_antes": "c5a82eecf9f4b866",
+     "pt_depois": "c5a82eecf9f4b866",
+     "links": 1
+    },
+    {
+     "o": 75,
+     "r": "A",
+     "nota": "remissão a אֲבִינֵר sob II. אָבָה, três links em ordem",
+     "fonte_sha": "d7b24f8ce7ec15be",
+     "pt_antes": "824e3c3412bcddb2",
+     "pt_depois": "824e3c3412bcddb2",
+     "links": 3
+    },
+    {
+     "o": 76,
+     "r": "A",
+     "nota": "particípio passivo, boi e aves; interrogação do assírio vertida por talvez",
+     "fonte_sha": "f6875312d3c39f05",
+     "pt_antes": "bec5a770e8fc597f",
+     "pt_depois": "bec5a770e8fc597f",
+     "links": 2
+    },
+    {
+     "o": 77,
+     "r": "A",
+     "nota": "estado construto de jumento e absoluto de bois; Jó 39.9 confere",
+     "fonte": [
+      "'אֲבוֶּס֑ךָ' com vogal deslocada; esperado אֲבוּסֶ֑ךָ"
+     ],
+     "fonte_sha": "edd701a17b3a5b32",
+     "pt_antes": "1f7add8cdb2a32eb",
+     "pt_depois": "1f7add8cdb2a32eb",
+     "links": 4
+    },
+    {
+     "o": 78,
+     "r": "A",
+     "nota": "plural com sufixo em Jr 50.26; dúvida do assírio mantida",
+     "fonte_sha": "33982646598cf993",
+     "pt_antes": "9fead95c785054fc",
+     "pt_depois": "9fead95c785054fc",
+     "links": 1
+    },
+    {
+     "o": 79,
+     "r": "A",
+     "nota": "remissão a בוע",
+     "fonte_sha": "bf0e8f5fa7438524",
+     "pt_antes": "2e82b76d897cfd9c",
+     "pt_depois": "2e82b76d897cfd9c",
+     "links": 1
+    },
+    {
+     "o": 80,
+     "r": "A",
+     "nota": "nota única: significado desconhecido",
+     "fonte_sha": "f971888ad8cb996c",
+     "pt_antes": "92752ce41f97cbe4",
+     "pt_depois": "92752ce41f97cbe4",
+     "links": 0
+    },
+    {
+     "o": 81,
+     "r": "A",
+     "nota": "cidade em Issacar, forma pausal אָ֑בֶץ",
+     "fonte_sha": "9b80bcc555391e64",
+     "pt_antes": "389516d9517bcaed",
+     "pt_depois": "389516d9517bcaed",
+     "links": 1
+    },
+    {
+     "o": 82,
+     "r": "A",
+     "nota": "proposta de Lag, 𝔊 e 𝔖 intactos",
+     "fonte_sha": "b6539e2cd7e7fa8b",
+     "pt_antes": "d6fce675d2d3049a",
+     "pt_depois": "d6fce675d2d3049a",
+     "links": 2
+    },
+    {
+     "o": 83,
+     "r": "A",
+     "nota": "árabe أَبَقَ fugir e Lag conferem",
+     "fonte_sha": "55a00c0eb284640f",
+     "pt_antes": "4cf99bb65ef62d18",
+     "pt_depois": "4cf99bb65ef62d18",
+     "links": 0
+    },
+    {
+     "o": 84,
+     "r": "C",
+     "nota": "+ 3 t. são três ocorrências; paralelos עָפָר, מָק, מֹץ conferem",
+     "edicoes": [
+      {
+       "de": "três ocorrências textuais",
+       "para": "três ocorrências",
+       "por": "'t.' é 'times'; 'textuais' não tem sentido aqui"
+      }
+     ],
+     "fonte": [
+      "'+ 3 textual': expansão errada de '3 t.' (times)"
+     ],
+     "fonte_sha": "063b2aadf04a802d",
+     "pt_antes": "d2e7b64fe5170886",
+     "pt_depois": "3adf37f15e42ca6c",
+     "links": 10
+    },
+    {
+     "o": 85,
+     "r": "A",
+     "nota": "forma alternativa אַבְקָה e Ct 3.6 conferem",
+     "fonte_sha": "a4f05e4d815fa1d7",
+     "pt_antes": "e37c6089a3424c27",
+     "pt_depois": "e37c6089a3424c27",
+     "links": 1
+    },
+    {
+     "o": 86,
+     "r": "C",
+     "nota": "v antes de 26 é versículo; Pirke Aboth confere",
+     "edicoes": [
+      {
+       "de": "בְּהֵאָֽבְקוֹ עִם; ver v. ‹2›",
+       "para": "בְּהֵאָֽבְקוֹ עִם v. ‹2›",
+       "por": "'ver' acrescentado; a fonte só indica o versículo da forma"
+      }
+     ],
+     "fonte_sha": "2424c6795e9a18cf",
+     "pt_antes": "34bca40aac4fbe3a",
+     "pt_depois": "e86e37d584136047",
+     "links": 2
+    },
+    {
+     "o": 87,
+     "r": "A",
+     "nota": "assírio abâru, ser firme, forte",
+     "fonte_sha": "0ce657f4abf1a67b",
+     "pt_antes": "93134ec2ca2dc265",
+     "pt_depois": "93134ec2ca2dc265",
+     "links": 0
+    },
+    {
+     "o": 88,
+     "r": "A",
+     "nota": "pomba, águia e rei da Babilônia em Ez 17.3 conferem",
+     "fonte_sha": "7f9fbfc8e789e710",
+     "pt_antes": "a809b6dffda66b60",
+     "pt_depois": "a809b6dffda66b60",
+     "links": 3
+    },
+    {
+     "o": 89,
+     "r": "A",
+     "nota": "nome de unidade; avestruz, águia, י׳ e pomba com seus links",
+     "fonte_sha": "564219b1c60c23cb",
+     "pt_antes": "eb8fbb82b2121b46",
+     "pt_depois": "eb8fbb82b2121b46",
+     "links": 4
+    },
+    {
+     "o": 90,
+     "r": "A",
+     "nota": "Hifil denominativo do falcão em Jó 39.26",
+     "fonte_sha": "857b090b77b4485f",
+     "pt_antes": "75249e13c243ed1a",
+     "pt_depois": "75249e13c243ed1a",
+     "links": 1
+    },
+    {
+     "o": 91,
+     "r": "A",
+     "nota": "estado construto com Jacó e Israel; atribuição de Ba a אַבִּיר",
+     "fonte_sha": "efcf304a3694cdb0",
+     "pt_antes": "9ffc2689d78d0b54",
+     "pt_depois": "9ffc2689d78d0b54",
+     "links": 6
+    },
+    {
+     "o": 92,
+     "r": "A",
+     "nota": "Kt/Qr, leituras de Gr Dr, Lag, Klo e Ápis conferem",
+     "fonte": [
+      "Parêntese aberto em '(Qr כַּבִּיר' não se fecha"
+     ],
+     "fonte_sha": "a91efb8a67b12536",
+     "pt_antes": "644875a997f5a1ed",
+     "pt_depois": "644875a997f5a1ed",
+     "links": 25
+    },
+    {
+     "o": 93,
+     "r": "A",
+     "nota": "remissão a אַבְרָם sob II. אבה",
+     "fonte_sha": "193948b729efd823",
+     "pt_antes": "aa7e8b40e46005f9",
+     "pt_depois": "aa7e8b40e46005f9",
+     "links": 2
+    },
+    {
+     "o": 94,
+     "r": "A",
+     "nota": "hipóteses de Benfey a Spiegelberg conferidas uma a uma",
+     "fonte": [
+      "'Berl. äg. Zeftschr.': erro tipográfico por Zeitschr."
+     ],
+     "fonte_sha": "d10f365eacca5107",
+     "pt_antes": "c6c76f5141266618",
+     "pt_depois": "c6c76f5141266618",
+     "links": 1
+    },
+    {
+     "o": 95,
+     "r": "A",
+     "nota": "duas remissões, אֲבִירָם e אֲבִישַׁי, na ordem",
+     "fonte_sha": "ff16a16ec6c21c87",
+     "pt_antes": "6463aec8e662dfcd",
+     "pt_depois": "6463aec8e662dfcd",
+     "links": 3
+    },
+    {
+     "o": 96,
+     "r": "A",
+     "nota": "grafias plena e defectiva remetem a אֲבִישָׁלוֹם",
+     "fonte_sha": "fffbecb684410b12",
+     "pt_antes": "5122d662f1f98107",
+     "pt_depois": "5122d662f1f98107",
+     "links": 2
+    },
+    {
+     "o": 97,
+     "r": "A",
+     "nota": "ressalva de GFM sobre أَجَأَ e nome de montanha",
+     "fonte_sha": "2ba9995f12c6ee90",
+     "pt_antes": "9f3ae1097978b584",
+     "pt_depois": "9f3ae1097978b584",
+     "links": 0
+    },
+    {
+     "o": 98,
+     "r": "A",
+     "nota": "inserção proposta em 1Cr 11.13 segundo Dr",
+     "fonte_sha": "053345219cdbfaea",
+     "pt_antes": "41c97ce3edc97f27",
+     "pt_depois": "41c97ce3edc97f27",
+     "links": 2
+    },
+    {
+     "o": 99,
+     "r": "A",
+     "nota": "pergunta sobre título e referência a Di mantidas",
+     "fonte_sha": "1cb5d89bb7d84516",
+     "pt_antes": "6658ceeb218a94b9",
+     "pt_depois": "6658ceeb218a94b9",
+     "links": 7
+    },
+    {
+     "o": 100,
+     "r": "A",
+     "nota": "cinco passagens de Ester; Josefo conferido",
+     "fonte": [
+      "Parêntese aberto em '(= Amalekite?' não se fecha"
+     ],
+     "fonte_sha": "97a5801855097b64",
+     "pt_antes": "688bb4a1e8740e9f",
+     "pt_depois": "688bb4a1e8740e9f",
+     "links": 5
+    },
+    {
+     "o": 101,
+     "r": "A",
+     "nota": "Talmude e aramaico; provável hebraísmo segundo Levy",
+     "fonte_sha": "73f1e2acd6391cd8",
+     "pt_antes": "1004c199df90a86b",
+     "pt_depois": "1004c199df90a86b",
+     "links": 0
+    },
+    {
+     "o": 102,
+     "r": "A",
+     "nota": "quatro acepções; árabe إِجَادٌ junto de abóbada",
+     "fonte_sha": "ae0bc6f1c7e33a72",
+     "pt_antes": "67723c595848f73f",
+     "pt_depois": "67723c595848f73f",
+     "links": 5
+    },
+    {
+     "o": 103,
+     "r": "A",
+     "nota": "árabe, etíope, siríaco e persa junto das línguas certas",
+     "fonte_sha": "30ecda52a86188a1",
+     "pt_antes": "ac0e8449b76781a4",
+     "pt_depois": "ac0e8449b76781a4",
+     "links": 1
+    },
+    {
+     "o": 104,
+     "r": "A",
+     "nota": "árabe restringir e etíope com nome omitido conferem",
+     "fonte_sha": "e68c8633000b5158",
+     "pt_antes": "c87940595c79093d",
+     "pt_depois": "c87940595c79093d",
+     "links": 0
+    },
+    {
+     "o": 105,
+     "r": "A",
+     "nota": "gotas de orvalho e alternativa alemã de Hoffm conferem",
+     "fonte_sha": "49ab91446f8ea05b",
+     "pt_antes": "7d0df0e0638f2cdd",
+     "pt_depois": "7d0df0e0638f2cdd",
+     "links": 1
+    },
+    {
+     "o": 106,
+     "r": "A",
+     "nota": "nove milhas ao sul de Areópolis; dúvidas mantidas",
+     "fonte_sha": "cb90cde4ef5bdddd",
+     "pt_antes": "9b075894190fe098",
+     "pt_depois": "9b075894190fe098",
+     "links": 1
+    },
+    {
+     "o": 107,
+     "r": "A",
+     "nota": "distinção أَجَمَ detestar e أَجِمَ deteriorar-se mantida",
+     "fonte_sha": "f62fc717ec3d21cc",
+     "pt_antes": "b420398c1be89a31",
+     "pt_depois": "b420398c1be89a31",
+     "links": 1
+    },
+    {
+     "o": 108,
+     "r": "C",
+     "nota": "adjetivos religados a charcos e pântanos; link 4 já é número",
+     "edicoes": [
+      {
+       "de": "<i>turvos</i> ou <i>lamacentos</i> (escuros), <i>charcos</i> ou <i>pântanos</i>",
+       "para": "<i>charcos</i> ou <i>pântanos</i> <i>turvos</i> ou <i>lamacentos</i> (sombrios)",
+       "por": "adjetivos separados do substantivo por vírgula; frase truncada"
+      }
+     ],
+     "fonte_sha": "464852eae6e96346",
+     "pt_antes": "b70f1b9b96af8698",
+     "pt_depois": "c951d7e7f15fe264",
+     "links": 14
+    },
+    {
+     "o": 109,
+     "r": "A",
+     "nota": "locução אַגְמֵי־נֶפֶשׁ em Is 19.10",
+     "fonte_sha": "0028b27eeb7c19d8",
+     "pt_antes": "71406af35f54776a",
+     "pt_depois": "71406af35f54776a",
+     "links": 1
+    },
+    {
+     "o": 110,
+     "r": "A",
+     "nota": "corda, combustível, comparação e metáfora com seus links",
+     "fonte_sha": "36cda13902edbf86",
+     "pt_antes": "6da1324813ebd202",
+     "pt_depois": "6da1324813ebd202",
+     "links": 5
+    },
+    {
+     "o": 111,
+     "r": "A",
+     "nota": "árabe da bochecha e talmúdico da borda conferem",
+     "fonte_sha": "636c9875634ad055",
+     "pt_antes": "f126d589d62e461a",
+     "pt_depois": "f126d589d62e461a",
+     "links": 0
+    },
+    {
+     "o": 112,
+     "r": "A",
+     "nota": "três acepções e oposição a כְּלֵי הַנְּכָלִים conferem",
+     "fonte": [
+      "Árabe 'إِجَّاذَةٌ': provável erro por إِجَّانَةٌ, recipiente para lavar roupas"
+     ],
+     "fonte_sha": "7f8a8225fce0a87d",
+     "pt_antes": "de43903e79942aaa",
+     "pt_depois": "de43903e79942aaa",
+     "links": 3
+    },
+    {
+     "o": 113,
+     "r": "A",
+     "nota": "radical assírio de agappu, asa",
+     "fonte_sha": "c7970e60fc6e78d9",
+     "pt_antes": "40b30e17e8768815",
+     "pt_depois": "40b30e17e8768815",
+     "links": 0
+    },
+    {
+     "o": 114,
+     "r": "A",
+     "nota": "exceção de Ez 38.22 a כָּל־ confere com o texto",
+     "fonte": [
+      "'+ 3 textual': expansão errada de '3 t.' (times)"
+     ],
+     "fonte_sha": "af7abb08b73f22c8",
+     "pt_antes": "02f6b13c4e43a63d",
+     "pt_depois": "02f6b13c4e43a63d",
+     "links": 11
+    },
+    {
+     "o": 115,
+     "r": "A",
+     "nota": "perfeito, imperfeito e particípio; parêntese aberto como na fonte",
+     "fonte": [
+      "Parêntese aberto em '(obj. מַאֲכָל' não se fecha"
+     ],
+     "fonte_sha": "94f471158b95c075",
+     "pt_antes": "6c0193bc0df0ddab",
+     "pt_depois": "6c0193bc0df0ddab",
+     "links": 3
+    },
+    {
+     "o": 116,
+     "r": "A",
+     "nota": "árabe, aramaico, siríaco, assírio e palmireno na ordem",
+     "fonte_sha": "4e616bb0cdf6e45e",
+     "pt_antes": "5cd2f4d74e743578",
+     "pt_depois": "5cd2f4d74e743578",
+     "links": 0
+    },
+    {
+     "o": 117,
+     "r": "A",
+     "nota": "assalariado ou recolhedor; filho de יָקֶה",
+     "fonte_sha": "cc829cdebfd0b88e",
+     "pt_antes": "669f211f7aceb876",
+     "pt_depois": "669f211f7aceb876",
+     "links": 1
+    },
+    {
+     "o": 118,
+     "r": "A",
+     "nota": "locução אֲגוֹרַת כֶּסֶף em 1Sm 2.36",
+     "fonte_sha": "603680e5e94b4d92",
+     "pt_antes": "efd53b1c7e59b5e7",
+     "pt_depois": "efd53b1c7e59b5e7",
+     "links": 1
+    },
+    {
+     "o": 119,
+     "r": "A",
+     "nota": "Ester 9.20 e 9.30 são paralelos com סֵפֶר, legítimos",
+     "fonte": [
+      "'+ 2 textual' e '+ 3 textual': expansão errada de 't.' (times)"
+     ],
+     "fonte_sha": "fb8b069695c54a99",
+     "pt_antes": "fdbe668d8725858b",
+     "pt_depois": "fdbe668d8725858b",
+     "links": 17
+    },
+    {
+     "o": 120,
+     "r": "A",
+     "nota": "remissão a גרטל",
+     "fonte_sha": "81a9d2e284cbf3c7",
+     "pt_antes": "0ba72c46687f0c1f",
+     "pt_depois": "0ba72c46687f0c1f",
+     "links": 1
+    },
+    {
+     "o": 121,
+     "r": "C",
+     "nota": "corpo confere; resumo trazia nota editorial intrusa",
+     "resumo": "Remissão de אֶגְרֹף a גרף.",
+     "fonte_sha": "d1165179f31c2572",
+     "pt_antes": "a1656d65651ba270",
+     "pt_depois": "a1656d65651ba270",
+     "links": 1
+    },
+    {
+     "o": 122,
+     "r": "A",
+     "nota": "três formas remetem a אוד",
+     "fonte_sha": "8ecd8ae63ce04b70",
+     "pt_antes": "d7db84251b699ac4",
+     "pt_depois": "d7db84251b699ac4",
+     "links": 1
+    },
+    {
+     "o": 123,
+     "r": "A",
+     "nota": "infinitivo Hifil e proposta לְהָדִיב de Dr conferem",
+     "fonte_sha": "59a9193e10d11ae3",
+     "pt_antes": "7fe6cfd3e271a69d",
+     "pt_depois": "7fe6cfd3e271a69d",
+     "links": 1
+    },
+    {
+     "o": 124,
+     "r": "A",
+     "nota": "terceiro filho; assírio Idibaʾil e mineu conferem",
+     "fonte_sha": "39054e9e27a29033",
+     "pt_antes": "97e8a937d9d46615",
+     "pt_depois": "97e8a937d9d46615",
+     "links": 2
+    },
+    {
+     "o": 125,
+     "r": "A",
+     "nota": "interrogação antes do árabe أَدٌّ mantida",
+     "fonte_sha": "731338ae4f8a56c0",
+     "pt_antes": "3d73d9663189ecba",
+     "pt_depois": "3d73d9663189ecba",
+     "links": 0
+    },
+    {
+     "o": 126,
+     "r": "A",
+     "nota": "chefe israelita, duas vezes em Ed 8.17",
+     "fonte_sha": "77e12d803c270f8b",
+     "pt_antes": "677d56c947372743",
+     "pt_depois": "677d56c947372743",
+     "links": 1
+    },
+    {
+     "o": 127,
+     "r": "A",
+     "nota": "remissão a הדד",
+     "fonte_sha": "5d4c813df85a13a3",
+     "pt_antes": "76bfc77421353723",
+     "pt_depois": "76bfc77421353723",
+     "links": 1
+    },
+    {
+     "o": 128,
+     "r": "A",
+     "nota": "quinto filho de Hamã; origem persa interrogada",
+     "fonte_sha": "ec84e7664354e784",
+     "pt_antes": "e04b230770d19ff1",
+     "pt_depois": "e04b230770d19ff1",
+     "links": 1
+    },
+    {
+     "o": 129,
+     "r": "A",
+     "nota": "assírio adâmu com interrogação mantida",
+     "fonte_sha": "c47cdf3d2b8f00a9",
+     "pt_antes": "c7f67b82b74b50f5",
+     "pt_depois": "c7f67b82b74b50f5",
+     "links": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L004",
+   "quando": "2026-12-24T15:25:30+00:00",
+   "resultado": {
+    "C": 11,
+    "A": 27,
+    "P": 2
+   },
+   "artigos": [
+    {
+     "o": 168,
+     "r": "C",
+     "nota": "226 links seguidos; Je 5:3 não traz אהב com כן; parêntese recomposto",
+     "edicoes": [
+      {
+       "de": "abaixo), abrangendo afeição pura ou impura",
+       "para": "abaixo), (abrangendo afeição pura ou impura",
+       "por": "faltava o parêntese de abertura que a fonte traz; o fechamento ficara solto"
+      }
+     ],
+     "refs": [
+      {
+       "n": 133,
+       "alvo": "Jeremiah 5:31",
+       "tipo": "emenda",
+       "por": "a citação é de אהב com כֵּן: Jr 5:31 traz ועמי אהבו כן; 5:3 não tem o verbo"
+      }
+     ],
+     "fonte": [
+      "«Je 5:3» por Je 5:31",
+      "falta fechar o parêntese em «(5 times subj. נַפְשִׁי; cf. also»"
+     ],
+     "fonte_sha": "5df7348403a49a03",
+     "pt_antes": "005154827b0740a9",
+     "pt_depois": "297e24bac436d4b8",
+     "links": 226
+    },
+    {
+     "o": 169,
+     "r": "C",
+     "nota": "אַיֶּלֶת é corça (hind), não gazela",
+     "edicoes": [
+      {
+       "de": "gazela amorosa",
+       "para": "corça amorosa",
+       "por": "hind = corça; gazela é outro animal"
+      }
+     ],
+     "fonte": [
+      "«יַעֲלַת הֵן» por יַעֲלַת חֵן (Pr 5:19)"
+     ],
+     "fonte_sha": "e4ca01652f5c54ee",
+     "pt_antes": "b4d5ab5b65451ac2",
+     "pt_depois": "372bcd10b1256099",
+     "links": 2
+    },
+    {
+     "o": 170,
+     "r": "A",
+     "nota": "objeto amado, equivalência בֹּשֶׁת = בַּעַל e sentido carnal de Pr 7:18 conferidos",
+     "fonte_sha": "355e16ee022ebf41",
+     "pt_antes": "62b46aaf4cba26d0",
+     "pt_depois": "62b46aaf4cba26d0",
+     "links": 2
+    },
+    {
+     "o": 171,
+     "r": "A",
+     "nota": "divisão amor humano/divino e Jr 2:2 versus 2:33 conferidas",
+     "fonte_sha": "99cdc6a64deb95e5",
+     "pt_antes": "46536a7a8555c391",
+     "pt_depois": "46536a7a8555c391",
+     "links": 37
+    },
+    {
+     "o": 172,
+     "r": "A",
+     "nota": "interrogação sobre אחד e sigla Thes. mantidas",
+     "fonte_sha": "4b30514250c66f22",
+     "pt_antes": "b88b1c8eaf0acd27",
+     "pt_depois": "b88b1c8eaf0acd27",
+     "links": 0
+    },
+    {
+     "o": 173,
+     "r": "A",
+     "nota": "filho de Simeão; Gn 46:10 e Ex 6:15 no lugar",
+     "fonte_sha": "1e63e3f5101a8c79",
+     "pt_antes": "3460d77daf228f9c",
+     "pt_depois": "3460d77daf228f9c",
+     "links": 2
+    },
+    {
+     "o": 174,
+     "r": "A",
+     "nota": "dois homônimos benjamitas; dúvida «= anterior?» mantida",
+     "fonte_sha": "58fc35ab64ff5bf0",
+     "pt_antes": "fe187c8ef5166bbc",
+     "pt_depois": "fe187c8ef5166bbc",
+     "links": 8
+    },
+    {
+     "o": 175,
+     "r": "C",
+     "nota": "«for» de Jl 1:15 é conjunção (כי), não preposição",
+     "edicoes": [
+      {
+       "de": "<i>ai do dia!; por causa de</i> etc.",
+       "para": "<i>ai do dia! pois</i> etc.",
+       "por": "for = pois, início da oração seguinte de Jl 1:15"
+      }
+     ],
+     "fonte_sha": "f63865803885047a",
+     "pt_antes": "8124aee77fcb8e8c",
+     "pt_depois": "27caf83e988e9c51",
+     "links": 15
+    },
+    {
+     "o": 176,
+     "r": "A",
+     "nota": "cidade/distrito e rio distinguidos; נְהַר e הנהר conferidos",
+     "fonte_sha": "848bdc7be49f4403",
+     "pt_antes": "c4079105570fc179",
+     "pt_depois": "c4079105570fc179",
+     "links": 3
+    },
+    {
+     "o": 177,
+     "r": "A",
+     "nota": "testemunhos por versículo e objeção à forma jussiva conferidos",
+     "fonte_sha": "b7b4de0e9e18e5ca",
+     "pt_antes": "d17db5cab96abcd2",
+     "pt_depois": "d17db5cab96abcd2",
+     "links": 5
+    },
+    {
+     "o": 178,
+     "r": "A",
+     "nota": "dúvida de Nö e uso no árabe vulgar segundo So conferidos",
+     "fonte_sha": "b944d7b076df81d2",
+     "pt_antes": "e6073ba281881368",
+     "pt_depois": "e6073ba281881368",
+     "links": 0
+    },
+    {
+     "o": 179,
+     "r": "A",
+     "nota": "98 links; contagens 131 e 19 em P e três camadas de peles conferidas",
+     "fonte_sha": "08b6a2b70aff953d",
+     "pt_antes": "801ce684aa15c926",
+     "pt_depois": "801ce684aa15c926",
+     "links": 98
+    },
+    {
+     "o": 180,
+     "r": "A",
+     "nota": "Qal e Piel; contração יַהֵל, atestada em Is 13:20",
+     "fonte_sha": "ce0f778f69a3e265",
+     "pt_antes": "58488a83f3628b59",
+     "pt_depois": "58488a83f3628b59",
+     "links": 5
+    },
+    {
+     "o": 181,
+     "r": "A",
+     "nota": "etimologia da tenda e aplicação a Samaria com a Assíria conferidas",
+     "fonte_sha": "e41a4662f9ef4931",
+     "pt_antes": "0582fc1af3cc8de6",
+     "pt_depois": "0582fc1af3cc8de6",
+     "links": 4
+    },
+    {
+     "o": 182,
+     "r": "C",
+     "nota": "nome próprio na forma usual; paralelos fenícios e sabeus corretos",
+     "edicoes": [
+      {
+       "de": "Ooliabe",
+       "para": "Aoliabe",
+       "por": "forma portuguesa usual, já empregada no verbete אֲחִיסָמָךְ"
+      }
+     ],
+     "fonte_sha": "b2ec43deba89a47f",
+     "pt_antes": "25573528efea7e89",
+     "pt_depois": "093a973724997dfd",
+     "links": 5
+    },
+    {
+     "o": 183,
+     "r": "A",
+     "nota": "«tenda nela» e Jerusalém como esposa adúltera de י׳ conferidos",
+     "fonte_sha": "7ac9665a41d26c0a",
+     "pt_antes": "369d72f0022d3bf8",
+     "pt_depois": "369d72f0022d3bf8",
+     "links": 5
+    },
+    {
+     "o": 184,
+     "r": "A",
+     "nota": "esposa de Esaú e chefe edomita separados por gênero",
+     "fonte_sha": "c1937519130a1d14",
+     "pt_antes": "cdb8adafdeee8151",
+     "pt_depois": "cdb8adafdeee8151",
+     "links": 7
+    },
+    {
+     "o": 185,
+     "r": "A",
+     "nota": "sinal > desenvolvido como preferência; Jó 25:4 traz יזכה",
+     "fonte_sha": "6acff556880fee94",
+     "pt_antes": "275f04f59c9d3855",
+     "pt_depois": "275f04f59c9d3855",
+     "links": 2
+    },
+    {
+     "o": 186,
+     "r": "A",
+     "nota": "sânscrito, هَيْل/أُهَيْل e três passagens de perfume conferidos",
+     "fonte_sha": "a0d05b618606b7a7",
+     "pt_antes": "91c1c891ab63331b",
+     "pt_depois": "91c1c891ab63331b",
+     "links": 5
+    },
+    {
+     "o": 187,
+     "r": "C",
+     "nota": "1 Cr 12:27(28): Joiada de Arão está em 12:28 no hebraico",
+     "refs": [
+      {
+       "n": 46,
+       "alvo": "I Chronicles 12:28",
+       "tipo": "versificacao",
+       "por": "12:27 inglês = 12:28 hebraico (ויהוידע הנגיד לאהרן); 12:27 no UXLC só cita Levi"
+      }
+     ],
+     "fonte_sha": "c7b849dd6a97226a",
+     "pt_antes": "4edd78883111391c",
+     "pt_depois": "4edd78883111391c",
+     "links": 48
+    },
+    {
+     "o": 188,
+     "r": "C",
+     "nota": "tempo verbal da glosa de Ez 14:19",
+     "edicoes": [
+      {
+       "de": "<i>ou se</i> eu enviasse etc.",
+       "para": "<i>ou se</i> eu enviar etc.",
+       "por": "or if I send: hipótese aberta, não irreal"
+      }
+     ],
+     "fonte": [
+      "parêntese não fechado em «(as in Arabic with the subjunct. v. Dr § 175»"
+     ],
+     "fonte_sha": "75248f0b6ec1a7f1",
+     "pt_antes": "b84bb3ea8cc9971a",
+     "pt_depois": "b88f2a78dd51b45f",
+     "links": 32
+    },
+    {
+     "o": 189,
+     "r": "A",
+     "nota": "duas etimologias alternativas e interrogação de אִיעֶזֶר mantidas",
+     "fonte_sha": "478a2fecb11812d3",
+     "pt_antes": "e23e5abb78c1743d",
+     "pt_depois": "e23e5abb78c1743d",
+     "links": 3
+    },
+    {
+     "o": 190,
+     "r": "A",
+     "nota": "rediens/revenant, أَيَّابٌ e hipótese de MV conferidos",
+     "fonte": [
+      "parêntese de fechamento a mais após «Lag BN 90»"
+     ],
+     "fonte_sha": "0ad6ea746c5eb847",
+     "pt_antes": "62195d8a8304a79b",
+     "pt_depois": "62195d8a8304a79b",
+     "links": 0
+    },
+    {
+     "o": 191,
+     "r": "C",
+     "nota": "quatro acepções; sinal < antes de RS desenvolvido",
+     "edicoes": [
+      {
+       "de": "< RS<sup>",
+       "para": "mas, preferivelmente, RS<sup>",
+       "por": "sinal crítico < (= mas melhor) ficara sem tradução"
+      }
+     ],
+     "fonte_sha": "7887ab8eddcc19ee",
+     "pt_antes": "ff570c2b5f3e9181",
+     "pt_depois": "6d484ccfb1efb6aa",
+     "links": 20
+    },
+    {
+     "o": 192,
+     "r": "A",
+     "nota": "localização na Idumeia e rejeição de Wêba/وَيْبَة conferidas",
+     "fonte_sha": "040362036b4acffe",
+     "pt_antes": "fc02e343edf5d51c",
+     "pt_depois": "fc02e343edf5d51c",
+     "links": 5
+    },
+    {
+     "o": 193,
+     "r": "A",
+     "nota": "sentido intransitivo e transitivo; árabe أَوِدَ",
+     "fonte_sha": "855b62892739cee6",
+     "pt_antes": "0ceef21a589602b2",
+     "pt_depois": "0ceef21a589602b2",
+     "links": 0
+    },
+    {
+     "o": 194,
+     "r": "A",
+     "nota": "vara de atiçar fogo; três passagens e plural de Is 7:4",
+     "fonte_sha": "480744a28f0cf25b",
+     "pt_antes": "bf4352ba2d416af0",
+     "pt_depois": "bf4352ba2d416af0",
+     "links": 3
+    },
+    {
+     "o": 195,
+     "r": "A",
+     "nota": "emenda אַל אָחִי כִּי em 2 Sm 13:16 e exceção de Jr 3:8",
+     "fonte_sha": "c4bb92816b5d3bf5",
+     "pt_antes": "df7db6f49be35316",
+     "pt_depois": "df7db6f49be35316",
+     "links": 15
+    },
+    {
+     "o": 196,
+     "r": "P",
+     "nota": "versículos de Obadias religados; árabe أَوَى «calamidade» exige o impresso",
+     "refs": [
+      {
+       "n": 33,
+       "alvo": "Obadiah 1:12",
+       "tipo": "contexto",
+       "por": "segue «Ob (×3)»; Ob 12 traz יום אבדם e יום צרה"
+      },
+      {
+       "n": 34,
+       "alvo": "Obadiah 1:14",
+       "tipo": "contexto",
+       "por": "Ob 14 traz ביום צרה"
+      },
+      {
+       "n": 35,
+       "alvo": "Obadiah 1:15",
+       "tipo": "contexto",
+       "por": "Ob 15 traz יום יהוה"
+      }
+     ],
+     "fonte": [
+      "«إِيَاد (or أَوَى) calamity»: أَوَى significa abrigar-se e parece trocado com o árabe de I. אוה"
+     ],
+     "fonte_sha": "c9b0bcbc6c8b5358",
+     "pt_antes": "2fb073472115e6ca",
+     "pt_depois": "2fb073472115e6ca",
+     "links": 35
+    },
+    {
+     "o": 197,
+     "r": "C",
+     "nota": "comparação com edu é de todos os autores; KS remete a Gn 2:4",
+     "edicoes": [
+      {
+       "de": "Dl^{W 125, cf. WB 22}; KS ‹3›; Hpt^{JAOS 1896, 158 ss.}; Gunk ‹4›; Holz ‹5›; Buhl compara o assírio",
+       "para": "Dl^{W 125, cf. WB 22}, KS ‹3›, Hpt^{JAOS 1896, 158 ss.}, Gunk ‹4›, Holz ‹5› e Buhl comparam o assírio",
+       "por": "cp. tem todos os autores como sujeito; a tradução o restringia a Buhl"
+      }
+     ],
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "Genesis 2:4",
+       "tipo": "contexto",
+       "por": "KS, Gunk e Holz comentam Gênesis, na perícope de אֵד (Gn 2:6); Jó 2:4 é alheio"
+      }
+     ],
+     "fonte_sha": "9c65804973968906",
+     "pt_antes": "505744b1bdd4c083",
+     "pt_depois": "886867e582fb6602",
+     "links": 8
+    },
+    {
+     "o": 198,
+     "r": "P",
+     "nota": "árabe مُؤْيَدٌ não corresponde a «dirigir-se»; conferir a forma no impresso",
+     "fonte": [
+      "«Arabic مُؤْيَدٌ betake oneself»: forma repetida de אֵד, provavelmente em lugar de أَوَى"
+     ],
+     "fonte_sha": "ed686ab4d4d6bfbb",
+     "pt_antes": "139669926f7cdee2",
+     "pt_depois": "139669926f7cdee2",
+     "links": 0
+    },
+    {
+     "o": 199,
+     "r": "C",
+     "nota": "«Is 2» é Is², Segundo Isaías, como mostram as citações 41–66",
+     "refs": [
+      {
+       "n": 30,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías; Isaías 2 não traz איים e as citações seguintes são de 41 a 66"
+      }
+     ],
+     "fonte": [
+      "«Is 2» por Is² (sobrescrito perdido)"
+     ],
+     "fonte_sha": "a0fe06d8df26a896",
+     "pt_antes": "10f85ef482d5f5c5",
+     "pt_depois": "10f85ef482d5f5c5",
+     "links": 45
+    },
+    {
+     "o": 200,
+     "r": "A",
+     "nota": "quarto filho de Arão; «(é) terra das palmeiras?» com dúvida mantida",
+     "fonte_sha": "4d5516b03728012f",
+     "pt_antes": "d7e54e350b3a66f9",
+     "pt_depois": "d7e54e350b3a66f9",
+     "links": 20
+    },
+    {
+     "o": 201,
+     "r": "A",
+     "nota": "Piel/Hitpael, regências e proposta תִּתְאַוֻּ de Di conferidas",
+     "fonte_sha": "1fbfbe37dbdf1ffa",
+     "pt_antes": "9ea840d42bbe3195",
+     "pt_depois": "9ea840d42bbe3195",
+     "links": 43
+    },
+    {
+     "o": 202,
+     "r": "C",
+     "nota": "sigla Qr e sinal < repetidos após a tradução",
+     "edicoes": [
+      {
+       "de": "< Qr <span dir=\"rtl\">",
+       "para": "<span dir=\"rtl\">",
+       "por": "resíduo inglês duplicado: «é preferível o qerê» já traduz < Qr"
+      }
+     ],
+     "fonte_sha": "acadbd84836c6fa0",
+     "pt_antes": "f455546d73365954",
+     "pt_depois": "80b1af3ced6e3308",
+     "links": 1
+    },
+    {
+     "o": 203,
+     "r": "C",
+     "nota": "«sem נֶפֶשׁ» pertence à jumenta selvagem de Jr 2:24",
+     "edicoes": [
+      {
+       "de": "sem נֶפֶשׁ; da jumenta",
+       "para": "sem נֶפֶשׁ, da jumenta",
+       "por": "o ponto e vírgula separava o qualificador da citação a que se refere"
+      }
+     ],
+     "fonte_sha": "8777c92289f5a61c",
+     "pt_antes": "d5eedbcce4678f95",
+     "pt_depois": "0d88c85f1a0ba77e",
+     "links": 9
+    },
+    {
+     "o": 204,
+     "r": "A",
+     "nota": "um dos cinco chefes de Midiã; אוי presente em Nm 31:8",
+     "fonte_sha": "f3659a3012444e7c",
+     "pt_antes": "fd6a83217eb69b59",
+     "pt_depois": "fd6a83217eb69b59",
+     "links": 2
+    },
+    {
+     "o": 205,
+     "r": "A",
+     "nota": "plural construto מַאֲוַיֵּי רָשָׁע de Sl 140:9",
+     "fonte_sha": "1ec268cc5fb32be4",
+     "pt_antes": "8b5b1eee9ff5558c",
+     "pt_depois": "8b5b1eee9ff5558c",
+     "links": 1
+    },
+    {
+     "o": 206,
+     "r": "A",
+     "nota": "sentidos bom e mau; Pr 19:22 nas duas acepções com ressalva",
+     "fonte_sha": "a4a17ca8bfbfe929",
+     "pt_antes": "ba3f0811981e733e",
+     "pt_depois": "ba3f0811981e733e",
+     "links": 28
+    },
+    {
+     "o": 207,
+     "r": "A",
+     "nota": "Hitpael de Nm 34:10, versões antigas e ressalva de Di conferidos",
+     "fonte_sha": "2bfa320718634431",
+     "pt_antes": "6c15464743ebc476",
+     "pt_depois": "6c15464743ebc476",
+     "links": 5
+    }
+   ]
+  }
+ ]
+}

@@ -55,8 +55,8 @@
   function lexicalLink(ref,label,originalLabel,sourceRef,sourceHref){
     const aramaic=ref.startsWith("BDB Aramaic, "),lemma=ref.slice(aramaic?13:5);
     const tip=aramaic
-      ?"Remissão documental ao verbete BDB-A "+lemma+". Ativar para pesquisar a entrada no dicionário aramaico."
-      :"Remissão ao verbete BDB-H "+lemma+". Ativar para pesquisar a entrada no próprio Scriptura Lexicon.";
+      ?"Remissão documental ao verbete BDB-A "+lemma+". Ativar para abrir a entrada no dicionário aramaico."
+      :"Remissão ao verbete BDB-H "+lemma+". Ativar para abrir a entrada no próprio Scriptura Lexicon.";
     return '<a class="reference-link bdbh-pt-link bdbh-pt-xref tooltip-trigger" href="#'+(aramaic?"aramaico":"hebraico")+'"'
       +' data-ref="'+encode(sourceRef)+'" data-bdbh-lemma="'+encode(lemma)+'"'+(aramaic?' data-bdbh-dictionary="aramaico"':'')
       +(ref===sourceRef?'':' data-bdbh-destino="lexico"')

@@ -1,0 +1,694 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L006",
+   "quando": "2026-12-24T15:25:31+00:00",
+   "resultado": {
+    "A": 37,
+    "C": 15,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 261,
+     "r": "A",
+     "nota": "troncos, regências (עַל, אֶת, ב, ל) e cinco acepções conferem",
+     "fonte": [
+      "«חָכַמַת אָדָם» (Ec 8.1): vocalização provável חָכְמַת"
+     ],
+     "fonte_sha": "bd2f9cdb2490daea",
+     "pt_antes": "bb3f5abbacf52620",
+     "pt_depois": "bb3f5abbacf52620",
+     "links": 60
+    },
+    {
+     "o": 262,
+     "r": "A",
+     "nota": "onze acepções conferem; ‹58› e ‹44› são remissões internas",
+     "fonte_sha": "e593cff4c4c892dc",
+     "pt_antes": "8504a7a263e0e565",
+     "pt_depois": "8504a7a263e0e565",
+     "links": 69
+    },
+    {
+     "o": 263,
+     "r": "A",
+     "nota": "oposição חֲשֵׁיכָה, plural intensivo e lista RVm/RV conferem",
+     "fonte_sha": "abd9bffba23fca65",
+     "pt_antes": "c75e64634057c585",
+     "pt_depois": "c75e64634057c585",
+     "links": 3
+    },
+    {
+     "o": 264,
+     "r": "C",
+     "nota": "«cf.» tomado como verbo de Ges",
+     "edicoes": [
+      {
+       "de": "assim na Misná; Ges compara ‹1›;",
+       "para": "assim na Misná e em Ges; cf. ‹1›;",
+       "por": "«so Mish., Ges cf.»: Ges apoia a glosa; cf. é remissão"
+      }
+     ],
+     "fonte": [
+      "Árabe «اذوار» para luzes e flores: provável erro por انوار"
+     ],
+     "fonte_sha": "0a22b0b0e726df98",
+     "pt_antes": "8de40966075dc650",
+     "pt_depois": "94598ad4693ed4cc",
+     "links": 6
+    },
+    {
+     "o": 265,
+     "r": "C",
+     "nota": "glosa de Is 50.11 trazia «luz» inexistente na fonte",
+     "edicoes": [
+      {
+       "de": "<i>caminhai à luz da chama de vosso fogo</i>",
+       "para": "<i>caminhai na chama de vosso fogo</i>",
+       "por": "«walk in the flame»: acréscimo de «luz»"
+      }
+     ],
+     "fonte_sha": "eb91ca42b11a9287",
+     "pt_antes": "76e38874cc236d24",
+     "pt_depois": "a2c5e6e4c6e598ea",
+     "links": 5
+    },
+    {
+     "o": 266,
+     "r": "C",
+     "nota": "pontuação intrusa; códices da 𝔊; «mostly»",
+     "edicoes": [
+      {
+       "de": "<b>(</b>; assim Ges",
+       "para": "<b>(</b>assim Ges",
+       "por": "ponto e vírgula intruso"
+      },
+      {
+       "de": "igualmente alguns códices e 𝔊; a 𝔊 frequentemente omite",
+       "para": "igualmente códices da 𝔊; a 𝔊 na maior parte omite",
+       "por": "«so Cdd. 𝔊;—𝔊 mostly om.»: códices da própria 𝔊; «mostly» não é «frequentemente»"
+      }
+     ],
+     "fonte_sha": "ef5bbd10196706e5",
+     "pt_antes": "9dd9030fd1477b5d",
+     "pt_depois": "3b0a5c4fe5f237ec",
+     "links": 1
+    },
+    {
+     "o": 267,
+     "r": "C",
+     "nota": "«mostly» e «here alone»; refs de 1Sm 14 e Js 7 conferem",
+     "edicoes": [
+      {
+       "de": "e quase sempre unido a תֻּמִּים",
+       "para": "e geralmente unido a תֻּמִּים",
+       "por": "«mostly joined»"
+      },
+      {
+       "de": "(aqui, excepcionalmente sem artigo)",
+       "para": "(somente aqui sem artigo)",
+       "por": "«here alone without art.»"
+      }
+     ],
+     "fonte": [
+      "«הֲסִידֶךָ» (Dt 33.8): erro por חֲסִידֶךָ",
+      "«וּלְהֻמִּים» (Ed 2.63): erro por וּלְתֻמִּים"
+     ],
+     "fonte_sha": "0fcc0b60494a8f3a",
+     "pt_antes": "52bbfbba73bac643",
+     "pt_depois": "739b4ba88ec47517",
+     "links": 14
+    },
+    {
+     "o": 268,
+     "r": "C",
+     "nota": "parêntese duplicado após a glosa «chama»",
+     "edicoes": [
+      {
+       "de": "<b>)</b>); pai de um",
+       "para": "<b>)</b>; pai de um",
+       "por": "parêntese excedente"
+      }
+     ],
+     "fonte_sha": "816091372112c49c",
+     "pt_antes": "04152ea7ee0992d5",
+     "pt_depois": "2a25816fff99d707",
+     "links": 5
+    },
+    {
+     "o": 269,
+     "r": "A",
+     "nota": "três portadores e alternativa contraída de אוּרִיָּה conferem",
+     "fonte_sha": "6f1090a1392e3bbc",
+     "pt_antes": "abc93dfca755c37a",
+     "pt_depois": "abc93dfca755c37a",
+     "links": 7
+    },
+    {
+     "o": 270,
+     "r": "A",
+     "nota": "fenício ארמלך, assírio Urumilki e COT em 2Rs 18.13 conferem",
+     "fonte_sha": "890bb4624c6aff85",
+     "pt_antes": "015365a004f5815d",
+     "pt_depois": "015365a004f5815d",
+     "links": 7
+    },
+    {
+     "o": 271,
+     "r": "A",
+     "nota": "hitita, sacerdote de Acaz e sacerdote de Neemias conferem",
+     "fonte_sha": "dff8b2382ddf26be",
+     "pt_antes": "9ef76522e19077a1",
+     "pt_depois": "9ef76522e19077a1",
+     "links": 9
+    },
+    {
+     "o": 272,
+     "r": "C",
+     "nota": "agente da morte do profeta",
+     "edicoes": [
+      {
+       "de": "profeta morto por ordem de Jeoaquim ‹2›",
+       "para": "profeta morto por Jeoaquim ‹2›",
+       "por": "«slain by Jehoiakim»: «ordem» é acréscimo"
+      }
+     ],
+     "fonte_sha": "a612dfaa3e6ef327",
+     "pt_antes": "ec267a287cd78c77",
+     "pt_depois": "5bcf43589fe6067d",
+     "links": 2
+    },
+    {
+     "o": 273,
+     "r": "A",
+     "nota": "filho de Manassés, juiz de Gileade e pai de Mordecai conferem",
+     "fonte_sha": "6ee420b6975ab3f4",
+     "pt_antes": "ac951d49ac7f15c2",
+     "pt_depois": "ac951d49ac7f15c2",
+     "links": 10
+    },
+    {
+     "o": 274,
+     "r": "A",
+     "nota": "gentílico de 2Sm 20.26 confere",
+     "fonte_sha": "7967fe021dd9a552",
+     "pt_antes": "d256d80985ecc457",
+     "pt_depois": "d256d80985ecc457",
+     "links": 1
+    },
+    {
+     "o": 275,
+     "r": "C",
+     "nota": "«v» = versículo; glosas de Pv 15.30 e Sl 90.8",
+     "edicoes": [
+      {
+       "de": "מְאֹרֹת; ver o versículo ‹4›",
+       "para": "מְאֹרֹת no versículo ‹4›",
+       "por": "«v» indica versículo, não remissão"
+      },
+      {
+       "de": "<i>a luz dos olhos</i>",
+       "para": "<i>o luminar dos olhos</i>",
+       "por": "«the luminary of the eyes»"
+      },
+      {
+       "de": "<i>a luz do teu rosto</i> (teu rosto como lâmpada), sob a qual os segredos",
+       "para": "<i>o luminar do teu rosto</i> (teu rosto como lâmpada), à luz do qual os segredos",
+       "por": "«the luminary of thy face … in the light of which»"
+      }
+     ],
+     "fonte_sha": "1b0b6d81db21af3b",
+     "pt_antes": "19454b6fec0e1bba",
+     "pt_depois": "a53c579a0afcdf46",
+     "links": 22
+    },
+    {
+     "o": 276,
+     "r": "C",
+     "nota": "מָאוֹר pertence à citação da Misná",
+     "edicoes": [
+      {
+       "de": "cf. ‹2›; Misná, <i>Ohaloth</i>",
+       "para": "cf. ‹2› na Misná, <i>Ohaloth</i>",
+       "por": "a fonte cita מָאוֹר em Ohaloth 13:1, sem separação"
+      }
+     ],
+     "fonte_sha": "6db7c9e5bd8c6ed6",
+     "pt_antes": "1505965ae49e4460",
+     "pt_depois": "a09fbe50a7c38426",
+     "links": 2
+    },
+    {
+     "o": 277,
+     "r": "C",
+     "nota": "asteriscos de marcação visíveis em Kasdim",
+     "edicoes": [
+      {
+       "de": "Ur dos caldeus (*Kasdim*)",
+       "para": "Ur dos Kasdim (caldeus)",
+       "por": "asteriscos intrusos; ordem de «Ur of the Kasdim (Chaldeans)»"
+      }
+     ],
+     "fonte_sha": "643240b4385a75f1",
+     "pt_antes": "f730d81346119ebc",
+     "pt_depois": "bbe8afb68fd20e47",
+     "links": 7
+    },
+    {
+     "o": 278,
+     "r": "A",
+     "nota": "remissão a אֻרְיָה sob I. ארה confere",
+     "fonte_sha": "bf776dc8b72b8ae5",
+     "pt_antes": "5c01e63f78555bd4",
+     "pt_depois": "5c01e63f78555bd4",
+     "links": 2
+    },
+    {
+     "o": 279,
+     "r": "A",
+     "nota": "remissão a אֲרַוְנָה confere",
+     "fonte_sha": "81c876333ddc497f",
+     "pt_antes": "7bc673beccdb9344",
+     "pt_depois": "7bc673beccdb9344",
+     "links": 1
+    },
+    {
+     "o": 280,
+     "r": "A",
+     "nota": "nifal, regência com לְ e infinitivo conferem",
+     "fonte": [
+      "«הַבֹּהֲנִים» (2Rs 12.9): erro por הַכֹּהֲנִים"
+     ],
+     "fonte_sha": "5613859a0ab07695",
+     "pt_antes": "9029e6e27a905a80",
+     "pt_depois": "9029e6e27a905a80",
+     "links": 4
+    },
+    {
+     "o": 281,
+     "r": "A",
+     "nota": "remissão a I. אֵת confere",
+     "fonte_sha": "3f7f8659549a8ae0",
+     "pt_antes": "9600c78849812578",
+     "pt_depois": "9600c78849812578",
+     "links": 1
+    },
+    {
+     "o": 282,
+     "r": "P",
+     "nota": "decidir «proposes a subst.»: provável expansão errada de «prop.» (= propriamente)",
+     "edicoes": [
+      {
+       "de": "; to בַּיּוֹם הַהוּא",
+       "para": "; a בַּיּוֹם הַהוּא",
+       "por": "inglês residual «to»"
+      },
+      {
+       "de": "לוּ or לוּלֵא",
+       "para": "לוּ ou לוּלֵא",
+       "por": "inglês residual «or»"
+      }
+     ],
+     "fonte": [
+      "«proposes a subst. = time»: provável «prop.» (properly) mal expandido; sentido esperado: «propriamente um substantivo»"
+     ],
+     "fonte_sha": "54adb11a3c939df9",
+     "pt_antes": "f2ab46b86e12a05f",
+     "pt_depois": "452dd7a472dc6fde",
+     "links": 73
+    },
+    {
+     "o": 283,
+     "r": "A",
+     "nota": "usos (a) e (b), infinitivo e verbo finito conferem; Jr 44.18 tem ומן אז",
+     "fonte_sha": "2006ea173d261820",
+     "pt_antes": "f6219f2bcea6fb9f",
+     "pt_depois": "f6219f2bcea6fb9f",
+     "links": 20
+    },
+    {
+     "o": 284,
+     "r": "A",
+     "nota": "apódose após לוּלֵי em Sl 124 confere; Sl 119.92 é paralelo",
+     "fonte_sha": "e191dcc710caded9",
+     "pt_antes": "2216e3e5ae41579f",
+     "pt_depois": "2216e3e5ae41579f",
+     "links": 5
+    },
+    {
+     "o": 285,
+     "r": "A",
+     "nota": "הָאַרְבִּי de 2Sm 23.35 é a variante paralela esperada",
+     "fonte_sha": "7c1bfb9461d926fe",
+     "pt_antes": "194b1e8dbff80c5a",
+     "pt_depois": "194b1e8dbff80c5a",
+     "links": 2
+    },
+    {
+     "o": 286,
+     "r": "A",
+     "nota": "cognatos, citações P/J e contraste com cedro conferem",
+     "fonte": [
+      "«without אגרת»: erro por אגדת, cf. אֲגֻדַּת logo antes",
+      "«תְּחַטְּאֵנִי בְּ׳» (Sl 51.9): falta o א da abreviação בְּא׳"
+     ],
+     "fonte_sha": "b7a077dfb8095bf7",
+     "pt_antes": "a04ee4b5952d001e",
+     "pt_depois": "a04ee4b5952d001e",
+     "links": 14
+    },
+    {
+     "o": 287,
+     "r": "A",
+     "nota": "remissão a זכר confere",
+     "fonte_sha": "1f863dbcf0c7c3e3",
+     "pt_antes": "0ceae09d2a6d4310",
+     "pt_depois": "0ceae09d2a6d4310",
+     "links": 1
+    },
+    {
+     "o": 288,
+     "r": "C",
+     "nota": "parêntese de Ez 27.19 não fechado",
+     "edicoes": [
+      {
+       "de": "<i>fiar</i>; entretanto, leia-se",
+       "para": "<i>fiar</i>; entretanto) leia-se",
+       "por": "parêntese da fonte fecha antes de «read»"
+      }
+     ],
+     "fonte_sha": "0322acbaceb86bce",
+     "pt_antes": "ce4ad8d5dd30c614",
+     "pt_depois": "73a47ed1b33a2c8b",
+     "links": 12
+    },
+    {
+     "o": 289,
+     "r": "A",
+     "nota": "leitura הַלָּ(א)ז em 1Sm 20.19 confere",
+     "fonte_sha": "e9a2473c9817a350",
+     "pt_antes": "7be3379665e540f4",
+     "pt_depois": "7be3379665e540f4",
+     "links": 2
+    },
+    {
+     "o": 290,
+     "r": "A",
+     "nota": "sexto filho de Joctã, Αἰζηλ e San’â conferem",
+     "fonte_sha": "10e04b775a71fe69",
+     "pt_antes": "0d0bacfb2ee4e1bd",
+     "pt_depois": "0d0bacfb2ee4e1bd",
+     "links": 4
+    },
+    {
+     "o": 291,
+     "r": "A",
+     "nota": "interrogação e etiópico ማእዝን conservados",
+     "fonte_sha": "b8eb62d4b7236a67",
+     "pt_antes": "cabc8c3967e969b6",
+     "pt_depois": "cabc8c3967e969b6",
+     "links": 0
+    },
+    {
+     "o": 292,
+     "r": "C",
+     "nota": "símile da víbora; Pv 23.2 não contém אזן",
+     "edicoes": [
+      {
+       "de": "também da víbora, em comparação com os ímpios",
+       "para": "também da víbora, em símile dos ímpios",
+       "por": "«in simile of wicked»: a víbora ilustra os ímpios"
+      }
+     ],
+     "refs": [
+      {
+       "n": 53,
+       "alvo": "Proverbs 23:12",
+       "tipo": "emenda",
+       "por": "23:12 traz הביאה … ואזנך לאמרי דעת; 23:2 não tem הביא nem אזן"
+      }
+     ],
+     "fonte": [
+      "«הֵבִיא א׳ ל׳ Pr 23:2»: erro por 23:12",
+      "«יַאְטֵם אָוְנוֹ» (Sl 58.5): erro por אָזְנוֹ",
+      "«יָעִירלִי א׳לִשְׁמֹעַ»: espaços faltantes"
+     ],
+     "fonte_sha": "9abcd47f2db4afaf",
+     "pt_antes": "7dc8ad99e2975ba1",
+     "pt_depois": "205700f0a5467bc4",
+     "links": 126
+    },
+    {
+     "o": 293,
+     "r": "C",
+     "nota": "parêntese perdido após הִקְשׁיב; espaços intrusos",
+     "edicoes": [
+      {
+       "de": "(‖ הִקְשׁיב; seguido de עַד",
+       "para": "(‖ הִקְשׁיב); seguido de עַד",
+       "por": "parêntese não fechado"
+      },
+      {
+       "de": "<i>  de Deus, que escuta</i>",
+       "para": "<i>de Deus, que escuta</i>",
+       "por": "espaços intrusos"
+      }
+     ],
+     "fonte": [
+      "«‖ שׁטע» (Dt 1.45): erro por שׁמע"
+     ],
+     "fonte_sha": "714e3238af50cdf0",
+     "pt_antes": "1c5f1175e9f1e38c",
+     "pt_depois": "7d4d1e909ca26b7f",
+     "links": 53
+    },
+    {
+     "o": 294,
+     "r": "C",
+     "nota": "sigla dos códices duplicada",
+     "edicoes": [
+      {
+       "de": "(códices, Cdd. אזניך",
+       "para": "(códices אזניך",
+       "por": "«códices» e «Cdd.» repetem a mesma sigla"
+      }
+     ],
+     "fonte_sha": "66db359117ad9b60",
+     "pt_antes": "8fbfe2dc9454c5fb",
+     "pt_depois": "4fec0e7110964ee7",
+     "links": 1
+    },
+    {
+     "o": 295,
+     "r": "A",
+     "nota": "dúvida na glosa e paralelo אֶצְבּוֹן de Gn 46.16 conferem",
+     "fonte_sha": "cb445a36237dd267",
+     "pt_antes": "21af036dfdb7c061",
+     "pt_depois": "21af036dfdb7c061",
+     "links": 2
+    },
+    {
+     "o": 296,
+     "r": "A",
+     "nota": "gentílico הָאָזְנִי de Nm 26.16 confere",
+     "fonte_sha": "6b02e854af892704",
+     "pt_antes": "e7eac3ce81e5a481",
+     "pt_depois": "e7eac3ce81e5a481",
+     "links": 1
+    },
+    {
+     "o": 297,
+     "r": "A",
+     "nota": "pai de Jesua, levita, em Ne 10.10 confere",
+     "fonte_sha": "a230122668ca72c1",
+     "pt_antes": "6a39144674d9785d",
+     "pt_depois": "6a39144674d9785d",
+     "links": 1
+    },
+    {
+     "o": 298,
+     "r": "A",
+     "nota": "«picos do Tabor?» e Naftali conferem",
+     "fonte_sha": "854c85e19d69e4df",
+     "pt_antes": "44651f4897339fca",
+     "pt_depois": "44651f4897339fca",
+     "links": 1
+    },
+    {
+     "o": 299,
+     "r": "A",
+     "nota": "cinco portadores e formas contraídas conferem; Jr 43.2 traz עזריה",
+     "fonte": [
+      "«a leading Jedæan»: erro por Judæan"
+     ],
+     "fonte_sha": "940fedc019a1d28e",
+     "pt_antes": "c16b01e07259f272",
+     "pt_depois": "c16b01e07259f272",
+     "links": 13
+    },
+    {
+     "o": 300,
+     "r": "A",
+     "nota": "piel, árabe وَزَنَ e paralelos חִקֵּר, תִּקֵּן conferem",
+     "fonte_sha": "e4901f7e86ab3357",
+     "pt_antes": "fa86fab591801d07",
+     "pt_depois": "fa86fab591801d07",
+     "links": 1
+    },
+    {
+     "o": 301,
+     "r": "A",
+     "nota": "paralelos com אֵיפָה, הִין, אֶבֶן e contraste מִרְמָה conferem",
+     "fonte": [
+      "«פֶּלָס וּא׳ מִשְׁפָּט» (Pv 16.11): o texto tem פלס ומאזני, logo וּמ׳"
+     ],
+     "fonte_sha": "33e69997b3e3a016",
+     "pt_antes": "9466e06c27417fdb",
+     "pt_depois": "9466e06c27417fdb",
+     "links": 17
+    },
+    {
+     "o": 302,
+     "r": "A",
+     "nota": "glosa de Blau e filha de Efraim conferem",
+     "fonte_sha": "1093bd42b2b8b8a5",
+     "pt_antes": "8db47099a4a27a61",
+     "pt_depois": "8db47099a4a27a61",
+     "links": 1
+    },
+    {
+     "o": 303,
+     "r": "A",
+     "nota": "remissão a II. זקק confere",
+     "fonte_sha": "d6ae1cf92f0d06c9",
+     "pt_antes": "357f51778d39adf0",
+     "pt_depois": "357f51778d39adf0",
+     "links": 1
+    },
+    {
+     "o": 304,
+     "r": "A",
+     "nota": "quatro troncos e duplo acusativo conferem; 2Rs 1.8 já emendado",
+     "fonte": [
+      "«2 K 1:3» para אֵזוֹר עוֹר: o texto está em 2Rs 1.8"
+     ],
+     "fonte_sha": "4759a84b6362690f",
+     "pt_antes": "6e4d3e12638069f2",
+     "pt_depois": "6e4d3e12638069f2",
+     "links": 29
+    },
+    {
+     "o": 305,
+     "r": "A",
+     "nota": "couro, linho, guerreiros assírios e nota de RS conferem",
+     "fonte_sha": "8be88f189548ce1c",
+     "pt_antes": "3a184d5cb3419c52",
+     "pt_depois": "3a184d5cb3419c52",
+     "links": 16
+    },
+    {
+     "o": 306,
+     "r": "A",
+     "nota": "remissão a II. זרע confere",
+     "fonte_sha": "3871a96d5370ce19",
+     "pt_antes": "f5965892cd81dccc",
+     "pt_depois": "f5965892cd81dccc",
+     "links": 1
+    },
+    {
+     "o": 307,
+     "r": "A",
+     "nota": "remissão a זרח confere",
+     "fonte_sha": "0244fadd59db0c03",
+     "pt_antes": "073e7722817df64d",
+     "pt_depois": "073e7722817df64d",
+     "links": 1
+    },
+    {
+     "o": 308,
+     "r": "A",
+     "nota": "remissão a I. אחח confere",
+     "fonte_sha": "b3b66b6a03489d85",
+     "pt_antes": "4a484f5b8adedece",
+     "pt_depois": "4a484f5b8adedece",
+     "links": 1
+    },
+    {
+     "o": 309,
+     "r": "A",
+     "nota": "quatro lemas e remissão a אחה conferem",
+     "fonte_sha": "629c1bf5767ef786",
+     "pt_antes": "06ce126e03596adf",
+     "pt_depois": "06ce126e03596adf",
+     "links": 1
+    },
+    {
+     "o": 310,
+     "r": "A",
+     "nota": "remissão a II. אחח confere",
+     "fonte_sha": "bb4cae8e154d6810",
+     "pt_antes": "4b0c7ee466f64cdd",
+     "pt_depois": "4b0c7ee466f64cdd",
+     "links": 1
+    },
+    {
+     "o": 311,
+     "r": "C",
+     "nota": "«iii.» é número do lema; Ez 21.10 não contém אח",
+     "edicoes": [
+      {
+       "de": "Na terceira acepção, אָח ‹3›",
+       "para": "III. אָח ‹3›",
+       "por": "«iii. אָח» numera o homônimo, não uma acepção"
+      }
+     ],
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "Ezekiel 21:20",
+       "tipo": "emenda",
+       "por": "21:20 traz אח עשויה לברק, a palavra discutida; 21:10 não tem אח"
+      }
+     ],
+     "fonte": [
+      "«in 21:10 also dub.»: erro por 21:20"
+     ],
+     "fonte_sha": "2640a60a88a7997e",
+     "pt_antes": "322d9c0b78bd790a",
+     "pt_depois": "04be0838fd4195f9",
+     "links": 5
+    },
+    {
+     "o": 312,
+     "r": "C",
+     "nota": "«iii.» é número do lema אָח",
+     "edicoes": [
+      {
+       "de": "אָח (terceira acepção)",
+       "para": "III. אָח",
+       "por": "«אָח iii.» remete ao homônimo III"
+      }
+     ],
+     "fonte_sha": "8035654bbb64ed14",
+     "pt_antes": "39c7776163b3f9ca",
+     "pt_depois": "b1c3a6902551cf6a",
+     "links": 3
+    },
+    {
+     "o": 313,
+     "r": "A",
+     "nota": "Ez 21.21 e De-Rossi conferem; parêntese final avulso como na fonte",
+     "fonte": [
+      "«v. p. 292).»: parêntese final sem abertura"
+     ],
+     "fonte_sha": "712ec214a2dbd8b8",
+     "pt_antes": "a9d0c2750f1992ea",
+     "pt_depois": "a9d0c2750f1992ea",
+     "links": 4
+    }
+   ]
+  }
+ ]
+}

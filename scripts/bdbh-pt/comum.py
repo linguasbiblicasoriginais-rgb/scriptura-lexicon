@@ -1,0 +1,87 @@
+"""BDB-H/PT: utilidades comuns da revisão (forma compacta reversível dos artigos)."""
+import json, os, re, collections
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+RTL = '\u0590-\u05ff\u0600-\u06ff\u0700-\u074f\u0750-\u077f\u0800-\u083f\ufb1d-\ufdff\ufe70-\ufeff'
+ABRE = {'strong': '<b>', 'em': '<i>', 'sup': '^{', 'sub': '_{'}
+FECHA = {'strong': '</b>', 'em': '</i>', 'sup': '}', 'sub': '}'}
+
+def pecas(html):
+    """Lista de (texto compacto, html). Links viram ‹n›; marcas sem valor editorial ficam ocultas."""
+    r, n = [], 0
+    for m in re.finditer(r'<a\b[^>]*data-ref="[^"]*"[^>]*>.*?</a>|<[^>]*>|[^<]+', html, re.S):
+        t = m[0]
+        if t.startswith('<a ') and t.endswith('</a>'):
+            n += 1; r.append((f'‹{n}›', t)); continue
+        if t[0] != '<':
+            r += [(c, c) for c in t]; continue
+        g = re.match(r'<(/?)(\w+)', t)
+        if not g: r.append((t, t)); continue
+        nome = g[2].lower()
+        if nome == 'br': r.append(('¶', t))
+        elif nome in ABRE: r.append((FECHA[nome] if g[1] else ABRE[nome], t))
+        elif nome in ('span', 'big', 'bdi'): r.append(('', t))
+        else: r.append((t, t))
+    return r
+
+def compacto(html):
+    return ''.join(p[0] for p in pecas(html))
+
+def links(html):
+    return [(m[1], re.sub('<[^>]*>', '', m[2]).strip()) for m in
+            re.finditer(r'<a\b[^>]*data-ref="([^"]*)"[^>]*>(.*?)</a>', html, re.S)]
+
+def expandir(novo, ancoras, envolver=True):
+    s = re.sub('|'.join(re.escape(x) for x in ('<b>', '</b>', '<i>', '</i>')),
+               lambda m: {'<b>': '<strong>', '</b>': '</strong>', '<i>': '<em>', '</i>': '</em>'}[m[0]], novo)
+    s = re.sub(r'\^\{([^{}]*)\}', r'<sup>\1</sup>', s)
+    s = re.sub(r'_\{([^{}]*)\}', r'<sub>\1</sub>', s).replace('¶', '<br>')
+    if envolver:
+        s = re.sub(f'[{RTL}][{RTL}\u200c-\u200f]*(?:[ ־][{RTL}][{RTL}\u200c-\u200f]*)*',
+                   lambda m: '<span dir="rtl">' + m[0] + '</span>', s)
+    return re.sub(r'‹(\d+)›', lambda m: ancoras[int(m[1]) - 1], s)
+
+def editar(html, velho, novo):
+    """Troca um trecho único da forma compacta, conservando links e marcas; erro se ambíguo."""
+    ps = pecas(html); comp = ''.join(p[0] for p in ps)
+    if velho == novo: raise ValueError('edição vazia')
+    if comp.count(velho) != 1: raise ValueError(f'trecho ocorre {comp.count(velho)}x: {velho[:60]}')
+    i = comp.index(velho); f = i + len(velho); pos = 0; a = b = None
+    for k, p in enumerate(ps):
+        if p[0] and pos == i and a is None: a = k
+        pos += len(p[0])
+        if p[0] and pos == f: b = k; break
+        if a is None and p[0] and pos > i: raise ValueError('início no meio de uma marca')
+    if a is None or b is None: raise ValueError('limite no meio de uma marca')
+    def saldo():
+        pil = []; fecha = 0
+        for c, h in ps[a:b + 1]:
+            g = re.match(r'<(/?)(\w+)', h) if h[0] == '<' and not h.startswith('<a ') else None
+            if not g or g[2].lower() in ('br', 'hr', 'img'): continue
+            if not g[1]: pil.append(g[2])
+            elif pil: pil.pop()
+            else: fecha += 1
+        return len(pil), fecha
+    for _ in range(12):
+        ab, fe = saldo()
+        if fe and a > 0 and ps[a - 1][0] == '' : a -= 1
+        elif ab and b + 1 < len(ps) and ps[b + 1][0] == '': b += 1
+        else: break
+    if saldo() != (0, 0): raise ValueError('trecho parte uma marca; inclua o trecho formatado inteiro: ' + velho[:60])
+    prof = 0
+    for c, h in ps[:a]:
+        if h.startswith('<span'): prof += 1
+        elif h.startswith('</span'): prof -= 1
+    anc = [h for c, h in ps if h.startswith('<a ') and h.endswith('</a>')]
+    antes = sorted(re.findall(r'‹\d+›', velho)); depois = sorted(re.findall(r'‹\d+›', novo))
+    if antes != depois: raise ValueError('links perdidos ou repetidos: ' + velho[:60])
+    return ''.join(h for c, h in ps[:a]) + expandir(novo, anc, prof == 0) + ''.join(h for c, h in ps[b + 1:])
+
+def modulo(n): return os.path.join(RAIZ, 'lexicons', f'bdbh-pt-batch-{n:03d}.js')
+
+def carregar(n):
+    t = open(modulo(n), encoding='utf-8').read(); k = f'window.ScripturaBDBHpt.batch{n:03d}='
+    i = t.index(k) + len(k); o, e = json.JSONDecoder().raw_decode(t, i); return t, i, e, o
+
+def salvar(n, o):
+    t, i, e, _ = carregar(n)
+    open(modulo(n), 'w', encoding='utf-8').write(t[:i] + json.dumps(o, ensure_ascii=False, indent=2) + t[e:])

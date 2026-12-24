@@ -1,0 +1,697 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L001",
+   "quando": "2026-12-24T15:25:29+00:00",
+   "resultado": {
+    "A": 49,
+    "P": 1,
+    "C": 10
+   },
+   "artigos": [
+    {
+     "o": 1,
+     "r": "A",
+     "nota": "א̈ = 1000 e ressalva sobre a época do AT preservados",
+     "fonte_sha": "95090dbb7767dc99",
+     "pt_antes": "c7e4e9f3e341fe88",
+     "pt_depois": "c7e4e9f3e341fe88",
+     "links": 0
+    },
+    {
+     "o": 2,
+     "r": "A",
+     "nota": "remissão única a II. אבה mantida",
+     "fonte_sha": "215950f6939a2ead",
+     "pt_antes": "afcb8f7ddbe0c7d7",
+     "pt_depois": "afcb8f7ddbe0c7d7",
+     "links": 1
+    },
+    {
+     "o": 3,
+     "r": "A",
+     "nota": "glosas, assírio abâbu e siglas Dl/AGl conferem",
+     "fonte_sha": "7ae86974ca97e930",
+     "pt_antes": "ca34d8d482919f88",
+     "pt_depois": "ca34d8d482919f88",
+     "links": 0
+    },
+    {
+     "o": 4,
+     "r": "A",
+     "nota": "preferência a √אנב, glosas e paralelo de Ct 6:11 conferem",
+     "fonte": [
+      "עֿדֶנּוּ traz rafe no lugar do holem; UXLC Jó 8:12: עֹדֶנּוּ"
+     ],
+     "fonte_sha": "bf974d9a49bf068e",
+     "pt_antes": "f6901010ea9b0226",
+     "pt_depois": "f6901010ea9b0226",
+     "links": 2
+    },
+    {
+     "o": 5,
+     "r": "A",
+     "nota": "duas acepções, JE/P e Ex 12:2 (primeiro mês, sem o termo) conferem",
+     "fonte_sha": "1f7db0ef06dbf26d",
+     "pt_antes": "b68410a05738032d",
+     "pt_depois": "b68410a05738032d",
+     "links": 10
+    },
+    {
+     "o": 6,
+     "r": "A",
+     "nota": "dupla remissão (אֲבִיגַיִל, II. אבה) na ordem",
+     "fonte_sha": "d7022b489c8e0b13",
+     "pt_antes": "0b6b42f889234f08",
+     "pt_depois": "0b6b42f889234f08",
+     "links": 2
+    },
+    {
+     "o": 7,
+     "r": "A",
+     "nota": "origem persa e eunuco de Assuero conferem",
+     "fonte_sha": "53289ed516f4ce89",
+     "pt_antes": "b6c5fef591d5d2e6",
+     "pt_depois": "b6c5fef591d5d2e6",
+     "links": 2
+    },
+    {
+     "o": 8,
+     "r": "P",
+     "nota": "tradução confere; link 149 (Ez 38:14) não traz אבד e destino certo não comprovável no UXLC",
+     "fonte": [
+      "'v. also Co 38:14': Ez 38:14 não contém אבד nem forma análoga evidente; conferir o número no impresso",
+      "'מִן־הָאָרֶץ א׳ הָסִיד' (Mq 7:2): UXLC traz חָסִיד, com ח"
+     ],
+     "fonte_sha": "3289cf527b0309ea",
+     "pt_antes": "ca299579ab29e2f0",
+     "pt_depois": "ca299579ab29e2f0",
+     "links": 225
+    },
+    {
+     "o": 9,
+     "r": "A",
+     "nota": "gênero entre colchetes, JE e nota de Barth conferem",
+     "fonte_sha": "236a11fcb85786cd",
+     "pt_antes": "41f0c7a66e8f23e8",
+     "pt_depois": "41f0c7a66e8f23e8",
+     "links": 2
+    },
+    {
+     "o": 10,
+     "r": "A",
+     "nota": "construto em Dt 22:3 e Kt de Pr 27:20 conferem",
+     "fonte_sha": "15bf4e3f37fef5e5",
+     "pt_antes": "15b18d6b61df45b0",
+     "pt_depois": "15b18d6b61df45b0",
+     "links": 7
+    },
+    {
+     "o": 11,
+     "r": "A",
+     "nota": "duas variantes e remissão a אבדון conferem",
+     "fonte_sha": "44a54ecdc72d8d9e",
+     "pt_antes": "730b13e8e673f8af",
+     "pt_depois": "730b13e8e673f8af",
+     "links": 1
+    },
+    {
+     "o": 12,
+     "r": "A",
+     "nota": "siríaco, construto e citação de Est 9:5 conferem",
+     "fonte_sha": "9fa613ed364b80cd",
+     "pt_antes": "7d826bfb6db64b89",
+     "pt_depois": "7d826bfb6db64b89",
+     "links": 2
+    },
+    {
+     "o": 13,
+     "r": "A",
+     "nota": "n.f. com ?, Kt/Qr de Pr 27:20 e paralelos שׁאול/מות/קבר conferem",
+     "fonte": [
+      "'cf. ܐܰܒܕܳܢܳܐ 𝔊 Jb 28:22': forma siríaca atribuída a 𝔊; provável 𝔖, conferir no impresso"
+     ],
+     "fonte_sha": "eb7730436646a0c4",
+     "pt_antes": "d996aa112c7d8f93",
+     "pt_depois": "d996aa112c7d8f93",
+     "links": 11
+    },
+    {
+     "o": 14,
+     "r": "A",
+     "nota": "regências com ל, sentidos bom/mau e exceções de לֹא/אַל conferem; Pr 1:10 legítimo",
+     "fonte_sha": "12b858a6a0bf5dd9",
+     "pt_antes": "2a472bbd3b66002a",
+     "pt_depois": "2a472bbd3b66002a",
+     "links": 63
+    },
+    {
+     "o": 15,
+     "r": "C",
+     "nota": "parêntese perdido, sinal = omitido e dois 'all' em inglês",
+     "edicoes": [
+      {
+       "de": "negativamente: ‹39›; cf. ‹40› acima",
+       "para": "negativamente: ‹39›; = cf. ‹40› acima",
+       "por": "sinal = da fonte omitido"
+      },
+      {
+       "de": "‹46› (‖ דַּל; objeto dos cuidados de Deus",
+       "para": "‹46› (‖ דַּל); objeto dos cuidados de Deus",
+       "por": "parêntese de fechamento omitido"
+      },
+      {
+       "de": "‹53› (all ‖ דַּל)",
+       "para": "‹53› (todos em paralelismo com דַּל)",
+       "por": "resíduo inglês 'all'"
+      },
+      {
+       "de": "‹67› (all ‖ עָנִי)",
+       "para": "‹67› (todos em paralelismo com עָנִי)",
+       "por": "resíduo inglês 'all'"
+      }
+     ],
+     "fonte": [
+      "'עָשׁיר' (Sl 49:3) sem o hireq de עָשִׁיר"
+     ],
+     "fonte_sha": "117a608a67980002",
+     "pt_antes": "c691c9d50362e20b",
+     "pt_depois": "1744ebb6aeac24b1",
+     "links": 70
+    },
+    {
+     "o": 16,
+     "r": "A",
+     "nota": "proposta de Wetzstein e tradução dupla de Símaco/𝔖 conferem",
+     "fonte_sha": "b16287be070ead07",
+     "pt_antes": "70ee6b84e43cf388",
+     "pt_depois": "70ee6b84e43cf388",
+     "links": 1
+    },
+    {
+     "o": 17,
+     "r": "A",
+     "nota": "árabe, assírio e paralelo כְּלֵי־גֹמֶא de Is 18:2 conferem",
+     "fonte_sha": "9944a6419382c393",
+     "pt_antes": "08dec9198a514ecf",
+     "pt_depois": "08dec9198a514ecf",
+     "links": 2
+    },
+    {
+     "o": 18,
+     "r": "C",
+     "nota": "'&' residual na lista de autores; demais propostas etimológicas conferem",
+     "edicoes": [
+      {
+       "de": "^{ZMG xl, 737} & cf. Sta",
+       "para": "^{ZMG xl, 737} e cf. Sta",
+       "por": "'&' inglês não traduzido"
+      }
+     ],
+     "fonte_sha": "0e0533af86015371",
+     "pt_antes": "8b4e2a3355dfae5c",
+     "pt_depois": "081c20f8150566b3",
+     "links": 0
+    },
+    {
+     "o": 19,
+     "r": "C",
+     "nota": "dois-pontos deslocavam Js 22:14 para Números; espaços após numeração das acepções",
+     "edicoes": [
+      {
+       "de": "(frequente em Números): ‹105›",
+       "para": "(frequente em Números) ‹105›",
+       "por": "os dois-pontos apresentavam Js 22:14 como exemplo de Números"
+      },
+      {
+       "de": "<b>2.</b>referindo-se a Deus",
+       "para": "<b>2.</b> referindo-se a Deus",
+       "por": "espaço ausente"
+      },
+      {
+       "de": "<b>6.</b>em sentido figurado",
+       "para": "<b>6.</b> em sentido figurado",
+       "por": "espaço ausente"
+      },
+      {
+       "de": "<b>7.</b>em sentido figurado",
+       "para": "<b>7.</b> em sentido figurado",
+       "por": "espaço ausente"
+      },
+      {
+       "de": "<b>8.</b>termo de",
+       "para": "<b>8.</b> termo de",
+       "por": "espaço ausente"
+      },
+      {
+       "de": "<b>9.</b>especificamente",
+       "para": "<b>9.</b> especificamente",
+       "por": "espaço ausente"
+      }
+     ],
+     "fonte_sha": "0b2d298b6d6c5a14",
+     "pt_antes": "58e246eb0aa14a7b",
+     "pt_depois": "c9f6beddcce86902",
+     "links": 186
+    },
+    {
+     "o": 20,
+     "r": "A",
+     "nota": "leitura אֲבִיאֵל, We אבי־בעל e divergência de Klo conferem",
+     "fonte_sha": "99339c949d4b55cf",
+     "pt_antes": "c782a0fcce5f1901",
+     "pt_depois": "c782a0fcce5f1901",
+     "links": 3
+    },
+    {
+     "o": 21,
+     "r": "A",
+     "nota": "formas fenícias, crítica a Nöldeke e dois personagens conferem",
+     "fonte_sha": "387ad7dba6b23576",
+     "pt_antes": "1f8b346626c10dac",
+     "pt_depois": "1f8b346626c10dac",
+     "links": 3
+    },
+    {
+     "o": 22,
+     "r": "A",
+     "nota": "forma samaritana אביסף e variante אֶבְיָסָף nos três versículos de 1 Cr",
+     "fonte_sha": "5038d652fc094a85",
+     "pt_antes": "f2692bbafbc59931",
+     "pt_depois": "f2692bbafbc59931",
+     "links": 4
+    },
+    {
+     "o": 23,
+     "r": "C",
+     "nota": "17:25 é de 2 Samuel, não de 1 Crônicas",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "II Samuel 17:25",
+       "tipo": "contexto",
+       "por": "2 Sm 17:25 traz אֲבִיגַל בַּת־נָחָשׁ, irmã de Zeruia; 1 Cr 17:25 não traz o nome"
+      }
+     ],
+     "fonte_sha": "e0aa664d87edd3ab",
+     "pt_antes": "aabb6bb9d8bb53fb",
+     "pt_depois": "aabb6bb9d8bb53fb",
+     "links": 17
+    },
+    {
+     "o": 24,
+     "r": "A",
+     "nota": "glosa 'juiz' e cinco citações de Números conferem",
+     "fonte_sha": "b1b5d43b937d6123",
+     "pt_antes": "03fb18dda1fddcd0",
+     "pt_depois": "03fb18dda1fddcd0",
+     "links": 5
+    },
+    {
+     "o": 25,
+     "r": "A",
+     "nota": "sabeu אבידע e ידעאב conferem",
+     "fonte_sha": "43b1bd6ae51ce24b",
+     "pt_antes": "c1083d569e7cd727",
+     "pt_depois": "c1083d569e7cd727",
+     "links": 2
+    },
+    {
+     "o": 26,
+     "r": "A",
+     "nota": "oito homônimos; variantes אֲבִיָּם, אֲבִי, אֲבִיָּה e grego conferem",
+     "fonte_sha": "072dd04794c87af5",
+     "pt_antes": "571d7539a9cdb766",
+     "pt_depois": "571d7539a9cdb766",
+     "links": 38
+    },
+    {
+     "o": 27,
+     "r": "A",
+     "nota": "glosa e + 7 ocorrências; Ex 6:23 contém אביהוא",
+     "fonte_sha": "adf9263b8ba4992f",
+     "pt_antes": "62b8056b049c454d",
+     "pt_depois": "62b8056b049c454d",
+     "links": 5
+    },
+    {
+     "o": 28,
+     "r": "A",
+     "nota": "remissões a הוֹד e עַמִּיהוּד conferem",
+     "fonte_sha": "ae9384641580d3f6",
+     "pt_antes": "513f8beea852a720",
+     "pt_depois": "513f8beea852a720",
+     "links": 3
+    },
+    {
+     "o": 29,
+     "r": "A",
+     "nota": "variantes com ה em 2 Cr 11:18 e 1 Cr 2:29 confirmadas no UXLC",
+     "fonte_sha": "bbda6d35b0537b3d",
+     "pt_antes": "b9a1c7e3ae715efd",
+     "pt_depois": "b9a1c7e3ae715efd",
+     "links": 8
+    },
+    {
+     "o": 30,
+     "r": "A",
+     "nota": "filiação a Saaraim e glosa conferem",
+     "fonte_sha": "ac249ad0b238073a",
+     "pt_antes": "d70af0b0d8b49db0",
+     "pt_depois": "d70af0b0d8b49db0",
+     "links": 1
+    },
+    {
+     "o": 31,
+     "r": "A",
+     "nota": "artigo entre parênteses e remissão de אֲבִיָּם conferem",
+     "fonte_sha": "f677fc2f77de4a13",
+     "pt_antes": "110274daeab0a834",
+     "pt_depois": "110274daeab0a834",
+     "links": 3
+    },
+    {
+     "o": 32,
+     "r": "A",
+     "nota": "sabeu, ʿAṯtar e remissão a עַשְׁתֹּרֶת conferem",
+     "fonte_sha": "98759b4fb9c7e781",
+     "pt_antes": "a107ee3bd102356d",
+     "pt_depois": "a107ee3bd102356d",
+     "links": 3
+    },
+    {
+     "o": 33,
+     "r": "C",
+     "nota": "substituição dos nomes filisteus estava invertida",
+     "edicoes": [
+      {
+       "de": "um nome filisteu mais conhecido foi substituído por outro menos conhecido",
+       "para": "um nome filisteu mais conhecido posto no lugar de outro menos conhecido",
+       "por": "sentido invertido: o nome mais conhecido substituiu o menos conhecido"
+      }
+     ],
+     "fonte_sha": "f41f72b0ea193e6c",
+     "pt_antes": "79106adf15f9a6c2",
+     "pt_depois": "2a423530b90c0695",
+     "links": 17
+    },
+    {
+     "o": 34,
+     "r": "C",
+     "nota": "'otherwise' omitido na nota sobre 1 Rs 4:11",
+     "edicoes": [
+      {
+       "de": "talvez se trate de personagem desconhecido;",
+       "para": "talvez se trate de personagem de resto desconhecido;",
+       "por": "'otherwise unknown': qualificador omitido"
+      }
+     ],
+     "fonte_sha": "89dd63a0d391edd1",
+     "pt_antes": "5246faeddb9b09de",
+     "pt_depois": "4c4211d0bdd8b779",
+     "links": 11
+    },
+    {
+     "o": 35,
+     "r": "A",
+     "nota": "glosa 'deleite' e quatro citações de Juízes conferem",
+     "fonte_sha": "acb542087caf11bd",
+     "pt_antes": "15ecf5901d93748f",
+     "pt_depois": "15ecf5901d93748f",
+     "links": 4
+    },
+    {
+     "o": 36,
+     "r": "A",
+     "nota": "etimologia de Lagarde, 𝔊 e 'lâmpada' em 2 Sm 21:17 conferem",
+     "fonte_sha": "11f597550096da1e",
+     "pt_antes": "ff7a87fc8fe96c50",
+     "pt_depois": "ff7a87fc8fe96c50",
+     "links": 9
+    },
+    {
+     "o": 37,
+     "r": "A",
+     "nota": "forma אִיעֶזֶר de Nm 26:30 e irmã de Gileade conferem",
+     "fonte_sha": "e5561c4e681b77d1",
+     "pt_antes": "76dc549a366bf4a0",
+     "pt_depois": "76dc549a366bf4a0",
+     "links": 9
+    },
+    {
+     "o": 38,
+     "r": "A",
+     "nota": "gentílico e forma אִיעֶזְרִי de Nm 26:30 conferem",
+     "fonte_sha": "0d766721c8b45ace",
+     "pt_antes": "b1a78a7e0ad28d65",
+     "pt_depois": "b1a78a7e0ad28d65",
+     "links": 4
+    },
+    {
+     "o": 39,
+     "r": "A",
+     "nota": "'o Excelso', (?) de Aburamu e dois personagens conferem",
+     "fonte_sha": "729cb2117af5871d",
+     "pt_antes": "e31c719e8d4e2dec",
+     "pt_depois": "e31c719e8d4e2dec",
+     "links": 9
+    },
+    {
+     "o": 40,
+     "r": "A",
+     "nota": "hipótese de Halévy (אביר, Gn 49:24; Is 41:21) e lista de Sisaque conferem",
+     "fonte_sha": "9ce56189ab5f0a5f",
+     "pt_antes": "ff13385257b3a589",
+     "pt_depois": "ff13385257b3a589",
+     "links": 12
+    },
+    {
+     "o": 41,
+     "r": "A",
+     "nota": "interrogação da etimologia שׁגג preservada",
+     "fonte_sha": "f717c181c3e086e9",
+     "pt_antes": "da54e70edad0efe3",
+     "pt_depois": "da54e70edad0efe3",
+     "links": 5
+    },
+    {
+     "o": 42,
+     "r": "A",
+     "nota": "duas glosas, dúvida de Jó 36:19 e 𝔊 conferem",
+     "fonte_sha": "a427ef37944ae87a",
+     "pt_antes": "e9a6a95538bb4420",
+     "pt_depois": "e9a6a95538bb4420",
+     "links": 11
+    },
+    {
+     "o": 43,
+     "r": "A",
+     "nota": "sabeu אבשור e assírio Abudûru conferem",
+     "fonte_sha": "3ebbdb8d4c201f59",
+     "pt_antes": "ff2f8674d2d1fe86",
+     "pt_depois": "ff2f8674d2d1fe86",
+     "links": 2
+    },
+    {
+     "o": 44,
+     "r": "A",
+     "nota": "emendas de 2 Sm 20:6 (יואב) e 20:7 (inserir אבישׁי) conferem",
+     "fonte_sha": "e657fe257ff36176",
+     "pt_antes": "8c6db40051480f84",
+     "pt_depois": "8c6db40051480f84",
+     "links": 11
+    },
+    {
+     "o": 45,
+     "r": "C",
+     "nota": "1 Rs 2:2 não menciona Absalão; é 2:28",
+     "refs": [
+      {
+       "n": 17,
+       "alvo": "I Kings 2:28",
+       "tipo": "emenda",
+       "por": "em 1 Reis, אבשלום só ocorre em 1:6, 2:7 e 2:28; os dois primeiros já estão citados"
+      }
+     ],
+     "fonte": [
+      "'1 K 2:7, 2': número truncado, por 2:28"
+     ],
+     "fonte_sha": "2783cef625a2821f",
+     "pt_antes": "184d588fb543be6e",
+     "pt_depois": "184d588fb543be6e",
+     "links": 19
+    },
+    {
+     "o": 46,
+     "r": "C",
+     "nota": "'ler-se' incorreto; '2 S 1' une a sigla ao 1 de 1 Reis",
+     "edicoes": [
+      {
+       "de": "(ler-se אב׳ בן־אחמלך assim",
+       "para": "(leia-se אב׳ בן־אחמלך, assim",
+       "por": "forma verbal incorreta"
+      }
+     ],
+     "refs": [
+      {
+       "n": 8,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "a fonte diz '22 times 2 S, 1 K, 1 Ch'; o 1 pertence a 1 Reis, não é capítulo de 2 Samuel"
+      }
+     ],
+     "fonte_sha": "1e4d8647bd0b8e5c",
+     "pt_antes": "c3a7129cf2b57e9b",
+     "pt_depois": "74d6ac599cd35782",
+     "links": 8
+    },
+    {
+     "o": 47,
+     "r": "A",
+     "nota": "Kt de 1 Sm 25:18 e dupla remissão conferem",
+     "fonte_sha": "fefb8687c7c8b788",
+     "pt_antes": "42f7969b2fb6ace2",
+     "pt_depois": "42f7969b2fb6ace2",
+     "links": 3
+    },
+    {
+     "o": 48,
+     "r": "C",
+     "nota": "derivação de אָבָה confundida com complemento de 'necessidade'",
+     "edicoes": [
+      {
+       "de": "consideram-na substantivo: <i>necessidade</i> de אָבָה;",
+       "para": "consideram-na um substantivo, <i>necessidade</i>, derivado de אָבָה;",
+       "por": "'from אָבָה' indica derivação; o texto dizia 'necessidade de אָבָה'"
+      }
+     ],
+     "fonte_sha": "cbec614be817a702",
+     "pt_antes": "aa2dff0eeb624217",
+     "pt_depois": "590a121eba51cb23",
+     "links": 2
+    },
+    {
+     "o": 49,
+     "r": "A",
+     "nota": "comparação de Delitzsch e 'duvidoso' conferem",
+     "fonte_sha": "c7ac5e3c343c36a9",
+     "pt_antes": "e49f4ed18be1cf5e",
+     "pt_depois": "e49f4ed18be1cf5e",
+     "links": 0
+    },
+    {
+     "o": 50,
+     "r": "A",
+     "nota": "erro provável por טבחת e grego de 𝔊 conferem",
+     "fonte_sha": "4df111244c144090",
+     "pt_antes": "320e23dfdd5fa5af",
+     "pt_depois": "320e23dfdd5fa5af",
+     "links": 2
+    },
+    {
+     "o": 51,
+     "r": "A",
+     "nota": "remissão a II. בטח confere",
+     "fonte_sha": "d7acfc85831a6af5",
+     "pt_antes": "214f4037215a82a8",
+     "pt_depois": "214f4037215a82a8",
+     "links": 1
+    },
+    {
+     "o": 52,
+     "r": "A",
+     "nota": "três remissões e 1 Rs 21:29 conferem",
+     "fonte_sha": "ac671eed3980070d",
+     "pt_antes": "4c4a3416dad97015",
+     "pt_depois": "4c4a3416dad97015",
+     "links": 4
+    },
+    {
+     "o": 53,
+     "r": "A",
+     "nota": "remissão a אֲבִיָּהוּ sob II. אבה",
+     "fonte_sha": "c6e248fa1f047adf",
+     "pt_antes": "07a5ca268a76cba1",
+     "pt_depois": "07a5ca268a76cba1",
+     "links": 2
+    },
+    {
+     "o": 54,
+     "r": "A",
+     "nota": "remissão a אֲבִיעֶזֶר sob II. אבה",
+     "fonte_sha": "e51772f97a2d3fab",
+     "pt_antes": "28a5ad6a9c73073e",
+     "pt_depois": "28a5ad6a9c73073e",
+     "links": 2
+    },
+    {
+     "o": 55,
+     "r": "A",
+     "nota": "remissão a אֲבִיָּהוּ; lema com ה final intacto",
+     "fonte_sha": "e5ae71ae1f8bbfdc",
+     "pt_antes": "c66c0e873f4f9ebf",
+     "pt_depois": "c66c0e873f4f9ebf",
+     "links": 2
+    },
+    {
+     "o": 56,
+     "r": "A",
+     "nota": "remissão a אֲבִיחַיִל, com ח, intacta",
+     "fonte_sha": "23463442cf94d721",
+     "pt_antes": "2ae5cb960053831c",
+     "pt_depois": "2ae5cb960053831c",
+     "links": 2
+    },
+    {
+     "o": 57,
+     "r": "A",
+     "nota": "dois lemas remetidos a I. אָבָה",
+     "fonte_sha": "ff6dc5d2b335d808",
+     "pt_antes": "0aed244f921cae3c",
+     "pt_depois": "0aed244f921cae3c",
+     "links": 1
+    },
+    {
+     "o": 58,
+     "r": "A",
+     "nota": "lema com ם final remetido a אֲבִיָּהוּ",
+     "fonte_sha": "9bb30c512701a218",
+     "pt_antes": "8630188396b713ef",
+     "pt_depois": "8630188396b713ef",
+     "links": 2
+    },
+    {
+     "o": 59,
+     "r": "A",
+     "nota": "remissão a אֲבִיאָסָף confere",
+     "fonte_sha": "43cfa5aa749f833e",
+     "pt_antes": "e7a2bdd585fb5c41",
+     "pt_depois": "e7a2bdd585fb5c41",
+     "links": 2
+    },
+    {
+     "o": 60,
+     "r": "C",
+     "nota": "glosas conferem; Jz 7:3 corrigido para 7:13",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "Judges 7:13",
+       "tipo": "emenda",
+       "por": "Jz 7:13 traz מִתְהַפֵּךְ (Hitpael de הפך), única ocorrência no livro; 7:3 não traz a raiz"
+      }
+     ],
+     "fonte": [
+      "'הִתִהַפֵּךְ' com vocalização anômala, por הִתְהַפֵּךְ",
+      "'Ju 7:3' por 7:13"
+     ],
+     "fonte_sha": "2b8f3d52e6abed13",
+     "pt_antes": "2930a6302ed9f9e4",
+     "pt_depois": "2930a6302ed9f9e4",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

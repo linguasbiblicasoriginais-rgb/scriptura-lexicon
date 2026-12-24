@@ -18,7 +18,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 302,
@@ -33,7 +34,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 303,
@@ -48,7 +50,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 304,
@@ -63,7 +66,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 305,
@@ -78,7 +82,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 306,
@@ -93,7 +98,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 307,
@@ -108,7 +114,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 308,
@@ -123,7 +130,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 309,
@@ -138,7 +146,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 310,
@@ -153,14 +162,15 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 311,
       "headword": "אָח³",
       "ref": "BDB, אָח³",
       "preview": "אָח³: interjeição ah!, ai!; variantes e crítica textual.",
-      "html": "† III. <big><span dir=\"rtl\">אָח</span></big>  <strong>interjeição (</strong>onomatopeia<strong>) ah! ai!</strong> <a data-ref=\"Ezekiel 6:11\" href=\"/Ezekiel.6.11\">Ez 6:11</a>; <a data-ref=\"Ezekiel 21:20\" href=\"/Ezekiel.21.20\">21:20</a>. Na terceira acepção, <span dir=\"rtl\">אָח</span> <a data-ref=\"Ezekiel 18:10\" href=\"/Ezekiel.18.10\">Ez 18:10</a> (erro textual). <a data-ref=\"Ezekiel 18:10\" href=\"/Ezekiel.18.10\">Ez 18:10</a> <span dir=\"rtl\">אָח</span> é um vocábulo sem sentido (<em>vox nihili</em>) (ditografia a partir do vocábulo seguinte <span dir=\"rtl\">אחד</span>: ver comentários); em <a data-ref=\"Ezekiel 21:10\" href=\"/Ezekiel.21.10\">21:10</a> também é duvidoso (𝔊 εὖ); leia-se <span dir=\"rtl\">אַךְ</span> Ew Hi Sm Toy, <span dir=\"rtl\">חַדָּה</span> Co Berthol, <span dir=\"rtl\">אַתְּ</span> Oort Krae.",
+      "html": "† III. <big><span dir=\"rtl\">אָח</span></big>  <strong>interjeição (</strong>onomatopeia<strong>) ah! ai!</strong> <a data-ref=\"Ezekiel 6:11\" href=\"/Ezekiel.6.11\">Ez 6:11</a>; <a data-ref=\"Ezekiel 21:20\" href=\"/Ezekiel.21.20\">21:20</a>. III. <span dir=\"rtl\">אָח</span> <a data-ref=\"Ezekiel 18:10\" href=\"/Ezekiel.18.10\">Ez 18:10</a> (erro textual). <a data-ref=\"Ezekiel 18:10\" href=\"/Ezekiel.18.10\">Ez 18:10</a> <span dir=\"rtl\">אָח</span> é um vocábulo sem sentido (<em>vox nihili</em>) (ditografia a partir do vocábulo seguinte <span dir=\"rtl\">אחד</span>: ver comentários); em <a data-ref=\"Ezekiel 21:10\" href=\"/Ezekiel.21.10\">21:10</a> também é duvidoso (𝔊 εὖ); leia-se <span dir=\"rtl\">אַךְ</span> Ew Hi Sm Toy, <span dir=\"rtl\">חַדָּה</span> Co Berthol, <span dir=\"rtl\">אַתְּ</span> Oort Krae.",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -168,14 +178,15 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 312,
       "headword": "אַחֲלַי",
       "ref": "BDB, אַחֲלַי",
       "preview": "אַחֲלַי: interjeição optativa, ah, quem dera!; morfologia conjectural.",
-      "html": "† <big><span dir=\"rtl\">אַחֲלַי</span></big>  <a data-ref=\"Psalms 119:5\" href=\"/Psalms.119.5\">ψ 119:5</a> e <span dir=\"rtl\">אַחֲלֵי</span> <a data-ref=\"II Kings 5:3\" href=\"/II_Kings.5.3\">2 K 5:3</a> <strong>(</strong>talvez proveniente de <span dir=\"rtl\">אָח</span> (terceira acepção) e <span dir=\"rtl\">לַי</span> = aramaico <span dir=\"rtl\">לְוַי</span> = <span dir=\"rtl\">לוּ</span>: a pontuação divergente deve-se, sem dúvida, ao tratamento da palavra pelos responsáveis pela vocalização como substantivo = <em>desejo</em>, com sufixo e no estado construto: «<em>meu desejo</em> é que» etc.; cf. Ki a respeito de <a data-ref=\"Psalms 119\" href=\"/Psalms.119\">ψ 119</a> <span dir=\"rtl\">תְּחִנּוֹתַי וּבַקָּשׁוֹתַי</span><strong>)</strong>, <strong>ah, quem dera!</strong> (𝔊 ὄφελον).",
+      "html": "† <big><span dir=\"rtl\">אַחֲלַי</span></big>  <a data-ref=\"Psalms 119:5\" href=\"/Psalms.119.5\">ψ 119:5</a> e <span dir=\"rtl\">אַחֲלֵי</span> <a data-ref=\"II Kings 5:3\" href=\"/II_Kings.5.3\">2 K 5:3</a> <strong>(</strong>talvez proveniente de III. <span dir=\"rtl\">אָח</span> e <span dir=\"rtl\">לַי</span> = aramaico <span dir=\"rtl\">לְוַי</span> = <span dir=\"rtl\">לוּ</span>: a pontuação divergente deve-se, sem dúvida, ao tratamento da palavra pelos responsáveis pela vocalização como substantivo = <em>desejo</em>, com sufixo e no estado construto: «<em>meu desejo</em> é que» etc.; cf. Ki a respeito de <a data-ref=\"Psalms 119\" href=\"/Psalms.119\">ψ 119</a> <span dir=\"rtl\">תְּחִנּוֹתַי וּבַקָּשׁוֹתַי</span><strong>)</strong>, <strong>ah, quem dera!</strong> (𝔊 ὄφελον).",
       "translation_status": "TRADUCAO_INTEGRAL",
       "collation_status": "COLACIONADO",
       "validation_status": "VALIDADO_ESTATICAMENTE",
@@ -183,7 +194,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 313,
@@ -198,7 +210,8 @@ window.ScripturaBDBHpt.batch004={
       "publication_status": "PUBLICADO_ORIGEM",
       "integration_status": "NAO_INTEGRADO",
       "source_blob_sha": "a190031a079763f4bb8cd489a7b2edaf9f4d6b6a",
-      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md"
+      "editorial_evidence": "relatorios/bdbh-pt-2026-11-16-ordinais-00301-00313.md",
+      "review_status": "REVISAO_E_AUDITORIA_COMBINADAS"
     },
     {
       "ordinal": 314,

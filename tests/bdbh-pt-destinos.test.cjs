@@ -20,7 +20,18 @@ for(const f of overlays){
 const c=context(bdbh);
 const aramaic=context(manifest.filter(f=>/lexicons\/bdba-batch-/.test(f)));
 const sources=lex=>Object.values(lex.ScripturaLexicons).flatMap(m=>m.sourceRecords||[]);
+const cards=new Set();
 const src=sources(c),headwords=new Set([...src,...sources(aramaic)].map(r=>r.source_ref));
+// O leitor de remissões calcula o cartão a partir da referência: a fórmula deve valer para todos os verbetes.
+for(const [lex,prefix,files] of [[c,"entry-bdbh-",/lexicons\/bdbh-batch-/],[aramaic,"entry-bdba-",/lexicons\/bdba-batch-/]]){
+  const text=manifest.filter(f=>files.test(f)).map(read).join("");
+  for(const {source_ref} of sources(lex)){
+    const id=prefix+require("node:crypto").createHash("sha256").update(source_ref).digest("hex").slice(0,20);
+    cards.add(id);
+  }
+  const real=new Set(text.match(new RegExp(prefix+"[0-9a-f]{20}","g")));
+  for(const id of cards)if(id.startsWith(prefix))assert.ok(real.has(id),"cartão inexistente: "+id);
+}
 const destinos=c.ScripturaBDBHptDestinos;
 // 2. Versículos realmente existentes no UXLC.
 const uxlc=context(fs.readdirSync("scriptures/texts").filter(f=>/^uxlc-.*\.js$/.test(f)).map(f=>"scriptures/texts/"+f));
