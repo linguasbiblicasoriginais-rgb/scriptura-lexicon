@@ -1,0 +1,156 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A05",
+   "quando": "2026-12-24T15:35:32+00:00",
+   "resultado": {
+    "A": 7,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 451,
+     "r": "A",
+     "nota": "três acepções conferem; remissões 9–14 vão corretamente para Ezequiel",
+     "fonte": [
+      "\"Ex 29:5\" por Ez 29:5; os números seguintes (34:5, 8, 10; 39:4; 35:12) herdam Ezequiel"
+     ],
+     "fonte_sha": "0dffeaf30d9079ea",
+     "pt_antes": "dab3a18117e09e45",
+     "pt_depois": "dab3a18117e09e45",
+     "links": 19
+    },
+    {
+     "o": 454,
+     "r": "A",
+     "nota": "formas com sufixo, 21 e 3 ocorrências e aposição a קֶמַח conferem",
+     "fonte": [
+      "\"Gn 40:7\" por Gn 40:17",
+      "\"21 textual\", \"3 textual\" por 21 t., 3 t.",
+      "\"Is 62:8 appl.; to honey\": \"appl.\" repetido e fora de lugar"
+     ],
+     "fonte_sha": "7b7db94e5b128ec4",
+     "pt_antes": "8ddde1722d70a5ca",
+     "pt_depois": "8ddde1722d70a5ca",
+     "links": 38
+    },
+    {
+     "o": 462,
+     "r": "A",
+     "nota": "línguas árabe e aramaico, plurais e paralelos com כֹּרְמִים conferem",
+     "fonte_sha": "9a0e290ae4340790",
+     "pt_antes": "3e433a9d21f1f0c5",
+     "pt_depois": "3e433a9d21f1f0c5",
+     "links": 9
+    },
+    {
+     "o": 469,
+     "r": "A",
+     "nota": "\">\" vertido como \"preferível a\"; Hi e Now junto da hipótese certa",
+     "fonte_sha": "023918d0b113f010",
+     "pt_antes": "1ea4a754846681c0",
+     "pt_depois": "1ea4a754846681c0",
+     "links": 1
+    },
+    {
+     "o": 471,
+     "r": "C",
+     "nota": "Rt 1.13 separado da explicação de 2Rs 6.27; restante confere",
+     "edicoes": [
+      {
+       "de": "dificilmente como Ew^{§ 355b}): ‹24› אַל בְּנֹתַי",
+       "para": "dificilmente como Ew^{§ 355b}); ‹24› אַל בְּנֹתַי",
+       "por": "os dois-pontos faziam de Rt 1.13 ilustração da explicação dada a 2Rs 6.27; na fonte é outro exemplo da lista"
+      }
+     ],
+     "fonte": [
+      "\"Capp 𝔊 𝔙 𝔗 𝔅\": a sigla 𝔅 é duvidosa na fonte digital"
+     ],
+     "impresso": "Acepção b (Pr 12.28): conferir a última sigla em \"Capp 𝔊 𝔙 𝔗 𝔅\" (𝔅, 𝔖 ou outra).",
+     "fonte_sha": "ef1c4de9f69be450",
+     "pt_antes": "ac14cd9d910b1ef9",
+     "pt_depois": "6e71a3ec96016e65",
+     "links": 45
+    },
+    {
+     "o": 472,
+     "r": "C",
+     "nota": "número verbal em Gn 39.20 e 1Sm 14.10,12; \"על twice\" religado a Jr 10.25",
+     "edicoes": [
+      {
+       "de": "«puseram-no <i>na</i> prisão»",
+       "para": "«e o pôs <i>na</i> prisão»",
+       "por": "וַיִּתְּנֵהוּ é singular (sujeito: o senhor de José); \"put him\" não é plural"
+      },
+      {
+       "de": "«sobe עָלֵינוּ»",
+       "para": "«subi עָלֵינוּ»",
+       "por": "1Sm 14.10 traz o imperativo plural עֲלוּ"
+      },
+      {
+       "de": "«sobe אֵלֵינוּ»",
+       "para": "«subi אֵלֵינוּ»",
+       "por": "1Sm 14.12 traz o imperativo plural עֲלוּ"
+      },
+      {
+       "de": "‹291› (‹292›) על, duas vezes.",
+       "para": "‹291› (‹292› על, duas vezes).",
+       "por": "על ocorre duas vezes em Jr 10.25; Sl 79.6 tem אֶל e depois עַל; o parêntese fechava cedo demais"
+      }
+     ],
+     "fonte": [
+      "\"(Je 10:25) על twice)\": parêntese fechado antes da hora",
+      "\"Ho 2:17\" por Hg 2:17",
+      "\"הִחְפַּלֵּל\" por הִתְפַּלֵּל (Gn 20:17)",
+      "\"אֵל־בֵּינוֹת\" por אֶל־בֵּינוֹת (Ez 10:2)",
+      "\"וְעֶל\" por וְעַל (2 S 2:9)",
+      "\"וְלֹאפַחְדָּתִי\" sem espaço depois de וְלֹא (Je 2:19)",
+      "\"5 textual\" por 5 t."
+     ],
+     "fonte_sha": "0510e1b1121bf4d6",
+     "pt_antes": "938c5367afe3b77b",
+     "pt_depois": "0c45f15fee291f31",
+     "links": 303
+    },
+    {
+     "o": 476,
+     "r": "A",
+     "nota": "exceções ao artigo, contagens e formas com כְּ e לְ conferem",
+     "fonte_sha": "731d6adc04106b4a",
+     "pt_antes": "cd50f3fcdbc8dc9f",
+     "pt_depois": "cd50f3fcdbc8dc9f",
+     "links": 90
+    },
+    {
+     "o": 479,
+     "r": "A",
+     "nota": "quatro teorias, atribuições a Thes, De, Nö, Ew, Di, Nes e Lag conferem",
+     "fonte": [
+      "\"σἐβασμα\" com sinal errado, por σέβασμα"
+     ],
+     "fonte_sha": "f496263757f37b92",
+     "pt_antes": "f1a1c71b0b2cab2f",
+     "pt_depois": "f1a1c71b0b2cab2f",
+     "links": 5
+    },
+    {
+     "o": 480,
+     "r": "A",
+     "nota": "sete acepções, fontes J/E/P/D e grafias divergentes de manuscritos conferem",
+     "fonte": [
+      "\"ארוי אל\" por ארזי אל (ψ 80:11)",
+      "\"אלהי חרוחת\" por אלהי הרוחת (Nu 27:16)",
+      "\"עלאיון\" por עליון",
+      "\"אִל אחר\" por אֵל אחר (Ex 34:14)",
+      "\"ἂρχων ἒθνων\" com sinais errados, por ἄρχων ἐθνῶν"
+     ],
+     "fonte_sha": "070655292f34f312",
+     "pt_antes": "d62abd9c9f0713d0",
+     "pt_depois": "d62abd9c9f0713d0",
+     "links": 181
+    }
+   ]
+  }
+ ]
+}

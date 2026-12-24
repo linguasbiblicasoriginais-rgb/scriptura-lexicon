@@ -1,0 +1,877 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L011",
+   "quando": "2026-12-24T15:31:25+00:00",
+   "resultado": {
+    "A": 38,
+    "C": 30
+   },
+   "artigos": [
+    {
+     "o": 481,
+     "r": "A",
+     "nota": "sentidos 1–2, Hc 1:11 e a remissão a Êx 34:6 (אל) conferem",
+     "fonte": [
+      "vírgula duplicada após ܐܰܠܳܗܳܐ,,"
+     ],
+     "fonte_sha": "d7e6ec6a4172f010",
+     "pt_antes": "c1a199c4aeb4aa68",
+     "pt_depois": "c1a199c4aeb4aa68",
+     "links": 20
+    },
+    {
+     "o": 482,
+     "r": "C",
+     "nota": "Is² e Is³ não são capítulos; Dt 29:13 e remissão a אֵל corrigidos",
+     "edicoes": [
+      {
+       "de": "como sujeito ou objeto, é empregado",
+       "para": "como sujeito ou objeto é empregado",
+       "por": "vírgula separava sujeito e verbo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 110,
+       "alvo": "BDB, אֵל⁴",
+       "tipo": "lexico",
+       "por": "a acepção 5 (o que pertence a Deus) está no substantivo II. אֵל; אֵל³ é só remissão"
+      },
+      {
+       "n": 295,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías (9 ocorrências), depois de Is 35:4"
+      },
+      {
+       "n": 309,
+       "alvo": "Deuteronomy 29:12",
+       "tipo": "versificacao",
+       "por": "והוא יהיה לך לאלהים está em 29:12 no UXLC; 29:13 não traz a expressão"
+      },
+      {
+       "n": 396,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is³ = camada posterior de Isaías; Isaías 3 não traz אלהי ישראל e seguem 24:15; 37:16"
+      },
+      {
+       "n": 400,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías; Isaías 2 não traz אלהי ישראל e segue 41:17"
+      },
+      {
+       "n": 504,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "Is² = Segundo Isaías (29 ocorrências); Isaías 2 não comporta esse número"
+      }
+     ],
+     "fonte": [
+      "«(ε)» após Gn 31:42, provavelmente (E)",
+      "«Is 2» e «Is 3» por Is² e Is³ (sobrescrito perdido)",
+      "«1 S 4:3» por 1Sm 4:8",
+      "link de «ψ 86:3» aponta para 86:8, que é o versículo certo"
+     ],
+     "fonte_sha": "a8a013e6b9ebcee2",
+     "pt_antes": "7a1a517813eafebc",
+     "pt_depois": "2987c7a4abf683f7",
+     "links": 523
+    },
+    {
+     "o": 483,
+     "r": "C",
+     "nota": "Eldade = אֱלִידָד de Nm 34:21, príncipe de Benjamim; siglas conferem",
+     "resumo": "אֶלְדָּד: n. próprio masc., “Deus amou”; um dos anciãos, provavelmente o mesmo que אֱלִידָד.",
+     "fonte_sha": "0feb28763e61753c",
+     "pt_antes": "cbf610fdcacb0c23",
+     "pt_depois": "cbf610fdcacb0c23",
+     "links": 4
+    },
+    {
+     "o": 484,
+     "r": "C",
+     "nota": "interrogação da etimologia e árabe دعا mantidos",
+     "resumo": "אֶלְדָּעָה: n. próprio masc., “Deus chamou”?; filho de Midiã.",
+     "fonte_sha": "52c616333b3847e6",
+     "pt_antes": "e84a7e1c56783c95",
+     "pt_depois": "e84a7e1c56783c95",
+     "links": 2
+    },
+    {
+     "o": 485,
+     "r": "C",
+     "nota": "gadita e coreíta conferem; Elzabade está em 1Cr 12:13",
+     "resumo": "אֶלְזָבָד: n. próprio masc., “Deus deu”; um gadita de Davi e um coreíta.",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "I Chronicles 12:13",
+       "tipo": "versificacao",
+       "por": "אֶלְזָבָד está em I Chronicles 12:13 no UXLC; a fonte usa a outra numeração de 1Cr 12"
+      }
+     ],
+     "fonte_sha": "d5d9387d7efe1590",
+     "pt_antes": "a48c7b151d934c6e",
+     "pt_depois": "a48c7b151d934c6e",
+     "links": 2
+    },
+    {
+     "o": 486,
+     "r": "C",
+     "nota": "pares 2Sm/1Cr e assírio de COT em Gn 10:18 conferem",
+     "resumo": "אֶלְחָנָן: n. próprio masc., “Deus foi gracioso”; dois dos chefes de Davi.",
+     "fonte_sha": "1e6af2e8e2ddf457",
+     "pt_antes": "79d7688e884f56b1",
+     "pt_depois": "79d7688e884f56b1",
+     "links": 5
+    },
+    {
+     "o": 487,
+     "r": "C",
+     "nota": "seis portadores; «v 19» é versículo; gadita em 1Cr 12:10",
+     "resumo": "אֱלִיאָב: n. próprio masc., “Deus é pai”; príncipes de Zebulom e Rúben, irmão de Davi e outros.",
+     "refs": [
+      {
+       "n": 23,
+       "alvo": "I Chronicles 12:10",
+       "tipo": "versificacao",
+       "por": "אֱלִיאָב está em I Chronicles 12:10 no UXLC; a fonte usa a outra numeração de 1Cr 12"
+      }
+     ],
+     "fonte_sha": "f50cc8a0ccb10b8f",
+     "pt_antes": "83c29e919a7d2706",
+     "pt_depois": "83c29e919a7d2706",
+     "links": 26
+    },
+    {
+     "o": 488,
+     "r": "C",
+     "nota": "«somente em Crônicas» e coatita = אֱלִיאָב; Eliel em 1Cr 12:12",
+     "resumo": "אֱלִיאֵל: n. próprio masc., “Ēl é Deus” ou “meu Deus é Deus”; chefes e levitas, só em Crônicas.",
+     "refs": [
+      {
+       "n": 3,
+       "alvo": "I Chronicles 12:12",
+       "tipo": "versificacao",
+       "por": "אֱלִיאֵל está em I Chronicles 12:12 no UXLC; a fonte usa a outra numeração de 1Cr 12"
+      }
+     ],
+     "fonte_sha": "6acf8ff160079baa",
+     "pt_antes": "bf649b0937500d28",
+     "pt_depois": "bf649b0937500d28",
+     "links": 13
+    },
+    {
+     "o": 489,
+     "r": "C",
+     "nota": "hemanita e variante אֱלִיָּתָה de 1Cr 25:27 conferem",
+     "resumo": "אֱלִיאָ֫תָה: n. próprio masc., “Deus veio”; um hemanita, também אֱלִיָּתָה.",
+     "fonte_sha": "851b2109d2cc05c1",
+     "pt_antes": "d4ebe70e59aeb4fa",
+     "pt_depois": "d4ebe70e59aeb4fa",
+     "links": 2
+    },
+    {
+     "o": 490,
+     "r": "C",
+     "nota": "remissão a Eldade, acima",
+     "resumo": "אֱלִידָד: remissão para אֶלְדָּד.",
+     "fonte_sha": "039f45d89c1d23ce",
+     "pt_antes": "65e0894910b7b82d",
+     "pt_depois": "65e0894910b7b82d",
+     "links": 1
+    },
+    {
+     "o": 491,
+     "r": "C",
+     "nota": "leitura בעלידע de 1Cr 14:7 com «talvez» mantido",
+     "resumo": "אֶלְיָדָע: n. próprio masc., “Deus sabe”; filho de Davi, pai de um adversário de Salomão e chefe de Benjamim.",
+     "fonte_sha": "0d46fd5535637447",
+     "pt_antes": "55c2944b9b0ded8b",
+     "pt_depois": "55c2944b9b0ded8b",
+     "links": 6
+    },
+    {
+     "o": 492,
+     "r": "C",
+     "nota": "contagens 4, 62 e 65 e quatro portadores conferem",
+     "resumo": "אֵלִיָּה, אֵלִיָּ֫הוּ: n. próprio masc., “Yah(u) é Deus”; o profeta Elias e outros três.",
+     "fonte_sha": "6c40028c3a141c03",
+     "pt_antes": "50d685d3aefad1f1",
+     "pt_depois": "50d685d3aefad1f1",
+     "links": 9
+    },
+    {
+     "o": 493,
+     "r": "C",
+     "nota": "grafias com e sem א; Eliú manassita em 1Cr 12:21",
+     "resumo": "אֱלִיהוּ: n. próprio masc., “Ele é (meu) Deus”; o jovem amigo de Jó, o bisavô de Samuel e outros.",
+     "refs": [
+      {
+       "n": 14,
+       "alvo": "I Chronicles 12:21",
+       "tipo": "versificacao",
+       "por": "אֱלִיהוּא está em I Chronicles 12:21 no UXLC; a fonte usa a outra numeração de 1Cr 12"
+      }
+     ],
+     "fonte_sha": "b5c8abfbca533298",
+     "pt_antes": "c4cb3ca0721a7faa",
+     "pt_depois": "c4cb3ca0721a7faa",
+     "links": 18
+    },
+    {
+     "o": 494,
+     "r": "C",
+     "nota": "glosa «Deus esconde» e as duas citações conferem",
+     "resumo": "אֶלְיַחְבָּא: n. próprio masc., “Deus esconde”; um dos chefes de Davi.",
+     "fonte_sha": "7eda19d13fb030c2",
+     "pt_antes": "f9002b817801803a",
+     "pt_depois": "f9002b817801803a",
+     "links": 2
+    },
+    {
+     "o": 495,
+     "r": "C",
+     "nota": "Jó 29:4 (חרפי) sustenta a comparação com חֹרֶף",
+     "resumo": "אֱלִיחֹ֫רֶף: n. próprio masc., “Deus do outono”?; um dos escribas de Salomão.",
+     "fonte_sha": "3cf8b8ac8cca0fcf",
+     "pt_antes": "db6cac3ac8eb2567",
+     "pt_depois": "db6cac3ac8eb2567",
+     "links": 2
+    },
+    {
+     "o": 496,
+     "r": "C",
+     "nota": "forma pausal de Rt 2:1 e marido de Noemi conferem",
+     "resumo": "אֱלִימֶ֫לֶךְ: n. próprio masc., “Deus é rei”; marido de Noemi.",
+     "fonte_sha": "7f69267935aa7226",
+     "pt_antes": "3d51d795e5914384",
+     "pt_depois": "3d51d795e5914384",
+     "links": 7
+    },
+    {
+     "o": 497,
+     "r": "C",
+     "nota": "chefes de Gade e de Gérson em Números conferem",
+     "resumo": "אֶלְיָסָף: n. próprio masc., “Deus acrescentou”; chefe de Gade e chefe de Gérson.",
+     "fonte_sha": "59b082529b91b40d",
+     "pt_antes": "f0cc51235a63a1d4",
+     "pt_depois": "f0cc51235a63a1d4",
+     "links": 6
+    },
+    {
+     "o": 498,
+     "r": "C",
+     "nota": "oito portadores, do damasceno ao filho de Harim",
+     "resumo": "אֱלִיעֶ֫זֶר: n. próprio masc., “Deus é auxílio”; administrador de Abraão, filho de Moisés e outros.",
+     "fonte": [
+      "forma pausal «־עֶ֑זרֶ» com a vogal deslocada, por ־עֶ֑זֶר"
+     ],
+     "fonte_sha": "da47462280f1e72d",
+     "pt_antes": "b379fcfb61557207",
+     "pt_depois": "b379fcfb61557207",
+     "links": 16
+    },
+    {
+     "o": 499,
+     "r": "C",
+     "nota": "pai de Bate-Seba e herói de Davi; «<» mantido",
+     "resumo": "אֱלִיעָם: n. próprio masc., “Deus é parente”; pai de Bate-Seba e um dos heróis de Davi.",
+     "fonte": [
+      "«Etl is kinsman», provavelmente erro de leitura de Ēl"
+     ],
+     "fonte_sha": "91f0873b89e6f4d7",
+     "pt_antes": "b4c95b01671554e2",
+     "pt_depois": "b4c95b01671554e2",
+     "links": 4
+    },
+    {
+     "o": 500,
+     "r": "C",
+     "nota": "filho de Esaú e amigo de Jó; interrogação mantida",
+     "resumo": "אֱלִיפַז: n. próprio masc., “Deus é ouro fino”?; filho de Esaú e amigo de Jó.",
+     "fonte_sha": "c52109acd03c5fe0",
+     "pt_antes": "d14a33465c34a7e1",
+     "pt_depois": "d14a33465c34a7e1",
+     "links": 14
+    },
+    {
+     "o": 501,
+     "r": "A",
+     "nota": "remissão a אֱלִיפֶלֶט em 2Sm 23:34 confere",
+     "fonte_sha": "adb958a4935da356",
+     "pt_antes": "79ea70f146d5b399",
+     "pt_depois": "79ea70f146d5b399",
+     "links": 3
+    },
+    {
+     "o": 502,
+     "r": "A",
+     "nota": "sentido optativo da glosa e porteiro em 1Cr 15 conferem",
+     "fonte_sha": "423400b9a025b0df",
+     "pt_antes": "e68a88510f963cf8",
+     "pt_depois": "e68a88510f963cf8",
+     "links": 2
+    },
+    {
+     "o": 503,
+     "r": "A",
+     "nota": "variante אֶלְפָּ֑לֶט de 1Cr 14:5 e cinco portadores conferem",
+     "fonte_sha": "2313cb206a220486",
+     "pt_antes": "dd4ea279a4c7043f",
+     "pt_depois": "dd4ea279a4c7043f",
+     "links": 13
+    },
+    {
+     "o": 504,
+     "r": "A",
+     "nota": "צור antes de «Rocha é Deus», com Dt 32:4",
+     "fonte_sha": "a42420f44a20ad83",
+     "pt_antes": "3ec9eaf1cde6257f",
+     "pt_depois": "3ec9eaf1cde6257f",
+     "links": 7
+    },
+    {
+     "o": 505,
+     "r": "A",
+     "nota": "variante אֶלְצָפָן e chefe zebulonita conferem",
+     "fonte_sha": "f3ed2c3a025bff91",
+     "pt_antes": "959b7308185b3f94",
+     "pt_depois": "959b7308185b3f94",
+     "links": 6
+    },
+    {
+     "o": 506,
+     "r": "A",
+     "nota": "ausência na 𝔊; 1Cr 11:27 citado justamente pela omissão do nome",
+     "fonte_sha": "e5db4977c87d2f33",
+     "pt_antes": "e500fe151cc350ff",
+     "pt_depois": "e500fe151cc350ff",
+     "links": 2
+    },
+    {
+     "o": 507,
+     "r": "A",
+     "nota": "Eliaquim = Jeoaquim: as três citações de יְהוֹיָקִים conferem",
+     "fonte_sha": "28cb4a54b0db7cc4",
+     "pt_antes": "57da9706c1b54f9b",
+     "pt_depois": "57da9706c1b54f9b",
+     "links": 15
+    },
+    {
+     "o": 508,
+     "r": "A",
+     "nota": "Is 19:18, Am 8:14 e Sf 1:5 tratam de juramento; Lc 1:5 sem link",
+     "fonte_sha": "31bcedb47c753b92",
+     "pt_antes": "5fcaae647476fde9",
+     "pt_depois": "5fcaae647476fde9",
+     "links": 5
+    },
+    {
+     "o": 509,
+     "r": "A",
+     "nota": "duas etimologias alternativas e filho de Davi conferem",
+     "fonte_sha": "d2657ae60af1f4af",
+     "pt_antes": "2b8a9508d8c77225",
+     "pt_depois": "2b8a9508d8c77225",
+     "links": 4
+    },
+    {
+     "o": 510,
+     "r": "A",
+     "nota": "seis portadores e as repetições (×2) de Ne 3:21 e 12:10",
+     "fonte_sha": "3730f3b9e41eb4f8",
+     "pt_antes": "164280aac5b18c85",
+     "pt_depois": "164280aac5b18c85",
+     "links": 15
+    },
+    {
+     "o": 511,
+     "r": "A",
+     "nota": "seis portadores; sabeu אלסמע, יסמעאל conferem",
+     "fonte": [
+      "falta «n.pr.m.» depois do lema"
+     ],
+     "fonte_sha": "98b56a488b54cd43",
+     "pt_antes": "61de84a8e16f8be2",
+     "pt_depois": "61de84a8e16f8be2",
+     "links": 18
+    },
+    {
+     "o": 512,
+     "r": "A",
+     "nota": "57 ocorrências em Reis; formas gregas e Lc 4:27 conferem",
+     "fonte_sha": "8ea6db8c16d3f173",
+     "pt_antes": "2fa6738f940d919c",
+     "pt_depois": "2fa6738f940d919c",
+     "links": 2
+    },
+    {
+     "o": 513,
+     "r": "A",
+     "nota": "fenício בעלשפט, שפטבעל e capitão de Joiada conferem",
+     "fonte_sha": "88d887285cb27605",
+     "pt_antes": "fb56f6b687beb4b2",
+     "pt_depois": "fb56f6b687beb4b2",
+     "links": 1
+    },
+    {
+     "o": 514,
+     "r": "A",
+     "nota": "remissão a אֱלִיאָתָה confere",
+     "fonte_sha": "2a4e1594638d307c",
+     "pt_antes": "9080f5a797a5c1d0",
+     "pt_depois": "9080f5a797a5c1d0",
+     "links": 1
+    },
+    {
+     "o": 515,
+     "r": "A",
+     "nota": "remissão a I. אַל, o artigo árabe, confere",
+     "fonte_sha": "71427468936096af",
+     "pt_antes": "ef368739d86ae35c",
+     "pt_depois": "ef368739d86ae35c",
+     "links": 1
+    },
+    {
+     "o": 516,
+     "r": "A",
+     "nota": "«not in S» = ausente em Samuel, confere",
+     "fonte_sha": "5e08d34d3795db29",
+     "pt_antes": "7420d0e40d3058c3",
+     "pt_depois": "7420d0e40d3058c3",
+     "links": 1
+    },
+    {
+     "o": 517,
+     "r": "A",
+     "nota": "paralelos assírio, fenício, palmireno, nabateu e sabeu no lugar certo",
+     "fonte": [
+      "falta «n.pr.m.» depois do lema"
+     ],
+     "fonte_sha": "4f9a922927538f36",
+     "pt_antes": "fcad8cf4a974b16c",
+     "pt_depois": "fcad8cf4a974b16c",
+     "links": 6
+    },
+    {
+     "o": 518,
+     "r": "A",
+     "nota": "glosa «Deus testemunhou» e efraimita de 1Cr 7:21",
+     "fonte_sha": "68fba2ce79071723",
+     "pt_antes": "d710f2de66fb3ca1",
+     "pt_depois": "d710f2de66fb3ca1",
+     "links": 1
+    },
+    {
+     "o": 519,
+     "r": "A",
+     "nota": "glosa «Deus adornou» e remissão a עֲדִיאֵל",
+     "fonte_sha": "9c7d71e42eaa2b5b",
+     "pt_antes": "8b38d22e05ebd7b9",
+     "pt_depois": "8b38d22e05ebd7b9",
+     "links": 2
+    },
+    {
+     "o": 520,
+     "r": "C",
+     "nota": "אֶלְעֻזּי e sabeu conferem; Eluzai está em 1Cr 12:6",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "I Chronicles 12:6",
+       "tipo": "versificacao",
+       "por": "אֶלְעוּזַי está em I Chronicles 12:6 no UXLC; a fonte usa a outra numeração de 1Cr 12"
+      }
+     ],
+     "fonte_sha": "ae1b09b120c60a26",
+     "pt_antes": "4a5ab76e9ca6484e",
+     "pt_depois": "4a5ab76e9ca6484e",
+     "links": 2
+    },
+    {
+     "o": 521,
+     "r": "C",
+     "nota": "seis portadores; inserção em 1Cr 27:4 é conjectura de Driver",
+     "edicoes": [
+      {
+       "de": "acima.<b>) </b>",
+       "para": "acima<b>) </b>",
+       "por": "ponto espúrio antes do parêntese"
+      }
+     ],
+     "fonte_sha": "372ed6e40b372772",
+     "pt_antes": "292f399b5bd8d596",
+     "pt_depois": "84d5084034f69d6a",
+     "links": 24
+    },
+    {
+     "o": 522,
+     "r": "A",
+     "nota": "variante אֶלְעָלֵה nas citações; ruínas de el Âl conferem",
+     "fonte_sha": "b11b35d9ff3d32a3",
+     "pt_antes": "21da001cc744e351",
+     "pt_depois": "21da001cc744e351",
+     "links": 5
+    },
+    {
+     "o": 523,
+     "r": "A",
+     "nota": "quatro portadores, inclusive o filho de Safã",
+     "fonte_sha": "0c2940e578811f30",
+     "pt_antes": "9c3c71a39b608722",
+     "pt_depois": "9c3c71a39b608722",
+     "links": 8
+    },
+    {
+     "o": 524,
+     "r": "A",
+     "nota": "remissão a אֱלִיפֶלֶט confere",
+     "fonte_sha": "e7fb13e842206791",
+     "pt_antes": "5aac41e89f65170a",
+     "pt_depois": "5aac41e89f65170a",
+     "links": 1
+    },
+    {
+     "o": 525,
+     "r": "A",
+     "nota": "fenício פעלאבסת e interrogação da glosa mantidos",
+     "fonte_sha": "ee1defae57786080",
+     "pt_antes": "5b2c642d3431e28f",
+     "pt_depois": "5b2c642d3431e28f",
+     "links": 3
+    },
+    {
+     "o": 526,
+     "r": "A",
+     "nota": "remissão a אֱלִיצָפָן confere",
+     "fonte_sha": "0b8a0509eac194a2",
+     "pt_antes": "e5ae79434c975310",
+     "pt_depois": "e5ae79434c975310",
+     "links": 1
+    },
+    {
+     "o": 527,
+     "r": "C",
+     "nota": "«v» de (β) é versículo; guerreiro Elcana em 1Cr 12:7",
+     "edicoes": [
+      {
+       "de": "(β) ver ‹10›",
+       "para": "(β) v. ‹10›",
+       "por": "«v» = versículo (1Cr 6:11), não «ver»"
+      }
+     ],
+     "refs": [
+      {
+       "n": 6,
+       "alvo": "I Chronicles 12:7",
+       "tipo": "versificacao",
+       "por": "אֶלְקָנָה está em I Chronicles 12:7 no UXLC; a fonte usa a outra numeração de 1Cr 12"
+      }
+     ],
+     "fonte_sha": "ca5418553da0ff2f",
+     "pt_antes": "bf245430524a2cb5",
+     "pt_depois": "451e11e9afeb76de",
+     "links": 13
+    },
+    {
+     "o": 528,
+     "r": "C",
+     "nota": "todas as versões e os críticos leem וְאָלָה em 2Cr 6:22",
+     "edicoes": [
+      {
+       "de": "perfeito. ‹2› (= ‹3› todas as versões; Th Bö Bä Kp leem",
+       "para": "perfeito ‹2› (= ‹3›; todas as versões, Th Bö Bä Kp leem",
+       "por": "«all Vrss Th Bö Bä Kp reading»: as versões também são sujeito de «leem»; ponto espúrio"
+      },
+      {
+       "de": "infinitivo absoluto. אָלֹה",
+       "para": "infinitivo absoluto אָלֹה",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      },
+      {
+       "de": "imperfeito. וַיֹּ֫אֶ֗ל",
+       "para": "imperfeito וַיֹּ֫אֶ֗ל",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      },
+      {
+       "de": "infinitivo. לְהַאֲלֹתוֹ",
+       "para": "infinitivo לְהַאֲלֹתוֹ",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      }
+     ],
+     "fonte_sha": "6d2577ae241eada1",
+     "pt_antes": "9465d0c55ee6ddce",
+     "pt_depois": "f5abc0caa4c42c08",
+     "links": 14
+    },
+    {
+     "o": 529,
+     "r": "C",
+     "nota": "quatro acepções e fórmulas com אלה conferem; pontuação corrigida",
+     "edicoes": [
+      {
+       "de": "com sufixo. אָלָתִי",
+       "para": "com sufixo אָלָתִי",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      },
+      {
+       "de": "plural. אָלוֹת",
+       "para": "plural אָלוֹת",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      }
+     ],
+     "fonte_sha": "2a59d2bb9e7f5a5f",
+     "pt_antes": "be0e89c11ddacf57",
+     "pt_depois": "1ae353f838a8421f",
+     "links": 35
+    },
+    {
+     "o": 530,
+     "r": "C",
+     "nota": "forma sufixada de Lm 3:65 confere; pontuação corrigida",
+     "edicoes": [
+      {
+       "de": "com sufixo. תַּאֲלָֽתְךָ",
+       "para": "com sufixo תַּאֲלָֽתְךָ",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      }
+     ],
+     "fonte_sha": "8ef39f032274e651",
+     "pt_antes": "7ab38dedc1722d85",
+     "pt_depois": "73d0b30742b42285",
+     "links": 1
+    },
+    {
+     "o": 531,
+     "r": "C",
+     "nota": "imperativo feminino singular de Jl 1:8; pontuação corrigida",
+     "edicoes": [
+      {
+       "de": "singular. אֱלִי",
+       "para": "singular אֱלִי",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      }
+     ],
+     "fonte_sha": "c0adb0fe16eb6b12",
+     "pt_antes": "7ac8386e984d438c",
+     "pt_depois": "43967aa4fcd2189d",
+     "links": 2
+    },
+    {
+     "o": 532,
+     "r": "C",
+     "nota": "«II. אול, איל» é o título de um só artigo",
+     "refs": [
+      {
+       "n": 2,
+       "alvo": "BDB, אול²",
+       "tipo": "lexico",
+       "por": "o artigo אול² abre com «II. אול, איל»; אַ֫יִל é o substantivo «carneiro»"
+      }
+     ],
+     "resumo": "אֵלָה (I, II): remissão para o radical II. אול, איל.",
+     "fonte_sha": "1ba4b53ea3fc9b4f",
+     "pt_antes": "f9473be833844cc8",
+     "pt_depois": "f9473be833844cc8",
+     "links": 2
+    },
+    {
+     "o": 533,
+     "r": "A",
+     "nota": "paralelo com חֵלֶב e conjectura em 1Sm 9:24 conferem",
+     "fonte": [
+      "lema vocalizado «אַלִיַה», provavelmente por אַלְיָה"
+     ],
+     "fonte_sha": "38e97891a17f62d5",
+     "pt_antes": "a5f53ff3f9f949cc",
+     "pt_depois": "a5f53ff3f9f949cc",
+     "links": 6
+    },
+    {
+     "o": 534,
+     "r": "A",
+     "nota": "composição אִין + לוּ, siríaco e samaritano conferem",
+     "fonte_sha": "6647299e42c0df35",
+     "pt_antes": "914ef680839594a9",
+     "pt_depois": "914ef680839594a9",
+     "links": 2
+    },
+    {
+     "o": 535,
+     "r": "A",
+     "nota": "sexto mês; Ne 1:1 é só a página de COT",
+     "fonte_sha": "bd75a1b97ef85fc7",
+     "pt_antes": "52899db2a770708b",
+     "pt_depois": "52899db2a770708b",
+     "links": 2
+    },
+    {
+     "o": 536,
+     "r": "A",
+     "nota": "estação do deserto em Nm 33:13, 14",
+     "fonte_sha": "5b7b975857050962",
+     "pt_antes": "79617e9610445c1a",
+     "pt_depois": "79617e9610445c1a",
+     "links": 2
+    },
+    {
+     "o": 537,
+     "r": "C",
+     "nota": "árabe VIII, leite azedo e Nifal conferem; pontuação corrigida",
+     "edicoes": [
+      {
+       "de": "do plural. נֶאֱלָ֑חוּ",
+       "para": "do plural נֶאֱלָ֑חוּ",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      },
+      {
+       "de": "particípio. נֶאֱלָח",
+       "para": "particípio נֶאֱלָח",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      }
+     ],
+     "fonte_sha": "c1bf7f39fb275deb",
+     "pt_antes": "2b2b1a9ca3918d5f",
+     "pt_depois": "79179bc8050912ab",
+     "links": 4
+    },
+    {
+     "o": 538,
+     "r": "A",
+     "nota": "grafia defectiva de Gn 24:39 remete a אוּלַי",
+     "fonte_sha": "b1a775818f6d8097",
+     "pt_antes": "410f648048158abd",
+     "pt_depois": "410f648048158abd",
+     "links": 2
+    },
+    {
+     "o": 539,
+     "r": "A",
+     "nota": "Eólia, Hélade, Itália e Cartago com seus autores conferem",
+     "fonte_sha": "f13b3a2afaa002f6",
+     "pt_antes": "2c423ac677b14e1b",
+     "pt_depois": "2c423ac677b14e1b",
+     "links": 4
+    },
+    {
+     "o": 540,
+     "r": "A",
+     "nota": "raiz suposta em Thes e árabe أَلَا conferem",
+     "fonte": [
+      "parêntese fechado a mais após «אֱלִיל)»"
+     ],
+     "fonte_sha": "380ca5b35ba37233",
+     "pt_antes": "667b3bd976966d89",
+     "pt_depois": "667b3bd976966d89",
+     "links": 0
+    },
+    {
+     "o": 541,
+     "r": "A",
+     "nota": "ketiv de Jr 14:14 equivalente a אֱלִיל",
+     "fonte_sha": "f62c370135aba035",
+     "pt_antes": "9f59970f6cbb968c",
+     "pt_depois": "9f59970f6cbb968c",
+     "links": 1
+    },
+    {
+     "o": 542,
+     "r": "C",
+     "nota": "grau de probabilidade da etimologia e «v 11» de Isaías 10",
+     "edicoes": [
+      {
+       "de": "incerta: provavelmente aparentado",
+       "para": "incerta: muito provavelmente aparentado",
+       "por": "«most prob.» perdera o grau"
+      },
+      {
+       "de": "ver ‹11›",
+       "para": "v. ‹11›",
+       "por": "«v» = versículo (Is 10:11), não «ver»"
+      }
+     ],
+     "fonte_sha": "f2db45a98010e1a1",
+     "pt_antes": "0bc7908f35ba9e31",
+     "pt_depois": "1a314ad8b28ea720",
+     "links": 19
+    },
+    {
+     "o": 543,
+     "r": "A",
+     "nota": "raiz postulada para as palavras seguintes",
+     "fonte_sha": "a6d20cb6999e3e59",
+     "pt_antes": "a97521ec9bb46b69",
+     "pt_depois": "a97521ec9bb46b69",
+     "links": 0
+    },
+    {
+     "o": 544,
+     "r": "A",
+     "nota": "τερέμινθος da 𝔊 e leitura אֵלָה com «talvez» conferem",
+     "fonte_sha": "a11f440c981beb22",
+     "pt_antes": "f109ba7f5bd3a38b",
+     "pt_depois": "f109ba7f5bd3a38b",
+     "links": 3
+    },
+    {
+     "o": 545,
+     "r": "C",
+     "nota": "usos em profetas e paralelos conferem; pontuação corrigida",
+     "edicoes": [
+      {
+       "de": "forma absoluta. ‹2›",
+       "para": "forma absoluta ‹2›",
+       "por": "ponto espúrio antes da citação"
+      },
+      {
+       "de": "estado construto. <i>ibidem</i>; plural. אַלּוֹנִים",
+       "para": "estado construto <i>ibidem</i>; plural אַלּוֹנִים",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      },
+      {
+       "de": "estado construto. אַלּוֹנֵי",
+       "para": "estado construto אַלּוֹנֵי",
+       "por": "ponto espúrio entre a abreviação gramatical desenvolvida e a forma hebraica"
+      }
+     ],
+     "fonte_sha": "55342221396cf7e8",
+     "pt_antes": "5442699202aa126c",
+     "pt_depois": "a6c83db354e72e50",
+     "links": 15
+    },
+    {
+     "o": 546,
+     "r": "A",
+     "nota": "simeonita; Js 19:33 remetido a אֵלוֹן",
+     "fonte_sha": "0c4e39b08371f070",
+     "pt_antes": "70c4120c1714841f",
+     "pt_depois": "70c4120c1714841f",
+     "links": 3
+    },
+    {
+     "o": 547,
+     "r": "A",
+     "nota": "hipótese אַלַּת מֶלָךְ? e leitura de Baer conferem",
+     "fonte_sha": "02f144a4193a3054",
+     "pt_antes": "c8412254b4876b99",
+     "pt_depois": "c8412254b4876b99",
+     "links": 1
+    },
+    {
+     "o": 548,
+     "r": "A",
+     "nota": "árabe, siríaco e etíope junto das glosas certas",
+     "fonte_sha": "10e277834486b46c",
+     "pt_antes": "0daab6bcaa2fca03",
+     "pt_depois": "0daab6bcaa2fca03",
+     "links": 2
+    }
+   ]
+  }
+ ]
+}

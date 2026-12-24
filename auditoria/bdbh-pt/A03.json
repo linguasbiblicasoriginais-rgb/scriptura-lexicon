@@ -1,0 +1,331 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A03",
+   "quando": "2026-12-24T15:35:31+00:00",
+   "resultado": {
+    "A": 20,
+    "C": 5,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 235,
+     "r": "A",
+     "nota": "quatro acepções, grafias אילן/אילון e emenda de Th e Klo em 1Rs 4.9 conferem",
+     "fonte_sha": "397089934ddefd3f",
+     "pt_antes": "f3feba993cfedb2f",
+     "pt_depois": "f3feba993cfedb2f",
+     "links": 9
+    },
+    {
+     "o": 314,
+     "r": "A",
+     "nota": "oito acepções e 172 links alinhados; Ne 7.30, 37 e 66 combinam com אחד",
+     "fonte": [
+      "'Jose 12:24 (D)': abreviação de Josué corrompida e sem link; o PT traz Js 12.24"
+     ],
+     "fonte_sha": "b8d7ba4edd207a94",
+     "pt_antes": "0e5e3d12711bc76a",
+     "pt_depois": "0e5e3d12711bc76a",
+     "links": 172
+    },
+    {
+     "o": 317,
+     "r": "A",
+     "nota": "propostas de Dl, Zehnpfund, De Goeje e hipótese biliteral atribuídas corretamente",
+     "fonte_sha": "3b5b0f55d2a7f40a",
+     "pt_antes": "69874f1a5fbbc495",
+     "pt_depois": "69874f1a5fbbc495",
+     "links": 0
+    },
+    {
+     "o": 318,
+     "r": "C",
+     "nota": "resíduo '&' entre רעהו e קרבו; cognatos e quatro acepções conferem",
+     "edicoes": [
+      {
+       "de": "com רֵעֵהוּ & קְרֹבוֹ —ver esses verbetes—",
+       "para": "com רֵעֵהוּ e קְרֹבוֹ —ver esses verbetes—",
+       "por": "'&' do inglês não traduzido"
+      }
+     ],
+     "fonte_sha": "a6694154877a940f",
+     "pt_antes": "38d144391832614f",
+     "pt_depois": "df7316f85c20f0c9",
+     "links": 85
+    },
+    {
+     "o": 324,
+     "r": "A",
+     "nota": "onze portadores; אחי nos itens 10 e 11 confere com 1Cr 5.15 e 7.34",
+     "fonte_sha": "e880a10b232b0101",
+     "pt_antes": "e1f39fc5f4afa9fb",
+     "pt_depois": "e1f39fc5f4afa9fb",
+     "links": 27
+    },
+    {
+     "o": 328,
+     "r": "A",
+     "nota": "duas identificações; leitura de We em 2Sm 8.17 e grafia אחטוב conferem",
+     "fonte_sha": "9b261a53c7b8f6a8",
+     "pt_antes": "04d7c97b6342f873",
+     "pt_depois": "04d7c97b6342f873",
+     "links": 16
+    },
+    {
+     "o": 331,
+     "r": "A",
+     "nota": "troca Aimeleque/Abiatar e אבימלך de 1Cr 18.16 conferem; link 17 em 24.3 correto",
+     "fonte_sha": "3a3ca9d19934d769",
+     "pt_antes": "7407551e5a6cc2f8",
+     "pt_depois": "7407551e5a6cc2f8",
+     "links": 19
+    },
+    {
+     "o": 333,
+     "r": "A",
+     "nota": "pausais אחימעץ, genro de Salomão e sogro de Saul nos links certos",
+     "fonte_sha": "4634c01245b661d9",
+     "pt_antes": "d07e8a973612c56a",
+     "pt_depois": "d07e8a973612c56a",
+     "links": 15
+    },
+    {
+     "o": 340,
+     "r": "A",
+     "nota": "étimo fenício חרם e equivalência com אחרח de 1Cr 8.1 conferem",
+     "fonte_sha": "22080c855763832f",
+     "pt_antes": "7e899662325d9173",
+     "pt_depois": "7e899662325d9173",
+     "links": 6
+    },
+    {
+     "o": 349,
+     "r": "A",
+     "nota": "formas com sufixo de Ez 16.51-52, qerê/ketiv e propostas de Co conferem",
+     "fonte_sha": "c05d643a71272a58",
+     "pt_antes": "c01f35c07e5e359a",
+     "pt_depois": "c01f35c07e5e359a",
+     "links": 57
+    },
+    {
+     "o": 350,
+     "r": "C",
+     "nota": "relação entre אחים e אחוים em Os 13.15 estava invertida em substituição textual",
+     "edicoes": [
+      {
+       "de": "ali leia-se אָחִים no plural em lugar de אֲחָוִים (cf. AW)",
+       "para": "ali leia-se אָחִים, plural por אֲחָוִים (cf. AW)",
+       "por": "'pl. for אֲחָוִים' explica a forma do plural; não diz que אָחִים substitui um אֲחָוִים do texto"
+      }
+     ],
+     "fonte_sha": "37daa921e82b2307",
+     "pt_antes": "2c24caa8263c7ebe",
+     "pt_depois": "5b3b19f1c4f860ce",
+     "links": 6
+    },
+    {
+     "o": 352,
+     "r": "C",
+     "nota": "link 86: Am 2.5 não tem 'segurar'; Am 2.15 tem תפש הקשת",
+     "refs": [
+      {
+       "n": 86,
+       "alvo": "Amos 2:15",
+       "tipo": "emenda",
+       "por": "𝔗 אָחִיד 'que segura' supõe um particípio desse sentido, como nos paralelos Jz 8.10 e 1Cr 5.18; Am 2.15 traz וְתֹפֵשׂ הַקֶּשֶׁת, e Am 2.5 só fala de fogo em Judá"
+      }
+     ],
+     "fonte": [
+      "'𝔗 Am 2:5': versículo sem termo correspondente; provável Am 2:15",
+      "'אֶהֱזוּ' (Ct 2:15): he por ḥet; o texto bíblico traz אֶחֱזוּ",
+      "'הַשַּׁהַר' (Jb 38:13): he por ḥet; Jó 38.12 traz הַשַּׁחַר"
+     ],
+     "impresso": "Confirmar se a citação do Targum após אָחִיד é Am 2:15, e não 2:5.",
+     "fonte_sha": "120c7798b2967ad5",
+     "pt_antes": "834a61db718ac229",
+     "pt_depois": "834a61db718ac229",
+     "links": 105
+    },
+    {
+     "o": 354,
+     "r": "A",
+     "nota": "construções com ארץ, שדה, עיר, נחלה e קבר conferem; Js 21.41 combina com אחזת",
+     "fonte": [
+      "'c. עִור' (Lv 25:32): vav por yod; deve ser עִיר",
+      "'Jos 21:39': o versículo com אֲחֻזַּת é 21:41 no UXLC (numeração diferente)"
+     ],
+     "fonte_sha": "5e0f7b79647666da",
+     "pt_antes": "01910e7f3c15d3a7",
+     "pt_depois": "01910e7f3c15d3a7",
+     "links": 66
+    },
+    {
+     "o": 355,
+     "r": "P",
+     "nota": "'+ 2 K 1 Ch' segue corrompido; árabe de 'adotar' também parece corrompido na fonte",
+     "fonte": [
+      "'+ 2 K 1 Ch (all אֲחַזְיָהוּ)': contagem ou citação corrompida; 2Rs 1 trata do rei de Israel, não do de Judá",
+      "'Arabic احّ viii, + إِخّ = adopt': formas suspeitas; espera-se a raiz أخذ e sua forma VIII"
+     ],
+     "impresso": "Ler o que segue '2 Ch 22:1 +' no item 2 e as formas árabes do final do item 3.",
+     "fonte_sha": "0df8dadbd726bb43",
+     "pt_antes": "1c90fc74250c5b49",
+     "pt_depois": "1c90fc74250c5b49",
+     "links": 26
+    },
+    {
+     "o": 363,
+     "r": "A",
+     "nota": "leitura הא׳ de We e Dr e conjectura de Klo com חי(ל) conferem",
+     "fonte_sha": "6ecac35b1feb528a",
+     "pt_antes": "27600ac95fd33334",
+     "pt_depois": "27600ac95fd33334",
+     "links": 6
+    },
+    {
+     "o": 364,
+     "r": "A",
+     "nota": "Gn 46.21, Nm 26.38 e אחרח de 1Cr 8.1 ligados corretamente",
+     "fonte": [
+      "'corruption of אֲהִירָם': he por ḥet; Nm 26.38 traz אֲחִירָם"
+     ],
+     "fonte_sha": "000b574312a2132b",
+     "pt_antes": "0072854e61a2c303",
+     "pt_depois": "0072854e61a2c303",
+     "links": 5
+    },
+    {
+     "o": 370,
+     "r": "C",
+     "nota": "tronco siríaco ܫܰܘܚܰܪ é Shafel; análises de ויוחר conferem",
+     "edicoes": [
+      {
+       "de": "Safel ܫܰܘܚܰܪ",
+       "para": "Shafel ܫܰܘܚܰܪ",
+       "por": "'Shaph.' com ܫ é Shafel; Safel é outro tronco, com ܣ"
+      }
+     ],
+     "fonte": [
+      "'Aph. ܐܰܘܚܰܕ': dalet por resh; da raiz אחר espera-se ܐܰܘܚܰܪ"
+     ],
+     "fonte_sha": "c940f748877d20ca",
+     "pt_antes": "a5bcbbe613b6a9dd",
+     "pt_depois": "a4a856199b8f41eb",
+     "links": 22
+    },
+    {
+     "o": 371,
+     "r": "A",
+     "nota": "sentidos 'diferente', 'alheio' e 'seguinte' e pares Ed 2/Ne 7 conferem",
+     "fonte": [
+      "'proposes one coming behind': expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "a8f87e7e59bf9627",
+     "pt_antes": "496c84cc4ee92971",
+     "pt_depois": "496c84cc4ee92971",
+     "links": 65
+    },
+    {
+     "o": 372,
+     "r": "C",
+     "nota": "'v' residual antes de 2Rs 9.19; demais seções e 176 links conferem",
+     "edicoes": [
+      {
+       "de": "סֹב אֶל־אַחֲרַי v ‹174›",
+       "para": "סֹב אֶל־אַחֲרַי, versículo ‹174›",
+       "por": "abreviação inglesa 'v' (verse) não desenvolvida"
+      }
+     ],
+     "fonte": [
+      "'proposes subst.': expansão errada de prop. (= propriamente)",
+      "'אַהֲרֵי כַּאֲשֶׁר' (Jos 2:7): he por ḥet; o texto bíblico traz אַחֲרֵי",
+      "'(+ כָּלִ־)' (2 Ch 21:18): vocalização corrompida de כָּל־",
+      "'Ez 41:5': עַל־אַחֲרֶיהָ está em 41:15"
+     ],
+     "fonte_sha": "d40d6b98ea081c4d",
+     "pt_antes": "8077e0237d02845b",
+     "pt_depois": "b9e7e45adb19a51c",
+     "links": 176
+    },
+    {
+     "o": 374,
+     "r": "A",
+     "nota": "locuções com ב, ל, מן e plural אחרי conferem; interpretações de Pv 29.11 distintas",
+     "fonte": [
+      "'שׁוּן' (ψ 9:4; 56:10): nun por bet; deve ser שׁוּב"
+     ],
+     "fonte_sha": "6b779423439f2931",
+     "pt_antes": "b9495d9856f6b68c",
+     "pt_depois": "b9495d9856f6b68c",
+     "links": 30
+    },
+    {
+     "o": 375,
+     "r": "A",
+     "nota": "sete ocorrências, equivalente poético אחור e remissão a קדרנית conferem",
+     "fonte": [
+      "'proposes an adj. fem.': expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "883139fb36d7a983",
+     "pt_antes": "845180a8e2e4fe7c",
+     "pt_depois": "845180a8e2e4fe7c",
+     "links": 7
+    },
+    {
+     "o": 376,
+     "r": "A",
+     "nota": "mar ocidental/oriental, Jó 18.20 em duas leituras e Jó 19.25 conferem",
+     "fonte_sha": "13ae6eece4104100",
+     "pt_antes": "d8fd0d4595b2d3de",
+     "pt_depois": "d8fd0d4595b2d3de",
+     "links": 36
+    },
+    {
+     "o": 377,
+     "r": "A",
+     "nota": "fórmula באחרית הימים com cada época; Is 47.6b-7a e Am 6.1 conferem",
+     "fonte_sha": "8cfc3b8c0e6fcfb4",
+     "pt_antes": "c1037c14dca57275",
+     "pt_depois": "c1037c14dca57275",
+     "links": 54
+    },
+    {
+     "o": 378,
+     "r": "A",
+     "nota": "razão de Be para evitar Dã e identificação de Öt com שחרים conferem",
+     "fonte_sha": "d6d0034758359a67",
+     "pt_antes": "4fcf9a51b2f53505",
+     "pt_depois": "4fcf9a51b2f53505",
+     "links": 5
+    },
+    {
+     "o": 382,
+     "r": "A",
+     "nota": "qerê/ketiv de Et 10.1, grafia defectiva e Dn 9.1 conferem",
+     "fonte": [
+      "'+ 18 textual Est': expansão errada de 18 t. (= 18 vezes)"
+     ],
+     "fonte_sha": "b122235e6826807d",
+     "pt_antes": "8528e6e3ea29bcb1",
+     "pt_depois": "8528e6e3ea29bcb1",
+     "links": 12
+    },
+    {
+     "o": 392,
+     "r": "A",
+     "nota": "particípios Qal, jussivo de Sl 58.5 e janelas de Ezequiel conferem",
+     "fonte": [
+      "'+ 2 textual': expansão errada de 2 t. (= 2 vezes)"
+     ],
+     "fonte_sha": "df0614dcc54d49fd",
+     "pt_antes": "e9e9ff1bf25374ee",
+     "pt_depois": "e9e9ff1bf25374ee",
+     "links": 11
+    }
+   ]
+  }
+ ]
+}

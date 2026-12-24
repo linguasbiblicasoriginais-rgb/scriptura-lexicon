@@ -39,6 +39,10 @@ for x in R:
         if [l[0] for l in links(html)] != [l[0] for l in links(F[o - 1]['html'])]: raise ValueError('sequência de links alterada')
         r['html'] = html
         if x.get('resumo'): r['preview'] = x['resumo']
+        if 'impresso' in x:
+            if x['impresso']: r['printed_check_status'] = 'CONFERIR_NO_IMPRESSO'; r['printed_check_note'] = x['impresso']
+            else: r.pop('printed_check_status', None); r.pop('printed_check_note', None)
+        elif x['r'] == 'P' and '--gravar' not in a: raise ValueError('pendência sem o campo impresso (texto do que conferir, ou "")')
         ls = links(F[o - 1]['html'])
         for q in x.get('refs') or []:
             ref, lab = ls[q['n'] - 1]; k = [l[0] for l in ls[:q['n']]].count(ref); alvo = q['alvo']; tipo = q['tipo']

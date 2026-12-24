@@ -1,0 +1,157 @@
+{
+ "fases": [
+  {
+   "fase": "auditoria",
+   "agente": "auditor-A07",
+   "quando": "2026-12-24T15:35:34+00:00",
+   "resultado": {
+    "A": 10,
+    "C": 2
+   },
+   "artigos": [
+    {
+     "o": 575,
+     "r": "A",
+     "nota": "negações dos juramentos, alternativas a/b e Ez 3:6b conferem; \"propriamente até se\" correto",
+     "fonte": [
+      "\"proposes until if\": abreviação prop. (= propriamente) mal desenvolvida",
+      "\"Gu 23:13\": erro tipográfico por Gn 23:13"
+     ],
+     "fonte_sha": "ed3fa5ccc71ca0eb",
+     "pt_antes": "fe263554839f2b1a",
+     "pt_depois": "fe263554839f2b1a",
+     "links": 220
+    },
+    {
+     "o": 579,
+     "r": "A",
+     "nota": "paralelos com שִׁפְחָה e sufixo da senhora/senhor conferem; Dt 5:18 = 5:21",
+     "fonte_sha": "c5a7d966f3e92587",
+     "pt_antes": "a645d4e6f91ee9a7",
+     "pt_depois": "a645d4e6f91ee9a7",
+     "links": 72
+    },
+    {
+     "o": 582,
+     "r": "A",
+     "nota": "sujeitos inanimados e paralelos com אבל conferem; Puʿlal exigido por אֻמְלַל",
+     "fonte": [
+      "\"Puʿl.\" abreviação truncada de Puʿlal"
+     ],
+     "fonte_sha": "c4e1d8b44823ff3e",
+     "pt_antes": "dc00f0bca4c2ffd7",
+     "pt_depois": "dc00f0bca4c2ffd7",
+     "links": 18
+    },
+    {
+     "o": 586,
+     "r": "A",
+     "nota": "sequência \"deixada por causa de\" esposa, sogra, marido e sentidos 2 a 4 conferem",
+     "fonte": [
+      "חִתִּיתֹ com holam espúrio; Ez 16:3 traz חִתִּית",
+      "קָרָאתי sem hireq; Jó 17:14 traz קָרָאתִי"
+     ],
+     "fonte_sha": "2ff4ca376f60e6c4",
+     "pt_antes": "83d61d84b7aea78f",
+     "pt_depois": "83d61d84b7aea78f",
+     "links": 145
+    },
+    {
+     "o": 588,
+     "r": "A",
+     "nota": "0,525/0,450/0,270 m, contagens 56/45/21/86 e regras dos numerais conferem",
+     "fonte": [
+      "\"חָמֵשׁ וְעֶשְׂרִים אֵמָּה\": vogal errada por אַמָּה (Ez 40:25)"
+     ],
+     "fonte_sha": "a29fe3b6788b0879",
+     "pt_antes": "3307590ff1a1802f",
+     "pt_depois": "3307590ff1a1802f",
+     "links": 101
+    },
+    {
+     "o": 589,
+     "r": "C",
+     "nota": "superliminaria são as vergas, não partes dos umbrais; demais etimologias conferem",
+     "edicoes": [
+      {
+       "de": "<i>partes superiores dos umbrais</i>",
+       "para": "<i>vergas das portas</i>",
+       "por": "latim superliminaria = vergas (peça horizontal sobre a porta), não a parte superior das ombreiras"
+      }
+     ],
+     "fonte_sha": "79a1edff19549094",
+     "pt_antes": "16afdcb8a997ed6d",
+     "pt_depois": "8e8d9141d6573e64",
+     "links": 2
+    },
+    {
+     "o": 591,
+     "r": "A",
+     "nota": "formas אֻמּוֹת, אֻמִּים, אֻמֹּתָם e atribuição a ismaelitas e Midiã conferem",
+     "fonte_sha": "97c23bcb33af273c",
+     "pt_antes": "df03c2ab9826788a",
+     "pt_depois": "df03c2ab9826788a",
+     "links": 6
+    },
+    {
+     "o": 593,
+     "r": "A",
+     "nota": "regências ל, ב, כִּי do hifil e acepções do nifal conferem; Jó 39:24 correto",
+     "fonte": [
+      "أَمَنَ repetido para \"trust in\" e \"be secure\"; no início do artigo a forma é أَمِنَ"
+     ],
+     "fonte_sha": "b5d387dd6c14848d",
+     "pt_antes": "247f7a1d430fff5d",
+     "pt_depois": "247f7a1d430fff5d",
+     "links": 120
+    },
+    {
+     "o": 598,
+     "r": "C",
+     "nota": "Hc 2:4: tempo verbal da glosa; atributos divinos e remissões conferem",
+     "edicoes": [
+      {
+       "de": "<i>o justo viverá por sua fidelidade</i>",
+       "para": "<i>o justo vive por sua fidelidade</i>",
+       "por": "a fonte traz o presente (\"liveth\"), não o futuro"
+      }
+     ],
+     "fonte_sha": "e25117d978765b3e",
+     "pt_antes": "132ee56907b76158",
+     "pt_depois": "98342d2dc038822c",
+     "links": 54
+    },
+    {
+     "o": 605,
+     "r": "A",
+     "nota": "divisões 3a/3b e 4a–4d, contração de אֱמֶנֶת e uso adverbial conferem",
+     "fonte_sha": "4104a329d74d4bcc",
+     "pt_antes": "30158002c7a3546f",
+     "pt_depois": "30158002c7a3546f",
+     "links": 125
+    },
+    {
+     "o": 608,
+     "r": "A",
+     "nota": "variantes אֲמִינוֹן e אַמְנֹן e o filho de Simão (1Cr 4:20) conferem",
+     "fonte_sha": "03201a27e63bd56d",
+     "pt_antes": "db05b9adb305d97e",
+     "pt_depois": "db05b9adb305d97e",
+     "links": 5
+    },
+    {
+     "o": 614,
+     "r": "A",
+     "nota": "pessoas e sufixos do piel, jussivo do hifil e Sl 80:18 conferem",
+     "fonte": [
+      "\"‖ id. + אַל־תַּעֲרֹץ וְאַל תֵּחָת)\": falta o parêntese de abertura"
+     ],
+     "fonte_sha": "b577ea0a3f5a978f",
+     "pt_antes": "e7aa592345980376",
+     "pt_depois": "e7aa592345980376",
+     "links": 64
+    }
+   ]
+  }
+ ]
+}

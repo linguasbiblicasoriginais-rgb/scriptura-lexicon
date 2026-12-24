@@ -1,0 +1,808 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L008",
+   "quando": "2026-12-24T15:31:24+00:00",
+   "resultado": {
+    "C": 21,
+    "A": 37
+   },
+   "artigos": [
+    {
+     "o": 372,
+     "r": "C",
+     "nota": "prop.; sufixo de Gn 9:9; מֵאַחֲרֵי com שׁוּב; Je 9:21a; Ez 41:15; link de מן",
+     "edicoes": [
+      {
+       "de": "; propõe-se substantivo: <i>a parte posterior</i>",
+       "para": "propriamente substantivo: <i>a parte posterior</i>",
+       "por": "\"proposes\" é expansão errada de prop. (= propriamente)"
+      },
+      {
+       "de": "<b>b.</b> <b>de tempo: </b> após, depois de ‹65›",
+       "para": "<b>b.</b>  de tempo: <b>após, depois de</b> ‹65›",
+       "por": "negrito pertence à glosa, como na fonte"
+      },
+      {
+       "de": "tua descendência <i>depois de</i> ti",
+       "para": "vossa descendência <i>depois de</i> vós",
+       "por": "זַרְעֲכֶם אַחֲרֵיכֶם é 2.ª pessoa do plural"
+      },
+      {
+       "de": "<i>depois de</i> , isto é, <i>de deixar de seguir</i>, geralmente",
+       "para": "<i>de após</i>, isto é, <i>de seguir após</i>, geralmente",
+       "por": "\"from after, i.e. from following after\": o PT invertia o sentido"
+      },
+      {
+       "de": "(subentende-se נָפַל; ver item a)",
+       "para": "(subentende-se נָפַל; ver o versículo, parte a)",
+       "por": "\"v a\" é a primeira parte do versículo (Jr 9.21a, וְנָפְלָה)"
+      },
+      {
+       "de": "‹166›; (γ) de tempo",
+       "para": "‹166›, b; (γ) de tempo",
+       "por": "\"b.\" (segunda parte de 2Cr 13.13) omitido"
+      }
+     ],
+     "refs": [
+      {
+       "n": 159,
+       "alvo": "BDB, מִן־",
+       "tipo": "lexico",
+       "por": "a frase trata da preposição מן (= do lado de), não de מָן, maná"
+      },
+      {
+       "n": 176,
+       "alvo": "Ezekiel 41:15",
+       "tipo": "emenda",
+       "por": "UXLC Ez 41:15 traz עַל־אַחֲרֶיהָ; Ez 41:5 não tem אחרי"
+      }
+     ],
+     "resumo": "אַחַר: propriamente substantivo, parte posterior; advérbio, preposição e conjunção: atrás, após, depois que; plural אַחֲרֵי.",
+     "fonte": [
+      "\"proposes subst.\": expansão errada de prop. (= propriamente)",
+      "\"אַהֲרֵי כַּאֲשֶׁר\" (Js 2:7): UXLC traz אַחֲרֵי, com ח",
+      "\"Ez 41:5\": a forma está em Ez 41:15",
+      "\"(+ כָּלִ־)\" (2 Cr 21:18): vocalização anômala por כָּל־"
+     ],
+     "fonte_sha": "d40d6b98ea081c4d",
+     "pt_antes": "a36762a1cdedad15",
+     "pt_depois": "8077e0237d02845b",
+     "links": 176
+    },
+    {
+     "o": 373,
+     "r": "A",
+     "nota": "dúvida de Ol, advérbio anômalo em Ew/Hi e conjectura בְּאָרְחוֹ de Lag conferem",
+     "fonte_sha": "25e9aef4e6449726",
+     "pt_antes": "dec72d6d541fa1d8",
+     "pt_depois": "dec72d6d541fa1d8",
+     "links": 2
+    },
+    {
+     "o": 374,
+     "r": "C",
+     "nota": "v. infr. após 2Sm corrigido; demais locuções conferem",
+     "edicoes": [
+      {
+       "de": "em 2Sm, versículo citado adiante)",
+       "para": "em 2Sm; ver abaixo)",
+       "por": "\"v. infr.\" = ver abaixo"
+      }
+     ],
+     "fonte": [
+      "\"שׁוּן\" (Sl 9:4): lapso por שׁוּב"
+     ],
+     "fonte_sha": "6b779423439f2931",
+     "pt_antes": "3621ae7b4a05a262",
+     "pt_depois": "b9495d9856f6b68c",
+     "links": 30
+    },
+    {
+     "o": 375,
+     "r": "C",
+     "nota": "prop. = propriamente; sete ocorrências conferem",
+     "edicoes": [
+      {
+       "de": "(propõe-se um adjetivo feminino;",
+       "para": "(propriamente, um adjetivo feminino;",
+       "por": "\"proposes\" é expansão errada de prop."
+      }
+     ],
+     "fonte": [
+      "\"proposes an adj. fem.\": expansão errada de prop. (= propriamente)"
+     ],
+     "fonte_sha": "883139fb36d7a983",
+     "pt_antes": "7a24b0a80b15a005",
+     "pt_depois": "845180a8e2e4fe7c",
+     "links": 7
+    },
+    {
+     "o": 376,
+     "r": "C",
+     "nota": "item d. de אָחוֹר restaurado e duplicação do assírio removida",
+     "edicoes": [
+      {
+       "de": "sob אָחוֹר <b>, e o assírio </b> e no assírio <i>mat aḫarru</i>",
+       "para": "sob אָחוֹר <b>d.</b> e o assírio <i>mat aḫarru</i>",
+       "por": "\"sv. אָחוֹר d.\" perdido e assírio duplicado"
+      }
+     ],
+     "fonte_sha": "13ae6eece4104100",
+     "pt_antes": "8a6feda9ca68fb3f",
+     "pt_depois": "d8fd0d4595b2d3de",
+     "links": 36
+    },
+    {
+     "o": 377,
+     "r": "C",
+     "nota": "hindermost em Jr 50:12; fórmula no fim dos dias confere",
+     "edicoes": [
+      {
+       "de": "<i>última, mais atrasada</i> dentre as nações",
+       "para": "<i>última, derradeira</i> dentre as nações",
+       "por": "\"hindermost\" indica a posição final; \"atrasada\" sugere subdesenvolvimento"
+      }
+     ],
+     "fonte_sha": "8cfc3b8c0e6fcfb4",
+     "pt_antes": "b4094309b6366161",
+     "pt_depois": "c1037c14dca57275",
+     "links": 54
+    },
+    {
+     "o": 378,
+     "r": "C",
+     "nota": "8:8 pertence a 1 Crônicas (שַׁחֲרַיִם), não a Juízes",
+     "refs": [
+      {
+       "n": 5,
+       "alvo": "I Chronicles 8:8",
+       "tipo": "contexto",
+       "por": "UXLC 1Cr 8:8 traz וְשַׁחֲרַיִם; Jz 8:8 foi herdado da citação anterior"
+      }
+     ],
+     "fonte_sha": "d6d0034758359a67",
+     "pt_antes": "4fcf9a51b2f53505",
+     "pt_depois": "4fcf9a51b2f53505",
+     "links": 5
+    },
+    {
+     "o": 379,
+     "r": "A",
+     "nota": "corrupção de אֲחִירָם e remissão a אֵחִי conferem",
+     "fonte_sha": "4cb0e251095cb080",
+     "pt_antes": "0d747044cbb6ce69",
+     "pt_depois": "0d747044cbb6ce69",
+     "links": 3
+    },
+    {
+     "o": 380,
+     "r": "A",
+     "nota": "app. e deriv. dub. preservados",
+     "fonte_sha": "3e842a6c7212b9e1",
+     "pt_antes": "92652807bcb72911",
+     "pt_depois": "92652807bcb72911",
+     "links": 1
+    },
+    {
+     "o": 381,
+     "r": "A",
+     "nota": "persa, grego e leitura de Lag אַחְשַׁדְרְפָן conferem",
+     "fonte_sha": "20b8917abc0be3c8",
+     "pt_antes": "67b3015c89067228",
+     "pt_depois": "67b3015c89067228",
+     "links": 4
+    },
+    {
+     "o": 382,
+     "r": "C",
+     "nota": "contagem 18 vezes em Ester; qerê/ketiv conferem",
+     "edicoes": [
+      {
+       "de": "+ 18 ocorrências textuais em Ester",
+       "para": "+ 18 vezes em Ester",
+       "por": "\"t.\" (= vezes) mal expandido na edição digital como \"textual\""
+      }
+     ],
+     "fonte": [
+      "\"18 textual Est\": expansão errada de 18 t. (= 18 vezes)"
+     ],
+     "fonte_sha": "b122235e6826807d",
+     "pt_antes": "d1e027f688e3b841",
+     "pt_depois": "8528e6e3ea29bcb1",
+     "links": 12
+    },
+    {
+     "o": 383,
+     "r": "A",
+     "nota": "nome com forma gentílica e hipótese persa conferem",
+     "fonte": [
+      "\"beloging\": erro tipográfico por belonging"
+     ],
+     "fonte_sha": "026f779895942698",
+     "pt_antes": "d74a8efa5e31977b",
+     "pt_depois": "d74a8efa5e31977b",
+     "links": 1
+    },
+    {
+     "o": 384,
+     "r": "A",
+     "nota": "interrogação e concordância com הָרֶכֶשׁ conferem",
+     "fonte_sha": "193b456eac5b0c29",
+     "pt_antes": "920c161ecd523c71",
+     "pt_depois": "920c161ecd523c71",
+     "links": 2
+    },
+    {
+     "o": 385,
+     "r": "A",
+     "nota": "remissão a אֶחָד",
+     "fonte_sha": "d65b1697db0867c6",
+     "pt_antes": "1353e2054d21182a",
+     "pt_depois": "1353e2054d21182a",
+     "links": 1
+    },
+    {
+     "o": 386,
+     "r": "A",
+     "nota": "remissão a אטט",
+     "fonte_sha": "ab8ccc919d3a67a3",
+     "pt_antes": "a89924dfca7ce5af",
+     "pt_depois": "a89924dfca7ce5af",
+     "links": 1
+    },
+    {
+     "o": 387,
+     "r": "A",
+     "nota": "árabe وطد e siglas Thes MV conferem",
+     "fonte_sha": "76b6b69952fe757b",
+     "pt_antes": "5ccb9475c8cd1e08",
+     "pt_depois": "5ccb9475c8cd1e08",
+     "links": 0
+    },
+    {
+     "o": 388,
+     "r": "A",
+     "nota": "contraste com עֵצִים, cognatos e topônimo conferem",
+     "fonte_sha": "8e2bc5a4f5718a53",
+     "pt_antes": "afe0a2a8ec592a4e",
+     "pt_depois": "afe0a2a8ec592a4e",
+     "links": 9
+    },
+    {
+     "o": 389,
+     "r": "A",
+     "nota": "árabe أَطَّ e três autoridades conferem",
+     "fonte": [
+      "\"craking\": erro tipográfico por creaking"
+     ],
+     "fonte_sha": "1b6c04857b12b972",
+     "pt_antes": "3c1d53441a8df096",
+     "pt_depois": "3c1d53441a8df096",
+     "links": 0
+    },
+    {
+     "o": 390,
+     "r": "A",
+     "nota": "alternativa ventríloquos/murmuradores conferem com Is 8:19; 29:4",
+     "fonte_sha": "ee379fd034c5dd65",
+     "pt_antes": "1aff688084b94e43",
+     "pt_depois": "1aff688084b94e43",
+     "links": 3
+    },
+    {
+     "o": 391,
+     "r": "A",
+     "nota": "acusativo adverbial, לְ de norma e p. 532 conferem",
+     "fonte_sha": "9962d3c9b4b23339",
+     "pt_antes": "669b146c98d66167",
+     "pt_depois": "669b146c98d66167",
+     "links": 5
+    },
+    {
+     "o": 392,
+     "r": "C",
+     "nota": "contagem 2 vezes no particípio ativo; Hifil jussivo confere",
+     "edicoes": [
+      {
+       "de": "+ 2 ocorrências textuais; passivo",
+       "para": "+ 2 vezes; passivo",
+       "por": "\"t.\" (= vezes) mal expandido na edição digital como \"textual\""
+      }
+     ],
+     "fonte": [
+      "\"Pr 17:28 + 2 textual\": expansão errada de 2 t. (= 2 vezes: Pr 21:13; Is 33:15)"
+     ],
+     "fonte_sha": "df0614dcc54d49fd",
+     "pt_antes": "bc0c32e625d76b2f",
+     "pt_depois": "e9e9ff1bf25374ee",
+     "links": 11
+    },
+    {
+     "o": 393,
+     "r": "A",
+     "nota": "gênero entre colchetes, formas talmúdicas e 𝔗 conferem",
+     "fonte_sha": "1b87a1818067f851",
+     "pt_antes": "2b5f4ff454d50f21",
+     "pt_depois": "2b5f4ff454d50f21",
+     "links": 1
+    },
+    {
+     "o": 394,
+     "r": "A",
+     "nota": "cognatos árabes e 3 fs. תֶּאְטַר conferem",
+     "fonte_sha": "7dc3c3dd07176389",
+     "pt_antes": "655c913ec943f7f6",
+     "pt_depois": "655c913ec943f7f6",
+     "links": 1
+    },
+    {
+     "o": 395,
+     "r": "A",
+     "nota": "cinco citações e destinos versificados de Neemias conferem",
+     "fonte_sha": "b32dc02d3abac6d1",
+     "pt_antes": "ce2996bf0ab29c0d",
+     "pt_depois": "ce2996bf0ab29c0d",
+     "links": 5
+    },
+    {
+     "o": 396,
+     "r": "A",
+     "nota": "acepção NH coxo e sentido canhoto conferem",
+     "fonte_sha": "4c5e8d35f40aaac9",
+     "pt_antes": "215f52c2c47ebbb1",
+     "pt_depois": "215f52c2c47ebbb1",
+     "links": 2
+    },
+    {
+     "o": 397,
+     "r": "A",
+     "nota": "exceções de אֵי־זֶה, perguntas indiretas e compostos conferem",
+     "fonte_sha": "0c33eaaa52ca4d5d",
+     "pt_antes": "b6cb5531b057ae2b",
+     "pt_depois": "b6cb5531b057ae2b",
+     "links": 43
+    },
+    {
+     "o": 398,
+     "r": "A",
+     "nota": "nunca com verbo, contraste com אֵיפֹה e Jó 15:23 conferem",
+     "fonte": [
+      "\"(saying Where is it?\": parêntese não fechado"
+     ],
+     "fonte_sha": "6cb231fabdef7247",
+     "pt_antes": "2f802c469a292d35",
+     "pt_depois": "2f802c469a292d35",
+     "links": 26
+    },
+    {
+     "o": 399,
+     "r": "C",
+     "nota": "1.ª pessoa sem número; canst/dost say corrigido",
+     "edicoes": [
+      {
+       "de": "na 1.ª pessoa singular)",
+       "para": "na 1.ª pessoa)",
+       "por": "fonte diz só \"1 ps.\"; Gn 44:8 é plural"
+      },
+      {
+       "de": "«<i>como podes</i> ou <i>costumas</i> (podeis ou costumais) dizer …?»",
+       "para": "«<i>como podes</i> dizer ou <i>como dizes</i> (podeis dizer, dizeis) …?»",
+       "por": "\"dost thou say\" é auxiliar, não \"costumas\""
+      }
+     ],
+     "fonte_sha": "dccbe62e7ca74f3d",
+     "pt_antes": "93b340c238d74495",
+     "pt_depois": "d1785d8b88433504",
+     "links": 35
+    },
+    {
+     "o": 400,
+     "r": "C",
+     "nota": "ketiv pertence a 2Rs 6:13, não a Ct 1:7",
+     "edicoes": [
+      {
+       "de": "(K^{3} אֵיכֹה); <i>ketiv</i> ‹17›",
+       "para": "(K^{3} אֵיכֹה) <i>ketiv</i>; ‹17›",
+       "por": "Kt qualifica a citação anterior (2Rs 6.13; cf. o qerê אֵיכוֹ)"
+      }
+     ],
+     "fonte_sha": "6ba19400eb761ccc",
+     "pt_antes": "df8eb2a8beda5eeb",
+     "pt_depois": "fbd0dcee97b21580",
+     "links": 17
+    },
+    {
+     "o": 401,
+     "r": "A",
+     "nota": "qerê de 2Rs 6:13 e acepção 3 conferem",
+     "fonte_sha": "6eb1f2804ecbf79f",
+     "pt_antes": "a98ce5568dd351ba",
+     "pt_depois": "a98ce5568dd351ba",
+     "links": 2
+    },
+    {
+     "o": 402,
+     "r": "A",
+     "nota": "formas de Ct e Ester distinguidas corretamente",
+     "fonte_sha": "c32298b6eb0da04d",
+     "pt_antes": "01fbdbf80862e3fc",
+     "pt_depois": "01fbdbf80862e3fc",
+     "links": 2
+    },
+    {
+     "o": 403,
+     "r": "C",
+     "nota": "glosas conferem; remissão a II. אַיִן levava a verbete vazio",
+     "refs": [
+      {
+       "n": 12,
+       "alvo": "BDB, אַ֫יִן⁴",
+       "tipo": "lexico",
+       "por": "o final de II. אַיִן, que discute מֵאַיִן כָּמוֹךָ e Jr 30:7, está em אַ֫יִן⁴; אַ֫יִן² só remete à p. 34"
+      }
+     ],
+     "fonte_sha": "2e87adc60d69a896",
+     "pt_antes": "f3cd5cab1db32781",
+     "pt_depois": "f3cd5cab1db32781",
+     "links": 18
+    },
+    {
+     "o": 404,
+     "r": "C",
+     "nota": "contagem 9 vezes; glosa intrusa em pregnantly removida",
+     "edicoes": [
+      {
+       "de": "+ 9 ocorrências textuais",
+       "para": "+ 9 vezes",
+       "por": "\"t.\" (= vezes) mal expandido na edição digital como \"textual\""
+      },
+      {
+       "de": "com emprego pregnante [com sentido implícito], ",
+       "para": "com emprego pregnante, ",
+       "por": "explicação entre colchetes não existe na fonte"
+      }
+     ],
+     "fonte": [
+      "\"+ 9 textual\": expansão errada de 9 t. (= 9 vezes)"
+     ],
+     "fonte_sha": "a2e6476e1190d8af",
+     "pt_antes": "04f1bc8b2a5e8a41",
+     "pt_depois": "27997a56e065633f",
+     "links": 28
+    },
+    {
+     "o": 405,
+     "r": "A",
+     "nota": "contrastes com אֵי־זֶה e אַיֵּה e sentido qualis conferem",
+     "fonte_sha": "33e6bafde695d613",
+     "pt_antes": "4bac8f44d8c3328b",
+     "pt_depois": "4bac8f44d8c3328b",
+     "links": 10
+    },
+    {
+     "o": 406,
+     "r": "C",
+     "nota": "artigo confere; resumo trazia glosa ausente do verbete",
+     "resumo": "אִי³: interjeição tardia, ai!; אִי לוֹ, ai daquele que cai sozinho (Ec 4.10; 10.16).",
+     "fonte_sha": "c0c915b0eaa99a5b",
+     "pt_antes": "f2000bb3f30ad00a",
+     "pt_depois": "f2000bb3f30ad00a",
+     "links": 2
+    },
+    {
+     "o": 407,
+     "r": "A",
+     "nota": "leituras אֵל (Me) e אֱלֹהַּ (Ley) e hemistíquio b conferem",
+     "fonte_sha": "de3216e7e9b4f735",
+     "pt_antes": "30a6063efe3b9072",
+     "pt_depois": "30a6063efe3b9072",
+     "links": 1
+    },
+    {
+     "o": 408,
+     "r": "A",
+     "nota": "glosa inglorious e explicação de 1Sm 4:21 conferem",
+     "fonte_sha": "d5c22de37b3d717f",
+     "pt_antes": "027b2857144d77be",
+     "pt_depois": "027b2857144d77be",
+     "links": 3
+    },
+    {
+     "o": 409,
+     "r": "A",
+     "nota": "conjectura de DHM sobre בעלאזבל e filiação conferem",
+     "fonte_sha": "944d903c9def0e0c",
+     "pt_antes": "0256d34821c55a67",
+     "pt_depois": "0256d34821c55a67",
+     "links": 9
+    },
+    {
+     "o": 410,
+     "r": "C",
+     "nota": "remissão é à raiz I. אוה (habitar), não ao verbo desejar",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אוה",
+       "tipo": "lexico",
+       "por": "אִי, costa, é derivado listado sob I. אוה (betake oneself to a place), não de אָוָה, desejar"
+      }
+     ],
+     "fonte": [
+      "\"v. I. אָוָה\": o verbete pertinente é I. אוה, sem vogais (cf. o outro verbete אִיתָמָר, \"sub I. אוה\")"
+     ],
+     "fonte_sha": "2bfbd9410f3be5e5",
+     "pt_antes": "4afa1686a295707c",
+     "pt_depois": "4afa1686a295707c",
+     "links": 1
+    },
+    {
+     "o": 411,
+     "r": "A",
+     "nota": "nought e p. 34 conferem",
+     "fonte_sha": "3cac31901156ab24",
+     "pt_antes": "5ccda889ff4c2f63",
+     "pt_depois": "5ccda889ff4c2f63",
+     "links": 0
+    },
+    {
+     "o": 412,
+     "r": "A",
+     "nota": "remissão a אֲבִיעֶזֶר",
+     "fonte_sha": "b5bab0cddb3c1d4c",
+     "pt_antes": "6533795b60736366",
+     "pt_depois": "6533795b60736366",
+     "links": 1
+    },
+    {
+     "o": 413,
+     "r": "C",
+     "nota": "remissão é à raiz I. אוה, onde está o nome",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אוה",
+       "tipo": "lexico",
+       "por": "אִיתָמָר vem listado sob I. אוה; o BDB o repete em outro verbete: v. אִי sub I. אוה"
+      }
+     ],
+     "fonte": [
+      "\"v. I. אָוָה\": o verbete pertinente é I. אוה, sem vogais"
+     ],
+     "fonte_sha": "bb029f4de97f889e",
+     "pt_antes": "85dd5264f3992a64",
+     "pt_depois": "85dd5264f3992a64",
+     "links": 1
+    },
+    {
+     "o": 414,
+     "r": "C",
+     "nota": "v = versículo em duas citações; Sl 68:2 em lugar de 68:1",
+     "edicoes": [
+      {
+       "de": "(E, ‖ שֹׂנֵא; ver ‹14›)",
+       "para": "(E, ‖ שֹׂנֵא no versículo ‹14›)",
+       "por": "\"v\" é versículo, não \"ver\""
+      },
+      {
+       "de": "אַלּוּף, מְיֻדָּע; ver ‹25›)",
+       "para": "אַלּוּף, מְיֻדָּע no versículo ‹25›)",
+       "por": "\"v\" é versículo, não \"ver\""
+      }
+     ],
+     "refs": [
+      {
+       "n": 52,
+       "alvo": "Psalms 68:2",
+       "tipo": "emenda",
+       "por": "UXLC Sl 68:2 traz יָפוּצוּ אוֹיְבָיו; 68:1 é só o título"
+      }
+     ],
+     "fonte": [
+      "\"ψ 68:1\": numeração inglesa; no hebraico é 68:2"
+     ],
+     "fonte_sha": "b86ea3461a45258a",
+     "pt_antes": "92a8edcdddfe1cc8",
+     "pt_depois": "41fe8815b40b9b10",
+     "links": 63
+    },
+    {
+     "o": 415,
+     "r": "C",
+     "nota": "contagem 2 vezes (Nm 35:21, 22); demais usos conferem",
+     "edicoes": [
+      {
+       "de": "+ duas ocorrências textuais",
+       "para": "+ duas vezes",
+       "por": "\"t.\" (= vezes) mal expandido na edição digital como \"textual\""
+      }
+     ],
+     "fonte": [
+      "\"+ 2 textual\": expansão errada de 2 t. (= 2 vezes)"
+     ],
+     "fonte_sha": "1a032546473eefe4",
+     "pt_antes": "7d72efa82e720454",
+     "pt_depois": "e36e9e51812df0d7",
+     "links": 8
+    },
+    {
+     "o": 416,
+     "r": "C",
+     "nota": "contagem 48 vezes em Jó; etimologias conferem",
+     "edicoes": [
+      {
+       "de": "+ 48 ocorrências textuais em Jó",
+       "para": "+ 48 vezes em Jó",
+       "por": "\"t.\" (= vezes) mal expandido na edição digital como \"textual\""
+      }
+     ],
+     "fonte": [
+      "\"48 textual Jb\": expansão errada de 48 t. (= 48 vezes)"
+     ],
+     "fonte_sha": "67c2ca8ecdef7181",
+     "pt_antes": "a07e156b6c81f1d2",
+     "pt_depois": "3e87cce7b1789243",
+     "links": 8
+    },
+    {
+     "o": 417,
+     "r": "A",
+     "nota": "variantes אֵיד/אֵד e remissão a אוּד",
+     "fonte_sha": "21e5d0f03b409d7e",
+     "pt_antes": "664ae07392daaa58",
+     "pt_depois": "664ae07392daaa58",
+     "links": 1
+    },
+    {
+     "o": 418,
+     "r": "A",
+     "nota": "numeral III preservado; destino é a raiz de אַיָּה, falcão",
+     "fonte": [
+      "\"III. אוה\": a edição digital numera esse verbete como II. אוה"
+     ],
+     "fonte_sha": "ce1bdfcd84235306",
+     "pt_antes": "decbc078eda5859a",
+     "pt_depois": "decbc078eda5859a",
+     "links": 1
+    },
+    {
+     "o": 419,
+     "r": "A",
+     "nota": "remissão a אַי",
+     "fonte_sha": "4eabc48f9a924ff1",
+     "pt_antes": "703e7515127bce73",
+     "pt_depois": "703e7515127bce73",
+     "links": 1
+    },
+    {
+     "o": 420,
+     "r": "A",
+     "nota": "remissão à raiz de אִיִּים, chacais",
+     "fonte": [
+      "\"III. אוה\": a edição digital numera esse verbete como II. אוה"
+     ],
+     "fonte_sha": "af178a8cbce7f033",
+     "pt_antes": "6532d8c4b534f963",
+     "pt_depois": "6532d8c4b534f963",
+     "links": 1
+    },
+    {
+     "o": 421,
+     "r": "A",
+     "nota": "três formas e p. 32 preservadas",
+     "fonte_sha": "48dcd40060e33c39",
+     "pt_antes": "3dd01064b157f3b6",
+     "pt_depois": "3dd01064b157f3b6",
+     "links": 1
+    },
+    {
+     "o": 422,
+     "r": "C",
+     "nota": "remissões homônimas: II. אול (carneiro etc.) e III. אִי (אי לו)",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אול²",
+       "tipo": "lexico",
+       "por": "אַיִל, אֵילָם, אֵילַת etc. estão sob II. אול; I. אול é ser tolo"
+      },
+      {
+       "n": 2,
+       "alvo": "BDB, אִי³",
+       "tipo": "lexico",
+       "por": "אִילוֹ (Ec 4:10, escrito como uma palavra) é tratado em III. אִי, não em I. אִי, costa"
+      }
+     ],
+     "fonte_sha": "352a18b6c5806af1",
+     "pt_antes": "dec715d01e02ba91",
+     "pt_depois": "dec715d01e02ba91",
+     "links": 2
+    },
+    {
+     "o": 423,
+     "r": "A",
+     "nota": "empréstimo aramaico e Sl 88:5 conferem",
+     "fonte_sha": "2a05a59de6de9e35",
+     "pt_antes": "c8023a1f5b5f7a5c",
+     "pt_depois": "c8023a1f5b5f7a5c",
+     "links": 1
+    },
+    {
+     "o": 424,
+     "r": "A",
+     "nota": "id. = ajuda e paralelo יהוה conferem",
+     "fonte_sha": "a7668129e537b3b3",
+     "pt_antes": "e39ba4c8d4428839",
+     "pt_depois": "e39ba4c8d4428839",
+     "links": 1
+    },
+    {
+     "o": 425,
+     "r": "A",
+     "nota": "cf. 𝔗, Talmude e Lag conferem",
+     "fonte_sha": "37d5b05d2c42743e",
+     "pt_antes": "93e89dd8800b247b",
+     "pt_depois": "93e89dd8800b247b",
+     "links": 0
+    },
+    {
+     "o": 426,
+     "r": "A",
+     "nota": "caldeus e mulher de Ct 6 conferem",
+     "fonte_sha": "0b01e3c29954d094",
+     "pt_antes": "ff98e99563175287",
+     "pt_depois": "ff98e99563175287",
+     "links": 3
+    },
+    {
+     "o": 427,
+     "r": "C",
+     "nota": "v = versículo em Sl 88:17 e 55:6",
+     "edicoes": [
+      {
+       "de": "בִּעוּתִים; ver ‹18›)",
+       "para": "בִּעוּתִים no versículo ‹18›)",
+       "por": "\"v\" é versículo, não \"ver\""
+      },
+      {
+       "de": "פַּלָּצוּת; ver ‹25›)",
+       "para": "פַּלָּצוּת no versículo ‹25›)",
+       "por": "\"v\" é versículo, não \"ver\""
+      }
+     ],
+     "fonte_sha": "7ac37c144f1e6fc0",
+     "pt_antes": "f79de4503a7544b4",
+     "pt_depois": "02a5700897bdaca4",
+     "links": 28
+    },
+    {
+     "o": 428,
+     "r": "C",
+     "nota": "v 11 é versículo, não remissão",
+     "edicoes": [
+      {
+       "de": "(הָאֵמ׳); ver ‹3›",
+       "para": "(הָאֵמ׳); versículo ‹3›",
+       "por": "\"v\" é versículo, não \"ver\""
+      }
+     ],
+     "fonte_sha": "a54fcf582bebbe0f",
+     "pt_antes": "c02ce7e36b3095f6",
+     "pt_depois": "98432103df07ad97",
+     "links": 3
+    },
+    {
+     "o": 429,
+     "r": "A",
+     "nota": "remissão a אַי com מֵאַ֫יִן",
+     "fonte_sha": "8ddde4a54c56a3fb",
+     "pt_antes": "5b3410249089e46f",
+     "pt_depois": "5b3410249089e46f",
+     "links": 1
+    }
+   ]
+  }
+ ]
+}

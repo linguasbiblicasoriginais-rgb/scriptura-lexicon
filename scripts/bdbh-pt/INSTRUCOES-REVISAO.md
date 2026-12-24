@@ -24,6 +24,8 @@ Corrija **somente o que está errado**. Não troque sinônimos nem estilo de uma
 
 **Resumo.** Se o `RESUMO` for genérico ("tradução integral; n remissões preservadas") ou estiver em inglês, proponha em `resumo` um texto curto (até 160 caracteres) com lema, classe e sentidos principais, tirados do próprio artigo.
 
+**Conferência no livro impresso.** O escâner será consultado uma única vez, no fim, só nos artigos marcados. Preencha `"impresso":"o que olhar, em uma frase"` somente quando houver necessidade real: forma em escrita original perdida, trocada ou duvidosa; trecho corrompido; citação errada sem prova do destino. Não marque erro tipográfico evidente, cujo sentido já está certo na tradução. Vale para `A`, `C` e `P`; em `P` o campo é obrigatório (`""` se o impresso não ajudar).
+
 ## Ferramentas (rode na raiz do repositório)
 - `python3 -I scripts/bdbh-pt/verso.py PASTA "Ezekiel 38:14" "Job 38"`: mostra versículo ou capítulo do UXLC.
 - `python3 -I scripts/bdbh-pt/verso.py PASTA --lema שוב "Ezekiel"`: lista versículos com as consoantes dadas.

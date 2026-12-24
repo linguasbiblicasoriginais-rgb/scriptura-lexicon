@@ -1,0 +1,814 @@
+{
+ "fases": [
+  {
+   "fase": "revisao",
+   "agente": "revisor-L019",
+   "quando": "2026-12-24T15:35:36+00:00",
+   "resultado": {
+    "A": 47,
+    "C": 15,
+    "P": 1
+   },
+   "artigos": [
+    {
+     "o": 880,
+     "r": "A",
+     "nota": "variante יְשַׂרְאֵלָה remete mesmo a 1Cr 25.14",
+     "fonte_sha": "3f63fe284d5c75df",
+     "pt_antes": "3e931889ced1c070",
+     "pt_depois": "3e931889ced1c070",
+     "links": 3
+    },
+    {
+     "o": 881,
+     "r": "A",
+     "nota": "votum Dei = voto de Deus; três citações em ordem",
+     "fonte_sha": "a2f2e6e9dc2957a3",
+     "pt_antes": "95ce4cc8378b08f8",
+     "pt_depois": "95ce4cc8378b08f8",
+     "links": 3
+    },
+    {
+     "o": 882,
+     "r": "A",
+     "nota": "gentílico com artigo usado como coletivo, Nm 26.31",
+     "fonte_sha": "f477883a59851ba5",
+     "pt_antes": "82d8384b69a84431",
+     "pt_depois": "82d8384b69a84431",
+     "links": 1
+    },
+    {
+     "o": 883,
+     "r": "C",
+     "nota": "parênteses de (לְ) restaurados; Lv 6.16 emendado para 6.6; demais grupos conferidos",
+     "edicoes": [
+      {
+       "de": "(geralmente לְ הֶעֱבִיר בֵּן בָּאֵשׁ)",
+       "para": "(geralmente (לְ) הֶעֱבִיר בֵּן בָּאֵשׁ)",
+       "por": "os parênteses do EN marcam o לְ como opcional"
+      }
+     ],
+     "refs": [
+      {
+       "n": 99,
+       "alvo": "Leviticus 6:6",
+       "tipo": "emenda",
+       "por": "6:16 trata da minḥá do sacerdote, sem fogo; 6:6 (אש תמיד תוקד על המזבח) é o versículo do fogo do altar que falta na série 6:2, 3, 5"
+      }
+     ],
+     "fonte": [
+      "\"6:16\" na série do fogo do altar, por 6:6",
+      "\"(cf. 2 Lv 9:24\": parêntese não fechado",
+      "[לַףִּ]דֹת com ף final no meio da palavra"
+     ],
+     "impresso": "Acepção 4: conferir se a série de Lv 6 termina em 6 e não em 16.",
+     "fonte_sha": "a3169f9fe4556cc7",
+     "pt_antes": "e04438fe7379d2ba",
+     "pt_depois": "90a8d724d539369b",
+     "links": 151
+    },
+    {
+     "o": 884,
+     "r": "A",
+     "nota": "Ketiv/Qerê de Jr 6.29 e glosa \"do fogo deles\" conferem",
+     "fonte_sha": "f3b0c0af4bc3d904",
+     "pt_antes": "6be55dfe5294286b",
+     "pt_depois": "6be55dfe5294286b",
+     "links": 2
+    },
+    {
+     "o": 885,
+     "r": "C",
+     "nota": "Js 13.14 partido em dois links; contagens e expressões cultuais conferem",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Joshua 13:14",
+       "tipo": "rotulo",
+       "por": "\"Jos 13, 14\" é Js 13:14 (אשי יהוה), citado de novo adiante no artigo"
+      },
+      {
+       "n": 2,
+       "alvo": "Joshua 13:14",
+       "tipo": "rotulo",
+       "por": "14 é o versículo de Js 13, não o capítulo 14"
+      }
+     ],
+     "fonte": [
+      "\"Jos 13, 14\" por Jos 13:14",
+      "אִשֶּׂה רֵיחַ com sin, por אִשֶּׁה"
+     ],
+     "fonte_sha": "88fd96f217f4481b",
+     "pt_antes": "d143a9a952476b0d",
+     "pt_depois": "d143a9a952476b0d",
+     "links": 30
+    },
+    {
+     "o": 886,
+     "r": "A",
+     "nota": "forma suavizada de יֵשׁ; cognatos e gramáticas conferem",
+     "fonte_sha": "b7748f172c20a47d",
+     "pt_antes": "7b8db475039b25b1",
+     "pt_depois": "7b8db475039b25b1",
+     "links": 2
+    },
+    {
+     "o": 887,
+     "r": "A",
+     "nota": "variantes gregas de B, A e 𝔊L junto de cada citação",
+     "fonte_sha": "e92529ad6d446c3d",
+     "pt_antes": "37843e67ad6eaf11",
+     "pt_depois": "37843e67ad6eaf11",
+     "links": 3
+    },
+    {
+     "o": 888,
+     "r": "A",
+     "nota": "gentílico coletivo, Nm 26.38",
+     "fonte_sha": "3b6db877abdaa0f0",
+     "pt_antes": "8f67023a7aaf3bc0",
+     "pt_depois": "8f67023a7aaf3bc0",
+     "links": 1
+    },
+    {
+     "o": 889,
+     "r": "A",
+     "nota": "três formas gregas e etimologia duvidosa preservadas",
+     "fonte_sha": "ba582f4cfafca4e0",
+     "pt_antes": "f60da8deef68e7cd",
+     "pt_depois": "f60da8deef68e7cd",
+     "links": 2
+    },
+    {
+     "o": 890,
+     "r": "C",
+     "nota": "remissão a שׁבל está errada; o verbete pertence a שׁבע",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, אַשְׁבֵּעַ²",
+       "tipo": "lexico",
+       "por": "אַשְׁבֵּעַ (1Cr 4:21) é tratado no grupo de שׁבע, não em שׁבל; o alvo é o próprio verbete"
+      }
+     ],
+     "fonte": [
+      "\"v. שׁבל\" por \"v. שׁבע\""
+     ],
+     "impresso": "Conferir se a remissão impressa é שׁבע, e não שׁבל.",
+     "fonte_sha": "0e3ce3f104d2c9c4",
+     "pt_antes": "b70e93ac7d2e663a",
+     "pt_depois": "b70e93ac7d2e663a",
+     "links": 1
+    },
+    {
+     "o": 891,
+     "r": "A",
+     "nota": "remissão a אִישׁ־בֹּשֶׁת confere",
+     "fonte_sha": "3815ed355586cfcc",
+     "pt_antes": "67f67174e95b94cb",
+     "pt_depois": "67f67174e95b94cb",
+     "links": 1
+    },
+    {
+     "o": 892,
+     "r": "A",
+     "nota": "raiz do verbete seguinte; išdu = fundamento",
+     "fonte_sha": "d3dc7c7547a1aec4",
+     "pt_antes": "5f1b47be9b99af20",
+     "pt_depois": "5f1b47be9b99af20",
+     "links": 0
+    },
+    {
+     "o": 893,
+     "r": "C",
+     "nota": "sinal \">\" restituído como juízo de menor probabilidade",
+     "edicoes": [
+      {
+       "de": "outros, porém, derivam de",
+       "para": "menos provavelmente, outros derivam de",
+       "por": "o \">\" do BDB indica explicação menos provável; o juízo havia sumido"
+      }
+     ],
+     "fonte": [
+      "ܝܫܕ: o siríaco \"derramar\" esperado é ܐܫܕ"
+     ],
+     "impresso": "Conferir a forma siríaca ao lado de אֲשַׁד (ܝܫܕ ou ܐܫܕ).",
+     "fonte_sha": "2a5a23834c15d58e",
+     "pt_antes": "f445ffeeb33ed2ca",
+     "pt_depois": "5fe5587a5654586c",
+     "links": 2
+    },
+    {
+     "o": 894,
+     "r": "A",
+     "nota": "plurais absoluto e construtos junto das citações certas",
+     "fonte_sha": "97cbc30884dada62",
+     "pt_antes": "8309fbdc58af1382",
+     "pt_depois": "8309fbdc58af1382",
+     "links": 12
+    },
+    {
+     "o": 895,
+     "r": "A",
+     "nota": "supressão de Dr em 1Sm 5.6 e locativo conferem",
+     "fonte": [
+      "parêntese \"(but del. Dr cf. 𝔊\" não fechado"
+     ],
+     "fonte_sha": "c9b90560f762a9e9",
+     "pt_antes": "07ecf2c2566d5166",
+     "pt_depois": "07ecf2c2566d5166",
+     "links": 17
+    },
+    {
+     "o": 896,
+     "r": "A",
+     "nota": "Ketiv/Qerê de Ne 13.23 e plural masculino conferem",
+     "fonte_sha": "ee8423def80fde8a",
+     "pt_antes": "d98ca92b2cc518df",
+     "pt_depois": "d98ca92b2cc518df",
+     "links": 5
+    },
+    {
+     "o": 897,
+     "r": "A",
+     "nota": "advérbio; Ne 13.24",
+     "fonte_sha": "79403099d92be217",
+     "pt_antes": "180f3044f778df67",
+     "pt_depois": "180f3044f778df67",
+     "links": 1
+    },
+    {
+     "o": 898,
+     "r": "A",
+     "nota": "mera raiz do verbete seguinte",
+     "fonte_sha": "35ee9cc4fee36ad2",
+     "pt_antes": "d099a1c7ab460145",
+     "pt_depois": "d099a1c7ab460145",
+     "links": 0
+    },
+    {
+     "o": 899,
+     "r": "A",
+     "nota": "duas redações da acepção mantidas; Ct 2.9 é o Targum de כתלנו",
+     "fonte": [
+      "آسِيَةُن, grafia irregular do tanwin"
+     ],
+     "fonte_sha": "4c6bc00433a525a5",
+     "pt_antes": "ec3a3c76716fd267",
+     "pt_depois": "ec3a3c76716fd267",
+     "links": 3
+    },
+    {
+     "o": 900,
+     "r": "C",
+     "nota": "vírgula entre sujeito e verbo retirada; contagens por livro conferem",
+     "edicoes": [
+      {
+       "de": "י׳, <i>sustenta</i>",
+       "para": "י׳ <i>sustenta</i>",
+       "por": "a vírgula separava sujeito e verbo (\"Yahweh sustenta\")"
+      }
+     ],
+     "fonte_sha": "c56d4d0bff6f330a",
+     "pt_antes": "6872e9365b71d65a",
+     "pt_depois": "ef83f59e95d696ce",
+     "links": 6
+    },
+    {
+     "o": 901,
+     "r": "A",
+     "nota": "homógrafo remete a III. אנשׁ e אֵשׁ",
+     "fonte_sha": "d1d79d64bf594bc4",
+     "pt_antes": "fca6af419c7745f5",
+     "pt_depois": "fca6af419c7745f5",
+     "links": 2
+    },
+    {
+     "o": 902,
+     "r": "A",
+     "nota": "Qerê de Pr 20.20 com dupla remissão",
+     "fonte_sha": "e064b8cfd6b48e6f",
+     "pt_antes": "005b1b4b4110f81f",
+     "pt_depois": "005b1b4b4110f81f",
+     "links": 3
+    },
+    {
+     "o": 903,
+     "r": "C",
+     "nota": "\"ancient significance\" corrigido; 2Rs 19.25 emendado para 19.35",
+     "edicoes": [
+      {
+       "de": "em razão de seu significado antigo",
+       "para": "em razão de sua importância antiga",
+       "por": "\"significance\" é a importância histórica da Assíria, não o sentido da palavra"
+      }
+     ],
+     "refs": [
+      {
+       "n": 30,
+       "alvo": "II Kings 19:35",
+       "tipo": "emenda",
+       "por": "מחנה אשור está em 19:35, paralelo de Is 37:36 indicado pelo próprio artigo"
+      }
+     ],
+     "fonte": [
+      "\"2 K 19:25\" por 19:35"
+     ],
+     "fonte_sha": "70ad0448c72d4ea0",
+     "pt_antes": "398354dc55e7eced",
+     "pt_depois": "0c14f39c95516332",
+     "links": 87
+    },
+    {
+     "o": 904,
+     "r": "A",
+     "nota": "tribo árabe de Abraão e Quetura, Gn 25.3",
+     "fonte_sha": "d7c8a593fd5ca44e",
+     "pt_antes": "6df52545c12656b9",
+     "pt_depois": "6df52545c12656b9",
+     "links": 1
+    },
+    {
+     "o": 905,
+     "r": "A",
+     "nota": "conjecturas הַגְּשׁוּרִי e הָאָשֵׁרִי atribuídas aos autores certos",
+     "fonte_sha": "23c3be0ce6c59179",
+     "pt_antes": "53663a3737a0e351",
+     "pt_depois": "53663a3737a0e351",
+     "links": 2
+    },
+    {
+     "o": 906,
+     "r": "C",
+     "nota": "remissão levava a II. שׁחר; o verbete está sob I. שָׁחַר",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שָׁחַר",
+       "tipo": "lexico",
+       "por": "אַשְׁחוּר figura no BDB sob I. שָׁחַר, antes de II. שׁחר"
+      }
+     ],
+     "fonte_sha": "24d57d44663053e7",
+     "pt_antes": "bca2361e2146972a",
+     "pt_depois": "bca2361e2146972a",
+     "links": 1
+    },
+    {
+     "o": 907,
+     "r": "C",
+     "nota": "\"a god\" lia-se como Deus; artigo e minúscula restituídos",
+     "edicoes": [
+      {
+       "de": "Deus de Hamate",
+       "para": "Um deus de Hamate",
+       "por": "\"a god\": divindade pagã, não o nome Deus"
+      }
+     ],
+     "fonte_sha": "d80ea95f1fa75f74",
+     "pt_antes": "b1a1895fc893f713",
+     "pt_depois": "c0e4ddfa34dbc779",
+     "links": 1
+    },
+    {
+     "o": 908,
+     "r": "A",
+     "nota": "siríaco, etíope e Lv 21.20 conferem",
+     "fonte_sha": "ded0046e7cc81b2e",
+     "pt_antes": "c5899a0678f7f519",
+     "pt_depois": "c5899a0678f7f519",
+     "links": 1
+    },
+    {
+     "o": 909,
+     "r": "C",
+     "nota": "\"cstr. v 23\" é versículo; remissão da hena levada a III. כֹּפֶר",
+     "edicoes": [
+      {
+       "de": "construto, veja-se versículo ‹4›",
+       "para": "construto, versículo ‹4›",
+       "por": "\"v\" abrevia só versículo; \"veja-se\" era acréscimo"
+      }
+     ],
+     "refs": [
+      {
+       "n": 18,
+       "alvo": "BDB, כֹּ֫פֶר²",
+       "tipo": "lexico",
+       "por": "a hena é III. כֹּפֶר; o link levava a I. כפר (cobrir, resgate)"
+      }
+     ],
+     "fonte_sha": "a7921e95e7127ebc",
+     "pt_antes": "86e0028f1c6a02b9",
+     "pt_depois": "bb3f23616d6ee61c",
+     "links": 19
+    },
+    {
+     "o": 910,
+     "r": "C",
+     "nota": "grafia de \"amorreu\"; Nm 13.22 cita Hebrom com propriedade",
+     "edicoes": [
+      {
+       "de": "Amorreo",
+       "para": "Amorreu",
+       "por": "erro ortográfico"
+      }
+     ],
+     "fonte_sha": "bd54cad0373e6560",
+     "pt_antes": "51d1ea4102335b32",
+     "pt_depois": "2fb863ccadb4e438",
+     "links": 8
+    },
+    {
+     "o": 911,
+     "r": "A",
+     "nota": "Ascan(ians) + az e bibliografia de Lagarde conferem",
+     "fonte": [
+      "\"=\" solto no fim da acepção 1"
+     ],
+     "fonte_sha": "30d98255dc906103",
+     "pt_antes": "9f98ff42a31d3ba4",
+     "pt_depois": "9f98ff42a31d3ba4",
+     "links": 4
+    },
+    {
+     "o": 912,
+     "r": "A",
+     "nota": "remissão a II. שׁכר, \"de significado desconhecido\"",
+     "fonte_sha": "7ce54c7171362634",
+     "pt_antes": "7bd2513a61d96fe4",
+     "pt_depois": "7bd2513a61d96fe4",
+     "links": 1
+    },
+    {
+     "o": 913,
+     "r": "A",
+     "nota": "árabe أَثَلَ = ser firme",
+     "fonte_sha": "e9f75ce0fffc8e6b",
+     "pt_antes": "f836cc651c5aecd3",
+     "pt_depois": "f836cc651c5aecd3",
+     "links": 0
+    },
+    {
+     "o": 914,
+     "r": "A",
+     "nota": "tamargueira; Gn 21.33 e duas passagens de Saul",
+     "fonte_sha": "225b6cde8f8da7ec",
+     "pt_antes": "3ebb3302d58dd5cd",
+     "pt_depois": "3ebb3302d58dd5cd",
+     "links": 3
+    },
+    {
+     "o": 915,
+     "r": "C",
+     "nota": "glosa imperativa do Hifil corrigida; remissão levada ao verbo שָׁמֵם",
+     "edicoes": [
+      {
+       "de": "<i>declará-los culpados</i>",
+       "para": "<i>declara-os culpados</i>",
+       "por": "הַאֲשִׁימֵם traduzido no EN por imperativo, dirigido a Deus em Sl 5:11"
+      }
+     ],
+     "fonte": [
+      "Hifil \"Impf.\" por \"Imv.\": הַאֲשִׁימֵם é imperativo"
+     ],
+     "refs": [
+      {
+       "n": 42,
+       "alvo": "BDB, שָׁמֵם",
+       "tipo": "lexico",
+       "por": "a remissão de Ez 6:6 (ויאשמו) é ao verbo שָׁמֵם, não ao adjetivo homógrafo"
+      }
+     ],
+     "fonte_sha": "1d71d2afffc7c3c6",
+     "pt_antes": "d687f759aac95ca8",
+     "pt_depois": "9a4ef5e9859b85b0",
+     "links": 44
+    },
+    {
+     "o": 916,
+     "r": "A",
+     "nota": "conjectura וַאֲשָׁמָם de Kuenen em Ed 10.19",
+     "fonte": [
+      "\"Perzishce\" por Perzische"
+     ],
+     "fonte_sha": "9a232d358910ddd5",
+     "pt_antes": "5b5c999edefa7867",
+     "pt_depois": "5b5c999edefa7867",
+     "links": 3
+    },
+    {
+     "o": 917,
+     "r": "C",
+     "nota": "tumores também de ouro; Lv 7 e 14 são capítulos",
+     "edicoes": [
+      {
+       "de": "ratos de ouro e tumores",
+       "para": "ratos e tumores de ouro",
+       "por": "\"golden\" rege os dois objetos (1Sm 6:4, 17: טחרי זהב)"
+      }
+     ],
+     "refs": [
+      {
+       "n": 11,
+       "alvo": "Leviticus 7",
+       "tipo": "contexto",
+       "por": "\"Lv 5, 6:10; 7, 14, 19:21\": 7 é capítulo (lei do אשם), não 6:7"
+      },
+      {
+       "n": 12,
+       "alvo": "Leviticus 14",
+       "tipo": "contexto",
+       "por": "14 é capítulo (oferta do leproso), citado de novo como \"Lv 14\""
+      }
+     ],
+     "fonte": [
+      "\"tresspass-offerings\" por trespass-offerings"
+     ],
+     "fonte_sha": "1961ebee7734d0dc",
+     "pt_antes": "17d2fbef2dbe96c2",
+     "pt_depois": "4c888d4994334a1f",
+     "links": 31
+    },
+    {
+     "o": 918,
+     "r": "A",
+     "nota": "três sentidos e paralelos; Lv 5.22 traz לַחֲטֹא בָהֵנָּה",
+     "fonte": [
+      "יֶהֱטָא por יֶחֱטָא (Lv 4:3)",
+      "יַעֲשֶׂת por יַעֲשֶׂה (Lv 5:26)"
+     ],
+     "fonte_sha": "2aad8f8edafceb76",
+     "pt_antes": "1027eb1b6553a216",
+     "pt_depois": "1027eb1b6553a216",
+     "links": 26
+    },
+    {
+     "o": 919,
+     "r": "A",
+     "nota": "duas terminações variantes e remissão a שׁמר",
+     "fonte_sha": "70e2f5068d5f0779",
+     "pt_antes": "e9809ddd4f08f618",
+     "pt_depois": "e9809ddd4f08f618",
+     "links": 1
+    },
+    {
+     "o": 920,
+     "r": "C",
+     "nota": "remissão levava a II. שׁמן; o verbete está sob I. שָׁמֵן",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "BDB, שָׁמֵן",
+       "tipo": "lexico",
+       "por": "אַשְׁמַנִּים figura no BDB sob I. שָׁמֵן, antes de II. שׁמן"
+      }
+     ],
+     "fonte_sha": "3bdac3c25dd21fc5",
+     "pt_antes": "af99637e7c1e748f",
+     "pt_depois": "af99637e7c1e748f",
+     "links": 1
+    },
+    {
+     "o": 921,
+     "r": "A",
+     "nota": "raiz suposta; duas formas aramaicas intactas",
+     "fonte_sha": "a660431fbb0b43e7",
+     "pt_antes": "2d42e13d388dd613",
+     "pt_depois": "2d42e13d388dd613",
+     "links": 0
+    },
+    {
+     "o": 922,
+     "r": "A",
+     "nota": "interrogação da etimologia mantida; Js 15.33 e 43",
+     "fonte_sha": "e750a39dae6724d6",
+     "pt_antes": "7f51b8486ca5d496",
+     "pt_depois": "7f51b8486ca5d496",
+     "links": 2
+    },
+    {
+     "o": 923,
+     "r": "A",
+     "nota": "remissão a שׁנב confere",
+     "fonte_sha": "e3e86f423e16c7f8",
+     "pt_antes": "68469113f4a3982e",
+     "pt_depois": "68469113f4a3982e",
+     "links": 1
+    },
+    {
+     "o": 924,
+     "r": "A",
+     "nota": "remissão a שׁען confere",
+     "fonte_sha": "a15e514671710f34",
+     "pt_antes": "57185f5343675401",
+     "pt_depois": "57185f5343675401",
+     "links": 1
+    },
+    {
+     "o": 925,
+     "r": "A",
+     "nota": "âšipu e šiptu; paralelos de Dn 1.20 e 2.2",
+     "fonte": [
+      "מְבַשְּׁפִים por מְכַשְּׁפִים (Dn 2:2)",
+      "\"Pr] 41\" com colchete espúrio"
+     ],
+     "fonte_sha": "6eff12e33eba0e81",
+     "pt_antes": "971324d37baa5625",
+     "pt_depois": "971324d37baa5625",
+     "links": 2
+    },
+    {
+     "o": 926,
+     "r": "A",
+     "nota": "raiz de sentido duvidoso",
+     "fonte_sha": "4ad768d4eb120946",
+     "pt_antes": "6b3514b966eb06a5",
+     "pt_depois": "6b3514b966eb06a5",
+     "links": 0
+    },
+    {
+     "o": 927,
+     "r": "A",
+     "nota": "glosas de Sl 127.5, Is 49.2 e Lm 3.13 conferem",
+     "fonte": [
+      "lema אַשִׁפָּה por אַשְׁפָּה",
+      "בְּנֵי,אַשְׁפָּתוֹ com vírgula espúria (Lm 3:13)"
+     ],
+     "fonte_sha": "d13869c0b2dd424a",
+     "pt_antes": "d492d02739e10de6",
+     "pt_depois": "d492d02739e10de6",
+     "links": 7
+    },
+    {
+     "o": 928,
+     "r": "A",
+     "nota": "título רַב־סָרִיסִים e Dn 1.3",
+     "fonte_sha": "c5f6039ea77ab743",
+     "pt_antes": "3dc371bcb5ac0e05",
+     "pt_depois": "3dc371bcb5ac0e05",
+     "links": 1
+    },
+    {
+     "o": 929,
+     "r": "A",
+     "nota": "glosa bolo/pãozinho atribuída a 𝔊, Áquila e Símaco",
+     "fonte_sha": "d05ed354517898ed",
+     "pt_antes": "24ba2cec2ab5eede",
+     "pt_depois": "24ba2cec2ab5eede",
+     "links": 3
+    },
+    {
+     "o": 930,
+     "r": "A",
+     "nota": "forma variante אַשְׁפַּתּוֹת mantida",
+     "fonte_sha": "7440580ac0416e34",
+     "pt_antes": "224753488f81eaba",
+     "pt_depois": "224753488f81eaba",
+     "links": 1
+    },
+    {
+     "o": 931,
+     "r": "A",
+     "nota": "posição ao sul do oeste de Jerusalém; Zc 9.5 duas vezes",
+     "fonte_sha": "9111f167b71a5737",
+     "pt_antes": "6717b07b9264a48f",
+     "pt_depois": "6717b07b9264a48f",
+     "links": 11
+    },
+    {
+     "o": 932,
+     "r": "A",
+     "nota": "forma fenícia אשקלני, Js 13.3",
+     "fonte_sha": "4018df14144eed45",
+     "pt_antes": "148d49aa2827db23",
+     "pt_depois": "148d49aa2827db23",
+     "links": 1
+    },
+    {
+     "o": 933,
+     "r": "A",
+     "nota": "quatro sentidos do Piel e dois do Pual conferem",
+     "fonte_sha": "136b9c2d9739454c",
+     "pt_antes": "5cfb583f150e0e19",
+     "pt_depois": "5cfb583f150e0e19",
+     "links": 24
+    },
+    {
+     "o": 934,
+     "r": "P",
+     "nota": "fonte interrompida em \"n.[m.\"; faltam glosa, formas e citações",
+     "fonte": [
+      "artigo truncado depois de \"n.[m.\""
+     ],
+     "impresso": "Copiar o restante do artigo [אֶשֶׁר, or אָשָׁר], perdido depois de \"n.[m.\".",
+     "fonte_sha": "30cd826111e17fef",
+     "pt_antes": "db89158de1e456be",
+     "pt_depois": "db89158de1e456be",
+     "links": 0
+    },
+    {
+     "o": 935,
+     "r": "A",
+     "nota": "só com sufixo, Gn 30.13",
+     "fonte_sha": "f9c4c7fb04d88cc7",
+     "pt_antes": "712954ebc3b40890",
+     "pt_depois": "712954ebc3b40890",
+     "links": 1
+    },
+    {
+     "o": 936,
+     "r": "A",
+     "nota": "cinco formas sufixadas junto das citações",
+     "fonte": [
+      "أَثَمٌ: ao lado de إِثْرٌ espera-se أَثَرٌ"
+     ],
+     "impresso": "Conferir a segunda forma árabe (أَثَمٌ ou أَثَرٌ).",
+     "fonte_sha": "d70051a2f1fcb37a",
+     "pt_antes": "e6ece7ae59aa3230",
+     "pt_depois": "e6ece7ae59aa3230",
+     "links": 8
+    },
+    {
+     "o": 937,
+     "r": "A",
+     "nota": "gênero por Jó 31.7; mesmo uso do precedente",
+     "fonte_sha": "225876a6b9a6104c",
+     "pt_antes": "3f842e5044b01ff6",
+     "pt_depois": "3f842e5044b01ff6",
+     "links": 3
+    },
+    {
+     "o": 938,
+     "r": "C",
+     "nota": "1Cr 12.36 ajustado à numeração hebraica; tribo e topônimo conferem",
+     "refs": [
+      {
+       "n": 19,
+       "alvo": "I Chronicles 12:37",
+       "tipo": "versificacao",
+       "por": "Aser (ומאשר) está em 12:37 no UXLC; 12:36 trata de Dã"
+      }
+     ],
+     "fonte_sha": "66ae25dabb730e06",
+     "pt_antes": "acb20cf1e3163617",
+     "pt_depois": "acb20cf1e3163617",
+     "links": 42
+    },
+    {
+     "o": 939,
+     "r": "A",
+     "nota": "gentílico com artigo, Jz 1.32",
+     "fonte_sha": "aca8eede98cc21c8",
+     "pt_antes": "04f7ca006a171399",
+     "pt_depois": "04f7ca006a171399",
+     "links": 1
+    },
+    {
+     "o": 940,
+     "r": "A",
+     "nota": "leitura בִּתְאַשֻּׁרִים, com madeira de buxo",
+     "fonte_sha": "92095ae105dbedf4",
+     "pt_antes": "db482f8f62d2fa38",
+     "pt_depois": "db482f8f62d2fa38",
+     "links": 1
+    },
+    {
+     "o": 941,
+     "r": "C",
+     "nota": "Is 14.19 emendado para 41.19; \"20 pés\" não é citação",
+     "refs": [
+      {
+       "n": 1,
+       "alvo": "Isaiah 41:19",
+       "tipo": "emenda",
+       "por": "תאשור ocorre em Is 41:19, com os mesmos termos de 60:13; 14:19 não traz a palavra"
+      },
+      {
+       "n": 4,
+       "alvo": null,
+       "tipo": "falso-link",
+       "por": "20 é a altura da árvore em pés"
+      }
+     ],
+     "fonte": [
+      "\"Is 14:19\" por 41:19"
+     ],
+     "fonte_sha": "d3b8f1cec2af004c",
+     "pt_antes": "42919adac1a5f601",
+     "pt_depois": "42919adac1a5f601",
+     "links": 4
+    },
+    {
+     "o": 942,
+     "r": "A",
+     "nota": "deusa e poste separados no singular e no plural; bibliografia confere",
+     "fonte_sha": "f59cc37909f30500",
+     "pt_antes": "cc8199f2068fd5a8",
+     "pt_depois": "cc8199f2068fd5a8",
+     "links": 45
+    }
+   ]
+  }
+ ]
+}
